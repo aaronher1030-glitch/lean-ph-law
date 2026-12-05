@@ -1,1527 +1,1669 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T20.S4
+import UsLaw.Cfr.T20.S10
 import UsLaw.Cfr.T20.S5
 import UsLaw.Cfr.T20.S6
 import UsLaw.Cfr.T20.S7
-import UsLaw.Usc.T42.S5
-import UsLaw.Usc.T42.S6
-import UsLaw.Usc.T45.S0
+import UsLaw.Cfr.T20.S9
+import UsLaw.Cfr.T31.S2
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S24
 
 namespace UsLaw.Rules.Cfr.T20.N38
 open UsLaw
 
-noncomputable def c_s404_1340 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1340»,
+noncomputable def c_s404_1680 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1680»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1340», "", none⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "add deemed wage credit for each active service month", amt := "$160 per month", refs := [⟨UsLaw.Cfr.T20.«s404.1312», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1322», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1047», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1096», "b", some 1⟩], quote := "add the (deemed) amount of $160" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1680», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "notify State in writing of proposed substantial failure finding and details", cond := ["below two thresholds for two consecutive quarters in succeeding 12 months"], quote := "notify the State in writing that" },
+        { kind := .duty, who := "State", what := "submit written hearing request to HHS Board within 30 days", when := "within 30 days after receiving notice", quote := "request for a hearing with the" },
+        { kind := .effect, who := "failure to request hearing", what := "results in substantial failure finding and SSA assumption of functions", exc := ["hearing requested within 30 days"], quote := "found to have substantially failed to" }] }],
     worded := [none] }
 
-noncomputable def c_s404_1341 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1341»,
+noncomputable def c_s404_1681 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1681»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "a", some 0⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "add wage credits to active duty uniformed service wages", when := "1957 through 2001", refs := [⟨UsLaw.Cfr.T20.«s404.132», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1341», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1341», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1341», "d", some 7⟩], quote := "add wage credits to the wages" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "b/1", some 2⟩, rules := [{ kind := .effect, who := "wage credits", what := "equal $100 per $300 wages paid in calendar year", when := "1978 through 2001", quote := "$100 for each $300 in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "b/2", some 3⟩, rules := [{ kind := .effect, who := "wage credits", what := "equal $300 for each calendar quarter", when := "1957 through 1977", quote := "$300 for each calendar quarter in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "c/1", some 5⟩, rules := [{ kind := .effect, who := "wage credits", what := "cannot exceed $1,200 for any calendar year", amt := "$1,200", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "c/2", some 6⟩, rules := [{ kind := .effect, who := "wage credits", what := "cannot cause total earnings to exceed annual earnings limitation", refs := [⟨UsLaw.Cfr.T20.«s404.1047», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1096», "b", some 1⟩], quote := "exceed the annual earnings limitation explained" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/1", some 8⟩, rules := [{ kind := .duty, who := "servicemember", what := "complete shorter of 24 months active duty or full call period", exc := ["d/1/i", "d/1/ii", "d/1/iii", "d/1/iv", "d/1/v"], when := "enlisted regular component on/after September 8, 1980", quote := "must complete the shorter of 24" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/1/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/1/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/1/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/1/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/1/v", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/1/v/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/1/v/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/2", some 16⟩, rules := [{ kind := .duty, who := "servicemember", what := "complete shorter of 24 months active duty or full call period", exc := ["d/2/i", "d/2/ii", "d/2/iii", "d/2/iv"], when := "entered active duty on/after October 14, 1982", refs := [⟨UsLaw.Cfr.T20.«s404.1330», "", none⟩], quote := "must complete the shorter of 24 months" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/2/i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/2/ii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/2/iii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1341», "d/2/iv", some 20⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1681», "", none⟩, rules := [{ kind := .procedure, who := "Department of Health and Human Services' Departmental Appeals Board", what := "resolve monetary disallowance disputes unresolvable between SSA and State", refs := [⟨UsLaw.Cfr.T20.«s404.1627», "", none⟩], quote := "Disputes concerning monetary disallowances will" },
+        { kind := .procedure, who := "Commissioner of Social Security", what := "resolve and make final decision on non-monetary disputes", refs := [⟨UsLaw.Cfr.T20.«s404.1627», "", none⟩], quote := "Disputes other than monetary disallowances" }] }],
+    worded := [none] }
 
-noncomputable def c_s404_1342 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1342»,
+noncomputable def c_s404_1682 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1682»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1342», "a", some 0⟩, rules := [{ kind := .right, who := "veteran", what := "receive wage credits for WWII or post-WWII active service", cond := ["results in entitlement, higher benefit, or lump-sum payment"], quote := "get wage credits for World War" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1342», "b", some 1⟩, rules := [{ kind := .effect, who := "wage credits for active service in July 1947", what := "credited to period most advantageous to veteran, not both", amt := "$160", quote := "add the $160 wage credit to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1342», "c", some 2⟩, rules := [{ kind := .prohibition, who := "veteran", what := "receive wage credits for World War II period", cond := ["another Federal benefit determined payable based on service"], exc := ["explained in § 404.1343"], refs := [⟨UsLaw.Cfr.T20.«s404.1343», "", none⟩], quote := "do not get wage credits for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1342», "d", some 3⟩, rules := [{ kind := .prohibition, who := "veteran", what := "receive wage credits for post-World War II period", cond := ["another Federal benefit determined payable based on service"], exc := ["explained in § 404.1343"], refs := [⟨UsLaw.Cfr.T20.«s404.1343», "", none⟩], quote := "do not get wage credits for the post-World" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1682», "", none⟩, rules := [{ kind := .duty, who := "Department of Health and Human Services' Grant Appeals Board", what := "conduct hearings required under subpart", quote := "conducted by the Department of Health" }] }],
+    worded := [none] }
 
-noncomputable def c_s404_1343 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1343»,
+noncomputable def c_s404_1683 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1683»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1343», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1343», "a", some 0⟩, rules := [{ kind := .exemption, who := "SSA", what := "limits on granting wage credits do not apply", cond := ["wage credits used solely for disability period"], refs := [⟨UsLaw.Cfr.T20.«s404.1342», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1342», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.132», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.133», "", none⟩], quote := "The limits on granting wage credits" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1343», "b", some 1⟩, rules := [{ kind := .exemption, who := "SSA", what := "limits on granting wage credits do not apply", cond := ["survivor gives up survivor annuity", "veteran CSRA benefit was not payable", "another Federal benefit not payable"], refs := [⟨UsLaw.Cfr.T20.«s404.1342», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1342», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1343», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1343», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1343», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1343», "c", some 5⟩], quote := "The limits on granting wage credits" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1343», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1343», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1343», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1343», "c", some 5⟩, rules := [{ kind := .exemption, who := "SSA", what := "limits on granting wage credits do not apply", cond := ["benefit payable by specified military service", "veteran paid wages after 1956"], when := "years 1951 through 1956", refs := [⟨UsLaw.Cfr.T20.«s404.1342», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1342», "d", some 3⟩], quote := "For the years 1951 through 1956" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1683», "", none⟩, rules := [{ kind := .procedure, who := "Board", what := "apply 45 CFR part 16 rules for hearings and appeals", refs := [⟨UsLaw.Cfr.T20.«s404.1680», "", none⟩], quote := "rules for hearings and appeals before" },
+        { kind := .effect, who := "notice under § 404.1680", what := "constitutes final written decision for purposes of Board review", refs := [⟨UsLaw.Cfr.T20.«s404.1680», "", none⟩], quote := "considered a “final written decision” for" }] }],
+    worded := [none] }
 
-noncomputable def c_s404_1350 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1350»,
+noncomputable def c_s404_1690 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1690»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1350», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "veteran deemed fully insured and wage credits included", cond := ["separated from active service before July 27 1951", "died within 3 years after separation"], refs := [⟨UsLaw.Cfr.T20.«s404.111», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1350», "a/2", some 2⟩], quote := "we consider the veteran to have died" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1350», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1350», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1350», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1350», "b/1/i", some 5⟩, rules := [{ kind := .effect, who := "SSA", what := "credit $200 per calendar year with 30 active days", amt := "$200", quote := "$200 (for increment year purposes)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1350», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "SSA", what := "credit average monthly wage of $160", amt := "$160", quote := "An average monthly wage of $160" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1350», "b/2", some 7⟩, rules := [{ kind := .effect, who := "SSA", what := "add increment years to increment years based on wages", cond := ["veteran fully or currently insured without credits"], quote := "we add increment years" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s404_1351 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1351»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1351», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1351», "a", some 0⟩, rules := [{ kind := .prohibition, who := "survivor of World War II veteran", what := "cannot get payment based on deemed insured status", cond := ["payment larger without using wage credits"], refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "cannot get a monthly benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1351», "b", some 1⟩, rules := [{ kind := .prohibition, who := "survivor of World War II veteran", what := "cannot get payment based on deemed insured status", cond := ["VA determined pension or compensation payable"], refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "cannot get a monthly benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1351», "c", some 2⟩, rules := [{ kind := .prohibition, who := "survivor of World War II veteran", what := "cannot get payment based on deemed insured status", cond := ["veteran died while in active service"], refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "cannot get a monthly benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1351», "d", some 3⟩, rules := [{ kind := .prohibition, who := "survivor of World War II veteran", what := "cannot get payment based on deemed insured status", cond := ["veteran first separated after July 26 1951"], refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "cannot get a monthly benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1351», "e", some 4⟩, rules := [{ kind := .prohibition, who := "survivor of World War II veteran", what := "cannot get payment based on deemed insured status", cond := ["veteran died after July 26 1954"], refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "cannot get a monthly benefit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1351», "f", some 5⟩, rules := [{ kind := .prohibition, who := "survivor of World War II veteran", what := "cannot get payment based on deemed insured status", cond := ["only WWII service was Philippine Scouts"], refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "cannot get a monthly benefit" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s404_1352 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1352»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1352», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "determine monthly benefit or lump sum under deemed status", refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1351», "", none⟩], quote := "We determine your monthly benefit or lump-sum" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1352», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "certify determined benefits for payment", refs := [⟨UsLaw.Cfr.T20.«s404.1360», "", none⟩], quote := "we certify these benefits for payment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1352», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1352», "c/1", some 3⟩, rules := [{ kind := .definition, who := "pension or compensation", what := "excludes National Service Life Insurance payments", quote := "National Service Life Insurance payments" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1352», "c/2", some 4⟩, rules := [{ kind := .definition, who := "pension or compensation", what := "excludes United States Government Life Insurance payments", quote := "United States Government Life Insurance payments" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1352», "c/3", some 5⟩, rules := [{ kind := .definition, who := "pension or compensation", what := "excludes burial allowance payments made by VA", quote := "Burial allowance payments made by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s404_1360 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1360»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1360», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "compute monthly benefit or lump sum without wage credits", cond := ["informed by VA pension or compensation payable"], when := "before determination and payment certification", refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "we compute your monthly benefit or lump-sum" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1360», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1360», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "stop payment of benefits or recompute further benefits", cond := ["informed by VA pension or compensation payable"], when := "after determination and payment certification", quote := "Stop payment of your benefits or recompute" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1360», "b/2", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "determine whether erroneously paid and erroneous payment amount", cond := ["informed by VA pension or compensation payable"], when := "after determination and payment certification", quote := "Determine whether you were erroneously paid" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s404_1361 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1361»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1361», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "compute payment without using wage credits", cond := ["informed by other Federal agency benefit payable"], when := "before determination and payment certification", refs := [⟨UsLaw.Cfr.T20.«s404.1340», "", none⟩], quote := "we compute your monthly benefit or lump-sum" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1361», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1361», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "stop payment of benefits or recompute further benefits", cond := ["informed by other Federal agency benefit payable"], when := "after determination and payment certification", quote := "Stop payment of your benefits or recompute" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1361», "b/2", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "determine whether erroneously paid and erroneous payment amount", cond := ["informed by other Federal agency benefit payable"], when := "after determination and payment certification", quote := "Determine whether you were erroneously paid" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s404_1362 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1362»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1362», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "payments are erroneous only exceeding accrued pension or compensation", cond := ["certified before receiving notice from VA"], refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "our payments to you are erroneous only" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1362», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "payments are erroneous whether or not exceeding accrued amount", cond := ["certified after receiving notice from VA"], refs := [⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩], quote := "our payments to you are erroneous whether" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1690», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "notify State in writing of assumption details", when := "substantial failure exists", quote := "we will notify the State in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1690», "b", some 1⟩, rules := [{ kind := .prohibition, who := "SSA", what := "assume function earlier than 180 days after finding and compliance", refs := [⟨UsLaw.Cfr.T20.«s404.1692», "", none⟩], quote := "may not be earlier than 180 days" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s404_1363 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1363»,
+noncomputable def c_s404_1691 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1691»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1363», "", none⟩, rules := [{ kind := .effect, who := "SSA", what := "payments erroneous to extent based on wage credits", cond := ["certified after notice from other Federal agency"], when := "beginning first month eligible for Federal benefit", quote := "our payments to you are erroneous to" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1370 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1370»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit evidence of entitlement, active service, and separation", when := "filing application based on active service", refs := [⟨UsLaw.Cfr.T20.«s404.1370», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1370», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1370», "a/3", some 3⟩], quote := "you must submit evidence of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "b", some 4⟩, rules := [{ kind := .effect, who := "SSA", what := "accept specified records as proof of service and separation", refs := [⟨UsLaw.Cfr.T20.«s404.1370», "b/1", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1370», "b/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1370», "b/3", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1370», "b/4", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.1370», "b/5", some 9⟩], quote := "We accept as proof of a veteran's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "b/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "b/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1370», "b/5", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s404_1371 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1371»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1371», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "should submit evidence identifying uniformed service and active duty", when := "filing application based on service 1957-1967", quote := "you should submit evidence identifying" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1371», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "accept official correspondence, certification, earnings statements, W-2s, orders", quote := "The evidence we will accept includes" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1691», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "notify SSA in writing and provide AG opinion", cond := ["State no longer wishes to perform"], quote := "it will notify us in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1691», "b", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "continue disability determination activities for required period", refs := [⟨UsLaw.Cfr.T20.«s404.1691», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1692», "", none⟩], quote := "will continue to perform whatever activities" },
+        { kind := .duty, who := "SSA", what := "assume complete responsibility for disability determination function", when := "requirements of paragraph met", refs := [⟨UsLaw.Cfr.T20.«s404.1692», "", none⟩], quote := "we will assume complete responsibility" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s404_1401 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1401»,
+noncomputable def c_s404_1692 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1692»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1401», "a", some 0⟩, rules := [{ kind := .other, who := "SSA", what := "interrelationship between Railroad Retirement Act and Social Security Act", refs := [⟨UsLaw.Cfr.T20.«s404.1047», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1407», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1413», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1401», "b", some 1⟩], quote := "The Railroad Retirement Act provides a system" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1401», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1401», "b/1", some 2⟩, rules := [{ kind := .definition, who := "vested railroad worker", what := "individual having ten years or more railroad service", quote := "Ten years or more of service" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1401», "b/2", some 3⟩, rules := [{ kind := .definition, who := "vested railroad worker", what := "individual having five years railroad service after 1995", when := "effective January 1, 2002", quote := "Effective January 1, 2002, you have" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1401», "c", some 4⟩, rules := [{ kind := .definition, who := "years of service", what := "meaning assigned by 45 U.S.C. 231(f)", scope := "b", refs := [⟨UsLaw.Cfr.T20.«s404.1401», "b", some 1⟩], quote := "the term years of service has" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s404_1402 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1402», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1402», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "consider non-vested worker railroad services to be employment", refs := [⟨UsLaw.Cfr.T20.«s404.1404», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1404», "b", some 1⟩], quote := "To determine entitlement to, or the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1402», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "consider railroad services employment to determine survivor benefits", cond := ["deceased worker had no current connection"], refs := [⟨UsLaw.Cfr.T20.«s404.1404», "a", some 0⟩], quote := "To determine entitlement to, or the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1402», "c", some 2⟩, rules := [{ kind := .effect, who := "SSA", what := "consider railroad services employment to determine disability period", refs := [⟨UsLaw.Cfr.T20.«s404.1404», "c", some 2⟩], quote := "To determine entitlement to a period of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1402», "d", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "consider railroad services employment to apply earnings deductions", refs := [⟨UsLaw.Cfr.T20.«s404.1404», "d", some 3⟩], quote := "To apply the provisions of section 203" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s404_1404 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1404», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1404», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "coverage effective after December 1946 and deaths after 1946", refs := [⟨UsLaw.Cfr.T20.«s404.1402», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1402», "b", some 1⟩], quote := "The provisions of paragraphs (a) and (b)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1404», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "coverage effective November 1 1951 June 1957 August 1958", refs := [⟨UsLaw.Cfr.T20.«s404.1402», "a", some 0⟩], quote := "The provisions of paragraph (a) of § 404.1402" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1404», "c", some 2⟩, rules := [{ kind := .effect, who := "SSA", what := "disability period coverage effective for months after June 1955", refs := [⟨UsLaw.Cfr.T20.«s404.1402», "c", some 2⟩], quote := "The provisions of paragraph (c) of § 404.1402" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1404», "d", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "earnings test deduction coverage effective November 1 1951", refs := [⟨UsLaw.Cfr.T20.«s404.1402», "d", some 3⟩], quote := "The provisions of paragraph (d) of § 404.1402" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s404_1405 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1405», "a", some 0⟩, rules := [{ kind := .exemption, who := "SSA", what := "non-vested worker coverage does not apply", cond := ["RRB awarded annuity prior to October 30 1951"], refs := [⟨UsLaw.Cfr.T20.«s404.1402», "a", some 0⟩], quote := "The provisions of § 404.1402(a) shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1405», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "railroad service not employment and benefits terminated or recalculated", cond := ["non-vested beneficiary becomes vested after effective date"], quote := "your railroad service will no longer be" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1692», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "develop and initiate assumption procedures", refs := [⟨UsLaw.Cfr.T20.«s404.1690», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1691», "", none⟩], quote := "will develop and initiate procedures to implement" },
+        { kind := .duty, who := "SSA", what := "give qualified State agency employees hiring preference", exc := ["State administrator, deputy, or assistant administrator"], quote := "will give employees of the State agency" },
+        { kind := .permission, who := "SSA", what := "give hiring preference to State administrators", quote := "may also give a preference in hiring" },
+        { kind := .duty, who := "SSA", what := "establish hiring priority system among affected State employees", quote := "will establish a system for determining" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1692», "b", some 1⟩, rules := [{ kind := .prohibition, who := "SSA", what := "assume responsibility until Secretary of Labor makes employee protection determination", quote := "will not assume responsibility for performing" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s404_1406 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1406»,
+noncomputable def c_s404_1693 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1693»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1406», "", none⟩, rules := [{ kind := .prohibition, who := "SSA", what := "no lump sum or survivor benefits paid", cond := ["any person would be entitled to RRB benefits"], exc := ["provided in § 404.1407"], refs := [⟨UsLaw.Cfr.T20.«s404.1407», "", none⟩], quote := "no lump-sum death payment or survivor" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1693», "", none⟩, rules := [{ kind := .prohibition, who := "State agency", what := "make new commitments without SSA regional commissioner approval", when := "after receiving or giving assumption notice", refs := [⟨UsLaw.Cfr.T20.«s404.1690», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1691», "", none⟩], quote := "may not, after it receives the notice" },
+        { kind := .duty, who := "State", what := "make every effort to close out existing commitments", quote := "will make every effort to close out" }] }],
     worded := [none] }
 
-noncomputable def c_s404_1407 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1407»,
+noncomputable def c_s404_1694 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1694»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1407», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1407», "a", some 0⟩, rules := [{ kind := .exemption, who := "SSA", what := "§ 404.1406 bar does not operate", cond := ["monthly benefit for pre-1947 month exceeds survivor annuity"], refs := [⟨UsLaw.Cfr.T20.«s404.1406», "", none⟩], quote := "The survivor is, or upon filing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1407», "b", some 1⟩, rules := [{ kind := .exemption, who := "SSA", what := "§ 404.1406 bar does not operate", cond := ["RRB pays residual lump sum under waiver election"], refs := [⟨UsLaw.Cfr.T20.«s404.1406», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1408», "", none⟩], quote := "The residual lump-sum payment provided by" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s404_1408 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1408»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1408», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "railroad compensation constitutes wages", exc := ["§ 404.1406 bars payment of title II benefits"], refs := [⟨UsLaw.Cfr.T20.«s404.1027», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1406», "", none⟩], quote := "any compensation (as defined in section 1(h)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1408», "b", some 1⟩, rules := [{ kind := .exemption, who := "SSA", what := "military service compensation does not constitute wages", cond := ["wages deemed paid under §§ 404.1350 through 404.1352"], refs := [⟨UsLaw.Cfr.T20.«s404.1408», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1350», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1351», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1352», "", none⟩], quote := "Such compensation shall not constitute wages" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s404_1409 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1409»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1409», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1409», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "compensation treated as wages used to determine insured status", refs := [⟨UsLaw.Cfr.T20.«s404.1408», "", none⟩], quote := "Determining an individual's insured status for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1409», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "compensation treated as wages used to compute PIA", refs := [⟨UsLaw.Cfr.T20.«s404.1408», "", none⟩], quote := "Computing such individual's primary insurance amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1409», "c", some 2⟩, rules := [{ kind := .effect, who := "SSA", what := "compensation treated as wages used for disability period", refs := [⟨UsLaw.Cfr.T20.«s404.1408», "", none⟩], quote := "Determining an individual's entitlement to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1409», "d", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "compensation treated as wages used for earnings deductions", refs := [⟨UsLaw.Cfr.T20.«s404.1408», "", none⟩], quote := "Applying the deduction provisions of section 203" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s404_1410 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1410»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "sum of compensation quarters presumed equivalent quarters of coverage", when := "years prior to 1975", amt := "max 4 quarters per year", refs := [⟨UsLaw.Cfr.T20.«s404.101», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1408», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1412», "", none⟩], quote := "the sum of the compensation quarters" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "compensation presumed paid equally across service months in year", when := "years after 1974", refs := [⟨UsLaw.Cfr.T20.«s404.1412», "", none⟩], quote := "presumed to have been paid in equal" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "c", some 2⟩, rules := [{ kind := .power, who := "SSA", what := "request RRB report of service months", cond := ["individual lacks insured status or PIA affected"], refs := [⟨UsLaw.Cfr.T20.«s404.1408», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.201», "", none⟩], quote := "the Administration may request the Railroad" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "each calendar quarter in taxable year is quarter of coverage", cond := ["wages and self-employment income equal specified amounts"], refs := [⟨UsLaw.Cfr.T20.«s404.1410», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1408», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/4", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/5", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/6", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/7", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/8", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/9", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/10", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.1410», "d/11", some 14⟩], quote := "each calendar quarter any part of which" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/8", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/9", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/10", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1410», "d/11", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s404_1412 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1412»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1412», "", none⟩, rules := [{ kind := .definition, who := "compensation quarter of coverage", what := "quarter computed from railroad compensation paid 1937–1974", refs := [⟨UsLaw.Cfr.T20.«s404.1410», "b", some 1⟩], quote := "a compensation quarter of coverage is" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1694», "", none⟩, rules := [{ kind := .duty, who := "State", what := "submit final claims within 1 year from assumption date", exc := ["SSA grants extension"], quote := "will submit its final claims to us" },
+        { kind := .duty, who := "State", what := "make final accounting of unspent or uncommitted funds", refs := [⟨UsLaw.Cfr.T20.«s404.1626», "", none⟩], quote := "a final accounting will be made" },
+        { kind := .procedure, who := "State and SSA", what := "resolve disputes before Departmental Appeals Board", quote := "will be resolved in proceedings before" }] }],
     worded := [none] }
 
-noncomputable def c_s404_1413 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1413»,
+noncomputable def c_s404_1700 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1700»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1413», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1413», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "certify payment to Railroad Retirement Board", cond := ["entitled to Social Security title II payment", "worker is a vested worker"], refs := [⟨UsLaw.Cfr.T20.«s404.1413», "a", some 0⟩], quote := "we will certify payment to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1413», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "certify payment to Railroad Retirement Board", cond := ["entitled to Social Security title II payment", "spouse of a vested worker"], refs := [⟨UsLaw.Cfr.T20.«s404.1413», "a", some 0⟩], quote := "we will certify payment to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1413», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "certify payment to Railroad Retirement Board", cond := ["entitled to Social Security title II payment", "survivor of vested worker entitled to annuity"], refs := [⟨UsLaw.Cfr.T20.«s404.1413», "a", some 0⟩, ⟨UsLaw.Usc.T45.«s231», "a", some 0⟩], quote := "we will certify payment to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1413», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "certify payment to Railroad Retirement Board", cond := ["entitled to Social Security title II payment", "entitled on earnings of vested worker"], exc := ["survivor of vested worker without current connection"], refs := [⟨UsLaw.Cfr.T20.«s404.1413», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s402», "", none⟩, ⟨UsLaw.Usc.T45.«s231», "o", some 65⟩], quote := "we will certify payment to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1413», "b", some 5⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "include name address amount and start date", quote := "certification we make to the Railroad" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1413», "c", some 6⟩, rules := [{ kind := .effect, who := "paragraph (a)(1) through (4) limitations", what := "affect claimants first entitled after 1974", refs := [⟨UsLaw.Cfr.T20.«s404.1413», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1413», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1413», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1413», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1810», "", none⟩], quote := "affect claimants who first become entitled" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s404_1501 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "", none⟩, rules := [{ kind := .purpose, who := "Social Security Administration", what := "summarize rules for determining disability or blindness", quote := "This subpart explains how we determine" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "e/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "e/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "e/6", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "f", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "g", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "g/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "g/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "g/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "g/4", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "g/5", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "g/6", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "h", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1501», "j", some 21⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s404_1502 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/1", some 1⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "licensed physician", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩], quote := "Licensed physician (medical or osteopathic doctor)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "licensed or certified psychologist at independent level", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩], quote := "licensed or certified psychologist at the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "licensed or certified school psychologist for certain impairments", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩], quote := "licensed or certified school psychologist" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/3", some 5⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "licensed optometrist for visual disorders or acuity", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩], quote := "Licensed optometrist for impairments of visual" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/4", some 6⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "licensed podiatrist for foot or ankle impairments", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩], quote := "Licensed podiatrist for impairments of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/5", some 7⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "qualified speech-language pathologist for speech impairments", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩], quote := "Qualified speech-language pathologist for speech" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/6", some 8⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "licensed audiologist within licensed scope", when := "claims filed on or after March 27, 2017", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.614», "", none⟩], quote := "Licensed audiologist for impairments of hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/7", some 9⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "licensed advanced practice registered nurse within scope", when := "claims filed on or after March 27, 2017", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.614», "", none⟩], quote := "Licensed Advanced Practice Registered Nurse" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "a/8", some 10⟩, rules := [{ kind := .definition, who := "acceptable medical source", what := "licensed physician assistant within licensed scope", when := "claims filed on or after March 27, 2017", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.614», "", none⟩], quote := "Licensed Physician Assistant for impairments within" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "b", some 11⟩, rules := [{ kind := .definition, who := "Commissioner", what := "Commissioner of Social Security or authorized designee", quote := "Commissioner of Social Security or his" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "c", some 12⟩, rules := [{ kind := .definition, who := "laboratory findings", what := "phenomena shown by medically acceptable laboratory techniques", quote := "one or more anatomical, physiological, or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "d", some 13⟩, rules := [{ kind := .definition, who := "medical source", what := "licensed healthcare worker or certified specialist", quote := "an individual who is licensed as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "e", some 14⟩, rules := [{ kind := .definition, who := "nonmedical source", what := "source of evidence who is not medical", quote := "a source of evidence who is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "e/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "e/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "e/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "e/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "f", some 19⟩, rules := [{ kind := .definition, who := "objective medical evidence", what := "signs, laboratory findings, or both", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "c", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1502», "g", some 20⟩], quote := "signs, laboratory findings, or both" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "g", some 20⟩, rules := [{ kind := .definition, who := "signs", what := "observable anatomical, physiological, or psychological abnormalities", quote := "one or more anatomical, physiological, or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "h", some 21⟩, rules := [{ kind := .definition, who := "State agency", what := "designated State agency for disability determinations", quote := "an agency of a State designated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "i", some 22⟩, rules := [{ kind := .definition, who := "symptoms", what := "claimant's description of physical or mental impairment", quote := "your own description of your physical" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "j", some 23⟩, rules := [{ kind := .definition, who := "We or us", what := "Social Security Administration or State determination agency", quote := "either the Social Security Administration or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1502», "k", some 24⟩, rules := [{ kind := .definition, who := "You or your", what := "applicant, subject of application, or beneficiary", quote := "person who applies for benefits or" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s404_1503 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "a", some 0⟩, rules := [{ kind := .power, who := "State agencies", what := "make disability and blindness determinations for Commissioner", quote := "State agencies make disability and blindness" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "make determinations if State does not act", refs := [⟨UsLaw.Cfr.T20.«s404.1503», "b", some 1⟩], quote := "Social Security Administration will make disability" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "make determinations for persons living outside US", refs := [⟨UsLaw.Cfr.T20.«s404.1503», "b", some 1⟩], quote := "Any person living outside the United" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "c/1", some 5⟩, rules := [{ kind := .power, who := "State agencies and SSA", what := "determine whether claimant is disabled or blind", refs := [⟨UsLaw.Cfr.T20.«s404.1503», "c", some 4⟩], quote := "Whether you are disabled or blind" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "c/2", some 6⟩, rules := [{ kind := .power, who := "State agencies and SSA", what := "determine date disability or blindness began", refs := [⟨UsLaw.Cfr.T20.«s404.1503», "c", some 4⟩], quote := "date your disability or blindness began" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "c/3", some 7⟩, rules := [{ kind := .power, who := "State agencies and SSA", what := "determine date disability or blindness stopped", refs := [⟨UsLaw.Cfr.T20.«s404.1503», "c", some 4⟩], quote := "date your disability or blindness stopped" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "d", some 8⟩, rules := [{ kind := .power, who := "Social Security Administration", what := "modify State determination of disability status dates", refs := [⟨UsLaw.Cfr.T20.«s404.1503», "d/1", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1503», "d/2", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1503», "d/3", some 11⟩], quote := "on review of a State agency" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "d/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "d/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503», "d/3", some 11⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s404_1503a : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1503a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503a», "", none⟩, rules := [{ kind := .prohibition, who := "Social Security Administration", what := "not use barred or suspended individual or entity", exc := ["to provide existing medical evidence"], refs := [⟨UsLaw.Cfr.T20.«s404.1519», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1519g», "b", some 1⟩], quote := "We will not use in our" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1503b : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1503b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Social Security Administration", what := "not consider evidence from felony-convicted medical source", exc := ["good cause found under paragraph (b)"], refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "b", some 4⟩, ⟨UsLaw.Usc.T42.«s408», "", none⟩, ⟨UsLaw.Usc.T42.«s1383a», "", none⟩], quote := "We will not consider evidence from" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "Social Security Administration", what := "not consider evidence from source excluded under 1128", exc := ["good cause found under paragraph (b)"], refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "b", some 4⟩, ⟨UsLaw.Usc.T42.«s1320a–7», "", none⟩], quote := "Any medical source that has been" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Social Security Administration", what := "not consider evidence from source penalized under 1129", exc := ["good cause found under paragraph (b)"], refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "b", some 4⟩, ⟨UsLaw.Usc.T42.«s1320a–8», "", none⟩], quote := "Any medical source that has received" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "b/1", some 5⟩, rules := [{ kind := .power, who := "Social Security Administration", what := "find good cause to consider excluded source evidence", cond := ["treatment occurred before felony conviction"], refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "a/1", some 1⟩], quote := "We may find good cause to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "b/2", some 6⟩, rules := [{ kind := .power, who := "Social Security Administration", what := "find good cause to consider excluded source evidence", cond := ["treatment occurred during non-excluded period"], refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "a/2", some 2⟩], quote := "treatment that occurred during a period" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "b/3", some 7⟩, rules := [{ kind := .power, who := "Social Security Administration", what := "find good cause to consider excluded source evidence", cond := ["treatment occurred before civil monetary penalty decision"], refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "a/3", some 3⟩], quote := "treatment that occurred before the date" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "b/4", some 8⟩, rules := [{ kind := .power, who := "Social Security Administration", what := "find good cause to consider excluded source evidence", cond := ["HHS Inspector General granted section 1128 waiver"], refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "a/2", some 2⟩], quote := "Inspector General of the Department of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "b/5", some 9⟩, rules := [{ kind := .power, who := "Social Security Administration", what := "find good cause to consider excluded source evidence", cond := ["evidence is reliable laboratory finding"], quote := "evidence is a laboratory finding about" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c", some 10⟩, rules := [{ kind := .duty, who := "excluded medical source", what := "disclose exclusion in writing when submitting evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1", some 11⟩], quote := "must inform us in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1", some 11⟩, rules := [{ kind := .duty, who := "excluded medical source", what := "provide written statement containing required disclosures", refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/i", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/ii", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/iii", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/iv", some 15⟩, ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/v", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/vi", some 17⟩], quote := "must provide a written statement, which" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/v", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/1/vi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/2", some 18⟩, rules := [{ kind := .prohibition, who := "any individual or entity", what := "not remove required written exclusion statement", refs := [⟨UsLaw.Cfr.T20.«s404.1503b», "c/1", some 11⟩], quote := "may not be removed by any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1503b», "c/3", some 19⟩, rules := [{ kind := .permission, who := "Social Security Administration", what := "request additional information or clarification on exclusion", quote := "We may request that the excluded" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s404_1504 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1504»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1504», "", none⟩, rules := [{ kind := .effect, who := "decisions of other entities", what := "do not bind Social Security Administration", refs := [⟨UsLaw.Cfr.T20.«s404.614», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1513», "a/1", some 1⟩], quote := "it is not binding on us" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1505 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1505», "a", some 0⟩, rules := [{ kind := .definition, who := "disability", what := "inability to engage in substantial gainful activity", refs := [⟨UsLaw.Cfr.T20.«s404.1520», "e", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1545», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1560», "b", some 1⟩], quote := "inability to do any substantial gainful" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1505», "b", some 1⟩, rules := [{ kind := .other, who := "Social Security Administration", what := "note different rules for blindness and prior widows", refs := [⟨UsLaw.Cfr.T20.«s404.1577», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1578», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1579», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1581», "", none⟩], quote := "different rules for determining disability for" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s404_1506 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1506»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1506», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Social Security Administration", what := "not consider impairment arising during post-1980 felony", cond := ["claimant subsequently convicted of the felony"], quote := "we will not consider any physical" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1506», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Social Security Administration", what := "not consider impairment arising during felony confinement", when := "months during which claimant is confined", refs := [⟨UsLaw.Cfr.T20.«s404.1506», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1506», "d", some 5⟩], quote := "we will not consider any physical" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1506», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1506», "c/1", some 3⟩, rules := [{ kind := .definition, who := "felony", what := "felony under applicable law", refs := [⟨UsLaw.Cfr.T20.«s404.1506», "c", some 2⟩], quote := "felony under applicable law" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1506», "c/2", some 4⟩, rules := [{ kind := .definition, who := "felony", what := "offense punishable by death or over one year", refs := [⟨UsLaw.Cfr.T20.«s404.1506», "c", some 2⟩], quote := "punishable by death or imprisonment for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1506», "d", some 5⟩, rules := [{ kind := .definition, who := "Confinement", what := "being under sentence of confinement without parole", quote := "Confinement in such a facility continues" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s404_1509 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1509», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "impairment must last at least 12 continuous months", exc := ["impairment expected to result in death"], quote := "must have lasted or must be" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1510 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1510», "", none⟩, rules := [{ kind := .definition, who := "substantial gainful activity", what := "productive work done or intended for pay", refs := [⟨UsLaw.Cfr.T20.«s404.1510», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1510», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1572», "", none⟩], quote := "Substantial gainful activity means work that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1510», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1510», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s404_1511 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1511»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1511», "a", some 0⟩, rules := [{ kind := .definition, who := "disabling impairment", what := "impairment meeting listing criteria or disabling under § 404.1594", refs := [⟨UsLaw.Cfr.T20.«s404.1594», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1511», "b", some 1⟩, rules := [{ kind := .definition, who := "disabling impairment", what := "impairment meeting listing criteria or disabling under § 404.1579", refs := [⟨UsLaw.Cfr.T20.«s404.1579», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s404_1512 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1512»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "prove blindness or disability and submit all related evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1513», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "a/i", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "inform SSA about medical sources upon request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "a/ii", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "inform SSA about age upon request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "a/iii", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "inform SSA about education and training upon request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "a/iv", some 4⟩, rules := [{ kind := .duty, who := "claimant", what := "inform SSA about work experience upon request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "a/v", some 5⟩, rules := [{ kind := .duty, who := "claimant", what := "inform SSA about daily activities upon request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "a/vi", some 6⟩, rules := [{ kind := .duty, who := "claimant", what := "inform SSA about efforts to work upon request", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "a/vii", some 7⟩, rules := [{ kind := .duty, who := "claimant", what := "inform SSA about factors affecting ability to work upon request", refs := [⟨UsLaw.Cfr.T20.«s404.1560», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "i", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "have record allowing determination of impairment nature and severity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "ii", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "develop 12-month complete medical history before finding not disabled", exc := ["earlier period necessary", "disability began less than 12 months before"], refs := [⟨UsLaw.Cfr.T20.«s404.1509», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "e", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "ii/i", some 10⟩, rules := [{ kind := .procedure, who := "SSA", what := "make initial and follow-up requests to medical sources", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1512», "ii/ii", some 11⟩, rules := [{ kind := .definition, who := "complete medical history", what := "medical source records covering at least 12 preceding months", refs := [⟨UsLaw.Cfr.T20.«s404.130», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.335», "c/1", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.350», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1517», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "g", some 11⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s404_1513 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1513»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a", some 0⟩, rules := [{ kind := .definition, who := "evidence", what := "anything submitted or obtained that relates to your claim", refs := [⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/1", some 1⟩, rules := [{ kind := .definition, who := "objective medical evidence", what := "medical signs, laboratory findings, or both", refs := [⟨UsLaw.Cfr.T20.«s404.1502», "f", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/2", some 2⟩, rules := [{ kind := .definition, who := "medical opinion", what := "statement from medical source about abilities and limitations", refs := [⟨UsLaw.Cfr.T20.«s404.1527», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/3", some 7⟩, rules := [{ kind := .definition, who := "other medical evidence", what := "non-objective medical source evidence not a medical opinion", refs := [⟨UsLaw.Cfr.T20.«s404.1527», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/4", some 8⟩, rules := [{ kind := .definition, who := "evidence from nonmedical sources", what := "information or statements from any nonmedical source", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/5", some 9⟩, rules := [{ kind := .definition, who := "prior administrative medical finding", what := "non-disability medical finding by agency consultant at prior review", refs := [⟨UsLaw.Cfr.T20.«s404.900», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1530», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1535», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/5/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/5/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/5/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/5/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/5/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "a/5/vi", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "b", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "b/1", some 17⟩, rules := [{ kind := .effect, who := "privileged communications", what := "privileged communications are not evidence and not considered", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "b/1/i", some 18⟩, rules := [{ kind := .exemption, who := "communications subject to attorney-client privilege", what := "not evidence unless voluntarily disclosed to SSA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "b/1/ii", some 19⟩, rules := [{ kind := .exemption, who := "representative's analysis of claim", what := "not evidence unless voluntarily disclosed to SSA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513», "b/2", some 20⟩, rules := [{ kind := .effect, who := "attorney-client privilege and work product", what := "privileges do not protect factual information or medical evidence", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s404_1513a : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1513a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "", none⟩, rules := [{ kind := .effect, who := "agency medical or psychological consultants", what := "rules apply to consultants consulted for hearings and reviews", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State agency medical or psychological consultant", what := "consider record and make administrative findings on medical issues", refs := [⟨UsLaw.Cfr.T20.«s404.1615», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1513», "a/5", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "a/2", some 2⟩, rules := [{ kind := .power, who := "State agency disability examiner", what := "obtain and consider medical evidence from consultant", refs := [⟨UsLaw.Cfr.T20.«s404.1615», "c/3", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "a/3", some 3⟩, rules := [{ kind := .duty, who := "State agency disability examiner", what := "consider prior consultant findings and medical evidence on reconsideration", refs := [⟨UsLaw.Cfr.T20.«s404.1615», "c/3", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "b/1", some 5⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "consider prior administrative medical findings and medical evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "b/2", some 6⟩, rules := [{ kind := .power, who := "administrative law judge", what := "ask for and consider medical evidence from expert sources", refs := [⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1513a», "c", some 7⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "consider prior administrative medical findings under paragraph (b) rules", refs := [⟨UsLaw.Cfr.T20.«s404.1513a», "b", some 4⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s404_1514 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1514»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1514», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "pay reasonable cost of requested existing medical evidence", when := "asked for after November 30, 1980", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1515 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1515»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1515», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "submit impairment evidence at SSA or State agency offices", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1516 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1516»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1516», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "decide claim based on available information if evidence unsubmitted", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1517 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1517»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1517», "", none⟩, rules := [{ kind := .power, who := "SSA", what := "ask claimant to attend paid consultative examinations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1518 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1518»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1518», "a", some 0⟩, rules := [{ kind := .power, who := "SSA", what := "determine claimant not disabled upon unexcused exam absence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1518», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1518», "b/1", some 2⟩, rules := [{ kind := .effect, who := "illness on date of exam", what := "constitutes good reason for missing scheduled exam", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1518», "b/2", some 3⟩, rules := [{ kind := .effect, who := "lack of timely notice", what := "constitutes good reason for missing scheduled exam", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1518», "b/3", some 4⟩, rules := [{ kind := .effect, who := "incorrect or incomplete exam information", what := "constitutes good reason for missing scheduled exam", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1518», "b/4", some 5⟩, rules := [{ kind := .effect, who := "death or serious illness in immediate family", what := "constitutes good reason for missing scheduled exam", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1518», "c", some 6⟩, rules := [{ kind := .duty, who := "claimant", what := "tell SSA promptly if medical source objects to examination", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s404_1519 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519», "", none⟩, rules := [{ kind := .definition, who := "consultative examination", what := "examination or test purchased by SSA from a medical source", refs := [⟨UsLaw.Cfr.T20.«s404.1519a», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1503a», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1519g», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1519a : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519a», "a", some 0⟩, rules := [{ kind := .power, who := "SSA", what := "purchase consultative examination when unable to obtain needed evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1512», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519a», "b", some 1⟩, rules := [{ kind := .power, who := "SSA", what := "purchase consultative examination to resolve inconsistency or insufficiency", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519a», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519a», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519a», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519a», "b/4", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s404_1519b : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519b», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519b», "a", some 0⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase consultative exam when insured status is not met", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519b», "b", some 1⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase consultative exam for widow benefits after 7-year period", refs := [⟨UsLaw.Cfr.T20.«s404.335», "c/1", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519b», "c", some 2⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase consultative exam when insured status expired with no earlier onset", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519b», "d", some 3⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase consultative exam when substantial gainful activity issues unresolved", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519b», "e", some 4⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase consultative exam for child benefits if onset after age 22", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519b», "f", some 5⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase consultative exam if concurrent child claim lacks insured entitlement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519b», "g", some 6⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase consultative exam if child benefit precluded by nondisability factors", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s404_1519f : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519f»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519f», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "purchase only specific examinations and tests needed for determination", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1519g : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519g»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519g», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "purchase consultative examination only from qualified medical source", refs := [⟨UsLaw.Cfr.T20.«s404.1519g», "b", some 1⟩], quote := "purchase a consultative examination only from" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519g», "b", some 1⟩, rules := [{ kind := .definition, who := "qualified", what := "currently licensed, trained, experienced, equipped, and not barred", refs := [⟨UsLaw.Cfr.T20.«s404.1503a», "", none⟩], quote := "By “qualified,” we mean that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519g», "c", some 2⟩, rules := [{ kind := .permission, who := "medical source", what := "use support staff meeting State licensing or certification requirements", refs := [⟨UsLaw.Cfr.T20.«s404.1503a», "", none⟩], quote := "may use support staff to help" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s404_1519h : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519h»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519h», "", none⟩, rules := [{ kind := .effect, who := "claimant's medical source", what := "preferred source for purchased examination or tests", cond := ["qualified, equipped, and willing", "furnishes complete and timely reports"], quote := "will be the preferred source" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1519i : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519i»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519i», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519i», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "use different medical source than claimant's source", cond := ["claimant source prefers not to or lacks equipment"], quote := "Your medical source prefers not to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519i», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "use different medical source than claimant's source", cond := ["file conflicts or inconsistencies cannot be resolved"], quote := "conflicts or inconsistencies in your file" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519i», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "use different medical source than claimant's source", cond := ["claimant prefers another source with good reason"], quote := "prefer a source other than your" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519i», "d", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "use different medical source than claimant's source", cond := ["prior experience indicates source not productive"], quote := "source may not be a productive" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519i», "e", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "use different medical source than claimant's source", cond := ["source not qualified under § 404.1519g"], refs := [⟨UsLaw.Cfr.T20.«s404.1519g», "", none⟩], quote := "is not a qualified medical source" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1700», "", none⟩, rules := [{ kind := .permission, who := "claimant", what := "appoint representative in dealings with SSA", quote := "You may appoint someone to represent you" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1700», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1700», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1700», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1700», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1700», "e", some 4⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s404_1519j : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519j»,
+noncomputable def c_s404_1703 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1703»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519j», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "change consultative examination source upon good-reason objection", exc := ["prior review showed reports conformed to guidelines"], refs := [⟨UsLaw.Cfr.T20.«s404.1519s», "", none⟩], quote := "will schedule the examination with another" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1703», "", none⟩, rules := [{ kind := .definition, who := "Affiliate", what := "associate with entity through prescribed registration process", quote := "Affiliate means to associate with an entity" },
+        { kind := .definition, who := "Assignment", what := "transfer of right to direct payment of fee", refs := [⟨UsLaw.Cfr.T20.«s404.1730», "e", some 19⟩], quote := "Assignment means the transfer of the right" },
+        { kind := .definition, who := "Date we notify him or her", what := "5 days after date on notice", exc := ["recipient shows non-receipt within 5 days"], quote := "Date we notify him or her means" },
+        { kind := .definition, who := "Eligible non-attorney", what := "non-attorney representative qualified for direct payment", refs := [⟨UsLaw.Cfr.T20.«s404.1717», "a", some 0⟩], quote := "Eligible non-attorney means a non-attorney representative" },
+        { kind := .definition, who := "Entity", what := "business, firm, or other association", quote := "Entity means any business, firm, or" },
+        { kind := .definition, who := "Federal agency", what := "authority of Executive branch of US Government", quote := "Federal agency refers to any authority" },
+        { kind := .definition, who := "Federal program", what := "program established by Congress or administered by Federal agency", quote := "Federal program refers to any program" },
+        { kind := .definition, who := "Legal guardian or court-appointed representative", what := "court-appointed person managing incapable individual's property and rights", quote := "Legal guardian or court-appointed representative means" },
+        { kind := .definition, who := "Past-due benefits", what := "total accumulated Title II benefits excluding continued or interim benefits", refs := [⟨UsLaw.Cfr.T20.«s404.1703», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1703», "2", some 1⟩], quote := "Past-due benefits means the total amount" },
+        { kind := .definition, who := "Point of Contact", what := "registered representative selected to act on entity's behalf", quote := "" },
+        { kind := .definition, who := "Registration", what := "process providing required information to conduct business", quote := "" },
+        { kind := .definition, who := "Representational services", what := "services performed for claimant in connection with claim", quote := "" },
+        { kind := .definition, who := "Representative", what := "attorney or qualified non-attorney appointed to represent claimant", refs := [⟨UsLaw.Cfr.T20.«s404.1705», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1705», "b", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1740», "", none⟩], quote := "" },
+        { kind := .definition, who := "We, our, or us", what := "Social Security Administration", quote := "" },
+        { kind := .definition, who := "You or your", what := "person claiming right under Title II benefits program", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1703», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1703», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s404_1519k : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519k»,
+noncomputable def c_s404_1705 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1705»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519k», "", none⟩, rules := [{ kind := .permission, who := "SSA", what := "purchase medical examinations and laboratory tests from medical source", quote := "We may purchase medical examinations, including" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519k», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "limit purchase rate to highest rate paid in State", refs := [⟨UsLaw.Cfr.T20.«s404.1624», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1626», "", none⟩], quote := "may not exceed the highest rate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519k», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519k», "b/1", some 2⟩, rules := [{ kind := .effect, who := "payment amount", what := "lesser of physician's customary charge or State purchase rate", cond := ["test personally performed or supervised by physician"], refs := [⟨UsLaw.Cfr.T20.«s404.1519k», "b", some 1⟩], quote := "lesser amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519k», "b/2", some 3⟩, rules := [{ kind := .effect, who := "reimbursement amount", what := "lesser of independent laboratory cost or State purchase rate", cond := ["test performed by independent laboratory"], refs := [⟨UsLaw.Cfr.T20.«s404.1519k», "b", some 1⟩], quote := "will not exceed the billed cost" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519k», "c", some 4⟩, rules := [{ kind := .duty, who := "State", what := "support, monitor, and oversee rate of payment used", refs := [⟨UsLaw.Cfr.T20.«s404.1519k», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1519k», "b", some 1⟩], quote := "State will assure that it can" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s404_1519m : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519m»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519m», "", none⟩, rules := [{ kind := .prohibition, who := "SSA", what := "order diagnostic tests or procedures involving significant risk", exc := ["State agency medical consultant approves ordering test"], quote := "will not order diagnostic tests or" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1519n : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519n»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "inform medical sources performing consultative examinations of program obligations", quote := "We will fully inform medical sources" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "allow sufficient scheduling intervals for examinations", refs := [⟨UsLaw.Cfr.T20.«s404.1519n», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "a/5", some 5⟩], quote := "sufficient time should be allowed to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "set aside at least 30 minutes for comprehensive general examination", amt := "30 minutes", quote := "examination—at least 30 minutes" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "SSA", what := "set aside at least 20 minutes for musculoskeletal or neurological examination", amt := "20 minutes", quote := "examination—at least 20 minutes" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "SSA", what := "set aside at least 40 minutes for comprehensive psychiatric examination", amt := "40 minutes", quote := "examination—at least 40 minutes" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "SSA", what := "set aside at least 60 minutes for psychological examination", amt := "60 minutes", quote := "examination—at least 60 minutes" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "SSA", what := "set aside at least 30 minutes for other examinations", amt := "30 minutes", quote := "All others—at least 30 minutes" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "b", some 6⟩, rules := [{ kind := .duty, who := "medical source", what := "conform consultative examination report to accepted professional standards", quote := "must conform to accepted professional standards" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "c", some 7⟩, rules := [{ kind := .procedure, who := "medical source", what := "include standard elements in complete consultative examination report", refs := [⟨UsLaw.Cfr.T20.«s404.1519n», "c/1", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "c/2", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "c/3", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "c/4", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "c/5", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "c/6", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.1519n», "c/7", some 14⟩], quote := "report should include the following elements" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "c/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "c/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "c/6", some 13⟩, rules := [{ kind := .effect, who := "consultative examination report", what := "not incomplete solely due to absence of medical opinion", refs := [⟨UsLaw.Cfr.T20.«s404.1513», "a/3", some 7⟩], quote := "absence of a medical opinion in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "c/7", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "d", some 15⟩, rules := [{ kind := .permission, who := "SSA", what := "waive report elements when complete examination not required", refs := [⟨UsLaw.Cfr.T20.«s404.1519n», "c", some 7⟩], quote := "may not require a report containing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519n», "e", some 16⟩, rules := [{ kind := .duty, who := "medical source", what := "personally review and sign consultative examination report", quote := "personally reviewed and signed by the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s404_1519o : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519o»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "a", some 0⟩, rules := [{ kind := .permission, who := "SSA", what := "make favorable determinations without waiting for properly signed report", refs := [⟨UsLaw.Cfr.T20.«s404.1519o», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1519o», "a/2", some 2⟩], quote := "make a determination or decision in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "b", some 3⟩, rules := [{ kind := .prohibition, who := "SSA", what := "use unsigned or improperly signed report for unfavorable determinations", refs := [⟨UsLaw.Cfr.T20.«s404.1519o», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1519o», "b/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1519o», "b/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1519o», "b/4", some 7⟩], quote := "will not use an unsigned or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519o», "b/4", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s404_1519p : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519p»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "review consultative examination report against specified factors", refs := [⟨UsLaw.Cfr.T20.«s404.1519p», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1519p», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1519p», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1519p», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1519p», "a/5", some 5⟩], quote := "will review the report of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "b", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "contact medical source to furnish missing information or revised report", cond := ["report is inadequate or incomplete"], quote := "will contact the medical source who" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "c", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "refer report to treating source upon permission or life-threatening finding", quote := "will refer the consultative examination report" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "d", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "perform ongoing special management quality studies of purchased examinations", quote := "will perform ongoing special management studies" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519p», "e", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "ensure consultative examinations are scheduled with properly equipped sources", quote := "will take steps to ensure that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s404_1519q : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519q»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519q», "", none⟩, rules := [{ kind := .prohibition, who := "medical or psychological consultant", what := "work concurrently for SSA and State agency, or hold conflicting interest", quote := "will not work concurrently for a" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1519s : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519s»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "a", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "maintain day-to-day responsibility for consultative examination process", quote := "Day-to-day responsibility for the consultative examination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "b", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "maintain working relationship with medical community to recruit providers", quote := "maintain a good working relationship with" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "c", some 2⟩, rules := [{ kind := .duty, who := "State agency administrator", what := "achieve appropriate payment rates for purchased medical services", quote := "will work to achieve appropriate rates" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "d", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "oversee consultative examination program with emphasis on key providers", quote := "responsible for comprehensive oversight management of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "e", some 4⟩, rules := [{ kind := .definition, who := "key consultative examination provider", what := "provider meeting $150,000 billing, evaluation focus, or top-five status", amt := "$150000", refs := [⟨UsLaw.Cfr.T20.«s404.1519s», "e/1", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "e/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "e/3", some 7⟩], quote := "A key consultative examination provider is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f", some 8⟩, rules := [{ kind := .duty, who := "State agency", what := "provide minimum consultative examination management procedures and reviews", refs := [⟨UsLaw.Cfr.T20.«s404.1519s», "f/1", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/2", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/3", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/4", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/5", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/6", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/7", some 15⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/8", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/9", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/10", some 18⟩, ⟨UsLaw.Cfr.T20.«s404.1519s», "f/11", some 19⟩], quote := "at a minimum will provide" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/4", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/7", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/8", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/9", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/10", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "f/11", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519s», "g", some 20⟩, rules := [{ kind := .duty, who := "State agency", what := "cooperate with SSA monitoring of consultative examination programs", quote := "will cooperate with us when we" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s404_1519t : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1519t»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519t», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "monitor consultative examination referral processes and examination products", quote := "will ensure that referrals for consultative" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519t», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "conduct periodic comprehensive reviews of State agency consultative examination management", quote := "undertake periodic comprehensive reviews of each" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1519t», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "perform ongoing special management studies of examination quality and appropriateness", quote := "will also perform ongoing special management" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s404_1520 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1520»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "follow sequential evaluation process considering all record evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩], quote := "follow in a set order" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "a/i", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant not disabled at step one", cond := ["claimant doing substantial gainful activity"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "b", some 6⟩], quote := "will find that you are not disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "a/ii", some 2⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant not disabled at step two", exc := ["severe impairment or combination meets duration requirement"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "c", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1509», "", none⟩], quote := "will find that you are not disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "a/iii", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant disabled at step three", cond := ["impairment meets or equals listing and duration requirement"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "d", some 8⟩], quote := "will find that you are disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "a/iv", some 4⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant not disabled at step four", cond := ["claimant can still do past relevant work"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "f", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "h", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1560», "b", some 1⟩], quote := "will find that you are not disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "a/v", some 5⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant disabled or not disabled at step five", refs := [⟨UsLaw.Cfr.T20.«s404.1520», "g", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "h", some 14⟩], quote := "If you can make an adjustment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "b", some 6⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant not disabled regardless of medical condition or vocational factors", cond := ["working and doing substantial gainful activity"], quote := "find that you are not disabled regardless" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "c", some 7⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant not disabled without considering vocational factors", cond := ["no impairment significantly limits basic work activities"], quote := "not have a severe impairment and are, therefore" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "d", some 8⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant disabled without considering vocational factors", cond := ["impairment meets duration requirement and listed or equal"], quote := "find you disabled without considering your age" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "e", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "assess residual functional capacity based on all relevant evidence", cond := ["impairment does not meet or equal listed impairment"], exc := ["special medical-vocational profiles apply"], refs := [⟨UsLaw.Cfr.T20.«s404.1545», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "g/2", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.1562», "", none⟩], quote := "assess and make a finding about your" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "f", some 10⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant not disabled at step four", cond := ["claimant can do past relevant work"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "e", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "h", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1560», "b", some 1⟩], quote := "If you can still do this kind" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "g/1", some 12⟩, rules := [{ kind := .effect, who := "SSA", what := "determine if claimant can adjust to other work", cond := ["severe impairment prevents past relevant work"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "e", some 9⟩], quote := "consider the same residual functional capacity assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "g/2", some 13⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant cannot adjust to other work and is disabled", cond := ["claimant meets special medical-vocational profile"], refs := [⟨UsLaw.Cfr.T20.«s404.1562», "", none⟩], quote := "find that you cannot make an adjustment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520», "h", some 14⟩, rules := [{ kind := .permission, who := "SSA", what := "proceed to step five without fourth step finding", cond := ["claimant not disabled at step three", "insufficient evidence about past relevant work"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "e", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "g", some 11⟩], quote := "may proceed to the fifth step" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14] }
-
-noncomputable def c_s404_1520a : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1520a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "follow special technique when evaluating mental impairment severity", cond := ["adult, or child evaluated under Part A listings"], refs := [⟨UsLaw.Cfr.T20.«s404.1520a», "b", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1520a», "c", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1520a», "d", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1520a», "e", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "", none⟩], quote := "must follow a special technique at each" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "SSA", what := "identify need for additional evidence", quote := "Identify the need for additional evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "SSA", what := "evaluate functional consequences of mental disorder", quote := "Consider and evaluate functional consequences of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "SSA", what := "organize and present findings consistently", quote := "Organize and present our findings in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "b/1", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "evaluate symptoms, signs, and findings to determine medically determinable impairment", refs := [⟨UsLaw.Cfr.T20.«s404.1521», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520a», "e", some 16⟩], quote := "must first evaluate your pertinent symptoms" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "b/2", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "rate degree of functional limitation and record findings", refs := [⟨UsLaw.Cfr.T20.«s404.1520a», "c", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1520a», "e", some 16⟩], quote := "must then rate the degree of functional" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "c/1", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "consider multiple issues and all relevant evidence longitudinal picture", quote := "consider all relevant and available clinical signs" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "c/2", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "rate degree of functional limitation based on interference with independent functioning", quote := "rate the degree of your functional limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "c/3", some 10⟩, rules := [{ kind := .duty, who := "SSA", what := "rate limitation across four broad functional areas", quote := "four broad functional areas in which we" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "c/4", some 11⟩, rules := [{ kind := .duty, who := "SSA", what := "rate degree of limitation using five-point scale", quote := "will use the following five-point scale" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "d", some 12⟩, rules := [{ kind := .procedure, who := "SSA", what := "determine severity after rating functional limitation", quote := "After we rate the degree of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "d/1", some 13⟩, rules := [{ kind := .effect, who := "SSA", what := "conclude impairment is not severe", cond := ["limitation rated as none or mild"], exc := ["evidence indicates more than minimal limitation"], refs := [⟨UsLaw.Cfr.T20.«s404.1522», "", none⟩], quote := "generally conclude that your impairment(s) is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "d/2", some 14⟩, rules := [{ kind := .duty, who := "SSA", what := "determine if severe mental impairment meets or equals listed disorder", refs := [⟨UsLaw.Cfr.T20.«s404.1520a», "e", some 16⟩], quote := "determine if it meets or is equivalent" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "d/3", some 15⟩, rules := [{ kind := .duty, who := "SSA", what := "assess residual functional capacity", cond := ["severe mental impairment neither meets nor equals listing"], quote := "assess your residual functional capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "e", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "e/1", some 17⟩, rules := [{ kind := .duty, who := "medical or psychological consultant", what := "review and sign standard document attesting completeness and responsibility", cond := ["determination made together with disability examiner"], refs := [⟨UsLaw.Cfr.T20.«s404.1615», "c/1", some 3⟩], quote := "must review and sign the document to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "e/2", some 18⟩, rules := [{ kind := .duty, who := "disability examiner", what := "assess medical severity and complete and sign standard document", cond := ["disability examiner makes determination alone"], refs := [⟨UsLaw.Cfr.T20.«s404.1615», "c/3", some 5⟩], quote := "has overall responsibility for assessing medical severity" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "e/3", some 19⟩, rules := [{ kind := .duty, who := "disability hearing officer", what := "document application of technique in reconsideration determination", cond := ["disability hearing officer makes reconsideration determination"], refs := [⟨UsLaw.Cfr.T20.«s404.1615», "c/4", some 6⟩], quote := "determination must document application of the technique" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "e/4", some 20⟩, rules := [{ kind := .duty, who := "SSA", what := "incorporate findings, conclusions, and specific functional ratings in decision", scope := "ALJ hearing and Appeals Council levels", refs := [⟨UsLaw.Cfr.T20.«s404.1520a», "c", some 7⟩], quote := "decision must incorporate the pertinent findings and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520a», "e/5", some 21⟩, rules := [{ kind := .permission, who := "administrative law judge", what := "return case to State agency or Federal component", cond := ["medical expert services required but unavailable"], refs := [⟨UsLaw.Cfr.T20.«s404.941», "", none⟩], quote := "may return the case to the State" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s404_1520b : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1520b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "make findings about what evidence shows after review", quote := "make findings about what the evidence shows" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "make determination based on received evidence", cond := ["all evidence is consistent and sufficient"], quote := "will make our determination or decision based" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "consider relevant evidence and determine if disability decidable", cond := ["any record evidence is inconsistent"], quote := "consider the relevant evidence and see if" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "b/2", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "determine best way to resolve inconsistency or insufficiency", cond := ["evidence consistent but insufficient or conclusion unreachable"], refs := [⟨UsLaw.Cfr.T20.«s404.1520b», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1520b», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1520b», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1520b», "b/2/iv", some 7⟩], quote := "determine the best way to resolve the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "SSA", what := "recontact medical source", exc := ["source known to be unable or unwilling"], quote := "may recontact your medical source" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "SSA", what := "request additional existing evidence", quote := "may request additional existing evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "b/2/iii", some 6⟩, rules := [{ kind := .permission, who := "SSA", what := "ask claimant to undergo consultative examination at SSA expense", refs := [⟨UsLaw.Cfr.T20.«s404.1517», "", none⟩], quote := "ask you to undergo a consultative examination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "b/2/iv", some 7⟩, rules := [{ kind := .permission, who := "SSA", what := "ask claimant or others for more information", quote := "ask you or others for more information" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "b/3", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "make determination based on evidence in record", cond := ["unresolved inconsistencies or insufficient evidence after efforts"], quote := "will make a determination or decision based" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c", some 9⟩, rules := [{ kind := .prohibition, who := "SSA", what := "provide analysis about consideration of inherently non-valuable evidence", when := "claims filed on or after March 27, 2017", refs := [⟨UsLaw.Cfr.T20.«s404.1520b», "c/1", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1520b», "c/2", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.614», "", none⟩], quote := "will not provide any analysis about how" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3/iv", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3/v", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3/vi", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3/vii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520b», "c/3/viii", some 20⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s404_1520c : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1520c»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩, rules := [{ kind := .effect, who := "SSA", what := "section rules apply to claims filed on or after March 27, 2017", cond := ["claim filed on or after March 27, 2017"], refs := [⟨UsLaw.Cfr.T20.«s404.614», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "", none⟩], quote := "the rules in this section apply" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "a", some 0⟩, rules := [{ kind := .prohibition, who := "SSA", what := "not defer or give specific evidentiary weight to any medical opinion", quote := "We will not defer or give any specific" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "articulate persuasiveness of all medical opinions and findings in record", quote := "We will articulate in our determination or decision" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "SSA", what := "articulate consideration of multiple opinions from a source together", quote := "articulate how we considered the medical opinions" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "b/2", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "explain supportability and consistency factors for a medical source's opinions", refs := [⟨UsLaw.Cfr.T20.«s404.1520c», "c/1", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "c/2", some 7⟩], quote := "we will explain how we considered the supportability" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "b/3", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "articulate consideration of factors (c)(3) through (c)(5) for equally persuasive opinions", cond := ["two or more opinions are equally persuasive"], refs := [⟨UsLaw.Cfr.T20.«s404.1520c», "c/1", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "c/2", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "c/3", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "c/4", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "c/5", some 15⟩], quote := "we will articulate how we considered the other" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/1", some 6⟩, rules := [{ kind := .effect, who := "SSA", what := "supportability factor increases persuasiveness with relevant objective evidence", quote := "The more relevant the objective medical evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/2", some 7⟩, rules := [{ kind := .effect, who := "SSA", what := "consistency factor increases persuasiveness with evidence from other sources", quote := "The more consistent a medical opinion(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/3/i", some 9⟩, rules := [{ kind := .other, who := "SSA", what := "length of treatment relationship may demonstrate longitudinal understanding", quote := "Length of the treatment relationship." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/3/ii", some 10⟩, rules := [{ kind := .other, who := "SSA", what := "frequency of examinations may demonstrate longitudinal understanding", quote := "Frequency of examinations." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/3/iii", some 11⟩, rules := [{ kind := .other, who := "SSA", what := "purpose of treatment relationship may demonstrate level of knowledge", quote := "Purpose of the treatment relationship." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/3/iv", some 12⟩, rules := [{ kind := .other, who := "SSA", what := "extent of treatment relationship may demonstrate level of knowledge", quote := "Extent of the treatment relationship." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/3/v", some 13⟩, rules := [{ kind := .other, who := "SSA", what := "examining relationship may provide better understanding than file review", quote := "Examining relationship." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/4", some 14⟩, rules := [{ kind := .effect, who := "SSA", what := "specialization factor may make specialist's opinion more persuasive", quote := "Specialization." }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "c/5", some 15⟩, rules := [{ kind := .duty, who := "SSA", what := "consider other factors supporting or contradicting opinion or finding", quote := "We will consider other factors that tend" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1520c», "d", some 16⟩, rules := [{ kind := .exemption, who := "SSA", what := "not required to articulate consideration of nonmedical source evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1520c», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "c", some 5⟩], quote := "We are not required to articulate" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s404_1521 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1521»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1521», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "determine medically determinable impairment from objective evidence of acceptable source", cond := ["claimant not doing substantial gainful activity"], quote := "we will then determine whether you have" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_1522 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1522»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1522», "a", some 0⟩, rules := [{ kind := .definition, who := "non-severe impairment", what := "impairment not significantly limiting physical or mental ability for basic work", quote := "An impairment or combination of impairments is not" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1522», "b", some 1⟩, rules := [{ kind := .definition, who := "basic work activities", what := "abilities and aptitudes necessary to do most jobs", refs := [⟨UsLaw.Cfr.T20.«s404.1522», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1522», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1522», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1522», "b/4", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1522», "b/5", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1522», "b/6", some 7⟩], quote := "When we talk about basic work activities" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1522», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1522», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1522», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1522», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1522», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1522», "b/6", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s404_1523 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1523»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1523», "a", some 0⟩, rules := [{ kind := .prohibition, who := "SSA", what := "not combine unrelated severe impairments to meet 12-month duration test", quote := "We cannot combine two or more unrelated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1523», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "determine whether concurrent impairments remain severe for 12 months", quote := "we must determine whether the combined effect" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1523», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "consider combined effect of all impairments throughout disability determination", refs := [⟨UsLaw.Cfr.T20.«s404.1520», "", none⟩], quote := "we will consider the combined effect of" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s404_1525 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1525»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1525», "a", some 0⟩, rules := [{ kind := .purpose, who := "SSA", what := "Listing of Impairments describes severe impairments preventing gainful activity", quote := "What is the purpose of the Listing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1525», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1525», "b/1", some 2⟩, rules := [{ kind := .effect, who := "SSA", what := "Part A criteria apply to individuals age 18 and over", quote := "Part A contains criteria that apply" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1525», "b/2", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "Part B criteria apply only to individuals under age 18", quote := "Part B contains criteria that apply only" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1525», "c", some 4⟩, rules := [{ kind := .procedure, who := "SSA", what := "apply introductions and listings to determine meeting or equaling listing", refs := [⟨UsLaw.Cfr.T20.«s404.1509», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1521», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1526», "", none⟩], quote := "Most body system sections in parts A" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1525», "d", some 5⟩, rules := [{ kind := .prohibition, who := "claimant", what := "cannot meet criteria of a listing based only on a diagnosis", quote := "Your impairment(s) cannot meet the criteria" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1525», "e", some 6⟩, rules := [{ kind := .other, who := "SSA", what := "consider symptoms included as listing criteria under § 404.1529(d)(2)", refs := [⟨UsLaw.Cfr.T20.«s404.1529», "d/2", some 12⟩], quote := "How do we consider your symptoms when" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s404_1526 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1526»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "a", some 0⟩, rules := [{ kind := .definition, who := "medical equivalence", what := "impairment at least equal in severity and duration to listed criteria", quote := "Your impairment(s) is medically equivalent to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "b/1/i/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "b/1/i/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "SSA", what := "impairment equals listing if other findings have equal medical significance", cond := ["listed impairment lacks specified findings or severity"], refs := [⟨UsLaw.Cfr.T20.«s404.1526», "b/1/i/A", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1526», "b/1/i/B", some 5⟩], quote := "We will find that your impairment is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "b/2", some 7⟩, rules := [{ kind := .effect, who := "SSA", what := "unlisted impairment equals analogous listing if findings have equal significance", cond := ["impairment is not described in appendix 1"], quote := "we will compare your findings with those" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "b/3", some 8⟩, rules := [{ kind := .effect, who := "SSA", what := "combination of impairments equals listing if findings have equal significance", cond := ["combination of impairments does not meet listing"], quote := "If you have a combination of impairments" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "b/4", some 9⟩, rules := [{ kind := .other, who := "SSA", what := "consider symptoms when making medical equivalence findings under § 404.1529(d)(3)", refs := [⟨UsLaw.Cfr.T20.«s404.1529», "d/3", some 13⟩], quote := "Section 404.1529(d)(3) explains how we consider" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "c", some 10⟩, rules := [{ kind := .duty, who := "SSA", what := "consider all relevant case evidence and designated consultant opinions", refs := [⟨UsLaw.Cfr.T20.«s404.1616», "", none⟩], quote := "When we determine if your impairment medically" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "d", some 11⟩, rules := [{ kind := .definition, who := "designated medical or psychological consultant", what := "consultant employed or engaged by SSA, RRB, or State agency", refs := [⟨UsLaw.Cfr.T20.«s404.1616», "", none⟩], quote := "A medical or psychological consultant designated by" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "e/1", some 13⟩, rules := [{ kind := .duty, who := "State agency medical or psychological consultant", what := "overall responsibility for determining medical equivalence at initial or reconsideration", refs := [⟨UsLaw.Cfr.T20.«s404.1616», "", none⟩], quote := "a State agency medical or psychological consultant" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "e/2", some 14⟩, rules := [{ kind := .duty, who := "disability hearing officer", what := "responsible for determining medical equivalence in disability hearing process", refs := [⟨UsLaw.Cfr.T20.«s404.918», "", none⟩], quote := "the responsibility for determining medical equivalence rests" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1526», "e/3", some 15⟩, rules := [{ kind := .duty, who := "administrative law judge or Appeals Council", what := "decide medical equivalence at ALJ or Appeals Council level", quote := "the responsibility for deciding medical equivalence rests" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s404_1527 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1527»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "", none⟩, rules := [{ kind := .effect, who := "rules in this section", what := "apply to claims filed before March 27, 2017", cond := ["claim filed before March 27, 2017"], refs := [⟨UsLaw.Cfr.T20.«s404.614», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩], quote := "rules in this section apply" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "a/1", some 1⟩, rules := [{ kind := .definition, who := "medical opinions", what := "judgments from acceptable medical sources about impairment nature and severity", quote := "Medical opinions are statements from acceptable" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "a/2", some 2⟩, rules := [{ kind := .definition, who := "treating source", what := "claimant's own acceptable medical source having ongoing treatment relationship", quote := "Treating source means your own acceptable" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "b", some 3⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "consider medical opinions together with rest of relevant evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1520b», "", none⟩], quote := "always consider the medical opinions in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c", some 4⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "evaluate every medical opinion received using specified factors", exc := ["treating source opinion gets controlling weight"], refs := [⟨UsLaw.Cfr.T20.«s404.1527», "c/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/3", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/4", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/5", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/6", some 12⟩], quote := "evaluate every medical opinion we receive" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c/1", some 5⟩, rules := [{ kind := .effect, who := "examining source opinion", what := "generally given more weight than nonexamining source opinion", quote := "give more weight to the medical" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c/2", some 6⟩, rules := [{ kind := .effect, who := "treating source opinion", what := "given controlling weight if well-supported and not inconsistent with record", quote := "we will give it controlling weight" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c/2/i", some 7⟩, rules := [{ kind := .effect, who := "treating source opinion weight", what := "generally increases with longer relationship and more examinations", quote := "more weight we will give to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c/2/ii", some 8⟩, rules := [{ kind := .effect, who := "treating source opinion weight", what := "generally increases with more knowledge about impairments", quote := "more weight we will give to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c/3", some 9⟩, rules := [{ kind := .effect, who := "medical opinion weight", what := "increases with supporting relevant evidence and better explanation", quote := "more weight we will give that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c/4", some 10⟩, rules := [{ kind := .effect, who := "medical opinion weight", what := "generally increases with consistency with record as whole", quote := "more weight we will give to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c/5", some 11⟩, rules := [{ kind := .effect, who := "specialist opinion", what := "generally given more weight on specialty issues", quote := "generally give more weight to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "c/6", some 12⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "consider other factors tending to support or contradict opinion", quote := "will also consider any factors you" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "d", some 13⟩, rules := [{ kind := .definition, who := "opinions on issues reserved to the Commissioner", what := "administrative findings dispositive of a case, not medical opinions", refs := [⟨UsLaw.Cfr.T20.«s404.1527», "a/1", some 1⟩], quote := "are not medical opinions, as described" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "d/1", some 14⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "make determination whether claimant meets statutory definition of disability", quote := "responsible for making the determination or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "d/2", some 15⟩, rules := [{ kind := .effect, who := "Commissioner", what := "retains final responsibility for deciding listed issues", refs := [⟨UsLaw.Cfr.T20.«s404.1545», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1546», "", none⟩], quote := "final responsibility for deciding these issues" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "d/3", some 16⟩, rules := [{ kind := .prohibition, who := "Social Security Administration", what := "must not give special significance to source of reserved opinions", refs := [⟨UsLaw.Cfr.T20.«s404.1527», "d/1", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "d/2", some 15⟩], quote := "not give any special significance to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "e", some 17⟩, rules := [{ kind := .exemption, who := "administrative law judge", what := "exempt from explaining weight to prior administrative medical findings", cond := ["controlling weight given to treating source", "claim filed before March 27, 2017"], refs := [⟨UsLaw.Cfr.T20.«s404.1513a», "", none⟩], quote := "not required to explain in the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "f", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "f/1", some 19⟩, rules := [{ kind := .permission, who := "Social Security Administration", what := "may give greater weight to non-acceptable or nonmedical source", refs := [⟨UsLaw.Cfr.T20.«s404.1527», "c/1", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/3", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/4", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/5", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1527», "c/6", some 12⟩], quote := "may outweigh the medical opinion of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1527», "f/2", some 20⟩, rules := [{ kind := .duty, who := "adjudicator", what := "explain reasons when giving non-acceptable source greater weight than treating", cond := ["less than fully favorable determination"], quote := "adjudicator must explain the reasons in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s404_1529 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1529»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "a", some 0⟩, rules := [{ kind := .effect, who := "statements about symptoms", what := "do not alone establish disability without objective medical evidence", quote := "statements about your pain or other" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "b", some 1⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "develop mental impairment evidence if symptoms alleged without physical substantiation", refs := [⟨UsLaw.Cfr.T20.«s404.914», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.918», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1615», "c/3", some 5⟩], quote := "will develop evidence regarding the possibility" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "c", some 2⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "evaluate symptom intensity and persistence considering all available evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1520c», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "c/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "c/ii", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "c/iii", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "c/iv", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "c/v", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "c/vi", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "c/vii", some 9⟩], quote := "evaluate the intensity and persistence of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "c/i", some 3⟩, rules := [{ kind := .effect, who := "daily activities factor", what := "considered in evaluating symptom intensity and persistence", quote := "Your daily activities;" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "c/ii", some 4⟩, rules := [{ kind := .effect, who := "symptom characteristics factor", what := "location, duration, frequency, and intensity considered", quote := "location, duration, frequency, and intensity" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "c/iii", some 5⟩, rules := [{ kind := .effect, who := "precipitating and aggravating factors", what := "considered in evaluating symptom intensity and persistence", quote := "Precipitating and aggravating factors;" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "c/iv", some 6⟩, rules := [{ kind := .effect, who := "medication factor", what := "medication type, dosage, effectiveness, and side effects considered", quote := "type, dosage, effectiveness, and side" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "c/v", some 7⟩, rules := [{ kind := .effect, who := "non-medication treatment factor", what := "other relief treatment received considered", quote := "Treatment, other than medication, you receive" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "c/vi", some 8⟩, rules := [{ kind := .effect, who := "relief measures factor", what := "measures used to relieve symptoms considered", quote := "Any measures you use or have" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "c/vii", some 9⟩, rules := [{ kind := .effect, who := "residual functional capacity evaluation", what := "symptom limitations diminish work capacity if reasonably consistent", refs := [⟨UsLaw.Cfr.T20.«s404.1529», "c", some 2⟩], quote := "diminish your capacity for basic work" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "d", some 10⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "follow set order of steps considering symptoms", refs := [⟨UsLaw.Cfr.T20.«s404.1520», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520a», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1579», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1594», "", none⟩], quote := "follow a set order of steps" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "d/1", some 11⟩, rules := [{ kind := .effect, who := "severe impairment determination", what := "symptoms considered in determining if impairment is severe", refs := [⟨UsLaw.Cfr.T20.«s404.1520», "c", some 7⟩], quote := "considered in making a determination as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "d/2", some 12⟩, rules := [{ kind := .effect, who := "listing criteria", what := "presence of listed symptom sufficient unless listing requires intensity data", quote := "only necessary that the symptom be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "d/3", some 13⟩, rules := [{ kind := .prohibition, who := "Social Security Administration", what := "must not substitute symptom allegations for missing laboratory finding", refs := [⟨UsLaw.Cfr.T20.«s404.1526», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1526», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "d/4", some 14⟩], quote := "will not substitute your allegations of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1529», "d/4", some 14⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "consider impact of symptoms on residual functional capacity", cond := ["severe impairment does not meet listing"], refs := [⟨UsLaw.Cfr.T20.«s404.1545», "", none⟩], quote := "consider the impact of your impairment(s)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s404_1530 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1530», "a", some 0⟩, rules := [{ kind := .duty, who := "disability applicant or recipient", what := "follow treatment prescribed by medical source", cond := ["treatment expected to restore ability to work"], quote := "you must follow treatment prescribed by" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1530», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "will not find disabled or will stop paying benefits", cond := ["prescribed treatment not followed without good reason"], quote := "we will not find you disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1530», "c", some 2⟩, rules := [{ kind := .procedure, who := "SSA", what := "consider limitations determining acceptable reason for failure to follow treatment", quote := "We will consider your physical, mental" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1530», "c/1", some 3⟩, rules := [{ kind := .definition, who := "good reason for not following treatment", what := "specific treatment contrary to established teaching and tenets of religion", quote := "contrary to the established teaching" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1530», "c/2", some 4⟩, rules := [{ kind := .definition, who := "good reason for not following treatment", what := "cataract surgery for one eye where other eye severely impaired", quote := "cataract surgery for one eye" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1530», "c/3", some 5⟩, rules := [{ kind := .definition, who := "good reason for not following treatment", what := "surgery previously unsuccessful and same surgery recommended for same impairment", quote := "Surgery was previously performed with unsuccessful" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1530», "c/4", some 6⟩, rules := [{ kind := .definition, who := "good reason for not following treatment", what := "treatment very risky due to magnitude, unusual nature, or other reason", quote := "treatment because of its magnitude" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1530», "c/5", some 7⟩, rules := [{ kind := .definition, who := "good reason for not following treatment", what := "treatment involving amputation of extremity or major part of extremity", quote := "treatment involves amputation of an extremity" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s404_1535 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1535»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1535», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "determine if drug addiction or alcoholism is contributing material factor", cond := ["found disabled and medical evidence of DAA"], refs := [⟨UsLaw.Cfr.T20.«s404.1535», "b/1", some 2⟩], quote := "we must determine whether your drug" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1535», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "SSA", what := "examine if claimant still disabled without drug or alcohol use", refs := [⟨UsLaw.Cfr.T20.«s404.1535», "a", some 0⟩], quote := "key factor we will examine in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1535», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "SSA", what := "evaluate remaining limitations and determine if remaining limitations are disabling", refs := [⟨UsLaw.Cfr.T20.«s404.1535», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1535», "b/2/ii", some 5⟩], quote := "evaluate which of your current physical" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1535», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "SSA", what := "find drug addiction or alcoholism is contributing factor material to disability", cond := ["remaining limitations would not be disabling"], quote := "we will find that your drug" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1535», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "SSA", what := "find drug addiction or alcoholism not contributing factor material to disability", cond := ["remaining limitations are disabling"], quote := "we will find that your drug addiction" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s404_1545 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1545»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1545», "a", some 0⟩, rules := [{ kind := .definition, who := "residual functional capacity", what := "most you can still do despite your limitations", refs := [⟨UsLaw.Cfr.T20.«s404.1513», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "c", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "f", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1521», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1523», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1560», "b", some 1⟩], quote := "most you can still do despite" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1545», "ii", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "assess residual functional capacity and use at step five and continuing disability", refs := [⟨UsLaw.Cfr.T20.«s404.1520», "g", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1520», "h", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1529», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1560», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1562», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1569a», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1594», "", none⟩], quote := "use the same assessment of your residual" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s404_1546 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1546»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1546», "a", some 0⟩, rules := [{ kind := .duty, who := "State agency medical consultant, psychological consultant, or disability examiner", what := "assess residual functional capacity at State agency level", refs := [⟨UsLaw.Cfr.T20.«s404.1615», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1615», "c/3", some 5⟩], quote := "responsible for assessing your residual functional" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1546», "b", some 1⟩, rules := [{ kind := .duty, who := "disability hearing officer or Associate Commissioner or delegate", what := "assess residual functional capacity in disability hearings process", refs := [⟨UsLaw.Cfr.T20.«s404.914», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.918», "", none⟩], quote := "hearing officer is responsible for assessing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1546», "c", some 2⟩, rules := [{ kind := .duty, who := "administrative law judge or administrative appeals judge", what := "assess residual functional capacity at ALJ hearing or Appeals Council level", quote := "responsible for assessing your residual functional capacity" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s404_1560 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1560»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1560», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "consider residual functional capacity with vocational background", cond := ["disability determination not made at first three steps"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1560», "b", some 1⟩], quote := "we will consider your residual functional" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1560», "b", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "compare residual functional capacity with demands of past relevant work", exc := ["exception under § 404.1520(h) applies"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "h", some 14⟩], quote := "compare our assessment of your residual" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1560», "b/1", some 2⟩, rules := [{ kind := .definition, who := "past relevant work", what := "work within past 5 years that was SGA and learned", exc := ["started and stopped in fewer than 30 days"], refs := [⟨UsLaw.Cfr.T20.«s404.1565», "a", some 0⟩], quote := "Past relevant work is work that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1560», "ii", some 3⟩, rules := [{ kind := .procedure, who := "SSA", what := "evaluate past work and determine ability to do past or other work", refs := [⟨UsLaw.Cfr.T20.«s404.1520», "h", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1565», "b", some 1⟩], quote := "30 calendar days means a period" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s404_1562 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1562»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1562», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "consider claimant unable to do lighter work and find disabled", cond := ["marginal education, 35+ years arduous unskilled work, severe impairment"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "c", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1521», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1523», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1564», "", none⟩], quote := "consider you unable to do lighter" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1562», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "find claimant disabled without assessing RFC or appendix 2 rules", cond := ["55+, limited education or less, no past relevant work, severe impairment"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "c", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1521», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1523», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1563», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1564», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1565», "", none⟩], quote := "we will find you disabled. If" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s404_1563 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1563»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1563», "a", some 0⟩, rules := [{ kind := .definition, who := "Age", what := "chronological age", refs := [⟨UsLaw.Cfr.T20.«s404.1520», "g/1", some 12⟩], quote := "“Age” means your chronological age" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1563», "b", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "apply age categories and consider older category in borderline situation", refs := [⟨UsLaw.Cfr.T20.«s404.1563», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1563», "e", some 4⟩], quote := "use each of the age categories" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1563», "c", some 2⟩, rules := [{ kind := .definition, who := "Younger person", what := "person under age 50", quote := "Younger person (under age 50)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1563», "d", some 3⟩, rules := [{ kind := .definition, who := "Person closely approaching advanced age", what := "person age 50-54", quote := "closely approaching advanced age (age 50-54)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1563», "e", some 4⟩, rules := [{ kind := .definition, who := "Person of advanced age", what := "person age 55 or older", quote := "advanced age (age 55 or older)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1563», "f", some 5⟩, rules := [{ kind := .procedure, who := "SSA", what := "ask for evidence of age", cond := ["exact age needed to determine benefits or benefit amount"], quote := "ask you for evidence of your" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s404_1564 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1564»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1564», "a", some 0⟩, rules := [{ kind := .definition, who := "Education", what := "formal schooling or other training contributing to vocational requirements", quote := "Education is primarily used to mean" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1564», "b", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "evaluate education and use numerical grade level absent contradictory evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1564», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1564», "b/4", some 5⟩], quote := "use your numerical grade level to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1564», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Illiteracy", what := "inability to read or write", quote := "Illiteracy means the inability to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1564», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Marginal education", what := "reasoning, arithmetic, language ability for simple unskilled jobs", quote := "Marginal education means ability in reasoning" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1564», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Limited education", what := "reasoning, arithmetic, language ability insufficient for complex job duties", quote := "Limited education means ability in reasoning" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1564», "b/4", some 5⟩, rules := [{ kind := .definition, who := "High school education and above", what := "reasoning, arithmetic, language abilities acquired through 12th grade schooling", quote := "High school education and above means" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1564», "c", some 6⟩, rules := [{ kind := .procedure, who := "SSA", what := "collect and consider formal and informal education information", quote := "consider other information about how much" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s404_1565 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1565»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1565», "a", some 0⟩, rules := [{ kind := .definition, who := "work experience", what := "skills and abilities acquired through past work", quote := "Work experience means skills and abilities" },
-        { kind := .effect, who := "SSA", what := "consider work experience applies", cond := ["done within last five years", "lasted long enough to learn", "was substantial gainful activity"], quote := "consider that your work experience applies" },
-        { kind := .effect, who := "SSA", what := "deem work background unskilled", cond := ["cannot use skills in other work"], quote := "consider your work background the same" },
-        { kind := .permission, who := "SSA", what := "consider person able to do unskilled work", cond := ["person has no work experience"], quote := "may consider that you are able" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1565», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "tell SSA dates, duties, and equipment used", when := "asked by SSA", quote := "You must tell us the dates" },
-        { kind := .permission, who := "SSA", what := "obtain work information from employer or others", cond := ["claimant cannot give needed information", "with claimant's permission"], quote := "may try, with your permission, to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s404_1566 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.1566»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "a", some 0⟩, rules := [{ kind := .definition, who := "work which exists in the national economy", what := "work existing in significant numbers in claimant's region or several regions", quote := "exists in the national economy when" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "a/1", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "disregard whether work exists in immediate area", quote := "Work exists in the immediate area" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "a/2", some 2⟩, rules := [{ kind := .effect, who := "SSA", what := "disregard whether specific job vacancy exists", quote := "specific job vacancy exists for you" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "a/3", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "disregard whether claimant would be hired", quote := "You would be hired if you" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "b", some 4⟩, rules := [{ kind := .effect, who := "SSA", what := "determine claimant disabled", cond := ["work claimant can do does not exist nationally"], quote := "we will determine that you are disabled" },
-        { kind := .effect, who := "SSA", what := "determine claimant not disabled", cond := ["work claimant can do exists nationally"], quote := "determine that you are not disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c", some 5⟩, rules := [{ kind := .effect, who := "SSA", what := "determine claimant not disabled", cond := ["claimant has RFC and vocational abilities for national work", "claimant remains unemployed for listed reasons"], refs := [⟨UsLaw.Cfr.T20.«s404.1566», "c/1", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "c/2", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "c/3", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "c/4", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "c/5", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "c/6", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "c/7", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "c/8", some 13⟩], quote := "determine that you are not disabled if" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "c/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "d", some 14⟩, rules := [{ kind := .duty, who := "SSA", what := "take administrative notice of reliable job publications", when := "determining national existence of unskilled through medium jobs", refs := [⟨UsLaw.Cfr.T20.«s404.1566», "d/1", some 15⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "d/2", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "d/3", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "d/4", some 18⟩, ⟨UsLaw.Cfr.T20.«s404.1566», "d/5", some 19⟩], quote := "will take administrative notice of reliable" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "d/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "d/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "d/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "d/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "d/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.1566», "e", some 20⟩, rules := [{ kind := .power, who := "SSA", what := "use vocational expert or other specialist", when := "transferability or complex issue arises", quote := "may use the services of a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s404_937 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.937»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.937», "a", some 0⟩, rules := [{ kind := .purpose, who := "SSA", what := "establish safety procedures for public and employees", quote := "to ensure the safety of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.937», "b/1", some 2⟩, rules := [{ kind := .power, who := "Hearing Office Chief Administrative Law Judge", what := "determine whether individual poses reasonable safety threat", when := "on request of hearing employee; after consultation", quote := "will determine, after consultation with the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.937», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Hearing Office Chief Administrative Law Judge", what := "require security guard or require audio or agreed online video", cond := ["reasonable threat found"], refs := [⟨UsLaw.Cfr.T20.«s404.937», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.937», "b/2/ii", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.937», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.937», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.937», "c", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "provide hearing by audio or agreed online video", cond := ["claimant banned from SSA facilities"], quote := "will provide the claimant with the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.937», "d", some 7⟩, rules := [{ kind := .effect, who := "actions of Hearing Office Chief Administrative Law Judge", what := "final and non-reviewable", scope := "this section", quote := "are final and not subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.937», "e", some 8⟩, rules := [{ kind := .procedure, who := "SSA", what := "call party by telephone for audio appearances", scope := "this section", quote := "will call you or any other party" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s404_938 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.938»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "mail or serve hearing notice", exc := ["claimant indicated in writing not to receive"], when := "at least 75 days before hearing", quote := "We will mail or serve the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "provide specified information in notice of hearing", refs := [⟨UsLaw.Cfr.T20.«s404.957», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.936», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.935», "b", some 1⟩], quote := "notice of hearing will tell you" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "c", some 9⟩, rules := [{ kind := .procedure, who := "SSA", what := "send amended notice by certified mail", cond := ["claimant states notice of hearing was not received"], quote := "an amended notice will be sent" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.938», "d", some 10⟩, rules := [{ kind := .duty, who := "SSA", what := "mail or serve amended or supplemental hearing notice", when := "at least 20 days before hearing", quote := "mail or serve the notice at" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "a", some 0⟩, rules := [{ kind := .permission, who := "claimant", what := "appoint eligible attorney in good standing as representative", refs := [⟨UsLaw.Cfr.T20.«s404.1705», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1705», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1705», "a/3", some 3⟩], quote := "You may appoint as your representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "b", some 4⟩, rules := [{ kind := .permission, who := "claimant", what := "appoint qualified non-attorney as representative", refs := [⟨UsLaw.Cfr.T20.«s404.1705», "b/1", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1705», "b/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1705», "b/3", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1705», "b/4", some 8⟩], quote := "You may appoint any person who is" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "c", some 9⟩, rules := [{ kind := .duty, who := "representative", what := "register with SSA in prescribed manner", quote := "Your representative(s) must be registered with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1705», "d", some 10⟩, rules := [{ kind := .power, who := "SSA", what := "refuse to recognize representative failing section requirements", quote := "We may refuse to recognize your chosen" },
+        { kind := .duty, who := "SSA", what := "notify claimant and proposed representative of non-recognition", quote := "We will notify you and the proposed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s404_939 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.939»,
+noncomputable def c_s404_1706 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1706»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.939», "", none⟩, rules := [{ kind := .duty, who := "party", what := "notify judge in writing stating reasons objecting to issues", exc := ["conditions of 404.935(b) met"], when := "earliest opportunity, no later than 5 business days pre-hearing", refs := [⟨UsLaw.Cfr.T20.«s404.935», "b", some 1⟩], quote := "you must notify the administrative law" },
-        { kind := .duty, who := "administrative law judge", what := "decide on objection in writing before hearing or at hearing", quote := "administrative law judge will make a" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1706», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "include representation information and legal services notice with determination", cond := ["claimant not represented by attorney", "decision adverse"], quote := "we will include with the notice of" }] }],
     worded := [none] }
 
-noncomputable def c_s404_940 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.940»,
+noncomputable def c_s404_1707 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1707»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.940», "", none⟩, rules := [{ kind := .prohibition, who := "administrative law judge", what := "conduct hearing", cond := ["prejudiced, partial, or interested in matter"], quote := "shall not conduct a hearing if" },
-        { kind := .duty, who := "party", what := "notify administrative law judge of disqualification objection", when := "earliest opportunity", quote := "you must notify the administrative law" },
-        { kind := .duty, who := "administrative law judge", what := "consider objections and decide whether to proceed or withdraw", quote := "administrative law judge shall consider your" },
-        { kind := .duty, who := "Associate Commissioner for Hearings and Appeals", what := "appoint another administrative law judge", cond := ["administrative law judge withdraws"], quote := "will appoint another administrative law judge" },
-        { kind := .right, who := "party", what := "present objections to Appeals Council post-hearing", cond := ["administrative law judge does not withdraw"], quote := "present your objections to the Appeals" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_941 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.941»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "a", some 0⟩, rules := [{ kind := .permission, who := "SSA", what := "forward case for prehearing case review", when := "after hearing requested but before held", quote := "we may, for the purposes of" },
-        { kind := .power, who := "reviewing component", what := "decide whether to revise determination", quote := "component will decide whether it should" },
-        { kind := .effect, who := "prehearing case review", what := "does not delay hearing scheduling", exc := ["claimant agrees to delay hearing"], quote := "will not delay the scheduling of" },
-        { kind := .duty, who := "SSA", what := "send case to judge", exc := ["favorable revision in process or parties agree to delay"], when := "review incomplete before hearing date", quote := "case will be sent to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "b", some 1⟩, rules := [{ kind := .permission, who := "SSA", what := "conduct prehearing case review", cond := ["condition in (1), (2), (3), or (4) met"], refs := [⟨UsLaw.Cfr.T20.«s404.941», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.941», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.941», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.941», "b/4", some 5⟩], quote := "We may conduct a prehearing case" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "c", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "mail written notice of prehearing revised determination to parties", refs := [⟨UsLaw.Cfr.T20.«s404.941», "a", some 0⟩], quote := "we will mail a written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "d", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "include hearing dismissal and vacation notice terms", cond := ["prehearing revision fully favorable"], refs := [⟨UsLaw.Cfr.T20.«s404.911», "", none⟩], quote := "we will tell you in the" },
-        { kind := .duty, who := "administrative law judge", what := "vacate dismissal, reinstate hearing request, offer hearing", cond := ["written request within 60 days of dismissal notice"], refs := [⟨UsLaw.Cfr.T20.«s404.911», "", none⟩], quote := "an administrative law judge will vacate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.941», "e", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "state non-favorable matters and hearing rights in notice", cond := ["prehearing revision partially favorable"], quote := "we will tell you in the" },
-        { kind := .duty, who := "administrative law judge", what := "dismiss hearing request", cond := ["all parties agree in writing before decision notice mailed"], quote := "administrative law judge will dismiss the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s404_942 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.942»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "a", some 0⟩, rules := [{ kind := .permission, who := "an attorney advisor", what := "conduct prehearing proceedings", when := "after hearing requested before held", refs := [⟨UsLaw.Cfr.T20.«s404.942», "c", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.942», "c", some 6⟩], quote := "an attorney advisor may conduct prehearing" },
-        { kind := .power, who := "an attorney advisor", what := "issue fully favorable decision", cond := ["fully favorable based on preponderance evidence"], refs := [⟨UsLaw.Cfr.T20.«s404.942», "c", some 6⟩], quote := "may issue the decision" },
-        { kind := .duty, who := "SSA", what := "not delay scheduling of hearing", quote := "will not delay the scheduling" },
-        { kind := .duty, who := "SSA", what := "send case to administrative law judge", exc := ["favorable decision in process", "parties agree in writing"], when := "proceedings not completed before hearing", quote := "case will be sent to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "b/1", some 2⟩, rules := [{ kind := .permission, who := "an attorney advisor", what := "conduct prehearing proceedings", cond := ["disability claim filed", "new and material evidence submitted"], refs := [⟨UsLaw.Cfr.T20.«s404.942», "b", some 1⟩], quote := "An attorney advisor may conduct prehearing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "b/2", some 3⟩, rules := [{ kind := .permission, who := "an attorney advisor", what := "conduct prehearing proceedings", cond := ["disability claim filed", "additional evidence available"], refs := [⟨UsLaw.Cfr.T20.«s404.942», "b", some 1⟩], quote := "There is an indication that additional" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "b/3", some 4⟩, rules := [{ kind := .permission, who := "an attorney advisor", what := "conduct prehearing proceedings", cond := ["disability claim filed", "change in law or regulations"], refs := [⟨UsLaw.Cfr.T20.«s404.942», "b", some 1⟩], quote := "There is a change in the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "b/4", some 5⟩, rules := [{ kind := .permission, who := "an attorney advisor", what := "conduct prehearing proceedings", cond := ["disability claim filed", "file error or favorable indication"], refs := [⟨UsLaw.Cfr.T20.«s404.942», "b", some 1⟩], quote := "There is an error in the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "c/1", some 7⟩, rules := [{ kind := .permission, who := "the attorney advisor", what := "request additional relevant claim evidence", quote := "Request additional evidence that may be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "c/2", some 8⟩, rules := [{ kind := .permission, who := "the attorney advisor", what := "schedule conference with parties", cond := ["necessary to clarify record"], quote := "schedule a conference with the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "d", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "mail written decision notice to all parties", cond := ["attorney advisor issues fully favorable decision"], quote := "we will mail a written notice" },
-        { kind := .duty, who := "SSA", what := "state decision basis and reinstatement right", cond := ["attorney advisor issues fully favorable decision"], quote := "We will state the basis for" },
-        { kind := .duty, who := "party", what := "request hearing reinstatement in writing", when := "within 60 days of receiving notice", quote := "must do so in writing and" },
-        { kind := .duty, who := "administrative law judge", what := "extend time limit for good cause", refs := [⟨UsLaw.Cfr.T20.«s404.911», "", none⟩], quote := "The administrative law judge will extend" },
-        { kind := .duty, who := "administrative law judge", what := "reinstate hearing request and offer hearing", cond := ["request is timely"], quote := "will reinstate the request for a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "e", some 10⟩, rules := [{ kind := .effect, who := "attorney advisor decision", what := "binding on all parties", exc := ["timely reinstatement requested", "Appeals Council reviews on own motion", "decision revised"], refs := [⟨UsLaw.Cfr.T20.«s404.942», "e/1", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.942», "e/2", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.942», "e/3", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.942», "d", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.969», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.942», "f/3", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.987», "", none⟩], quote := "An attorney advisor's decision under this" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "e/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "e/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "e/3", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "f", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "f/1", some 15⟩, rules := [{ kind := .power, who := "an attorney advisor", what := "exercise administrative law judge functions", refs := [⟨UsLaw.Cfr.T20.«s404.1513a», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520a», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1526», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1546», "", none⟩], quote := "Authorize an attorney advisor to exercise" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "f/2", some 16⟩, rules := [{ kind := .definition, who := "decision", what := "include decision made by attorney advisor", refs := [⟨UsLaw.Cfr.T20.«s404.901», "", none⟩], quote := "Define the term “decision” to include" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.942», "f/3", some 17⟩, rules := [{ kind := .effect, who := "attorney advisor decision", what := "subject to Appeals Council review", when := "within 60 days after decision date", refs := [⟨UsLaw.Cfr.T20.«s404.942», "d", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.969», "", none⟩], quote := "subject to review by the Appeals" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s404_943 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.943»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "a/1", some 1⟩, rules := [{ kind := .power, who := "SSA", what := "test modifications to hearing procedures", cond := ["disability under s404.1505 at issue"], refs := [⟨UsLaw.Cfr.T20.«s404.1505», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.906», "", none⟩], quote := "we will test modifications to the" },
-        { kind := .duty, who := "adjudication officer", what := "identify issues develop evidence and hold conferences", refs := [⟨UsLaw.Cfr.T20.«s404.943», "a/1", some 1⟩], quote := "adjudication officer, working with you and" },
-        { kind := .power, who := "the adjudication officer", what := "make fully favorable decision", cond := ["evidence warrants"], quote := "authority to make a decision fully" },
-        { kind := .duty, who := "SSA", what := "assign hearing request to administrative judge", cond := ["adjudication officer makes no decision"], quote := "hearing request will be assigned to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "publish test notice in Federal Register", when := "prior to commencing tests", refs := [⟨UsLaw.Cfr.T20.«s404.906», "", none⟩], quote := "will publish a notice in the" },
-        { kind := .duty, who := "SSA", what := "randomly assign participants to test group", scope := "each site where tests conducted", quote := "will be assigned randomly to a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "b/1", some 4⟩, rules := [{ kind := .duty, who := "the adjudication officer", what := "conduct interview with claimant", refs := [⟨UsLaw.Cfr.T20.«s404.1505», "", none⟩], quote := "the adjudication officer will conduct an" },
-        { kind := .power, who := "the adjudication officer", what := "decide good cause for missing deadline", cond := ["extension requested", "fully favorable decision issued"], refs := [⟨UsLaw.Cfr.T20.«s404.933», "c", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.911», "", none⟩], quote := "may decide where the adjudication officer" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "b/2", some 5⟩, rules := [{ kind := .duty, who := "the adjudication officer", what := "provide information regarding hearing process", quote := "will provide you with information regarding" },
-        { kind := .duty, who := "the adjudication officer", what := "conduct informal conference with representative", cond := ["claimant has representative"], quote := "will conduct an informal conference with" },
-        { kind := .permission, who := "the adjudication officer", what := "hold informal conference with claimant", cond := ["claimant proceeds without representation"], quote := "may hold an informal conference with" },
-        { kind := .duty, who := "administrative law judge", what := "return case to adjudication officer", when := "representation obtained after case concluded ready", quote := "will return your case to the" },
-        { kind := .duty, who := "the adjudication officer", what := "conduct conference with claimant and representative", when := "case returned after representation obtained", quote := "who will conduct an informal conference" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "b/3", some 6⟩, rules := [{ kind := .permission, who := "claimant or representative", what := "submit additional evidence to adjudication officer", quote := "may submit, or may be asked" },
-        { kind := .permission, who := "the adjudication officer", what := "refer claim for medical vocational evidence", quote := "may refer the claim for further" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "b/4", some 7⟩, rules := [{ kind := .duty, who := "the adjudication officer", what := "refer claim to administrative law judge", when := "evidence development complete; parties agree ready", quote := "will refer the claim to the" },
-        { kind := .duty, who := "the adjudication officer", what := "note disagreement and refer claim", cond := ["parties unable to agree development complete"], quote := "will note your disagreement and refer" },
-        { kind := .duty, who := "the administrative law judge", what := "conduct all further hearing proceedings", when := "claim referred by adjudication officer", refs := [⟨UsLaw.Cfr.T20.«s404.936», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.935», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.944», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.949», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.950», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.948», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.953», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.957», "", none⟩], quote := "administrative law judge conducts all further" },
-        { kind := .permission, who := "the administrative law judge", what := "return claim to adjudication officer", cond := ["development of evidence not complete"], when := "on or before hearing date", quote := "may return the claim to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "c/1", some 9⟩, rules := [{ kind := .power, who := "the adjudication officer", what := "issue fully favorable decision", cond := ["evidence warrants fully favorable decision"], when := "after hearing requested before held", refs := [⟨UsLaw.Cfr.T20.«s404.901», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1546», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1520a», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.943», "c/2", some 10⟩], quote := "may issue such a decision" },
-        { kind := .duty, who := "the adjudication officer", what := "give findings of fact and reasons", cond := ["adjudication officer issues decision"], quote := "will be in writing and will" },
-        { kind := .duty, who := "SSA", what := "mail decision copy to all parties", cond := ["adjudication officer issues decision"], quote := "copy of the decision will be" },
-        { kind := .duty, who := "party", what := "request in writing to proceed hearing", when := "within 30 days after notice mailed", quote := "must be made in writing within" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "c/2", some 10⟩, rules := [{ kind := .effect, who := "adjudication officer decision", what := "complete administrative action and bind parties", exc := ["party requests hearing continue", "Appeals Council reviews", "decision revised", "court remand Appeals Council jurisdiction"], refs := [⟨UsLaw.Cfr.T20.«s404.943», "c/1", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.943», "c/2/i", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.943», "c/2/ii", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.943», "c/2/iii", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.943», "c/2/iv", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.969», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.987», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.989», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.984», "", none⟩], quote := "is binding on all parties to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "c/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "c/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "c/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "c/2/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "c/3", some 15⟩, rules := [{ kind := .power, who := "the adjudication officer", what := "authorize fee for representative services", cond := ["fully favorable decision", "claimant represented"], quote := "may authorize a fee for your" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.943», "d", some 16⟩, rules := [{ kind := .definition, who := "adjudication officer", what := "employee of SSA or State agency", quote := "may be an employee of the" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s404_944 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.944»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.944», "", none⟩, rules := [{ kind := .effect, who := "hearing", what := "open to parties and necessary persons", quote := "hearing is open to the parties" },
-        { kind := .duty, who := "the administrative law judge", what := "look into issues and question witnesses", refs := [⟨UsLaw.Cfr.T20.«s404.935», "", none⟩], quote := "looks fully into the issues, questions" },
-        { kind := .duty, who := "the administrative law judge", what := "accept material documents as evidence", refs := [⟨UsLaw.Cfr.T20.«s404.935», "", none⟩], quote := "accepts as evidence any documents that" },
-        { kind := .permission, who := "the administrative law judge", what := "stop hearing temporarily and continue later", cond := ["material evidence missing", "variables materially affect hearing"], quote := "may stop the hearing temporarily and" },
-        { kind := .power, who := "the administrative law judge", what := "reopen hearing to receive evidence", when := "before mailing decision notice", quote := "may reopen the hearing at any" },
-        { kind := .definition, who := "materially affects", what := "prevents hearing from proceeding", quote := "materially affects means prevents the hearing" },
-        { kind := .power, who := "the administrative law judge", what := "decide when evidence presented issues discussed", quote := "may decide when the evidence will" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_946 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.946»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.946», "a", some 0⟩, rules := [{ kind := .effect, who := "issues before administrative judge", what := "include prior issues not decided favorably", quote := "include all the issues brought out" },
-        { kind := .duty, who := "administrative law judge", what := "notify claimant and consider issue", cond := ["evidence causes judge to question determination"], quote := "will notify you and will consider" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.946», "b", some 1⟩, rules := [{ kind := .power, who := "administrative law judge", what := "consider new issue at hearing", exc := ["claim within State agency disability jurisdiction"], refs := [⟨UsLaw.Cfr.T20.«s404.938», "", none⟩], quote := "The administrative law judge may consider" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s404_948 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.948»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.948», "a", some 0⟩, rules := [{ kind := .power, who := "the administrative law judge", what := "issue favorable decision without oral hearing", cond := ["record supports finding on every issue"], quote := "may issue a hearing decision based" },
-        { kind := .duty, who := "SSA", what := "state right to oral hearing evidence", cond := ["decision issued without oral hearing"], quote := "notice of the decision will state" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.948», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.948», "b/1/i", some 3⟩, rules := [{ kind := .power, who := "the administrative law judge", what := "decide case on record without hearing", cond := ["all parties indicate no appearance wish"], refs := [⟨UsLaw.Cfr.T20.«s404.948», "b/1", some 2⟩], quote := "may decide a case on the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.948», "b/1/ii", some 4⟩, rules := [{ kind := .power, who := "the administrative law judge", what := "decide case on record without hearing", cond := ["claimant lives abroad", "no parties wish appearance"], refs := [⟨UsLaw.Cfr.T20.«s404.948», "b/1", some 2⟩], quote := "live outside the United States, you" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.948», "b/2", some 5⟩, rules := [{ kind := .duty, who := "the administrative law judge", what := "make record of material evidence", when := "oral hearing is not held", quote := "shall make a record of the" },
-        { kind := .duty, who := "administrative law judge decision", what := "be based on record", when := "oral hearing not held", quote := "decision of the administrative law judge" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.948», "c/1", some 7⟩, rules := [{ kind := .power, who := "the administrative law judge", what := "remand case for revised determination", cond := ["reason to believe revised fully favorable"], quote := "may remand a case to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.948», "c/2", some 8⟩, rules := [{ kind := .duty, who := "the administrative law judge", what := "notify claimant of remand and objections", exc := ["claimant requested remand"], quote := "shall notify you that your case" },
-        { kind := .duty, who := "claimant", what := "notify objections within 10 days", exc := ["claimant requested remand"], when := "within 10 days of remand", quote := "must notify him or her of" },
-        { kind := .duty, who := "the administrative law judge", what := "consider objection and rule in writing", cond := ["claimant objects to remand"], quote := "will consider the objection and rule" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s404_949 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.949»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.949», "", none⟩, rules := [{ kind := .right, who := "claimant or representative", what := "appear, present summary, enter written statements", quote := "You or a person you designate" },
-        { kind := .duty, who := "person presenting written statements", what := "provide copy no later than 5 days", exc := ["circumstances meet s404.935(b) conditions"], when := "no later than 5 business days", refs := [⟨UsLaw.Cfr.T20.«s404.935», "b", some 1⟩], quote := "must provide a copy of your" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_950 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.950»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "a", some 0⟩, rules := [{ kind := .right, who := "any party to hearing", what := "appear to present evidence and position", refs := [⟨UsLaw.Cfr.T20.«s404.936», "", none⟩], quote := "Any party to a hearing has" },
-        { kind := .right, who := "designated representative", what := "appear for party", refs := [⟨UsLaw.Cfr.T20.«s404.936», "", none⟩], quote := "make their appearance by means of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "b", some 1⟩, rules := [{ kind := .permission, who := "party", what := "send waiver of right to appear", quote := "You may send the administrative law" },
-        { kind := .right, who := "party", what := "withdraw waiver to appear", when := "before decision notice mailed", quote := "may withdraw this waiver any time" },
-        { kind := .permission, who := "SSA", what := "notify parties of oral hearing", cond := ["appearance necessary despite waivers"], quote := "may notify them of a time" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "c", some 2⟩, rules := [{ kind := .power, who := "the administrative law judge", what := "receive any material evidence", refs := [⟨UsLaw.Cfr.T20.«s404.935», "", none⟩], quote := "may receive any evidence at the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "d/1", some 4⟩, rules := [{ kind := .power, who := "administrative law judge or Appeals Council", what := "issue subpoenas for witnesses and documents", cond := ["reasonably necessary for case presentation"], quote := "issue subpoenas for the appearance and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "d/2", some 5⟩, rules := [{ kind := .duty, who := "party requesting subpoena", what := "file written request with specific details", exc := ["circumstances meet s404.935(b)"], when := "at least 10 business days before", refs := [⟨UsLaw.Cfr.T20.«s404.935», "b", some 1⟩], quote := "must file a written request for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "d/3", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "pay cost of issuing subpoena", quote := "We will pay the cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "d/4", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "pay subpoenaed witnesses fees and mileage", amt := "Federal district court witness rates", quote := "pay subpoenaed witnesses the same fees" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "e", some 8⟩, rules := [{ kind := .permission, who := "witnesses called by party", what := "appear at hearing with party", refs := [⟨UsLaw.Cfr.T20.«s404.936», "c/2", some 6⟩], quote := "Witnesses you call may appear at" },
-        { kind := .duty, who := "witnesses", what := "testify under oath or affirmation", exc := ["administrative law judge excuses witness"], refs := [⟨UsLaw.Cfr.T20.«s404.936», "c/2", some 6⟩], quote := "will testify under oath or affirmation" },
-        { kind := .permission, who := "the administrative law judge", what := "ask witness questions material to issues", quote := "may ask the witness any questions" },
-        { kind := .duty, who := "the administrative law judge", what := "allow parties or representatives question witness", quote := "will allow the parties or their" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.950», "f", some 9⟩, rules := [{ kind := .duty, who := "the administrative law judge", what := "accept factual finding previously decided", exc := ["reason to believe finding was wrong"], refs := [⟨UsLaw.Cfr.T20.«s404.950», "f", some 9⟩], quote := "administrative law judge will not consider" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s404_951 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.951»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.951», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "record all hearings", quote := "All hearings will be recorded" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.951», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "prepare typed copy of proceedings", cond := ["case sent to Appeals Council"], refs := [⟨UsLaw.Cfr.T20.«s404.951», "a", some 0⟩], quote := "The hearing recording will be prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.951», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "prepare typed copy of proceedings", cond := ["judicial review sought in district court"], exc := ["SSA requests court remand case"], refs := [⟨UsLaw.Cfr.T20.«s404.951», "a", some 0⟩], quote := "seek judicial review of your case" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.951», "a/3", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "prepare typed copy of proceedings", cond := ["judge or Appeals Council asks"], refs := [⟨UsLaw.Cfr.T20.«s404.951», "a", some 0⟩], quote := "administrative law judge or the Appeals" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.951», "b", some 4⟩, rules := [{ kind := .duty, who := "the administrative law judge", what := "contain relied evidence in record", quote := "All evidence upon which the administrative" },
-        { kind := .effect, who := "official record", what := "include marked exhibits, verbatim recording, determinations", refs := [⟨UsLaw.Cfr.T20.«s404.929», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.935», "", none⟩], quote := "official record will include the applications" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s404_952 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.952»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.952», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.952», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "SSA", what := "hold consolidated hearing", cond := ["title II and other law hearings requested", "same issues involved"], refs := [⟨UsLaw.Cfr.T20.«s404.952», "a/1/ii", some 3⟩], quote := "A consolidated hearing may be held" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.952», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.952», "a/2", some 4⟩, rules := [{ kind := .power, who := "the administrative law judge", what := "decide both claims", cond := ["judge decides hold consolidated hearing"], quote := "he or she decides both claims" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.952», "b", some 5⟩, rules := [{ kind := .effect, who := "consolidated hearing", what := "have single record", quote := "There will be a single record" },
-        { kind := .power, who := "the administrative law judge", what := "make separate or consolidated decision", quote := "may make either a separate or" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s404_953 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.953»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.953», "a", some 0⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue written decision giving factual findings and reasons", quote := "shall issue a written decision that gives" },
-        { kind := .duty, who := "administrative law judge", what := "base decision on preponderance of evidence in record", quote := "must base the decision on the preponderance" },
-        { kind := .duty, who := "administrative law judge", what := "mail copy of decision to all parties at last address", quote := "shall mail a copy of the decision" },
-        { kind := .permission, who := "Appeals Council", what := "receive a copy of the decision", quote := "Appeals Council may also receive a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.953», "b", some 1⟩, rules := [{ kind := .permission, who := "administrative law judge", what := "enter fully favorable oral decision into hearing record", quote := "may enter a fully favorable oral decision" },
-        { kind := .permission, who := "administrative law judge", what := "issue written decision incorporating oral decision by reference", cond := ["ALJ entered fully favorable oral decision", "category identified in advance", "no changes required in findings or reasons"], quote := "may issue a written decision that incorporates" },
-        { kind := .duty, who := "administrative law judge", what := "include exhibit setting forth key data, findings, narrative rationale", cond := ["fully favorable decision entered into record"], quote := "will also include in the record, as" },
-        { kind := .duty, who := "administrative law judge", what := "provide record of oral decision upon written request", cond := ["decision incorporates oral decision by reference"], quote := "parties shall also be provided, upon written" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.953», "c", some 2⟩, rules := [{ kind := .permission, who := "administrative law judge", what := "send case to Appeals Council with recommended decision", cond := ["appropriate"], quote := "may send the case to the Appeals" },
-        { kind := .duty, who := "administrative law judge", what := "mail copy of recommended decision to parties and Appeals Council", quote := "will mail a copy of the recommended" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s404_955 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.955»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.955», "", none⟩, rules := [{ kind := .effect, who := "administrative law judge decision", what := "binding on all parties to the hearing", exc := ["/us/cfr/t20/s404.955/a", "/us/cfr/t20/s404.955/b", "/us/cfr/t20/s404.955/c", "/us/cfr/t20/s404.955/d", "/us/cfr/t20/s404.955/e", "/us/cfr/t20/s404.955/f", "/us/cfr/t20/s404.955/g"], quote := "is binding on all parties to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.955», "a", some 0⟩, rules := [{ kind := .effect, who := "administrative law judge decision", what := "not binding", cond := ["party timely requests review and Appeals Council reviews"], refs := [⟨UsLaw.Cfr.T20.«s404.955», "", none⟩], quote := "Appeals Council reviews your case" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.955», "b", some 1⟩, rules := [{ kind := .effect, who := "administrative law judge decision", what := "not binding", cond := ["party timely requests review, review denied, action filed"], refs := [⟨UsLaw.Cfr.T20.«s404.955», "", none⟩], quote := "you seek judicial review of your case" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.955», "c", some 2⟩, rules := [{ kind := .effect, who := "administrative law judge decision", what := "not binding", cond := ["Appeals Council decides on own motion to review"], refs := [⟨UsLaw.Cfr.T20.«s404.955», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.969», "", none⟩], quote := "decides on its own motion to review" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.955», "d", some 3⟩, rules := [{ kind := .effect, who := "administrative law judge decision", what := "not binding", cond := ["decision is revised under § 404.987"], refs := [⟨UsLaw.Cfr.T20.«s404.955», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.987», "", none⟩], quote := "decision is revised by an administrative law" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.955», "e", some 4⟩, rules := [{ kind := .effect, who := "administrative law judge decision", what := "not binding", cond := ["expedited appeals process is used"], refs := [⟨UsLaw.Cfr.T20.«s404.955», "", none⟩], quote := "expedited appeals process is used" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.955», "f", some 5⟩, rules := [{ kind := .effect, who := "administrative law judge decision", what := "not binding", cond := ["decision is recommended decision to Appeals Council"], refs := [⟨UsLaw.Cfr.T20.«s404.955», "", none⟩], quote := "decision is a recommended decision directed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.955», "g", some 6⟩, rules := [{ kind := .effect, who := "administrative law judge decision", what := "not binding", cond := ["court remanded case and Appeals Council assumes jurisdiction"], refs := [⟨UsLaw.Cfr.T20.«s404.955», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.984», "", none⟩], quote := "Appeals Council assumes jurisdiction under the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s404_956 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.956»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.956», "a", some 0⟩, rules := [{ kind := .power, who := "Appeals Council", what := "assume responsibility for pending hearing request", quote := "may assume responsibility for a hearing request(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.956», "b", some 1⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "mail notice to all parties of assumed responsibility", quote := "We will mail a notice to all" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.956», "c", some 2⟩, rules := [{ kind := .procedure, who := "Appeals Council", what := "conduct proceedings under §§ 404.929 through 404.961", cond := ["Appeals Council assumes responsibility for hearing request"], refs := [⟨UsLaw.Cfr.T20.«s404.929», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.961», "", none⟩], quote := "shall conduct all proceedings in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.956», "d", some 3⟩, rules := [{ kind := .permission, who := "party", what := "request Appeals Council review under §§ 404.967 through 404.982", cond := ["dissatisfied with hearing decision or dismissal"], refs := [⟨UsLaw.Cfr.T20.«s404.967», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.982», "", none⟩], quote := "you may request that the Appeals Council" },
-        { kind := .power, who := "Appeals Council", what := "decide on own motion to review action under § 404.969", refs := [⟨UsLaw.Cfr.T20.«s404.969», "", none⟩], quote := "decide on its own motion to review" },
-        { kind := .prohibition, who := "administrative appeals judge", what := "participate in Appeals Council review of own case", quote := "will not participate in any action associated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.956», "e", some 4⟩, rules := [{ kind := .power, who := "Appeals Council member", what := "exercise functions of administrative law judge under subpart J", quote := "authorize a member of the Appeals Council" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s404_957 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.957»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "a", some 0⟩, rules := [{ kind := .power, who := "administrative law judge", what := "dismiss hearing request upon party's written or oral withdrawal", when := "before notice of hearing decision is mailed", quote := "may dismiss a request for a hearing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "b/1/i", some 3⟩, rules := [{ kind := .power, who := "administrative law judge", what := "dismiss hearing request", cond := ["party fails to appear", "prior notice given", "no good cause"], quote := "may be dismissed without further notice" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "b/1/ii", some 4⟩, rules := [{ kind := .power, who := "administrative law judge", what := "dismiss hearing request", cond := ["party fails to appear and gives no good reason"], when := "within 10 days after notice mailed", quote := "you do not give a good reason" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "consider limitations in determining good cause or reason", quote := "will consider any physical, mental, educational" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "c/1", some 7⟩, rules := [{ kind := .power, who := "administrative law judge", what := "dismiss hearing request or refuse issues due to res judicata", quote := "doctrine of res judicata applies in that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "c/2", some 8⟩, rules := [{ kind := .power, who := "administrative law judge", what := "dismiss hearing request or refuse issues", cond := ["requesting person has no right under § 404.930"], refs := [⟨UsLaw.Cfr.T20.«s404.930», "", none⟩], quote := "has no right to it under § 404.930" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "c/3", some 9⟩, rules := [{ kind := .power, who := "administrative law judge", what := "dismiss hearing request or refuse issues", cond := ["request untimely and time not extended under § 404.933(c)"], refs := [⟨UsLaw.Cfr.T20.«s404.933», "c", some 8⟩], quote := "did not request a hearing within the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.957», "c/4", some 10⟩, rules := [{ kind := .power, who := "administrative law judge", what := "dismiss hearing request", cond := ["claimant died, no other parties, no adverse effect"], quote := "You die, there are no other parties" },
-        { kind := .duty, who := "Social Security Administration", what := "vacate dismissal", cond := ["adversely affected person requests hearing within 60 days"], when := "within 60 days after dismissal date", quote := "dismissal of the hearing request will be" }] }],
-    worded := [none, some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s404_958 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.958»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.958», "", none⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "mail written notice of dismissal to all parties", quote := "We shall mail a written notice of" },
-        { kind := .duty, who := "Social Security Administration", what := "state right to request Appeals Council vacate dismissal", quote := "notice will state that there is a" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_959 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.959»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.959», "", none⟩, rules := [{ kind := .effect, who := "dismissal of hearing request", what := "binding", exc := ["vacated by ALJ or Appeals Council"], quote := "dismissal of a request for a hearing" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_960 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.960»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.960», "a", some 0⟩, rules := [{ kind := .power, who := "administrative law judge or Appeals Council", what := "vacate dismissal of hearing request upon party's request", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T20.«s404.960», "b", some 1⟩], quote := "may vacate a dismissal of a request" },
-        { kind := .procedure, who := "party", what := "request vacatur of dismissal stating why dismissal was erroneous", when := "within 60 days of receiving notice", quote := "you must do so within 60 days" },
-        { kind := .duty, who := "administrative law judge or Appeals Council", what := "inform party in writing of action taken on request", quote := "will inform you in writing of the" },
-        { kind := .power, who := "Appeals Council", what := "vacate dismissal of hearing request on own motion", when := "within 60 days of mailing notice", quote := "vacate a dismissal of a request for" },
-        { kind := .duty, who := "Appeals Council", what := "inform party in writing of vacatur on own motion", quote := "will inform you in writing that it" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.960», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "follow § 404.941(d) procedures to request vacatur of dismissal", cond := ["wishing to proceed after favorable prehearing revised determination"], refs := [⟨UsLaw.Cfr.T20.«s404.941», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.941», "d", some 7⟩], quote := "must follow the procedures in § 404.941(d)" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s404_961 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.961»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.961», "", none⟩, rules := [{ kind := .power, who := "administrative law judge", what := "hold prehearing or posthearing conference", quote := "may decide on his or her own" },
-        { kind := .duty, who := "administrative law judge", what := "give notice of conference time, place, purpose", exc := ["parties waived written notice in writing"], when := "at least 7 days before conference", quote := "shall tell the parties of the time" },
-        { kind := .permission, who := "administrative law judge", what := "consider additional matters at conference", cond := ["parties consent in writing"], quote := "may consider matters in addition to those" },
-        { kind := .duty, who := "administrative law judge", what := "make record of conference", quote := "record of the conference will be made" },
-        { kind := .duty, who := "administrative law judge", what := "issue order stating conference agreements and actions", quote := "shall issue an order stating all agreements" },
-        { kind := .effect, who := "conference agreements and actions", what := "part of hearing record and binding on all parties", cond := ["parties do not object"], quote := "become part of the hearing record and" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_967 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.967»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.967», "", none⟩, rules := [{ kind := .permission, who := "party", what := "request Appeals Council review of hearing decision or dismissal", cond := ["dissatisfied with decision or dismissal"], quote := "you may request that the Appeals Council" },
-        { kind := .power, who := "Appeals Council", what := "deny, dismiss, grant and decide, or remand case", quote := "Appeals Council may deny or dismiss the" },
-        { kind := .duty, who := "Appeals Council", what := "notify parties at last address of action taken", quote := "Appeals Council shall notify the parties at" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_968 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.968»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.968», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "request Appeals Council review by filing written request", refs := [⟨UsLaw.Cfr.T20.«s404.970», "", none⟩], quote := "may request Appeals Council review by filing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.968», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "party", what := "file review request within 60 days of receiving notice", exc := ["time extended under paragraph (b)"], when := "within 60 days after notice receipt", refs := [⟨UsLaw.Cfr.T20.«s404.968», "b", some 3⟩], quote := "Within 60 days after the date" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.968», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "party", what := "file request at SSA, VA Philippines, or RRB office", scope := "specified offices", quote := "At one of our offices, the Veterans" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.968», "b", some 3⟩, rules := [{ kind := .permission, who := "party", what := "ask that time for filing review request be extended", quote := "may ask that the time for filing" },
-        { kind := .procedure, who := "party", what := "file written extension request with Appeals Council giving reasons", quote := "request for an extension of time must" },
-        { kind := .duty, who := "Appeals Council", what := "extend time period", cond := ["good cause shown under § 404.911"], refs := [⟨UsLaw.Cfr.T20.«s404.911», "", none⟩], quote := "time period will be extended" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s404_969 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.969»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.969», "a", some 0⟩, rules := [{ kind := .power, who := "Appeals Council", what := "decide on own motion to review action taken", when := "within 60 days after decision or dismissal", quote := "may decide on its own motion to" },
-        { kind := .permission, who := "Social Security Administration", what := "refer case to Appeals Council for own-motion review", quote := "We may refer your case to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.969», "b", some 1⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "identify cases for referral through sampling and effectuation evaluation", when := "before effectuating decision", quote := "We will identify a case for referral" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.969», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Social Security Administration", what := "use random and selective sampling and case examinations", quote := "may use random and selective sampling to" },
-        { kind := .prohibition, who := "Social Security Administration", what := "identify cases based on identity of decisionmaker or office", quote := "Neither our random sampling procedures nor our" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.969», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Social Security Administration", what := "refer case requiring effectuation to Appeals Council", cond := ["clerical error, clearly inconsistent, or unclear outcome"], quote := "may refer a case requiring effectuation to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.969», "c", some 4⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "make referral in writing stating reasons or sample type", quote := "will make referrals that occur as the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.969», "d", some 5⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "mail notice of review with copy of written referral", cond := ["Appeals Council decides to review on motion"], refs := [⟨UsLaw.Cfr.T20.«s404.969», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.973», "", none⟩], quote := "will mail a notice of review to" },
-        { kind := .effect, who := "Appeals Council decision to review", what := "established by issuance of notice of review", quote := "decision to review a case is established" },
-        { kind := .permission, who := "Appeals Council", what := "consider reopening decision or dismissal under §§ 404.987, 404.988", cond := ["unable to decide review within 60 days"], refs := [⟨UsLaw.Cfr.T20.«s404.987», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.988», "", none⟩], quote := "Appeals Council may consider the case to" },
-        { kind := .duty, who := "Appeals Council", what := "advise in notice regarding interim benefits payable after 110 days", cond := ["reviewing on motion or reopening decision"], refs := [⟨UsLaw.Cfr.T20.«s404.987», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.988», "", none⟩], quote := "notice of review or the notice of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s404_970 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.970»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "review case", cond := ["apparent abuse of discretion by judge"], quote := "will review a case at a party's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "review case", cond := ["error of law exists"], quote := "There is an error of law" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "review case", cond := ["action, findings, or conclusions not supported by substantial evidence"], quote := "are not supported by substantial evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "review case", cond := ["broad policy or procedural issue affects public interest"], quote := "broad policy or procedural issue that may" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "review case", cond := ["additional evidence is new, material, timely, and outcome-altering"], refs := [⟨UsLaw.Cfr.T20.«s404.970», "b", some 6⟩], quote := "receives additional evidence that is new" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b", some 6⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "only consider additional evidence under (a)(5) if good cause shown", refs := [⟨UsLaw.Cfr.T20.«s404.935», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.970», "a/5", some 5⟩], quote := "will only consider additional evidence under paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b/3/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b/3/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b/3/iii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b/3/iv", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "b/3/v", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.970», "c", some 15⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "send notice explaining non-acceptance and advising right to reapply", cond := ["evidence untimely or good cause lacking"], refs := [⟨UsLaw.Cfr.T20.«s404.935», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.970», "a/5", some 5⟩], quote := "Appeals Council will send you a notice" },
-        { kind := .effect, who := "review request", what := "constitutes written statement indicating intent to claim benefits", cond := ["new application filed within 6 months"], refs := [⟨UsLaw.Cfr.T20.«s404.630», "", none⟩], quote := "request for review will constitute a written" },
-        { kind := .duty, who := "Social Security Administration", what := "use review request date as filing date for new application", cond := ["new application filed within 6 months"], quote := "use the date you requested Appeals Council" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s404_971 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.971»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.971», "", none⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "dismiss review request", cond := ["untimely filed and time not extended"], quote := "Appeals Council will dismiss your request for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.971», "a", some 0⟩, rules := [{ kind := .power, who := "Appeals Council", what := "dismiss proceedings", cond := ["all parties file written request for dismissal"], quote := "Appeals Council may also dismiss any proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.971», "b", some 1⟩, rules := [{ kind := .power, who := "Appeals Council", what := "dismiss proceedings", cond := ["party dies and dismissal will not adversely affect others"], quote := "party to the proceedings dies and the" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1707», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "recognize person as representative", cond := ["prescribed appointment form completed, signed, and filed"], refs := [⟨UsLaw.Cfr.T20.«s404.1707», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1707», "b", some 1⟩], quote := "We will recognize a person as your" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1707», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1707», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s404_972 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.972»,
+noncomputable def c_s404_1710 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1710»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.972», "", none⟩, rules := [{ kind := .effect, who := "dismissal of Appeals Council review request", what := "binding and not subject to further review", quote := "binding and not subject to further review" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1710», "a", some 0⟩, rules := [{ kind := .permission, who := "representative", what := "obtain claim information, submit evidence, and make statements/requests", refs := [⟨UsLaw.Cfr.T20.«s404.1710», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1710», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1710», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1710», "a/4", some 4⟩], quote := "Your representative may, on your behalf" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1710», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1710», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1710», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1710», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1710», "b", some 5⟩, rules := [{ kind := .prohibition, who := "representative", what := "sign Title II application on behalf of claimant", exc := ["authorized under 404.612"], refs := [⟨UsLaw.Cfr.T20.«s404.612», "", none⟩], quote := "A representative may not sign an application" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_1713 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1713»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1713», "", none⟩, rules := [{ kind := .duty, who := "representative", what := "conduct business electronically as prescribed", cond := ["representative requests direct fee payment"], refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b/4", some 19⟩], quote := "A representative must conduct business with us" }] }],
     worded := [none] }
 
-noncomputable def c_s404_973 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.973»,
+noncomputable def c_s404_1715 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1715»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.973», "", none⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "mail prior notice of review stating reasons and issues", when := "deciding to review a case", quote := "shall mail a prior notice to all" },
-        { kind := .permission, who := "Appeals Council", what := "send notice of review with decision or remand order", cond := ["decision fully favorable, remanding, or partially favorable with remand"], quote := "may send the notice of Appeals Council" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1715», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "send representative notices, actions, determinations, and info requests", refs := [⟨UsLaw.Cfr.T20.«s404.1715», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1715», "a/2", some 2⟩], quote := "We shall send your representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1715», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1715», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1715», "b", some 3⟩, rules := [{ kind := .effect, who := "notice or request", what := "notice or request sent to representative has same effect as sent to claimant", quote := "will have the same force and effect" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s404_974 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.974»,
+noncomputable def c_s404_1717 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1717»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.974», "", none⟩, rules := [{ kind := .right, who := "party", what := "request and receive evidence copies or statement and transcript summary", quote := "You may request and receive copies or" },
-        { kind := .duty, who := "party", what := "pay costs of copies", exc := ["good reason why party should not pay"], quote := "asked to pay the costs of providing" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a", some 0⟩, rules := [{ kind := .prohibition, who := "licensed, suspended, or disbarred attorney", what := "be an eligible non-attorney", quote := "may not be an eligible non-attorney" },
+        { kind := .right, who := "non-attorney representative", what := "direct payment of fee out of past-due benefits", cond := ["criteria met"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/4", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/5", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/6", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/7", some 13⟩], quote := "is eligible to receive direct payment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/4/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/4/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/4/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/4/iv", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "a/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "b", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "submit completed application during application period", quote := "An applicant must timely submit his or" },
+        { kind := .duty, who := "SSA", what := "give applicant 10 calendar days to correct defective application", cond := ["applicant timely submitted fee and defective application"], quote := "we will give the applicant 10 calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "c", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application fee during application period", quote := "An applicant must timely submit his or" },
+        { kind := .power, who := "SSA", what := "set application fee annually", quote := "We will set the fee annually" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "c/1", some 16⟩, rules := [{ kind := .duty, who := "SSA", what := "refund application fee", cond := ["exam not administered and applicant unable to reschedule, or unavoidable circumstances"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "c/1/i", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "c/1/ii", some 18⟩], quote := "We will refund the fee if" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "c/1/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "c/1/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "c/2", some 19⟩, rules := [{ kind := .prohibition, who := "SSA", what := "refund application fee", cond := ["applicant failed exam or arrived late due to avoidable circumstances"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "c/2/i", some 20⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "c/2/ii", some 21⟩], quote := "We will not refund the fee if" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "c/2/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "c/2/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "d/1", some 23⟩, rules := [{ kind := .power, who := "SSA", what := "find non-attorney representative ineligible for direct payment", refs := [⟨UsLaw.Cfr.T20.«s404.1717», "a", some 0⟩], quote := "We may find that a non-attorney" },
+        { kind := .right, who := "non-attorney representative", what := "protest ineligibility finding", cond := ["finding based on specified grounds"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "d/1/i", some 24⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "d/1/ii", some 25⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "d/1/iii", some 26⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "d/1/iv", some 27⟩], quote := "may protest our finding only if we" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "d/1/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "d/1/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "d/1/iii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "d/1/iv", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "d/2", some 28⟩, rules := [{ kind := .procedure, who := "non-attorney representative", what := "file written protest with documentation within 10 calendar days", refs := [⟨UsLaw.Cfr.T20.«s404.1717», "d/1", some 23⟩], quote := "must file a protest in writing and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "d/3", some 29⟩, rules := [{ kind := .prohibition, who := "representative", what := "file protest for unlisted reasons", refs := [⟨UsLaw.Cfr.T20.«s404.1717», "d/1", some 23⟩], quote := "representative may not file a protest for" },
+        { kind := .effect, who := "SSA finding in response to protest", what := "finding is final and not subject to further review", quote := "Our finding in response to the protest" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "e/1", some 31⟩, rules := [{ kind := .effect, who := "applicant", what := "ineligibility to take exam or receive direct fee payment", cond := ["protest not filed or finding upheld regarding education or background"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "d/2", some 28⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/4", some 6⟩], quote := "applicant will be either ineligible to take" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "e/2", some 32⟩, rules := [{ kind := .effect, who := "eligible non-attorney representative", what := "ineligibility to receive direct fee payment", cond := ["protest not filed or finding upheld regarding education or background"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "d/2", some 28⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/4", some 6⟩], quote := "representative will be ineligible to receive direct" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "e/3", some 33⟩, rules := [{ kind := .effect, who := "eligible non-attorney representative", what := "ineligibility for direct fee payment for 6 full calendar months", cond := ["protest not filed or finding upheld regarding insurance"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "d/2", some 28⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/6", some 12⟩], quote := "ineligible to receive direct fee payment for 6 full calendar months" },
+        { kind := .permission, who := "non-attorney representative", what := "submit proof of required insurance no earlier than sixth month", refs := [⟨UsLaw.Cfr.T20.«s404.1717», "a/6", some 12⟩], quote := "may provide us with documentation that he" },
+        { kind := .right, who := "non-attorney representative", what := "regain eligibility beginning month after sufficient proof received", refs := [⟨UsLaw.Cfr.T20.«s404.1717», "a/6", some 12⟩], quote := "will again be eligible to receive direct" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "e/4", some 34⟩, rules := [{ kind := .effect, who := "eligible non-attorney representative", what := "ineligibility for direct fee payment for 6 full calendar months", cond := ["protest not filed or finding upheld regarding continuing education"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "d/2", some 28⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "a/7", some 13⟩], quote := "ineligible to receive direct fee payment for 6 full calendar months" },
+        { kind := .permission, who := "non-attorney representative", what := "submit continuing education documentation at any time", refs := [⟨UsLaw.Cfr.T20.«s404.1717», "a/7", some 13⟩], quote := "may provide us with documentation that he" },
+        { kind := .right, who := "non-attorney representative", what := "regain direct fee payment eligibility after sufficient proof and 6-month period", refs := [⟨UsLaw.Cfr.T20.«s404.1717», "a/7", some 13⟩], quote := "will again be eligible to receive direct" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "f", some 35⟩, rules := [{ kind := .permission, who := "representative", what := "reapply for direct fee payment eligibility during subsequent period", cond := ["prior initial criteria unmet or defective application not timely corrected"], refs := [⟨UsLaw.Cfr.T20.«s404.1717», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "f/1", some 36⟩, ⟨UsLaw.Cfr.T20.«s404.1717», "f/2", some 37⟩], quote := "representative may reapply to become eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "f/1", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1717», "f/2", some 37⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
 
-noncomputable def c_s404_975 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.975»,
+noncomputable def c_s404_1720 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1720»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.975», "", none⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "provide reasonable opportunity to file briefs upon request", quote := "Appeals Council shall give you and all" },
-        { kind := .duty, who := "party", what := "file a copy of brief or statement for each party", quote := "copy of each brief or statement should" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "a", some 0⟩, rules := [{ kind := .permission, who := "representative", what := "charge and receive fee for services", refs := [⟨UsLaw.Cfr.T20.«s404.1720», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1720», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1720», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1720», "b/4", some 5⟩], quote := "may charge and receive a fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "b/1", some 2⟩, rules := [{ kind := .duty, who := "representative", what := "file written request before charging or receiving fee", quote := "must file a written request with us" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "b/2", some 3⟩, rules := [{ kind := .power, who := "SSA", what := "decide amount of fee representative may charge", quote := "decide the amount of the fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "representative", what := "charge or receive unauthorized fee or excess fee", exc := ["ii/F"], refs := [⟨UsLaw.Cfr.T20.«s404.1720», "d/2/ii/F", some 21⟩], quote := "must not charge or receive any fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "b/4", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "pay authorized fee directly to attorney or eligible non-attorney", cond := ["representative is eligible", "claimant entitled to past-due benefits"], refs := [⟨UsLaw.Cfr.T20.«s404.1730», "b/1", some 2⟩], quote := "will pay the authorized fee" },
+        { kind := .other, who := "SSA", what := "assume no responsibility for payment to ineligible non-attorney", cond := ["representative ineligible for direct payment"], quote := "assume no responsibility for the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "c", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "mail written notice of fee decision to parties", quote := "shall mail to both you and your representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "c/1", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "state amount of fee authorized in notice", refs := [⟨UsLaw.Cfr.T20.«s404.1720», "c", some 6⟩], quote := "The amount of the fee that is authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "c/2", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "state how decision made in notice", refs := [⟨UsLaw.Cfr.T20.«s404.1720», "c", some 6⟩], quote := "How we made that decision" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "c/3", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "state responsibility for paying fee from benefits in notice", refs := [⟨UsLaw.Cfr.T20.«s404.1720», "c", some 6⟩], quote := "Whether we are responsible for paying the fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "c/4", some 10⟩, rules := [{ kind := .duty, who := "SSA", what := "state right to request review within 30 days in notice", refs := [⟨UsLaw.Cfr.T20.«s404.1720», "c", some 6⟩], quote := "within 30 days of the date" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "d", some 11⟩, rules := [{ kind := .procedure, who := "claimant or representative", what := "file written request for review within 30 days", when := "within 30 days of notice date", quote := "files a written request for the review" },
+        { kind := .duty, who := "claimant or representative", what := "mail copy of review request to other person", quote := "shall mail a copy of the request" },
+        { kind := .duty, who := "SSA", what := "official not involved in determination reviews fee determination", quote := "will review the determination" },
+        { kind := .effect, who := "fee determination on review", what := "not subject to further review", quote := "not subject to further review" },
+        { kind := .duty, who := "SSA official", what := "mail written notice of review decision to parties", quote := "shall mail a written notice of the decision" },
+        { kind := .duty, who := "claimant or representative", what := "state in writing why review request untimely", cond := ["review requested after 30 days"], quote := "shall state in writing why it was not filed" },
+        { kind := .duty, who := "SSA", what := "review determination if good cause shown for late request", quote := "will review the determination if we decide" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "d/2/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "d/2/ii/A", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "d/2/ii/B", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "d/2/ii/C", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "d/2/ii/D", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "d/2/ii/E", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "d/2/ii/F", some 21⟩, rules := [{ kind := .other, who := "SSA", what := "assume no responsibility for payment based on untimely review", quote := "assume no responsibility for the payment of a fee" },
+        { kind := .exemption, who := "SSA", what := "authorize fee", when := "condition (1) or (2) applies", quote := "do not need to authorize a fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "e/1", some 24⟩, rules := [{ kind := .exemption, who := "SSA", what := "authorize fee", cond := ["government agency or entity pays fees and expenses"], refs := [⟨UsLaw.Cfr.T20.«s404.1720», "e/1/i", some 25⟩, ⟨UsLaw.Cfr.T20.«s404.1720», "e/1/ii", some 26⟩], quote := "An entity or a Federal, State, county, or city" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "e/1/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "e/1/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1720», "e/2", some 27⟩, rules := [{ kind := .exemption, who := "SSA", what := "authorize fee", cond := ["court authorizes fee as legal guardian or court-appointed representative"], quote := "court authorizes a fee for your representative" },
+        { kind := .permission, who := "representative", what := "assign direct payment to eligible entity", cond := ["representative eligible for direct payment"], refs := [⟨UsLaw.Cfr.T20.«s404.1730», "e", some 19⟩, ⟨UsLaw.Cfr.T20.«s404.1735», "", none⟩], quote := "may assign direct payment of the authorized fee" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 24, some 25, some 26, some 27] }
 
-noncomputable def c_s404_976 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.976»,
+noncomputable def c_s404_1725 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1725»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.976», "a", some 0⟩, rules := [{ kind := .power, who := "Appeals Council", what := "limit issues considered upon notice to parties", quote := "Appeals Council may limit the issues it" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.976», "b", some 1⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "evaluate additional evidence received", quote := "Appeals Council will evaluate all additional evidence" },
-        { kind := .duty, who := "Appeals Council", what := "only exhibit and make part of record qualifying additional evidence", refs := [⟨UsLaw.Cfr.T20.«s404.970», "a/5", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.970», "b", some 6⟩], quote := "will only mark as an exhibit and" },
-        { kind := .duty, who := "Social Security Administration", what := "include all received additional evidence in certified court record", cond := ["certified administrative record needed in Federal court"], quote := "will include in that record all additional" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.976», "c", some 2⟩, rules := [{ kind := .permission, who := "party", what := "request to appear before Appeals Council for oral argument", quote := "You may request to appear before the" },
-        { kind := .duty, who := "Appeals Council", what := "grant oral argument request", cond := ["important legal/policy question raised or argument helps proper decision"], quote := "Appeals Council will grant your request if" },
-        { kind := .duty, who := "Appeals Council", what := "notify party of oral argument time and place", cond := ["request to appear is granted"], when := "at least 10 business days before date", quote := "will tell you the time and place" },
-        { kind := .power, who := "Appeals Council", what := "determine format of appearance under § 404.936", refs := [⟨UsLaw.Cfr.T20.«s404.936», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.936», "c/2", some 6⟩], quote := "determine whether your appearance will be by" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "a", some 0⟩, rules := [{ kind := .procedure, who := "representative", what := "file written request with office for fee approval", quote := "shall file a written request with one" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "representative", what := "include dates services began and ended in request", refs := [⟨UsLaw.Cfr.T20.«s404.1725», "a", some 0⟩], quote := "The dates the representative's services began" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "representative", what := "list services and time spent on each in request", refs := [⟨UsLaw.Cfr.T20.«s404.1725», "a", some 0⟩], quote := "A list of the services he or she gave" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "representative", what := "specify requested fee amount in request", refs := [⟨UsLaw.Cfr.T20.«s404.1725», "a", some 0⟩], quote := "The amount of the fee he or she wants" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "representative", what := "specify court fee requested or charged in request", refs := [⟨UsLaw.Cfr.T20.«s404.1725», "a", some 0⟩], quote := "amount of fee the representative wants to request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "representative", what := "list expenses incurred and paid or expected in request", refs := [⟨UsLaw.Cfr.T20.«s404.1725», "a", some 0⟩], quote := "The amount of and a list of any expenses" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "non-attorney representative", what := "describe special qualifications enabling valuable help in request", refs := [⟨UsLaw.Cfr.T20.«s404.1725», "a", some 0⟩], quote := "A description of the special qualifications" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "representative", what := "include statement of sending copy of request to claimant", refs := [⟨UsLaw.Cfr.T20.«s404.1725», "a", some 0⟩], quote := "A statement showing that the representative sent" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/1", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "consider statutory purpose and specified factors when evaluating fee", refs := [⟨UsLaw.Cfr.T20.«s404.1725», "b/1/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/ii", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/iii", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/iv", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/v", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/vi", some 15⟩, ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/vii", some 16⟩], quote := "consider the purpose of the social security program" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/v", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/vi", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/1/vii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1725», "b/2", some 17⟩, rules := [{ kind := .prohibition, who := "SSA", what := "base authorized fee on benefit amount alone", quote := "do not base the amount of fee" },
+        { kind := .permission, who := "SSA", what := "authorize fee even if no benefits payable", quote := "may authorize a fee even if no benefits" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s404_977 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.977»,
+noncomputable def c_s404_1728 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1728»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.977», "a", some 0⟩, rules := [{ kind := .power, who := "Appeals Council", what := "remand case to administrative law judge", quote := "Appeals Council may remand a case to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.977», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "take action ordered by Appeals Council on remand", quote := "administrative law judge shall take any action" },
-        { kind := .permission, who := "administrative law judge", what := "take additional action not inconsistent with remand order", quote := "may take any additional action that is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.977», "c", some 2⟩, rules := [{ kind := .duty, who := "Social Security Administration", what := "mail notice, brief rules, and recommended decision to parties", when := "case returned to Appeals Council with recommended decision", quote := "notice is mailed to the parties at" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.977», "d/1", some 4⟩, rules := [{ kind := .permission, who := "party", what := "file briefs or written statements with Appeals Council", when := "within 20 days of mailing recommended decision", quote := "You may file briefs or other written" },
-        { kind := .permission, who := "party", what := "ask Appeals Council for additional time to file briefs", quote := "Any party may ask the Appeals Council" },
-        { kind := .duty, who := "Appeals Council", what := "extend brief filing period upon showing of good cause", cond := ["good cause shown for missing deadline"], quote := "Appeals Council will extend this period, as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.977», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "party and Appeals Council", what := "follow subpart procedures for briefs and evidence", quote := "All other rules for filing briefs with" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.977», "e/1", some 7⟩, rules := [{ kind := .procedure, who := "Appeals Council", what := "conduct proceedings and issue decision under subpart procedures", when := "after receiving recommended decision", quote := "conduct its proceedings and issue its decision" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.977», "e/2", some 8⟩, rules := [{ kind := .power, who := "Appeals Council", what := "remand case again to ALJ for further proceedings", cond := ["Appeals Council believes more evidence is required"], quote := "may again remand the case to an" },
-        { kind := .duty, who := "Appeals Council", what := "take appropriate action to obtain evidence directly", cond := ["Appeals Council decides it can obtain evidence more quickly"], quote := "it will take appropriate action" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s404_979 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.979»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.979», "", none⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "make decision or remand to administrative law judge", when := "after reviewing all evidence", refs := [⟨UsLaw.Cfr.T20.«s404.970», "", none⟩], quote := "" },
-        { kind := .power, who := "Appeals Council", what := "affirm, modify, reverse, adopt, or reject decision", quote := "" },
-        { kind := .duty, who := "Appeals Council", what := "base decision on preponderance of the evidence", cond := ["Appeals Council issues own decision"], quote := "" },
-        { kind := .duty, who := "Appeals Council", what := "mail copy of decision to parties at last known address", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_981 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.981»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.981», "", none⟩, rules := [{ kind := .power, who := "Appeals Council", what := "deny request for review or review case and decide", quote := "" },
-        { kind := .effect, who := "decision", what := "binding unless action filed in district court or revised", quote := "" },
-        { kind := .right, who := "party", what := "file action in Federal district court", when := "within 60 days of receiving notice", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_982 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.982»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.982», "", none⟩, rules := [{ kind := .right, who := "party", what := "request extension of time to file district court action", quote := "" },
-        { kind := .procedure, who := "party", what := "request extension in writing giving reasons for delay", quote := "" },
-        { kind := .procedure, who := "party", what := "file extension request with Appeals Council or office", quote := "" },
-        { kind := .duty, who := "SSA", what := "extend time period to file court action", cond := ["good cause shown for missing deadline"], refs := [⟨UsLaw.Cfr.T20.«s404.911», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s404_983 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.983»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.983», "a", some 0⟩, rules := [{ kind := .power, who := "Appeals Council", what := "decide, dismiss proceedings, or remand to administrative law judge", cond := ["Federal court remands case to Commissioner"], exc := ["paragraph (d) prohibits dismissal"], refs := [⟨UsLaw.Cfr.T20.«s404.983», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.983», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.983», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.983», "e", some 4⟩], quote := "" },
-        { kind := .power, who := "Appeals Council or administrative law judge", what := "consider any issues relating to claims", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.983», "b", some 1⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "follow procedures in §§ 404.973 and 404.979", cond := ["deciding without a hearing under paragraph (a)"], refs := [⟨UsLaw.Cfr.T20.«s404.983», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.973», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.979», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.983», "c", some 2⟩, rules := [{ kind := .duty, who := "administrative appeals judge", what := "hold hearing under §§ 404.929 through 404.961", cond := ["hearing necessary to complete adjudication"], refs := [⟨UsLaw.Cfr.T20.«s404.929», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.961», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.983», "d", some 3⟩, rules := [{ kind := .power, who := "Appeals Council", what := "dismiss proceedings before it under § 404.957 grounds", cond := ["Federal court remands case to Commissioner"], refs := [⟨UsLaw.Cfr.T20.«s404.957», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "Appeals Council", what := "dismiss proceedings where required to file findings with court", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.983», "e", some 4⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "follow procedures explained in § 404.977", cond := ["remanding case under paragraph (a)"], refs := [⟨UsLaw.Cfr.T20.«s404.983», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.977», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s404_984 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.984»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.984», "a", some 0⟩, rules := [{ kind := .effect, who := "decision of ALJ or AAJ", what := "becomes final decision of Commissioner after remand", exc := ["Appeals Council assumes jurisdiction"], refs := [⟨UsLaw.Cfr.T20.«s404.984», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.970», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.983», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.983», "c", some 2⟩], quote := "" },
-        { kind := .prohibition, who := "Appeals Council", what := "dismiss hearing request where required to file with court", cond := ["Appeals Council assumes jurisdiction"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.984», "b/1", some 2⟩, rules := [{ kind := .right, who := "claimant", what := "file written exceptions disagreeing with hearing decision", when := "within 30 days of receiving decision", quote := "" },
-        { kind := .duty, who := "Appeals Council", what := "grant timely written request for 30-day extension", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.984», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "consider reasons and issues and issue explanatory notice", cond := ["written exceptions timely filed and no change warranted"], quote := "" },
-        { kind := .effect, who := "hearing decision", what := "is final decision of Commissioner after remand", cond := ["Appeals Council concludes no change warranted"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.984», "b/3", some 4⟩, rules := [{ kind := .power, who := "Appeals Council", what := "assume jurisdiction at any time", cond := ["written exceptions filed"], quote := "" },
-        { kind := .power, who := "Appeals Council", what := "consider any issues relating to claim", cond := ["Appeals Council assumes jurisdiction"], quote := "" },
-        { kind := .duty, who := "Appeals Council", what := "decide, dismiss hearing request, or remand to ALJ", cond := ["Appeals Council assumes jurisdiction"], refs := [⟨UsLaw.Cfr.T20.«s404.983», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.983», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.984», "c", some 5⟩, rules := [{ kind := .power, who := "Appeals Council", what := "assume jurisdiction of case without exceptions filed", when := "within 60 days after hearing decision", quote := "" },
-        { kind := .duty, who := "Appeals Council", what := "mail notice to all parties at last known address", cond := ["Appeals Council assumes jurisdiction without exceptions"], quote := "" },
-        { kind := .right, who := "claimant", what := "opportunity to file briefs or other written statements", cond := ["Appeals Council assumes jurisdiction without exceptions"], quote := "" },
-        { kind := .duty, who := "Appeals Council", what := "decide, dismiss hearing request, or remand to ALJ", when := "after receiving briefs or time expires", refs := [⟨UsLaw.Cfr.T20.«s404.983», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.983», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.984», "d", some 6⟩, rules := [{ kind := .effect, who := "decision of ALJ or AAJ", what := "becomes final decision of Commissioner after remand", cond := ["no exceptions filed and jurisdiction not assumed"], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s404_985 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.985»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "", none⟩, rules := [{ kind := .effect, who := "procedures", what := "apply to claims involving circuit court law", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "apply conflicting Court of Appeals holding to circuit claims", exc := ["review sought", "relitigated under paragraphs (c) and (d)"], refs := [⟨UsLaw.Cfr.T20.«s404.985», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.985», "d", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "issue Social Security Acquiescence Ruling", cond := ["holding conflicts and further review not sought or failed"], refs := [⟨UsLaw.Cfr.T20.«s404.985», "e", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "release Acquiescence Ruling for publication", exc := ["review sought", "coordination makes timeframe infeasible"], when := "within 120 days from receipt of decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "b/2", some 3⟩, rules := [{ kind := .right, who := "claimant", what := "request application of published Acquiescence Ruling to decision", cond := ["determination made between court decision and ruling"], quote := "" },
-        { kind := .duty, who := "SSA", what := "readjudicate claim in accordance with Acquiescence Ruling", cond := ["demonstrated ruling could change determination"], quote := "" },
-        { kind := .effect, who := "denial of request for readjudication", what := "not subject to further administrative or judicial review", quote := "" },
-        { kind := .duty, who := "SSA", what := "extend time to file merits appeal by 60 days", cond := ["request filed within 60 days is denied"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "b/3", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "identify pending claims and send notice to affected individuals", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "c", some 5⟩, rules := [{ kind := .power, who := "SSA", what := "relitigate Acquiescence Ruling issue within circuit", cond := ["conditions in (c)(2)-(3) met and (c)(1) event occurs"], refs := [⟨UsLaw.Cfr.T20.«s404.985», "c/1", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.985», "c/2", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.985», "c/3", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "c/1/i", some 7⟩, rules := [{ kind := .other, who := "SSA", what := "congressional action indicating decision was inconsistent with intent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "c/1/ii", some 8⟩, rules := [{ kind := .other, who := "SSA", what := "circuit majority opinion statement questioning precedent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "c/1/iii", some 9⟩, rules := [{ kind := .other, who := "SSA", what := "subsequent precedent in other circuits supporting SSA interpretation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "c/1/iv", some 10⟩, rules := [{ kind := .other, who := "SSA", what := "Supreme Court decision presenting legal basis for questioning holding", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "c/2", some 11⟩, rules := [{ kind := .other, who := "General Counsel", what := "concurrence that relitigation within circuit is appropriate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "c/3", some 12⟩, rules := [{ kind := .duty, who := "SSA", what := "publish notice of intent to relitigate in Federal Register", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "d", some 13⟩, rules := [{ kind := .duty, who := "SSA", what := "provide notice explaining action to all affected claimants", cond := ["SSA decides to relitigate issue"], quote := "" },
-        { kind := .duty, who := "decisionmakers", what := "apply SSA interpretation and state circuit standard result", cond := ["adjudicating claims subject to relitigation"], quote := "" },
-        { kind := .duty, who := "decisionmakers", what := "decide claims not subject to relitigation under circuit standard", quote := "" },
-        { kind := .duty, who := "SSA", what := "maintain listing of notified claimants and provide ordered relief", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "e", some 14⟩, rules := [{ kind := .duty, who := "SSA", what := "rescind Acquiescence Ruling by notice in Federal Register", cond := ["any event in (e)(1)-(4) occurs"], refs := [⟨UsLaw.Cfr.T20.«s404.985», "e/1", some 15⟩, ⟨UsLaw.Cfr.T20.«s404.985», "e/2", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.985», "e/3", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.985», "e/4", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "e/1", some 15⟩, rules := [{ kind := .other, who := "Supreme Court", what := "overrules or limits circuit holding basis of Acquiescence Ruling", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "e/2", some 16⟩, rules := [{ kind := .other, who := "circuit court", what := "overrules or limits itself on Acquiescence Ruling issue", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "e/3", some 17⟩, rules := [{ kind := .other, who := "Congress", what := "enacts Federal law removing basis for circuit holding", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.985», "e/4", some 18⟩, rules := [{ kind := .other, who := "SSA", what := "clarifies, modifies, or revokes regulation or ruling", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s404_987 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s404.987»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s404.987», "a", some 0⟩, rules := [{ kind := .effect, who := "determination or decision", what := "becomes final", cond := ["review not requested within stated time period"], quote := "" },
-        { kind := .power, who := "SSA", what := "reopen and revise final and binding determination or decision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s404.987», "b", some 1⟩, rules := [{ kind := .power, who := "SSA", what := "reopen final determination or decision on own initiative", refs := [⟨UsLaw.Cfr.T20.«s404.988», "", none⟩], quote := "" },
-        { kind := .right, who := "party", what := "ask that final determination or decision be reopened", refs := [⟨UsLaw.Cfr.T20.«s404.988», "", none⟩], quote := "" },
-        { kind := .power, who := "SSA", what := "revise determination or decision", cond := ["determination or decision is reopened"], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1728», "a", some 0⟩, rules := [{ kind := .effect, who := "court services", what := "not considered services as representative before SSA", quote := "not consider any service the representative gave" },
+        { kind := .duty, who := "representative", what := "specify portion of fee for dealings with SSA", cond := ["representative also gave service before SSA"], refs := [⟨UsLaw.Cfr.T20.«s404.1725», "", none⟩], quote := "must specify what, if any, portion" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1728», "b", some 1⟩, rules := [{ kind := .permission, who := "SSA", what := "pay court-allowed attorney fee out of past-due benefits", cond := ["court judgment allows fee up to 25% past-due"], amt := "<= 25% past-due benefits", quote := "may pay the attorney the amount" },
+        { kind := .prohibition, who := "SSA", what := "certify for direct payment any other requested fee", quote := "will not certify for direct payment" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s404_1340, c_s404_1341, c_s404_1342, c_s404_1343, c_s404_1350, c_s404_1351, c_s404_1352, c_s404_1360, c_s404_1361, c_s404_1362, c_s404_1363, c_s404_1370, c_s404_1371, c_s404_1401, c_s404_1402, c_s404_1404, c_s404_1405, c_s404_1406, c_s404_1407, c_s404_1408, c_s404_1409, c_s404_1410, c_s404_1412, c_s404_1413, c_s404_1501, c_s404_1502, c_s404_1503, c_s404_1503a, c_s404_1503b, c_s404_1504, c_s404_1505, c_s404_1506, c_s404_1509, c_s404_1510, c_s404_1511, c_s404_1512, c_s404_1513, c_s404_1513a, c_s404_1514, c_s404_1515, c_s404_1516, c_s404_1517, c_s404_1518, c_s404_1519, c_s404_1519a, c_s404_1519b, c_s404_1519f, c_s404_1519g, c_s404_1519h, c_s404_1519i, c_s404_1519j, c_s404_1519k, c_s404_1519m, c_s404_1519n, c_s404_1519o, c_s404_1519p, c_s404_1519q, c_s404_1519s, c_s404_1519t, c_s404_1520, c_s404_1520a, c_s404_1520b, c_s404_1520c, c_s404_1521, c_s404_1522, c_s404_1523, c_s404_1525, c_s404_1526, c_s404_1527, c_s404_1529, c_s404_1530, c_s404_1535, c_s404_1545, c_s404_1546, c_s404_1560, c_s404_1562, c_s404_1563, c_s404_1564, c_s404_1565, c_s404_1566, c_s404_937, c_s404_938, c_s404_939, c_s404_940, c_s404_941, c_s404_942, c_s404_943, c_s404_944, c_s404_946, c_s404_948, c_s404_949, c_s404_950, c_s404_951, c_s404_952, c_s404_953, c_s404_955, c_s404_956, c_s404_957, c_s404_958, c_s404_959, c_s404_960, c_s404_961, c_s404_967, c_s404_968, c_s404_969, c_s404_970, c_s404_971, c_s404_972, c_s404_973, c_s404_974, c_s404_975, c_s404_976, c_s404_977, c_s404_979, c_s404_981, c_s404_982, c_s404_983, c_s404_984, c_s404_985, c_s404_987]
+noncomputable def c_s404_1730 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1730»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "pay attorney fee allowed by Federal court from past-due benefits", refs := [⟨UsLaw.Cfr.T20.«s404.1730», "b", some 1⟩], quote := "will pay an attorney representative out of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "pay eligible representative from past-due benefits", cond := ["favorable decision", "past-due benefits exist"], exc := ["representative waived fee or direct payment"], refs := [⟨UsLaw.Cfr.T20.«s404.1730», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1730», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1730», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1730», "d/1", some 14⟩], quote := "will pay your representative out of the past-due" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "pay representative's fee to entity", cond := ["valid assignment exists"], refs := [⟨UsLaw.Cfr.T20.«s404.1730», "e/1", some 20⟩], quote := "will pay the representative's fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "b/1/iv", some 6⟩, rules := [{ kind := .other, who := "SSA", what := "assume no responsibility for payment to ineligible non-attorney", quote := "assume no responsibility for the payment" },
+        { kind := .prohibition, who := "SSA", what := "deduct ineligible non-attorney fee from past-due benefits", quote := "will not deduct the fee from" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "representative", what := "file fee approval request or notice within 60 days", when := "within 60 days of favorable notice", quote := "should file a request for approval of a fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "c/2/i", some 11⟩, rules := [{ kind := .duty, who := "SSA", what := "mail 20-day notice before releasing past-due benefits", cond := ["no request filed within 60 days"], refs := [⟨UsLaw.Cfr.T20.«s404.1725», "", none⟩], quote := "will mail a written notice to you" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "c/2/ii", some 12⟩, rules := [{ kind := .duty, who := "representative", what := "send claimant copy of extension request", quote := "must send you a copy of any request" },
+        { kind := .duty, who := "SSA", what := "pay all past-due benefits to claimant", cond := ["request not filed within 20 days or extension"], quote := "will pay all past-due benefits to you" },
+        { kind := .duty, who := "SSA", what := "approve any fee representative charges after deadline", quote := "must approve any fee the representative charges" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "d/1", some 14⟩, rules := [{ kind := .duty, who := "SSA", what := "impose assessment on representative paid directly from benefits", quote := "impose an assessment on the representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "d/2", some 15⟩, rules := [{ kind := .effect, who := "assessment amount", what := "min(fee * rate, maximum assessment amount)", amt := "rate <= 6.3%; initial max $75 adjusted", refs := [⟨UsLaw.Cfr.T20.«s404.270», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.277», "", none⟩], quote := "equal to the lesser of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "d/2/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "d/2/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "d/3", some 18⟩, rules := [{ kind := .duty, who := "SSA", what := "collect assessment by subtracting from fee payment", quote := "collect the assessment by subtracting it" },
+        { kind := .prohibition, who := "representative", what := "request or obtain reimbursement of assessment from claimant", quote := "may not, directly or indirectly, request or otherwise obtain" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/1", some 20⟩, rules := [{ kind := .permission, who := "representative", what := "assign direct payment of fee to eligible entity", cond := ["representative satisfies conditions (i) through (v)"], refs := [⟨UsLaw.Cfr.T20.«s404.1730», "e/1/i", some 21⟩, ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/ii", some 22⟩, ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/iii", some 23⟩, ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/iv", some 24⟩, ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/v", some 25⟩], quote := "may assign direct payment of the fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/iii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/iv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/1/v", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/2", some 26⟩, rules := [{ kind := .permission, who := "representative", what := "rescind assignment before notice of first favorable decision", when := "before first favorable decision notice", quote := "may rescind an assignment in the manner" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/3", some 27⟩, rules := [{ kind := .prohibition, who := "representative", what := "assign direct payment to entity ineligible for direct payment", quote := "may not assign direct payment of a fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1730», "e/4", some 28⟩, rules := [{ kind := .prohibition, who := "representative", what := "waive fee or direct payment if assigned and not timely rescinded", refs := [⟨UsLaw.Cfr.T20.«s404.1730», "e/1", some 20⟩, ⟨UsLaw.Cfr.T20.«s404.1730», "e/2", some 26⟩], quote := "may not waive a fee or direct payment" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 9, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s404_1735 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1735»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1735», "", none⟩, rules := [{ kind := .definition, who := "entity eligible for direct payment of fees", what := "entity meeting paragraphs (a) through (f)", refs := [⟨UsLaw.Cfr.T20.«s404.1735», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1735», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1735», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1735», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1735», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1735», "f", some 5⟩], quote := "An entity is eligible for direct payment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1735», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1735», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1735», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1735», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1735», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1735», "f", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_1740 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1740»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "a/1", some 1⟩, rules := [{ kind := .duty, who := "representative", what := "faithfully execute duties as agent and fiduciary of party", quote := "faithfully execute their duties as agents" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "a/2", some 2⟩, rules := [{ kind := .duty, who := "representative", what := "be forthright and comply with agency rules and standards", quote := "forthright in their dealings with us" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/1", some 4⟩, rules := [{ kind := .duty, who := "representative", what := "obtain and forward claimant evidence as soon as practicable", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩], quote := "Act with reasonable promptness to help" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/2", some 5⟩, rules := [{ kind := .duty, who := "representative", what := "assist claimant in complying with agency requests for evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩], quote := "Assist the claimant in complying" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/2/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/2/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/2/vi", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/2/vii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/3/i", some 14⟩, rules := [{ kind := .duty, who := "representative", what := "provide competent representation to claimant", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b/3", some 13⟩], quote := "Provide competent representation to a claimant" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/3/ii", some 15⟩, rules := [{ kind := .duty, who := "representative", what := "act with reasonable diligence and promptness in representation", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b/3", some 13⟩], quote := "Act with reasonable diligence and promptness" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/3/iii", some 16⟩, rules := [{ kind := .duty, who := "representative", what := "provide potential hearing availability dates and times when requested", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b/3", some 13⟩], quote := "provide us, in a manner we specify" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/3/iv", some 17⟩, rules := [{ kind := .duty, who := "representative", what := "withdraw representation only without disruption and providing adequate notice", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b/3", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.936», "", none⟩], quote := "Only withdraw representation at a time" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/3/v", some 18⟩, rules := [{ kind := .duty, who := "representative", what := "maintain prompt and timely communication with claimant", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b/3", some 13⟩], quote := "Maintain prompt and timely communication with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/4", some 19⟩, rules := [{ kind := .duty, who := "representative", what := "conduct business electronically for direct fee payment matters", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1713», "", none⟩], quote := "Conduct business with us electronically at" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/5", some 20⟩, rules := [{ kind := .duty, who := "representative", what := "disclose in writing preparer relationship or referral for opinion evidence", cond := ["representative employee prepared opinion or referred examination"], refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1740», "b/5/i", some 21⟩, ⟨UsLaw.Cfr.T20.«s404.1740», "b/5/ii", some 22⟩], quote := "Disclose in writing, at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/5/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/5/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/6", some 23⟩, rules := [{ kind := .duty, who := "representative", what := "disclose immediately if services used by claimant to commit fraud", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩], quote := "Disclose to us immediately if the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/7", some 24⟩, rules := [{ kind := .duty, who := "representative", what := "disclose disbarment or suspension from bar or court", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩], quote := "Disclose to us whether the representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/8", some 25⟩, rules := [{ kind := .duty, who := "representative", what := "disclose disqualification from any Federal program or agency", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩], quote := "Disclose to us whether the representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/9", some 26⟩, rules := [{ kind := .duty, who := "representative", what := "disclose removal or suspension by professional licensing authority", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩], quote := "Disclose to us whether the representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/10", some 27⟩, rules := [{ kind := .duty, who := "representative", what := "ensure staff comply with rules and take remedial action", cond := ["has supervisory authority or oversight responsibility"], refs := [⟨UsLaw.Cfr.T20.«s404.1740», "b", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1740», "b/10/i", some 28⟩, ⟨UsLaw.Cfr.T20.«s404.1740», "b/10/ii", some 29⟩], quote := "Ensure that all of the representative's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/10/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "b/10/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/1", some 31⟩, rules := [{ kind := .prohibition, who := "representative", what := "threaten, coerce, intimidate, deceive, or knowingly mislead claimant", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "In any manner or by any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/2", some 32⟩, rules := [{ kind := .prohibition, who := "representative", what := "knowingly charge, collect, or retain unauthorized representational fees", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Knowingly charge, collect or retain" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/3", some 33⟩, rules := [{ kind := .prohibition, who := "representative", what := "knowingly make or present false or misleading statements or evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Make or present, or participate in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/4", some 34⟩, rules := [{ kind := .prohibition, who := "representative", what := "unreasonably delay claim processing without good cause", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩, ⟨UsLaw.Cfr.T20.«s404.911», "b", some 5⟩], quote := "unreasonably delay or cause to be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/5", some 35⟩, rules := [{ kind := .prohibition, who := "representative", what := "divulge claim information without claimant consent", exc := ["authorized by regulations or Federal law"], refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Divulge, without the claimant's consent" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/6", some 36⟩, rules := [{ kind := .prohibition, who := "representative", what := "improperly influence decision outcome or offer improper things of value", exc := ["legitimate expenses or lawful expert compensation"], refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Attempt to influence, directly or indirectly" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/7", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/7/i", some 38⟩, rules := [{ kind := .prohibition, who := "representative", what := "repeatedly miss or be persistently tardy at scheduled proceedings", exc := ["good cause shown"], refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c/7", some 37⟩, ⟨UsLaw.Cfr.T20.«s404.911», "b", some 5⟩], quote := "Repeated absences from or persistent tardiness" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/7/ii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/7/ii/A", some 40⟩, rules := [{ kind := .prohibition, who := "representative", what := "direct threatening or intimidating language or actions at personnel", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c/7/ii", some 39⟩], quote := "Directing threatening or intimidating language, gestures" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/7/ii/B", some 41⟩, rules := [{ kind := .prohibition, who := "representative", what := "provide misleading information or misrepresent facts affecting claim processing", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c/7/ii", some 39⟩], quote := "Providing misleading information or misrepresenting facts" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/7/ii/C", some 42⟩, rules := [{ kind := .prohibition, who := "representative", what := "improperly communicate with agency staff outside normal procedures to influence", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c/7/ii", some 39⟩], quote := "Communicating with agency staff or adjudicators" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/8", some 43⟩, rules := [{ kind := .prohibition, who := "representative", what := "violate any Act section prescribing criminal or civil monetary penalties", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Violate any section of the Act" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/9", some 44⟩, rules := [{ kind := .prohibition, who := "representative", what := "refuse to comply with agency rules or regulations", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Refuse to comply with any of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/10", some 45⟩, rules := [{ kind := .prohibition, who := "representative", what := "suggest, assist, or direct another person to violate regulations", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Suggest, assist, or direct another" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/11", some 46⟩, rules := [{ kind := .prohibition, who := "representative", what := "advise claimant or beneficiary not to comply with regulations", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Advise any claimant or beneficiary not" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/12", some 47⟩, rules := [{ kind := .prohibition, who := "representative", what := "knowingly assist suspended or disqualified person to provide representational services", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩, ⟨UsLaw.Cfr.T20.«s404.1710», "", none⟩], quote := "Knowingly assist a person whom we" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/13", some 48⟩, rules := [{ kind := .prohibition, who := "representative", what := "fail to comply with agency sanction decision", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Fail to comply with our sanction(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/14", some 49⟩, rules := [{ kind := .prohibition, who := "representative", what := "fail to oversee assistants when having supervisory authority or oversight responsibility", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "Fail to oversee the representative's employees" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1740», "c/15", some 50⟩, rules := [{ kind := .prohibition, who := "representative", what := "violate duties, commit prohibited acts, or act untruthfully as entity contact", refs := [⟨UsLaw.Cfr.T20.«s404.1740», "c", some 30⟩], quote := "While serving as a point of" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
+
+noncomputable def c_s404_1745 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1745»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1745», "", none⟩, rules := [{ kind := .power, who := "Social Security Administration", what := "begin proceedings to suspend or disqualify representative violating requirements or rules", refs := [⟨UsLaw.Cfr.T20.«s404.1745», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1745», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1745», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1745», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1745», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1745», "f", some 5⟩], quote := "may begin proceedings to suspend or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1745», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1745», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1745», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1745», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1745», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1745», "f", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_1750 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1750»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1750», "a", some 0⟩, rules := [{ kind := .duty, who := "General Counsel or delegated official", what := "prepare notice of statement of charges against representative", quote := "prepare a notice containing a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1750», "b", some 1⟩, rules := [{ kind := .procedure, who := "Social Security Administration", what := "send notice to representative by certified mail or personal delivery", refs := [⟨UsLaw.Cfr.T20.«s404.1750», "a", some 0⟩], quote := "send this notice to the representative" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1750», "c", some 2⟩, rules := [{ kind := .procedure, who := "Social Security Administration", what := "advise representative to file answer within 14 business days", refs := [⟨UsLaw.Cfr.T20.«s404.1750», "a", some 0⟩], quote := "advise the representative to file an" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1750», "d", some 3⟩, rules := [{ kind := .power, who := "General Counsel or delegated official", what := "extend 14-day answer period for good cause", refs := [⟨UsLaw.Cfr.T20.«s404.1750», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.911», "", none⟩], quote := "extend the 14-day period specified" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1750», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1750», "e/1", some 5⟩, rules := [{ kind := .duty, who := "representative", what := "answer notice in writing under oath or affirmation", refs := [⟨UsLaw.Cfr.T20.«s404.1750», "e", some 4⟩], quote := "Answer the notice in writing under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1750», "e/2", some 6⟩, rules := [{ kind := .duty, who := "representative", what := "file answer with agency within 14-day time period", refs := [⟨UsLaw.Cfr.T20.«s404.1750», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1750», "e", some 4⟩], quote := "File the answer with the Social" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1750», "f", some 7⟩, rules := [{ kind := .effect, who := "representative", what := "forfeit right to present evidence if answer not timely filed", exc := ["exception under § 404.1765(g) applies"], refs := [⟨UsLaw.Cfr.T20.«s404.1750», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1750», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1765», "g", some 19⟩], quote := "does not have the right to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s404_1755 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1755»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1755», "", none⟩, rules := [{ kind := .power, who := "General Counsel or delegated official", what := "withdraw charges against representative", refs := [⟨UsLaw.Cfr.T20.«s404.1745», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1745», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.1745», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.1770», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1790», "", none⟩], quote := "may withdraw charges against a representative" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1765 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1765»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "hold hearing and decide charges", exc := ["General Counsel withdraws charges within 15 days"], when := "15 days after representative filed answer", quote := "we will hold a hearing and make" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Deputy Commissioner for Hearings Operations or delegated official", what := "assign administrative law judge as hearing officer", quote := "will assign an administrative law judge, designated" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "hearing officer", what := "hold hearing", cond := ["prejudiced, partial, or interested in the matter"], quote := "No hearing officer shall hold a hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "b/3", some 4⟩, rules := [{ kind := .duty, who := "representative or party objecting to hearing officer", what := "notify SSA at earliest opportunity", quote := "we must be notified at the earliest opportunity" },
+        { kind := .duty, who := "hearing officer", what := "consider objection and either proceed or withdraw", quote := "hearing officer shall consider the objection(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "b/4", some 5⟩, rules := [{ kind := .effect, who := "SSA", what := "name another hearing officer", cond := ["hearing officer withdraws from the hearing"], quote := "another one will be named" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "b/5", some 6⟩, rules := [{ kind := .permission, who := "representative or objecting person", what := "present objections to Appeals Council after hearing", cond := ["hearing officer does not withdraw"], when := "after the hearing", refs := [⟨UsLaw.Cfr.T20.«s404.1765», "b/3", some 4⟩], quote := "may, after the hearing, present his" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "c", some 7⟩, rules := [{ kind := .duty, who := "hearing officer", what := "mail parties written notice at least 14 days before", when := "at least 14 calendar days before hearing", quote := "hearing officer will mail the parties a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "d/1", some 9⟩, rules := [{ kind := .power, who := "hearing officer", what := "change time and place for hearing", quote := "hearing officer may change the time and" },
+        { kind := .duty, who := "hearing officer", what := "refuse objections to appearance manner", exc := ["party shows good cause not to appear"], refs := [⟨UsLaw.Cfr.T20.«s404.911», "", none⟩], quote := "will not consider objections to the manner" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "d/2", some 10⟩, rules := [{ kind := .power, who := "hearing officer", what := "adjourn or postpone the hearing", quote := "hearing officer may adjourn or postpone" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "d/3", some 11⟩, rules := [{ kind := .power, who := "hearing officer", what := "reopen hearing for additional evidence before decision notice", exc := ["limited by paragraph (g)(2) of this section"], when := "before mailing notice of the decision", refs := [⟨UsLaw.Cfr.T20.«s404.1765», "g/2", some 21⟩], quote := "may reopen the hearing for the receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "d/4", some 12⟩, rules := [{ kind := .duty, who := "hearing officer", what := "give parties reasonable notice of change, adjournment, or reopening", quote := "hearing officer shall give the representative and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "e", some 13⟩, rules := [{ kind := .other, who := "representative charged and General Counsel or official", what := "be parties to the hearing", quote := "representative against whom charges have been made" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "f/1", some 15⟩, rules := [{ kind := .right, who := "representative or other party", what := "request hearing officer issue subpoena", quote := "may request the hearing officer to issue" },
+        { kind := .power, who := "hearing officer", what := "issue subpoenas on own initiative", cond := ["reasonably necessary for full facts presentation"], quote := "may, on his or her own initiative," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "f/2", some 16⟩, rules := [{ kind := .procedure, who := "representative or other party requesting subpoena", what := "file detailed written request with hearing officer", when := "at least 5 days before hearing", refs := [⟨UsLaw.Cfr.T20.«s404.1765», "f/1", some 15⟩], quote := "shall file a written request with the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "f/3", some 17⟩, rules := [{ kind := .procedure, who := "representative or other party requesting subpoena", what := "state expected material facts and why other evidence fails", refs := [⟨UsLaw.Cfr.T20.«s404.1765», "f/1", some 15⟩], quote := "shall state in the request for a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "f/4", some 18⟩, rules := [{ kind := .duty, who := "SSA", what := "pay cost of issuance, fees, and mileage of subpoenaed witness", quote := "We will pay the cost of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "g/1", some 20⟩, rules := [{ kind := .right, who := "representative or other party", what := "file motion for decision on record prior to hearing", when := "prior to the hearing", quote := "may file a motion for decision on" },
+        { kind := .duty, who := "hearing officer", what := "give reasonable time for evidence, briefs, or statements", when := "prior to deciding motion", refs := [⟨UsLaw.Cfr.T20.«s404.1765», "g/1", some 20⟩], quote := "will give the representative and the other" },
+        { kind := .power, who := "hearing officer", what := "grant motion and issue decision", cond := ["no genuine dispute and movant entitled by law"], refs := [⟨UsLaw.Cfr.T20.«s404.1770», "", none⟩], quote := "may grant the motion and issue a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "g/2", some 21⟩, rules := [{ kind := .prohibition, who := "representative", what := "present evidence at hearing", cond := ["representative did not file answer"], quote := "he or she has no right to" },
+        { kind := .power, who := "hearing officer", what := "decide on record or permit statement on evidence sufficiency", cond := ["representative did not file answer"], refs := [⟨UsLaw.Cfr.T20.«s404.1765», "g/2", some 21⟩], quote := "may make or recommend a decision on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "g/3", some 22⟩, rules := [{ kind := .duty, who := "hearing officer", what := "make hearing open to parties and necessary persons", quote := "hearing officer will make the hearing open" },
+        { kind := .duty, who := "hearing officer", what := "inquire fully, hear testimony, and accept material documents", quote := "hearing officer will inquire fully into the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "g/4", some 23⟩, rules := [{ kind := .power, who := "hearing officer", what := "decide order of evidence and allegations and hearing conduct", quote := "right to decide the order in which" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "h", some 24⟩, rules := [{ kind := .power, who := "hearing officer", what := "accept evidence not admissible under Federal court rules", quote := "may accept evidence at the hearing, even" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "i", some 25⟩, rules := [{ kind := .duty, who := "witness testifying at hearing", what := "testify under oath or affirmation", quote := "shall do so under oath or affirmation" },
+        { kind := .right, who := "representative or agent and opposing party or agent", what := "question witnesses", quote := "Either the representative or a person representing" },
+        { kind := .power, who := "hearing officer", what := "question witnesses and rule on objections to questions", quote := "may also ask questions as considered necessary," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "j/1", some 27⟩, rules := [{ kind := .duty, who := "hearing officer", what := "give reasonable time for oral summation and briefs", cond := ["parties request it"], quote := "shall give the representative and the other" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "j/2", some 28⟩, rules := [{ kind := .duty, who := "party filing briefs or statements", what := "provide enough copies for other requesting parties", refs := [⟨UsLaw.Cfr.T20.«s404.1765», "j/1", some 27⟩], quote := "shall provide enough copies so that they" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "k", some 29⟩, rules := [{ kind := .duty, who := "hearing officer", what := "have complete record of hearing proceedings made", quote := "hearing officer shall have a complete record" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "l", some 30⟩, rules := [{ kind := .right, who := "representative charged", what := "appear in person and be represented by counsel", quote := "may appear in person and may be" },
+        { kind := .duty, who := "General Counsel or delegated official", what := "be represented by Office of General Counsel attorneys", quote := "will be represented by one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "m", some 31⟩, rules := [{ kind := .power, who := "hearing officer", what := "hold hearing despite absence of a notified party", cond := ["representative or other party fails to appear"], quote := "may hold the hearing anyway so that" },
+        { kind := .duty, who := "hearing officer", what := "give non-appearing party opportunity to show good cause", refs := [⟨UsLaw.Cfr.T20.«s404.1765», "m", some 31⟩], quote := "shall give the party who failed to" },
+        { kind := .effect, who := "non-appearing party", what := "waive right to be present at hearing", cond := ["party fails to show good cause"], refs := [⟨UsLaw.Cfr.T20.«s404.1765», "m", some 31⟩], quote := "considered to have waived the right to" },
+        { kind := .power, who := "hearing officer", what := "hold supplemental hearing", cond := ["party shows good cause"], refs := [⟨UsLaw.Cfr.T20.«s404.1765», "m", some 31⟩], quote := "hearing officer may hold a supplemental" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "n", some 32⟩, rules := [{ kind := .power, who := "hearing officer", what := "dismiss charges", cond := ["representative dies"], quote := "may dismiss the charges in the event" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1765», "o", some 33⟩, rules := [{ kind := .duty, who := "hearing officer", what := "prepare and send transcript upon cost payment", cond := ["representative or other party requests copy"], exc := ["payment is waived for good cause"], quote := "will have it prepared and sent to" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s404_1770 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1770»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "a/1", some 1⟩, rules := [{ kind := .duty, who := "hearing officer", what := "issue decision or certify case to Appeals Council", when := "after close of hearing", quote := "hearing officer will issue a decision or" },
+        { kind := .procedure, who := "hearing officer", what := "make decision in writing, with findings, based on record", refs := [⟨UsLaw.Cfr.T20.«s404.1770», "a/1", some 1⟩], quote := "decision must be in writing, will contain" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "a/2", some 2⟩, rules := [{ kind := .duty, who := "hearing officer", what := "consider misconduct reasons for disbarment, suspension, or disqualification", quote := "hearing officer will consider the reasons for" },
+        { kind := .exemption, who := "person with disbarment, suspension, or disqualification", what := "SSA representative disqualification", cond := ["action was for solely administrative reasons"], exc := ["administrative action taken in lieu of discipline"], quote := "that will not disqualify the person from" },
+        { kind := .prohibition, who := "hearing officer", what := "re-examine factual or legal conclusions of external disbarment", quote := "hearing officer will not re-examine or" },
+        { kind := .definition, who := "disqualified", what := "action prohibiting participation or appearance before Federal program or agency", scope := "/us/cfr/t20/s404.1770/a/2", quote := "disqualified refers to any action that prohibits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "a/3/i", some 4⟩, rules := [{ kind := .power, who := "hearing officer", what := "suspend representative for 1 to 5 years", cond := ["charges sustained"], amt := "1 to 5 years", refs := [⟨UsLaw.Cfr.T20.«s404.1770», "a/3", some 3⟩], quote := "Suspend the representative for a specified period" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "a/3/ii", some 5⟩, rules := [{ kind := .power, who := "hearing officer", what := "disqualify representative until reinstated", cond := ["charges sustained"], refs := [⟨UsLaw.Cfr.T20.«s404.1770», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1799», "", none⟩], quote := "Disqualify the representative from acting as" },
+        { kind := .duty, who := "hearing officer", what := "impose disqualification as sole sanction", cond := ["disbarred, suspended, disqualified elsewhere, or retained excess fee"], refs := [⟨UsLaw.Cfr.T20.«s404.1770», "a/3", some 3⟩], quote := "Disqualification is the sole sanction available" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "a/4", some 6⟩, rules := [{ kind := .duty, who := "hearing officer", what := "mail copy of decision and review rights to parties", quote := "hearing officer shall mail a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "b/1", some 8⟩, rules := [{ kind := .effect, who := "hearing officer's decision", what := "be final and binding", exc := ["reversed or modified by Appeals Council"], refs := [⟨UsLaw.Cfr.T20.«s404.1775», "", none⟩], quote := "decision is final and binding unless reversed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "disqualified person", what := "represent anyone in dealings with SSA", exc := ["authorized under § 404.1799"], refs := [⟨UsLaw.Cfr.T20.«s404.1799», "", none⟩], quote := "will not be permitted to represent anyone" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1770», "b/3", some 10⟩, rules := [{ kind := .prohibition, who := "suspended person", what := "represent anyone in dealings with SSA during suspension", exc := ["authorized under § 404.1799"], refs := [⟨UsLaw.Cfr.T20.«s404.1799», "", none⟩], quote := "will not be permitted to represent anyone in dealings with us during" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10] }
+
+noncomputable def c_s404_1775 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1775»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1775», "a", some 0⟩, rules := [{ kind := .right, who := "representative or other party", what := "ask Appeals Council to review hearing officer's decision", when := "after hearing officer issues decision", quote := "may ask the Appeals Council to review" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1775», "b", some 1⟩, rules := [{ kind := .procedure, who := "party requesting review", what := "file written request with Appeals Council within 14 business days", when := "within 14 business days from mailing", refs := [⟨UsLaw.Cfr.T20.«s404.1775», "a", some 0⟩], quote := "file the request for review in writing" },
+        { kind := .duty, who := "party requesting review", what := "certify copy of request and documents mailed to opposing party", refs := [⟨UsLaw.Cfr.T20.«s404.1775», "b", some 1⟩], quote := "party requesting review will certify that a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s404_1776 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1776»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1776», "", none⟩, rules := [{ kind := .procedure, who := "SSA", what := "assign request for review to 3 Appeals Council non-Chair members", when := "upon receipt of request for review", quote := "matter will be assigned to a panel" },
+        { kind := .duty, who := "panel of three Appeals Council members", what := "jointly consider and rule by majority on review request", refs := [⟨UsLaw.Cfr.T20.«s404.1776», "", none⟩], quote := "panel shall jointly consider and rule by" },
+        { kind := .power, who := "designated chair of Appeals Council panel", what := "dispose of matters other than final disposition", refs := [⟨UsLaw.Cfr.T20.«s404.1776», "", none⟩], quote := "Matters other than a final disposition of" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1780 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1780»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1780», "a", some 0⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "provide reasonable time for briefs and oral argument request", cond := ["requested by parties"], quote := "Appeals Council will give the parties a" },
+        { kind := .duty, who := "Appeals Council", what := "grant timely oral argument request and determine appearance manner", cond := ["requested within designated time"], quote := "Appeals Council will grant the request for" },
+        { kind := .power, who := "Appeals Council", what := "deny oral argument request", cond := ["not requested within designated time"], refs := [⟨UsLaw.Cfr.T20.«s404.1780», "a", some 0⟩], quote := "Appeals Council may deny the request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1780», "b", some 1⟩, rules := [{ kind := .duty, who := "party filing brief or statement", what := "send copy to opposing party and certify sending", quote := "shall send a copy to the opposing" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s404_1785 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1785»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1785», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Appeals Council", what := "consider evidence not introduced at hearing", exc := ["material to issue considered"], refs := [⟨UsLaw.Cfr.T20.«s404.1785», "b", some 1⟩], quote := "Appeals Council will not consider evidence in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1785», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "allow party to submit additional material evidence", cond := ["evidence available and charged individual answered charges"], quote := "Appeals Council will allow the party with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1785», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "mail notice and opportunity to comment before admitting evidence", refs := [⟨UsLaw.Cfr.T20.«s404.1785», "b/1", some 2⟩], quote := "will mail a notice to the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1785», "b/3", some 4⟩, rules := [{ kind := .power, who := "Appeals Council", what := "determine whether additional evidence warrants new hearing or review", refs := [⟨UsLaw.Cfr.T20.«s404.1785», "b/1", some 2⟩], quote := "Appeals Council will determine whether the additional" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1785», "c", some 5⟩, rules := [{ kind := .prohibition, who := "representative", what := "introduce evidence not considered at hearing", cond := ["representative did not file answer to charges"], quote := "representative may not introduce evidence that was" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_1790 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1790»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1790», "a", some 0⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "base decision on hearing record and permitted review evidence", quote := "Appeals Council will base its decision upon" },
+        { kind := .duty, who := "Appeals Council", what := "affirm hearing officer decision", cond := ["findings and conclusions supported by substantial evidence"], quote := "Appeals Council will affirm the hearing officer's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1790», "a/1", some 1⟩, rules := [{ kind := .power, who := "Appeals Council", what := "reverse or modify hearing officer's decision", exc := ["supported by substantial evidence"], refs := [⟨UsLaw.Cfr.T20.«s404.1790», "a", some 0⟩], quote := "Reverse or modify the hearing officer's decision" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1790», "a/2", some 2⟩, rules := [{ kind := .power, who := "Appeals Council", what := "return case to hearing officer for further proceedings", exc := ["supported by substantial evidence"], refs := [⟨UsLaw.Cfr.T20.«s404.1790», "a", some 0⟩], quote := "Return the case to the hearing officer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1790», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Appeals Council", what := "reduce suspension period or impose suspension under 1 year", amt := "at least 1 year", quote := "shall in no event reduce the period" },
+        { kind := .prohibition, who := "Appeals Council", what := "impose suspension", cond := ["disqualification is sole sanction under § 404.1770(a)(3)(ii)"], refs := [⟨UsLaw.Cfr.T20.«s404.1770», "a/3/ii", some 5⟩], quote := "shall in no event impose a suspension" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1790», "c", some 4⟩, rules := [{ kind := .effect, who := "suspension or disqualification", what := "effective from date of Appeals Council decision", cond := ["Appeals Council affirms or changes hearing officer decision"], quote := "effective from the date of the Appeals" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1790», "d", some 5⟩, rules := [{ kind := .effect, who := "suspension or disqualification", what := "effective from date of Appeals Council decision", cond := ["hearing officer imposed neither and Appeals Council imposes one"], quote := "suspension or disqualification is effective from the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1790», "e", some 6⟩, rules := [{ kind := .procedure, who := "Appeals Council", what := "make decision in writing and mail copy to parties", quote := "Appeals Council shall make its decision in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1790», "f", some 7⟩, rules := [{ kind := .power, who := "Appeals Council", what := "designate and publish final decisions as precedent", quote := "Appeals Council may designate and publish certain" },
+        { kind := .duty, who := "SSA", what := "remove or redact personally identifiable information prior to publication", when := "prior to making decision public", refs := [⟨UsLaw.Cfr.T20.«s404.1790», "f", some 7⟩], quote := "we will remove or redact personally identifiable" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s404_1795 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1795»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1795», "", none⟩, rules := [{ kind := .power, who := "Appeals Council", what := "dismiss request for review to suspend or disqualify", refs := [⟨UsLaw.Cfr.T20.«s404.1795», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1795», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1795», "c", some 2⟩], quote := "Appeals Council may dismiss a request for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1795», "a", some 0⟩, rules := [{ kind := .power, who := "Appeals Council", what := "dismiss review request upon filing party's written request", cond := ["no other party objects"], refs := [⟨UsLaw.Cfr.T20.«s404.1795», "", none⟩], quote := "dismiss a request for review upon written" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1795», "b", some 1⟩, rules := [{ kind := .power, who := "Appeals Council", what := "dismiss request for review", cond := ["representative dies"], refs := [⟨UsLaw.Cfr.T20.«s404.1795», "", none⟩], quote := "dismiss a request for review in the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1795», "c", some 2⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "dismiss review request", cond := ["party missed 14-day deadline"], exc := ["Appeals Council extends time for good cause"], refs := [⟨UsLaw.Cfr.T20.«s404.1775», "b", some 1⟩], quote := "Appeals Council will dismiss a request for" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s404_1797 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1797»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1797», "", none⟩, rules := [{ kind := .right, who := "person suspended", what := "serve again as representative automatically", when := "at end of suspension", quote := "We shall automatically allow a person to" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1799 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1799»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "a", some 0⟩, rules := [{ kind := .right, who := "suspended or disqualified person", what := "ask Appeals Council for permission to serve as representative", when := "after more than one year has passed", amt := "> 1 year", quote := "may ask the Appeals Council for permission" },
+        { kind := .duty, who := "Appeals Council", what := "assign and process reinstatement request under § 404.1776 procedures", refs := [⟨UsLaw.Cfr.T20.«s404.1776», "", none⟩], quote := "Appeals Council will assign and process a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "b", some 1⟩, rules := [{ kind := .duty, who := "suspended or disqualified person", what := "submit evidence with request for reinstatement", refs := [⟨UsLaw.Cfr.T20.«s404.1799», "a", some 0⟩], quote := "person must submit any evidence the person" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "c", some 2⟩, rules := [{ kind := .right, who := "General Counsel or delegated official", what := "present written report within 30 days after notice", when := "within 30 days of notice", quote := "will have 30 days in which" },
+        { kind := .duty, who := "Appeals Council", what := "make copy of General Counsel report available to requester", refs := [⟨UsLaw.Cfr.T20.«s404.1799», "c", some 2⟩], quote := "Appeals Council will make available to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "Appeals Council", what := "grant reinstatement request", exc := ["satisfied requester will follow Act section 206(a) and rules"], quote := "Appeals Council shall not grant the request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "d/2", some 5⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "grant reinstatement", cond := ["criterion (d)(1) met and requester in good standing"], refs := [⟨UsLaw.Cfr.T20.«s404.1745», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1799», "d/1", some 4⟩], quote := "will grant a request for reinstatement as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "d/3", some 6⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "grant reinstatement", cond := ["criterion (d)(1) met and person qualified before Federal program"], refs := [⟨UsLaw.Cfr.T20.«s404.1799», "d/1", some 4⟩], quote := "will grant the request for reinstatement only" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "d/4", some 7⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "grant reinstatement", cond := ["criterion (d)(1) met and full restitution of excess fee made"], refs := [⟨UsLaw.Cfr.T20.«s404.1799», "d/1", some 4⟩], quote := "will grant the request only if the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "e", some 8⟩, rules := [{ kind := .duty, who := "Appeals Council", what := "mail decision notice to requester and General Counsel", quote := "Appeals Council will mail a notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1799», "f", some 9⟩, rules := [{ kind := .prohibition, who := "Appeals Council", what := "consider another reinstatement request before 3 years elapse", cond := ["request denied"], when := "before 3 years from denial notice", amt := "3 years", quote := "will not consider another request before the" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s404_1800 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1800», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "begin paying title II benefits as soon as possible", cond := ["determination or decision of entitlement made"], quote := "we begin paying those benefits to you" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1800», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1800», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1800», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1800», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1800», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s404_1805 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1805»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1805», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1805», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "certify name and address to Treasury Secretary", when := "as soon as possible after entitlement determination", refs := [⟨UsLaw.Cfr.T20.«s404.1805», "a", some 0⟩], quote := "certify to the Secretary of the Treasury" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1805», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "certify Trust Fund payment amounts to Treasury Secretary", when := "as soon as possible after entitlement determination", refs := [⟨UsLaw.Cfr.T20.«s404.1805», "a", some 0⟩], quote := "certify to the Secretary of the Treasury" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1805», "a/3", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "certify payment time under § 404.1807 to Treasury Secretary", when := "as soon as possible after entitlement determination", refs := [⟨UsLaw.Cfr.T20.«s404.1805», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1807», "", none⟩], quote := "certify to the Secretary of the Treasury" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1805», "b", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "certify payment information to Railroad Retirement Board", cond := ["beneficiary had railroad employment under certain circumstances"], quote := "we will certify the information to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s404_1807 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1807»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "assign monthly payment day to entitled person", quote := "you will be assigned a monthly" },
+        { kind := .duty, who := "SSA", what := "certify recurring monthly benefits on or before assigned payment day", quote := "will be certified to the Managing Trustee" },
+        { kind := .prohibition, who := "SSA", what := "change assigned monthly payment day", exc := ["changed under paragraphs c2 through c6"], refs := [⟨UsLaw.Cfr.T20.«s404.1807», "c/2", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.1807», "c/3", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.1807», "c/4", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1807», "c/5", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.1807», "c/6", some 11⟩], quote := "that day will not be changed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "assign same payment day for all individuals on particular earnings record", quote := "We will assign the same payment day" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "b/2", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "payment day is second Wednesday of month", cond := ["insured born on 1st through 10th of month"], refs := [⟨UsLaw.Cfr.T20.«s404.1807», "c", some 5⟩], quote := "paid on the second Wednesday of each" },
+        { kind := .effect, who := "SSA", what := "payment day is third Wednesday of month", cond := ["insured born on 11th through 20th of month"], refs := [⟨UsLaw.Cfr.T20.«s404.1807», "c", some 5⟩], quote := "paid on the third Wednesday of each" },
+        { kind := .effect, who := "SSA", what := "payment day is fourth Wednesday of month", cond := ["insured born after 20th of month"], refs := [⟨UsLaw.Cfr.T20.«s404.1807», "c", some 5⟩], quote := "paid on the fourth Wednesday of each" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "b/3", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "notify beneficiary in writing of assigned monthly payment day", quote := "We will notify you in writing of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "c/1", some 6⟩, rules := [{ kind := .effect, who := "beneficiary", what := "receive benefits on 3rd day of month", cond := ["entitled based on application filed before May 1 1997"], exc := ["day falls on weekend or holiday"], refs := [⟨UsLaw.Cfr.T20.«s404.1807», "c/6", some 11⟩], quote := "receive your benefits on the 3rd" },
+        { kind := .duty, who := "SSA", what := "assign subsequent beneficiaries on earnings record to 3rd of month", cond := ["entitlement based on application before May 1 1997"], quote := "assigned to the 3rd day of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "c/2", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "assign beneficiaries on earnings record to 3rd of month", cond := ["application after April 30 1997", "entitled to SSI or deemed to SSI"], refs := [⟨UsLaw.Cfr.T20.«s416.1160», "", none⟩], quote := "assigned to the 3rd day of" },
+        { kind := .duty, who := "SSA", what := "notify beneficiary in writing if payment day changed to 3rd", cond := ["changed under paragraph c2"], quote := "notify you in writing if your monthly" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "c/3", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "assign beneficiaries on earnings record to 3rd of month", cond := ["application after April 30 1997", "beneficiary resides in foreign country"], quote := "assigned to the 3rd day of" },
+        { kind := .duty, who := "SSA", what := "notify beneficiary in writing if payment day changed to 3rd", cond := ["changed under paragraph c3"], quote := "notify you in writing if your monthly" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "c/4", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "assign beneficiaries on earnings record to 3rd of month", cond := ["application after April 30 1997", "State pays Medicare premium under section 1843"], quote := "assigned to the 3rd day of" },
+        { kind := .duty, who := "SSA", what := "notify beneficiary in writing if payment day changed to 3rd", cond := ["changed under paragraph c4"], quote := "notify you in writing if your monthly" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "c/5", some 10⟩, rules := [{ kind := .duty, who := "SSA", what := "pay benefits no later than current payment day", cond := ["entitled on another record without break after April 1997"], when := "after April 30, 1997", quote := "paid all benefits to which they are" },
+        { kind := .effect, who := "beneficiary", what := "continue receiving all benefits on 3rd of month", cond := ["paid on 3rd", "entitled on another record without break"], quote := "continue to receive all benefits on the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1807», "c/6", some 11⟩, rules := [{ kind := .effect, who := "beneficiary", what := "paid on first preceding day not weekend or Federal legal holiday", cond := ["scheduled payment day falls on weekend or holiday"], quote := "paid on the first preceding day that" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s404_1810 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "a", some 0⟩, rules := [{ kind := .purpose, who := "SSA", what := "establish special procedures to expedite benefit payments", quote := "established special procedures to expedite the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "b/1", some 2⟩, rules := [{ kind := .effect, who := "§", what := "applies to title II monthly benefits and Railroad Retirement Board cases", exc := ["paragraph b2 applies"], refs := [⟨UsLaw.Cfr.T20.«s404.1810», "b/2", some 3⟩], quote := "applies to monthly benefits payable under title" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "b/2/i", some 4⟩, rules := [{ kind := .exemption, who := "§", what := "does not apply if determination pending reconsideration hearing review court", refs := [⟨UsLaw.Cfr.T20.«s404.1810», "b/1", some 2⟩], quote := "request for a reconsideration, a hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "b/2/ii", some 5⟩, rules := [{ kind := .exemption, who := "§", what := "does not apply to benefit for which check has been cashed", refs := [⟨UsLaw.Cfr.T20.«s404.1810», "b/1", some 2⟩], quote := "To any benefit for which a check" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "b/2/iii", some 6⟩, rules := [{ kind := .exemption, who := "§", what := "does not apply to benefit based on alleged disability", refs := [⟨UsLaw.Cfr.T20.«s404.1810», "b/1", some 2⟩], quote := "To any benefit based on an alleged" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "claimant", what := "submit written request for payment of benefits", refs := [⟨UsLaw.Cfr.T20.«s404.1810», "c/2", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.1810», "c/3", some 10⟩], quote := "You shall submit to us a written" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "c/2", some 9⟩, rules := [{ kind := .permission, who := "claimant", what := "make written request for payment 30 days after 15th", cond := ["received regular monthly benefit in prior month"], when := "30 days after 15th of month", quote := "make a written request for payment any" },
+        { kind := .effect, who := "SSA", what := "premature payment request considered made at end of 30-day period", cond := ["request made before end of 30-day period"], quote := "consider it to have been made at" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "c/3/i", some 11⟩, rules := [{ kind := .permission, who := "claimant", what := "make written request for payment 90 days after trigger", cond := ["did not receive benefit in prior month"], when := "90 days after later trigger date", refs := [⟨UsLaw.Cfr.T20.«s404.1810», "c/3/i/A", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1810», "c/3/i/B", some 13⟩], quote := "make a written request for payment any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "c/3/i/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "c/3/i/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "c/3/ii", some 14⟩, rules := [{ kind := .effect, who := "SSA", what := "premature payment request considered made at end of 90-day period", cond := ["request made before end of 90-day period"], quote := "consider it to have been made at" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "d", some 15⟩, rules := [{ kind := .duty, who := "SSA", what := "certify benefits for payment within 15 days of request", cond := ["SSA finds that benefits are due"], when := "within 15 days after request", refs := [⟨UsLaw.Cfr.T20.«s404.1810», "c", some 7⟩], quote := "certify the benefits for payment in sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1810», "e", some 16⟩, rules := [{ kind := .permission, who := "SSA", what := "make preliminary certification of payment before 30 or 90 days", cond := ["evidence that due monthly benefit was unpaid"], refs := [⟨UsLaw.Cfr.T20.«s404.1810», "c", some 7⟩], quote := "may make preliminary certification of payment even" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s404_1815 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1815»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1815», "a", some 0⟩, rules := [{ kind := .permission, who := "SSA", what := "withhold certification or notify Managing Trustee to withhold payments", cond := ["validity question arises from reconsideration review or pending application"], refs := [⟨UsLaw.Cfr.T20.«s404.1815», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1815», "a/2", some 2⟩], quote := "withhold certification to the Managing Trustee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1815», "a/1", some 1⟩, rules := [{ kind := .power, who := "SSA", what := "withhold certification or payments during review/action", quote := "A reconsideration (whether at the request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1815», "a/2", some 2⟩, rules := [{ kind := .power, who := "SSA", what := "withhold certification or payments if inconsistent request", quote := "An application or request is pending" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1815», "b", some 3⟩, rules := [{ kind := .prohibition, who := "SSA", what := "withhold certification or payment", exc := ["evidence submitted raises reasonable question of validity"], refs := [⟨UsLaw.Cfr.T20.«s404.1815», "a", some 0⟩], quote := "will not withhold certification or payment as" },
+        { kind := .prohibition, who := "SSA", what := "withhold certification of payment amount not in question", quote := "will not withhold certification of any amount" },
+        { kind := .effect, who := "claimant", what := "acceptance of payment does not affect right to review additional payments", quote := "acceptance of any payment or payments will" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s404_1820 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1820»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1820», "a", some 0⟩, rules := [{ kind := .prohibition, who := "SSA", what := "certify payment to assignee transferee or legal process creditor", exc := ["child support or alimony obligation under paragraph b"], refs := [⟨UsLaw.Cfr.T20.«s404.1820», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1820», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1820», "b", some 3⟩], quote := "shall not certify payment to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1820», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "SSA", what := "certify payment to assignee or transferee", quote := "Any person designated as your assignee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1820», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "SSA", what := "certify payment under legal process or bankruptcy", quote := "Any person claiming payment because of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1820», "b", some 3⟩, rules := [{ kind := .exemption, who := "a", what := "transfer prohibition does not apply to child support or alimony enforcement", cond := ["legal process issued for child support or alimony"], refs := [⟨UsLaw.Cfr.T20.«s404.1820», "a", some 0⟩], quote := "provisions of paragraph (a) of this" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s404_1821 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1821»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1821», "a", some 0⟩, rules := [{ kind := .effect, who := "benefit payments", what := "direct deposit payments under section 207 subject to 31 CFR 212", quote := "direct deposit are subject to 31 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1821», "b", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "section may be amended only jointly with Treasury and benefit agencies", refs := [⟨UsLaw.Cfr.T31.«s212.3», "", none⟩], quote := "amended only by a rulemaking issued jointly" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s404_1825 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1825»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1825», "a", some 0⟩, rules := [{ kind := .permission, who := "SSA", what := "certify two or more family members for joint benefit payment", cond := ["amount payable under title II to same-family members"], quote := "certify any two or more of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1825», "b/1", some 2⟩, rules := [{ kind := .permission, who := "SSA", what := "authorize surviving payee spouse to cash joint check", cond := ["joint payee spouse dies before cashing check"], quote := "authorize the surviving payee to cash the" },
+        { kind := .procedure, who := "SSA", what := "authorize survivor by stamped signed legend redesignating payee", quote := "placing on the face of the check" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1825», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "SSA", what := "authorize surviving payee to cash post-death uncashed check", exc := ["proceeds necessary for ordinary and necessary living expenses"], quote := "will not authorize the surviving payee to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1825», "c", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "make appropriate adjustment or recovery of excess amount", cond := ["joint check cashed by survivor exceeds survivor entitlement"], refs := [⟨UsLaw.Cfr.T20.«s404.1825», "b", some 1⟩], quote := "shall make appropriate adjustment or recovery of" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s404_1901 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1901», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "enter into totalization agreement with foreign social security system", quote := "President may enter into an agreement establishing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1901», "b", some 1⟩, rules := [{ kind := .purpose, who := "SSA", what := "subpart provides definitions and principles for negotiating and administering agreements", quote := "subpart provide definitions and principles for the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s404_1902 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1902», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Social Security Act 42 USC 301 et seq", refs := [⟨UsLaw.Usc.T42.«s301», "", none⟩], quote := "Act means the Social Security Act" },
+        { kind := .definition, who := "Agency", what := "agency responsible for social security system administration; SSA in US", quote := "Agency means the agency responsible for" },
+        { kind := .definition, who := "Agreement", what := "agreement negotiated to provide coordination between national social security systems", quote := "Agreement means the agreement negotiated to provide" },
+        { kind := .definition, who := "Competent authority", what := "official with overall social security administration responsibility; Commissioner in US", quote := "Competent authority means the official with" },
+        { kind := .definition, who := "Period of coverage", what := "period of contributions earnings or recognized equivalent under either system", quote := "Period of coverage means a period of" },
+        { kind := .definition, who := "Residence or ordinarily resides", what := "established home intending to remain permanently or indefinitely", quote := "Residence or ordinarily resides in a country" },
+        { kind := .definition, who := "Social security system", what := "general social insurance or pension paying periodic benefits for retirement disability death", quote := "Social security system means a social insurance" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1903 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1903», "", none⟩, rules := [{ kind := .duty, who := "US", what := "negotiate totalization agreement with national government for entire foreign country", quote := "negotiated with the national government of the" },
+        { kind := .prohibition, who := "US", what := "negotiate totalization agreement with foreign country", exc := ["foreign country has general social security system in effect"], quote := "agreements may only be negotiated with" },
+        { kind := .effect, who := "foreign social security system", what := "system considered in effect if collecting taxes or paying benefits", quote := "considered to be in effect if it" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1904 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1904», "", none⟩, rules := [{ kind := .effect, who := "totalization agreement", what := "becomes effective on date provided in agreement", cond := ["date after 60 session days in Congress", "neither House disapproves"], refs := [⟨UsLaw.Cfr.T20.«s404.1904», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.1904», "b", some 1⟩], quote := "totalization agreement shall become effective on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1904», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1904», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s404_1905 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1905», "", none⟩, rules := [{ kind := .duty, who := "US", what := "include termination provisions in each totalization agreement", quote := "Each agreement shall contain provisions for its" },
+        { kind := .effect, who := "individual", what := "retain acquired benefit and coverage entitlement if agreement terminated", cond := ["agreement is terminated"], quote := "coverage acquired by an individual before termination" },
+        { kind := .duty, who := "US", what := "provide in agreement for termination notification and effective date", quote := "agreement shall provide for notification of termination" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1908 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1908»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1908», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "combine foreign and US coverage periods for title II benefits", cond := ["individual has at least 6 quarters of coverage"], quote := "" },
+        { kind := .prohibition, who := "SSA", what := "credit periods of coverage acquired before January 1 1937", quote := "No credit will be given, however," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1908», "b/1", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "credited 1 QC per 3 months or fraction of foreign coverage", quote := "quarter of coverage (QC) will be" },
+        { kind := .prohibition, who := "SSA", what := "credit foreign QCs to calendar quarters already title II QCs", quote := "credited as QCs only to calendar" },
+        { kind := .procedure, who := "SSA", what := "assign foreign QCs chronologically starting with first non-QC calendar quarter", quote := "assigned chronologically beginning with the first" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1908», "b/2", some 3⟩, rules := [{ kind := .permission, who := "SSA", what := "assign foreign QCs to different quarters within reporting period", cond := ["chronological assignment fails currently insured or disability status"], refs := [⟨UsLaw.Cfr.T20.«s404.1908», "b/1", some 2⟩], quote := "may be assigned to different calendar quarters" }] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def c_s404_1910 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1910», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agreement", what := "provide for combining coverage periods under more than two systems", quote := "may not provide for combining periods of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1910», "b", some 1⟩, rules := [{ kind := .effect, who := "person", what := "receive US benefits only under agreement affording most favorable treatment", cond := ["person qualifies under more than one agreement"], refs := [⟨UsLaw.Cfr.T20.«s404.1910», "c", some 2⟩], quote := "receive benefits from the U.S. only" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1910», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1910», "c/1", some 3⟩, rules := [{ kind := .effect, who := "person", what := "paid benefits under agreement affording earliest entitlement month", cond := ["benefit amounts are same under all agreements"], refs := [⟨UsLaw.Cfr.T20.«s404.1910», "b", some 1⟩], quote := "paid only under the agreement which affords" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1910», "c/2", some 4⟩, rules := [{ kind := .effect, who := "person", what := "paid benefits under agreement where information is first available", cond := ["benefit amounts and entitlement month are same"], refs := [⟨UsLaw.Cfr.T20.«s404.1910», "b", some 1⟩], quote := "paid only under the agreement under which" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1910», "c/3", some 5⟩, rules := [{ kind := .effect, who := "person", what := "paid benefits under agreement paying highest benefit", cond := ["benefit amounts under agreements are not same"], refs := [⟨UsLaw.Cfr.T20.«s404.1910», "b", some 1⟩], quote := "paid only under the agreement under which" },
+        { kind := .permission, who := "SSA", what := "pay lower benefit under agreement for months prior to higher entitlement", cond := ["benefit amounts are not same"], refs := [⟨UsLaw.Cfr.T20.«s404.1910», "b", some 1⟩], quote := "paid under an agreement under which a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_1911 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1911»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1911», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "combine foreign and US coverage to entitle to hospital insurance", quote := "may not become entitled to hospital insurance" },
+        { kind := .effect, who := "person", what := "hospital insurance entitlement not precluded if requirements independently met", quote := "Entitlement to hospital insurance benefits is not" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1913 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1913»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1913», "a", some 0⟩, rules := [{ kind := .effect, who := "work", what := "results in coverage under either US or foreign system, not both", when := "on or after effective date of agreement", quote := "result in a period of coverage under" },
+        { kind := .duty, who := "agreement", what := "set forth methods for determining coverage system", quote := "Methods shall be set forth in the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1913», "b/1", some 2⟩, rules := [{ kind := .power, who := "agreement", what := "modify title II coverage provisions to preclude dual coverage", quote := "modify the coverage provisions of title II" },
+        { kind := .permission, who := "agreement", what := "extend US coverage to un-covered services on or after April 1983", cond := ["agreement assigns coverage to US"], when := "taxable years on or after April 20, 1983", quote := "extend coverage to services not otherwise covered" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1913», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agreement", what := "exempt work from coverage by one country if otherwise covered both", quote := "agreement will exempt it from coverage by" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1913», "b/3", some 4⟩, rules := [{ kind := .effect, who := "worker", what := "covered by country of employment and exempt from other country", quote := "covered by the country in which he" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1913», "b/4", some 5⟩, rules := [{ kind := .permission, who := "agreement", what := "provide exceptions covering worker by country of greater attachment", refs := [⟨UsLaw.Cfr.T20.«s404.1913», "b/3", some 4⟩], quote := "provide exceptions to the principle stated in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1913», "b/5", some 6⟩, rules := [{ kind := .effect, who := "self-employed individual", what := "covered by residence country and exempt from other country", cond := ["self-employment covered by both countries"], quote := "covered by the country in which he" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1913», "b/6", some 7⟩, rules := [{ kind := .permission, who := "agreement", what := "provide variations from dual coverage principles to avoid anomalies", quote := "provide for variations from the general principles" },
+        { kind := .prohibition, who := "agreement", what := "fail to provide coverage by one of the countries", quote := "coverage must be provided by one of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s404_1914 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1914»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1914», "", none⟩, rules := [{ kind := .procedure, who := "employer or worker", what := "submit request for US certificate of coverage to SSA", quote := "Requests for certificates of coverage under the" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1915 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1915»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1915», "", none⟩, rules := [{ kind := .duty, who := "agreement", what := "subject covered work to taxes under only one system", when := "on or after effective date of agreement", quote := "subject to payment of contributions or taxes" },
+        { kind := .effect, who := "worker", what := "contributions or taxes paid to system covering worker under agreement", quote := "system under which contributions or taxes are" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1918 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1918»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "compute benefits under section unless agreement provides otherwise", exc := ["provided otherwise in an agreement"], refs := [⟨UsLaw.Cfr.T20.«s404.1918», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.1918», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1918», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1918», "a/4", some 4⟩], quote := "benefits will be computed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "establish theoretical earnings record attributing relative earnings position to computation base years", refs := [⟨UsLaw.Cfr.T20.«s404.1918», "b/3", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.211», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.241», "c", some 18⟩], quote := "We establish a theoretical earnings record" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "SSA", what := "compute theoretical PIA based on theoretical record and subpart C", refs := [⟨UsLaw.Cfr.T20.«s404.1918», "c", some 10⟩], quote := "We compute a theoretical PIA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "SSA", what := "multiply theoretical PIA by ratio of US QCs to coverage lifetime quarters", refs := [⟨UsLaw.Cfr.T20.«s404.1918», "d/2", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.140», "", none⟩], quote := "We multiply the theoretical PIA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "a/4", some 4⟩, rules := [{ kind := .effect, who := "SSA", what := "reduce pro rata PIA to non-totalized PIA if higher", cond := ["pro rata PIA is higher than non-totalized PIA"], quote := "the pro rata PIA will be reduced" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "b/1", some 6⟩, rules := [{ kind := .procedure, who := "SSA", what := "divide US earnings by average total wages and express as percentage", refs := [⟨UsLaw.Cfr.T20.«s404.1918», "b/1", some 6⟩], quote := "we divide his or her U.S. earnings" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "b/2", some 7⟩, rules := [{ kind := .procedure, who := "SSA", what := "use latest available average total wages for years lacking data", refs := [⟨UsLaw.Cfr.T20.«s404.211», "c", some 4⟩], quote := "we will divide a worker's actual earnings" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "b/3", some 8⟩, rules := [{ kind := .procedure, who := "SSA", what := "determine REP by averaging percentages adjusted for years with under 4 QCs", refs := [⟨UsLaw.Cfr.T20.«s404.1918», "d", some 11⟩], quote := "The percentages for all years of actual" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "b/4", some 9⟩, rules := [{ kind := .procedure, who := "SSA", what := "multiply base year average wages by REP to attribute earnings", refs := [⟨UsLaw.Cfr.T20.«s404.1047», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.211», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.221», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.241», "c", some 18⟩], quote := "we multiply the average of the total" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "c", some 10⟩, rules := [{ kind := .procedure, who := "SSA", what := "determine theoretical PIA using subpart C computation methods", refs := [⟨UsLaw.Cfr.T20.«s404.1918», "b", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.210», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.211», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.220», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.241», "", none⟩], quote := "We determine the worker's theoretical PIA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "d/1", some 12⟩, rules := [{ kind := .effect, who := "SSA", what := "define pro rata PIA as product including theoretical PIA", refs := [⟨UsLaw.Cfr.T20.«s404.1918», "d", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.1918», "d/2", some 13⟩], quote := "The theoretical PIA; and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "d/2", some 13⟩, rules := [{ kind := .effect, who := "SSA", what := "multiply theoretical PIA by QC ratio to determine pro rata PIA", refs := [⟨UsLaw.Cfr.T20.«s404.1918», "d", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.211», "e", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.221», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.241», "d", some 29⟩], quote := "The ratio of the worker's actual number" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "e/1", some 15⟩, rules := [{ kind := .procedure, who := "SSA", what := "round pro rata PIA to next higher multiple of 10 cents", when := "effective date before June 1982", quote := "round to the next higher multiple of 10 cents" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "e/2", some 16⟩, rules := [{ kind := .procedure, who := "SSA", what := "round pro rata PIA to next lower multiple of 10 cents", when := "effective date June 1982 or later", quote := "round to the next lower multiple of 10 cents" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1918», "f", some 17⟩, rules := [{ kind := .procedure, who := "SSA", what := "determine auxiliary and survivor benefits, age reductions, and family maximum", refs := [⟨UsLaw.Cfr.T20.«s404.403», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.410», "", none⟩], quote := "We will determine auxiliary and survivors benefit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
+
+noncomputable def c_s404_1919 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1919»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1919», "", none⟩, rules := [{ kind := .procedure, who := "SSA", what := "automatically recompute pro rata PIA only if total U.S. benefits increase", exc := ["otherwise provided in an agreement"], refs := [⟨UsLaw.Cfr.T20.«s404.1918», "d/2", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.285», "", none⟩], quote := "We will recompute the pro rata PIA only" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1920 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1920»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1920», "", none⟩, rules := [{ kind := .permission, who := "United States", what := "supplement total benefits to raise them to U.S. minimum PIA amount", cond := ["resident eligible before January 1982 and total benefits below minimum"], quote := "An agreement may provide that in the case" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1921 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1921»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1921», "", none⟩, rules := [{ kind := .permission, who := "SSA", what := "accumulate monthly benefits under $1 until they equal or exceed $5", cond := ["monthly benefit amount due is less than $1"], amt := "$5", quote := "the benefits may be accumulated until they equal" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1925 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1925»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1925», "a/1", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "treat agreement-filed application as title II application as of filing date", cond := ["intent to claim US benefits expressed", "subpart G requirements met"], refs := [⟨UsLaw.Cfr.T20.«s404.1925», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.1925», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.1925», "a/2", some 4⟩], quote := "shall be considered an application for benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1925», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1925», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1925», "a/2", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "file application meeting subpart G requirements even if not in agreement", refs := [⟨UsLaw.Cfr.T20.«s404.1925», "a/1/ii", some 3⟩], quote := "The application described in paragraph (a)(1)(ii)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1925», "b", some 5⟩, rules := [{ kind := .prohibition, who := "SSA", what := "pay agreement benefits on application filed before agreement effective date", quote := "Benefits under an agreement may not be paid" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_1926 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1926»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1926», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit evidence needed to establish entitlement under subparts H and P", quote := "An applicant for benefits under an agreement shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1926», "b", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "consider evidence submitted to foreign authority as evidence submitted to SSA", refs := [⟨UsLaw.Cfr.T20.«s404.708», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.709», "", none⟩], quote := "Evidence submitted to the competent authority or agency" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1926», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "consider foreign medical evidence under subpart P rules for disability determinations", refs := [⟨UsLaw.Cfr.T20.«s404.1926», "b", some 1⟩], quote := "SSA shall consider medical evidence submitted to a competent" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s404_1927 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1927»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1927», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "treat appeal filed with foreign authority as timely filed with SSA", cond := ["filed within 60-day time period"], refs := [⟨UsLaw.Cfr.T20.«s404.911», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.918», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.946», "", none⟩], quote := "shall be considered to have been timely filed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1927», "b", some 1⟩, rules := [{ kind := .effect, who := "appeal", what := "apply subpart J provisions and administrative finality rules to SSA agreement determinations", quote := "shall be subject to the provisions in subpart J" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s404_1928 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1928»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1928», "", none⟩, rules := [{ kind := .permission, who := "totalization agreement", what := "allow payment of title II benefits to residents of foreign party", refs := [⟨UsLaw.Cfr.T20.«s404.460», "", none⟩], quote := "An agreement may provide that a person entitled" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1929 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1929»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1929», "", none⟩, rules := [{ kind := .prohibition, who := "agreement", what := "authorize adjustment of title II benefits to recover foreign overpayments", refs := [⟨UsLaw.Cfr.T20.«s404.501», "", none⟩], quote := "An agreement may not authorize the adjustment" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_1930 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.1930»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.1930», "", none⟩, rules := [{ kind := .effect, who := "information", what := "govern use of information by recipient country national confidentiality statutes", quote := "The use of information furnished under an agreement" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "The Act", what := "Social Security Act, as amended", quote := "Act means the Social Security Act" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Section", what := "section of regulations in part 404", exc := ["context indicates otherwise"], quote := "Section means a section of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "b", some 3⟩, rules := [{ kind := .definition, who := "Commissioner", what := "Commissioner of Social Security", quote := "Commissioner means the Commissioner of" },
+        { kind := .definition, who := "Appeals Council", what := "designated Appeals Council of OARO", quote := "Appeals Council means the Appeals Council" },
+        { kind := .definition, who := "Administrative Law Judge", what := "Administrative Law Judge in OHO", quote := "Administrative Law Judge means an Administrative" },
+        { kind := .definition, who := "Administrative Appeals Judge", what := "Administrative Appeals Judge serving on Appeals Council", quote := "Administrative Appeals Judge means an" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/1", some 9⟩, rules := [{ kind := .definition, who := "Certify", what := "written statement to Managing Trustee detailing payment", refs := [⟨UsLaw.Usc.T42.«s405», "i", some 104⟩], quote := "Certify, when used in connection with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/2", some 10⟩, rules := [{ kind := .definition, who := "Benefit", what := "specified Title II insurance benefit excluding lump sums", refs := [⟨UsLaw.Usc.T42.«s401», "", none⟩], quote := "Benefit means an old-age insurance benefit" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/3", some 11⟩, rules := [{ kind := .definition, who := "Lump sum", what := "lump-sum death payment under title II", refs := [⟨UsLaw.Usc.T42.«s401», "", none⟩], quote := "Lump sum means a lump-sum death" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/4", some 12⟩, rules := [{ kind := .effect, who := "individual", what := "attains given age first moment preceding anniversary", quote := "attains a given age on the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/5/i", some 14⟩, rules := [{ kind := .definition, who := "State", what := "District of Columbia", exc := ["otherwise indicated"], quote := "The District of Columbia," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/5/ii", some 15⟩, rules := [{ kind := .definition, who := "State", what := "Virgin Islands", exc := ["otherwise indicated"], quote := "The Virgin Islands," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/5/iii", some 16⟩, rules := [{ kind := .definition, who := "State", what := "Commonwealth of Puerto Rico", exc := ["otherwise indicated"], when := "January 1, 1951", quote := "Commonwealth of Puerto Rico effective January" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/5/iv", some 17⟩, rules := [{ kind := .definition, who := "State", what := "Guam and American Samoa under specified conditions", exc := ["otherwise indicated"], when := "September 13, 1960", refs := [⟨UsLaw.Usc.T42.«s410», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s411», "", none⟩], quote := "Guam and American Samoa, effective September" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/5/v", some 18⟩, rules := [{ kind := .definition, who := "State", what := "Territories of Alaska and Hawaii before statehood", exc := ["otherwise indicated"], quote := "Territories of Alaska and Hawaii prior" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/5/vi", some 19⟩, rules := [{ kind := .definition, who := "State", what := "Commonwealth of Northern Mariana Islands under conditions", exc := ["otherwise indicated"], when := "January 1, 1987", refs := [⟨UsLaw.Usc.T42.«s410», "a/7/E", some 49⟩, ⟨UsLaw.Usc.T42.«s410», "a/7/C", some 41⟩], quote := "Commonwealth of the Northern Mariana Islands" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/6", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/6/i", some 21⟩, rules := [{ kind := .definition, who := "United States", what := "States", exc := ["otherwise indicated"], quote := "The States," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/6/ii", some 22⟩, rules := [{ kind := .definition, who := "United States", what := "Alaska and Hawaii prior to statehood", exc := ["otherwise indicated"], quote := "Territories of Alaska and Hawaii prior" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/6/iii", some 23⟩, rules := [{ kind := .definition, who := "United States", what := "District of Columbia", exc := ["otherwise indicated"], quote := "The District of Columbia," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/6/iv", some 24⟩, rules := [{ kind := .definition, who := "United States", what := "Virgin Islands", exc := ["otherwise indicated"], quote := "The Virgin Islands," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/6/v", some 25⟩, rules := [{ kind := .definition, who := "United States", what := "Puerto Rico, Guam, and American Samoa", exc := ["otherwise indicated"], refs := [⟨UsLaw.Usc.T42.«s410», "a", some 0⟩, ⟨UsLaw.Usc.T42.«s411», "", none⟩], quote := "Commonwealth of Puerto Rico effective January" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/6/vii", some 26⟩, rules := [{ kind := .definition, who := "United States", what := "Commonwealth of the Northern Mariana Islands", exc := ["otherwise indicated"], when := "January 1, 1987", quote := "Commonwealth of the Northern Mariana Islands" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/7", some 27⟩, rules := [{ kind := .effect, who := "masculine gender", what := "includes feminine gender", exc := ["otherwise indicated"], quote := "Masculine gender includes the feminine, unless" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2», "c/8", some 28⟩, rules := [{ kind := .effect, who := "statutory terms", what := "have meanings assigned in Act", refs := [⟨UsLaw.Usc.T42.«s409», "", none⟩, ⟨UsLaw.Usc.T42.«s410», "", none⟩, ⟨UsLaw.Usc.T42.«s411», "", none⟩], quote := "terms defined in sections 209, 210," }] }],
+    worded := [some 1, some 2, some 3, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s404_2001 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2001», "a", some 0⟩, rules := [{ kind := .power, who := "SSA", what := "select representative payee if beneficiary interest is served", quote := "A representative payee will be selected if we believe" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2001», "b/1", some 2⟩, rules := [{ kind := .right, who := "beneficiary", what := "manage own benefits unless youth, mental, or physical condition prevents it", quote := "every beneficiary has the right to manage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2001», "b/2", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "appoint representative payee upon determining representative payment is in beneficiary interest", quote := "we will appoint a representative payee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2001», "b/3", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "continue direct payment pending payee determination if beneficiary adult and competent", cond := ["beneficiary is 18 or older and not legally incompetent"], quote := "continue to pay the beneficiary until we make" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s404_201 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.201», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.201», "a", some 0⟩, rules := [{ kind := .definition, who := "primary insurance amount", what := "basic figure used to determine monthly benefit amount payable to worker and family", refs := [⟨UsLaw.Cfr.T20.«s404.403», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.409», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.410», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.413», "", none⟩], quote := "primary insurance amount (PIA) is the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.201», "b", some 1⟩, rules := [{ kind := .other, who := "SSA", what := "outlines organization and subject matter of subpart", refs := [⟨UsLaw.Cfr.T20.«s404.210», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.220», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.230», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.240», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.250», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.260», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.270», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.280», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.290», "", none⟩], quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s404_2010 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "pay benefits to representative payee for adult beneficiary incapable of managing", refs := [⟨UsLaw.Cfr.T20.«s404.2010», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2010», "a/2", some 2⟩], quote := "We pay benefits to a representative payee on behalf" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "b", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "pay benefits to representative payee for beneficiary under age 18", exc := ["direct payments made to beneficiary under 18 showing ability"], refs := [⟨UsLaw.Cfr.T20.«s404.2010», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2010», "b/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.2010», "b/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.2010», "b/4", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.2010», "b/5", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.2010», "b/6", some 9⟩], quote := "Generally, if a beneficiary is under age 18" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2010», "b/6", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s404_2011 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2011», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "pay monthly benefits directly while seeking payee unless substantial harm exists", refs := [⟨UsLaw.Cfr.T20.«s404.2011», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2011», "a/2", some 2⟩], quote := "We will pay current monthly benefits directly to you" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2011», "a/1", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "presume substantial harm for direct payments to specified disabled, incompetent, minors", refs := [⟨UsLaw.Cfr.T20.«s404.2011», "b", some 5⟩], quote := "we will presume that substantial harm exists" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2011», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "SSA", what := "find substantial harm on case-by-case basis if injury outweighs lack of income", refs := [⟨UsLaw.Cfr.T20.«s404.2011», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2011», "a/2/ii", some 4⟩], quote := "we make findings of substantial harm on a case-by-case basis" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2011», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2011», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2011», "b", some 5⟩, rules := [{ kind := .permission, who := "SSA", what := "delay or suspend payments up to one month if substantial harm found", exc := ["direct payment resumed after one month, or exception applies"], refs := [⟨UsLaw.Cfr.T20.«s404.2011», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2001», "b/3", some 4⟩], quote := "we may delay (in the case of initial" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2011», "c", some 6⟩, rules := [{ kind := .permission, who := "SSA", what := "pay delayed or suspended benefits as single sum or in installments", quote := "Payment of benefits, which were delayed or suspended" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s404_2015 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2015»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2015», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2015», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "base representative payment determination on certified court determination", cond := ["beneficiary found legally incompetent"], quote := "a certified copy of the court's determination" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2015», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "use medical evidence to determine beneficiary management capability", cond := ["available"], quote := "we will use medical evidence to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2015», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "consider statements of relatives, friends, and observing persons", quote := "We will also consider any statements" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s404_2018 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2018»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "a/2", some 2⟩, rules := [{ kind := .permission, who := "individual", what := "designate in advance individuals to possibly serve as representative payee", cond := ["entitled or applicant", "18 or emancipated minor"], exc := ["legally incompetent", "mentally or physically incapable"], refs := [⟨UsLaw.Cfr.T20.«s404.2018», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2010», "a", some 0⟩], quote := "may designate in advance one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "b", some 3⟩, rules := [{ kind := .procedure, who := "individual", what := "designate advance payees by indicating decision and providing required information", refs := [⟨UsLaw.Cfr.T20.«s404.2018», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "b/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "b/3", some 6⟩], quote := "may designate in advance their choice(s)" },
+        { kind := .permission, who := "individual", what := "provide relationship of advance designee to individual", refs := [⟨UsLaw.Cfr.T20.«s404.2018», "a", some 0⟩], quote := "individual may choose to provide us" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "c", some 7⟩, rules := [{ kind := .permission, who := "individual", what := "change advance designees by informing SSA and providing required information", refs := [⟨UsLaw.Cfr.T20.«s404.2018», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "b/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "b/3", some 6⟩], quote := "may change their advance designees by" },
+        { kind := .permission, who := "individual", what := "withdraw advance designation by informing SSA", refs := [⟨UsLaw.Cfr.T20.«s404.2018», "a", some 0⟩], quote := "may withdraw their advance designation by" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "d/1", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "review advance designees in listed order and select first meeting criteria", cond := ["SSA determines payment made to representative payee"], refs := [⟨UsLaw.Cfr.T20.«s404.2018», "d/1/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "d/1/ii", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "d/1/iii", some 12⟩], quote := "we will review an individual's advance designees" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "d/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "d/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "d/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "d/2", some 13⟩, rules := [{ kind := .duty, who := "SSA", what := "use preferred payee categories to select suitable representative payee", cond := ["no advance designee meets criteria"], refs := [⟨UsLaw.Cfr.T20.«s404.2021», "", none⟩], quote := "we will use our list of categories" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "e", some 14⟩, rules := [{ kind := .duty, who := "SSA", what := "consider other advance designees under paragraph (d)", cond := ["individual requires change of representative payee"], refs := [⟨UsLaw.Cfr.T20.«s404.2018», "d", some 8⟩], quote := "we will consider any other designees" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2018», "f", some 15⟩, rules := [{ kind := .prohibition, who := "individual", what := "designate in advance an organization as possible representative payee", quote := "An individual may not designate in advance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s404_202 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.202», "", none⟩, rules := [{ kind := .other, who := "SSA", what := "describes relationships to other subparts of Part 404", quote := "subpart is related to several others" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2020 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2020»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2020», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "consider relationship of person to beneficiary in payee selection", refs := [⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩], quote := "The relationship of the person to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2020», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "consider amount of interest person shows in beneficiary", refs := [⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩], quote := "The amount of interest that the person" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2020», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "consider legal authority to act on behalf of beneficiary", refs := [⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩], quote := "Any legal authority the person, agency" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2020», "d", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "consider whether potential payee has custody of beneficiary", refs := [⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩], quote := "Whether the potential payee has custody" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2020», "e", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "consider if payee knows of and looks after needs", refs := [⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩], quote := "Whether the potential payee is in a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2020», "f", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "consider potential payee criminal history", refs := [⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩], quote := "The potential payee's criminal history; and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2020», "g", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "consider whether beneficiary made advance designation", refs := [⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.2018», "", none⟩], quote := "Whether the beneficiary made an advance designation" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s404_2021 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2021»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "consider advance designees before preferred payee categories", refs := [⟨UsLaw.Cfr.T20.«s404.2018», "", none⟩], quote := "We will consider an individual's advance designee(s)" },
+        { kind := .duty, who := "SSA", what := "choose designee of highest priority meeting conditions", refs := [⟨UsLaw.Cfr.T20.«s404.2020», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "", none⟩], quote := "we will choose the designee of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "a", some 0⟩, rules := [{ kind := .effect, who := "preferred payees", what := "order of preference for beneficiaries age 18 or older", exc := ["described in paragraph (b)"], refs := [⟨UsLaw.Cfr.T20.«s404.2021», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "a/5", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "b", some 6⟩], quote := "For beneficiaries 18 years old or older" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "b", some 6⟩, rules := [{ kind := .effect, who := "preferred payees", what := "order of preference for disabled individuals with addiction condition", refs := [⟨UsLaw.Cfr.T20.«s404.2021», "b/1", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "b/2", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "b/3", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "b/4", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "b/5", some 11⟩], quote := "For individuals who are disabled and who" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "b/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "c", some 12⟩, rules := [{ kind := .effect, who := "preferred payees", what := "order of preference for beneficiaries under age 18", refs := [⟨UsLaw.Cfr.T20.«s404.2021», "c/1", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "c/2", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "c/3", some 15⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "c/4", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "c/5", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "c/6", some 18⟩, ⟨UsLaw.Cfr.T20.«s404.2021», "c/7", some 19⟩], quote := "For beneficiaries under age 18, our" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "c/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "c/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "c/6", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2021», "c/7", some 19⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s404_2022 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2022»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "a", some 0⟩, rules := [{ kind := .prohibition, who := "representative payee applicant", what := "serve as representative payee", cond := ["convicted of Social Security Act violation"], quote := "convicted of a violation under section 208" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "b", some 1⟩, rules := [{ kind := .prohibition, who := "representative payee applicant", what := "serve as representative payee", cond := ["convicted of offense with imprisonment over 1 year"], exc := ["exception granted by SSA"], quote := "convicted of an offense resulting in imprisonment" },
+        { kind := .power, who := "SSA", what := "make exception to prohibition for imprisonment over 1 year", cond := ["no risk to beneficiary", "best interest"], quote := "we may make an exception to this" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "c", some 2⟩, rules := [{ kind := .prohibition, who := "representative payee applicant", what := "serve as representative payee", cond := ["receives title II, VIII, or XVI benefits through payee"], quote := "Receives title II, VIII, or XVI" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "d", some 3⟩, rules := [{ kind := .prohibition, who := "representative payee applicant", what := "serve as representative payee", cond := ["previously found to have misused benefits"], exc := ["exception made by SSA"], refs := [⟨UsLaw.Cfr.T20.«s404.2022», "d/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "d/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "d/4", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "d/5", some 8⟩], quote := "Previously served as a representative payee and" },
+        { kind := .duty, who := "SSA", what := "evaluate payee performance at least every 3 months", cond := ["exception made under paragraph (d)"], when := "until satisfied payee poses no risk", quote := "we must evaluate the payee's performance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "d/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "d/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "e", some 9⟩, rules := [{ kind := .definition, who := "creditor", what := "person providing goods or services for consideration", quote := "A creditor is someone who provides you" },
+        { kind := .prohibition, who := "representative payee applicant", what := "serve as representative payee", cond := ["is a creditor"], exc := ["poses no risk, no substantial conflict, qualifies"], refs := [⟨UsLaw.Cfr.T20.«s404.2022», "e/1", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "e/2", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "e/3", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "e/4", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "e/5", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "e/6", some 15⟩], quote := "Is a creditor." }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "e/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "e/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "e/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "e/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "e/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "e/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "f", some 16⟩, rules := [{ kind := .prohibition, who := "representative payee applicant", what := "serve as representative payee", cond := ["convicted of specified felony, attempt, or conspiracy"], exc := ["exception under (f)(1), (f)(2), or (f)(3)"], refs := [⟨UsLaw.Cfr.T20.«s404.2022», "f/1", some 17⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "f/2", some 18⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "f/3", some 19⟩], quote := "Was convicted under Federal or State law" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "f/1", some 17⟩, rules := [{ kind := .exemption, who := "custodial family member or guardian", what := "automatic prohibition for paragraph (f) felony conviction", refs := [⟨UsLaw.Cfr.T20.«s404.2022», "f", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "e", some 9⟩], quote := "we will not consider the conviction for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "f/2", some 18⟩, rules := [{ kind := .exemption, who := "continuing parent payee", what := "automatic prohibition for paragraph (f) felony conviction", refs := [⟨UsLaw.Cfr.T20.«s404.2022», "f", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "e", some 9⟩], quote := "we will not consider the conviction for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2022», "f/3", some 19⟩, rules := [{ kind := .exemption, who := "pardoned applicant", what := "automatic prohibition for paragraph (f) felony conviction", refs := [⟨UsLaw.Cfr.T20.«s404.2022», "f", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2022», "e", some 9⟩], quote := "we will not consider the conviction for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s404_2024 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2024»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "perform investigation before selecting representative payee", refs := [⟨UsLaw.Cfr.T20.«s404.2024», "a", some 0⟩], quote := "we will perform an investigation." }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "conduct face-to-face interview with payee applicant", exc := ["impracticable under paragraph (c)"], refs := [⟨UsLaw.Cfr.T20.«s404.2024», "c", some 12⟩], quote := "Conduct a face-to-face interview with the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "require payee applicant to submit documented proof of identity", exc := ["identity recently established with benefit application"], quote := "Require the payee applicant to submit documented" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/3", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "verify payee applicant's SSN or EIN", quote := "Verify the payee applicant's Social Security" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/4", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "determine whether payee applicant convicted of specified violations", quote := "Determine whether the payee applicant has been" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/5", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "determine whether payee applicant previously misused benefits", quote := "Determine whether the payee applicant has previously" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/6", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "verify payee applicant's employment or direct benefit receipt", quote := "Use our records to verify the payee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/7", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "verify payee applicant's concern for beneficiary with custodian", quote := "Verify the payee applicant's concern for the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/8", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "require payee applicant to show relationship and describe care responsibility", quote := "Require the payee applicant to provide adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/9", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "determine whether payee applicant is creditor of beneficiary", refs := [⟨UsLaw.Cfr.T20.«s404.2022», "e", some 9⟩], quote := "Determine whether the payee applicant is a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "a/10", some 10⟩, rules := [{ kind := .duty, who := "SSA", what := "conduct criminal background check on individual payee applicant", quote := "Conduct a criminal background check on the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "b", some 11⟩, rules := [{ kind := .exemption, who := "SSA", what := "conduct subsequent face-to-face interviews", cond := ["applicant continues qualified and currently acting as payee"], exc := ["SSA determines new interview necessary"], quote := "subsequent face-to-face interviews are not required" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2024», "c", some 12⟩, rules := [{ kind := .power, who := "SSA", what := "conduct suitability investigation without face-to-face interview", cond := ["interview would cause payee applicant undue hardship"], quote := "we may conduct the investigation to determine" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s404_2025 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2025»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2025», "", none⟩, rules := [{ kind := .permission, who := "SSA", what := "request information showing relationship, care responsibility, and payment use", quote := "we may ask your payee to give" },
+        { kind := .power, who := "SSA", what := "stop sending benefit payment to representative payee", cond := ["payee fails to give information within reasonable time"], exc := ["satisfactory reason and information subsequently received"], quote := "we may stop sending your benefit payment" },
+        { kind := .duty, who := "SSA", what := "consider paying beneficiary directly while seeking new payee", cond := ["SSA decides to stop sending payment to payee"], refs := [⟨UsLaw.Cfr.T20.«s404.2011», "", none⟩], quote := "we will consider paying you directly" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2026 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2026»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2026», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "conduct criminal background check on appointed representative payee", when := "at least once every 5 years", quote := "conduct a criminal background check on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_203 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.203», "a", some 0⟩, rules := [{ kind := .definition, who := "ad hoc increase in primary insurance amounts", what := "increase in primary insurance amounts enacted by Congress and signed into law", quote := "Ad hoc increase in primary insurance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.203», "b", some 1⟩, rules := [{ kind := .other, who := "SSA", what := "locates other definitions within sections of subpart where used", quote := "placed other definitions in the sections" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s404_2030 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2030»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "notify beneficiary in writing of representative payment determination", when := "before actually appointing payee", refs := [⟨UsLaw.Cfr.T20.«s404.2030», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2030», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2030», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2030», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2030», "a/5", some 5⟩], quote := "We notify you in writing of our" },
+        { kind := .duty, who := "SSA", what := "send written advance notice to legal guardian or representative", cond := ["under age 15, unemancipated minor, legally incompetent"], quote := "our written notice goes to your legal" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "b/1", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "process appeal under subpart J", cond := ["beneficiary or representative objects and appeals"], quote := "we will process it under subpart J" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2030», "b/2", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "delay action until decision on protest or appeal", cond := ["advance notice mailed", "protest filed within 10 days"], quote := "we will delay the action until we" },
+        { kind := .effect, who := "representative payment decision", what := "effective immediately", cond := ["notice received and signed in local field office"], quote := "our decision will be effective immediately." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s404_2035 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2035»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2035», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2035», "a", some 0⟩, rules := [{ kind := .duty, who := "representative payee", what := "use benefits only for beneficiary's use and best interest", quote := "Use the benefits received on your behalf" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2035», "b", some 1⟩, rules := [{ kind := .duty, who := "representative payee", what := "keep benefits separate and show beneficiary ownership", exc := ["living-in spouse, parent, stepparent", "or exempt agency"], quote := "Keep any benefits received on your behalf" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2035», "c", some 2⟩, rules := [{ kind := .duty, who := "representative payee", what := "treat interest earned on benefits as beneficiary property", quote := "Treat any interest earned on the benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2035», "d", some 3⟩, rules := [{ kind := .duty, who := "representative payee", what := "notify SSA of events affecting benefit amount or eligibility", quote := "Notify us of any event or change" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2035», "e", some 4⟩, rules := [{ kind := .duty, who := "representative payee", what := "submit written accounting report upon SSA request and provide records", quote := "Submit to us, upon our request," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2035», "f", some 5⟩, rules := [{ kind := .duty, who := "representative payee", what := "notify SSA of change in circumstances affecting payee responsibilities", quote := "Notify us of any change in his" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_204 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "a", some 0⟩, rules := [{ kind := .effect, who := "worker", what := "primary insurance amount is highest computed under methods worker is eligible for", quote := "primary insurance amount is the highest" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "b/1", some 2⟩, rules := [{ kind := .effect, who := "SSA", what := "computes PIA under average-indexed-monthly-earnings method", cond := ["worker reaches 62, becomes disabled, or dies after 1978"], refs := [⟨UsLaw.Cfr.T20.«s404.210», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.212», "", none⟩], quote := "compute your primary insurance amount under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "b/2", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "computes PIA under average-monthly-wage method", cond := ["worker reached 62, became disabled, or died before 1979"], refs := [⟨UsLaw.Cfr.T20.«s404.220», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.222», "", none⟩], quote := "compute your primary insurance amount under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/1", some 5⟩, rules := [{ kind := .permission, who := "SSA", what := "substitutes PIA computed under special methods for major method PIA", refs := [⟨UsLaw.Cfr.T20.«s404.204», "b", some 1⟩], quote := "substituted for your primary insurance amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/2/i", some 7⟩, rules := [{ kind := .right, who := "worker", what := "PIA guaranteed highest including average-indexed-monthly-earnings method", cond := ["worker reaches age 62 during 1979 through 1983"], quote := "compute for you under the average-indexed-monthly-earnings" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/2/ii", some 8⟩, rules := [{ kind := .right, who := "worker", what := "PIA guaranteed highest including modified average-monthly-wage method", cond := ["worker reaches age 62 during 1979 through 1983"], refs := [⟨UsLaw.Cfr.T20.«s404.230», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.233», "", none⟩], quote := "compute for you under the average-monthly-wage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/2/iii", some 9⟩, rules := [{ kind := .right, who := "worker", what := "PIA guaranteed highest including old-start method", cond := ["worker reaches age 62 during 1979 through 1983"], refs := [⟨UsLaw.Cfr.T20.«s404.240», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.242», "", none⟩], quote := "computed under what we call the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/3", some 10⟩, rules := [{ kind := .effect, who := "SSA", what := "computes PIA under old-start method", cond := ["worker had all or substantially all covered earnings before 1951"], quote := "compute your primary insurance amount under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/4", some 11⟩, rules := [{ kind := .effect, who := "SSA", what := "computes PIA under §§ 404.250 through 404.252", cond := ["disabled previously, benefits terminated, and re-entitled/entitled/died after 1978"], refs := [⟨UsLaw.Cfr.T20.«s404.204», "c/4/i", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.204», "c/4/ii", some 13⟩, ⟨UsLaw.Cfr.T20.«s404.204», "c/4/iii", some 14⟩, ⟨UsLaw.Cfr.T20.«s404.250», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.252», "", none⟩], quote := "compute your primary insurance amount under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/4/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/4/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/4/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.204», "c/5", some 15⟩, rules := [{ kind := .effect, who := "SSA", what := "uses special minimum computation to find PIA", cond := ["worker has long-term, low-wage attachment to covered work"], refs := [⟨UsLaw.Cfr.T20.«s404.260», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.261», "", none⟩], quote := "special minimum computation, described in" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s404_2040 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2040»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040», "a/1", some 1⟩, rules := [{ kind := .effect, who := "SSA", what := "benefit payments considered used for beneficiary benefit", cond := ["used for beneficiary's current maintenance"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040», "a/2", some 2⟩, rules := [{ kind := .permission, who := "representative payee", what := "make benefit payments available to AFDC assistance unit", cond := ["beneficiary is AFDC unit member"], quote := "make the benefit payments available" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040», "b", some 3⟩, rules := [{ kind := .effect, who := "current maintenance", what := "includes institutional customary charges recovery expenses and personal needs", cond := ["beneficiary receiving institutional care for incapacity"], refs := [⟨UsLaw.Cfr.T20.«s404.2040», "a/1", some 1⟩], quote := "current maintenance includes the customary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040», "c", some 4⟩, rules := [{ kind := .permission, who := "representative payee", what := "use payments for legally dependent spouse child or parent", cond := ["current maintenance needs are met"], quote := "may use part of the payments" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040», "d", some 5⟩, rules := [{ kind := .prohibition, who := "third party", what := "require payee to use payments for pre-existing debt", exc := ["current and foreseeable needs are met"], quote := "may not be required to use" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_2040a : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2040a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "a", some 0⟩, rules := [{ kind := .permission, who := "qualified organization", what := "request authorization to collect monthly fee from benefit payment", refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "a/2", some 2⟩], quote := "can request us to authorize it" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "a/1", some 1⟩, rules := [{ kind := .definition, who := "qualified organization", what := "State or local agency with fiduciary income social health mission", refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "a", some 0⟩], quote := "Any State or local government agency" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "a/2", some 2⟩, rules := [{ kind := .definition, who := "qualified organization", what := "tax-exempt bonded licensed community-based nonprofit social service organization", refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "a", some 0⟩], quote := "Any community-based nonprofit social service" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "b/1", some 4⟩, rules := [{ kind := .duty, who := "qualified organization", what := "regularly provide payee services concurrently to at least five beneficiaries", exc := ["temporarily not payee for five under authorization"], quote := "regularly provide representative payee services concurrently" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "b/2", some 5⟩, rules := [{ kind := .duty, who := "qualified organization", what := "demonstrate that it is not creditor of beneficiary", exc := ["exception under paragraph c applies"], refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "c", some 6⟩], quote := "demonstrate that it is not a creditor" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "c", some 6⟩, rules := [{ kind := .power, who := "SSA", what := "authorize organization to collect fee despite creditor relationship", cond := ["creditor services meet current needs at commensurate charges"], refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "c/1", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "c/2", some 8⟩], quote := "authorize an organization to collect a fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "d/1", some 10⟩, rules := [{ kind := .duty, who := "organization", what := "request in writing and receive authorization before collecting fee", quote := "request in writing and receive an authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "d/2", some 11⟩, rules := [{ kind := .duty, who := "organization seeking authorization", what := "provide evidence of qualification under paragraphs a b and c", refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "b", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "c", some 6⟩], quote := "give us evidence to show that it is qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "d/3", some 12⟩, rules := [{ kind := .duty, who := "SSA", what := "notify organization in writing of fee authorization or non-authorization", quote := "notify the organization in writing that it is authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "e/1", some 14⟩, rules := [{ kind := .duty, who := "SSA", what := "revoke fee authorization if organization no longer meets requirements", quote := "revoke an authorization to collect a fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "e/2", some 15⟩, rules := [{ kind := .permission, who := "organization", what := "cancel authorization at any time upon written notice to SSA", quote := "cancel its authorization at any time" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "f", some 16⟩, rules := [{ kind := .effect, who := "SSA written fee notice", what := "effective no earlier than month authorization requested", refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "b", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "c", some 6⟩], quote := "contain an effective date for the collection" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/1", some 18⟩, rules := [{ kind := .permission, who := "authorized organization", what := "collect monthly fee for incurred expenses up to COLA-adjusted limit", quote := "collect from a beneficiary a monthly fee" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/2", some 19⟩, rules := [{ kind := .effect, who := "excess fee agreement", what := "void and treated as misuse of benefits", refs := [⟨UsLaw.Cfr.T20.«s404.2041», "", none⟩], quote := "void and treated as misuse of your benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/3", some 20⟩, rules := [{ kind := .permission, who := "organization", what := "collect fee for month payee services provided payment received authorized", refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "g/3/i", some 21⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "g/3/ii", some 22⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "g/3/iii", some 23⟩], quote := "collected for any month during which" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/3/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/3/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/3/iii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/4", some 24⟩, rules := [{ kind := .prohibition, who := "payee", what := "take fees for services from conserved funds", refs := [⟨UsLaw.Cfr.T20.«s404.2045», "", none⟩], quote := "may not be taken from any funds conserved" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/5", some 25⟩, rules := [{ kind := .prohibition, who := "organization", what := "collect fee for months in which payment not received", exc := ["retroactive payment issued and conditions met"], refs := [⟨UsLaw.Cfr.T20.«s404.2040a», "g/5/i", some 26⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "g/5/ii", some 27⟩, ⟨UsLaw.Cfr.T20.«s404.2040a», "g/5/iii", some 28⟩], quote := "may not collect a fee for months" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/5/i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/5/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/5/iii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/6", some 29⟩, rules := [{ kind := .prohibition, who := "representative payee", what := "take fee from benefits for months of determined benefit misuse", quote := "may not be taken from beneficiary benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2040a», "g/7", some 30⟩, rules := [{ kind := .permission, who := "authorized organization", what := "collect fee from another source within total authorized fee amount", quote := "collect a fee for providing representative payee services" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s404_2041 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2041»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "a", some 0⟩, rules := [{ kind := .duty, who := "representative payee misusing benefits", what := "pay back misused benefits", quote := "responsible for paying back misused benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "repay misused benefits when payee is organization or 15-plus payee", quote := "repay benefits in cases when we determine" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "repay misused benefits when small payee misuse results from negligent failure", quote := "repay benefits in cases when we determine that an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "d", some 3⟩, rules := [{ kind := .definition, who := "negligent failure", what := "failure to investigate or monitor payee under established procedures", refs := [⟨UsLaw.Cfr.T20.«s404.2041», "d/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2041», "d/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.2041», "d/3", some 6⟩], quote := "negligent failure” used in this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "d/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "d/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "e", some 7⟩, rules := [{ kind := .effect, who := "SSA repayment of benefits", what := "does not alter representative payee's liability and responsibility", refs := [⟨UsLaw.Cfr.T20.«s404.2041», "a", some 0⟩], quote := "does not alter the representative payee's liability" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2041», "f", some 8⟩, rules := [{ kind := .effect, who := "unrefunded misused amount", what := "treated as overpayment to representative payee", quote := "treated as an overpayment to that representative payee" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s404_2045 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2045»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2045», "a", some 0⟩, rules := [{ kind := .duty, who := "representative payee", what := "conserve or invest remaining benefits on beneficiary's behalf", refs := [⟨UsLaw.Cfr.T20.«s404.2040», "", none⟩], quote := "remaining amount shall be conserved or invested" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2045», "b", some 1⟩, rules := [{ kind := .effect, who := "excess funds", what := "preferred investments are US Savings Bonds and insured deposit accounts", refs := [⟨UsLaw.Cfr.T20.«s404.2045», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2045», "b/2", some 3⟩], quote := "Preferred investments for excess funds are" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2045», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2045», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2045», "c", some 4⟩, rules := [{ kind := .effect, who := "investment interest and dividends", what := "property of beneficiary and not payee property", quote := "are the property of the beneficiary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s404_2050 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2050»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2050», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "stop payee payments and pay alternative payee or beneficiary", when := "beneficiary interest unserved or payee unable or unwilling", refs := [⟨UsLaw.Cfr.T20.«s404.2011», "c", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.2050», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2050», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2050», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2050», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2050», "e", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2050», "f", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.2050», "g", some 6⟩], quote := "promptly stop sending your payment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2050», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2050», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2050», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2050», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2050», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2050», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2050», "g", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s404_2055 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2055»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2055», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "make direct payment to beneficiary", cond := ["beneficiary shows ability to manage benefit payments"], refs := [⟨UsLaw.Cfr.T20.«s404.2055», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2055», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2055», "c", some 2⟩], quote := "we will make direct payment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2055», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2055», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2055», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s404_2060 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2060»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2060», "", none⟩, rules := [{ kind := .duty, who := "representative payee", what := "transfer conserved funds and interest to successor beneficiary or SSA", quote := "transfer these funds and the interest" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2065 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2065»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "a", some 0⟩, rules := [{ kind := .duty, who := "representative payee", what := "submit written accounting reports at least annually", exc := ["exempt under paragraph b or certain State institutions"], refs := [⟨UsLaw.Cfr.T20.«s404.2065», "b", some 1⟩], quote := "account for the use of your benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "b", some 1⟩, rules := [{ kind := .exemption, who := "representative payee", what := "accounting requirement", cond := ["qualified co-residing parent guardian or spouse"], refs := [⟨UsLaw.Cfr.T20.«s404.2065», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2065», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s404.2065», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2065», "b/4", some 5⟩], quote := "exempt from the accounting requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "c", some 6⟩, rules := [{ kind := .power, who := "SSA", what := "verify benefit use and require in-person benefit receipt", refs := [⟨UsLaw.Cfr.T20.«s404.2065», "c/1", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.2065», "c/2", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.2065», "c/3", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.2065», "c/4", some 10⟩], quote := "verify how your representative payee used your benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2065», "c/4", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s404_210 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.210», "a", some 0⟩, rules := [{ kind := .effect, who := "SSA", what := "computes PIA under average-indexed-monthly-earnings method", cond := ["worker reaches 62, becomes disabled, or dies after 1978"], quote := "compute your primary insurance amount under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.210», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.210», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "SSA", what := "finds average indexed monthly earnings", refs := [⟨UsLaw.Cfr.T20.«s404.211», "", none⟩], quote := "find your average indexed monthly earnings" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.210», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "SSA", what := "finds benefit formula for year reaching 62, disabled, or dying", refs := [⟨UsLaw.Cfr.T20.«s404.212», "", none⟩], quote := "find the benefit formula in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.210», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "SSA", what := "applies benefit formula to average indexed monthly earnings", refs := [⟨UsLaw.Cfr.T20.«s404.212», "", none⟩], quote := "apply that benefit formula to your" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.210», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "SSA", what := "applies automatic cost-of-living or ad hoc PIA increases", exc := ["benefits based on minimum PIA under § 404.277"], refs := [⟨UsLaw.Cfr.T20.«s404.277», "", none⟩], quote := "apply any automatic cost-of-living or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_2101 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2101», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "pay for reasonable and necessary VR services for disabled beneficiaries", cond := ["individual completes 9-month SGA or continues benefits in program"], refs := [⟨UsLaw.Cfr.T20.«s404.2101», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2101», "b", some 1⟩], quote := "Payment will be made for VR services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2101», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2101», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s404_2102 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "", none⟩, rules := [{ kind := .purpose, who := "SSA", what := "describes rules for paying State VR agencies for VR services", refs := [⟨UsLaw.Cfr.T20.«s404.2101», "", none⟩], quote := "describes the rules under which the Commissioner" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "j", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "l", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "m", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "n", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2102», "o", some 14⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s404_2103 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2103», "", none⟩, rules := [{ kind := .definition, who := "Accept the beneficiary as a client for VR services", what := "State agency determines eligibility and places individual into active caseload status", quote := "Accept the beneficiary as a client" },
+        { kind := .definition, who := "Act", what := "the Social Security Act, as amended", quote := "Act means the Social Security Act" },
+        { kind := .definition, who := "Commissioner", what := "Commissioner of Social Security or the Commissioner's designee", quote := "Commissioner means the Commissioner of Social" },
+        { kind := .definition, who := "Disability", what := "disability or blindness under sections 216(i) and 223", refs := [⟨UsLaw.Usc.T42.«s416», "i", some 63⟩, ⟨UsLaw.Usc.T42.«s423», "", none⟩], quote := "Disability means “disability” or “blindness”" },
+        { kind := .definition, who := "Disability beneficiary", what := "disabled individual entitled to benefits under specified sections or continuing payments", refs := [⟨UsLaw.Usc.T42.«s423», "", none⟩, ⟨UsLaw.Usc.T42.«s402», "d", some 62⟩, ⟨UsLaw.Usc.T42.«s402», "e", some 119⟩, ⟨UsLaw.Usc.T42.«s402», "f", some 168⟩, ⟨UsLaw.Usc.T42.«s425», "b", some 1⟩], quote := "Disability beneficiary means a disabled individual" },
+        { kind := .definition, who := "Medical recovery", what := "disability entitlement ceases for any medical reason other than death", quote := "Medical recovery for purposes of this" },
+        { kind := .power, who := "Commissioner", what := "decide medical recovery in deciding continuing entitlement to benefits", quote := "determination of medical recovery is made" },
+        { kind := .definition, who := "Place the beneficiary into an extended evaluation process", what := "agency determines extended evaluation necessary to determine eligibility and places individual", quote := "Place the beneficiary into an extended" },
+        { kind := .definition, who := "SGA", what := "substantial gainful activity defined in specified sections", refs := [⟨UsLaw.Cfr.T20.«s404.1571», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1575», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1584», "", none⟩], quote := "SGA means substantial gainful activity" },
+        { kind := .definition, who := "State", what := "any 50 State, DC, Puerto Rico, Virgin Islands, Guam, or agency", quote := "State means any of the 50" },
+        { kind := .definition, who := "Trust Funds", what := "Federal Old-Age and Survivors Insurance and Disability Insurance Trust Funds", quote := "Trust Funds means the Federal Old-Age" },
+        { kind := .definition, who := "Vocational rehabilitation services", what := "meaning assigned under title I of Rehabilitation Act of 1973", quote := "Vocational rehabilitation services has the meaning" },
+        { kind := .definition, who := "VR agency", what := "State agency designated to provide title I vocational rehabilitation services", quote := "VR agency means an agency of" },
+        { kind := .definition, who := "Waiting period", what := "five consecutive calendar month period served before disability benefits paid", quote := "Waiting period means a five consecutive" },
+        { kind := .definition, who := "We, us and our", what := "Social Security Administration", quote := "We, us and our refer to" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2104 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "have plan meeting Rehabilitation Act title I requirements", cond := ["participating in payment program under subpart"], refs := [⟨UsLaw.Cfr.T20.«s404.2104», "", none⟩], quote := "State must have a plan which" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "offer VR participation opportunity first to State under paragraph (c)", exc := ["State notified SSA under paragraph (e)(1) not to participate"], refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2104», "e/1", some 11⟩], quote := "will be offered first to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "b/2", some 3⟩, rules := [{ kind := .permission, who := "State", what := "limit participation of approved VR agencies to certain beneficiary classes", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "d", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.2104», "e/1", some 11⟩], quote := "choose to limit participation of those" },
+        { kind := .duty, who := "State", what := "notify SSA in advance under paragraph (e)(1) of limitation", cond := ["State chooses to limit participation of agencies"], refs := [⟨UsLaw.Cfr.T20.«s404.2104», "e/1", some 11⟩], quote := "must notify us in advance under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "c/1", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "refer disability beneficiaries first to State VR agency", exc := ["State decided not to participate or limit participation"], refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c/2", some 6⟩], quote := "referring such beneficiaries first to the" },
+        { kind := .permission, who := "State", what := "participate by accepting beneficiary or placing into extended evaluation", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c/2", some 6⟩], quote := "may participate with respect to any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "State VR agency", what := "notify Regional Commissioner of acceptance or extended evaluation placement", when := "within 4 months after referral month", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "", none⟩], quote := "must notify the appropriate Regional Commissioner" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "State VR agency", what := "notify Regional Commissioner upon evaluation completion of client acceptance decision", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c/2/i", some 7⟩], quote := "must notify that Regional Commissioner in" },
+        { kind := .permission, who := "State", what := "continue participation regarding beneficiary accepted following extended evaluation", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c/2/i", some 7⟩], quote := "State may continue to participate with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "d", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "refer class of disability beneficiaries first to State VR agency", cond := ["State limited participation under paragraph (e)(1)"], refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.2104», "e/1", some 11⟩], quote := "referring such beneficiaries first to the" },
+        { kind := .permission, who := "State", what := "participate by accepting beneficiary or placing into extended evaluation", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c/2", some 6⟩], quote := "may participate with respect to any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "e/1", some 11⟩, rules := [{ kind := .permission, who := "State", what := "choose not to participate or limit VR agency participation", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "", none⟩], quote := "State may choose not to participate" },
+        { kind := .duty, who := "State", what := "provide advance written notice of nonparticipation or limitation", cond := ["deciding not to participate or limit"], refs := [⟨UsLaw.Cfr.T20.«s404.2104», "", none⟩], quote := "must provide advance written notice of" },
+        { kind := .effect, who := "decision not to participate or limit", what := "effective third month following notice receipt or later specified month", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "", none⟩], quote := "effective beginning with the third month" },
+        { kind := .duty, who := "State", what := "submit notice through authorized official and provide Attorney General opinion", exc := ["notice signed by State Governor"], refs := [⟨UsLaw.Cfr.T20.«s404.2104», "", none⟩], quote := "must provide to the appropriate Regional" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "e/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2104», "e/3", some 13⟩, rules := [{ kind := .permission, who := "State", what := "participate later through VR agency after nonparticipation decision", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c", some 4⟩], quote := "may participate later through its VR" },
+        { kind := .duty, who := "State", what := "provide advance written notice of decision to resume participation", cond := ["deciding to resume participation"], refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«s404.2104», "e/1", some 11⟩], quote := "must provide advance written notice of" },
+        { kind := .effect, who := "decision to resume participation", what := "effective third month after notice receipt or later specified month", refs := [⟨UsLaw.Cfr.T20.«s404.2104», "c", some 4⟩], quote := "effective beginning with the third month" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 7, some 8, some 9, some 11, some 12, some 13] }
+
+noncomputable def c_s404_2108 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "a", some 0⟩, rules := [{ kind := .duty, who := "State VR agency", what := "file payment claim within time periods specified in § 404.2116", refs := [⟨UsLaw.Cfr.T20.«s404.2116», "", none⟩], quote := "must file a claim for payment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State VR agency", what := "provide description of each service in payment claim form", refs := [⟨UsLaw.Cfr.T20.«s404.2108», "b", some 1⟩], quote := "A description of each service provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State VR agency", what := "state when service was provided in payment claim form", refs := [⟨UsLaw.Cfr.T20.«s404.2108», "b", some 1⟩], quote := "When the service was provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State VR agency", what := "state cost of service in payment claim form", refs := [⟨UsLaw.Cfr.T20.«s404.2108», "b", some 1⟩], quote := "The cost of the service" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "c", some 5⟩, rules := [{ kind := .duty, who := "State VR agency", what := "request payment only for services provided during § 404.2115 period", refs := [⟨UsLaw.Cfr.T20.«s404.2115», "", none⟩], quote := "must have been provided during the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "d", some 6⟩, rules := [{ kind := .duty, who := "State VR agency", what := "provide services under approved State plan and describe under § 404.2114", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "", none⟩], quote := "must have been provided under a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "e", some 7⟩, rules := [{ kind := .duty, who := "State VR agency", what := "ensure individual meets VR payment provision in § 404.2101", refs := [⟨UsLaw.Cfr.T20.«s404.2101», "", none⟩], quote := "individual must meet one of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "f", some 8⟩, rules := [{ kind := .duty, who := "State VR agency", what := "maintain and provide adequate documentation of services and costs", refs := [⟨UsLaw.Cfr.T20.«s404.2108», "", none⟩], quote := "State VR agency must maintain, and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2108», "g", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "ensure amount paid is reasonable, necessary, and compliant with guidelines", refs := [⟨UsLaw.Cfr.T20.«s404.2117», "", none⟩], quote := "amount to be paid must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s404_2109 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2109», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2109», "a", some 0⟩, rules := [{ kind := .power, who := "Commissioner", what := "decide whether continuous 9 months SGA period completed", refs := [⟨UsLaw.Cfr.T20.«s404.2109», "", none⟩], quote := "Whether a continuous period of 9" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2109», "b", some 1⟩, rules := [{ kind := .power, who := "Commissioner", what := "decide whether beneficiary receives continuing benefits based on VR participation", when := "for a month after October 1984", refs := [⟨UsLaw.Cfr.T20.«s404.316», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.337», "c", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.352», "c", some 12⟩], quote := "Whether a disability beneficiary whose disability" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2109», "c", some 2⟩, rules := [{ kind := .power, who := "Commissioner", what := "decide if and when medical recovery occurred", refs := [⟨UsLaw.Cfr.T20.«s404.2109», "", none⟩], quote := "If and when medical recovery has" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2109», "d", some 3⟩, rules := [{ kind := .power, who := "Commissioner", what := "decide whether documentation of VR services and expenditures is adequate", refs := [⟨UsLaw.Cfr.T20.«s404.2109», "", none⟩], quote := "Whether documentation of VR services and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2109», "e", some 4⟩, rules := [{ kind := .power, who := "Commissioner", what := "decide whether VR services contributed to continuous period of SGA", cond := ["payment based on continuous 9-month SGA"], refs := [⟨UsLaw.Cfr.T20.«s404.2109», "", none⟩], quote := "whether the VR services contributed to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2109», "f", some 5⟩, rules := [{ kind := .power, who := "Commissioner", what := "decide whether VR service is described in § 404.2114", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "", none⟩], quote := "Whether a VR service is a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2109», "g", some 6⟩, rules := [{ kind := .power, who := "Commissioner", what := "decide what VR costs were reasonable, necessary, and will be paid", refs := [⟨UsLaw.Cfr.T20.«s404.2109», "", none⟩], quote := "What VR costs were reasonable and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s404_211 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "index earnings after 1950 and average over expected work period", quote := "your social security earnings after 1950" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "b", some 1⟩, rules := [{ kind := .duty, who := "SSA", what := "use post-1950 creditable wages, compensation, self-employment income, and military wage credits", refs := [⟨UsLaw.Cfr.T20.«s404.1340», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1343», "", none⟩], quote := "we use wages, compensation, self-employment" },
+        { kind := .definition, who := "computation base years", what := "all post-1950 years before entitlement year or through death year", exc := ["wholly in disability period unless PIA higher", "after death year"], quote := "are computation base years for you" },
+        { kind := .permission, who := "SSA", what := "use entitlement year and later years in recomputation", cond := ["use would result in higher PIA"], refs := [⟨UsLaw.Cfr.T20.«s404.280», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.287», "", none⟩], quote := "may be used as computation base" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "c", some 4⟩, rules := [{ kind := .procedure, who := "SSA", what := "determine average of total wages from 1951 to second eligibility pre-year", quote := "must first know the “average of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "c/1", some 5⟩, rules := [{ kind := .definition, who := "average of the total wages", what := "4 times average taxable wages for first calendar quarter", when := "for years 1951 through 1977", quote := "four times the amount of average" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "c/2", some 6⟩, rules := [{ kind := .definition, who := "average of the total wages", what := "total Form W-2 wages divided by number of wage earners", when := "for years 1978 through 1990", quote := "all remuneration reported as wages on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "c/3", some 7⟩, rules := [{ kind := .definition, who := "average of the total wages", what := "Form W-2 wages plus section 209(k) deferred compensation divided by wage earners", when := "for years after 1990", quote := "all remuneration reported as wages on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "d/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "d/1/ii", some 11⟩, rules := [{ kind := .definition, who := "indexing year", what := "second year before earliest of reaching age 62, disability, or death", exc := ["calculated under paragraph (d)(4)"], refs := [⟨UsLaw.Cfr.T20.«s404.211», "d/4", some 14⟩], quote := "second year before the earliest of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "d/2", some 12⟩, rules := [{ kind := .procedure, who := "SSA", what := "divide indexing year average wages by each year's average wages", quote := "we divide the average wages for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "d/3", some 13⟩, rules := [{ kind := .procedure, who := "SSA", what := "multiply creditable earnings by indexing quotients and round to nearer penny", refs := [⟨UsLaw.Cfr.T20.«s404.1047», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1096», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.211», "d/2", some 12⟩], quote := "multiply the actual year-by-year dollar" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "d/4", some 14⟩, rules := [{ kind := .definition, who := "indexing year", what := "earlier of insured age 60 year or second year before spouse eligible", cond := ["insured died before 62", "spouse first eligible after 1984", "results in higher widow(er)'s benefit"], exc := ["earlier than second year before death"], quote := "Except for this limitation, the indexing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "d/4/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "d/4/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "e", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "e/1", some 18⟩, rules := [{ kind := .definition, who := "elapsed years", what := "years from 1951 or age 22 to year before 62, disability, death", exc := ["period of disability unless PIA higher"], refs := [⟨UsLaw.Cfr.T20.«s404.1501», "b", some 1⟩], quote := "These are your elapsed years" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "e/2", some 19⟩, rules := [{ kind := .procedure, who := "SSA", what := "subtract 5 from elapsed years to determine benefit computation years", amt := "min 2 years", quote := "subtract 5 from the number of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "e/3", some 20⟩, rules := [{ kind := .procedure, who := "SSA", what := "divide elapsed years by 5 to calculate disability dropout years", cond := ["worker first entitled to DIB after June 1980"], amt := "max 5 years; min 2 computation years", quote := "divide the elapsed years by 5" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "e/4", some 21⟩, rules := [{ kind := .procedure, who := "SSA", what := "drop out child care year without earnings until total dropout years equal 3", cond := ["disability dropout years fewer than 3", "benefits payable after June 1981"], amt := "max 2 child care years", quote := "drop out a benefit computation year" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "e/4/i", some 22⟩, rules := [{ kind := .definition, who := "living with", what := "ordinarily living in same home exercising parental control", refs := [⟨UsLaw.Cfr.T20.«s404.366», "c", some 6⟩], quote := "ordinarily live in the same home" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "e/4/ii", some 23⟩, rules := [{ kind := .definition, who := "substantially throughout any part of any calendar year", what := "absence not exceeding 3 months or half time from birth or before age 3", quote := "not living with the child during" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "e/4/iii", some 24⟩, rules := [{ kind := .definition, who := "earnings", what := "wages for services rendered and net earnings from self-employment minus net loss", refs := [⟨UsLaw.Cfr.T20.«s404.429», "", none⟩], quote := "wages for services rendered and net" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "f", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "f/1", some 26⟩, rules := [{ kind := .procedure, who := "SSA", what := "total indexed earnings in benefit computation years", quote := "Totalling your indexed earnings in your" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "f/2", some 27⟩, rules := [{ kind := .procedure, who := "SSA", what := "divide total indexed earnings by months in benefit computation years", quote := "Dividing the total by the number" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.211», "f/3", some 28⟩, rules := [{ kind := .procedure, who := "SSA", what := "round quotient to next lower whole dollar if not multiple of $1", quote := "Rounding the quotient to the next" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s404_2110 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2110», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "follow specified rules in determining whether work is SGA", refs := [⟨UsLaw.Cfr.T20.«s404.1572», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1575», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1584», "d", some 3⟩], quote := "follow the rules in §§ 404.1572" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2110», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2110», "b/1", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "deemed to perform 9 consecutive months SGA", cond := ["9 months SGA within 10 months and meets earnings guidelines"], refs := [⟨UsLaw.Cfr.T20.«s404.1574», "b/2", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.1584», "d", some 3⟩], quote := "performs 9 months of SGA within" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2110», "b/2", some 3⟩, rules := [{ kind := .effect, who := "individual", what := "deemed to perform 9 consecutive months SGA", cond := ["9 months SGA within 12 months for non-impairment reasons"], refs := [⟨UsLaw.Cfr.T20.«s404.2110», "b", some 1⟩], quote := "performs at least 9 months of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2110», "c", some 4⟩, rules := [{ kind := .permission, who := "SSA", what := "evaluate all work activity including work before October 1981", refs := [⟨UsLaw.Cfr.T20.«s404.2115», "", none⟩], quote := "all of an individual's work activity" },
+        { kind := .duty, who := "SSA", what := "consider only first 9 months SGA that occur", exc := ["individual stopped SGA, received VR, then performed 9 months SGA"], refs := [⟨UsLaw.Cfr.T20.«s404.2115», "", none⟩], quote := "ordinarily consider only the first 9" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s404_2111 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "", none⟩, rules := [{ kind := .permission, who := "State VR agency", what := "receive payment for VR services contributing to 9-month SGA period", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "", none⟩], quote := "State VR agency may be paid" },
+        { kind := .duty, who := "State VR agency", what := "establish SGA period or recovery would not occur without services", cond := ["claiming payment for individual receiving only evaluation services"], refs := [⟨UsLaw.Cfr.T20.«s404.2111», "", none⟩], quote := "must establish that the individual's continuous" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "a/1", some 1⟩, rules := [{ kind := .effect, who := "VR services", what := "considered to have contributed to continuous period", cond := ["services significantly motivated or assisted SGA and ended within one year"], refs := [⟨UsLaw.Cfr.T20.«s404.2111», "a", some 0⟩], quote := "considered to have contributed to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "VR services", what := "considered to have contributed to continuous period", cond := ["preceded by transitional work begun within year after VR ended"], refs := [⟨UsLaw.Cfr.T20.«s404.2111», "a", some 0⟩], quote := "transitional work activity (employment or self-employment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "VR services", what := "considered to have contributed to continuous period", cond := ["reasonable to conclude work could not occur without services"], exc := ["preceded by transitional work begun within year"], refs := [⟨UsLaw.Cfr.T20.«s404.2111», "a", some 0⟩], quote := "work activity which constitutes a continuous" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "SSA", what := "pay for VR services", cond := ["individual medically recovers before continuous period completed", "services did not contribute to medical recovery"], refs := [⟨UsLaw.Cfr.T20.«s404.2111», "a", some 0⟩], quote := "will not be payable unless some" },
+        { kind := .effect, who := "VR services", what := "considered to have contributed to medical recovery", cond := ["IWRP included medical services and recovery occurred partly therefrom"], refs := [⟨UsLaw.Cfr.T20.«s404.2111», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T20.«s404.2111», "b/1/ii", some 8⟩], quote := "considered to have contributed to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "b/1/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "b/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "b/2", some 9⟩, rules := [{ kind := .permission, who := "SSA", what := "pay for VR services under paragraph (a)", cond := ["recovery unexpected and medical services would not cause cessation"], refs := [⟨UsLaw.Cfr.T20.«s404.2111», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2111», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s404.2111», "b/2/ii", some 11⟩], quote := "payment for VR services may still" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "b/2/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2111», "b/2/ii", some 11⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s404_2112 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2112», "", none⟩, rules := [{ kind := .right, who := "VR agency", what := "receive payment for VR services provided to individual receiving continued benefits", when := "individual received benefits after October 1984 under sections", refs := [⟨UsLaw.Cfr.T20.«s404.316», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s404.337», "c", some 6⟩, ⟨UsLaw.Cfr.T20.«s404.352», "c", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.2115», "", none⟩], quote := "VR agency can be paid for" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2114 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩, rules := [{ kind := .permission, who := "SSA", what := "make payment for VR services provided under title I Rehabilitation Act", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2114», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2114», "b", some 3⟩], quote := "Payment may be made for VR" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/1", some 4⟩, rules := [{ kind := .effect, who := "assessment of eligibility and VR needs", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "An assessment for determining an individual's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/1/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/2", some 8⟩, rules := [{ kind := .effect, who := "counseling, guidance, and referral services", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Counseling and guidance, including personal adjustment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/3", some 9⟩, rules := [{ kind := .effect, who := "physical and mental restoration services", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Physical and mental restoration services necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/4", some 10⟩, rules := [{ kind := .effect, who := "vocational and other training services", what := "payable VR service under subpart", cond := ["maximum efforts made for higher education grants"], refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Vocational and other training services, including" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/5", some 11⟩, rules := [{ kind := .effect, who := "maintenance expenses incurred solely while participating in VR", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Maintenance expenses that are extra living" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/6", some 12⟩, rules := [{ kind := .effect, who := "necessary travel and related transportation expenses", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Travel and related expenses necessary to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/7", some 13⟩, rules := [{ kind := .effect, who := "services to family members necessary to vocational rehabilitation", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Services to family members of a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/8", some 14⟩, rules := [{ kind := .effect, who := "interpreter, note-taking, and tactile interpreting services", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Interpreter services and note-taking services for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/9", some 15⟩, rules := [{ kind := .effect, who := "reader, rehabilitation teaching, note-taking, and mobility services", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Reader services, rehabilitation teaching services, note-taking" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/10", some 16⟩, rules := [{ kind := .effect, who := "telecommunications, sensory, and technological aids and devices", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Telecommunications, sensory, and other technological aids" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/11", some 17⟩, rules := [{ kind := .effect, who := "work-related placement services to secure suitable employment", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Work-related placement services to secure suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/12", some 18⟩, rules := [{ kind := .effect, who := "post-employment services to maintain, regain, or advance employment", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Post-employment services necessary to maintain, regain" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/13", some 19⟩, rules := [{ kind := .effect, who := "occupational licenses, tools, equipment, initial stocks, and supplies", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Occupational licenses, tools, equipment, initial" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/14", some 20⟩, rules := [{ kind := .effect, who := "rehabilitation technology services", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Rehabilitation technology services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2114», "b/15", some 21⟩, rules := [{ kind := .effect, who := "other goods and services expected to motivate/assist SGA", what := "payable VR service under subpart", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "a", some 0⟩], quote := "Other goods and services that can" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s404_2115 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2115», "a", some 0⟩, rules := [{ kind := .duty, who := "State VR agency", what := "provide services within specified temporal window", refs := [⟨UsLaw.Cfr.T20.«s404.2115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.2115», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s404.2115», "a/3", some 3⟩], quote := "services must have been provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2115», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2115», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2115», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2115», "b", some 4⟩, rules := [{ kind := .permission, who := "SSA", what := "determine service period under § 404.2115 or § 416.2215", cond := ["individual also receives part 416 benefits", "advantageous to agency"], refs := [⟨UsLaw.Cfr.T20.«s404.2115», "", none⟩, ⟨UsLaw.Cfr.T20.«s416.2215», "", none⟩], quote := "determination as to when services must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s404_2116 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2116», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2116», "a", some 0⟩, rules := [{ kind := .duty, who := "State VR agency", what := "file payment claim within 12 months after SGA completion month", refs := [⟨UsLaw.Cfr.T20.«s404.2116», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2116», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2116», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State VR agency", what := "file claim within 90 days after VR ends or notice receipt", cond := ["written notice requesting claim was sent"], refs := [⟨UsLaw.Cfr.T20.«s404.2116», "b", some 1⟩], quote := "claim must be filed within 90" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2116», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State VR agency", what := "file claim within 12 months after VR services end", cond := ["no written notice requesting claim was sent"], refs := [⟨UsLaw.Cfr.T20.«s404.2116», "b", some 1⟩], quote := "claim must be filed within 12" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s404_2117 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "", none⟩, rules := [{ kind := .duty, who := "Commissioner", what := "pay State VR agency for certain VR services", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.2115», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.2111», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.2112», "", none⟩], quote := "the Commissioner will pay the State VR" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "a", some 0⟩, rules := [{ kind := .effect, who := "State VR agency cost", what := "must have been incurred by State VR agency", quote := "cost must have been incurred" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "b", some 1⟩, rules := [{ kind := .effect, who := "State VR agency cost", what := "must not have been paid or payable elsewhere", quote := "cost must not have been paid" },
+        { kind := .duty, who := "State VR agency", what := "seek payment or services from other sources", quote := "State VR agencies will be required" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "c/1", some 3⟩, rules := [{ kind := .effect, who := "State VR agency cost", what := "is necessary only if complying and in 404.2114", refs := [⟨UsLaw.Cfr.T20.«s404.2114», "", none⟩], quote := "considered necessary only if the cost" },
+        { kind := .duty, who := "State VR agency", what := "maintain and use written cost-containment policies", quote := "State VR agency must maintain and use" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "State VR agency cost-containment policy", what := "must ensure lowest reasonable cost for services", quote := "The lowest reasonable cost for such services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "State VR agency cost-containment policy", what := "must allow sufficient flexibility for individual's needs", quote := "Sufficient flexibility so as to allow" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "c/2", some 6⟩, rules := [{ kind := .duty, who := "State VR agency", what := "submit annual written statement certifying cost-containment policies", when := "before end of first calendar quarter annually", quote := "State VR agency shall submit to us" },
+        { kind := .permission, who := "SSA", what := "request copy of specific written cost-containment policies", cond := ["SSA determines additional info necessary"], quote := "We may request the State VR agency" },
+        { kind := .duty, who := "State VR agency", what := "provide requested cost-containment policies and procedures", when := "requested by SSA", quote := "State VR agency must provide such information" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "d", some 7⟩, rules := [{ kind := .effect, who := "total payment in each case", what := "must not preclude net saving to trust funds", quote := "must not be so high as to preclude" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "e", some 8⟩, rules := [{ kind := .effect, who := "VR payment", what := "must be consistent with OMB Circular A-87", quote := "must be consistent with the cost principles" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "f", some 9⟩, rules := [{ kind := .permission, who := "SSA", what := "pay under more than one VR payment provision", refs := [⟨UsLaw.Cfr.T20.«s404.2111», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.2112», "", none⟩, ⟨UsLaw.Cfr.T20.«s416.2211», "", none⟩, ⟨UsLaw.Cfr.T20.«s416.2212», "", none⟩], quote := "Payment for VR services or costs may be made" },
+        { kind := .prohibition, who := "SSA", what := "pay more than once for same VR service", quote := "payment will not be made more than once" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2117», "g", some 10⟩, rules := [{ kind := .duty, who := "SSA", what := "pay for administrative counseling and placement costs", quote := "Payment will be made for administrative costs" },
+        { kind := .permission, who := "State VR agency", what := "elect formula basis or actual cost basis", quote := "whichever the State VR agency prefers" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s404_2119 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2119»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2119», "", none⟩, rules := [{ kind := .power, who := "Commissioner", what := "decide payment method by advance or reimbursement", quote := "as decided by the Commissioner" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_212 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "compute PIA by applying benefit formula to average indexed monthly earnings", quote := "compute your primary insurance amount under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "use applicable appendix II benefit formula for first year of 62, disability, death", quote := "use the applicable benefit formula in" },
+        { kind := .permission, who := "SSA", what := "compute widow(er) PIA as if reaching age 62 in second post-indexing year", cond := ["death before 62", "spouse first eligible post-1984", "results in higher benefit"], refs := [⟨UsLaw.Cfr.T20.«s404.211», "d/4", some 14⟩], quote := "may compute the primary insurance amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "b/2", some 3⟩, rules := [{ kind := .effect, who := "benefit formula dollar amounts", what := "automatically increased annually by percentage increase in average total wages", quote := "automatically increased each year for persons" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "b/3", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "publish benefit formulas for post-1979 years in Federal Register with wage figures", when := "after 1979", quote := "publish benefit formulas for years after" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "b/4", some 5⟩, rules := [{ kind := .permission, who := "SSA", what := "use modified formula if worker entitled to noncovered pension", refs := [⟨UsLaw.Cfr.T20.«s404.213», "", none⟩], quote := "may use a modified formula, as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "c", some 6⟩, rules := [{ kind := .procedure, who := "SSA", what := "sum formula results and round to appropriate multiple of $0.10", quote := "applying the benefit formula to your" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "d", some 7⟩, rules := [{ kind := .procedure, who := "SSA", what := "adjust PIA by applying formula for eligibility year plus subsequent COLA increases", cond := ["entitlement occurs in year after 62, disability, or death"], refs := [⟨UsLaw.Cfr.T20.«s404.211», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.277», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.212», "d/1", some 8⟩, ⟨UsLaw.Cfr.T20.«s404.212», "d/2", some 9⟩, ⟨UsLaw.Cfr.T20.«s404.212», "d/3", some 10⟩], quote := "compute your primary insurance amount by" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.212», "e", some 11⟩, rules := [{ kind := .effect, who := "primary insurance amount", what := "cannot be less than $122", cond := ["eligible or died before 1982", "or poverty vow religious order before 1992"], amt := "$122", refs := [⟨UsLaw.Cfr.T20.«s404.1024», "", none⟩], quote := "cannot be less than $122" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s404_2120 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2120», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "permit access and examination of VR cost records", quote := "State shall permit us and the Comptroller" },
+        { kind := .duty, who := "State", what := "retain payment records per Federal Acquisition Regulations", quote := "records shall be retained by the State" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2120», "b", some 1⟩, rules := [{ kind := .effect, who := "audit", what := "based on cost principles in effect at time", quote := "Auditing will be based on cost principles" },
+        { kind := .duty, who := "SSA", what := "give VR agency explanation and reasonable time", quote := "State VR agency will be informed" },
+        { kind := .duty, who := "SSA", what := "give full consideration to VR agency explanation", when := "before final determination on audit report", quote := "explanation furnished by the State VR agency" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2120», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA Regional Commissioner", what := "notify State VR agency of audit determination in writing", quote := "Regional Commissioner will notify the State VR" },
+        { kind := .permission, who := "State VR agency", what := "request reconsideration of audit determination in writing", when := "within 60 days after receiving notice", quote := "may request reconsideration in writing" },
+        { kind := .duty, who := "Commissioner", what := "notify State VR agency of decision in writing", when := "usually within 45 days of appeal", quote := "Commissioner will make a determination and notify" },
+        { kind := .permission, who := "State VR agency", what := "appeal Commissioner decision to Departmental Appeals Board", when := "within 30 days after receiving it", quote := "appeals that decision in writing in accordance" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s404_2121 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2121», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "conduct validation reviews of State VR claims", quote := "We will conduct a validation review" },
+        { kind := .permission, who := "SSA", what := "review specific claim sample or all claims", cond := ["necessary to ensure compliance"], quote := "We may review a specific claim" },
+        { kind := .duty, who := "State VR agency", what := "submit requested records of VR services and costs", when := "claim selected for review", quote := "State VR agency must submit such records" },
+        { kind := .duty, who := "State VR agency", what := "provide documentation of SGA contribution or expectation", refs := [⟨UsLaw.Cfr.T20.«s404.2101», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s404.2101», "b", some 1⟩], quote := "must be provided" },
+        { kind := .duty, who := "SSA", what := "withhold payment if prepayment validation info inadequate", when := "scope or content is inadequate", quote := "will withhold payment until adequate information" },
+        { kind := .duty, who := "State VR agency", what := "permit SSA access and right to examine records", quote := "State VR agency shall permit us" },
+        { kind := .effect, who := "validation review", what := "is not an audit for subpart purposes", quote := "will not be considered an audit" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2121», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2121», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "validation review", what := "ensure VR services and costs meet payment requirements", quote := "To ensure that the VR services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2121», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "validation review", what := "assess validity of documentation requirements", quote := "To assess the validity of our" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2121», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "validation review", what := "assess need for additional reviews or documentation", quote := "To assess the need for additional" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2121», "c", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "determine eligibility and amount of payment", quote := "we will determine whether the VR services" },
+        { kind := .duty, who := "SSA", what := "notify State VR agency in writing of determination", quote := "We will notify in writing the State" },
+        { kind := .duty, who := "SSA", what := "determine overpayment or underpayment and adjust", cond := ["postpayment review finds incorrect amount paid"], quote := "determine that an overpayment or underpayment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2121», "d", some 6⟩, rules := [{ kind := .permission, who := "State VR agency", what := "appeal validation review determination per 404.2127", when := "within 60 days after receiving notice", refs := [⟨UsLaw.Cfr.T20.«s404.2127», "", none⟩], quote := "may appeal that determination in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s404_2122 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2122», "", none⟩, rules := [{ kind := .duty, who := "State", what := "comply with confidentiality and records requirements", refs := [⟨UsLaw.Cfr.T20.«s404.2123», "", none⟩], quote := "State shall comply with the provisions" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2123 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2123», "", none⟩, rules := [{ kind := .duty, who := "State VR agency", what := "comply with directly affecting Federal laws and regulations", quote := "Each State VR agency shall comply" }] }],
+    worded := [none] }
+
+noncomputable def c_s404_2127 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.2127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2127», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA official", what := "notify State VR agency in writing of amount", quote := "SSA official will notify the State VR" },
+        { kind := .permission, who := "State VR agency", what := "request reconsideration of payment amount determination", when := "within 60 days after receiving notice", quote := "may request reconsideration in writing" },
+        { kind := .duty, who := "Commissioner", what := "notify State VR agency of decision in writing", when := "usually within 45 days of appeal", quote := "Commissioner will make a determination and notify" },
+        { kind := .permission, who := "State VR agency", what := "appeal decision to HHS Departmental Appeals Board", when := "within 30 days after receiving decision", quote := "appeals that decision in writing in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2127», "b", some 1⟩, rules := [{ kind := .effect, who := "continuous period SGA dispute", what := "Commissioner decision is final without appeal right", refs := [⟨UsLaw.Cfr.T20.«s404.2127», "a", some 0⟩], quote := "Commissioner's decision will be final and conclusive" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.2127», "c", some 2⟩, rules := [{ kind := .prohibition, who := "State VR agency", what := "appeal Commissioner determinations affecting beneficiary benefit rights", quote := "cannot be appealed by a State VR" },
+        { kind := .right, who := "beneficiary or applicant", what := "appeal determinations affecting rights to benefits", quote := "only be appealed by the beneficiary" },
+        { kind := .effect, who := "successful beneficiary appeal", what := "applies for purposes of this subpart", quote := "new determination would also apply for purposes" },
+        { kind := .permission, who := "State VR agency", what := "furnish evidence supporting revision of determination", quote := "VR agency can furnish any evidence" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s404_213 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "a/3", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "modify formula in § 404.212 and appendix II", exc := ["/us/cfr/t20/s404.213/d", "/us/cfr/t20/s404.213/e"], when := "eligible after 1985", refs := [⟨UsLaw.Cfr.T20.«s404.212», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.213», "d", some 16⟩, ⟨UsLaw.Cfr.T20.«s404.213», "e", some 21⟩], quote := "we will modify the formula prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "b", some 4⟩, rules := [{ kind := .duty, who := "SSA", what := "use monthly pension attributable to noncovered work after 1956", quote := "we consider the amount of your monthly pension(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "b/1", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "allocate non-monthly or lump-sum pension proportionately as monthly", refs := [⟨UsLaw.Cfr.T20.«s404.408a», "", none⟩], quote := "we will allocate it proportionately as if" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "b/2", some 6⟩, rules := [{ kind := .duty, who := "SSA", what := "use unreduced pension amount if reduced for survivor's benefit", quote := "we will use the unreduced amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "b/3", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "round pension amount down to next lower multiple of $0.10", amt := "$0.10", quote := "round it to the next lower multiple" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "c", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "compute primary insurance amount using highest result of three methods", refs := [⟨UsLaw.Cfr.T20.«s404.212», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.241», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.243», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.260», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.261», "", none⟩], quote := "We will use the highest result" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "c/1/i", some 10⟩, rules := [{ kind := .effect, who := "SSA", what := "use 80 percent instead of 90 percent", cond := ["initial eligibility in 1986"], quote := "80 percent if you initially become eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "c/1/ii", some 11⟩, rules := [{ kind := .effect, who := "SSA", what := "use 70 percent instead of 90 percent", cond := ["initial eligibility in 1987"], quote := "70 percent for initial eligibility in 1987" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "c/1/iii", some 12⟩, rules := [{ kind := .effect, who := "SSA", what := "use 60 percent instead of 90 percent", cond := ["initial eligibility in 1988"], quote := "60 percent for initial eligibility in 1988" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "c/1/iv", some 13⟩, rules := [{ kind := .effect, who := "SSA", what := "use 50 percent instead of 90 percent", cond := ["initial eligibility in 1989"], quote := "50 percent for initial eligibility in 1989" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "c/1/v", some 14⟩, rules := [{ kind := .effect, who := "SSA", what := "use 40 percent instead of 90 percent", cond := ["initial eligibility in 1990 or later"], quote := "40 percent for initial eligibility in 1990" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "c/2", some 15⟩, rules := [{ kind := .effect, who := "SSA", what := "subtract half of post-1956 noncovered monthly pension from appendix II formula", quote := "minus one-half the portion of your monthly" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "d/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "d/1/i", some 18⟩, rules := [{ kind := .effect, who := "SSA", what := "compute primary insurance amount using pre-1989 coverage table", cond := ["benefits payable for months before January 1989"], quote := "For benefits payable for months before January 1989" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "d/1/ii", some 19⟩, rules := [{ kind := .effect, who := "SSA", what := "compute primary insurance amount using post-1988 coverage table", cond := ["benefits payable for months after December 1988"], quote := "For benefits payable for months after December 1988" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "d/2", some 20⟩, rules := [{ kind := .duty, who := "SSA", what := "recompute primary insurance amount effective January of following year", cond := ["you later earn additional years of coverage"], when := "January of following year", quote := "we will recompute your primary insurance amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/1", some 22⟩, rules := [{ kind := .exemption, who := "Railroad Retirement Act payments", what := "not considered pension from noncovered employment under this section", quote := "Payments made under the Railroad Retirement Act" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/2", some 23⟩, rules := [{ kind := .exemption, who := "entitled individuals", what := "paragraph (c) computations do not apply", cond := ["entitled to DIB before 1986 in 12 months pre-62/disabled"], refs := [⟨UsLaw.Cfr.T20.«s404.251», "", none⟩], quote := "You were entitled before 1986 to disability" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/3", some 24⟩, rules := [{ kind := .exemption, who := "Federal employees", what := "paragraph (c) computations do not apply", cond := ["performing service on January 1, 1984 under 1983 Amendments"], quote := "You were a Federal employee performing service" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/4", some 25⟩, rules := [{ kind := .exemption, who := "nonprofit organization employees", what := "paragraph (c) computations do not apply", cond := ["exempt on December 31, 1983", "not previously covered under terminated waiver"], quote := "You were an employee of a nonprofit organization" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/5", some 26⟩, rules := [{ kind := .exemption, who := "covered individuals", what := "paragraph (c) computations do not apply", cond := ["30 years of coverage under appendix IV"], quote := "You have 30 years of coverage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/6", some 27⟩, rules := [{ kind := .duty, who := "SSA", what := "recompute primary insurance amount after death to nullify pension reduction", when := "after your death", quote := "we will recompute the primary insurance amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/7", some 28⟩, rules := [{ kind := .exemption, who := "foreign social security totalization payments", what := "not considered pension from noncovered employment under this section", cond := ["benefits payable for months after December 1994"], quote := "payments by the social security system of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/8", some 29⟩, rules := [{ kind := .exemption, who := "totalized individuals", what := "paragraph (c) computations do not apply", cond := ["U.S. entitlement results from totalization agreement", "benefits payable after December 1994"], quote := "computations in paragraph (c) do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "e/9", some 30⟩, rules := [{ kind := .exemption, who := "uniformed service members", what := "paragraph (c) computations do not apply", cond := ["eligible after 1985 for benefits wholly based on uniformed service"], when := "after December 1994", quote := "eligible after 1985 for monthly periodic benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "f", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "f/1", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "f/1/i", some 33⟩, rules := [{ kind := .duty, who := "SSA", what := "find total coverage years by adding foreign coverage quarters divided by four", refs := [⟨UsLaw.Cfr.T20.«s404.1908», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1918», "", none⟩], quote := "quarters of coverage credited under § 404.1908" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "f/1/ii", some 34⟩, rules := [{ kind := .duty, who := "SSA", what := "add years of U.S. coverage defined under § 404.261", refs := [⟨UsLaw.Cfr.T20.«s404.261», "", none⟩], quote := "Years of U.S. coverage as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.213», "f/2", some 35⟩, rules := [{ kind := .duty, who := "SSA", what := "credit foreign earnings to U.S. record and find total coverage years", refs := [⟨UsLaw.Cfr.T20.«s404.261», "", none⟩], quote := "we will credit your foreign earnings" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s404_220 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.220», "a", some 0⟩, rules := [{ kind := .right, who := "individual", what := "eligible for primary insurance amount under average-monthly-wage method", cond := ["reached age 62, became disabled, or died before 1979"], refs := [⟨UsLaw.Cfr.T20.«s404.230», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.240», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.241», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.242», "", none⟩], quote := "You must before 1979, reach age" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.220», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.220», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "SSA", what := "find average monthly wage under § 404.221", refs := [⟨UsLaw.Cfr.T20.«s404.221», "", none⟩], quote := "we find your average monthly wage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.220», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "SSA", what := "look at benefit table in appendix III", quote := "we look at the benefit table" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.220», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "SSA", what := "find primary insurance amount in benefit table under § 404.222", refs := [⟨UsLaw.Cfr.T20.«s404.222», "", none⟩], quote := "find your primary insurance amount in the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.220», "b/4", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "apply cost-of-living or ad hoc increases", refs := [⟨UsLaw.Cfr.T20.«s404.270», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.271», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.272», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.273», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.274», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.275», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.276», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.277», "", none⟩], quote := "we apply any automatic cost-of-living" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s404_221 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.221»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "a", some 0⟩, rules := [{ kind := .purpose, who := "SSA", what := "average social security earnings over expected working time post-1950", quote := "social security earnings are averaged over" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "b/1", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "consider all creditable wages, compensation, self-employment income, and military credits", refs := [⟨UsLaw.Cfr.T20.«s404.1047», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1096», "", none⟩], quote := "we consider all the wages, compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "b/2", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "use earnings in computation base years for average monthly wage", quote := "We use your earnings in your computation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "c/1", some 5⟩, rules := [{ kind := .duty, who := "SSA", what := "count elapsed years from 1951 or age 22 through year pre-62/disability/death", refs := [⟨UsLaw.Cfr.T20.«s404.1505», "", none⟩], quote := "We count the years beginning with 1951" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "SSA", what := "count elapsed years from 1951 through year before reaching 65/disabled/died", cond := ["male reaching age 62 in 1972 or earlier"], quote := "count the years beginning with 1951 and ending with the year before you reached age 65" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "SSA", what := "count elapsed years from 1951 through year before reaching 64/disabled/died", cond := ["male reaching age 62 in 1973"], quote := "count the years beginning with 1951 and ending with the year before you reached age 64" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "c/2/iii", some 9⟩, rules := [{ kind := .duty, who := "SSA", what := "count elapsed years from 1951 through year before reaching 63/disabled/died", cond := ["male reaching age 62 in 1974"], quote := "count the years beginning with 1951 and ending with the year before you reached age 63" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "c/3", some 10⟩, rules := [{ kind := .duty, who := "SSA", what := "subtract 5 from elapsed years to determine benefit computation years", amt := ">= 2 years", quote := "subtract 5 from the number of your" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "d/1", some 12⟩, rules := [{ kind := .procedure, who := "SSA", what := "total creditable earnings in benefit computation years", quote := "Totalling your creditable earnings in your benefit" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "d/2", some 13⟩, rules := [{ kind := .procedure, who := "SSA", what := "divide total earnings by months in benefit computation years", quote := "Dividing the total by the number of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "d/3", some 14⟩, rules := [{ kind := .procedure, who := "SSA", what := "round quotient to next lower whole dollar", quote := "Rounding the quotient to the next lower" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.221», "e", some 15⟩, rules := [{ kind := .effect, who := "deceased veterans of WWII", what := "deemed to have average monthly wage of $160", exc := ["actual average monthly wage is higher"], amt := "$160", refs := [⟨UsLaw.Cfr.T20.«s404.1340», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1341», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1342», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1343», "", none⟩], quote := "“deemed” to have an average monthly wage of $160" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s404_222 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.222»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.222», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "find primary insurance amount in appendix III benefit table", quote := "find your primary insurance amount under the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.222», "b", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "find average monthly wage in column III and primary insurance amount in column IV", refs := [⟨UsLaw.Cfr.T20.«s404.212», "e", some 11⟩, ⟨UsLaw.Cfr.T20.«s404.230», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.231», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.232», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.233», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.240», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.241», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.242», "", none⟩], quote := "find your average monthly wage in column" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s404_230 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.230», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA", what := "compute primary insurance amount under modified average-monthly-wage method as guaranteed alternative", cond := ["reach age 62 after 1978 but before 1984"], refs := [⟨UsLaw.Cfr.T20.«s404.240», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.241», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.242», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.250», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.251», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.252», "", none⟩], quote := "compute your primary insurance amount under a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.230», "b/1", some 2⟩, rules := [{ kind := .right, who := "individual", what := "qualify for guaranteed-alternative computation", cond := ["has creditable earnings before 1979"], quote := "must have some creditable earnings before" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.230», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.230», "b/2/i", some 4⟩, rules := [{ kind := .right, who := "individual", what := "qualify for guaranteed-alternative computation", exc := ["eligible for benefits pre-1979 without meeting disability exceptions"], quote := "You or your survivors do not qualify" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.230», "b/2/ii", some 5⟩, rules := [{ kind := .right, who := "individual", what := "qualify for guaranteed-alternative computation", cond := ["spent at least 12 months without disability eligibility after termination"], quote := "spent at least 12 months without being" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.230», "b/3", some 6⟩, rules := [{ kind := .effect, who := "guaranteed alternative method", what := "applies only to old-age and certain survivor benefits", quote := "guaranteed alternative method applies only to" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s404_231 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s404.231»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s404.231», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.231», "a", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "compute average monthly wage under § 404.232", refs := [⟨UsLaw.Cfr.T20.«s404.232», "", none⟩], quote := "compute your average monthly wage, as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.231», "b", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "find primary insurance amount in appendix III benefit table", quote := "find the primary insurance amount that corresponds" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s404.231», "c", some 2⟩, rules := [{ kind := .duty, who := "SSA", what := "apply cost-of-living or ad hoc increases", quote := "apply any automatic cost-of-living or ad" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_s404_1680, c_s404_1681, c_s404_1682, c_s404_1683, c_s404_1690, c_s404_1691, c_s404_1692, c_s404_1693, c_s404_1694, c_s404_1700, c_s404_1703, c_s404_1705, c_s404_1706, c_s404_1707, c_s404_1710, c_s404_1713, c_s404_1715, c_s404_1717, c_s404_1720, c_s404_1725, c_s404_1728, c_s404_1730, c_s404_1735, c_s404_1740, c_s404_1745, c_s404_1750, c_s404_1755, c_s404_1765, c_s404_1770, c_s404_1775, c_s404_1776, c_s404_1780, c_s404_1785, c_s404_1790, c_s404_1795, c_s404_1797, c_s404_1799, c_s404_1800, c_s404_1805, c_s404_1807, c_s404_1810, c_s404_1815, c_s404_1820, c_s404_1821, c_s404_1825, c_s404_1901, c_s404_1902, c_s404_1903, c_s404_1904, c_s404_1905, c_s404_1908, c_s404_1910, c_s404_1911, c_s404_1913, c_s404_1914, c_s404_1915, c_s404_1918, c_s404_1919, c_s404_1920, c_s404_1921, c_s404_1925, c_s404_1926, c_s404_1927, c_s404_1928, c_s404_1929, c_s404_1930, c_s404_2, c_s404_2001, c_s404_201, c_s404_2010, c_s404_2011, c_s404_2015, c_s404_2018, c_s404_202, c_s404_2020, c_s404_2021, c_s404_2022, c_s404_2024, c_s404_2025, c_s404_2026, c_s404_203, c_s404_2030, c_s404_2035, c_s404_204, c_s404_2040, c_s404_2040a, c_s404_2041, c_s404_2045, c_s404_2050, c_s404_2055, c_s404_2060, c_s404_2065, c_s404_210, c_s404_2101, c_s404_2102, c_s404_2103, c_s404_2104, c_s404_2108, c_s404_2109, c_s404_211, c_s404_2110, c_s404_2111, c_s404_2112, c_s404_2114, c_s404_2115, c_s404_2116, c_s404_2117, c_s404_2119, c_s404_212, c_s404_2120, c_s404_2121, c_s404_2122, c_s404_2123, c_s404_2127, c_s404_213, c_s404_220, c_s404_221, c_s404_222, c_s404_230, c_s404_231]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s404_1340, c_s404_1341, c_s404_1342, c_s404_1343, c_s404_1350, c_s404_1351, c_s404_1352, c_s404_1360, c_s404_1361, c_s404_1362, c_s404_1363, c_s404_1370, c_s404_1371, c_s404_1401, c_s404_1402, c_s404_1404, c_s404_1405, c_s404_1406, c_s404_1407, c_s404_1408, c_s404_1409, c_s404_1410, c_s404_1412, c_s404_1413, c_s404_1501, c_s404_1502, c_s404_1503, c_s404_1503a, c_s404_1503b, c_s404_1504, c_s404_1505, c_s404_1506, c_s404_1509, c_s404_1510, c_s404_1511, c_s404_1512, c_s404_1513, c_s404_1513a, c_s404_1514, c_s404_1515, c_s404_1516, c_s404_1517, c_s404_1518, c_s404_1519, c_s404_1519a, c_s404_1519b, c_s404_1519f, c_s404_1519g, c_s404_1519h, c_s404_1519i].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s404_1519j, c_s404_1519k, c_s404_1519m, c_s404_1519n, c_s404_1519o, c_s404_1519p, c_s404_1519q, c_s404_1519s, c_s404_1519t, c_s404_1520, c_s404_1520a, c_s404_1520b, c_s404_1520c, c_s404_1521, c_s404_1522, c_s404_1523, c_s404_1525, c_s404_1526, c_s404_1527, c_s404_1529, c_s404_1530, c_s404_1535, c_s404_1545, c_s404_1546, c_s404_1560, c_s404_1562, c_s404_1563, c_s404_1564, c_s404_1565, c_s404_1566, c_s404_937, c_s404_938, c_s404_939, c_s404_940, c_s404_941].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s404_942, c_s404_943, c_s404_944, c_s404_946, c_s404_948, c_s404_949, c_s404_950, c_s404_951, c_s404_952, c_s404_953, c_s404_955, c_s404_956, c_s404_957, c_s404_958, c_s404_959, c_s404_960, c_s404_961, c_s404_967, c_s404_968, c_s404_969, c_s404_970, c_s404_971, c_s404_972, c_s404_973, c_s404_974, c_s404_975, c_s404_976, c_s404_977, c_s404_979, c_s404_981, c_s404_982, c_s404_983, c_s404_984, c_s404_985, c_s404_987].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s404_1680, c_s404_1681, c_s404_1682, c_s404_1683, c_s404_1690, c_s404_1691, c_s404_1692, c_s404_1693, c_s404_1694, c_s404_1700, c_s404_1703, c_s404_1705, c_s404_1706, c_s404_1707, c_s404_1710, c_s404_1713, c_s404_1715, c_s404_1717, c_s404_1720, c_s404_1725, c_s404_1728, c_s404_1730, c_s404_1735, c_s404_1740, c_s404_1745, c_s404_1750, c_s404_1755, c_s404_1765, c_s404_1770, c_s404_1775, c_s404_1776, c_s404_1780, c_s404_1785, c_s404_1790, c_s404_1795, c_s404_1797, c_s404_1799, c_s404_1800, c_s404_1805].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s404_1807, c_s404_1810, c_s404_1815, c_s404_1820, c_s404_1821, c_s404_1825, c_s404_1901, c_s404_1902, c_s404_1903, c_s404_1904, c_s404_1905, c_s404_1908, c_s404_1910, c_s404_1911, c_s404_1913, c_s404_1914, c_s404_1915, c_s404_1918, c_s404_1919, c_s404_1920, c_s404_1921, c_s404_1925, c_s404_1926, c_s404_1927, c_s404_1928, c_s404_1929, c_s404_1930, c_s404_2, c_s404_2001, c_s404_201, c_s404_2010, c_s404_2011, c_s404_2015, c_s404_2018, c_s404_202, c_s404_2020, c_s404_2021, c_s404_2022, c_s404_2024, c_s404_2025, c_s404_2026, c_s404_203, c_s404_2030, c_s404_2035, c_s404_204, c_s404_2040, c_s404_2040a, c_s404_2041].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s404_2045, c_s404_2050, c_s404_2055, c_s404_2060, c_s404_2065, c_s404_210, c_s404_2101, c_s404_2102, c_s404_2103, c_s404_2104, c_s404_2108, c_s404_2109, c_s404_211, c_s404_2110, c_s404_2111, c_s404_2112, c_s404_2114, c_s404_2115, c_s404_2116, c_s404_2117, c_s404_2119, c_s404_212, c_s404_2120, c_s404_2121, c_s404_2122, c_s404_2123, c_s404_2127, c_s404_213, c_s404_220, c_s404_221, c_s404_222, c_s404_230, c_s404_231].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T20.N38

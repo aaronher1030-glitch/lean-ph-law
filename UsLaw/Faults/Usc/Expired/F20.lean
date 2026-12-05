@@ -1,10 +1,10 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T42.S11
-import UsLaw.Usc.T42.S12
-import UsLaw.Usc.T42.S2
-import UsLaw.Usc.T42.S3
-import UsLaw.Usc.T42.S4
-import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T42.S17
+import UsLaw.Usc.T42.S18
+import UsLaw.Usc.T42.S19
+import UsLaw.Usc.T42.S20
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S22
 
 namespace UsLaw.Faults.Usc.Expired.F20
 open UsLaw

@@ -1,14 +1,14 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T7.S0
 import UsLaw.Cfr.T7.S1
-import UsLaw.Cfr.T7.S32
-import UsLaw.Cfr.T7.S33
-import UsLaw.Cfr.T7.S34
-import UsLaw.Cfr.T7.S35
-import UsLaw.Cfr.T7.S36
-import UsLaw.Cfr.T7.S37
-import UsLaw.Cfr.T7.S38
-import UsLaw.Cfr.T7.S39
+import UsLaw.Cfr.T7.S2
+import UsLaw.Cfr.T7.S3
+import UsLaw.Cfr.T7.S4
+import UsLaw.Cfr.T7.S5
+import UsLaw.Cfr.T7.S6
+import UsLaw.Cfr.T7.S7
+import UsLaw.Cfr.T7.S8
+import UsLaw.Cfr.T7.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F112
 open UsLaw
@@ -63,8 +63,8 @@ noncomputable def f_01fb1d5dd9c2 : Fault := { id := "01fb1d5dd9c2", kind := .typ
 noncomputable def f_443af2370780 : Fault := { id := "443af2370780", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1131.7», "a", some 0⟩, words := "pursuant to paragraph (b) of this § ____. 7(b) of any", evidence := .reading "pursuant to paragraph (b) of this § ____. 7(b) of any" "Contains an unfilled template placeholder '§ ____. 7(b)' and garbled text instead of a valid citation.", note := "Contains an unfilled template placeholder '§ ____. 7(b)' and garbled text instead of a valid citation." }
 /-- /us/cfr/t7/s1146.200/b: The word 'to' is missing after 'pursuant' in 'pursuant § 1146.104(e)'. -/
 noncomputable def f_5dccfddc54ec : Fault := { id := "5dccfddc54ec", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1146.200», "b", some 1⟩, words := "pursuant § 1146.104(e)", evidence := .reading "pursuant § 1146.104(e)" "The word 'to' is missing after 'pursuant' in 'pursuant § 1146.104(e)'.", note := "The word 'to' is missing after 'pursuant' in 'pursuant § 1146.104(e)'." }
-/-- /us/cfr/t7/s1150.140/h/i/1: 'a budgets or budget' pairs the singular article 'a' with the plural 'budgets' (likely transposed from 'a budget or budgets'). -/
-noncomputable def f_8b97ce26466f : Fault := { id := "8b97ce26466f", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1150.140», "h/i/1", some 9⟩, words := "together with a budgets or budget", evidence := .reading "together with a budgets or budget" "'a budgets or budget' pairs the singular article 'a' with the plural 'budgets' (likely transposed from 'a budget or budgets').", note := "'a budgets or budget' pairs the singular article 'a' with the plural 'budgets' (likely transposed from 'a budget or budgets')." }
+/-- /us/cfr/t7/s1150.140/i/1: 'a budgets or budget' pairs the singular article 'a' with the plural 'budgets' (likely transposed from 'a budget or budgets'). -/
+noncomputable def f_8b97ce26466f : Fault := { id := "8b97ce26466f", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1150.140», "i/1", some 9⟩, words := "together with a budgets or budget", evidence := .reading "together with a budgets or budget" "'a budgets or budget' pairs the singular article 'a' with the plural 'budgets' (likely transposed from 'a budget or budgets').", note := "'a budgets or budget' pairs the singular article 'a' with the plural 'budgets' (likely transposed from 'a budget or budgets')." }
 /-- /us/cfr/t7/s1150.274/c: 'Secretay' is a clear misspelling of 'Secretary'. -/
 noncomputable def f_7f3491b7196b : Fault := { id := "7f3491b7196b", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1150.274», "c", some 8⟩, words := "The Secretay shall certify any", evidence := .reading "The Secretay shall certify any" "'Secretay' is a clear misspelling of 'Secretary'.", note := "'Secretay' is a clear misspelling of 'Secretary'." }
 /-- /us/cfr/t7/s1160.508: In this standard severability clause, "offset" is a drafting error for "affect". -/
@@ -73,14 +73,14 @@ noncomputable def f_4799f3084fb1 : Fault := { id := "4799f3084fb1", kind := .typ
 noncomputable def f_7f410d8db706 : Fault := { id := "7f410d8db706", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s12.4», "d/5", some 11⟩, words := "1006a) and;", evidence := .reading "1006a) and;" "The semicolon is misplaced after 'and' instead of preceding it.", note := "The semicolon is misplaced after 'and' instead of preceding it." }
 /-- /us/cfr/t7/s12.4/g: 'Intended participated date' is a typo for 'intended participation date'. -/
 noncomputable def f_4b33e4de8eae : Fault := { id := "4b33e4de8eae", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s12.4», "g", some 23⟩, words := "intended participated date", evidence := .reading "intended participated date" "'Intended participated date' is a typo for 'intended participation date'.", note := "'Intended participated date' is a typo for 'intended participation date'." }
-/-- /us/cfr/t7/s12.5/ii/E/iv: 'conversion if for a purpose' is a typographical error for 'conversion is for a purpose'. -/
-noncomputable def f_67ac2f3074d1 : Fault := { id := "67ac2f3074d1", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s12.5», "ii/E/iv", some 13⟩, words := "conversion if for a purpose that", evidence := .reading "conversion if for a purpose that" "'conversion if for a purpose' is a typographical error for 'conversion is for a purpose'.", note := "'conversion if for a purpose' is a typographical error for 'conversion is for a purpose'." }
+/-- /us/cfr/t7/s12.5/b/1/iv: 'conversion if for a purpose' is a typographical error for 'conversion is for a purpose'. -/
+noncomputable def f_67ac2f3074d1 : Fault := { id := "67ac2f3074d1", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s12.5», "b/1/iv", some 44⟩, words := "conversion if for a purpose that", evidence := .reading "conversion if for a purpose that" "'conversion if for a purpose' is a typographical error for 'conversion is for a purpose'.", note := "'conversion if for a purpose' is a typographical error for 'conversion is for a purpose'." }
 /-- /us/cfr/t7/s12.6/c/2/vi: 'form' is a typo for 'from' in 'temporary variance form the requirements'. -/
 noncomputable def f_bdab944790de : Fault := { id := "bdab944790de", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s12.6», "c/2/vi", some 30⟩, words := "temporary variance form the requirements", evidence := .reading "temporary variance form the requirements" "'form' is a typo for 'from' in 'temporary variance form the requirements'.", note := "'form' is a typo for 'from' in 'temporary variance form the requirements'." }
 /-- /us/cfr/t7/s1200.2/b: Paragraph (b) erroneously contains an inline duplicate "(b)" marker defining "Board" after the definition of "Administrator". -/
 noncomputable def f_3741113d2553 : Fault := { id := "3741113d2553", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1200.2», "b", some 1⟩, words := "to act for the Administrator. (b) Board means", evidence := .reading "to act for the Administrator. (b) Board means" "Paragraph (b) erroneously contains an inline duplicate \"(b)\" marker defining \"Board\" after the definition of \"Administrator\".", note := "Paragraph (b) erroneously contains an inline duplicate \"(b)\" marker defining \"Board\" after the definition of \"Administrator\"." }
 /-- /us/cfr/t7/s1200.2/g: Paragraph (g) duplicates the definition of "Hearing" already set out in paragraph (e). -/
-noncomputable def f_e3688ef44f84 : Fault := { id := "e3688ef44f84", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1200.2», "g", some 6⟩, words := "Hearing means that part of the proceeding that involves", evidence := .reading "Hearing means that part of the proceeding that involves" "Paragraph (g) duplicates the definition of \"Hearing\" already set out in paragraph (e).", note := "Paragraph (g) duplicates the definition of \"Hearing\" already set out in paragraph (e)." }
+noncomputable def f_e3688ef44f84 : Fault := { id := "e3688ef44f84", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1200.2», "g", some 7⟩, words := "Hearing means that part of the proceeding that involves", evidence := .reading "Hearing means that part of the proceeding that involves" "Paragraph (g) duplicates the definition of \"Hearing\" already set out in paragraph (e).", note := "Paragraph (g) duplicates the definition of \"Hearing\" already set out in paragraph (e)." }
 /-- /us/cfr/t7/s1205.24/b: Saying 'fewer than 10 percent... do not favor' reverses the intended threshold and contradicts paragraph (a). -/
 noncomputable def f_736b4af8f766 : Fault := { id := "736b4af8f766", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1205.24», "b", some 1⟩, words := "do not favor a continuance referendum", evidence := .reading "do not favor a continuance referendum" "Saying 'fewer than 10 percent... do not favor' reverses the intended threshold and contradicts paragraph (a).", note := "Saying 'fewer than 10 percent... do not favor' reverses the intended threshold and contradicts paragraph (a)." }
 /-- /us/cfr/t7/s1205.310: 'many person' is an obvious typographical error for 'any person'. -/
@@ -192,7 +192,7 @@ noncomputable def f_827140cbf134 : Fault := { id := "827140cbf134", kind := .typ
 /-- /us/cfr/t7/s1412.34/c: The preposition 'in' is erroneously doubled in 'in in § 1412.35'. -/
 noncomputable def f_92a7caaf54ee : Fault := { id := "92a7caaf54ee", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1412.34», "c", some 17⟩, words := "in in § 1412.35", evidence := .reading "in in § 1412.35" "The preposition 'in' is erroneously doubled in 'in in § 1412.35'.", note := "The preposition 'in' is erroneously doubled in 'in in § 1412.35'." }
 /-- /us/cfr/t7/s1412.51/e: Missing space between "2026" and "contract" in "2026contract year". -/
-noncomputable def f_ab030b02ad9d : Fault := { id := "ab030b02ad9d", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1412.51», "e", some 3⟩, words := "2026contract year", evidence := .reading "2026contract year" "Missing space between \"2026\" and \"contract\" in \"2026contract year\".", note := "Missing space between \"2026\" and \"contract\" in \"2026contract year\"." }
+noncomputable def f_ab030b02ad9d : Fault := { id := "ab030b02ad9d", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1412.51», "e", some 4⟩, words := "2026contract year", evidence := .reading "2026contract year" "Missing space between \"2026\" and \"contract\" in \"2026contract year\".", note := "Missing space between \"2026\" and \"contract\" in \"2026contract year\"." }
 /-- /us/cfr/t7/s1412.53/c: The date range '2019 through 2017' is backwards and clearly an error, likely intended to be '2019 through 2023'. -/
 noncomputable def f_65b33fc94af6 : Fault := { id := "65b33fc94af6", kind := .typo, site := ⟨UsLaw.Cfr.T7.«s1412.53», "c", some 7⟩, words := "2019 through 2017", evidence := .reading "2019 through 2017" "The date range '2019 through 2017' is backwards and clearly an error, likely intended to be '2019 through 2023'.", note := "The date range '2019 through 2017' is backwards and clearly an error, likely intended to be '2019 through 2023'." }
 /-- /us/cfr/t7/s1412.54/d/4: The phrase 'withheld under to this paragraph' contains a superfluous word 'to'. -/

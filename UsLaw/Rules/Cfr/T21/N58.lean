@@ -1,12 +1,1242 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T21.S1
 import UsLaw.Cfr.T21.S3
+import UsLaw.Cfr.T21.S4
 import UsLaw.Cfr.T21.S5
-import UsLaw.Cfr.T21.S6
-import UsLaw.Usc.T21.S0
+import UsLaw.Cfr.T21.S7
 import UsLaw.Usc.T21.S1
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T21.S3
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T21.N58
 open UsLaw
+
+noncomputable def c_s1316_33 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.33», "", none⟩, rules := [{ kind := .duty, who := "presiding person", what := "conduct hearing privately and informally", quote := "Presentation of views at a hearing" },
+        { kind := .duty, who := "attendee", what := "confine views to compliance or contemplated proceedings", quote := "views presented shall be confined to" },
+        { kind := .permission, who := "person receiving notice", what := "present views orally or in writing personally or by representative", quote := "views may be presented orally or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_34 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.34», "", none⟩, rules := [{ kind := .power, who := "Special Agent in Charge", what := "make formal verbatim or summarized record of hearing", quote := "formal record, either verbatim or summarized," },
+        { kind := .duty, who := "Special Agent in Charge", what := "advise attendee prior to hearing if verbatim record made", cond := ["verbatim record is to be made"], quote := "person attending the hearing will be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_41 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.41», "", none⟩, rules := [{ kind := .effect, who := "hearing procedures", what := "subpart D and APA govern administrative hearings", exc := ["more specific regulations apply"], quote := "Procedures in any administrative hearing held" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_42 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "Controlled Substances Act and/or Controlled Substances Import and Export Act", scope := "/us/cfr/t21/pt1316/sbptD", quote := "The term Act means the Controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "b", some 1⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Administration delegated by Attorney General", scope := "/us/cfr/t21/pt1316/sbptD", quote := "The term Administrator means the Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "c", some 2⟩, rules := [{ kind := .definition, who := "hearing", what := "any hearing held pursuant to the Act", scope := "/us/cfr/t21/pt1316/sbptD", quote := "term hearing means any hearing held" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "d", some 3⟩, rules := [{ kind := .definition, who := "Hearing Clerk", what := "hearing clerk of the Administration", scope := "/us/cfr/t21/pt1316/sbptD", quote := "Hearing Clerk means the hearing clerk" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "e", some 4⟩, rules := [{ kind := .definition, who := "person", what := "individual, corporation, governmental entity, trust, partnership, or association", scope := "/us/cfr/t21/pt1316/sbptD", quote := "The term person includes an individual," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "f", some 5⟩, rules := [{ kind := .definition, who := "presiding officer", what := "administrative law judge qualified under 5 U.S.C. 556", scope := "/us/cfr/t21/pt1316/sbptD", quote := "presiding officer means an administrative law" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "g", some 6⟩, rules := [{ kind := .definition, who := "proceeding", what := "all actions involving hearing commencing with notice or order", scope := "/us/cfr/t21/pt1316/sbptD", quote := "proceeding means all actions involving a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.42», "h", some 7⟩, rules := [{ kind := .definition, who := "undefined terms", what := "definition in section 102 of Act or part 1300", scope := "/us/cfr/t21/pt1316/sbptD", quote := "Any term not defined in this" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1316_43 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.43», "", none⟩, rules := [{ kind := .duty, who := "Hearing Clerk", what := "furnish procedure information and special instructions upon request", quote := "instructions supplementing these rules in special" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_44 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.44», "", none⟩, rules := [{ kind := .power, who := "Administrator or presiding officer", what := "modify or waive any rule in subpart by notice", cond := ["no undue prejudice and ends of justice served"], quote := "may modify or waive any rule" },
+        { kind := .duty, who := "Administrator or presiding officer", what := "make notice of modification or waiver part of record", quote := "notice of modification or waiver shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_45 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.45», "", none⟩, rules := [{ kind := .duty, who := "filer", what := "file hearing documents and correspondence with Hearing Clerk", refs := [⟨UsLaw.Cfr.T21.«s1321.01», "", none⟩], quote := "shall be filed with the Hearing" },
+        { kind := .effect, who := "documents", what := "dated and deemed filed upon receipt by Hearing Clerk", quote := "Documents shall be dated and deemed" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_46 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.46», "a", some 0⟩, rules := [{ kind := .right, who := "participating person", what := "inspect and copy proceeding record during office hours", refs := [⟨UsLaw.Cfr.T21.«s1316.46», "b", some 1⟩], quote := "available for inspection and copying by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.46», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.46», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Hearing Clerk", what := "make confidential Schedule I research protocol available", cond := ["applicant requests protocol be kept confidential"], refs := [⟨UsLaw.Cfr.T21.«s1316.46», "b", some 1⟩], quote := "A research protocol filed with an" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.46», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Hearing Clerk", what := "make new narcotic production outline available", cond := ["applicant requests outline be kept confidential"], refs := [⟨UsLaw.Cfr.T21.«s1316.46», "b", some 1⟩], quote := "An outline of a production or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.46», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "Hearing Clerk", what := "make confidential or trade secret information available", refs := [⟨UsLaw.Cfr.T21.«s1316.46», "b", some 1⟩], quote := "Any confidential or trade secret information" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.46», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "Hearing Clerk", what := "make investigatory report, memorandum, file, or case report available", refs := [⟨UsLaw.Cfr.T21.«s1316.46», "b", some 1⟩], quote := "Any material contained in any investigatory" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1316_47 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.47»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.47», "a", some 0⟩, rules := [{ kind := .procedure, who := "person desiring hearing", what := "file request for hearing in prescribed format", when := "within period permitted for filing", refs := [⟨UsLaw.Cfr.T21.«s1321.01», "", none⟩], quote := "file a request for a hearing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.47», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "file answer as required under § 1301.37(d) or § 1309.46(d)", refs := [⟨UsLaw.Cfr.T21.«s1301.37», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s1309.46», "d", some 3⟩], quote := "A party shall file an answer" },
+        { kind := .power, who := "presiding officer", what := "grant reasonable extension of time for filing answer", cond := ["requested and good cause shown"], quote := "may grant a reasonable extension of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1316_48 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.48»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.48», "", none⟩, rules := [{ kind := .procedure, who := "person desiring appearance", what := "file written notice of appearance in prescribed format", cond := ["person has not filed request for hearing"], when := "within time specified in proposed rulemaking", refs := [⟨UsLaw.Cfr.T21.«s1321.01», "", none⟩], quote := "file within the time specified in" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_49 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.49», "", none⟩, rules := [{ kind := .permission, who := "person entitled to hearing", what := "file waiver of hearing and written statement", quote := "file with the Administrator a waiver" },
+        { kind := .duty, who := "Administrator", what := "include statement in record and consider weight", cond := ["admissible"], quote := "shall be made a part of the record" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_50 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.50», "", none⟩, rules := [{ kind := .right, who := "person entitled to appear", what := "appear in person or by representative", quote := "may appear in person or by a representative" },
+        { kind := .definition, who := "representative", what := "employee of person or licensed bar member", quote := "A representative must either be an employee" },
+        { kind := .power, who := "Administrator or presiding officer", what := "require notarized power of attorney or admission certificate", quote := "may be required by the Administrator" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_51 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.51», "a", some 0⟩, rules := [{ kind := .procedure, who := "presiding officer", what := "conduct hearings in informal but orderly manner", quote := "Hearings shall be conducted in an informal" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.51», "b", some 1⟩, rules := [{ kind := .duty, who := "participants and representatives", what := "comply with judicial standards and officer directions", quote := "shall conduct themselves in accordance with judicial" },
+        { kind := .effect, who := "participant or representative", what := "refusal to comply grounds for immediate exclusion", quote := "shall constitute grounds for immediate exclusion" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.51», "c", some 2⟩, rules := [{ kind := .duty, who := "contacted Administration official", what := "prepare and file memorandum in docket file", when := "after proceedings commence", quote := "shall prepare a memorandum setting forth" },
+        { kind := .duty, who := "presiding officer and Administration employees", what := "comply with 5 USC 554(d) ex parte requirements", refs := [⟨UsLaw.Usc.T5.«s554», "d", some 14⟩], quote := "shall comply with the requirements of 5 U.S.C." }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1316_52 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "", none⟩, rules := [{ kind := .duty, who := "designated presiding officer", what := "preside over hearings and ensure fair hearing", quote := "shall preside over all hearings" },
+        { kind := .power, who := "presiding officer", what := "exercise all powers necessary to maintain order", quote := "He shall have all powers necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "a", some 0⟩, rules := [{ kind := .power, who := "presiding officer", what := "arrange and change hearing dates, times, places", quote := "Arrange and change the date, time" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "b", some 1⟩, rules := [{ kind := .power, who := "presiding officer", what := "hold conferences to settle or simplify issues", quote := "Hold conferences to settle, simplify, or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "c", some 2⟩, rules := [{ kind := .power, who := "presiding officer", what := "require parties to exchange written position statements", quote := "Require parties to state their position" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "d", some 3⟩, rules := [{ kind := .power, who := "presiding officer", what := "sign and issue subpoenas", quote := "Sign and issue subpoenas to compel" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "e", some 4⟩, rules := [{ kind := .power, who := "presiding officer", what := "examine witnesses and direct witnesses to testify", quote := "Examine witnesses and direct witnesses to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "f", some 5⟩, rules := [{ kind := .power, who := "presiding officer", what := "receive, rule on, exclude, or limit evidence", quote := "Receive, rule on, exclude, or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "g", some 6⟩, rules := [{ kind := .power, who := "presiding officer", what := "rule on procedural items pending before officer", quote := "Rule on procedural items pending before" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.52», "h", some 7⟩, rules := [{ kind := .power, who := "presiding officer", what := "take any action permitted under APA", refs := [⟨UsLaw.Usc.T5.«s551», "", none⟩], quote := "Take any action permitted to the presiding" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1316_53 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.53», "", none⟩, rules := [{ kind := .procedure, who := "presiding officer", what := "commence hearing at designated place and time", quote := "The hearing will commence at the place" },
+        { kind := .power, who := "presiding officer", what := "change place, continue, or recess hearing", quote := "thereafter it may be moved to a" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_54 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.54», "", none⟩, rules := [{ kind := .power, who := "presiding officer", what := "direct parties to appear for prehearing conference", quote := "may direct all parties to appear" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.54», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.54», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.54», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.54», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.54», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.54», "f", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1316_55 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.55», "", none⟩, rules := [{ kind := .power, who := "presiding officer", what := "have prehearing conference reported verbatim", quote := "may have the prehearing conference reported" },
+        { kind := .duty, who := "presiding officer", what := "make ruling reciting conference actions and agreements", quote := "shall make a ruling reciting the action" },
+        { kind := .effect, who := "prehearing ruling", what := "controls subsequent course of hearing unless modified", quote := "Such ruling shall control the subsequent course" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_56 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.56», "", none⟩, rules := [{ kind := .duty, who := "proponent of rule", what := "bear burden of proof at hearing", quote := "proponent for the issuance, amendment, or repeal" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_57 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.57», "", none⟩, rules := [{ kind := .duty, who := "offering party", what := "submit evidence and identify witnesses promptly", quote := "shall be submitted or identified to the" },
+        { kind := .duty, who := "offering party", what := "submit evidence in advance to avoid prejudice", cond := ["officer determines good cause exists"], quote := "shall be submitted or witnesses identified to" },
+        { kind := .power, who := "presiding officer", what := "refuse to admit evidence or testimony", cond := ["officer determines good cause does not exist"], quote := "may refuse to admit as evidence" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_58 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.58», "a", some 0⟩, rules := [{ kind := .power, who := "presiding officer", what := "direct written summaries of direct testimony", quote := "may direct that summaries of the direct" },
+        { kind := .prohibition, who := "witnesses", what := "read summaries into record", quote := "Witnesses will not be permitted to read" },
+        { kind := .duty, who := "witnesses", what := "be available for cross-examination and be sworn", quote := "all witnesses shall be available for cross-examination" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.58», "b", some 1⟩, rules := [{ kind := .right, who := "parties", what := "examine submitted affidavits", refs := [⟨UsLaw.Cfr.T21.«s1316.57», "", none⟩], quote := "may be examined by all parties" },
+        { kind := .permission, who := "opposing parties", what := "submit opposing affidavits within fixed period", refs := [⟨UsLaw.Cfr.T21.«s1316.57», "", none⟩], quote := "opposing affidavits may be submitted to the" },
+        { kind := .duty, who := "presiding officer", what := "consider affidavits considering lack of cross-examination", refs := [⟨UsLaw.Cfr.T21.«s1316.57», "", none⟩], quote := "Affidavits admitted into evidence shall be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1316_59 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "a", some 0⟩, rules := [{ kind := .duty, who := "presiding officer", what := "admit only competent, relevant, non-repetitious evidence", quote := "shall admit only evidence that is competent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "b", some 1⟩, rules := [{ kind := .duty, who := "presiding officer", what := "admit opinion testimony of qualified witness", quote := "Opinion testimony shall be admitted when" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "c", some 2⟩, rules := [{ kind := .effect, who := "documents submitted in advance", what := "authenticity deemed admitted unless written objection filed", quote := "authenticity of all documents submitted in advance" },
+        { kind := .permission, who := "party", what := "challenge authenticity later upon good cause showing", quote := "will be permitted to challenge such authenticity" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "d", some 3⟩, rules := [{ kind := .permission, who := "party", what := "display or admit admissible samples", quote := "Samples, if otherwise admissible into evidence" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "e", some 4⟩, rules := [{ kind := .right, who := "party", what := "opportunity to controvert officially noticed facts", quote := "shall be afforded opportunity to controvert" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "f/1", some 6⟩, rules := [{ kind := .duty, who := "presiding officer", what := "file order to show cause or hearing notice", refs := [⟨UsLaw.Cfr.T21.«s1316.59», "f", some 5⟩], quote := "The order to show cause or notice" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "f/2", some 7⟩, rules := [{ kind := .duty, who := "presiding officer", what := "file rule waiver or modification notice", refs := [⟨UsLaw.Cfr.T21.«s1316.59», "f", some 5⟩, ⟨UsLaw.Cfr.T21.«s1316.44», "", none⟩], quote := "Any notice of waiver or modification" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "f/3", some 8⟩, rules := [{ kind := .duty, who := "presiding officer", what := "file hearing waiver and accompanying statement", refs := [⟨UsLaw.Cfr.T21.«s1316.59», "f", some 5⟩, ⟨UsLaw.Cfr.T21.«s1316.49», "", none⟩], quote := "Any waiver of hearing (together with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "f/4", some 9⟩, rules := [{ kind := .duty, who := "presiding officer", what := "file prehearing ruling", refs := [⟨UsLaw.Cfr.T21.«s1316.59», "f", some 5⟩, ⟨UsLaw.Cfr.T21.«s1316.55», "", none⟩], quote := "The prehearing ruling, if any, made" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.59», "f/5", some 10⟩, rules := [{ kind := .duty, who := "presiding officer", what := "file other documents showing hearing basis", refs := [⟨UsLaw.Cfr.T21.«s1316.59», "f", some 5⟩], quote := "Any other document necessary to show" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1316_60 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.60», "", none⟩, rules := [{ kind := .duty, who := "objecting party", what := "state grounds for objection briefly without argument", exc := ["permitted by presiding officer"], quote := "shall state briefly the grounds for such" },
+        { kind := .duty, who := "presiding officer", what := "include objection ruling and proof offer in transcript", quote := "A ruling of the presiding officer on" },
+        { kind := .procedure, who := "party", what := "present offer of proof for excluded testimony", quote := "An offer of proof made in connection" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_61 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.61», "", none⟩, rules := [{ kind := .exemption, who := "party", what := "exceptions to presiding officer rulings unnecessary", quote := "Exceptions to rulings of the presiding officer" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_62 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.62», "", none⟩, rules := [{ kind := .prohibition, who := "party", what := "appeal officer rulings to Administrator without consent", quote := "may not be appealed to the Administrator" },
+        { kind := .duty, who := "presiding officer", what := "certify determination on consent request within 10 days", when := "within 10 business days of request", amt := "10 business days", quote := "shall certify on the record or in" },
+        { kind := .duty, who := "presiding officer", what := "transmit determination and filings within 3 days", cond := ["officer denies interlocutory appeal"], when := "within 3 business days", amt := "3 business days", quote := "shall, within three (3) business days" },
+        { kind := .permission, who := "party", what := "file brief in quintuplicate with Administrator", cond := ["appeal allowed or Administrator determines warranted"], quote := "may file a brief in quintuplicate with" },
+        { kind := .prohibition, who := "Administrator", what := "hear oral argument on interlocutory appeal", exc := ["Administrator directs otherwise"], quote := "No oral argument will be heard unless" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_63 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.63», "a", some 0⟩, rules := [{ kind := .duty, who := "Administration", what := "report testimony verbatim and provide stenographic record", quote := "Testimony given at a hearing shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.63», "b", some 1⟩, rules := [{ kind := .duty, who := "presiding officer", what := "afford parties up to 30 days for corrections", amt := "30 days", quote := "shall afford the parties and witnesses time" },
+        { kind := .duty, who := "presiding officer", what := "order necessary transcript corrections", quote := "shall promptly thereafter order such corrections made" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1316_64 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.64», "", none⟩, rules := [{ kind := .permission, who := "party", what := "file proposed findings and conclusions in quintuplicate", quote := "may file in quintuplicate proposed findings" },
+        { kind := .duty, who := "filing party", what := "serve one copy on each other party", cond := ["party files proposed findings"], quote := "shall also serve one copy of his" },
+        { kind := .duty, who := "filing party", what := "include supporting reasons, citations, and authorities", cond := ["party files proposed findings"], quote := "The party shall include a statement of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_65 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.65», "a", some 0⟩, rules := [{ kind := .duty, who := "presiding officer", what := "prepare report with recommended rulings, findings, decision", quote := "the presiding officer shall prepare a report" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.65», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.65», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.65», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.65», "b", some 4⟩, rules := [{ kind := .duty, who := "presiding officer", what := "serve copy of report upon each party", quote := "shall serve a copy of his report" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.65», "c", some 5⟩, rules := [{ kind := .duty, who := "presiding officer", what := "certify hearing record to Administrator", when := "not less than 25 days after report", amt := "25 days", quote := "the presiding officer shall certify to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1316_66 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.66», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "file exceptions with Hearing Clerk within 20 days", when := "within 20 days after service", amt := "20 days", quote := "may file with the Hearing Clerk, Office" },
+        { kind := .duty, who := "excepting party", what := "include supporting reasons, record citations, and authorities", quote := "The party shall include a statement of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.66», "b", some 1⟩, rules := [{ kind := .duty, who := "Hearing Clerk", what := "cause filings to become part of record", quote := "The Hearing Clerk shall cause such filings" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.66», "c", some 2⟩, rules := [{ kind := .power, who := "Administrative Law Judge", what := "grant additional time for filing exception response", refs := [⟨UsLaw.Cfr.T21.«s1316.66», "a", some 0⟩], quote := "may, upon the request of any party" },
+        { kind := .right, who := "party", what := "at most one filing under section", amt := "1 filing", quote := "each party shall be entitled to only" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1316_67 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.67»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.67», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish final order in Federal Register", when := "after record certified", quote := "Administrator shall cause to be published in" },
+        { kind := .effect, who := "final order", what := "effective at least 30 days after publication", exc := ["Administrator finds public interest requires earlier date"], amt := "30 days", quote := "shall not be less than 30" }] }],
+    worded := [none] }
+
+noncomputable def c_s1316_68 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1316.68»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1316.68», "", none⟩, rules := [{ kind := .duty, who := "petitioner for judicial review", what := "deliver copies of petition in quintuplicate", refs := [⟨UsLaw.Usc.T21.«s877», "", none⟩], quote := "shall be delivered to and served upon" },
+        { kind := .duty, who := "Administrator", what := "certify record and file in Court of Appeals", quote := "Administrator shall certify the record of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1317_01 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.01»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.01», "", none⟩, rules := [{ kind := .purpose, who := "DEA", what := "set rules for controlled substance disposal", quote := "This part sets forth the rules for" }] }],
+    worded := [none] }
+
+noncomputable def c_s1317_05 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.05»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a", some 0⟩, rules := [{ kind := .duty, who := "registered practitioner", what := "dispose of inventory controlled substances via authorized methods", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "a/4", some 4⟩], quote := "that desires to dispose of that substance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/1", some 1⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "destroy controlled substance promptly on-site", quote := "Promptly destroy that controlled substance in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/2", some 2⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "deliver controlled substance to reverse distributor", quote := "Promptly deliver that controlled substance to a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/3", some 3⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "deliver controlled substance for return or recall", quote := "promptly deliver that controlled substance by common" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "registered practitioner", what := "request assistance via DEA Form 41", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "a/4", some 4⟩], quote := "The request shall be made by submitting" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "Special Agent in Charge", what := "instruct practitioner on disposal manner", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii/A", some 7⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii/B", some 8⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii/C", some 9⟩], quote := "Special Agent in Charge shall instruct the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii/A", some 7⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "dispose by transfer to authorized registrant", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii", some 6⟩], quote := "By transfer to a registrant authorized to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii/B", some 8⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "dispose by delivery to Administration agent", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii", some 6⟩], quote := "By delivery to an agent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii/C", some 9⟩, rules := [{ kind := .permission, who := "registered practitioner", what := "dispose by destruction before authorized person", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "a/4/ii", some 6⟩], quote := "By destruction in the presence of an" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "a/5", some 10⟩, rules := [{ kind := .power, who := "Special Agent in Charge", what := "authorize regular disposals without individual applications", cond := ["practitioner regularly required to dispose"], refs := [⟨UsLaw.Cfr.T21.«s1317.05», "a/4", some 4⟩], quote := "may authorize the practitioner to dispose of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "b", some 11⟩, rules := [{ kind := .duty, who := "non-practitioner registrant", what := "dispose of inventory controlled substances via authorized methods", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "b/1", some 12⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "b/2", some 13⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "b/3", some 14⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "b/4", some 15⟩], quote := "that desires to dispose of that substance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "b/1", some 12⟩, rules := [{ kind := .permission, who := "non-practitioner registrant", what := "destroy controlled substance promptly on-site", quote := "Promptly destroy that controlled substance in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "b/2", some 13⟩, rules := [{ kind := .permission, who := "non-practitioner registrant", what := "deliver controlled substance to reverse distributor", quote := "Promptly deliver that controlled substance to a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "b/3", some 14⟩, rules := [{ kind := .permission, who := "non-practitioner registrant", what := "deliver controlled substance for return or recall", quote := "promptly deliver that controlled substance by common" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "b/4", some 15⟩, rules := [{ kind := .permission, who := "non-practitioner registrant", what := "transport controlled substance by own means", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "b/3", some 14⟩], quote := "Promptly transport that controlled substance by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "b/4/i", some 16⟩, rules := [{ kind := .duty, who := "non-practitioner registrant", what := "transport to unregistered destruction site under § 1317.95(c)", refs := [⟨UsLaw.Cfr.T21.«s1317.95», "c", some 5⟩], quote := "shall do so in accordance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "b/4/ii", some 17⟩, rules := [{ kind := .duty, who := "transporting non-practitioner", what := "transport directly accompanied by two employees", amt := "2 employees", quote := "transportation shall be directly to the authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c", some 18⟩, rules := [{ kind := .duty, who := "collector", what := "dispose of collected substances via authorized methods", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "c/1", some 19⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "c/2", some 22⟩], quote := "Any collector in lawful possession of a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/1/i", some 20⟩, rules := [{ kind := .permission, who := "collector", what := "destroy sealed mail-back package on-site promptly", quote := "Destroy the package in accordance with subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/1/ii", some 21⟩, rules := [{ kind := .permission, who := "collector", what := "securely store mail-back package until prompt destruction", refs := [⟨UsLaw.Cfr.T21.«s1301.75», "c", some 2⟩], quote := "Securely store the package and its contents" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/2", some 22⟩, rules := [{ kind := .duty, who := "collector", what := "seal inner liner upon receptacle removal", quote := "collector shall seal it and promptly" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/2/i", some 23⟩, rules := [{ kind := .permission, who := "collector", what := "destroy sealed inner liner promptly", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "c/2", some 22⟩], quote := "Destroy the sealed inner liner and its" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/2/ii", some 24⟩, rules := [{ kind := .permission, who := "collector", what := "securely store sealed inner liner until destruction", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "c/2", some 22⟩, ⟨UsLaw.Cfr.T21.«s1301.75», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s1301.72», "a", some 0⟩], quote := "Securely store the sealed inner liner and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/2/iii", some 25⟩, rules := [{ kind := .permission, who := "collector", what := "store inner liner at long-term care facility", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "c/2", some 22⟩, ⟨UsLaw.Cfr.T21.«s1317.80», "d", some 3⟩], quote := "Securely store the sealed inner liner and its contents at a long-term" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/2/iv", some 26⟩, rules := [{ kind := .duty, who := "practitioner collector", what := "dispose of inner liners via specified methods", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "a/4", some 4⟩], quote := "shall dispose of sealed inner liners and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.05», "c/2/v", some 27⟩, rules := [{ kind := .duty, who := "non-practitioner collector", what := "dispose of inner liners via specified methods", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "b/1", some 12⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "b/2", some 13⟩, ⟨UsLaw.Cfr.T21.«s1317.05», "b/4", some 15⟩], quote := "shall dispose of sealed inner liners and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s1317_10 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.10», "a", some 0⟩, rules := [{ kind := .duty, who := "registrant", what := "maintain return or recall records under § 1304.22(a)(2)(iv)", refs := [⟨UsLaw.Cfr.T21.«s1304.22», "a/2/iv", some 25⟩], quote := "Each registrant shall maintain a record of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.10», "b", some 1⟩, rules := [{ kind := .duty, who := "delivering registrant", what := "use order form under part 1305", scope := "Schedule I or II", quote := "shall use an order form in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.10», "c", some 2⟩, rules := [{ kind := .permission, who := "registrant", what := "deliver via recipient's freight forwarding facility", cond := ["advance notice provided", "direct delivery to agent"], quote := "Deliveries for the purpose of return or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1317_15 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "a", some 0⟩, rules := [{ kind := .duty, who := "person reverse distributing controlled substances", what := "register with Administration as reverse distributor", exc := ["exempted by law", "authorized pursuant to this chapter"], quote := "Any person that reverse distributes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "b/1", some 2⟩, rules := [{ kind := .permission, who := "reverse distributor", what := "pick up controlled substances from registrant at authorized site", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "", none⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "c", some 2⟩], quote := "Pick-up controlled substances from a registrant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "b/2", some 3⟩, rules := [{ kind := .permission, who := "reverse distributor", what := "receive controlled substances delivered by carrier or non-practitioner", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "", none⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "c", some 2⟩], quote := "Receive controlled substances delivered by common" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "b/2/i", some 4⟩, rules := [{ kind := .prohibition, who := "person delivering to reverse distributor", what := "deliver elsewhere than reverse distributor's registered location or reroute", quote := "Delivery to the reverse distributor by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "employee of reverse distributor", what := "personally receive all controlled substance deliveries at registered location", quote := "All controlled substance deliveries to a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "c/1", some 7⟩, rules := [{ kind := .duty, who := "reverse distributor", what := "immediately store or transfer to registered location for secure storage", when := "upon acquisition by delivery or pick-up", quote := "Immediately store the controlled substance, in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "c/2", some 8⟩, rules := [{ kind := .duty, who := "reverse distributor", what := "promptly deliver controlled substance to manufacturer or authorized registrant", when := "upon acquisition by delivery or pick-up", quote := "Promptly deliver the controlled substance to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "c/3", some 9⟩, rules := [{ kind := .duty, who := "reverse distributor", what := "timely destroy controlled substance in authorized manner", when := "upon acquisition by delivery or pick-up", quote := "Timely destroy the controlled substance in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.15», "d", some 10⟩, rules := [{ kind := .duty, who := "reverse distributor", what := "destroy or cause destruction of controlled substances received", when := "within 30 calendar days after receipt", quote := "A reverse distributor shall destroy or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1317_30 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.30», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.30», "a/1", some 1⟩, rules := [{ kind := .power, who := "registrant authorized as collector", what := "collect controlled substances from ultimate users and non-registrants", refs := [⟨UsLaw.Cfr.T21.«s1317.40», "", none⟩], quote := "Any registrant authorized by the Administration" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.30», "a/2", some 2⟩, rules := [{ kind := .power, who := "law enforcement", what := "collect controlled substances from ultimate users and non-registrants", cond := ["in course of official duties"], refs := [⟨UsLaw.Cfr.T21.«s1317.35», "", none⟩], quote := "Federal, State, tribal, or local" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.30», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.30», "b/1", some 4⟩, rules := [{ kind := .permission, who := "ultimate user", what := "transfer Schedule II-V controlled substance to authorized person", quote := "An ultimate user in lawful possession" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.30», "b/2", some 5⟩, rules := [{ kind := .permission, who := "person disposing of decedent's property", what := "transfer Schedule II-V controlled substance to authorized person", quote := "Any person lawfully entitled to dispose" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.30», "b/3", some 6⟩, rules := [{ kind := .permission, who := "long-term care facility", what := "transfer Schedule II-V controlled substance on resident's behalf", refs := [⟨UsLaw.Cfr.T21.«s1317.80», "", none⟩], quote := "A long-term care facility on behalf" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1317_35 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.35», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.35», "a/1", some 1⟩, rules := [{ kind := .power, who := "law enforcement", what := "collect controlled substances using take-back events", refs := [⟨UsLaw.Cfr.T21.«s1317.65», "", none⟩], quote := "Take-back events in accordance with §" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.35», "a/2", some 2⟩, rules := [{ kind := .power, who := "law enforcement", what := "collect controlled substances using mail-back programs", refs := [⟨UsLaw.Cfr.T21.«s1317.70», "", none⟩], quote := "Mail-back programs in accordance with §" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.35», "a/3", some 3⟩, rules := [{ kind := .power, who := "law enforcement", what := "collect controlled substances using collection receptacles inside physical address", quote := "Collection receptacles located inside law enforcement's" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.35», "b", some 4⟩, rules := [{ kind := .other, who := "law enforcement", what := "should maintain collection records consistent with evidence recordkeeping requirements", quote := "should maintain any records of removal," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.35», "c", some 5⟩, rules := [{ kind := .other, who := "law enforcement", what := "should store collected controlled substances consistent with standard evidence procedures", quote := "should be stored in a manner" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.35», "d", some 6⟩, rules := [{ kind := .other, who := "law enforcement", what := "should transfer collected controlled substances consistent with standard evidence procedures", quote := "should be transferred to a destruction" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.35», "e", some 7⟩, rules := [{ kind := .other, who := "law enforcement", what := "should maintain specified transfer record when transferring to reverse distributor", refs := [⟨UsLaw.Cfr.T21.«s1317.60», "", none⟩, ⟨UsLaw.Cfr.T21.«s1317.70», "", none⟩], quote := "should maintain a record that contains" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1317_40 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.40», "a", some 0⟩, rules := [{ kind := .duty, who := "eligible registrant desiring to be collector", what := "modify registration to obtain collector authorization", refs := [⟨UsLaw.Cfr.T21.«s1301.51», "", none⟩], quote := "Manufacturers, distributors, reverse distributors, opioid treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.40», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.40», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "registrant", what := "collect at locations other than authorized registered locations", quote := "Those registered locations of manufacturers, distributors," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.40», "b/2", some 3⟩, rules := [{ kind := .permission, who := "registered hospital, clinic, or retail pharmacy", what := "collect at authorized long-term care facilities", quote := "Long-term care facilities at which registered" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.40», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.40», "c/1", some 5⟩, rules := [{ kind := .power, who := "collector", what := "receive and destroy mail-back packages at authorized location", cond := ["authorized location has on-site destruction method"], refs := [⟨UsLaw.Cfr.T21.«s1317.70», "", none⟩], quote := "Receive and destroy mail-back packages pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.40», "c/2", some 6⟩, rules := [{ kind := .power, who := "collector", what := "install, manage, and maintain collection receptacles at authorized locations", refs := [⟨UsLaw.Cfr.T21.«s1317.75», "", none⟩, ⟨UsLaw.Cfr.T21.«s1317.80», "", none⟩], quote := "Install, manage, and maintain collection receptacles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.40», "c/3", some 7⟩, rules := [{ kind := .power, who := "collector", what := "promptly dispose of sealed inner liners and contents", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "c/2", some 22⟩], quote := "Promptly dispose of sealed inner liners" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1317_55 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.55», "a", some 0⟩, rules := [{ kind := .power, who := "reverse distributor", what := "acquire collected controlled substances from law enforcement or receptacles", refs := [⟨UsLaw.Cfr.T21.«s1317.75», "", none⟩, ⟨UsLaw.Cfr.T21.«s1317.80», "", none⟩], quote := "A reverse distributor is authorized to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.55», "b", some 1⟩, rules := [{ kind := .power, who := "distributor", what := "acquire controlled substances collected through collection receptacles", refs := [⟨UsLaw.Cfr.T21.«s1317.75», "", none⟩, ⟨UsLaw.Cfr.T21.«s1317.80», "", none⟩], quote := "A distributor is authorized to acquire" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.55», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.55», "c/1", some 3⟩, rules := [{ kind := .duty, who := "reverse distributor or distributor", what := "acquire controlled substances in manner authorized in § 1317.15(b)", refs := [⟨UsLaw.Cfr.T21.«s1317.15», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s1317.15», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "b", some 1⟩], quote := "Acquire the controlled substances in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.55», "c/2", some 4⟩, rules := [{ kind := .duty, who := "reverse distributor or distributor", what := "dispose of controlled substances in manner authorized in § 1317.15", refs := [⟨UsLaw.Cfr.T21.«s1317.15», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s1317.15», "d", some 10⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "b", some 1⟩], quote := "Dispose of the controlled substances in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.55», "c/3", some 5⟩, rules := [{ kind := .duty, who := "reverse distributor or distributor", what := "securely store controlled substances consistent with Schedule II requirements", cond := ["acquiring substances under paragraph (a) or (b)"], refs := [⟨UsLaw.Cfr.T21.«s1317.55», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1317.55», "b", some 1⟩], quote := "Securely store the controlled substances in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1317_60 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.60», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.60», "a/1", some 1⟩, rules := [{ kind := .duty, who := "collector", what := "use inner liner that is waterproof, tamper-evident, and tear-resistant", quote := "The inner liner shall be waterproof," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.60», "a/2", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "use inner liner removable and sealable immediately without touching contents", quote := "The inner liner shall be removable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.60», "a/3", some 3⟩, rules := [{ kind := .duty, who := "collector", what := "use inner liner whose contents are not viewable when sealed", quote := "The contents of the inner liner" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.60», "a/4", some 4⟩, rules := [{ kind := .duty, who := "collector", what := "use inner liner clearly marked on outside with its size", quote := "The size of the inner liner" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.60», "a/5", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "use inner liner bearing permanent unique identification number", quote := "The inner liner shall bear a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.60», "b", some 6⟩, rules := [{ kind := .duty, who := "collector", what := "restrict access to inner liner to employees of collector", quote := "Access to the inner liner shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.60», "c", some 7⟩, rules := [{ kind := .duty, who := "two employees of collector", what := "seal inner liner immediately upon removal from permanent outer container", quote := "The inner liner shall be sealed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1317_65 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.65», "a", some 0⟩, rules := [{ kind := .power, who := "law enforcement", what := "conduct take-back event to collect controlled substances from ultimate users", quote := "Federal, State, tribal, or local" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.65», "b", some 1⟩, rules := [{ kind := .duty, who := "law enforcement", what := "appoint employed officer to oversee collection and maintain custody", quote := "Law enforcement shall appoint a law" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.65», "c", some 2⟩, rules := [{ kind := .other, who := "law enforcement", what := "should have securely locked collection receptacle with removable inner liner", refs := [⟨UsLaw.Cfr.T21.«s1317.60», "", none⟩], quote := "Each take-back event should have at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.65», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person conducting take-back event", what := "collect controlled substances other than lawful Schedule II-V substances", quote := "Only those controlled substances listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.65», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person other than lawful possessor", what := "handle controlled substances during take-back event", quote := "Only ultimate users and persons entitled" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1317_70 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "a", some 0⟩, rules := [{ kind := .power, who := "law enforcement or collector", what := "conduct mail-back program", refs := [⟨UsLaw.Cfr.T21.«s1317.90», "", none⟩], quote := "A mail-back program may be conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person conducting mail-back program", what := "collect controlled substances other than lawful Schedule II-V substances", quote := "Only those controlled substances listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "c/1", some 3⟩, rules := [{ kind := .duty, who := "collector or law enforcement", what := "make available packages that are nondescript without drug markings", quote := "The package shall be nondescript and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "c/2", some 4⟩, rules := [{ kind := .duty, who := "collector or law enforcement", what := "make available packages that are waterproof, tamper-evident, tear-resistant, sealable", quote := "The package shall be water- and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "c/3", some 5⟩, rules := [{ kind := .duty, who := "collector or law enforcement", what := "make available packages preaddressed to registered address or physical address", quote := "The package shall be preaddressed with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "c/4", some 6⟩, rules := [{ kind := .duty, who := "collector or law enforcement", what := "make available packages that are postage paid", quote := "The cost of shipping the package" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "c/5", some 7⟩, rules := [{ kind := .duty, who := "collector or law enforcement", what := "make available packages having unique tracking identification number", quote := "The package shall have a unique" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "c/6", some 8⟩, rules := [{ kind := .duty, who := "collector or law enforcement", what := "make available packages including specified mailing instructions and territorial notices", quote := "The package shall include instructions for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "d", some 9⟩, rules := [{ kind := .exemption, who := "ultimate user or decedent representative", what := "providing personally identifiable information when mailing back controlled substances", quote := "Ultimate users and persons lawfully entitled" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "e/1", some 11⟩, rules := [{ kind := .duty, who := "collector", what := "accept only controlled substances within authorized or lawfully forwarded packages", refs := [⟨UsLaw.Cfr.T21.«s1317.70», "e/3", some 13⟩], quote := "Accept only those controlled substances contained" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "e/2", some 12⟩, rules := [{ kind := .duty, who := "collector", what := "notify DEA Field Division Office of unauthorized package", when := "within three business days of receipt", refs := [⟨UsLaw.Cfr.T21.«s1317.70», "e/3", some 13⟩], quote := "Within three business days of receipt," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "e/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "e/3/i", some 14⟩, rules := [{ kind := .duty, who := "collector", what := "make reasonable effort to notify public prior to ceasing program", when := "when discontinuing activities or ceasing mail-back", quote := "Make a reasonable effort to notify" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "e/3/ii", some 15⟩, rules := [{ kind := .duty, who := "collector", what := "obtain written agreement of another collector to receive remaining packages", when := "when discontinuing activities or ceasing mail-back", refs := [⟨UsLaw.Cfr.T21.«s1317.90», "", none⟩], quote := "Obtain the written agreement of another" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.70», "f", some 16⟩, rules := [{ kind := .prohibition, who := "person other than authorized employee", what := "handle mail-back packages or open, xray, analyze, or penetrate", quote := "Only law enforcement officers employed by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s1317_75 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "a", some 0⟩, rules := [{ kind := .power, who := "collector or law enforcement", what := "manage and maintain collection receptacles for disposal", quote := "Collectors or Federal, State, tribal," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "b", some 1⟩, rules := [{ kind := .prohibition, who := "collector or law enforcement", what := "collect controlled substances other than lawful Schedule II-V substances", quote := "Only those controlled substances listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "c", some 2⟩, rules := [{ kind := .duty, who := "collector", what := "permit only lawful possessors to deposit substances and prohibit handling", quote := "Collectors shall only allow ultimate users" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "d/1", some 4⟩, rules := [{ kind := .duty, who := "collector or law enforcement", what := "place collection receptacles inside registered location, police station, or LTCF", quote := "Inside a collector's registered location, inside" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "d/2", some 5⟩, rules := [{ kind := .duty, who := "collector", what := "place receptacle in immediate proximity of stored drugs and employee", exc := ["hospital/clinic, opioid treatment program, or LTCF"], quote := "At a registered location, be located" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "d/2/i", some 6⟩, rules := [{ kind := .duty, who := "hospital or clinic collector", what := "locate receptacle in employee-monitored area away from urgent care", quote := "At a hospital/clinic: A collection receptacle" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "d/2/ii", some 7⟩, rules := [{ kind := .duty, who := "opioid treatment program collector", what := "locate receptacle in locked room containing no other controlled substances", quote := "At an opioid treatment program: A" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "d/2/iii", some 8⟩, rules := [{ kind := .duty, who := "long-term care facility collector", what := "locate receptacle in secured area regularly monitored by LTCF employees", quote := "At a long-term care facility: A" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "e/1", some 10⟩, rules := [{ kind := .duty, who := "collector", what := "securely fasten collection receptacle to permanent structure", quote := "Be securely fastened to a permanent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "e/2", some 11⟩, rules := [{ kind := .duty, who := "collector", what := "maintain securely locked container with permanent outer and inner liner", refs := [⟨UsLaw.Cfr.T21.«s1317.60», "", none⟩], quote := "Be a securely locked, substantially constructed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "e/3", some 12⟩, rules := [{ kind := .duty, who := "collector", what := "maintain outer container small opening preventing liner contents removal", quote := "The outer container shall include a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "e/4", some 13⟩, rules := [{ kind := .duty, who := "collector", what := "prominently display sign indicating acceptable substances on outer container", quote := "The outer container shall prominently display" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "f", some 14⟩, rules := [{ kind := .duty, who := "collector", what := "lock or make opening inaccessible when employee absent or unmonitored", exc := ["opioid treatment program"], quote := "Except at an opioid treatment program," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.75», "g", some 15⟩, rules := [{ kind := .duty, who := "authorized collector", what := "perform or supervise liner installation and removal by two employees", quote := "The installation and removal of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1317_80 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.80», "a", some 0⟩, rules := [{ kind := .permission, who := "long-term care facility", what := "dispose of resident's Schedule II-V controlled substances into receptacle", when := "immediately, at most 3 business days after discontinuation", quote := "A long-term care facility may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.80», "b", some 1⟩, rules := [{ kind := .duty, who := "retail pharmacy or hospital/clinic", what := "comply with all chapter requirements when operating LTCF receptacles", refs := [⟨UsLaw.Cfr.T21.«s1317.60», "", none⟩, ⟨UsLaw.Cfr.T21.«s1317.75», "", none⟩, ⟨UsLaw.Cfr.T21.«s1317.80», "", none⟩], quote := "Only authorized retail pharmacies and hospitals/clinics" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.80», "c", some 2⟩, rules := [{ kind := .duty, who := "authorized collector", what := "install, remove, transfer, and store liners with specified two persons", quote := "The installation, removal, transfer, and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.80», "d", some 3⟩, rules := [{ kind := .prohibition, who := "long-term care facility", what := "store removed sealed inner liners beyond 3 business days", refs := [⟨UsLaw.Cfr.T21.«s1317.05», "c/2/iv", some 26⟩], quote := "Upon removal, sealed inner liners may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.80», "e", some 4⟩, rules := [{ kind := .prohibition, who := "hospital, clinic, or retail pharmacy", what := "operate receptacle at LTCF without modified registration", refs := [⟨UsLaw.Cfr.T21.«s1301.51», "", none⟩], quote := "Neither a hospital/clinic with an on-site" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1317_85 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.85», "a", some 0⟩, rules := [{ kind := .permission, who := "ultimate user", what := "deliver recalled Schedule II-V controlled substance to manufacturer or agent", quote := "In the event of a product" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.85», "b", some 1⟩, rules := [{ kind := .permission, who := "ultimate user", what := "deliver unused investigational controlled substances to registered dispenser", refs := [⟨UsLaw.Usc.T21.«s355», "i", some 127⟩, ⟨UsLaw.Usc.T21.«s360b», "j", some 132⟩], quote := "An ultimate user who is participating" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1317_90 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.90», "a", some 0⟩, rules := [{ kind := .duty, who := "registrant", what := "destroy controlled substances in compliance with law to non-retrievable state", refs := [⟨UsLaw.Cfr.T21.«s1317.95», "c", some 5⟩], quote := "All controlled substances to be destroyed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.90», "b", some 1⟩, rules := [{ kind := .duty, who := "person destroying controlled substances", what := "render non-retrievable all substances when commingled or unknown", quote := "Where multiple controlled substances are comingled," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.90», "c", some 2⟩, rules := [{ kind := .purpose, who := "§", what := "destruction method renders controlled substances non-retrievable to prevent diversion", quote := "The method of destruction shall be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1317_95 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1317.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "a", some 0⟩, rules := [{ kind := .duty, who := "two employees of transferring registrant", what := "load and unload or observe transfer of controlled substances", cond := ["transferred for destruction"], quote := "two employees of the transferring registrant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "b/1", some 2⟩, rules := [{ kind := .duty, who := "registrant", what := "transport substances directly to registered location without unnecessary stops", cond := ["transported for subsequent destruction"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "b", some 1⟩], quote := "Transportation shall be directly to the registered" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "b/2", some 3⟩, rules := [{ kind := .duty, who := "two employees of transporting registrant", what := "accompany controlled substances to registered location", cond := ["transported for subsequent destruction"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "b", some 1⟩], quote := "Two employees of the transporting registrant shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "b/3", some 4⟩, rules := [{ kind := .duty, who := "two employees of transporting registrant", what := "load and unload or observe until transfer complete", cond := ["transported for subsequent destruction"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "b", some 1⟩], quote := "load and unload or observe the loading" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "c/1", some 6⟩, rules := [{ kind := .duty, who := "registrant", what := "transport substances directly to destruction location without unnecessary stops", cond := ["transported to non-registered destruction location"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "c", some 5⟩], quote := "Transportation shall be directly to the destruction" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "c/2", some 7⟩, rules := [{ kind := .duty, who := "two employees of transporting registrant", what := "accompany controlled substances to destruction location", cond := ["transported to non-registered destruction location"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "c", some 5⟩], quote := "accompany the controlled substances to the destruction" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "c/3", some 8⟩, rules := [{ kind := .duty, who := "two employees of transporting registrant", what := "load and unload or observe loading and unloading", cond := ["transported to non-registered destruction location"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "c", some 5⟩], quote := "load and unload or observe the loading" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "c/4", some 9⟩, rules := [{ kind := .duty, who := "two employees of transporting registrant", what := "handle or observe handling until rendered non-retrievable", cond := ["transported to non-registered destruction location"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "c", some 5⟩], quote := "handle or observe the handling of any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "c/5", some 10⟩, rules := [{ kind := .duty, who := "two employees of transporting registrant", what := "personally witness destruction until rendered non-retrievable", cond := ["transported to non-registered destruction location"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "c", some 5⟩], quote := "personally witness the destruction of the controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "d/1", some 12⟩, rules := [{ kind := .duty, who := "two employees of registrant", what := "handle or observe handling until rendered non-retrievable", cond := ["destroyed at registrant's registered location on-site"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "d", some 11⟩], quote := "handle or observe the handling of any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1317.95», "d/2", some 13⟩, rules := [{ kind := .duty, who := "two employees of registrant", what := "personally witness destruction until rendered non-retrievable", cond := ["destroyed at registrant's registered location on-site"], refs := [⟨UsLaw.Cfr.T21.«s1317.95», "d", some 11⟩], quote := "personally witness the destruction of the controlled" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1318_01 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1318.01»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.01», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "set procedures governing registration of manufacturers of marihuana", quote := "Procedures governing the registration of manufacturers seeking" }] }],
+    worded := [none] }
+
+noncomputable def c_s1318_02 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1318.02»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.02», "a", some 0⟩, rules := [{ kind := .definition, who := "cannabis", what := "any plant of the genus Cannabis", exc := ["material falls outside definition of marihuana"], refs := [⟨UsLaw.Cfr.T21.«s1318.02», "e", some 4⟩], quote := "the term cannabis means any plant of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.02», "b", some 1⟩, rules := [{ kind := .definition, who := "medicinal cannabis", what := "drug product from cannabis plant legally marketable under FD&C Act", exc := ["material falls outside definition of marihuana"], refs := [⟨UsLaw.Cfr.T21.«s1318.02», "e", some 4⟩], quote := "the term medicinal cannabis means a drug" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.02», "c", some 2⟩, rules := [{ kind := .definition, who := "cannabis preparation", what := "delivered cannabis converted into mixture containing cannabis, resin, or extracts", exc := ["material falls outside definition of marihuana"], refs := [⟨UsLaw.Cfr.T21.«s1318.02», "e", some 4⟩], quote := "the term cannabis preparation means cannabis that" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.02», "d", some 3⟩, rules := [{ kind := .definition, who := "cannabis resin", what := "separated resin obtained from cannabis plant", exc := ["material falls outside definition of marihuana"], refs := [⟨UsLaw.Cfr.T21.«s1318.02», "e", some 4⟩], quote := "the term cannabis resin means the separated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.02», "e", some 4⟩, rules := [{ kind := .definition, who := "cannabis, medicinal cannabis, and cannabis preparation", what := "exclude material falling outside statutory definition of marihuana", refs := [⟨UsLaw.Usc.T21.«s802», "16", some 21⟩], quote := "do not include any material, compound, mixture" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.02», "f", some 5⟩, rules := [{ kind := .definition, who := "Single Convention", what := "Single Convention on Narcotic Drugs, 1961 (18 U.S.T. 1407)", quote := "the Single Convention on Narcotic Drugs, 1961" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.02», "g", some 6⟩, rules := [{ kind := .definition, who := "bona fide supply agreement", what := "letter of intent, purchase order or contract with registered researcher/manufacturer", quote := "a letter of intent, purchase order or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.02», "h", some 7⟩, rules := [{ kind := .definition, who := "registered researcher or manufacturer", what := "person registered under Act to research or manufacture Schedule I marihuana", quote := "a person registered under the Act to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1318_03 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1318.03»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.03», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "grant application to manufacture marihuana consistent with public interest and Single Convention", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1318.02», "f", some 5⟩], quote := "Administrator may grant an application for a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.03», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy burden to demonstrate requirements for registration are met", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s1301.44», "a", some 0⟩], quote := "burden shall be on the applicant to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1318_04 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1318.04»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.04», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.04», "a", some 0⟩, rules := [{ kind := .duty, who := "registered manufacturers who cultivate cannabis", what := "deliver total crops of cannabis to Administration", exc := ["distributed to registered analytical lab under paragraph (d)"], refs := [⟨UsLaw.Cfr.T21.«s1318.04», "d", some 3⟩], quote := "All registered manufacturers who cultivate cannabis shall" },
+        { kind := .duty, who := "Administration", what := "purchase and take physical possession of crops", when := "within four months after harvest end", amt := "within 4 months", quote := "Administration shall purchase and take physical possession" },
+        { kind := .permission, who := "Administration", what := "accept delivery and maintain possession at registered location of manufacturer", quote := "Administration may accept delivery and maintain possession" },
+        { kind := .duty, who := "Administration", what := "designate secure storage mechanism and control access at registered location", cond := ["maintaining possession at registered location"], quote := "Administration shall designate a secure storage mechanism" },
+        { kind := .duty, who := "Administration", what := "designate location for delivery within four months after harvest", cond := ["no suitable location exists at registered location"], amt := "within 4 months", quote := "Administration shall designate a location for the" },
+        { kind := .duty, who := "registrant", what := "comply with security requirements specified in part 1301", quote := "registrant must comply with the security requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.04», "b", some 1⟩, rules := [{ kind := .right, who := "Administration", what := "exclusive right of importing, exporting, wholesale trading, and maintaining stocks", exc := ["held by registered manufacturers/distributors of medicinal cannabis/preparations"], quote := "exclusive right of importing, exporting, wholesale trading" },
+        { kind := .permission, who := "Administration", what := "authorize performance of exclusive right activities by appropriately registered persons", quote := "Administration may exercise its exclusive right by" },
+        { kind := .duty, who := "Administration", what := "require prior written notice of proposed import, export, or distribution", quote := "Administration shall require prior written notice of" },
+        { kind := .duty, who := "person importing, exporting, or distributing", what := "perform importation and exportation in compliance with part 1312", quote := "importation and exportation shall be performed in" },
+        { kind := .prohibition, who := "registered manufacturer authorized to grow cannabis", what := "import, export, or distribute cannabis without express written DEA authorization", quote := "Under no circumstance shall a registered manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.04», "c", some 2⟩, rules := [{ kind := .duty, who := "registered manufacturer authorized to grow cannabis", what := "notify Administration in writing of proposed harvest date", when := "at least 15 days before harvest", amt := "at least 15 days", quote := "notify in writing the Administration of its" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.04», "d", some 3⟩, rules := [{ kind := .permission, who := "registered manufacturer authorized to grow cannabis", what := "distribute small quantities of cannabis to registered analytical lab", quote := "distribute small quantities of cannabis to a" },
+        { kind := .exemption, who := "cannabis delivered to analytical lab", what := "exemption from delivery to Administration if destroyed upon test completion", refs := [⟨UsLaw.Cfr.T21.«s1318.04», "a", some 0⟩], quote := "need not be delivered to the Administration" },
+        { kind := .duty, who := "registered manufacturer", what := "comply with applicable requirements of Act and subchapter", cond := ["distributing cannabis to registered analytical lab"], quote := "Any such distribution of cannabis by a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1318_05 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1318.05»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider maintenance of effective controls against diversion", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩], quote := "Maintenance of effective controls against diversion of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider compliance with applicable State and local law", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩], quote := "Compliance with applicable State and local law" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider promotion of technical advances and new substances", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩], quote := "Promotion of technical advances in the art" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider prior conviction record under manufacturing, distribution, or dispensing laws", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩], quote := "Prior conviction record of applicant under Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider past manufacturing experience and diversion controls", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩], quote := "Past experience in the manufacture of controlled" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider other factors relevant to public health and safety", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩], quote := "Such other factors as may be relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "place particular emphasis on prior compliance with Act and chapter", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩], quote := "Whether the applicant has demonstrated prior compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "b/2", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "place particular emphasis on ability to produce high quality cannabis", refs := [⟨UsLaw.Usc.T21.«s823», "a", some 0⟩], quote := "applicant's ability to consistently produce and supply" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "b/3/i", some 11⟩, rules := [{ kind := .duty, who := "Administrator", what := "emphasize ability to satisfy anticipated researcher demand demonstrated by supply agreement", refs := [⟨UsLaw.Usc.T21.«s823», "a/1", some 1⟩], quote := "place particular emphasis on the extent to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "b/3/ii", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "possess registration as Schedule I researcher with respect to marihuana", cond := ["seeking registration to grow cannabis for research/product development"], refs := [⟨UsLaw.Cfr.T21.«s1301.32», "", none⟩], quote := "applicant must possess registration as a schedule" },
+        { kind := .duty, who := "Administrator", what := "consider holding approved research protocol as evidence of necessity of registration", refs := [⟨UsLaw.Usc.T21.«s823», "a/1", some 1⟩], quote := "Administrator shall consider the holding of an" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "c", some 13⟩, rules := [{ kind := .effect, who := "application accepted for filing after January 19, 2021", what := "not considered pending until prior applications are granted or denied", exc := ["application is subject to section 303(i) of Act"], when := "filed after January 19, 2021", refs := [⟨UsLaw.Usc.T21.«s823», "i", some 106⟩], quote := "not be considered pending for purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.05», "d", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "consult with HHS in determining legitimate demand for cannabis", quote := "Administrator shall consult with the U.S. Department" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1318_06 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1318.06»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.06», "a", some 0⟩, rules := [{ kind := .duty, who := "Administration", what := "assess administrative fee recovering cultivation program operating costs", refs := [⟨UsLaw.Usc.T21.«s886a», "1/C", some 3⟩], quote := "Administration shall assess an administrative fee" },
+        { kind := .procedure, who := "Administration", what := "calculate fee by dividing prior fiscal year cost by authorized quota", quote := "divide the prior fiscal year's cost by" },
+        { kind := .effect, who := "administrative fee per kg", what := "added to sale price of cannabis purchased from Administration", quote := "administrative fee per kg shall be added" },
+        { kind := .duty, who := "Administration", what := "pay administrative fee to Diversion Control Fee Account", quote := "administrative fee shall be paid to the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.06», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.06», "b/1", some 2⟩, rules := [{ kind := .duty, who := "bulk growers of cannabis", what := "negotiate sale price directly with registered researchers and manufacturers", quote := "Bulk growers of cannabis shall negotiate directly" },
+        { kind := .duty, who := "contracting parties", what := "pay administrative fee to Administration prior to exchange of cannabis", quote := "parties shall pay to the Administration an" },
+        { kind := .effect, who := "administrative fee", what := "unrecoverable if delivery is rejected by buyer", quote := "administrative fee shall not be recoverable in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.06», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Administration", what := "sell cannabis to buyer at negotiated price plus administrative fee", quote := "Administration shall sell the cannabis to the" },
+        { kind := .duty, who := "buyer", what := "pay negotiated purchase price and administrative fee to Administration", when := "prior to purchase by Administration", quote := "buyer shall pay the negotiated purchase price" },
+        { kind := .duty, who := "Administration", what := "hold purchase price funds in escrow until delivery by grower", quote := "Administration shall hold funds equal to the" },
+        { kind := .effect, who := "administrative fee", what := "unrecoverable if delivery is rejected by buyer", quote := "administrative fee shall not be recoverable in the event that delivery is rejected" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.06», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Administration", what := "purchase cannabis from grower on behalf of buyer at negotiated price", when := "after receiving purchase price and administrative fee", quote := "Administration shall purchase the cannabis from the" },
+        { kind := .right, who := "Administration", what := "retain administrative fee", quote := "Administration shall retain the administrative fee" },
+        { kind := .power, who := "Administration", what := "order grower to destroy crop if buyer defaults and no alternative found", cond := ["buyer fails to pay within four months of harvest"], amt := "within 4 months", quote := "may order the grower to destroy the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.06», "b/4", some 5⟩, rules := [{ kind := .permission, who := "buyer and grower entity", what := "establish nominal price for purchase of cannabis", cond := ["grower and buyer are same, related, or subsidiary entity"], quote := "entity may establish a nominal price for" },
+        { kind := .duty, who := "Administration", what := "purchase cannabis at nominal price and resell with administrative fee", cond := ["grower and buyer are same, related, or subsidiary entity"], quote := "Administration shall then purchase the entity's cannabis" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.06», "c", some 6⟩, rules := [{ kind := .duty, who := "Administration", what := "publish updated administrative fees on website by December 15th preceding year", when := "no later than December 15th", quote := "made available, on an updated basis, on" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.06», "d", some 7⟩, rules := [{ kind := .permission, who := "U.S. Department of Health and Human Services", what := "fund acquisition of cannabis for research by paying costs and fees", quote := "fund the acquisition of cannabis for use" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1318_07 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1318.07»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1318.07», "", none⟩, rules := [{ kind := .effect, who := "Administration", what := "immune from liability regarding contractual terms agreed to by grower and buyer", quote := "Administration shall have no liability with respect" },
+        { kind := .right, who := "buyer", what := "sole remedy for damages for defective cannabis is against grower", cond := ["buyer deems delivered cannabis defective"], quote := "buyer's sole remedy for damages shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1321_01 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s1321.01»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s1321.01», "", none⟩, rules := [{ kind := .procedure, who := "sender of correspondence", what := "send specified correspondence to designated DEA address", refs := [⟨UsLaw.Cfr.T21.«s1301.03», "", none⟩, ⟨UsLaw.Cfr.T21.«s1308.43», "b", some 1⟩], quote := "mailing addresses to be used when sending" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_10 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.10», "a", some 0⟩, rules := [{ kind := .purpose, who := "FDA", what := "provide notice regarding naming of cheese foods and prominence", quote := "Definitions and standards of identity have recently been promulgated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.10», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "give equal prominence to all words in identity standard name", quote := "all the words forming the name specified by a definition and standard of identity should be given equal prominence." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.10», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "give equal prominence to required optional ingredient designations", quote := "designations of all such ingredients should be given equal prominence." },
+        { kind := .prohibition, who := "manufacturer", what := "display optional ingredient names with greater prominence than food name", quote := "should not be displayed with greater prominence than the name of the food." },
+        { kind := .permission, who := "manufacturer", what := "may precede optional ingredient names with \"contains\"", quote := "word “contains” may precede the names of the optional ingredients" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.10», "d", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare fat and moisture content on food as marketed basis", cond := ["manufacturer elects to include label statement of fat/moisture"], quote := "declaration should be on the basis of the food as marketed." },
+        { kind := .prohibition, who := "manufacturer", what := "declare fat on a moisture-free basis in labeling", quote := "A fat declaration on a moisture-free basis is likely to be misleading, and should not be used in labeling." }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s133_102 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.102», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.102», "a", some 0⟩, rules := [{ kind := .definition, who := "Asiago fresh cheese, asiago soft cheese", what := "food prepared from milk per specified procedure meeting moisture, fat, curing standards", refs := [⟨UsLaw.Cfr.T21.«s133.102», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "Asiago fresh cheese, asiago soft cheese, is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.102», "b", some 1⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "process for setting, cutting, draining, salting, curing, and treating curd", quote := "Milk which may be pasteurized or clarified" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.102», "c/1", some 3⟩, rules := [{ kind := .definition, who := "milk", what := "cow's milk adjusted by fat separation or specified milk additions", scope := "/us/cfr/t21/s133.102", quote := "the word “milk” means cow's milk" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.102», "c/2", some 4⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "bleach milk with benzoyl peroxide mixture meeting limits with added vitamin A", amt := "benzoyl peroxide <= 0.002 percent", quote := "Such milk may be bleached by the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.102», "d", some 5⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "add safe and suitable antimycotic agents to cheese surface", quote := "Safe and suitable antimycotic agent(s), the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.102», "e", some 6⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label per parts 101 and 130", exc := ["declared as \"enzymes\""], quote := "Each of the ingredients used in the" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s133_103 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.103», "", none⟩, rules := [{ kind := .definition, who := "Asiago medium cheese", what := "cheese conforming to 133.102 except moisture <= 35%, milkfat >= 45%, cured >= 6 months", refs := [⟨UsLaw.Cfr.T21.«s133.102», "", none⟩], quote := "Asiago medium cheese conforms to the definition" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_104 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.104», "", none⟩, rules := [{ kind := .definition, who := "Asiago old cheese", what := "cheese conforming to 133.102 except moisture <= 32%, milkfat >= 42%, cured >= 1 year", refs := [⟨UsLaw.Cfr.T21.«s133.102», "", none⟩], quote := "Asiago old cheese conforms to the definition" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_106 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Blue cheese", what := "food prepared by specified procedure with Penicillium roquefortii, meeting moisture, fat standards", refs := [⟨UsLaw.Cfr.T21.«s133.106», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Blue cheese is the food prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "process for coagulating, draining, adding mold spores, salting, perforating, and aging", refs := [⟨UsLaw.Cfr.T21.«s133.106», "b/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.106», "b/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.106», "b/3", some 6⟩], quote := "One or more of the dairy ingredients" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b/1", some 4⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use milk, nonfat milk, or cream defined in 133.3", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream, as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b/2", some 5⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use rennet and/or other clotting enzymes", quote := "Rennet and/or other clotting enzymes of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b/3/i", some 7⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use blue or green color to neutralize yellow color", quote := "Blue or green color in an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b/3/ii", some 8⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use calcium chloride as coagulation aid up to 0.02 percent", amt := "<= 0.02 percent", quote := "Calcium chloride in an amount not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b/3/iii", some 9⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use enzymes in curing or flavor development", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b/3/iv", some 10⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "apply antimycotic agents to slices, cuts, or bulk cheese surface", quote := "Antimycotic agents, applied to the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b/3/v", some 11⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "bleach dairy ingredients with benzoyl peroxide mixture, adding vitamin A without artificial color", amt := "benzoyl peroxide <= 0.002 percent", quote := "Benzoyl peroxide or a mixture of benzoyl" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "b/3/vi", some 12⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use vegetable fats or oils as coating for rind", quote := "Vegetable fats or oils, which may be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "c", some 13⟩, rules := [{ kind := .effect, who := "blue cheese", what := "name of the food is \"blue cheese\"", quote := "The name of the food is “blue" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "d/1", some 15⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "declare enzymes of animal, plant, or microbial origin as \"enzymes\"", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.106», "d/2", some 16⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "declare dairy ingredients as specified descending order terms", quote := "The dairy ingredients may be declared, in" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s133_108 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Brick cheese", what := "food prepared by specified procedure from dairy ingredients, meeting moisture, fat, curing standards", refs := [⟨UsLaw.Cfr.T21.«s133.108», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Brick cheese is the food prepared from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "a/2", some 2⟩, rules := [{ kind := .effect, who := "brick cheese", what := "phenol equivalent value of 0.25 gram is not more than 5 micrograms", cond := ["pasteurized dairy ingredients are used"], refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "the phenol equivalent value of 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "process for heating, coagulating, cutting, diluting, draining, pressing, salting, and curing", refs := [⟨UsLaw.Cfr.T21.«s133.108», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.108», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.108», "b/3", some 7⟩], quote := "One or more of the dairy ingredients" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "b/1", some 5⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use milk, nonfat milk, or cream defined in 133.3", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream, as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "b/2", some 6⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use rennet and/or other clotting enzymes", quote := "Rennet and/or other clotting enzymes of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use coloring", quote := "(i) Coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use calcium chloride as coagulation aid up to 0.02 percent", amt := "<= 0.02 percent", quote := "Calcium chloride in an amount not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use enzymes in curing or flavor development", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "add safe and suitable antimycotic agents to surface of cheese", quote := "Antimycotic agents, the cumulative level of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "c", some 12⟩, rules := [{ kind := .effect, who := "brick cheese", what := "name of the food is \"brick cheese\"", quote := "The name of the food is “brick" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "d/1", some 14⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "declare enzymes of animal, plant, or microbial origin as \"enzymes\"", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.108», "d/2", some 15⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "declare dairy ingredients as specified descending order terms", quote := "The dairy ingredients may be declared, in" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s133_109 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.109», "", none⟩, rules := [{ kind := .definition, who := "Brick cheese for manufacturing", what := "cheese conforming to 133.108 except dairy ingredients not pasteurized and uncured", refs := [⟨UsLaw.Cfr.T21.«s133.108», "", none⟩], quote := "Brick cheese for manufacturing conforms to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_111 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.111», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.111», "a", some 0⟩, rules := [{ kind := .definition, who := "Caciocavallo siciliano cheese", what := "food from cow, sheep, or goat milk meeting moisture, fat, curing standards", refs := [⟨UsLaw.Cfr.T21.«s133.111», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "Caciocavallo siciliano cheese is the food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.111», "b", some 1⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "process for setting, cutting, heating, soaking in hot whey, stretching, and curing", quote := "Milk, which may be pasteurized or clarified" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.111», "c/1", some 3⟩, rules := [{ kind := .definition, who := "milk", what := "cow's, goat's, or sheep's milk adjusted by fat separation or specified additions", scope := "/us/cfr/t21/s133.111", quote := "the word “milk” means cow's milk" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.111», "c/2", some 4⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "bleach milk with benzoyl peroxide mixture meeting limits with added vitamin A", amt := "benzoyl peroxide <= 0.002 percent", quote := "Such milk may be bleached by the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.111», "d", some 5⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "add antimycotic agent during kneading and stretching or apply to surface", quote := "Safe and suitable antimycotic agent(s), the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.111», "e", some 6⟩, rules := [{ kind := .duty, who := "cheese manufacturer", what := "name food \"Caciocavallo siciliano cheese\", appending milk sources when not solely cow's", quote := "When caciocavallo siciliano cheese is made" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.111», "f", some 7⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label per parts 101 and 130", exc := ["declared as \"enzymes\""], quote := "Each of the ingredients used in the" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s133_113 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Cheddar cheese", what := "food prepared by specified procedure, meeting moisture, fat, and curing standards", refs := [⟨UsLaw.Cfr.T21.«s133.113», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Cheddar cheese is the food prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "a/2", some 2⟩, rules := [{ kind := .effect, who := "cheddar cheese", what := "phenol equivalent value of 0.25 gram is not more than 3 micrograms", cond := ["pasteurized dairy ingredients are used"], refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "the phenol equivalent value of 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "process for warming, coagulating, cheddaring, milling, salting, and pressing curd", refs := [⟨UsLaw.Cfr.T21.«s133.113», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.113», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.113», "b/3", some 7⟩], quote := "One or more of the dairy ingredients" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "b/1", some 5⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use milk, nonfat milk, or cream defined in 133.3", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream, as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "b/2", some 6⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use rennet and/or other clotting enzymes", quote := "Rennet and/or other clotting enzymes of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use coloring", quote := "(i) Coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use calcium chloride as coagulation aid up to 0.02 percent", amt := "<= 0.02 percent", quote := "Calcium chloride in an amount not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "use enzymes in curing or flavor development", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "apply antimycotic agents to surface of slices or cuts in consumer packages", quote := "Antimycotic agents, applied to the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "b/3/v", some 12⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "treat milk with hydrogen peroxide followed by catalase within specified weight limits", amt := "hydrogen peroxide <= 0.05 percent", quote := "Hydrogen peroxide, followed by a sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "c", some 13⟩, rules := [{ kind := .effect, who := "cheddar cheese", what := "name of the food is \"cheddar cheese\"", quote := "The name of the food is “cheddar" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "d/1", some 15⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "declare enzymes of animal, plant, or microbial origin as \"enzymes\"", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.113», "d/2", some 16⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "declare dairy ingredients as specified descending order terms", quote := "The dairy ingredients may be declared, in" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s133_114 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.114», "", none⟩, rules := [{ kind := .definition, who := "Cheddar cheese for manufacturing", what := "cheese conforming to 133.113 except unpasteurized, uncured, and without antimycotic slice provisions", refs := [⟨UsLaw.Cfr.T21.«s133.113», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.113», "b/3/iv", some 11⟩], quote := "Cheddar cheese for manufacturing conforms to" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_116 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.116», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.116», "a", some 0⟩, rules := [{ kind := .effect, who := "low sodium cheddar cheese", what := "contains not more than 96 milligrams of sodium per pound", amt := "<= 96 milligrams per pound", quote := "It contains not more than 96" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.116», "b", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food \"low sodium cheddar cheese\" with same size and style type", quote := "The name of the food is “low" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.116», "c", some 2⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "state on label that ingredient is added as salt substitute", cond := ["salt substitute is used"], quote := "If a salt substitute is used, the" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s133_118 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.118»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "a", some 0⟩, rules := [{ kind := .definition, who := "colby cheese", what := "food prepared from milk per specified procedure", refs := [⟨UsLaw.Cfr.T21.«s133.118», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "Colby cheese is the food prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "b", some 1⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "procedure for preparing colby cheese", refs := [⟨UsLaw.Cfr.T21.«s133.118», "c/1", some 3⟩], quote := "subjected to the action of harmless" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "c/1", some 3⟩, rules := [{ kind := .definition, who := "milk", what := "cow's milk adjusted by separating fat or adding ingredients", quote := "The word “milk” means cow's milk" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "c/2", some 4⟩, rules := [{ kind := .effect, who := "milk", what := "deemed pasteurized or not pasteurized under specified conditions", refs := [⟨UsLaw.Cfr.T21.«s133.5», "c", some 2⟩], quote := "Milk shall be deemed to have been" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "c/3", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "treat milk with hydrogen peroxide/catalase", refs := [⟨UsLaw.Cfr.T21.«s133.113», "a/3", some 3⟩], quote := "milk may be treated with hydrogen" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "d/1", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add wood smoke aqueous solution to slices or cuts", quote := "slices or cuts may have added" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "d/2", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add mold-inhibiting ingredient up to 0.3 percent", amt := "<= 0.3%", quote := "optional mold-inhibiting ingredient consisting of sorbic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "e/1", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "follow name with \"with added smoke flavoring\"", cond := ["wood smoke solution added"], refs := [⟨UsLaw.Cfr.T21.«s133.118», "d/1", some 7⟩], quote := "name of the food is immediately" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "e/2", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified mold-retarding statement on label", cond := ["mold-inhibiting ingredient used"], refs := [⟨UsLaw.Cfr.T21.«s133.118», "d/2", some 8⟩], quote := "label shall bear the statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "e/3", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place mold-inhibiting statement immediately preceding or following name", refs := [⟨UsLaw.Cfr.T21.«s133.118», "e/1", some 10⟩, ⟨UsLaw.Cfr.T21.«s133.118», "e/2", some 11⟩], quote := "immediately and conspicuously precede or follow" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.118», "f", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare ingredients on label under parts 101 and 130", quote := "ingredients used in the food shall" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s133_119 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.119»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.119», "", none⟩, rules := [{ kind := .definition, who := "colby cheese for manufacturing", what := "colby cheese standard except milk unpasteurized without curing", refs := [⟨UsLaw.Cfr.T21.«s133.118», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.118», "d", some 6⟩], quote := "Colby cheese for manufacturing conforms to" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_121 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.121», "", none⟩, rules := [{ kind := .definition, who := "low sodium colby cheese", what := "colby cheese prepared without salt and under sodium limit", refs := [⟨UsLaw.Cfr.T21.«s133.118», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.121», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.121», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.121», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.121», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.121», "e", some 4⟩], quote := "Low sodium colby cheese is the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.121», "a", some 0⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use salt in low sodium colby cheese", quote := "Salt is not used." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.121», "b", some 1⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use sodium sorbate in low sodium colby cheese", quote := "Sodium sorbate is not used." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.121», "c", some 2⟩, rules := [{ kind := .effect, who := "low sodium colby cheese", what := "contains not more than 96 milligrams sodium per pound", amt := "<= 96 mg/lb", quote := "not more than 96 milligrams of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.121», "d", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "name food \"low sodium colby cheese\" with uniform type", quote := "name of the food is “low" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.121», "e", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear salt substitute statement on label", cond := ["salt substitute used"], refs := [⟨UsLaw.Cfr.T21.«s133.121», "a", some 0⟩], quote := "label shall bear the statement “______" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s133_123 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "a/1", some 1⟩, rules := [{ kind := .definition, who := "cold-pack cheese, club cheese", what := "food prepared by comminuting cheeses without heat", refs := [⟨UsLaw.Cfr.T21.«s133.123», "c", some 12⟩], quote := "Cold-pack cheese, club cheese, is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use cheeses from pasteurized milk or aged 60 days", quote := "cheeses used in a cold-pack cheese" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "cold-pack cheese", what := "moisture content limits for single variety cold-pack cheese", quote := "moisture content of a cold-pack cheese" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "cold-pack cheese", what := "fat content limits for single variety cold-pack cheese", quote := "fat content of the solids of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "a/4/i", some 7⟩, rules := [{ kind := .effect, who := "cold-pack cheese", what := "moisture content limits for multiple variety cold-pack cheese", quote := "moisture content of a cold-pack cheese" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "a/4/ii", some 8⟩, rules := [{ kind := .effect, who := "cold-pack cheese", what := "fat content limits for multiple variety cold-pack cheese", quote := "fat content of the solids of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "a/5", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "determine moisture and fat by methods in § 133.5", refs := [⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "Moisture and fat are determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "a/6", some 10⟩, rules := [{ kind := .effect, who := "cold-pack cheese", what := "weight proportions of cheese varieties in multiple variety blends", refs := [⟨UsLaw.Cfr.T21.«s133.123», "d/2", some 21⟩], quote := "weight of each variety of cheese" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "b", some 11⟩, rules := [{ kind := .permission, who := "manufacturer", what := "smoke cold-pack cheese or add wood smoke condensates", quote := "Cold-pack cheese may be smoked" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "c/1", some 13⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add acidifying agent maintaining pH at least 4.5", quote := "An acidifying agent consisting of one" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "c/2", some 14⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add water", quote := "Water." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "c/3", some 15⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add salt", quote := "Salt." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "c/4", some 16⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add harmless artificial coloring", quote := "Harmless artificial coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "c/5", some 17⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add spices or flavorings not simulating cheese flavor", quote := "Spices or flavorings, other than any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "c/6", some 18⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add mold-inhibiting ingredients up to 0.3 percent", amt := "<= 0.3%", quote := "optional mold-inhibiting ingredient consisting of sorbic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "d/1", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label cold-pack cheese with specified variety names", quote := "name of a cold-pack cheese for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "d/2", some 21⟩, rules := [{ kind := .permission, who := "manufacturer", what := "designate specified cheese mixtures as \"American cheese\"", quote := "designated “Cold-pack American cheese”" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "d/3", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "display full food name prominently on principal display panel", refs := [⟨UsLaw.Cfr.T21.«s133.123», "f", some 24⟩], quote := "full name of the food shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "e", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare characterizing flavorings and spices in food name", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "name of the food shall include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "f", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare ingredients on label under parts 101 and 130", quote := "ingredients used in the food shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "f/1", some 25⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "artificial coloring need not be declared on label", quote := "Artificial coloring need not be declared." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.123», "f/2", some 26⟩, rules := [{ kind := .permission, who := "manufacturer", what := "designate specified cheese varieties as \"American cheese\" on label", quote := "designated as “American cheese”." }] }],
+    worded := [none, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s133_124 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "a/1", some 1⟩, rules := [{ kind := .definition, who := "cold-pack cheese food", what := "food prepared by comminuting cheese with dairy ingredients", refs := [⟨UsLaw.Cfr.T21.«s133.124», "c", some 8⟩, ⟨UsLaw.Cfr.T21.«s133.124», "d", some 9⟩, ⟨UsLaw.Cfr.T21.«s133.124», "e", some 10⟩], quote := "Cold-pack cheese food is the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use cheeses from pasteurized milk or aged 60 days", quote := "cheeses used in a cold-pack cheese" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "a/3", some 3⟩, rules := [{ kind := .effect, who := "cold-pack cheese food", what := "moisture not more than 44 percent, fat at least 23 percent", amt := "moisture <= 44%, fat >= 23%", quote := "moisture content of a cold-pack cheese" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "determine moisture and fat by methods in § 133.5", refs := [⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "Moisture and fat are determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "a/5", some 5⟩, rules := [{ kind := .effect, who := "cold-pack cheese food", what := "cheese ingredient constitutes not less than 51 percent of finished food", amt := ">= 51%", quote := "weight of the cheese ingredient prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "a/6", some 6⟩, rules := [{ kind := .effect, who := "cold-pack cheese food", what := "weight proportions of varieties in cold-pack cheese food", refs := [⟨UsLaw.Cfr.T21.«s133.124», "h", some 21⟩], quote := "weight of each variety of cheese" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "b", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "smoke cheese food or add wood smoke condensates", quote := "Cold-pack cheese food may be smoked" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "c", some 8⟩, rules := [{ kind := .definition, who := "optional cheese ingredients", what := "one or more cheeses excluding specified varieties", quote := "optional cheese ingredients referred to in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "d", some 9⟩, rules := [{ kind := .definition, who := "optional dairy ingredients", what := "cream, milk, skim milk, or other specified dairy products", quote := "optional dairy ingredients referred to in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e/1", some 11⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add acidifying agent maintaining pH at least 4.5", quote := "An acidifying agent consisting of one" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e/2", some 12⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add water", quote := "Water." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e/3", some 13⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add salt", quote := "Salt." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e/4", some 14⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add harmless artificial coloring", quote := "Harmless artificial coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e/5", some 15⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add spices or flavorings not simulating cheese flavor", quote := "Spices or flavorings, other than any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e/6", some 16⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add sweetening agent for seasoning", quote := "sweetening agent consisting of one or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e/7", some 17⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add mold-inhibiting ingredient up to 0.3 percent by weight", amt := "<= 0.3%", quote := "optional mold-inhibiting ingredient consisting of sorbic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "e/8", some 18⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add guar gum, xanthan gum, or dioctyl sodium sulfosuccinate", amt := "gums <= 0.3%, dioctyl sodium sulfosuccinate <= 0.5%", refs := [⟨UsLaw.Cfr.T21.«s172.810», "", none⟩], quote := "guar gum or xanthan gum, or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "f", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "name food \"cold-pack cheese food\" with prominent uniform display", refs := [⟨UsLaw.Cfr.T21.«s133.124», "h", some 21⟩], quote := "name of the food is “cold-pack" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "g", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare characterizing flavorings and spices in food name", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "name of the food shall include" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.124», "h", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare ingredients on label under parts 101 and 130", quote := "ingredients used in the food shall" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s133_125 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.125», "a", some 0⟩, rules := [{ kind := .definition, who := "cold-pack cheese food with fruits, vegetables, or meats", what := "cold-pack cheese food conforming to § 133.124 with specified exceptions", refs := [⟨UsLaw.Cfr.T21.«s133.124», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.125», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.125», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.125», "a/3", some 3⟩], quote := "Cold-pack cheese food with fruits, vegetables" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.125», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cold-pack cheese food with fruits, vegetables, or meats", what := "milk fat content is not less than 22 percent", amt := ">= 22%", quote := "milk fat content is not less" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.125», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "contain properly prepared vegetable or cooked or canned meat", quote := "contains one or any mixture of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.125», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "tester", what := "fat determination method in § 133.5 inapplicable if additions contain fat", refs := [⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "method prescribed for the determination of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.125», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "name product \"Cold-pack cheese food with ______\" stating ingredients", quote := "name of a cold-pack cheese food" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s133_127 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "a/1", some 1⟩, rules := [{ kind := .definition, who := "cook cheese, koch kaese", what := "food prepared per specified procedure with maximum 80 percent moisture", amt := "moisture <= 80%", refs := [⟨UsLaw.Cfr.T21.«s133.127», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Cook cheese, koch kaese, is the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "a/2", some 2⟩, rules := [{ kind := .effect, who := "cook cheese", what := "phenol equivalent value of 0.25 gram not over 3 micrograms", amt := "<= 3 mcg / 0.25 g", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent value of 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "procedure for preparing cook cheese", refs := [⟨UsLaw.Cfr.T21.«s133.127», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.127», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.127», "b/3/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s133.127», "b/3/ii", some 9⟩, ⟨UsLaw.Cfr.T21.«s133.127», "b/3/iii", some 10⟩, ⟨UsLaw.Cfr.T21.«s133.127», "b/3/iv", some 11⟩, ⟨UsLaw.Cfr.T21.«s133.127», "b/3/v", some 12⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "b/1", some 5⟩, rules := [{ kind := .definition, who := "dairy ingredients", what := "nonfat milk as defined in § 133.3", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Nonfat milk as defined in § 133.3." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "b/2", some 6⟩, rules := [{ kind := .definition, who := "clotting enzymes", what := "rennet and/or other clotting enzymes of animal, plant, or microbial origin", quote := "Rennet and/or other clotting enzymes of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use calcium chloride up to 0.02 percent of dairy ingredients", amt := "<= 0.02%", quote := "Calcium chloride in an amount not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use culture of white mold", quote := "Culture of white mold." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use pasteurized cream", quote := "Pasteurized cream." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use caraway seed", quote := "Caraway seed." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "b/3/v", some 12⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use salt", quote := "Salt." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "c", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "name food \"cook cheese\" or \"koch kaese\"", quote := "name of the food is “cook" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.127», "d", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare ingredients on label under parts 101 and 130", quote := "ingredients used in the food shall" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s133_128 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.128»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.128», "a", some 0⟩, rules := [{ kind := .definition, who := "cottage cheese", what := "soft uncured cheese prepared by mixing curd with creaming mixture", refs := [⟨UsLaw.Cfr.T21.«s133.128», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.129», "a", some 0⟩], quote := "Cottage cheese is the soft uncured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.128», "b", some 1⟩, rules := [{ kind := .duty, who := "person preparing creaming mixture", what := "pasteurize creaming mixture, using milk or useful non-milk ingredients", quote := "The creaming mixture shall be pasteurized" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.128», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.128», "c/1", some 3⟩, rules := [{ kind := .duty, who := "food packager", what := "use words \"cottage cheese\" in type of same size and style", refs := [⟨UsLaw.Cfr.T21.«s133.128», "c", some 2⟩], quote := "The words “cottage cheese” which shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.128», "c/2", some 4⟩, rules := [{ kind := .duty, who := "food packager", what := "state milkfat content in letters at least half cottage cheese height", amt := ">= 0.125 inches", refs := [⟨UsLaw.Cfr.T21.«s133.128», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.128», "c/1", some 3⟩], quote := "This statement of fat content shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.128», "d", some 5⟩, rules := [{ kind := .duty, who := "food packager", what := "label directly set cottage cheese with optional process statement", cond := ["optional process described used"], refs := [⟨UsLaw.Cfr.T21.«s133.129», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.129», "b/1/iii", some 5⟩], quote := "the label shall bear the statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.128», "e", some 6⟩, rules := [{ kind := .duty, who := "food packager", what := "declare ingredients under parts 101 and 130, optionally declaring enzymes", quote := "Each of the ingredients used in the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s133_129 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.129»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "a", some 0⟩, rules := [{ kind := .definition, who := "cottage cheese dry curd", what := "soft uncured cheese containing <0.5% milkfat and <=80% moisture", refs := [⟨UsLaw.Cfr.T21.«s133.129», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩], quote := "Cottage cheese dry curd is the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "cheese maker", what := "pasteurize dairy ingredients, add optional calcium chloride, and coagulate", amt := "<= 0.02% weight", refs := [⟨UsLaw.Cfr.T21.«s133.129», "b/2", some 6⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "cheese maker", what := "coagulate with lactic-acid bacteria and optional enzymes, cut and drain", quote := "Harmless lactic-acid-producing bacteria, with or without" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "b/1/ii", some 4⟩, rules := [{ kind := .permission, who := "cheese maker", what := "direct acidify to pH 4.5-4.7 and heat to max 120 °F", amt := "<= 120 °F", quote := "Food grade phosphoric acid, lactic acid," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "b/1/iii", some 5⟩, rules := [{ kind := .permission, who := "cheese maker", what := "acidify with food grade acids or D-Glucono-delta-lactone to pH 4.5-4.8", quote := "Food grade acids as provided in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "b/2", some 6⟩, rules := [{ kind := .definition, who := "dairy ingredients", what := "sweet skim milk, concentrated skim milk, and nonfat dry milk", quote := "The dairy ingredients referred to in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "b/3", some 7⟩, rules := [{ kind := .definition, who := "skim milk", what := "milk of cows from which milk fat has been separated", quote := "the term “skim milk” means the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "c/1", some 9⟩, rules := [{ kind := .duty, who := "food packager", what := "use specified dry curd phrase in uniform size and style", refs := [⟨UsLaw.Cfr.T21.«s133.129», "c", some 8⟩], quote := "which shall all appear in type" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "c/2", some 10⟩, rules := [{ kind := .duty, who := "food packager", what := "display \"less than 1/2% milkfat\" at required height", amt := ">= 0.125 inches", refs := [⟨UsLaw.Cfr.T21.«s133.129», "c", some 8⟩, ⟨UsLaw.Cfr.T21.«s133.129», "c/1", some 9⟩], quote := "which shall all appear in letters" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "d", some 11⟩, rules := [{ kind := .duty, who := "food packager", what := "label directly set dry curd with optional process statement", cond := ["direct acidification process used"], refs := [⟨UsLaw.Cfr.T21.«s133.129», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.129», "b/1/iii", some 5⟩], quote := "the label shall bear the statement" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.129», "e", some 12⟩, rules := [{ kind := .duty, who := "food packager", what := "declare ingredients under parts 101 and 130, optionally declaring enzymes", quote := "Each of the ingredients used in the" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s133_133 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "a/1", some 1⟩, rules := [{ kind := .definition, who := "cream cheese", what := "soft uncured cheese with >=33% milkfat and <=55% moisture", refs := [⟨UsLaw.Cfr.T21.«s133.133», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Cream cheese is the soft, uncured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "cheese maker", what := "coagulate pasteurized dairy ingredients with culture and enzymes, adjust moisture", refs := [⟨UsLaw.Cfr.T21.«s133.133», "b/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.133», "b/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.133», "b/3", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.133», "b/3/ii", some 8⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "b/1", some 4⟩, rules := [{ kind := .definition, who := "dairy ingredients", what := "milk, nonfat milk, or cream, used alone or combined", refs := [⟨UsLaw.Cfr.T21.«s133.133», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "b/2", some 5⟩, rules := [{ kind := .definition, who := "clotting enzymes", what := "rennet or other animal, plant, or microbial clotting enzymes", refs := [⟨UsLaw.Cfr.T21.«s133.133», "b", some 3⟩], quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "b/3/i", some 7⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use salt as an optional ingredient", refs := [⟨UsLaw.Cfr.T21.«s133.133», "b", some 3⟩], quote := "(i) Salt." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "b/3/ii", some 8⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use whey ingredients as optional ingredients", refs := [⟨UsLaw.Cfr.T21.«s133.133», "b", some 3⟩], quote := "Cheese whey, concentrated cheese whey, dried" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "b/3/iii", some 9⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use stabilizers with optional dioctyl sodium sulfosuccinate within limits", amt := "<= 0.5% food, <= 0.5% stabilizer", refs := [⟨UsLaw.Cfr.T21.«s133.133», "b", some 3⟩], quote := "Stabilizers, in a total amount not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "c", some 10⟩, rules := [{ kind := .definition, who := "cream cheese", what := "name of the food", quote := "The name of the food is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "d", some 11⟩, rules := [{ kind := .duty, who := "food packager", what := "declare ingredients under parts 101 and 130 subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s133.133», "d/1", some 12⟩, ⟨UsLaw.Cfr.T21.«s133.133», "d/2", some 13⟩], quote := "Each of the ingredients used in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "d/1", some 12⟩, rules := [{ kind := .permission, who := "food packager", what := "declare animal, plant, or microbial enzymes as \"enzymes\"", refs := [⟨UsLaw.Cfr.T21.«s133.133», "d", some 11⟩], quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.133», "d/2", some 13⟩, rules := [{ kind := .permission, who := "food packager", what := "declare dairy ingredients as specified combined terms", refs := [⟨UsLaw.Cfr.T21.«s133.133», "d", some 11⟩], quote := "The dairy ingredients may be declared," }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s133_134 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.134»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "a", some 0⟩, rules := [{ kind := .definition, who := "cream cheese with other foods", what := "class of foods mixing cream cheese with non-cheese foods", amt := "<= 60% moisture, >= 27% fat finished food", refs := [⟨UsLaw.Cfr.T21.«s133.134», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.134», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Cream cheese with other foods is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "b/1", some 2⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use suitable fruits, vegetables, cooked meats, relishes, pickles, foods", refs := [⟨UsLaw.Cfr.T21.«s133.134», "b", some 1⟩], quote := "Properly prepared fresh, cooked, canned, or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use stabilizers with optional dioctyl sodium sulfosuccinate within limits", amt := "<= 0.8% mixture, <= 0.5% stabilizer", refs := [⟨UsLaw.Cfr.T21.«s133.134», "b", some 1⟩], quote := "Stabilizers, in a total amount not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use coloring as an optional ingredient", refs := [⟨UsLaw.Cfr.T21.«s133.134», "b", some 1⟩], quote := "(ii) Coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "c", some 6⟩, rules := [{ kind := .definition, who := "cream cheese with other foods", what := "name formed by appending added foods in predominance order", quote := "The name of the food is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "d", some 7⟩, rules := [{ kind := .duty, who := "food packager", what := "declare ingredients under parts 101 and 130 subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s133.134», "d/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s133.134», "d/2", some 9⟩], quote := "Each of the ingredients used in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "d/1", some 8⟩, rules := [{ kind := .permission, who := "food packager", what := "declare enzymes of animal, plant, or microbial origin as \"enzymes\"", refs := [⟨UsLaw.Cfr.T21.«s133.134», "d", some 7⟩], quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.134», "d/2", some 9⟩, rules := [{ kind := .permission, who := "food packager", what := "declare dairy ingredients by specified alternative terms", refs := [⟨UsLaw.Cfr.T21.«s133.134», "d", some 7⟩], quote := "The dairy ingredients may be declared," }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s133_136 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.136»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "a/1", some 1⟩, rules := [{ kind := .definition, who := "washed curd cheese", what := "cheese having >=50% milkfat solids and <=42% moisture, cured if unpasteurized", amt := ">= 35 °F, >= 60 days", refs := [⟨UsLaw.Cfr.T21.«s133.136», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Washed curd, soaked curd cheese is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "a/2", some 2⟩, rules := [{ kind := .effect, who := "washed curd cheese from pasteurized dairy", what := "phenol equivalent value of 0.25 g is <=3 micrograms", cond := ["pasteurized dairy ingredients are used"], amt := "<= 3 micrograms / 0.25 g", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "If pasteurized dairy ingredients are used," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese maker", what := "culture, coagulate, cut, drain, soak curd in water, and press", refs := [⟨UsLaw.Cfr.T21.«s133.136», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.136», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.136», "b/3", some 7⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "b/1", some 5⟩, rules := [{ kind := .definition, who := "dairy ingredients", what := "milk, nonfat milk, or cream, used alone or combined", refs := [⟨UsLaw.Cfr.T21.«s133.136», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "b/2", some 6⟩, rules := [{ kind := .definition, who := "clotting enzymes", what := "rennet or other animal, plant, or microbial clotting enzymes", refs := [⟨UsLaw.Cfr.T21.«s133.136», "b", some 4⟩], quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use coloring as an optional ingredient", refs := [⟨UsLaw.Cfr.T21.«s133.136», "b", some 4⟩], quote := "(i) Coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use calcium chloride as coagulation aid up to 0.02 percent", amt := "<= 0.02% weight", refs := [⟨UsLaw.Cfr.T21.«s133.136», "b", some 4⟩], quote := "Calcium chloride in an amount not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use curing or flavor enzymes of animal, plant, or microbial origin", refs := [⟨UsLaw.Cfr.T21.«s133.136», "b", some 4⟩], quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese maker", what := "add antimycotic agents to surface of cheese within GMP", refs := [⟨UsLaw.Cfr.T21.«s133.136», "b", some 4⟩], quote := "Antimycotic agents, the cumulative levels" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "b/3/v", some 12⟩, rules := [{ kind := .permission, who := "cheese maker", what := "bleach with hydrogen peroxide eliminated by catalase within specified limits", amt := "<= 0.05% weight, <= 20 ppm weight", refs := [⟨UsLaw.Cfr.T21.«s133.136», "b", some 4⟩], quote := "Hydrogen peroxide, followed by a sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "c", some 13⟩, rules := [{ kind := .definition, who := "washed curd cheese", what := "name of the food, or soaked curd cheese", quote := "The name of the food is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "d", some 14⟩, rules := [{ kind := .duty, who := "food packager", what := "declare ingredients under parts 101 and 130 subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s133.136», "d/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s133.136», "d/2", some 16⟩], quote := "Each of the ingredients used in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "d/1", some 15⟩, rules := [{ kind := .permission, who := "food packager", what := "declare enzymes of animal, plant or microbial origin as \"enzymes\"", refs := [⟨UsLaw.Cfr.T21.«s133.136», "d", some 14⟩], quote := "Enzymes of animal, plant or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.136», "d/2", some 16⟩, rules := [{ kind := .permission, who := "food packager", what := "declare dairy ingredients by specified alternative terms", refs := [⟨UsLaw.Cfr.T21.«s133.136», "d", some 14⟩], quote := "The dairy ingredients may be declared," }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s133_137 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.137», "", none⟩, rules := [{ kind := .definition, who := "washed curd cheese for manufacturing", what := "washed curd cheese made from unpasteurized dairy without curing requirement", refs := [⟨UsLaw.Cfr.T21.«s133.136», "", none⟩], quote := "Washed curd cheese for manufacturing conforms" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_138 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.138»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "a/1", some 1⟩, rules := [{ kind := .definition, who := "edam cheese", what := "cheese having >=40% milkfat solids and <=45% moisture, cured if unpasteurized", amt := ">= 35 °F, >= 60 days", refs := [⟨UsLaw.Cfr.T21.«s133.138», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Edam cheese is the food prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "a/2", some 2⟩, rules := [{ kind := .effect, who := "edam cheese from pasteurized dairy", what := "phenol equivalent value of 0.25 g is <=3 micrograms", cond := ["pasteurized dairy ingredients are used"], amt := "<= 3 micrograms / 0.25 g", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "If pasteurized dairy ingredients are used," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese maker", what := "culture, coagulate, cut into cubes, heat, salt, drain, and cure", refs := [⟨UsLaw.Cfr.T21.«s133.138», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.138», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.138», "b/3", some 7⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "b/1", some 5⟩, rules := [{ kind := .definition, who := "dairy ingredients", what := "milk, nonfat milk, or cream, used alone or combined", refs := [⟨UsLaw.Cfr.T21.«s133.138», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "b/2", some 6⟩, rules := [{ kind := .definition, who := "clotting enzymes", what := "rennet or other animal, plant, or microbial clotting enzymes", refs := [⟨UsLaw.Cfr.T21.«s133.138», "b", some 4⟩], quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use coloring as an optional ingredient", refs := [⟨UsLaw.Cfr.T21.«s133.138», "b", some 4⟩], quote := "(i) Coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use calcium chloride as coagulation aid up to 0.02 percent", amt := "<= 0.02% weight", refs := [⟨UsLaw.Cfr.T21.«s133.138», "b", some 4⟩], quote := "Calcium chloride in an amount not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use curing or flavor enzymes of animal, plant, or microbial origin", refs := [⟨UsLaw.Cfr.T21.«s133.138», "b", some 4⟩], quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese maker", what := "add antimycotic agents to surface of cheese within GMP", refs := [⟨UsLaw.Cfr.T21.«s133.138», "b", some 4⟩], quote := "Antimycotic agents, the cumulative levels" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "c", some 12⟩, rules := [{ kind := .definition, who := "edam cheese", what := "name of the food", quote := "The name of the food is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "d", some 13⟩, rules := [{ kind := .duty, who := "food packager", what := "declare ingredients under parts 101 and 130 subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s133.138», "d/1", some 14⟩, ⟨UsLaw.Cfr.T21.«s133.138», "d/2", some 15⟩], quote := "Each of the ingredients used in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "d/1", some 14⟩, rules := [{ kind := .permission, who := "food packager", what := "declare enzymes of animal, plant, or microbial origin as \"enzymes\"", refs := [⟨UsLaw.Cfr.T21.«s133.138», "d", some 13⟩], quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.138», "d/2", some 15⟩, rules := [{ kind := .permission, who := "food packager", what := "declare dairy ingredients by specified alternative terms", refs := [⟨UsLaw.Cfr.T21.«s133.138», "d", some 13⟩], quote := "The dairy ingredients may be declared," }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s133_140 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.140», "a/1", some 1⟩, rules := [{ kind := .definition, who := "gammelost cheese", what := "cheese from nonfat milk with <=52% moisture", refs := [⟨UsLaw.Cfr.T21.«s133.140», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.3», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Gammelost cheese is the food prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.140», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "cheese maker", what := "acidify dairy ingredients, heat to 145 °F, drain, press, and cure", amt := "~ 145 °F, >= 30 minutes, 3 to 4 hours", quote := "The dairy ingredients are subjected to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.140», "b", some 3⟩, rules := [{ kind := .definition, who := "gammelost cheese", what := "name of the food", quote := "The name of the food is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.140», "c", some 4⟩, rules := [{ kind := .duty, who := "food packager", what := "declare ingredients on label under parts 101 and 130", quote := "Each of the ingredients used in the" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s133_141 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.141»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "a/1", some 1⟩, rules := [{ kind := .definition, who := "gorgonzola cheese", what := "cheese with Penicillium roquefortii, >=50% fat solids, <=42% moisture, >=90 days old", amt := ">= 90 days", refs := [⟨UsLaw.Cfr.T21.«s133.141», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Gorgonzola cheese is the food prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "cheese maker", what := "culture, coagulate, add mold spores, drain, perforate, and age", amt := "~ 50 °F, 90% to 95% relative humidity", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.141», "b/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.141», "b/3", some 6⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b/1", some 4⟩, rules := [{ kind := .definition, who := "dairy ingredients", what := "cow or goat milk, nonfat milk, or cream", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b/2", some 5⟩, rules := [{ kind := .definition, who := "clotting enzymes", what := "rennet or other clotting enzymes of animal, plant, or microbial origin", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩], quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b/3/i", some 7⟩, rules := [{ kind := .permission, who := "cheese maker", what := "add blue or green color to neutralize natural yellow color", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩], quote := "Blue or green color in an" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b/3/ii", some 8⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use calcium chloride as coagulation aid up to 0.02 percent", amt := "<= 0.02% weight", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩], quote := "Calcium chloride in an amount not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b/3/iii", some 9⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use enzymes of animal, plant, or microbial origin", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩], quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b/3/iv", some 10⟩, rules := [{ kind := .permission, who := "cheese maker", what := "add antimycotic agents to surface within good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩], quote := "Antimycotic agents, the cumulative levels" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b/3/v", some 11⟩, rules := [{ kind := .permission, who := "cheese maker", what := "bleach dairy ingredients with benzoyl peroxide mixture and restore vitamin A", amt := "<= 0.002% weight, <= 6x weight", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩], quote := "Benzoyl peroxide, or a mixture of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "b/3/vi", some 12⟩, rules := [{ kind := .permission, who := "cheese maker", what := "use optionally hydrogenated vegetable fats or oil to coat rind", refs := [⟨UsLaw.Cfr.T21.«s133.141», "b", some 3⟩], quote := "Vegetable fats or oil which may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "c", some 13⟩, rules := [{ kind := .definition, who := "gorgonzola cheese", what := "name of the food", quote := "The name of the food is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "d", some 14⟩, rules := [{ kind := .duty, who := "food packager", what := "declare ingredients under parts 101 and 130 subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s133.141», "d/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s133.141», "d/2", some 16⟩], quote := "Each of the ingredients used in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "d/1", some 15⟩, rules := [{ kind := .permission, who := "food packager", what := "declare enzymes of animal, plant, or microbial origin as \"enzymes\"", refs := [⟨UsLaw.Cfr.T21.«s133.141», "d", some 14⟩], quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.141», "d/2", some 16⟩, rules := [{ kind := .permission, who := "food packager", what := "declare dairy ingredients by specified alternative terms", refs := [⟨UsLaw.Cfr.T21.«s133.141», "d", some 14⟩], quote := "The dairy ingredients may be declared," }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s133_142 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.142», "", none⟩, rules := [{ kind := .definition, who := "gouda cheese", what := "edam cheese standard conforming cheese with >=46% fat solids, <=45% moisture", amt := ">= 46% weight of solids, <= 45% moisture", refs := [⟨UsLaw.Cfr.T21.«s133.138», "", none⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Gouda cheese conforms to the definition" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_144 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.144»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "a/1", some 1⟩, rules := [{ kind := .definition, who := "granular cheese, stirred curd cheese", what := "food prepared per paragraph (a)(3) or equivalent procedure", refs := [⟨UsLaw.Cfr.T21.«s133.144», "a/3", some 3⟩], quote := "" },
+        { kind := .effect, who := "granular cheese, stirred curd cheese", what := "minimum milkfat 50 percent of solids, maximum moisture 39 percent", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "minimum milkfat content is 50 percent" },
+        { kind := .duty, who := "manufacturer", what := "cure cheese at not less than 35 °F for 60 days", cond := ["dairy ingredients used are not pasteurized"], amt := ">= 35 °F, >= 60 days", quote := "cured at a temperature of not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "a/2", some 2⟩, rules := [{ kind := .effect, who := "0.25 gram of granular cheese", what := "phenol equivalent value is not more than 3 micrograms", cond := ["pasteurized dairy ingredients are used"], amt := "<= 3 micrograms", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent value of 0.25 gram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "prepare granular cheese by warming, clotting, cutting, stirring, draining, salting, pressing", refs := [⟨UsLaw.Cfr.T21.«s133.144», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.144», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.144», "b/3", some 7⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "b/1", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use milk, nonfat milk, or cream alone or in combination", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "b/2", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use rennet or other clotting enzymes of animal, plant, microbial origin", quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use coloring", quote := "(i) Coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use calcium chloride as coagulation aid up to 0.02 percent weight", amt := "<= 0.02 percent", quote := "Calcium chloride in an amount not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use enzymes of animal, plant, or microbial origin for curing", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add antimycotic agents to surface of cheese within GMP", quote := "Antimycotic agents, the cumulative levels" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "b/3/v", some 12⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add hydrogen peroxide followed by catalase up to prescribed limits", amt := "<= 0.05 percent, <= 20 ppm", quote := "Hydrogen peroxide, followed by a sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "c", some 13⟩, rules := [{ kind := .effect, who := "food", what := "name of the food is “granular cheese” or “stirred curd cheese”", quote := "name of the food is “granular" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "d", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label per parts 101 and 130", refs := [⟨UsLaw.Cfr.T21.«s133.144», "d/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s133.144», "d/2", some 16⟩], quote := "Each of the ingredients used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "d/1", some 15⟩, rules := [{ kind := .permission, who := "manufacturer", what := "declare enzymes of animal, plant, or microbial origin as “enzymes”", quote := "may be declared as “enzymes”" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.144», "d/2", some 16⟩, rules := [{ kind := .permission, who := "manufacturer", what := "declare dairy ingredients as specified descending terms", quote := "dairy ingredients may be declared" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s133_145 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.145», "", none⟩, rules := [{ kind := .definition, who := "granular cheese for manufacturing", what := "granular cheese per § 133.144 without pasteurized ingredients or curing", refs := [⟨UsLaw.Cfr.T21.«s133.144», "", none⟩], quote := "conforms to the definition and standard" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_146 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.146»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "a", some 0⟩, rules := [{ kind := .definition, who := "grated cheeses", what := "class of foods prepared by comminuting defined cheese varieties", refs := [⟨UsLaw.Cfr.T21.«s133.146», "c", some 6⟩], quote := "class of foods prepared by grinding" },
+        { kind := .prohibition, who := "manufacturer", what := "use cream, neufchatel, cottage, creamed cottage, cook, or skim milk cheese", quote := "except that cream cheese, neufchatel cheese" },
+        { kind := .duty, who := "manufacturer", what := "use cheese made from pasteurized milk or held at >=35°F for >=60 days", amt := ">= 35 °F, >= 60 days", quote := "made from pasteurized milk or held" },
+        { kind := .permission, who := "manufacturer", what := "remove moisture from cheese ingredients", quote := "Moisture may be removed from the" },
+        { kind := .prohibition, who := "manufacturer", what := "add moisture in manufacture of finished food", quote := "but no moisture is added" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "b/1", some 2⟩, rules := [{ kind := .effect, who := "finished food", what := "each cheese ingredient is present at minimum level of 2 percent", amt := ">= 2 percent", quote := "present at a minimum level of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "b/2", some 3⟩, rules := [{ kind := .effect, who := "finished food", what := "minimum milkfat is not >1 percent below variety's standard", cond := ["one variety of cheese is used"], amt := "<= 1 percent lower", quote := "minimum milkfat content of the food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "b/3", some 4⟩, rules := [{ kind := .effect, who := "finished food", what := "minimum milkfat not >1% below average standards and >=31%", cond := ["two or more cheese varieties used"], amt := "<= 1 percent below, >= 31 percent", quote := "arithmetical average of the minimum fat" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "determine milkfat and moisture contents by methods in § 133.5", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "determined by the methods described in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "c/1", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use antimycotics", quote := "(1) Antimycotics." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "c/2", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use anticaking agents", quote := "(2) Anticaking agents." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "c/3", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use spices", quote := "(3) Spices." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "c/4", some 10⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use flavorings not simulating flavor of cheese of any age or variety", quote := "Flavorings other than those which" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/1", some 12⟩, rules := [{ kind := .effect, who := "food", what := "name of food is “grated cheese” or “grated cheeses” accompanied by varieties, spices, flavorings", quote := "name of the food is “grated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/2", some 13⟩, rules := [{ kind := .effect, who := "varietal name", what := "use specified varietal names, or “American cheese” for specified cheeses", quote := "designation “American cheese” may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/3/i", some 15⟩, rules := [{ kind := .permission, who := "manufacturer", what := "name food “grated ______ cheese” using variety name", cond := ["only one variety of cheese used"], quote := "name of the food is “grated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/3/ii", some 16⟩, rules := [{ kind := .permission, who := "manufacturer", what := "name food “grated parmesan and romano cheese” (or reggiano) in order", cond := ["only parmesan and romano used, each >=25%"], amt := ">= 25 percent", quote := "name of the food is “grated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/3/iii", some 17⟩, rules := [{ kind := .permission, who := "manufacturer", what := "name food “grated ______ cheese” with variety names in order", cond := ["mixture without parmesan/romano used, each >=25%"], amt := ">= 25 percent", quote := "name of the food is “grated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/3/iv", some 18⟩, rules := [{ kind := .permission, who := "manufacturer", what := "name food “grated ______ cheese with other grated cheese(s)” per specified percentages", cond := ["mixture with >=25% varieties and 2-10% other varieties"], amt := ">= 25 percent, >= 2 percent, <= 10 percent", quote := "with other grated cheese” or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/4", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/4/i", some 20⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use “Shredded” in place of “grated”", cond := ["particles are in form of cylinders, shreds, strings"], quote := "“Shredded”, if the particles of cheese" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "d/4/ii", some 21⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use “Chipped” or “chopped” in place of “grated”", cond := ["particles of cheese are in form of chips"], quote := "“Chipped” or “chopped”, if the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "e", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label per parts 101 and 130", refs := [⟨UsLaw.Cfr.T21.«s133.146», "e/1", some 23⟩, ⟨UsLaw.Cfr.T21.«s133.146», "e/2", some 24⟩], quote := "Each of the ingredients used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "e/1", some 23⟩, rules := [{ kind := .permission, who := "manufacturer", what := "declare enzymes of animal, plant, or microbial origin as “enzymes”", quote := "may be declared as “enzymes”" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.146», "e/2", some 24⟩, rules := [{ kind := .permission, who := "manufacturer", what := "declare dairy ingredients by specified terms in descending order", quote := "dairy ingredients may be declared" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s133_147 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.147»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "a/1", some 1⟩, rules := [{ kind := .definition, who := "grated American cheese food", what := "food prepared by mixing optional cheese ingredients with other optional ingredients", refs := [⟨UsLaw.Cfr.T21.«s133.147», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.147», "c", some 4⟩], quote := "Grated American cheese food is the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "a/2", some 2⟩, rules := [{ kind := .effect, who := "grated American cheese food", what := "milkfat content is not less than 23 percent", amt := ">= 23 percent", refs := [⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩], quote := "not less than 23 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "b", some 3⟩, rules := [{ kind := .definition, who := "optional cheese ingredients", what := "cheddar cheese, washed curd cheese, colby cheese, and granular cheese", quote := "cheddar cheese, washed curd cheese, colby" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "c/1", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use nonfat dry milk", quote := "(1) Nonfat dry milk." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "c/2", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use dried whey", quote := "(2) Dried whey." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "c/3", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use emulsifying agent from § 133.173(e)(1) up to 3 percent of weight", amt := "<= 3 percent", refs := [⟨UsLaw.Cfr.T21.«s133.173», "e/1", some 12⟩], quote := "solids thereof is not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "c/4", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use acidifying agent from § 133.173(e)(2)", refs := [⟨UsLaw.Cfr.T21.«s133.173», "e/2", some 13⟩], quote := "acidifying agent consisting of one or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "c/5", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use salt", quote := "(5) Salt." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "c/6", some 10⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use artificial coloring", quote := "(6) Artificial coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "d", some 11⟩, rules := [{ kind := .effect, who := "food", what := "name of the food is “Grated American cheese food”", quote := "name of the food is “Grated" },
+        { kind := .duty, who := "manufacturer", what := "display full name uniformly on PDP and preceding/following emphasized ingredient statements", refs := [⟨UsLaw.Cfr.T21.«s133.147», "e", some 12⟩], quote := "full name of the food shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.147», "e", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient per parts 101 and 130", quote := "Each of the ingredients used in" },
+        { kind := .permission, who := "manufacturer", what := "designate cheddar, washed curd, colby, granular cheese, or mixture as “American cheese”", quote := "may be designated “American cheese”" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s133_148 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.148»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "a", some 0⟩, rules := [{ kind := .definition, who := "hard grating cheeses", what := "cheeses made from milk by paragraph (b) procedure without specific standards", refs := [⟨UsLaw.Cfr.T21.«s133.148», "b", some 1⟩], quote := "hard grating cheeses for which specifically" },
+        { kind := .effect, who := "hard grating cheeses", what := "maximum moisture 34 percent, minimum milkfat 32 percent of solids", amt := "<= 34 percent, >= 32 percent", refs := [⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "not more than 34 percent of" },
+        { kind := .duty, who := "manufacturer", what := "cure hard grating cheeses for not less than 6 months", amt := ">= 6 months", quote := "cured for not less than 6" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "b", some 1⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "prepare cheese using milk, bacteria, clotting enzyme, optional calcium chloride, coloring, enzymes", amt := "<= 0.02 percent, <= 0.1 percent", quote := "Milk, which may be pasteurized or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "c", some 2⟩, rules := [{ kind := .definition, who := "milk", what := "cow's milk, goat's milk, sheep's milk, or mixtures, optionally adjusted", quote := "word “milk” means cow's milk" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "d", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add safe and suitable antimycotic agent(s) to surface within GMP", quote := "Safe and suitable antimycotic agent(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "e/1", some 5⟩, rules := [{ kind := .effect, who := "food", what := "name is “Hard grating cheese” preceded or followed by common/usual name", cond := ["specific common or usual name is generally recognized"], quote := "specific common or usual name of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "e/2", some 6⟩, rules := [{ kind := .effect, who := "food", what := "name is “Hard grating cheese” with arbitrary or fanciful name", cond := ["no specific common or usual name generally recognized"], quote := "arbitrary or fanciful name that is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "e/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement “made from ______” on label", cond := ["milk other than cow's milk used"], quote := "statement “made from ______”" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "f", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label per parts 101 and 130", refs := [⟨UsLaw.Cfr.T21.«s133.148», "f/1", some 9⟩, ⟨UsLaw.Cfr.T21.«s133.148», "f/2", some 10⟩], quote := "Each of the ingredients used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "f/1", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare common or usual name of non-cow milk in order of predominance", cond := ["milk other than cow's milk used"], quote := "common or usual name of each" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.148», "f/2", some 10⟩, rules := [{ kind := .permission, who := "manufacturer", what := "declare enzymes of animal, plant, or microbial origin as “enzymes”", quote := "may be declared as “enzymes”" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s133_149 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.149»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "a/1", some 1⟩, rules := [{ kind := .definition, who := "gruyere cheese", what := "food prepared per paragraph (a)(3) or equivalent procedure", refs := [⟨UsLaw.Cfr.T21.«s133.149», "a/3", some 3⟩], quote := "Gruyere cheese is the food prepared" },
+        { kind := .effect, who := "gruyere cheese", what := "minimum milkfat 45 percent of solids, maximum moisture 39 percent", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "minimum milkfat content is 45 percent" },
+        { kind := .effect, who := "gruyere cheese", what := "cheese is at least 90 days old", amt := ">= 90 days", quote := "cheese is at least 90 days" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "a/2", some 2⟩, rules := [{ kind := .effect, who := "0.25 gram of gruyere cheese", what := "phenol equivalent value is not more than 3 micrograms", cond := ["pasteurized dairy ingredients are used"], amt := "<= 3 micrograms", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent value of 0.25 gram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "prepare gruyere cheese by warming, culturing, clotting, stirring, pressing, salting, curing", refs := [⟨UsLaw.Cfr.T21.«s133.149», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.149», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.149», "b/3", some 7⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "b/1", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use milk, nonfat milk, or cream alone or in combination", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "b/2", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use rennet and/or other clotting enzymes", quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use calcium chloride as coagulation aid up to 0.02 percent weight", amt := "<= 0.02 percent", quote := "Calcium chloride in an amount not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use enzymes of animal, plant, or microbial origin for curing", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "manufacturer", what := "apply antimycotic agents to surface of slices or cuts in consumer packages", quote := "Antimycotic agents, applied to the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "c", some 11⟩, rules := [{ kind := .effect, who := "food", what := "name of the food is “gruyere cheese”", quote := "name of the food is “gruyere" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "d", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label per parts 101 and 130", refs := [⟨UsLaw.Cfr.T21.«s133.149», "d/1", some 13⟩, ⟨UsLaw.Cfr.T21.«s133.149», "d/2", some 14⟩], quote := "Each of the ingredients used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "d/1", some 13⟩, rules := [{ kind := .permission, who := "manufacturer", what := "declare enzymes of animal, plant, or microbial origin as “enzymes”", quote := "may be declared as “enzymes”" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.149», "d/2", some 14⟩, rules := [{ kind := .permission, who := "manufacturer", what := "declare dairy ingredients as specified descending terms", quote := "dairy ingredients may be declared" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s133_150 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "a", some 0⟩, rules := [{ kind := .definition, who := "hard cheeses", what := "cheeses made from milk by paragraph (b) procedure without specific standards", refs := [⟨UsLaw.Cfr.T21.«s133.150», "b", some 1⟩], quote := "hard cheeses for which specifically applicable" },
+        { kind := .effect, who := "hard cheeses", what := "maximum moisture 39 percent, minimum milkfat 50 percent of solids", amt := "<= 39 percent, >= 50 percent", refs := [⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "not more than 39 percent of" },
+        { kind := .duty, who := "manufacturer", what := "cure hard cheese at not less than 35 °F for >=60 days", cond := ["milk used is not pasteurized"], amt := ">= 35 °F, >= 60 days", quote := "cured at a temperature of not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "b", some 1⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "prepare cheese using milk, bacteria, enzyme, optional coloring, calcium chloride, preparations", amt := "<= 0.02 percent, <= 0.1 percent", quote := "Milk, which may be pasteurized or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "c/1", some 3⟩, rules := [{ kind := .definition, who := "milk", what := "cow's milk, goat's milk, sheep's milk, or mixtures, optionally adjusted", quote := "word “milk” means cow's milk" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "c/2", some 4⟩, rules := [{ kind := .effect, who := "milk", what := "deemed pasteurized if held at >=143°F for >=30 minutes or equivalent", amt := ">= 143 °F, >= 30 minutes", quote := "deemed to have been pasteurized if" },
+        { kind := .effect, who := "hard cheese", what := "deemed not made from pasteurized milk if 0.25g phenol equivalent >3mcg", amt := "> 3 micrograms", refs := [⟨UsLaw.Cfr.T21.«s133.5», "c", some 2⟩], quote := "deemed not to have been made" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "d", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add safe and suitable antimycotic agent(s) to surface within GMP", quote := "Safe and suitable antimycotic agent(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "e/1", some 7⟩, rules := [{ kind := .effect, who := "food", what := "name is “Hard cheese” preceded or followed by common or usual name", cond := ["specific common or usual name generally recognized"], quote := "specific common or unusual name of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "e/2", some 8⟩, rules := [{ kind := .effect, who := "food", what := "name is “Hard cheese” with arbitrary or fanciful name", cond := ["no specific common or usual name generally recognized"], quote := "arbitrary or fanciful name that is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "e/3", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement “made from ______” on label", cond := ["milk other than cow's milk used"], quote := "statement “made from ______”" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "f", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label per parts 101 and 130", refs := [⟨UsLaw.Cfr.T21.«s133.150», "f/1", some 11⟩, ⟨UsLaw.Cfr.T21.«s133.150», "f/2", some 12⟩], quote := "Each of the ingredients used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "f/1", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare common or usual name of non-cow milk in order of predominance", cond := ["milk other than cow's milk used"], quote := "common or usual name of each" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.150», "f/2", some 12⟩, rules := [{ kind := .permission, who := "manufacturer", what := "declare enzymes of animal, plant, or microbial origin as “enzymes”", quote := "may be declared as “enzymes”" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s133_152 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Limburger cheese", what := "food prepared per (a)(3) or equivalent", refs := [⟨UsLaw.Cfr.T21.«s133.152», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Limburger cheese is the food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "a/2", some 2⟩, rules := [{ kind := .effect, who := "phenol equivalent value", what := "not more than 4 micrograms per 0.25 gram", cond := ["pasteurized dairy ingredients are used"], refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent value of 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "a/3", some 3⟩, rules := [{ kind := .permission, who := "cheese producer", what := "follow one of the specified procedures", refs := [⟨UsLaw.Cfr.T21.«s133.152», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.152», "a/3/ii", some 5⟩], quote := "One of the following procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "a/3/i", some 4⟩, rules := [{ kind := .procedure, who := "cheese producer", what := "produce limburger cheese from unpasteurized dairy ingredients", refs := [⟨UsLaw.Cfr.T21.«s133.152», "b/1", some 7⟩, ⟨UsLaw.Cfr.T21.«s133.152», "b/2", some 8⟩, ⟨UsLaw.Cfr.T21.«s133.152», "b/3", some 9⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "a/3/ii", some 5⟩, rules := [{ kind := .procedure, who := "cheese producer", what := "produce limburger cheese from pasteurized dairy ingredients", refs := [⟨UsLaw.Cfr.T21.«s133.152», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T21.«s133.152», "b/1", some 7⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "b/1", some 7⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use milk, nonfat milk, or cream", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "b/2", some 8⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use rennet and/or other clotting enzymes", quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "b/3/i", some 10⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use coloring", quote := "Coloring." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "b/3/ii", some 11⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use calcium chloride as coagulation aid", amt := "<= 0.02 percent", quote := "Calcium chloride in an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "b/3/iii", some 12⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use animal, plant, or microbial enzymes", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "c", some 13⟩, rules := [{ kind := .definition, who := "name of the food", what := "limburger cheese", quote := "name of the food is “limburger" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "d", some 14⟩, rules := [{ kind := .duty, who := "cheese distributor", what := "declare each ingredient on the label", refs := [⟨UsLaw.Cfr.T21.«s133.152», "d/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s133.152», "d/2", some 16⟩], quote := "Each of the ingredients used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "d/1", some 15⟩, rules := [{ kind := .permission, who := "cheese distributor", what := "declare animal, plant, or microbial enzymes as \"enzymes\"", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.152», "d/2", some 16⟩, rules := [{ kind := .permission, who := "cheese distributor", what := "declare dairy ingredients by specified alternative terms", quote := "The dairy ingredients may be declared" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s133_153 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Monterey cheese, monterey jack cheese", what := "food prepared per (a)(3) or equivalent", refs := [⟨UsLaw.Cfr.T21.«s133.153», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Monterey cheese, monterey jack cheese is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "a/2", some 2⟩, rules := [{ kind := .effect, who := "phenol equivalent", what := "not more than 3 micrograms per 0.25 gram", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent of 0.25 gram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese producer", what := "produce monterey cheese per the specified steps", refs := [⟨UsLaw.Cfr.T21.«s133.153», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.153», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.153», "b/3", some 7⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "b/1", some 5⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use milk, nonfat milk, or cream", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "b/2", some 6⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use rennet and/or other clotting enzymes", quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use calcium chloride as coagulation aid", amt := "<= 0.02 percent", quote := "Calcium chloride in an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use animal, plant, or microbial enzymes", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use salt", quote := "Salt." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese producer", what := "add antimycotic agents to cheese surface", quote := "Antimycotic agents, the cumulative levels" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "b/3/v", some 12⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use vegetable oil coating for rind", quote := "Vegetable oil, with or without rice" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "c", some 13⟩, rules := [{ kind := .definition, who := "name of the food", what := "monterey cheese or monterey jack cheese", quote := "name of the food is “monterey" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "d", some 14⟩, rules := [{ kind := .duty, who := "cheese distributor", what := "declare each ingredient on the label", refs := [⟨UsLaw.Cfr.T21.«s133.153», "d/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s133.153», "d/2", some 16⟩], quote := "Each of the ingredients used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "d/1", some 15⟩, rules := [{ kind := .permission, who := "cheese distributor", what := "declare animal, plant, or microbial enzymes as \"enzymes\"", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.153», "d/2", some 16⟩, rules := [{ kind := .permission, who := "cheese distributor", what := "declare dairy ingredients by specified alternative terms", quote := "The dairy ingredients may be declared" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s133_154 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.154», "", none⟩, rules := [{ kind := .effect, who := "high-moisture jack cheese", what := "conforms to § 133.153 with moisture between 44% and 50%", amt := "> 44% to < 50% moisture", refs := [⟨UsLaw.Cfr.T21.«s133.153», "", none⟩], quote := "High-moisture jack cheese conforms to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s133_155 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Mozzarella cheese, scamorza cheese", what := "food prepared per (a)(3) or equivalent", refs := [⟨UsLaw.Cfr.T21.«s133.155», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Mozzarella cheese, scamorza cheese is the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "a/2", some 2⟩, rules := [{ kind := .effect, who := "phenol equivalent value", what := "not more than 3 micrograms per 0.25 gram", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent value of 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese producer", what := "produce mozzarella or scamorza cheese per specified steps", refs := [⟨UsLaw.Cfr.T21.«s133.155», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.155», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.155», "b/3", some 7⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "b/1", some 5⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use cow's or water buffalo's milk ingredients", exc := ["combining cow's and water buffalo products"], refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Cow's milk, nonfat milk, or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "b/2", some 6⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use rennet and/or other clotting enzymes", quote := "Rennet and/or other clotting enzymes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use vinegar", quote := "Vinegar." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use coloring to mask curd yellow color", quote := "Coloring to mask any natural yellow" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use salt", quote := "Salt." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese producer", what := "add antimycotics during kneading/stretching or to surface", quote := "Antimycotics, the cumulative levels of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "c", some 12⟩, rules := [{ kind := .definition, who := "name of the food", what := "mozzarella cheese or scamorza cheese", quote := "name of the food is “mozzarella" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "d", some 13⟩, rules := [{ kind := .duty, who := "cheese distributor", what := "declare each ingredient on the label", refs := [⟨UsLaw.Cfr.T21.«s133.155», "d/1", some 14⟩, ⟨UsLaw.Cfr.T21.«s133.155», "d/2", some 15⟩], quote := "Each of the ingredients used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "d/1", some 14⟩, rules := [{ kind := .permission, who := "cheese distributor", what := "declare animal, plant, or microbial enzymes as \"enzymes\"", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.155», "d/2", some 15⟩, rules := [{ kind := .permission, who := "cheese distributor", what := "declare dairy ingredients by specified alternative terms", quote := "The dairy ingredients may be declared" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s133_156 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.156»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Low-moisture mozzarella cheese, low-moisture scamorza cheese", what := "food prepared per (a)(3) or equivalent", refs := [⟨UsLaw.Cfr.T21.«s133.156», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Low-moisture mozzarella cheese, low-moisture scamorza" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "a/2", some 2⟩, rules := [{ kind := .effect, who := "phenol equivalent value", what := "not more than 3 micrograms per 0.25 gram", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent value of 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese producer", what := "produce low-moisture mozzarella cheese per specified steps", refs := [⟨UsLaw.Cfr.T21.«s133.156», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.156», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.156», "b/3", some 7⟩], quote := "One or more of the dairy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "b/1", some 5⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use cow's or water buffalo's milk ingredients", exc := ["combining cow's and water buffalo products"], refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Cow's milk, nonfat milk, or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "b/2", some 6⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use rennet and/or clotting enzymes", quote := "Rennet and/or clotting enzymes of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use vinegar", quote := "Vinegar." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use coloring to mask curd yellow color", quote := "Coloring to mask any natural yellow" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use salt", quote := "Salt." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese producer", what := "use calcium chloride as coagulation aid", amt := "<= 0.02 percent", quote := "Calcium chloride in an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "b/3/v", some 12⟩, rules := [{ kind := .permission, who := "cheese producer", what := "add antimycotics during kneading/stretching or to surface", quote := "Antimycotics, the cumulative levels of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "c", some 13⟩, rules := [{ kind := .definition, who := "name of the food", what := "low-moisture mozzarella cheese or low-moisture scamorza cheese", quote := "names of the food is “low-moisture" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "d", some 14⟩, rules := [{ kind := .duty, who := "cheese distributor", what := "declare each ingredient on the label", refs := [⟨UsLaw.Cfr.T21.«s133.156», "d/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s133.156», "d/2", some 16⟩], quote := "Each of the ingredients used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "d/1", some 15⟩, rules := [{ kind := .permission, who := "cheese distributor", what := "declare animal, plant, or microbial enzymes as \"enzymes\"", quote := "Enzymes of animal, plant, or microbial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s133.156», "d/2", some 16⟩, rules := [{ kind := .permission, who := "cheese distributor", what := "declare dairy ingredients by specified alternative terms", quote := "The dairy ingredients may be declared" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s133_157 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s133.157»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s133.157», "", none⟩, rules := [{ kind := .effect, who := "part-skim mozzarella cheese, part-skim scamorza cheese", what := "conforms to § 133.155 with milkfat 30% to 45%", amt := ">= 30% to < 45% milkfat", refs := [⟨UsLaw.Cfr.T21.«s133.155», "", none⟩], quote := "Part-skim mozzarella cheese, part-skim scamorza" }] }],
+    worded := [none] }
 
 noncomputable def c_s133_158 : Coverage :=
   { sec := UsLaw.Cfr.T21.«s133.158»,
@@ -422,1529 +1652,11 @@ noncomputable def c_s133_187 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T21.«s133.187», "g", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label under applicable regulations", quote := "declared on the label as required" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s133_188 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.188»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "a", some 0⟩, rules := [{ kind := .definition, who := "semisoft part-skim cheeses", what := "cheese meeting moisture, 45-50% milkfat, ingredient, procedure, and curing standards", refs := [⟨UsLaw.Cfr.T21.«s133.188», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "definitions and standards of identity are prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "b", some 1⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "procedure for preparing semisoft part-skim cheese from partly skimmed milk", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "c/1", some 3⟩, rules := [{ kind := .definition, who := "milk", what := "cow's, goat's, sheep's milk or mixtures, as adjusted", quote := "word “milk” means cow's milk or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "c/2", some 4⟩, rules := [{ kind := .effect, who := "milk", what := "deemed pasteurized or not pasteurized based on temperature or phosphatase", refs := [⟨UsLaw.Cfr.T21.«s133.5», "c", some 2⟩], quote := "deemed to have been pasteurized if" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "d", some 5⟩, rules := [{ kind := .permission, who := "semisoft part-skim cheeses", what := "may contain specified mold-inhibiting ingredients up to 0.3 percent", amt := "<= 0.3%", quote := "may contain an optional mold-inhibiting ingredient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "e/1", some 7⟩, rules := [{ kind := .definition, who := "semisoft part-skim cheese name", what := "“Semisoft part-skim cheese” accompanied by recognized specific common or usual name", quote := "specific common or usual name of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "e/2", some 8⟩, rules := [{ kind := .definition, who := "semisoft part-skim cheese name", what := "“Semisoft part-skim cheese” accompanied by non-misleading arbitrary or fanciful name", quote := "arbitrary or fanciful name which is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "f/1", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include statement “made from ______” specifying non-cow milks by predominance", cond := ["milk other than cow's milk used"], quote := "name of the cheese includes the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "f/2", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare mold-inhibiting ingredient on label with specified required statement", cond := ["cheese contains optional mold-inhibitor"], refs := [⟨UsLaw.Cfr.T21.«s133.188», "d", some 5⟩], quote := "label shall bear the statement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "f/3", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place optional ingredient statement immediately and conspicuously before or after name", quote := "immediately and conspicuously precede or follow" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.188», "g", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label under applicable regulations", quote := "declared on the label as required" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s133_189 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.189»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.189», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.189», "a", some 0⟩, rules := [{ kind := .definition, who := "skim milk cheese for manufacturing", what := "food from skim milk with <= 50% moisture, coated in blue", refs := [⟨UsLaw.Cfr.T21.«s133.189», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩], quote := "Skim milk cheese for manufacturing is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.189», "b", some 1⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "procedure for preparing skim milk cheese for manufacturing", refs := [⟨UsLaw.Cfr.T21.«s133.189», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.189», "c", some 2⟩, rules := [{ kind := .definition, who := "optional dairy ingredients", what := "skim milk, concentrated skim milk, nonfat dry milk, or mixtures with water", quote := "optional dairy ingredients referred to in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.189», "d", some 3⟩, rules := [{ kind := .definition, who := "skim milk", what := "cow's milk from which the milk fat has been separated", quote := "“skim milk” means cow's milk from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.189», "e", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label under applicable regulations", quote := "declared on the label as required" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s133_190 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.190»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "a/1", some 1⟩, rules := [{ kind := .definition, who := "spiced cheeses", what := "cheese with >= 50% milkfat of solids and >= 0.015 oz/lb spices", amt := ">= 0.015 oz/lb", refs := [⟨UsLaw.Cfr.T21.«s133.190», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Spiced cheeses are cheeses for which" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "a/2", some 2⟩, rules := [{ kind := .effect, who := "spiced cheese", what := "phenol equivalent of 0.25 gram is not more than 3 micrograms", amt := "<= 3 mcg", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent of 0.25 gram" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "procedure for preparing spiced cheese", refs := [⟨UsLaw.Cfr.T21.«s133.190», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.190», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.190», "b/3", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b/1", some 5⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use milk, nonfat milk, or cream of cow, goat, or sheep", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Dairy ingredients. Milk, nonfat milk, or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b/2", some 6⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use rennet or other clotting enzymes of animal, plant, or microbial origin", quote := "Rennet and/or other clotting enzymes" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use coloring", quote := "(i) Coloring." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use calcium chloride up to 0.02 percent of dairy ingredients", amt := "<= 0.02%", quote := "Calcium chloride in an amount not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use salt", quote := "(iii) Salt." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use spice oils that do not simulate cheese flavor", quote := "Spice oils which do not, alone" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b/3/v", some 12⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use enzymes of animal, plant, or microbial origin", quote := "Enzymes of animal, plant, or microbial" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "b/3/vi", some 13⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may apply antimycotic agents to surface of cuts or slices", quote := "Antimycotic agents, applied to the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "c/1", some 15⟩, rules := [{ kind := .definition, who := "name of the food", what := "“spiced cheese” accompanied by recognized specific common or usual name", quote := "specific common or usual name of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "c/2", some 16⟩, rules := [{ kind := .definition, who := "name of the food", what := "“spiced cheese” accompanied by non-misleading arbitrary or fanciful name", quote := "arbitrary or fanciful name that is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "d", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label as required by parts 101 and 130", quote := "declared on the label as required" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "d/1", some 18⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "may declare enzymes of animal, plant, or microbial origin as “enzymes”", refs := [⟨UsLaw.Cfr.T21.«s133.190», "d", some 17⟩], quote := "declared as “enzymes”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.190», "d/2", some 19⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "may declare dairy ingredients by specified alternative terms", refs := [⟨UsLaw.Cfr.T21.«s133.190», "d", some 17⟩], quote := "dairy ingredients may be declared, in" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s133_191 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.191»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.191», "", none⟩, rules := [{ kind := .definition, who := "part-skim spiced cheeses", what := "spiced cheese under 133.190 with 20% to less than 50% milkfat", refs := [⟨UsLaw.Cfr.T21.«s133.190», "", none⟩], quote := "Part-skim spiced cheeses conform to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s133_193 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.193»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.193», "a", some 0⟩, rules := [{ kind := .definition, who := "spiced or flavored standardized cheese", what := "cheese conforming to standardized natural variety plus safe spices/flavorings without simulating cheese", quote := "spiced or flavored standardized cheese conforms" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.193», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include characterization of flavor and/or spice with natural cheese varietal name", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "name of a spiced or flavored" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s133_195 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.195»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "a/1", some 1⟩, rules := [{ kind := .definition, who := "swiss cheese, emmentaler cheese", what := "cheese with eyes, >= 43% milkfat, <= 41% moisture, aged >= 60 days", refs := [⟨UsLaw.Cfr.T21.«s133.195», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "Swiss cheese, emmentaler cheese, is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "a/2", some 2⟩, rules := [{ kind := .effect, who := "swiss cheese", what := "phenol equivalent of 0.25 gram is <= 3 micrograms", cond := ["pasteurized dairy ingredients are used"], amt := "<= 3 mcg", refs := [⟨UsLaw.Cfr.T21.«s133.5», "", none⟩], quote := "phenol equivalent value of 0.25" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "cheese manufacturer", what := "procedure for preparing swiss and emmentaler cheese", refs := [⟨UsLaw.Cfr.T21.«s133.195», "b/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s133.195», "b/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s133.195», "b/3", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b/1", some 5⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use milk, nonfat milk, or cream as defined in 133.3", refs := [⟨UsLaw.Cfr.T21.«s133.3», "", none⟩], quote := "Milk, nonfat milk, or cream," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b/2", some 6⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use rennet or other clotting enzymes of animal, plant, or microbial origin", quote := "Rennet and/or other clotting enzymes" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b/3/i", some 8⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use coloring", quote := "(i) Coloring." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b/3/ii", some 9⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use calcium chloride up to 0.02 percent of dairy ingredients", amt := "<= 0.02%", quote := "Calcium chloride in an amount not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b/3/iii", some 10⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may use enzymes of animal, plant, or microbial origin", quote := "Enzymes of animal, plant, or microbial" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b/3/iv", some 11⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may add antimycotic agents to surface of cheese within GMP", quote := "Antimycotic agents, the cumulative levels" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b/3/v", some 12⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may bleach dairy ingredients with benzoyl peroxide mixture subject to conditions", quote := "Benzoyl peroxide or a mixture of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "b/3/vi", some 13⟩, rules := [{ kind := .permission, who := "cheese manufacturer", what := "may treat milk with hydrogen peroxide followed by catalase within specified limits", quote := "Hydrogen peroxide, followed by a sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "c", some 14⟩, rules := [{ kind := .definition, who := "name of the food", what := "“swiss cheese” or alternatively “emmentaler cheese”", quote := "name of the food is “swiss" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "d", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label as required by parts 101 and 130", quote := "declared on the label as required" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "d/1", some 16⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "may declare enzymes of animal, plant, or microbial origin as “enzymes”", refs := [⟨UsLaw.Cfr.T21.«s133.195», "d", some 15⟩], quote := "declared as “enzymes”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.195», "d/2", some 17⟩, rules := [{ kind := .exemption, who := "manufacturer", what := "may declare dairy ingredients by specified alternative terms", refs := [⟨UsLaw.Cfr.T21.«s133.195», "d", some 15⟩], quote := "dairy ingredients may be declared, in" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s133_196 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.196»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.196», "", none⟩, rules := [{ kind := .definition, who := "swiss cheese for manufacturing", what := "swiss cheese conforming to 133.195 except holes haven't developed throughout", refs := [⟨UsLaw.Cfr.T21.«s133.195», "", none⟩], quote := "Swiss cheese for manufacturing conforms to" }] }],
-    worded := [none] }
-
-noncomputable def c_s133_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Milk", what := "lacteal secretion from cows, concentrated, reconstituted, dry forms", quote := "Milk means the lacteal secretion, practically free from" },
-        { kind := .permission, who := "manufacturer", what := "may add water to reconstitute concentrated and dry milk", quote := "Water, in a sufficient quantity to reconstitute concentrated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Nonfat milk", what := "skim milk, concentrated, reconstituted skim, nonfat dry milk", quote := "Nonfat milk means skim milk, concentrated skim milk" },
-        { kind := .permission, who := "manufacturer", what := "may add water to reconstitute concentrated and dry nonfat milk", quote := "Water, in a sufficient quantity to reconstitute concentrated and dry forms" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Cream", what := "cream, reconstituted cream, dry cream, and plastic cream", quote := "Cream means cream, reconstituted cream, dry cream" },
-        { kind := .permission, who := "manufacturer", what := "may add water to reconstitute concentrated and dry cream", quote := "Water, in a sufficient quantity to reconstitute concentrated and dry forms," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.3», "d", some 3⟩, rules := [{ kind := .definition, who := "Pasteurized", what := "dairy ingredient heated to specified temperature and held for time", quote := "Pasteurized when used to describe a dairy ingredient" },
-        { kind := .effect, who := "dairy ingredient", what := "required pasteurization temperature increased by 5 °F", cond := ["dairy ingredient fat content >= 10 percent"], amt := "5 °F increase", quote := "specified temperature shall be increased by 5 °F." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Ultrapasteurized", what := "dairy ingredient thermally processed at >= 280 °F for >= 2 seconds", amt := ">= 280 °F, >= 2 s", quote := "Ultrapasteurized when used to describe a dairy ingredient" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s133_5 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s133.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s133.5», "", none⟩, rules := [{ kind := .procedure, who := "FDA", what := "determine cheese moisture, milkfat, and phosphatase by AOAC methods", refs := [⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s133.5», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩], quote := "Moisture, milkfat, and phosphatase levels in cheeses will be determined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.5», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s133.5», "d", some 3⟩, rules := [{ kind := .effect, who := "milkfat in solids", what := "calculate by dividing milkfat by (100 minus moisture) * 100", quote := "Subtract the percent of moisture found from 100" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s135_110 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s135.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "a/1", some 1⟩, rules := [{ kind := .definition, who := "ice cream", what := "food produced by freezing while stirring a pasteurized mix", refs := [⟨UsLaw.Cfr.T21.«s135.110», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s135.110», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s135.110», "d", some 6⟩], quote := "Ice cream is a food produced" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "a/2", some 2⟩, rules := [{ kind := .definition, who := "ice cream", what := "standards of weight, total solids, milkfat, nonfat milk solids, and eggs", quote := "Ice cream contains not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "calculate bulky flavoring allowances for milkfat and nonfat milk solids", quote := "solids of chocolate or cocoa used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "b", some 4⟩, rules := [{ kind := .definition, who := "optional dairy ingredients", what := "dairy ingredients specified for use in ice cream", quote := "optional dairy ingredients referred to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "c", some 5⟩, rules := [{ kind := .definition, who := "optional caseinates", what := "caseinates permitted in ice cream mix containing ≥20 percent milk solids", quote := "optional caseinates referred to in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "d", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add hydrolyzed milk proteins as stabilizers up to 3 percent by weight", refs := [⟨UsLaw.Cfr.T21.«s102.22», "", none⟩], quote := "One or more of the optional" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "e", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "determine fat content by AOAC Roese-Gottlieb method incorporated by reference", quote := "fat content shall be determined by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/1", some 9⟩, rules := [{ kind := .definition, who := "name of the food", what := "ice cream, or frozen custard or french ice cream if excess egg", refs := [⟨UsLaw.Cfr.T21.«s135.110», "a", some 0⟩], quote := "name of the food is “ice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/2/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "accompany food name with characterizing flavor name when no artificial flavor", quote := "name on the principal display panel" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/2/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label characterizing flavor followed by flavored when natural flavor predominates", quote := "followed by the word “flavored”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/2/iii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "precede characterizing flavor with artificial or artificially flavored when artificial predominates", quote := "preceded by “artificial” or “artificially" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/3/i", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare artificial flavor added when simulating flavor or non-characterizing artificial flavor", refs := [⟨UsLaw.Cfr.T21.«s135.110», "f/2/ii", some 12⟩], quote := "label shall also bear the words" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/3/ii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place artificial flavor declaration immediately and conspicuously adjacent to flavor name", quote := "Wherever the name of the characterizing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/4", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "accompany natural characterizing flavor reference with equally prominent artificial flavor reference", quote := "any reference to the natural characterizing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/5", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/5/i", some 19⟩, rules := [{ kind := .effect, who := "artificial flavor", what := "deemed to predominate if vanillin exceeds 1 ounce per vanilla unit", refs := [⟨UsLaw.Cfr.T21.«s169.3», "c", some 2⟩], quote := "amount of vanillin used is greater" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/5/ii", some 20⟩, rules := [{ kind := .effect, who := "artificial fruit flavor", what := "deemed to predominate if fruit weight falls below specified minimum percentages", quote := "weight of the fruit or fruit" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/5/iii", some 21⟩, rules := [{ kind := .effect, who := "artificial nut flavor", what := "deemed to predominate if nut meats weight is less than 2 percent", quote := "weight of the nut meats is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/5/iv", some 22⟩, rules := [{ kind := .effect, who := "artificial flavor", what := "deemed to predominate if ingredient is below half of applicable percentage", refs := [⟨UsLaw.Cfr.T21.«s135.110», "f/5/ii", some 20⟩, ⟨UsLaw.Cfr.T21.«s135.110», "f/5/iii", some 21⟩], quote := "less than one-half the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/6", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply flavor labeling rules to each distinctive flavor in combination package", quote := "applicable provisions of this paragraph shall" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "f/7", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label special dietary use in accordance with part 105", quote := "bear labeling in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.110», "g", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare ingredients on label pursuant to parts 101 and 130", refs := [⟨UsLaw.Cfr.T21.«s101.4», "b/3", some 8⟩, ⟨UsLaw.Cfr.T21.«s101.4», "b/4", some 9⟩, ⟨UsLaw.Cfr.T21.«s101.4», "b/8", some 13⟩, ⟨UsLaw.Cfr.T21.«s101.4», "b/9", some 14⟩, ⟨UsLaw.Cfr.T21.«s101.22», "c", some 7⟩], quote := "Each of the ingredients used shall" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s135_115 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s135.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s135.115», "a", some 0⟩, rules := [{ kind := .definition, who := "goat's milk ice cream", what := "ice cream prepared per § 135.110 using only goat's dairy ingredients", refs := [⟨UsLaw.Cfr.T21.«s135.110», "", none⟩, ⟨UsLaw.Cfr.T21.«s135.115», "b", some 1⟩], quote := "Goat's milk ice cream is the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.115», "b", some 1⟩, rules := [{ kind := .definition, who := "optional dairy ingredients", what := "goat's skim milk, goat's milk, and goat's cream", quote := "optional dairy ingredients referred to in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.115», "c/1", some 3⟩, rules := [{ kind := .definition, who := "name of the food", what := "goat's milk ice cream or specified alternatives", refs := [⟨UsLaw.Cfr.T21.«s135.110», "a", some 0⟩], quote := "name of the food is “goat's" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.115», "c/2", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label special dietary use in accordance with part 105", quote := "bear labeling in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.115», "d", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare ingredients on label pursuant to parts 101 and 130", quote := "Each of the ingredients used in" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
-
-noncomputable def c_s135_130 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s135.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "a/1", some 1⟩, rules := [{ kind := .definition, who := "mellorine", what := "food produced by freezing while stirring pasteurized mix with nonfat solids", quote := "Mellorine is a food produced by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "a/2", some 2⟩, rules := [{ kind := .definition, who := "mellorine", what := "standards of weight, total solids, fat content, and protein PER", quote := "Mellorine contains not less than 1.6" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "calculate bulky flavoring allowances for milkfat and protein", quote := "solids of chocolate or cocoa used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "b", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "fortify mellorine with 40 IU of vitamin A per gram of fat", amt := "40 IU per gram of fat", quote := "Vitamin A is present in a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "c", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "determine fat, protein, and PER using AOAC 13th edition methods", quote := "Fat and protein content, and the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "determine fat content by Roese-Gottlieb method section 16.287", quote := "Fat content shall be determined by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "c/2", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "determine protein content by Kjeldahl or Dye Binding method", quote := "Protein content shall be determined by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "c/3", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "determine PER by biological evaluation method sections 43.212-43.216", quote := "PER shall be determined by the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "d", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "name food mellorine accompanied by characterizing flavoring declaration", refs := [⟨UsLaw.Cfr.T21.«s135.110», "c", some 5⟩], quote := "name of the food is “mellorine”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.130», "e", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare ingredients on label pursuant to parts 101 and 130", refs := [⟨UsLaw.Cfr.T21.«s101.4», "b/3", some 8⟩, ⟨UsLaw.Cfr.T21.«s101.4», "b/4", some 9⟩, ⟨UsLaw.Cfr.T21.«s101.4», "b/8", some 13⟩, ⟨UsLaw.Cfr.T21.«s101.4», "b/9", some 14⟩], quote := "Each of the ingredients used shall" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s135_140 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s135.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "a/1", some 1⟩, rules := [{ kind := .definition, who := "sherbet", what := "food produced by freezing pasteurized mix with dairy ingredients, sweeteners, characterizing ingredients", quote := "Sherbet is a food produced" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "a/2", some 2⟩, rules := [{ kind := .effect, who := "sherbet", what := "minimum weight and solids content standards for finished food", amt := ">= 6 lb/gal", quote := "Sherbet weighs not less than 6" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "b", some 3⟩, rules := [{ kind := .definition, who := "optional dairy ingredients", what := "specified dairy products, modified whey products, and cow's milk", quote := "The optional dairy ingredients referred to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "c", some 4⟩, rules := [{ kind := .definition, who := "optional caseinates", what := "casein precipitates and salts added to sherbet mix", quote := "The optional caseinates referred to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "d", some 5⟩, rules := [{ kind := .effect, who := "optional fruit-characterizing ingredients", what := "mature fruit or fruit juice standards and minimum weight percentages", quote := "The optional fruit-characterizing ingredients referred" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "e/1", some 7⟩, rules := [{ kind := .permission, who := "regulated party", what := "add ground spice or infusion of coffee or tea", refs := [⟨UsLaw.Cfr.T21.«s135.140», "e", some 6⟩], quote := "Ground spice or infusion of coffee" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "e/2", some 8⟩, rules := [{ kind := .permission, who := "regulated party", what := "add chocolate or cocoa, including sirup", refs := [⟨UsLaw.Cfr.T21.«s135.140», "e", some 6⟩], quote := "Chocolate or cocoa, including sirup" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "e/3", some 9⟩, rules := [{ kind := .permission, who := "regulated party", what := "add confectionery", refs := [⟨UsLaw.Cfr.T21.«s135.140», "e", some 6⟩], quote := "Confectionery." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "e/4", some 10⟩, rules := [{ kind := .permission, who := "regulated party", what := "add distilled alcoholic beverage in amount not exceeding flavoring requirement", refs := [⟨UsLaw.Cfr.T21.«s135.140», "e", some 6⟩], quote := "Distilled alcoholic beverage, including liqueurs" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "e/5", some 11⟩, rules := [{ kind := .permission, who := "regulated party", what := "add natural or artificial food flavoring nonfruit-characterizing", refs := [⟨UsLaw.Cfr.T21.«s135.140», "e", some 6⟩], quote := "Any natural or artificial food flavoring" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "f/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "f/1/i", some 14⟩, rules := [{ kind := .duty, who := "regulated party", what := "name fruit sherbet and order names of fruits by predominance", refs := [⟨UsLaw.Cfr.T21.«s135.140», "f/1", some 13⟩], quote := "The name of each fruit sherbet" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "f/1/ii", some 15⟩, rules := [{ kind := .duty, who := "regulated party", what := "name nonfruit sherbet with common or usual flavor name", refs := [⟨UsLaw.Cfr.T21.«s135.140», "f/1", some 13⟩], quote := "The name of each nonfruit sherbet" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "f/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "f/2/i", some 17⟩, rules := [{ kind := .duty, who := "regulated party", what := "label artificial flavoring exclusively as artificially flavored", cond := ["exclusive artificial flavoring"], refs := [⟨UsLaw.Cfr.T21.«s135.140», "f/2", some 16⟩], quote := "If the flavoring ingredient or ingredients" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "f/2/ii", some 18⟩, rules := [{ kind := .duty, who := "regulated party", what := "label combined flavoring as artificial and natural flavoring added", cond := ["natural and artificial flavors combined"], refs := [⟨UsLaw.Cfr.T21.«s135.140», "f/2", some 16⟩], quote := "If the flavoring ingredients are a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "f/2/iii", some 19⟩, rules := [{ kind := .duty, who := "regulated party", what := "designate artificial coloring by specified label statements", refs := [⟨UsLaw.Cfr.T21.«s135.140», "f/2", some 16⟩], quote := "The label shall designate artificial coloring" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "g", some 20⟩, rules := [{ kind := .duty, who := "regulated party", what := "place flavor statement near representation in specified minimum type size", cond := ["artificial characterizing flavor representation"], quote := "Wherever there appears on the label" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "h", some 21⟩, rules := [{ kind := .duty, who := "regulated party", what := "set forth statements on principal display panel conspicuously", exc := ["specified in paragraph (g)"], refs := [⟨UsLaw.Cfr.T21.«s135.140», "g", some 20⟩, ⟨UsLaw.Cfr.T21.«s135.140», "f/2", some 16⟩], quote := "Except as specified in paragraph (g)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.140», "h/i", some 22⟩, rules := [{ kind := .duty, who := "regulated party", what := "declare each ingredient on label per parts 101 and 130", quote := "Each of the ingredients used in" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s135_160 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s135.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s135.160», "a", some 0⟩, rules := [{ kind := .definition, who := "water ices", what := "foods prepared like sherbets without pasteurization, milk, or non-white egg", refs := [⟨UsLaw.Cfr.T21.«s135.140», "", none⟩], quote := "Water ices are the foods each" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s135.160», "b", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "name water ice food blank ice following sherbet rules", refs := [⟨UsLaw.Cfr.T21.«s135.140», "f/1/i", some 14⟩, ⟨UsLaw.Cfr.T21.«s135.140», "f/1/ii", some 15⟩], quote := "The name of the food is" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s135_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s135.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s135.3», "", none⟩, rules := [{ kind := .definition, who := "pasteurized mix", what := "mix heated to specified temperatures and held continuously for specified times", quote := "pasteurized mix is one in which" }] }],
-    worded := [none] }
-
-noncomputable def c_s136_110 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s136.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "a", some 0⟩, rules := [{ kind := .definition, who := "bread, white bread, and rolls, white rolls, or buns, and white buns", what := "baked yeast-leavened foods containing not less than 62 percent total solids", amt := ">= 62%", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s136.110», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s136.110», "c/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s136.110», "c/7", some 11⟩, ⟨UsLaw.Cfr.T21.«s136.110», "c/8", some 12⟩, ⟨UsLaw.Cfr.T21.«s136.110», "c/3", some 5⟩, ⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s136.110», "d", some 25⟩], quote := "Bread, white bread, and rolls, white" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "b", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "fabricate food from safe and suitable ingredients", quote := "All ingredients from which the food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/1", some 3⟩, rules := [{ kind := .permission, who := "regulated party", what := "use flour, bromated flour, phosphated flour, or combinations", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Flour, bromated flour, phosphated flour," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/2", some 4⟩, rules := [{ kind := .permission, who := "regulated party", what := "use water", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Water." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/3", some 5⟩, rules := [{ kind := .permission, who := "regulated party", what := "use yeast producing necessary leavening effect", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Yeast—any type which produces the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/4", some 6⟩, rules := [{ kind := .permission, who := "regulated party", what := "use salt", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Salt." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/5/i", some 8⟩, rules := [{ kind := .permission, who := "regulated party", what := "use lecithin or hydroxylated lecithin with related phosphatides", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c/5", some 7⟩], quote := "Lecithin, hydroxylated lecithin complying with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/5/ii", some 9⟩, rules := [{ kind := .permission, who := "regulated party", what := "use specified mono- and diglycerides or diesters", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c/5", some 7⟩], quote := "Mono- and diglycerides of fat-forming" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/6", some 10⟩, rules := [{ kind := .permission, who := "regulated party", what := "use milk products not meeting milk bread standard and limited carrageenan", amt := "<= 0.8%", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s136.130», "", none⟩], quote := "Milk and/or other dairy products" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/7", some 11⟩, rules := [{ kind := .permission, who := "regulated party", what := "use egg products", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Egg products." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/8", some 12⟩, rules := [{ kind := .permission, who := "regulated party", what := "use nutritive carbohydrate sweeteners", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Nutritive carbohydrate sweeteners." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/9", some 13⟩, rules := [{ kind := .permission, who := "regulated party", what := "use enzyme active preparations", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Enzyme active preparations." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/10", some 14⟩, rules := [{ kind := .permission, who := "regulated party", what := "use lactic-acid-producing bacteria", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Lactic-acid-producing bacteria." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/11", some 15⟩, rules := [{ kind := .permission, who := "regulated party", what := "use nonwheat flours, meals, grits, starches up to specified limit", amt := "<= 3 parts per 100", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Nonwheat flours, nonwheat meals, nonwheat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/12", some 16⟩, rules := [{ kind := .permission, who := "regulated party", what := "use ground dehulled enzymatic soybeans up to specified limit", amt := "<= 0.5 part per 100", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Ground dehulled soybeans which may" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/13", some 17⟩, rules := [{ kind := .permission, who := "regulated party", what := "use yeast nutrients, calcium salts, and monocalcium phosphate within limits", amt := "<= 0.25 part per 100", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Yeast nutrients and calcium salts, if" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/14/i", some 19⟩, rules := [{ kind := .permission, who := "regulated party", what := "use bromates, iodates, calcium peroxide up to specified limit", amt := "<= 0.0075 part per 100", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Potassium bromate, calcium bromate, potassium" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/14/ii", some 20⟩, rules := [{ kind := .permission, who := "regulated party", what := "use azodicarbonamide up to specified limit", amt := "<= 0.0045 part per 100", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Azodicarbonamide, if the total quantity," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/15", some 21⟩, rules := [{ kind := .permission, who := "regulated party", what := "use dough strengtheners and conditioners up to specified limit", amt := "<= 0.5 part per 100", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Dough strengtheners and other dough conditioners" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/16", some 22⟩, rules := [{ kind := .permission, who := "regulated party", what := "use spices, spice oil, and spice extract", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Spices, spice oil, and spice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/17", some 23⟩, rules := [{ kind := .prohibition, who := "regulated party", what := "add coloring", exc := ["permitted by paragraph (c)(16) or butter/margarine"], refs := [⟨UsLaw.Cfr.T21.«s136.110», "c/16", some 22⟩, ⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Coloring may not be added as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "c/18", some 24⟩, rules := [{ kind := .permission, who := "regulated party", what := "use other ingredients not changing identity or characteristics", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c", some 2⟩], quote := "Other ingredients that do not change" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "d", some 25⟩, rules := [{ kind := .procedure, who := "regulated party", what := "determine total solids by incorporated AOAC method 14.091(a)", quote := "Total solids are determined by the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "e/1", some 27⟩, rules := [{ kind := .duty, who := "regulated party", what := "name food and declare egg content when threshold met", amt := ">= 2.56%", refs := [⟨UsLaw.Cfr.T21.«s102.5», "c/3", some 9⟩], quote := "The name of the food is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "e/2", some 28⟩, rules := [{ kind := .duty, who := "regulated party", what := "contain not less than 2.56 percent whole egg solids", cond := ["label represents egg presence"], amt := ">= 2.56%", quote := "When the label bears any representation," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.110», "f", some 29⟩, rules := [{ kind := .duty, who := "regulated party", what := "declare ingredients on label per parts 101 and 130", quote := "Each of the ingredients used shall" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29] }
-
-noncomputable def c_s136_115 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s136.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "a", some 0⟩, rules := [{ kind := .effect, who := "enriched bread, enriched rolls, and enriched buns", what := "conform to § 136.110 standard subject to specified nutrient exceptions", refs := [⟨UsLaw.Cfr.T21.«s136.110», "", none⟩], quote := "Each of the foods enriched bread," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "a/1", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "include specified amounts of vitamins and iron per pound", amt := "1.8 mg, 1.1 mg, 15 mg, 0.43 mg, 12.5 mg", refs := [⟨UsLaw.Cfr.T21.«s136.115», "a", some 0⟩], quote := "Each such food contains in each" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "a/2", some 2⟩, rules := [{ kind := .permission, who := "regulated party", what := "add calcium to reach 600 milligrams per pound finished food", amt := "600 mg/lb", refs := [⟨UsLaw.Cfr.T21.«s136.115», "a", some 0⟩], quote := "Each such food may contain added" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "a/3", some 3⟩, rules := [{ kind := .effect, who := "regulated party", what := "meet vitamin/mineral requirements if reasonable overages present per chemical forms", refs := [⟨UsLaw.Cfr.T21.«s136.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s136.115», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s136.115», "a", some 0⟩], quote := "The requirements of paragraphs (a) (1)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "a/4", some 4⟩, rules := [{ kind := .permission, who := "regulated party", what := "contain wheat germ not exceeding 5 percent of flour ingredient", amt := "<= 5%", refs := [⟨UsLaw.Cfr.T21.«s136.115», "a", some 0⟩], quote := "Each such food may also contain" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "a/5", some 5⟩, rules := [{ kind := .permission, who := "regulated party", what := "use enriched flour in whole or in part instead of flour", refs := [⟨UsLaw.Cfr.T21.«s136.115», "a", some 0⟩], quote := "Enriched flour may be used, in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "a/6", some 6⟩, rules := [{ kind := .exemption, who := "enriched bread, enriched rolls, and enriched buns", what := "dairy product quantity and composition limitations", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s136.115», "a", some 0⟩], quote := "The limitation prescribed by § 136.110(c)(6)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "a/7", some 7⟩, rules := [{ kind := .permission, who := "regulated party", what := "supply added vitamins and minerals from safe and suitable substances", refs := [⟨UsLaw.Cfr.T21.«s136.115», "a", some 0⟩], quote := "The vitamins and minerals added to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.115», "b", some 8⟩, rules := [{ kind := .duty, who := "regulated party", what := "use prescribed names and accompanying egg statements", amt := ">= 2.56%", refs := [⟨UsLaw.Cfr.T21.«s102.5», "c/3", some 9⟩, ⟨UsLaw.Cfr.T21.«s136.130», "", none⟩], quote := "The name of the food is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s136_130 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s136.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s136.130», "a", some 0⟩, rules := [{ kind := .effect, who := "milk bread, milk rolls, and milk buns", what := "conform to § 136.110 standard subject to dairy ingredient exceptions", refs := [⟨UsLaw.Cfr.T21.«s136.110», "", none⟩], quote := "Each of the foods milk bread," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.130», "a/1", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "use only milk or qualifying dairy combination as moistening ingredient", amt := ">= 8.2 parts per 100", refs := [⟨UsLaw.Cfr.T21.«s136.130», "a", some 0⟩], quote := "The only moistening ingredient permitted in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.130», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "regulated party", what := "use buttermilk, whey products, or milk protein", refs := [⟨UsLaw.Cfr.T21.«s136.130», "a", some 0⟩], quote := "No buttermilk, buttermilk product, cheese whey," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.130», "b", some 3⟩, rules := [{ kind := .duty, who := "regulated party", what := "name food milk bread, milk rolls, or milk buns", quote := "The name of the food is" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s136_160 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s136.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s136.160», "a", some 0⟩, rules := [{ kind := .effect, who := "raisin bread, raisin rolls, and raisin buns", what := "conform to § 136.110 standard subject to raisin exceptions", refs := [⟨UsLaw.Cfr.T21.«s136.110», "", none⟩], quote := "Each of the foods raisin bread," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.160», "a/1", some 1⟩, rules := [{ kind := .duty, who := "regulated party", what := "use not less than 50 parts raisins per 100 parts flour", amt := ">= 50 parts per 100", refs := [⟨UsLaw.Cfr.T21.«s136.160», "a", some 0⟩], quote := "Not less than 50 parts by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.160», "a/2", some 2⟩, rules := [{ kind := .permission, who := "regulated party", what := "use water extract of raisins but not to replace raisins", refs := [⟨UsLaw.Cfr.T21.«s136.160», "a", some 0⟩], quote := "Water extract of raisins may be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.160», "a/3", some 3⟩, rules := [{ kind := .permission, who := "regulated party", what := "apply icing or frosting to baked units", refs := [⟨UsLaw.Cfr.T21.«s136.160», "a", some 0⟩], quote := "The baked units may bear icing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.160», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "raisin bread, raisin rolls, and raisin buns", what := "dairy product quantity and composition limitations", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s136.160», "a", some 0⟩], quote := "The limitation prescribed by § 136.110(c)(6)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.160», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "regulated party", what := "determine total solids by AOAC 14.091(b) method", refs := [⟨UsLaw.Cfr.T21.«s136.110», "d", some 25⟩, ⟨UsLaw.Cfr.T21.«s136.160», "a", some 0⟩], quote := "The total solids are determined by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.160», "b", some 6⟩, rules := [{ kind := .duty, who := "regulated party", what := "name food raisin bread, rolls, or buns and qualify eggs", amt := ">= 2.56%", refs := [⟨UsLaw.Cfr.T21.«s102.5», "c/3", some 9⟩], quote := "The name of the food is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s136_180 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s136.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s136.180», "a", some 0⟩, rules := [{ kind := .effect, who := "whole wheat bread, rolls, and buns", what := "conform to identity standard and labeling of bread", exc := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T21.«s136.110», "", none⟩, ⟨UsLaw.Cfr.T21.«s136.180», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s136.180», "a/2", some 2⟩], quote := "conforms to the definition and standard" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.180», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use whole wheat flour, bromated whole wheat flour, or combination", refs := [⟨UsLaw.Cfr.T21.«s136.110», "", none⟩], quote := "The dough is made from the optional" },
-        { kind := .prohibition, who := "manufacturer", what := "use flour, bromated flour, or phosphated flour", quote := "No flour, bromated flour, or phosphated" },
-        { kind := .effect, who := "potassium bromate", what := "deemed additional optional ingredient in finished bread", cond := ["bromated whole wheat flour used"], quote := "deemed to be an additional optional ingredient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.180», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "whole wheat bread, rolls, and buns", what := "exempt from milk and dairy quantity and composition limits", refs := [⟨UsLaw.Cfr.T21.«s136.110», "c/6", some 10⟩], quote := "limitation prescribed by § 136.110(c)(6) on the quantity" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.180», "b", some 3⟩, rules := [{ kind := .effect, who := "food", what := "name is whole wheat bread or related name", quote := "The name of the food is" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s136_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s136.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s136.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.3», "a", some 0⟩, rules := [{ kind := .definition, who := "bread", what := "food unit weighing one-half pound or more after cooling", quote := "The word bread when used in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s136.3», "b", some 1⟩, rules := [{ kind := .definition, who := "rolls and buns", what := "food unit weighing less than one-half pound after cooling", quote := "The words rolls and buns when" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s137_105 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "a", some 0⟩, rules := [{ kind := .definition, who := "flour, white flour, wheat flour, plain flour", what := "food prepared by grinding cleaned non-durum wheat", amt := ">= 98 percent through No. 70 sieve, <= 15 percent moisture", refs := [⟨UsLaw.Cfr.T21.«s137.105», "c/4", some 15⟩], quote := "Flour, white flour, wheat flour, plain" },
-        { kind := .permission, who := "manufacturer", what := "use malted wheat, malted wheat flour, or malted barley", amt := "<= 0.75 percent malted barley flour", quote := "malted wheat, malted wheat flour, malted" },
-        { kind := .permission, who := "manufacturer", what := "use harmless preparations of alpha-amylase from Aspergillus oryzae", quote := "Harmless preparations of α-amylase obtained from" },
-        { kind := .permission, who := "manufacturer", what := "add ascorbic acid as dough conditioner", amt := "<= 200 ppm", quote := "It may contain ascorbic acid in" },
-        { kind := .permission, who := "manufacturer", what := "add optional bleaching ingredients", exc := ["conceals damage or inferiority"], refs := [⟨UsLaw.Cfr.T21.«s137.105», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s137.105», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s137.105», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s137.105», "a/5", some 5⟩, ⟨UsLaw.Cfr.T21.«s137.105», "a/6", some 6⟩, ⟨UsLaw.Cfr.T21.«s137.105», "a/7", some 7⟩], quote := "optional bleaching ingredients may be added" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "b/1", some 9⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label", quote := "Each of the ingredients used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "b/2", some 10⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "bear statement Ascorbic acid added as a dough conditioner", cond := ["ascorbic acid is added"], quote := "label shall bear the statement “Ascorbic" },
-        { kind := .permission, who := "food manufacturer", what := "declare alpha-amylase as Fungal alpha-amylase, Enzyme, or specified variants", cond := ["alpha-amylase used"], quote := "alternatively be declared in the list of" },
-        { kind := .duty, who := "food manufacturer", what := "bear word Bleached immediately and conspicuously preceding or following name", cond := ["optional bleaching ingredient used"], quote := "label shall bear the word “Bleached”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "c/1", some 12⟩, rules := [{ kind := .procedure, who := "person", what := "determine ash by AOAC direct method and moisture-free calculation", refs := [⟨UsLaw.Cfr.T21.«s137.105», "a", some 0⟩], quote := "Ash is determined by the method prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "c/2", some 13⟩, rules := [{ kind := .procedure, who := "person", what := "determine protein as 5.7 times nitrogen by AOAC method", refs := [⟨UsLaw.Cfr.T21.«s137.105», "a", some 0⟩], quote := "Protein is 5.7 times the nitrogen" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "c/3", some 14⟩, rules := [{ kind := .procedure, who := "person", what := "determine moisture by AOAC vacuum oven method", refs := [⟨UsLaw.Cfr.T21.«s137.105», "a", some 0⟩], quote := "Moisture is determined by the method prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.105», "c/4", some 15⟩, rules := [{ kind := .procedure, who := "person", what := "determine granulation by No. 70 sieve sifting procedure", refs := [⟨UsLaw.Cfr.T21.«s137.105», "a", some 0⟩], quote := "Granulation is determined as follows" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s137_155 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.155», "", none⟩, rules := [{ kind := .definition, who := "bromated flour", what := "flour with potassium bromate added", amt := "<= 50 ppm", refs := [⟨UsLaw.Cfr.T21.«s137.105», "", none⟩], quote := "Bromated flour conforms to the definition" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_160 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.160», "", none⟩, rules := [{ kind := .definition, who := "enriched bromated flour", what := "enriched flour with potassium bromate added", amt := "<= 50 ppm", refs := [⟨UsLaw.Cfr.T21.«s137.165», "", none⟩], quote := "Enriched bromated flour conforms to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_165 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.165», "", none⟩, rules := [{ kind := .effect, who := "enriched flour", what := "conforms to standard and labeling of flour", exc := ["a", "b", "d", "e", "f"], refs := [⟨UsLaw.Cfr.T21.«s137.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.165», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s137.165», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.165», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s137.165», "e", some 4⟩, ⟨UsLaw.Cfr.T21.«s137.165», "f", some 5⟩], quote := "Enriched flour conforms to the definition" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.165», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "contain specified levels of thiamin, riboflavin, niacin, folic acid, iron", amt := "2.9 mg, 1.8 mg, 24 mg, 0.7 mg, 20 mg per lb", quote := "It contains in each pound 2.9" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.165», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add calcium or acidify with monocalcium phosphate", amt := "960 mg per lb", refs := [⟨UsLaw.Cfr.T21.«s137.175», "", none⟩], quote := "It may contain added calcium in" },
-        { kind := .prohibition, who := "manufacturer", what := "make label nutrient claim for calcium", cond := ["insufficient calcium to meet 960 mg per pound"], quote := "no claim may be made on the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.165», "c", some 2⟩, rules := [{ kind := .effect, who := "food", what := "deemed compliant if reasonable overages present under GMP", refs := [⟨UsLaw.Cfr.T21.«s137.165», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s137.165», "b", some 1⟩], quote := "deemed to have been met if reasonable" },
-        { kind := .procedure, who := "person", what := "calculate vitamin content in terms of specified reference forms", quote := "quantitative content of the following vitamins shall" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.165», "d", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "contain wheat germ or partly defatted wheat germ", amt := "<= 5 percent by weight", quote := "may contain not more than 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.165», "e", some 4⟩, rules := [{ kind := .procedure, who := "person", what := "exclude ash from added iron, calcium salts, or wheat germ", quote := "ash resulting from any added iron or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.165», "f", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use safe and suitable fabricated ingredients", quote := "All ingredients from which the food is" },
-        { kind := .prohibition, who := "person", what := "use tryptophan-derived niacin equivalents in determining total niacin content", quote := "Niacin equivalents as derived from tryptophan content" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s137_170 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.170», "a", some 0⟩, rules := [{ kind := .definition, who := "instantized flours, instant blending flours, quick-mixing flours", what := "pourable flour passing No. 20 sieve made by paragraph (b)", amt := "<= 20 percent through 200 mesh", refs := [⟨UsLaw.Cfr.T21.«s137.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.155», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.160», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.165», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.175», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.180», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.185», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.170», "b", some 1⟩], quote := "Instantized flours, instant blending flours, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.170», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.170», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.170», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.170», "c", some 4⟩, rules := [{ kind := .effect, who := "product", what := "name is kind of flour preceded by Instantized or variants", refs := [⟨UsLaw.Cfr.T21.«s137.170», "a", some 0⟩], quote := "The name of each product covered by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s137_175 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.175», "", none⟩, rules := [{ kind := .effect, who := "phosphated flour", what := "conforms to standard and labeling of flour", exc := ["a", "b"], refs := [⟨UsLaw.Cfr.T21.«s137.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.175», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s137.175», "b", some 1⟩], quote := "Phosphated flour, phosphated white flour, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.175», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "add monocalcium phosphate to flour", amt := "0.25 to 0.75 percent", quote := "Monocalcium phosphate is added in a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.175», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "allow for added monocalcium phosphate in ash content compliance", quote := "allowance is made for the added monocalcium" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s137_180 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "a", some 0⟩, rules := [{ kind := .definition, who := "self-rising flour", what := "mixture of flour, sodium bicarbonate, acid-reacting substances, and salt", amt := ">= 0.5 percent CO2 evolved; combined acid/soda <= 4.5 parts per 100 flour", refs := [⟨UsLaw.Cfr.T21.«s137.180», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s137.105», "a", some 0⟩], quote := "Self-rising flour, self-rising white flour, self-rising" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "b", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label", quote := "Each of the ingredients used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "c", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "determine carbon dioxide evolved using specified displacement procedure", refs := [⟨UsLaw.Cfr.T21.«s137.180», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s137.180», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s137.180», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s137.180», "c/3", some 5⟩, ⟨UsLaw.Cfr.T21.«s137.180», "c/4", some 6⟩, ⟨UsLaw.Cfr.T21.«s137.180», "c/5", some 7⟩], quote := "method referred to in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.180», "c/5", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s137_185 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.185», "", none⟩, rules := [{ kind := .effect, who := "enriched self-rising flour", what := "conforms to standard and labeling of self-rising flour", exc := ["a", "b", "d", "e", "f", "g"], refs := [⟨UsLaw.Cfr.T21.«s137.180», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.185», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s137.185», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.185», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s137.185», "e", some 4⟩, ⟨UsLaw.Cfr.T21.«s137.185», "f", some 5⟩, ⟨UsLaw.Cfr.T21.«s137.185», "g", some 6⟩], quote := "Enriched self-rising flour conforms to the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.185», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "contain specified levels of thiamin, riboflavin, niacin, folic acid, iron", amt := "2.9 mg, 1.8 mg, 24 mg, 0.7 mg, 20 mg per lb", quote := "It contains in each pound 2.9" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.185», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "contain added calcium", amt := "960 mg per pound", quote := "It contains added calcium in such" },
-        { kind := .permission, who := "manufacturer", what := "exceed 960 mg calcium per pound for technical self-rising purposes", quote := "amount of calcium per pound of flour" },
-        { kind := .prohibition, who := "manufacturer", what := "claim calcium as a nutrient", cond := ["calcium is insufficient to meet 960 mg per pound"], quote := "no claim may be made on the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.185», "c", some 2⟩, rules := [{ kind := .effect, who := "food", what := "deemed compliant if reasonable overages present under GMP", refs := [⟨UsLaw.Cfr.T21.«s137.185», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s137.185», "b", some 1⟩], quote := "deemed to have been met if reasonable" },
-        { kind := .procedure, who := "person", what := "calculate vitamin content using specified reference forms", quote := "quantitative content of the following vitamins shall" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.185», "d", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "contain wheat germ or partly defatted wheat germ", amt := "<= 5 percent by weight", quote := "may contain not more than 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.185», "e", some 4⟩, rules := [{ kind := .effect, who := "dicalcium phosphate", what := "considered to be an acid-reacting substance", cond := ["calcium is added as dicalcium phosphate"], quote := "considered to be an acid-reacting substance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.185», "f", some 5⟩, rules := [{ kind := .exemption, who := "enriched self-rising flour", what := "exempt from method in § 137.180(c)", cond := ["calcium added as carbonate"], refs := [⟨UsLaw.Cfr.T21.«s137.180», "c", some 2⟩], quote := "method set forth in § 137.180(c) does not apply" },
-        { kind := .duty, who := "manufacturer", what := "evolve not less than 0.5 percent CO2 under ordinary conditions", cond := ["calcium added as carbonate"], amt := ">= 0.5 percent by weight", quote := "carbon dioxide evolved under ordinary conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.185», "g", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use safe and suitable fabricated ingredients", quote := "All ingredients from which the food is" },
-        { kind := .prohibition, who := "person", what := "use tryptophan-derived niacin equivalents in determining total niacin content", quote := "Niacin equivalents as derived from tryptophan content" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s137_190 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.190»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.190», "", none⟩, rules := [{ kind := .definition, who := "cracked wheat", what := "food prepared by cracking cleaned non-durum wheat", amt := ">= 90 percent through No. 8, <= 20 percent through No. 20, <= 15 percent moisture", refs := [⟨UsLaw.Cfr.T21.«s137.200», "c/2", some 6⟩], quote := "Cracked wheat is the food prepared by" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_195 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.195»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.195», "", none⟩, rules := [{ kind := .definition, who := "crushed wheat, coarse ground wheat", what := "food prepared by crushing cleaned non-durum wheat", amt := ">= 40 percent through No. 8, < 50 percent through No. 20, <= 15 percent moisture", refs := [⟨UsLaw.Cfr.T21.«s137.200», "c/2", some 6⟩], quote := "Crushed wheat, coarse ground wheat, is" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_200 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.200», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.200», "a", some 0⟩, rules := [{ kind := .definition, who := "whole wheat flour", what := "food prepared by grinding cleaned non-durum wheat to specified fineness", refs := [⟨UsLaw.Cfr.T21.«s137.200», "c/2", some 6⟩], quote := "Whole wheat flour, graham flour, entire" },
-        { kind := .effect, who := "whole wheat flour", what := "proportions of natural constituents other than moisture remain unaltered", quote := "proportions of the natural constituents of such" },
-        { kind := .permission, who := "manufacturer", what := "use malted wheat or barley flour to compensate enzyme deficiency", amt := "<= 0.75% malted barley flour", quote := "To compensate for any natural deficiency" },
-        { kind := .permission, who := "manufacturer", what := "include harmless preparations of α-amylase from Aspergillus oryzae", quote := "may contain harmless preparations of α-amylase" },
-        { kind := .effect, who := "whole wheat flour", what := "moisture content is not more than 15 percent", amt := "<= 15%", quote := "moisture content of whole wheat flour" },
-        { kind := .permission, who := "manufacturer", what := "include ascorbic acid as dough conditioner", amt := "<= 200 ppm", quote := "may contain ascorbic acid in a" },
-        { kind := .permission, who := "manufacturer", what := "add specified optional bleaching ingredients for bleaching and aging", exc := ["addition conceals damage, inferiority, or value"], refs := [⟨UsLaw.Cfr.T21.«s172.806», "", none⟩], quote := "optional bleaching ingredient azodicarbonamide (complying with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.200», "b/1", some 2⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label per parts 101 and 130", quote := "Each of the ingredients used in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.200», "b/2", some 3⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "bear statement Ascorbic acid added as a dough conditioner", when := "ascorbic acid is added", quote := "label shall bear the statement “Ascorbic" },
-        { kind := .permission, who := "food manufacturer", what := "declare fungal alpha-amylase under specified alternative ingredient names", when := "α-amylase from Aspergillus oryzae is used", quote := "alternatively be declared in the list" },
-        { kind := .duty, who := "food manufacturer", what := "bear word Bleached immediately preceding or following food name", when := "optional bleaching ingredient is used", quote := "label shall bear the word “Bleached”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.200», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.200», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine moisture by incorporated AOAC vacuum oven method", quote := "Moisture is determined by the method" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.200», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "analyst", what := "test granulation using specified No. 8 and No. 20 sieves", quote := "The method referred to in paragraph" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s137_205 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.205», "", none⟩, rules := [{ kind := .definition, who := "bromated whole wheat flour", what := "whole wheat flour conforming to § 137.200 with added potassium bromate", amt := "<= 75 ppm", refs := [⟨UsLaw.Cfr.T21.«s137.200», "", none⟩], quote := "Bromated whole wheat flour conforms to" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_211 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.211», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.211», "a", some 0⟩, rules := [{ kind := .definition, who := "white corn flour", what := "food prepared by grinding and bolting cleaned white corn", refs := [⟨UsLaw.Cfr.T21.«s137.211», "b/2", some 3⟩], quote := "White corn flour is the food" },
-        { kind := .effect, who := "white corn flour", what := "moisture content is not more than 15 percent", amt := "<= 15%", quote := "moisture content is not more than" },
-        { kind := .effect, who := "white corn flour", what := "finished crude fiber and fat contents do not exceed cleaned corn", cond := ["part of ground corn is removed"], quote := "content (on a moisture-free basis) of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.211», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine moisture, fat, and crude fiber by methods in § 137.250(b)(1)", refs := [⟨UsLaw.Cfr.T21.«s137.250», "b/1", some 2⟩], quote := "moisture, fat, and crude fiber are" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.211», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "analyst", what := "test granulation by specified cone washing and sieve shaking method", quote := "The method referred to in paragraph" }] }],
-    worded := [none, some 0, some 2, some 3] }
-
-noncomputable def c_s137_215 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.215», "", none⟩, rules := [{ kind := .definition, who := "yellow corn flour", what := "food conforming to § 137.211 except made from cleaned yellow corn", refs := [⟨UsLaw.Cfr.T21.«s137.211», "", none⟩], quote := "Yellow corn flour conforms to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_220 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.220», "a", some 0⟩, rules := [{ kind := .definition, who := "durum flour", what := "food prepared by grinding and bolting cleaned durum wheat", refs := [⟨UsLaw.Cfr.T21.«s137.105», "c/4", some 15⟩], quote := "Durum flour is the food prepared" },
-        { kind := .effect, who := "durum flour", what := "ash on moisture-free basis is not more than 1.5 percent", amt := "<= 1.5%", quote := "ash therein, calculated to a moisture-free" },
-        { kind := .effect, who := "durum flour", what := "moisture content is not more than 15 percent", amt := "<= 15%", quote := "moisture content is not more than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.220», "b", some 1⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine ash, moisture, and granulation by methods in § 137.105(c)", refs := [⟨UsLaw.Cfr.T21.«s137.105», "c", some 11⟩], quote := "ash, moisture, and granulation are determined" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s137_225 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.225», "", none⟩, rules := [{ kind := .definition, who := "whole durum flour", what := "food conforming to § 137.200 except made from cleaned durum wheat", refs := [⟨UsLaw.Cfr.T21.«s137.200», "", none⟩], quote := "Whole durum wheat flour conforms to" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_250 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.250», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.250», "a", some 0⟩, rules := [{ kind := .definition, who := "white corn meal", what := "food prepared by grinding cleaned white corn to specified granulation", refs := [⟨UsLaw.Cfr.T21.«s137.250», "b/2", some 6⟩], quote := "White corn meal is the food" },
-        { kind := .effect, who := "white corn meal", what := "moisture content is not more than 15 percent", amt := "<= 15%", quote := "moisture content is not more than" },
-        { kind := .effect, who := "white corn meal", what := "crude fiber is 1.2% to cleaned corn content and fat differs <=0.3%", cond := ["coarse particles are separated and discarded or recombined"], quote := "crude fiber content of the finished" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.250», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.250», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine moisture content by incorporated AOAC sections 14.062 and 14.063", quote := "Moisture content—sections 14.062 and 14.063" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.250», "b/1/ii", some 4⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine fat content by incorporated AOAC sections 14.062 and 14.067", quote := "Fat content—sections 14.062 and 14.067" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.250», "b/1/iii", some 5⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine crude fiber content by incorporated AOAC sections 14.062 and 14.065", quote := "Crude fiber content—sections 14.062 and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.250», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "analyst", what := "test granulation by specified sieving, agitation, and cleaning method", refs := [⟨UsLaw.Cfr.T21.«s137.105», "a", some 0⟩], quote := "The method referred to in paragraph" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s137_255 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.255»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.255», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.255», "a/1", some 1⟩, rules := [{ kind := .effect, who := "bolted white corn meal", what := "crude fiber content is under 1.2% and fat at least 2.25%", amt := "crude fiber < 1.2%, fat >= 2.25%", quote := "crude fiber content is less than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.255», "a/2", some 2⟩, rules := [{ kind := .definition, who := "bolted white corn meal", what := "food prepared by grinding and sifting white corn to specified granulation", refs := [⟨UsLaw.Cfr.T21.«s137.250», "b/2", some 6⟩], quote := "Bolted white corn meal is the" },
-        { kind := .effect, who := "bolted white corn meal", what := "moisture content is not more than 15 percent", amt := "<= 15%", quote := "moisture content is not more than" },
-        { kind := .effect, who := "bolted white corn meal", what := "finished fat does not exceed cleaned corn fat by over 0.3%", cond := ["germ-containing particles are separated, reground, and recombined"], amt := "<= 0.3%", quote := "fat content of the finished bolted" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.255», "b", some 3⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine moisture, fat, and crude fiber by methods in § 137.250(b)(1)", refs := [⟨UsLaw.Cfr.T21.«s137.250», "b/1", some 2⟩], quote := "moisture, fat and crude fiber are" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s137_260 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.260», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.260», "a/1", some 1⟩, rules := [{ kind := .effect, who := "enriched corn meals", what := "must contain specified levels of thiamin, riboflavin, niacin, folic acid, iron", amt := "2.0-3.0mg, 1.2-1.8mg, 16-24mg, 0.7-1.0mg, 13-26mg", refs := [⟨UsLaw.Cfr.T21.«s137.260», "a", some 0⟩], quote := "contains in each pound not less" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.260», "a/2", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add 250 to 1,000 U.S.P. units of vitamin D per pound", amt := "250-1,000 U.S.P. units", quote := "may contain in each pound not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.260», "a/3", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add 500 to 750 milligrams of calcium per pound", amt := "500-750 mg", quote := "may contain in each pound not" },
-        { kind := .effect, who := "enriched self-rising corn meals", what := "calcium content per pound is not more than 1,750 milligrams", amt := "<= 1,750 mg", quote := "self-rising corn meals shall contain in" },
-        { kind := .effect, who := "enriched corn meals", what := "iron and calcium may be added only in harmless assimilable forms", quote := "added only in forms which are" },
-        { kind := .permission, who := "manufacturer", what := "add enrichment substances in harmless carrier", quote := "may be added in a harmless" },
-        { kind := .permission, who := "manufacturer", what := "add dried yeast up to 1.5 percent by weight", amt := "<= 1.5%", quote := "Dried yeast in quantities not exceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.260», "b", some 4⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food with Enriched followed by prescribed corn meal kind name", quote := "name of each kind of enriched" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.260», "c", some 5⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label per parts 101 and 130", quote := "Each of the ingredients used in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s137_265 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.265»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.265», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.265», "a/1", some 1⟩, rules := [{ kind := .effect, who := "degerminated white corn meal", what := "crude fiber is under 1.2% and fat under 2.25% moisture-free", amt := "crude fiber < 1.2%, fat < 2.25%", quote := "crude fiber content is less than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.265», "a/2", some 2⟩, rules := [{ kind := .definition, who := "degerminated white corn meal", what := "food prepared by grinding white corn and removing bran and germ", refs := [⟨UsLaw.Cfr.T21.«s137.250», "b/2", some 6⟩], quote := "Degerminated white corn meal, degermed white" },
-        { kind := .effect, who := "degerminated white corn meal", what := "moisture content is not more than 15 percent", amt := "<= 15%", quote := "moisture content is not more than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.265», "b", some 3⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine moisture, fat, and crude fiber by methods in § 137.250(b)(1)", refs := [⟨UsLaw.Cfr.T21.«s137.250», "b/1", some 2⟩], quote := "moisture, fat and crude fiber are" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s137_270 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.270»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "a", some 0⟩, rules := [{ kind := .definition, who := "self-rising white corn meal", what := "mixture of white corn meal, sodium bicarbonate, and specified acid-reacting substances", refs := [⟨UsLaw.Cfr.T21.«s137.270», "b", some 1⟩], quote := "Self-rising white corn meal is an" },
-        { kind := .effect, who := "self-rising white corn meal", what := "evolves not less than 0.5 percent carbon dioxide when tested", amt := ">= 0.5% CO2", refs := [⟨UsLaw.Cfr.T21.«s137.270», "b", some 1⟩], quote := "not less than 0.5 percent" },
-        { kind := .effect, who := "self-rising white corn meal", what := "acid-reacting substance added in quantity sufficient to neutralize sodium bicarbonate", quote := "added in sufficient quantity to neutralize" },
-        { kind := .effect, who := "self-rising white corn meal", what := "combined leavening substance weight is at most 4.5 parts per 100", amt := "<= 4.5 parts per 100", quote := "combined weight of such acid-reacting substance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "analyst", what := "conduct carbon dioxide displacement assay on 17 grams sample", refs := [⟨UsLaw.Cfr.T21.«s137.270», "b", some 1⟩], quote := "Weigh 17 grams of the official" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "analyst", what := "correct apparent percent CO2 by assaying synthetic sample in same apparatus", refs := [⟨UsLaw.Cfr.T21.«s137.270», "b/1", some 2⟩], quote := "Correct the apparent percent of carbon" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "analyst", what := "prepare synthetic sample with specified ingredients and sodium bicarbonate quantity", refs := [⟨UsLaw.Cfr.T21.«s137.270», "b/1", some 2⟩], quote := "Prepare the synthetic sample with 16.2" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "analyst", what := "divide synthetic sample CO2 weight by sodium bicarbonate CO2 weight", refs := [⟨UsLaw.Cfr.T21.«s137.270», "b/3", some 4⟩], quote := "Divide the weight of carbon dioxide" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "analyst", what := "divide quotient into apparent percent CO2 to determine evolved CO2 percent", refs := [⟨UsLaw.Cfr.T21.«s137.270», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s137.270», "b/4", some 5⟩], quote := "Divide the quotient into the apparent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.270», "c", some 7⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label per parts 101 and 130", quote := "Each of the ingredients used in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s137_275 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.275»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.275», "", none⟩, rules := [{ kind := .definition, who := "yellow corn meal", what := "food conforming to § 137.250 except made from cleaned yellow corn", refs := [⟨UsLaw.Cfr.T21.«s137.250», "", none⟩], quote := "Yellow corn meal conforms to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_280 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.280»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.280», "", none⟩, rules := [{ kind := .definition, who := "bolted yellow corn meal", what := "food conforming to § 137.255 except made from cleaned yellow corn", refs := [⟨UsLaw.Cfr.T21.«s137.255», "", none⟩], quote := "Bolted yellow corn meal conforms to" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_285 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.285»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.285», "", none⟩, rules := [{ kind := .definition, who := "degerminated yellow corn meal", what := "food conforming to § 137.265 except made from cleaned yellow corn", refs := [⟨UsLaw.Cfr.T21.«s137.265», "", none⟩], quote := "Degerminated yellow corn meal, degermed yellow" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_290 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.290»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.290», "", none⟩, rules := [{ kind := .definition, who := "self-rising yellow corn meal", what := "food conforming to § 137.270 except made with yellow corn meal", refs := [⟨UsLaw.Cfr.T21.«s137.270», "", none⟩], quote := "Self-rising yellow corn meal conforms to" }] }],
-    worded := [none] }
-
-noncomputable def c_s137_300 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.300», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.300», "a", some 0⟩, rules := [{ kind := .definition, who := "farina", what := "wheat food passing No. 20 sieve with limited ash and moisture", refs := [⟨UsLaw.Cfr.T21.«s137.300», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.300», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.300», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "determine ash and moisture by methods referred to in § 137.105(c)", refs := [⟨UsLaw.Cfr.T21.«s137.105», "c", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.300», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "test farina fineness using specified sieves and shaking procedure", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s137_305 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "a", some 0⟩, rules := [{ kind := .effect, who := "enriched farina", what := "conforms to farina identity standard except as provided", refs := [⟨UsLaw.Cfr.T21.«s137.300», "", none⟩, ⟨UsLaw.Cfr.T21.«s137.305», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.305», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s137.305», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s137.305», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s137.305», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T21.«s137.305», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T21.«s137.305», "a/6", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "a/1", some 1⟩, rules := [{ kind := .effect, who := "enriched farina", what := "must contain specified amounts per pound of thiamin, riboflavin, niacin, folic acid, iron", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "a/2", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add vitamin D to reach at least 250 U.S.P. units per pound", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "a/3", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add calcium to reach at least 500 mg per pound", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "a/4", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add wheat germ or partly defatted wheat germ up to 8 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "a/5/i", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add 0.5 to 1 percent disodium phosphate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "a/5/ii", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "treat with papain or pepsin up to 0.1 percent to reduce cooking time", refs := [⟨UsLaw.Cfr.T21.«s137.300», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "a/6", some 8⟩, rules := [{ kind := .effect, who := "person", what := "calculate ash allowance and use harmless forms, yeast, or carriers", refs := [⟨UsLaw.Cfr.T21.«s137.305», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.305», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "b/1", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each food ingredient on label under parts 101 and 130", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "b/2/i", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state on label Disodium phosphate added for quick cooking", cond := ["disodium phosphate is used"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state on label Enzyme treated for quicker cooking", cond := ["proteinase enzyme treatment is used"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.305», "b/3", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place required statements immediately preceding or following food name", exc := ["name is part of trademark or brand"], refs := [⟨UsLaw.Cfr.T21.«s137.305», "b/2/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s137.305», "b/2/ii", some 13⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 10, some 12, some 13, some 14] }
-
-noncomputable def c_s137_320 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.320», "a", some 0⟩, rules := [{ kind := .definition, who := "semolina", what := "durum wheat food meeting specified fineness, ash, and moisture limits", refs := [⟨UsLaw.Cfr.T21.«s137.300», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.320», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "determine ash and moisture by methods referred to in § 137.105(c)", refs := [⟨UsLaw.Cfr.T21.«s137.105», "c", some 11⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s137_350 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s137.350»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "a", some 0⟩, rules := [{ kind := .definition, who := "enriched rice", what := "milled rice forms added with specified nutrients per pound", refs := [⟨UsLaw.Cfr.T21.«s137.350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.350», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s137.350», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s137.350», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "a/1", some 1⟩, rules := [{ kind := .effect, who := "enriched rice", what := "must contain specified ranges of thiamin, riboflavin, niacin, folic acid, iron", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "a/2", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include 250 to 1,000 U.S.P. units vitamin D per pound", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "a/3", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include 500 to 1,000 milligrams calcium per pound under conditions", refs := [⟨UsLaw.Cfr.T21.«s137.350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.350», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "a/4", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add butylated hydroxytoluene up to 0.0033 percent to enriched parboiled rice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "b", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add nutrient substances in a harmless carrier", refs := [⟨UsLaw.Cfr.T21.«s137.350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.350», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s137.350», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "c", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure washed rice retains 85 percent of nutrients", exc := ["label bears rinse warning", "food is precooked with directions"], refs := [⟨UsLaw.Cfr.T21.«s137.350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s137.350», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s137.350», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s137.350», "e", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "d", some 7⟩, rules := [{ kind := .effect, who := "enriched rice", what := "food name is common kind of milled rice preceded by Enriched", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "e", some 8⟩, rules := [{ kind := .procedure, who := "person", what := "wash and test enriched rice for vitamin and mineral retention", refs := [⟨UsLaw.Cfr.T21.«s137.350», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "f", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place preservative statement prominently on label", cond := ["butylated hydroxytoluene is added"], refs := [⟨UsLaw.Cfr.T21.«s137.350», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s137.350», "g", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each ingredient on label under parts 101 and 130", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s139_110 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, rules := [{ kind := .definition, who := "macaroni products", what := "dried dough food from semolina, flour, farina with optional ingredients", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/5", some 5⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/6", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "a/1", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add egg white solids from 0.5 to 2.0 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "a/2", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add disodium phosphate from 0.5 to 1.0 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "a/3", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add onions, celery, garlic, or bay leaf to season food", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "a/4", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add salt to season food", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "a/5", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add gum gluten provided protein is max 13 percent and solids min 87 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "a/6", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add concentrated glyceryl monostearate up to 2 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩, rules := [{ kind := .definition, who := "macaroni", what := "macaroni product with tube-shaped units between 0.11 and 0.27 inch diameter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩, rules := [{ kind := .definition, who := "spaghetti", what := "macaroni product with units between 0.06 and 0.11 inch diameter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩, rules := [{ kind := .definition, who := "vermicelli", what := "macaroni product with cord-shaped units not over 0.06 inch diameter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "e", some 10⟩, rules := [{ kind := .effect, who := "macaroni products", what := "name is Macaroni product or specific name based on shape", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩, ⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "f/1", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state on label Disodium phosphate added for quick cooking", cond := ["disodium phosphate is used"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "f/2", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state seasoning or spice on label", cond := ["paragraph (a)(3) ingredient is used"], refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "f/3", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state glyceryl monostearate addition on label", cond := ["paragraph (a)(6) ingredient is used"], refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/6", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "f/4", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "place optional ingredient statements conspicuously before or after food name", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "declare each food ingredient on label under parts 101 and 130", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s139_115 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "a", some 0⟩, rules := [{ kind := .definition, who := "enriched macaroni products", what := "macaroni products conforming to § 139.110(a), (f), (g) with nutrient specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩, ⟨UsLaw.Cfr.T21.«s139.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.115», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.115», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s139.115», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s139.115», "a/5", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "a/1", some 1⟩, rules := [{ kind := .effect, who := "enriched macaroni products", what := "must contain specified ranges per pound of thiamin, riboflavin, niacin, folic acid, iron", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "a/2", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add vitamin D between 250 and 1000 U.S.P. units per pound", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "a/3", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add calcium between 500 and 625 mg per pound", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "a/4", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add partly defatted wheat germ not exceeding 5 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "a/5", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "supply nutrients through listed yeast, germ, farina, flour, or direct additions", refs := [⟨UsLaw.Cfr.T21.«s139.115», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.115», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.115», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "b", some 6⟩, rules := [{ kind := .definition, who := "enriched macaroni", what := "enriched macaroni product conforming to macaroni shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "c", some 7⟩, rules := [{ kind := .definition, who := "enriched spaghetti", what := "enriched macaroni product conforming to spaghetti shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "d", some 8⟩, rules := [{ kind := .definition, who := "enriched vermicelli", what := "enriched macaroni product conforming to vermicelli shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.115», "e", some 9⟩, rules := [{ kind := .effect, who := "enriched macaroni products", what := "food name is Enriched Macaroni product or specific enriched shape name", refs := [⟨UsLaw.Cfr.T21.«s139.115», "b", some 6⟩, ⟨UsLaw.Cfr.T21.«s139.115», "c", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.115», "d", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s139_117 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "a/1", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "use larger proportion of milled wheat ingredient than any other", quote := "proportion of the milled wheat ingredient" },
-        { kind := .permission, who := "food manufacturer", what := "use edible protein sources including flours or meals", quote := "Edible protein sources, including food grade" },
-        { kind := .duty, who := "food manufacturer", what := "add vitamin and mineral enrichment nutrients conforming to (b)", refs := [⟨UsLaw.Cfr.T21.«s139.117», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s139.117», "b/2", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.117», "b/3", some 8⟩], quote := "Vitamin and mineral enrichment nutrients are added" },
-        { kind := .permission, who := "food manufacturer", what := "add safe and suitable ingredients as provided in (c)", refs := [⟨UsLaw.Cfr.T21.«s139.117», "c", some 9⟩], quote := "Safe and suitable ingredients, as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "ensure protein content not less than 20 percent by weight", amt := ">= 20%", quote := "protein content (N × 6.25) is" },
-        { kind := .duty, who := "food manufacturer", what := "ensure protein quality not less than 95 percent of casein", amt := ">= 95%", quote := "protein quality is not less than 95" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "ensure total solids content not less than 87 percent", amt := ">= 87%", quote := "total solids content is not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "b/1", some 6⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "include specified thiamin, riboflavin, niacin, and iron per pound", amt := "5 mg, 2.2 mg, 34 mg, 16.5 mg", quote := "Each food covered by this section contains" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "b/2", some 7⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "include 625 milligrams of calcium per pound", amt := "625 mg", quote := "may also contain 625 milligrams of calcium" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "b/3", some 8⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "add iron and calcium only in harmless and assimilable forms", quote := "Iron and calcium may be added only" },
-        { kind := .permission, who := "food manufacturer", what := "add enrichment nutrients in harmless carrier for uniform distribution", quote := "enrichment nutrients may be added in a" },
-        { kind := .effect, who := "food", what := "satisfy vitamin and mineral requirements if reasonable overages present", refs := [⟨UsLaw.Cfr.T21.«s139.117», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s139.117», "b/2", some 7⟩], quote := "shall be deemed to have been met" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "c", some 9⟩, rules := [{ kind := .definition, who := "safe and suitable ingredients", what := "useful purpose ingredients excluding colors, artificial flavors, sweeteners, preservatives, starches", quote := "safe and suitable ingredients referred to in" },
-        { kind := .duty, who := "food manufacturer", what := "limit suitable ingredients to amounts reasonably required for purpose", quote := "added in amounts that are not in" },
-        { kind := .effect, who := "ingredient", what := "deemed safe if not food additive or conforming to 409", quote := "deemed to be safe if they are" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "d/1", some 11⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food Enriched Wheat Macaroni Product—with Fortified Protein", quote := "The name of any food covered by" },
-        { kind := .permission, who := "food manufacturer", what := "use Macaroni, Spaghetti, or Vermicelli in lieu of Macaroni Product", cond := ["units conform in shape and size"], refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩, ⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "in lieu of the words “Macaroni Product”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "d/2", some 12⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "include Made with ingredient statement when protein contribution is 10%+", cond := ["ingredient contributes 10 percent or more protein"], amt := ">= 10%", refs := [⟨UsLaw.Cfr.T21.«s139.117», "d/1", some 11⟩], quote := "name shall include the statement “Made with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "d/3", some 13⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "arrange ingredient designations in descending order of predominance by weight", cond := ["two or more ingredients are listed in name"], refs := [⟨UsLaw.Cfr.T21.«s139.117», "d/1", some 11⟩, ⟨UsLaw.Cfr.T21.«s139.117», "d/2", some 12⟩], quote := "designations shall be arranged in descending order" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "d/4", some 14⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "bear alternative name set out in other complying section", cond := ["food complies with another section of this part"], quote := "alternatively bear the name set out in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.117», "e", some 15⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label under parts 101 and 130", quote := "Each of the ingredients used in the" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s139_120 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.120», "a", some 0⟩, rules := [{ kind := .definition, who := "milk macaroni products", what := "class of food conforming to 139.110 standard subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/2", some 13⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/3", some 14⟩, ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩], quote := "Milk macaroni products are the class of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.120», "a/1", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "use milk or milk ingredients with milk solids not under 3.8%", amt := ">= 3.8%", refs := [⟨UsLaw.Cfr.T21.«s139.120», "f", some 7⟩], quote := "Milk is used as the sole moistening" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.120», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "food manufacturer", what := "use optional ingredients permitted by 139.110(a)(1) and (2)", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/2", some 2⟩], quote := "None of the optional ingredients permitted by" },
-        { kind := .duty, who := "food manufacturer", what := "limit protein from added gum gluten and wheat to 13 percent", cond := ["optional ingredient gum gluten is added"], amt := "<= 13%", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/5", some 5⟩], quote := "does not exceed 13 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.120», "b", some 3⟩, rules := [{ kind := .definition, who := "milk macaroni", what := "milk macaroni product conforming to macaroni shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩], quote := "Milk macaroni is the milk macaroni product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.120», "c", some 4⟩, rules := [{ kind := .definition, who := "milk spaghetti", what := "milk macaroni product conforming to spaghetti shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩], quote := "Milk spaghetti is the milk macaroni product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.120», "d", some 5⟩, rules := [{ kind := .definition, who := "milk vermicelli", what := "milk macaroni product conforming to vermicelli shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "Milk vermicelli is the milk macaroni product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.120», "e", some 6⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food Milk Macaroni Product or appropriate alternative shape name", refs := [⟨UsLaw.Cfr.T21.«s139.120», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s139.120», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s139.120», "d", some 5⟩], quote := "name of each food for which a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.120», "f", some 7⟩, rules := [{ kind := .definition, who := "milk ingredients", what := "specified milk products or mixtures where nonfat solids <= 2.275x fat", amt := "<= 2.275", refs := [⟨UsLaw.Cfr.T21.«s139.120», "a/1", some 1⟩], quote := "milk ingredients referred to in paragraph (a)(1)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s139_121 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.121», "a", some 0⟩, rules := [{ kind := .definition, who := "macaroni products made with nonfat milk", what := "class of food conforming to 139.110 standard subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/2", some 13⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/3", some 14⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/4", some 15⟩, ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩], quote := "Each of the macaroni products made with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.121», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "use nonfat milk solids between 12 and 25 percent by weight", amt := "12% to 25%", quote := "contains by weight not less than 12" },
-        { kind := .permission, who := "food manufacturer", what := "use carrageenan or carrageenan salts up to 0.833 percent of solids", amt := "<= 0.833%", refs := [⟨UsLaw.Cfr.T21.«s172.620», "", none⟩, ⟨UsLaw.Cfr.T21.«s172.626», "", none⟩], quote := "Carrageenan or salts of carrageenan conforming" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.121», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "place specified carrageenan statement on label", cond := ["carrageenan or carrageenan salts are used"], refs := [⟨UsLaw.Cfr.T21.«s139.121», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/4", some 15⟩], quote := "label shall bear the statement, “Carrageenan added”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.121», "a/2", some 4⟩, rules := [{ kind := .prohibition, who := "food manufacturer", what := "use optional ingredients permitted by 139.110(a)(1), (2), and (5)", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/5", some 5⟩], quote := "None of the optional ingredients permitted by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.121», "b", some 5⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "use prescribed name Macaroni products made with nonfat milk or shape variant", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩, ⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "name of each food for which a" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s139_122 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.122», "a", some 0⟩, rules := [{ kind := .definition, who := "enriched macaroni products made with nonfat milk", what := "class conforming to 139.110 identity and label rules subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/2", some 13⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/3", some 14⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/4", some 15⟩, ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩], quote := "Each of the enriched macaroni products made" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.122», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "use nonfat milk solids between 12 and 25 percent by weight", amt := "12% to 25%", quote := "contains by weight not less than 12" },
-        { kind := .permission, who := "food manufacturer", what := "use carrageenan or carrageenan salts up to 0.833 percent of solids", amt := "<= 0.833%", refs := [⟨UsLaw.Cfr.T21.«s172.620», "", none⟩, ⟨UsLaw.Cfr.T21.«s172.626», "", none⟩], quote := "Carrageenan or the salts of carrageenan" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.122», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare carrageenan or salts addition on label", cond := ["carrageenan or carrageenan salts are used"], refs := [⟨UsLaw.Cfr.T21.«s139.122», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/4", some 15⟩], quote := "label shall bear the statement, “Carrageenan added”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.122», "a/2", some 4⟩, rules := [{ kind := .prohibition, who := "food manufacturer", what := "use optional ingredients permitted by 139.110(a)(1), (2), and (5)", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/5", some 5⟩], quote := "None of the optional ingredients permitted by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.122», "a/3", some 5⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "provide specified amounts of thiamin, riboflavin, niacin, folic acid, iron", amt := "4.0-5.0 mg, 1.7-2.2 mg, 27-34 mg, 0.9-1.2 mg, 13-16.5 mg", quote := "Each such food contains in each pound" },
-        { kind := .permission, who := "food manufacturer", what := "add enrichment substances directly or through specified yeasts, germ, or flour", refs := [⟨UsLaw.Cfr.T21.«s139.122», "a/4", some 6⟩], quote := "substances may be added through direct addition" },
-        { kind := .permission, who := "food manufacturer", what := "add enrichment substances in harmless carrier for uniform distribution", quote := "added in a harmless carrier, such carrier" },
-        { kind := .duty, who := "food manufacturer", what := "add iron only in harmless and assimilable form", quote := "Iron may be added only in a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.122», "a/4", some 6⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "add partly defatted wheat germ up to 5 percent of food", amt := "<= 5%", quote := "may also contain as an optional ingredient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.122», "b", some 7⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "use prescribed name Enriched macaroni product made with nonfat milk or variant", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩, ⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "name of each food for which a" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s139_125 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.125», "a", some 0⟩, rules := [{ kind := .definition, who := "vegetable macaroni products", what := "macaroni products conforming to 139.110 standard subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/2", some 13⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/3", some 14⟩, ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩], quote := "Vegetable macaroni products are the class of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.125», "a/1", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "add specified vegetable solids of at least 3 percent by weight", amt := ">= 3%", quote := "added in such quantity that the solids" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.125», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "food manufacturer", what := "use optional ingredients permitted by 139.110(a)(1) and (2)", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/2", some 2⟩], quote := "None of the optional ingredients permitted by" },
-        { kind := .duty, who := "food manufacturer", what := "limit protein from added gum gluten and wheat to 13 percent", cond := ["optional ingredient gum gluten is added"], amt := "<= 13%", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/5", some 5⟩], quote := "does not exceed 13 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.125», "b", some 3⟩, rules := [{ kind := .definition, who := "vegetable macaroni", what := "vegetable macaroni product conforming to macaroni shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩], quote := "Vegetable macaroni is the vegetable macaroni product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.125», "c", some 4⟩, rules := [{ kind := .definition, who := "vegetable spaghetti", what := "vegetable macaroni product conforming to spaghetti shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩], quote := "Vegetable spaghetti is the vegetable macaroni product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.125», "d", some 5⟩, rules := [{ kind := .definition, who := "vegetable vermicelli", what := "vegetable macaroni product conforming to vermicelli shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "Vegetable vermicelli is the vegetable macaroni product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.125», "e", some 6⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food with vegetable macaroni product name or shape alternative", refs := [⟨UsLaw.Cfr.T21.«s139.125», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.125», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s139.125», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s139.125», "d", some 5⟩], quote := "name of each food for which a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s139_135 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.135», "a", some 0⟩, rules := [{ kind := .definition, who := "enriched vegetable macaroni products", what := "food meeting 139.110, enriched under 139.115, and vegetable-added under 139.125", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f", some 11⟩, ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩, ⟨UsLaw.Cfr.T21.«s139.115», "", none⟩, ⟨UsLaw.Cfr.T21.«s139.125», "", none⟩], quote := "Each of the macaroni products for which" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.135», "b", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food Enriched [vegetable] macaroni product or shape-specific variant", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩, ⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩, ⟨UsLaw.Cfr.T21.«s139.125», "a", some 0⟩], quote := "name of each food for which a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s139_138 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.138»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.138», "a", some 0⟩, rules := [{ kind := .definition, who := "whole wheat macaroni products", what := "class of food conforming to 139.110 standard subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/2", some 13⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/3", some 14⟩, ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩], quote := "Whole wheat macaroni products are the class" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.138», "a/1", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "use whole wheat flour or whole durum wheat flour as sole wheat", quote := "Whole wheat flour or whole durum wheat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.138», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "food manufacturer", what := "use optional ingredients permitted by 139.110(a)(1), (2), and (5)", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/5", some 5⟩], quote := "None of the optional ingredients permitted by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.138», "b", some 3⟩, rules := [{ kind := .definition, who := "whole wheat macaroni", what := "whole wheat macaroni product conforming to macaroni shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩], quote := "Whole wheat macaroni is the whole wheat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.138», "c", some 4⟩, rules := [{ kind := .definition, who := "whole wheat spaghetti", what := "whole wheat macaroni product conforming to spaghetti shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩], quote := "Whole wheat spaghetti is the whole wheat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.138», "d", some 5⟩, rules := [{ kind := .definition, who := "whole wheat vermicelli", what := "whole wheat macaroni product conforming to vermicelli shape and size specifications", refs := [⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "Whole wheat vermicelli is the whole wheat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.138», "e", some 6⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food Whole wheat macaroni product or shape-specific alternative", refs := [⟨UsLaw.Cfr.T21.«s139.138», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s139.138», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s139.138», "d", some 5⟩], quote := "name of each food for which a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s139_140 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.140», "a", some 0⟩, rules := [{ kind := .definition, who := "wheat and soy macaroni products", what := "class of food conforming to 139.110 standard subject to exceptions", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/2", some 13⟩, ⟨UsLaw.Cfr.T21.«s139.110», "f/3", some 14⟩, ⟨UsLaw.Cfr.T21.«s139.110», "g", some 16⟩], quote := "Wheat and soy macaroni products are the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.140», "a/1", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "add soy flour at not less than 12.5% of combined weight", amt := ">= 12.5%", quote := "Soy flour is added in a quantity" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.140», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "food manufacturer", what := "use optional ingredients permitted by 139.110(a)(1) and (2)", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.110», "a/2", some 2⟩], quote := "None of the optional ingredients permitted by" },
-        { kind := .duty, who := "food manufacturer", what := "limit protein from added gum gluten and wheat to 13 percent", cond := ["optional ingredient gum gluten is added"], amt := "<= 13%", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a/5", some 5⟩], quote := "does not exceed 13 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.140», "b", some 3⟩, rules := [{ kind := .definition, who := "wheat and soy macaroni", what := "wheat and soy macaroni product conforming to macaroni shape and size", refs := [⟨UsLaw.Cfr.T21.«s139.110», "b", some 7⟩], quote := "Wheat and soy macaroni is the wheat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.140», "c", some 4⟩, rules := [{ kind := .definition, who := "wheat and soy spaghetti", what := "wheat and soy macaroni product conforming to spaghetti shape and size", refs := [⟨UsLaw.Cfr.T21.«s139.110», "c", some 8⟩], quote := "Wheat and soy spaghetti is the wheat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.140», "d", some 5⟩, rules := [{ kind := .definition, who := "wheat and soy vermicelli", what := "wheat and soy macaroni product conforming to vermicelli shape and size", refs := [⟨UsLaw.Cfr.T21.«s139.110», "d", some 9⟩], quote := "Wheat and soy vermicelli is the wheat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.140», "e", some 6⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food Wheat and soy macaroni product or designated alternative name", refs := [⟨UsLaw.Cfr.T21.«s139.110», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.140», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s139.140», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s139.140», "d", some 5⟩], quote := "name of each food for which a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s139_150 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "a", some 0⟩, rules := [{ kind := .definition, who := "noodle products", what := "food prepared by drying dough of wheat and egg ingredients", quote := "Noodle products are the class of food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "a/1", some 1⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "add onions, celery, garlic, bay leaf to season food", quote := "Onions, celery, garlic, bay leaf, or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "a/2", some 2⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "add salt to season food", quote := "Salt, in a quantity which seasons" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "a/3", some 3⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "add gum gluten with wheat protein not exceeding 13 percent total", amt := "<= 13%", quote := "Gum gluten, in such quantity that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "a/4", some 4⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "add concentrated glyceryl monostearate not exceeding 3 percent", amt := "<= 3%", quote := "Concentrated glyceryl monostearate (containing not less" },
-        { kind := .duty, who := "food manufacturer", what := "ensure total solids not less than 87 percent", amt := ">= 87%", quote := "contains not less than 87 percent" },
-        { kind := .duty, who := "food manufacturer", what := "ensure egg solids not less than 5.5 percent of total solids", amt := ">= 5.5%", quote := "not less than 5.5 percent by weight" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "b", some 5⟩, rules := [{ kind := .definition, who := "noodles", what := "noodle product whose units are ribbon-shaped", quote := "Noodles, egg noodles, is the noodle product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "c", some 6⟩, rules := [{ kind := .definition, who := "egg macaroni", what := "noodle product with tube shape between 0.11 and 0.27 inch diameter", amt := "0.11 to 0.27 in", quote := "Egg macaroni is the noodle product the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "d", some 7⟩, rules := [{ kind := .definition, who := "egg spaghetti", what := "noodle product with tube or cord shape between 0.06 and 0.11 inch", amt := "0.06 to 0.11 in", quote := "Egg spaghetti is the noodle product the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "e", some 8⟩, rules := [{ kind := .definition, who := "egg vermicelli", what := "noodle product with cord shape not more than 0.06 inch diameter", amt := "<= 0.06 in", quote := "Egg vermicelli is the noodle product the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "f", some 9⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "name food Noodle product, Egg noodle product, or shape-specific variant", refs := [⟨UsLaw.Cfr.T21.«s139.150», "b", some 5⟩, ⟨UsLaw.Cfr.T21.«s139.150», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s139.150», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.150», "e", some 8⟩], quote := "name of each food for which a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "g/1", some 11⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "place seasoning declaration on label", cond := ["ingredient specified in (a)(1) is used"], refs := [⟨UsLaw.Cfr.T21.«s139.150», "a/1", some 1⟩], quote := "label of the noodle product shall bear" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "g/2", some 12⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "place glyceryl monostearate statement on label", cond := ["concentrated glyceryl monostearate is used"], refs := [⟨UsLaw.Cfr.T21.«s139.150», "a/4", some 4⟩], quote := "label shall bear the statement “Glyceryl" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "h", some 13⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "position ingredient statements immediately and conspicuously adjacent to food name", quote := "immediately and conspicuously precede or follow" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.150», "h/i", some 14⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "declare each ingredient on label under parts 101 and 130", quote := "declared on the label as required by" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s139_155 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "a", some 0⟩, rules := [{ kind := .definition, who := "Enriched noodle products", what := "class conforming to § 139.150(a), (g), (i), with enriched exceptions", refs := [⟨UsLaw.Cfr.T21.«s139.150», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.150», "g", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "a/1", some 1⟩, rules := [{ kind := .duty, who := "food manufacturer", what := "include specified amounts of thiamin, riboflavin, niacin, folic acid, iron", scope := "per pound finished food", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "a/2", some 2⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "add 250 to 1000 USP units vitamin D per pound", amt := "250-1000 U.S.P. units", scope := "per pound finished food", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "a/3", some 3⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "add 500 to 625 mg calcium per pound", amt := "500-625 mg", scope := "per pound finished food", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "a/4", some 4⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "add partly defatted wheat germ not exceeding 5 percent", amt := "<= 5%", scope := "finished food weight", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "a/5", some 5⟩, rules := [{ kind := .permission, who := "food manufacturer", what := "supply required substances via specified carriers, yeasts, germ, or direct", refs := [⟨UsLaw.Cfr.T21.«s139.155», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.155», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.155», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "b", some 6⟩, rules := [{ kind := .definition, who := "Enriched noodles", what := "enriched noodle products conforming to shape and size in § 139.150(b)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "b", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "c", some 7⟩, rules := [{ kind := .definition, who := "Enriched egg macaroni", what := "enriched noodle product conforming to shape and size in § 139.150(c)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "d", some 8⟩, rules := [{ kind := .definition, who := "Enriched egg spaghetti", what := "enriched noodle product conforming to shape and size in § 139.150(d)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "d", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "e", some 9⟩, rules := [{ kind := .definition, who := "Enriched egg vermicelli", what := "enriched noodle product conforming to shape and size in § 139.150(e)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "e", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.155», "f", some 10⟩, rules := [{ kind := .effect, who := "name of food", what := "name prescribed as Enriched noodle product or specific alternative", refs := [⟨UsLaw.Cfr.T21.«s139.155», "b", some 6⟩, ⟨UsLaw.Cfr.T21.«s139.155», "c", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.155», "d", some 8⟩, ⟨UsLaw.Cfr.T21.«s139.155», "e", some 9⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s139_160 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.160», "a", some 0⟩, rules := [{ kind := .definition, who := "Vegetable noodle products", what := "class conforming to § 139.150(a), (g), (i) with vegetable solids >= 3%", refs := [⟨UsLaw.Cfr.T21.«s139.150», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.150», "g", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.160», "b", some 1⟩, rules := [{ kind := .definition, who := "Vegetable noodles", what := "vegetable noodle product whose units are ribbon-shaped", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.160», "c", some 2⟩, rules := [{ kind := .definition, who := "Vegetable egg macaroni", what := "vegetable noodle product conforming to shape and size in § 139.150(c)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.160», "d", some 3⟩, rules := [{ kind := .definition, who := "Vegetable egg spaghetti", what := "vegetable noodle product conforming to shape and size in § 139.150(d)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "d", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.160», "e", some 4⟩, rules := [{ kind := .definition, who := "Vegetable egg vermicelli", what := "vegetable noodle product conforming to shape and size in § 139.150(e)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "e", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.160», "f", some 5⟩, rules := [{ kind := .effect, who := "name of food", what := "name designated with vegetable name and product form", refs := [⟨UsLaw.Cfr.T21.«s139.160», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.160», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.160», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.160», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s139.160», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s139_165 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.165», "a", some 0⟩, rules := [{ kind := .definition, who := "Enriched vegetable noodle products", what := "products meeting § 139.150(a),(g)-(i), § 139.155 enrichment, § 139.160 vegetables, excluding carrots", refs := [⟨UsLaw.Cfr.T21.«s139.150», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.150», "g", some 10⟩, ⟨UsLaw.Cfr.T21.«s139.150», "h", some 13⟩, ⟨UsLaw.Cfr.T21.«s139.155», "", none⟩, ⟨UsLaw.Cfr.T21.«s139.160», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.165», "b", some 1⟩, rules := [{ kind := .effect, who := "name of food", what := "name enriched with vegetable name and specific product form", refs := [⟨UsLaw.Cfr.T21.«s139.150», "b", some 5⟩, ⟨UsLaw.Cfr.T21.«s139.150», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s139.150», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s139.150», "e", some 8⟩, ⟨UsLaw.Cfr.T21.«s139.160», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s139_180 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s139.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s139.180», "a", some 0⟩, rules := [{ kind := .definition, who := "Wheat and soy noodle products", what := "class conforming to § 139.150(a),(g),(i) with soy flour >= 12.5%", refs := [⟨UsLaw.Cfr.T21.«s139.150», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.150», "g", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.180», "b", some 1⟩, rules := [{ kind := .definition, who := "Wheat and soy noodles", what := "wheat and soy noodle product whose units are ribbon-shaped", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.180», "c", some 2⟩, rules := [{ kind := .definition, who := "Wheat and soy egg macaroni", what := "wheat and soy noodle product conforming to shape in § 139.150(c)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "c", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.180», "d", some 3⟩, rules := [{ kind := .definition, who := "Wheat and soy egg spaghetti", what := "wheat and soy noodle product conforming to shape in § 139.150(d)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "d", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.180», "e", some 4⟩, rules := [{ kind := .definition, who := "Wheat and soy egg vermicelli", what := "wheat and soy noodle product conforming to shape in § 139.150(e)", refs := [⟨UsLaw.Cfr.T21.«s139.150», "e", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s139.180», "f", some 5⟩, rules := [{ kind := .effect, who := "name of food", what := "name designated with wheat ingredient and product form", refs := [⟨UsLaw.Cfr.T21.«s139.150», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s139.180», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s139.180», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s139.180», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s139.180», "e", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s145_110 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a", some 0⟩, rules := [{ kind := .definition, who := "Canned applesauce", what := "food prepared from comminuted or chopped apples", quote := "Canned applesauce is the food prepared" },
-        { kind := .permission, who := "manufacturer", what := "include safe and suitable optional ingredients", refs := [⟨UsLaw.Cfr.T21.«s145.110», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.110», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.110», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.110», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T21.«s145.110», "a/v", some 5⟩, ⟨UsLaw.Cfr.T21.«s145.110», "a/vi", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.110», "a/vii", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.110», "a/viii", some 8⟩, ⟨UsLaw.Cfr.T21.«s145.110», "b", some 9⟩], quote := "optional ingredients specified in paragraph (a)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a/i", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add water as optional ingredient", quote := "Water." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add apple juice as optional ingredient", quote := "Apple juice." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add salt as optional ingredient", quote := "Salt." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a/iv", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add organic acid for acidification", quote := "organic acid added for the purpose" },
-        { kind := .prohibition, who := "manufacturer", what := "add organic acid having preservative effect", exc := ["permitted in paragraph (a)(2)(viii)"], refs := [⟨UsLaw.Cfr.T21.«s145.110», "a/viii", some 8⟩, ⟨UsLaw.Cfr.T21.«s145.110», "b", some 9⟩], quote := "not permitted in applesauce except as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a/v", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add nutritive carbohydrate sweeteners", quote := "Nutritive carbohydrate sweeteners." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a/vi", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add spices", quote := "Spices." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a/vii", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add natural and artificial flavoring", quote := "Natural and artificial flavoring." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "a/viii", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add erythorbic acid or ascorbic acid", amt := "<= 150 ppm", quote := "Erythorbic acid or ascorbic acid as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "b", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add ascorbic acid (vitamin C)", amt := "60 mg per 113 g", quote := "Ascorbic acid (vitamin C) in" },
-        { kind := .permission, who := "manufacturer", what := "add color additives distinctly characterizing food", exc := ["conceals damage or inferiority"], quote := "Color additives in such quantity as" },
-        { kind := .duty, who := "manufacturer", what := "name the food \"applesauce\"", quote := "The name of the food is" },
-        { kind := .duty, who := "manufacturer", what := "declare characterizing flavoring or spice in name", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "include a declaration indicating the presence" },
-        { kind := .permission, who := "manufacturer", what := "include \"sweetened\" in product name", cond := ["nutritive sweetener added", "soluble solids >= 16.5 percent"], refs := [⟨UsLaw.Cfr.T21.«s145.110», "a/v", some 5⟩, ⟨UsLaw.Cfr.T21.«s145.110», "a", some 0⟩], quote := "name may include the word “sweetened”" },
-        { kind := .permission, who := "manufacturer", what := "include \"unsweetened\" in product name", cond := ["no nutritive sweetener added"], refs := [⟨UsLaw.Cfr.T21.«s145.110», "a/v", some 5⟩], quote := "name may include the word “unsweetened”" },
-        { kind := .duty, who := "manufacturer", what := "declare each ingredient on label", quote := "ingredients used in the food shall" },
-        { kind := .exemption, who := "manufacturer", what := "preservative labeling requirements do not apply", cond := ["vitamin C added after heat"], refs := [⟨UsLaw.Cfr.T21.«s145.110», "b", some 9⟩], quote := "preservative labeling requirements do not apply" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "c/1", some 11⟩, rules := [{ kind := .effect, who := "standard of fill of container", what := "fill of container not less than 90 percent", exc := ["glass container capacity <= 192 ml"], amt := ">= 90 percent", refs := [⟨UsLaw.Cfr.T21.«s130.12», "b", some 5⟩], quote := "not less than 90 percent of" },
-        { kind := .effect, who := "standard of fill of container", what := "fill of container not less than 85 percent", cond := ["glass container capacity <= 192 ml"], amt := ">= 85 percent", refs := [⟨UsLaw.Cfr.T21.«s130.12», "b", some 5⟩], quote := "the fill is not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "c/2", some 12⟩, rules := [{ kind := .effect, who := "lot", what := "lot deemed below standard of fill", cond := ["defectives exceed acceptance number \"c\""], refs := [⟨UsLaw.Cfr.T21.«s145.110», "ii", some 17⟩], quote := "deemed to fall below the standard" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "c/2/i", some 13⟩, rules := [{ kind := .definition, who := "Lot", what := "primary containers or units handled as single unit", quote := "A collection of primary containers or" },
-        { kind := .definition, who := "Lot size", what := "number of primary containers or units in lot", quote := "The number of primary containers or" },
-        { kind := .definition, who := "Sample size “n”", what := "total number of sample units drawn from lot", refs := [⟨UsLaw.Cfr.T21.«s145.110», "ii", some 17⟩], quote := "total number of sample units drawn" },
-        { kind := .definition, who := "Sample unit", what := "container, entire contents, portion, or composite mixture", quote := "A container, the entire contents of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "e", some 14⟩, rules := [{ kind := .definition, who := "Defective", what := "container falling below minimum fill requirement", refs := [⟨UsLaw.Cfr.T21.«s145.110», "c/1", some 11⟩], quote := "falls below the requirement for minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "f", some 15⟩, rules := [{ kind := .definition, who := "Acceptable number “c”", what := "maximum defective sample units permitted in sample", quote := "maximum number of defective sample units" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "g", some 16⟩, rules := [{ kind := .definition, who := "Acceptable quality level (AQL)", what := "maximum percent defective units accepted 95 percent", amt := "95 percent", quote := "maximum percent of defective sample units" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.110», "ii", some 17⟩, rules := [{ kind := .procedure, who := "tester", what := "sample and accept lots under specified sampling plans", quote := "Sampling and acceptance: Acceptable quality level" },
-        { kind := .duty, who := "manufacturer", what := "declare substandard fill on label", cond := ["applesauce falls below standard of fill"], refs := [⟨UsLaw.Cfr.T21.«s145.110», "c/1", some 11⟩, ⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩], quote := "label shall bear the general statement" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s145_115 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "a", some 0⟩, rules := [{ kind := .definition, who := "Canned apricots", what := "food prepared from mature apricots sealed and heat-processed", quote := "Canned apricots is the food prepared" },
-        { kind := .permission, who := "manufacturer", what := "add safe and suitable optional ingredients", refs := [⟨UsLaw.Cfr.T21.«s145.115», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.115», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.115», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.115», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T21.«s145.115», "a/v", some 5⟩, ⟨UsLaw.Cfr.T21.«s145.115», "a/vi", some 6⟩], quote := "may also contain one, or any" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "a/i", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add natural and artificial flavors", quote := "Natural and artificial flavors." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add spice", quote := "Spice." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add vinegar, lemon juice, or organic acids", quote := "Vinegar, lemon juice, or organic acids." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "a/iv", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add apricot pits", exc := ["unpeeled whole apricots", "peeled whole apricots"], amt := "<= 1 pit per 227 g", quote := "Apricot pits, except in the cases" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "a/v", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add apricot kernels", exc := ["unpeeled whole apricots", "peeled whole", "under (a)(4)"], refs := [⟨UsLaw.Cfr.T21.«s145.115», "a/vi", some 6⟩], quote := "Apricot kernels, except in the cases" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "a/vi", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add ascorbic acid to preserve color", quote := "Ascorbic acid in an amount no" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "i", some 7⟩, rules := [{ kind := .effect, who := "optional styles of apricot ingredient", what := "apricot styles are peeled or unpeeled whole", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "ii", some 8⟩, rules := [{ kind := .effect, who := "optional styles of apricot ingredient", what := "apricot styles are halves, quarters, slices, pieces", quote := "Halves. (iii) Quarters. (iv) Slices." },
-        { kind := .duty, who := "manufacturer", what := "pit apricot ingredient", exc := ["unpeeled whole apricots", "peeled whole apricots"], quote := "Each such ingredient, except in the" },
-        { kind := .permission, who := "manufacturer", what := "pack apricots in water, fruit juice(s) and water, or juice", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "optional packing media referred to in" },
-        { kind := .permission, who := "manufacturer", what := "add safe and suitable nutritive carbohydrate sweetener", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "nutritive carbohydrate sweetener(s) may be added" },
-        { kind := .duty, who := "manufacturer", what := "designate density range of liquid packing medium", refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "designated by the appropriate name for" },
-        { kind := .duty, who := "manufacturer", what := "name the food \"apricots\"", quote := "The name of the food is" },
-        { kind := .duty, who := "manufacturer", what := "declare characterizing flavoring, spice, or seasoning in name", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "declaration of any flavoring that characterizes" },
-        { kind := .duty, who := "manufacturer", what := "declare apricot style and packing medium in name", refs := [⟨UsLaw.Cfr.T21.«s145.115», "i", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.115», "ii", some 8⟩], quote := "style of the apricot ingredient as" },
-        { kind := .duty, who := "manufacturer", what := "declare fruit juice names on label", refs := [⟨UsLaw.Cfr.T21.«s101.3», "d", some 6⟩], quote := "appear in an ingredient statement pursuant" },
-        { kind := .duty, who := "manufacturer", what := "declare each ingredient on label", quote := "ingredients used in the food shall" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "ii/i", some 9⟩, rules := [{ kind := .effect, who := "standard of quality", what := "units tested pierced by weight <= 300 grams", amt := "<= 300 grams", refs := [⟨UsLaw.Cfr.T21.«s145.115», "ii/v", some 13⟩], quote := "pierced by a weight of not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "ii/ii", some 10⟩, rules := [{ kind := .effect, who := "standard of quality", what := "largest unit weight <= twice smallest unit weight", cond := ["whole apricots, halves, or quarters"], amt := "<= 2x smallest", quote := "weight of the largest unit in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "ii/iii", some 11⟩, rules := [{ kind := .effect, who := "standard of quality", what := "= 20 percent of units blemished", amt := "<= 20 percent", quote := "Not more than 20 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "ii/iv", some 12⟩, rules := [{ kind := .effect, who := "standard of quality", what := "units untrimmed or trimmed to normal shape", cond := ["whole apricots, halves, or quarters"], quote := "untrimmed, or are so trimmed as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "ii/v", some 13⟩, rules := [{ kind := .effect, who := "standard of quality", what := "crushed or broken units within permitted limits", exc := ["mixed pieces of irregular sizes and shapes"], quote := "crushed or broken. (A unit which" },
-        { kind := .procedure, who := "tester", what := "test canned apricots for tenderness", refs := [⟨UsLaw.Cfr.T21.«s145.115», "ii/i", some 9⟩], quote := "tested by the following method to" },
-        { kind := .duty, who := "manufacturer", what := "display substandard quality statement on label", cond := ["canned apricots fall below quality standard"], refs := [⟨UsLaw.Cfr.T21.«s145.115», "ii/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s145.115», "ii/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s145.115», "ii/iii", some 11⟩, ⟨UsLaw.Cfr.T21.«s145.115», "ii/iv", some 12⟩, ⟨UsLaw.Cfr.T21.«s145.115», "ii/v", some 13⟩, ⟨UsLaw.Cfr.T21.«s130.14», "a", some 0⟩], quote := "label shall bear the general statement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "ii/c/1", some 15⟩, rules := [{ kind := .effect, who := "standard of fill of container", what := "maximum quantity sealed and processed without crushing", quote := "standard of fill of container for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.115», "ii/c/2", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "display substandard fill statement on label", cond := ["canned apricots fall below standard of fill"], refs := [⟨UsLaw.Cfr.T21.«s145.115», "ii/c/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩], quote := "label shall bear the general statement" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s145_120 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a", some 0⟩, rules := [{ kind := .definition, who := "canned berries", what := "food prepared from berry ingredient packed in packing media", refs := [⟨UsLaw.Cfr.T21.«s145.120», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/v", some 5⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/vi", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/vii", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/viii", some 8⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/ix", some 9⟩, ⟨UsLaw.Cfr.T21.«s145.120», "a/x", some 10⟩, ⟨UsLaw.Cfr.T21.«s145.120», "b", some 11⟩, ⟨UsLaw.Cfr.T21.«s145.120», "ii/i", some 13⟩, ⟨UsLaw.Cfr.T21.«s145.120», "ii/ii", some 14⟩, ⟨UsLaw.Cfr.T21.«s145.120», "ii/iii", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/i", some 1⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "raspberry varieties conforming to Rubus idaeus or occidentalis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "blackberries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "blueberries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/iv", some 4⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "boysenberries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/v", some 5⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "dewberries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/vi", some 6⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "gooseberries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/vii", some 7⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "huckleberries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/viii", some 8⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "loganberries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/ix", some 9⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "strawberry varieties conforming to characteristics of Fragaria", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "a/x", some 10⟩, rules := [{ kind := .definition, who := "optional berry ingredient", what := "youngberries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "b", some 11⟩, rules := [{ kind := .permission, who := "packer", what := "add safe and suitable nutritive carbohydrate sweeteners", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "ii", some 12⟩, rules := [{ kind := .duty, who := "packer", what := "designate density ranges of sweetened packing medium by name", refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "ii/i", some 13⟩, rules := [{ kind := .definition, who := "optional ingredient", what := "natural and artificial flavors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "ii/ii", some 14⟩, rules := [{ kind := .definition, who := "optional ingredient", what := "calcium salts as firming agents", amt := "<= 0.035% calculated as calcium", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "ii/iii", some 15⟩, rules := [{ kind := .duty, who := "packer", what := "label canned berries with appropriate berry and packing medium", refs := [⟨UsLaw.Cfr.T21.«s101.3», "d", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.120», "ii/iv", some 16⟩, rules := [{ kind := .duty, who := "packer", what := "declare each ingredient used on the label", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s145_125 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "a", some 0⟩, rules := [{ kind := .definition, who := "canned cherries", what := "food from optional cherry ingredients packed in packing media", refs := [⟨UsLaw.Cfr.T21.«s145.125», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.125», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.125», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.125», "b", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "a/i", some 1⟩, rules := [{ kind := .definition, who := "optional ingredient", what := "natural and artificial flavors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "optional ingredient", what := "spice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "optional ingredient", what := "vinegar, lemon juice, or organic acids", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "b", some 4⟩, rules := [{ kind := .permission, who := "packer", what := "add safe and suitable nutritive carbohydrate sweeteners", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii", some 5⟩, rules := [{ kind := .duty, who := "packer", what := "designate sweet cherry packing media by density range name", cond := ["solution density is less than 16 percent", "sweet cherries"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/i", some 6⟩, rules := [{ kind := .duty, who := "packer", what := "designate sweet cherry packing media by density range name", cond := ["solution density is less than 16 percent", "sweet cherries"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/ii", some 7⟩, rules := [{ kind := .duty, who := "packer", what := "designate light sirup for sweet cherries", cond := ["density is 16 percent or more but less than 20 percent", "sweet cherries"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/iii", some 8⟩, rules := [{ kind := .duty, who := "packer", what := "designate heavy sirup for sweet cherries", cond := ["density is 20 percent or more but less than 25 percent", "sweet cherries"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/iv", some 9⟩, rules := [{ kind := .duty, who := "packer", what := "designate packing media names and fulfill labeling requirements", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/c", some 10⟩, rules := [{ kind := .duty, who := "packer", what := "declare fruit juice names in ingredient statement", cond := ["names do not appear in packing medium name"], refs := [⟨UsLaw.Cfr.T21.«s101.3», "d", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/c/i", some 11⟩, rules := [{ kind := .effect, who := "canned cherries", what := "substandard in quality if pits exceed limit", amt := "<= 1 pit per 20 ounces", scope := "pitted cherries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/c/ii", some 12⟩, rules := [{ kind := .effect, who := "canned cherries", what := "substandard in quality if cherry weight is less than 1/10 ounce", amt := ">= 0.1 ounce", scope := "unpitted cherries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/c/iii", some 13⟩, rules := [{ kind := .effect, who := "canned cherries", what := "substandard in quality if largest cherry exceeds twice smallest cherry", scope := "unpitted cherries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/c/iv", some 14⟩, rules := [{ kind := .effect, who := "canned cherries", what := "substandard in quality if pit weight exceeds 12 percent", amt := "<= 12%", scope := "unpitted cherries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/c/v", some 15⟩, rules := [{ kind := .duty, who := "packer", what := "test canned cherries and label substandard cherries accordingly", refs := [⟨UsLaw.Cfr.T21.«s130.14», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/c/c/1", some 17⟩, rules := [{ kind := .definition, who := "standard of fill of container", what := "maximum quantity of cherry ingredient sealed and processed without crushing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.125», "ii/c/c/2", some 18⟩, rules := [{ kind := .duty, who := "packer", what := "bear general statement of substandard fill on label", cond := ["cherries fall below standard of fill"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18] }
-
-noncomputable def c_s145_130 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "a", some 0⟩, rules := [{ kind := .definition, who := "Canned figs", what := "food prepared from optional figs and packing media", refs := [⟨UsLaw.Cfr.T21.«s145.130», "b", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.130», "c/1", some 8⟩], quote := "Canned figs is the food prepared" },
-        { kind := .permission, who := "person", what := "add lemon juice or organic acids", cond := ["necessary to reduce pH to 4.9 or below"], amt := "pH 4.9 or below", quote := "to which lemon juice, concentrated lemon" },
-        { kind := .permission, who := "person", what := "add specified safe and suitable optional ingredients", refs := [⟨UsLaw.Cfr.T21.«s145.130», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.130», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.130», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.130», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s145.130», "a/5", some 5⟩], quote := "may also contain one, or any combination" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "a/1", some 1⟩, rules := [{ kind := .other, who := "natural and artificial flavoring", what := "optional ingredient", quote := "Natural and artificial flavoring" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "a/2", some 2⟩, rules := [{ kind := .other, who := "spice", what := "optional ingredient", quote := "Spice." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "a/3", some 3⟩, rules := [{ kind := .other, who := "vinegar", what := "optional ingredient", quote := "Vinegar." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "a/4", some 4⟩, rules := [{ kind := .other, who := "unpeeled segments of citrus fruits", what := "optional ingredient", quote := "Unpeeled segments of citrus fruits" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "a/5", some 5⟩, rules := [{ kind := .other, who := "salt", what := "optional ingredient", quote := "Salt." },
-        { kind := .duty, who := "person", what := "seal container and process by heat to prevent spoilage", quote := "sealed in a container and before or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "b", some 6⟩, rules := [{ kind := .definition, who := "optional fig ingredients", what := "ingredients prepared from mature light or dark figs", quote := "optional fig ingredients referred to in paragraph" },
-        { kind := .definition, who := "whole fig", what := "fig retaining natural conformation without interior exposed", quote := "whole fig” is one which is whole" },
-        { kind := .definition, who := "split or broken fig", what := "fig open such that seed cavity is exposed", quote := "split” or “broken” fig is one" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/1/i", some 9⟩, rules := [{ kind := .other, who := "water", what := "optional packing medium", quote := "Water." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/1/ii", some 10⟩, rules := [{ kind := .other, who := "fruit juice(s) and water", what := "optional packing medium", quote := "Fruit juice(s) and water" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/1/iii", some 11⟩, rules := [{ kind := .other, who := "fruit juice(s)", what := "optional packing medium", quote := "Fruit juice(s)." },
-        { kind := .permission, who := "person", what := "add safe and suitable nutritive carbohydrate sweetener(s)", quote := "any one or any combination of two" },
-        { kind := .duty, who := "person", what := "comply with standard of identity in part 168", cond := ["standard established in part 168"], refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "shall comply with such standard in lieu" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/2/i", some 13⟩, rules := [{ kind := .duty, who := "person", what := "designate medium as slightly sweetened water or syrup", cond := ["density is 11 percent to under 16 percent"], amt := "11-16 percent", refs := [⟨UsLaw.Cfr.T21.«s145.130», "c/2", some 12⟩], quote := "shall be designated as “slightly sweetened water”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/2/ii", some 14⟩, rules := [{ kind := .duty, who := "person", what := "designate medium as light sirup or sweetened fruit juice", cond := ["density is 16 percent to under 21 percent"], amt := "16-21 percent", refs := [⟨UsLaw.Cfr.T21.«s145.130», "c/2", some 12⟩], quote := "shall be designated as “light sirup”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/2/iii", some 15⟩, rules := [{ kind := .duty, who := "person", what := "designate medium as heavy sirup or sweetened fruit juice", cond := ["density is 21 percent to under 26 percent"], amt := "21-26 percent", refs := [⟨UsLaw.Cfr.T21.«s145.130», "c/2", some 12⟩], quote := "shall be designated as “heavy sirup”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "c/2/iv", some 16⟩, rules := [{ kind := .duty, who := "person", what := "designate medium as extra heavy sirup or sweetened juice", cond := ["density is 26 percent to 35 percent"], amt := "26-35 percent", refs := [⟨UsLaw.Cfr.T21.«s145.130», "c/2", some 12⟩], quote := "shall be designated as “extra heavy sirup”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "d/1", some 18⟩, rules := [{ kind := .duty, who := "person", what := "name food figs, including broken or split if applicable", quote := "name of the food is “figs”" },
-        { kind := .duty, who := "person", what := "declare characterizing flavoring, spice, or seasoning", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "shall also include a declaration of any" },
-        { kind := .permission, who := "person", what := "combine seasoning declarations", cond := ["two or more optional ingredients used"], refs := [⟨UsLaw.Cfr.T21.«s145.130», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.130», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.130», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s145.130», "a/5", some 5⟩], quote := "such words may be combined as for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "d/2", some 19⟩, rules := [{ kind := .duty, who := "person", what := "include packing medium name preceded by In or Packed in", refs := [⟨UsLaw.Cfr.T21.«s145.130», "c/1", some 8⟩], quote := "preceded by “In” or “Packed in”" },
-        { kind := .duty, who := "person", what := "declare sweetener imparting taste other than sweetness", quote := "blank to be filled in with the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "d/2/i", some 20⟩, rules := [{ kind := .duty, who := "person", what := "use juice name in lieu of word fruit", cond := ["packing medium liquid consists of single fruit juice"], quote := "name of the juice shall be used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "d/2/ii", some 21⟩, rules := [{ kind := .duty, who := "person", what := "name juices in order of predominance or declare per (d)(3)", cond := ["combination of two or more fruit juices used"], refs := [⟨UsLaw.Cfr.T21.«s145.130», "d/3", some 23⟩], quote := "order of predominance by weight shall either" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "d/2/iii", some 22⟩, rules := [{ kind := .duty, who := "person", what := "add from concentrate(s) following juice(s)", cond := ["any juice is made from concentrate(s)"], refs := [⟨UsLaw.Cfr.T21.«s145.130», "d/3", some 23⟩], quote := "words “from concentrate(s)” shall follow" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "d/3", some 23⟩, rules := [{ kind := .duty, who := "person", what := "declare juice names and from concentrate in ingredient statement", cond := ["juice names omitted from packing medium name"], refs := [⟨UsLaw.Cfr.T21.«s101.3», "d", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.130», "d/2/ii", some 21⟩, ⟨UsLaw.Cfr.T21.«s145.130», "d/2/iii", some 22⟩], quote := "shall appear in an ingredient statement pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.130», "d/4", some 24⟩, rules := [{ kind := .duty, who := "person", what := "declare each ingredient on label", quote := "Each of the ingredients used in the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s145_135 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "a", some 0⟩, rules := [{ kind := .definition, who := "Canned fruit cocktail", what := "food prepared from mixture of mature fruits and packing media", refs := [⟨UsLaw.Cfr.T21.«s145.135», "i", some 5⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.135», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.135», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.135», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.135», "a/iv", some 4⟩], quote := "Canned fruit cocktail, canned cocktail fruits" },
-        { kind := .permission, who := "person", what := "add specified safe and suitable optional ingredients", refs := [⟨UsLaw.Cfr.T21.«s145.135», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.135», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.135», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.135», "a/iv", some 4⟩], quote := "may also contain one, or any combination" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "a/i", some 1⟩, rules := [{ kind := .other, who := "natural and artificial flavors", what := "optional ingredient", quote := "Natural and artificial flavors." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "a/ii", some 2⟩, rules := [{ kind := .other, who := "spice", what := "optional ingredient", quote := "Spice." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "a/iii", some 3⟩, rules := [{ kind := .other, who := "vinegar, lemon juice, or organic acids", what := "optional ingredient", quote := "Vinegar, lemon juice, or organic acids" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "a/iv", some 4⟩, rules := [{ kind := .other, who := "ascorbic acid", what := "optional ingredient", amt := "no greater than necessary", quote := "Ascorbic acid in an amount no" },
-        { kind := .duty, who := "person", what := "seal container and process by heat to prevent spoilage", quote := "sealed in a container and before or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "i", some 5⟩, rules := [{ kind := .duty, who := "person", what := "use 30 to 50 percent diced peeled yellow peaches", amt := "30-50 percent", quote := "not less than 30 percent and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii", some 6⟩, rules := [{ kind := .duty, who := "person", what := "use 25 to 45 percent diced peeled cored pears", amt := "25-45 percent", quote := "not less than 25 percent and" },
-        { kind := .duty, who := "person", what := "use 6 to 16 percent pineapple sectors or dice", amt := "6-16 percent", quote := "not less than 6 percent and" },
-        { kind := .duty, who := "person", what := "use 6 to 20 percent seedless grapes", amt := "6-20 percent", quote := "not less than 6 percent and" },
-        { kind := .duty, who := "person", what := "use 2 to 6 percent cherry halves or whole pitted cherries", amt := "2-6 percent", quote := "not less than 2 percent and" },
-        { kind := .duty, who := "person", what := "include minimum pineapple and cherry units per specified container size", amt := ">=2 sectors or 3 dice; >=1 half", quote := "contain not less than 2 sectors or" },
-        { kind := .permission, who := "person", what := "add safe and suitable nutritive carbohydrate sweetener(s)", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "safe and suitable nutritive carbohydrate sweetener(s)" },
-        { kind := .duty, who := "person", what := "comply with standard of identity in part 168", cond := ["standard established in part 168"], refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "shall comply with such standard in lieu" },
-        { kind := .duty, who := "person", what := "designate medium density according to degrees Brix ranges", refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "designated by the appropriate name for the" },
-        { kind := .duty, who := "person", what := "name food fruit cocktail, cocktail fruits, or fruits for cocktail", quote := "name of the food is “fruit cocktail”" },
-        { kind := .duty, who := "person", what := "declare characterizing flavoring, spice, or seasoning", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "shall also include a declaration of any" },
-        { kind := .duty, who := "person", what := "include packing medium name preceded by In or Packed in", quote := "preceded by “In” or “Packed in”" },
-        { kind := .duty, who := "person", what := "declare sweetener imparting taste other than sweetness", quote := "accompanied by the name of such sweetener(s)" },
-        { kind := .duty, who := "person", what := "designate juice names and concentrate status in packing medium", quote := "name of the juice shall be used" },
-        { kind := .duty, who := "person", what := "declare juice names and from concentrate in ingredient statement", cond := ["juice names omitted from packing medium name"], refs := [⟨UsLaw.Cfr.T21.«s101.3», "d", some 6⟩], quote := "shall appear in an ingredient statement pursuant" },
-        { kind := .duty, who := "person", what := "declare each ingredient on label", quote := "Each of the ingredients used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/i", some 7⟩, rules := [{ kind := .effect, who := "canned fruit cocktail", what := "standard of quality for fruit dimensions and sieve sizing", amt := "<=20 percent", quote := "Not more than 20 percent by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/ii", some 8⟩, rules := [{ kind := .effect, who := "canned fruit cocktail", what := "standard of quality for cracked or crushed grapes", amt := "<=10 percent; <=1 grape", quote := "Not more than 10 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/iii", some 9⟩, rules := [{ kind := .effect, who := "canned fruit cocktail", what := "standard of quality for attached grape cap stems", amt := "<=10 percent; <=1 grape", quote := "have the cap stem attached." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/iv", some 10⟩, rules := [{ kind := .effect, who := "canned fruit cocktail", what := "standard of quality for pear peel", amt := "<=1 square inch per 1 pound", refs := [⟨UsLaw.Cfr.T21.«s145.135», "ii/c/1", some 15⟩], quote := "not more than 1 square inch" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/v", some 11⟩, rules := [{ kind := .effect, who := "canned fruit cocktail", what := "standard of quality for peach peel", amt := "<=1 square inch per 1 pound", refs := [⟨UsLaw.Cfr.T21.«s145.135», "ii/c/1", some 15⟩], quote := "not more than 1 square inch" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/vi", some 12⟩, rules := [{ kind := .effect, who := "canned fruit cocktail", what := "standard of quality for blemished fruit units", amt := "<=15 percent cherry; <=20 percent other", quote := "Not more than 15 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/vii", some 13⟩, rules := [{ kind := .effect, who := "canned fruit cocktail", what := "standard of quality for cherry color uniformity", amt := "<=15 percent; <=1 unit", quote := "color of not more than 15" },
-        { kind := .duty, who := "person", what := "bear substandard quality statement on label", cond := ["quality falls below standard"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii/i", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii/ii", some 8⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii/iii", some 9⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii/iv", some 10⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii/v", some 11⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii/vi", some 12⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii/vii", some 13⟩], quote := "label shall bear the general statement of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/c/1", some 15⟩, rules := [{ kind := .effect, who := "canned fruit cocktail", what := "standard of fill of container is at least 65 percent", amt := ">=65 percent", refs := [⟨UsLaw.Cfr.T21.«s130.12», "a", some 0⟩], quote := "standard of fill of container for canned" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.135», "ii/c/2", some 16⟩, rules := [{ kind := .duty, who := "person", what := "bear substandard fill statement on label", cond := ["fill falls below standard"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.135», "ii/c/1", some 15⟩], quote := "label shall bear the general statement of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s145_145 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "a", some 0⟩, rules := [{ kind := .definition, who := "Canned grapefruit", what := "food from specified grapefruit ingredients and packing media", quote := "Canned grapefruit is the food prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "a/i", some 1⟩, rules := [{ kind := .permission, who := "processor", what := "include safe and suitable spices", quote := "Spices." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "processor", what := "include safe and suitable natural and artificial flavoring", quote := "Natural and artificial flavoring." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "processor", what := "include safe and suitable lemon juice", quote := "Lemon juice." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "a/iv", some 4⟩, rules := [{ kind := .permission, who := "processor", what := "include safe and suitable citric acid", quote := "Citric acid." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "a/v", some 5⟩, rules := [{ kind := .duty, who := "processor", what := "limit calcium to 0.035 percent by weight", amt := "<= 0.035 percent", quote := "in no case in a quantity" },
-        { kind := .duty, who := "processor", what := "seal in container and process by heat to prevent spoilage", quote := "sealed in a container and, before" },
-        { kind := .definition, who := "optional grapefruit ingredient", what := "sound mature grapefruit units from single varietal group", quote := "are prepared from sound, mature grapefruit" },
-        { kind := .duty, who := "processor", what := "remove core, seeds, and major membrane portions", quote := "core, seeds, and major portions" },
-        { kind := .definition, who := "whole section", what := "unit intact or intact portion >= 75 percent apparent size", amt := ">= 75 percent", quote := "considered whole when the unit is intact" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "i", some 6⟩, rules := [{ kind := .effect, who := "optional grapefruit ingredient", what := "named \"Section\" or \"segments\"", cond := ["whole sections >= 50 percent drained weight"], amt := ">= 50 percent", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii", some 7⟩], quote := "“Section” or “segments”, if 50 percent" },
-        { kind := .effect, who := "optional grapefruit ingredient", what := "named \"Broken sections\" or \"broken segments\"", cond := ["whole sections < 50 percent drained weight"], amt := "< 50 percent", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii", some 7⟩], quote := "“Broken sections” or “broken segments”, if less" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii", some 7⟩, rules := [{ kind := .procedure, who := "user", what := "determine drained weight by method in paragraph (c)(2)", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/2", some 20⟩], quote := "drained weight is determined by the method" },
-        { kind := .definition, who := "optional packing media", what := "packing media specified in paragraph (a)(3)(i)", quote := "optional packing media referred to in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/i", some 8⟩, rules := [{ kind := .definition, who := "optional packing media", what := "packing media specified in items (i), (j), (k)", quote := "Heavily sweetened grapefruit juice and water." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/l", some 9⟩, rules := [{ kind := .definition, who := "water", what := "water or mixture with < 50 percent grapefruit juice", amt := "< 50 percent", quote := "packing medium “water” means, in addition" },
-        { kind := .definition, who := "grapefruit juice and water", what := "liquid packing medium with >= 50 percent grapefruit juice", amt := ">= 50 percent", quote := "packing medium “grapefruit juice and water” means" },
-        { kind := .definition, who := "grapefruit juice", what := "single strength expressed juice of sound, mature fruit", quote := "“grapefruit juice” means single strength expressed" },
-        { kind := .duty, who := "processor", what := "reconstitute concentrate to not less than pre-concentration soluble solids", cond := ["made from concentrate"], quote := "reconstituted with water to not less than" },
-        { kind := .duty, who := "processor", what := "prepare sweetened media with specified liquids and nutritive carbohydrate sweeteners", quote := "Each of the packing media in paragraph" },
-        { kind := .procedure, who := "user", what := "measure density by refractometer percent sucrose by weight", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/c", some 10⟩], quote := "respective densities of packing media in paragraph" },
-        { kind := .effect, who := "media (d), (g), (j)", what := "density is 12 percent or more but less than 16 percent", amt := ">= 12 percent, < 16 percent", quote := "Twelve percent or more but less than" },
-        { kind := .effect, who := "media (e), (h), (k)", what := "density is 16 percent or more but less than 18 percent", amt := ">= 16 percent, < 18 percent", quote := "Sixteen percent or more but less than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/c", some 10⟩, rules := [{ kind := .effect, who := "media (f), (i), (l)", what := "density is 18 percent or more", amt := ">= 18 percent", quote := "Eighteen percent or more." },
-        { kind := .effect, who := "lot", what := "deemed in compliance for packing medium density", cond := ["average value meets standard", "sample within limits"], refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/c/iii", some 13⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/d", some 14⟩], quote := "deemed to be in compliance for packing" },
-        { kind := .prohibition, who := "processor", what := "have container density lower than next lower category or permitted drop", amt := "2 percent Brix", quote := "no container may have a value lower" },
-        { kind := .duty, who := "packager", what := "name food \"grapefruit\" or \"pink grapefruit\"", quote := "name of the food is “grapefruit”" },
-        { kind := .duty, who := "packager", what := "declare characterizing flavoring, spice, or seasoning", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "name of the food shall also include" },
-        { kind := .permission, who := "packager", what := "spell \"sirup\" alternatively as \"syrup\"", quote := "may be alternatively spelled “syrup”." },
-        { kind := .permission, who := "packager", what := "combine declarations of two or more optional ingredients", refs := [⟨UsLaw.Cfr.T21.«s145.145», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.145», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.145», "a/iii", some 3⟩], quote := "such words may be combined; for example," },
-        { kind := .duty, who := "packager", what := "include form, style, and packing medium preceded by \"In\" or \"Packed in\"", refs := [⟨UsLaw.Cfr.T21.«s145.145», "a/v", some 5⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii", some 7⟩], quote := "form and style of the grapefruit ingredient" },
-        { kind := .duty, who := "packager", what := "include \"from concentrate\" after \"grapefruit juice\"", cond := ["packing medium prepared from concentrated grapefruit juice"], quote := "words “from concentrate” shall follow the words" },
-        { kind := .duty, who := "packager", what := "declare each ingredient on label per parts 101 and 130", quote := "declared on the label as required by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/i", some 11⟩, rules := [{ kind := .duty, who := "processor", what := "keep food free from extraneous material", quote := "free from extraneous material such as leaves," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/ii", some 12⟩, rules := [{ kind := .duty, who := "processor", what := "limit tough membrane or albedo to 20 cm² per 500g", amt := "<= 20 cm² per 500 g", quote := "aggregate area of 20 square centimeters" },
-        { kind := .duty, who := "processor", what := "limit developed seeds to four per 500 grams", amt := "<= 4 per 500 g", quote := "Four developed seeds." },
-        { kind := .definition, who := "developed seed", what := "seed measuring more than 9.0 millimeters in any dimension", amt := "> 9.0 mm", quote := "measures more than 9.0 millimeters" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/iii", some 13⟩, rules := [{ kind := .duty, who := "processor", what := "limit blemished units to 15 percent by weight", amt := "<= 15 percent", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/2", some 20⟩], quote := "Not more than 15 percent by weight" },
-        { kind := .definition, who := "blemished unit", what := "grapefruit section damaged by lye peeling, discoloration, or visible injury", quote := "blemished unit is a grapefruit section" },
-        { kind := .effect, who := "lot", what := "acceptable when defectives do not exceed acceptance number", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/d", some 14⟩], quote := "lot is to be considered acceptable when" },
-        { kind := .definition, who := "lot", what := "collection of primary containers packed under similar conditions", quote := "collection of primary containers or units of" },
-        { kind := .definition, who := "lot size", what := "number of primary containers or units in lot", quote := "number of primary containers or units in" },
-        { kind := .definition, who := "sample size (n)", what := "total number of sample units drawn from lot", quote := "total number of sample units drawn for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/d", some 14⟩, rules := [{ kind := .definition, who := "sample unit", what := "container, entire contents, portion, or composite mixture sufficient for testing", quote := "container, the entire contents of a container," },
-        { kind := .definition, who := "defective", what := "sample unit exceeding quality or minimum fill tolerances", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/c/i", some 11⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/ii", some 12⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/iii", some 13⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/2", some 20⟩], quote := "sample unit shall be regarded as defective" },
-        { kind := .definition, who := "accepted number (c)", what := "maximum number of defective sample units permitted in sample", quote := "maximum number of defective sample units permitted" },
-        { kind := .definition, who := "acceptable quality level (AQL)", what := "maximum percent defective units accepted approximately 95 percent of time", amt := "95 percent", quote := "maximum percent of defective sample units permitted" },
-        { kind := .procedure, who := "user", what := "sample and evaluate lot using specified sampling plans", quote := "Sampling plans and acceptance procedure:" },
-        { kind := .duty, who := "packager", what := "bear substandard quality statement", cond := ["quality falls below standard in paragraph (b)(1)"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/i", some 11⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/ii", some 12⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/iii", some 13⟩], quote := "bear the general statement of substandard quality" },
-        { kind := .permission, who := "packager", what := "substitute specific substandard line for second line", cond := ["canned grapefruit falls below standard for only one factor"], refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/c/i", some 11⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/ii", some 12⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/c/iii", some 13⟩], quote := "may be substituted for the second line" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/i", some 15⟩, rules := [{ kind := .effect, who := "label", what := "bears \"Contains extraneous material\"", cond := ["failing only extraneous material standard"], refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/c/i", some 11⟩], quote := "“Contains extraneous material”." },
-        { kind := .effect, who := "label", what := "bears \"Excessive tough membrane\"", cond := ["failing only tough membrane standard"], refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/c/ii", some 12⟩], quote := "“Excessive tough membrane”." },
-        { kind := .effect, who := "label", what := "bears \"Excessive seeds\"", cond := ["failing only seed standard"], refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/c/ii", some 12⟩], quote := "“Excessive seeds”." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/iii", some 17⟩, rules := [{ kind := .effect, who := "label", what := "bears \"Excessive blemished units\"", cond := ["failing only blemished units standard"], refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/c/iii", some 13⟩], quote := "“Excessive blemished units”." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/1", some 19⟩, rules := [{ kind := .duty, who := "processor", what := "maintain fill of grapefruit and packing medium >= 90 percent total capacity", amt := ">= 90 percent", refs := [⟨UsLaw.Cfr.T21.«s130.12», "b", some 5⟩], quote := "not less than 90 percent of" },
-        { kind := .duty, who := "processor", what := "maintain drained weight >= 50 percent water capacity of container", amt := ">= 50 percent", refs := [⟨UsLaw.Cfr.T21.«s130.12», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/2", some 20⟩], quote := "not less than 50 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/2", some 20⟩, rules := [{ kind := .procedure, who := "user", what := "determine drained weight using circular sieve", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/l", some 9⟩], quote := "Drained weight is determined by the following" },
-        { kind := .effect, who := "container", what := "deemed defective if falling below minimum fill in (c)(1)(i)", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/1", some 19⟩], quote := "considered a “defective”." },
-        { kind := .effect, who := "food", what := "deemed below standard of fill if defectives exceed acceptance number", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/d", some 14⟩], quote := "deemed to fall below the standard of" },
-        { kind := .effect, who := "canned grapefruit", what := "deemed below standard of fill if average drained weight below (c)(1)(ii)", refs := [⟨UsLaw.Cfr.T21.«s145.145», "ii/d", some 14⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/1", some 19⟩], quote := "deemed to fall below the standard of fill when the average" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/4", some 22⟩, rules := [{ kind := .duty, who := "packager", what := "bear statement of substandard fill specified in § 130.14(b)", cond := ["canned grapefruit falls below standard of fill"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.145», "ii/d/c/1", some 19⟩], quote := "bear the statement of substandard fill specified" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 19, some 20, some 22] }
-
-noncomputable def c_s145_170 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "a", some 0⟩, rules := [{ kind := .definition, who := "canned peaches", what := "food prepared from optional peach ingredients", refs := [⟨UsLaw.Cfr.T21.«s145.170», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.170», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.170», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.170», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T21.«s145.170», "a/v", some 5⟩, ⟨UsLaw.Cfr.T21.«s145.170», "a/vi", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.170», "i", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.170», "ii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "a/i", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include natural and artificial flavors", refs := [⟨UsLaw.Cfr.T21.«s145.170», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include spice", refs := [⟨UsLaw.Cfr.T21.«s145.170», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include vinegar, lemon juice, or organic acids", refs := [⟨UsLaw.Cfr.T21.«s145.170», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "a/iv", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include peach pits up to 1 per 227g", exc := ["peeled whole peaches"], amt := "<= 1 pit per 227 grams", refs := [⟨UsLaw.Cfr.T21.«s145.170», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "a/v", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include peach kernels", exc := ["peeled whole peaches", "paragraph (a)(1)(iv) optional ingredient used"], refs := [⟨UsLaw.Cfr.T21.«s145.170», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s145.170», "a/iv", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "a/vi", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include ascorbic acid to preserve color", amt := "<= necessary amount to preserve color", refs := [⟨UsLaw.Cfr.T21.«s145.170», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "i", some 7⟩, rules := [{ kind := .definition, who := "Freestone and Clingstone", what := "distinct peach varietal types defined by pit adherence", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii", some 8⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "pack peaches, designate packing media, and label product", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩, ⟨UsLaw.Cfr.T21.«s101.22», "", none⟩, ⟨UsLaw.Cfr.T21.«s101.3», "d", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/i", some 9⟩, rules := [{ kind := .effect, who := "canned peaches", what := "must be pierced by weight of <= 300g", amt := "<= 300 grams", refs := [⟨UsLaw.Cfr.T21.«s145.170», "ii/viii", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/ii", some 10⟩, rules := [{ kind := .effect, who := "canned peaches", what := "halves and quarters meet minimum unit weight standards", amt := ">= 17 grams halves, >= 8.5 grams quarters", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/iii", some 11⟩, rules := [{ kind := .effect, who := "canned peaches", what := "meet uniformity of size standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/iv", some 12⟩, rules := [{ kind := .effect, who := "canned peaches", what := "limit aggregate peel area to <= 15 sq cm/1000g", amt := "<= 15 sq cm per 1000 g", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/v", some 13⟩, rules := [{ kind := .effect, who := "canned peaches", what := "limit blemished units to <= 20 percent by count", amt := "<= 20%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/vi", some 14⟩, rules := [{ kind := .effect, who := "canned peaches", what := "units are untrimmed or trimmed preserving normal shape", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/vii", some 15⟩, rules := [{ kind := .effect, who := "canned peaches", what := "limit crushed or broken units to specified counts", amt := "<= 5% for >= 20 units; <= 1 unit for < 20 units", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/viii", some 16⟩, rules := [{ kind := .procedure, who := "person", what := "test canned peaches maturity, compliance, and label substandard quality", refs := [⟨UsLaw.Cfr.T21.«s145.3», "o", some 14⟩, ⟨UsLaw.Cfr.T21.«s145.3», "p", some 19⟩, ⟨UsLaw.Cfr.T21.«s130.14», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/c/1", some 18⟩, rules := [{ kind := .definition, who := "standard of fill of container", what := "maximum quantity of peach ingredient sealed without crushing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.170», "ii/c/2", some 19⟩, rules := [{ kind := .duty, who := "labeler", what := "bear general statement of substandard fill", cond := ["canned peaches fall below standard of fill"], refs := [⟨UsLaw.Cfr.T21.«s145.170», "ii/c/1", some 18⟩, ⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19] }
-
-noncomputable def c_s145_175 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "a", some 0⟩, rules := [{ kind := .definition, who := "canned pears", what := "food prepared from pear ingredients sealed and heat-processed", quote := "Canned pears is the food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "a/i", some 1⟩, rules := [{ kind := .permission, who := "packer", what := "include natural and artificial flavors", refs := [⟨UsLaw.Cfr.T21.«s145.175», "a", some 0⟩], quote := "Natural and artificial flavors." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "packer", what := "include spice", refs := [⟨UsLaw.Cfr.T21.«s145.175», "a", some 0⟩], quote := "Spice." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "packer", what := "include vinegar, lemon juice, or organic acids", refs := [⟨UsLaw.Cfr.T21.«s145.175», "a", some 0⟩], quote := "Vinegar, lemon juice, or organic acids." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "a/iv", some 4⟩, rules := [{ kind := .permission, who := "packer", what := "include artificial colors", refs := [⟨UsLaw.Cfr.T21.«s145.175», "a", some 0⟩], quote := "Artificial colors." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "i", some 5⟩, rules := [{ kind := .definition, who := "whole pear style", what := "peeled or unpeeled pears with cores removed or left in", quote := "Whole—consisting of peeled or unpeeled pears" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii", some 6⟩, rules := [{ kind := .definition, who := "halves", what := "peeled or unpeeled pears cut into two approximately equal parts", quote := "Halves—consisting of peeled or unpeeled" },
-        { kind := .definition, who := "quarters", what := "peeled pears cut into four approximately equal parts", quote := "Quarters—consisting of peeled pears with" },
-        { kind := .definition, who := "slices", what := "peeled pears cut into wedge-shaped sectors", quote := "Slices—consisting of peeled pears with" },
-        { kind := .definition, who := "dice", what := "peeled pears cut into cube-like parts", quote := "Dice—consisting of peeled pears with" },
-        { kind := .definition, who := "pieces or irregular pieces", what := "peeled pears cut into irregular shapes and sizes", quote := "Pieces or irregular pieces—consisting of peeled" },
-        { kind := .definition, who := "chunky", what := "peeled pears cut into specified dimensioned parts", quote := "Chunky—consisting of peeled pears with" },
-        { kind := .duty, who := "packer", what := "designate packing medium density range by appropriate specified name", cond := ["sweetener added to packing medium"], refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "shall be designated by the appropriate" },
-        { kind := .duty, who := "packer", what := "name food \"pears\" with flavoring, spice, or seasoning declarations", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "The name of the food is" },
-        { kind := .duty, who := "packer", what := "include style and packing medium in or near food name", refs := [⟨UsLaw.Cfr.T21.«s145.175», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.175», "a/iii", some 3⟩], quote := "shall be included as part of" },
-        { kind := .duty, who := "packer", what := "designate fruit juice in packing medium name or ingredient statement", refs := [⟨UsLaw.Cfr.T21.«s101.3», "d", some 6⟩], quote := "such juice(s) shall be designated" },
-        { kind := .duty, who := "packer", what := "declare ingredients on label pursuant to parts 101 and 130", quote := "Each of the ingredients used in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/i", some 7⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "units tested are pierced by weight of 300g or less", amt := "<= 300 grams", refs := [⟨UsLaw.Cfr.T21.«s145.175», "ii/x", some 16⟩], quote := "pierced by a weight of not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/ii", some 8⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "halves and quarters weigh at least 17g and 8.5g", amt := ">= 17 grams, >= 8.5 grams", quote := "weight of each unit is not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/iii", some 9⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "largest unit weight is not more than twice smallest", scope := "whole, halves, quarters", quote := "weight of the largest unit is" },
-        { kind := .effect, who := "canned pears standard of quality", what := "not over 25 percent drained weight fails specified dimensions", amt := "<= 25 percent", scope := "chunky style", quote := "not more than 25 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/iv", some 10⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "peel does not exceed 10 square centimeters per kilogram", exc := ["unpeeled style"], amt := "<= 10 square centimeters", quote := "Not more than 10 square centimeters" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/v", some 11⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "not more than 20 percent units are blemished", amt := "<= 20 percent", quote := "Not more than 20 percent by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/vi", some 12⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "whole, halves, quarters units are untrimmed or normally shaped", scope := "whole, halves, and quarters styles", quote := "all units are untrimmed or are" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/vii", some 13⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "crushed or broken units do not exceed specified limits", quote := "not more than 10 percent by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/viii", some 14⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "loose core material does not exceed two units per kilogram", exc := ["uncored whole style"], amt := "<= 2 units per kilogram", quote := "Not more than two units of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/ix", some 15⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "partially cored units do not exceed specified percentage limits", exc := ["uncored whole style"], amt := "<= 40 percent, <= 5 percent", quote := "Not more than 40 percent by" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/x", some 16⟩, rules := [{ kind := .effect, who := "canned pears standard of quality", what := "seeds do not exceed 8 seeds per kilogram net weight", exc := ["whole uncored style"], amt := "<= 8 seeds per kilogram", refs := [⟨UsLaw.Cfr.T21.«s145.175», "ii/viii", some 14⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/ix", some 15⟩], quote := "Not more than 8 seeds or" },
-        { kind := .procedure, who := "tester", what := "test pear maturity using prescribed receptacle, rod, and rate", refs := [⟨UsLaw.Cfr.T21.«s145.175», "ii/i", some 7⟩], quote := "Canned pears shall be tested by" },
-        { kind := .procedure, who := "tester", what := "determine compliance per § 145.3(o) with specified peel/seed averages", refs := [⟨UsLaw.Cfr.T21.«s145.3», "o", some 14⟩, ⟨UsLaw.Cfr.T21.«s145.3», "p", some 19⟩], quote := "Determine compliance as specified in § 145.3(o)" },
-        { kind := .duty, who := "packer", what := "label substandard quality statement if quality falls below standard", refs := [⟨UsLaw.Cfr.T21.«s130.14», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/i", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/ii", some 8⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/iii", some 9⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/iv", some 10⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/v", some 11⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/vi", some 12⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/vii", some 13⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/viii", some 14⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/ix", some 15⟩], quote := "the label shall bear the general" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/c/1", some 18⟩, rules := [{ kind := .effect, who := "canned pears standard of fill", what := "maximum quantity of pears that can be sealed without crushing", quote := "standard of fill of container for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.175», "ii/c/2", some 19⟩, rules := [{ kind := .duty, who := "packer", what := "bear substandard fill statement if canned pears fall below standard", refs := [⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.175», "ii/c/1", some 18⟩], quote := "the label shall bear the general" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19] }
-
-noncomputable def c_s145_180 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "a", some 0⟩, rules := [{ kind := .definition, who := "canned pineapple", what := "food from mature Ananas comosus with peel and core removed", refs := [⟨UsLaw.Cfr.T21.«s145.180», "i", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.180», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.180», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.180», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.180», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T21.«s145.180», "a/v", some 5⟩], quote := "Canned pineapple is the food prepared" },
-        { kind := .prohibition, who := "canned pineapple processor", what := "pack crushed style in water", quote := "water is not a suitable packing medium" },
-        { kind := .permission, who := "canned pineapple processor", what := "pack crushed style as heavy or solid pack", refs := [⟨UsLaw.Cfr.T21.«s145.180», "ii/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/ii", some 9⟩], quote := "Crushed style additionally may be packed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "a/i", some 1⟩, rules := [{ kind := .permission, who := "canned pineapple processor", what := "add natural fruit flavors", quote := "Natural fruit flavors." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "canned pineapple processor", what := "add mint flavor", quote := "Mint flavor." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "canned pineapple processor", what := "add spices or spice oils", quote := "Spices, spice oils." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "a/iv", some 4⟩, rules := [{ kind := .permission, who := "canned pineapple processor", what := "add vinegar or organic acids", quote := "Vinegar or organic acids." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "a/v", some 5⟩, rules := [{ kind := .permission, who := "canned pineapple processor", what := "add dimethylpolysiloxane as defoaming agent", amt := "<= 10 mg/kg", quote := "Dimethylpolysiloxane in an amount not greater" },
-        { kind := .duty, who := "canned pineapple processor", what := "seal in container and process by heat to prevent spoilage", quote := "The food is sealed in a container" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "i", some 6⟩, rules := [{ kind := .definition, who := "slices or whole slices or rings", what := "uniformly cut circular slices or rings across cylinder axis", quote := "Slices or whole slices or rings—consisting of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii", some 7⟩, rules := [{ kind := .definition, who := "half slices", what := "uniformly cut approximately semicircular halves of slices", quote := "Half slices—consisting of uniformly cut," },
-        { kind := .definition, who := "quarter slices", what := "uniformly cut one-fourth portions of slices", quote := "Quarter slices—consisting of uniformly cut," },
-        { kind := .definition, who := "broken slices", what := "arc-shaped portions which may not be uniform", quote := "Broken slices—consisting of arc-shaped portions" },
-        { kind := .definition, who := "spears or fingers", what := "long slender pieces cut radially and lengthwise", amt := "predominantly >= 65 mm", quote := "Spears or fingers—consisting of long," },
-        { kind := .definition, who := "tidbits", what := "wedge-shaped sectors cut from slices or portions", amt := "predominantly 8 mm to 13 mm", quote := "Tidbits—consisting of reasonably uniform," },
-        { kind := .definition, who := "chunks", what := "short thick pieces from thick slices or peeled cored cylinder", amt := "predominantly > 13 mm, < 38 mm", quote := "Chunks—consisting of short, thick pieces" },
-        { kind := .definition, who := "small cubes or dice", what := "cube-shaped pieces 14 millimeters or less in longest edge", amt := "predominantly <= 14 mm", quote := "Small cubes or dice—consisting of" },
-        { kind := .definition, who := "pieces or irregular pieces", what := "irregular shapes and sizes not identifiable as specific style", quote := "Pieces or irregular pieces—consisting of irregular" },
-        { kind := .definition, who := "crushed", what := "finely cut shredded grated or diced pineapple pieces", quote := "Crushed—consisting of finely cut or finely" },
-        { kind := .definition, who := "large cubes", what := "cube-shaped pieces longer than 14 mm but mostly <= 25 mm", amt := "> 14 mm, predominantly <= 25 mm", quote := "Large cubes—consisting of reasonably uniform," },
-        { kind := .permission, who := "canned pineapple processor", what := "pack in water pineapple juice or clarified pineapple juice", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "The optional packing media referred to" },
-        { kind := .permission, who := "canned pineapple processor", what := "add optional sweetening ingredients to packing media", quote := "Such packing media may be used as" },
-        { kind := .effect, who := "clarified pineapple juice", what := "considered light heavy or extra heavy sirup when concentrated", cond := ["conforms to density range for sirup"], refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "concentrated clarified juice is considered to be" },
-        { kind := .duty, who := "canned pineapple processor", what := "designate packing medium name based on Brix sucrose density", when := "sweetener is added to liquid packing medium", refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "density range of the resulting packing medium" },
-        { kind := .procedure, who := "person", what := "determine packing media compliance under § 145.3(o)", refs := [⟨UsLaw.Cfr.T21.«s145.3», "o", some 14⟩], quote := "Determine compliance as specified in § 145.3(o)." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/i", some 8⟩, rules := [{ kind := .definition, who := "heavy pack", what := "crushed style containing at least 73 percent drained fruit weight", amt := ">= 73 percent", refs := [⟨UsLaw.Cfr.T21.«s145.3», "n", some 13⟩], quote := "Crushed style with or without sweetening" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/ii", some 9⟩, rules := [{ kind := .definition, who := "solid pack", what := "crushed style containing at least 78 percent drained fruit weight", amt := ">= 78 percent", refs := [⟨UsLaw.Cfr.T21.«s145.3», "n", some 13⟩], quote := "Crushed style with or without sweetening ingredients" },
-        { kind := .duty, who := "canned pineapple labeler", what := "name the food pineapple and declare characterizing flavoring or seasoning", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩], quote := "The name of the food is “pineapple”." },
-        { kind := .duty, who := "canned pineapple labeler", what := "include style and packing medium name in food name", refs := [⟨UsLaw.Cfr.T21.«s145.180», "i", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/ii", some 9⟩], quote := "The style of the pineapple ingredient" },
-        { kind := .permission, who := "canned pineapple labeler", what := "use alternative style designations or precede juice with unsweetened", quote := "The word “slices” may be alternatively" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/iii", some 10⟩, rules := [{ kind := .duty, who := "canned pineapple labeler", what := "declare each ingredient used on label", quote := "Each of the ingredients used in the" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "core material not more than 7 percent drained weight", amt := "<= 7 percent", refs := [⟨UsLaw.Cfr.T21.«s145.180», "ii/vii", some 17⟩], quote := "not more than 7 percent of the" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "slices largest unit drained weight <= 1.4 times smallest", amt := "<= 1.4 times smallest", quote := "largest unit in the container is not" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "half and quarter slices largest unit <= 1.75 times smallest", exc := ["occasional broken or uncut piece"], amt := "<= 1.75 times smallest", quote := "largest unit in a container is not" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "broken slices pieces with arc < 90° <= 10 percent", amt := "<= 10 percent", quote := "Not more than 10 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/iii/i", some 11⟩, rules := [{ kind := .effect, who := "canned pineapple quality standard", what := "broken slices thickness < 8 mm or > 25 mm <= 5%", amt := "<= 5 percent", quote := "Consists of pieces that measure in thickness" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/iii/ii", some 12⟩, rules := [{ kind := .effect, who := "canned pineapple quality standard", what := "broken slices width < 19 mm <= 5 percent", amt := "<= 5 percent", quote := "Consists of pieces that measure less than" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "broken slices outside diameter differing by 9.5 mm <= 5%", amt := "<= 5 percent", quote := "Not more than 5 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/iii/d", some 13⟩, rules := [{ kind := .effect, who := "canned pineapple quality standard", what := "spears largest unit drained weight <= 1.4 times smallest", amt := "<= 1.4 times smallest", quote := "largest unit in the container is not" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "tidbits units under 3/4 average weight <= 15 percent", amt := "<= 15 percent", quote := "Not more than 15 percent of the" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "chunks units weighing under 5 grams <= 15 percent", amt := "<= 15 percent", quote := "units each of which weighs less than" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "small or large cubes passing 8 mm screen <= 10 percent", amt := "<= 10 percent", quote := "Not more than 10 percent of the" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "small cubes > 3 g or large cubes > 18 g <= 15%", amt := "<= 15 percent", quote := "Not more than 15 percent of the" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "pieces units passing 8 mm screen <= 20 percent", amt := "<= 20 percent", quote := "Not more than 20 percent of the" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "blemishes <= 12.5 percent of units or specified container maximums", amt := "<= 12.5 percent", quote := "Not more than 12.5 percent by count" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "crushed fragments bearing blemishes <= 1.5 percent drained weight", amt := "<= 1.5 percent", quote := "Not more than 1.5 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/iv", some 14⟩, rules := [{ kind := .effect, who := "canned pineapple quality standard", what := "excessively trimmed slices half and quarter slices <= 7.5 percent", amt := "<= 7.5 percent", quote := "Not more than 7.5 percent by count" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "excessively trimmed broken slices and spears <= 15 percent", amt := "<= 15 percent", quote := "Not more than 15 percent by count" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "excessively trimmed tidbits <= 15 percent drained weight", amt := "<= 15 percent", quote := "Not more than 15 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/v", some 15⟩, rules := [{ kind := .effect, who := "canned pineapple quality standard", what := "mashed slices half and quarter slices <= 1 or 3 units", amt := "<= 1 or 3 units", quote := "Not more than one unit in containers" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "mashed broken slices <= 5 percent by count", amt := "<= 5 percent", quote := "Not more than 5 percent by count" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "mashed spears <= 1 unit per container", amt := "<= 1 unit", quote := "Not more than 1 unit in the" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "mashed tidbits <= 3 units or <= 2 percent", amt := "<= 3 units, <= 2 percent", quote := "Not more than 3 units in containers" },
-        { kind := .effect, who := "canned pineapple quality standard", what := "mashed chunks <= 3 units or <= 5 percent", amt := "<= 3 units, <= 5 percent", quote := "Not more than 3 units in containers" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/vi", some 16⟩, rules := [{ kind := .effect, who := "canned pineapple quality standard", what := "acidity <= 1.35 g anhydrous citric acid per 100 mL liquid", when := "15 days or more after canning", amt := "<= 1.35 g / 100 mL", quote := "not more than 1.35 grams of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/vii", some 17⟩, rules := [{ kind := .effect, who := "canned pineapple quality standard", what := "crushed pineapple drained weight >= 63 percent net weight", amt := ">= 63 percent", quote := "drained weight of crushed pineapple is not" },
-        { kind := .procedure, who := "person", what := "determine canned pineapple quality compliance under § 145.3(o)", refs := [⟨UsLaw.Cfr.T21.«s145.3», "o", some 14⟩], quote := "Determine compliance as specified in § 145.3(o)." },
-        { kind := .procedure, who := "person", what := "determine canned pineapple quality by prescribed methodology", refs := [⟨UsLaw.Cfr.T21.«s145.3», "n", some 13⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/iii", some 10⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/iv", some 14⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/v", some 15⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/vi", some 16⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/vii", some 17⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/viii", some 18⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/ix", some 19⟩], quote := "The method to be employed to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/viii", some 18⟩, rules := [{ kind := .procedure, who := "person", what := "count units and mashed units except for cubes pieces crushed", refs := [⟨UsLaw.Cfr.T21.«s145.180», "ii/v", some 15⟩], quote := "Except in the case of cubes, pieces," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/ix", some 19⟩, rules := [{ kind := .procedure, who := "person", what := "titrate drained liquid to determine total acidity", refs := [⟨UsLaw.Cfr.T21.«s145.180», "ii/vi", some 16⟩], quote := "Determine the total acidity of the drained" },
-        { kind := .duty, who := "canned pineapple labeler", what := "bear statement of substandard quality", cond := ["canned pineapple quality falls below standard"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/iii", some 10⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/iii/d", some 13⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/iv", some 14⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/v", some 15⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/vi", some 16⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/vii", some 17⟩], quote := "label shall bear the general statement" },
-        { kind := .permission, who := "canned pineapple labeler", what := "substitute specific substandard line for second line", cond := ["falls below standard for only one quality factor"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "a", some 0⟩], quote := "there may be substituted for the second" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/c/1", some 21⟩, rules := [{ kind := .effect, who := "crushed canned pineapple fill standard", what := "fill not less than 90 percent of container total capacity", amt := ">= 90 percent", refs := [⟨UsLaw.Cfr.T21.«s130.12», "b", some 5⟩], quote := "fill of not less than 90 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.180», "ii/c/2", some 22⟩, rules := [{ kind := .duty, who := "canned crushed pineapple labeler", what := "bear substandard fill statement under § 130.14(b)", cond := ["crushed pineapple falls below standard of fill"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.180», "ii/c/1", some 21⟩], quote := "label shall bear the general statement of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22] }
-
-noncomputable def c_s145_185 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "a", some 0⟩, rules := [{ kind := .definition, who := "canned plums", what := "food prepared from clean, sound, mature fruit", refs := [⟨UsLaw.Cfr.T21.«s145.185», "a/i", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.185», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.185», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.185», "a/iv", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "a/i", some 1⟩, rules := [{ kind := .permission, who := "canned plums manufacturer", what := "add natural and artificial flavors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "a/ii", some 2⟩, rules := [{ kind := .permission, who := "canned plums manufacturer", what := "add spice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "a/iii", some 3⟩, rules := [{ kind := .permission, who := "canned plums manufacturer", what := "add vinegar, lemon juice, or organic acids", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "a/iv", some 4⟩, rules := [{ kind := .duty, who := "canned plums manufacturer", what := "seal in container and heat process to prevent spoilage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "i", some 5⟩, rules := [{ kind := .definition, who := "whole plum style", what := "peeled or unpeeled whole pitted or unpitted plums", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii", some 6⟩, rules := [{ kind := .definition, who := "halves plum style", what := "peeled or unpeeled pitted plum halves", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/i", some 7⟩, rules := [{ kind := .effect, who := "canned plums", what := "standard of quality permits up to 30% blemished", refs := [⟨UsLaw.Cfr.T21.«s145.3», "n", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/ii", some 8⟩, rules := [{ kind := .effect, who := "canned plums", what := "standard of quality permits up to 25% crushed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/iii", some 9⟩, rules := [{ kind := .effect, who := "canned plums", what := "standard permits up to 35% blemishes and crushed", refs := [⟨UsLaw.Cfr.T21.«s145.185», "ii/i", some 7⟩, ⟨UsLaw.Cfr.T21.«s145.185», "ii/ii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/iv", some 10⟩, rules := [{ kind := .effect, who := "canned plums", what := "standard permits up to 1 plant piece per 200g", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/v", some 11⟩, rules := [{ kind := .effect, who := "canned plums", what := "standard permits up to 3 loose pits per 500g", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/vi", some 12⟩, rules := [{ kind := .effect, who := "canned plums", what := "standard permits up to 2 pits per 500g", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/c/1", some 14⟩, rules := [{ kind := .effect, who := "canned plums", what := "standard fill is at least 90% container capacity", refs := [⟨UsLaw.Cfr.T21.«s130.12», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s130.12», "b", some 5⟩, ⟨UsLaw.Cfr.T21.«s145.3», "n", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/c/2", some 15⟩, rules := [{ kind := .procedure, who := "canned plums manufacturer", what := "determine compliance for fill of container under § 145.3(o)", refs := [⟨UsLaw.Cfr.T21.«s145.3», "o", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.185», "ii/c/3", some 16⟩, rules := [{ kind := .duty, who := "canned plums manufacturer", what := "label with substandard fill statement if below fill standard", refs := [⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.185», "ii/c/1", some 14⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16] }
-
-noncomputable def c_s145_190 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.190»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "a", some 0⟩, rules := [{ kind := .definition, who := "canned prunes", what := "food prepared from dried prunes", refs := [⟨UsLaw.Cfr.T21.«s145.190», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s145.190», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.190», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.190», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s145.190», "b/1", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "a/1", some 1⟩, rules := [{ kind := .permission, who := "canned prunes manufacturer", what := "add natural and artificial flavors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "a/2", some 2⟩, rules := [{ kind := .permission, who := "canned prunes manufacturer", what := "add spice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "a/3", some 3⟩, rules := [{ kind := .permission, who := "canned prunes manufacturer", what := "add vinegar, lemon juice, or organic acids", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "a/4", some 4⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "seal in container and heat process to prevent spoilage", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/1/i", some 7⟩, rules := [{ kind := .definition, who := "water packing medium", what := "water packing medium as defined in § 145.3", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/1/ii", some 8⟩, rules := [{ kind := .definition, who := "fruit juice and water packing medium", what := "fruit juice(s) and water as defined in § 145.3", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/1/iii", some 9⟩, rules := [{ kind := .definition, who := "fruit juice packing medium", what := "fruit juice(s) as defined in § 145.3", refs := [⟨UsLaw.Cfr.T21.«s145.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/2/i", some 11⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "designate medium as slightly sweetened water or sirup or juice", cond := ["density is less than 20 percent"], refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "designate medium as light sirup or lightly sweetened juice", cond := ["density is 20 percent or more but under 24"], refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/2/iii", some 13⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "designate medium as heavy sirup or heavily sweetened juice", cond := ["density is 24 percent or more but under 30"], refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "b/2/iv", some 14⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "designate medium as extra heavy sirup or juice", cond := ["density is 30 percent or more up to 45"], refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "c/1", some 16⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "label with specified name and characterize flavorings or spices", refs := [⟨UsLaw.Cfr.T21.«s101.22», "", none⟩, ⟨UsLaw.Cfr.T21.«s145.190», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s145.190», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s145.190», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "c/2", some 17⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "include packing medium name or solid pack designation", refs := [⟨UsLaw.Cfr.T21.«s145.190», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.190», "b/2", some 10⟩, ⟨UsLaw.Cfr.T21.«s145.190», "c/2/i", some 18⟩, ⟨UsLaw.Cfr.T21.«s145.190», "c/2/ii", some 19⟩, ⟨UsLaw.Cfr.T21.«s145.190», "c/2/iii", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "c/2/i", some 18⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "use single fruit juice name in lieu of fruit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "c/2/ii", some 19⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "list fruit juice names by predominance or on label", refs := [⟨UsLaw.Cfr.T21.«s145.190», "c/3", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "c/2/iii", some 20⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "append from concentrate(s) after juice(s) for concentrates", refs := [⟨UsLaw.Cfr.T21.«s145.190», "c/3", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "c/3", some 21⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "list juice names and from concentrate in ingredient statement", cond := ["juice names not in packing medium name"], refs := [⟨UsLaw.Cfr.T21.«s101.3», "d", some 6⟩, ⟨UsLaw.Cfr.T21.«s145.190», "c/2/ii", some 19⟩, ⟨UsLaw.Cfr.T21.«s145.190», "c/2/iii", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.190», "c/4", some 22⟩, rules := [{ kind := .duty, who := "canned prunes manufacturer", what := "declare each ingredient on label per parts 101 and 130", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s145_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s145.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "a", some 0⟩, rules := [{ kind := .definition, who := "corn sirup", what := "clarified, concentrated aqueous hydrolysed cornstarch solution with >=40% reducing sugars", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "b", some 1⟩, rules := [{ kind := .definition, who := "dextrose", what := "hydrated or anhydrous refined monosaccharide obtained from hydrolyzed starch", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "c", some 2⟩, rules := [{ kind := .definition, who := "dried glucose sirup", what := "product obtained by drying glucose sirup", refs := [⟨UsLaw.Cfr.T21.«s145.3», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "d", some 3⟩, rules := [{ kind := .definition, who := "glucose sirup", what := "clarified concentrated aqueous hydrolysed edible starch solution with >=40% reducing sugars", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "e", some 4⟩, rules := [{ kind := .definition, who := "invert sugar sirup", what := "aqueous solution of sucrose with <=0.3% ash, colorless, odorless, flavorless", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "f", some 5⟩, rules := [{ kind := .definition, who := "sugar", what := "refined sucrose", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "g", some 6⟩, rules := [{ kind := .definition, who := "edible organic acid and edible organic salt", what := "organic acid or salt for flavor enhancement conforming to food additive rules", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "h", some 7⟩, rules := [{ kind := .definition, who := "water", what := "water or mixture with fruit juice where juice is <50%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "i", some 8⟩, rules := [{ kind := .definition, who := "fruit juice(s) and water", what := "mixture of fruit juice and water where juice is >=50%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "j", some 9⟩, rules := [{ kind := .definition, who := "fruit juice(s)", what := "single strength expressed juice of sound, mature fruit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "k", some 10⟩, rules := [{ kind := .definition, who := "clarified juice", what := "clarified liquid expressed from fruit peelings, shells, cores, or flesh", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "l", some 11⟩, rules := [{ kind := .definition, who := "solid pack", what := "product containing practically all fruit with little liquid and no packing media", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine packing media densities via AOAC refractometer method at 20 °C", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "n", some 13⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine drained weight using circular sieve procedure and 2-minute drainage", refs := [⟨UsLaw.Cfr.T21.«s145.3», "m", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "o", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "o/1", some 15⟩, rules := [{ kind := .effect, who := "lot", what := "deemed in compliance for packing medium density based on sampling average", refs := [⟨UsLaw.Cfr.T21.«s145.3», "p", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "o/2", some 16⟩, rules := [{ kind := .effect, who := "lot", what := "considered acceptable for quality when defectives do not exceed acceptance number", refs := [⟨UsLaw.Cfr.T21.«s145.3», "p", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "o/3", some 17⟩, rules := [{ kind := .effect, who := "lot", what := "deemed in compliance for fill when defectives do not exceed acceptance number", refs := [⟨UsLaw.Cfr.T21.«s145.3», "p", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "o/4", some 18⟩, rules := [{ kind := .effect, who := "lot", what := "deemed in compliance for drained weight based on average value across samples", refs := [⟨UsLaw.Cfr.T21.«s145.3», "p", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "p", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "p/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s145.3», "ii", some 21⟩, rules := [{ kind := .procedure, who := "sampler", what := "apply sampling plans and definitions to determine lot sample size and acceptance", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s146_114 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.114», "a", some 0⟩, rules := [{ kind := .definition, who := "lemon juice", what := "unfermented juice from sound, mature lemons", quote := "Lemon juice is the unfermented juice" },
-        { kind := .permission, who := "person", what := "adjust juice by adding optional concentrated lemon juice", amt := "<= 15%", quote := "" },
-        { kind := .permission, who := "person", what := "adjust lemon oil and lemon essence content", quote := "lemon oil and lemon essence" },
-        { kind := .permission, who := "person", what := "concentrate and later reconstitute juice", quote := "concentrated and later reconstituted" },
-        { kind := .effect, who := "finished food", what := "contain soluble solids and titratable acidity", cond := ["prepared from concentrated lemon juice"], amt := ">= 6% soluble solids, >= 4.5% acidity", quote := "contains not less than 6 percent" },
-        { kind := .permission, who := "lemon juice", what := "contain safe and suitable optional ingredients", quote := "may contain one or any combination" },
-        { kind := .permission, who := "person", what := "preserve lemon juice by heat, chilling, freezing, preservatives", quote := "may be preserved by heat sterilization" },
-        { kind := .duty, who := "person", what := "preserve lemon juice by preservatives or heat", when := "sealed in container held at ambient temperatures", quote := "preserved by the addition of safe" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.114», "a/i", some 1⟩, rules := [{ kind := .definition, who := "concentrated lemon juice", what := "lemon juice from which part of water removed", quote := "Concentrated lemon juice (lemon juice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.114», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "optional ingredients", what := "water and/or lemon juice to reconstitute concentrate", quote := "Water and/or lemon juice to reconstitute" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.114», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "optional ingredients", what := "preservatives", quote := "Preservatives" },
-        { kind := .effect, who := "name of the food", what := "is \"Lemon juice\"", cond := ["prepared from unconcentrated, undiluted liquid from mature lemons"], quote := "The name of the food is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.114», "b", some 4⟩, rules := [{ kind := .effect, who := "name of the food", what := "is \"Lemon juice from concentrate\" or reconstituted", cond := ["prepared from concentrated lemon juice"], quote := "Lemon juice from concentrate" },
-        { kind := .duty, who := "person", what := "show from concentrate in letters half height", quote := "letters not less than one-half the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.114», "ii", some 5⟩, rules := [{ kind := .duty, who := "person", what := "declare each ingredient used on label", quote := "declared on the label as required" },
-        { kind := .effect, who := "standard of fill of container", what := "is not less than 90 percent capacity", exc := ["food is frozen", "individual package 1/2 fluid ounce or less"], amt := ">= 90%", refs := [⟨UsLaw.Cfr.T21.«s130.12», "b", some 5⟩], quote := "not less than 90 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.114», "ii/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.114», "ii/ii", some 7⟩, rules := [{ kind := .procedure, who := "FDA", what := "determine compliance as specified", refs := [⟨UsLaw.Cfr.T21.«s146.3», "g/2", some 8⟩], quote := "Compliance is determined as specified" },
-        { kind := .duty, who := "person", what := "bear general statement of substandard fill on label", cond := ["fails to meet standard of fill"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩], quote := "bear the general statement of substandard" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s146_120 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.120», "a", some 0⟩, rules := [{ kind := .definition, who := "frozen concentrate for lemonade", what := "frozen food from lemon juice ingredients and sweeteners", refs := [⟨UsLaw.Cfr.T21.«s146.120», "b", some 1⟩], quote := "Frozen concentrate for lemonade is" },
-        { kind := .effect, who := "frozen concentrate for lemonade", what := "contain not less than 48.0 percent soluble solids", amt := ">= 48.0%", quote := "not less than 48.0 percent" },
-        { kind := .duty, who := "person", what := "place directions for making lemonade on label", quote := "directions for making lemonade which shall" },
-        { kind := .effect, who := "diluted lemonade", what := "have minimum acidity and soluble solids", amt := ">= 0.70 g/100 mL, >= 10.5%", quote := "not less than 0.70 gram" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.120», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.120», "b/1", some 2⟩, rules := [{ kind := .definition, who := "lemon juice ingredients", what := "lemon juice or frozen lemon juice or mixture", quote := "Lemon juice or frozen lemon juice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.120», "b/2", some 3⟩, rules := [{ kind := .definition, who := "lemon juice ingredients", what := "concentrated lemon juice or frozen concentrated lemon juice", quote := "Concentrated lemon juice or frozen concentrated" },
-        { kind := .definition, who := "lemon juice", what := "undiluted juice expressed from mature acid lemons", quote := "undiluted juice expressed from mature lemons" },
-        { kind := .definition, who := "concentrated lemon juice", what := "lemon juice with part of water removed", quote := "concentrated lemon juice is lemon juice" },
-        { kind := .permission, who := "person", what := "adjust lemon oil content in lemon juice ingredients", quote := "lemon oil content may be adjusted" },
-        { kind := .permission, who := "person", what := "separate lemon pulp or leave in juice", quote := "pulp in the juice as expressed" },
-        { kind := .permission, who := "person", what := "add separated lemon pulp to frozen concentrate", exc := ["pulp proportion exceeds juice without separation"], quote := "pulp that has been separated" },
-        { kind := .permission, who := "person", what := "treat lemon juice ingredients by heat", quote := "may be treated by heat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.120», "c", some 4⟩, rules := [{ kind := .duty, who := "person", what := "declare each ingredient used on label", quote := "declared on the label as required" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s146_121 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.121», "a", some 0⟩, rules := [{ kind := .effect, who := "frozen concentrate for artificially sweetened lemonade", what := "conforms to lemonade standard except sweeteners and solids", refs := [⟨UsLaw.Cfr.T21.«s146.120», "", none⟩], quote := "conforms to the definition and standard" },
-        { kind := .duty, who := "person", what := "place directions on label", quote := "directions which shall appear on the" },
-        { kind := .effect, who := "diluted product", what := "have acidity not less than 0.70 g/100 mL", amt := ">= 0.70 g/100 mL", quote := "not less than 0.70 gram" },
-        { kind := .permission, who := "frozen concentrate for artificially sweetened lemonade", what := "contain safe and suitable dispersing or thickening ingredients", quote := "may contain one or more safe" },
-        { kind := .duty, who := "person", what := "use food additives in conformity with regulations", cond := ["dispersing or thickening ingredients are food additives"], refs := [⟨UsLaw.Usc.T21.«s348», "", none⟩, ⟨UsLaw.Usc.T21.«s321», "s", some 43⟩], quote := "conformity with regulations established pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.121», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.121», "c", some 2⟩, rules := [{ kind := .effect, who := "name of the food", what := "is \"Frozen concentrate for artificially sweetened lemonade\"", quote := "The name of the food is" },
-        { kind := .duty, who := "person", what := "display artificially sweetened in same size and style", quote := "same size and style of type" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.121», "d", some 3⟩, rules := [{ kind := .duty, who := "person", what := "bear statement of added thickening or dispersing ingredient", cond := ["optional thickening or dispersing ingredient is used"], quote := "label shall bear the statement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.121», "e", some 4⟩, rules := [{ kind := .duty, who := "person", what := "conform to special dietary use labeling regulations", refs := [⟨UsLaw.Usc.T21.«s343», "j", some 20⟩], quote := "labeled to conform to the labeling" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.121», "f", some 5⟩, rules := [{ kind := .duty, who := "person", what := "declare each ingredient used on label", quote := "declared on the label as required" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s146_126 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.126», "a", some 0⟩, rules := [{ kind := .effect, who := "frozen concentrate for colored lemonade", what := "conforms to lemonade standard except for color additive", refs := [⟨UsLaw.Cfr.T21.«s146.120», "", none⟩, ⟨UsLaw.Usc.T21.«s379e», "", none⟩], quote := "conforms to the definition and standard" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.126», "b", some 1⟩, rules := [{ kind := .effect, who := "name of the food", what := "is \"Frozen concentrate for ______ lemonade\"", quote := "The name of the food is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.126», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "declare each ingredient used on label", quote := "declared on the label as required" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s146_132 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.132», "a", some 0⟩, rules := [{ kind := .definition, who := "grapefruit juice", what := "unfermented juice from mature grapefruit for consumption", quote := "Grapefruit juice is the unfermented juice" },
-        { kind := .permission, who := "person", what := "add juice from mature grapefruit hybrids", amt := "<= 10%", quote := "may be added not more than" },
-        { kind := .permission, who := "person", what := "adjust juice by adding concentrated grapefruit juice", amt := "<= 15% solids", quote := "may be adjusted by the addition" },
-        { kind := .permission, who := "person", what := "adjust grapefruit pulp, oil, and essence content", quote := "content may be adjusted in accordance" },
-        { kind := .permission, who := "person", what := "concentrate and later reconstitute juice with water", quote := "concentrated and later reconstituted with water" },
-        { kind := .permission, who := "person", what := "sweeten juice with dry nutritive sweeteners", refs := [⟨UsLaw.Cfr.T21.«s146.132», "a/iii", some 3⟩], quote := "sweetened with the dry nutritive sweeteners" },
-        { kind := .permission, who := "person", what := "sweeten with liquid nutritive sweeteners", cond := ["grapefruit juice prepared from concentrate"], refs := [⟨UsLaw.Cfr.T21.«s146.132», "a/iii", some 3⟩], quote := "liquid form, referred to in paragraph" },
-        { kind := .effect, who := "finished food", what := "contain not less than 10 percent solids", cond := ["prepared from concentrated grapefruit juice"], amt := ">= 10%", quote := "not less than 10 percent" },
-        { kind := .permission, who := "grapefruit juice", what := "contain optional ingredients", quote := "may contain one or any combination" },
-        { kind := .permission, who := "person", what := "preserve grapefruit juice by heat, chilling, freezing", quote := "may be preserved by heat sterilization" },
-        { kind := .duty, who := "person", what := "heat process grapefruit juice before or after sealing", when := "sealed in container held at ambient temperatures", quote := "so processed by heat, before or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.132», "a/i", some 1⟩, rules := [{ kind := .definition, who := "concentrated grapefruit juice", what := "grapefruit juice with part of water removed", quote := "Concentrated grapefruit juice (grapefruit juice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.132», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "optional ingredients", what := "water and/or grapefruit juice to reconstitute concentrate", quote := "Water and/or grapefruit juice to reconstitute" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.132», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "optional ingredients", what := "dry or liquid sweeteners", quote := "One or any combination of two" },
-        { kind := .effect, who := "name of the food", what := "is \"Grapefruit juice\"", cond := ["prepared from unconcentrated grapefruit liquid"], quote := "The name of the food is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.132», "b", some 4⟩, rules := [{ kind := .effect, who := "name of the food", what := "is \"Grapefruit juice from concentrate\"", cond := ["prepared from concentrated grapefruit juice"], quote := "Grapefruit juice from concentrate" },
-        { kind := .duty, who := "person", what := "show from concentrate in letters half height", quote := "letters not less than one-half the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.132», "ii", some 5⟩, rules := [{ kind := .duty, who := "person", what := "bear statement \"Sweetener added\" on label", cond := ["nutritive sweetener is added"], quote := "bear the statement “Sweetener added.”" },
-        { kind := .permission, who := "person", what := "place \"unsweetened\" preceding or following name", cond := ["no sweetener is added"], quote := "word “unsweetened” may immediately precede" },
-        { kind := .duty, who := "person", what := "declare each ingredient used on label", quote := "declared on the label as required" },
-        { kind := .effect, who := "standard of fill of container", what := "is not less than 90 percent capacity", exc := ["food is frozen"], amt := ">= 90%", refs := [⟨UsLaw.Cfr.T21.«s130.12», "b", some 5⟩], quote := "not less than 90 percent" },
-        { kind := .procedure, who := "FDA", what := "determine compliance as specified", refs := [⟨UsLaw.Cfr.T21.«s146.3», "g/2", some 8⟩], quote := "Compliance is determined as specified" },
-        { kind := .duty, who := "person", what := "bear statement of substandard fill on label", cond := ["fails to meet standard of fill"], refs := [⟨UsLaw.Cfr.T21.«s130.14», "b", some 1⟩], quote := "bear the general statement of substandard" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s146_135 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.135», "a", some 0⟩, rules := [{ kind := .definition, who := "orange juice", what := "unfermented juice from mature Citrus sinensis or Ambersweet", quote := "Orange juice is the unfermented juice" },
-        { kind := .permission, who := "person", what := "chill orange juice", quote := "juice may be chilled" },
-        { kind := .prohibition, who := "person", what := "freeze orange juice", quote := "but it is not frozen" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.135», "b", some 1⟩, rules := [{ kind := .effect, who := "name of the food", what := "is \"orange juice\"", quote := "The name of the food is" },
-        { kind := .permission, who := "person", what := "precede name by varietal name or single State", quote := "preceded on the label by the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s146_137 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.137», "a", some 0⟩, rules := [{ kind := .definition, who := "frozen orange juice", what := "orange juice as defined in § 146.135 frozen", refs := [⟨UsLaw.Cfr.T21.«s146.135», "", none⟩], quote := "Frozen orange juice is orange juice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.137», "b", some 1⟩, rules := [{ kind := .effect, who := "name of the food", what := "is \"Frozen orange juice\"", quote := "The name of the food is" },
-        { kind := .permission, who := "person", what := "precede name by varietal name or single State", quote := "preceded on the label by the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s146_140 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "a", some 0⟩, rules := [{ kind := .definition, who := "pasteurized orange juice", what := "heat-treated orange juice from mature oranges", refs := [⟨UsLaw.Cfr.T21.«s146.135», "", none⟩], quote := "Pasteurized orange juice is the food" },
-        { kind := .permission, who := "person", what := "add juice from Citrus reticulata or hybrids", amt := "<= 15%", refs := [⟨UsLaw.Cfr.T21.«s146.135», "", none⟩], quote := "not more than 15 percent" },
-        { kind := .permission, who := "person", what := "adjust pulp and orange oil", quote := "pulp and orange oil may be" },
-        { kind := .prohibition, who := "person", what := "add washed or spent pulp", cond := ["adjustment involves addition of pulp"], quote := "not be of the washed or" },
-        { kind := .permission, who := "person", what := "adjust solids by adding concentrated orange juice ingredients", refs := [⟨UsLaw.Cfr.T21.«s146.140», "b", some 1⟩], quote := "solids may be adjusted by the" },
-        { kind := .permission, who := "person", what := "add optional sweetening ingredients", refs := [⟨UsLaw.Cfr.T21.«s146.140», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s146.135», "", none⟩], quote := "optional sweetening ingredients listed in paragraph" },
-        { kind := .duty, who := "person", what := "treat orange juice by heat", quote := "treated by heat as to reduce" },
-        { kind := .permission, who := "person", what := "freeze all or part of product", quote := "all or a part of the" },
-        { kind := .effect, who := "finished pasteurized orange juice", what := "meet minimum soluble solids and Brix-acid ratio", amt := ">= 10% solids, ratio >= 10 to 1", quote := "contains not less than 10 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "b", some 1⟩, rules := [{ kind := .definition, who := "optional concentrated orange juice ingredients", what := "frozen concentrate or concentrate for manufacturing", refs := [⟨UsLaw.Cfr.T21.«s146.146», "", none⟩], quote := "optional concentrated orange juice ingredients referred" },
-        { kind := .effect, who := "concentrated orange juice ingredients", what := "contribute not more than one-fourth total solids", amt := "<= 25%", quote := "not contribute more than one-fourth of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "c", some 2⟩, rules := [{ kind := .definition, who := "optional sweetening ingredients", what := "sugar, invert sugar, dextrose, dried syrups", quote := "optional sweetening ingredients referred to in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "d/1", some 4⟩, rules := [{ kind := .effect, who := "name of the food", what := "is \"Pasteurized orange juice\" or frozen pasteurized", cond := ["preserved by freezing"], quote := "name of the food is “Pasteurized" },
-        { kind := .duty, who := "person", what := "show pasteurized in letters half height", quote := "letters not less than one-half the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "d/2", some 5⟩, rules := [{ kind := .effect, who := "name of the food", what := "is \"chilled pasteurized orange juice\"", cond := ["filled into containers and refrigerated"], quote := "chilled pasteurized orange juice" },
-        { kind := .permission, who := "person", what := "omit \"chilled\" from name", exc := ["purports to be canned or frozen pasteurized"], quote := "chilled” may be omitted from the" },
-        { kind := .duty, who := "person", what := "show pasteurized or chilled pasteurized half height", quote := "letters not less than one-half the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "e/1", some 7⟩, rules := [{ kind := .duty, who := "person", what := "bear statement of added concentrated orange juice", cond := ["concentrated orange juice ingredient is used"], refs := [⟨UsLaw.Cfr.T21.«s146.140», "b", some 1⟩], quote := "label shall bear the statement “prepared" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "e/2", some 8⟩, rules := [{ kind := .duty, who := "person", what := "bear statement of added sweetening ingredients", cond := ["sweetening ingredients specified are added"], refs := [⟨UsLaw.Cfr.T21.«s146.140», "c", some 2⟩], quote := "label shall bear the statement “______" },
-        { kind := .permission, who := "person", what := "use \"sweetener\" in lieu of specific names", quote := "sweetener” may be used in lieu" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "f", some 9⟩, rules := [{ kind := .duty, who := "person", what := "place optional ingredient statements conspicuously with name", quote := "immediately and conspicuously precede or follow" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.140», "g", some 10⟩, rules := [{ kind := .duty, who := "person", what := "declare each ingredient used on label", quote := "declared on the label as required" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s146_141 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.141», "a", some 0⟩, rules := [{ kind := .definition, who := "Canned orange juice", what := "food prepared from specified orange juice ingredients", refs := [⟨UsLaw.Cfr.T21.«s146.135», "", none⟩, ⟨UsLaw.Cfr.T21.«s146.137», "", none⟩, ⟨UsLaw.Cfr.T21.«s146.141», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.141», "b", some 1⟩, rules := [{ kind := .definition, who := "optional sweetening ingredients", what := "sugar, invert sugar, dextrose, dried corn sirup, dried glucose sirup", refs := [⟨UsLaw.Cfr.T21.«s146.141», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.141», "c", some 2⟩, rules := [{ kind := .definition, who := "name of the food", what := "Canned orange juice, or orange juice if unrefrigerated", refs := [⟨UsLaw.Cfr.T21.«s146.141», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.141», "d", some 3⟩, rules := [{ kind := .duty, who := "labeler", what := "state sweetener added on label", cond := ["sweetening ingredients added"], refs := [⟨UsLaw.Cfr.T21.«s146.141», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.141», "e", some 4⟩, rules := [{ kind := .duty, who := "labeler", what := "place ingredient statement immediately adjacent to food name", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.141», "f", some 5⟩, rules := [{ kind := .duty, who := "labeler", what := "declare ingredients under parts 101 and 130", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s146_145 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.145», "a", some 0⟩, rules := [{ kind := .definition, who := "Orange juice from concentrate", what := "food prepared by mixing water with concentrated orange juice", refs := [⟨UsLaw.Cfr.T21.«s146.146», "", none⟩, ⟨UsLaw.Cfr.T21.«s146.145», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.145», "b", some 1⟩, rules := [{ kind := .definition, who := "sweetening ingredients", what := "sugar, syrups, dextrose, corn syrups, glucose syrups", refs := [⟨UsLaw.Cfr.T21.«s146.145», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.145», "c", some 2⟩, rules := [{ kind := .definition, who := "name of the food", what := "Orange juice from concentrate", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.145», "d", some 3⟩, rules := [{ kind := .duty, who := "labeler", what := "bear statement of added sweetening ingredients", cond := ["contains optional sweetening ingredient"], refs := [⟨UsLaw.Cfr.T21.«s146.145», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.145», "e", some 4⟩, rules := [{ kind := .duty, who := "labeler", what := "place optional ingredients statement immediately adjacent to name", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.145», "f", some 5⟩, rules := [{ kind := .duty, who := "labeler", what := "declare ingredients under parts 101 and 130", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s146_146 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.146»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.146», "a", some 0⟩, rules := [{ kind := .definition, who := "Frozen concentrated orange juice", what := "food prepared by removing water from mature orange juice", refs := [⟨UsLaw.Cfr.T21.«s146.135», "", none⟩, ⟨UsLaw.Cfr.T21.«s146.146», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s146.153», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.146», "b", some 1⟩, rules := [{ kind := .definition, who := "optional sweetening ingredients", what := "sugar, syrups, dextrose, corn sirup, glucose sirup", refs := [⟨UsLaw.Cfr.T21.«s146.146», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.146», "c", some 2⟩, rules := [{ kind := .duty, who := "labeler", what := "bear statement of added sweetening ingredients", cond := ["sweetening ingredients added"], refs := [⟨UsLaw.Cfr.T21.«s146.146», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.146», "d", some 3⟩, rules := [{ kind := .definition, who := "name of the food", what := "frozen concentrated orange juice with specified dilution ratio variants", refs := [⟨UsLaw.Cfr.T21.«s146.146», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.146», "e", some 4⟩, rules := [{ kind := .duty, who := "labeler", what := "place optional ingredient statement immediately adjacent to name", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.146», "f", some 5⟩, rules := [{ kind := .permission, who := "State", what := "adopt and enforce higher or more restrictive standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.146», "g", some 6⟩, rules := [{ kind := .duty, who := "labeler", what := "declare ingredients under parts 101 and 130", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s146_148 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.148»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.148», "a", some 0⟩, rules := [{ kind := .definition, who := "Reduced acid frozen concentrated orange juice", what := "frozen concentrated orange juice with acidity reduced by ion-exchange", refs := [⟨UsLaw.Cfr.T21.«s146.146», "", none⟩, ⟨UsLaw.Cfr.T21.«s173.25», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.148», "b", some 1⟩, rules := [{ kind := .definition, who := "name of the food", what := "Reduced acid frozen concentrated orange juice", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s146_150 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.150», "a", some 0⟩, rules := [{ kind := .definition, who := "Canned concentrated orange juice", what := "non-frozen heat-processed preserved concentrated orange juice", refs := [⟨UsLaw.Cfr.T21.«s146.146», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.150», "b", some 1⟩, rules := [{ kind := .definition, who := "name of the food", what := "Canned concentrated orange juice with dilution ratio designations", refs := [⟨UsLaw.Cfr.T21.«s146.146», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s146_151 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.151», "a", some 0⟩, rules := [{ kind := .definition, who := "Orange juice for manufacturing", what := "orange juice food prepared for further manufacturing use", refs := [⟨UsLaw.Cfr.T21.«s146.135», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.151», "b", some 1⟩, rules := [{ kind := .definition, who := "name of the food", what := "Orange juice for manufacturing", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s146_152 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.152», "a", some 0⟩, rules := [{ kind := .definition, who := "Orange juice with preservative", what := "orange juice for manufacturing with added spoilage preservative", refs := [⟨UsLaw.Cfr.T21.«s146.151», "", none⟩, ⟨UsLaw.Cfr.T21.«s146.152», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.152», "b", some 1⟩, rules := [{ kind := .definition, who := "preservatives", what := "any safe and suitable preservatives or combinations thereof", refs := [⟨UsLaw.Cfr.T21.«s146.152», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.152», "c", some 2⟩, rules := [{ kind := .definition, who := "name of the food", what := "Orange juice with preservative", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.152», "d", some 3⟩, rules := [{ kind := .duty, who := "labeler", what := "declare ingredients, preservative percentage, and manufacturing use warning", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.152», "e", some 4⟩, rules := [{ kind := .duty, who := "labeler", what := "place preservative statement immediately adjacent to food name", refs := [⟨UsLaw.Cfr.T21.«s146.152», "d", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s146_153 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.153»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.153», "a", some 0⟩, rules := [{ kind := .definition, who := "Concentrated orange juice for manufacturing", what := "concentrated orange juice meeting specified manufacturing requirements", amt := "20° Brix", refs := [⟨UsLaw.Cfr.T21.«s146.146», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.153», "b", some 1⟩, rules := [{ kind := .definition, who := "name of the food", what := "Concentrated orange juice for manufacturing with Brix figure", refs := [⟨UsLaw.Cfr.T21.«s146.153», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s146_154 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s146.154»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s146.154», "a", some 0⟩, rules := [{ kind := .definition, who := "Concentrated orange juice with preservative", what := "concentrated orange juice for manufacturing with added preservative", refs := [⟨UsLaw.Cfr.T21.«s146.153», "", none⟩, ⟨UsLaw.Cfr.T21.«s146.154», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.154», "b", some 1⟩, rules := [{ kind := .definition, who := "preservatives", what := "any safe and suitable preservatives or combinations thereof", refs := [⟨UsLaw.Cfr.T21.«s146.154», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.154», "c", some 2⟩, rules := [{ kind := .definition, who := "name of the food", what := "Concentrated orange juice with preservative with Brix figure", refs := [⟨UsLaw.Cfr.T21.«s146.154», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.154», "d", some 3⟩, rules := [{ kind := .duty, who := "labeler", what := "declare ingredients, preservative percentage, and manufacturing use warning", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s146.154», "e", some 4⟩, rules := [{ kind := .duty, who := "labeler", what := "place preservative statement immediately adjacent to food name", refs := [⟨UsLaw.Cfr.T21.«s146.154», "d", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def all : List Coverage := [c_s133_158, c_s133_160, c_s133_161, c_s133_162, c_s133_164, c_s133_165, c_s133_167, c_s133_168, c_s133_169, c_s133_170, c_s133_171, c_s133_173, c_s133_174, c_s133_175, c_s133_176, c_s133_178, c_s133_179, c_s133_180, c_s133_181, c_s133_182, c_s133_183, c_s133_184, c_s133_185, c_s133_186, c_s133_187, c_s133_188, c_s133_189, c_s133_190, c_s133_191, c_s133_193, c_s133_195, c_s133_196, c_s133_3, c_s133_5, c_s135_110, c_s135_115, c_s135_130, c_s135_140, c_s135_160, c_s135_3, c_s136_110, c_s136_115, c_s136_130, c_s136_160, c_s136_180, c_s136_3, c_s137_105, c_s137_155, c_s137_160, c_s137_165, c_s137_170, c_s137_175, c_s137_180, c_s137_185, c_s137_190, c_s137_195, c_s137_200, c_s137_205, c_s137_211, c_s137_215, c_s137_220, c_s137_225, c_s137_250, c_s137_255, c_s137_260, c_s137_265, c_s137_270, c_s137_275, c_s137_280, c_s137_285, c_s137_290, c_s137_300, c_s137_305, c_s137_320, c_s137_350, c_s139_110, c_s139_115, c_s139_117, c_s139_120, c_s139_121, c_s139_122, c_s139_125, c_s139_135, c_s139_138, c_s139_140, c_s139_150, c_s139_155, c_s139_160, c_s139_165, c_s139_180, c_s145_110, c_s145_115, c_s145_120, c_s145_125, c_s145_130, c_s145_135, c_s145_145, c_s145_170, c_s145_175, c_s145_180, c_s145_185, c_s145_190, c_s145_3, c_s146_114, c_s146_120, c_s146_121, c_s146_126, c_s146_132, c_s146_135, c_s146_137, c_s146_140, c_s146_141, c_s146_145, c_s146_146, c_s146_148, c_s146_150, c_s146_151, c_s146_152, c_s146_153, c_s146_154]
+noncomputable def all : List Coverage := [c_s1316_33, c_s1316_34, c_s1316_41, c_s1316_42, c_s1316_43, c_s1316_44, c_s1316_45, c_s1316_46, c_s1316_47, c_s1316_48, c_s1316_49, c_s1316_50, c_s1316_51, c_s1316_52, c_s1316_53, c_s1316_54, c_s1316_55, c_s1316_56, c_s1316_57, c_s1316_58, c_s1316_59, c_s1316_60, c_s1316_61, c_s1316_62, c_s1316_63, c_s1316_64, c_s1316_65, c_s1316_66, c_s1316_67, c_s1316_68, c_s1317_01, c_s1317_05, c_s1317_10, c_s1317_15, c_s1317_30, c_s1317_35, c_s1317_40, c_s1317_55, c_s1317_60, c_s1317_65, c_s1317_70, c_s1317_75, c_s1317_80, c_s1317_85, c_s1317_90, c_s1317_95, c_s1318_01, c_s1318_02, c_s1318_03, c_s1318_04, c_s1318_05, c_s1318_06, c_s1318_07, c_s1321_01, c_s133_10, c_s133_102, c_s133_103, c_s133_104, c_s133_106, c_s133_108, c_s133_109, c_s133_111, c_s133_113, c_s133_114, c_s133_116, c_s133_118, c_s133_119, c_s133_121, c_s133_123, c_s133_124, c_s133_125, c_s133_127, c_s133_128, c_s133_129, c_s133_133, c_s133_134, c_s133_136, c_s133_137, c_s133_138, c_s133_140, c_s133_141, c_s133_142, c_s133_144, c_s133_145, c_s133_146, c_s133_147, c_s133_148, c_s133_149, c_s133_150, c_s133_152, c_s133_153, c_s133_154, c_s133_155, c_s133_156, c_s133_157, c_s133_158, c_s133_160, c_s133_161, c_s133_162, c_s133_164, c_s133_165, c_s133_167, c_s133_168, c_s133_169, c_s133_170, c_s133_171, c_s133_173, c_s133_174, c_s133_175, c_s133_176, c_s133_178, c_s133_179, c_s133_180, c_s133_181, c_s133_182, c_s133_183, c_s133_184, c_s133_185, c_s133_186, c_s133_187]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s133_158, c_s133_160, c_s133_161, c_s133_162, c_s133_164, c_s133_165, c_s133_167, c_s133_168, c_s133_169, c_s133_170, c_s133_171, c_s133_173, c_s133_174, c_s133_175, c_s133_176, c_s133_178, c_s133_179, c_s133_180, c_s133_181, c_s133_182, c_s133_183, c_s133_184, c_s133_185, c_s133_186, c_s133_187, c_s133_188, c_s133_189, c_s133_190].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s133_191, c_s133_193, c_s133_195, c_s133_196, c_s133_3, c_s133_5, c_s135_110, c_s135_115, c_s135_130, c_s135_140, c_s135_160, c_s135_3, c_s136_110, c_s136_115, c_s136_130, c_s136_160, c_s136_180, c_s136_3, c_s137_105, c_s137_155, c_s137_160, c_s137_165, c_s137_170, c_s137_175, c_s137_180, c_s137_185, c_s137_190, c_s137_195, c_s137_200, c_s137_205, c_s137_211, c_s137_215, c_s137_220, c_s137_225, c_s137_250, c_s137_255, c_s137_260, c_s137_265, c_s137_270, c_s137_275, c_s137_280, c_s137_285, c_s137_290, c_s137_300, c_s137_305, c_s137_320, c_s137_350, c_s139_110, c_s139_115].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s139_117, c_s139_120, c_s139_121, c_s139_122, c_s139_125, c_s139_135, c_s139_138, c_s139_140, c_s139_150, c_s139_155, c_s139_160, c_s139_165, c_s139_180, c_s145_110, c_s145_115, c_s145_120, c_s145_125, c_s145_130, c_s145_135, c_s145_145, c_s145_170, c_s145_175, c_s145_180, c_s145_185].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s145_190, c_s145_3, c_s146_114, c_s146_120, c_s146_121, c_s146_126, c_s146_132, c_s146_135, c_s146_137, c_s146_140, c_s146_141, c_s146_145, c_s146_146, c_s146_148, c_s146_150, c_s146_151, c_s146_152, c_s146_153, c_s146_154].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1316_33, c_s1316_34, c_s1316_41, c_s1316_42, c_s1316_43, c_s1316_44, c_s1316_45, c_s1316_46, c_s1316_47, c_s1316_48, c_s1316_49, c_s1316_50, c_s1316_51, c_s1316_52, c_s1316_53, c_s1316_54, c_s1316_55, c_s1316_56, c_s1316_57, c_s1316_58, c_s1316_59, c_s1316_60, c_s1316_61, c_s1316_62, c_s1316_63, c_s1316_64, c_s1316_65, c_s1316_66, c_s1316_67, c_s1316_68, c_s1317_01, c_s1317_05, c_s1317_10, c_s1317_15, c_s1317_30, c_s1317_35, c_s1317_40, c_s1317_55, c_s1317_60, c_s1317_65, c_s1317_70, c_s1317_75, c_s1317_80, c_s1317_85, c_s1317_90, c_s1317_95, c_s1318_01, c_s1318_02, c_s1318_03, c_s1318_04, c_s1318_05, c_s1318_06, c_s1318_07, c_s1321_01, c_s133_10, c_s133_102, c_s133_103, c_s133_104, c_s133_106, c_s133_108].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s133_109, c_s133_111, c_s133_113, c_s133_114, c_s133_116, c_s133_118, c_s133_119, c_s133_121, c_s133_123, c_s133_124, c_s133_125, c_s133_127, c_s133_128, c_s133_129, c_s133_133, c_s133_134, c_s133_136, c_s133_137, c_s133_138, c_s133_140, c_s133_141, c_s133_142, c_s133_144, c_s133_145, c_s133_146, c_s133_147, c_s133_148, c_s133_149, c_s133_150].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s133_152, c_s133_153, c_s133_154, c_s133_155, c_s133_156, c_s133_157, c_s133_158, c_s133_160, c_s133_161, c_s133_162, c_s133_164, c_s133_165, c_s133_167, c_s133_168, c_s133_169, c_s133_170, c_s133_171, c_s133_173, c_s133_174, c_s133_175, c_s133_176, c_s133_178, c_s133_179, c_s133_180, c_s133_181, c_s133_182, c_s133_183, c_s133_184, c_s133_185].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s133_186, c_s133_187].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T21.N58

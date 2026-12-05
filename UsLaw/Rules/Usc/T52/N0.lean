@@ -1,7 +1,6 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T28.S0
-import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T42.S23
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T52.S0
 
@@ -231,7 +230,7 @@ noncomputable def c_s10502 : Coverage :=
       { loc := ⟨UsLaw.Usc.T52.«s10502», "f", some 11⟩, rules := [{ kind := .prohibition, who := "State or political subdivision", what := "deny qualified citizen presidential vote due to lack of absentee registration", quote := "No citizen of the United States" }] },
       { loc := ⟨UsLaw.Usc.T52.«s10502», "g", some 12⟩, rules := [{ kind := .permission, who := "State or political subdivision", what := "adopt less restrictive voting practices than prescribed", quote := "adopting less restrictive voting practices than" }] },
       { loc := ⟨UsLaw.Usc.T52.«s10502», "h", some 13⟩, rules := [{ kind := .definition, who := "State", what := "includes each of the several States and District of Columbia", quote := "term “State” as used in" }] },
-      { loc := ⟨UsLaw.Usc.T52.«s10502», "i", some 14⟩, rules := [{ kind := .effect, who := "provisions of [ref]", what := "apply to false registration and fraudulent acts under section", quote := "provisions of [ref] shall apply" }] }],
+      { loc := ⟨UsLaw.Usc.T52.«s10502», "i", some 14⟩, rules := [{ kind := .effect, who := "provisions of [ref]", what := "apply to false registration and fraudulent acts under section", quote := "provisions of section 10307(c) of this title shall apply" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s10503 : Coverage :=
@@ -385,16 +384,16 @@ noncomputable def c_s20301 : Coverage :=
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "consult state and local election officials and ensure awareness of requirements", quote := "consult State and local election officials" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "prescribe official post card form containing absentee registration and ballot application", quote := "prescribe an official post card form" }] },
-      { loc := ⟨UsLaw.Usc.T52.«s20301», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "carry out write-in absentee ballot duties for overseas and military voters", quote := "carry out [ref] with respect to the" }] },
+      { loc := ⟨UsLaw.Usc.T52.«s20301», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "carry out write-in absentee ballot duties for overseas and military voters", quote := "carry out section 20303 of this title with respect to the" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "prescribe suggested design for absentee ballot mailing envelopes", quote := "prescribe a suggested design for absentee" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "compile and distribute descriptive materials on state absentee procedures and facts", quote := "compile and distribute (A) descriptive material" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "transmit report on chapter assistance effectiveness to President and Congress", when := "not later than end of post-presidential-election year", quote := "transmit to the President and the" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "prescribe standard oath affirming misstatement of fact may constitute perjury", quote := "prescribe a standard oath for use" }] },
-      { loc := ⟨UsLaw.Usc.T52.«s20301», "b/8", some 9⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "carry out collection and delivery of marked absentee ballots", quote := "carry out [ref] with respect to the collection" }] },
+      { loc := ⟨UsLaw.Usc.T52.«s20301», "b/8", some 9⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "carry out collection and delivery of marked absentee ballots", quote := "carry out section 20304 of this title with respect to the collection" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/9", some 10⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/9/A", some 11⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "take actions to ensure voters cast ballots privately and independently", quote := "take such actions as may be" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/9/B", some 12⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "protect privacy of absentee ballot contents in possession of designee", quote := "protect the privacy of the contents" }] },
-      { loc := ⟨UsLaw.Usc.T52.«s20301», "b/10", some 13⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "carry out Federal Voting Assistance Program Improvements", quote := "carry out [ref] with respect to Federal" }] },
+      { loc := ⟨UsLaw.Usc.T52.«s20301», "b/10", some 13⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "carry out Federal Voting Assistance Program Improvements", quote := "carry out section 20305 of this title with respect to Federal" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/11", some 14⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "develop standards for states reporting absentee ballot data and storage", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/11/A", some 15⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "develop standards for States to report absentee ballot data", quote := "" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20301», "b/11/B", some 16⟩, rules := [{ kind := .duty, who := "Presidential designee", what := "develop standards to store the reported data", quote := "" }] },
@@ -431,7 +430,7 @@ noncomputable def c_s20302 : Coverage :=
       { loc := ⟨UsLaw.Usc.T52.«s20302», "a/8/B/i", some 14⟩, rules := [{ kind := .duty, who := "State", what := "transmit absentee ballot under State law", cond := ["request received less than 45 days before"], quote := "in accordance with State law" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20302», "a/8/B/ii", some 15⟩, rules := [{ kind := .duty, who := "State", what := "expedite transmission of absentee ballot", cond := ["request received less than 45 days before", "practicable and determined appropriate"], quote := "in a manner that expedites the" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20302», "a/9", some 16⟩, rules := [{ kind := .duty, who := "State", what := "establish written plan providing sufficient time for runoff ballots", cond := ["State holds runoff election for Federal office"], quote := "establish a written plan that provides" }] },
-      { loc := ⟨UsLaw.Usc.T52.«s20302», "a/10", some 17⟩, rules := [{ kind := .duty, who := "State", what := "carry out marked absentee ballot processing and acceptance", refs := [⟨UsLaw.Usc.T52.«s20302», "a/10", some 17⟩], quote := "carry out [ref] with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T52.«s20302», "a/10", some 17⟩, rules := [{ kind := .duty, who := "State", what := "carry out marked absentee ballot processing and acceptance", refs := [⟨UsLaw.Usc.T52.«s20302», "a/10", some 17⟩], quote := "carry out section 20304(b)(1) of this title with respect to" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20302», "a/11", some 18⟩, rules := [{ kind := .duty, who := "State", what := "report absentee ballot data", refs := [⟨UsLaw.Usc.T52.«s20302», "c", some 22⟩, ⟨UsLaw.Usc.T52.«s20302», "a/11", some 18⟩], quote := "report data on the number of" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20302», "b", some 19⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T52.«s20302», "b/1", some 20⟩, rules := [{ kind := .duty, who := "State", what := "designate single office providing voter registration and absentee information", quote := "designate a single office which shall" }] },
@@ -988,7 +987,7 @@ noncomputable def c_s20902 : Coverage :=
       { loc := ⟨UsLaw.Usc.T52.«s20902», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State", what := "replace punch card or lever systems with qualifying voting system", quote := "State shall use the funds provided under" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20902», "a/2/A", some 3⟩, rules := [{ kind := .effect, who := "replacement voting system", what := "not use punch cards or levers", quote := "does not use punch cards or levers" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20902», "a/2/B", some 4⟩, rules := [{ kind := .effect, who := "replacement voting system", what := "be consistent with laws described in [ref]", quote := "not inconsistent with the requirements of the" }] },
-      { loc := ⟨UsLaw.Usc.T52.«s20902», "a/2/C", some 5⟩, rules := [{ kind := .effect, who := "replacement voting system", what := "meet requirements of [ref]", quote := "meets the requirements of [ref]." }] },
+      { loc := ⟨UsLaw.Usc.T52.«s20902», "a/2/C", some 5⟩, rules := [{ kind := .effect, who := "replacement voting system", what := "meet requirements of [ref]", quote := "meets the requirements of section 21081 of this title." }] },
       { loc := ⟨UsLaw.Usc.T52.«s20902», "a/3", some 6⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T52.«s20902», "a/3/A", some 7⟩, rules := [{ kind := .duty, who := "State receiving payment", what := "ensure qualifying precinct voting systems replaced before November 2004 election", exc := ["waiver obtained under subparagraph (B)"], refs := [⟨UsLaw.Usc.T52.«s20902», "a/3/B", some 8⟩], quote := "ensure that all of the punch card" }] },
       { loc := ⟨UsLaw.Usc.T52.«s20902», "a/3/B", some 8⟩, rules := [{ kind := .duty, who := "State receiving waiver", what := "ensure qualifying precinct voting systems replaced by first election after November 1, 2010", cond := ["State certifies good cause by January 1, 2004"], quote := "ensure that all of the punch card voting systems or lever voting systems in the qualifying precincts within that State will be replaced" }] },
@@ -1818,7 +1817,7 @@ noncomputable def c_s21082 : Coverage :=
   { sec := UsLaw.Usc.T52.«s21082»,
     items := [
       { loc := ⟨UsLaw.Usc.T52.«s21082», "a", some 0⟩, rules := [{ kind := .right, who := "individual declaring registered and eligible", what := "permitted to cast provisional ballot if not on list or challenged", scope := "federal elections", refs := [⟨UsLaw.Usc.T52.«s21082», "a/1", some 1⟩, ⟨UsLaw.Usc.T52.«s21082», "a/2", some 2⟩, ⟨UsLaw.Usc.T52.«s21082», "a/3", some 5⟩, ⟨UsLaw.Usc.T52.«s21082», "a/4", some 6⟩, ⟨UsLaw.Usc.T52.«s21082», "a/5/A", some 8⟩, ⟨UsLaw.Usc.T52.«s21082», "a/5/B", some 9⟩], quote := "individual shall be permitted to cast" },
-        { kind := .permission, who := "States described in cross-reference", what := "meet subsection requirements using applicable State law voter registration procedures", scope := "federal elections", quote := "States described in [ref] may meet" },
+        { kind := .permission, who := "States described in cross-reference", what := "meet subsection requirements using applicable State law voter registration procedures", scope := "federal elections", quote := "States described in section 20503(b) of this title may meet" },
         { kind := .duty, who := "appropriate State or local official", what := "establish procedures protecting security, confidentiality, and integrity of free access system information", quote := "appropriate State or local official shall" },
         { kind := .effect, who := "provisional ballot information", what := "restricted to the individual who cast the ballot", quote := "Access to information about an individual" }] },
       { loc := ⟨UsLaw.Usc.T52.«s21082», "a/1", some 1⟩, rules := [{ kind := .duty, who := "election official at polling place", what := "notify individual that individual may cast provisional ballot", scope := "federal elections", quote := "election official at the polling place" }] },

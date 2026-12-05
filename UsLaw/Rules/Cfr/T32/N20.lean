@@ -1,1614 +1,1882 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T28.S1
+import UsLaw.Cfr.T15.S4
+import UsLaw.Cfr.T21.S4
 import UsLaw.Cfr.T32.S5
 import UsLaw.Cfr.T32.S6
-import UsLaw.Usc.T1.S0
-import UsLaw.Usc.T10.S1
-import UsLaw.Usc.T10.S2
-import UsLaw.Usc.T10.S3
-import UsLaw.Usc.T10.S6
-import UsLaw.Usc.T10.S8
+import UsLaw.Cfr.T34.S5
+import UsLaw.Cfr.T41.S2
+import UsLaw.Cfr.T41.S3
+import UsLaw.Cfr.T48.S25
+import UsLaw.Cfr.T48.S28
+import UsLaw.Cfr.T48.S3
+import UsLaw.Cfr.T49.S4
+import UsLaw.Cfr.T49.S5
+import UsLaw.Usc.T10.S5
+import UsLaw.Usc.T12.S4
+import UsLaw.Usc.T15.S4
 import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T28.S2
+import UsLaw.Usc.T20.S0
+import UsLaw.Usc.T20.S2
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T22.S0
+import UsLaw.Usc.T22.S3
+import UsLaw.Usc.T22.S4
+import UsLaw.Usc.T22.S6
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T32.S0
-import UsLaw.Usc.T33.S1
-import UsLaw.Usc.T36.S0
-import UsLaw.Usc.T39.S0
-import UsLaw.Usc.T42.S11
-import UsLaw.Usc.T42.S15
-import UsLaw.Usc.T42.S4
-import UsLaw.Usc.T42.S6
-import UsLaw.Usc.T42.S8
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T40.S0
+import UsLaw.Usc.T40.S1
+import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S27
+import UsLaw.Usc.T42.S28
+import UsLaw.Usc.T42.S32
+import UsLaw.Usc.T44.S0
+import UsLaw.Usc.T49.S3
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T50.S6
 
 namespace UsLaw.Rules.Cfr.T32.N20
 open UsLaw
 
-noncomputable def c_s536_132 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.132»,
+noncomputable def c_s257_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s257.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "a", some 0⟩, rules := [{ kind := .procedure, who := "claimant", what := "submit claim within 90 days of incident", exc := ["SPCMCA determines good cause for delay exists"], when := "within 90 days of incident", quote := "must be submitted within 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "b", some 1⟩, rules := [{ kind := .procedure, who := "claimant or authorized agent", what := "present claim orally or in writing", quote := "may present a claim orally or" },
-        { kind := .duty, who := "claimant or authorized agent", what := "reduce oral claim to signed writing seeking sum within 10 days", when := "within 10 days after oral presentment", quote := "must be reduced to writing, signed" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "c", some 2⟩, rules := [{ kind := .duty, who := "receiving officer", what := "forward claim within two working days to appropriate convening authority", when := "within two working days", quote := "forward it within two working days" },
-        { kind := .duty, who := "GCMCA", what := "designate one SPCMCA to investigate and act on claim", when := "claim against soldiers under multiple SPCMCAs under same GCMCA", quote := "will designate one SPCMCA to investigate" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "d/1", some 4⟩, rules := [{ kind := .duty, who := "SPCMCA", what := "appoint investigating officer within four working days or 30 days for USAR", when := "within 4 working days of receipt", quote := "will appoint an investigating officer within" },
-        { kind := .permission, who := "SPCMCA", what := "appoint command claims officer as investigating officer", cond := ["claims officer is a commissioned officer"], quote := "may appoint the claims officer of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "d/2", some 5⟩, rules := [{ kind := .permission, who := "SPCMCA", what := "refer claim for legal review within four working days of receipt", when := "within 4 working days of receipt", refs := [⟨UsLaw.Cfr.T32.«s536.132», "g", some 11⟩], quote := "may refer it for legal review" },
-        { kind := .permission, who := "SPCMCA", what := "take final action disapproving claim without appointing investigating officer", cond := ["determines after legal review claim is not cognizable"], refs := [⟨UsLaw.Cfr.T32.«s536.132», "h", some 21⟩], quote := "final action may be taken disapproving" },
-        { kind := .duty, who := "SPCMCA", what := "make request for legal review within 30 calendar days", when := "SPCMCA is inactive duty soldier of USAR", quote := "request for a legal review will" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "e", some 6⟩, rules := [{ kind := .permission, who := "claims office", what := "consider delayed claim under Personnel Claims Act or Foreign Claims Act", quote := "may consider the claim under the" },
-        { kind := .duty, who := "claims office", what := "inform claimant of obligation to repay overpayment if Article 139 claim succeeds", quote := "claims office will inform the claimant" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "f", some 7⟩, rules := [{ kind := .duty, who := "investigating officer", what := "notify soldier against whom claim is made", quote := "investigating officer will notify the soldier" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "f/1", some 8⟩, rules := [{ kind := .permission, who := "investigating officer", what := "delay proceedings until end of next pay period with SPCMCA concurrence", cond := ["soldier wishes to make voluntary restitution"], quote := "delay proceedings until the end of" },
-        { kind := .duty, who := "SPCMCA", what := "dismiss claim", cond := ["soldier makes payment to claimant full satisfaction"], quote := "SPCMCA will dismiss the claim" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "f/2", some 9⟩, rules := [{ kind := .duty, who := "investigating officer", what := "submit written findings and recommendations to SPCMCA", when := "within 10 working days or time determined", quote := "IO will submit written findings and" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "f/3", some 10⟩, rules := [{ kind := .permission, who := "claims office", what := "process Article 139 claim in soldier absence", cond := ["soldier is absent without leave and cannot be notified"], quote := "may process the Article 139 claim" },
-        { kind := .duty, who := "claims office", what := "forward claim and assessment memorandum to servicing DAO", cond := ["assessment is approved"], quote := "forward a copy of the claim" },
-        { kind := .duty, who := "servicing DAO", what := "forward assessment documents to Commander DFAS", cond := ["soldier is dropped from the rolls"], quote := "servicing DAO will forward the assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g", some 11⟩, rules := [{ kind := .duty, who := "SPCMCA", what := "refer claim for legal review to servicing legal office", refs := [⟨UsLaw.Cfr.T32.«s536.132», "d/2", some 5⟩], quote := "refer the claim for legal review" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/1", some 12⟩, rules := [{ kind := .duty, who := "servicing legal office", what := "furnish written opinion on specified issues", when := "within 5 working days or determined time", refs := [⟨UsLaw.Cfr.T32.«s536.132», "g/1/i", some 13⟩, ⟨UsLaw.Cfr.T32.«s536.132», "g/1/ii", some 14⟩, ⟨UsLaw.Cfr.T32.«s536.132», "g/1/iii", some 15⟩, ⟨UsLaw.Cfr.T32.«s536.132», "g/1/iv", some 16⟩], quote := "that office will furnish a written" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/1/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/1/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/1/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/1/iv", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/2", some 17⟩, rules := [{ kind := .duty, who := "CJA or claims attorney", what := "forward claim to SPCMCA for final action", cond := ["recommended assessment does not exceed $5,000"], amt := "<= $5,000", quote := "forward the claim to the SPCMCA" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/3", some 18⟩, rules := [{ kind := .duty, who := "CJA or claims attorney", what := "forward claim file to ACO head", cond := ["recommended assessment exceeds $5,000"], amt := "> $5,000", quote := "forward the claim file to the" },
-        { kind := .duty, who := "ACO head", what := "conduct legal review", when := "within five working days", quote := "who will also conduct a legal" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/3/i", some 19⟩, rules := [{ kind := .duty, who := "ACO head", what := "forward claim file to GCMCA for final action", cond := ["recommended assessment does not exceed $10,000"], amt := "<= $10,000", quote := "forward the claim file to the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "g/3/ii", some 20⟩, rules := [{ kind := .duty, who := "ACO head", what := "forward claim file to GCMCA and then to Commander USARCS", cond := ["recommended assessment exceeds $10,000"], amt := "> $10,000", quote := "forward the claim file to the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "h", some 21⟩, rules := [{ kind := .power, who := "approval authority", what := "disapprove or approve claim up to assessment limitation", quote := "will disapprove or approve the claim" },
-        { kind := .duty, who := "approval authority", what := "notify claimant and subject soldiers and suspend action for 10 working days", exc := ["delay will result in substantial injustice"], refs := [⟨UsLaw.Cfr.T32.«s536.133», "", none⟩], quote := "suspend action on the claim for" },
-        { kind := .duty, who := "approval authority", what := "direct servicing DAO to withhold assessment from soldier pay account", cond := ["assessment still warranted after suspension period"], refs := [⟨UsLaw.Cfr.T32.«s536.131», "a", some 0⟩], quote := "direct the appropriate DAO to withhold" },
-        { kind := .duty, who := "approval authority", what := "forward claim to commander exercising SPCMCA jurisdiction over non-jurisdictional soldier", quote := "forward the claim to the commander" },
-        { kind := .effect, who := "receiving SPCMCA", what := "bound by determination of approval authority", quote := "receiving SPCMCA is bound by the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "i", some 22⟩, rules := [{ kind := .duty, who := "servicing DAO", what := "withhold directed amount and pay it to claimant", quote := "servicing DAO will withhold the amount" },
-        { kind := .effect, who := "assessment", what := "not subject to appeal and binding on any finance officer", quote := "assessment is not subject to appeal" },
-        { kind := .duty, who := "servicing DAO", what := "notify approval authority promptly in writing of inability to withhold amount", cond := ["DAO lacks pay record, record missing, or no pay due"], quote := "promptly notify the approval authority of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.132», "j", some 23⟩, rules := [{ kind := .prohibition, who := "approval authority", what := "use 10 U.S.C. 4837 to remit or cancel indebtedness from Article 139 action", quote := "may not be used to remit" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s536_133 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.133», "a", some 0⟩, rules := [{ kind := .right, who := "claimant or assessed soldier", what := "request approval authority or successor in command to reconsider action", quote := "may request the approval authority (SPCMCA" },
-        { kind := .duty, who := "requesting party", what := "submit reconsideration request in writing stating factual or legal basis", quote := "submit such a request for reconsideration" },
-        { kind := .power, who := "approval authority", what := "direct that matter be reinvestigated", quote := "approval authority may direct that the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.133», "b", some 1⟩, rules := [{ kind := .power, who := "original approval authority", what := "reconsider action at any time while serving as approval authority", refs := [⟨UsLaw.Cfr.T32.«s536.133», "d", some 3⟩], quote := "may reconsider the action at any" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.133», "c", some 2⟩, rules := [{ kind := .power, who := "successor in command", what := "modify action only for fraud, new evidence, calculation error, or legal mistake", refs := [⟨UsLaw.Cfr.T32.«s536.133», "d", some 3⟩], quote := "successor in command may modify an" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.133», "d", some 3⟩, rules := [{ kind := .duty, who := "approval authority", what := "have servicing claims office render legal opinion prior to modifying action", quote := "have the servicing claims office render" },
-        { kind := .duty, who := "approval authority", what := "request claimant in writing to return money", cond := ["legal review agrees return of assessed pay is appropriate"], quote := "should request in writing that the" },
-        { kind := .exemption, who := "approval authority", what := "prohibited from repaying assessed funds from appropriated funds", quote := "no authority for repayment from appropriated" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.133», "e", some 4⟩, rules := [{ kind := .duty, who := "approval authority", what := "forward completed reconsideration action to servicing claims office for filing", refs := [⟨UsLaw.Cfr.T32.«s536.132», "h", some 21⟩], quote := "forward the reconsideration action to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_134 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.134», "", none⟩, rules := [{ kind := .duty, who := "CJA or claims attorney", what := "forward copies of completed actions, log, monitor deadlines, and publicize program", quote := "responsible for forwarding copies of completed" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s257.2», "", none⟩, rules := [{ kind := .effect, who := "32 CFR part 257", what := "applies to OSD and the Military Departments", quote := "applies to the Office of the" }] }],
     worded := [none] }
 
-noncomputable def c_s536_135 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.135»,
+noncomputable def c_s257_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s257.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.135», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of the Army", what := "base subpart authority on Foreign Claims Act", refs := [⟨UsLaw.Usc.T10.«s2734», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.2», "a", some 0⟩], quote := "statutory authority for this subpart is" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.135», "b", some 1⟩, rules := [{ kind := .procedure, who := "claims office", what := "settle claims from Armed Forces in Marshall Islands or Micronesia under SOFA Art. XV", refs := [⟨UsLaw.Usc.T10.«s2734», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.2», "a", some 0⟩], quote := "settled in accordance with Art. XV" },
-        { kind := .exemption, who := "claims office", what := "Compact Title I Article 178 does not apply to Armed Forces claims", refs := [⟨UsLaw.Usc.T28.«s2672», "", none⟩], quote := "Article 178 of the Compact, regarding claims processing, is not applicable" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T32.«s257.3», "", none⟩, rules := [{ kind := .definition, who := "service of process", what := "delivery or receipt by mail of summons, complaint, or subpoena", quote := "service of process refers to the" }] }],
+    worded := [none] }
 
-noncomputable def c_s536_136 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.136»,
+noncomputable def c_s257_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s257.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.136», "a", some 0⟩, rules := [{ kind := .purpose, who := "United States", what := "implement FCA and prescribe basis and procedures for foreign claims", scope := "outside U.S.", quote := "implements the FCA and prescribes" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.136», "b", some 1⟩, rules := [{ kind := .effect, who := "claims arising in foreign countries", what := "settle under MCA if injured party is U.S. inhabitant", cond := ["injured party is inhabitant of U.S."], refs := [⟨UsLaw.Cfr.T32.«s536.74», "c", some 4⟩], quote := "Claims arising in foreign countries will" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.136», "c", some 2⟩, rules := [{ kind := .permission, who := "settlement authority", what := "settle a maritime claim under the FCA", refs := [⟨UsLaw.Usc.T10.«s4801», "", none⟩], quote := "A maritime claim may be settled" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T32.«s257.4», "", none⟩, rules := [{ kind := .purpose, who := "DoD", what := "policy to accept service of process directed in official capacity", quote := "policy to accept service of process" }] }],
+    worded := [none] }
 
-noncomputable def c_s536_137 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.137»,
+noncomputable def c_s257_5 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s257.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.137», "a", some 0⟩, rules := [{ kind := .permission, who := "settlement authority", what := "allow claim for death, injury, or property damage", cond := ["damage results from noncombat activity or negligent act", "within scope or by foreign-recruited noncitizen"], refs := [⟨UsLaw.Cfr.T32.«s536.23», "b", some 9⟩], quote := "claim for death, personal injury, or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.137», "b", some 1⟩, rules := [{ kind := .effect, who := "American Battle Monuments Commission appropriations", what := "pay claims generated by Commission officers or civilian employees", cond := ["acting within scope of employment"], refs := [⟨UsLaw.Usc.T36.«s2110», "", none⟩], quote := "paid from American Battle Monuments Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.137», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.137», "c/1", some 3⟩, rules := [{ kind := .effect, who := "property loss or damage claims", what := "includes real property used and occupied under lease", quote := "Real property used and occupied under" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.137», "c/2", some 4⟩, rules := [{ kind := .effect, who := "property loss or damage claims", what := "includes personal property bailed under express or implied agreement", exc := ["owner expressly assumed risk of damage"], quote := "Personal property bailed to the government" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_138 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.138»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "a", some 0⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim resulting wholly from claimant's or agent's fault", quote := "Results wholly from the negligent or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "b", some 1⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim purely contractual in nature", quote := "Is purely contractual in nature" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "c", some 2⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim arising from private or domestic obligations", quote := "Arises from private or domestic obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "d", some 3⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim based solely on compassionate grounds", quote := "Is based solely on compassionate grounds" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "e", some 4⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay bastardy claim for child support expenses", quote := "Is a bastardy claim for child" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "f", some 5⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim for item violating DA or DOD directives", quote := "item whose acquisition, possession, or transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "g", some 6⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim for rent, damage, or real property acquisition", quote := "rent, damage, or other payments involving" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "h", some 7⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim contrary to public policy or governing statute", refs := [⟨UsLaw.Usc.T10.«s2734», "", none⟩], quote := "Is not in the best interest" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "i", some 8⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim by enemy national or enemy-controlled corporation", exc := ["authority determines claimant was friendly", "prisoner of war personal property claim"], refs := [⟨UsLaw.Usc.T10.«s2735», "", none⟩], quote := "presented by a national, or a" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "j", some 9⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim receiving State should pay under international agreement", exc := ["waived by Commander USARCS"], quote := "receiving State should adjudicate and pay" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "k", some 10⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim listed in excluded sections", exc := ["excluded under listed exceptions"], refs := [⟨UsLaw.Cfr.T32.«s536.45», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.46», "", none⟩], quote := "Is listed in §§ 536.45" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "l", some 11⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim brought by a subrogee", quote := "Is brought by a subrogee" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "m", some 12⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim covered by vehicle insurance under foreign law", exc := ["claim exceeds coverage or insurer is insolvent"], refs := [⟨UsLaw.Cfr.T32.«s536.139», "c", some 2⟩], quote := "Is covered by insurance on the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "n", some 13⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay claim payable under subpart C or AR 27-20", quote := "Is payable under subpart C of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.138», "o", some 14⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "pay foreign military claim arising incident to service or operations", quote := "member of a foreign military force" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s536_139 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.139»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.139», "a", some 0⟩, rules := [{ kind := .procedure, who := "settlement authority", what := "apply local law of incident site for damages and entitlement", refs := [⟨UsLaw.Cfr.T32.«s536.77», "", none⟩], quote := "apply the law and custom of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.139», "b", some 1⟩, rules := [{ kind := .effect, who := "moral damages", what := "payable where permitted under referenced provisions", quote := "moral damages, as defined in DA" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.139», "c/1", some 3⟩, rules := [{ kind := .duty, who := "settlement authority", what := "deduct recovered or recoverable insurance coverage from any award", quote := "Insurance coverage recovered or recoverable will" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.139», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "make award without consent where insurance is not available", refs := [⟨UsLaw.Cfr.T32.«s536.139», "c/1", some 3⟩], quote := "no award will be made until" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.139», "c/3", some 5⟩, rules := [{ kind := .duty, who := "settlement authority", what := "forward report on insurer bankruptcy to Commander USARCS immediately", when := "insurance settlement unavailable due to insolvency", quote := "report on the bankruptcy will be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.139», "d", some 6⟩, rules := [{ kind := .duty, who := "settlement authority", what := "deduct direct payments by military member or employee from damages", quote := "Settlement authorities will deduct from the" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s536_14 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.14», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.14», "a", some 0⟩, rules := [{ kind := .duty, who := "Commanders of MACOMs", what := "assist USARCS in monitoring ACOs and CPOs", refs := [⟨UsLaw.Cfr.T32.«s536.9», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.10», "", none⟩], quote := "Assist USARCS in monitoring ACOs" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.14», "b", some 1⟩, rules := [{ kind := .duty, who := "Commanders of MACOMs", what := "assist claims personnel in obtaining expert technical advice", quote := "Assist claims personnel in obtaining qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.14», "c", some 2⟩, rules := [{ kind := .duty, who := "Commanders of MACOMs", what := "assist TJAG through USARCS in implementing functions", refs := [⟨UsLaw.Cfr.T32.«s536.7», "", none⟩], quote := "Assist TJAG, through the Commander" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.14», "d", some 3⟩, rules := [{ kind := .duty, who := "Commanders of MACOMs", what := "coordinate with ACO regarding scheduled maneuver claims", quote := "Coordinate with the ACO within whose" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s257.5», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s257.5», "a", some 0⟩, rules := [{ kind := .duty, who := "General Counsel, Department of Defense", what := "accept service of process for OSD without redelegation", refs := [⟨UsLaw.Cfr.T32.«s257.5», "", none⟩], quote := "shall accept service of process for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s257.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of the Army or Chief, Litigation Division", what := "accept service of process for Department of Army", refs := [⟨UsLaw.Cfr.T32.«s257.5», "", none⟩], quote := "shall accept service of process for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s257.5», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary of the Navy or General Counsel", what := "accept service of process for Department of Navy", refs := [⟨UsLaw.Cfr.T32.«s257.5», "", none⟩], quote := "shall accept service of process for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s257.5», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary of the Air Force or Chief, General Litigation Division", what := "accept service of process for Department of Air Force", refs := [⟨UsLaw.Cfr.T32.«s257.5», "", none⟩], quote := "shall accept service of process for" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s536_140 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.140»,
+noncomputable def c_s259_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s259.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "a", some 0⟩, rules := [{ kind := .duty, who := "senior judge advocate or delegee", what := "appoint sufficient Foreign Claims Commissions to dispose of claims", refs := [⟨UsLaw.Cfr.T32.«s536.3», "d", some 3⟩], quote := "appoint a sufficient number of Foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "b", some 1⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "appoint all other FCCs for all other claims", exc := ["single-service responsibility assigned to another service"], quote := "Commander USARCS will appoint all other" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "c", some 2⟩, rules := [{ kind := .permission, who := "FCC", what := "operate as part of command claims service or command SJA", quote := "FCC may operate as an integral" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "d", some 3⟩, rules := [{ kind := .duty, who := "appointing authority", what := "forward order of FCC appointment, relief, or transfer to USARCS", quote := "forward one copy of each order" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "e", some 4⟩, rules := [{ kind := .duty, who := "FCC", what := "investigate claims referred to it using prescribed procedures", quote := "FCC is responsible for the investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "f", some 5⟩, rules := [{ kind := .duty, who := "FCC", what := "notify claimant in writing of intended denial or reduced award", refs := [⟨UsLaw.Cfr.T32.«s536.63», "a", some 0⟩], quote := "notify in writing the claimant, the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "f/1", some 6⟩, rules := [{ kind := .procedure, who := "FCC", what := "mail notice at least 30 days before taking final action", exc := ["processing small claim under § 536.33"], refs := [⟨UsLaw.Cfr.T32.«s536.33», "", none⟩], quote := "notice should be given at least" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "f/2", some 7⟩, rules := [{ kind := .permission, who := "FCC", what := "alter initial decision or request advisory opinion on policy issue", quote := "FCC may alter its initial decision" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "f/3", some 8⟩, rules := [{ kind := .duty, who := "FCC", what := "notify claimant of final decision and advise action is conclusive", refs := [⟨UsLaw.Usc.T10.«s2735», "", none⟩], quote := "notify the claimant of its final" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "f/4", some 9⟩, rules := [{ kind := .duty, who := "FCC", what := "transfer file to Commander USARCS", cond := ["claim over $50,000 or incident over $100,000"], amt := "> $50,000; > $100,000", refs := [⟨UsLaw.Cfr.T32.«s536.143», "d/2", some 5⟩], quote := "file will be transferred to the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "f/5", some 10⟩, rules := [{ kind := .duty, who := "FCC", what := "indicate settlement recommendation is contingent upon higher approval", cond := ["recommending award exceeding monetary authority"], quote := "settlement agreement should indicate that its" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.140», "g", some 11⟩, rules := [{ kind := .power, who := "chief of overseas command claims service", what := "delegate claim processing to one-member FCC", exc := ["required to be referred under treaty"], quote := "chief of an overseas command claims" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s536_141 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.141», "a", some 0⟩, rules := [{ kind := .procedure, who := "appointing authority", what := "compose FCC with one or three members and designate president", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.141», "b", some 1⟩, rules := [{ kind := .permission, who := "Commander USARCS", what := "approve membership of members of another uniformed service", quote := "membership may be composed of one" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_142 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.142»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.142», "", none⟩, rules := [{ kind := .duty, who := "appointing authority", what := "appoint commissioned officers or claims attorneys to FCC", exc := ["exigent circumstances approved by Commander USARCS"], quote := "member of an FCC will be" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s259.1», "", none⟩, rules := [{ kind := .effect, who := "regulations for complying with Uniform Relocation Assistance Act", what := "set forth in 49 CFR part 24", quote := "are set forth in 49 CFR" }] }],
     worded := [none] }
 
-noncomputable def c_s536_143 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.143»,
+noncomputable def c_s26_100 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "a", some 0⟩, rules := [{ kind := .procedure, who := "FCC", what := "convert claimed amount to US dollars to determine commission size", quote := "claimed amount will be converted to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "b", some 1⟩, rules := [{ kind := .duty, who := "settlement authority", what := "pay in currency of incident country or claimant residence", exc := ["alternative currency requested and approved"], quote := "Payment will be made in the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "c", some 2⟩, rules := [{ kind := .power, who := "one-member FCC", what := "consider, pay, or deny claims within monetary authority", amt := "<= $15,000 for JA; <= $5,000 otherwise", quote := "one-member FCC may consider and" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "d/1", some 4⟩, rules := [{ kind := .power, who := "three-member FCC", what := "disapprove a claim presented in any amount", refs := [⟨UsLaw.Usc.T10.«s2735», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.140», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.140», "f", some 5⟩], quote := "Disapprove a claim presented in any" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "d/2/i", some 6⟩, rules := [{ kind := .power, who := "three-member FCC", what := "approve and pay meritorious claims not exceeding $50,000", amt := "<= $50,000", refs := [⟨UsLaw.Usc.T10.«s2735», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.140», "", none⟩], quote := "Claims paid in full or in" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "d/2/ii", some 7⟩, rules := [{ kind := .duty, who := "three-member FCC", what := "forward claims exceeding threshold to Commander USARCS", cond := ["single claim exceeds $50,000", "incident exceeds $100,000"], amt := "> $50,000; > $100,000", quote := "Claims valued at an amount exceeding" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "e", some 8⟩, rules := [{ kind := .power, who := "TJAG, TAJAG, and Commander USARCS", what := "approve and pay claims up to $100,000 or disapprove claims", amt := "<= $100,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "f", some 9⟩, rules := [{ kind := .power, who := "Secretary of the Army or designee", what := "approve claim payments exceeding $100,000", amt := "> $100,000", quote := "Payments in excess of $100,000" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "g", some 10⟩, rules := [{ kind := .procedure, who := "settlement authority", what := "process claim for payment after approval and agreement", amt := "first $100,000 from Army funds", quote := "claim will be processed for payment" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.143», "h", some 11⟩, rules := [{ kind := .duty, who := "settlement authority", what := "notify claimant that award must be accepted within 180 days", when := "upholding final offer or authorizing award on appeal", quote := "notice of the settlement authority's action" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s536_144 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.144»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.144», "a/1", some 1⟩, rules := [{ kind := .power, who := "original settlement authority", what := "reconsider denial of or final offer on FCA claim", refs := [⟨UsLaw.Cfr.T32.«s536.144», "a/1", some 1⟩], quote := "An original settlement authority may reconsider" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.144», "a/2", some 2⟩, rules := [{ kind := .power, who := "original approval or settlement authority", what := "reopen and correct action on settled FCA claim", cond := ["original action was incorrect", "error contrary to mutual understanding", "or fraud suspected"], refs := [⟨UsLaw.Cfr.T32.«s536.144», "a/2", some 2⟩], quote := "may reopen and correct action on" },
-        { kind := .duty, who := "settlement authority", what := "modify incorrect original action", cond := ["original action was incorrect"], refs := [⟨UsLaw.Cfr.T32.«s536.144», "a/2", some 2⟩], quote := "the action will be modified, and" },
-        { kind := .duty, who := "settlement authority", what := "state basis for change in memorandum in file", cond := ["original action changed or corrected"], refs := [⟨UsLaw.Cfr.T32.«s536.144», "a/2", some 2⟩], quote := "basis for a change in action" },
-        { kind := .duty, who := "settlement authority", what := "reopen action on claim", cond := ["reason to believe settlement obtained by fraud"], refs := [⟨UsLaw.Cfr.T32.«s536.144», "a/2", some 2⟩], quote := "will reopen action on that claim" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.144», "b", some 3⟩, rules := [{ kind := .power, who := "successor approval or settlement authority", what := "reconsider denial of or final offer on FCA claim", cond := ["requested", "and fraud, substantial new evidence, calculation error, mistake"], refs := [⟨UsLaw.Cfr.T32.«s536.144», "b", some 3⟩], quote := "may reconsider the denial of, or" },
-        { kind := .power, who := "successor approval or settlement authority", what := "reopen and correct predecessor's action on claim", refs := [⟨UsLaw.Cfr.T32.«s536.144», "b", some 3⟩, ⟨UsLaw.Cfr.T32.«s536.144», "a/2", some 2⟩], quote := "may reopen and correct a predecessor's" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.144», "c", some 4⟩, rules := [{ kind := .duty, who := "approval or settlement authority", what := "deny request for reconsideration", cond := ["postmarked over five years from final notice mailing"], refs := [⟨UsLaw.Cfr.T32.«s536.144», "c", some 4⟩], quote := "Requests postmarked more than five years" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.144», "d", some 5⟩, rules := [{ kind := .effect, who := "action by appropriate authority", what := "constitutes final administrative disposition under 10 U.S.C. 2735", refs := [⟨UsLaw.Usc.T10.«s2735», "", none⟩], quote := "is final under the provisions of" },
-        { kind := .prohibition, who := "claimant", what := "submit further requests for reconsideration", exc := ["on the basis of fraud"], refs := [⟨UsLaw.Cfr.T32.«s536.144», "d", some 5⟩], quote := "No further requests for reconsideration will" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s536_145 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.145», "", none⟩, rules := [{ kind := .duty, who := "FCC", what := "consult command claims service or Commander USARCS", cond := ["country not Micronesia, Japan, Korea, Thailand"], refs := [⟨UsLaw.Cfr.T32.«s536.145», "", none⟩], quote := "FCC should consult the command claims" },
-        { kind := .prohibition, who := "FCC", what := "make solatia payments from claims expenditure allowance", refs := [⟨UsLaw.Cfr.T32.«s536.145», "", none⟩], quote := "payments are not to be made" },
-        { kind := .effect, who := "solatia payments", what := "payable from local operation and maintenance funds", refs := [⟨UsLaw.Cfr.T32.«s536.145», "", none⟩], quote := "payments are made from local operation" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s26.100», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "carry out Drug-Free Workplace Act for assistance awards", quote := "carries out the portion of the" }] }],
     worded := [none] }
 
-noncomputable def c_s536_146 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.146»,
+noncomputable def c_s26_105 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.146», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "set forth procedures for settling claims against NAF employees", refs := [⟨UsLaw.Cfr.T32.«s536.146», "", none⟩], quote := "sets forth the procedures to follow" },
-        { kind := .definition, who := "NAF activities", what := "facilities located on land or building using NAF employees", refs := [⟨UsLaw.Cfr.T32.«s536.146», "", none⟩], quote := "NAF activities include NAF or Army" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s26.105», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.105», "a/1", some 1⟩, rules := [{ kind := .effect, who := "recipient", what := "subparts apply if recipient of assistance award", refs := [⟨UsLaw.Cfr.T32.«s26.660», "", none⟩], quote := "Portions of this part apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.105», "a/2", some 2⟩, rules := [{ kind := .effect, who := "DoD Component awarding official", what := "subparts apply if DOD Component awarding official", refs := [⟨UsLaw.Cfr.T32.«s26.605», "", none⟩], quote := "Portions of this part apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.105», "b", some 3⟩, rules := [{ kind := .effect, who := "recipient", what := "subparts apply based on recipient classification", quote := "The following table shows the subparts" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s26_110 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.110», "", none⟩, rules := [{ kind := .exemption, who := "award", what := "exempt from part if inconsistent with international obligations", quote := "part does not apply to any" }] }],
     worded := [none] }
 
-noncomputable def c_s536_147 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.147»,
+noncomputable def c_s26_115 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.115»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.147», "", none⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "process NAFI employee personal property claims per AR 27-20", refs := [⟨UsLaw.Cfr.T32.«s536.147», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.152», "", none⟩], quote := "will be processed in the manner" },
-        { kind := .duty, who := "claims processing authority", what := "pay NAFI employee personal property claims from NAFs", refs := [⟨UsLaw.Cfr.T32.«s536.147», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.152», "", none⟩], quote := "will be paid from NAFs in" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s26.115», "", none⟩, rules := [{ kind := .effect, who := "procurement contract", what := "part does not apply directly to procurement contracts", refs := [⟨UsLaw.Cfr.T32.«s26.510», "c", some 2⟩], quote := "part does not apply directly to" }] }],
     worded := [none] }
 
-noncomputable def c_s536_148 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.148»,
+noncomputable def c_s26_200 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.200»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "a", some 0⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "process and settle NAFI employee claims like US claims", refs := [⟨UsLaw.Cfr.T32.«s536.148», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s536.152», "", none⟩], quote := "will be processed and settled in" },
-        { kind := .duty, who := "claims processing authority", what := "pay NAFI employee claims from NAFs per AR 215-1", refs := [⟨UsLaw.Cfr.T32.«s536.148», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s536.152», "", none⟩], quote := "payment will be made from NAFs" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "b", some 1⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "follow procedural requirements of pertinent subparts", exc := ["provided in §§ 536.151 and 536.152"], refs := [⟨UsLaw.Cfr.T32.«s536.148», "b", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.151», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.152», "", none⟩], quote := "requirements of this part's pertinent subparts" },
-        { kind := .duty, who := "claims processing authority", what := "refer claim to commercial insurer", cond := ["NAFI is protected by commercial insurer"], refs := [⟨UsLaw.Cfr.T32.«s536.148», "b", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.148», "d", some 7⟩], quote := "claim will be referred to the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "b/1", some 2⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "process domestic claims under subparts C, D, E, F, H, J", scope := "United States, territories, commonwealths, possessions", refs := [⟨UsLaw.Cfr.T32.«s536.148», "b/1", some 2⟩], quote := "processed in the manner prescribed by" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "b/2", some 3⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "process foreign claims under SOFAs or subparts C, D, E, F, H, J", scope := "outside United States, territories, commonwealths, possessions", refs := [⟨UsLaw.Cfr.T32.«s536.148», "b/2", some 3⟩], quote := "processed in accordance with the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "c", some 4⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "investigate claims in accordance with AR 215-1 and subpart B", refs := [⟨UsLaw.Cfr.T32.«s536.148», "c", some 4⟩], quote := "investigated in accordance with AR 215-1" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "c/1", some 5⟩, rules := [{ kind := .duty, who := "employee initially receiving notice", what := "report vehicular, fall, assault, or similar incident immediately", refs := [⟨UsLaw.Cfr.T32.«s536.148», "c/1", some 5⟩], quote := "reported immediately to the person in" },
-        { kind := .duty, who := "person in charge of NAF activity", what := "transmit incident report to ACO or CPO for investigation", refs := [⟨UsLaw.Cfr.T32.«s536.148», "c/1", some 5⟩], quote := "transmit the report to the area" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "c/2", some 6⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "investigate employee acts or omissions claims under subpart B", refs := [⟨UsLaw.Cfr.T32.«s536.148», "c/2", some 6⟩], quote := "investigated in the manner set forth" },
-        { kind := .duty, who := "claims processing authority", what := "determine whether claim is cognizable under section", when := "as soon as practicable", refs := [⟨UsLaw.Cfr.T32.«s536.148», "c/2", some 6⟩], quote := "determination as to whether the claim" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "d", some 7⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "handle customer complaints per listed manuals and regulations", refs := [⟨UsLaw.Cfr.T32.«s536.148», "d", some 7⟩], quote := "complaints will be handled in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "e/1", some 9⟩, rules := [{ kind := .prohibition, who := "claims processing authority", what := "conduct claims investigation under subpart B", exc := ["claim's estimated value may exceed insurance policy limits"], refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/1", some 9⟩], quote := "investigation under subpart B of this" },
-        { kind := .duty, who := "claims processing authority", what := "notify Commander USARCS immediately and investigate US liability", cond := ["estimated value may exceed insurance policy limits"], refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/1", some 9⟩], quote := "Commander USARCS, will be notified" },
-        { kind := .duty, who := "ACO or CPO", what := "refer claim to insurer and furnish copies to USARCS", cond := ["estimated value does not exceed policy limits"], refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/1", some 9⟩], quote := "ACO or CPO will refer the" },
-        { kind := .duty, who := "claims processing authority", what := "furnish assistance to commercial insurer as needed", refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/1", some 9⟩], quote := "Assistance will be furnished to the" },
-        { kind := .permission, who := "claims processing authority", what := "furnish copies of required investigations to insurer", refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/1", some 9⟩], quote := "other required investigations may be furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "e/2", some 10⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "review claim at key intervals and advise Commander USARCS", refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/2", some 10⟩], quote := "reviewed at key intervals to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "e/3", some 11⟩, rules := [{ kind := .duty, who := "appropriate claims authority", what := "assist in or conduct negotiations", cond := ["requested by insurer or NAFI officials"], refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/3", some 11⟩], quote := "claims authority will assist in or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.148», "e/4", some 12⟩, rules := [{ kind := .duty, who := "foreign vehicle insurer", what := "process claim where NAFI vehicle covered by foreign insurance", refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/4", some 12⟩], quote := "insurer will process the claim" },
-        { kind := .power, who := "claims processing authority", what := "process claim under subpart G or subparts C or J", cond := ["foreign insurance limit exceeded or insurer is insolvent"], refs := [⟨UsLaw.Cfr.T32.«s536.148», "e/4", some 12⟩, ⟨UsLaw.Cfr.T32.«s536.139», "c", some 2⟩], quote := "claim may be processed under subpart" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T32.«s26.200», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.200», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "maintain drug-free workplace continuously", exc := ["recipient is an individual"], refs := [⟨UsLaw.Cfr.T32.«s26.200», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s26.200», "a/2", some 2⟩], quote := "make a good faith effort, on" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.200», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "publish statement and establish awareness program", refs := [⟨UsLaw.Cfr.T32.«s26.205», "", none⟩, ⟨UsLaw.Cfr.T32.«s26.220», "", none⟩], quote := "Publish a drug-free workplace statement and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.200», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "take actions concerning convicted employees", refs := [⟨UsLaw.Cfr.T32.«s26.225», "", none⟩], quote := "Take actions concerning employees who are" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.200», "b", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "identify all known workplaces under Federal awards", exc := ["recipient is an individual"], refs := [⟨UsLaw.Cfr.T32.«s26.230», "", none⟩], quote := "identify all known workplaces under your" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s536_149 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.149»,
+noncomputable def c_s26_205 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.205»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.149», "", none⟩, rules := [{ kind := .power, who := "claims processing authority", what := "process claims from acts of listed categories under section", refs := [⟨UsLaw.Cfr.T32.«s536.149», "", none⟩], quote := "Claims resulting from the acts or" },
-        { kind := .duty, who := "ACO or CPO authority", what := "ask Commander USARCS for advisory opinion before settling", cond := ["person's conduct does not clearly fall in listed categories"], refs := [⟨UsLaw.Cfr.T32.«s536.149», "", none⟩], quote := "ask the Commander USARCS, for" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.149», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.149», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.149», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s536_15 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "a/1", some 1⟩, rules := [{ kind := .duty, who := "field claims office", what := "notify Commander USARCS as soon as possible", quote := "must be notified as soon as" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "a/2", some 2⟩, rules := [{ kind := .duty, who := "claims personnel", what := "consider claim under all subparts prior to denial", quote := "will be considered under all subparts" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "a/3", some 3⟩, rules := [{ kind := .duty, who := "claims personnel", what := "evaluate all claims regardless of amount", quote := "All claims, regardless of amount, should" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "a/4", some 4⟩, rules := [{ kind := .duty, who := "claims personnel", what := "accomplish investigation and adjudication at lowest possible level", quote := "should be accomplished at the lowest" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "a/5", some 5⟩, rules := [{ kind := .duty, who := "claims personnel", what := "advise claimants of technical errors and need for correction", quote := "claimants should be advised of such" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "b", some 6⟩, rules := [{ kind := .prohibition, who := "claims personnel", what := "assist any claimant in determining what amount to claim", quote := "may not assist any claimant in" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "c", some 7⟩, rules := [{ kind := .duty, who := "ACO", what := "furnish copies of directives and plans to USARCS", quote := "will be furnished to the Commander" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "d", some 8⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "publish written interpretations of this part", quote := "will publish written interpretations of this" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "e", some 9⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "authorize deviations from specific requirements of this part", quote := "may authorize deviations from this part's" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "f", some 10⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "publish binding guidance implementing this part", quote := "may publish bulletins, manuals, handbooks" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "g", some 11⟩, rules := [{ kind := .permission, who := "all claims personnel", what := "communicate directly with USARCS personnel for guidance", quote := "are authorized to communicate directly with" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.15», "h", some 12⟩, rules := [{ kind := .prohibition, who := "claims personnel", what := "make statement purporting to reflect DA position on relief bill", quote := "shall not make any statement that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s536_150 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.150», "", none⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "process appropriated funds claims under appropriate subpart", refs := [⟨UsLaw.Cfr.T32.«s536.150», "", none⟩], quote := "Claims payable from appropriated funds will" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.150», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.150», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.150», "c", some 2⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "apportion liability between NAFI and appropriated fund activity", cond := ["liability exists for both activities"], refs := [⟨UsLaw.Cfr.T32.«s536.150», "c", some 2⟩], quote := "liability will be apportioned between the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.150», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.150», "e", some 4⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s26.205», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.205», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "state prohibition of controlled substances in workplace", quote := "Tells your employees that the unlawful" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.205», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "specify actions taken against employees for violations", quote := "Specifies the actions that you will" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.205», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.205», "c/1", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "notify employees they must abide by statement", quote := "Will abide by the terms of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.205», "c/2", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "notify employees to report workplace drug convictions", when := "within five calendar days of conviction", quote := "Must notify you in writing if" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s536_151 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.151»,
+noncomputable def c_s26_210 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.210»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.151», "a", some 0⟩, rules := [{ kind := .power, who := "claims authorities authorized under subparts", what := "settle cognizable claims under subparts C, D, E, G, H, J", refs := [⟨UsLaw.Cfr.T32.«s536.151», "a", some 0⟩], quote := "settled by claims authorities authorized to" },
-        { kind := .power, who := "TJAG, TAJAG, Commander USARCS", what := "settle cognizable claims without regard to monetary limitations", refs := [⟨UsLaw.Cfr.T32.«s536.151», "a", some 0⟩], quote := "may settle such claims without regard" },
-        { kind := .duty, who := "claims settlement authority", what := "obtain Attorney General or Assistant General Counsel approval", cond := ["subpart D used, APF amount exceeds $200,000"], amt := ">$200,000", refs := [⟨UsLaw.Cfr.T32.«s536.151», "a", some 0⟩], quote := "approval of the Attorney General or" },
-        { kind := .duty, who := "claims settlement authority", what := "obtain TAJAG, Attorney General, or Assistant General Counsel approval", cond := ["subparts C, F, H, J used, APF amount exceeds USARCS limits"], refs := [⟨UsLaw.Cfr.T32.«s536.151», "a", some 0⟩], quote := "approval of TAJAG, the Attorney" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.151», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart D claims determination", what := "subject to suit", refs := [⟨UsLaw.Cfr.T32.«s536.151», "b", some 1⟩], quote := "claim processed under subpart D of" },
-        { kind := .right, who := "claimant", what := "appeal claim determination", scope := "claims processed under subpart C or F", refs := [⟨UsLaw.Cfr.T32.«s536.151», "b", some 1⟩], quote := "processed under subparts C or F" },
-        { kind := .right, who := "claimant", what := "request reconsideration in accordance with subpart or chapter 11", scope := "claims under subparts C, D, E, H, J, or AR 27-20 ch. 11", refs := [⟨UsLaw.Cfr.T32.«s536.151», "b", some 1⟩], quote := "may be reconsidered in accordance with" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_152 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.152», "a", some 0⟩, rules := [{ kind := .duty, who := "settlement or approval authority", what := "forward payment documents to office listed in DA Pam 27-162", refs := [⟨UsLaw.Cfr.T32.«s536.152», "a", some 0⟩], quote := "will forward the appropriate payment documents" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.152», "b", some 1⟩, rules := [{ kind := .duty, who := "Army", what := "make US pro rata share reimbursement from NAFs", cond := ["paid pursuant to international agreement"], refs := [⟨UsLaw.Cfr.T32.«s536.152», "b", some 1⟩], quote := "international agreement will be made from" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_153 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.153»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.153», "", none⟩, rules := [{ kind := .effect, who := "AAFES concessionaires and NAFI contractors", what := "considered independent contractors", refs := [⟨UsLaw.Cfr.T32.«s536.153», "", none⟩], quote := "are considered independent contractors and claims" },
-        { kind := .duty, who := "claims processing authority", what := "refer insurance dispute to AAFES Dallas or Central Insurance Fund", cond := ["dispute arises regarding liability or workers compensation insurance"], refs := [⟨UsLaw.Cfr.T32.«s536.153», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.30», "e/4", some 8⟩], quote := "referred to AAFES Dallas (see" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s26.210», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "give statement copy to employees performing award", refs := [⟨UsLaw.Cfr.T32.«s26.205», "", none⟩], quote := "require that a copy of the" }] }],
     worded := [none] }
 
-noncomputable def c_s536_154 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.154»,
+noncomputable def c_s26_215 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.215»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.154», "", none⟩, rules := [{ kind := .effect, who := "nonappropriated fund RIMP claims", what := "processed similar to NAFI claims under §§ 536.146 through 536.152", refs := [⟨UsLaw.Cfr.T32.«s536.154», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.146», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.152», "", none⟩], quote := "claims are processed in a manner" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s26.215», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.215», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "inform employees about workplace drug abuse dangers", quote := "The dangers of drug abuse in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.215», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "inform employees about drug-free workplace policy", quote := "Your policy of maintaining a drug-free" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.215», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "inform employees about available assistance programs", quote := "Any available drug counseling, rehabilitation, and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.215», "d", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "inform employees about drug abuse violation penalties", quote := "The penalties that you may impose" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s26_220 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.220», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "publish statement and establish program by schedule", refs := [⟨UsLaw.Cfr.T32.«s26.205», "", none⟩, ⟨UsLaw.Cfr.T32.«s26.215», "", none⟩], quote := "publish the statement and establish the" }] }],
     worded := [none] }
 
-noncomputable def c_s536_155 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.155», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.155», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.155», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "claims processing authority", what := "process non-NAFI child motor vehicle or property damage claims", refs := [⟨UsLaw.Cfr.T32.«s536.155», "a/2", some 2⟩], quote := "motor vehicles and claims involving loss" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.155», "b", some 3⟩, rules := [{ kind := .duty, who := "ACO or CPO", what := "request advisory opinion from Commander USARCS prior to settlement", cond := ["person's conduct does not clearly fall within listed categories"], refs := [⟨UsLaw.Cfr.T32.«s536.155», "b", some 3⟩], quote := "ask the Commander USARCS for an" },
-        { kind := .power, who := "ACO or CPO", what := "request advisory opinion from Community and Family Support Center", cond := ["child care scope unclear under paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T32.«s536.155», "b", some 3⟩, ⟨UsLaw.Cfr.T32.«s536.155», "a/2", some 2⟩], quote := "may also ask, through the Commander" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.155», "c", some 4⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "apportion liability between non-NAFI RIMP and APF activities", cond := ["liability determined for both activities"], refs := [⟨UsLaw.Cfr.T32.«s536.155», "c", some 4⟩], quote := "liability will be apportioned between the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.155», "d", some 5⟩, rules := [{ kind := .effect, who := "total payment for all claims per incident", what := "limited to $500,000", amt := "$500,000", refs := [⟨UsLaw.Cfr.T32.«s536.155», "d", some 5⟩], quote := "any one person is limited to" },
-        { kind := .effect, who := "repeated harmful activity exposure", what := "treated as one incident for determining liability limits", refs := [⟨UsLaw.Cfr.T32.«s536.155», "d", some 5⟩], quote := "treated as one incident for purposes" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s536_156 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.156»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.156», "a", some 0⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "report non-NAFI RIMP claims immediately to USARCS and Fund", refs := [⟨UsLaw.Cfr.T32.«s536.156», "a", some 0⟩], quote := "reported to USARCS and the Army" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.156», "b", some 1⟩, rules := [{ kind := .duty, who := "ACOs and CPOs", what := "investigate non-NAFI RIMP claims in coordination with program managers", refs := [⟨UsLaw.Cfr.T32.«s536.156», "b", some 1⟩], quote := "responsible for the investigation of non-NAFI" },
-        { kind := .duty, who := "USARCS", what := "maintain mirror files containing investigative materials", refs := [⟨UsLaw.Cfr.T32.«s536.156», "b", some 1⟩], quote := "USARCS will maintain mirror files containing" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.156», "c", some 2⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "transmit non-NAFI RIMP claims for payment to Central Insurance Fund", refs := [⟨UsLaw.Cfr.T32.«s536.156», "c", some 2⟩], quote := "transmitted for payment to: The Army" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.156», "d", some 3⟩, rules := [{ kind := .duty, who := "claims processing authority", what := "conduct claims investigation in family child care provider claims", refs := [⟨UsLaw.Cfr.T32.«s536.156», "d", some 3⟩], quote := "investigation will be conducted regardless of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s536_157 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.157»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.157», "a", some 0⟩, rules := [{ kind := .power, who := "TJAG, TAJAG, Commander USARCS", what := "approve in full, part, or deny non-NAFI RIMP claims", exc := ["APF portion exceeds authority under § 536.151(a)"], refs := [⟨UsLaw.Cfr.T32.«s536.157», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s536.151», "a", some 0⟩], quote := "authorized to approve in full or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.157», "b/1", some 2⟩, rules := [{ kind := .power, who := "SJA, command claims head, ACO head", what := "approve non-NAFI RIMP claims up to $50,000", cond := ["acceptance in full settlement", "single incident claims <=$100,000"], amt := "<=$50,000; <=$100,000", refs := [⟨UsLaw.Cfr.T32.«s536.157», "b/1", some 2⟩], quote := "authorized to approve in full or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.157», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "SJA, command claims head, ACO head", what := "deny or make final offer on non-NAFI RIMP claims", refs := [⟨UsLaw.Cfr.T32.«s536.157», "b/2", some 3⟩], quote := "not delegated authority to deny or" },
-        { kind := .duty, who := "SJA, command claims head, ACO head", what := "forward claim to Commander USARCS with recommendation", cond := ["claim requires denial or final offer"], refs := [⟨UsLaw.Cfr.T32.«s536.157», "b/2", some 3⟩], quote := "will be forwarded to the Commander" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.157», "c", some 4⟩, rules := [{ kind := .effect, who := "denial or final offer on non-NAFI RIMP claim", what := "final and conclusive and not subject to reconsideration or appeal", refs := [⟨UsLaw.Cfr.T32.«s536.157», "c", some 4⟩], quote := "final and conclusive and is not" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s536_16 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "a", some 0⟩, rules := [{ kind := .prohibition, who := "government personnel", what := "advise or represent claimants", exc := ["part of their official duties"], refs := [⟨UsLaw.Usc.T18.«s203», "", none⟩, ⟨UsLaw.Usc.T18.«s205», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "government personnel", what := "receive payment or gratuity for services rendered", exc := ["part of their official duties"], refs := [⟨UsLaw.Usc.T18.«s203», "", none⟩, ⟨UsLaw.Usc.T18.«s205», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "government personnel", what := "accept share or interest in claim", refs := [⟨UsLaw.Usc.T18.«s203», "", none⟩, ⟨UsLaw.Usc.T18.«s205», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "government personnel", what := "assist in presentation of a claim", refs := [⟨UsLaw.Usc.T18.«s203», "", none⟩, ⟨UsLaw.Usc.T18.«s205», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/1", some 2⟩, rules := [{ kind := .other, who := "release of information", what := "governed by Privacy Act, FOIA, and HIPAA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Usc.T5.«s552b», "", none⟩, ⟨UsLaw.Usc.T42.«s1320d», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/2", some 3⟩, rules := [{ kind := .permission, who := "USARCS", what := "release unclassified attorney work product", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "authorities", what := "waive statutory exemption or privilege", quote := "" },
-        { kind := .prohibition, who := "authorities", what := "release documents subject to statutory nondisclosure", quote := "" },
-        { kind := .power, who := "authorities", what := "waive other exemptions and direct release", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "records requests", what := "processed under cited regulations and directives", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Usc.T42.«s1320d», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/4/i", some 6⟩, rules := [{ kind := .procedure, who := "DOD records requests citing FOIA", what := "processed under AR 25-55 provisions", quote := "" },
-        { kind := .procedure, who := "claimant records requests in systems of records", what := "processed under FOIA and Privacy Act", quote := "" },
-        { kind := .procedure, who := "claimant records requests", what := "processed under FOIA time and PA fees", quote := "" },
-        { kind := .other, who := "withheld information", what := "exempt under both FOIA and Privacy Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/4/ii", some 7⟩, rules := [{ kind := .procedure, who := "requests citing both or neither Act", what := "processed under FOIA time and PA fees", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/5/i", some 9⟩, rules := [{ kind := .prohibition, who := "releasing authorities", what := "disclose medical quality assurance records", refs := [⟨UsLaw.Usc.T10.«s1102», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/5/ii", some 10⟩, rules := [{ kind := .prohibition, who := "releasing authorities", what := "disclose records exempt under FOIA 6 or 7c", exc := ["requested by subject of record"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/5/iii", some 11⟩, rules := [{ kind := .prohibition, who := "releasing authorities", what := "disclose records protected by the Privacy Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/5/iv", some 12⟩, rules := [{ kind := .prohibition, who := "releasing authorities", what := "disclose records exempt under FOIA exemption 1", exc := ["records have been properly declassified"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/5/v", some 13⟩, rules := [{ kind := .prohibition, who := "releasing authorities", what := "disclose records under FOIA exemption 5 privilege", exc := ["client consents to disclosure"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/6", some 14⟩, rules := [{ kind := .permission, who := "releasing authority", what := "release discretionary withholding records", cond := ["no foreseeable harm to government interests"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "b/7", some 15⟩, rules := [{ kind := .duty, who := "personnel", what := "forward request and documents to Commander USARCS", cond := ["exempt info withheld or releasability questioned"], quote := "" },
-        { kind := .power, who := "Commander USARCS", what := "deny release of records under FOIA only", quote := "" },
-        { kind := .duty, who := "Commander USARCS", what := "forward FOIA and PA requests to TJAG", quote := "" },
-        { kind := .power, who := "TJAG", what := "decide Privacy Act request denials", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.16», "c", some 16⟩, rules := [{ kind := .permission, who := "claims personnel", what := "disseminate claims info near field exercises", quote := "" },
-        { kind := .duty, who := "claims personnel", what := "furnish pertinent info to foreign government", cond := ["foreign government assumed settlement responsibility"], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s536_17 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "a", some 0⟩, rules := [{ kind := .duty, who := "Army", what := "process DOD claims under DODD 5515.9", refs := [⟨UsLaw.Cfr.T32.«s536.2», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "b", some 1⟩, rules := [{ kind := .other, who := "DOD", what := "assign single-service claims responsibility under statutes", refs := [⟨UsLaw.Cfr.T32.«s536.2», "a", some 0⟩, ⟨UsLaw.Usc.T10.«s2734», "", none⟩, ⟨UsLaw.Usc.T10.«s2733», "", none⟩, ⟨UsLaw.Usc.T10.«s2734a», "", none⟩, ⟨UsLaw.Usc.T10.«s2734b», "", none⟩, ⟨UsLaw.Usc.T31.«s3711», "", none⟩, ⟨UsLaw.Usc.T42.«s2651», "", none⟩, ⟨UsLaw.Usc.T10.«s2737», "", none⟩, ⟨UsLaw.Usc.T10.«s2736», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "c", some 9⟩, rules := [{ kind := .other, who := "military departments", what := "receive claims responsibility in specified countries", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.17», "d", some 10⟩, rules := [{ kind := .power, who := "unified or specified commander", what := "assign interim single-service claims responsibility", when := "before receiving confirmation from DOD GC", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s536_18 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.18», "a", some 0⟩, rules := [{ kind := .permission, who := "Army", what := "settle other department claims in foreign country", cond := ["requested by military department concerned"], refs := [⟨UsLaw.Cfr.T32.«s536.2», "a", some 0⟩], quote := "" },
-        { kind := .permission, who := "Army", what := "refer Army claims to another military department", refs := [⟨UsLaw.Cfr.T32.«s536.2», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.18», "b", some 1⟩, rules := [{ kind := .permission, who := "foreign claims commission", what := "settle Coast Guard claims upon request", refs := [⟨UsLaw.Usc.T10.«s2734», "", none⟩], quote := "" },
-        { kind := .duty, who := "Coast Guard", what := "pay settled claims from its appropriations", refs := [⟨UsLaw.Usc.T10.«s2734», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.18», "c", some 2⟩, rules := [{ kind := .permission, who := "U.S. Air Force", what := "investigate and adjudicate aircraft SOFA claims", scope := "within the United States", quote := "" },
-        { kind := .duty, who := "USARCS", what := "adjudicate SOFA claims exceeding delegated amount", scope := "within the United States", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.18», "d", some 3⟩, rules := [{ kind := .duty, who := "U.S. Army", what := "investigate and adjudicate Battle Monuments claims", refs := [⟨UsLaw.Usc.T36.«s2110», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s536_19 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.19», "", none⟩, rules := [{ kind := .duty, who := "all ACOs", what := "prepare disaster claims plan and furnish USARCS", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_2 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a", some 0⟩, rules := [{ kind := .procedure, who := "claims personnel", what := "process and settle cognizable claims under DA Pam 27-162 and this part", quote := "are processed and settled under DA" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "claims personnel", what := "apply incident-to-service provision under MCA to military and civilian personnel", refs := [⟨UsLaw.Usc.T10.«s2733», "", none⟩], quote := "The “incident-to-service” provision, applicable to both" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "health care providers", what := "face individual suits for certain torts under Gonzales Act", refs := [⟨UsLaw.Usc.T10.«s1089», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.80», "", none⟩], quote := "This act permits individual suits against" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "employees of the United States", what := "have absolute immunity from individual suit for common law torts", cond := ["acting within the scope of their employment"], refs := [⟨UsLaw.Usc.T28.«s2679», "", none⟩], quote := "provides absolute immunity from individual suit" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/iv/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/iv/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/iv/C", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/v", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/vi", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/vii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/vii/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/vii/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/viii", some 14⟩, rules := [{ kind := .procedure, who := "claims personnel", what := "process affirmative claims under 10 U.S.C. 4803 and 4804", refs := [⟨UsLaw.Cfr.T32.«s537.16», "", none⟩], quote := "Affirmative claims under the AMCSA are" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/ix", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/x", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/1/xi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/2/i", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/2/ii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/3/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/3/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "a/3/iii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "b", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "c", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "d/1", some 28⟩, rules := [{ kind := .effect, who := "settlements", what := "are final and conclusive under Title 10 claims processing statutes", refs := [⟨UsLaw.Usc.T10.«s2735», "", none⟩], quote := "establishes that settlements (or “actions”) under" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "d/2", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "e", some 30⟩, rules := [{ kind := .duty, who := "claims personnel", what := "refer non-cognizable claim or inquiry to proper authority", refs := [⟨UsLaw.Cfr.T32.«s536.34», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.36», "", none⟩], quote := "Every effort should be made to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "e/1", some 31⟩, rules := [{ kind := .power, who := "Court of Federal Claims", what := "exercise exclusive jurisdiction over takings property loss causes of action", refs := [⟨UsLaw.Usc.T28.«s1346», "", none⟩], quote := "provides exclusive jurisdiction in the Court" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "e/2", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "e/3", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "e/4", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "e/5", some 35⟩, rules := [{ kind := .power, who := "Court of Federal Claims", what := "consider civilian employee consequential property damage claims", refs := [⟨UsLaw.Usc.T28.«s1491», "", none⟩], quote := "may only be considered in the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "f", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.2», "g", some 37⟩, rules := [{ kind := .effect, who := "specific provision as set forth in statute", what := "controls over general provision of this publication", cond := ["conflict exists between general and specific provision"], quote := "the specific provision, as set forth" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s536_20 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.20», "", none⟩, rules := [{ kind := .duty, who := "USARCS and command claims services", what := "make claims assistance visits to field offices", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_21 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.21», "", none⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "make annual claims award to field offices", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_22 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.22», "a", some 0⟩, rules := [{ kind := .other, who := "this subpart", what := "governs tort claims for and against US", refs := [⟨UsLaw.Cfr.T32.«s536.114», "", none⟩], quote := "" },
-        { kind := .exemption, who := "personnel and subpart G claims", what := "exempt from provisions of this subpart", refs := [⟨UsLaw.Cfr.T32.«s536.114», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.22», "b", some 1⟩, rules := [{ kind := .duty, who := "USARCS, claims services, and ACOs", what := "cooperate and investigate claims incidents immediately", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.22», "c", some 2⟩, rules := [{ kind := .duty, who := "CPO or ACO", what := "immediately refer PCE requiring investigation", quote := "" },
-        { kind := .duty, who := "claims personnel", what := "notify Commander USARCS of major incidents", cond := ["serious injury, death, or property damage >$50,000"], amt := ">$50,000", quote := "" },
-        { kind := .power, who := "command claims service", what := "delegate to ACO responsibility for USARCS notices", quote := "" },
-        { kind := .duty, who := "command claims service", what := "forward written delegation copy to USARCS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.22», "d", some 3⟩, rules := [{ kind := .duty, who := "command claims service or ACO", what := "initiate investigation and processing in geographic area", refs := [⟨UsLaw.Cfr.T32.«s536.30», "", none⟩], quote := "" },
-        { kind := .duty, who := "DOD and Army organizations", what := "cooperate with and assist the ACO", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s536_23 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "claims office", what := "investigate third-party property loss by personnel", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "claims office", what := "investigate government property damage by tortious act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a/2/i", some 5⟩, rules := [{ kind := .duty, who := "claims office", what := "investigate civilian injury or death by personnel", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "claims office", what := "investigate third-party injury to government-treated persons", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a/3", some 7⟩, rules := [{ kind := .duty, who := "claims office", what := "investigate when claim is filed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "a/4", some 8⟩, rules := [{ kind := .duty, who := "claims office", what := "investigate when required by competent authority", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b", some 9⟩, rules := [{ kind := .other, who := "federal law", what := "governs determination of government employee status", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/1", some 10⟩, rules := [{ kind := .definition, who := "government employee", what := "includes military personnel on full-time active duty", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/1/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/1/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/1/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/1/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/1/v", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/1/vi", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/1/vii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/2", some 18⟩, rules := [{ kind := .definition, who := "government employee", what := "includes Army Reserve soldiers and ROTC cadets", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/3", some 19⟩, rules := [{ kind := .definition, who := "government employee", what := "includes ARNG soldiers in Title 32 training", exc := ["performing mission for state or possession"], refs := [⟨UsLaw.Usc.T32.«s316», "", none⟩, ⟨UsLaw.Usc.T32.«s502», "", none⟩, ⟨UsLaw.Usc.T32.«s503», "", none⟩, ⟨UsLaw.Usc.T32.«s504», "", none⟩, ⟨UsLaw.Usc.T32.«s505», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/4", some 20⟩, rules := [{ kind := .definition, who := "government employee", what := "includes civilian DOD and DA officials and employees", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/4/i", some 21⟩, rules := [{ kind := .definition, who := "government employee", what := "includes civil service employees paid from appropriations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/4/ii", some 22⟩, rules := [{ kind := .definition, who := "government employee", what := "includes health care providers under personal contracts", refs := [⟨UsLaw.Usc.T10.«s1089», "", none⟩, ⟨UsLaw.Usc.T10.«s1091», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/4/iii", some 23⟩, rules := [{ kind := .definition, who := "government employee", what := "includes NAFI employees if NAFI is federal agency", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/5", some 24⟩, rules := [{ kind := .definition, who := "government employee", what := "includes prisoners of war and interned aliens", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/6", some 25⟩, rules := [{ kind := .definition, who := "government employee", what := "includes civilian employees of DC ARNG", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/7", some 26⟩, rules := [{ kind := .definition, who := "government employee", what := "includes civilians serving as paid ROTC instructors", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/8", some 27⟩, rules := [{ kind := .definition, who := "government employee", what := "includes ARNG technicians employed under section 709(a)", exc := ["performing mission solely for state"], refs := [⟨UsLaw.Usc.T32.«s709», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/9", some 28⟩, rules := [{ kind := .definition, who := "government employee", what := "includes persons acting in official DOD/DA capacity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/9/i", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/9/ii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.23», "b/9/iii", some 31⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s536_24 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.24», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.24», "a/1", some 1⟩, rules := [{ kind := .duty, who := "commanders and heads of units", what := "appoint officer or civilian to investigate claims", cond := ["requested by area claims authority"], quote := "" },
-        { kind := .power, who := "ACO", what := "direct claims investigation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.24», "a/2", some 2⟩, rules := [{ kind := .duty, who := "CPOs", what := "investigate claims from command activities", quote := "" },
-        { kind := .power, who := "ACO", what := "assign geographic area jurisdiction to CPO", refs := [⟨UsLaw.Cfr.T32.«s536.3», "f", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.24», "a/3", some 3⟩, rules := [{ kind := .duty, who := "claims judge advocate or claims attorney", what := "investigate MTF patient claims", refs := [⟨UsLaw.Cfr.T32.«s536.23», "b/4/ii", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.24», "a/4", some 4⟩, rules := [{ kind := .duty, who := "ACO", what := "publish and distribute claims directive", quote := "" },
-        { kind := .duty, who := "ACO", what := "institute serious claims incident reporting system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.24», "b", some 5⟩, rules := [{ kind := .duty, who := "command claims service", what := "investigate and process area claims incidents", quote := "" },
-        { kind := .duty, who := "command claims service", what := "publish claims directive requiring reporting to USARCS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.24», "c", some 6⟩, rules := [{ kind := .power, who := "USARCS", what := "exercise technical supervision over claims offices", quote := "" },
-        { kind := .power, who := "USARCS", what := "investigate claims incidents within field office jurisdiction", quote := "" },
-        { kind := .duty, who := "USARCS", what := "investigate and appoint FCCs where no service", scope := "outside US commonwealths, territories, possessions", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s536_25 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.25», "", none⟩, rules := [{ kind := .duty, who := "all ACOs and CPOs", what := "ensure claimants contact legal or claims personnel", quote := "" },
-        { kind := .duty, who := "claims personnel", what := "render assistance and determine applicable statutes", when := "on initial contact", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_26 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.26», "a", some 0⟩, rules := [{ kind := .definition, who := "claim", what := "writing containing sum certain signed by claimant", quote := "" },
-        { kind := .procedure, who := "claimant", what := "receive claim within two years of accrual", when := "not later than two years", quote := "" },
-        { kind := .permission, who := "claimant", what := "present FCA claim orally within two years", cond := ["reduced to writing within three years"], refs := [⟨UsLaw.Usc.T10.«s2734», "", none⟩], quote := "" },
-        { kind := .permission, who := "claimant", what := "transmit claim by facsimile or telegram", quote := "" },
-        { kind := .duty, who := "claimant", what := "submit original claim copy as soon as possible", cond := ["transmitted by facsimile or telegram"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.26», "b", some 1⟩, rules := [{ kind := .duty, who := "CJA", what := "inquire if claimant desires to split claim", cond := ["property claim where injuries might exist"], refs := [⟨UsLaw.Cfr.T32.«s536.60», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.26», "c", some 2⟩, rules := [{ kind := .duty, who := "claims personnel", what := "request claimant complete SF 95", exc := ["presented on SF 95"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.26», "d", some 3⟩, rules := [{ kind := .duty, who := "claimants", what := "furnish separate sum certain for each claimant", cond := ["claim names two claimants with one sum"], quote := "" },
-        { kind := .other, who := "claim payment", what := "separate sum certain obtained before payment", quote := "" },
-        { kind := .other, who := "Financial Management Service", what := "pay only amounts above statutory threshold", amt := ">$2,500 FTCA, >$100,000 other", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.26», "e", some 4⟩, rules := [{ kind := .effect, who := "properly filed claim", what := "tolls two-year statute of limitations", refs := [⟨UsLaw.Cfr.T32.«s536.26», "a", some 0⟩, ⟨UsLaw.Cfr.T28.«s14.1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.26», "f", some 5⟩, rules := [{ kind := .effect, who := "receipt of claim by another federal agency", what := "does not toll statute of limitations", quote := "" },
-        { kind := .effect, who := "receipt of Army claim by DOD/Navy/Air Force", what := "tolls statute of limitations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.26», "g", some 6⟩, rules := [{ kind := .effect, who := "FTCA case law guidelines", what := "apply to determining proper claim filing", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s536_27 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "a", some 0⟩, rules := [{ kind := .permission, who := "owner of property or agent", what := "present claim for property loss or damage", quote := "claim may be presented by the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "a/1", some 1⟩, rules := [{ kind := .definition, who := "owner", what := "includes mortgagor, mortgagee, executor, administrator, personal representative", cond := ["may maintain local tort cause of action"], refs := [⟨UsLaw.Cfr.T32.«s536.27», "a", some 0⟩], quote := "is a proper claimant" },
-        { kind := .duty, who := "claims personnel", what := "treat claim as single claim and obtain release", cond := ["notice of divided real property interests received"], quote := "release from all interests must be obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "a/2", some 2⟩, rules := [{ kind := .permission, who := "bailee, lessee, mortgagee, conditional vendor, others", what := "present claim for personal property", exc := ["specifically prohibited by applicable subpart"], quote := "claim may be presented by a bailee" },
-        { kind := .duty, who := "claims personnel", what := "treat claim as single claim and obtain release", cond := ["notice of divided personal property interests received"], quote := "release from all interests must be obtained" },
-        { kind := .definition, who := "Property loss", what := "loss of actual tangible property, not consequential damage", quote := "Property loss is defined as loss" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "b", some 3⟩, rules := [{ kind := .permission, who := "injured person or agent or representative", what := "present claim for personal injury", quote := "claim may be presented by the injured" },
-        { kind := .duty, who := "claims personnel", what := "determine if claimant is proper under state law or § 536.77", refs := [⟨UsLaw.Cfr.T32.«s536.77», "", none⟩], quote := "determine whether the claimant is a proper" },
-        { kind := .duty, who := "claims personnel", what := "deny claim without delay", cond := ["not proper claimant and not withdrawn"], quote := "deny the claim without delay" },
-        { kind := .prohibition, who := "volunteer", what := "present claim for reimbursement", refs := [⟨UsLaw.Cfr.T32.«s536.27», "f/3", some 14⟩], quote := "claim may not be presented by a “volunteer,”" },
-        { kind := .permission, who := "executor, administrator, or legally entitled person", what := "present claim for wrongful death", quote := "claim may be presented by the executor" },
-        { kind := .effect, who := "amount allowed", what := "apportioned among beneficiaries under applicable law", quote := "amount allowed will be apportioned, to the extent" },
-        { kind := .permission, who := "claims personnel", what := "consider insured's claim as claim by insurer", cond := ["insured reimbursed and insurance listed on SF 95"], scope := "subparts D and H", quote := "considered as a claim by the insurer" },
-        { kind := .effect, who := "insured", what := "responsible for payment of insurer", cond := ["insurance unlisted on SF 95 and insured paid"], quote := "payment of the insurer is the responsibility" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "c", some 4⟩, rules := [{ kind := .duty, who := "claimant's agent or legal representative", what := "present claim in claimant's name and indicate title", quote := "will do so in the claimant's name" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "c/1", some 5⟩, rules := [{ kind := .duty, who := "claim presented by agent or representative", what := "contain written evidence of authority to sign", quote := "must contain written evidence of the agent's" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "c/2", some 6⟩, rules := [{ kind := .duty, who := "claim presented by agent or representative", what := "refer to or cite statute granting authority", quote := "must refer to or cite the statute" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "d", some 7⟩, rules := [{ kind := .permission, who := "subrogee", what := "present claim in own name under subpart D or H", cond := ["authorized by local law"], scope := "subpart D or H", refs := [⟨UsLaw.Cfr.T32.«s536.27», "f", some 9⟩], quote := "claim may be presented by the subrogee" },
-        { kind := .prohibition, who := "lienholder", what := "be a proper claimant", quote := "lienholder is not a proper claimant" },
-        { kind := .duty, who := "claims personnel", what := "process Medicare liens directly with CMS", quote := "liens arising under Medicare will be processed" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "e", some 8⟩, rules := [{ kind := .permission, who := "joint tortfeasor held liable", what := "file claim for contribution or indemnification", cond := ["authorized by state law"], quote := "claim may be filed for contribution" },
-        { kind := .effect, who := "claim for contribution or indemnity", what := "not perfected until payment made by claimant/tortfeasor", quote := "claim is not perfected until payment" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "f/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "f/1/i", some 11⟩, rules := [{ kind := .effect, who := "purported transfer or assignment of claim", what := "null and void", exc := ["by operation of law or after voucher issued"], refs := [⟨UsLaw.Usc.T31.«s3727», "", none⟩], quote := "Every purported transfer or assignment of a" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "f/1/ii", some 12⟩, rules := [{ kind := .effect, who := "power of attorney to receive payment", what := "null and void", exc := ["by operation of law or after voucher issued"], refs := [⟨UsLaw.Usc.T31.«s3727», "", none⟩], quote := "Every power of attorney or other purported" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "f/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "f/3", some 14⟩, rules := [{ kind := .effect, who := "subrogated statutory claims", what := "not barred by Antiassignment Act", quote := "Subrogated claims that arise under a" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "f/4", some 15⟩, rules := [{ kind := .power, who := "claims personnel", what := "pay subrogated contractual claims to subrogee", cond := ["recognized by state statute or case law"], scope := "subpart D or H", quote := "may be paid to the subrogee" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "f/5", some 16⟩, rules := [{ kind := .duty, who := "claims personnel", what := "determine if valid subrogated claim exists", when := "before claims are paid", quote := "necessary to determine whether there may be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "g", some 17⟩, rules := [{ kind := .prohibition, who := "U.S. government and instrumentalities", what := "be proper claimants under interdepartmental waiver rule", quote := "Neither the U.S. government nor any" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.27», "h", some 18⟩, rules := [{ kind := .prohibition, who := "state, commonwealth, territory, or District of Columbia", what := "be proper claimant for property loss", cond := ["maintains unit assigned ARNG personnel causing incident"], quote := "governmental entity is not a proper claimant" },
-        { kind := .right, who := "unit of local government", what := "be a proper claimant", exc := ["state, commonwealth, or territory"], quote := "unit of local government other than a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s536_28 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.28», "", none⟩, rules := [{ kind := .duty, who := "claims personnel", what := "acknowledge all claims immediately upon receipt", quote := "Claims personnel will acknowledge all claims immediately" },
-        { kind := .duty, who := "claims personnel", what := "acknowledge defective claim in writing pointing out defects", quote := "defective claim will be acknowledged in writing" },
-        { kind := .duty, who := "claims personnel", what := "inform claimant in writing to present proper claim", cond := ["defects render submission jurisdictionally deficient"], when := "not later than two years from accrual", quote := "informed in writing of the need to" },
-        { kind := .duty, who := "claimant", what := "file suit in maritime claims", when := "not later than two years from accrual", refs := [⟨UsLaw.Cfr.T32.«s536.122», "", none⟩], quote := "Suit must be filed in maritime claims" },
-        { kind := .duty, who := "claims personnel", what := "obtain signed medical authorization", scope := "personal injury or wrongful death claims", refs := [⟨UsLaw.Usc.T42.«s1320d», "", none⟩, ⟨UsLaw.Usc.T42.«s1320d–8», "", none⟩], quote := "authorization signed by the patient, natural or" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_29 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.29», "a", some 0⟩, rules := [{ kind := .duty, who := "CJA", what := "determine whether a new claim has been filed", when := "upon receipt of revision or change", quote := "CJA must determine whether a new claim" },
-        { kind := .duty, who := "CJA", what := "log claim with new number and acknowledge", cond := ["new claim has been filed"], refs := [⟨UsLaw.Cfr.T32.«s536.27», "", none⟩], quote := "claim must be logged with a new" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.29», "b", some 1⟩, rules := [{ kind := .effect, who := "writing alleging new basic element", what := "constitutes filing of a new claim", quote := "new claim is filed whenever the writing" },
-        { kind := .duty, who := "claims personnel", what := "inform claimant in writing that new SF 95 required", cond := ["allegation made verbally or by e-mail"], quote := "claimant will be informed in writing that" },
-        { kind := .duty, who := "claimant", what := "file new claim", when := "not later than two years from accrual", scope := "FTCA", quote := "new claim must be filed not later" },
-        { kind := .effect, who := "filing of new claim", what := "creates additional six month period barring suit", quote := "creates an additional six month period during" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.29», "c", some 2⟩, rules := [{ kind := .effect, who := "change in amount or addition of required info", what := "constitutes an amendment, not a new claim", quote := "constitutes an amendment, not a new claim" },
-        { kind := .permission, who := "claimant", what := "file amendment before or after two-year SOL runs", exc := ["final action has been taken"], quote := "amendment may be filed before or after" },
-        { kind := .prohibition, who := "claims personnel", what := "assign new number to an amended claim", quote := "new number will not be assigned to" },
-        { kind := .duty, who := "claims personnel", what := "annotate change in amount in database", quote := "change in the amount will be annotated" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s536_3 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Army", what := "head Army Claims System and act on certain claims appeals", quote := "heads the Army Claims System and" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "b", some 1⟩, rules := [{ kind := .power, who := "Judge Advocate General", what := "assign areas of responsibility and designate functional responsibility", refs := [⟨UsLaw.Cfr.T32.«s536.7», "", none⟩], quote := "delegated authority to The Judge Advocate" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "c", some 2⟩, rules := [{ kind := .establishment, who := "USARCS", what := "discharge responsibilities for administrative settlement of claims worldwide", refs := [⟨UsLaw.Cfr.T32.«s536.3», "c", some 2⟩], quote := "USARCS, a command and component of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "command claims services", what := "effectively control and supervise investigation of PCEs", quote := "Effectively control and supervise the investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "command claims services", what := "provide services for processing and settlement of claims", quote := "Provide services for the processing and" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "d/2", some 7⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "delegate authority to establish a command claims service", quote := "may delegate authority to establish a" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "d/2/i", some 8⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "designate a command claims service for a limited time", cond := ["a large deployment occurs"], quote := "Commander USARCS, may designate a command" },
-        { kind := .duty, who := "major Army command", what := "assist Commander USARCS in obtaining resources and personnel", cond := ["a large deployment occurs"], quote := "appropriate major Army command (MACOM) will" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "d/2/ii", some 9⟩, rules := [{ kind := .duty, who := "MACOM", what := "designate area of responsibility for each new command claims service", quote := "MACOM will designate the area of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "d/3", some 10⟩, rules := [{ kind := .power, who := "Staff Judge Advocate", what := "designate a field grade officer as chief of the service", cond := ["CCS is part of command OSJA"], quote := "SJA may designate a field grade" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "e/1", some 12⟩, rules := [{ kind := .effect, who := "senior judge advocate", what := "is head of the ACO", cond := ["office designated by Commander USARCS"], quote := "senior JA is the head of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "e/2", some 13⟩, rules := [{ kind := .effect, who := "senior judge advocate", what := "is head of the ACO", cond := ["office designated by chief of CCS"], refs := [⟨UsLaw.Cfr.T32.«s536.3», "e/2", some 13⟩], quote := "senior JA is the head of the ACO." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "e/3", some 14⟩, rules := [{ kind := .effect, who := "district counsel or attorney in charge", what := "is head of the ACO", cond := ["designated by Commander USARCS with concurrence"], quote := "district counsel or the attorney in charge" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "f", some 15⟩, rules := [{ kind := .establishment, who := "claims processing offices", what := "investigate all actual and potential claims arising within their jurisdiction", refs := [⟨UsLaw.Cfr.T32.«s536.10», "", none⟩], quote := "These offices are established for the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "f/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "f/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "f/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "f/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "g/1", some 21⟩, rules := [{ kind := .power, who := "claims authority", what := "delegate in writing monetary approval authority to subordinate JAs or attorneys", quote := "may delegate, in writing, all or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "g/2", some 22⟩, rules := [{ kind := .prohibition, who := "claims authority", what := "delegate authority to act on appeals, deny claims, or make final offers", exc := ["Commander USARCS delegating to USARCS Division Chiefs"], quote := "will not be delegated except that" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.3», "g/3", some 23⟩, rules := [{ kind := .duty, who := "CPOs", what := "provide copies of all delegations affecting them to ACO", quote := "CPOs will provide copies of all" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23] }
-
-noncomputable def c_s536_30 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "a", some 0⟩, rules := [{ kind := .effect, who := "properly filed claim", what := "stops running of SOL", when := "received by DOD or Armed Services organization", quote := "stops the running of the SOL when" },
-        { kind := .duty, who := "first receiving Army claims office", what := "date, time stamp, and initial claim", when := "as of date initially received on post", quote := "will date, time stamp, and initial" },
-        { kind := .duty, who := "claims personnel", what := "discover and record in file date of original receipt", cond := ["received near SOL by unit without claims office"], quote := "discover and record in the file the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "b", some 1⟩, rules := [{ kind := .duty, who := "first receiving ACO or CPO", what := "enter claim into TSCA database and assign number", quote := "enter the claim into the Tort and" },
-        { kind := .duty, who := "first receiving ACO or CPO", what := "scan and upload claim onto TSCA database", quote := "scanned into a computer and uploaded onto" },
-        { kind := .duty, who := "claims personnel", what := "assign number for each claimant in joint claim", quote := "joint claim will be given a number" },
-        { kind := .duty, who := "claims personnel", what := "assign same sum for each claimant", cond := ["only one sum filed for all claimants"], quote := "same sum will be assigned for each" },
-        { kind := .duty, who := "claims personnel", what := "request claimant name sum for each claimant", cond := ["only one sum filed for all claimants"], quote := "request the claimant to name a sum" },
-        { kind := .prohibition, who := "receiving office", what := "assign new number upon transfer", quote := "new number will not be assigned by" },
-        { kind := .duty, who := "claims personnel", what := "date stamp and log claim as PCE", cond := ["claim not proper under §§ 536.26 and 536.27"], refs := [⟨UsLaw.Cfr.T32.«s536.26», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.27», "", none⟩], quote := "date stamped and logged as a Potentially" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "c", some 2⟩, rules := [{ kind := .duty, who := "claims office", what := "transfer claim to receiving ACO", cond := ["incident arose in another ACO geographic area"], quote := "claim will be transferred if the claim" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "d", some 3⟩, rules := [{ kind := .duty, who := "claims personnel", what := "mark NAFI claim with symbol NAFI", scope := "claims cognizable under subpart K", quote := "marked with the symbol “NAFI” immediately" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "e/1", some 5⟩, rules := [{ kind := .duty, who := "claims personnel", what := "furnish copies of claims to USARCS", cond := ["claim exceeds $25,000, or $50,000 per incident"], amt := "$25,000; $50,000", quote := "To USARCS, if the amount claimed" },
-        { kind := .duty, who := "claims personnel", what := "furnish copies of claims to USARCS", cond := ["FTCA or AMCSA claim exceeds $50,000, or $100,000 per incident"], amt := "$50,000; $100,000", quote := "only furnish copies if the amount claimed" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "e/2", some 6⟩, rules := [{ kind := .duty, who := "claims personnel", what := "furnish copies of medical malpractice claims to MTF Commanders and AFIP", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "e/3", some 7⟩, rules := [{ kind := .duty, who := "claims personnel", what := "forward copy of claim against AAFES to AAFES HQ", cond := ["claim is against AAFES"], quote := "claim is against AAFES forward a" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "e/4", some 8⟩, rules := [{ kind := .duty, who := "claims personnel", what := "forward copy of claim involving NAFI to Army Central Insurance Fund", cond := ["claim involves NAFI"], quote := "claim involves a NAFI, including a" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.30», "f", some 9⟩, rules := [{ kind := .duty, who := "ACOs or CPOs", what := "furnish copy of malpractice claim to facility commander", quote := "furnish a copy of any medical or" },
-        { kind := .duty, who := "ACOs or CPOs", what := "assist commander in completing DD Form 2526", quote := "commander will be assisted in his or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s536_31 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.31», "a", some 0⟩, rules := [{ kind := .duty, who := "claims personnel", what := "open claim file", when := "information requiring investigation under § 536.23 received", refs := [⟨UsLaw.Cfr.T32.«s536.23», "", none⟩], quote := "Information that requires investigation under § 536.23" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.31», "b", some 1⟩, rules := [{ kind := .duty, who := "claims personnel", what := "open claim file", when := "records or documents requested by potential claimant", quote := "Records or other documents are requested by" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.31», "c", some 2⟩, rules := [{ kind := .duty, who := "claims personnel", what := "open claim file", when := "claim is filed", quote := "A claim is filed." }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s536_32 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.32», "a", some 0⟩, rules := [{ kind := .duty, who := "claims personnel", what := "immediately transfer claim to proper agency with notice", cond := ["filed with wrong agency or subject to SOFA"], quote := "immediately transferred to the proper agency together" },
-        { kind := .duty, who := "claims personnel", what := "contact agencies and establish lead agency", cond := ["multiple federal agencies are involved"], quote := "other agencies will be contacted and a" },
-        { kind := .duty, who := "Department of the Army", what := "include other agencies in final action", cond := ["DA is lead agency"], quote := "any final action will include other agencies." },
-        { kind := .duty, who := "Department of the Army", what := "request lead agency include DA in final action", cond := ["another agency is lead agency"], quote := "agency will be requested to include DA" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.32», "b", some 1⟩, rules := [{ kind := .power, who := "Department of the Army", what := "reconsider denial action and make payment", cond := ["another agency denied DA claim without informing DA"], when := "not later than six months from mailing", quote := "denial action may be reconsidered by the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_33 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.33», "", none⟩, rules := [{ kind := .power, who := "claims personnel", what := "use small claims procedures", cond := ["claim may be settled for $5,000 or less"], amt := "$5,000", quote := "Small claims procedures are authorized for use" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_34 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "a", some 0⟩, rules := [{ kind := .duty, who := "claims personnel", what := "consider claim under other statutes in this part", exc := ["statute precludes use of other statutes"], quote := "claim must be considered under other" },
-        { kind := .duty, who := "claims personnel", what := "consider if claim falls within subparts C, D, F", when := "prior to denial of chapter 11 claim", quote := "consider whether it may fall within" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "exhaust other remedies prior to favorable consideration under FTCA", refs := [⟨UsLaw.Usc.T28.«s1346», "b", some 3⟩], quote := "other remedies must be exhausted prior" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "c/1", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "file and process claim under SOFA", cond := ["official duties foreign country US sending State"], exc := ["waiver as set forth in § 536.76(h)"], refs := [⟨UsLaw.Cfr.T32.«s536.76», "h", some 7⟩], quote := "must be filed and processed under" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "c/2", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "forward all SOFA claims immediately to USARCS", scope := "United States", quote := "claims should be forwarded immediately to" },
-        { kind := .duty, who := "ACO or CPO", what := "conduct appropriate investigation under subpart B procedures", quote := "Appropriate investigation under subpart B of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "d/1", some 6⟩, rules := [{ kind := .duty, who := "claims personnel", what := "determine if claimant is foreign inhabitant", cond := ["doubt arises"], quote := "this determination must be based on" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "d/2", some 7⟩, rules := [{ kind := .permission, who := "Commander USARCS", what := "furnish JA or attorney as Foreign Claims Commission", when := "requested", quote := "Commander USARCS may furnish a Judge" },
-        { kind := .power, who := "appointing authority", what := "appoint Army JAs to another department's commissions", cond := ["concurrence of Commander USARCS"], quote := "Army JAs may be appointed as" },
-        { kind := .duty, who := "ACOs and CPOs", what := "notify Command Claims Service of Article 139 claim", cond := ["claimant could also file under SOFA"], refs := [⟨UsLaw.Usc.T10.«s939», "", none⟩], quote := "ACOs and CPOs must promptly notify" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "e/1", some 9⟩, rules := [{ kind := .effect, who := "ARNG claims", what := "fall into categories in subpart F of this part", quote := "fall into the categories set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "e/2", some 10⟩, rules := [{ kind := .duty, who := "ACO", what := "establish routine claims disposition procedures with state", quote := "ACO will establish with a state" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "e/2/i", some 11⟩, rules := [{ kind := .duty, who := "claims personnel", what := "determine if employee acts for state or US", cond := ["ARNG member or 32 USC 709 employee"], refs := [⟨UsLaw.Usc.T32.«s709», "", none⟩], quote := "it must be determined whether the" },
-        { kind := .permission, who := "claims personnel", what := "enter into sharing agreement with concerned state", cond := ["agreement cannot be reached", "claim payable"], quote := "efforts may be made to enter" },
-        { kind := .duty, who := "claims personnel", what := "forward file and tort claim memorandum to USARCS", cond := ["state refuses or state maintains insurance"], quote := "forward the file and the tort" },
-        { kind := .power, who := "Commander USARCS", what := "decide whether to require state remedy exhaustion", quote := "Commander USARCS will determine whether to" },
-        { kind := .duty, who := "claims personnel", what := "give state or insurer appropriate notification", cond := ["US claim settled without state exhaustion"], quote := "state or its insurer will be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "e/2/ii", some 12⟩, rules := [{ kind := .permission, who := "Commander USARCS or authorized ACO", what := "enter sharing agreement covering future claims payment", cond := ["state remedy exists or state insured"], quote := "may enter into a sharing agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "f", some 13⟩, rules := [{ kind := .duty, who := "claims personnel", what := "examine claims to determine whether contractor is tortfeasor", when := "upon receipt", quote := "all claims will be examined to" },
-        { kind := .duty, who := "claims personnel", what := "notify claimant of contractor name and non-responsibility", cond := ["contractor of US is tortfeasor"], when := "prior to determining degree of culpability", quote := "claimant or legal representative will be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "ii", some 14⟩, rules := [{ kind := .duty, who := "claims personnel", what := "refer claim to contractor or insurer and advise claimant", cond := ["damage primarily due to contractor fault"], quote := "claim will be referred to the" },
-        { kind := .definition, who := "health care providers under 10 USC 1089", what := "employees of the United States for tort claims", refs := [⟨UsLaw.Usc.T10.«s1089», "", none⟩], quote := "not considered to be independent contractors" },
-        { kind := .duty, who := "claims personnel", what := "obtain applicable contract claims and workers' compensation portions", cond := ["injury or death of contractor employee"], when := "upon receipt of claim", quote := "portions of the contract applicable to" },
-        { kind := .duty, who := "claims personnel", what := "ascertain status of workers' compensation claim and premiums", cond := ["injury or death of contractor employee"], quote := "Claims personnel must find out the" },
-        { kind := .duty, who := "claimant", what := "exhaust contract appeal procedures prior to bailment consideration", refs := [⟨UsLaw.Usc.T28.«s1346», "b", some 3⟩], quote := "Contract appeal procedures must be exhausted" },
-        { kind := .duty, who := "claims personnel", what := "complete administrative action within two years of accrual", cond := ["claim brought under AMCSA"], refs := [⟨UsLaw.Usc.T10.«s4801», "", none⟩], quote := "all action must be completed not" },
-        { kind := .duty, who := "claims personnel", what := "give claimant written notice of two-year filing requirement", when := "maritime claim is identified", quote := "give the claimant written notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "ii/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "ii/i/1", some 16⟩, rules := [{ kind := .power, who := "USARCS", what := "adjudicate USPS claims for funds and stock", quote := "adjudicated by USARCS with assistance" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "ii/i/2", some 17⟩, rules := [{ kind := .procedure, who := "ACO or CPO", what := "process claims for lost registered or insured mail", scope := "Army post office jurisdiction", quote := "processed under subpart C of this" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "ii/i/3", some 18⟩, rules := [{ kind := .duty, who := "claims personnel", what := "forward blast damage claims to USARCS for review", cond := ["resulting from Army firing or demolition"], exc := ["similar claim already received technical review"], when := "after investigation and before final action", quote := "blast damage claims resulting from Army" },
-        { kind := .prohibition, who := "Soldier or government civilian", what := "claim damage to personal property negligently caused within scope", quote := "not a proper claimant for damage" },
-        { kind := .duty, who := "claims personnel", what := "forward third-party POV tort claims to USARCS", cond := ["arising in US within scope of employment"], when := "before final action", quote := "must be forwarded to the Commander" },
-        { kind := .duty, who := "claims personnel", what := "obtain copy of Soldier POV insurance policy", cond := ["POV claim within scope of employment"], when := "prior to forwarding", quote := "copy of the Soldier's POV insurance" },
-        { kind := .duty, who := "claims personnel", what := "forward claim to Soldier liability carrier for payment", cond := ["DA is additional insurer under state law"], quote := "claim will be forwarded to the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "ii/l/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "ii/l/2", some 21⟩, rules := [{ kind := .duty, who := "senior judge advocate", what := "obtain state hold-harmless agreement and payment procedure", cond := ["debris removal under 42 USC 5173"], refs := [⟨UsLaw.Usc.T42.«s5173», "", none⟩], quote := "senior judge advocate for a task" },
-        { kind := .procedure, who := "claims personnel", what := "receive, enter into TSCA, investigate and forward claims", cond := ["debris removal under 42 USC 5173"], refs := [⟨UsLaw.Usc.T42.«s5173», "", none⟩], quote := "Claims will be received, entered into" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.34», "ii/m", some 22⟩, rules := [{ kind := .definition, who := "civil works claims", what := "noncontractual claims from acts funded by civil works appropriations", refs := [⟨UsLaw.Cfr.T32.«s536.71», "f", some 5⟩], quote := "Civil works claims are those noncontractual" },
-        { kind := .effect, who := "civil works claims", what := "paid out of civil works appropriations", refs := [⟨UsLaw.Cfr.T32.«s536.71», "f", some 5⟩], quote := "paid out of civil works appropriations" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22] }
-
-noncomputable def c_s536_35 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.35», "", none⟩, rules := [{ kind := .duty, who := "USARCS", what := "report toxic contamination claims to ELD and DOJ", cond := ["property damage, personal injury, or death"], scope := "United States", quote := "must be reported by USARCS to" },
-        { kind := .duty, who := "claims personnel", what := "report overseas toxic contamination claims to Command Claims Service", scope := "overseas", quote := "must be reported to the Command" },
-        { kind := .duty, who := "claims personnel", what := "deduct Defense Environmental Rehabilitation Funds payment from settlement", quote := "any such payment should be deducted" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_36 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.36», "", none⟩, rules := [{ kind := .duty, who := "claims personnel", what := "familiarize themselves with remedies in DA Pam 27-162", quote := "Claims personnel will familiarize themselves with" },
-        { kind := .duty, who := "claims personnel", what := "forward file with recommendations to Commander USARCS", cond := ["no appropriate remedy can be discovered"], quote := "forward the file to the Commander" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_37 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.37», "", none⟩, rules := [{ kind := .duty, who := "claims personnel", what := "conduct prompt and thorough investigation on all claims", quote := "Prompt and thorough investigation will be" },
-        { kind := .duty, who := "claims personnel", what := "gather and record adverse and favorable information", quote := "Claims personnel must gather and record" },
-        { kind := .duty, who := "CJA, claims attorney, or unit claims officer", what := "preserve legal and factual findings", quote := "must preserve their legal and factual" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_38 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.38», "a", some 0⟩, rules := [{ kind := .purpose, who := "investigator", what := "ascertain the facts of an incident", quote := "investigation is conducted to ascertain the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.38», "b", some 1⟩, rules := [{ kind := .purpose, who := "investigator", what := "gather best available evidence without accumulating excessive evidence", quote := "gather, with the least possible delay" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_39 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.39», "a", some 0⟩, rules := [{ kind := .duty, who := "ACOs or CPOs", what := "budget O&M funds for appraisers, experts, and examinations", quote := "ACOs or CPOs will budget operation" },
-        { kind := .duty, who := "claims personnel", what := "direct funding request to Commander USARCS", cond := ["cost exceeds $750 or local funds exhausted"], amt := "> $750", quote := "request for funding should be directed" },
-        { kind := .duty, who := "claims personnel", what := "notify USARCS AAO when accident reconstruction is indicated", when := "as soon as possible", quote := "USARCS AAO must be notified as" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.39», "b", some 1⟩, rules := [{ kind := .duty, who := "claims personnel", what := "request MEDDAC commander fund consultant or IME", cond := ["claim arises from Army MTF treatment"], quote := "MEDDAC commander should be requested to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.39», "c", some 2⟩, rules := [{ kind := .duty, who := "claims personnel", what := "limit outside consultants to necessary and economically feasible claims", quote := "use of outside consultants and appraisers" },
-        { kind := .duty, who := "claims personnel", what := "ensure specialists available and prompt written report obtainable", when := "prior to examination at MTF", quote := "ensure that the necessary specialists are" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.39», "d", some 3⟩, rules := [{ kind := .procedure, who := "claims personnel", what := "procure IME or expert opinion under FAR part 37", quote := "procured by means of a personal" },
-        { kind := .duty, who := "contracting officer", what := "ensure personal services contract is in effect", when := "prior to commencing records review", quote := "contract must be in effect prior" },
-        { kind := .effect, who := "payment", what := "authorized only upon receipt of responsive written report", quote := "Payment is authorized only upon receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.39», "e", some 4⟩, rules := [{ kind := .duty, who := "outside source", what := "sign agreement protecting patient privacy rights", cond := ["evaluating claim involving HIPAA-protected medical information"], quote := "source must sign an agreement designed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_4 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.4», "a", some 0⟩, rules := [{ kind := .power, who := "Commander USARCS or designated authority", what := "designate a qualified attorney other than JA as claims attorney", quote := "may designate a qualified attorney other" },
-        { kind := .power, who := "head of an ACO", what := "designate a claims attorney to act as CPO with approval authority", quote := "may designate a claims attorney to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.4», "b", some 1⟩, rules := [{ kind := .definition, who := "claims attorney", what := "civilian DA/DOD employee, bar member, GS-11 or above, legal adviser", quote := "To qualify as a claims attorney," }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_40 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.40», "a", some 0⟩, rules := [{ kind := .duty, who := "CJA or claims attorney", what := "conduct medical malpractice investigation using medical claims investigator", quote := "medical malpractice claims should be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.40», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant or representative", what := "furnish date, location, or details of incidents", cond := ["claim does not specify required details"], quote := "should be required to furnish the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.40», "c", some 2⟩, rules := [{ kind := .duty, who := "claims personnel", what := "request claimant or legal representative specify liability theory", quote := "Request the claimant or legal representative" },
-        { kind := .duty, who := "claims personnel", what := "investigate all logical theories of liability", quote := "All logical theories should be investigated" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s536_41 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.41», "a", some 0⟩, rules := [{ kind := .effect, who := "United States", what := "liable to extent of private individual under state law", scope := "FTCA", refs := [⟨UsLaw.Usc.T28.«s2673», "", none⟩, ⟨UsLaw.Usc.T28.«s2674», "", none⟩], quote := "" },
-        { kind := .duty, who := "litigating attorney", what := "prove elements of duty, breach, causation, damages", scope := "FTCA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.41», "b", some 1⟩, rules := [{ kind := .duty, who := "claims personnel", what := "follow principles and requirements for other subparts", exc := ["exceptions noted within individual subparts or statutes"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.41», "c", some 2⟩, rules := [{ kind := .procedure, who := "claims personnel", what := "interpret in accordance with FTCA and maritime case law", quote := "" },
-        { kind := .effect, who := "noncombat activity", what := "can furnish basis for claims under specified subparts", scope := "subparts C, F, J", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.41», "d", some 3⟩, rules := [{ kind := .effect, who := "federal law", what := "applies to determining federal employee or armed forces member", quote := "" },
-        { kind := .definition, who := "federal employee", what := "excludes a contractor of the United States", refs := [⟨UsLaw.Usc.T28.«s2671», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.23», "b/4/ii", some 22⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.41», "e", some 4⟩, rules := [{ kind := .effect, who := "federal law", what := "applies to interpretation of the SOL under all subparts", quote := "" },
-        { kind := .effect, who := "minority or incompetence", what := "does not toll the statute of limitations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.41», "f", some 5⟩, rules := [{ kind := .effect, who := "state or local law", what := "used to determine scope of employment or for guidance", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s536_42 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.42», "", none⟩, rules := [{ kind := .effect, who := "claim for violation of U.S. Constitution", what := "is not cognizable under any subpart", quote := "" },
-        { kind := .duty, who := "claims personnel", what := "scrutinize constitutional claim for total or partial payability", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_43 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.43», "a", some 0⟩, rules := [{ kind := .effect, who := "armed forces member", what := "personal injury or death incident to service not payable", exc := ["permitted by receiving State under §§ 536.114 through 536.116"], refs := [⟨UsLaw.Cfr.T32.«s536.114», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.116», "", none⟩], quote := "" },
-        { kind := .effect, who := "armed forces member", what := "property claim may be payable under AR 27-20 or subparts", refs := [⟨UsLaw.Cfr.T32.«s536.114», "", none⟩], quote := "" },
-        { kind := .effect, who := "derivative claims and claims for indemnity", what := "excluded from payment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.43», "b", some 1⟩, rules := [{ kind := .effect, who := "foreign military force member", what := "injury or death incident to service not payable", quote := "" },
-        { kind := .effect, who := "foreign military force member", what := "property claim may be payable under subpart C", exc := ["subrogated claims"], quote := "" },
-        { kind := .effect, who := "derivative claims and indemnity or contribution claims", what := "not payable under any subpart", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_44 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.44», "", none⟩, rules := [{ kind := .effect, who := "federal or NAFI employee", what := "FECA or LSHWCA injury or death claim not payable", quote := "" },
-        { kind := .effect, who := "derivative claim", what := "excluded under any subpart", quote := "" },
-        { kind := .effect, who := "claim for indemnity", what := "may be payable under certain circumstances", quote := "" },
-        { kind := .effect, who := "federal or NAFI employee", what := "incident-to-service property loss claim may be payable", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_45 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "a", some 0⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if based on executing statute with due care", exc := ["noncombat activity claim"], scope := "subparts C, D, F, H, G", refs := [⟨UsLaw.Usc.T28.«s2680», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "b", some 1⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if based on discretionary function or duty", exc := ["noncombat activity claim"], scope := "subparts C, D, F, H, G", refs := [⟨UsLaw.Usc.T28.«s2680», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "c", some 2⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising from loss or transmission of mail", exc := ["registered or certified mail claims under subpart C"], scope := "subparts C, D, F, H, G", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "d", some 3⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising from tax, customs, or goods detention", scope := "subparts C, D, F, H, G", refs := [⟨UsLaw.Usc.T28.«s2680», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "e", some 4⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if cognizable under SIAA, PVA, or AEA", exc := ["subparts C, F, H, or J"], scope := "subparts C, D, F, H, G", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "f", some 5⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising from administering Trading with Enemy Act", scope := "subparts C, D, F, H, G", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "g", some 6⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable for damage caused by quarantine", scope := "subparts C, D, F, H, G", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "h", some 7⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising out of intentional torts listed", exc := ["law enforcement investigative acts", "certain health care providers"], scope := "subparts C, D, F, H, G", refs := [⟨UsLaw.Usc.T10.«s1089», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.80», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "i", some 8⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising from Treasury operations or monetary system", scope := "subparts C, D, F, H, G", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "j", some 9⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising out of combatant activities during war", scope := "subparts C, D, F, H, G", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "k", some 10⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising in a foreign country", exc := ["subparts C, E, F, H, J", "§§ 536.114-116"], scope := "subparts C, D, F, H, G", refs := [⟨UsLaw.Cfr.T32.«s536.114», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.116», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "l", some 11⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising from activities of TVA", scope := "subparts C, D, F, H, G", refs := [⟨UsLaw.Usc.T28.«s2680», "l", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "m", some 12⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising from Panama Canal Commission activities", scope := "subparts C, D, F, H, G", refs := [⟨UsLaw.Usc.T28.«s2680», "m", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.45», "n", some 13⟩, rules := [{ kind := .exemption, who := "United States", what := "not payable if arising from activities of federal credit banks", scope := "subparts C, D, F, H, G", refs := [⟨UsLaw.Usc.T28.«s2680», "n", some 17⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s536_46 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "a", some 0⟩, rules := [{ kind := .exemption, who := "United States", what := "contract employee injury or death claim not payable", cond := ["workers' compensation retroactively charged to cost-type contract", "precluded by state law"], refs := [⟨UsLaw.Usc.T42.«s1651», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "b", some 1⟩, rules := [{ kind := .exemption, who := "United States", what := "claim not payable if arising from COE flood control project", scope := "United States", refs := [⟨UsLaw.Usc.T33.«s702c», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "c", some 2⟩, rules := [{ kind := .exemption, who := "United States", what := "ARNG property damage or loss claim not payable", cond := ["caused by ARNG personnel assigned to maintained unit"], refs := [⟨UsLaw.Usc.T32.«s316», "", none⟩, ⟨UsLaw.Usc.T32.«s502», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "d", some 3⟩, rules := [{ kind := .exemption, who := "United States", what := "debris removal claim not payable under Disaster Relief Act", scope := "United States", refs := [⟨UsLaw.Usc.T42.«s5173», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "e", some 4⟩, rules := [{ kind := .exemption, who := "United States", what := "claim not payable if presenting non-justiciable political question", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "f", some 5⟩, rules := [{ kind := .exemption, who := "United States", what := "vaccine administration claim not payable", exc := ["National Vaccine Injury Compensation Program conditions met"], refs := [⟨UsLaw.Usc.T42.«s300aa–1», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "g", some 6⟩, rules := [{ kind := .exemption, who := "United States", what := "claim not payable if arising from inaccurate DMA charting", refs := [⟨UsLaw.Usc.T10.«s456», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "h", some 7⟩, rules := [{ kind := .exemption, who := "United States", what := "claim not payable if falling under Quiet Title Act", scope := "United States", refs := [⟨UsLaw.Usc.T28.«s2409a», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.46», "h/i", some 8⟩, rules := [{ kind := .exemption, who := "United States", what := "claim arising outside U.S. not payable if covered by DBA", scope := "outside United States", refs := [⟨UsLaw.Usc.T42.«s1651», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s536_47 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.47», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "file claim within two years from date of accrual", exc := ["§§ 536.114 through 536.116"], refs := [⟨UsLaw.Cfr.T32.«s536.114», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.116», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.26», "a", some 0⟩], quote := "" },
-        { kind := .definition, who := "accrual date", what := "date claimant is aware of injury and cause", quote := "" },
-        { kind := .definition, who := "date of filing", what := "date of receipt by appropriate federal agency", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_48 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.48», "", none⟩, rules := [{ kind := .effect, who := "claim", what := "payable only if based on acts of designated personnel", exc := ["subpart K, §§ 536.153 through 536.157"], refs := [⟨UsLaw.Cfr.T32.«s536.153», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.157», "", none⟩], quote := "" },
-        { kind := .effect, who := "contractor of the United States", what := "excluded from qualifying tortfeasors", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_49 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.49», "", none⟩, rules := [{ kind := .effect, who := "claim", what := "payable only if based on acts within scope of employment", exc := ["subparts E, J, or subpart K §§ 536.153 through 536.157"], refs := [⟨UsLaw.Cfr.T32.«s536.153», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.157», "", none⟩], quote := "" },
-        { kind := .effect, who := "noncombat activity claim", what := "must be based on armed service's official activities", quote := "" },
-        { kind := .effect, who := "vicarious liability or vehicle owner holder theory claims", what := "excluded from payment", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_5 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.5», "", none⟩, rules := [{ kind := .power, who := "TJAG", what := "exercise worldwide Army Staff responsibility for administrative settlement of claims", quote := "TJAG has worldwide Army Staff responsibility" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_50 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.50», "a", some 0⟩, rules := [{ kind := .effect, who := "whole law of place of incident", what := "applies under Federal Tort Claims Act", scope := "FTCA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.50», "b", some 1⟩, rules := [{ kind := .effect, who := "law set forth in § 536.80", what := "applies to claims accruing on or after September 1, 1995", scope := "subparts C and F", refs := [⟨UsLaw.Cfr.T32.«s536.80», "", none⟩], quote := "" },
-        { kind := .effect, who := "law of place of incident", what := "applies to domestic claims arising prior to September 1, 1995", scope := "subparts C and F", quote := "" },
-        { kind := .effect, who := "general U.S. tort law or maritime law", what := "applies to foreign claims arising prior to September 1, 1995", scope := "subparts C and F", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.50», "c", some 2⟩, rules := [{ kind := .effect, who := "law of place of occurrence", what := "applies to claims under Foreign Claims Act", scope := "subpart J", refs := [⟨UsLaw.Cfr.T32.«s536.139», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.50», "d", some 3⟩, rules := [{ kind := .effect, who := "maritime law", what := "applies under Army Maritime Claims Settlement Act", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.50», "e", some 4⟩, rules := [{ kind := .prohibition, who := "claims personnel", what := "pay consequential, preparation, or punitive damages", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.50», "f", some 5⟩, rules := [{ kind := .effect, who := "attorney's fees", what := "taken from settlement amount", amt := "<= 20 percent of settlement", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s536_51 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.51», "", none⟩, rules := [{ kind := .effect, who := "damages from collateral sources", what := "payable under subparts D and H where permitted by law", scope := "subparts D, H", quote := "" },
-        { kind := .effect, who := "damages from collateral sources", what := "not payable under subparts C, E, F, or J", scope := "subparts C, E, F, J", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_52 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.52», "", none⟩, rules := [{ kind := .definition, who := "subrogation", what := "substitution of one person in place of another", quote := "" },
-        { kind := .effect, who := "subrogation claims", what := "payable under subparts D and H but not C, E, F, J", scope := "subparts C, D, E, F, H, J", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_53 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.53», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.53», "a/1", some 1⟩, rules := [{ kind := .right, who := "claimant or legal representative", what := "opportunity to substantiate claim by providing documentary evidence", quote := "" },
-        { kind := .duty, who := "claimant", what := "submit expert opinion when requested in professional negligence claim", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.53», "a/2", some 2⟩, rules := [{ kind := .duty, who := "claims personnel", what := "make written request upon claimant's failure to respond", quote := "" },
-        { kind := .duty, who := "claims personnel", what := "deny claim for failure to document if info insufficient", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.53», "a/3", some 3⟩, rules := [{ kind := .permission, who := "claims personnel", what := "provide FRCP releasable information or work product to claimant", refs := [⟨UsLaw.Cfr.T32.«s536.18», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.53», "b", some 4⟩, rules := [{ kind := .duty, who := "claims personnel", what := "determine whether reasonable basis exists for compromise", quote := "" },
-        { kind := .permission, who := "claims personnel", what := "obtain mediation by disinterested qualified person upon agreement", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_54 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.54», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Army", what := "pay only fair share attributable to fault of U.S.", quote := "" },
-        { kind := .permission, who := "United States", what := "settle for fair share if claimant holds U.S. harmless", quote := "" },
-        { kind := .permission, who := "claims personnel", what := "refer claim to joint tortfeasor if liability greatly outweighs", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_55 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.55», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of the Army", what := "encourage periodic payments and reversionary medical trusts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.55», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.55», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.55», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.55», "b", some 4⟩, rules := [{ kind := .prohibition, who := "claims personnel", what := "require structured settlements under subpart D", scope := "subpart D", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.55», "c", some 5⟩, rules := [{ kind := .purpose, who := "Department of Justice", what := "policy never to discuss tax-free nature of structured settlements", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s536_56 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.56», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Army", what := "settle meritorious claims promptly and fairly through negotiation", quote := "" },
-        { kind := .prohibition, who := "Army negotiator", what := "admit liability during settlement negotiations", quote := "" },
-        { kind := .permission, who := "claims personnel", what := "use mediation if divergence is due to legal issue", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_57 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.57», "", none⟩, rules := [{ kind := .power, who := "AAO, ACO, or CPO", what := "settle claims exceeding monetary authority delegated by regulation", quote := "" },
-        { kind := .prohibition, who := "non-attorney", what := "negotiate with claimant's attorney", quote := "" },
-        { kind := .permission, who := "non-attorney", what := "negotiate with unrepresented claimants under attorney supervision", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_58 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.58», "", none⟩, rules := [{ kind := .duty, who := "negotiator", what := "explain law, procedure, and status to unrepresented claimant", quote := "" },
-        { kind := .duty, who := "claims personnel", what := "memorialize chronology and details of negotiations in writing", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_59 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.59», "", none⟩, rules := [{ kind := .definition, who := "settlement authority", what := "officer authorized to approve, deny, compromise, or act", refs := [⟨UsLaw.Usc.T10.«s2735», "", none⟩], quote := "" },
-        { kind := .definition, who := "approval authority", what := "officer empowered to settle, pay, or compromise claim", quote := "" },
-        { kind := .definition, who := "final action authority", what := "officer empowered to deny or make final offer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_6 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.6», "a", some 0⟩, rules := [{ kind := .purpose, who := "Army", what := "promptly investigate potential claims incidents", quote := "Promptly investigate potential claims incidents with" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.6», "b", some 1⟩, rules := [{ kind := .purpose, who := "Army", what := "efficiently and expeditiously dispose of claims against the U.S.", quote := "Efficiently and expeditiously dispose of claims" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.6», "c", some 2⟩, rules := [{ kind := .purpose, who := "Army", what := "develop a system that has a high level of proficiency", quote := "Develop a system that has a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s536_60 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.60», "", none⟩, rules := [{ kind := .permission, who := "claims personnel", what := "pay property damage claim prior to personal injury claim", quote := "" },
-        { kind := .permission, who := "claimant", what := "file personal injury claim within statute of limitations", quote := "" },
-        { kind := .permission, who := "insurer", what := "receive subsequent payment for subrogated medicals and earnings", scope := "subparts D, H", quote := "" },
-        { kind := .duty, who := "claims personnel", what := "obtain Commander USARCS approval for settlements exceeding limits", amt := "$25,000 per claim, $50,000 per incident", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_61 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "a", some 0⟩, rules := [{ kind := .effect, who := "10 U.S.C. 2736", what := "permits partial advance payments on unfiled claims", scope := "subparts C, F or J", refs := [⟨UsLaw.Usc.T10.«s2736», "", none⟩], quote := "merely permits partial advance payments" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "b", some 1⟩, rules := [{ kind := .power, who := "TJAG and TAJAG", what := "make advance payments up to $100,000", amt := "$100000", quote := "may make advance payments in amounts" },
-        { kind := .power, who := "Commander USARCS", what := "make advance payments up to $25,000", amt := "$25000", quote := "the Commander USARCS, in amounts" },
-        { kind := .power, who := "designated authorities", what := "make advance payments up to $10,000", cond := ["estimated value exceeds monetary authority", "advance coordination with USARCS"], amt := "$10000", refs := [⟨UsLaw.Cfr.T32.«s536.101», "", none⟩], quote := "in amounts not exceeding $10,000" },
-        { kind := .procedure, who := "authority", what := "forward advance payment requests over $10,000 to USARCS", amt := "$10000", quote := "Requests for advance payments in excess" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "c", some 2⟩, rules := [{ kind := .power, who := "three-member foreign claims commissions", what := "make advance payments under FCA up to $10,000", cond := ["estimated total value exceeds authority", "advance coordination with USARCS"], amt := "$10000", scope := "subpart J", quote := "three-member foreign claims commissions may" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "d/1", some 4⟩, rules := [{ kind := .duty, who := "authority", what := "determine claim cognizable and meritorious under subparts C, F or J", scope := "subparts C, F or J", quote := "must be determined to be cognizable" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "d/2", some 5⟩, rules := [{ kind := .duty, who := "authority", what := "require immediate need for necessities exists", quote := "An immediate need for food, clothing" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "d/3", some 6⟩, rules := [{ kind := .duty, who := "authority", what := "require payee would be a proper claimant", quote := "payee, so far as can be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "d/4", some 7⟩, rules := [{ kind := .duty, who := "authority", what := "require total damage sustained exceed advance payment amount", quote := "total damage sustained must exceed the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "d/5", some 8⟩, rules := [{ kind := .duty, who := "authority", what := "obtain properly executed advance payment acceptance agreement", quote := "A properly executed advance payment acceptance" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.61», "e", some 9⟩, rules := [{ kind := .prohibition, who := "authority", what := "make advance payments for claims under subparts D or H", scope := "subparts D, H", quote := "no statutory authority for making advance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s536_62 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.62», "a/1", some 1⟩, rules := [{ kind := .duty, who := "claims personnel", what := "act on all claims prior to closing", exc := ["claims are transferred"], quote := "All claims will be acted on" },
-        { kind := .power, who := "settlement authority", what := "deny or pay claim within delegated authority", quote := "settlement authority may deny or pay" },
-        { kind := .power, who := "approval authority", what := "pay in full or part claim within delegated authority", quote := "approval authority may pay in full" },
-        { kind := .prohibition, who := "approval authority", what := "deny claim", quote := "but may not deny, a claim" },
-        { kind := .procedure, who := "authority", what := "forward all incident claims if one exceeds authority", cond := ["any claim exceeds authority"], quote := "all claims from that incident will" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.62», "a/2", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "submit expert opinion meeting FRE 702 upon request", cond := ["claim must be supported by opinion"], quote := "expert opinion must be submitted upon" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.62», "a/3", some 3⟩, rules := [{ kind := .duty, who := "authority", what := "prepare action memorandum for all final actions", quote := "An action memorandum is required for" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.62», "b", some 4⟩, rules := [{ kind := .duty, who := "ACO or CPO", what := "prepare memorandum of opinion when forwarding to USARCS", exc := ["waived by USARCS AAO"], when := "upon completion of investigation", quote := "ACO or CPO will prepare a" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.62», "c", some 5⟩, rules := [{ kind := .procedure, who := "authority", what := "investigate and forward superior/claims authority claim to higher authority", quote := "will be investigated and forwarded for" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s536_63 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "a/1", some 1⟩, rules := [{ kind := .effect, who := "claimant's acceptance", what := "constitutes full settlement and release against US and employees", exc := ["payments under §§ 536.60 and 536.61"], refs := [⟨UsLaw.Cfr.T32.«s536.60», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.61», "", none⟩], quote := "acceptance of an award constitutes full" },
-        { kind := .duty, who := "authority", what := "obtain settlement agreement prior to payment on tort claims", quote := "settlement agreement is required prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "a/2", some 2⟩, rules := [{ kind := .permission, who := "authority", what := "use DA Form 1666 for designated small claims", amt := "$2500", quote := "DA Form 1666 (Claims Settlement Agreement)" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "a/3", some 3⟩, rules := [{ kind := .duty, who := "authority", what := "use DA Form 7500 for DFAS payments", quote := "DA Form 7500 (Tort Claim" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "a/4", some 4⟩, rules := [{ kind := .duty, who := "authority", what := "use FMS Forms 194, 196 and 197 for Judgment Fund", quote := "Financial Management Service (FMS) Forms 194" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "a/5", some 5⟩, rules := [{ kind := .duty, who := "authority", what := "use alternative settlement agreement when attorney represents or forms insufficient", quote := "An alternative settlement agreement will be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "b", some 6⟩, rules := [{ kind := .duty, who := "parties", what := "execute unconditional settlement agreement", quote := "settlement agreement must be unconditional." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "c", some 7⟩, rules := [{ kind := .duty, who := "claimant", what := "obtain court approval for wrongful death, minor, or incompetent", exc := ["claimant shows court approval not required"], quote := "Court approval is required in a" },
-        { kind := .duty, who := "claimant", what := "be represented by lawyer if minor or incompetent", exc := ["local law authorizes parents to settle"], quote := "claimant must be represented by a" },
-        { kind := .duty, who := "authority", what := "factor court approval costs into settlement without writing into settlement", quote := "cost of obtaining court approval will" },
-        { kind := .duty, who := "authority", what := "include only 20% attorney fee limitation in settlement", amt := "20%", quote := "only the 20% limitation on" },
-        { kind := .duty, who := "authority", what := "review state law on estate claims for representative and approval", quote := "law of the state having jurisdiction" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "d/1", some 9⟩, rules := [{ kind := .duty, who := "each claimant", what := "sign settlement agreement individually", exc := ["paragraphs (d)(2) through (d)(6) apply"], refs := [⟨UsLaw.Cfr.T32.«s536.63», "d/2", some 10⟩, ⟨UsLaw.Cfr.T32.«s536.63», "d/3", some 11⟩, ⟨UsLaw.Cfr.T32.«s536.63», "d/4", some 12⟩, ⟨UsLaw.Cfr.T32.«s536.63», "d/5", some 13⟩, ⟨UsLaw.Cfr.T32.«s536.63», "d/6", some 14⟩], quote := "all settlement agreements will be signed" },
-        { kind := .permission, who := "claimant", what := "authorize attorney to sign via limited power of attorney", when := "claimant is unavailable to sign", quote := "limited power of attorney signed by" },
-        { kind := .duty, who := "estate representative", what := "sign settlement agreement", quote := "signatures of the administrator or executor" },
-        { kind := .duty, who := "authority", what := "obtain signatures of adult beneficiaries acknowledging settlement", exc := ["permission given by Commander USARCS"], quote := "signatures of all adult beneficiaries, acknowledging" },
-        { kind := .duty, who := "authority", what := "obtain court approval where required by state law", quote := "Court approval must be obtained where" },
-        { kind := .duty, who := "adult heirs", what := "sign acknowledging settlement or representative acknowledge they were informed", quote := "all adult heirs will sign as" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "d/2", some 10⟩, rules := [{ kind := .duty, who := "minor's representative", what := "execute binding settlement via court-appointed guardian or equivalent", quote := "court-appointed guardian of a minor's" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "d/3", some 11⟩, rules := [{ kind := .permission, who := "authority", what := "eliminate guardian requirement for foreign claims not exceeding $2,500", amt := "$2500", quote := "requirement to obtain a guardian may" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "d/4", some 12⟩, rules := [{ kind := .duty, who := "authority", what := "obtain signature of guardian for incompetent claimant", quote := "signature of the guardian must be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "d/5", some 13⟩, rules := [{ kind := .duty, who := "subrogated claimant", what := "execute settlement agreement by authorized corporate agent with delegation document", quote := "Settlement agreements involving subrogated claims must" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "d/6", some 14⟩, rules := [{ kind := .procedure, who := "authority", what := "bring impeding requirements to Commander USARCS for resolution", cond := ["requirements materially impede settlement"], quote := "bring the matter to the attention" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "e/1", some 16⟩, rules := [{ kind := .duty, who := "authority", what := "state attorneys' fees separately not exceeding 20% of award", amt := "20%", quote := "Attorneys' fees will be stated separately" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "e/2", some 17⟩, rules := [{ kind := .prohibition, who := "authority", what := "enumerate costs in settlement agreement", quote := "will not be set forth or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "f", some 18⟩, rules := [{ kind := .duty, who := "claims authorities", what := "be aware of local workers' compensation consent requirements", quote := "claims approval and settlement authorities should" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "g", some 19⟩, rules := [{ kind := .duty, who := "authority", what := "obtain settlement agreement signatures from all interested parties", cond := ["two or more parties have interest"], quote := "obtain signatures on the settlement agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.63», "h", some 20⟩, rules := [{ kind := .duty, who := "Tort Claims Division, USARCS", what := "prepare structured settlement agreements", quote := "will be prepared by the Tort" },
-        { kind := .duty, who := "Chief or Deputy Chief, Tort Claims Division", what := "approve structured settlement agreements", quote := "approved by the Chief or Deputy" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s536_64 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "a", some 0⟩, rules := [{ kind := .duty, who := "settlement authority", what := "make written final offer or forward claim with recommendation", when := "compromise warranted and reasonable effort made", quote := "settlement authority will make a written" },
-        { kind := .duty, who := "settlement authority", what := "detail damage elements and compromise reasons in final offer", quote := "final offer notice will contain sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "b", some 1⟩, rules := [{ kind := .duty, who := "authority", what := "notify claimant of six-month suit right and reconsideration right", scope := "subpart D", quote := "final offer under subpart D of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "c", some 2⟩, rules := [{ kind := .duty, who := "authority", what := "include appeal paragraph in final offer notice", scope := "subparts C, E, F, H", refs := [⟨UsLaw.Cfr.T32.«s536.79», "", none⟩], quote := "notice will contain an appeal paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "c/1", some 3⟩, rules := [{ kind := .duty, who := "authority", what := "inform claimant to accept offer within 60 days or appeal", quote := "They must accept the offer within" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "c/2", some 4⟩, rules := [{ kind := .duty, who := "authority", what := "inform claimant of appeal official identity and address requirement", quote := "The identity of the official who" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "c/3", some 5⟩, rules := [{ kind := .duty, who := "authority", what := "inform claimant that appeal notice must set forth grounds", quote := "notice of appeal must fully set" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "c/4", some 6⟩, rules := [{ kind := .duty, who := "claimant", what := "postmark appeal not later than 60 days after mailing", quote := "appeal must be postmarked not later" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "d", some 7⟩, rules := [{ kind := .duty, who := "authority", what := "advise claimant of FTCA suit deadline and subpart C abeyance", cond := ["claim falls under both subparts C and D"], quote := "letter of notification must advise the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.64», "e", some 8⟩, rules := [{ kind := .power, who := "settlement authority", what := "extend reconsideration or appeal period for good cause", cond := ["good cause is shown"], quote := "settlement authority may extend the six-month" },
-        { kind := .duty, who := "authority", what := "notify claimant whether FTCA request granted and precludes suit", quote := "claimant will be notified as to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s536_65 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.65», "a", some 0⟩, rules := [{ kind := .duty, who := "settlement authority", what := "deny claim or forward recommending denial", cond := ["no reasonable basis for compromise"], quote := "settlement authority will deny a claim" },
-        { kind := .duty, who := "settlement authority", what := "state basis for denial and instructions on suit or reconsideration", quote := "denial notice will contain instructions on" },
-        { kind := .prohibition, who := "settlement authority", what := "make admission of liability in denial notice", quote := "No admission of liability will be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.65», "b", some 1⟩, rules := [{ kind := .duty, who := "settlement authority", what := "state jurisdictional denial is not opinion on merits or liability", cond := ["denial is on valid jurisdictional grounds"], quote := "must state that denial on such" },
-        { kind := .duty, who := "settlement authority", what := "state medical malpractice denial file is referred to MEDCOM", scope := "medical malpractice claims", quote := "denial should state that the file" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_66 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.66», "a", some 0⟩, rules := [{ kind := .prohibition, who := "authority", what := "issue denial letter when suit filed before final action", exc := ["requested by DOJ or trial attorney"], scope := "subpart D", quote := "denial letter will be issued only" },
-        { kind := .permission, who := "authority", what := "request claimant withdraw premature suit without prejudice", cond := ["coordinated with trial attorney"], quote := "claimant may be requested to withdraw" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.66», "b", some 1⟩, rules := [{ kind := .duty, who := "authority", what := "notify companion claimants that action is suspended pending suit", quote := "Claimants who have filed companion claims" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_67 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.67», "", none⟩, rules := [{ kind := .duty, who := "authority", what := "document date of mailing and receipt of reconsideration request", quote := "follow procedures to ensure that the" },
-        { kind := .duty, who := "authority", what := "use certified mail or registered mail for time-sensitive notices", quote := "Use certified mail with return receipt" },
-        { kind := .duty, who := "authority", what := "date-time stamp, log in, and acknowledge appeals or reconsideration requests", when := "upon receipt", refs := [⟨UsLaw.Cfr.T32.«s536.68», "", none⟩], quote := "will be date-time stamped, logged" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_68 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.68», "a", some 0⟩, rules := [{ kind := .duty, who := "authority", what := "acknowledge appeal or request for reconsideration in writing", quote := "An appeal or a request for" },
-        { kind := .duty, who := "authority", what := "underscore six-month suit restriction in FTCA reconsideration acknowledgment", scope := "subpart D", refs := [⟨UsLaw.Cfr.T28.«s14.9», "b", some 1⟩], quote := "acknowledgment letter will underscore this restriction" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.68», "b", some 1⟩, rules := [{ kind := .duty, who := "authority", what := "conduct additional investigation and amend action if warranted", quote := "additional investigation will be conducted and" },
-        { kind := .duty, who := "settlement authority", what := "forward claim with memorandum of opinion if relief not warranted", exc := ["subpart J FCC claims"], refs := [⟨UsLaw.Cfr.T32.«s536.62», "", none⟩], quote := "settlement authority will forward the claim" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_69 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.69», "", none⟩, rules := [{ kind := .duty, who := "settlement authority", what := "retain file for one month past suit/appeal expiry and database entry", when := "after final action", quote := "settlement authority will retain the file" },
-        { kind := .duty, who := "settlement authority", what := "retain paid claim file until all incident claims reach final action", quote := "paid claim file will be retained" },
-        { kind := .duty, who := "settlement authority", what := "forward all incident claims files together if single claim forwarded", quote := "all claims files for that incident" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_7 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "supervise and inspect claims activities worldwide", quote := "Supervise and inspect claims activities worldwide." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "formulate and implement claims policies and uniform standards", quote := "Formulate and implement claims policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "c", some 2⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "investigate, process, and settle claims and consider appeals", quote := "Investigate, process and settle claims beyond" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "d", some 3⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "supervise investigation, processing, and settlement of claims", refs := [⟨UsLaw.Cfr.T32.«s536.2», "", none⟩], quote := "Supervise the investigation, processing, and settlement" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "e", some 4⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "designate ACOs, CPOs, and claims attorneys", cond := ["commander concerned concurs"], quote := "Designate ACOs, CPOs, and claims" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "f", some 5⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "designate CONUS geographic areas of claims responsibility", quote := "Designate continental United States (CONUS) geographic" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "g", some 6⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "recommend action on claims exceeding threshold amounts or appealed", quote := "Recommend action to be taken by" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "h", some 7⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "operate receiving State office for claims under SOFAs", refs := [⟨UsLaw.Usc.T10.«s2734a», "", none⟩, ⟨UsLaw.Usc.T10.«s2734b», "", none⟩], quote := "Operate the “receiving State office” for" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "i", some 8⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "settle claims of U.S. Postal Service for reimbursement", refs := [⟨UsLaw.Usc.T39.«s411», "", none⟩], quote := "Settle claims of the U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "j", some 9⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "settle claims against carriers, warehouse firms, insurers, and third parties", quote := "Settle claims against carriers, warehouse firms," }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "k", some 10⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "formulate and recommend legislation for congressional enactment", quote := "Formulate and recommend legislation for Congressional" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "l", some 11⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "perform post-settlement review of claims", quote := "Perform post-settlement review of claims." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "m", some 12⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "prepare, justify, defend budget estimates and administer claims budget", quote := "Prepare, justify, and defend estimates" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "n", some 13⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "maintain permanent records of claims for which TJAG is responsible", quote := "Maintain permanent records of claims for" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "o", some 14⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "assist in developing disaster and maneuver claims plans", refs := [⟨UsLaw.Cfr.T32.«s536.9», "a/12", some 12⟩], quote := "Assist in developing disaster and maneuver" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "p", some 15⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "develop and maintain plans for disaster or civil disturbance", quote := "Develop and maintain plans for a" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "q", some 16⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "take initial action on claims arising in emergency situations", quote := "Take initial action, as appropriate, on" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "r", some 17⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "provide assistance or ensure command claims services carry out responsibilities", refs := [⟨UsLaw.Cfr.T32.«s536.8», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.9», "", none⟩], quote := "Provide assistance as available or take" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "s", some 18⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "serve as proponent for database systems and provide automated programs", quote := "Serve as proponent for the database" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "t", some 19⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "ensure proper training of claims personnel", quote := "Ensure proper training of claims personnel." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "u", some 20⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "coordinate claims activities with other DOD agencies", quote := "Coordinate claims activities with the Air" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "v", some 21⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "investigate, process, settle, and supervise US medical malpractice claims", quote := "Investigate, process and settle, and supervise" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "w", some 22⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "coordinate support with MEDCOM on medical malpractice claims", quote := "Coordinate support with the U.S. Army" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "x", some 23⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "issue accounting classification to designated settlement and approval authorities", quote := "Issue an accounting classification to all" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "y", some 24⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "investigate, process, and settle claims outside command claims areas", quote := "Perform the investigation, processing, and settlement" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "z", some 25⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "maintain worldwide deployment and operational capability for claims advice", quote := "Maintain continuous worldwide deployment and operational" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "aa", some 26⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "disburse funds for civilian evacuation and relocation", cond := ["directive received", "full fiscal authorization received"], quote := "disburse the funds necessary to administer" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "bb", some 27⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "respond to inquiries on claims within USARCS responsibility", quote := "Respond to all inquiries from the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "cc", some 28⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "serve as proponent for this publication and DA Pam 27-162", quote := "Serve as the proponent for this" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "dd", some 29⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "provide supervision for affirmative claims and carrier recovery programs", quote := "Provide supervision for the Army's affirmative" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "ee", some 30⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "provide support for overseas environmental claims program", quote := "Provide support for the overseas environmental" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "ff", some 31⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "execute other claims missions designated by competent authority", quote := "Execute other claims missions as designated" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "gg", some 32⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "appoint Foreign Claims Commissions outside CCS geographic areas", quote := "Appoint Foreign Claims Commissions outside Command" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.7», "hh", some 33⟩, rules := [{ kind := .duty, who := "Commander USARCS", what := "budget for and fund claims investigations and activities", quote := "Budget for and fund claims investigations" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s536_70 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.70», "a", some 0⟩, rules := [{ kind := .duty, who := "authority", what := "list unrepresented claimant as sole payee on payment voucher", quote := "unrepresented claimant will be listed as" },
-        { kind := .prohibition, who := "authority", what := "list joint claimants on payment voucher", quote := "Joint claimants will not be listed" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.70», "b", some 1⟩, rules := [{ kind := .duty, who := "authority", what := "issue single payment voucher to represented claimant and attorney jointly", cond := ["claimant represented by attorney"], quote := "only one payment voucher will be" },
-        { kind := .prohibition, who := "authority", what := "list prior attorneys as payees on payment voucher", quote := "such attorneys will not be listed" },
-        { kind := .duty, who := "authority", what := "pay funds into claimant's account or authorized attorney escrow account", cond := ["payment made by electronic transfer"], quote := "funds will be paid into the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.70», "c", some 2⟩, rules := [{ kind := .duty, who := "authority", what := "list structured settlement broker as sole payee", scope := "structured settlement", quote := "structured settlement broker will be the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.70», "d", some 3⟩, rules := [{ kind := .duty, who := "authority", what := "pay court-appointed guardian at court-approved financial institution", cond := ["claimant is minor or incompetent"], quote := "payment will be made to the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.70», "e", some 4⟩, rules := [{ kind := .duty, who := "authority", what := "pay court-appointed representative of estate on wrongful death or survival", cond := ["claimant represents deceased's estate"], quote := "payment will be made to the" },
-        { kind := .prohibition, who := "authority", what := "make payment directly to deceased's estate", quote := "No payment will be made directly" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_71 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.71», "a", some 0⟩, rules := [{ kind := .duty, who := "authority", what := "sum all incident awards to determine Judgment Fund threshold", refs := [⟨UsLaw.Usc.T31.«s1304», "", none⟩], quote := "arrive at a sum of all" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.71», "b", some 1⟩, rules := [{ kind := .effect, who := "claim", what := "paid from open claims allotment or civil works funds", cond := ["$2,500 or less"], amt := "$2500", scope := "subparts D, E, or §§ 536.107–536.113", refs := [⟨UsLaw.Cfr.T32.«s536.107», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.113», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.71», "c", some 2⟩], quote := "is paid from the open claims" },
-        { kind := .effect, who := "settlement", what := "paid entirely from Judgment Fund", cond := ["exceeding $2,500"], amt := "$2500", scope := "subparts D, E, or §§ 536.107–536.113", quote := "Department of the Treasury pays any" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.71», "c", some 2⟩, rules := [{ kind := .effect, who := "first $100,000 per claimant", what := "paid from open claims allotment", amt := "$100000", scope := "subparts C, F or J", quote := "first $100,000 for each claimant" },
-        { kind := .effect, who := "amount over $100,000", what := "paid out of Judgment Fund", amt := "$100000", scope := "subparts C, F or J", quote := "Any amount over $100,000 is" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.71», "d", some 3⟩, rules := [{ kind := .effect, who := "claim not over $500,000", what := "paid from open claims allotment or civil works funds", amt := "$500000", scope := "subpart H", quote := "paid from the open claims allotment" },
-        { kind := .effect, who := "claim exceeding $500,000", what := "paid entirely by deficiency appropriation", amt := "$500000", scope := "subpart H", quote := "paid entirely by a deficiency appropriation" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.71», "e", some 4⟩, rules := [{ kind := .effect, who := "AAFES or NAFI claim", what := "paid from nonappropriated funds", exc := ["subject to apportionment"], quote := "AAFES or NAFI claims are paid" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.71», "f", some 5⟩, rules := [{ kind := .effect, who := "COE non-civil-works claim", what := "paid from open allotment up to limits and Judgment Fund over", amt := "$2500; $100000", scope := "subparts C, D, F, J", quote := "payable from the open claims allotment" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s536_72 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.72», "", none⟩, rules := [{ kind := .effect, who := "claimant's acceptance of award", what := "constitutes release of US and employees from all liability", exc := ["advance payment or split property damage payment"], quote := "acceptance of an award, except for" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_73 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.73», "", none⟩, rules := [{ kind := .purpose, who := "Department of the Army", what := "provide statutory authority for Military Claims Act subpart", quote := "statutory authority for this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_74 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.74», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of the Army", what := "prescribe substantive bases and procedural settlement requirements", scope := "worldwide", refs := [⟨UsLaw.Cfr.T32.«s536.74», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.74», "a/2", some 2⟩], quote := "guidance set forth in this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.74», "a/1", some 1⟩, rules := [{ kind := .effect, who := "claim", what := "settled under subpart when caused by personnel", exc := ["non-federalized Army National Guard soldiers"], refs := [⟨UsLaw.Cfr.T32.«s536.23», "b", some 9⟩], quote := "Caused by military personnel or civilian" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.74», "a/2", some 2⟩, rules := [{ kind := .effect, who := "claim", what := "settled under subpart when noncombat activity incident", quote := "Incident to the noncombat activities" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.74», "b", some 3⟩, rules := [{ kind := .permission, who := "settlement authority", what := "settle tort claim under this subpart", cond := ["FTCA does not apply", "or incident to noncombat activities"], scope := "United States, commonwealths, territories, possessions", quote := "may be settled under this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.74», "c", some 4⟩, rules := [{ kind := .permission, who := "settlement authority", what := "settle tort claim under this subpart", cond := ["claimant was US inhabitant at incident time"], scope := "outside United States", refs := [⟨UsLaw.Cfr.T32.«s536.136», "b", some 1⟩], quote := "may be settled under this subpart" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_75 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "a", some 0⟩, rules := [{ kind := .effect, who := "claim", what := "payable under subpart when caused or noncombat", refs := [⟨UsLaw.Cfr.T32.«s536.75», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.75», "a/2", some 2⟩], quote := "payable under this subpart when" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "a/1", some 1⟩, rules := [{ kind := .effect, who := "claim", what := "payable when caused by negligent wrongful act", refs := [⟨UsLaw.Cfr.T32.«s536.75», "a", some 0⟩], quote := "determined to be negligent or wrongful" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "a/2", some 2⟩, rules := [{ kind := .effect, who := "claim", what := "payable when incident to noncombat activities", refs := [⟨UsLaw.Cfr.T32.«s536.75», "a", some 0⟩], quote := "Incident to the noncombat activities" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "b/1", some 4⟩, rules := [{ kind := .effect, who := "real property", what := "may be subject of claim under subpart", quote := "Real property used and occupied under" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "b/2", some 5⟩, rules := [{ kind := .effect, who := "personal property bailed", what := "may be subject of claim under subpart", exc := ["owner expressly assumed damage loss risk"], quote := "Personal property bailed to the government" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "b/3", some 6⟩, rules := [{ kind := .effect, who := "registered or insured mail", what := "may be subject of claim under subpart", quote := "Registered or insured mail in the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "b/4", some 7⟩, rules := [{ kind := .effect, who := "armed forces member property", what := "may be subject of claim under subpart", cond := ["not payable under AR 27-20 chapter 11"], quote := "Property of a member of the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.75», "c", some 8⟩, rules := [{ kind := .effect, who := "maritime claim", what := "payable under subpart", exc := ["settled under subpart H of this part"], scope := "high seas or foreign territorial waters", refs := [⟨UsLaw.Cfr.T32.«s536.75», "", none⟩], quote := "Claims that arise on the high" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s536_76 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "a", some 0⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if resulting wholly from claimant", quote := "resulting wholly from the claimant's or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "b", some 1⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if arising from private obligations", quote := "Claims arising from private or domestic" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "c", some 2⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if based solely compassionate grounds", quote := "Claims based solely on compassionate grounds" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "d", some 3⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for item violating DA directives", quote := "item, the acquisition, possession, or transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "e", some 4⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for DA DOD real property", quote := "Claims for rent, damage, or other" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "f", some 5⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if contrary to public policy", refs := [⟨UsLaw.Usc.T10.«s2733», "", none⟩], quote := "Claims not in the best interests" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "g", some 6⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if presented by enemy national", exc := ["claimant is determined friendly to US"], quote := "Claims presented by a national, or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "h", some 7⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if receiving State should pay", exc := ["alternative process established within receiving State"], quote := "claim for damages or injury, which" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "i", some 8⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if listed in specified sections", exc := ["noncombat claim under 536.45(a), (b), (e), (k)"], refs := [⟨UsLaw.Cfr.T32.«s536.42», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.43», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.44», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.45», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.46», "", none⟩], quote := "Claims listed in §§ 536.42, 536.43," }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "j", some 9⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if based on strict liability", quote := "Claims based on strict or absolute" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "k", some 10⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if payable under listed authorities", refs := [⟨UsLaw.Cfr.T32.«s536.76», "", none⟩], quote := "Claims payable under subparts D or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.76», "l", some 11⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if DA vehicle covered insurance", exc := ["coverage exceeded or insurer is bankrupt"], quote := "Claims involving DA vehicles covered by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s536_77 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "a", some 0⟩, rules := [{ kind := .procedure, who := "settlement authority", what := "evaluate liability under majority American jurisdictions principles", refs := [⟨UsLaw.Usc.T10.«s2733», "b/4", some 8⟩], quote := "evaluated under general principles of law" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii", some 1⟩, rules := [{ kind := .effect, who := "claim", what := "cognizable if based on majority recognized torts", amt := "$500,000", refs := [⟨UsLaw.Cfr.T32.«s536.76», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.75», "a/2", some 2⟩, ⟨UsLaw.Cfr.T32.«s536.75», "b", some 3⟩], quote := "Claims are cognizable when based on" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/i", some 2⟩, rules := [{ kind := .effect, who := "person suffering injury", what := "eligible to claim for personal injury", exc := ["subrogee claiming property loss or expenses"], refs := [⟨UsLaw.Cfr.T32.«s536.77», "ii", some 1⟩], quote := "Persons who suffer physical injuries or" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/ii", some 3⟩, rules := [{ kind := .effect, who := "spouse", what := "eligible to claim for loss of consortium", quote := "Spouses for loss of consortium, but" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/iii", some 4⟩, rules := [{ kind := .effect, who := "immediate family member", what := "eligible to claim for zone of danger", refs := [⟨UsLaw.Cfr.T32.«s536.77», "ii", some 1⟩], quote := "Members of the immediate family who" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/iv", some 5⟩, rules := [{ kind := .effect, who := "loss of earning capacity", what := "allowable economic damage", amt := "1% to 3% discount rate", quote := "Loss of earning capacity and ability" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/v", some 6⟩, rules := [{ kind := .effect, who := "compensation for household services", what := "allowable economic damage", exc := ["paid by or recoverable from insurance"], quote := "Compensation paid to a person for" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/c", some 7⟩, rules := [{ kind := .effect, who := "claim", what := "governed by place of incident law", scope := "United States, commonwealths, territories, possessions", quote := "law of the place of the incident" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/c/2", some 9⟩, rules := [{ kind := .effect, who := "economic loss", what := "allowable wrongful death damages", amt := "1% to 3% discount rate", refs := [⟨UsLaw.Cfr.T32.«s536.77», "ii/c", some 7⟩], quote := "Elements of economic damages are limited" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/c/3", some 10⟩, rules := [{ kind := .effect, who := "non-economic loss", what := "allowable wrongful death damages", refs := [⟨UsLaw.Cfr.T32.«s536.77», "ii/c", some 7⟩, ⟨UsLaw.Cfr.T32.«s536.77», "ii/v", some 6⟩], quote := "Elements of damages are limited to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/d", some 11⟩, rules := [{ kind := .effect, who := "property damage claim", what := "governed by provisions of this paragraph", scope := "United States, commonwealths, territories, possessions", refs := [⟨UsLaw.Cfr.T32.«s536.77», "ii/d/1", some 12⟩, ⟨UsLaw.Cfr.T32.«s536.77», "ii/d/2", some 13⟩, ⟨UsLaw.Cfr.T32.«s536.77», "ii/d/3", some 14⟩], quote := "following provisions apply to all claims" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/d/1", some 12⟩, rules := [{ kind := .effect, who := "property damage claim", what := "limited to tangible property damage direct costs", refs := [⟨UsLaw.Cfr.T32.«s536.50», "e", some 4⟩], quote := "limited to damage to, or loss" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/d/2", some 13⟩, rules := [{ kind := .effect, who := "claimant", what := "described in § 536.27 excluding subrogation", refs := [⟨UsLaw.Cfr.T32.«s536.27», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.27», "e", some 8⟩], quote := "Proper claimants are described in §" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.77», "ii/d/3", some 14⟩, rules := [{ kind := .effect, who := "damages element", what := "allowable with Commander USARCS concurrence", quote := "Allowable elements of damages and measure" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s536_78 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.78»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of the Army or designee", what := "approve settlements in excess of $100,000", amt := ">$100,000", quote := "approve settlements in excess of $100,000" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "b/1", some 2⟩, rules := [{ kind := .right, who := "claimant", what := "appeal denials and final offers", refs := [⟨UsLaw.Cfr.T32.«s536.78», "d", some 11⟩], quote := "subject to appeal to the authorities" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "b/2", some 3⟩, rules := [{ kind := .power, who := "TJAG and TAJAG", what := "pay settlement up to $100,000 or disapprove", amt := "$100,000", quote := "authority to pay up to $100,000" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "b/3", some 4⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "pay settlement up to $25,000 or disapprove", amt := "$25,000", quote := "authority to pay up to $25,000" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "b/4", some 5⟩, rules := [{ kind := .power, who := "JA, SJA, or command claims service chief", what := "pay up to $25,000 or disapprove", amt := "$25,000", quote := "delegated authority to pay up to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "b/5", some 6⟩, rules := [{ kind := .power, who := "head of ACO or CPO", what := "pay or approve claims per delegation limits", amt := "$25,000; $5,000", quote := "head of an area claims office" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "b/6", some 7⟩, rules := [{ kind := .effect, who := "payment delegation authority", what := "set forth in § 536.3(g)(1) of this part", refs := [⟨UsLaw.Cfr.T32.«s536.3», "g/1", some 21⟩], quote := "Authority to further delegate payment authority" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "settlement authority", what := "forward multiple claims exceeding monetary jurisdiction", refs := [⟨UsLaw.Cfr.T32.«s536.78», "c/2", some 10⟩], quote := "no final offer will be made" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "c/2", some 10⟩, rules := [{ kind := .power, who := "settlement authority", what := "return claims of lesser value to field office", refs := [⟨UsLaw.Cfr.T32.«s536.78», "c/1", some 9⟩], quote := "may return claims of lesser value" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "d/1", some 12⟩, rules := [{ kind := .power, who := "Secretary of the Army or designee", what := "decide appeals for claims over $100,000", amt := ">$100,000", quote := "final decisions on appeals will be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "d/2", some 13⟩, rules := [{ kind := .power, who := "TJAG or TAJAG", what := "decide appeals for claims $100,000 or less", exc := ["presented for $25,000 or less"], amt := "$100,000; $25,000", refs := [⟨UsLaw.Cfr.T32.«s536.44», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.78», "d/3", some 14⟩], quote := "TJAG or TAJAG will render final" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "d/3", some 14⟩, rules := [{ kind := .power, who := "Commander USARCS or designee", what := "decide appeals for claims $25,000 or less", amt := "$25,000", quote := "final decisions on appeals will be" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "d/4", some 15⟩, rules := [{ kind := .effect, who := "appeal notification rules", what := "set forth in §§ 536.64, 536.65, and 536.66", refs := [⟨UsLaw.Cfr.T32.«s536.64», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.65», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.66», "", none⟩], quote := "set forth the rules relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.78», "e", some 16⟩, rules := [{ kind := .prohibition, who := "settlement or approval authority", what := "exercise authority without assigned office code", quote := "not be exercised unless the settlement" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s536_79 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.79»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.79», "a", some 0⟩, rules := [{ kind := .duty, who := "settlement authority or successor", what := "examine appeal to determine compliance with regulation", refs := [⟨UsLaw.Cfr.T32.«s536.79», "b", some 1⟩], quote := "appeal will be examined by the settlement authority" },
-        { kind := .duty, who := "settlement authority or successor", what := "examine file, decide on investigation, and ensure documentation of evidence", refs := [⟨UsLaw.Cfr.T32.«s536.79», "b", some 1⟩], quote := "settlement authority will also examine the claim file" },
-        { kind := .effect, who := "appeal", what := "determined on existing record at denial or final offer", cond := ["claimant appeals without supporting materials within 60 days or extension"], quote := "appeals will be determined on the record" },
-        { kind := .duty, who := "settlement authority or successor", what := "forward claim, investigative file, and tort claims memorandum to appellate authority", exc := ["action under paragraph (b) is taken"], refs := [⟨UsLaw.Cfr.T32.«s536.79», "b", some 1⟩], quote := "complete investigative file, including any additional investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.79», "b", some 1⟩, rules := [{ kind := .duty, who := "settlement authority or successor", what := "attempt to settle the claim", cond := ["evidence indicates appeal should be granted"], refs := [⟨UsLaw.Cfr.T32.«s536.79», "a", some 0⟩], quote := "will attempt to settle the claim" },
-        { kind := .duty, who := "settlement authority or successor", what := "forward appeal in accordance with paragraph (a)", cond := ["settlement cannot be reached"], refs := [⟨UsLaw.Cfr.T32.«s536.79», "a", some 0⟩], quote := "appeal will be forwarded in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.79», "c", some 2⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "take action in paragraph (b) or forward claim with recommendation", cond := ["appeal requires action by TJAG, TAJAG, Secretary, or designee"], refs := [⟨UsLaw.Cfr.T32.«s536.79», "b", some 1⟩], quote := "Commander USARCS may take the action" },
-        { kind := .duty, who := "Commander USARCS", what := "forward and consider all matters submitted by claimant", cond := ["appeal requires action by TJAG, TAJAG, Secretary, or designee"], quote := "All matters submitted by the claimant will" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.79», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Army", what := "conduct any form of hearing on appeal", quote := "no form of hearing is authorized" },
-        { kind := .duty, who := "Army", what := "grant claimant request for access to documentary evidence in claim file", exc := ["law or regulation does not permit access"], quote := "request by the claimant for access to documentary" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.79», "e", some 4⟩, rules := [{ kind := .duty, who := "appellate authority", what := "inform claimant in notice that award must be accepted within 180 days", cond := ["appellate authority upholds final offer or authorizes award"], when := "within 180 days of mailing notice", quote := "notice of the appellate authority's action will" },
-        { kind := .effect, who := "award and claim", what := "award withdrawn, claim deemed denied, and file closed without future recourse", cond := ["claimant fails to accept award within 180 days of notice"], when := "after 180 days of notice mailing", quote := "award will be withdrawn, the claim will" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_8 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/1", some 1⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "exercise claims settlement authority", quote := "Exercise claims settlement authority as specified" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/2", some 2⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "supervise investigation, processing, and settlement of claims", refs := [⟨UsLaw.Cfr.T32.«s536.2», "", none⟩], quote := "Supervise the investigation, processing, and settlement" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/3", some 3⟩, rules := [{ kind := .power, who := "chief of command claims service", what := "designate and grant claims settlement authority to ACOs", quote := "Designate and grant claims settlement authority" },
-        { kind := .effect, who := "grant of ACO claims settlement authority", what := "becomes effective upon coordination with Commander USARCS and code assignment", exc := ["redesignating CPO with assigned code"], quote := "will not be effective until coordinated" },
-        { kind := .duty, who := "chief of command claims service", what := "inform Commander USARCS of CPO redesignation as ACO", cond := ["redesignating CPO with assigned code"], quote := "Commander USARCS will be informed of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/4", some 4⟩, rules := [{ kind := .power, who := "chief of command claims service", what := "designate and grant claims approval authority to CPOs", cond := ["CPO staffed with CJA or claims attorney"], quote := "Designate and grant claims approval authority" },
-        { kind := .effect, who := "grant of CPO approval authority", what := "becomes effective upon coordination with Commander USARCS and code assignment", quote := "will not be effective until coordinated with" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/5", some 5⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "train claims personnel, monitor operations, and conduct annual training", quote := "Train claims personnel and monitor their" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/6", some 6⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "implement pertinent claims policies", quote := "Implement pertinent claims policies." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/7", some 7⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "prepare and publish command claims directives", quote := "Prepare and publish command claims directives." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/8", some 8⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "administer command claims expenditure allowance and provide reports to USARCS", quote := "Administer the command claims expenditure allowance," }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/9", some 9⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "perform ACO responsibilities and ensure SOFA claims are investigated", refs := [⟨UsLaw.Cfr.T32.«s536.9», "", none⟩], quote := "Perform the responsibilities of an ACO" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/10", some 10⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "serve as US sending State office when operating under SOFA", cond := ["so designated"], quote := "Serve as the United States “sending" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/11", some 11⟩, rules := [{ kind := .duty, who := "chief of command claims service", what := "supervise and provide technical assistance to subordinate ACOs", quote := "Supervise and provide technical assistance to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "a/12", some 12⟩, rules := [{ kind := .power, who := "chief of command claims service", what := "appoint FCCs", quote := "Appoint FCCs." }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.8», "b", some 13⟩, rules := [{ kind := .duty, who := "Staff Judge Advocate of the command", what := "supervise the command claims service", quote := "SJA of the command shall supervise" },
-        { kind := .power, who := "command SJA", what := "designate a field grade JA as chief of service", quote := "command SJA may designate a field" },
-        { kind := .duty, who := "Army command", what := "assign adequate number of qualified claims personnel", quote := "An adequate number of qualified claims" },
-        { kind := .power, who := "command claims service", what := "designate ACOs within its area of operations", cond := ["Commander USARCS concurs", "commander concerned agrees"], quote := "command claims service may designate ACOs" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s536_80 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.80», "a", some 0⟩, rules := [{ kind := .duty, who := "Army", what := "pay costs, settlements, or judgments cognizable under 10 U.S.C. 1089(f)", cond := ["conditions of paragraphs (a)(1) through (a)(3) are met"], refs := [⟨UsLaw.Cfr.T32.«s536.80», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.80», "a/2", some 2⟩, ⟨UsLaw.Cfr.T32.«s536.80», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1089», "f", some 5⟩], quote := "will be paid provided that" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.80», "a/1", some 1⟩, rules := [{ kind := .other, who := "personnel", what := "actions occurred performing health care functions within scope of employment", quote := "occurred during the performance of medical, dental" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.80», "a/2", some 2⟩, rules := [{ kind := .duty, who := "personnel", what := "furnish prompt notification and delivery of process and requested documents", quote := "personnel furnish prompt notification and delivery of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.80», "a/3", some 3⟩, rules := [{ kind := .duty, who := "personnel", what := "cooperate in defense of action on merits", quote := "personnel cooperate in the defense of the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.80», "b", some 4⟩, rules := [{ kind := .procedure, who := "person requesting contribution or indemnification", what := "forward requests under this section to Commander USARCS", quote := "All requests for contribution or indemnification under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_81 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.81», "a", some 0⟩, rules := [{ kind := .duty, who := "Army", what := "pay costs, settlements, and judgments cognizable under 10 U.S.C. 1054(f)", cond := ["conditions of paragraphs (a)(1) through (a)(3) are met"], refs := [⟨UsLaw.Cfr.T32.«s536.81», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.81», "a/2", some 2⟩, ⟨UsLaw.Cfr.T32.«s536.81», "a/3", some 3⟩, ⟨UsLaw.Usc.T10.«s1054», "f", some 10⟩], quote := "will be paid if" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.81», "a/1", some 1⟩, rules := [{ kind := .other, who := "personnel", what := "actions occurred performing legal services within scope of duties or employment", quote := "occurred during the provision or performance of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.81», "a/2", some 2⟩, rules := [{ kind := .duty, who := "personnel", what := "furnish prompt notification and delivery of process and requested documents", quote := "personnel furnish prompt notification and delivery of" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.81», "a/3", some 3⟩, rules := [{ kind := .duty, who := "personnel", what := "cooperate in defense of action on merits", quote := "personnel cooperate in the defense of the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.81», "b", some 4⟩, rules := [{ kind := .procedure, who := "person requesting contribution or indemnification", what := "forward requests under this section to Commander USARCS", quote := "All requests for contribution or indemnification under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s536_82 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.82», "a/1", some 1⟩, rules := [{ kind := .power, who := "original settlement authority", what := "reconsider denial or final offer upon request of claimant or agent", quote := "original settlement authority may reconsider the denial" },
-        { kind := .power, who := "original settlement authority", what := "reconsider claim on own initiative", quote := "settlement authority may on his or her initiative" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.82», "a/2", some 2⟩, rules := [{ kind := .power, who := "original approval or settlement authority", what := "reopen and correct action on MCA claim previously settled", cond := ["original action incorrect in law or fact"], quote := "reopen and correct action on an MCA claim" },
-        { kind := .power, who := "original approval or settlement authority", what := "take corrective action", cond := ["error contrary to parties' mutual understanding is discovered"], quote := "Corrective action may also be taken when" },
-        { kind := .duty, who := "original approval or settlement authority", what := "modify action and state basis in memorandum", cond := ["authority determines original action was incorrect"], quote := "they will modify the action and, if" },
-        { kind := .duty, who := "settlement authority", what := "reopen action and correct action if substantiated", cond := ["reason to believe settlement obtained by fraud"], quote := "reopen action on that claim and, if" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.82», "b", some 3⟩, rules := [{ kind := .power, who := "successor approval or settlement authority", what := "reconsider denial or final offer upon request", cond := ["fraud, substantial new evidence, calculation errors, or legal mistake"], quote := "reconsider the denial of, or final offer" },
-        { kind := .power, who := "successor approval or settlement authority", what := "reopen and correct predecessor's action previously settled", cond := ["grounds exist that allow original authority to do so"], refs := [⟨UsLaw.Cfr.T32.«s536.82», "a/2", some 2⟩], quote := "reopen and correct a predecessor's action on" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.82», "c", some 4⟩, rules := [{ kind := .duty, who := "approval or settlement authority", what := "deny request for reconsideration based on laches", cond := ["postmarked more than five years from final notice mailing"], quote := "Requests postmarked more than five years from" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.82», "d", some 5⟩, rules := [{ kind := .effect, who := "action by appropriate authority", what := "constitutes final administrative disposition of claim under 10 U.S.C. 2735", refs := [⟨UsLaw.Usc.T10.«s2735», "", none⟩], quote := "constitutes final administrative disposition of a claim" },
-        { kind := .prohibition, who := "claimant", what := "submit further requests for reconsideration", exc := ["on the basis of fraud"], quote := "No further requests for reconsideration will be" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s536_83 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.83»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.83», "", none⟩, rules := [{ kind := .purpose, who := "Army", what := "cite statutory and regulatory authority for FTCA subpart", refs := [⟨UsLaw.Usc.T28.«s2671», "", none⟩, ⟨UsLaw.Cfr.T28.«s14.1», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.2», "a", some 0⟩], quote := "statutory authority for this subpart is the" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_84 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.84»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.84», "a", some 0⟩, rules := [{ kind := .other, who := "Army", what := "prescribe bases and procedures for administrative settlement of FTCA claims", scope := "United States, its commonwealths, territories and possessions", quote := "prescribes the substantive bases and special procedural" },
-        { kind := .effect, who := "Attorney General's regulations", what := "govern if conflict exists between this part and Attorney General regulations", quote := "the Attorney General's regulations, the latter governs" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.84», "b", some 1⟩, rules := [{ kind := .permission, who := "settlement authority", what := "settle tort claim under subpart C", cond := ["FTCA does not apply or claim arose incident to noncombat"], quote := "may be settled under subpart C of" },
-        { kind := .procedure, who := "settlement authority", what := "follow DA Pam 27-162 paragraphs 2-74 through 2-76", cond := ["claim filed under both FTCA and MCA or both apply"], quote := "final action thereon will follow the procedures" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_85 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.85»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.85», "a", some 0⟩, rules := [{ kind := .effect, who := "claim for death, injury, or property damage", what := "payable under FTCA when caused by DA or DOD personnel", cond := ["United States would be liable under local law if private"], quote := "claims for death, personal injury, or damage" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.85», "b", some 1⟩, rules := [{ kind := .effect, who := "claim", what := "payable only if arising from acts or omissions of government employee", refs := [⟨UsLaw.Usc.T28.«s2671», "", none⟩, ⟨UsLaw.Cfr.T32.«s536.23», "b", some 9⟩], quote := "must arise from the acts or omissions" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s536_86 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.86», "", none⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if identified as exclusion in DA Pam 27-162", quote := "claim is not payable if it is" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_87 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.87», "", none⟩, rules := [{ kind := .other, who := "Army", what := "set forth applicable law for FTCA claims in §§ 536.41-536.52", refs := [⟨UsLaw.Cfr.T32.«s536.41», "", none⟩], quote := "applicable law for claims falling under the" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_88 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.88»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "a", some 0⟩, rules := [{ kind := .power, who := "TJAG, TAJAG, and Commander USARCS", what := "settle and make final offers on FTCA claims", exc := ["single claim or incident total exceeds $200,000"], refs := [⟨UsLaw.Cfr.T32.«s536.88», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.88», "a/2", some 2⟩, ⟨UsLaw.Cfr.T32.«s536.88», "a/3", some 3⟩], quote := "delegated authority to settle (including payment in" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "a/1", some 1⟩, rules := [{ kind := .power, who := "The Judge Advocate General (TJAG)", what := "settle and make final offers on claims under this subpart", exc := ["payment exceeds $200,000 without Attorney General approval"], quote := "delegated authority to settle (including payment" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "a/2", some 2⟩, rules := [{ kind := .power, who := "The Assistant Judge Advocate General (TAJAG)", what := "settle and make final offers on claims under this subpart", exc := ["payment exceeds $200,000 without Attorney General approval"], quote := "delegated authority to settle (including payment" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "a/3", some 3⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "settle and make final offers on claims under this subpart", exc := ["payment exceeds $200,000 without Attorney General approval"], quote := "delegated authority to settle (including payment" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "b", some 4⟩, rules := [{ kind := .power, who := "head of ACO", what := "pay up to $50,000 in settlement of a claim", cond := ["incident total claims do not exceed $200,000"], amt := "$50,000", quote := "delegated authority to pay up to $50,000" },
-        { kind := .power, who := "head of ACO", what := "disapprove or make final offer on claim up to $50,000", cond := ["incident total claims do not exceed $200,000"], amt := "$50,000", quote := "disapprove or make a final offer in" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "c", some 5⟩, rules := [{ kind := .power, who := "head of CPO with approval authority", what := "approve in full or part claims presented for $5,000 or less", amt := "$5,000", quote := "delegated authority to approve, in full or" },
-        { kind := .power, who := "head of CPO with approval authority", what := "pay claim if award of $5,000 or less is accepted", amt := "$5,000", quote := "pay claims regardless of amount, provided an" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "d", some 6⟩, rules := [{ kind := .other, who := "Army", what := "cross-reference delegation authority and guidance in DA Pam 27-162", refs := [⟨UsLaw.Cfr.T32.«s536.3», "g/1", some 21⟩], quote := "Authority to further delegate payment authority is" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "e/1", some 8⟩, rules := [{ kind := .prohibition, who := "settlement authority", what := "make final offer if claims exceed single claim or incident jurisdiction", quote := "no final offer will be made" },
-        { kind := .duty, who := "settlement authority", what := "forward all claims and recommended disposition to Commander USARCS", cond := ["claim or incident exceeds settlement authority monetary jurisdiction"], quote := "All claims will be forwarded, along with" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.88», "e/2", some 9⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "return claims to field office for settlement", cond := ["all claims can be settled for total of $200,000 or less"], amt := "$200,000", quote := "he may return claims to the field" },
-        { kind := .duty, who := "Commander USARCS", what := "request DOJ authority prior to settling any one claim", cond := ["all claims cannot be settled for $200,000 or less"], amt := "$200,000", quote := "he must request Department of Justice authority" },
-        { kind := .prohibition, who := "field claims office", what := "concede liability by paying any one claim of lesser value", quote := "field claims office must not concede liability" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
-
-noncomputable def c_s536_89 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.89»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.89», "a", some 0⟩, rules := [{ kind := .prohibition, who := "original or successor authority", what := "reconsider paid FTCA claim under 28 U.S.C. 2672", refs := [⟨UsLaw.Usc.T28.«s2672», "", none⟩], quote := "neither an original or successor authority may" },
-        { kind := .effect, who := "payment for property damage", what := "bars payment for personal injury or death", exc := ["split claim following § 536.60"], refs := [⟨UsLaw.Cfr.T32.«s536.60», "", none⟩], quote := "Payment of an amount for property damage" },
-        { kind := .duty, who := "Army", what := "inform claimants that only one claim or payment is permitted", quote := "claimants will be informed that only one" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.89», "b", some 1⟩, rules := [{ kind := .duty, who := "authority listed in § 536.88(b)", what := "advise claimant of right to written reconsideration within six months", when := "within six months of notice mailing", refs := [⟨UsLaw.Cfr.T32.«s536.88», "b", some 4⟩], quote := "advise the claimant of a right to" },
-        { kind := .effect, who := "reconsideration request", what := "suspends requirement to bring suit for minimum six months or action", quote := "request will suspend the requirement to bring" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.89», "c", some 2⟩, rules := [{ kind := .power, who := "original settlement authority", what := "reconsider denial or final offer upon request of claimant or representative", quote := "original settlement authority may reconsider the denial" },
-        { kind := .power, who := "original approval or settlement authority", what := "reopen and correct settled action", cond := ["error contrary to parties' mutual understanding discovered"], quote := "reopen and correct action on a claim" },
-        { kind := .duty, who := "approval or settlement authority", what := "reopen action and correct action if substantiated", cond := ["reason to believe settlement obtained by fraud"], quote := "reopen action on that claim, and if" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.89», "d", some 3⟩, rules := [{ kind := .power, who := "successor approval or settlement authority", what := "reconsider denial or final offer upon request", cond := ["fraud, substantial new evidence, calculation error, or legal mistake"], quote := "reconsider the denial of, or final offer" },
-        { kind := .power, who := "successor approval or settlement authority", what := "reopen and correct predecessor's settled action for same reasons as original", quote := "reopen and correct a predecessor's action on" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.89», "e", some 4⟩, rules := [{ kind := .duty, who := "ACO", what := "forward reconsideration request, investigation, and legal analyses to USARCS", cond := ["full relief is not granted"], quote := "forward all requests for reconsideration of an" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.89», "f", some 5⟩, rules := [{ kind := .duty, who := "approval or settlement authority", what := "reconsider claim and attempt to settle it after necessary investigation", quote := "approval or settlement authority will reconsider the" },
-        { kind := .duty, who := "approval or settlement authority", what := "forward entire file with memorandum of opinion to Commander USARCS", cond := ["further settlement efforts appear unwarranted"], quote := "entire file with a memorandum of opinion" },
-        { kind := .duty, who := "approval or settlement authority", what := "inform claimant of transfer to Commander USARCS", quote := "claimant will be informed of such transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.89», "g", some 6⟩, rules := [{ kind := .effect, who := "action upon request for reconsideration", what := "constitutes final administrative disposition of FTCA claim", quote := "constitutes final administrative disposition of a claim" },
-        { kind := .prohibition, who := "claimant", what := "submit further requests for reconsideration", exc := ["on the basis of fraud"], quote := "No further requests for reconsideration will be" },
-        { kind := .effect, who := "further reconsideration requests on other grounds", what := "do not toll six-month period under 28 U.S.C. 2401(b)", refs := [⟨UsLaw.Usc.T28.«s2401», "b", some 1⟩], quote := "will not toll the six-month period" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s536_9 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "ensure prompt investigation of claims and incidents", quote := "Ensure that claims and potential claims" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "ensure each organization appoints and trains claims officer", refs := [⟨UsLaw.Cfr.T32.«s536.23», "", none⟩], quote := "Ensure that each organization or activity" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "supervise investigation, processing, and settlement of claims", refs := [⟨UsLaw.Cfr.T32.«s536.2», "", none⟩], quote := "Supervise the investigation, processing, and settlement" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "act as settlement authority and forward claims exceeding jurisdiction", quote := "Act as a claims settlement authority" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "designate CPOs and request claims approval authority", quote := "Designate CPOs and request that the" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/6", some 6⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "supervise operations of CPOs within their area", quote := "Supervise the operations of CPOs within" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/7", some 7⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "implement claims policies and guidance from USARCS Commander", quote := "Implement claims policies and guidance furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/8", some 8⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "ensure adequate qualified claims personnel in claims offices", quote := "Ensure that there are adequate numbers" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/9", some 9⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "budget for and fund claims investigations and activities", quote := "Budget for and fund claims investigations" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/10", some 10⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "procure and disseminate legal publications on tort claims", scope := "United States, territories, commonwealths, possessions", quote := "procure and disseminate, within their areas" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/11", some 11⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "notify Commander USARCS and command claims service chief", refs := [⟨UsLaw.Cfr.T32.«s536.22», "c", some 2⟩], quote := "Notify the Commander USARCS, of all" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/12", some 12⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "develop and maintain written disaster or disturbance plans", quote := "Develop and maintain written plans for" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/13", some 13⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "implement the Army's Article 139 claims program", quote := "Implement the Army's Article 139 claims" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "a/14", some 14⟩, rules := [{ kind := .duty, who := "Heads of ACOs", what := "notify USARCS of deployments and ensure FCCs appointed", quote := "Notify USARCS of possible deployments and" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "b/1", some 16⟩, rules := [{ kind := .duty, who := "ACO", what := "staff with qualified legal personnel under designated supervision", quote := "shall be staffed with qualified legal" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "b/2", some 17⟩, rules := [{ kind := .permission, who := "ACO", what := "delegate claims responsibility by establishing a CPO", refs := [⟨UsLaw.Cfr.T32.«s536.10», "a", some 0⟩], quote := "may be delegated to another command" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.9», "b/3", some 18⟩, rules := [{ kind := .power, who := "Chief Counsel, COE", what := "require COE ACO forward claims through COE channels", quote := "may require that a COE ACO" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18] }
-
-noncomputable def c_s536_90 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.90», "", none⟩, rules := [{ kind := .purpose, who := "Army", what := "cite 10 U.S.C. 2737 as statutory authority for NSCA subpart", refs := [⟨UsLaw.Usc.T10.«s2737», "", none⟩], quote := "statutory authority for this subpart is set" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_91 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.91», "a", some 0⟩, rules := [{ kind := .other, who := "Army", what := "prescribe bases and procedures for settlement of not over $1,000", amt := "$1,000", scope := "worldwide", quote := "prescribes the substantive bases and special procedural" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.91», "b", some 1⟩, rules := [{ kind := .definition, who := "government installation", what := "facility having fixed boundaries owned or controlled by government", quote := "government installation” is a facility having fixed" },
-        { kind := .definition, who := "vehicle", what := "every description of carriage or artificial contrivance for land transport", refs := [⟨UsLaw.Usc.T1.«s4», "", none⟩], quote := "vehicle” includes every description of carriage" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.91», "c", some 2⟩, rules := [{ kind := .procedure, who := "settlement authority", what := "consider claim under subparts C, D, or F", cond := ["dispute appears about employee's scope of employment"], refs := [⟨UsLaw.Cfr.T32.«s536.91», "a", some 0⟩], quote := "will be considered under subparts C, D" },
-        { kind := .procedure, who := "settlement authority", what := "consider claim under this subpart", cond := ["all parties agree there is no in-scope issue"], quote := "Only when all parties, including an insurer" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s536_92 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.92»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.92», "a", some 0⟩, rules := [{ kind := .effect, who := "claim for injury, death, or property damage", what := "payable under NSCA when caused by DOD/DA personnel", cond := ["conditions of paragraphs (a)(1) and (a)(2) are met"], refs := [⟨UsLaw.Cfr.T32.«s536.92», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.92», "a/2", some 4⟩], quote := "payable under this subpart when" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.92», "a/1", some 1⟩, rules := [{ kind := .right, who := "claimant", what := "claim is payable under this subpart", cond := ["caused by negligent or wrongful acts or omissions", "personnel listed in § 536.23(b)"], refs := [⟨UsLaw.Cfr.T32.«s536.23», "b", some 9⟩], quote := "Caused by negligent or wrongful acts" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.92», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "claim", what := "caused incident to use of US vehicle at any place", quote := "Incident to the use of a vehicle" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.92», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "claim", what := "caused incident to use of other US property on installation", quote := "Incident to the use of any other" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.92», "a/2", some 4⟩, rules := [{ kind := .other, who := "claim", what := "not payable under any other DA claims statute or regulation", quote := "claim is not payable under any other" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.92», "b", some 5⟩, rules := [{ kind := .effect, who := "claim for personal injury or death", what := "allowable only for reasonable medical, hospital, or burial expenses", exc := ["furnished or paid by the United States"], quote := "allowable only for the cost of reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.92», "c", some 6⟩, rules := [{ kind := .effect, who := "claim for property damage or loss", what := "allowable only for lesser of reasonable repairs or value at loss", quote := "allowable only for the cost of reasonable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s536_93 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.93»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.93», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.93», "a", some 0⟩, rules := [{ kind := .effect, who := "claim", what := "not payable if resulting from claimant's, agent's, or employee's fault", quote := "Results in whole or in part from" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.93», "b", some 1⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for medical, hospital, or burial expenses paid by US", quote := "medical, hospital, or burial expenses furnished" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.93», "c", some 2⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for elements of injury or death other than § 536.92(b)", refs := [⟨UsLaw.Cfr.T32.«s536.92», "b", some 5⟩], quote := "element of damage pertaining to personal injuries" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.93», "d", some 3⟩, rules := [{ kind := .effect, who := "claim", what := "not payable for loss of use of property or substitute property", quote := "loss of use of property or for" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.93», "e", some 4⟩, rules := [{ kind := .effect, who := "claim", what := "not payable to extent legally recoverable under indemnifying law or contract", quote := "legally recoverable by the claimant under an" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.93», "f", some 5⟩, rules := [{ kind := .effect, who := "subrogated claim", what := "not payable under this subpart", quote := "Is a subrogated claim" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.93», "g", some 6⟩, rules := [{ kind := .other, who := "Army", what := "refer to DA Pam 27-162 paragraph 5-4 for partially payable claims", quote := "See DA Pam 27-162, paragraph 5-4" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s536_94 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.94»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.94», "a", some 0⟩, rules := [{ kind := .power, who := "TJAG, TAJAG, USARCS, JA, SJA, claims service chief, ACO head", what := "pay up to $1,000 per claim and disapprove claim in any amount", amt := "$1,000", refs := [⟨UsLaw.Cfr.T32.«s536.94», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s536.94», "a/2", some 2⟩, ⟨UsLaw.Cfr.T32.«s536.94», "a/3", some 3⟩, ⟨UsLaw.Cfr.T32.«s536.94», "a/4", some 4⟩, ⟨UsLaw.Cfr.T32.«s536.94», "a/5", some 5⟩], quote := "delegated authority to pay up to $1,000" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.94», "a/1", some 1⟩, rules := [{ kind := .power, who := "The Judge Advocate General (TJAG)", what := "pay up to $1,000 or disapprove claim presented in any amount", amt := "$1,000", quote := "delegated authority to pay up to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.94», "a/2", some 2⟩, rules := [{ kind := .power, who := "The Assistant Judge Advocate General (TAJAG)", what := "pay up to $1,000 or disapprove claim presented in any amount", amt := "$1,000", quote := "delegated authority to pay up to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.94», "a/3", some 3⟩, rules := [{ kind := .power, who := "Commander USARCS", what := "pay up to $1,000 or disapprove claim presented in any amount", amt := "$1,000", quote := "delegated authority to pay up to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.94», "a/4", some 4⟩, rules := [{ kind := .power, who := "JA, SJA, or chief of a command claims service", what := "pay up to $1,000 or disapprove claim presented in any amount", amt := "$1,000", quote := "delegated authority to pay up to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.94», "a/5", some 5⟩, rules := [{ kind := .power, who := "head of an area claims office (ACO)", what := "pay up to $1,000 or disapprove claim presented in any amount", amt := "$1,000", quote := "delegated authority to pay up to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.94», "b", some 6⟩, rules := [{ kind := .power, who := "head of CPO with approval authority", what := "approve and pay presented claims of $1,000 or less", amt := "$1,000", quote := "delegated authority to approve and pay, in" },
-        { kind := .power, who := "head of CPO with approval authority", what := "compromise and pay agreed award of $1,000 or less", amt := "$1,000", quote := "compromise and pay, regardless of amount" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.94», "c", some 7⟩, rules := [{ kind := .other, who := "Army", what := "cite delegation authority in § 536.3(g)(1) and DA Pam 27-162", refs := [⟨UsLaw.Cfr.T32.«s536.3», "g/1", some 21⟩], quote := "Authority to further delegate payment authority is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s536_95 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.95», "", none⟩, rules := [{ kind := .procedure, who := "settlement authority", what := "apply reconsideration provisions of § 536.89", refs := [⟨UsLaw.Cfr.T32.«s536.89», "", none⟩], quote := "provisions of § 536.89 addressing reconsideration apply" },
-        { kind := .procedure, who := "settlement authority", what := "apply appellate procedures under MCA or NGCA", cond := ["claim not cognizable under FTCA"], quote := "appellate procedures under the Military Claims Act" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_96 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.96»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.96», "", none⟩, rules := [{ kind := .purpose, who := "Army", what := "cite 32 U.S.C. 715 as statutory authority for NGCA subpart", refs := [⟨UsLaw.Usc.T32.«s715», "", none⟩], quote := "statutory authority for this subpart is contained" }] }],
-    worded := [none] }
-
-noncomputable def c_s536_97 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.97»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "prescribe substantive bases and special procedural regulations", scope := "worldwide", quote := "This subpart applies worldwide and" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ARNG soldiers", what := "treated as active duty soldiers", when := "ARNG soldiers perform active duty", quote := "For claims purposes, those soldiers" },
-        { kind := .exemption, who := "ARNG soldiers", what := "exempt from NGCA", when := "ARNG soldiers perform active duty", refs := [⟨UsLaw.Usc.T32.«s715», "", none⟩], quote := "The NGCA, 32 U.S.C. 715," }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "a/2", some 2⟩, rules := [{ kind := .effect, who := "ARNG soldiers", what := "subject to NGCA coverage", when := "ARNG soldiers perform full-time duty", refs := [⟨UsLaw.Cfr.T32.«s536.97», "c", some 5⟩], quote := "The NGCA does apply, but" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "ARNG soldiers", what := "exempt from federal claims statutes", when := "ARNG soldiers perform state duty", quote := "Federal claims statutes do not apply," }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "b", some 4⟩, rules := [{ kind := .definition, who := "technicians", what := "civilians employed under 32 U.S.C. 709", refs := [⟨UsLaw.Usc.T32.«s709», "", none⟩], quote := "referred to as technicians and" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "c", some 5⟩, rules := [{ kind := .effect, who := "ARNG soldiers and technicians", what := "covered by NGCA", quote := "NGCA coverage applies only to" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "c/1", some 6⟩, rules := [{ kind := .effect, who := "technicians", what := "classified as federal employees", quote := "technicians, who were state employees" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "c/2", some 7⟩, rules := [{ kind := .effect, who := "ARNG soldiers", what := "covered by FTCA", when := "performing full-time National Guard duty", refs := [⟨UsLaw.Usc.T32.«s316», "", none⟩], quote := "In 1981, Congress extended FTCA" }] },
-      { loc := ⟨UsLaw.Cfr.T32.«s536.97», "d", some 8⟩, rules := [{ kind := .procedure, who := "claims processor", what := "process claims under FTCA", refs := [⟨UsLaw.Cfr.T32.«s536.97», "d", some 8⟩], quote := "will be processed under the FTCA." },
-        { kind := .permission, who := "National Guard members", what := "be paid for property loss incident to service", exc := ["payable under AR 27-20, chapter 11"], quote := "claims by members of the National" }] }],
+noncomputable def c_s26_225 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.225»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient", what := "notify Federal agencies of workplace drug conviction", when := "within ten calendar days after learning", refs := [⟨UsLaw.Cfr.T32.«s26.225», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s26.225», "a/2", some 2⟩, ⟨UsLaw.Cfr.T32.«s26.225», "a/3", some 3⟩, ⟨UsLaw.Cfr.T32.«s26.225», "a/4", some 4⟩, ⟨UsLaw.Cfr.T32.«s26.225», "a/5", some 5⟩, ⟨UsLaw.Cfr.T32.«s26.205», "c/2", some 4⟩], quote := "notify Federal agencies if an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "send notification to Federal agencies in writing", quote := "Be in writing;" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "include employee's position title in notice", quote := "Include the employee's position title;" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "a/3", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "include affected award identification numbers in notice", quote := "Include the identification number(s) of each" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "a/4", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "send notice within ten calendar days of learning", quote := "Be sent within ten calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "a/5", some 5⟩, rules := [{ kind := .duty, who := "recipient", what := "send notice to every affected Federal agency", exc := ["agency specified central receipt point"], quote := "Be sent to every Federal agency" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "b/1", some 7⟩, rules := [{ kind := .duty, who := "recipient", what := "take appropriate personnel action against convicted employee", when := "within 30 calendar days of learning", refs := [⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "Take appropriate personnel action against the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.225», "b/2", some 8⟩, rules := [{ kind := .duty, who := "recipient", what := "require convicted employee to participate in rehabilitation", when := "within 30 calendar days of learning", quote := "Require the employee to participate satisfactorily" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s536_98 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.98»,
+noncomputable def c_s26_230 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.230»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.98», "", none⟩, rules := [{ kind := .effect, who := "claim under this subpart", what := "governed by provisions of § 536.75", refs := [⟨UsLaw.Cfr.T32.«s536.75», "", none⟩], quote := "The provisions of § 536.75" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s26.230», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.230», "a/1", some 1⟩, rules := [{ kind := .permission, who := "recipient", what := "identify workplaces to DOD Component official", quote := "To the DOD Component official that" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.230», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "keep workplace documents on file and inspectable", cond := ["identified in on-file documents"], quote := "In documents that you keep on" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.230», "b", some 3⟩, rules := [{ kind := .duty, who := "recipient", what := "include actual address or categorical workplace description", quote := "Your workplace identification for an award" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.230», "c", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "inform awarding official of workplace changes", cond := ["workplace identified to official changes"], refs := [⟨UsLaw.Cfr.T32.«s26.230», "a/1", some 1⟩], quote := "inform the DOD Component awarding official" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s26_300 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.300», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.300», "a", some 0⟩, rules := [{ kind := .duty, who := "individual recipient", what := "agree not to unlawfully manufacture, distribute, dispense, possess, or use controlled substances", refs := [⟨UsLaw.Cfr.T32.«s26.300», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.300», "b", some 1⟩, rules := [{ kind := .duty, who := "individual recipient", what := "report conviction of criminal drug offense resulting from award activity", when := "within 10 calendar days of conviction", refs := [⟨UsLaw.Cfr.T32.«s26.300», "b/1", some 2⟩, ⟨UsLaw.Cfr.T32.«s26.300», "b/2", some 3⟩, ⟨UsLaw.Cfr.T32.«s26.300», "b/3", some 4⟩], quote := "you will report the conviction" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.300», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.300», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.300», "b/3", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s26_400 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.400», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.400», "a", some 0⟩, rules := [{ kind := .duty, who := "DOD Component awarding official", what := "obtain agreement to comply with subpart B", cond := ["recipient is not an individual"], refs := [⟨UsLaw.Cfr.T32.«s26.400», "", none⟩], quote := "obtain each recipient's agreement, as a condition" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.400», "b", some 1⟩, rules := [{ kind := .duty, who := "DOD Component awarding official", what := "obtain agreement to comply with subpart C", cond := ["recipient is an individual"], refs := [⟨UsLaw.Cfr.T32.«s26.400», "", none⟩], quote := "obtain each recipient's agreement, as a condition" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s26_500 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.500», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.500», "a", some 0⟩, rules := [{ kind := .effect, who := "recipient other than an individual", what := "violation of part determined for violating subpart B", refs := [⟨UsLaw.Cfr.T32.«s26.500», "", none⟩], quote := "recipient has violated the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.500», "b", some 1⟩, rules := [{ kind := .effect, who := "recipient other than an individual", what := "violation determined if workplace drug convictions indicate lack of good faith", refs := [⟨UsLaw.Cfr.T32.«s26.500», "", none⟩], quote := "recipient has failed to make" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s26_505 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.505», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.505», "a", some 0⟩, rules := [{ kind := .effect, who := "individual recipient", what := "violation of part determined for violating subpart C", refs := [⟨UsLaw.Cfr.T32.«s26.505», "", none⟩], quote := "recipient has violated the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.505», "b", some 1⟩, rules := [{ kind := .effect, who := "individual recipient", what := "violation determined if convicted of criminal drug offense from award activity", refs := [⟨UsLaw.Cfr.T32.«s26.505», "", none⟩], quote := "recipient is convicted of a criminal" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s26_510 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.510», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.510», "a", some 0⟩, rules := [{ kind := .power, who := "DOD Component", what := "suspend payments under award", cond := ["recipient determined to have violated this part"], refs := [⟨UsLaw.Cfr.T32.«s26.500», "", none⟩, ⟨UsLaw.Cfr.T32.«s26.505», "", none⟩], quote := "Suspension of payments under the award" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.510», "b", some 1⟩, rules := [{ kind := .power, who := "DOD Component", what := "suspend or terminate award", cond := ["recipient determined to have violated this part"], refs := [⟨UsLaw.Cfr.T32.«s26.500», "", none⟩, ⟨UsLaw.Cfr.T32.«s26.505», "", none⟩], quote := "Suspension or termination of the award" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.510», "c", some 2⟩, rules := [{ kind := .power, who := "DOD Component", what := "suspend or debar recipient for up to five years", cond := ["recipient determined to have violated this part"], amt := "up to 5 years", refs := [⟨UsLaw.Cfr.T32.«s26.500», "", none⟩, ⟨UsLaw.Cfr.T32.«s26.505», "", none⟩], quote := "Suspension or debarment of the recipient" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s26_515 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.515»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.515», "", none⟩, rules := [{ kind := .power, who := "Secretary of Defense or Military Department Secretary", what := "waive award suspension, termination, or debarment if in public interest", quote := "may waive with respect to a particular" }] }],
     worded := [none] }
 
-noncomputable def c_s536_99 : Coverage :=
-  { sec := UsLaw.Cfr.T32.«s536.99»,
+noncomputable def c_s26_605 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.605»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T32.«s536.99», "", none⟩, rules := [{ kind := .effect, who := "claim under this subpart", what := "governed by provisions of § 536.76", refs := [⟨UsLaw.Cfr.T32.«s536.76», "", none⟩], quote := "The provisions of § 536.76" }] }],
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "", none⟩, rules := [{ kind := .definition, who := "Award", what := "award of financial assistance directly to a recipient", refs := [⟨UsLaw.Cfr.T32.«s26.605», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s26.605», "b", some 3⟩], quote := "Award means an award of financial assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "b/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "b/6", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.605», "b/7", some 10⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s26_610 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.610», "", none⟩, rules := [{ kind := .definition, who := "Controlled substance", what := "controlled substance in schedules I through V of CSA", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩, ⟨UsLaw.Cfr.T21.«s1308.11», "", none⟩], quote := "Controlled substance means a controlled substance" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s536_132, c_s536_133, c_s536_134, c_s536_135, c_s536_136, c_s536_137, c_s536_138, c_s536_139, c_s536_14, c_s536_140, c_s536_141, c_s536_142, c_s536_143, c_s536_144, c_s536_145, c_s536_146, c_s536_147, c_s536_148, c_s536_149, c_s536_15, c_s536_150, c_s536_151, c_s536_152, c_s536_153, c_s536_154, c_s536_155, c_s536_156, c_s536_157, c_s536_16, c_s536_17, c_s536_18, c_s536_19, c_s536_2, c_s536_20, c_s536_21, c_s536_22, c_s536_23, c_s536_24, c_s536_25, c_s536_26, c_s536_27, c_s536_28, c_s536_29, c_s536_3, c_s536_30, c_s536_31, c_s536_32, c_s536_33, c_s536_34, c_s536_35, c_s536_36, c_s536_37, c_s536_38, c_s536_39, c_s536_4, c_s536_40, c_s536_41, c_s536_42, c_s536_43, c_s536_44, c_s536_45, c_s536_46, c_s536_47, c_s536_48, c_s536_49, c_s536_5, c_s536_50, c_s536_51, c_s536_52, c_s536_53, c_s536_54, c_s536_55, c_s536_56, c_s536_57, c_s536_58, c_s536_59, c_s536_6, c_s536_60, c_s536_61, c_s536_62, c_s536_63, c_s536_64, c_s536_65, c_s536_66, c_s536_67, c_s536_68, c_s536_69, c_s536_7, c_s536_70, c_s536_71, c_s536_72, c_s536_73, c_s536_74, c_s536_75, c_s536_76, c_s536_77, c_s536_78, c_s536_79, c_s536_8, c_s536_80, c_s536_81, c_s536_82, c_s536_83, c_s536_84, c_s536_85, c_s536_86, c_s536_87, c_s536_88, c_s536_89, c_s536_9, c_s536_90, c_s536_91, c_s536_92, c_s536_93, c_s536_94, c_s536_95, c_s536_96, c_s536_97, c_s536_98, c_s536_99]
+noncomputable def c_s26_615 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.615»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.615», "", none⟩, rules := [{ kind := .definition, who := "Conviction", what := "finding of guilt or imposition of sentence by judicial body", quote := "Conviction means a finding of guilt" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_620 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.620»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.620», "", none⟩, rules := [{ kind := .definition, who := "Cooperative agreement", what := "award of financial assistance with expected substantial federal involvement", refs := [⟨UsLaw.Usc.T31.«s6305», "", none⟩, ⟨UsLaw.Cfr.T32.«s26.650», "", none⟩, ⟨UsLaw.Usc.T15.«s3710a», "", none⟩], quote := "Cooperative agreement means an award of financial" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_625 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.625», "", none⟩, rules := [{ kind := .definition, who := "Criminal drug statute", what := "federal or non-federal criminal statute involving controlled substance", quote := "Criminal drug statute means a Federal or" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_630 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.630», "", none⟩, rules := [{ kind := .definition, who := "Debarment", what := "action prohibiting recipient from procurement contracts and covered nonprocurement transactions", quote := "Debarment means an action taken by" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_632 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.632»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.632», "", none⟩, rules := [{ kind := .definition, who := "DOD Component", what := "OSD, Military Department, Defense Agency, or Office of Economic Adjustment", quote := "DOD Component means the Office of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_635 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.635»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.635», "", none⟩, rules := [{ kind := .definition, who := "Drug-free workplace", what := "site where recipient employees are prohibited from unlawful controlled substance activities", quote := "Drug-free workplace means a site for" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_640 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.640»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.640», "a", some 0⟩, rules := [{ kind := .definition, who := "Employee", what := "employee of recipient directly engaged in performance of work under award", refs := [⟨UsLaw.Cfr.T32.«s26.640», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s26.640», "a/2", some 2⟩, ⟨UsLaw.Cfr.T32.«s26.640», "a/3", some 3⟩, ⟨UsLaw.Cfr.T32.«s26.640», "b", some 4⟩], quote := "Employee means the employee of a recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.640», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.640», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.640», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.640», "b", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s26_645 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.645»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.645», "", none⟩, rules := [{ kind := .definition, who := "Federal agency or agency", what := "executive department, military department, government corporation, executive establishment, or regulatory agency", quote := "Federal agency or agency means any United" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_650 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.650», "", none⟩, rules := [{ kind := .definition, who := "Grant", what := "award of financial assistance transferring value without substantial agency involvement", refs := [⟨UsLaw.Usc.T31.«s6304», "", none⟩, ⟨UsLaw.Cfr.T32.«s26.650», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s26.650», "b", some 1⟩], quote := "Grant means an award of financial assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.650», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s26.650», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s26_655 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.655»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.655», "", none⟩, rules := [{ kind := .definition, who := "Individual", what := "natural person", quote := "Individual means a natural person." }] }],
+    worded := [none] }
+
+noncomputable def c_s26_660 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.660»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.660», "", none⟩, rules := [{ kind := .definition, who := "Recipient", what := "entity that receives award directly from Federal agency", quote := "Recipient means any individual, corporation, partnership," }] }],
+    worded := [none] }
+
+noncomputable def c_s26_665 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.665»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.665», "", none⟩, rules := [{ kind := .definition, who := "State", what := "State, DC, Puerto Rico, or territory or possession", quote := "State means any of the States of" }] }],
+    worded := [none] }
+
+noncomputable def c_s26_670 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s26.670»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s26.670», "", none⟩, rules := [{ kind := .definition, who := "Suspension", what := "action immediately prohibiting recipient from covered transactions for temporary period", quote := "Suspension means an action taken by a" }] }],
+    worded := [none] }
+
+noncomputable def c_s260_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s260.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s260.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "32 CFR part 260", what := "assign responsibilities and establish vending policies under 20 USC 107", refs := [⟨UsLaw.Usc.T20.«s107», "", none⟩], quote := "Assigns responsibilities in compliance with 20" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.1», "b", some 4⟩, rules := [{ kind := .purpose, who := "32 CFR part 260", what := "prescribe requirements and operating procedures for blind vending facility program", quote := "Prescribes requirements and operating procedures for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.1», "c", some 5⟩, rules := [{ kind := .exemption, who := "full food services, mess attendant services, military dining facilities", what := "exempt from 32 CFR part 260", quote := "Does NOT apply to full food" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s260_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s260.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s260.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.2», "a", some 0⟩, rules := [{ kind := .effect, who := "32 CFR part 260", what := "applies to DoD Components", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.2», "b", some 1⟩, rules := [{ kind := .effect, who := "32 CFR part 260", what := "applies to vending facility sites on DoD-controlled property", quote := "Vending facility sites on DoD-controlled property." }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s260_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s260.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s260.3», "", none⟩, rules := [{ kind := .definition, who := "Blind licensee", what := "blind person licensed by State licensing agency", quote := "Blind licensee. A blind person licensed" },
+        { kind := .definition, who := "Cafeteria", what := "food dispensing facility providing broad variety of prepared foods", quote := "Cafeteria. A food dispensing facility capable" },
+        { kind := .definition, who := "Direct competition", what := "presence and operation of vending machine or facility on property", quote := "Direct competition. The presence and operation" },
+        { kind := .definition, who := "DoD-controlled property", what := "Federal property owned, leased, or occupied by DoD", quote := "DoD-controlled property. Federal property that is" },
+        { kind := .definition, who := "Federal employees", what := "civilian APF and NAF employees of United States", quote := "Federal employees. Civilian appropriated fund and" },
+        { kind := .definition, who := "Federal property", what := "building, land, or real property owned/leased/occupied in US", quote := "Federal property. Any building, land, or" },
+        { kind := .definition, who := "Individual location, installation, or facility", what := "single building or self-contained group of buildings", quote := "Individual location, installation, or facility. A" },
+        { kind := .definition, who := "License", what := "written instrument authorizing blind person to operate vending facility", quote := "License. A written instrument issued by" },
+        { kind := .definition, who := "Military dining facility", what := "DoD facility providing dining services to Armed Forces members", quote := "Military dining facility. A facility owned," },
+        { kind := .definition, who := "Normal working hours", what := "8-hour work period between approximately 0800-1800 Monday-Friday", quote := "Normal working hours. An 8-hour work" },
+        { kind := .definition, who := "On-site official", what := "individual in command of installation, facility, or location", quote := "On-site official. The individual in command" },
+        { kind := .definition, who := "Permit", what := "official approval authorizing State licensing agency to establish facility", quote := "Permit. The official approval given a" },
+        { kind := .definition, who := "Satisfactory site", what := "fully accessible area with sufficient utilities and minimum 250 sqft", amt := ">= 250 sq ft", quote := "Satisfactory site. An area fully accessible" },
+        { kind := .definition, who := "State", what := "state, DC, Puerto Rico, territory, or possession", quote := "State. A state, the District of" },
+        { kind := .definition, who := "State licensing agency", what := "State agency designated by Secretary of Education", refs := [⟨UsLaw.Usc.T20.«s107», "", none⟩], quote := "State licensing agency. The State agency" },
+        { kind := .definition, who := "Substantial alteration or renovation", what := "permanent material change in floor area of building", quote := "Substantial alteration or renovation. A permanent" },
+        { kind := .definition, who := "United States", what := "several States, DC, Puerto Rico, territories, and possessions", quote := "United States. The several States, the" },
+        { kind := .definition, who := "Vending facility", what := "automatic vending machines, cafeterias, snack bars, and auxiliary equipment", quote := "Vending facility. Automatic vending machines, cafeterias," },
+        { kind := .definition, who := "Vending machine", what := "coin or currency operated machine dispensing articles or services", quote := "Vending machine. For the purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.3», "2", some 0⟩, rules := [{ kind := .definition, who := "Vending machine income", what := "Component receipts less costs incurred, or commercial commissions received", refs := [⟨UsLaw.Cfr.T32.«s260.3», "", none⟩, ⟨UsLaw.Cfr.T32.«s260.3», "3", some 1⟩], quote := "Vending machine income. (1) DoD Component" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.3», "3", some 1⟩, rules := [{ kind := .definition, who := "Costs incurred", what := "costs of goods, maintenance, repair, cleaning, depreciation, and administration", quote := "“Costs incurred” include costs of goods," },
+        { kind := .definition, who := "Vendor", what := "blind licensee operating vending facility on DoD-controlled property", quote := "Vendor. A blind licensee who is" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s260_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s260.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s260.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.4», "a", some 0⟩, rules := [{ kind := .right, who := "the blind", what := "priority in establishment and operation of vending facilities", quote := "blind shall be given priority in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.4», "b", some 1⟩, rules := [{ kind := .right, who := "the blind", what := "priority in award of contracts to operate cafeterias", quote := "blind shall be given priority in the award" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.4», "c", some 2⟩, rules := [{ kind := .duty, who := "DoD Component having real property accountability", what := "provide satisfactory sites for blind vending facilities", when := "acquisition or substantial alteration or renovation", quote := "satisfactory sites shall be provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.4», "d", some 3⟩, rules := [{ kind := .duty, who := "DoD Component", what := "give specified vending machine income to State licensing agencies", quote := "Specified income from vending machines operated" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s260_5 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s260.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "a", some 0⟩, rules := [{ kind := .duty, who := "PDUSD(P&R)", what := "establish policies and procedures and monitor Vending Facility Program", quote := "shall establish policies and procedures and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/1", some 2⟩, rules := [{ kind := .power, who := "Heads of the DoD Components", what := "approve or disapprove State licensing agency applications and sites", refs := [⟨UsLaw.Cfr.T32.«s260.5», "b", some 1⟩], quote := "Approve or disapprove State licensing agency" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Heads of the DoD Components", what := "issue policies and procedures designating on-site official responsibilities", refs := [⟨UsLaw.Cfr.T32.«s260.5», "b", some 1⟩], quote := "Issue policies and procedures to designate" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/3", some 4⟩, rules := [{ kind := .power, who := "Heads of the DoD Components", what := "suspend or terminate permit after consulting PDUSD(P&R)", refs := [⟨UsLaw.Cfr.T32.«s260.5», "b", some 1⟩], quote := "Suspend or terminate a permit to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Heads of the DoD Components", what := "ensure real property outgrants comply with DoDI 4165.70", refs := [⟨UsLaw.Cfr.T32.«s260.5», "b", some 1⟩, ⟨UsLaw.Usc.T20.«s107», "", none⟩], quote := "Ensure appropriate real property outgrants are" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/5/i", some 7⟩, rules := [{ kind := .duty, who := "On-Site Official", what := "consult with State licensing agencies on articles and services", refs := [⟨UsLaw.Cfr.T32.«s260.5», "b/5", some 6⟩], quote := "Consult with State licensing agencies on" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/5/ii", some 8⟩, rules := [{ kind := .power, who := "On-Site Official", what := "establish limitations on vending facility location or operation", cond := ["priority adversely affects interests of United States"], refs := [⟨UsLaw.Cfr.T32.«s260.5», "b/5", some 6⟩], quote := "Establish appropriate limitations on the location" },
+        { kind := .duty, who := "On-Site Official", what := "justify limitation in writing to Secretary of Education", refs := [⟨UsLaw.Cfr.T32.«s260.5», "b/5", some 6⟩], quote := "justify this limitation in writing through" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/5/iii", some 9⟩, rules := [{ kind := .duty, who := "On-Site Official", what := "notify State licensing agencies of acquisition or substantial alteration", refs := [⟨UsLaw.Cfr.T32.«s260.5», "b/5", some 6⟩], quote := "Notify State licensing agencies of acquisition" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.5», "b/5/iv", some 10⟩, rules := [{ kind := .duty, who := "On-Site Official", what := "negotiate with State licensing agencies and adhere to guidance", refs := [⟨UsLaw.Cfr.T32.«s260.5», "b/5", some 6⟩, ⟨UsLaw.Cfr.T32.«s260.6», "", none⟩], quote := "Negotiate with State licensing agencies on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s260_6 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s260.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "", none⟩, rules := [{ kind := .duty, who := "DoD Components controlling Federal property", what := "ensure requirements of this section are implemented", quote := "shall take necessary action to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "a", some 0⟩, rules := [{ kind := .right, who := "the blind", what := "operate vending facilities on DoD property", cond := ["feasible in light of space and patronage"], exc := ["a/1", "a/2"], quote := "The blind have a priority to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "DoD Components", what := "need not implement blind vendor priority", cond := ["users insufficient to support vending facility"], refs := [⟨UsLaw.Cfr.T32.«s260.6», "a", some 0⟩], quote := "number of people using the property" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "DoD Components", what := "need not implement blind vendor priority", cond := ["Secretary of Education determines limitation warranted"], refs := [⟨UsLaw.Cfr.T32.«s260.6», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s260.5», "b/5/ii", some 8⟩], quote := "Secretary of Education determines that the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b", some 3⟩, rules := [{ kind := .duty, who := "State licensing agency", what := "submit vending facility permit application in writing", scope := "DoD-controlled property", refs := [⟨UsLaw.Cfr.T32.«s260.6», "b/1", some 4⟩, ⟨UsLaw.Cfr.T32.«s260.6», "b/2", some 5⟩, ⟨UsLaw.Cfr.T32.«s260.6», "b/3", some 10⟩, ⟨UsLaw.Cfr.T32.«s260.6», "b/4", some 16⟩, ⟨UsLaw.Cfr.T32.«s260.6», "b/5", some 17⟩], quote := "must be submitted in writing to" },
+        { kind := .duty, who := "Head of the DoD Component", what := "advise State licensing agency in writing of disapproval", cond := ["application is not approved"], quote := "shall advise the State licensing agency" },
+        { kind := .duty, who := "Head of the DoD Component", what := "describe location of vending facility in permit", quote := "Permits shall describe the location of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Head of the DoD Component", what := "issue permit in name of State licensing agency", quote := "shall be issued in the name" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/2", some 5⟩, rules := [{ kind := .effect, who := "permit to operate vending facility", what := "runs indefinitely subject to suspension or termination", refs := [⟨UsLaw.Cfr.T32.«s260.6», "b/2/i", some 6⟩, ⟨UsLaw.Cfr.T32.«s260.6», "b/2/ii", some 7⟩, ⟨UsLaw.Cfr.T32.«s260.6», "b/2/iii", some 8⟩, ⟨UsLaw.Cfr.T32.«s260.6», "b/2/iv", some 9⟩], quote := "shall be issued for an indefinite" },
+        { kind := .right, who := "either party to vending facility permit", what := "terminate permit on 60 days written notice", cond := ["b/2/i", "b/2/ii", "b/2/iii", "b/2/iv"], when := "on 60 days written notice", quote := "subject to termination by either party" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/2/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/3/i", some 11⟩, rules := [{ kind := .prohibition, who := "DoD Component", what := "charge State licensing agency for normal maintenance", quote := "No charge shall be made by" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/3/ii", some 12⟩, rules := [{ kind := .duty, who := "State licensing agency", what := "clean and maintain facility and pay product costs", exc := ["b/3/v"], refs := [⟨UsLaw.Cfr.T32.«s260.6», "b/3/v", some 15⟩], quote := "shall be responsible for cleaning and" },
+        { kind := .exemption, who := "either party to vending facility permit", what := "not responsible for loss to other party property", exc := ["caused by its acts or omissions"], quote := "Neither party shall be responsible for" },
+        { kind := .effect, who := "State licensing agency", what := "responsible for acts of vendor and employees", quote := "responsible for the acts or omissions" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/3/iii", some 13⟩, rules := [{ kind := .permission, who := "blind vendor", what := "sell specified articles and lottery chances", refs := [⟨UsLaw.Usc.T20.«s107», "", none⟩], quote := "Articles sold at such vending facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/3/iv", some 14⟩, rules := [{ kind := .duty, who := "blind vendor", what := "operate vending facilities in compliance with laws", quote := "Vending facilities shall be operated in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/3/v", some 15⟩, rules := [{ kind := .duty, who := "on-site official and State licensing agency", what := "approve installation modification relocation removal or renovation", quote := "shall be subject to the prior" },
+        { kind := .duty, who := "initiating party", what := "pay costs of installation modification removal or renovation", quote := "initiating party shall pay the costs" },
+        { kind := .duty, who := "non-complying party", what := "bear costs of removal from building", cond := ["suspension or termination for noncompliance"], quote := "costs of removal from the building" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/4", some 16⟩, rules := [{ kind := .duty, who := "Head of the DoD Component", what := "include specified no-charge provisions in permit", quote := "The permit shall state that no" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "b/5", some 17⟩, rules := [{ kind := .duty, who := "on-site official", what := "notify State licensing agency of deficiency in writing", cond := ["blind licensee fails to provide satisfactory service"], quote := "shall, after coordinating with the Head" },
+        { kind := .power, who := "Head of the DoD Component", what := "suspend or terminate permit after consulting PDUSD(P&R)", quote := "Suspension or termination action shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c", some 18⟩, rules := [{ kind := .duty, who := "DoD Components", what := "provide satisfactory site for blind vending facility", exc := ["c/1", "c/2", "c/3"], refs := [⟨UsLaw.Cfr.T32.«s260.6», "c/1", some 19⟩], quote := "required to have one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/1", some 19⟩, rules := [{ kind := .effect, who := "site for blind-operated vending facility", what := "presumed satisfactory if agency and official agree", refs := [⟨UsLaw.Cfr.T32.«s260.6», "c/1/i", some 20⟩, ⟨UsLaw.Cfr.T32.«s260.6», "c/1/ii", some 24⟩, ⟨UsLaw.Cfr.T32.«s260.6», "c/1/iii", some 25⟩, ⟨UsLaw.Cfr.T32.«s260.6», "c/1/iv", some 26⟩], quote := "determination that a building contains a" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/1/i", some 20⟩, rules := [{ kind := .duty, who := "Heads of the DoD Components", what := "notify State licensing agency of building plans", when := "60 days before acquisition or construction", refs := [⟨UsLaw.Cfr.T32.«s260.6», "c/1/i/A", some 21⟩, ⟨UsLaw.Cfr.T32.«s260.6», "c/1/i/B", some 22⟩, ⟨UsLaw.Cfr.T32.«s260.6», "c/1/i/C", some 23⟩], quote := "shall notify the appropriate State licensing" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/1/i/A", some 21⟩, rules := [{ kind := .duty, who := "Heads of the DoD Components", what := "state that satisfactory site is included in plans", quote := "State that a satisfactory site(s) for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/1/i/B", some 22⟩, rules := [{ kind := .duty, who := "Heads of the DoD Components", what := "include line drawing showing proposed site location", quote := "Include a copy of a single" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/1/i/C", some 23⟩, rules := [{ kind := .duty, who := "Heads of the DoD Components", what := "offer opportunity to select facility location and type", quote := "Advise the State licensing agency that," }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/1/ii", some 24⟩, rules := [{ kind := .duty, who := "State licensing agency", what := "respond to notice within 30 days", when := "within 30 days", quote := "State licensing agency must respond within" },
+        { kind := .duty, who := "DoD Component", what := "provide notice and response to Secretary of Education", quote := "shall be provided to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/1/iii", some 25⟩, rules := [{ kind := .duty, who := "DoD Component", what := "incorporate site meeting anticipated needs", cond := ["agency declines without patron insufficiency or unanswering"], when := "within 30 days", amt := "minimum 250 square feet", quote := "a site meeting the anticipated needs" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/1/iv", some 26⟩, rules := [{ kind := .prohibition, who := "DoD Component", what := "incorporate satisfactory site", cond := ["agency indicates insufficient persons using property"], quote := "satisfactory site to be operated under" },
+        { kind := .duty, who := "on-site official", what := "notify Secretary of Education of agency response", cond := ["agency indicates insufficient persons using property"], quote := "shall, through the Head of the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/2/i", some 28⟩, rules := [{ kind := .exemption, who := "DoD Components", what := "exempt from providing satisfactory vending site", cond := ["fewer than 100 Federal employees located"], refs := [⟨UsLaw.Cfr.T32.«s260.6», "c", some 18⟩, ⟨UsLaw.Cfr.T32.«s260.3», "", none⟩], quote := "When fewer than 100 Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/2/ii", some 29⟩, rules := [{ kind := .exemption, who := "DoD Components", what := "exempt from providing satisfactory vending site", cond := ["under 15000 square feet public service"], amt := "15,000 square feet", refs := [⟨UsLaw.Cfr.T32.«s260.6», "c", some 18⟩], quote := "When the building contains fewer than" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/2/iii", some 30⟩, rules := [{ kind := .permission, who := "DoD Component", what := "provide satisfactory site in smaller building", cond := ["on-site official and agency agree"], refs := [⟨UsLaw.Cfr.T32.«s260.6», "c/2/i", some 28⟩, ⟨UsLaw.Cfr.T32.«s260.6», "c/2/ii", some 29⟩], quote := "DoD Component may decide to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "c/3", some 31⟩, rules := [{ kind := .exemption, who := "DoD Components", what := "exempt from providing satisfactory vending site", cond := ["leased space with competing restaurant in building"], refs := [⟨UsLaw.Cfr.T32.«s260.6», "c", some 18⟩], quote := "requirement to provide a satisfactory site" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d", some 32⟩, rules := [{ kind := .duty, who := "DoD Components", what := "share vending machine income with State licensing agencies", refs := [⟨UsLaw.Cfr.T32.«s260.6», "d/1", some 33⟩, ⟨UsLaw.Cfr.T32.«s260.6», "d/3", some 38⟩], quote := "Vending machine income generated by the" },
+        { kind := .duty, who := "on-site official", what := "collect and account for vending machine income", refs := [⟨UsLaw.Cfr.T32.«s260.3», "", none⟩], quote := "on-site official is responsible for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/1", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/1/i", some 34⟩, rules := [{ kind := .effect, who := "State licensing agency", what := "entitled to 100 percent of income from competing machines", amt := "100%", quote := "One hundred percent of the vending" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/1/ii", some 35⟩, rules := [{ kind := .effect, who := "State licensing agency", what := "entitled to 50 percent of non-competing machine income", exc := ["d/1/iii"], amt := "50%", refs := [⟨UsLaw.Cfr.T32.«s260.6», "d/1/iii", some 36⟩], quote := "Fifty percent of the vending machine" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/1/iii", some 36⟩, rules := [{ kind := .effect, who := "State licensing agency", what := "entitled to 30 percent of income for night work", amt := "30%", refs := [⟨UsLaw.Cfr.T32.«s260.3», "", none⟩, ⟨UsLaw.Cfr.T32.«s260.6», "d/1/ii", some 35⟩], quote := "thirty percent of the vending machine" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/2", some 37⟩, rules := [{ kind := .power, who := "on-site official", what := "determine whether vending machine is in direct competition", quote := "determination of whether a vending machine" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/3", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/3/i", some 39⟩, rules := [{ kind := .exemption, who := "military exchanges and ships store systems", what := "exempt from vending machine income sharing", refs := [⟨UsLaw.Cfr.T32.«s260.6», "d", some 32⟩], quote := "Income from vending machines operated by" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/3/ii", some 40⟩, rules := [{ kind := .exemption, who := "DoD Components", what := "exempt from sharing non-competing income under 3000 dollars", amt := "$3,000 annually", refs := [⟨UsLaw.Cfr.T32.«s260.6», "d", some 32⟩], quote := "does not exceed $3,000 annually" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "d/4", some 41⟩, rules := [{ kind := .duty, who := "DoD Components", what := "pay State licensing agencies quarterly per fiscal year", when := "quarterly on a fiscal year basis", refs := [⟨UsLaw.Cfr.T32.«s260.6», "d", some 32⟩], quote := "payment to State licensing agencies under" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s260.6», "e", some 42⟩, rules := [{ kind := .permission, who := "State licensing agency", what := "file complaint with Secretary of Education", refs := [⟨UsLaw.Cfr.T34.«s395.37», "", none⟩, ⟨UsLaw.Usc.T20.«s107», "", none⟩], quote := "State licensing agency may file a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s260_7 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s260.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s260.7», "", none⟩, rules := [{ kind := .duty, who := "DoD Components", what := "forward annual vending facility and income report", when := "within 90 days after fiscal year", refs := [⟨UsLaw.Cfr.T32.«s260.3», "", none⟩, ⟨UsLaw.Cfr.T32.«s260.6», "d/3", some 38⟩], quote := "DoD Components shall forward to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s263_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Brookmont site", what := "grounds and facilities of DMAHTC and DMAODS", scope := "Montgomery County, Maryland", quote := "Brookmont site means those grounds and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.1», "b", some 1⟩, rules := [{ kind := .definition, who := "Uniformed guard", what := "designated DMA government guard appointed to enforce regulations", quote := "Uniformed guard means a designated DMA" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s263_10 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle on sidewalk lawn plants", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "No person, unless otherwise authorized by" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle in intersection or crosswalk", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "Within an intersection or within a" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle near hydrant driveway sign", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "Within 15 feet of a fire" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle double parked", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "At any place which would result" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle at yellow curb", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "At curbs painted yellow." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle facing oncoming traffic", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "In a direction facing on-coming traffic." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle obstructing traffic", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "In a manner which would obstruct" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/8", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle in unauthorized space", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "In a parking space marked as" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/9", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle where directed not by guard", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "Where directed not to do so" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/10", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle outside designated area", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "Except in an area specifically designated" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/11", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle across multiple marked spaces", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "Except within a single space marked" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/12", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "stand or park vehicle in violation of sign", exc := ["authorized by sign or uniformed guard"], scope := "Brookmont site", quote := "At any place in violation of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "a/13", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "park vehicle exceeding 24 hours without permission", exc := ["permission granted by Security Office"], amt := "24 hours", scope := "Brookmont site", quote := "In excess of 24 hours, unless" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "b", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "park bicycles or motorbikes in undesignated areas", scope := "Brookmont site", quote := "No person shall park bicycles, motorbikes" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "c", some 15⟩, rules := [{ kind := .duty, who := "visitors", what := "park in signed areas and register vehicle", scope := "Brookmont site", quote := "Visitors shall park in areas identified" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.10», "d", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "park on site without displaying valid permit", exc := ["visitors"], scope := "Brookmont site", quote := "No person, except visitors, shall park" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s263_11 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.11», "a", some 0⟩, rules := [{ kind := .penalty, who := "person violating regulations", what := "fine up to 50 dollars or 30 days imprisonment", exc := ["Maryland laws assimilated under 18 USC 13"], amt := "$50, 30 days", refs := [⟨UsLaw.Usc.T18.«s13», "", none⟩], quote := "subject to a fine of not more" },
+        { kind := .effect, who := "regulations", what := "do not abrogate other federal state or local laws", quote := "nothing contained in these regulations shall" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.11», "b", some 1⟩, rules := [{ kind := .power, who := "issuing authority", what := "revoke parking privileges for regulation violations", refs := [⟨UsLaw.Cfr.T32.«s263.11», "a", some 0⟩], quote := "parking privileges may be revoked by" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.11», "c", some 2⟩, rules := [{ kind := .power, who := "uniformed guard", what := "tow or move nuisance or hazard vehicle", quote := "may be towed away or otherwise moved" },
+        { kind := .effect, who := "motor vehicle moved or stored", what := "subject to fee and lien for moving or storage", quote := "vehicle is subject to a lien" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s263_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.2», "", none⟩, rules := [{ kind := .effect, who := "Brookmont site regulation", what := "applies to Brookmont site and persons within", scope := "Brookmont site", refs := [⟨UsLaw.Usc.T18.«s13», "", none⟩], quote := "apply to all areas in the" }] }],
+    worded := [none] }
+
+noncomputable def c_s263_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.3», "a", some 0⟩, rules := [{ kind := .duty, who := "persons entering Brookmont site", what := "comply with regulation signs and guard orders", scope := "Brookmont site", quote := "All persons entering the site shall" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.3», "b", some 1⟩, rules := [{ kind := .duty, who := "person at Brookmont site", what := "provide identification upon request of uniformed guard", scope := "Brookmont site", quote := "person must provide identification by exhibiting" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.3», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "knowingly give false report concerning accident or violation", scope := "Brookmont site", quote := "No person shall knowingly give any" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.3», "d", some 3⟩, rules := [{ kind := .duty, who := "person at Brookmont site", what := "report injury or property damage to Security Office", when := "immediately", scope := "Brookmont site", quote := "All incidents resulting in injury to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.3», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person involved in accident", what := "leave scene without aiding injured and identifying self", scope := "Brookmont site", quote := "No person involved in an accident" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s263_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.4», "a", some 0⟩, rules := [{ kind := .duty, who := "newly assigned or employed individual", what := "register privately-owned vehicle with Security Police Division", when := "within 24 hours after entry", scope := "Brookmont site", quote := "register it with the Security Police" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.4», "b", some 1⟩, rules := [{ kind := .permission, who := "temporary personnel and visitors", what := "obtain temporary vehicle registration for specified period", scope := "Brookmont site", quote := "Temporary registration for a specified period" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s263_5 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.5», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "operate motor vehicle without valid license on site", scope := "Brookmont site", quote := "No person may operate any motor" },
+        { kind := .prohibition, who := "person operating motor vehicle", what := "refuse to exhibit license or registration to guard", scope := "Brookmont site", quote := "nor may any person, if operating" }] }],
+    worded := [none] }
+
+noncomputable def c_s263_6 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.6», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "drive motor vehicle faster or imprudently on site", scope := "Brookmont site", quote := "No person shall drive a motor" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s263.6», "b", some 1⟩, rules := [{ kind := .effect, who := "speed limit", what := "15 mph on site unless posted otherwise", amt := "15 m.p.h.", scope := "Brookmont site", quote := "speed limit on the site is" },
+        { kind := .prohibition, who := "person", what := "drive motor vehicle on site exceeding speed limit", scope := "Brookmont site", quote := "no person shall drive a motor" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s263_7 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.7», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to yield right-of-way to emergency vehicle", scope := "Brookmont site", quote := "No person shall fail or refuse" }] }],
+    worded := [none] }
+
+noncomputable def c_s263_8 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.8», "", none⟩, rules := [{ kind := .duty, who := "driver", what := "comply with all posted traffic signs", scope := "Brookmont site", quote := "Every driver shall comply with all" }] }],
+    worded := [none] }
+
+noncomputable def c_s263_9 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s263.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s263.9», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "fail to yield right-of-way in crosswalk", scope := "Brookmont site", quote := "No person shall fail or refuse" }] }],
+    worded := [none] }
+
+noncomputable def c_s264_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s264.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s264.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of Defense", what := "restate policy on international defense technical interchange", quote := "purpose of this part is to" }] }],
+    worded := [none] }
+
+noncomputable def c_s264_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s264.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s264.2», "", none⟩, rules := [{ kind := .effect, who := "part 264", what := "applies to DoD personnel in technical interchange", exc := ["atomic energy patents technical information"], quote := "This part applies to the activities" }] }],
+    worded := [none] }
+
+noncomputable def c_s264_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s264.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "United States", what := "entered agreements for interchange of patent rights and technical information", quote := "United States has entered into agreements" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Each government", what := "facilitate interchange of patent rights and technical information commercially", quote := "Each government undertakes to facilitate" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recipient government", what := "treat information in confidence and protect owner patent rights", when := "supplied for information only", quote := "recipient government undertakes to treat" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "recipient government", what := "accord secrecy to corresponding patent application", when := "technical info discloses secret invention", quote := "recipient government undertakes to accord" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "a/4", some 4⟩, rules := [{ kind := .right, who := "owner", what := "receive prompt just and effective compensation for use or disclosure", when := "recipient government uses or discloses info", quote := "owner shall, subject to the extent" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "a/5", some 5⟩, rules := [{ kind := .right, who := "Each government", what := "use defense invention owned by other government without cost", exc := ["liability to private owner of interest"], quote := "entitled to use for defense purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "b", some 6⟩, rules := [{ kind := .establishment, who := "Technical Property Committee", what := "consider and make recommendations on agreements and assist negotiation", quote := "establishes a Technical Property Committee" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "b/1", some 7⟩, rules := [{ kind := .effect, who := "representative", what := "serve as United States representative to designated Technical Property Committee", quote := "representative to the Technical Property Committees" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Assistant Secretary of Defense for International Security Affairs", what := "transmit policy guidance through appropriate channels", quote := "responsible within the Department of Defense" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.3», "c", some 9⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "refer domestic patent and technical info problems to appropriate Military Department", quote := "should be referred to the patent activity" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s264_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s264.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "", none⟩, rules := [{ kind := .purpose, who := "Department of Defense", what := "encourage and facilitate international interchanges of patent rights and info", quote := "policy of the Department of Defense" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Department of Defense", what := "release classified military information except through Government channels", exc := ["approved exception to National Disclosure Policy"], quote := "Classified military information shall be released" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "utilize commercial relationships to maximum extent feasible", refs := [⟨UsLaw.Cfr.T32.«s264.3», "", none⟩], quote := "commercial relationships shall be utilized" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "c", some 2⟩, rules := [{ kind := .effect, who := "exporter", what := "submit commercial exportation of unclassified technical info to State regulations", quote := "shall be subject to the regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "d", some 3⟩, rules := [{ kind := .permission, who := "Department of Defense Agencies", what := "release potentially privately owned technical info to foreign governments", cond := ["owner consents or US entitled or determined"], refs := [⟨UsLaw.Cfr.T32.«s264.4», "e/1", some 10⟩, ⟨UsLaw.Cfr.T32.«s264.4», "e/2", some 11⟩], quote := "may be released under paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "d/1", some 4⟩, rules := [{ kind := .other, who := "owner", what := "consent expressly to proposed release", quote := "owner expressly consents to the proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "d/2", some 5⟩, rules := [{ kind := .other, who := "United States", what := "acquire or be entitled to acquire info permitting release", quote := "United States, by contract or otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "d/3", some 6⟩, rules := [{ kind := .power, who := "Secretary of the Military Department concerned", what := "determine exigencies or best interests warrant release without consent", quote := "Secretary of the Military Department concerned" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "d/3/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "d/3/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "e", some 9⟩, rules := [{ kind := .procedure, who := "Department of Defense agencies", what := "follow two step procedure for releasing potentially privately owned info", refs := [⟨UsLaw.Cfr.T32.«s264.3», "", none⟩, ⟨UsLaw.Cfr.T32.«s264.4», "e/1", some 10⟩, ⟨UsLaw.Cfr.T32.«s264.4», "e/2", some 11⟩], quote := "shall normally be in accord with" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "e/1", some 10⟩, rules := [{ kind := .procedure, who := "Department of Defense agencies", what := "release technical information for information only as first step", quote := "Release for information only" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "e/2", some 11⟩, rules := [{ kind := .procedure, who := "Department of Defense agencies", what := "grant permission for manufacture or use for defense purposes", quote := "Permission for manufacture, or use" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "f/1", some 13⟩, rules := [{ kind := .duty, who := "Department of Defense Agencies", what := "mark released technical information with mandatory defense restrictions", quote := "shall be marked with the following" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "f/2", some 14⟩, rules := [{ kind := .duty, who := "Department of Defense Agencies", what := "include additional restrictive notations on information released for info only", when := "released for information only", quote := "restrictive marking shall also contain" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "g", some 15⟩, rules := [{ kind := .duty, who := "Department of Defense Agencies", what := "furnish notice of release and restrictions to known owner", refs := [⟨UsLaw.Cfr.T32.«s264.4», "g/1", some 16⟩, ⟨UsLaw.Cfr.T32.«s264.4», "g/2", some 17⟩, ⟨UsLaw.Cfr.T32.«s264.4», "g/3", some 18⟩, ⟨UsLaw.Cfr.T32.«s264.4», "g/4", some 19⟩], quote := "owner, if known, shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "g/1", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "g/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "g/3", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.4», "g/4", some 19⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s264_5 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s264.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s264.5», "a", some 0⟩, rules := [{ kind := .effect, who := "claimant", what := "remedy under 22 U.S.C. 1758 is exclusive for infringement or damage", quote := "provides the exclusive remedy for compensation" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.5», "b", some 1⟩, rules := [{ kind := .power, who := "Secretaries of the Military Departments", what := "enter settlement agreements for claims and make successive written redelegations", quote := "authorized to exercise the power and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s264.5», "c", some 2⟩, rules := [{ kind := .permission, who := "Military Department", what := "use appropriated military assistance or procurement funds to settle claims", quote := "may be used to settle claims" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s269_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s269.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s269.1», "", none⟩, rules := [{ kind := .purpose, who := "Department of Defense", what := "establish regular inflation adjustment mechanism for civil monetary penalties", quote := "purpose of this part is to" }] }],
+    worded := [none] }
+
+noncomputable def c_s269_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s269.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s269.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Department", what := "Department of Defense", quote := "Department of Defense." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Civil monetary penalty", what := "penalty fine or sanction assessed by Department under Federal law", refs := [⟨UsLaw.Cfr.T32.«s269.2», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T32.«s269.2», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T32.«s269.2», "b/2", some 5⟩, ⟨UsLaw.Cfr.T32.«s269.2», "b/3", some 6⟩], quote := "Any penalty, fine, or other" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.2», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.2», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.2», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.2», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.2», "c", some 7⟩, rules := [{ kind := .definition, who := "Consumer Price Index", what := "index for all urban consumers published by Department of Labor", quote := "index for all urban consumers published" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s269_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s269.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s269.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "adjust each civil monetary penalty by inflation adjustment by regulation", when := "annually not later than January 15", refs := [⟨UsLaw.Cfr.T32.«s269.4», "", none⟩], quote := "adjust each civil monetary penalty provided" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Department", what := "publish each civil monetary penalty update in Federal Register", when := "annually not later than January 15", quote := "Publish each such update in the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s269_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s269.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s269.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "Department", what := "determine inflation adjustment by increasing penalties by cost-of-living adjustment", refs := [⟨UsLaw.Cfr.T32.«s269.3», "", none⟩], quote := "inflation adjustment under § 269.3 must" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.4», "b", some 1⟩, rules := [{ kind := .definition, who := "cost-of-living adjustment", what := "percentage by which October CPI exceeds prior October CPI", quote := "term “cost-of-living adjustment” means" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.4», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Department", what := "increase civil monetary penalty by initial adjustment over 150 percent", refs := [⟨UsLaw.Cfr.T32.«s269.3», "", none⟩], quote := "may not exceed 150 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s269.4», "d", some 3⟩, rules := [{ kind := .effect, who := "maximum civil monetary penalties", what := "adjusted to specified amounts in Table 1", quote := "adjusted for inflation as follows" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s269_5 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s269.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s269.5», "", none⟩, rules := [{ kind := .effect, who := "increase in civil monetary penalty", what := "apply only to penalties assessed after effective date", when := "assessed after effective date", quote := "must apply only to civil monetary" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.1», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2700_11 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.11», "a", some 0⟩, rules := [{ kind := .purpose, who := "OMSN", what := "make available to public as much information as possible", quote := "policy of OMSN to make available" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.11», "b", some 1⟩, rules := [{ kind := .purpose, who := "Federal Government", what := "subject national defense and foreign relations information to constraints", quote := "must be subject to some constraints" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.11», "c", some 2⟩, rules := [{ kind := .duty, who := "OMSN personnel", what := "refer questions of public interest outweighing protection to OMSN", quote := "they shall be referred to OMSN" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s2700_12 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.12», "a", some 0⟩, rules := [{ kind := .duty, who := "OMSN personnel", what := "classify documents only when protecting national security requires withholding", quote := "Documents or other material are to" },
+        { kind := .prohibition, who := "OMSN personnel", what := "classify information to conceal violations, error, embarrassment, or restrain competition", quote := "Information may not be classified to" },
+        { kind := .prohibition, who := "OMSN personnel", what := "classify material to limit dissemination or delay release", exc := ["classification is consistent with E.O. 12065"], quote := "No material may be classified to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.12», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.12», "b/1", some 2⟩, rules := [{ kind := .duty, who := "OMSN classifier", what := "ensure information deals with criteria in E.O. 12065 section 1-301", refs := [⟨UsLaw.Cfr.T32.«s2700.12», "b", some 1⟩], quote := "First, it must deal with one" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.12», "b/2", some 3⟩, rules := [{ kind := .duty, who := "President's Personal Representative", what := "determine unauthorized disclosure reasonably expected to cause identifiable harm", refs := [⟨UsLaw.Cfr.T32.«s2700.12», "b", some 1⟩], quote := "Second, the President's Personal Representative for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.12», "c", some 4⟩, rules := [{ kind := .effect, who := "classification designations", what := "only Top Secret, Secret, and Confidential are authorized", quote := "Only three designations of classification are" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.12», "d", some 5⟩, rules := [{ kind := .duty, who := "OMSN personnel", what := "avoid unnecessary classification and classification higher than necessary", quote := "Unnecessary classification, and classification at a" },
+        { kind := .duty, who := "OMSN classifier", what := "use less restrictive designation or not classify if doubtful", quote := "less restrictive designation should be used" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2700_13 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.13», "a", some 0⟩, rules := [{ kind := .duty, who := "classifier", what := "mark information classified after December 1, 1978 with declassification date", exc := ["as provided in paragraph (b)"], when := "at time of classification", refs := [⟨UsLaw.Cfr.T32.«s2700.13», "b", some 1⟩], quote := "shall be marked at the time" },
+        { kind := .effect, who := "original classification duration", what := "no more than six years", exc := ["as provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T32.«s2700.13», "b", some 1⟩], quote := "shall be no more than six" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.13», "b", some 1⟩, rules := [{ kind := .power, who := "President's Personal Representative", what := "authorize classification period exceeding six years", quote := "Only the President's Personal Representative for" },
+        { kind := .duty, who := "classifier", what := "identify information with authority and reason for extension", when := "classification period exceeds six years", quote := "Originally classified information that is so" },
+        { kind := .duty, who := "President's Personal Representative", what := "set declassification date no more than twenty years", exc := ["up to thirty years for foreign information"], quote := "shall be no more than twenty" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2700_14 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.14», "", none⟩, rules := [{ kind := .procedure, who := "holder of classified information", what := "discuss improperly classified information with superiors or classifier", quote := "they should discuss the matter with" },
+        { kind := .procedure, who := "challenger", what := "bring matter to OMSN Information Security Oversight Committee", refs := [⟨UsLaw.Cfr.T32.«s2700.51», "", none⟩], quote := "matter should be brough to the" },
+        { kind := .duty, who := "OMSN Information Security Oversight Committee", what := "take action and notify challenger within 30 days", when := "within 30 days from date of receipt", quote := "Action on such challenges shall be" },
+        { kind := .duty, who := "OMSN Information Security Oversight Committee", what := "preserve anonymity of challenger upon request", quote := "anonymity of the challenger shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.2», "", none⟩, rules := [{ kind := .purpose, who := "OMSN", what := "protect national security information originated or held by OMSN", refs := [⟨UsLaw.Cfr.T32.«s2700.1», "", none⟩], quote := "The purpose of this Regulation is" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_21 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.21», "", none⟩, rules := [{ kind := .definition, who := "derivative classification", what := "assigning classification level to information substantially same as classified information", quote := "Derivative classification is the act of" },
+        { kind := .permission, who := "person cleared for access", what := "accomplish derivative classification", quote := "derivative classification may be accomplished by" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_22 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.22», "", none⟩, rules := [{ kind := .duty, who := "OMSN", what := "issue classification guides identifying information to be protected", quote := "OMSN shall issue classification guides pursuant" },
+        { kind := .duty, who := "President's Personal Representative", what := "approve classification guides in writing", quote := "classification guides shall be approved in" },
+        { kind := .effect, who := "approval of classification guides", what := "constitutes an original classification decision", quote := "Such approval constitutes an original classification" },
+        { kind := .duty, who := "OMSN", what := "keep guides current and review at least every two years", quote := "shall be reviewed at least every" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.3», "", none⟩, rules := [{ kind := .effect, who := "regulation", what := "supplements E.O. 12065 within OMSN", refs := [⟨UsLaw.Cfr.T32.«s2700.1», "", none⟩], quote := "This Regulation supplements E.O. 12065 within" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_31 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.31», "", none⟩, rules := [{ kind := .power, who := "Director, OMSN", what := "declassify OMSN originated documents after consultation", quote := "Director, OMSN, is authorized to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_32 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.32», "", none⟩, rules := [{ kind := .duty, who := "OMSN", what := "give declassification emphasis comparable to classification", quote := "Declassification of classified information shall be" },
+        { kind := .prohibition, who := "OMSN", what := "determine declassification based on level of classification assigned", quote := "determination to declassify information shall not" },
+        { kind := .duty, who := "OMSN", what := "base non-declassification determination on expected identifiable damage", when := "at time of review", quote := "determination not to declassify shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_33 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "a", some 0⟩, rules := [{ kind := .effect, who := "classified information", what := "subject to review for declassification upon request", exc := ["section 3-503 of E.O. 12065"], quote := "shall be subject to review" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "submit mandatory review request in writing", quote := "must be in writing and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "b/2", some 3⟩, rules := [{ kind := .duty, who := "OMSN", what := "inform requestor of date of receipt of request", refs := [⟨UsLaw.Cfr.T32.«s2700.33», "c", some 10⟩], quote := "The requestor shall be informed" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "b/3", some 4⟩, rules := [{ kind := .duty, who := "OMSN", what := "notify requestor if request does not reasonably describe information", quote := "requestor shall be notified that" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "b/4", some 5⟩, rules := [{ kind := .duty, who := "OMSN", what := "determine need for protection and release or deny with notice", cond := ["exclusive declassification authority of OMSN"], exc := ["withholding otherwise warranted under law"], refs := [⟨UsLaw.Cfr.T32.«s2700.33», "b/7", some 8⟩], quote := "OMSN shall determine whether the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "b/5", some 6⟩, rules := [{ kind := .duty, who := "OMSN", what := "refer request to appropriate agency and notify requester", exc := ["association of reviewing agency requires protection"], quote := "shall refer the request to" },
+        { kind := .duty, who := "reviewing agency", what := "review referred document and respond directly to requester", quote := "The reviewing agency shall review" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Archivist", what := "refer declassification request to originating agency and inform requesters", refs := [⟨UsLaw.Usc.T44.«s2107», "", none⟩], quote := "shall be referred by the Archivist" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "b/7", some 8⟩, rules := [{ kind := .duty, who := "OMSN", what := "determine declassification of foreign government information or refer request", cond := ["received foreign government information"], quote := "OMSN, if it is also" },
+        { kind := .duty, who := "receiving agency", what := "take action on referred foreign government information request", cond := ["OMSN is not receiving agency"], quote := "shall take action on the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "b/8", some 9⟩, rules := [{ kind := .effect, who := "request", what := "considered request by represented member of the public", cond := ["agency makes request on behalf"], quote := "considered as a request by" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "c/1", some 11⟩, rules := [{ kind := .duty, who := "OMSN", what := "inform requestor of mandatory review determination", when := "within sixty days from receipt", quote := "within sixty days from its" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "c/2", some 12⟩, rules := [{ kind := .right, who := "requestor", what := "appeal determination withholding requested material", when := "within sixty days of receipt", refs := [⟨UsLaw.Cfr.T32.«s2700.52», "", none⟩], quote := "the requestor may appeal the" },
+        { kind := .duty, who := "OMSN", what := "inform requestor of appeal right, deadline, and address", refs := [⟨UsLaw.Cfr.T32.«s2700.52», "", none⟩], quote := "The requestor shall be informed" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "c/3", some 13⟩, rules := [{ kind := .prohibition, who := "agency in possession", what := "refuse to confirm existence or non-existence of document", exc := ["existence or non-existence would be classifiable"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "No agency in possession of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "c/4", some 14⟩, rules := [{ kind := .duty, who := "OMSN", what := "inform requestor of appellate determination", when := "within thirty days of receipt", quote := "informed of the appellate determination" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "c/5", some 15⟩, rules := [{ kind := .permission, who := "OMSN", what := "decline to review recently reviewed and denied material", exc := ["request constitutes an appeal"], refs := [⟨UsLaw.Cfr.T32.«s2700.33», "e", some 22⟩], quote := "OMSN may decline to review" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "d/1", some 17⟩, rules := [{ kind := .duty, who := "Security Officer or designee", what := "record request and arrange search and review", quote := "Security Officer or his designee shall" },
+        { kind := .duty, who := "reviewing office", what := "prepare denial letter informing requester if not released", refs := [⟨UsLaw.Cfr.T32.«s2700.33», "b/4", some 5⟩], quote := "reviewing office will also prepare" },
+        { kind := .duty, who := "Security Officer or designee", what := "record case disposition and forward denial letter", quote := "forward the letter of denial" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "d/2", some 18⟩, rules := [{ kind := .duty, who := "receiving office", what := "arrange coordination of review with other agencies", cond := ["request requires views of other"], quote := "receiving office shall arrange coordination" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "d/3", some 19⟩, rules := [{ kind := .duty, who := "receiving office", what := "send release statement and fee notice before releasing", cond := ["all documents declassified and released"], quote := "receiving office will send a" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "d/4", some 20⟩, rules := [{ kind := .duty, who := "receiving office", what := "advise requester and transmit partially excised documents to Archives", cond := ["requested by Presidential Library"], refs := [⟨UsLaw.Cfr.T32.«s2700.33», "b/4", some 5⟩], quote := "receiving office will transmit such" },
+        { kind := .duty, who := "Archives", what := "transmit excised documents to Presidential Library", cond := ["requested by Presidential Library"], quote := "which will transmit them with" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "d/5", some 21⟩, rules := [{ kind := .duty, who := "Security Officer or designee", what := "coordinate requests seeking OMSN views on other agency documents", quote := "coordinate requests from other agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "e/1", some 23⟩, rules := [{ kind := .duty, who := "President's Personal Representative", what := "receive appeals for denial of documents by OMSN", when := "within 60 days of denial", refs := [⟨UsLaw.Cfr.T32.«s2700.33», "b/1", some 2⟩], quote := "shall receive appeals for denial" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "e/2", some 24⟩, rules := [{ kind := .duty, who := "OMSN", what := "decide appeals within 30 days of receipt", when := "within 30 days of receipt", quote := "Appeals shall be decided within" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "f/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "f/1/i", some 27⟩, rules := [{ kind := .other, who := "search fee", what := "$5.00 per hour clerical or $8.00 per hour professional", exc := ["search of less than one"], amt := "$5.00/hr, $8.00/hr", quote := "$5.00 per hour when the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "f/1/ii", some 28⟩, rules := [{ kind := .other, who := "reproduction fee", what := "$.25 per page for copying four pages or more", exc := ["copying three pages or less"], amt := "$0.25/page", quote := "$.25 per page for all" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "f/2", some 29⟩, rules := [{ kind := .duty, who := "OMSN", what := "notify requestor of anticipated fees exceeding $25.00", cond := ["chargeable fees anticipated exceed $25.00"], amt := "$25.00", quote := "requestor shall be promptly notified" },
+        { kind := .effect, who := "response period", what := "suspended until reply received from requestor", when := "notice or deposit request dispatched", quote := "shall suspend the running of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "f/3", some 30⟩, rules := [{ kind := .procedure, who := "requestor", what := "remit fees by check, draft, or money order", refs := [⟨UsLaw.Cfr.T32.«s2700.33», "b/1", some 2⟩], quote := "Remittance shall be in the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "f/4", some 31⟩, rules := [{ kind := .effect, who := "receipt", what := "provided only upon request", quote := "provided only upon request" },
+        { kind := .prohibition, who := "OMSN", what := "refund fees for services actually rendered", quote := "Refund of fees for services" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.33», "f/5", some 32⟩, rules := [{ kind := .permission, who := "OMSN", what := "waive all or part of fee", cond := ["deemed in interest of OMSN"], quote := "OMSN may waive all or" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s2700_34 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.34», "", none⟩, rules := [{ kind := .power, who := "Security Officer, OMSN", what := "downgrade OMSN originated documents after consulting functional staff", quote := "authorized to downgrade OMSN originated" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_41 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.41», "a", some 0⟩, rules := [{ kind := .effect, who := "classified information", what := "available to person only upon established need-to-know", exc := ["provided in section 4-3 E.O. 12065"], quote := "made available to a person" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.41», "b", some 1⟩, rules := [{ kind := .effect, who := "person", what := "eligible for access only after showing of trustworthiness", quote := "eligible for access to classified" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2700_42 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.42», "a", some 0⟩, rules := [{ kind := .duty, who := "person having knowledge or custody", what := "maintain security of classified information", quote := "responsibility for the maintenance of" },
+        { kind := .duty, who := "supervisor", what := "safeguard classified information within functional responsibility", quote := "ultimate responsibility for safeguarding classified" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.42», "b", some 1⟩, rules := [{ kind := .duty, who := "Director, OMSN and Status Liaison Officer", what := "act as Security Officer and Top Secret Control Officer", quote := "assigned specific security responsibilities as" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.42», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient", what := "deliver classified documents immediately to Top Secret Control Officer", quote := "delivered to the Top Secret Control" },
+        { kind := .duty, who := "office supervisor", what := "secure classified documents in combination safe if officers unavailable", quote := "turned over to the office" },
+        { kind := .prohibition, who := "person handling classified material", what := "store undeliverable classified material other than in safe", quote := "Under no circumstances shall classified" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.42», "d", some 3⟩, rules := [{ kind := .duty, who := "OMSN and SLNO", what := "store all classified documents in designated combination safes", quote := "stored in the designated combination" },
+        { kind := .duty, who := "Security Officer", what := "change combination as required by ISOO Directive No. 1", quote := "combination shall be changed as" },
+        { kind := .prohibition, who := "Security Officer", what := "disclose safe combinations to unauthorized persons", quote := "combinations shall be known only" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.42», "e", some 4⟩, rules := [{ kind := .duty, who := "Security Officer", what := "establish security briefings at least once per year", quote := "Security Officer shall establish a" },
+        { kind := .duty, who := "Security Officer", what := "instruct new employees in security procedures before duty", quote := "he shall be given instruction" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.42», "f", some 5⟩, rules := [{ kind := .duty, who := "President's Personal Representative", what := "designate officials to evaluate researcher and appointee access", quote := "shall designate appropriate officials to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s2700_43 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.43», "", none⟩, rules := [{ kind := .duty, who := "OMSN and SLNO", what := "maintain records of number and distribution of classified documents", quote := "maintain records to show the" },
+        { kind := .procedure, who := "OMSN and SLNO", what := "reproduce classified material pursuant to E.O. 12065 and limitations", quote := "Reproduction of classified material shall" },
+        { kind := .effect, who := "copies", what := "subject to same controls as original document", quote := "subject to the same controls" },
+        { kind := .duty, who := "Office Supervisor", what := "maintain copy distribution records and store log with originals", quote := "Records showing the number of" },
+        { kind := .exemption, who := "reproduction for mandatory review", what := "exempt from reproduction restrictions", quote := "measures shall not restrict reproduction" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_44 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.44», "", none⟩, rules := [{ kind := .penalty, who := "officers and employees assigned to OMSN", what := "administrative sanctions for knowing and willing violations", quote := "subject to appropriate administrative sanctions" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_51 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.51», "", none⟩, rules := [{ kind := .establishment, who := "OMSN Information Security Oversight Committee", what := "established, chaired by Security Officer, OMSN", quote := "Committee shall be chaired by" },
+        { kind := .duty, who := "OMSN Information Security Oversight Committee", what := "act on suggestions and complaints concerning security program", quote := "responsible for acting on all" },
+        { kind := .duty, who := "chairperson", what := "conduct active oversight program for E.O. 12065 implementation", quote := "responsible for conducting an active" }] }],
+    worded := [none] }
+
+noncomputable def c_s2700_52 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s2700.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s2700.52», "", none⟩, rules := [{ kind := .establishment, who := "OMSN Classification Review Committee", what := "established, chaired by President's Personal Representative", quote := "Classification Review Committee shall be" },
+        { kind := .duty, who := "OMSN Classification Review Committee", what := "decide appeals from declassification denials under E.O. 12065", quote := "Committee shall decide appeals from" }] }],
+    worded := [none] }
+
+noncomputable def c_s273_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "part", what := "prescribe uniform procedures and sequence of processes for property disposition", refs := [⟨UsLaw.Cfr.T32.«s273.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T32.«s273.1», "a/2", some 2⟩], quote := "this part:" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.1», "b", some 3⟩, rules := [{ kind := .purpose, who := "subpart", what := "implement authority define responsibilities and provide disposal procedures", refs := [⟨UsLaw.Cfr.T32.«s273.1», "b/1", some 4⟩, ⟨UsLaw.Cfr.T32.«s273.1», "b/2", some 5⟩, ⟨UsLaw.Cfr.T32.«s273.1», "b/3", some 6⟩, ⟨UsLaw.Cfr.T32.«s273.1», "b/4", some 7⟩], quote := "This subpart:" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.1», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.1», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.1», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.1», "b/4", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s273_10 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.10», "a", some 0⟩, rules := [{ kind := .purpose, who := "DoD", what := "establish sequence of processes for disposition of personal property", quote := "establishes the sequence of processes for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.10», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.10», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "this subpart", what := "implement policy for reutilization, transfer, screening, and issue of property", quote := "Implements policy for reutilization, transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.10», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "this subpart", what := "provide guidance for removing excess material through security assistance and FMS", quote := "Provides guidance for removing excess material" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.10», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "this subpart", what := "provide detailed instructions for sale of surplus property, FEPP, and scrap", quote := "Provides detailed instructions for the sale" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s273_11 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.11», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "apply to all DoD Components", quote := "This subpart applies to the Office" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.11», "b", some 1⟩, rules := [{ kind := .effect, who := "41 CFR chapters 101 and 102 and 40 USC subtitle I", what := "take precedence over this part", cond := ["procedural conflict exists"], quote := "take precedence over this part if" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s273_12 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "", none⟩, rules := [{ kind := .definition, who := "terms defined herein", what := "meanings defined for purpose of this subpart", scope := "/us/cfr/t32/pt/273/spt/A", quote := "Unless otherwise noted, these terms and" },
+        { kind := .definition, who := "Abandonment and destruction (A/D)", what := "method for handling property meeting specified conditions", quote := "Abandonment and destruction (A/D). A method" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "1", some 0⟩, rules := [{ kind := .definition, who := "Abandonment and destruction (A/D)", what := "property abandoned where diligent effort to determine owner fails", quote := "(1) Is abandoned and a diligent effort" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "2", some 1⟩, rules := [{ kind := .definition, who := "Abandonment and destruction (A/D)", what := "property uneconomical to repair or care costs exceed proceeds", quote := "(2) Is uneconomical to repair or the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "3", some 2⟩, rules := [{ kind := .definition, who := "Abandonment and destruction (A/D)", what := "property where estimated A/D cost is less than net sales cost", quote := "(3) Has an estimated cost of disposal" },
+        { kind := .definition, who := "Accountability", what := "obligation to keep accurate records to ensure property control", quote := "Accountability. The obligation imposed by law" },
+        { kind := .definition, who := "Accountable officer", what := "individual responsible for acquiring and maintaining DoD supply items", quote := "Accountable officer. The individual responsible for" },
+        { kind := .definition, who := "Acquisition cost", what := "amount paid for property including transportation net trade discounts", quote := "Acquisition cost. The amount paid for" },
+        { kind := .definition, who := "Ammunition", what := "articles of military application consisting of bombs, grenades, projectiles", quote := "Ammunition. Generic term related mainly to" },
+        { kind := .definition, who := "Batchlot", what := "physical grouping of individual receipts of low-dollar-value property", quote := "Batchlot. The physical grouping of individual" },
+        { kind := .definition, who := "Bid", what := "response to offer to sell binding bidder upon acceptance", quote := "Bid. A response to an offer" },
+        { kind := .definition, who := "Bidder", what := "entity responding or having responded to offer to sell", quote := "Bidder. Any entity that is responding" },
+        { kind := .definition, who := "Commerce control list (CCL) items", what := "commodities, software, and technology subject to EAR export controls", quote := "Commerce control list (CCL) items (formerly" },
+        { kind := .definition, who := "Component", what := "item useful only when used in conjunction with end item", quote := "Component. An item that is useful" },
+        { kind := .definition, who := "Continental United States (CONUS)", what := "territory between Canada and Mexico comprising 48 States and DC", quote := "Continental United States (CONUS). Territory, including" },
+        { kind := .definition, who := "Contractor inventory", what := "contractor-possessed government-titled property in excess or termination property", quote := "Contractor inventory. (1) Any property acquired" },
+        { kind := .definition, who := "Defense Logistics Agency (DLA) Disposition Services", what := "organization providing DoD with reuse, recycling, and disposal solutions", quote := "Defense Logistics Agency (DLA) Disposition Services." },
+        { kind := .definition, who := "DLA Disposition Services site", what := "office having accountability and control over disposable property", quote := "DLA Disposition Services site. The DLA" },
+        { kind := .definition, who := "Demilitarization (DEMIL) Code A", what := "DEMIL not required", quote := "Demilitarization (DEMIL) Code A. DEMIL" },
+        { kind := .definition, who := "DEMIL", what := "eliminating functional capabilities and military design features from property", quote := "DEMIL. The act of eliminating the" },
+        { kind := .definition, who := "Disposal", what := "end-of-life tasks or actions for residual materials from demilitarization", quote := "Disposal. End-of-life tasks or actions" },
+        { kind := .definition, who := "Disposition", what := "process of reusing, recycling, transferring, donating, selling, or destroying property", quote := "Disposition. The process of reusing, recycling," },
+        { kind := .definition, who := "Diversion", what := "collecting, separating, and processing material for raw material use", quote := "Diversion. Includes collection, separation, and processing" },
+        { kind := .definition, who := "DoD Activity Address Code (DoDAAC)", what := "6-digit code assigned by DAAS to identify activities", quote := "DoD Activity Address Code (DoDAAC). A" },
+        { kind := .definition, who := "DoD Item Unique Identification (IUID) Registry", what := "DoD data repository storing data identifying tangible government personal property", quote := "DoD Item Unique Identification (IUID) Registry." },
+        { kind := .definition, who := "Donation", what := "providing surplus personal property at no charge to qualified recipient", quote := "Donation. The act of providing surplus" },
+        { kind := .definition, who := "Educational institution", what := "approved, accredited, or licensed entity conducting educational programs", quote := "Educational institution. An approved, accredited, or" },
+        { kind := .definition, who := "End of screening date", what := "date when formal reutilization, transfer, and donation screening expires", quote := "End of screening date. The date" },
+        { kind := .definition, who := "Estimated fair market value", what := "selling agency's best estimate of public sale proceeds", quote := "Estimated fair market value. The selling agency's" },
+        { kind := .definition, who := "Excess personal property", what := "domestic excess, DoD Component excess, or foreign excess personal property", refs := [⟨UsLaw.Cfr.T32.«s273.15», "b", some 302⟩], quote := "Excess personal property. (1) Domestic excess." },
+        { kind := .definition, who := "Federal civilian agency (FCA)", what := "non-defense executive agency or legislative or judicial establishment with exceptions", quote := "Federal civilian agency (FCA). Any non-defense" },
+        { kind := .definition, who := "Federal condition code", what := "two-digit code consisting of supply and disposal condition codes", quote := "Federal condition code. A two-digit code" },
+        { kind := .definition, who := "FEPP", what := "foreign excess personal property under excess personal property definition", quote := "FEPP. See excess personal property." },
+        { kind := .definition, who := "Foreign military sales (FMS)", what := "process for foreign governments and organizations purchasing defense articles", quote := "Foreign military sales (FMS). A process" },
+        { kind := .definition, who := "Foreign purchased property", what := "property paid for by foreign countries with US-retained ownership", quote := "Foreign purchased property. Property paid for" },
+        { kind := .definition, who := "Generating activity (“generator”)", what := "activity that declares personal property excess to its needs", quote := "Generating activity (“generator”). The activity that" },
+        { kind := .definition, who := "Government furnished equipment", what := "special tooling, test equipment, or equipment furnished to contractor", quote := "Government furnished equipment. An item of special" },
+        { kind := .definition, who := "Government furnished materiel", what := "property provided by USG to be incorporated or consumed in contract", quote := "Government furnished materiel. Property provided by" },
+        { kind := .definition, who := "GSAXcess®", what := "web-enabled platform used to access functions for reporting and selecting property", quote := "GSAXcess®. A totally web-enabled platform" },
+        { kind := .definition, who := "Hazardous property (HP)", what := "DoD excess, surplus, or FEPP hazardous to health, safety, or environment", quote := "Hazardous property (HP). A composite term" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "4", some 3⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "flammable solid under 49 CFR 173.124, oxidizer, or strong oxidizing/reducing agent", refs := [⟨UsLaw.Cfr.T49.«s173.124», "", none⟩, ⟨UsLaw.Cfr.T49.«s173.127», "", none⟩], quote := "(4) Is a flammable solid as" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "5", some 4⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "causes first-degree skin burns or is toxic by skin contact", quote := "(5) Causes first-degree burns to skin" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "6", some 5⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "produces dust, gases, fumes, vapors, mists, or smoke with listed characteristics", quote := "(6) May produce dust, gases, fumes," }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "7", some 6⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "produces sensitizing or irritating effects", quote := "(7) Produces sensitizing or irritating effects." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "8", some 7⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "is radioactive", quote := "(8) Is radioactive." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "9", some 8⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "has special characteristics manufacturer believes could cause harm if mishandled", quote := "(9) Has special characteristics which, in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "10", some 9⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "is hazardous in accordance with 29 CFR part 1910", quote := "(10) Is hazardous in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "11", some 10⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "is hazardous in accordance with 49 CFR parts 171 through 179", quote := "(11) Is hazardous in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.12», "12", some 11⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "is regulated by EPA in accordance with 40 CFR 260 through 280", quote := "(12) Is regulated by the Environmental" },
+        { kind := .definition, who := "Hazardous waste (HW)", what := "item regulated pursuant to 42 U.S.C. 6901 or state regulation", refs := [⟨UsLaw.Usc.T42.«s6901», "", none⟩], quote := "Hazardous waste (HW). An item that" },
+        { kind := .definition, who := "Identical bid", what := "bids for same property item having same total price", quote := "Identical bid. Bids for the same" },
+        { kind := .definition, who := "Industrial scrap", what := "short ends, machinings, spoiled materials, and residue from industrial-funded activity", quote := "Industrial scrap. Consists of short ends," },
+        { kind := .definition, who := "Information technology", what := "equipment or interconnected system used in automatic data handling by DoD Component", quote := "Information technology. Any equipment or interconnected" },
+        { kind := .definition, who := "Installation", what := "military facility together with its buildings, equipment, and subsidiary facilities", quote := "Installation. A military facility together with" },
+        { kind := .definition, who := "International organizations", what := "enumerated international entities for trade security control purposes", quote := "International organizations. For trade security control" },
+        { kind := .definition, who := "Interservice", what := "action by one DoD ICP to provide materiel or services to another", quote := "Interservice. Action by one Military Department" },
+        { kind := .definition, who := "Inventory adjustments", what := "changes in inventory quantities and values from recounts and validations", quote := "Inventory adjustments. Changes made in inventory" },
+        { kind := .definition, who := "Inventory control point (ICP)", what := "DoD supply unit assigned primary responsibility for materiel management", quote := "Inventory control point (ICP). An organizational" },
+        { kind := .definition, who := "Item unique identification (IUID)", what := "system of establishing globally widespread unique identifiers on DoD supply items", quote := "Item unique identification (IUID). A system" },
+        { kind := .definition, who := "Law enforcement agencies (LEAs)", what := "government agencies enforcing laws whose compensated officers have arrest powers", quote := "Law enforcement agencies (LEAs). Government agencies" },
+        { kind := .definition, who := "Local screening", what := "onsite review of excess, surplus, and FEPP for disposition", quote := "Local screening. The onsite review of" },
+        { kind := .definition, who := "MAP property", what := "US security assistance property provided under 22 U.S.C. 2151", refs := [⟨UsLaw.Usc.T22.«s2151», "", none⟩], quote := "MAP property. U.S. security assistance property" },
+        { kind := .definition, who := "Marketing", what := "function of directing flow of surplus and FEPP to buyer", quote := "Marketing. The function of directing the" },
+        { kind := .definition, who := "Material potentially presenting an explosive hazard (MPPEH)", what := "DoD-owned or controlled material potentially containing explosives or munitions before safety determination", quote := "Material potentially presenting an explosive hazard" },
+        { kind := .definition, who := "Munitions list item (MLI)", what := "item on USML in 22 CFR part 121", quote := "Munitions list item (MLI). Any item" },
+        { kind := .definition, who := "Museum, DoD or Service", what := "appropriated fund entity with historical collection open to public", quote := "Museum, DoD or Service. An appropriated" },
+        { kind := .definition, who := "Mutilation", what := "process rendering materiel unfit for intended purposes by cutting, crushing, etc.", quote := "Mutilation. A process that renders" },
+        { kind := .definition, who := "National stock number (NSN)", what := "13-digit stock number replacing 11-digit federal stock number", quote := "National stock number (NSN). The 13-digit" },
+        { kind := .definition, who := "Nonappropriated funds (NAF)", what := "funds generated by DoD personnel/dependents augmenting appropriations for welfare/recreation programs", quote := "Nonappropriated funds (NAF). Funds generated by" },
+        { kind := .definition, who := "NAF property", what := "property purchased with NAFs by recreational, religious, or exchange activities", quote := "NAF property. Property purchased with NAFs," },
+        { kind := .definition, who := "Nonprofit institution", what := "institution where no net earnings benefit private individuals, tax-exempt under 26 U.S.C. 501", refs := [⟨UsLaw.Usc.T26.«s501», "", none⟩], quote := "Nonprofit institution. An institution or organization," },
+        { kind := .definition, who := "Personal property", what := "property except real property, federal records, battleships, cruisers, carriers, destroyers, submarines", quote := "Personal property. Property except real property." },
+        { kind := .definition, who := "Precious metals recovery program (PMRP)", what := "DoD program for recovering and refining precious metals from property", quote := "Precious metals recovery program (PMRP). A" },
+        { kind := .definition, who := "Precious metals (PM)", what := "gold, silver, and platinum group metals", quote := "Precious metals (PM). Gold, silver, and" },
+        { kind := .definition, who := "Privately owned personal property", what := "personal effects of DoD personnel not government property without signed release", quote := "Privately owned personal property. Personal effects" },
+        { kind := .definition, who := "Qualified recycling programs (QRP)", what := "organized operations to divert or recover scrap or maintain recyclable integrity", quote := "Qualified recycling programs (QRP). Organized operations" },
+        { kind := .definition, who := "Radioactive material", what := "material spontaneously emitting ionizing radiation subject to radioactive/nuclear material regulation", quote := "Radioactive material. Any material or combination" },
+        { kind := .definition, who := "Reclamation", what := "measure to recover useful parts or components to restore unserviceable equipment", quote := "Reclamation. A cost avoidance or savings" },
+        { kind := .definition, who := "Responsibility criteria", what := "situations in 41 CFR chapter 102 requiring buyer certifications", quote := "Responsibility criteria. The situations outlined in" },
+        { kind := .definition, who := "Responsive bid", what := "bid meeting all necessary terms, conditions, and specifications", quote := "Responsive bid. A bid that meets" },
+        { kind := .definition, who := "Restricted parties", what := "countries or entities prohibited or sanctioned from export/transfer of USML/CCL items", quote := "Restricted parties. Those countries or entities" },
+        { kind := .definition, who := "Reutilization", what := "act of re-issuing FEPP and excess property to DoD Components", quote := "Reutilization. The act of re-issuing" },
+        { kind := .definition, who := "Reutilization screening", what := "reviewing available FEPP, excess, or surplus personal property for requirements", quote := "Reutilization screening. The act of reviewing," },
+        { kind := .definition, who := "Sales contract", what := "agreement transferring title of specified property for consideration", quote := "Sales contract. An agreement between two" },
+        { kind := .definition, who := "Sales contracting officer (SCO)", what := "individual appointed with authority to sell surplus and FEPP", quote := "Sales contracting officer (SCO). An individual" },
+        { kind := .definition, who := "Scrap", what := "recyclable waste from items rendered useless beyond repair with destroyed utility", refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "", none⟩], quote := "Scrap. Recyclable waste and discarded materials" },
+        { kind := .definition, who := "Screening", what := "process of inspecting or reviewing property to determine usability/need", quote := "Screening. The process of physically inspecting" },
+        { kind := .definition, who := "Screening period", what := "period excess and surplus property is available for reutilization/transfer/donation", quote := "Screening period. The period in which" },
+        { kind := .definition, who := "Security assistance", what := "group of programs authorizing transfer of military articles/services to friendly nations", quote := "Security assistance. A group of programs," },
+        { kind := .definition, who := "Small arms and light weapons", what := "man-portable weapons made or modified to military specifications", quote := "Small arms and light weapons. Man-portable" },
+        { kind := .definition, who := "Solid waste", what := "garbage, refuse, and discarded solid, liquid, or gaseous materials with exceptions", quote := "Solid waste. Includes garbage, refuse, and" },
+        { kind := .definition, who := "Special programs", what := "programs specified by legislative approval, such as FMS and LEAs", quote := "Special programs. Programs specified by legislative" },
+        { kind := .definition, who := "State agency for surplus property (SASP)", what := "agency designated under State law to receive surplus property under 40 U.S.C. 549", refs := [⟨UsLaw.Usc.T40.«s549», "", none⟩], quote := "State agency for surplus property (SASP)." },
+        { kind := .definition, who := "State or local government", what := "State, US territory or possession, DC, and political subdivisions/instrumentalities thereof", quote := "State or local government. A State, territory," },
+        { kind := .definition, who := "Transfer", what := "act of providing FEPP and excess personal property to FCAs", quote := "Transfer. The act of providing FEPP" },
+        { kind := .definition, who := "Transfer order", what := "SF 122 or SF 123 directing issue of excess property", quote := "Transfer order. Document (SF 122 and" },
+        { kind := .definition, who := "Trade security control (TSCs)", what := "policy and procedures preventing unauthorized sale/shipment of USG materiel", quote := "Trade security control (TSCs). Policy and" },
+        { kind := .definition, who := "Unique item identifier (UII)", what := "globally unique and unambiguous set of data elements marked on item", quote := "Unique item identifier (UII). A set" },
+        { kind := .definition, who := "Usable property", what := "commercial and military type property other than scrap and waste", quote := "Usable property. Commercial and military type" },
+        { kind := .definition, who := "Wash-post", what := "methodology where DLA accepts accountability simultaneously with documenting account release", quote := "Wash-post. A methodology for transfer of" },
+        { kind := .definition, who := "Zone of interior (ZI)", what := "US and territories and possessions covered by GSA where excess is domestic", quote := "Zone of interior (ZI). The United" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s273_13 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.13», "", none⟩, rules := [{ kind := .duty, who := "DoD", what := "screen, redistribute among Components, report excess property to GSA, dispose FEPP", refs := [⟨UsLaw.Usc.T40.«s701», "", none⟩], quote := "excess DoD property must be screened" }] }],
+    worded := [none] }
+
+noncomputable def c_s273_14 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ASD(L&MR)", what := "develop DoD materiel disposition policies including for FEPP", quote := "Develops DoD materiel disposition policies" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "a/2", some 2⟩, rules := [{ kind := .duty, who := "ASD(L&MR)", what := "oversee effective implementation of the DoD materiel disposition program", quote := "Oversees the effective implementation" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "a/3", some 3⟩, rules := [{ kind := .power, who := "ASD(L&MR)", what := "approve changes to FEPP procedures to support contingency operations", quote := "Approves changes to FEPP procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "administer worldwide Defense Materiel Disposition Program", quote := "Administers the worldwide Defense Materiel" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "implement guidance and establish concepts, requirements, and measures", quote := "Implements guidance issued by the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "b/3", some 7⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "annually provide summary of recycling sales proceeds to ASD(L&MR)", refs := [⟨UsLaw.Usc.T10.«s2577», "", none⟩], quote := "Annually provides to ASD(L&MR) a summary" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "b/4", some 8⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "ensure prompt processing of monthly QRP sales proceeds to Components", quote := "Ensures prompt processing of monthly sales" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/1", some 10⟩, rules := [{ kind := .duty, who := "DoD Component Heads", what := "implement procedures and ensure supplemental guidance aligns with CFR", quote := "Implement the procedures prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/2", some 11⟩, rules := [{ kind := .duty, who := "DoD Component Heads", what := "reutilize, transfer, screen, issue, and sell property", refs := [⟨UsLaw.Cfr.T32.«s273.15», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s273.15», "c", some 332⟩], quote := "Reutilize, transfer, screen, issue and sell" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/3", some 12⟩, rules := [{ kind := .duty, who := "DoD Component Heads", what := "treat disposal as part of Supply Chain Management and plan disposal", quote := "Treat the disposal of DoD property" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/4", some 13⟩, rules := [{ kind := .duty, who := "DoD Component Heads", what := "furnish Director, DLA, with agreed-upon administrative data", quote := "Furnish the Director, DLA, with" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/5", some 14⟩, rules := [{ kind := .duty, who := "DoD Component Heads", what := "provide administrative and logistics support for field activities under ISSAs", quote := "Provide administrative and logistics support" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/6", some 15⟩, rules := [{ kind := .duty, who := "DoD Component Heads", what := "dispose HP designated as requiring Military Department processing", quote := "Dispose HP specifically designated as" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/7", some 16⟩, rules := [{ kind := .permission, who := "DoD Component Heads", what := "request DLA Disposition Services provide sales services for recyclable materials", quote := "Request DLA Disposition Services provide sales" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/8", some 17⟩, rules := [{ kind := .duty, who := "DoD Component Heads", what := "monitor all property sent to landfills with DLA personnel", quote := "Monitor, with DLA Disposition Services" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/9", some 18⟩, rules := [{ kind := .duty, who := "DoD Component Heads", what := "report, identify on documents, and turn in scrap generations", quote := "Report, accurately identify on approved turn" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.14», "c/10", some 19⟩, rules := [{ kind := .power, who := "DoD Component Heads", what := "authorize installation commanders to sell directly or consign QRP materials", quote := "Authorize installation commanders, as appropriate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s273_15 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a", some 0⟩, rules := [{ kind := .other, who := "§ 273.15", what := "govern sale of surplus, FEPP, and scrap", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/1/ii/A", some 4⟩, rules := [{ kind := .other, who := "DoD Instruction 4160.28", what := "contain policy and procedures for MLI and CCL", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/1/ii/B", some 5⟩, rules := [{ kind := .other, who := "31 U.S.C. 3711-3720E", what := "provide statutory requirements for personal property sales", refs := [⟨UsLaw.Usc.T31.«s3711», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/1/ii/C", some 6⟩, rules := [{ kind := .other, who := "48 CFR part 33", what := "provide guidance on handling sales disputes", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/1/ii/D", some 7⟩, rules := [{ kind := .other, who := "FAR subpart 9.4", what := "provide direction on debarment and suspension", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/1/ii/E", some 8⟩, rules := [{ kind := .duty, who := "agency head", what := "manage FEPP sales complying with foreign policy", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/1/ii/F", some 9⟩, rules := [{ kind := .permission, who := "DoD", what := "sell dedicated ELV equipment directly to commercial vendors", refs := [⟨UsLaw.Cfr.T32.«s273.15», "a/2/i", some 11⟩, ⟨UsLaw.Cfr.T32.«s273.15», "a/2/ii", some 12⟩, ⟨UsLaw.Cfr.T32.«s273.15», "a/2/iii", some 13⟩, ⟨UsLaw.Cfr.T32.«s273.15», "a/2/iv", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/2/i", some 11⟩, rules := [{ kind := .other, who := "Strategic and Critical Materials Stock Piling Act", what := "provide for acquisition, disposal, retention of stockpile", refs := [⟨UsLaw.Usc.T50.«s98», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/2/ii", some 12⟩, rules := [{ kind := .power, who := "DOT Maritime Administration", what := "exercise jurisdiction over disposal of certain merchant vessels", amt := ">= 1500 gross tons", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/2/iii", some 13⟩, rules := [{ kind := .permission, who := "Secretary of Defense", what := "sell designated surplus items to State and local agencies", refs := [⟨UsLaw.Usc.T10.«s2576», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/2/iv", some 17⟩, rules := [{ kind := .duty, who := "DoD Components", what := "advertise excess and surplus property only after screening", exc := ["screening is not required"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/v", some 23⟩, rules := [{ kind := .other, who := "sales actions", what := "include planning, merchandising, reviews, evaluation, award, and release", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/vi", some 24⟩, rules := [{ kind := .other, who := "DLA Customer Contact Center", what := "provide information on surplus and FEPP sales", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/vii", some 25⟩, rules := [{ kind := .other, who := "commercial venture partner", what := "schedule and hold sales of released surplus property", scope := "CONUS", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/viii", some 26⟩, rules := [{ kind := .duty, who := "DoD Components", what := "implement controls to mitigate security risks", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/viii/A/1", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "reutilize DEMIL B and sensitive DEMIL Q property", exc := ["authorized DoD Component or approved Special Program"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/viii/A/2", some 29⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "transfer serviceable DEMIL B and Q to LTS", when := "after initial screening", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/viii/A/3", some 30⟩, rules := [{ kind := .permission, who := "DoD Components", what := "offer property for sale with mutilation condition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/ix", some 36⟩, rules := [{ kind := .right, who := "person or organization", what := "purchase property offered by DLA Disposition Services", exc := ["excluded under paragraphs (A) through (F)"], refs := [⟨UsLaw.Usc.T22.«s2778», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/x", some 43⟩, rules := [{ kind := .prohibition, who := "person", what := "sell disposable assets directly or indirectly to restricted parties", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/3/xi", some 44⟩, rules := [{ kind := .duty, who := "selling agencies", what := "update DoD IUID Registry for UII personal property", refs := [⟨UsLaw.Cfr.T32.«s273.9», "", none⟩, ⟨UsLaw.Usc.T40.«s549», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-38.100», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-38.75», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/G", some 53⟩, rules := [{ kind := .permission, who := "agency head", what := "sell personal property upon appropriate terms and conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/H", some 54⟩, rules := [{ kind := .duty, who := "selling agencies", what := "appoint SARs only in writing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/I", some 55⟩, rules := [{ kind := .duty, who := "selling agencies", what := "adequately train SARs and ensure fraud referral awareness", refs := [⟨UsLaw.Cfr.T41.«s102-38.50», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/J", some 56⟩, rules := [{ kind := .duty, who := "selling agencies", what := "obtain required approvals prior to property award", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/K", some 57⟩, rules := [{ kind := .duty, who := "selling agencies", what := "maintain accountability for property prior to removal", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/L", some 58⟩, rules := [{ kind := .duty, who := "selling agencies", what := "reconcile property and financial records reflecting disposition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/M", some 59⟩, rules := [{ kind := .duty, who := "selling agencies", what := "make property available to FCAs before transfer", exc := ["impracticable"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/N", some 60⟩, rules := [{ kind := .duty, who := "selling agencies", what := "subject low dollar value poor property to formula", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/i/O", some 61⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "determine best method of sale protecting sales integrity", refs := [⟨UsLaw.Cfr.T32.«s273.6», "", none⟩, ⟨UsLaw.Cfr.T32.«s273.12», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/1", some 69⟩, rules := [{ kind := .other, who := "sealed bid", what := "authorized as method of personal property sale", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/2", some 70⟩, rules := [{ kind := .other, who := "spot bid", what := "authorized as method of personal property sale", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/3", some 71⟩, rules := [{ kind := .other, who := "auction", what := "authorized as method of personal property sale", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4", some 72⟩, rules := [{ kind := .other, who := "negotiated sale", what := "authorized under specified criteria", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/i", some 73⟩, rules := [{ kind := .permission, who := "selling agency", what := "conduct negotiated sale for value not over $15,000", amt := "<= $15,000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/ii", some 74⟩, rules := [{ kind := .permission, who := "DLA Disposition Services", what := "negotiate FEPP sale under $250,000 when authorized", amt := "< $250,000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/iii", some 75⟩, rules := [{ kind := .permission, who := "selling agency", what := "negotiate disposal with State, territory, or political subdivision", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/iv", some 76⟩, rules := [{ kind := .permission, who := "selling agency", what := "negotiate sale when advertising bid prices are unreasonable", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/v", some 77⟩, rules := [{ kind := .permission, who := "selling agency", what := "negotiate sale when public exigency does not permit delay", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/vi", some 78⟩, rules := [{ kind := .permission, who := "selling agency", what := "negotiate sale to promote health, safety, or national security", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/vii", some 79⟩, rules := [{ kind := .permission, who := "selling agency", what := "negotiate sale during national emergency", when := "designated period <= 3 months", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/viii", some 80⟩, rules := [{ kind := .permission, who := "selling agency", what := "negotiate sale when sealed bidding harms national economy", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/4/ix", some 81⟩, rules := [{ kind := .permission, who := "selling agency", what := "negotiate sale when otherwise authorized by law", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/5", some 82⟩, rules := [{ kind := .other, who := "negotiated fixed price", what := "authorized as method of personal property sale", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/5/i", some 83⟩, rules := [{ kind := .duty, who := "head of selling agency", what := "determine and document negotiated fixed price serves USG", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/5/ii", some 84⟩, rules := [{ kind := .duty, who := "DoD Components", what := "report negotiated sales over $5,000 to GSA", when := "within 60 calendar days post fiscal year", amt := "> $5,000", refs := [⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/1", some 69⟩, ⟨UsLaw.Cfr.T32.«s273.15», "a/4/iii/A/5", some 82⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/v/A/6", some 103⟩, rules := [{ kind := .duty, who := "selling agency", what := "require property be DEMIL Code A and Integrity 1, 7, 9", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/4/v/A/7", some 104⟩, rules := [{ kind := .prohibition, who := "selling agency", what := "set retail price below commercial vendor price", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/5/i", some 117⟩, rules := [{ kind := .duty, who := "DoD Components", what := "publicize property offered for sale through various advertising", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/5/ii", some 118⟩, rules := [{ kind := .duty, who := "DoD Components", what := "seek maximum free publicity via Government point of entry", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/5/iii", some 119⟩, rules := [{ kind := .duty, who := "DoD Components", what := "employ paid advertising commensurate with property value", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/5/iv", some 120⟩, rules := [{ kind := .duty, who := "DoD Components", what := "distribute sale offerings before inspection period begins", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/8", some 134⟩, rules := [{ kind := .duty, who := "selling agency", what := "address legal title of ownership in conditions of sale", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/9", some 135⟩, rules := [{ kind := .duty, who := "selling agency", what := "address delivery, loading, and removal in conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/10", some 136⟩, rules := [{ kind := .duty, who := "selling agency", what := "address default, returns, or refunds in conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/11", some 137⟩, rules := [{ kind := .duty, who := "selling agency", what := "address modifications, withdrawals, or late bids in conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/12", some 138⟩, rules := [{ kind := .duty, who := "selling agency", what := "address compliance with applicable laws in conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/13", some 139⟩, rules := [{ kind := .duty, who := "selling agency", what := "require certificate of independent price determination in conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/14", some 140⟩, rules := [{ kind := .duty, who := "selling agency", what := "include covenant against contingent fees in conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/15", some 141⟩, rules := [{ kind := .duty, who := "selling agency", what := "include limitation of government liability in conditions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/i/D/16", some 142⟩, rules := [{ kind := .duty, who := "selling agency", what := "include contract award terms in sales offering", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/v/B/6/i", some 159⟩, rules := [{ kind := .permission, who := "purchaser", what := "pay by uncertified check with letter of credit", amt := "> $25.00", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/v/B/6/ii", some 160⟩, rules := [{ kind := .permission, who := "purchaser", what := "pay by uncertified check for ancillary charges", amt := "<= $25.00", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/6/v/B/6/iii", some 161⟩, rules := [{ kind := .permission, who := "NAF instrumentality", what := "pay with any form of payment", refs := [⟨UsLaw.Cfr.T48.«s52.233-1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/i", some 233⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for disseminating award information", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/ii", some 234⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for billing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/iii", some 235⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for default and liquidation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/iv", some 236⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for establishing and maintaining contract folders", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/v", some 240⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for collecting and distributing proceeds", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/vi", some 241⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures ensuring contract requirements prior to release", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/vii", some 242⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for contract modifications", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/viii", some 243⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for public requests for information", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/ix", some 244⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for timely review and contract closure", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/13/x", some 245⟩, rules := [{ kind := .duty, who := "selling agencies", what := "prescribe procedures for timely review and sale closure", refs := [⟨UsLaw.Cfr.T48.«s45.602-1», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.233-1», "", none⟩, ⟨UsLaw.Cfr.T48.«s14.407», "", none⟩, ⟨UsLaw.Usc.T31.«s3711», "", none⟩, ⟨UsLaw.Cfr.T32.«s273.12», "", none⟩, ⟨UsLaw.Usc.T40.«s549», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "a/17/xi", some 274⟩, rules := [{ kind := .duty, who := "requestor", what := "work directly with purchaser when title has passed", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c", some 332⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/C/1/iv", some 393⟩, rules := [{ kind := .other, who := "U.S. Marine Corps", what := "act as approval authority for museum acquisitions", refs := [⟨UsLaw.Usc.T10.«s2583», "", none⟩, ⟨UsLaw.Usc.T22.«s121», "", none⟩, ⟨UsLaw.Usc.T10.«s2577», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/C/1/v", some 394⟩, rules := [{ kind := .other, who := "U.S. Coast Guard", what := "act as approval authority for museum acquisitions", refs := [⟨UsLaw.Usc.T22.«s2751», "", none⟩, ⟨UsLaw.Usc.T22.«s2151», "", none⟩, ⟨UsLaw.Usc.T22.«s2321b», "", none⟩, ⟨UsLaw.Usc.T22.«s2321j», "", none⟩, ⟨UsLaw.Usc.T22.«s2443», "", none⟩, ⟨UsLaw.Usc.T22.«s2778», "", none⟩, ⟨UsLaw.Usc.T22.«s2403», "", none⟩, ⟨UsLaw.Usc.T10.«s2562», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/M/3/vi", some 483⟩, rules := [{ kind := .duty, who := "FCAs", what := "define HW disposal requirements and provide yearly estimates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/M/3/vii", some 484⟩, rules := [{ kind := .duty, who := "DLA and FCAs", what := "give immediate notice of CERCLA or RCRA liability", refs := [⟨UsLaw.Usc.T42.«s9601», "", none⟩, ⟨UsLaw.Usc.T42.«s6901», "", none⟩, ⟨UsLaw.Usc.T31.«s1341», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/P", some 515⟩, rules := [{ kind := .prohibition, who := "Military Department", what := "dispose Red Cross property without notice and consultation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q", some 516⟩, rules := [{ kind := .establishment, who := "DoD", what := "Computers for Learning program", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/1", some 517⟩, rules := [{ kind := .definition, who := "eligible educational organizations", what := "entities serving pre-K-12 students under 501c", refs := [⟨UsLaw.Usc.T26.«s501», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/1/i", some 518⟩, rules := [{ kind := .duty, who := "schools", what := "register in CFL program and complete profile", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/1/ii", some 519⟩, rules := [{ kind := .duty, who := "schools", what := "use transferred IT equipment for student/faculty training", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/1/iii", some 520⟩, rules := [{ kind := .duty, who := "school", what := "bear all transfer costs incurred under CFL", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/2", some 521⟩, rules := [{ kind := .right, who := "school", what := "receive surplus FSG 70 IT equipment", scope := "CONUS", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/3", some 522⟩, rules := [{ kind := .other, who := "IT equipment", what := "provided as-is without DoD warranties", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4", some 523⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "administer transfer of surplus IT to schools", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/i", some 524⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide IT equipment transfer information to schools", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/ii", some 525⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "notify schools of equipment matching profile", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/iii", some 526⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "freeze equipment when school verifies need", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/iv", some 527⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "review, approve, and direct generating activities to transfer", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/v", some 528⟩, rules := [{ kind := .other, who := "holding period", what := "includes 7-day accumulation and 14-day screening", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/vi", some 529⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "freeze property on day 14 and send MILSTRIP", when := "on day 14", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/vii", some 530⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "transmit undesignated CFL IT to GSAXcess", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/viii", some 531⟩, rules := [{ kind := .permission, who := "generating activities", what := "specify school for transfer within 7 days", when := "within 7 days", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/ix", some 532⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "offer undesignated equipment to approved CFL entities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/x", some 533⟩, rules := [{ kind := .duty, who := "authorized school", what := "coordinate removal of equipment with generating activity", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/xi", some 534⟩, rules := [{ kind := .duty, who := "authorized school", what := "remove equipment within 14 days of authorization", when := "within 14 days after authorization", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/xii", some 535⟩, rules := [{ kind := .duty, who := "generating activity", what := "notify DLA site if school fails to remove", when := "after 14 days", refs := [⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/xi", some 534⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/xiii", some 536⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "notify DLA Disposition Services to cancel order", when := "upon notification of non-removal", refs := [⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/Q/4/xii", some 535⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/R", some 537⟩, rules := [{ kind := .power, who := "USDA FS", what := "manage DoD firefighting property transfers", refs := [⟨UsLaw.Usc.T10.«s2576b», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/R/1", some 538⟩, rules := [{ kind := .effect, who := "title to firefighting property", what := "passes to State upon taking possession", refs := [⟨UsLaw.Usc.T10.«s2576b», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/R/2", some 539⟩, rules := [{ kind := .effect, who := "title to firefighting property", what := "passes to State upon receiving DD 1348/SF 97", refs := [⟨UsLaw.Usc.T10.«s2576b», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/3/ix/R/3", some 540⟩, rules := [{ kind := .duty, who := "USDA FS", what := "track DEMIL equipment and require proper transfer/return", refs := [⟨UsLaw.Cfr.T32.«s273.8», "", none⟩, ⟨UsLaw.Cfr.T32.«s273.15», "c/3/vii", some 372⟩, ⟨UsLaw.Cfr.T32.«s273.12», "", none⟩, ⟨UsLaw.Usc.T10.«s2557», "", none⟩, ⟨UsLaw.Usc.T10.«s2661», "", none⟩, ⟨UsLaw.Usc.T10.«s2576a», "", none⟩, ⟨UsLaw.Usc.T10.«s2572», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/4/i/G/4", some 571⟩, rules := [{ kind := .prohibition, who := "acquirer", what := "acquire excess parts exceeding equipment life expectancy", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/4/i/G/5", some 572⟩, rules := [{ kind := .duty, who := "acquirer", what := "acquire property reasonably fulfilling need without sacrificing mission", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/4/i/G/6", some 573⟩, rules := [{ kind := .prohibition, who := "acquirer", what := "acquire excess personal property to sell or trade", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/4/i/G/7", some 574⟩, rules := [{ kind := .duty, who := "DoD activities", what := "request only property authorized by parent command", refs := [⟨UsLaw.Cfr.T32.«s273.12», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/5/i", some 586⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "verify requested property condition equals screening condition", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/5/ii", some 587⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "advise customer and suspend deteriorated shipment", when := "property materially deteriorated", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/5/iii", some 588⟩, rules := [{ kind := .prohibition, who := "person", what := "remove parts from ordered property without prior approval", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/6/iv", some 593⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "provide property name requiring reimbursement to DoD/FCA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/6/v", some 594⟩, rules := [{ kind := .effect, who := "excess property issue to FCAs/SASPs", what := "made at no cost", exc := ["foreign purchased or specified reimbursable"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/6/vi", some 598⟩, rules := [{ kind := .effect, who := "foreign purchased property", what := "requires reimbursement at acquisition value", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/6/vii", some 599⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "transfer MLI and CCL items per regulations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/6/viii", some 614⟩, rules := [{ kind := .duty, who := "GSA", what := "review and approve each excess property order", refs := [⟨UsLaw.Cfr.T32.«s273.7», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/9/i/B/3/i", some 638⟩, rules := [{ kind := .duty, who := "requestor", what := "state item purpose and mission criticality", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/9/i/B/3/ii", some 639⟩, rules := [{ kind := .duty, who := "requestor", what := "provide information showing requisition criticality", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/11/ii/B/1/iii", some 674⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "record recipient's activity on direct issue register", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/11/ii/B/8", some 681⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "verify carrier removal authority documentation", when := "removal by non-customer", refs := [⟨UsLaw.Cfr.T32.«s273.15», "c/11/ii/B/1/iii", some 674⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.15», "c/11/ii/B/9", some 682⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "contact accountable officer when pickup validity is doubtful", refs := [⟨UsLaw.Cfr.T32.«s273.15», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 17, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 36, some 43, some 44, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 103, some 104, some 117, some 118, some 119, some 120, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 159, some 160, some 161, some 233, some 234, some 235, some 236, some 240, some 241, some 242, some 243, some 244, some 245, some 274, some 332, some 393, some 394, some 483, some 484, some 515, some 516, some 517, some 518, some 519, some 520, some 521, some 522, some 523, some 524, some 525, some 526, some 527, some 528, some 529, some 530, some 531, some 532, some 533, some 534, some 535, some 536, some 537, some 538, some 539, some 540, some 571, some 572, some 573, some 574, some 586, some 587, some 588, some 593, some 594, some 598, some 599, some 614, some 638, some 639, some 674, some 681, some 682] }
+
+noncomputable def c_s273_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.2», "a", some 0⟩, rules := [{ kind := .effect, who := "DoD Components", what := "subject to this subpart", quote := "This subpart applies to the Office" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.2», "b", some 1⟩, rules := [{ kind := .effect, who := "41 CFR and 40 U.S.C.", what := "take precedence over this subpart if procedural conflict exists", refs := [⟨UsLaw.Cfr.T32.«s273.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T32.«s273.2», "b/2", some 3⟩], quote := "these references take precedence" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.2», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.2», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s273_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "", none⟩, rules := [{ kind := .definition, who := "these terms", what := "terms defined for purpose of subpart", scope := "subpart", quote := "these terms and their definitions are" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "1", some 0⟩, rules := [{ kind := .definition, who := "Abandonment and destruction (A/D)", what := "method handling property abandoned and owner search unsuccessful", quote := "method for handling property that" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "2", some 1⟩, rules := [{ kind := .definition, who := "Abandonment and destruction (A/D)", what := "method handling property uneconomical to repair or maintain", quote := "uneconomical to repair or the estimated" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "3", some 2⟩, rules := [{ kind := .definition, who := "Abandonment and destruction (A/D)", what := "method handling property where A/D costs less than net sales", quote := "estimated cost of disposal by A/D" },
+        { kind := .definition, who := "Accountability", what := "obligation to keep accurate records ensuring property or funds control", quote := "obligation imposed by law, lawful order" },
+        { kind := .definition, who := "Acquisition cost", what := "amount paid for property including transportation net trade/cash discounts", quote := "amount paid for property, including transportation" },
+        { kind := .definition, who := "Ammunition", what := "military bombs, grenades, rockets, mines, projectiles, and similar contrivances", quote := "Generic term related mainly to articles" },
+        { kind := .definition, who := "Automatic identification technology (AIT)", what := "suite of technologies enabling automatic data capture of assets", quote := "suite of technologies enabling the automatic" },
+        { kind := .definition, who := "Batchlot", what := "physical grouping of individual low-dollar-value receipts under cover DTID", quote := "physical grouping of individual receipts of" },
+        { kind := .definition, who := "Bid", what := "offer response binding bidder to contract terms if accepted", quote := "response to an offer to sell" },
+        { kind := .definition, who := "Bidder", what := "entity responding or having responded to offer to sell", quote := "Any entity that is responding to" },
+        { kind := .definition, who := "Care and handling", what := "packing, storing, handling, conserving, or destroying dangerous property", quote := "Includes packing, storing, handling, and conserving" },
+        { kind := .definition, who := "Commercial off the shelf (COTS) software", what := "software available through lease or purchase in commercial market", quote := "Software that is available through lease" },
+        { kind := .definition, who := "Commerce control list (CCL) items", what := "items subject to export controls under EAR", quote := "Commodities, software, and technology subject to" },
+        { kind := .definition, who := "Component", what := "item useful only in conjunction with end item", quote := "item that is useful only when" },
+        { kind := .definition, who := "Container", what := "portable device storing, transporting, disposing, or handling materiel", quote := "Any portable device in which a" },
+        { kind := .definition, who := "Continental United States (CONUS)", what := "territory between Canada and Mexico comprising 48 States and DC", quote := "Territory, including the adjacent territorial waters" },
+        { kind := .definition, who := "Controlled substances", what := "drug, precursor, or substance controlled under statute, regulation, or treaty", refs := [⟨UsLaw.Usc.T21.«s801», "", none⟩], quote := "Any narcotic, depressant, stimulant, or" },
+        { kind := .definition, who := "Counterfeit", what := "part whose identity is deliberately altered, misrepresented, or unauthorized", quote := "part is one whose identity has" },
+        { kind := .definition, who := "Defective property", what := "property failing specifications due to unserviceability, finite life, or defect", quote := "item, part, or component that does" },
+        { kind := .definition, who := "Defense Logistics Agency Disposition Services Automated Information System (DAISY)", what := "automated property accounting management system for disposal and accounting", quote := "automated property accounting management data system" },
+        { kind := .definition, who := "Demilitarization", what := "eliminating functional capabilities and inherent military design features", quote := "act of eliminating the functional capabilities" },
+        { kind := .definition, who := "Disposal", what := "end-of-life tasks or actions for residual demilitarization or disposition materials", quote := "End-of-life tasks or actions for residual" },
+        { kind := .definition, who := "Disposition", what := "process of reusing, recycling, transferring, donating, selling, or destroying property", quote := "process of reusing, recycling, converting, redistributing" },
+        { kind := .definition, who := "Defense Logistics Agency (DLA) Disposition Services", what := "organization providing DoD worldwide reuse, recycling, and disposal solutions", quote := "organization provides DoD with worldwide reuse" },
+        { kind := .definition, who := "DLA Disposition Services site", what := "office having accountability and control over disposable property", quote := "DLA Disposition Services office that has" },
+        { kind := .definition, who := "DoD Activity Address Code (DoDAAC)", what := "6-digit standardized address code assigned by DAAS", quote := "6-digit code assigned by the Defense" },
+        { kind := .definition, who := "DoD Item Unique Identification (IUID) Registry", what := "DoD repository storing data identifying tangible Government personal property", quote := "DoD data repository that receives input" },
+        { kind := .definition, who := "Donation", what := "providing surplus personal property at no charge to qualified recipient", quote := "act of providing surplus personal property" },
+        { kind := .definition, who := "Donation recipient", what := "specified entity receiving federal surplus personal property through SASP", quote := "Any of the following entities that" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4", some 3⟩, rules := [{ kind := .definition, who := "Donation recipient", what := "state/local agency or nonprofit funded for older individuals program", quote := "State or local government agency, or" },
+        { kind := .definition, who := "Educational institution", what := "approved public or nonprofit entity conducting educational programs", quote := "approved, accredited, or licensed public or" },
+        { kind := .definition, who := "Excess personal property", what := "domestic excess, DoD Component excess, or foreign excess personal property", refs := [⟨UsLaw.Cfr.T32.«s273.7», "", none⟩], quote := "Domestic excess. Government personal property that" },
+        { kind := .definition, who := "Exchange", what := "replacing non-excess non-surplus personal property by trade or trade-in", quote := "Replace personal property by trade or" },
+        { kind := .definition, who := "Federal civilian agency (FCA)", what := "non-defense executive agency or legislative or judicial establishment", quote := "Any non-defense executive agency (e.g." },
+        { kind := .definition, who := "FEPP", what := "foreign excess personal property", refs := [⟨UsLaw.Cfr.T32.«s273.3», "4", some 3⟩], quote := "See excess personal property." },
+        { kind := .definition, who := "Firearm", what := "weapon designed or convertible to expel projectile by explosive", quote := "Any weapon (including a starter gun)" },
+        { kind := .definition, who := "Flight safety critical air parts (FSCAP)", what := "aircraft part whose failure could cause catastrophic failure or shutdown", quote := "aircraft part, assembly, or installation containing" },
+        { kind := .definition, who := "Foreign purchased property", what := "property paid for by foreign countries with US-retained ownership", quote := "Property paid for by foreign countries" },
+        { kind := .definition, who := "Friendly foreign government", what := "governments of countries other than designated restricted parties", quote := "governments of countries other than those" },
+        { kind := .definition, who := "Generating activity (“generator”)", what := "activity declaring personal property excess to its needs", quote := "activity that declares personal property excess" },
+        { kind := .definition, who := "Government-furnished material (GFM)", what := "property provided by USG to be incorporated or consumed", quote := "Property provided by the U.S. Government" },
+        { kind := .definition, who := "GSAXcess®", what := "web platform used to report, search, and select property", quote := "totally web-enabled platform that eligible customers" },
+        { kind := .definition, who := "Historical artifact", what := "museum-significant item acquired from approved sources suitable for military display", quote := "Items (including books, manuscripts, works of" },
+        { kind := .definition, who := "Hazardous material (HM)", what := "material posing unreasonable risk in transport, or defined under overseas standards", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩], quote := "material that is capable of posing" },
+        { kind := .definition, who := "Hazardous property (HP)", what := "composite term for hazardous excess property, surplus property, and FEPP", quote := "composite term used to describe DoD" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/i", some 4⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property with flashpoint below 200°F or subject to spontaneous heating/polymerization", amt := "200 degrees Fahrenheit", quote := "Has a flashpoint below 200 degrees" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/ii", some 5⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property meeting specified threshold limit values for gases, fumes, or dusts", amt := "1000 ppm, 500 mg/m3, 30 mppcf, 10 mg/m3", quote := "Has a threshold limit value equal" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/iii", some 6⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property causing 50 percent fatalities in test animals under 500 mg/kg", amt := "50 percent, 500 mg/kg", quote := "Causes 50 percent fatalities to test" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/iv", some 7⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "flammable solid, oxidizer, or specified strong oxidizing/reducing agent", amt := "1.0 volt", refs := [⟨UsLaw.Cfr.T49.«s173.124», "", none⟩, ⟨UsLaw.Cfr.T49.«s173.127», "", none⟩], quote := "flammable solid as defined in 49" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/v", some 8⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property causing first-degree burns or systemically toxic by skin contact", quote := "Causes first-degree burns to skin in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/vi", some 9⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property producing hazardous dust, gases, fumes, vapors, mists, or smoke", quote := "May produce dust, gases, fumes, vapors" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/vii", some 10⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property producing sensitizing or irritating effects", quote := "Produces sensitizing or irritating effects." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/viii", some 11⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "radioactive property", quote := "Is radioactive." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/ix", some 12⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property manufacturer identifies as potentially causing harm if improperly handled", quote := "Has special characteristics which, in the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/x", some 13⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property hazardous under 29 CFR part 1910", quote := "hazardous in accordance with Occupational Health" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/xi", some 14⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property hazardous under 29 CFR part 1910", quote := "hazardous in accordance with 29 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.3», "4/xii", some 15⟩, rules := [{ kind := .definition, who := "Hazardous property (HP)", what := "property regulated by EPA under 40 CFR parts 260 through 280", quote := "regulated by the EPA in accordance" },
+        { kind := .definition, who := "Hazardous waste (HW)", what := "item regulated as HW under 42 U.S.C. 6901 or regulations", refs := [⟨UsLaw.Usc.T42.«s6901», "", none⟩], quote := "item that is regulated pursuant to" },
+        { kind := .definition, who := "Holding agency", what := "Federal agency accountable for and generally possessing property involved", quote := "Federal agency that is accountable for" },
+        { kind := .definition, who := "Hold harmless", what := "promise to pay costs or claims resulting from agreement", quote := "promise to pay any costs or" },
+        { kind := .definition, who := "Information technology", what := "equipment or system used in automatic data acquisition, storage, or transmission", quote := "equipment or interconnected system or subsystem" },
+        { kind := .definition, who := "Installation", what := "military facility with buildings, equipment, and subsidiary facilities", quote := "military facility together with its buildings" },
+        { kind := .definition, who := "International organizations", what := "specified international bodies approved for TSC purposes", quote := "international organizations approved by a U.S." },
+        { kind := .definition, who := "Interrogation", what := "communication between ICPs and agencies to determine availability of needed items", quote := "communication between two or more ICPs" },
+        { kind := .definition, who := "Interservice", what := "action by one Military Department or Defense Agency ICP providing materiel/services", quote := "Action by one Military Department or" },
+        { kind := .definition, who := "Inventory adjustments", what := "changes in inventory quantities and values from recounts and validations", quote := "Changes made in inventory quantities and" },
+        { kind := .definition, who := "Inventory control point (ICP)", what := "DoD supply organizational unit assigned primary materiel management responsibility", quote := "organizational unit or activity within the" },
+        { kind := .definition, who := "Item unique identification (IUID)", what := "system of establishing globally unique identifiers on DoD supply items", quote := "system of establishing globally widespread unique" },
+        { kind := .definition, who := "Line item", what := "single line entry indicating property quantity with same description and cost", quote := "single line entry on a reporting" },
+        { kind := .definition, who := "Line item value", what := "quantity of a line item multiplied by standard price", quote := "Quantity of a line item multiplied by" },
+        { kind := .definition, who := "Marketing", what := "directing flow of surplus and FEPP to buyer", quote := "function of directing the flow of" },
+        { kind := .definition, who := "Material potentially presenting an explosive hazard (MPPEH)", what := "DoD-owned/controlled material potentially containing explosives or munitions prior to safety determination", quote := "Material owned or controlled by the" },
+        { kind := .definition, who := "Metalworking machinery", what := "nonportable machines in FSC 3411-3419 and 3441-3449 used in manufacturing/services", quote := "category of plant equipment consisting of" },
+        { kind := .definition, who := "Munitions list items (MLI)", what := "items contained on U.S. Munitions List in 22 CFR part 121", quote := "Any item contained on the U.S." },
+        { kind := .definition, who := "Museum, DoD or Service", what := "permanent appropriated fund activity with historical collection open to public", quote := "appropriated fund entity that is a" },
+        { kind := .definition, who := "Mutilation", what := "process rendering materiel unfit for intended purpose by destruction", quote := "process that renders materiel unfit for" },
+        { kind := .definition, who := "NAF property", what := "non-Federal property purchased with nonappropriated funds", quote := "Property purchased with NAFs, by religious" },
+        { kind := .definition, who := "Narcotics", what := "controlled substances", refs := [⟨UsLaw.Cfr.T32.«s273.3», "3", some 2⟩], quote := "See controlled substances." },
+        { kind := .definition, who := "National stock number (NSN)", what := "13-digit stock number comprising FSC code and NIIN", quote := "13-digit stock number replacing the" },
+        { kind := .definition, who := "Nonappropriated fund (NAF)", what := "funds generated by personnel and dependents augmenting appropriations for morale programs", quote := "Funds generated by DoD military and" },
+        { kind := .definition, who := "Nonprofit institution", what := "institution where no net earnings benefit private shareholders, tax-exempt under 501", refs := [⟨UsLaw.Usc.T26.«s501», "", none⟩], quote := "institution or organization, no part of" },
+        { kind := .definition, who := "Nonsalable materiel", what := "materiel determined by DLA Disposition Services site to have no value", quote := "Materiel that has no reutilization, transfer" },
+        { kind := .definition, who := "Obsolete combat materiel", what := "military combat equipment phased out of operational use", quote := "Military equipment once used in a" },
+        { kind := .definition, who := "Ordnance", what := "explosives, chemicals, pyrotechnics, and similar stores", quote := "Explosives, chemicals, pyrotechnics, and similar" },
+        { kind := .definition, who := "ppm", what := "unit of concentration by volume of specific substance", quote := "Unit of concentration by volume of" },
+        { kind := .definition, who := "Personal property", what := "property except real property, federal records, and major combat ships", quote := "Property except real property. Excludes records" },
+        { kind := .definition, who := "Pilferable materiel", what := "materiel having ready resale value or personal use, especially subject to theft", quote := "Materiel having a ready resale value" },
+        { kind := .definition, who := "Plant equipment", what := "personal property of capital nature used in manufacturing, services, or administration", quote := "Personal property of a capital nature" },
+        { kind := .definition, who := "Precious metals", what := "gold, silver, and platinum group metals", quote := "Gold, silver, and the platinum" },
+        { kind := .definition, who := "Precious Metals Recovery Program (PMRP)", what := "DoD program for recovering and refining precious metals from property/scrap", quote := "DoD program for identification, accumulation, recovery" },
+        { kind := .definition, who := "Pre-receipt", what := "documentation processed prior to physically transferring property to disposition site", quote := "Documentation processed prior to physically transferring" },
+        { kind := .definition, who := "Privacy Act property", what := "document or individual personal information maintained by agency", quote := "Any document or other information about" },
+        { kind := .definition, who := "Privately owned personal property", what := "personal effects of DoD personnel not becoming Government property absent release", quote := "Personal effects of DoD personnel (military" },
+        { kind := .definition, who := "Public agency", what := "State, political subdivision, department, instrumentality, or Indian tribe on reservation", refs := [⟨UsLaw.Cfr.T32.«s273.8», "", none⟩], quote := "Any State, political subdivision thereof, including" },
+        { kind := .definition, who := "Qualified recycling programs (QRP)", what := "operations cost-effectively diverting scrap/waste and maintaining recyclable materiel integrity", quote := "Organized operations that require concerted efforts" },
+        { kind := .definition, who := "Reclamation", what := "measure recovering useful parts or assemblies from equipment for restoration", quote := "cost avoidance or savings measure to" },
+        { kind := .definition, who := "Restricted parties", what := "countries or entities prohibited or sanctioned for export/transfer by State/DOC/Treasury", quote := "Those countries or entities that the" },
+        { kind := .definition, who := "Reutilization", what := "act of re-issuing FEPP and excess property to DoD Components", quote := "act of re-issuing FEPP and" },
+        { kind := .definition, who := "Salvage", what := "property having value exceeding material content but impractical to repair", quote := "Personal property that has some value" },
+        { kind := .definition, who := "Scrap", what := "recyclable waste from items rendered useless beyond repair whose utility is destroyed", refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "", none⟩, ⟨UsLaw.Cfr.T15.«s770.2», "", none⟩], quote := "Recyclable waste and discarded materials derived" },
+        { kind := .definition, who := "Screening", what := "physically inspecting or reviewing property records to determine usability or need", quote := "process of physically inspecting property or" },
+        { kind := .definition, who := "Sensitive items", what := "materiel requiring high protection and control due to regulations or statutes", quote := "Materiel that requires a high degree" },
+        { kind := .definition, who := "Service educational activity (SEA)", what := "DoD-designated educational activity of special interest to Military Services", quote := "educational activity that meets specified criteria" },
+        { kind := .definition, who := "Small arms/light weapons", what := "man-portable military weapons expelling shot, bullet, or projectile by explosive", quote := "Man-portable weapons made or modified to" },
+        { kind := .definition, who := "Standard price", what := "constant fiscal-year price charged to customers for DoD-managed item", quote := "price customers are charged for a" },
+        { kind := .definition, who := "State agencies for surplus property (SASP)", what := "state agency designated to receive surplus property for donation distribution", refs := [⟨UsLaw.Usc.T40.«s549», "", none⟩], quote := "agency designated under State law to" },
+        { kind := .definition, who := "State or local government", what := "State, US territory/possession, DC, named territories, and political subdivisions/instrumentalities", quote := "State, territory, or possession of the" },
+        { kind := .definition, who := "Supply condition codes (SCC)", what := "codes classifying materiel readiness for issue/use or indicating pending status change", quote := "Code used to classify materiel in" },
+        { kind := .power, who := "DLA Disposition Services", what := "change SCC for improperly assigned non-technical property", quote := "DLA Disposition Services may change a" },
+        { kind := .power, who := "DLA Disposition Services sites", what := "challenge suspicious SCC if property technical or change inappropriate", quote := "DLA Disposition Services sites may challenge" },
+        { kind := .definition, who := "Surplus personal property", what := "excess personal property no longer required by Federal agencies", quote := "Excess personal property no longer required" },
+        { kind := .definition, who := "Trade security controls (TSC)", what := "policies and procedures preventing unauthorized transfer of USG materiel", quote := "Policy and procedures, in accordance with" },
+        { kind := .definition, who := "Transfer", what := "providing FEPP and excess personal property to FCAs", quote := "act of providing FEPP and excess" },
+        { kind := .permission, who := "Federal civilian agency (FCA)", what := "coordinate allocation directly to another FCA", cond := ["line item is under $10,000"], amt := "$10,000", quote := "FCA may coordinate allocation to another" },
+        { kind := .definition, who := "Trash", what := "post-consumer refuse, waste, and food by-products", quote := "Post-consumer refuse, waste and food by-products" },
+        { kind := .definition, who := "Uniform Materiel Movement and Issue Priority System (UMMIPS)", what := "system ensuring requirement processing based on mission and urgency", quote := "System to ensure that requirements are" },
+        { kind := .definition, who := "Unique item identifier (UII)", what := "globally unique and unambiguous set of data elements marked on item", quote := "set of data elements marked on" },
+        { kind := .definition, who := "Unsalable materiel", what := "materiel whose sale or disposal is prohibited by law or regulation", quote := "Materiel for which sale or other" },
+        { kind := .definition, who := "Usable property", what := "commercial and military type property other than scrap and waste", quote := "Commercial and military type property other" },
+        { kind := .definition, who := "Veterans' organization", what := "organization of honorably discharged military personnel recognized by VA", quote := "organization composed of honorably discharged soldiers" },
+        { kind := .definition, who := "Zone of interior (ZI)", what := "United States and territories/possessions covered by GSA domestic excess rules", quote := "United States and its territories and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s273_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.4», "", none⟩, rules := [{ kind := .duty, who := "DoD", what := "screen, redistribute among Components, and report excess DoD property to GSA", quote := "" },
+        { kind := .duty, who := "DoD", what := "efficiently and economically dispose DoD FEPP", refs := [⟨UsLaw.Usc.T40.«s701», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s273_5 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ASD(L&MR)", what := "develop DoD materiel disposition policies including for FEPP", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "ASD(L&MR)", what := "oversee effective implementation of DoD materiel disposition program", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "ASD(L&MR)", what := "approve policy changes to support contingency operations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "a/4", some 4⟩, rules := [{ kind := .power, who := "ASD(L&MR)", what := "approve national organizations as SEAs and approve property categories", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "provide command and control and administer Defense Materiel Disposition Program", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "implement OSD guidance and establish system concepts and requirements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/3", some 8⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "chair Disposal Policy Working Group", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/4", some 9⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "provide direction to DLA Disposition Services on program implementation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/5", some 10⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "direct DLA ICPs on cataloging items in FLIS", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/6", some 11⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "promote maximum reuse of FEPP, excess, and surplus property", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/7", some 12⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "direct DLA Disposition Services communications regarding service changes", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/8", some 13⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "accommodate contingency operations and communicate approved temporary changes", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/9", some 14⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "ensure compatibility between materiel disposition and Military Departments' supply systems", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/10", some 15⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "program, budget, fund, account, allocate, and control activity resources", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/11", some 16⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "annually provide GSA report of property transferred to non-federal recipients", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/12", some 17⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "assume worldwide disposal of DoD HP", exc := ["designated to remain Military Department or Defense Agency responsibility"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/13", some 18⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "ensure property disposal training courses are available for associated personnel", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "b/14", some 19⟩, rules := [{ kind := .duty, who := "Director, DLA", what := "ensure DLA Disposition Services follows disposal hierarchy with landfill last", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/1", some 21⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "recommend Defense Materiel Disposition Program policy changes to ASD(L&MR)", refs := [⟨UsLaw.Cfr.T32.«s273.5», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/2", some 22⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "recommend procedural changes to Director, DLA and copy ASD(L&MR)", refs := [⟨UsLaw.Cfr.T32.«s273.5», "a", some 0⟩, ⟨UsLaw.Cfr.T32.«s273.5», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/3", some 23⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "assist Director, DLA upon request to resolve mutual concern matters", refs := [⟨UsLaw.Cfr.T32.«s273.5», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/4", some 24⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "treat DoD property disposal as integral part of Supply Chain Management", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/5", some 25⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "provide Director, DLA with agreed data to administer program", refs := [⟨UsLaw.Cfr.T32.«s273.5», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/6", some 26⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "participate in PMRP and promote maximum reutilization of property", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/7", some 27⟩, rules := [{ kind := .power, who := "DoD Components Heads", what := "nominate SEAs, approve school SEAs, and recommend property categories", refs := [⟨UsLaw.Cfr.T32.«s273.5», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/8", some 28⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "provide administrative and logistics support for field activities under ISSAs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/9", some 29⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "follow Service-unique regulations for unlisted property and maintain accountable records", cond := ["property not explicitly identified in this part"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/10", some 30⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "ensure completion of property disposition training courses as appropriate", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/11", some 31⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "administer reclamation programs and accomplish reclamation from excess materiel", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/12", some 32⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "establish and administer disposal accounts to support DEMIL and reclamation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/13", some 33⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "dispose of surplus merchant vessels through MARAD by forwarding SF 120", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/14", some 34⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "dispose of HP specifically designated as requiring DoD Component processing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/15", some 35⟩, rules := [{ kind := .permission, who := "DoD Components Heads", what := "request DLA Disposition Services provide sales services for recyclable materials", refs := [⟨UsLaw.Cfr.T32.«s273.7», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/16", some 36⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "consider public donation before landfill disposal and monitor landfill property", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/17", some 37⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "report, identify on turn in documents, and turn in scrap", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/18", some 38⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "update DoD IUID Registry upon materiel disposition of unique items", refs := [⟨UsLaw.Cfr.T32.«s273.9», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.5», "c/19", some 39⟩, rules := [{ kind := .duty, who := "DoD Components Heads", what := "improve disposal policies, training, and procedural implementation via DPWG", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s273_6 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "a/1", some 1⟩, rules := [{ kind := .effect, who := "41 CFR chapters 101 and 102", what := "take precedence", cond := ["conflicting guidance exists"], quote := "41 CFR chapters 101 and 102 takes precedence" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "a/2", some 2⟩, rules := [{ kind := .definition, who := "\"days\"", what := "calendar days", exc := ["otherwise specified"], quote := "All references to “days” are calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Department of Defense", what := "provide guidance for budgeting property disposal", quote := "Department of Defense provides guidance for budgeting" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "DLA", what := "address billings to each Military Department, Defense Agency, and FCA", quote := "Billings are addressed to each Military Department" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "billing for disposition of excess property", what := "depends on decisions made between DLA and customer", quote := "Billing for disposition of excess property depends" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "b/1", some 7⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "apply to service providers and contractors", refs := [⟨UsLaw.Usc.T10.«s2576», "", none⟩], quote := "provisions of this part apply to service providers" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "b/2", some 8⟩, rules := [{ kind := .procedure, who := "DoD", what := "use subpart procedures to extent possible in contingency operations", quote := "procedures in this subpart will be used" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "b/3", some 9⟩, rules := [{ kind := .exemption, who := "property described in paragraphs (b)(3)(i)-(iii)", what := "exempt from this subpart's disposal governance", refs := [⟨UsLaw.Cfr.T32.«s273.6», "b/3/i", some 10⟩, ⟨UsLaw.Cfr.T32.«s273.6», "b/3/ii", some 11⟩, ⟨UsLaw.Cfr.T32.«s273.6», "b/3/iii", some 12⟩], quote := "This subpart does not govern the disposal" },
+        { kind := .permission, who := "DoD person", what := "process altered property through DLA Disposition Services site", when := "inherently sensitive characteristics are removed", refs := [⟨UsLaw.Cfr.T32.«s273.6», "b/3/i", some 10⟩, ⟨UsLaw.Cfr.T32.«s273.6», "b/3/ii", some 11⟩, ⟨UsLaw.Cfr.T32.«s273.6», "b/3/iii", some 12⟩], quote := "it may be processed through a DLA" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "b/3/i", some 10⟩, rules := [{ kind := .procedure, who := "DoD person", what := "process FSG 11 items under DTRA control per AFI 21-204", quote := "These items will be processed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "b/3/ii", some 11⟩, rules := [{ kind := .duty, who := "DoD person", what := "process cryptologic and cryptographic materiel per CNSS Instruction 4008", quote := "This materiel must be processed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "b/3/iii", some 12⟩, rules := [{ kind := .duty, who := "DoD person", what := "process Naval Nuclear Propulsion Plant materiel per OPNAVINST N9210.3 and NAVSEA manual", quote := "This materiel must be processed in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c/1", some 14⟩, rules := [{ kind := .purpose, who := "Defense Materiel Disposition Program", what := "provide standardized disposition management guidance for excess property, FEPP, and HP", quote := "Provide standardized disposition management guidance" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c/2", some 15⟩, rules := [{ kind := .purpose, who := "Defense Materiel Disposition Program", what := "migrate legacy transactions to variable length DLMS transactions", quote := "Migrate from legacy transactions with 80 record" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c/3", some 16⟩, rules := [{ kind := .purpose, who := "Defense Materiel Disposition Program", what := "ensure cost-effective disposal of precious metals bearing scrap and end items", quote := "Ensure cost-effective disposal of precious metals" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c/4", some 17⟩, rules := [{ kind := .purpose, who := "Defense Materiel Disposition Program", what := "ensure personal property is not disposed of before economic recovery determination", quote := "Ensure personal property and related subcomponents are" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c/5", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c/5/i", some 19⟩, rules := [{ kind := .purpose, who := "Defense Materiel Disposition Program", what := "encourage compliance with Executive Order 12862 spirit and intent", quote := "Comply with the spirit and intent" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c/5/ii", some 20⟩, rules := [{ kind := .purpose, who := "Defense Materiel Disposition Program", what := "encourage setting results-oriented goals", quote := "Set results-oriented goals, such as delivering" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "c/5/iii", some 21⟩, rules := [{ kind := .purpose, who := "Defense Materiel Disposition Program", what := "encourage serving taxpayer interests wisely, responsively, and reliably", quote := "Serve the tax payer's interests by ensuring" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "d/1", some 23⟩, rules := [{ kind := .power, who := "International Programs Division (J-347) at DLA", what := "grant visits by foreign nationals representing foreign governments", quote := "Authority for granting visits by foreign nationals" },
+        { kind := .permission, who := "primary-level field activity commanders or DLA site chiefs", what := "approve unclassified foreign national visits for inspections", quote := "Unclassified visits by foreign nationals can be" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "d/2", some 24⟩, rules := [{ kind := .permission, who := "commander of a DoD activity", what := "authorize foreign nationals and representatives to visit DLA Disposition Services site", exc := ["designated as restricted parties in ITAR or EAR"], quote := "commander of a DoD activity may authorize" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "d/3", some 25⟩, rules := [{ kind := .effect, who := "host installation commander", what := "has discretion over foreign national visits for public sales", quote := "Visits by foreign nationals for public sales" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "d/4", some 26⟩, rules := [{ kind := .duty, who := "DoD person", what := "refer unapproved unclassified information requests to public affairs office", quote := "All requests for unclassified information, not previously" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "d/5", some 27⟩, rules := [{ kind := .duty, who := "DoD person", what := "refer restricted party requests to appropriate security office", quote := "Requests from foreign nationals or representatives from" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "d/6", some 28⟩, rules := [{ kind := .procedure, who := "DoD person", what := "release MLI data or CCL technology per listed directives and regulations", refs := [⟨UsLaw.Usc.T10.«s2576», "", none⟩], quote := "Release of MLI technical data or CCL" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "e", some 29⟩, rules := [{ kind := .duty, who := "personnel with Materiel Disposition Program responsibilities", what := "accomplish required training according to DoD issuances", quote := "Required training will be accomplished according to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/1", some 31⟩, rules := [{ kind := .duty, who := "DoD Components", what := "provide administrative and logistics support for material segregation", quote := "Provide administrative and logistics support, including appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/1/i", some 32⟩, rules := [{ kind := .duty, who := "DoD Components", what := "establish disposal facilities separate from active stocks", quote := "Establish disposal facilities at suitable locations, separate" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/1/ii", some 33⟩, rules := [{ kind := .duty, who := "DoD Components", what := "approve all facility improvement projects and identify ISSA support", quote := "Approve all facility improvement projects" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/1/iii", some 34⟩, rules := [{ kind := .duty, who := "DoD Components", what := "fence or protect disposal yard against theft or pilferage", quote := "Fence or otherwise protect the disposal yard" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/1/iv", some 35⟩, rules := [{ kind := .duty, who := "DoD Components", what := "provide information security support to DLA Disposition Services through ISSAs", quote := "Provide information security support to DLA Disposition" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/2", some 36⟩, rules := [{ kind := .duty, who := "DoD Components", what := "containerize property and drain unserviceable vehicle fluids before disposal", quote := "Properly containerize and ensure all property turned" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/3", some 37⟩, rules := [{ kind := .duty, who := "DoD Components", what := "ensure HW storage facilities meet applicable environmental standards", quote := "Ensure HW storage facilities meet all applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/4", some 38⟩, rules := [{ kind := .duty, who := "DoD Components", what := "provide funds for disposal of non-RTDS HP or special handling waste", quote := "Provide funds for disposal of HP failing" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/5", some 39⟩, rules := [{ kind := .duty, who := "DoD Components", what := "comply with Defense DEMIL Program", quote := "Comply with the Defense DEMIL Program in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/5/i", some 40⟩, rules := [{ kind := .duty, who := "DoD Components", what := "provide DEMIL \"F\" instructions to DLA Disposition Services site", quote := "Provide proper instructions for DEMIL “F” property" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/5/ii", some 41⟩, rules := [{ kind := .duty, who := "DoD generating activities", what := "ship serialized weapons to Anniston and report ship transaction", quote := "Ship small arms serialized weapons and serialized" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/6", some 42⟩, rules := [{ kind := .duty, who := "DoD Components", what := "implement DoD QRP and indicate QRP material on turn-in documents", quote := "Implement DoD QRP, as directed by DoD" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "f/7", some 43⟩, rules := [{ kind := .duty, who := "DoD Components", what := "implement TSC measures for USML and CCL items", quote := "Implement TSC measures in accordance with DoD" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/1", some 45⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide disposition solutions, RTDS support, guidance, and training", quote := "Provide Military Departments and Defense Agencies with" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/2", some 46⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide visibility and promote reuse; implement RTD policies", quote := "Provide visibility and promote maximum reuse of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/3", some 47⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide tailored disposal support during contingency operations", quote := "Provide tailored disposal support to the DoD" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/3/i", some 48⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "work with Military Departments to receive and dispose of property", quote := "Work with the Military Departments to receive" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/3/ii", some 49⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide disposal services supporting customer-unique needs under agreements", quote := "Provide comprehensive disposal services supporting customer-unique" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/4", some 50⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "use appropriate sales method, respond to inquiries, process disputes", quote := "Use the most appropriate sales method to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/5", some 51⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "implement quality control programs for Defense Materiel Disposition Program", quote := "Implement quality control programs for the Defense" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/6", some 52⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "implement TSC for USML and CCL items", quote := "Implement TSC in accordance with DoD Instruction" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/7", some 53⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "monitor PMRP operations, provide support, and manage recovery", quote := "Monitor DLA Disposition Services site PMRP operations" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/8", some 54⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "prepare and distribute reports for disposition", quote := "Prepare and distribute reports for disposition" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/9", some 55⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "serve as office of primary responsibility for regulated and HP", quote := "Serve as the office of primary responsibility" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/10", some 56⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "comply with and implement listed DEMIL and TSC issuances", quote := "Comply with and implement the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/11", some 57⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "monitor property accountability and approve account adjustments", quote := "Monitor property accountability and approve adjustments or" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/12", some 58⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "comply with Combatant Commander guidance in DoD Directive 5105.22", quote := "Comply with implementing guidance relative to relationships" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/13", some 59⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "support disposal of Military Assistance Program and foreign-owned property", refs := [⟨UsLaw.Cfr.T32.«s273.7», "", none⟩], quote := "Support disposal of Military Assistance Program property" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/14", some 60⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide RTD and marketing assistance and disposal service", quote := "Provide reutilization, donation, and marketing assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/15", some 61⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "maintain liaison with generating activities and execute receipt-in-place MOUs", quote := "Maintain liaison with generating activities to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/16", some 62⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "process excess, surplus, FEPP, nonsalable, and authorized turn-ins", quote := "Process excess property, surplus property, FEPP" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/17", some 63⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "inspect and accumulate physical receipts and verify identity and quantity", quote := "Inspect and accumulate physical receipts of property" },
+        { kind := .exemption, who := "DLA Disposition Services sites", what := "not required to verify quantities for listed bulk units of issue", quote := "DLA Disposition Services sites need not verify" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/18", some 64⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "establish and maintain visibility of accountable property records", quote := "Establish and maintain visibility of accountable property" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/19", some 65⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide or arrange adequate covered storage for received property", quote := "Provide or arrange adequate covered storage to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/20", some 66⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "fence or protect disposal yard and comply with ISSA security", quote := "Fence or otherwise protect the disposal yard" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/21", some 67⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide HW storage meeting environmental standards", quote := "Provide HW storage, as appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/22", some 68⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "prepare ISSAs and coordinate with local installation", quote := "Prepare ISSAs. Coordinate with the local installation" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/23", some 69⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide assistance to persons processing precious metals into PMRP", quote := "Provide information and assistance to those who" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/24", some 70⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "conduct periodic inventories, update records, process adjustments", quote := "Ensure periodic inventories are conducted, accountable property" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/25", some 71⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "implement and promote RTD and ensure records updated", quote := "Implement reutilization, transfer, or donation (RTD)" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/26", some 72⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "provide assistance to screeners, donees, and interested persons", quote := "Provide assistance to all authorized screeners, donees" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/27", some 73⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "facilitate sale of non-RTD property appropriate for commerce", quote := "Facilitate the sale of property not reutilized" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/28", some 74⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "deposit sale proceeds, storage charges, and transfer monies", quote := "Deposit sale proceeds and other funds received" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/29", some 75⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "manage DoD scrap recycling program and related financial records", quote := "Manage the DoD scrap recycling program (including" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/30", some 76⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "assist host installations with QRPs and deliver sales revenues", refs := [⟨UsLaw.Usc.T10.«s2577», "", none⟩], quote := "Assist host installations in executing their QRPs" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/31", some 77⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "ensure DEMIL is accomplished and provide shipping instructions", quote := "Ensure DEMIL, including small arms serialized weapons" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/32", some 78⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "document serialized weapons handling and receipt per DLAI 1104", quote := "Document handling and receipt of serialized weapons" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "g/33", some 79⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "update DoD IUID Registry upon materiel disposition", refs := [⟨UsLaw.Cfr.T32.«s273.9», "", none⟩], quote := "Update the DoD IUID Registry upon the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/1", some 81⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "ensure managed items properly cataloged in FLIS with required data", quote := "Ensure managed items are properly cataloged in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/2", some 82⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "prepare complete instructions for DEMIL Code \"F\" and load repository", quote := "Prepare complete instructions when property is assigned" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/3", some 83⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "review DLA Disposition Services assets and orders before new purchases", quote := "Review DLA Disposition Services assets and orders" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/4", some 84⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "process ICP interrogations or orders for UMMIPS priority designators", refs := [⟨UsLaw.Cfr.T32.«s273.6», "h/4/i", some 85⟩, ⟨UsLaw.Cfr.T32.«s273.6», "h/4/ii", some 86⟩, ⟨UsLaw.Cfr.T32.«s273.6», "h/4/iii", some 87⟩], quote := "Process other ICP interrogations or orders for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/4/i", some 85⟩, rules := [{ kind := .duty, who := "ICP manager", what := "process other ICP interrogations or orders", cond := ["falling within Issue Priority Group 1"], quote := "Falling within Issue Priority Group 1" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/4/ii", some 86⟩, rules := [{ kind := .duty, who := "ICP manager", what := "process other ICP interrogations or orders", quote := "In accordance with the procedures in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/4/iii", some 87⟩, rules := [{ kind := .duty, who := "ICP manager", what := "consider on-hand assets as to satisfy own service orders", quote := "Considering on-hand assets to the same" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/5", some 88⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "prepare data and records and provide disposition recommendations", quote := "Prepare data, records for accountability, and provide" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/6", some 89⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "annually update points of contact on DEMIL website", quote := "Annually provide DLA Disposition Services with updates" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/7", some 90⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "arrange for DEMIL of items unauthorized for DLA site processing", quote := "Arrange for DEMIL of those items not" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/8", some 91⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "submit available technical data for specialized offers and reclamation", quote := "Submit available technical data needed to prepare" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/9", some 92⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "identify items requiring reclamation and advise ICPs or IMMs", quote := "Identify items requiring reclamation and advise Military" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/10", some 93⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "prepare and forward reclamation transactions for interservice interchange", quote := "Prepare and forward reclamation transactions for the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.6», "h/11", some 94⟩, rules := [{ kind := .duty, who := "ICP Manager", what := "process reclamation notifications and data interchange transactions", quote := "Process reclamation notifications and data interchange transactions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94] }
+
+noncomputable def c_s273_7 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Military Departments and Defense Agencies", what := "declare DoD property excess and use ICS", quote := "will declare DoD property excess" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Generating activities", what := "retain physical custody until disposition instructions are provided", quote := "are encouraged to retain physical custody" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Disposal of wholesale excess DoD property CONUS stocks from RCPs", what := "automated and not requiring transport to site", refs := [⟨UsLaw.Cfr.T32.«s273.7», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T32.«s273.7», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T32.«s273.7», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T32.«s273.7», "a/3/iv", some 7⟩], quote := "Disposal of wholesale excess DoD property" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/1", some 9⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "accept and dispose of authorized DoD excess, surplus, FEPP, scrap", exc := ["excluded under paragraph (e)"], refs := [⟨UsLaw.Cfr.T32.«s273.7», "e", some 79⟩], quote := "must accept and dispose of all" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/2", some 10⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "process property not disposed through RTDS under HW contract", quote := "will be processed for disposal under" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/3", some 11⟩, rules := [{ kind := .permission, who := "generating activities", what := "retain property, seek another site, or hold property", when := "site unable to physically accept property", quote := "generating activities may retain the property" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/4/i", some 13⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "accept and process nonsalable materiel without value", exc := ["restricted from disposal by law or regulations"], quote := "Accept and process nonsalable materiel that" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/4/ii", some 14⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "ensure disposition by most economical and practical method", quote := "Ensure that disposition is by the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/5", some 15⟩, rules := [{ kind := .prohibition, who := "DLA Disposition Services sites", what := "accept or provide reutilization or sale service for listed items", refs := [⟨UsLaw.Cfr.T32.«s273.7», "b/5/i", some 16⟩, ⟨UsLaw.Cfr.T32.«s273.7», "b/5/ii", some 17⟩, ⟨UsLaw.Cfr.T32.«s273.7», "b/5/iii", some 18⟩, ⟨UsLaw.Cfr.T32.«s273.7», "b/5/iv", some 19⟩, ⟨UsLaw.Cfr.T32.«s273.7», "b/5/v", some 20⟩, ⟨UsLaw.Cfr.T32.«s273.7», "b/5/vi", some 21⟩], quote := "may not accept (either physically or" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/5/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/5/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/5/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/5/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/5/v", some 20⟩, rules := [{ kind := .duty, who := "Military Departments", what := "dispose of FSCs 5810 and 5811", quote := "are the responsibility of the Military" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/5/vi", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/6", some 22⟩, rules := [{ kind := .duty, who := "DoD Components", what := "manage collection and disposal of installation refuse and trash", quote := "will manage the collection and disposal" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/7", some 23⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "notify host activity when unauthorized shipments are received", quote := "will notify the host activity when" },
+        { kind := .duty, who := "host activity", what := "retrieve and secure radioactive, classified, and unclassified security material", when := "immediately upon request of site", quote := "will be responsible for retrieving and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/8", some 24⟩, rules := [{ kind := .prohibition, who := "DLA Disposition Services sites", what := "accept scrap accumulations contaminated or commingled with listed items", refs := [⟨UsLaw.Cfr.T32.«s273.7», "b/8/i", some 25⟩, ⟨UsLaw.Cfr.T32.«s273.7», "b/8/ii", some 26⟩, ⟨UsLaw.Cfr.T32.«s273.7», "b/8/iii", some 27⟩, ⟨UsLaw.Cfr.T32.«s273.7», "b/8/iv", some 28⟩], quote := "will not accept scrap accumulations that" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/8/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/8/ii", some 26⟩, rules := [{ kind := .prohibition, who := "DLA Disposition Services", what := "accept MLI with DEMIL Code G and P in original state", quote := "are not authorized for acceptance by" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/8/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/8/iv", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "b/9", some 29⟩, rules := [{ kind := .duty, who := "generating activities", what := "turn in contaminated scrap as HW", quote := "Contaminated scrap should be turned in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "c/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "c/2", some 32⟩, rules := [{ kind := .duty, who := "Generating activities", what := "perform initial identification and segregation of scrap", quote := "are responsible for initial identification and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "c/3", some 33⟩, rules := [{ kind := .duty, who := "Generating activities", what := "segregate scrap to ensure only authorized items in scrap pile", quote := "Scrap will be segregated to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "c/4", some 34⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "provide guidance and, where possible, containers to scrap generators", quote := "will provide guidance and, where possible," }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "c/5", some 35⟩, rules := [{ kind := .duty, who := "generating activity", what := "maintain proper segregation and determine addition cut-off point", quote := "will maintain proper segregation of the" },
+        { kind := .prohibition, who := "generating activity", what := "commingle scrap from explosive, incendiary, or chemical ammunition", quote := "will not be commingled with other" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/1", some 37⟩, rules := [{ kind := .duty, who := "generating activity", what := "produce and maintain hard copies with items during disposal processes", quote := "hard copies must be produced and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/2", some 38⟩, rules := [{ kind := .duty, who := "generator", what := "provide original and three hard copies of DTID to site", refs := [⟨UsLaw.Cfr.T32.«s273.7», "d/2", some 38⟩], quote := "generator will provide to the DLA" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/3", some 39⟩, rules := [{ kind := .permission, who := "Generating activities", what := "use ETID for submitting required information electronically", quote := "may use the DLA Disposition Services" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/4", some 40⟩, rules := [{ kind := .duty, who := "generator", what := "clearly indicate reimbursable category, parts/inspection, and SCC on DTID", refs := [⟨UsLaw.Cfr.T32.«s273.7», "d/4/i", some 41⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/4/ii", some 42⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/4/iii", some 43⟩], quote := "DTID must clearly indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/4/i", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/4/ii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/4/iii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/5", some 44⟩, rules := [{ kind := .duty, who := "DoD Components", what := "turn in usable property with line item designations", refs := [⟨UsLaw.Cfr.T32.«s273.7», "d/5/i", some 45⟩], quote := "DoD Components will turn in usable" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/5/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/5/ii", some 46⟩, rules := [{ kind := .permission, who := "generating activities", what := "turn in property without valid NSN if unidentifiable", quote := "Property may be turned in without" },
+        { kind := .duty, who := "generating activities", what := "match part or barcode against cross reference before assigning LSN", when := "prior to assigning an LSN", quote := "will match the part number or" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/5/iii", some 47⟩, rules := [{ kind := .duty, who := "generating activities", what := "assign LSN and annotate FSC, code, and noun/nomenclature", cond := ["part number/barcode unavailable", "or abandoned/confiscated"], quote := "will assign an LSN if a" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/5/iv", some 48⟩, rules := [{ kind := .duty, who := "generator", what := "include FSC, part number, manufacturer, nomenclature, and reason on DTID", cond := ["items in Table 2 MLI/CCL lack NSN"], quote := "DTID must include the appropriate FSC;" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/5/v", some 49⟩, rules := [{ kind := .duty, who := "generator", what := "include clear text DEMIL statement on DTID", cond := ["property turned in by LSN without DEMIL code"], quote := "DTID for any property turned in" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "assist generating activities in developing clear text DEMIL statement", quote := "will assist generating activities in developing" },
+        { kind := .permission, who := "DLA Disposition Services sites", what := "reject turn-in of materiel not meeting established criteria", cond := ["assistance is not requested or used"], quote := "may reject the turn-in of materiel" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6", some 50⟩, rules := [{ kind := .duty, who := "generator", what := "include listed items on scrap DTIDs", refs := [⟨UsLaw.Cfr.T32.«s273.7», "d/6/i", some 51⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/6/ii", some 52⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/6/iii", some 53⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/6/iv", some 54⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/6/v", some 55⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/6/vi", some 56⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/6/vii", some 57⟩, ⟨UsLaw.Cfr.T32.«s273.7», "d/6/viii", some 58⟩], quote := "Scrap DTIDs will include" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6/i", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6/ii", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6/iii", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6/iv", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6/v", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6/vi", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6/vii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/6/viii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/7", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/8", some 60⟩, rules := [{ kind := .duty, who := "generating activities", what := "complete ICS documentation for shipments or transfers to site", cond := ["total acquisition value $800 or greater, pilferable, or sensitive"], exc := ["scrap, waste, NAF, lost/abandoned/privately owned/FCA"], quote := "generating activities will complete documentation for" },
+        { kind := .duty, who := "generating activities", what := "update records to reflect change in accountability and custody", quote := "generating activities will update the records" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/9", some 61⟩, rules := [{ kind := .duty, who := "DoD Components", what := "identify defective items, parts, and components containing latent defects", quote := "DoD Components will identify defective items," }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/9/i", some 62⟩, rules := [{ kind := .prohibition, who := "DoD Components", what := "reutilize, transfer, donate, or sell CAT 1 property as usable", quote := "RTDS as usable property is prohibited" },
+        { kind := .duty, who := "generating activity", what := "mutilate CAT 1 defective property according to item manager instructions", quote := "Must be mutilated by the generating" },
+        { kind := .prohibition, who := "DoD Components", what := "redistribute CAT 2 defective property within DoD", quote := "must not be redistributed within the" },
+        { kind := .duty, who := "DoD Components", what := "require special warning terms and conditions if CAT 2 property sold", cond := ["CAT 2 defective property is sold"], quote := "requires special terms and conditions warning" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/9/ii/A", some 74⟩, rules := [{ kind := .duty, who := "ICPs", what := "list defective property with GIDEP", quote := "ICPs will list defective property with" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/9/ii/B", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/9/iii/A", some 77⟩, rules := [{ kind := .permission, who := "DoD Components", what := "sell property rejected for non-conformance with government specifications", quote := "it may be authorized for sale" },
+        { kind := .duty, who := "DLA Disposition Services", what := "ensure U.S. Government identification is removed or obliterated", quote := "will ensure that U.S. Government" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "d/9/iii/B", some 78⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "provide final receipt documentation for each DTID", exc := ["generating activity provides written acceptance of electronic confirmations"], quote := "will provide final receipt documentation for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "e", some 79⟩, rules := [{ kind := .permission, who := "Generating activities", what := "retain physical custody of excess property", quote := "should consider retaining physical custody of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "e/1/ii", some 82⟩, rules := [{ kind := .duty, who := "servicing DLA Disposition Services site and generating activity", what := "establish MOU identifying custodial and accountability responsibilities", quote := "An MOU will be established between" },
+        { kind := .prohibition, who := "DLA Disposition Services sites", what := "take accountability until MOU is executed and signed", quote := "will not take accountability until the" },
+        { kind := .duty, who := "Generating activities", what := "pay all expenses incurred before acceptance of accountability by site", quote := "are responsible for all expenses incurred" },
+        { kind := .duty, who := "DLA Disposition Services", what := "bear expenses at point of accountability acceptance", exc := ["exceptions negotiated by DoD Component or federal agency"], refs := [⟨UsLaw.Cfr.T32.«s273.7», "e/1/ii", some 82⟩], quote := "expenses (e.g., PCH&T of" },
+        { kind := .duty, who := "DLA Disposition Services site", what := "provide barcode labels to generating activity to affix", quote := "will provide barcode labels to the" },
+        { kind := .duty, who := "activity with physical custody", what := "maintain care and protection of property until disposed or moved", quote := "responsible for the property's care and" },
+        { kind := .duty, who := "DLA Disposition Services site", what := "bear care and custody of property at physical receipt", when := "generating activity transports property to site", quote := "care and custody of the property" },
+        { kind := .duty, who := "Generating activities", what := "comply with part, DLM 4000.25-1, and agency procedures", quote := "will comply with this part, DLM" },
+        { kind := .duty, who := "generating service", what := "maintain records of accountable property until relieved by DLA", quote := "maintain accountable records of accountable property," },
+        { kind := .duty, who := "Generating activities", what := "schedule all transfers through advanced notification", quote := "will schedule all transfers (receipt in-place" },
+        { kind := .duty, who := "generator", what := "transfer scrap using a DTID", quote := "must be transferred to a DLA" },
+        { kind := .duty, who := "property owners", what := "direct transfer of deficient materiel to site in SCC Q", cond := ["deficiency prohibits further DoD use"], refs := [⟨UsLaw.Cfr.T32.«s273.7», "d/9", some 61⟩], quote := "owners will direct transfer of the" },
+        { kind := .duty, who := "holding activity", what := "mutilate improperly documented, defective, or expired aviation CSI/FSCAP", exc := ["directed to site in SCC Q with management code S"], quote := "All such materiel will be mutilated." },
+        { kind := .duty, who := "generating activity", what := "state in block 17 that part is deficient and needs mutilation", when := "transferring defective aviation CSI/FSCAP to site", quote := "DTID must clearly state in block" },
+        { kind := .prohibition, who := "generator", what := "transfer property in open, broken, or leaking containers", quote := "may not be transferred to a" },
+        { kind := .duty, who := "generating activities", what := "move property or scrap to nearest DLA Disposition Services location", cond := ["physical transfers"], quote := "responsible for movement of the property" },
+        { kind := .prohibition, who := "DLA Disposition Services sites", what := "accept DEMIL F property without proper instructions", quote := "will not accept DEMIL F property" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "reject and return DTIDs failing to meet paragraph (e) requirements", refs := [⟨UsLaw.Cfr.T32.«s273.7», "e", some 79⟩], quote := "will be rejected and returned to" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "ensure proper receipt, classification, processing, safeguarding, storing, shipping", quote := "responsible for ensuring proper receipt, classification," },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "maintain liaison to ensure guidance, scheduling, and scrap segregation", refs := [⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/A", some 103⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/B", some 104⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/C", some 105⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/D", some 106⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/E", some 107⟩], quote := "will maintain close liaison with generating" },
+        { kind := .prohibition, who := "DLA Disposition Services sites", what := "dispose of RTDS scrap, refuse, or trash by landfill dumping", quote := "will not be disposed of by" },
+        { kind := .duty, who := "DLA Disposition Services site chief", what := "notify installation commander if salable materiel dumped in fill", cond := ["site has knowledge of dumping"], quote := "chief will notify the installation commander" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/A", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/B", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/C", some 105⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/D", some 106⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/E", some 107⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/E/1", some 108⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iii/E/2", some 109⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "document recurrent instances of improper care for referral to DLA", quote := "recurrent instances of improper care or" },
+        { kind := .duty, who := "generating activity", what := "assure property and scrap is properly identified and documented", quote := "generating activity will assure all property" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "validate items during pre-receipt and receipt processes", quote := "will validate items during pre-receipt processes" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/1/iv/A/3", some 114⟩, rules := [{ kind := .effect, who := "conditional receipt copy signed and dated by site", what := "constitutes conditional acceptance and becomes official receipt after 15 workdays", exc := ["property is rejected on SDR within 15 workdays"], refs := [⟨UsLaw.Cfr.T32.«s273.7», "g/2/i", some 124⟩], quote := "This copy constitutes conditional acceptance and" },
+        { kind := .power, who := "DLA Disposition Services site personnel", what := "change and challenge SCCs", exc := ["items in SCC Q"], quote := "exercise discretionary authority to change and" },
+        { kind := .permission, who := "DLA Disposition Services sites", what := "retain physical custody until discrepancy reconciled", when := "representative present during physical receipt", quote := "at their discretion, may retain physical" },
+        { kind := .duty, who := "DLA Disposition Services", what := "barcode property for identification purposes", quote := "DLA Disposition Services will barcode the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/2/i", some 124⟩, rules := [{ kind := .effect, who := "transfer accompaniment", what := "conditional acceptance occurs", when := "generating activity representative accompanies transfer", quote := "Conditional acceptance occurs when a generating" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "provide conditional receipt copy", when := "time of physical delivery", quote := "DLA Disposition Services sites will provide" },
+        { kind := .effect, who := "conditional acceptance", what := "becomes official and final acceptance receipt", exc := ["officially rejected within 15 workdays"], quote := "Conditional acceptance becomes official and final" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/2/ii", some 125⟩, rules := [{ kind := .effect, who := "Accountable acceptance", what := "becomes final upon verification of description, code, quantity, UII", quote := "Accountable acceptance becomes final when" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/2/iii", some 126⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "research and report lost/damaged property under conditional acceptance", cond := ["inventory discrepancy surfaces on physically transferred property"], refs := [⟨UsLaw.Cfr.T32.«s273.7», "g/2/iii", some 126⟩], quote := "DLA Disposition Services site will research" },
+        { kind := .duty, who := "generating activity", what := "research and report lost/damaged property under conditional acceptance", cond := ["inventory discrepancy surfaces on receipt-in-place property"], refs := [⟨UsLaw.Cfr.T32.«s273.7», "g/2/iii", some 126⟩], quote := "generating activity will research and provide" },
+        { kind := .duty, who := "accountable organization", what := "amend accountable property records upon completion of investigation", quote := "accountable organization will amend the accountable" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "use full signature in block 22 and enter date in block 23", quote := "will use a full signature for" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "return one hard copy receipt on physical transfers", cond := ["required by generating activity"], quote := "will return one hard copy on" },
+        { kind := .duty, who := "DLA Disposition Services", what := "make return receipts available via web document system", quote := "make return receipts available to generators" },
+        { kind := .effect, who := "provisional receipt copy", what := "becomes official receipt copy and site assumes full accountability", cond := ["receipt not recorded in system within 30 days"], quote := "provisional copy becomes the official receipt" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "provide reject notice within 7 workdays when acceptance impossible", quote := "reject notice will be provided to" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "provide receipt copies within 5 workdays after delivery", when := "turn-ins made by commercial carrier", quote := "provide receipt copies no later than" },
+        { kind := .permission, who := "DLA Disposition Services sites", what := "batchlot property after receipt", exc := ["excluded under paragraph (g)(5)(v)"], refs := [⟨UsLaw.Cfr.T32.«s273.7», "g/2/iii", some 126⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/iv", some 141⟩], quote := "sites may batchlot property after receipt" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/iv", some 141⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "include certification on DTID for batchlotted infrared/spectral textiles", quote := "batchlots require a certification on the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v", some 142⟩, rules := [{ kind := .prohibition, who := "DLA Disposition Services sites", what := "batchlot items listed in paragraph (g)(5)(v)", refs := [⟨UsLaw.Cfr.T32.«s273.7», "g/5/v", some 142⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/F", some 148⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/G", some 149⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/H", some 150⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/I", some 151⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/J", some 152⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/K", some 153⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/L", some 154⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/M", some 155⟩, ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/N", some 156⟩], quote := "will exclude from batchlotting" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/F", some 148⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/G", some 149⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/H", some 150⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/I", some 151⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/J", some 152⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/K", some 153⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/L", some 154⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/M", some 155⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "g/5/v/N", some 156⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "honor RTD customer orders for individual items from batchlot", quote := "DLA Disposition Services sites will honor" },
+        { kind := .prohibition, who := "DLA Disposition Services sites", what := "remove items from batchlots", exc := ["ordered by RTD customers"], quote := "Otherwise, items will not be removed" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "provide tracing assistance for DTID receipt copy not received", quote := "must provide tracing assistance for any" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "identify usable property with barcode labels from receipt to removal", quote := "must be clearly identified with barcode" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "segregate and accumulate scrap to prevent commingling", quote := "will be accumulated and segregated to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "h/2/i", some 162⟩, rules := [{ kind := .duty, who := "generating activities and DLA Disposition Services", what := "identify scrap using standard waste and scrap classification code", quote := "scrap will be identified using the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "h/2/ii", some 163⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "use standard waste and scrap classification code in DAISY records", quote := "must use the SCL in its" },
+        { kind := .duty, who := "DLA Disposition Services", what := "place signs during storage identifying types of scrap", quote := "" },
+        { kind := .duty, who := "Military Departments and DLA Disposition Services sites", what := "maintain accountability records in auditable condition", quote := "" },
+        { kind := .duty, who := "Military Departments and DLA Disposition Services sites", what := "maintain temporary accountable records during contingency operations", cond := ["contingency operation requires deviation from standard"], quote := "" },
+        { kind := .duty, who := "DLA Disposition Services", what := "maintain property accountability records in detail to support reimbursements", quote := "" },
+        { kind := .duty, who := "DLA Disposition Services", what := "maintain records substantiating pro-rating when combining non-reimbursable scrap", quote := "" },
+        { kind := .permission, who := "DLA Disposition Services site", what := "classify property as scrap upon receipt", cond := ["assigned SCC F, G, or H without DEMIL requirement"], quote := "" },
+        { kind := .permission, who := "DLA Disposition Services site", what := "downgrade personal property to scrap after ESD and DEMIL", cond := ["determined to only have basic materiel content value"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "h/2/iii", some 164⟩, rules := [{ kind := .duty, who := "DLA Disposition Services", what := "place appropriate signs to identify scrap", when := "during storage", quote := "During storage, DLA Disposition Services will" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "i/5/iv", some 176⟩, rules := [{ kind := .permission, who := "DLA Disposition Services site", what := "downgrade property to scrap and re-offer as scrap", cond := ["competitive sale receives no bids or bids below scrap value"], quote := "downgraded to scrap and re-offered for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "i/5/v", some 177⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "downgrade obsolete printed materials to scrap upon receipt", cond := ["materials have no RTD potential and scrap value only"], quote := "will be downgraded to scrap upon" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "i/5/vi", some 178⟩, rules := [{ kind := .duty, who := "DLA Disposition Services site", what := "adjust records to reflect acquisition cost of removed components", cond := ["end items turned in as scrap are reclaimed or disassembled"], quote := "records will be adjusted to reflect" },
+        { kind := .duty, who := "DLA Disposition Services site", what := "weigh scrap for disposition for sale or demanufacturing", quote := "Disposition of scrap for sale or" },
+        { kind := .duty, who := "DLA Disposition Services site", what := "weigh high value scrap at time of receipt", quote := "High value scrap must be weighed" },
+        { kind := .duty, who := "DoD activities", what := "maintain, repair, and calibrate weigh scales annually", quote := "ensure weigh scales under their jurisdiction" },
+        { kind := .duty, who := "activities with scales", what := "maintain log of inspector visits, findings, and corrective actions", quote := "will maintain a log or record" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "conduct annual sample physical inventory with at least 90% accuracy", quote := "conduct physical inventories. At a minimum," },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "conduct wall-to-wall inventory", cond := ["usable property sample inventories less than 90% accurate"], quote := "a wall-to-wall inventory will be" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "conduct annual physical inventory of DEMIL, HP, pilferable property", quote := "conducted at least annually. Inventory accuracy" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "inventory and certify usable property monthly", cond := ["property remains on site account over 6 months"], quote := "inventoried on a monthly basis and" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "reconcile scrap accumulations and accountable records at least monthly", quote := "Reconciliation will be performed at least" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "l", some 192⟩, rules := [{ kind := .duty, who := "DLA Disposition Services sites", what := "resolve errors in identification, quantity, condition, or price", when := "discovered before official acceptance of accountability", quote := "will be resolved and corrected during" },
+        { kind := .duty, who := "DLA Disposition Services sites", what := "process discrepancies discovered after acceptance as inventory adjustments", quote := "will be processed as inventory adjustments" },
+        { kind := .duty, who := "custodial activity", what := "investigate discrepancy and provide findings to site", when := "accountable property not in custody is lost/damaged/destroyed", quote := "custodial activity will investigate the discrepancy" },
+        { kind := .duty, who := "DLA Disposition Services site", what := "provide item identification number or documentation to custodial activity", quote := "provide the custodial activity with requested" },
+        { kind := .duty, who := "custodial activity", what := "prepare DD Form 200", exc := ["discrepancy is due to record keeping error"], refs := [⟨UsLaw.Cfr.T32.«s273.7», "l", some 192⟩], quote := "custodial activity must prepare a DD" },
+        { kind := .duty, who := "custodial activity", what := "provide completed DD Form 200 to site within 30 days of loss notification", quote := "must provide the DLA Disposition Services" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.7», "m", some 201⟩, rules := [{ kind := .duty, who := "generating activity", what := "prepare property for shipment", when := "property is received in place", quote := "generating activity will prepare the property" },
+        { kind := .duty, who := "DLA Disposition Services", what := "fund transportation costs for reutilized property on each transaction", quote := "directly fund transportation costs associated with" },
+        { kind := .duty, who := "DoD Components", what := "maintain audit trail of property disposition documentation under internal issuances", quote := "maintain a clear audit trail of" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 74, some 75, some 77, some 78, some 79, some 82, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 114, some 124, some 125, some 126, some 141, some 142, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 162, some 163, some 164, some 176, some 177, some 178, some 192, some 201] }
+
+noncomputable def c_s273_8 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "a", some 0⟩, rules := [{ kind := .procedure, who := "Department of Defense", what := "donate surplus personal property in accordance with 41 CFR 102-37", quote := "Provisions for donation of surplus personal" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "recipient", what := "comply with nondiscrimination statutes in surplus property donation programs", refs := [⟨UsLaw.Usc.T42.«s2000a», "", none⟩, ⟨UsLaw.Usc.T20.«s1681», "", none⟩, ⟨UsLaw.Usc.T29.«s701», "", none⟩, ⟨UsLaw.Usc.T42.«s6101», "", none⟩], quote := "All of the donation programs covered" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "b/1/i", some 9⟩, rules := [{ kind := .other, who := "recipient", what := "comply with Title VI of Civil Rights Act of 1964", refs := [⟨UsLaw.Usc.T42.«s2000a», "", none⟩], quote := "also known as Title VI of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "b/1/ii", some 10⟩, rules := [{ kind := .other, who := "recipient", what := "comply with Title IX of Education Amendments of 1972", refs := [⟨UsLaw.Usc.T20.«s1681», "", none⟩], quote := "also known as Title IX of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "b/1/iii", some 11⟩, rules := [{ kind := .other, who := "recipient", what := "comply with Rehabilitation Act of 1973", refs := [⟨UsLaw.Usc.T29.«s701», "", none⟩], quote := "also known as the Rehabilitation Act" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "b/1/iv", some 12⟩, rules := [{ kind := .procedure, who := "DoD Components", what := "handle nondiscrimination complaints by elevating through chains of command and agency dialog", refs := [⟨UsLaw.Usc.T42.«s6101», "", none⟩], quote := "Any complaints alleging violations of these" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c", some 14⟩, rules := [{ kind := .duty, who := "DLA", what := "submit annual report of property transferred to non-federal recipients", when := "within 90 calendar days after close of fiscal year", quote := "DLA will provide GSA a report" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/4/ii/A", some 24⟩, rules := [{ kind := .procedure, who := "DLA", what := "include non-Federal recipient name in annual transfer report", quote := "Name of the non-Federal recipient." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/4/ii/B", some 25⟩, rules := [{ kind := .procedure, who := "DLA", what := "include zip code of recipient in annual transfer report", quote := "Zip code of the recipient." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/4/ii/C", some 26⟩, rules := [{ kind := .procedure, who := "DLA", what := "include explanation of recipient type in annual transfer report", quote := "Explanation as to the type of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/4/ii/D", some 27⟩, rules := [{ kind := .procedure, who := "DLA", what := "include appropriate 2-digit FSC group in annual transfer report", quote := "Appropriate 2-digit FSC group." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/4/ii/E", some 28⟩, rules := [{ kind := .procedure, who := "DLA", what := "include total original acquisition cost in annual transfer report", quote := "Total original acquisition cost of all" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/4/ii/F", some 29⟩, rules := [{ kind := .procedure, who := "DLA", what := "include appropriate comments in annual transfer report", quote := "Appropriate comments as necessary." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/4/ii/G", some 30⟩, rules := [{ kind := .exemption, who := "eligible recipient", what := "surplus property is available for donation except listed restricted categories", exc := ["property is in restricted categories"], quote := "All surplus property (including property held" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/5/i/H", some 40⟩, rules := [{ kind := .exemption, who := "eligible recipient", what := "property acquired with trust funds is not available for donation", quote := "Property acquired with trust funds (e.g.," }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/5/i/I", some 41⟩, rules := [{ kind := .exemption, who := "eligible recipient", what := "records of Federal Government are not available for donation", quote := "Records of the Federal Government." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/5/i/J", some 42⟩, rules := [{ kind := .exemption, who := "eligible recipient", what := "certain merchant vessels of 1,500 gross tons or more are exempt", quote := "Vessels of 1,500 gross tons" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/5/i/K", some 43⟩, rules := [{ kind := .exemption, who := "eligible recipient", what := "items specified by GSA Office of Government-wide Policy are exempt", quote := "Items as may be specified from" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/5/i/L", some 44⟩, rules := [{ kind := .exemption, who := "eligible recipient", what := "property requiring reimbursement upon transfer is not available for donation", quote := "Property that requires reimbursement upon transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/5/i/M", some 45⟩, rules := [{ kind := .exemption, who := "eligible recipient", what := "hazardous waste is not available for donation", quote := "Hazardous waste." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/5/i/N", some 46⟩, rules := [{ kind := .power, who := "FAA Administrator", what := "select surplus property essential, suitable, or desirable for public airports", refs := [⟨UsLaw.Usc.T49.«s47102», "", none⟩], quote := "FAA Administrator has the responsibility for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/i/A/1", some 54⟩, rules := [{ kind := .other, who := "FAA Administrator", what := "property determined essential, suitable, or desirable for public airport", refs := [⟨UsLaw.Usc.T49.«s47102», "", none⟩], quote := "Essential, suitable, or desirable for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/i/A/2", some 55⟩, rules := [{ kind := .other, who := "FAA Administrator", what := "property reasonably necessary to fulfill public airport grantee needs", quote := "Reasonably necessary to fulfill the immediate" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/i/A/3", some 56⟩, rules := [{ kind := .power, who := "SASP", what := "determine eligibility and fairly distribute donated surplus property to donees", quote := "SASPs are responsible for determining eligibility" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/4", some 65⟩, rules := [{ kind := .other, who := "SASP", what := "donate property to providers of assistance to impoverished families", quote := "Providers of assistance to impoverished families" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/5", some 66⟩, rules := [{ kind := .other, who := "SASP", what := "donate property to schools, colleges, and universities", quote := "Schools, colleges, and universities." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/6", some 67⟩, rules := [{ kind := .other, who := "SASP", what := "donate property to schools for mentally and physically disabled", quote := "Schools for the mentally and physically" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/7", some 68⟩, rules := [{ kind := .other, who := "SASP", what := "donate property to child care centers", quote := "Child care centers." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/8", some 69⟩, rules := [{ kind := .other, who := "SASP", what := "donate property to educational radio and television stations", quote := "Radio and television stations licensed by" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/9", some 70⟩, rules := [{ kind := .other, who := "SASP", what := "donate property to museums attended by public", quote := "Museums attended by the public." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/10", some 71⟩, rules := [{ kind := .other, who := "SASP", what := "donate property to libraries providing resident public free access", quote := "Libraries providing the resident public (community," }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/11", some 72⟩, rules := [{ kind := .permission, who := "SASP", what := "donate surplus property to eligible programs for older individuals", refs := [⟨UsLaw.Usc.T42.«s3015», "", none⟩, ⟨UsLaw.Usc.T42.«s3020», "", none⟩], quote := "authorizes donations of surplus property to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/12", some 73⟩, rules := [{ kind := .other, who := "SASP", what := "donate property to States and territories", quote := "States and territories." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/13", some 74⟩, rules := [{ kind := .power, who := "Deputy Secretary of Defense", what := "designate new SEAs for surplus property donations", quote := "Deputy Secretary of Defense is authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "c/7/iii/B/14", some 75⟩, rules := [{ kind := .duty, who := "SASP or donee", what := "obtain screener ID card before screening and selecting property", quote := "must have a valid screener-identification card" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d", some 103⟩, rules := [{ kind := .duty, who := "DoD Components", what := "comply with governing statute and observe statutory limitations for special donations", refs := [⟨UsLaw.Usc.T10.«s2572», "", none⟩], quote := "Comply with the specific governing statute" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/1/iv/A", some 109⟩, rules := [{ kind := .other, who := "DoD Components", what := "exchange assets for similar items", quote := "Similar items;" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/1/iv/B", some 110⟩, rules := [{ kind := .other, who := "DoD Components", what := "exchange assets for conservation supplies, equipment, facilities, or systems", quote := "Conservation supplies, equipment, facilities, or" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/1/iv/C", some 111⟩, rules := [{ kind := .other, who := "DoD Components", what := "exchange assets for search, salvage, or transportation services", quote := "Search, salvage, or transportation services;" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/1/iv/D", some 112⟩, rules := [{ kind := .other, who := "DoD Components", what := "exchange assets for restoration, conservation or preservation services", quote := "Restoration, conservation or preservation services; or" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/1/iv/E", some 113⟩, rules := [{ kind := .prohibition, who := "DoD Components", what := "exchange assets unless value received is not less than transferred", exc := ["Secretary concerned waives limitation for significant enhancement"], quote := "May not make an exchange unless" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/F", some 176⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit financial statement of available resources with ship donation application", quote := "Statement of financial resources currently available" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/G", some 177⟩, rules := [{ kind := .duty, who := "applicant", what := "agree to return donated vessel during national emergency upon request", quote := "Statement that the applicant agrees that" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/H", some 178⟩, rules := [{ kind := .procedure, who := "applicant", what := "include bylaws and charter documentation if nonprofit corporation or association", quote := "their application must also contain a" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/H/1", some 179⟩, rules := [{ kind := .other, who := "applicant", what := "include properly authenticated copy of charter", quote := "A properly authenticated copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/H/2", some 180⟩, rules := [{ kind := .other, who := "applicant", what := "include certificate of incorporation", quote := "Certificate of incorporation." }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/H/3", some 181⟩, rules := [{ kind := .other, who := "applicant", what := "include articles of agreement made by appropriate public official", quote := "Articles of agreement made either by:" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/H/3/i", some 182⟩, rules := [{ kind := .other, who := "applicant", what := "include articles made by Secretary of State or State official", quote := "The Secretary of State or other" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/H/3/ii", some 183⟩, rules := [{ kind := .other, who := "applicant", what := "include articles made by official having custody of charter", quote := "Organized or other appropriate public official" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/I", some 184⟩, rules := [{ kind := .procedure, who := "applicant", what := "include statutory citation and certified charter if association not incorporated", quote := "their application must also include the" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/J", some 185⟩, rules := [{ kind := .procedure, who := "applicant", what := "include IRS tax-exempt determination if not governmental entity", quote := "include a copy of a determination" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/K", some 186⟩, rules := [{ kind := .procedure, who := "applicant", what := "include notarized governing board resolution authorizing representative to sign", quote := "A notarized copy of the resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/L", some 187⟩, rules := [{ kind := .procedure, who := "applicant", what := "include signed copy of assurance of compliance", quote := "A signed copy of the assurance" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/M", some 188⟩, rules := [{ kind := .duty, who := "donee", what := "agree vessel used as static display and no system activated", quote := "vessel will be used as a" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "d/8/iii/N", some 189⟩, rules := [{ kind := .duty, who := "donee", what := "agree galley will not be activated for serving meals", quote := "galley will not be activated for" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "e/1", some 202⟩, rules := [{ kind := .power, who := "President", what := "declare emergency or major disaster authorizing federal assistance under Stafford Act", quote := "Upon declaration by the President of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "e/2", some 203⟩, rules := [{ kind := .permission, who := "DoD Components", what := "loan excess personal property to State and local governments for disasters", quote := "Excess personal property may be loaned" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "f/3", some 207⟩, rules := [{ kind := .power, who := "head of DoD laboratory", what := "determine property suitable for donation after screening", quote := "Determinations of property suitable for donation" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.8», "f/4", some 208⟩, rules := [{ kind := .duty, who := "DoD laboratory", what := "ensure standard eligibility and mandatory trade and security screening", quote := "Standard eligibility criteria must be ensured" }] }],
+    worded := [some 0, some 4, some 9, some 10, some 11, some 12, some 14, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 54, some 55, some 56, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 103, some 109, some 110, some 111, some 112, some 113, some 176, some 177, some 178, some 179, some 180, some 181, some 182, some 183, some 184, some 185, some 186, some 187, some 188, some 189, some 202, some 203, some 207, some 208] }
+
+noncomputable def c_s273_9 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s273.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s273.9», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Component heads", what := "post changes to property records for all transactions", quote := "post changes to the property records" },
+        { kind := .duty, who := "qualifying items", what := "be marked with two-dimensional Data Matrix barcode and registered in registry", quote := "will be marked with a two-dimensional" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s273.9», "b", some 5⟩, rules := [{ kind := .permission, who := "authorized Government users", what := "add items, update, and add events to existing items", quote := "Authorized Government users may add items" },
+        { kind := .procedure, who := "generating activities and DLA Disposal Services", what := "register for access through Business Partner Network Support Environment Registration System", quote := "can register for access by following" },
+        { kind := .duty, who := "DoD personnel", what := "change item status or life-cycle event in DoD IUID", when := "item leaves DoD inventory", quote := "its status, or life-cycle event, must" },
+        { kind := .duty, who := "DoD personnel", what := "update IUID Registry", cond := ["item marked with UII enters disposition process or leaves inventory"], quote := "an update to the IUID Registry is required" }] }],
+    worded := [some 0, some 5] }
+
+noncomputable def c_s274_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.1», "", none⟩, rules := [{ kind := .purpose, who := "Secretary of Defense", what := "offer financial institutions opportunity to bid", quote := "purpose of this memorandum is to prescribe regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s274_10 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.10», "", none⟩, rules := [{ kind := .right, who := "Secretary of Defense", what := "amend, repeal, supplement, revise or withdraw memorandum provisions", quote := "reserves the right, at any time, or" }] }],
+    worded := [none] }
+
+noncomputable def c_s274_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.2», "a", some 0⟩, rules := [{ kind := .definition, who := "public notice, notices, or announcement", what := "public notice of invitation to bid and supplementary announcements", quote := "terms public notice, notices, or announcement mean" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s274.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Loan Agreement", what := "proposed agreement between foreign government and private lender", quote := "term Loan Agreement means the proposed agreement" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s274_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "invite bids through a public notice", quote := "Bids hereunder will be invited through a public" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s274.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "accompany notice with form of Loan Agreement", quote := "Accompanying the notice will be the form" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s274_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.4», "", none⟩, rules := [{ kind := .right, who := "individual, corporation, partnership, or other juridical entity", what := "guaranteed against political and credit risks of nonpayment", exc := ["entity is U.S. Government agency"], refs := [⟨UsLaw.Usc.T22.«s2764», "", none⟩], quote := "will be guaranteed against political and credit risks" },
+        { kind := .effect, who := "United States", what := "guarantees thereunder backed by full faith and credit", refs := [⟨UsLaw.Usc.T22.«s2764», "", none⟩], quote := "guarantees thereunder are backed by the full faith" },
+        { kind := .duty, who := "Secretary of Defense", what := "charge guaranty fees of one-fourth of 1 percent of credits", amt := "0.25%", refs := [⟨UsLaw.Usc.T22.«s2764», "", none⟩], quote := "Fees in the amount of one-fourth of" }] }],
+    worded := [none] }
+
+noncomputable def c_s274_5 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.5», "", none⟩, rules := [{ kind := .duty, who := "bidder", what := "give written notice of intent to bid when required", cond := ["required by the notice"], quote := "must, when required by the notice, give" },
+        { kind := .effect, who := "Federal Reserve Bank of New York", what := "notice of intent does not constitute commitment to bid", quote := "will not constitute a commitment to bid" }] }],
+    worded := [none] }
+
+noncomputable def c_s274_6 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "bidder", what := "receive bids only at place and time designated", quote := "Bids will be received only at the place" },
+        { kind := .effect, who := "bidder", what := "bids shall be irrevocable", quote := "Bids shall be irrevocable" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s274.6», "b", some 1⟩, rules := [{ kind := .duty, who := "bidder", what := "express bids in interest rates not exceeding three decimals", quote := "Bids must be expressed in terms of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s274.6», "c", some 2⟩, rules := [{ kind := .duty, who := "syndicate or group", what := "act through a representative who is a group member", quote := "must act through a representative who must be" },
+        { kind := .duty, who := "representative", what := "warrant power and authority to bind members jointly and severally", quote := "representative must warrant to the Secretary of Defense" },
+        { kind := .duty, who := "representative", what := "file final statement of syndicate membership within 1 hour", when := "within 1 hour after opening bids", quote := "representative must file, within 1 hour after" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s274_7 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.7», "a", some 0⟩, rules := [{ kind := .procedure, who := "Secretary of Defense", what := "open bids at time and place specified in notice", quote := "Bids will be opened at the time and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s274.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "notify successful bidder of acceptance", quote := "will notify any successful bidder of acceptance" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s274_8 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.8», "", none⟩, rules := [{ kind := .power, who := "Secretary of Defense", what := "revoke notice, return bids, reject bids, postpone, waive defects", quote := "Secretary of Defense or his designee in his" },
+        { kind := .effect, who := "Secretary of Defense", what := "actions regarding bid management shall be final", quote := "in these respects shall be final" },
+        { kind := .duty, who := "Secretary of Defense", what := "advise known bidders of postponement and return bids unopened", cond := ["postponement occurs"], quote := "known bidders will be advised thereof and their" }] }],
+    worded := [none] }
+
+noncomputable def c_s274_9 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s274.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s274.9», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "exercise delegated authority to administer bidding excluding guaranties", exc := ["issuing guaranties under § 274.4"], refs := [⟨UsLaw.Cfr.T32.«s274.4», "", none⟩], quote := "delegated to the Secretary or Acting Secretary of" }] }],
+    worded := [none] }
+
+noncomputable def c_s275_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s275.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s275.1», "", none⟩, rules := [{ kind := .purpose, who := "DoD Components", what := "request financial records pursuant to formal written request procedure", refs := [⟨UsLaw.Usc.T12.«s3408», "", none⟩], quote := "purpose of this part is to authorize" }] }],
+    worded := [none] }
+
+noncomputable def c_s275_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s275.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s275.2», "", none⟩, rules := [{ kind := .effect, who := "Right to Financial Privacy Act of 1978", what := "terms have same meaning as similar terms in Act", refs := [⟨UsLaw.Usc.T12.«s3401», "", none⟩], quote := "terms used in this part have the same" },
+        { kind := .definition, who := "Act", what := "Right to Financial Privacy Act of 1978", refs := [⟨UsLaw.Usc.T12.«s3401», "", none⟩], quote := "Act means the Right to Financial Privacy Act" },
+        { kind := .definition, who := "DoD Components", what := "law enforcement activities of OSD, Military Departments, and other entities", quote := "DoD Components means the law enforcement activities of" }] }],
+    worded := [none] }
+
+noncomputable def c_s275_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s275.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "", none⟩, rules := [{ kind := .power, who := "DoD Components", what := "request financial records of customer from financial institution", cond := ["a", "b", "c", "d", "e"], quote := "authorized to request financial records of any customer" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "a", some 0⟩, rules := [{ kind := .effect, who := "DoD Components", what := "no administrative summons or subpoena authority reasonably appears available", quote := "No administrative summons or subpoena authority reasonably appears" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "b", some 1⟩, rules := [{ kind := .effect, who := "DoD Components", what := "reason to believe records are relevant to legitimate inquiry", quote := "reason to believe that the records sought are" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "c", some 2⟩, rules := [{ kind := .duty, who := "DoD Components", what := "supervisory official designated by component head must issue request", quote := "request is issued by a supervisory official of" },
+        { kind := .prohibition, who := "supervisory official", what := "designated official must not delegate authority to others", quote := "Officials so designated shall not delegate this authority" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "d", some 3⟩, rules := [{ kind := .duty, who := "DoD Components", what := "adhere to requirements set forth in § 275.4", refs := [⟨UsLaw.Cfr.T32.«s275.4», "", none⟩], quote := "request adheres to the requirements set forth in" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e", some 4⟩, rules := [{ kind := .duty, who := "DoD Components", what := "satisfy statutory customer notice requirements", exc := ["situation where no notice is required"], refs := [⟨UsLaw.Usc.T12.«s3408», "4", some 3⟩, ⟨UsLaw.Usc.T12.«s3409», "", none⟩, ⟨UsLaw.Usc.T12.«s3413», "g", some 6⟩, ⟨UsLaw.Cfr.T32.«s275.3», "e/1", some 5⟩, ⟨UsLaw.Cfr.T32.«s275.3», "e/2/i", some 7⟩, ⟨UsLaw.Cfr.T32.«s275.3», "e/2/ii", some 10⟩, ⟨UsLaw.Cfr.T32.«s275.3», "e/3", some 11⟩, ⟨UsLaw.Cfr.T32.«s275.3», "e/4", some 17⟩, ⟨UsLaw.Cfr.T32.«s275.3», "e/5", some 18⟩], quote := "notice requirements required by section 1108(4) of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/1", some 5⟩, rules := [{ kind := .procedure, who := "DoD Components", what := "serve or mail copy of request with specified notice", quote := "notice requirements are satisfied when a copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/2/i", some 7⟩, rules := [{ kind := .right, who := "customer", what := "file motion to quash summons or subpoena or application", when := "within 10 days of service or 14 mailing", quote := "customer may file a motion to quash an" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/2/i/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/2/i/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/2/ii", some 10⟩, rules := [{ kind := .procedure, who := "customer", what := "serve Government authority by delivering or mailing copy of papers", quote := "Service shall be made upon a Government authority" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/3/i", some 12⟩, rules := [{ kind := .duty, who := "customer", what := "fill out motion paper and sworn statement", quote := "Fill out the accompanying motion paper and sworn" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/3/ii", some 13⟩, rules := [{ kind := .duty, who := "customer", what := "file motion and statement with appropriate District Court clerk", quote := "File the motion and statement by mailing or" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/3/iii", some 14⟩, rules := [{ kind := .duty, who := "customer", what := "serve requesting Government authority by mailing or delivering copy", quote := "Serve the Government authority requesting the records by" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/3/iv", some 15⟩, rules := [{ kind := .duty, who := "customer", what := "be prepared to present position in court", quote := "Be prepared to go to court and present" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/3/v", some 16⟩, rules := [{ kind := .right, who := "customer", what := "proceed without lawyer or employ lawyer", quote := "customer does not need to have a lawyer" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/4", some 17⟩, rules := [{ kind := .permission, who := "financial institution", what := "make requested records available upon deadline expiration", when := "after 10 days from service or 14 mailing", refs := [⟨UsLaw.Cfr.T32.«s275.3», "e/2/i", some 7⟩, ⟨UsLaw.Cfr.T32.«s275.3», "e/3", some 11⟩], quote := "records or information requested therein may be made" },
+        { kind := .permission, who := "Government authority", what := "transfer records to other Government authorities for legitimate inquiry", quote := "records may be transferred to other Government authorities" },
+        { kind := .duty, who := "Government authority", what := "notify customer after transfer of records", quote := "customer will be notified after the transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.3», "e/5", some 18⟩, rules := [{ kind := .permission, who := "financial institution", what := "make records available if deadlines expire without challenge", when := "after 10 days from service or 14 mailing", quote := "records or information requested therein may be made" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s275_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s275.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s275.4», "a", some 0⟩, rules := [{ kind := .duty, who := "DoD Components", what := "issue formal written request as letter or memorandum with details", quote := "formal written request must be in the form" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "issuing official", what := "include identity of customer or customers", quote := "The identity of the customer or" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "issuing official", what := "include reasonable description of records sought", quote := "A reasonable description of the records" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.4», "a/3", some 3⟩, rules := [{ kind := .permission, who := "issuing official", what := "include additional appropriate information", quote := "Such additional information which may be" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s275.4», "b", some 4⟩, rules := [{ kind := .duty, who := "DoD Components", what := "attach copy of court order when customer notice delayed", cond := ["customer notice is delayed by court order"], quote := "copy of the court order must be attached" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s275_5 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s275.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s275.5», "", none⟩, rules := [{ kind := .duty, who := "DoD Components", what := "certify in writing to financial institution compliance with Act", when := "before obtaining requested records", refs := [⟨UsLaw.Cfr.T32.«s275.4», "", none⟩], quote := "shall certify in writing to the financial institution" }] }],
+    worded := [none] }
+
+noncomputable def c_s275_6 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s275.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s275.6», "", none⟩, rules := [{ kind := .procedure, who := "DoD Components", what := "make cost reimbursement consistent with 12 CFR part 219", quote := "Cost reimbursement to financial institutions for providing financial" }] }],
+    worded := [none] }
+
+noncomputable def c_s277_1 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s277.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s277.1», "", none⟩, rules := [{ kind := .purpose, who := "DoD Components", what := "establish uniform policies and procedures for Pub. L. 99-509 implementation", quote := "part establishes uniform policies, assigns responsibilities, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s277_2 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s277.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s277.2», "", none⟩, rules := [{ kind := .effect, who := "DoD Components", what := "part applies to OSD, Military Departments, OIG, Agencies, Field Activities", quote := "part applies to the Office of the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s277_3 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s277.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s277.3», "", none⟩, rules := [{ kind := .purpose, who := "DoD Components", what := "redress fraud in DoD programs through Pub. L. 99-509", quote := "policy to redress fraud in DoD programs and" },
+        { kind := .duty, who := "DoD Components", what := "comply with requirements of this part", quote := "All DoD Components shall comply with the" },
+        { kind := .prohibition, who := "DoD Components", what := "modify or change this part", quote := "Changes or modifications to this part by implementing" },
+        { kind := .permission, who := "DoD Components", what := "issue implementing regulations only to extent necessary", quote := "Implementing regulations are authorized only to the extent" }] }],
+    worded := [none] }
+
+noncomputable def c_s277_4 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s277.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Inspector General, Department of Defense", what := "establish procedures for investigating official responsibilities", quote := "IG, DoD), shall establish procedures for carrying" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "b/1", some 2⟩, rules := [{ kind := .duty, who := "General Counsel, Department of Defense", what := "establish procedures for authority head responsibilities", quote := "Establish procedures for carrying out the duties and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "General Counsel, Department of Defense", what := "establish procedures for appointment and support of presiding officers", quote := "Establish procedures for carrying out the duties and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "b/3", some 4⟩, rules := [{ kind := .duty, who := "General Counsel, Department of Defense", what := "review and approve regulations and instructions", quote := "Review and approve the regulations and instructions required" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Secretaries of the Military Departments", what := "establish procedures for authority head, reviewing officials, and presiding officers", quote := "Establish procedures for carrying out the duties and" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Secretaries of the Military Departments", what := "make regulations or instructions subject to GC DoD approval", quote := "Make all regulations or instructions promulgated subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "c/3", some 8⟩, rules := [{ kind := .power, who := "Secretaries of the Military Departments", what := "delegate duties as appropriate", quote := "Delegate duties as appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s277.4», "d", some 9⟩, rules := [{ kind := .duty, who := "General Counsel of NSA and General Counsel of DLA", what := "establish procedures for reviewing official duties delegated to them", quote := "responsible for establishing procedures for carrying out" },
+        { kind := .duty, who := "General Counsel of NSA and General Counsel of DLA", what := "submit regulations or instructions to GC DoD", quote := "Regulations or Instructions promulgated pursuant to this part" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s28_100 : Coverage :=
+  { sec := UsLaw.Cfr.T32.«s28.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T32.«s28.100», "a", some 0⟩, rules := [{ kind := .prohibition, who := "recipient of Federal contract, grant, loan, or cooperative agreement", what := "expend appropriated funds to influence covered Federal actions", refs := [⟨UsLaw.Cfr.T32.«s28.105», "b", some 1⟩], quote := "No appropriated funds may be expended" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s28.100», "b", some 1⟩, rules := [{ kind := .duty, who := "person requesting or receiving contract, grant, loan, or cooperative agreement", what := "file Appendix A certification regarding prohibited payments", refs := [⟨UsLaw.Cfr.T32.«s28.100», "a", some 0⟩], quote := "shall file with that agency a certification" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s28.100», "c", some 2⟩, rules := [{ kind := .duty, who := "person requesting or receiving contract, grant, loan, or cooperative agreement", what := "file Appendix B disclosure form", cond := ["person made or agreed to make nonappropriated payments"], refs := [⟨UsLaw.Cfr.T32.«s28.100», "a", some 0⟩], quote := "shall file with that agency a disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s28.100», "d", some 3⟩, rules := [{ kind := .duty, who := "person requesting or receiving loan insurance or guarantee commitment", what := "file Appendix A statement on payments regarding loan commitment", quote := "shall file with that agency a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T32.«s28.100», "e", some 4⟩, rules := [{ kind := .duty, who := "person requesting or receiving loan insurance or guarantee commitment", what := "file Appendix B disclosure form", cond := ["person made or agreed to make lobbying payments"], quote := "shall file with that agency a disclosure" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def all : List Coverage := [c_s257_2, c_s257_3, c_s257_4, c_s257_5, c_s259_1, c_s26_100, c_s26_105, c_s26_110, c_s26_115, c_s26_200, c_s26_205, c_s26_210, c_s26_215, c_s26_220, c_s26_225, c_s26_230, c_s26_300, c_s26_400, c_s26_500, c_s26_505, c_s26_510, c_s26_515, c_s26_605, c_s26_610, c_s26_615, c_s26_620, c_s26_625, c_s26_630, c_s26_632, c_s26_635, c_s26_640, c_s26_645, c_s26_650, c_s26_655, c_s26_660, c_s26_665, c_s26_670, c_s260_1, c_s260_2, c_s260_3, c_s260_4, c_s260_5, c_s260_6, c_s260_7, c_s263_1, c_s263_10, c_s263_11, c_s263_2, c_s263_3, c_s263_4, c_s263_5, c_s263_6, c_s263_7, c_s263_8, c_s263_9, c_s264_1, c_s264_2, c_s264_3, c_s264_4, c_s264_5, c_s269_1, c_s269_2, c_s269_3, c_s269_4, c_s269_5, c_s2700_1, c_s2700_11, c_s2700_12, c_s2700_13, c_s2700_14, c_s2700_2, c_s2700_21, c_s2700_22, c_s2700_3, c_s2700_31, c_s2700_32, c_s2700_33, c_s2700_34, c_s2700_41, c_s2700_42, c_s2700_43, c_s2700_44, c_s2700_51, c_s2700_52, c_s273_1, c_s273_10, c_s273_11, c_s273_12, c_s273_13, c_s273_14, c_s273_15, c_s273_2, c_s273_3, c_s273_4, c_s273_5, c_s273_6, c_s273_7, c_s273_8, c_s273_9, c_s274_1, c_s274_10, c_s274_2, c_s274_3, c_s274_4, c_s274_5, c_s274_6, c_s274_7, c_s274_8, c_s274_9, c_s275_1, c_s275_2, c_s275_3, c_s275_4, c_s275_5, c_s275_6, c_s277_1, c_s277_2, c_s277_3, c_s277_4, c_s28_100]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s536_132, c_s536_133, c_s536_134, c_s536_135, c_s536_136, c_s536_137, c_s536_138, c_s536_139, c_s536_14, c_s536_140, c_s536_141, c_s536_142, c_s536_143, c_s536_144, c_s536_145, c_s536_146, c_s536_147, c_s536_148, c_s536_149, c_s536_15, c_s536_150, c_s536_151, c_s536_152, c_s536_153, c_s536_154, c_s536_155, c_s536_156, c_s536_157, c_s536_16, c_s536_17, c_s536_18, c_s536_19, c_s536_2, c_s536_20, c_s536_21, c_s536_22, c_s536_23, c_s536_24, c_s536_25, c_s536_26, c_s536_27, c_s536_28, c_s536_29].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s536_3, c_s536_30, c_s536_31, c_s536_32, c_s536_33, c_s536_34, c_s536_35, c_s536_36, c_s536_37, c_s536_38, c_s536_39, c_s536_4, c_s536_40, c_s536_41, c_s536_42, c_s536_43, c_s536_44, c_s536_45, c_s536_46, c_s536_47, c_s536_48, c_s536_49, c_s536_5, c_s536_50, c_s536_51, c_s536_52, c_s536_53, c_s536_54, c_s536_55, c_s536_56, c_s536_57, c_s536_58, c_s536_59, c_s536_6, c_s536_60, c_s536_61, c_s536_62, c_s536_63, c_s536_64, c_s536_65, c_s536_66, c_s536_67, c_s536_68, c_s536_69, c_s536_7, c_s536_70, c_s536_71, c_s536_72, c_s536_73, c_s536_74, c_s536_75, c_s536_76, c_s536_77, c_s536_78, c_s536_79, c_s536_8].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s536_80, c_s536_81, c_s536_82, c_s536_83, c_s536_84, c_s536_85, c_s536_86, c_s536_87, c_s536_88, c_s536_89, c_s536_9, c_s536_90, c_s536_91, c_s536_92, c_s536_93, c_s536_94, c_s536_95, c_s536_96, c_s536_97, c_s536_98, c_s536_99].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s257_2, c_s257_3, c_s257_4, c_s257_5, c_s259_1, c_s26_100, c_s26_105, c_s26_110, c_s26_115, c_s26_200, c_s26_205, c_s26_210, c_s26_215, c_s26_220, c_s26_225, c_s26_230, c_s26_300, c_s26_400, c_s26_500, c_s26_505, c_s26_510, c_s26_515, c_s26_605, c_s26_610, c_s26_615, c_s26_620, c_s26_625, c_s26_630, c_s26_632, c_s26_635, c_s26_640, c_s26_645, c_s26_650, c_s26_655, c_s26_660, c_s26_665, c_s26_670, c_s260_1, c_s260_2, c_s260_3, c_s260_4, c_s260_5, c_s260_6, c_s260_7, c_s263_1, c_s263_10, c_s263_11, c_s263_2, c_s263_3, c_s263_4, c_s263_5, c_s263_6, c_s263_7, c_s263_8, c_s263_9, c_s264_1, c_s264_2, c_s264_3, c_s264_4, c_s264_5, c_s269_1, c_s269_2, c_s269_3, c_s269_4, c_s269_5, c_s2700_1, c_s2700_11, c_s2700_12, c_s2700_13, c_s2700_14, c_s2700_2, c_s2700_21, c_s2700_22, c_s2700_3, c_s2700_31, c_s2700_32, c_s2700_33].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s2700_34, c_s2700_41, c_s2700_42, c_s2700_43, c_s2700_44, c_s2700_51, c_s2700_52, c_s273_1, c_s273_10, c_s273_11, c_s273_12, c_s273_13, c_s273_14, c_s273_15, c_s273_2, c_s273_3, c_s273_4, c_s273_5, c_s273_6].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s273_7, c_s273_8, c_s273_9, c_s274_1, c_s274_10, c_s274_2, c_s274_3, c_s274_4, c_s274_5, c_s274_6, c_s274_7, c_s274_8, c_s274_9, c_s275_1, c_s275_2, c_s275_3, c_s275_4, c_s275_5, c_s275_6, c_s277_1, c_s277_2, c_s277_3, c_s277_4, c_s28_100].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T32.N20

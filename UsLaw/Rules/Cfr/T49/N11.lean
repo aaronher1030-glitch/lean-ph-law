@@ -4,13 +4,1114 @@ import UsLaw.Cfr.T49.S12
 import UsLaw.Cfr.T49.S13
 import UsLaw.Cfr.T49.S14
 import UsLaw.Cfr.T49.S16
-import UsLaw.Cfr.T49.S3
+import UsLaw.Cfr.T49.S23
 import UsLaw.Cfr.T49.S4
-import UsLaw.Usc.T21.S1
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T29.S3
+import UsLaw.Usc.T49.S0
 import UsLaw.Usc.T49.S1
+import UsLaw.Usc.T6.S0
 
 namespace UsLaw.Rules.Cfr.T49.N11
 open UsLaw
+
+noncomputable def c_s217_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s217.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s217.3», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to standard gage track operations on general system", exc := ["exempted under paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s217.3», "b", some 1⟩], quote := "applies to railroads that operate trains or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.3», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "railroad operating only inside installation not on general system", what := "this part", quote := "operates only on track inside an installation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.3», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "urban rapid transit operations not connected with general system", what := "this part", quote := "Rapid transit operations in an urban area" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s217_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s217.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s217.4», "", none⟩, rules := [{ kind := .definition, who := "Associate Administrator for Safety", what := "Associate Administrator for Safety of FRA or designated delegate", quote := "Associate Administrator for Safety means the Associate" },
+        { kind := .definition, who := "Class I, Class II, and Class III", what := "meaning assigned by regulations of Interstate Commerce Commission", quote := "Class I, Class II, and Class III" },
+        { kind := .definition, who := "Division headquarters", what := "location designated by railroad where high-level operating manager offices", quote := "Division headquarters means the location designated by" },
+        { kind := .definition, who := "FRA", what := "Federal Railroad Administration", quote := "FRA means the Federal Railroad Administration." },
+        { kind := .definition, who := "Qualified", what := "person who successfully completed required instruction, training, and examination programs", quote := "Qualified means that a person has successfully" },
+        { kind := .definition, who := "System headquarters", what := "location designated by railroad as general office for system", quote := "System headquarters means the location designated by" }] }],
+    worded := [none] }
+
+noncomputable def c_s217_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s217.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s217.5», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "civil penalty for violating or causing violation of part", refs := [⟨UsLaw.Usc.T49.«s21301», "", none⟩], quote := "is subject to a civil penalty of" },
+        { kind := .penalty, who := "individual", what := "civil penalty assessed only for willful violations", quote := "Penalties may be assessed against individuals only" },
+        { kind := .penalty, who := "person", what := "aggravated maximum civil penalty per violation", cond := ["grossly negligent violation, repeated pattern, or death/injury"], refs := [⟨UsLaw.Cfr.T49.«s217.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s217.5», "a/2", some 2⟩], quote := "penalty not to exceed the aggravated maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.5», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.5», "b", some 3⟩, rules := [{ kind := .effect, who := "continuing violation", what := "each day constitutes a separate offense", quote := "Each day a violation continues shall constitute" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s217_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s217.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s217.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Class I, Class II, or commuter railroad commencing after November 21, 1994", what := "file code of operating rules, timetables, and instructions", when := "before commencing operations", quote := "shall file with the Administrator one copy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Class I, Class II, Amtrak, or commuter railroad", what := "file amendments, new timetables, and special instructions", when := "within 30 days after issuance", quote := "shall file each new amendment to its" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.7», "c", some 2⟩, rules := [{ kind := .duty, who := "Class III railroad or other covered railroad", what := "keep copy of rules, timetables, and amendments at system headquarters", quote := "shall keep one copy of its current" },
+        { kind := .duty, who := "Class III railroad or other covered railroad", what := "make operating records available for FRA inspection and copying", when := "during normal business hours", quote := "shall make such records available to representatives" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s217_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s217.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "a", some 0⟩, rules := [{ kind := .duty, who := "each railroad", what := "periodically conduct operational tests and inspections", refs := [⟨UsLaw.Cfr.T49.«s217.9», "c", some 13⟩], quote := "shall periodically conduct operational tests" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "railroad testing officer", what := "be qualified on operating rules under § 217.11", when := "beginning January 1, 2009", refs := [⟨UsLaw.Cfr.T49.«s217.11», "", none⟩], quote := "Be qualified on the railroad's operating" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "railroad testing officer", what := "be qualified on operational testing and inspection program requirements", when := "beginning January 1, 2009", quote := "Be qualified on the operational testing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "railroad testing officer", what := "receive appropriate field training on authorized operational tests", when := "beginning January 1, 2009", quote := "Receive appropriate field training, as necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "railroad testing officer", what := "conduct operational tests and inspections under railroad's program", when := "beginning January 1, 2009", quote := "Conduct operational tests and inspections in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/2", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "retain testing officer qualification records and provide to FRA", when := "beginning January 1, 2009", quote := "Written records documenting qualification of each" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/3", some 8⟩, rules := [{ kind := .duty, who := "passenger railroad", what := "adopt and comply with random selection procedure for recordings", cond := ["utilizes inward-facing image or in-cab audio"], refs := [⟨UsLaw.Cfr.T49.«s217.9», "b/3/i", some 9⟩, ⟨UsLaw.Cfr.T49.«s217.9», "b/3/ii", some 10⟩, ⟨UsLaw.Cfr.T49.«s217.9», "b/3/iii", some 11⟩], quote := "adopt and comply with a procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "passenger railroad", what := "establish objective, neutral criteria for random selection", quote := "Establish objective, neutral criteria to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/3/ii", some 10⟩, rules := [{ kind := .prohibition, who := "passenger railroad", what := "not permit subjective factors or discretion in employee selection", quote := "Not permit subjective factors to play" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/3/iii", some 11⟩, rules := [{ kind := .duty, who := "passenger railroad", what := "perform test using recordings within 72 hours of tour", exc := ["investigating accidents/incidents or safety/criminal violations"], amt := "72 hours", quote := "Require that any operational test or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "b/4", some 12⟩, rules := [{ kind := .power, who := "FRA", what := "review and disapprove passenger railroad recording procedure for cause", refs := [⟨UsLaw.Cfr.T49.«s217.9», "b/3", some 8⟩, ⟨UsLaw.Cfr.T49.«s217.9», "h", some 40⟩], quote := "FRA may review a passenger railroad's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "c", some 13⟩, rules := [{ kind := .duty, who := "every railroad", what := "have written program of operational tests and inspections", when := "new railroads within 30 days", quote := "Every railroad shall have a written" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "c/1", some 14⟩, rules := [{ kind := .duty, who := "railroad", what := "provide for testing under operating conditions emphasizing accident-causing rules", refs := [⟨UsLaw.Cfr.T49.«s217.9», "e", some 24⟩, ⟨UsLaw.Cfr.T49.«s217.9», "f", some 33⟩], quote := "Provide for operational testing and inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "c/2", some 15⟩, rules := [{ kind := .duty, who := "railroad", what := "require minimum annual tests covering part 218 subpart F", quote := "Require a minimum number of tests" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "c/3", some 16⟩, rules := [{ kind := .duty, who := "railroad", what := "describe each type of test, means, and procedures", quote := "Describe each type of operational test" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "c/4", some 17⟩, rules := [{ kind := .duty, who := "railroad", what := "state purpose of each operational test and inspection", quote := "State the purpose of each type" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "c/5", some 18⟩, rules := [{ kind := .duty, who := "railroad", what := "state frequency of each operational test and inspection", quote := "State, according to operating divisions where" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "c/6", some 19⟩, rules := [{ kind := .duty, who := "railroad", what := "identify responsible officers by name, title, and division/system", quote := "identify the officer(s) by name, job" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "c/7", some 20⟩, rules := [{ kind := .duty, who := "railroad", what := "include schedule making program fully operative within 210 days", amt := "210 days", quote := "Include a schedule for making the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "d/1", some 22⟩, rules := [{ kind := .duty, who := "each railroad", what := "keep, retain for one calendar year, and provide test records", amt := "1 calendar year", quote := "Each railroad to which this part" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "d/2", some 23⟩, rules := [{ kind := .duty, who := "each railroad", what := "retain program and amendments for three calendar years and provide", amt := "3 calendar years", refs := [⟨UsLaw.Cfr.T49.«s217.9», "a", some 0⟩], quote := "Each railroad shall retain one copy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e/1", some 25⟩, rules := [{ kind := .duty, who := "railroad", what := "conduct periodic reviews, analyses, and retain copies", exc := ["under 400,000 work hours", "passenger railroad under (e)(2)"], refs := [⟨UsLaw.Cfr.T49.«s217.9», "e/1/i", some 26⟩, ⟨UsLaw.Cfr.T49.«s217.9», "e/1/ii", some 27⟩, ⟨UsLaw.Cfr.T49.«s217.9», "e/2", some 28⟩], quote := "conduct periodic reviews and analyses as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e/1/i", some 26⟩, rules := [{ kind := .duty, who := "designated officer", what := "conduct written quarterly review within 30 days and adjust", amt := "30 days", quote := "conduct a written quarterly review of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e/1/ii", some 27⟩, rules := [{ kind := .duty, who := "designated officer", what := "conduct review on six-month basis within 60 days", amt := "60 days", quote := "conduct a review of the program" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e/2", some 28⟩, rules := [{ kind := .duty, who := "designated officer", what := "conduct reviews and analyses semi-annually within 30 days", amt := "30 days", scope := "National Railroad Passenger Corporation and commuter railroads", refs := [⟨UsLaw.Cfr.T49.«s217.9», "e/2/i", some 29⟩, ⟨UsLaw.Cfr.T49.«s217.9», "e/2/ii", some 30⟩, ⟨UsLaw.Cfr.T49.«s217.9», "e/2/iii", some 31⟩], quote := "conduct periodic reviews and analyses as" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e/2/i", some 29⟩, rules := [{ kind := .duty, who := "designated officer", what := "review testing data to determine testing officer compliance", refs := [⟨UsLaw.Cfr.T49.«s217.9», "c", some 13⟩], quote := "operational testing and inspection data for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e/2/ii", some 30⟩, rules := [{ kind := .duty, who := "designated officer", what := "review safety data, identify rules, and adjust tests", quote := "identify the relevant operating rules related" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e/2/iii", some 31⟩, rules := [{ kind := .duty, who := "designated officer", what := "review implementation from system perspective", quote := "Implementation of the program of operational" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "e/3", some 32⟩, rules := [{ kind := .duty, who := "railroad", what := "retain periodic review records for one year and provide", amt := "1 year", refs := [⟨UsLaw.Cfr.T49.«s217.9», "e/1", some 25⟩, ⟨UsLaw.Cfr.T49.«s217.9», "e/2", some 28⟩], quote := "The records of periodic reviews required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "f", some 33⟩, rules := [{ kind := .duty, who := "each railroad", what := "retain annual summary before March 1 for three years", exc := ["under 400,000 employee work hours annually"], amt := "3 calendar years", refs := [⟨UsLaw.Cfr.T49.«s217.9», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s217.9», "c", some 13⟩], quote := "Before March 1 of each calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "g", some 34⟩, rules := [{ kind := .permission, who := "each railroad", what := "retain prescribed information by electronic recordkeeping", cond := ["conditions (1) through (5) are met"], refs := [⟨UsLaw.Cfr.T49.«s217.9», "g/1", some 35⟩, ⟨UsLaw.Cfr.T49.«s217.9», "g/2", some 36⟩, ⟨UsLaw.Cfr.T49.«s217.9», "g/3", some 37⟩, ⟨UsLaw.Cfr.T49.«s217.9», "g/4", some 38⟩, ⟨UsLaw.Cfr.T49.«s217.9», "g/5", some 39⟩], quote := "authorized to retain by electronic recordkeeping" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "g/1", some 35⟩, rules := [{ kind := .duty, who := "railroad", what := "limit accessibility and identify individuals who have access", quote := "adequately limits and controls accessibility to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "g/2", some 36⟩, rules := [{ kind := .duty, who := "railroad", what := "have terminal at system headquarters and each division headquarters", quote := "has a terminal at the system" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "g/3", some 37⟩, rules := [{ kind := .duty, who := "railroad", what := "equip terminal with computer and facsimile or printer", quote := "Each such terminal has a computer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "g/4", some 38⟩, rules := [{ kind := .duty, who := "railroad", what := "designate representative authorized to authenticate retrieved electronic records", quote := "has a designated representative who is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "g/5", some 39⟩, rules := [{ kind := .duty, who := "railroad", what := "provide FRA immediate access and printouts upon request", quote := "provides representatives of the FRA with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "h", some 40⟩, rules := [{ kind := .power, who := "Associate Administrator for Safety", what := "disapprove program in writing for cause stated", refs := [⟨UsLaw.Cfr.T49.«s217.9», "h/1", some 41⟩, ⟨UsLaw.Cfr.T49.«s217.9», "h/2", some 44⟩], quote := "Associate Administrator for Safety may, for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "h/1", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "h/1/i", some 42⟩, rules := [{ kind := .right, who := "railroad", what := "amend program and submit to Associate Administrator within 35 days", cond := ["program disapproved under (h)"], amt := "35 days", quote := "Amend its program and submit it" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "h/1/ii", some 43⟩, rules := [{ kind := .right, who := "railroad", what := "provide written response supporting program within 35 days", cond := ["program disapproved under (h)"], amt := "35 days", quote := "Provide a written response in support" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s217.9», "h/2", some 44⟩, rules := [{ kind := .effect, who := "failure to submit program with revisions", what := "considered failure to implement program under this part", quote := "considered a failure to implement a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
+
+noncomputable def c_s218_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.1», "", none⟩, rules := [{ kind := .permission, who := "each railroad", what := "prescribe additional or more stringent requirements in operating rules", quote := "Each railroad may prescribe additional or" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_101 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.101», "a", some 0⟩, rules := [{ kind := .duty, who := "each railroad", what := "adopt and comply with operating rule complying with section", quote := "Each railroad shall adopt and comply" },
+        { kind := .effect, who := "violator of complying operating rule", what := "considered to have violated requirements of this section", quote := "shall be considered to have violated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.101», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not leave equipment fouling connecting track", exc := ["standing on main, siding, lead, or industry track properly lined"], refs := [⟨UsLaw.Cfr.T49.«s218.101», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s218.101», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.101», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.101», "b/4", some 5⟩], quote := "shall not be left where it" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.101», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.101», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.101», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.101», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.101», "c", some 6⟩, rules := [{ kind := .duty, who := "each railroad", what := "implement procedures to identify clearance points and close clearance locations", quote := "Each railroad shall implement procedures that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s218_103 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each railroad", what := "adopt and comply with operating rule complying with section", quote := "Each railroad shall adopt and comply" },
+        { kind := .effect, who := "violator of complying operating rule", what := "considered to have violated requirements of this section", quote := "shall be considered to have violated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each railroad", what := "specify minimum requirements necessary for adequate job briefing", quote := "Each railroad shall specify minimum requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b/1", some 4⟩, rules := [{ kind := .duty, who := "employee operating or verifying switch", what := "conduct job briefings before work, upon plan change, and at completion", quote := "Conduct job briefings, before work is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b/2", some 5⟩, rules := [{ kind := .duty, who := "employee operating or verifying switch", what := "be qualified on railroad operating rules relating to switch operation", quote := "Be qualified on the railroad's operating" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b/3", some 6⟩, rules := [{ kind := .duty, who := "employee operating or verifying switch", what := "be individually responsible for position of switch in use", quote := "Be individually responsible for the position" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b/4", some 7⟩, rules := [{ kind := .duty, who := "employee operating or verifying switch", what := "visually determine switches properly lined and not fouled", quote := "Visually determine that switches are properly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b/5", some 8⟩, rules := [{ kind := .duty, who := "employee operating or verifying switch", what := "visually determine points fit properly and target corresponds", quote := "Visually determine that the points fit" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b/6", some 9⟩, rules := [{ kind := .duty, who := "employee operating or verifying switch", what := "ensure switch secured from unintentional movement before movements", when := "after operating switch", quote := "ensure that the switch is secured" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b/7", some 10⟩, rules := [{ kind := .duty, who := "employee operating or verifying switch", what := "ensure switch not operated while equipment fouls, stands, or moves over", quote := "Ensure that a switch is not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "b/8", some 11⟩, rules := [{ kind := .duty, who := "employee operating or verifying switch", what := "ensure switch locked, hooked, or latched when not in use", when := "after operating switch", quote := "ensure that when not in use" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "c", some 12⟩, rules := [{ kind := .prohibition, who := "train crew", what := "not foul track until switches lined, or clear, or authorized", refs := [⟨UsLaw.Cfr.T49.«s218.103», "c", some 12⟩], quote := "equipment shall not foul a track" },
+        { kind := .prohibition, who := "person", what := "not foul track or operate switch when conflicting movement approaches", quote := "track shall not be fouled or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.103», "d", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "not line switch away until equipment passes clearance point", when := "equipment entered track", quote := "switch to that track shall not" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s218_105 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "a", some 0⟩, rules := [{ kind := .duty, who := "each railroad", what := "adopt and comply with operating rule complying with section", quote := "Each railroad shall adopt and comply" },
+        { kind := .effect, who := "violator of complying operating rule", what := "considered to have violated requirements of this section", quote := "shall be considered to have violated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "designate normal position of hand-operated main track switch in writing", quote := "normal position of a hand-operated main" },
+        { kind := .duty, who := "person operating switch", what := "line and lock main track switch in normal position", exc := ["dispatcher directs otherwise", "or switch in charge of specified person"], refs := [⟨UsLaw.Cfr.T49.«s218.105», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s218.105», "b/2", some 3⟩], quote := "switch shall be lined and locked" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "c/1", some 5⟩, rules := [{ kind := .duty, who := "all crewmembers", what := "have verbal communication to confirm position of switch", when := "before leaving location where switch was operated", quote := "all crewmembers shall have verbal communication" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "c/2", some 6⟩, rules := [{ kind := .duty, who := "employee receiving permission to occupy limits", what := "report position of operated switches upon authority expiration", refs := [⟨UsLaw.Cfr.T49.«s214.321», "", none⟩, ⟨UsLaw.Cfr.T49.«s214.323», "", none⟩, ⟨UsLaw.Cfr.T49.«s214.325», "", none⟩], quote := "such employee receiving permission to occupy" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "d", some 7⟩, rules := [{ kind := .duty, who := "employee releasing limits", what := "report switch restored to normal and locked", exc := ["dispatcher directs reverse position locked"], when := "before releasing non-signaled main track limits", refs := [⟨UsLaw.Cfr.T49.«s218.105», "d/1", some 8⟩], quote := "shall report to the train dispatcher" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "d/2", some 9⟩, rules := [{ kind := .duty, who := "train dispatcher", what := "repeat reported switch position and ask whether correct", cond := ["report of switch position is correct"], quote := "train dispatcher shall repeat the reported" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.105», "d/3", some 10⟩, rules := [{ kind := .duty, who := "employee releasing limits", what := "confirm to train dispatcher that repeated information is correct", quote := "confirm to the train dispatcher that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s218_107 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.107», "a", some 0⟩, rules := [{ kind := .duty, who := "each railroad", what := "adopt and comply with operating rule complying with section", quote := "Each railroad shall adopt and comply" },
+        { kind := .effect, who := "violator of complying operating rule", what := "considered to have violated requirements of this section", quote := "shall be considered to have violated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.107», "b", some 1⟩, rules := [{ kind := .duty, who := "person operating switches", what := "properly line both switches before beginning crossover movement", quote := "Both hand-operated switches of a crossover" },
+        { kind := .prohibition, who := "person operating switches", what := "not restore either switch to normal until movement completed", quote := "crossover movement shall be completed before" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.107», "c", some 2⟩, rules := [{ kind := .duty, who := "employee operating switch", what := "leave hand-operated crossover switches in corresponding position", exc := ["blue signal, inaccessible track, TCS switch testing, or switching"], refs := [⟨UsLaw.Cfr.T49.«s218.107», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.107», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.107», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.107», "c/4", some 6⟩], quote := "switches shall be left in corresponding" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.107», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.107», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.107», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.107», "c/4", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s218_109 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each railroad", what := "adopt and comply with operating rule complying with section", quote := "Each railroad shall adopt and comply" },
+        { kind := .effect, who := "violator of complying operating rule", what := "considered to have violated requirements of this section", quote := "shall be considered to have violated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each railroad", what := "specify minimum requirements necessary for adequate job briefing", quote := "Each railroad shall specify minimum requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "b/1", some 4⟩, rules := [{ kind := .effect, who := "fixed derails", what := "normal position is derailing position", exc := ["subpart B or operating rules provide otherwise"], quote := "normal position of fixed derails is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "b/2", some 5⟩, rules := [{ kind := .duty, who := "person in charge", what := "keep fixed derails in derailing position", exc := ["subpart B exception applies or changed to permit movement"], refs := [⟨UsLaw.Cfr.T49.«s218.109», "b/1", some 4⟩], quote := "Fixed derails shall be kept in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "train crew", what := "not make movement over fixed derail in derailing position", quote := "Movement must not be made over" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/1", some 8⟩, rules := [{ kind := .duty, who := "employee operating or verifying derail", what := "conduct job briefings before work, upon plan change, and at completion", quote := "Conduct job briefings, before work is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/2", some 9⟩, rules := [{ kind := .duty, who := "employee operating or verifying derail", what := "be qualified on railroad operating rules relating to derail", quote := "Be qualified on the railroad's operating" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/3", some 10⟩, rules := [{ kind := .duty, who := "employee operating or verifying derail", what := "be individually responsible for position of derail in use", quote := "Be individually responsible for the position" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/4", some 11⟩, rules := [{ kind := .duty, who := "employee operating or verifying derail", what := "determine that target corresponds with derail position", quote := "Determine that the target, if so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/5", some 12⟩, rules := [{ kind := .duty, who := "employee operating or verifying derail", what := "determine derail secured by lever, lock, hook, and testing", refs := [⟨UsLaw.Cfr.T49.«s218.109», "c/5/i", some 13⟩, ⟨UsLaw.Cfr.T49.«s218.109», "c/5/ii", some 14⟩, ⟨UsLaw.Cfr.T49.«s218.109», "c/5/iii", some 15⟩], quote := "Determine that the derail is secured" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/5/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/5/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/5/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.109», "c/6", some 16⟩, rules := [{ kind := .duty, who := "employee operating or verifying derail", what := "ensure derails locked, hooked, or latched in normal position", when := "not in use", quote := "Ensure that when not in use" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s218_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.11», "", none⟩, rules := [{ kind := .effect, who := "operating rules", what := "subject to part 217 provisions", quote := "shall be subject to the provisions" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_121 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.121», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "ensure each train is adequately staffed with safe safeguards", quote := "purpose of this subpart is to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.121», "b", some 1⟩, rules := [{ kind := .other, who := "subpart", what := "prescribes minimum crew size requirements and second crewmember moving location", quote := "prescribes minimum requirements for the size" },
+        { kind := .permission, who := "each railroad", what := "prescribe additional or more stringent requirements", scope := "operating rules, timetables, instructions", quote := "Each railroad may prescribe additional or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.121», "c", some 2⟩, rules := [{ kind := .exemption, who := "train operation", what := "subpart requirements not applicable", cond := ["controlled by remote control operator"], refs := [⟨UsLaw.Cfr.T49.«s229.5», "", none⟩], quote := "requirements in this subpart are not" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s218_123 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "a", some 0⟩, rules := [{ kind := .duty, who := "each railroad", what := "comply with requirements of this subpart", quote := "Each railroad shall comply with the" },
+        { kind := .permission, who := "each railroad", what := "adopt rules or practices consistent with subpart", quote := "may adopt its own rules or" },
+        { kind := .effect, who := "violator of implementing rule or practice", what := "considered to have violated requirements of this subpart", refs := [⟨UsLaw.Cfr.T49.«s218.9», "", none⟩], quote := "shall be considered to have violated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "assign minimum of two crewmembers to each train", exc := ["exception provided in this subpart applies"], quote := "each train shall be assigned a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "c", some 2⟩, rules := [{ kind := .definition, who := "loaded car", what := "tank car containing residue of hazardous material is not loaded car", refs := [⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "is not considered a loaded car" },
+        { kind := .effect, who := "§§ 218.125 and 218.127", what := "exceptions not applicable", cond := ["HHFT, 20+ specified hazmat cars, or RSSM car"], refs := [⟨UsLaw.Cfr.T49.«s218.125», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.127», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.129», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.123», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.123», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.123», "c/3", some 5⟩], quote := "exceptions in §§ 218.125 and 218.127" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "d", some 6⟩, rules := [{ kind := .permission, who := "train crewmember not operating train", what := "be located outside operating cab of controlling locomotive when moving", cond := ["on train", "direct communication", "performs duties", "complies with law"], refs := [⟨UsLaw.Cfr.T49.«s218.123», "d/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s218.123», "d/2", some 8⟩, ⟨UsLaw.Cfr.T49.«s218.123», "d/3", some 9⟩, ⟨UsLaw.Cfr.T49.«s218.123», "d/4", some 10⟩], quote := "may be located anywhere outside of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "d/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "d/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "d/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.123», "d/4", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s218_125 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "", none⟩, rules := [{ kind := .exemption, who := "passenger and tourist train operations", what := "subpart requirements not applicable", cond := ["one-person crew meeting paragraph (a), (b), (c), (d), or (e)"], refs := [⟨UsLaw.Cfr.T49.«s218.125», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s218.125», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.125», "c", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.125», "d", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.125», "e", some 9⟩], quote := "requirements in this subpart are not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "d/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.125», "e", some 9⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s218_127 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.127», "", none⟩, rules := [{ kind := .exemption, who := "freight train operations", what := "subpart requirements not applicable", cond := ["one-person crew meeting paragraph (a) conditions"], refs := [⟨UsLaw.Cfr.T49.«s218.127», "a", some 0⟩], quote := "requirements in this subpart are not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.127», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.127», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.127», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.127», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.127», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.127», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.127», "b", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s218_129 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.129»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a", some 0⟩, rules := [{ kind := .exemption, who := "a railroad", what := "not comply with requirements in this section", refs := [⟨UsLaw.Cfr.T49.«s218.125», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.127», "", none⟩], quote := "not required to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Class II or III railroad", what := "continue operating with one-person train crew", cond := ["established for two years before June 10, 2024", "legacy freight operation", "refs: /us/cfr/t49/s218.123/c, a/1/i, a/1/ii"], quote := "may continue to operate with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/1/i/A", some 3⟩, rules := [{ kind := .procedure, who := "railroad", what := "provide FRA with written notice", when := "no later than September 6, 2024", refs := [⟨UsLaw.Cfr.T49.«s218.129», "b", some 19⟩], quote := "Provides FRA with written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/1/i/B", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with additional operating rule requirements", when := "no later than September 6, 2024", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/1", some 35⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/2", some 46⟩], quote := "Complies with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/1/ii", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with alerter requirements", when := "no later than June 9, 2026", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/3", some 51⟩], quote := "complies with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/2/i", some 7⟩, rules := [{ kind := .procedure, who := "Class II or III freight railroad", what := "provide FRA with written notice", cond := ["initiating one-person crew freight operation", "unless: transporting hazardous materials"], when := "before commencing operation", refs := [⟨UsLaw.Cfr.T49.«s218.123», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b", some 19⟩], quote := "Provide FRA with written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/2/ii", some 8⟩, rules := [{ kind := .duty, who := "Class II or III freight railroad", what := "comply with additional operating rule and alerter requirements", cond := ["initiating one-person crew freight operation", "unless: transporting hazardous materials"], refs := [⟨UsLaw.Cfr.T49.«s218.123», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c", some 34⟩], quote := "Comply with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/3/i", some 10⟩, rules := [{ kind := .duty, who := "railroad", what := "limit work train to not exceed 4,000 trailing tons", cond := ["continuing or initiating one-person work train"], quote := "Limit this type of non-revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/3/ii", some 11⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with operating rule requirements", cond := ["continuing or initiating one-person work train"], when := "no later than September 6, 2024", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/1", some 35⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/2", some 46⟩], quote := "comply with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/3/iii", some 12⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with alerter requirements", cond := ["continuing or initiating one-person work train"], when := "no later than June 9, 2026", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/3", some 51⟩], quote := "comply with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/4/i", some 14⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with operating rule requirements", cond := ["continuing or initiating one-person helper service"], when := "no later than September 6, 2024", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/1", some 35⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/2", some 46⟩], quote := "comply with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/4/ii", some 15⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with alerter requirements", cond := ["continuing or initiating one-person helper service"], when := "no later than June 9, 2026", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/3", some 51⟩], quote := "comply with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/5", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/5/i", some 17⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with operating rule requirements", cond := ["continuing or initiating one-person lite locomotive", "unless: MU locomotive operation"], when := "no later than September 6, 2024", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/1", some 35⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/2", some 46⟩], quote := "comply with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "a/5/ii", some 18⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with alerter requirements", cond := ["continuing or initiating one-person lite locomotive", "unless: MU locomotive operation"], when := "no later than June 9, 2026", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/3", some 51⟩], quote := "comply with the additional requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b", some 19⟩, rules := [{ kind := .procedure, who := "railroad", what := "submit written notice by email to FRAOPCERTPROG@dot.gov", refs := [⟨UsLaw.Cfr.T49.«s218.129», "b/1", some 20⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/2", some 21⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/3", some 22⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/4", some 23⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/5", some 24⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/6", some 25⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/7", some 26⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/8", some 27⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/9", some 28⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/10", some 29⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/11", some 30⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/12", some 31⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/13", some 32⟩, ⟨UsLaw.Cfr.T49.«s218.129», "b/14", some 33⟩], quote := "written notice shall be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/1", some 20⟩, rules := [{ kind := .duty, who := "railroad", what := "include contact info of primary persons in notice", quote := "The name, title, address, telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/2", some 21⟩, rules := [{ kind := .duty, who := "railroad", what := "include operation location and legacy supporting documents", refs := [⟨UsLaw.Cfr.T49.«s218.129», "a/1", some 1⟩], quote := "The location of the operation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/3", some 22⟩, rules := [{ kind := .duty, who := "railroad", what := "include track classes, control systems, and crossing list", quote := "The class(es) of track operated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/4", some 23⟩, rules := [{ kind := .duty, who := "railroad", what := "include locations of steep grade tracks in notice", quote := "The locations of any track" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/5", some 24⟩, rules := [{ kind := .duty, who := "railroad", what := "include maximum authorized speed in notice", quote := "The maximum authorized speed of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/6", some 25⟩, rules := [{ kind := .duty, who := "railroad", what := "include average miles and hours per tour", quote := "The approximate average number of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/7", some 26⟩, rules := [{ kind := .duty, who := "railroad", what := "include train count, frequency, cars, and tonnage", quote := "The number and frequency of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/8", some 27⟩, rules := [{ kind := .duty, who := "railroad", what := "include hazardous materials authorization and percentage", quote := "Whether the one-person train crew" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/9", some 28⟩, rules := [{ kind := .duty, who := "railroad", what := "include any limitations on one-person crew", quote := "Whether any limitations are placed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/10", some 29⟩, rules := [{ kind := .duty, who := "railroad", what := "include information regarding other operations on track", quote := "Information regarding other operations traveling" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/11", some 30⟩, rules := [{ kind := .duty, who := "railroad", what := "include detailed description of substitute technology", quote := "A detailed description of any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/12", some 31⟩, rules := [{ kind := .duty, who := "railroad", what := "include copy of rules unique to one-person crews", quote := "A copy of any railroad" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/13", some 32⟩, rules := [{ kind := .duty, who := "railroad", what := "include accident and incident data for legacy operation", refs := [⟨UsLaw.Cfr.T49.«s218.129», "a/1", some 1⟩], quote := "five (5) years of accident" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "b/14", some 33⟩, rules := [{ kind := .duty, who := "railroad", what := "include protections in lieu of second crewmember", quote := "Any other information describing protections" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1", some 35⟩, rules := [{ kind := .duty, who := "railroad", what := "adopt and comply with mitigation operating rule", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/1/i", some 36⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/1/ii", some 43⟩], quote := "Adopt and comply with an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/i/A", some 37⟩, rules := [{ kind := .duty, who := "railroad", what := "address hazardous material releases in operating rule", quote := "An accidental or non-accidental release" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/i/B", some 38⟩, rules := [{ kind := .duty, who := "railroad", what := "address accidents and incidents in operating rule", quote := "An accident/incident regardless of whether" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/i/C", some 39⟩, rules := [{ kind := .duty, who := "railroad", what := "address grade crossing unblocking in operating rule", quote := "A request from an emergency" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/i/D", some 40⟩, rules := [{ kind := .duty, who := "railroad", what := "address train or equipment derailments in operating rule", quote := "A train or on-track equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/i/E", some 41⟩, rules := [{ kind := .duty, who := "railroad", what := "address disabled trains in operating rule", quote := "A disabled train; and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/i/F", some 42⟩, rules := [{ kind := .duty, who := "railroad", what := "address crewmember incapacitation in operating rule", quote := "An illness, injury, or other" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/ii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/ii/A", some 44⟩, rules := [{ kind := .duty, who := "railroad", what := "describe roles and responsibilities in operating rule", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/1/i", some 36⟩], quote := "Describe the role and responsibilities" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/1/ii/B", some 45⟩, rules := [{ kind := .duty, who := "railroad", what := "describe logistics and expected response times", quote := "Describe any logistics and the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/2", some 46⟩, rules := [{ kind := .duty, who := "railroad", what := "adopt and comply with communications operating rule", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/2/i", some 47⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/2/ii", some 48⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/2/iii", some 49⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/2/iv", some 50⟩], quote := "Adopt and comply with an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/2/i", some 47⟩, rules := [{ kind := .duty, who := "railroad", what := "require working radio or wireless communications on locomotive", refs := [⟨UsLaw.Cfr.T49.«s220.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s220.9», "", none⟩], quote := "have a working radio or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/2/ii", some 48⟩, rules := [{ kind := .duty, who := "dispatcher or operator", what := "confirm train stopped before radio transmission of directive", refs := [⟨UsLaw.Cfr.T49.«s220.61», "", none⟩], quote := "confirm with a one-person train" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/2/iii", some 49⟩, rules := [{ kind := .duty, who := "one-person train crewmember", what := "contact railroad employee before anticipated loss of communication", exc := ["monitoring technology or protocol established"], quote := "must contact a railroad employee" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/2/iv", some 50⟩, rules := [{ kind := .duty, who := "railroad", what := "establish procedures for search-and-rescue if communication lost", quote := "Procedures that establish when search-and-rescue" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/3", some 51⟩, rules := [{ kind := .duty, who := "railroad", what := "adopt and comply with alerter operating rule", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/3/i", some 52⟩, ⟨UsLaw.Cfr.T49.«s218.129», "c/3/ii", some 53⟩], quote := "Adopt and comply with an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/3/i", some 52⟩, rules := [{ kind := .duty, who := "railroad", what := "equip controlling locomotive with functioning alerter", refs := [⟨UsLaw.Cfr.T49.«s229.5», "", none⟩, ⟨UsLaw.Cfr.T49.«s229.140», "", none⟩], quote := "equipped with a functioning alerter" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.129», "c/3/ii", some 53⟩, rules := [{ kind := .duty, who := "one-person train crewmember", what := "test alerter before departure from initial terminal", quote := "test that alerter to confirm" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
+
+noncomputable def c_s218_131 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "railroad", what := "operate one-person train crew without special approval", exc := ["permitted under §§ 218.125 through 218.129", "permitted under a/2"], refs := [⟨UsLaw.Cfr.T49.«s218.125», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.127», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.129», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.131», "a/2", some 2⟩], quote := "No railroad may operate a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/2", some 2⟩, rules := [{ kind := .permission, who := "railroad", what := "continue operation pending FRA special approval decision", cond := ["established before June 10, 2024", "a/2/i", "a/2/ii", "a/2/iii"], refs := [⟨UsLaw.Cfr.T49.«s218.131», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.131», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.131», "a/2/iii", some 5⟩], quote := "may continue the operation in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/2/i", some 3⟩, rules := [{ kind := .procedure, who := "railroad", what := "submit notice to FRAOPCERTPROG@dot.gov", when := "no later than June 24, 2024", quote := "submits a written notice by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "eliminate, mitigate, or address safety hazards found", quote := "eliminates, mitigates, or otherwise addresses" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/2/iii", some 5⟩, rules := [{ kind := .procedure, who := "railroad", what := "submit special approval petition", when := "no later than August 7, 2024", refs := [⟨UsLaw.Cfr.T49.«s218.131», "b", some 10⟩], quote := "submits its special approval petition" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/3", some 6⟩, rules := [{ kind := .duty, who := "freight railroad", what := "receive FRA special approval and comply with operating rules", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c", some 34⟩], quote := "must receive FRA's special approval" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/4", some 7⟩, rules := [{ kind := .duty, who := "passenger railroad", what := "receive FRA special approval and meet emergency plan requirements", refs := [⟨UsLaw.Cfr.T49.«s218.131», "a/4/i", some 8⟩, ⟨UsLaw.Cfr.T49.«s218.131», "a/4/ii", some 9⟩], quote := "Each passenger railroad seeking to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/4/i", some 8⟩, rules := [{ kind := .duty, who := "passenger railroad", what := "have approved emergency preparedness plan under part 239", quote := "approved passenger train emergency preparedness" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "a/4/ii", some 9⟩, rules := [{ kind := .permission, who := "passenger railroad", what := "petition for waiver and special approval in same filing", quote := "petition FRA for both a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b", some 10⟩, rules := [{ kind := .duty, who := "petitioner", what := "include required safety information in petition", refs := [⟨UsLaw.Cfr.T49.«s218.131», "b/1", some 11⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/2", some 12⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/3", some 13⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/4", some 14⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/5", some 15⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/6", some 16⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/7", some 17⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/8", some 18⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/9", some 19⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/10", some 20⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/11", some 21⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/12", some 22⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/13", some 23⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/14", some 24⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/15", some 25⟩, ⟨UsLaw.Cfr.T49.«s218.131», "b/16", some 26⟩], quote := "must contain sufficient information for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/1", some 11⟩, rules := [{ kind := .duty, who := "petitioner", what := "include contact information in petition", quote := "The name, title, address, telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/2", some 12⟩, rules := [{ kind := .duty, who := "petitioner", what := "include specific location and terrain characteristics", quote := "The location of the operation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/3", some 13⟩, rules := [{ kind := .duty, who := "petitioner", what := "include track class, control systems, and crossings", quote := "The class(es) of track to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/4", some 14⟩, rules := [{ kind := .duty, who := "petitioner", what := "include track locations with steep average grades", quote := "The locations of any track" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/5", some 15⟩, rules := [{ kind := .duty, who := "petitioner", what := "include maximum authorized speed in petition", quote := "The maximum authorized speed of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/6", some 16⟩, rules := [{ kind := .duty, who := "petitioner", what := "include projected average crew hours and miles", quote := "The approximate average number of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/7", some 17⟩, rules := [{ kind := .duty, who := "petitioner", what := "include maximum number of cars and tonnage", quote := "The maximum number of cars" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/8", some 18⟩, rules := [{ kind := .duty, who := "petitioner", what := "state whether seeking approval to transport hazardous materials", refs := [⟨UsLaw.Cfr.T49.«s218.123», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s171.8», "", none⟩], quote := "Whether the railroad is seeking" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/9", some 19⟩, rules := [{ kind := .duty, who := "petitioner", what := "state whether limitations will be placed on crew", quote := "Whether any limitations will be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/10", some 20⟩, rules := [{ kind := .duty, who := "petitioner", what := "include information regarding other traffic on tracks", quote := "Information regarding other operations that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/11", some 21⟩, rules := [{ kind := .duty, who := "petitioner", what := "describe technology used to support or replace second crewmember", quote := "A detailed description of any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/12", some 22⟩, rules := [{ kind := .duty, who := "petitioner", what := "submit rules unique to one-person crew operations", quote := "A copy of any railroad" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/13", some 23⟩, rules := [{ kind := .duty, who := "petitioner", what := "submit operating rule complying with mitigation requirements", refs := [⟨UsLaw.Cfr.T49.«s218.129», "c/1", some 35⟩], quote := "A copy of a railroad" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/14", some 24⟩, rules := [{ kind := .duty, who := "petitioner", what := "submit five years accident and incident data", refs := [⟨UsLaw.Cfr.T49.«s218.131», "b/2", some 12⟩], quote := "Five (5) years of accident" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/15", some 25⟩, rules := [{ kind := .duty, who := "petitioner", what := "submit risk assessment meeting section 218.133 requirements", refs := [⟨UsLaw.Cfr.T49.«s218.133», "", none⟩], quote := "A risk assessment of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "b/16", some 26⟩, rules := [{ kind := .duty, who := "petitioner", what := "submit protections in lieu of second crewmember", quote := "Any other information describing protections" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.131», "c", some 27⟩, rules := [{ kind := .power, who := "FRA", what := "request additional information deemed necessary", quote := "FRA may request any additional" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s218_133 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "submit risk assessment meeting specified requirements", refs := [⟨UsLaw.Cfr.T49.«s218.133», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/4", some 11⟩], quote := "A risk assessment submitted under" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "list and describe all functions, duties, and tasks", refs := [⟨UsLaw.Cfr.T49.«s218.133», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/1/iii", some 4⟩], quote := "Contain a list and descriptions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "describe functions to prepare train for operation", quote := "To prepare a train for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "describe functions to operate a train", quote := "To operate a train (including" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "describe functions to ensure safety once stopped", quote := "To ensure safety once a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/2", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "describe allocation of functions, duties, and tasks", quote := "Describe the allocation of all" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/3", some 6⟩, rules := [{ kind := .duty, who := "railroad", what := "contain risk-based hazard analysis for operation", refs := [⟨UsLaw.Cfr.T49.«s218.133», "a/3/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/3/ii", some 8⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/3/iii", some 9⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/3/iv", some 10⟩], quote := "Contain a risk-based hazard analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/3/i", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "identify new hazards and changes to existing hazards", quote := "Identify any new hazards, changes" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/3/ii", some 8⟩, rules := [{ kind := .duty, who := "railroad", what := "calculate risk assessing severity and likelihood of mishap", quote := "Calculate and/or update each risk" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/3/iii", some 9⟩, rules := [{ kind := .duty, who := "railroad", what := "recalculate each risk mitigated under paragraph (a)(4)", refs := [⟨UsLaw.Cfr.T49.«s218.133», "a/4", some 11⟩], quote := "Recalculate each risk mitigated in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/3/iv", some 10⟩, rules := [{ kind := .duty, who := "railroad", what := "provide statement and evidence operation is as safe", quote := "Provide a statement with supporting" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/4", some 11⟩, rules := [{ kind := .duty, who := "railroad", what := "contain mitigation plan documenting design and timeline", refs := [⟨UsLaw.Cfr.T49.«s218.133», "a/4/i", some 12⟩, ⟨UsLaw.Cfr.T49.«s218.133», "a/4/ii", some 13⟩], quote := "Contain a mitigation plan that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/4/i", some 12⟩, rules := [{ kind := .duty, who := "railroad", what := "consider system design, equipment reliability, and degraded states", quote := "The design of the system" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "a/4/ii", some 13⟩, rules := [{ kind := .duty, who := "railroad", what := "consider human factors, skills, environment, and impairments", quote := "The human factors associated with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.133», "b", some 14⟩, rules := [{ kind := .permission, who := "railroad", what := "petition Associate Administrator for Safety for alternative methodologies", quote := "A railroad may petition the" },
+        { kind := .power, who := "Associate Administrator for Safety", what := "approve alternative risk assessment methodologies after notice and comment", quote := "Associate Administrator for Safety may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s218_135 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad submitting a petition under § 218.131", what := "send petition by email to FRAOPCERTPROG@dot.gov", refs := [⟨UsLaw.Cfr.T49.«s218.131», "", none⟩], quote := "Each railroad submitting a petition under" },
+        { kind := .duty, who := "FRA", what := "make petition publicly available at https://www.regulations.gov", quote := "FRA will make the petition publicly" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "b", some 1⟩, rules := [{ kind := .duty, who := "FRA", what := "publish notice in Federal Register concerning each petition", refs := [⟨UsLaw.Cfr.T49.«s218.131», "", none⟩], quote := "FRA will publish a notice in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "c", some 2⟩, rules := [{ kind := .permission, who := "any person", what := "comment on the petition", when := "within 60 days of publication", refs := [⟨UsLaw.Cfr.T49.«s218.135», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s218.135», "b", some 1⟩], quote := "any person may comment on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "c/1", some 3⟩, rules := [{ kind := .duty, who := "comment", what := "provide all relevant information and data supporting position", quote := "Each comment shall provide all relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "c/2", some 4⟩, rules := [{ kind := .duty, who := "comment", what := "be submitted through https://www.regulations.gov to docket", refs := [⟨UsLaw.Cfr.T49.«s218.135», "b", some 1⟩], quote := "Each comment shall be submitted to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "d/1", some 6⟩, rules := [{ kind := .duty, who := "FRA", what := "conduct hearing on petition under part 211", cond := ["Administrator finds it necessary or desirable"], quote := "FRA will conduct a hearing on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "d/2", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "implement petition", exc := ["approved"], quote := "A petition must not be implemented" },
+        { kind := .duty, who := "FRA", what := "grant petition", cond := ["petition complies with § 218.131", "safe as or safer than two-person crew"], refs := [⟨UsLaw.Cfr.T49.«s218.131», "", none⟩], quote := "FRA will grant the petition, normally" },
+        { kind := .effect, who := "petition", what := "remain pending for decision", cond := ["neither granted nor denied within 120 days"], quote := "petition remains pending for decision" },
+        { kind := .power, who := "FRA", what := "attach special conditions to approval of petition", quote := "FRA may attach special conditions to" },
+        { kind := .power, who := "FRA", what := "reopen consideration of petition for cause stated", when := "following approval of petition", quote := "FRA may reopen consideration of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "d/3", some 8⟩, rules := [{ kind := .duty, who := "FRA", what := "deny petition", cond := ["petition noncompliant or not as safe or safer"], quote := "FRA will deny the petition, normally" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "d/4", some 9⟩, rules := [{ kind := .duty, who := "FRA", what := "send written notice of decision and publish in docket", when := "FRA decides, reopens, or closes reopened petition", quote := "FRA will send written notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "e/1", some 11⟩, rules := [{ kind := .duty, who := "railroad intending material modification", what := "submit modification description and risk assessment to FRAOPCERTPROG@dot.gov", when := "at least 60 days before proposed implementation", refs := [⟨UsLaw.Cfr.T49.«s218.133», "", none⟩], quote := "shall submit a description of how" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "e/1/i", some 12⟩, rules := [{ kind := .definition, who := "material modification", what := "change to operations, infrastructure, technology affecting safety", scope := "e", refs := [⟨UsLaw.Cfr.T49.«s218.135», "e/1", some 11⟩], quote := "To a railroad's operations, infrastructure, locomotive" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "e/1/ii", some 13⟩, rules := [{ kind := .definition, who := "material modification", what := "change affecting assumptions underlying approved risk assessment", scope := "e", refs := [⟨UsLaw.Cfr.T49.«s218.135», "e/1", some 11⟩], quote := "That would affect the assumptions underlying" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "e/1/iii", some 14⟩, rules := [{ kind := .definition, who := "material modification", what := "change affecting assumptions underlying risk calculations or mitigations", scope := "e", refs := [⟨UsLaw.Cfr.T49.«s218.135», "e/1", some 11⟩], quote := "That would affect the assumptions underlying the risk assessment's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.135», "e/2", some 15⟩, rules := [{ kind := .duty, who := "FRA", what := "send written notice of decision and publish in docket", when := "FRA decides on material modification", refs := [⟨UsLaw.Cfr.T49.«s218.135», "a", some 0⟩], quote := "FRA will send written notice of" },
+        { kind := .power, who := "FRA", what := "reopen petition, deny modification, or grant modification with conditions", quote := "FRA may reopen consideration of a" },
+        { kind := .prohibition, who := "person", what := "implement material modification", exc := ["approved"], quote := "A material modification must not be" },
+        { kind := .effect, who := "petition", what := "remain pending for decision", cond := ["modification neither granted nor denied within 60 days"], quote := "petition remains pending for decision" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s218_137 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.137»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad receiving special approval for one-person crew", what := "prepare annual report of one-person crew operation", refs := [⟨UsLaw.Cfr.T49.«s218.137», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.137», "c", some 18⟩], quote := "shall prepare an annual report, which" },
+        { kind := .duty, who := "railroad", what := "submit annual report to FRAOPCERTPROG@dot.gov", when := "no later than March 31 of following year", quote := "shall be submitted no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "annual report", what := "include total reportable accidents/incidents with crossing, state, cause subtotals", quote := "FRA-reportable accidents/incidents under part 225" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "annual report", what := "include total FRA-reportable employee fatalities", quote := "FRA-reportable employee fatalities" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "annual report", what := "include total FRA-reportable employee injuries", quote := "FRA-reportable employee injuries" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "annual report", what := "include total trespasser fatalities at highway-rail grade crossing", quote := "Trespasser fatalities at a highway-rail grade" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "annual report", what := "include total trespasser injuries at highway-rail grade crossing", quote := "Trespasser injuries at a highway-rail grade" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/vi", some 8⟩, rules := [{ kind := .duty, who := "annual report", what := "include total passenger fatalities at highway-rail grade crossing", quote := "Passenger fatalities at a highway-rail grade" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/vii", some 9⟩, rules := [{ kind := .duty, who := "annual report", what := "include total passenger injuries at highway-rail grade crossing", quote := "Passenger injuries at a highway-rail grade" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/viii", some 10⟩, rules := [{ kind := .duty, who := "annual report", what := "include noncompliance instances with rules applicable only to one-person crew", quote := "Instances where a railroad employee did" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/ix", some 11⟩, rules := [{ kind := .duty, who := "annual report", what := "include certification revocation instances and subtotals by certification type", quote := "Instances where a one-person train crewmember" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/x", some 12⟩, rules := [{ kind := .duty, who := "annual report", what := "include accountable rail equipment accidents/incidents under part 225", quote := "Accountable rail equipment accidents/incidents under" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/xi", some 13⟩, rules := [{ kind := .duty, who := "annual report", what := "include instances required to comply with operating rule under § 218.131(b)(13)", refs := [⟨UsLaw.Cfr.T49.«s218.131», "b/13", some 23⟩], quote := "Instances when the railroad was required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/xii", some 14⟩, rules := [{ kind := .duty, who := "annual report", what := "include instances of unexpected loss of communication with crew", quote := "Instances when a dispatcher, operator, or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/xiii", some 15⟩, rules := [{ kind := .duty, who := "annual report", what := "include employee hours worked", quote := "Employee hours worked" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/1/xiv", some 16⟩, rules := [{ kind := .duty, who := "annual report", what := "include train miles", quote := "Train miles" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "b/2", some 17⟩, rules := [{ kind := .duty, who := "annual report", what := "identify each instance by date, location, and factual description", refs := [⟨UsLaw.Cfr.T49.«s218.137», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/vi", some 8⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/vii", some 9⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/viii", some 10⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/ix", some 11⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/x", some 12⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/xi", some 13⟩, ⟨UsLaw.Cfr.T49.«s218.137», "b/1/xii", some 14⟩], quote := "must clearly identify each instance by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "c", some 18⟩, rules := [{ kind := .duty, who := "annual report", what := "include confirmation that risk assessment remains unchanged and without modifications", quote := "must also include written confirmation that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "c/1", some 19⟩, rules := [{ kind := .duty, who := "railroad", what := "submit new or updated risk assessment with annual report", cond := ["risk assessment calculation or assumption changes"], refs := [⟨UsLaw.Cfr.T49.«s218.133», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.135», "", none⟩], quote := "a new or updated risk assessment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "c/2", some 20⟩, rules := [{ kind := .duty, who := "new or updated risk assessment", what := "include plan and schedule for mitigations for new hazards", refs := [⟨UsLaw.Cfr.T49.«s218.137», "c", some 18⟩], quote := "must include a written plan and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "d", some 21⟩, rules := [{ kind := .duty, who := "FRA", what := "review and respond to annual report submission", when := "by September 30 of submission year", refs := [⟨UsLaw.Cfr.T49.«s218.137», "a", some 0⟩], quote := "FRA will review and respond to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "d/1", some 22⟩, rules := [{ kind := .permission, who := "FRA", what := "include advice or recommendations in response", quote := "FRA's response may include advice or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.137», "d/2", some 23⟩, rules := [{ kind := .power, who := "FRA", what := "reopen consideration of petition under § 218.135", cond := ["report suggests noncompliance or operation unsafe"], refs := [⟨UsLaw.Cfr.T49.«s218.135», "", none⟩], quote := "FRA may reopen consideration of a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s218_21 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.21», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribes minimum requirements protecting employees working on rolling equipment", quote := "This subpart prescribes minimum requirements for" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_22 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "a", some 0⟩, rules := [{ kind := .effect, who := "utility employee", what := "subject to Hours of Service Act and parts 217, 219, 228", quote := "shall be subject to the Hours" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "b", some 1⟩, rules := [{ kind := .prohibition, who := "utility employee", what := "perform service as member of more than one crew concurrently", quote := "shall perform service as a member" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "c", some 2⟩, rules := [{ kind := .permission, who := "utility employee", what := "serve as crew member without subpart B protection", cond := ["c/1", "c/2", "c/3", "c/4", "c/5"], refs := [⟨UsLaw.Cfr.T49.«s218.22», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.22», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.22», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.22», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s218.22», "c/5", some 7⟩], quote := "A utility employee may be assigned" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "c/4", some 6⟩, rules := [{ kind := .duty, who := "designated crew member", what := "provide notice to crew of utility employee presence before duties", quote := "designated crew member shall provide notice" },
+        { kind := .duty, who := "designated crew member", what := "advise utility employee authorized to work", when := "all crew members acknowledged notice", quote := "designated crew member shall advise the" },
+        { kind := .duty, who := "train or yard crew", what := "maintain communication ensuring each member understands duties", quote := "communication shall be maintained in such" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "c/5", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "provide blue signal protection to utility employee", exc := ["performing listed functions"], refs := [⟨UsLaw.Cfr.T49.«s218.23», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.30», "", none⟩], quote := "utility employee working on, under, or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "d", some 8⟩, rules := [{ kind := .duty, who := "utility employee", what := "notify designated crew member", when := "ceased train work and not on equipment", quote := "utility employee shall notify the designated" },
+        { kind := .duty, who := "designated crew member", what := "provide notice to crew that utility employee is being released", when := "notified utility employee ceased work", quote := "designated crew member shall then provide" },
+        { kind := .duty, who := "designated crew member", what := "notify utility employee released from crew", when := "each crew member acknowledged release notice", quote := "designated crew member shall then notify" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "e", some 9⟩, rules := [{ kind := .procedure, who := "utility employee and designated crew member", what := "conduct required communications by direct contact radio or equivalent telecommunication", refs := [⟨UsLaw.Cfr.T49.«s218.22», "c/4", some 6⟩, ⟨UsLaw.Cfr.T49.«s218.22», "d", some 8⟩], quote := "Communications required by § 218.22(c)(4) and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "f", some 10⟩, rules := [{ kind := .prohibition, who := "railroad", what := "attach more than three utility employees to one crew concurrently", quote := "No more than three utility employees" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "g", some 11⟩, rules := [{ kind := .duty, who := "railroad", what := "provide blue signal protection to unassigned employee working with rolling equipment", refs := [⟨UsLaw.Cfr.T49.«s218.23», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.30», "", none⟩], quote := "is a worker required to be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.22», "h", some 12⟩, rules := [{ kind := .effect, who := "section", what := "does not affect alternative protection in § 221.16", refs := [⟨UsLaw.Cfr.T49.«s221.16», "", none⟩], quote := "Nothing in this section shall affect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s218_23 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.23», "a", some 0⟩, rules := [{ kind := .effect, who := "Blue signals", what := "signify workers are on under or between rolling equipment", refs := [⟨UsLaw.Cfr.T49.«s218.25», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.27», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.29», "", none⟩], quote := "Blue signals displayed in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.23», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "couple to equipment displayed with blue signals", quote := "The equipment may not be coupled" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.23», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "move equipment displayed with blue signals", exc := ["provided for in § 218.29"], refs := [⟨UsLaw.Cfr.T49.«s218.29», "", none⟩], quote := "The equipment may not be moved," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.23», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "place rolling equipment on same track reducing blue signal view", exc := ["provided for in § 218.29(a), (b), or (c)"], refs := [⟨UsLaw.Cfr.T49.«s218.29», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s218.29», "b", some 9⟩, ⟨UsLaw.Cfr.T49.«s218.29», "c", some 14⟩], quote := "Other rolling equipment may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.23», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "rolling equipment", what := "pass displayed blue signal", quote := "Rolling equipment may not pass a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.23», "b", some 5⟩, rules := [{ kind := .duty, who := "craft or group of workers", what := "display blue signals prior to going on under between equipment", refs := [⟨UsLaw.Cfr.T49.«s218.25», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.27», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.29», "", none⟩], quote := "Blue signals must be displayed in" },
+        { kind := .permission, who := "craft or group of workers", what := "remove blue signals", cond := ["displayed them"], quote := "may only be removed by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s218_24 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a", some 0⟩, rules := [{ kind := .prohibition, who := "engineer", what := "perform duties on under between rolling equipment without blue signal protection", exc := ["duties listed in § 218.22(c)(5) and required protections provided"], refs := [⟨UsLaw.Cfr.T49.«s218.22», "c/5", some 7⟩, ⟨UsLaw.Cfr.T49.«s218.27», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.29», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.24», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.24», "a/2", some 4⟩], quote := "An engineer working alone as a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/1", some 1⟩, rules := [{ kind := .duty, who := "locomotive engineer", what := "couple each locomotive or stop with at least 50-foot separation", quote := "Each locomotive in the locomotive engineer's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/2", some 4⟩, rules := [{ kind := .duty, who := "one-member crew", what := "secure controlling locomotive in specified manner before leaving unattended", refs := [⟨UsLaw.Cfr.T49.«s218.24», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.24», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T49.«s218.24», "a/2/iii", some 7⟩, ⟨UsLaw.Cfr.T49.«s218.24», "a/2/iv", some 8⟩, ⟨UsLaw.Cfr.T49.«s218.24», "a/2/v", some 9⟩, ⟨UsLaw.Cfr.T49.«s218.24», "a/2/vi", some 10⟩, ⟨UsLaw.Cfr.T49.«s218.24», "a/2/vii", some 11⟩], quote := "Before a controlling locomotive is left" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/2/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/2/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/2/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "a/2/vii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.24», "b", some 12⟩, rules := [{ kind := .duty, who := "single engineer", what := "communicate directly with crew of train to be assisted", when := "assisting another train or yard crew", quote := "a single engineer must communicate directly," },
+        { kind := .duty, who := "assisting and assisted train crews", what := "notify each other in advance of all equipment moves", quote := "The crews of both trains must" },
+        { kind := .duty, who := "assisted train crew", what := "inform single engineer train is secured against movement", when := "prior to attachment or detachment", quote := "crew of the train to be" },
+        { kind := .prohibition, who := "assisted train crew", what := "move train or permit train to move until authorized", quote := "must not move the train or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s218_25 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.25», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.25», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "display blue signal at each end of rolling equipment", when := "workers are on under or between rolling equipment on main track", quote := "A blue signal must be displayed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.25», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "attach blue signal to controlling locomotive visible to controls operator", cond := ["rolling equipment includes locomotive"], when := "workers on under between equipment on main track", quote := "blue signal must be attached to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.25», "c", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "notify engineman and take effective protective measures", cond := ["emergency repair on main track and blue signals unavailable"], quote := "the engineman or operator must be" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s218_27 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.27», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.27», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "display blue signal at or near each manual switch providing access", when := "workers on under between equipment on non-main track", quote := "A blue signal must be displayed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.27», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "line switch against movement to track and lock with locking device", when := "workers on under between equipment on non-main track", quote := "Each manually operated switch providing access" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.27», "c", some 2⟩, rules := [{ kind := .duty, who := "person in charge of workers", what := "notify operator of remotely controlled switch and receive lining confirmation", when := "workers on under between equipment on non-main track", refs := [⟨UsLaw.Cfr.T49.«s218.30», "", none⟩], quote := "person in charge of the workers" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.27», "d", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "line crossover switches against movement and protect access switch", cond := ["protected equipment on track equipped with crossovers"], refs := [⟨UsLaw.Cfr.T49.«s218.27», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s218.27», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.27», "c", some 2⟩], quote := "both switches of each crossover must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.27», "e", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "attach blue signal to controlling locomotive visible to operator", cond := ["rolling equipment includes locomotive"], when := "workers on under between equipment on non-main track", quote := "blue signal must be attached to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s218_29 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "", none⟩, rules := [{ kind := .permission, who := "railroad", what := "use specified alternate methods for blue signal protection", refs := [⟨UsLaw.Cfr.T49.«s218.27», "", none⟩], quote := "the following methods for blue signal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "display blue signal at or near entrance/departure switches", when := "workers on rolling equipment in locomotive servicing", quote := "A blue signal must be displayed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a/2", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "line entrance/departure switches against movement and lock", when := "workers on rolling equipment in locomotive servicing", quote := "Each switch providing entrance to or departure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a/3", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "attach blue signal to each controlling locomotive visibly", when := "workers on rolling equipment in locomotive servicing", quote := "A blue signal must be attached" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a/4", some 4⟩, rules := [{ kind := .effect, who := "derail", what := "fulfill manually operated switch requirements", cond := ["area speed restricted to at most 5 mph", "positioned at least 50 feet away", "locked in derailing position", "blue signal displayed at derail"], amt := "5 mph, 50 feet", refs := [⟨UsLaw.Cfr.T49.«s218.29», "a/2", some 2⟩], quote := "will fulfill the requirements of a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a/5", some 5⟩, rules := [{ kind := .permission, who := "railroad", what := "move locomotive onto servicing track after entrance switch signal removed", quote := "A locomotive may be moved onto" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a/6", some 6⟩, rules := [{ kind := .permission, who := "railroad", what := "move locomotive off servicing track after designated signals removed", quote := "A locomotive may be moved off" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a/7", some 7⟩, rules := [{ kind := .permission, who := "authorized employee", what := "reposition protected locomotive within area under direction", cond := ["blue signal removed and workers notified"], quote := "locomotive protected by blue signals may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "a/8", some 8⟩, rules := [{ kind := .duty, who := "railroad", what := "restore blue signal protection immediately after locomotive clears switch", refs := [⟨UsLaw.Cfr.T49.«s218.29», "a/5", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.29», "a/6", some 6⟩], quote := "must be restored immediately after the locomotive" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "b/1", some 10⟩, rules := [{ kind := .duty, who := "railroad", what := "display blue signal at or near entrance/departure switches", when := "workers on rolling equipment in car shop", quote := "A blue signal must be displayed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "b/2", some 11⟩, rules := [{ kind := .duty, who := "railroad", what := "line entrance/departure switches against movement and lock", when := "workers on rolling equipment in car shop", quote := "Each switch providing entrance to or departure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "b/3", some 12⟩, rules := [{ kind := .effect, who := "derail", what := "fulfill manually operated switch requirements", cond := ["area speed restricted to at most 5 mph", "positioned at least 50 feet away", "locked in derailing position", "blue signal displayed at derail"], amt := "5 mph, 50 feet", refs := [⟨UsLaw.Cfr.T49.«s218.29», "a/2", some 2⟩], quote := "will fulfill the requirements of a manually" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "b/4", some 13⟩, rules := [{ kind := .permission, who := "authorized employee", what := "use car mover to reposition rolling equipment under direction", cond := ["workers on affected track notified"], when := "workers on rolling equipment in car shop", quote := "car mover may be used to reposition" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "c", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "c/1", some 15⟩, rules := [{ kind := .effect, who := "derail", what := "fulfill manually operated switch requirements", cond := ["positioned at least 150 feet from equipment"], exc := ["paragraph (a) or (b) applies"], amt := "150 feet", scope := "track other than main track", refs := [⟨UsLaw.Cfr.T49.«s218.29», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s218.29», "b", some 9⟩], quote := "will fulfill the requirements of a manually" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "c/2", some 16⟩, rules := [{ kind := .duty, who := "railroad", what := "lock derail in derailing position and display blue signal", exc := ["paragraph (a) or (b) applies"], scope := "track other than main track", refs := [⟨UsLaw.Cfr.T49.«s218.29», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s218.29», "b", some 9⟩], quote := "Each derail must be locked in a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.29», "d", some 17⟩, rules := [{ kind := .duty, who := "railroad", what := "notify engineman or operator and take effective protective measures", cond := ["emergency repair work on locomotive/coupled cars", "blue signals not available"], quote := "engineman or operator at the controls of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s218_3 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.3», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to railroads operating rolling equipment on standard gage", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T49.«s218.3», "b", some 1⟩], quote := "this part applies to railroads that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.3», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "railroad operating only inside installation not part of general system", what := "exempt from this part", quote := "operates only on track inside an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.3», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "rapid transit operations in urban area not connected to general system", what := "exempt from this part", quote := "Rapid transit operations in an urban" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s218_30 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.30», "a", some 0⟩, rules := [{ kind := .duty, who := "remotely controlled switch operator", what := "line switch against movement and apply locking device before informing employee", refs := [⟨UsLaw.Cfr.T49.«s218.27», "c", some 2⟩], quote := "he must line each remotely controlled switch" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.30», "b", some 1⟩, rules := [{ kind := .prohibition, who := "remotely controlled switch operator", what := "remove locking device", exc := ["informed by person in charge it is safe"], quote := "The operator may not remove the locking" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.30», "c", some 2⟩, rules := [{ kind := .duty, who := "remotely controlled switch operator", what := "maintain written record of each notification for 15 days", amt := "15 days", refs := [⟨UsLaw.Cfr.T49.«s218.30», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.30», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.30», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.30», "c/4", some 6⟩], quote := "The operator must maintain for 15 days" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.30», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.30», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.30», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.30», "c/4", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s218_31 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.31», "", none⟩, rules := [{ kind := .purpose, who := "railroad", what := "subpart prescribes minimum operating rule requirements for operating employee protection", quote := "This subpart prescribes minimum operating rule requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_35 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.35», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "designate yard limits by signs and timetable or instructions", refs := [⟨UsLaw.Cfr.T49.«s218.35», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.35», "a/2", some 2⟩], quote := "yard limits must be designated by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.35», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.35», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.35», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.35», "b/1", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "provide required protection upon failure to clear designated class trains", refs := [⟨UsLaw.Cfr.T49.«s218.37», "", none⟩], quote := "protection must be provided as § 218.37" },
+        { kind := .exemption, who := "railroad", what := "protection prescribed by § 218.37 is not required", cond := ["yard limit main tracks governed by block signals"], refs := [⟨UsLaw.Cfr.T49.«s218.37», "", none⟩], quote := "protection as prescribed by § 218.37 is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.35», "b/2", some 5⟩, rules := [{ kind := .duty, who := "train or engine", what := "move prepared to stop within half vision range up to 20 mph", exc := ["designated class train", "main track known clear by signals"], amt := "20 mph", scope := "yard limits", quote := "must move prepared to stop within onehalf" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.35», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "railroad", what := "make movements against current of traffic on main tracks", exc := ["authorized and protected by train order/official", "under (b)(2) operating restrictions"], scope := "yard limits", refs := [⟨UsLaw.Cfr.T49.«s218.35», "b/2", some 5⟩], quote := "movements against the current of traffic on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.35», "c", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "designate class of trains having superiority within yard limits", refs := [⟨UsLaw.Cfr.T49.«s218.35», "b", some 3⟩], quote := "Each railroad shall designate in the operating" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s218_37 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "crew member", what := "drop lighted fusees at intervals when moving at half authorized speed", cond := ["train moving at less than half speed"], scope := "main track", quote := "flag protection against following trains on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "crew member", what := "consider track/weather factors and be governed accordingly using fusees", cond := ["train moving at over half authorized speed"], scope := "main track", quote := "crew members responsible for providing protection will" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "crew member", what := "go back prescribed distance, display fusee, and protect stopped train", when := "train stops on main track", quote := "flag protection against following trains on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "forward crew member", what := "protect front of train against opposing movements when required", cond := ["required by railroad's operating rules"], quote := "forward crew member with flagman's signals" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/1/v", some 6⟩, rules := [{ kind := .prohibition, who := "crew member", what := "permit other duties to interfere with train protection", when := "providing flag protection", quote := "he must not permit other duties to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/2", some 7⟩, rules := [{ kind := .exemption, who := "crew member", what := "flag protection against following trains is not required", cond := ["rear protected by 2 signals, absolute block, interlocking, order, or single train"], refs := [⟨UsLaw.Cfr.T49.«s218.37», "a/2/i", some 8⟩, ⟨UsLaw.Cfr.T49.«s218.37», "a/2/ii", some 9⟩, ⟨UsLaw.Cfr.T49.«s218.37», "a/2/iii", some 10⟩, ⟨UsLaw.Cfr.T49.«s218.37», "a/2/iv", some 11⟩, ⟨UsLaw.Cfr.T49.«s218.37», "a/2/v", some 12⟩], quote := "Flag protection against following trains on the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/2/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/2/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "a/2/v", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "b", some 13⟩, rules := [{ kind := .duty, who := "railroad", what := "designate specific flag protection distance by timetable or instruction", quote := "Each railroad shall designate by timetable or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.37», "c", some 14⟩, rules := [{ kind := .duty, who := "railroad", what := "provide alternate operating procedures assuring full protection", cond := ["use of fusees prohibited by fire regulation"], quote := "each railroad operating within that jurisdiction shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s218_39 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.39», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.39», "a", some 0⟩, rules := [{ kind := .duty, who := "train or engine service employee", what := "notify remotely controlled switch operator before going between rolling equipment", when := "coupling air hose or adjusting coupling device", quote := "operator of any remotely controlled switch that" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.39», "b", some 1⟩, rules := [{ kind := .duty, who := "remotely controlled switch operator", what := "line switch against movement and apply locking device upon notification", quote := "the operator of such remotely controlled switch" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.39», "c", some 2⟩, rules := [{ kind := .duty, who := "remotely controlled switch operator", what := "notify employee of protection and maintain locking until notified complete", quote := "The operator shall then notify the employee" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s218_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.4», "", none⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "preempt state laws on same subject matter", exc := ["local hazard rule meeting statutory criteria"], refs := [⟨UsLaw.Usc.T49.«s20106», "", none⟩], quote := "issuance of the regulations in this" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_41 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.41», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "civil penalty for failure to comply with hump operating rule", refs := [⟨UsLaw.Cfr.T49.«s218.39», "", none⟩], quote := "is subject to a penalty" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.5», "", none⟩, rules := [{ kind := .definition, who := "Absolute block", what := "block where no train enters while occupied", quote := "Absolute block means a block" },
+        { kind := .definition, who := "Associate Administrator for Safety", what := "FRA Associate Administrator for Railroad Safety or delegate", quote := "Associate Administrator for Safety means" },
+        { kind := .definition, who := "Blue signal", what := "distinguishable blue flag or light", quote := "Blue signal means a clearly" },
+        { kind := .definition, who := "Camp car", what := "on-track vehicle used to house rail employees", quote := "Camp car means any on-track" },
+        { kind := .definition, who := "Car shop repair track area", what := "tracks where rolling equipment testing repair is under mechanical department", quote := "Car shop repair track area means" },
+        { kind := .definition, who := "Controlling locomotive", what := "locomotive having only controls over functions for locomotives", quote := "Controlling locomotive means a locomotive arranged" },
+        { kind := .definition, who := "Designated crew member", what := "individual designated as contact between crew and utility employee", quote := "Designated crew member means an individual" },
+        { kind := .definition, who := "Flagman's signals", what := "red flag by day white light at night fusees", quote := "" },
+        { kind := .definition, who := "FTA", what := "Federal Transit Administration", quote := "" },
+        { kind := .definition, who := "Group of workers", what := "two or more workers assigned to work together communicating", quote := "" },
+        { kind := .definition, who := "Hazard", what := "condition that could lead to unplanned harmful event", quote := "" },
+        { kind := .definition, who := "Helper service train operation", what := "locomotive used to assist train with failure or insufficient tractive force", quote := "" },
+        { kind := .definition, who := "Interlocking limits", what := "tracks between opposing home signals of interlocking", quote := "" },
+        { kind := .definition, who := "Lite locomotive train operation", what := "locomotive consist unattached or attached only to caboose", quote := "" },
+        { kind := .definition, who := "Locomotive", what := "self-propelled unit designed for moving rolling equipment", quote := "" },
+        { kind := .definition, who := "Locomotive, MU", what := "rail rolling equipment self-propelled intended to transport public", quote := "" },
+        { kind := .definition, who := "Locomotive servicing track area", what := "tracks where locomotive servicing is under mechanical department", quote := "" },
+        { kind := .definition, who := "Main track", what := "track extending through yards or between stations under timetable orders signals", quote := "" },
+        { kind := .definition, who := "Mishap", what := "event or condition resulting in accident or incident", quote := "" },
+        { kind := .definition, who := "One-person train crew", what := "train crew operating with specified single assigned person configurations", quote := "" },
+        { kind := .definition, who := "One-person train crewmember", what := "single assigned person traveling in operating cab when moving", quote := "" },
+        { kind := .definition, who := "Risk", what := "combination of expected probability and consequence of hazard", quote := "" },
+        { kind := .definition, who := "Risk assessment", what := "process of determining level of risk for one-person operations", quote := "" },
+        { kind := .definition, who := "Rolling equipment", what := "locomotives, railroad cars, and coupled locomotives and cars", quote := "" },
+        { kind := .definition, who := "Switch providing access", what := "switch which if traversed permits coupling to protected equipment", quote := "" },
+        { kind := .definition, who := "Switching service or switching operation", what := "specified car handling classifying assembling moving activities", quote := "" },
+        { kind := .definition, who := "Tourist train operation", what := "tourist, scenic, historic, or excursion train operation", quote := "" },
+        { kind := .definition, who := "Tourist train operation that is not part of the general railroad system of transportation", what := "tourist scenic historic excursion operation conducted exclusively on dedicated track", quote := "" },
+        { kind := .definition, who := "Trailing tons", what := "gross weight sum of cars and unpowered locomotives", quote := "" },
+        { kind := .definition, who := "Train", what := "locomotives coupled with or without cars excluding switching service", quote := "" },
+        { kind := .definition, who := "Train or yard crew", what := "railroad employees assigned controlling locomotive meeting specified criteria", refs := [⟨UsLaw.Cfr.T49.«s217.9», "", none⟩, ⟨UsLaw.Cfr.T49.«s217.11», "", none⟩], quote := "" },
+        { kind := .definition, who := "Unit freight train", what := "freight train composed of cars carrying single commodity", quote := "" },
+        { kind := .definition, who := "Utility employee", what := "employee temporarily assigned to crew assisting car classification train operation", refs := [⟨UsLaw.Cfr.T49.«s218.22», "", none⟩], quote := "" },
+        { kind := .definition, who := "Worker", what := "employee assigned to inspect test repair service rolling equipment components", refs := [⟨UsLaw.Cfr.T49.«s218.22», "", none⟩, ⟨UsLaw.Cfr.T49.«s221.16», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.5», "1", some 0⟩, rules := [{ kind := .definition, who := "Effective locking device", what := "vandal resistant device", refs := [⟨UsLaw.Cfr.T49.«s218.5», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s218.5», "2", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.5», "3", some 2⟩], quote := "Vandal resistant;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.5», "2", some 1⟩, rules := [{ kind := .definition, who := "Effective locking device", what := "tamper resistant device", refs := [⟨UsLaw.Cfr.T49.«s218.5», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s218.5», "2", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.5», "3", some 2⟩], quote := "Tamper resistant; and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.5», "3", some 2⟩, rules := [{ kind := .definition, who := "Effective locking device", what := "device lockable only by protected employee class craft group", refs := [⟨UsLaw.Cfr.T49.«s218.5», "1", some 0⟩, ⟨UsLaw.Cfr.T49.«s218.5», "2", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.5», "3", some 2⟩], quote := "Capable of being locked and unlocked" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s218_51 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.51», "a", some 0⟩, rules := [{ kind := .purpose, who := "railroad", what := "prevent accidents resulting from disabled safety devices", quote := "The purpose of this subpart is to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.51», "b", some 1⟩, rules := [{ kind := .exemption, who := "person", what := "intervention with safety devices is permitted under specified sections", refs := [⟨UsLaw.Cfr.T49.«s218.51», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s218.51», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.51», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s236.566», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.567», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.61», "", none⟩, ⟨UsLaw.Cfr.T49.«s229.9», "", none⟩, ⟨UsLaw.Cfr.T49.«s229.9», "b", some 15⟩], quote := "This subpart does not prohibit intervention with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.51», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.51», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.51», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s218_53 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.53», "a", some 0⟩, rules := [{ kind := .purpose, who := "railroad", what := "establishes standards of conduct regarding locomotive safety devices", refs := [⟨UsLaw.Cfr.T49.«s218.53», "c", some 2⟩], quote := "This subpart establishes standards of conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.53», "b", some 1⟩, rules := [{ kind := .definition, who := "disable", what := "unlawfully render incapable of action or materially impair functioning", quote := "Disable means to unlawfully render a device" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.53», "c", some 2⟩, rules := [{ kind := .definition, who := "safety device", what := "locomotive equipment assuring engineer alertness or recording operations data", quote := "Safety Device means any locomotive-mounted equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.53», "d", some 3⟩, rules := [{ kind := .exemption, who := "freight locomotive", what := "§§ 218.59 and 218.61 do not apply to image/audio recorders", refs := [⟨UsLaw.Cfr.T49.«s218.59», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.61», "", none⟩], quote := "The provisions in §§ 218.59 and" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s218_55 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.55», "", none⟩, rules := [{ kind := .penalty, who := "individual", what := "civil penalty and disqualification for willfully disabling safety device", quote := "is subject to a civil penalty" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_57 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.57», "", none⟩, rules := [{ kind := .penalty, who := "individual", what := "civil penalty and disqualification for knowingly operating train with disabled device", quote := "is subject to a civil penalty" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_59 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.59», "", none⟩, rules := [{ kind := .penalty, who := "railroad", what := "civil penalty for operating train equipped with disabled safety device", quote := "is subject to a civil penalty" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_61 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.61», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "temporarily render safety device incapable or materially impaired", cond := ["action taken under paragraph (b) or (c)"], refs := [⟨UsLaw.Cfr.T49.«s218.61», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.61», "c", some 6⟩], quote := "lawful to temporarily render a safety device" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.61», "b", some 1⟩, rules := [{ kind := .permission, who := "railroad", what := "deactivate alertness or incapacitation safety device under specified conditions", refs := [⟨UsLaw.Cfr.T49.«s218.61», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s218.61», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.61», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.61», "b/4", some 5⟩], quote := "device to assure that the operator is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.61», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.61», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.61», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.61», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.61», "c", some 6⟩, rules := [{ kind := .permission, who := "railroad", what := "deactivate data or image recording devices only under specified regulations", refs := [⟨UsLaw.Cfr.T49.«s229.135», "", none⟩, ⟨UsLaw.Cfr.T49.«s229.136», "", none⟩], quote := "device to record data concerning the operation" },
+        { kind := .exemption, who := "freight locomotive", what := "section does not apply to image recording devices installed thereon", scope := "freight locomotives", quote := "This section does not apply to inward-" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s218_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.7», "a", some 0⟩, rules := [{ kind := .permission, who := "railroad", what := "petition FRA for waiver of compliance with this part", quote := "A railroad may petition the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.7», "b", some 1⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file waiver petition containing information required by part 211", quote := "Each petition for a waiver under" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.7», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "grant waiver subject to conditions deemed necessary", cond := ["in public interest", "consistent with railroad safety"], quote := "he may grant the waiver subject" },
+        { kind := .duty, who := "Administrator", what := "publish notice of waiver granted and reasons in Federal Register", quote := "Notice of each waiver granted, including" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s218_71 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.71», "", none⟩, rules := [{ kind := .purpose, who := "railroad", what := "prescribes minimum requirements governing protection of camp cars housing employees", quote := "This subpart prescribes minimum requirements governing" },
+        { kind := .exemption, who := "camp cars", what := "subpart does not apply to camp cars while in train", quote := "The rule does not apply to such" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_73 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.73», "a", some 0⟩, rules := [{ kind := .effect, who := "warning signal", what := "signify that employees are in or around camp cars", refs := [⟨UsLaw.Cfr.T49.«s218.75», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.77», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.79», "", none⟩], quote := "signify that employees are in, around, or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.73», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "railroad", what := "move camp cars for coupling or to another location", when := "warning signals displayed", quote := "The camp cars may not be moved" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.73», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "railroad", what := "place rolling equipment to reduce or block view of signal", when := "warning signals displayed", quote := "Rolling equipment may not be placed on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.73», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "rolling equipment", what := "pass a warning signal", when := "warning signals displayed", quote := "Rolling equipment may not pass a warning" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.73», "b", some 4⟩, rules := [{ kind := .duty, who := "designated occupant", what := "display warning signal as soon as cars placed on track", refs := [⟨UsLaw.Cfr.T49.«s218.75», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.79», "", none⟩], quote := "displayed by a designated occupant of the" },
+        { kind := .permission, who := "designated occupant", what := "remove warning signals prior to moving cars to another location", refs := [⟨UsLaw.Cfr.T49.«s218.75», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.79», "", none⟩], quote := "signals may only be removed by those" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s218_75 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.75», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.75», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "display warning signal at or near each switch providing access", when := "camp cars parked on track", quote := "warning signal shall be displayed at or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.75», "b", some 1⟩, rules := [{ kind := .duty, who := "person in charge of camp car occupants", what := "immediately notify person responsible for directing train movements", when := "camp cars requiring protection are on track", quote := "person in charge of the camp car" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.75», "c", some 2⟩, rules := [{ kind := .duty, who := "train movement director", what := "alert affected personnel to presence of camp cars upon notification", quote := "take appropriate action to alert affected personnel" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.75», "d", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "line switch against movement, lock, and spike", scope := "manually operated switches accessing camp car track", quote := "Each manually operating switch providing access to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.75», "e", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "protect remotely controlled switch in accordance with § 218.77", refs := [⟨UsLaw.Cfr.T49.«s218.77», "", none⟩], quote := "remotely controlled switch providing access to the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s218_77 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.77», "a", some 0⟩, rules := [{ kind := .duty, who := "remotely controlled switch operator", what := "line switch against movement and lock before informing person in charge", quote := "he shall line such switch against movement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.77», "b", some 1⟩, rules := [{ kind := .prohibition, who := "remotely controlled switch operator", what := "remove locking device", exc := ["informed by person in charge protection is unneeded"], quote := "operator may not remove the locking device" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.77», "c", some 2⟩, rules := [{ kind := .duty, who := "remotely controlled switch operator", what := "maintain written record of notification for 15 days", amt := "15 days", refs := [⟨UsLaw.Cfr.T49.«s218.77», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.77», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.77», "c/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.77», "c/4", some 6⟩], quote := "operator shall maintain for 15 days" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.77», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.77», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.77», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.77», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.77», "d", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "position locked derail at least 150 feet away and display signal", amt := "150 feet", scope := "occupied camp cars parked on main track", quote := "When occupied camp cars are parked on" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s218_79 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.79»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.79», "", none⟩, rules := [{ kind := .permission, who := "railroad", what := "use alternative methods of camp car protection", refs := [⟨UsLaw.Cfr.T49.«s218.75», "", none⟩, ⟨UsLaw.Cfr.T49.«s218.77», "", none⟩], quote := "the following methods of protection may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.79», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.79», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "display warning signal at or near each access switch", scope := "occupied camp cars on track other than main", quote := "warning signal must be displayed at or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.79», "a/2", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "line entrance/departure switches against movement and lock", scope := "occupied camp cars on track other than main", quote := "Each switch providing entrance to or departure" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.79», "a/3", some 3⟩, rules := [{ kind := .effect, who := "derail", what := "fulfill manually operated switch requirements", cond := ["area speed restricted to at most 5 mph", "positioned at least 50 feet away", "locked in derailing position", "warning signal displayed"], amt := "5 mph, 50 feet", refs := [⟨UsLaw.Cfr.T49.«s218.79», "a/2", some 2⟩], quote := "will fulfill the requirements of a manually" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.79», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.79», "b/1", some 5⟩, rules := [{ kind := .effect, who := "derail", what := "fulfill manually operated switch requirements", cond := ["positioned at least 150 feet from equipment"], exc := ["paragraph (a) applies"], amt := "150 feet", scope := "track other than main track", refs := [⟨UsLaw.Cfr.T49.«s218.79», "a", some 0⟩], quote := "will fulfill the requirements of a manually" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.79», "b/2", some 6⟩, rules := [{ kind := .duty, who := "railroad", what := "lock derail in derailing position and display warning signal", exc := ["paragraph (a) applies"], scope := "track other than main track", refs := [⟨UsLaw.Cfr.T49.«s218.79», "a", some 0⟩], quote := "Each derail must be locked in a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s218_80 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.80», "", none⟩, rules := [{ kind := .prohibition, who := "railroad", what := "hump or flat switch occupied camp cars", exc := ["coupled to a locomotive"], quote := "Occupied cars may not be humped or" }] }],
+    worded := [none] }
+
+noncomputable def c_s218_9 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.9», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "civil penalty per violation", cond := ["violates or causes violation of this part"], amt := "between minimum and ordinary maximum CMP", quote := "is subject to a civil penalty" },
+        { kind := .penalty, who := "individual", what := "civil penalty per violation", cond := ["willful violation"], amt := "between minimum and ordinary maximum CMP", quote := "penalties may be assessed against individuals" },
+        { kind := .penalty, who := "person", what := "civil penalty up to aggravated maximum CMP per violation", cond := ["grossly negligent or pattern created imminent hazard", "or death or injury occurred"], amt := "<= aggravated maximum CMP", refs := [⟨UsLaw.Cfr.T49.«s218.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s218.9», "a/2", some 2⟩], quote := "penalty not to exceed the aggravated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.9», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.9», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.9», "b", some 3⟩, rules := [{ kind := .definition, who := "Person", what := "entity of any type covered under 49 U.S.C. 21301", refs := [⟨UsLaw.Usc.T49.«s21301», "", none⟩], quote := "“Person” means an entity of any" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.9», "c", some 4⟩, rules := [{ kind := .effect, who := "violation", what := "each day violation continues constitutes separate offense", quote := "Each day a violation continues shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s218_91 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.91», "a", some 0⟩, rules := [{ kind := .purpose, who := "railroad", what := "prevent accidents from mishandling equipment, switches, and derails", quote := "The purpose of this subpart is to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.91», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "prescribe minimum operating rule requirements for handling equipment and switches", quote := "This subpart prescribes minimum operating rule requirements" },
+        { kind := .permission, who := "railroad", what := "prescribe additional or more stringent requirements in operating rules", quote := "Each railroad may prescribe additional or more" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s218_93 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.93», "", none⟩, rules := [{ kind := .definition, who := "Clearance point", what := "location near turnout beyond which passage on adjacent tracks unsafe", quote := "Clearance point means the location" },
+        { kind := .duty, who := "railroad", what := "accommodate person riding side of car at clearance point", cond := ["operating rules permit riding side of car"], quote := "a clearance point shall accommodate" },
+        { kind := .definition, who := "Correspondence of crossover switches", what := "both switches lined for crossover or both for straight tracks", quote := "Correspondence of crossover switches means" },
+        { kind := .definition, who := "Crossover", what := "connection between two adjacent tracks consisting of two switches", quote := "Crossover means, for purposes" },
+        { kind := .definition, who := "Departure track", what := "classification yard track where rolling equipment is placed for outgoing movement", quote := "Departure track means a track located" },
+        { kind := .definition, who := "Employee", what := "individual engaged or compensated by railroad or contractor performing subpart duties", quote := "Employee means an individual who is" },
+        { kind := .definition, who := "Foul or fouling a track", what := "equipment located between clearance point and switch points", quote := "Foul or fouling a track means" },
+        { kind := .definition, who := "FRA", what := "Federal Railroad Administration", quote := "FRA means the Federal Railroad" },
+        { kind := .definition, who := "Hand-operated switch", what := "switch operated by manual manipulation excluding protected push button or radio", quote := "Hand-operated switch means any type" },
+        { kind := .definition, who := "Highway-rail grade crossing", what := "at-grade roadway crossing identified by inventory number or marked by signs", quote := "Highway-rail grade crossing means" },
+        { kind := .definition, who := "Industry track", what := "switching track or tracks serving commercial industry other than railroad", quote := "Industry track means a switching track" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.93», "1", some 0⟩, rules := [{ kind := .definition, who := "Locomotive", what := "on-track equipment with propelling motors designed for moving other equipment", refs := [⟨UsLaw.Cfr.T49.«s218.93», "", none⟩], quote := "With one or more propelling motors" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.93», "2", some 1⟩, rules := [{ kind := .definition, who := "Locomotive", what := "on-track equipment with propelling motors to carry freight or passenger traffic", refs := [⟨UsLaw.Cfr.T49.«s218.93», "", none⟩], quote := "With one or more propelling motors" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.93», "3", some 2⟩, rules := [{ kind := .definition, who := "Locomotive", what := "on-track equipment without propelling motors but with control stands", refs := [⟨UsLaw.Cfr.T49.«s218.93», "", none⟩], quote := "Without propelling motors but with one" },
+        { kind := .definition, who := "Pedestrian crossing", what := "separate designated sidewalk or pathway where pedestrians cross tracks", quote := "Pedestrian crossing means a separate" },
+        { kind := .effect, who := "sidewalk crossing", what := "deemed part of highway-rail grade crossing and not pedestrian crossing", cond := ["contiguous with or adjacent to grade crossing"], quote := "Sidewalk crossings contiguous with, or separate" },
+        { kind := .definition, who := "Qualified", what := "completed all required instruction, training, and examination programs", quote := "Qualified means that a person has" },
+        { kind := .definition, who := "Remote control operator", what := "locomotive engineer certified by railroad to operate remote control locomotives", refs := [⟨UsLaw.Cfr.T49.«s240.7», "", none⟩, ⟨UsLaw.Cfr.T49.«s240.107», "", none⟩], quote := "Remote control operator means a locomotive" },
+        { kind := .definition, who := "Remote control zone", what := "tracks within defined limits designated where remote control locomotives operate unassigned", quote := "Remote control zone means one or" },
+        { kind := .definition, who := "Roadway maintenance activity", what := "work limited to duties prescribed for roadway worker in section", refs := [⟨UsLaw.Cfr.T49.«s218.93», "", none⟩], quote := "Roadway maintenance activity means any" },
+        { kind := .definition, who := "Roadway worker", what := "employee whose duties include inspection, construction, maintenance, or repair of track", refs := [⟨UsLaw.Cfr.T49.«s214.7», "", none⟩], quote := "Roadway worker means any employee" },
+        { kind := .definition, who := "Roadway worker in charge", what := "roadway worker qualified for establishing on-track safety for groups", refs := [⟨UsLaw.Cfr.T49.«s214.353», "", none⟩], quote := "Roadway worker in charge means" },
+        { kind := .definition, who := "Siding", what := "auxiliary track adjacent and connected to main track for meeting/passing", quote := "Siding means an auxiliary track" },
+        { kind := .definition, who := "Signaled siding", what := "siding within TCS territory or interlocking limits authorized by signal", quote := "Signaled siding means a siding within" },
+        { kind := .definition, who := "Switchtender", what := "qualified employee assigned to handle switches at specific location", quote := "Switchtender means a qualified employee" },
+        { kind := .definition, who := "Track is clear", what := "unoccupied, specified crossings protected, switches lined, and room sufficient", refs := [⟨UsLaw.Cfr.T49.«s218.93», "3/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.93», "3/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s218.93», "3/iii", some 5⟩, ⟨UsLaw.Cfr.T49.«s218.93», "4", some 7⟩], quote := "Track is clear means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.93», "3/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.93», "3/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.93», "3/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.93», "4", some 7⟩, rules := [{ kind := .definition, who := "Yard access crossing", what := "private grade crossing in yard open to public or non-employees", quote := "Yard access crossing means a private" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7] }
+
+noncomputable def c_s218_95 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain written program of instruction, training, and examination", quote := "each railroad shall maintain a written" },
+        { kind := .permission, who := "railroad", what := "consolidate instruction, training, or examination with program under § 217.11", cond := ["all requirements of this subpart are satisfied"], refs := [⟨UsLaw.Cfr.T49.«s217.11», "", none⟩], quote := "a railroad may consolidate any portion" },
+        { kind := .effect, who := "employee", what := "considered qualified", cond := ["successfully completes all instruction, training, and examination"], quote := "shall be considered qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "address requirements of subpart and noncompliance consequences in written program", quote := "program of instruction, training, and examination" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/2", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "include procedures addressing qualifying employees in necessary technology in program", quote := "shall include procedures addressing how" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/3", some 8⟩, rules := [{ kind := .duty, who := "employee performing subpart duties", what := "be initially qualified prior to July 1, 2009", when := "prior to July 1, 2009", quote := "shall be initially qualified prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/4", some 9⟩, rules := [{ kind := .prohibition, who := "employee", what := "perform work requiring compliance unless qualified within previous three years", when := "beginning July 1, 2009", quote := "no employee shall perform work" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "a/5", some 10⟩, rules := [{ kind := .duty, who := "records of completion", what := "document qualification of employees under this subpart", quote := "records of successful completion of instruction" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "b", some 11⟩, rules := [{ kind := .duty, who := "railroad", what := "retain records of completion for three calendar years after applicable year", amt := "3 calendar years", quote := "shall be retained at its system" },
+        { kind := .duty, who := "railroad", what := "make records available to FRA representatives during normal business hours", quote := "made available to representatives of the" },
+        { kind := .power, who := "railroad", what := "retain program or records by electronic recordkeeping under §§ 217.9(g), 217.11(c)", refs := [⟨UsLaw.Cfr.T49.«s217.9», "g", some 34⟩, ⟨UsLaw.Cfr.T49.«s217.11», "c", some 7⟩], quote := "is authorized to retain a program" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "c", some 12⟩, rules := [{ kind := .power, who := "Associate Administrator for Safety", what := "disapprove program for cause stated", quote := "may, for cause stated, disapprove" },
+        { kind := .duty, who := "Associate Administrator for Safety", what := "make notification of disapproval in writing and specify basis", cond := ["Associate Administrator disapproves program"], quote := "Notification of such disapproval shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "c/1", some 13⟩, rules := [{ kind := .duty, who := "railroad", what := "amend program and submit it or provide written response", cond := ["Associate Administrator for Safety disapproves program"], when := "within 35 days from written notification", refs := [⟨UsLaw.Cfr.T49.«s218.95», "c/1/i", some 14⟩, ⟨UsLaw.Cfr.T49.«s218.95», "c/1/ii", some 15⟩], quote := "The railroad has 35 days" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "c/1/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "c/1/ii", some 15⟩, rules := [{ kind := .duty, who := "Associate Administrator for Safety", what := "inform railroad of FRA's final decision in writing", cond := ["railroad provides written response in support"], quote := "who informs the railroad of FRA's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.95», "c/2", some 16⟩, rules := [{ kind := .effect, who := "failure to submit revisions", what := "considered failure to implement program under this part", quote := "will be considered a failure to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s218_97 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.97»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "inform railroad or employer upon good faith violation determination", quote := "An employee shall inform the railroad" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad or employer", what := "train and ensure compliance by employees with subpart", quote := "Each railroad or employer is responsible" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "b/1", some 2⟩, rules := [{ kind := .duty, who := "railroad or employer", what := "adopt and implement written good faith challenge procedures", quote := "Each railroad or employer shall adopt" },
+        { kind := .duty, who := "written procedures", what := "provide prompt and equitable resolution of challenges", quote := "written procedures shall provide for prompt" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "b/2", some 3⟩, rules := [{ kind := .duty, who := "written procedures", what := "indicate good faith challenge does not abridge rights or remedies", refs := [⟨UsLaw.Usc.T29.«s651», "", none⟩, ⟨UsLaw.Usc.T6.«s1142», "", none⟩, ⟨UsLaw.Usc.T49.«s20109», "", none⟩], quote := "written procedures required by this section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "b/3", some 4⟩, rules := [{ kind := .duty, who := "railroad or employer", what := "instruct each affected employee on written procedures under § 217.11", refs := [⟨UsLaw.Cfr.T49.«s217.11», "", none⟩], quote := "Each affected employee shall be instructed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "b/4", some 5⟩, rules := [{ kind := .duty, who := "railroad or employer", what := "provide copy of current written procedures to each affected employee", quote := "A copy of the current written" },
+        { kind := .duty, who := "railroad or employer", what := "make written procedures available for FRA inspection and copying", quote := "made available for inspection and copying" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/1", some 7⟩, rules := [{ kind := .duty, who := "written procedures", what := "grant each employee right to challenge directive violating subpart", quote := "Grant each employee the right to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/2", some 8⟩, rules := [{ kind := .duty, who := "written procedures", what := "provide railroad shall not require compliance until challenge resolved", quote := "Provide that the railroad or employer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/3", some 9⟩, rules := [{ kind := .duty, who := "written procedures", what := "provide railroad may require challenging employee to perform unrelated tasks", quote := "Provide that the railroad or employer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/4", some 10⟩, rules := [{ kind := .duty, who := "written procedures", what := "provide employer may direct other employee to perform challenged task", refs := [⟨UsLaw.Cfr.T49.«s218.97», "c/4", some 10⟩], quote := "Provide that the railroad or employer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/5", some 11⟩, rules := [{ kind := .duty, who := "written procedures", what := "provide options for resolving challenges", refs := [⟨UsLaw.Cfr.T49.«s218.97», "c/5/i", some 12⟩, ⟨UsLaw.Cfr.T49.«s218.97», "c/5/ii", some 13⟩, ⟨UsLaw.Cfr.T49.«s218.97», "c/5/iii", some 14⟩, ⟨UsLaw.Cfr.T49.«s218.97», "c/5/iv", some 15⟩], quote := "Provide that a challenge may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/5/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/5/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/5/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "c/5/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "d/1", some 17⟩, rules := [{ kind := .duty, who := "written procedures", what := "provide immediate review by railroad officer, excluding person issuing directive", exc := ["railroad has less than 400,000 annual hours"], refs := [⟨UsLaw.Cfr.T49.«s218.97», "d/1/i", some 18⟩, ⟨UsLaw.Cfr.T49.«s218.97», "d/1/ii", some 19⟩], quote := "Provide for immediate review by at" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "d/1/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "d/1/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "d/2", some 20⟩, rules := [{ kind := .duty, who := "written procedures", what := "provide officer explains anti-retaliation protections if directive confirmed", refs := [⟨UsLaw.Cfr.T49.«s218.97», "d/2", some 20⟩], quote := "Provide that if the officer making" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "d/3", some 21⟩, rules := [{ kind := .duty, who := "written procedures", what := "provide employee opportunity to document protest and retain copy", when := "before tour of duty is complete", quote := "Provide that the employee be afforded" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "d/4", some 22⟩, rules := [{ kind := .duty, who := "written procedures", what := "provide employee right to further review within 30 days", amt := "30 days", quote := "Provide that the employee, upon written" },
+        { kind := .duty, who := "designated railroad officer", what := "make verification decision in writing to employee", quote := "The verification decision shall be made" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "e/1", some 24⟩, rules := [{ kind := .duty, who := "employer or railroad", what := "retain copy of written procedures at system and division headquarters", quote := "A copy of the written procedures" },
+        { kind := .duty, who := "employer or railroad", what := "make written procedures available to FRA for inspection and copying", quote := "made available to representatives of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "e/2", some 25⟩, rules := [{ kind := .duty, who := "employer or railroad", what := "retain verification decision for at least one calendar year", amt := "1 calendar year", refs := [⟨UsLaw.Cfr.T49.«s218.97», "d/4", some 22⟩], quote := "shall be retained at the employer" },
+        { kind := .duty, who := "employer or railroad", what := "make verification decision available to FRA for inspection and copying", quote := "made available to representatives of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.97», "e/3", some 26⟩, rules := [{ kind := .power, who := "employer or railroad", what := "retain prescribed information by electronic recordkeeping under § 217.9(g)(1)-(5)", refs := [⟨UsLaw.Cfr.T49.«s217.9», "g/1", some 35⟩], quote := "is authorized to retain by electronic" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26] }
+
+noncomputable def c_s218_99 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s218.99»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each railroad", what := "adopt and comply with operating rule complying with section", quote := "Each railroad shall adopt and comply" },
+        { kind := .effect, who := "violator of complying operating rule", what := "considered to have violated requirements of this section", quote := "shall be considered to have violated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "rolling equipment", what := "section does not apply to free rolling equipment during kicking, humping, dropping", cond := ["intentionally shoved to roll without power"], quote := "do not apply to rolling equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "b", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not shove or push rolling equipment before engineer is briefed", quote := "Rolling equipment shall not be shoved" },
+        { kind := .duty, who := "person directing move", what := "include communication means and point protection in job briefing", quote := "The job briefing shall include" },
+        { kind := .prohibition, who := "employee directing movement", what := "not engage in task unrelated to oversight of movement", when := "during shoving or pushing movement", quote := "shall not engage in any task" },
+        { kind := .duty, who := "crewmember or other qualified employee", what := "provide point protection by determining track clear and giving signals", when := "rolling equipment or lite train is shoved", refs := [⟨UsLaw.Cfr.T49.«s218.99», "b/3/i", some 7⟩, ⟨UsLaw.Cfr.T49.«s218.99», "b/3/ii", some 8⟩], quote := "point protection shall be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "b/3/i", some 7⟩, rules := [{ kind := .permission, who := "crewmember or other qualified employee", what := "determine track clear with monitored cameras or other technology", cond := ["technology provides equivalent protection"], quote := "may be made with the aid" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "crewmember or other qualified employee", what := "provide point protection by giving signals or instructions", when := "rolling equipment or lite locomotive train pushed", quote := "Giving signals or instructions necessary to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "c", some 9⟩, rules := [{ kind := .effect, who := "remote control movements", what := "considered shoving or pushing movements", exc := ["operator on leading end visually determines conditions"], quote := "All remote control movements are considered" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "c/1/i", some 11⟩, rules := [{ kind := .duty, who := "remote control operator", what := "visually determine direction equipment moves", exc := ["crewmember visually determines and confirms"], when := "initiating remote control movement", refs := [⟨UsLaw.Cfr.T49.«s218.99», "c/1/ii", some 12⟩], quote := "operator shall visually determine the direction" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "c/1/ii", some 12⟩, rules := [{ kind := .duty, who := "member of crew", what := "visually determine direction equipment moves and confirm with operator", exc := ["operator visually determines"], when := "initiating remote control movement", refs := [⟨UsLaw.Cfr.T49.«s218.99», "c/1/i", some 11⟩], quote := "crew shall visually determine the direction" },
+        { kind := .duty, who := "person operating movement", what := "immediately stop movement", cond := ["no confirmation of direction received"], quote := "movement shall be immediately stopped" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "c/2", some 13⟩, rules := [{ kind := .duty, who := "railroad", what := "demonstrate pull-out protection technology is failsafe or redundant", cond := ["technology relied upon for pull-out protection"], refs := [⟨UsLaw.Cfr.T49.«s218.99», "c/2/i", some 14⟩, ⟨UsLaw.Cfr.T49.«s218.99», "c/2/ii", some 15⟩], quote := "technology shall be demonstrated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "c/2/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "c/2/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "d", some 16⟩, rules := [{ kind := .exemption, who := "person directing movement", what := "need not make new clear track determination prior to movement", cond := ["controlling locomotive on pull-out end", "zone not jointly occupied", "initial determination made by qualifying crew"], when := "after initial clear track determination in remote control zone", refs := [⟨UsLaw.Cfr.T49.«s218.99», "d/1", some 17⟩, ⟨UsLaw.Cfr.T49.«s218.99», "d/2", some 18⟩, ⟨UsLaw.Cfr.T49.«s218.99», "d/3", some 19⟩], quote := "it is not necessary to make" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "d/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "d/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "d/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "d/3/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "d/3/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "d/3/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e", some 23⟩, rules := [{ kind := .exemption, who := "railroad", what := "need not comply with paragraphs (b) through (d)", cond := ["push-pull, helper, roadway maintenance, main track, or departure track exception applies"], refs := [⟨UsLaw.Cfr.T49.«s218.99», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s218.99», "c", some 9⟩, ⟨UsLaw.Cfr.T49.«s218.99», "d", some 16⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/1", some 24⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/2", some 25⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/3", some 26⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/4", some 27⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/5", some 41⟩], quote := "does not need to comply" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/1", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/2", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/3", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/i/A", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/i/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/iii", some 32⟩, rules := [{ kind := .prohibition, who := "train crew", what := "not shove into or within yard, restricted, drawbridge, or work limits", scope := "main track or signaled siding", quote := "Movement shall not be made into" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/iv", some 33⟩, rules := [{ kind := .prohibition, who := "train crew", what := "not enter or foul grade or pedestrian crossing", exc := ["gates lowered", "employee stationed", "or flashing lights with clear track at under 15 mph"], scope := "main track or signaled siding", refs := [⟨UsLaw.Cfr.T49.«s218.99», "e/4/iv/A", some 34⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/4/iv/B", some 35⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/4/iv/C", some 36⟩], quote := "Movement shall not enter or foul" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/iv/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/iv/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/iv/C", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/v", some 37⟩, rules := [{ kind := .prohibition, who := "train crew", what := "not move into or within interlocking or controlled point limits", exc := ["signal above restricting", "observed occupying circuit", "within train length"], scope := "main track or signaled siding", refs := [⟨UsLaw.Cfr.T49.«s218.99», "e/4/v/A", some 38⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/4/v/B", some 39⟩, ⟨UsLaw.Cfr.T49.«s218.99», "e/4/v/C", some 40⟩], quote := "Movement shall not be made into" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/v/A", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/v/B", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/4/v/C", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5/i", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5/ii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5/iii", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5/iv", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5/v", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5/vi", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5/vii", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s218.99», "e/5/viii", some 49⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
+
+noncomputable def c_s219_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FRA", what := "prevent accidents from railroad employee impairment", quote := "The purpose of this part is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1», "b", some 1⟩, rules := [{ kind := .establishment, who := "FRA", what := "prescribe minimum Federal safety standards for alcohol and drug control", quote := "This part prescribes minimum Federal safety" },
+        { kind := .permission, who := "railroad", what := "adopt and enforce additional non-inconsistent requirements", quote := "does not restrict a railroad from" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s219_10 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.10», "a", some 0⟩, rules := [{ kind := .penalty, who := "person violating requirement", what := "civil penalty per violation", refs := [⟨UsLaw.Cfr.T49.«s219.5», "", none⟩], quote := "is subject to a civil penalty" },
+        { kind := .penalty, who := "individual", what := "civil penalty assessed only for willful violations", quote := "may be assessed against individuals only" },
+        { kind := .penalty, who := "violator", what := "aggravated maximum civil penalty assessed", cond := ["imminent hazard created or death/injury occurred"], refs := [⟨UsLaw.Cfr.T49.«s219.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s219.10», "a/2", some 2⟩], quote := "penalty not to exceed the aggravated maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.10», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.10», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.10», "b", some 3⟩, rules := [{ kind := .effect, who := "railroad", what := "each day violation continues constitutes separate offense", quote := "Each day a violation continues constitutes" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s219_1001 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.1001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "a", some 0⟩, rules := [{ kind := .purpose, who := "regulated employees", what := "help prevent adverse effects of drug and alcohol abuse", quote := "The purpose of this subpart is" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "b/1", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "adopt, publish, and implement self-referral program", quote := "railroad must adopt, publish, and implement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "b/2", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "adopt, publish, and implement co-worker referral program", quote := "railroad must adopt, publish, and implement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "c/1", some 5⟩, rules := [{ kind := .permission, who := "railroad", what := "adopt, publish, and implement non-peer referral program", quote := "railroad may adopt, publish, and implement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "c/2", some 6⟩, rules := [{ kind := .permission, who := "railroad", what := "adopt, publish, and implement alternate program meeting 219.1003 or 219.1007", refs := [⟨UsLaw.Cfr.T49.«s219.1003», "", none⟩, ⟨UsLaw.Cfr.T49.«s219.1007», "", none⟩], quote := "railroad may adopt, publish, and implement" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "d/1", some 8⟩, rules := [{ kind := .effect, who := "this subpart", what := "not require compensation during restricted referral program period", quote := "Nothing in this subpart may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "d/2", some 9⟩, rules := [{ kind := .effect, who := "this subpart", what := "not require adherence to referral program when avoiding imminent detection", quote := "Nothing in this subpart may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "d/3", some 10⟩, rules := [{ kind := .effect, who := "this subpart", what := "not interfere with subpart D reasonable suspicion testing requirements", quote := "Nothing in this subpart may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "d/4", some 11⟩, rules := [{ kind := .effect, who := "this subpart", what := "not interfere with 219.104(d) responsive action requirements", refs := [⟨UsLaw.Cfr.T49.«s219.104», "d", some 10⟩, ⟨UsLaw.Cfr.T49.«s219.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s219.102», "", none⟩], quote := "Nothing in this subpart may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1001», "d/5", some 12⟩, rules := [{ kind := .effect, who := "this subpart", what := "not limit railroad discretion to discipline for rule violations or offenses", exc := ["this subpart specifically provides"], quote := "Nothing in this subpart may be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s219_1003 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.1003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "a", some 0⟩, rules := [{ kind := .duty, who := "referral program", what := "specify allowances, conditions, and procedures for referrals", quote := "referral program must specify the allowances" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "identify designated DAC contacts and timing expectations for self-referral", refs := [⟨UsLaw.Cfr.T49.«s219.1005», "", none⟩], quote := "railroad must identify one or more" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "a/2", some 2⟩, rules := [{ kind := .permission, who := "railroad", what := "accept co-worker referral only if alleging employee unsafe or in violation", quote := "railroad may accept a referral under" },
+        { kind := .duty, who := "regulated employee", what := "waive charge investigation and contact DAC within reasonable period", quote := "employee must waive investigation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "a/3", some 3⟩, rules := [{ kind := .permission, who := "railroad", what := "remove employee under non-peer referral only if confirmed unsafe or violating", quote := "railroad may remove a regulated employee" },
+        { kind := .duty, who := "regulated employee", what := "waive charge investigation and contact DAC within reasonable period", quote := "employee must waive investigation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "b", some 4⟩, rules := [{ kind := .right, who := "regulated employee", what := "maintain employment relationship with railroad", cond := ["seeks assistance or is referred", "completes DAC specified program"], refs := [⟨UsLaw.Cfr.T49.«s219.1003», "b/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s219.1003», "b/2", some 6⟩], quote := "regulated employee who is affected by" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "c", some 7⟩, rules := [{ kind := .effect, who := "regulated employee", what := "relationship disposition is subject to normal employment action", cond := ["does not seek assistance or fails cooperating"], quote := "disposition of the employee's relationship with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "d/1", some 9⟩, rules := [{ kind := .duty, who := "DAC", what := "evaluate regulated employee entering referral program", quote := "DAC acceptable to the railroad must" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "d/2", some 10⟩, rules := [{ kind := .duty, who := "DAC", what := "meet applicable state standards and comply with this subpart", quote := "DAC must meet any applicable state" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "d/3", some 11⟩, rules := [{ kind := .duty, who := "DAC", what := "determine appropriate level of care to resolve abuse problems", quote := "DAC must determine the appropriate level" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "e", some 12⟩, rules := [{ kind := .duty, who := "referral program", what := "stipulate active disorder employee cannot perform regulated service", quote := "referral program must stipulate that a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "f", some 13⟩, rules := [{ kind := .duty, who := "railroad", what := "treat employee referral and subsequent handling as confidential", exc := ["paragraph (l) applies"], refs := [⟨UsLaw.Cfr.T49.«s219.1003», "l", some 23⟩], quote := "railroad must treat a regulated employee's" },
+        { kind := .prohibition, who := "personnel", what := "access identities in referral programs", exc := ["personnel administer railroad referral programs"], quote := "Only personnel who administer the railroad's" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "g", some 14⟩, rules := [{ kind := .duty, who := "railroad", what := "grant employee minimum leave of absence recommended by DAC", quote := "railroad must grant a regulated employee" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "h/1", some 16⟩, rules := [{ kind := .duty, who := "railroad", what := "return employee to service upon DAC recommendation", exc := ["219.1001(d)(4) or 219.1005 provides otherwise"], refs := [⟨UsLaw.Cfr.T49.«s219.1001», "d/4", some 11⟩, ⟨UsLaw.Cfr.T49.«s219.1005», "", none⟩], quote := "railroad must return an regulated employee" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "h/2", some 17⟩, rules := [{ kind := .power, who := "DAC", what := "determine appropriate number and frequency of follow-up tests", quote := "DAC determines the appropriate number and" },
+        { kind := .power, who := "railroad", what := "determine dates of follow-up testing", quote := "railroad determines the dates of testing" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "h/3", some 18⟩, rules := [{ kind := .permission, who := "railroad", what := "condition return to service on completing return-to-service medical evaluation", quote := "railroad may condition an employee's return" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "h/4", some 19⟩, rules := [{ kind := .duty, who := "railroad", what := "return employee to service within five working days of notification", exc := ["employee has disqualifying medical condition"], amt := "5 working days", quote := "railroad must return an employee to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "i", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "change DAC evaluation or recommendations for assistance", exc := ["DAC who conducted initial evaluation"], quote := "No person—whether an employing railroad, managed" },
+        { kind := .power, who := "DAC", what := "modify initial evaluation and follow-up recommendations based on information", quote := "DAC who made the initial evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "j", some 21⟩, rules := [{ kind := .duty, who := "referral program", what := "state confidentiality is waived if employee refuses recommended program", cond := ["certified locomotive engineer, certified conductor, or certification candidate"], refs := [⟨UsLaw.Cfr.T49.«s240.119», "g", some 28⟩, ⟨UsLaw.Cfr.T49.«s242.115», "g", some 28⟩], quote := "referral program must state that confidentiality" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "k", some 22⟩, rules := [{ kind := .permission, who := "railroad", what := "begin investigation if employee does not contact DAC within limits", quote := "railroad may begin an investigation to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "l", some 23⟩, rules := [{ kind := .duty, who := "DAC", what := "complete evaluation within 10 working days of employee contact", amt := "10 working days", quote := "DAC's evaluation must be completed within" },
+        { kind := .duty, who := "DAC", what := "complete multiple evaluations within 20 working days", cond := ["employee needs more than one evaluation"], amt := "20 working days", quote := "evaluations must be completed within 20" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1003», "m", some 24⟩, rules := [{ kind := .prohibition, who := "referral program", what := "establish follow-up exceeding 24 months beyond initial removal", exc := ["entry involved substantiated part 219 violation"], amt := "24 months", quote := "follow-up treatment, care, or testing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s219_1005 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.1005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "a", some 0⟩, rules := [{ kind := .permission, who := "referral program", what := "provide rule of confidentiality is waived", cond := ["affected labor organization approves", "condition in (a)(1) or (a)(2) met"], refs := [⟨UsLaw.Cfr.T49.«s219.1005», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s219.1005», "a/2", some 2⟩], quote := "program may provide that the rule" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "b", some 3⟩, rules := [{ kind := .permission, who := "referral program", what := "require return-to-service medical examination for reinstatement", cond := ["affected labor organization approves"], quote := "program may require successful completion of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "c", some 4⟩, rules := [{ kind := .permission, who := "referral program", what := "exclude regulated employee previously assisted under substantially consistent program", cond := ["affected labor organization approves"], quote := "program may provide that it does" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "d", some 5⟩, rules := [{ kind := .permission, who := "referral program", what := "require reporting during non-duty hours or while unimpaired", cond := ["affected labor organization approves"], refs := [⟨UsLaw.Cfr.T49.«s219.1005», "d/1", some 6⟩, ⟨UsLaw.Cfr.T49.«s219.1005», "d/2", some 7⟩], quote := "program may provide that, in order" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1005», "d/2", some 7⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s219_1007 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.1007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1007», "a", some 0⟩, rules := [{ kind := .permission, who := "railroad", what := "develop, publish, and implement alternate programs meeting 219.1001 standards", cond := ["written concurrence of recognized employee representatives"], refs := [⟨UsLaw.Cfr.T49.«s219.1001», "", none⟩], quote := "railroad is permitted to develop, publish" },
+        { kind := .permission, who := "railroad or labor organization", what := "adopt programs affording more favorable conditions to troubled employees", refs := [⟨UsLaw.Cfr.T49.«s219.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s219.102», "", none⟩, ⟨UsLaw.Cfr.T49.«s219.103», "", none⟩], quote := "Nothing in this subpart restricts a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1007», "b", some 1⟩, rules := [{ kind := .duty, who := "agreement or document", what := "make express reference to this subpart and intent of alternate program", quote := "agreement or other document must make" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1007», "c", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "file concurrence document and alternate program with FRA Program Manager", refs := [⟨UsLaw.Cfr.T49.«s219.1007», "b", some 1⟩], quote := "railroad must file the agreement or" },
+        { kind := .power, who := "FRA", what := "approve alternate program based on meeting 219.1001 objectives", refs := [⟨UsLaw.Cfr.T49.«s219.1001», "", none⟩], quote := "FRA will base its approval on" },
+        { kind := .duty, who := "railroad", what := "file notice with FRA 30 days before amending alternate policy", amt := "30 days", quote := "railroad must file a notice with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1007», "d", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "implement 219.1001 programs for employees not covered by alternate program", refs := [⟨UsLaw.Cfr.T49.«s219.1001», "", none⟩], quote := "This section does not excuse a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.1007», "e", some 4⟩, rules := [{ kind := .power, who := "FRA", what := "inspect aggregate data of railroad prevention and rehabilitation programs", refs := [⟨UsLaw.Cfr.T49.«s219.105», "c", some 5⟩], quote := "FRA has the authority to inspect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s219_101 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "regulated employee", what := "not use or possess alcohol or controlled substance", cond := ["on duty", "subject to regulated service"], exc := ["/us/cfr/t49/s219.103"], refs := [⟨UsLaw.Cfr.T49.«s219.103», "", none⟩], quote := "No regulated employee may use or possess" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/2/i", some 3⟩, rules := [{ kind := .prohibition, who := "regulated employee", what := "not report for or remain on duty", cond := ["under influence of or impaired by alcohol"], exc := ["/us/cfr/t49/s219.103"], refs := [⟨UsLaw.Cfr.T49.«s219.103», "", none⟩], quote := "Under the influence of or impaired" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/2/ii", some 4⟩, rules := [{ kind := .prohibition, who := "regulated employee", what := "not report for or remain on duty", cond := ["alcohol concentration 0.04 or more"], exc := ["/us/cfr/t49/s219.103"], refs := [⟨UsLaw.Cfr.T49.«s219.103», "", none⟩], quote := "Having 0.04 or more alcohol concentration" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/2/iii", some 5⟩, rules := [{ kind := .prohibition, who := "regulated employee", what := "not report for or remain on duty", cond := ["under influence of any controlled substance"], exc := ["/us/cfr/t49/s219.103"], refs := [⟨UsLaw.Cfr.T49.«s219.103», "", none⟩], quote := "Under the influence of or impaired" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/3", some 6⟩, rules := [{ kind := .prohibition, who := "regulated employee", what := "not use alcohol for lesser specified period", exc := ["/us/cfr/t49/s219.103"], refs := [⟨UsLaw.Cfr.T49.«s219.103», "", none⟩], quote := "No regulated employee may use alcohol" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/3/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/3/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/4/i", some 10⟩, rules := [{ kind := .prohibition, who := "regulated employee", what := "not perform regulated service until duty period", cond := ["alcohol concentration 0.02 to under 0.04"], when := "minimum 8 hours after test", quote := "No regulated employee tested under the provisions" },
+        { kind := .prohibition, who := "railroad", what := "not permit regulated employee to perform service", cond := ["alcohol concentration 0.02 to under 0.04"], when := "minimum 8 hours after test", quote := "nor may a railroad permit the regulated" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/4/ii", some 11⟩, rules := [{ kind := .permission, who := "railroad", what := "take further action under independent company authority", cond := ["test result 0.02 to under 0.04"], quote := "Nothing in this section prohibits a railroad" },
+        { kind := .effect, who := "test result of 0.02 to under 0.04", what := "not a violation and cannot decertify", quote := "is not a violation of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "a/5", some 12⟩, rules := [{ kind := .effect, who := "test result below 0.02", what := "is negative and not evidence of misuse", quote := "the test is negative and is not" },
+        { kind := .prohibition, who := "railroad", what := "not use test result below 0.02", quote := "A railroad may not use a Federal" },
+        { kind := .permission, who := "railroad", what := "compel cooperation in other fluid testing", cond := ["independent basis exists"], quote := "A railroad may take further action to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "b", some 13⟩, rules := [{ kind := .definition, who := "Controlled substance", what := "defined by § 219.5", refs := [⟨UsLaw.Cfr.T49.«s219.5», "", none⟩], quote := "“Controlled substance” is defined by § 219.5" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "c", some 14⟩, rules := [{ kind := .effect, who := "this section", what := "not restrict railroad prohibiting alcohol or drugs", quote := "Nothing in this section restricts a railroad" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.101», "d", some 15⟩, rules := [{ kind := .effect, who := "this section", what := "not prohibit unopened alcohol in private vehicle", quote := "This section may not be construed to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s219_102 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.102», "", none⟩, rules := [{ kind := .prohibition, who := "regulated employee", what := "not use controlled substance at any time", exc := ["/us/cfr/t49/s219.103"], refs := [⟨UsLaw.Cfr.T49.«s219.103», "", none⟩], quote := "No regulated employee may use a controlled" }] }],
+    worded := [none] }
+
+noncomputable def c_s219_103 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.103», "a", some 0⟩, rules := [{ kind := .exemption, who := "this subpart", what := "not prohibit prescribed controlled substance use", cond := ["a/1", "a/2", "a/3"], refs := [⟨UsLaw.Cfr.T49.«s219.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s219.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s219.103», "a/3", some 3⟩], quote := "This subpart does not prohibit the use" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.103», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.103», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.103», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.103», "b", some 4⟩, rules := [{ kind := .effect, who := "this subpart", what := "not restrict discretion requiring therapeutic drug notification", quote := "This subpart does not restrict any discretion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s219_104 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s219.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "immediately remove employee from regulated service", cond := ["employee violated § 219.101 or § 219.102"], refs := [⟨UsLaw.Cfr.T49.«s219.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s219.102», "", none⟩, ⟨UsLaw.Cfr.T49.«s219.104», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s219.104», "c/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s219.104», "d", some 10⟩], quote := "railroad must immediately remove the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "a/2", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "immediately remove employee from regulated service", cond := ["employee refuses required specimen"], refs := [⟨UsLaw.Cfr.T49.«s219.104», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s219.104», "c/1", some 5⟩, ⟨UsLaw.Cfr.T49.«s219.104», "d", some 10⟩], quote := "railroad must immediately remove the regulated employee" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "b", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "provide written notice of removal reason", when := "before or upon removing employee", quote := "railroad must provide written notice to the" },
+        { kind := .permission, who := "railroad", what := "provide initial verbal notice", cond := ["provides follow-up written notice as soon possible"], quote := "railroad may provide a regulated employee with" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "c/1", some 5⟩, rules := [{ kind := .right, who := "regulated employee", what := "demand prompt post-suspension hearing", cond := ["employee denies test or evidence validity"], exc := ["e/5"], refs := [⟨UsLaw.Cfr.T49.«s219.104», "e/5", some 17⟩, ⟨UsLaw.Cfr.T49.«s219.101», "", none⟩, ⟨UsLaw.Cfr.T49.«s219.102», "", none⟩], quote := "employee may demand and must be provided" },
+        { kind := .duty, who := "railroad", what := "provide opportunity for prompt post-suspension hearing", cond := ["employee denies test or evidence validity"], exc := ["e/5"], refs := [⟨UsLaw.Cfr.T49.«s219.104», "e/5", some 17⟩], quote := "must be provided an opportunity for a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "c/2", some 6⟩, rules := [{ kind := .duty, who := "railroad", what := "convene hearing within period specified in agreement", refs := [⟨UsLaw.Cfr.T49.«s219.104», "c/1", some 5⟩], quote := "hearing must be convened within the period" },
+        { kind := .right, who := "regulated employee", what := "demand hearing within 10 days of suspension", cond := ["no collective bargaining agreement provision"], amt := "10 days", quote := "employee may demand that the hearing be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "c/3", some 7⟩, rules := [{ kind := .effect, who := "conforming post-suspension proceeding", what := "satisfies procedural requirements of paragraph c", refs := [⟨UsLaw.Cfr.T49.«s219.104», "c/1", some 5⟩], quote := "satisfies the procedural requirements of this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "c/4", some 8⟩, rules := [{ kind := .effect, who := "this part", what := "not abridge procedural rights under agreement or law", quote := "nothing in this part may be deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "c/5", some 9⟩, rules := [{ kind := .effect, who := "this part", what := "not restrict discretion treating denial as waiver", quote := "Nothing in this part restricts the discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "d", some 10⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with SAP evaluations and return-to-duty requirements", quote := "railroad must comply with the requirements for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "d/1", some 11⟩, rules := [{ kind := .permission, who := "railroad", what := "conduct return-to-duty tests under part 40 or authority", cond := ["post-accident test positive for non-listed drug"], refs := [⟨UsLaw.Cfr.T49.«s40.5», "", none⟩], quote := "railroad may conduct the employee's return-to-duty" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "e/1", some 13⟩, rules := [{ kind := .exemption, who := "this section", what := "does not apply to non-part testing actions", quote := "This section does not apply to actions" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "e/2", some 14⟩, rules := [{ kind := .exemption, who := "this section", what := "does not apply to tests under 0.04", amt := "0.04", quote := "does not apply to Federal alcohol tests" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "e/3", some 15⟩, rules := [{ kind := .exemption, who := "this section", what := "does not apply to off-duty DUI convictions", quote := "does not apply to a locomotive engineer" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "e/4", some 16⟩, rules := [{ kind := .exemption, who := "this section", what := "does not apply to applicant withdrawing application", quote := "does not apply to an applicant who" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "e/5", some 17⟩, rules := [{ kind := .exemption, who := "paragraph (c) of this section", what := "does not apply to positive pre-employment applicants", refs := [⟨UsLaw.Cfr.T49.«s219.104», "c/1", some 5⟩], quote := "does not apply to an applicant who" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.104», "e/6", some 18⟩, rules := [{ kind := .duty, who := "DOT-regulated employer", what := "apply paragraph d when hiring applicant", refs := [⟨UsLaw.Cfr.T49.«s219.104», "d", some 10⟩, ⟨UsLaw.Cfr.T49.«s40.25», "j", some 17⟩], quote := "paragraph (d) of this section applies to" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s219_105 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s219.105»,
@@ -525,15 +1626,15 @@ noncomputable def c_s219_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s219.5», "2/ii", some 3⟩, rules := [{ kind := .definition, who := "Impact accident", what := "train accident consisting of side, derailment, raking, switching, or other impact", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s219.5», "2/iii", some 4⟩, rules := [{ kind := .definition, who := "Impact accident", what := "train accident consisting of impact with deliberately-placed obstruction", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T49.«s219.5», "2/iv", some 5⟩, rules := [{ kind := .definition, who := "Impact accident", what := "train accident consisting of impact with railroad equipment fouling track", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "3", some 6⟩, rules := [{ kind := .effect, who := "minimal joint operations necessary for interchange", what := "distance on shared track does not exceed 3 miles", cond := ["speed does not exceed 20 mph", "stopping within half vision range"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4", some 7⟩, rules := [{ kind := .effect, who := "minimal joint operations necessary for interchange", what := "operations into another yard are solely for interchange track movements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/i", some 8⟩, rules := [{ kind := .exemption, who := "train crew member", what := "exempt from definition of mechanical employee for operated movement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii", some 9⟩, rules := [{ kind := .exemption, who := "servicing employee", what := "exempt from definition of mechanical employee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii/A", some 10⟩, rules := [{ kind := .exemption, who := "cleaning/supplying employee", what := "exempt from definition of mechanical employee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii/B", some 11⟩, rules := [{ kind := .exemption, who := "locomotive servicer", what := "exempt from definition of mechanical employee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii/C", some 12⟩, rules := [{ kind := .exemption, who := "lading checker", what := "exempt from definition of mechanical employee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii/D", some 13⟩, rules := [{ kind := .exemption, who := "cargo handler", what := "exempt from definition of mechanical employee", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "3", some 7⟩, rules := [{ kind := .effect, who := "minimal joint operations necessary for interchange", what := "distance on shared track does not exceed 3 miles", cond := ["speed does not exceed 20 mph", "stopping within half vision range"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4", some 8⟩, rules := [{ kind := .effect, who := "minimal joint operations necessary for interchange", what := "operations into another yard are solely for interchange track movements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/i", some 9⟩, rules := [{ kind := .exemption, who := "train crew member", what := "exempt from definition of mechanical employee for operated movement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii", some 10⟩, rules := [{ kind := .exemption, who := "servicing employee", what := "exempt from definition of mechanical employee", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii/A", some 11⟩, rules := [{ kind := .exemption, who := "cleaning/supplying employee", what := "exempt from definition of mechanical employee", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii/B", some 12⟩, rules := [{ kind := .exemption, who := "locomotive servicer", what := "exempt from definition of mechanical employee", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii/C", some 13⟩, rules := [{ kind := .exemption, who := "lading checker", what := "exempt from definition of mechanical employee", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s219.5», "4/ii/D", some 14⟩, rules := [{ kind := .exemption, who := "cargo handler", what := "exempt from definition of mechanical employee", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s219_501 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s219.501»,
@@ -895,894 +1996,94 @@ noncomputable def c_s219_903 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s219.903», "c", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "make available copies of test results and program information upon request", when := "requested by Secretary or regulatory DOT agency", quote := "Each railroad must make available copies" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s220_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.1»,
+noncomputable def c_s22_1 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s22.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.1», "", none⟩, rules := [{ kind := .purpose, who := "railroads", what := "prescribe minimum requirements governing wireless communications in railroad operations", quote := "This part prescribes minimum requirements governing" },
-        { kind := .permission, who := "railroads", what := "adopt additional or more stringent requirements", cond := ["minimum requirements are met"], quote := "railroads may adopt additional or more" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s22.1», "", none⟩, rules := [{ kind := .purpose, who := "DOT OSDBU STLP", what := "provide guaranteed short-term loans to DBEs and SDBs", quote := "purpose of the DOT OSDBU STLP" }] }],
     worded := [none] }
 
-noncomputable def c_s220_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.11»,
+noncomputable def c_s22_11 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s22.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "have working radio on at least one traveling maintenance unit", when := "on and after July 1, 1999", scope := "railroads with 400,000+ work hours", quote := "shall have a working radio on" },
-        { kind := .duty, who := "operators", what := "maintain communications capability with each other", scope := "railroads with 400,000+ work hours", quote := "operators of each additional piece of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "maintenance-of-way work group", what := "have intra-group communications capability upon arriving at work site", scope := "railroads with 400,000+ work hours", quote := "Each maintenance-of-way work group shall have" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "b", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "provide employee or lone worker immediate access to working radio", when := "on and after July 1, 1999", quote := "shall be provided, and where practicable," },
-        { kind := .duty, who := "employee or lone worker", what := "maintain immediate access to working radio where practicable", when := "on and after July 1, 1999", quote := "shall maintain immediate access to a" },
-        { kind := .duty, who := "employee or lone worker", what := "be equipped with radio monitoring transmissions from nearby trains", cond := ["immediate access to working radio not available"], quote := "shall be equipped with a radio" },
-        { kind := .permission, who := "railroad", what := "provide immediate access to working wireless communications as alternative", cond := ["fewer than 400,000 annual employee work hours"], quote := "may provide immediate access to working" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "c/1", some 5⟩, rules := [{ kind := .exemption, who := "railroad", what := "exempt from section", cond := ["under 400,000 hours and speeds not over 25 mph"], refs := [⟨UsLaw.Cfr.T49.«s220.11», "", none⟩], quote := "Railroads which have fewer than 400,000" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "c/2/i", some 7⟩, rules := [{ kind := .exemption, who := "railroad operations", what := "exempt from section", cond := ["work location physically inaccessible to trains"], refs := [⟨UsLaw.Cfr.T49.«s220.11», "", none⟩], quote := "Is physically inaccessible to trains; or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.11», "c/2/ii", some 8⟩, rules := [{ kind := .exemption, who := "railroad operations", what := "exempt from section", cond := ["no through traffic or adjacent traffic during work"], refs := [⟨UsLaw.Cfr.T49.«s220.11», "", none⟩], quote := "Has no through traffic or traffic" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "be a for-profit entity", scope := "STLP loan guarantee eligibility", quote := "Be a for-profit entity;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "have an eligible transportation-related contract", scope := "STLP loan guarantee eligibility", quote := "Have an eligible transportation-related contract;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "demonstrate eligible use for desired credit", scope := "STLP loan guarantee eligibility", quote := "Demonstrate an eligible use for the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "a/4", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "be established business with industry experience", scope := "STLP loan guarantee eligibility", quote := "Be an established business with experience" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "a/5", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "be certified DBE or SBA eligible certification", scope := "STLP loan guarantee eligibility", quote := "Be certified as a DBE or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "a/6", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "be current on all tax liabilities", scope := "STLP loan guarantee eligibility", quote := "Be current on all federal, state," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "b", some 7⟩, rules := [{ kind := .definition, who := "eligible contract", what := "transportation contract held with DOT or grantees", quote := "Any fully-executed transportation-related contract, subcontract," }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "c", some 8⟩, rules := [{ kind := .effect, who := "borrower", what := "eligible for STLP participation up to five years", amt := "5 years", quote := "A borrower is eligible for participation" },
+        { kind := .duty, who := "borrower", what := "demonstrate continued eligibility and submit application package", quote := "The borrower has to demonstrate its" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "c/1", some 9⟩, rules := [{ kind := .power, who := "OSDBU Director", what := "determine continued eligibility exceeding five-year limit", refs := [⟨UsLaw.Cfr.T49.«s22.11», "c", some 8⟩], quote := "will be determined on a case-by-case" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "c/1/i", some 10⟩, rules := [{ kind := .power, who := "OSDBU Director", what := "reduce STLP loan guarantee", refs := [⟨UsLaw.Cfr.T49.«s22.11», "c/1", some 9⟩], quote := "STLP loan guarantee may be reduced;" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "c/1/ii", some 11⟩, rules := [{ kind := .power, who := "OSDBU Director", what := "increase STLP loan interest rate", refs := [⟨UsLaw.Cfr.T49.«s22.11», "c/1", some 9⟩], quote := "STLP loan interest rate may be" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "c/2", some 12⟩, rules := [{ kind := .duty, who := "borrower", what := "bring non-compliance to immediate attention of parties", cond := ["borrower becomes ineligible during loan term"], refs := [⟨UsLaw.Cfr.T49.«s22.11», "a", some 0⟩], quote := "failure to comply with a specific" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.11», "c/3", some 13⟩, rules := [{ kind := .effect, who := "borrower ineligibility", what := "may result in guarantee termination", quote := "Borrower ineligibility may result in a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s220_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.13»,
+noncomputable def c_s22_13 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s22.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.13», "a", some 0⟩, rules := [{ kind := .duty, who := "employees", what := "immediately report hazards by quickest means available", quote := "Employees shall immediately report by the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.13», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.13», "b/1", some 2⟩, rules := [{ kind := .duty, who := "employees", what := "follow § 220.47 procedures when using radio", refs := [⟨UsLaw.Cfr.T49.«s220.47», "", none⟩], quote := "The procedures of § 220.47 when" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.13», "b/2", some 3⟩, rules := [{ kind := .duty, who := "employees", what := "follow timetable emergency reporting procedures when using other wireless", quote := "The procedures specified for reporting emergencies" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.13», "c", some 4⟩, rules := [{ kind := .duty, who := "employees", what := "describe nature, degree, and location of hazard completely", quote := "Employees shall describe as completely as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.13», "d", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "provide alternative communications capability when control center unattended", quote := "An alternative means of communications capability" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "a", some 0⟩, rules := [{ kind := .effect, who := "STLP loan", what := "maximum face amount not to exceed $750,000", exc := ["increased amount authorized by OSDBU Director"], amt := "$750,000", quote := "maximum face amount for an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "b", some 1⟩, rules := [{ kind := .duty, who := "Participating Lender", what := "provide variable interest rate on STLP loans", quote := "All STLP loans shall have a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "b/1", some 2⟩, rules := [{ kind := .effect, who := "STLP loan base rate", what := "prime rate on first business day of month", quote := "base rate guideline for STLP loans" },
+        { kind := .permission, who := "Participating Lender", what := "increase base rate by allowable percentage points", quote := "Participating Lender may increase the base" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "b/2", some 3⟩, rules := [{ kind := .effect, who := "interest rate change", what := "first change allowed first day of following month", quote := "first change may occur on the" },
+        { kind := .prohibition, who := "Participating Lender", what := "change interest rate more than monthly", quote := "Subsequent interest rate changes may occur" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "c", some 4⟩, rules := [{ kind := .duty, who := "Participating Lender", what := "set up STLP loan as revolving credit", quote := "STLP loan shall be set up" },
+        { kind := .duty, who := "Participating Lender", what := "provide written notice of activation date", quote := "Participating Lenders are required to provide" },
+        { kind := .effect, who := "Federal guarantee term", what := "commences on activation date", quote := "term of the Federal guarantee of" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "d", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "make interest payments monthly", quote := "Interest payments must be made monthly." },
+        { kind := .effect, who := "loan principal", what := "repaid from approved accounts receivable via joint payee", quote := "principal of the loan is repaid" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "e", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "use STLP loans for short-term working capital", quote := "STLP loans must be used to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "e/1", some 7⟩, rules := [{ kind := .prohibition, who := "borrower", what := "use proceeds for long term working capital", quote := "Proceeds may not be used for" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "e/2", some 8⟩, rules := [{ kind := .prohibition, who := "borrower", what := "use proceeds to repay delinquent trust/escrow taxes", quote := "To repay delinquent State or Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "e/3", some 9⟩, rules := [{ kind := .prohibition, who := "borrower", what := "use proceeds for distributions to owners or partners", quote := "To provide funds for the distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "e/4", some 10⟩, rules := [{ kind := .prohibition, who := "borrower", what := "use proceeds to retire short or long-term debt", quote := "To retire short or long-term debt." }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "f", some 11⟩, rules := [{ kind := .penalty, who := "borrower", what := "non-renewal of STLP loan", cond := ["loan used for non-consistent purposes"], quote := "Non-compliance by the DBE in using" },
+        { kind := .penalty, who := "Participating Lender", what := "forfeiture of guarantee on ineligible principal advances", cond := ["loan used for non-consistent purposes"], quote := "forfeiture of the STLP loan guarantee" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "g", some 12⟩, rules := [{ kind := .effect, who := "STLP funds", what := "released only upon submission and verification of invoice", quote := "STLP funds may only be released" },
+        { kind := .duty, who := "Participating Lender", what := "verify invoice accuracy prior to advancing funds", quote := "Participating Lender must verify the accuracy" },
+        { kind := .prohibition, who := "Participating Lender", what := "advance more than 85% of approved invoice", amt := "85%", quote := "No more than 85% of an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "g/1", some 13⟩, rules := [{ kind := .procedure, who := "Participating Lender", what := "disburse funds within 3 business days of approval", when := "within 3 business days", quote := "Disbursement of STLP funds to the" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "g/2", some 14⟩, rules := [{ kind := .procedure, who := "Participating Lender", what := "disburse funds by electronic funds transfer", quote := "disbursement should be made by electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "g/3", some 15⟩, rules := [{ kind := .permission, who := "Participating Lender", what := "use wire transfers", cond := ["ACH unavailable or same day required"], quote := "Wire transfers can be used if" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "g/4", some 16⟩, rules := [{ kind := .duty, who := "Participating Lender", what := "use two-party joint payee check system", exc := ["prior written approval by DOT OSDBU"], quote := "two-party payee check system is required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "h", some 17⟩, rules := [{ kind := .duty, who := "owners", what := "personally guarantee STLP loan", cond := ["owning at least 20% interest"], amt := "20%", quote := "Individuals who own at least a" },
+        { kind := .power, who := "DOT OSDBU", what := "require other appropriate guarantees for loan", quote := "DOT OSDBU, in its discretion and" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "i", some 18⟩, rules := [{ kind := .duty, who := "Participating Lender", what := "secure advances with assignment of contract proceeds", quote := "All advances under the STLP loan" },
+        { kind := .duty, who := "Participating Lender", what := "have first lien on assigned accounts receivable", quote := "Participating Lender must have first lien" },
+        { kind := .power, who := "Participating Lender", what := "request additional collateral", quote := "Participating Lender and/or DOT OSDBU may" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.13», "j", some 19⟩, rules := [{ kind := .power, who := "Participating Lender", what := "require assignment of key person life insurance", quote := "assignment of existing life insurance policies" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
 
-noncomputable def c_s220_21 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.21»,
+noncomputable def c_s22_15 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s22.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.21», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "conform radio operating rules to requirements of this part", quote := "operating rules of each railroad with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.21», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "retain one copy of operating rules at prescribed locations", when := "30 days before commencing radio communications", refs := [⟨UsLaw.Cfr.T49.«s220.21», "b/1", some 2⟩], quote := "retain one copy of its current" },
-        { kind := .duty, who := "railroad", what := "file amendments to operating rules within 30 days", when := "within 30 days after issue", refs := [⟨UsLaw.Cfr.T49.«s220.21», "b/1", some 2⟩], quote := "Each amendment to these operating rules" },
-        { kind := .duty, who := "railroad", what := "make operating rules available to FRA for inspection", when := "during normal business hours", quote := "records shall be made available to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.21», "b/1", some 2⟩, rules := [{ kind := .duty, who := "specified railroad", what := "retain operating rules at division and system headquarters", quote := "retain such rules at each of" },
-        { kind := .duty, who := "Class III and other railroad", what := "retain operating rules at system headquarters", quote := "Each Class III railroad and any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.21», "c", some 3⟩, rules := [{ kind := .definition, who := "Class I railroad, Class II railroad, and Class III railroad", what := "meaning given terms in 49 CFR Part 1201", quote := "meaning given these terms in 49" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s220_23 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.23», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "designate stations and channels by publishing in timetable instructions", quote := "Each railroad shall designate where radio" },
-        { kind := .duty, who := "railroad", what := "indicate operational periods of base and wayside stations", quote := "publication shall indicate the periods during" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_25 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.25», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.25», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "provide employee copy of radio operating rules", quote := "Provided with a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.25», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "instruct employee in proper radio use under § 217.11", refs := [⟨UsLaw.Cfr.T49.«s217.11», "", none⟩], quote := "Instructed in the proper use of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.25», "c", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "periodically test employee under § 217.9", refs := [⟨UsLaw.Cfr.T49.«s217.9», "", none⟩], quote := "Periodically tested under the operational testing" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s220_27 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.27», "a", some 0⟩, rules := [{ kind := .duty, who := "wayside, base or yard station", what := "identify station with railroad name and office location", exc := ["c"], refs := [⟨UsLaw.Cfr.T49.«s220.27», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s220.27», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s220.27», "c", some 7⟩], quote := "identification of each wayside, base or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.27», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.27», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.27», "b", some 3⟩, rules := [{ kind := .duty, who := "mobile station", what := "identify station with railroad name, train name, and identifier", exc := ["c"], refs := [⟨UsLaw.Cfr.T49.«s220.27», "b/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s220.27», "b/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s220.27», "b/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s220.27», "c", some 7⟩], quote := "identification of each mobile station shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.27», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.27», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.27», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.27», "c", some 7⟩, rules := [{ kind := .permission, who := "fixed and mobile units", what := "use short identification after initial transmission and acknowledgment", cond := ["positive identification achieved wholly within yard"], quote := "fixed and mobile units may use" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s220_29 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.29», "a", some 0⟩, rules := [{ kind := .duty, who := "speaker", what := "use phonetic alphabet to pronounce initial letters", cond := ["necessary for clarity"], exc := ["initial letters of railroads"], quote := "phonetic alphabet shall be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.29», "b", some 1⟩, rules := [{ kind := .duty, who := "speaker", what := "pronounce word first and then spell", cond := ["word needs to be spelled for clarity"], quote := "word which needs to be spelled" },
-        { kind := .duty, who := "speaker", what := "spell word again using phonetic alphabet", cond := ["necessary"], quote := "If necessary, the word shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.29», "c", some 2⟩, rules := [{ kind := .duty, who := "speaker", what := "speak numbers by digit", exc := ["exact multiples of hundreds and thousands"], quote := "Numbers shall be spoken by digit," },
-        { kind := .duty, who := "speaker", what := "indicate decimal point by words decimal, dot, or point", quote := "A decimal point shall be indicated" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s220_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.3», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to railroads operating rolling equipment on standard gage general system", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T49.«s220.3», "b", some 1⟩], quote := "this part applies to railroads that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.3», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "railroad operating only inside non-general system installation", what := "this part does not apply", refs := [⟨UsLaw.Cfr.T49.«s220.3», "", none⟩], quote := "railroad that operates only on track" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.3», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "rapid transit operations in urban area not connected to general system", what := "this part does not apply", refs := [⟨UsLaw.Cfr.T49.«s220.3», "", none⟩], quote := "Rapid transit operations in an urban" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s220_301 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.301», "a", some 0⟩, rules := [{ kind := .purpose, who := "FRA", what := "reduce safety risks from railroad operating employees distracted", quote := "purpose of this subpart is to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.301», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart C", what := "governed by 49 CFR 220.3 without affecting wireless communications", refs := [⟨UsLaw.Cfr.T49.«s220.3», "", none⟩], quote := "applicability of this subpart is governed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.301», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.301», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "working radio", what := "subpart C restrictions do not apply", quote := "restrictions of this subpart C do" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.301», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "electronic device", what := "subpart C restrictions do not apply", cond := ["radio fails and device used under rules"], quote := "when a working radio failure occurs" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s220_302 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.302», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "adopt operating rules implementing requirements of this subpart", quote := "Each railroad shall adopt operating rules" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_303 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.303»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.303», "", none⟩, rules := [{ kind := .prohibition, who := "railroad operating employee", what := "use electronic device interfering with performance of safety-related duties", quote := "shall not use an electronic device" },
-        { kind := .prohibition, who := "individual in cab of controlling locomotive", what := "use electronic device interfering with employee's safety-related duties", quote := "No individual in the cab of" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_305 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.305», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.305», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad operating employee", what := "turn off personal electronic device and remove earpiece", when := "on a moving train", refs := [⟨UsLaw.Cfr.T49.«s220.305», "", none⟩], quote := "must have each personal electronic device" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.305», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.305», "b/1", some 2⟩, rules := [{ kind := .duty, who := "railroad operating employee", what := "turn off personal electronic device and remove earpiece", when := "any crewmember is on the ground", refs := [⟨UsLaw.Cfr.T49.«s220.305», "", none⟩], quote := "When any member of the crew" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.305», "b/2", some 3⟩, rules := [{ kind := .duty, who := "railroad operating employee", what := "turn off personal electronic device and remove earpiece", when := "crewmember riding rolling equipment during switching", refs := [⟨UsLaw.Cfr.T49.«s220.305», "", none⟩], quote := "Riding rolling equipment during a switching" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.305», "c", some 4⟩, rules := [{ kind := .duty, who := "railroad operating employee", what := "turn off personal electronic device and remove earpiece", when := "employee assisting preparation of train for movement", refs := [⟨UsLaw.Cfr.T49.«s220.305», "", none⟩], quote := "assisting in preparation of the train" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s220_307 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "a", some 0⟩, rules := [{ kind := .permission, who := "railroad operating employee", what := "use railroad-supplied electronic device for authorized business purpose", quote := "may use a railroad-supplied electronic device" },
-        { kind := .duty, who := "railroad", what := "obtain FRA approval for photo or video business purpose", quote := "" },
-        { kind := .duty, who := "railroad", what := "submit document specifying photo or video authorized business purpose", quote := "must submit to FRA's Associate Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "locomotive engineer operating train controls", what := "use railroad-supplied electronic device", when := "on a moving train", refs := [⟨UsLaw.Cfr.T49.«s220.307», "b", some 1⟩], quote := "shall not use a railroad-supplied electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "b/2/i", some 4⟩, rules := [{ kind := .prohibition, who := "locomotive engineer operating train controls", what := "use railroad-supplied electronic device", when := "any crewmember is on the ground", refs := [⟨UsLaw.Cfr.T49.«s220.307», "b", some 1⟩], quote := "On the ground, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "b/2/ii", some 5⟩, rules := [{ kind := .prohibition, who := "locomotive engineer operating train controls", what := "use railroad-supplied electronic device", when := "crewmember riding rolling equipment during switching", refs := [⟨UsLaw.Cfr.T49.«s220.307», "b", some 1⟩], quote := "Riding rolling equipment during a switching" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "locomotive engineer operating train controls", what := "use railroad-supplied electronic device", when := "employee assisting preparation of train for movement", refs := [⟨UsLaw.Cfr.T49.«s220.307», "b", some 1⟩], quote := "assisting in preparation of the train" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "c", some 7⟩, rules := [{ kind := .prohibition, who := "railroad operating employee not in deadhead status", what := "use railroad-supplied device in controlling locomotive cab", exc := ["briefing held and all crewmembers agree safe"], scope := "freight and passenger controlling locomotive cabs", refs := [⟨UsLaw.Cfr.T49.«s220.307», "b", some 1⟩], quote := "shall not use a railroad-supplied electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "c/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "d", some 10⟩, rules := [{ kind := .permission, who := "freight train crewmember not in deadhead status", what := "use railroad-supplied device outside controlling locomotive cab", cond := ["not fouling track and all crewmembers agree"], scope := "outside cab of controlling freight locomotive", quote := "may use a railroad-supplied electronic device" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.307», "d/2", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s220_309 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.309»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "a", some 0⟩, rules := [{ kind := .permission, who := "railroad operating employee", what := "use device storage/display for railroad rule, instruction, or directive", cond := ["authorized under railroad rule", "no safety interference"], quote := "digital storage and display function of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "b", some 1⟩, rules := [{ kind := .permission, who := "railroad operating employee", what := "use electronic device to respond to emergency situation", cond := ["use does not interfere with safety duties"], quote := "necessary to respond to an emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "c", some 2⟩, rules := [{ kind := .permission, who := "railroad operating employee", what := "use electronic device to photograph safety hazard or violation", cond := ["camera rules satisfied", "no safety interference"], refs := [⟨UsLaw.Cfr.T49.«s220.309», "c/1", some 3⟩, ⟨UsLaw.Cfr.T49.«s220.309», "c/2", some 4⟩, ⟨UsLaw.Cfr.T49.«s220.309», "c/3", some 5⟩], quote := "photograph of a safety hazard or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "d", some 6⟩, rules := [{ kind := .permission, who := "railroad operating employee", what := "use stand-alone calculator for authorized business purpose", cond := ["use does not interfere with safety duties"], quote := "stand-alone calculator if used for an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "e", some 7⟩, rules := [{ kind := .permission, who := "railroad operating employee", what := "use medical device consistent with railroad medical fitness standards", cond := ["use does not interfere with safety duties"], quote := "medical device that is consistent with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.309», "f", some 8⟩, rules := [{ kind := .permission, who := "railroad operating employee", what := "use wireless device for operations under small railroad exemption", cond := ["exempt under 49 CFR 220.9(b)", "no safety interference"], amt := "< 400000 annual employee work hours", refs := [⟨UsLaw.Cfr.T49.«s220.9», "b", some 1⟩], quote := "conduct train or switching operations if" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s220_31 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.31», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.31», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "listen to ensure channel is not in use", when := "before transmitting by radio", quote := "Listen to ensure that the channel" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.31», "b", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "identify employee's station per § 220.27", when := "before transmitting by radio", refs := [⟨UsLaw.Cfr.T49.«s220.27», "", none⟩], quote := "Identify the employee's station in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.31», "c", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "verify radio contact made by listening for acknowledgment", when := "before transmitting by radio", quote := "Verify that the employee has made" },
-        { kind := .duty, who := "employee", what := "require proper identification before proceeding", cond := ["acknowledging station fails to identify properly"], quote := "employee shall require a proper identification" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s220_311 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.311», "a", some 0⟩, rules := [{ kind := .permission, who := "railroad operating employee in deadhead status", what := "use electronic device outside controlling locomotive cab", cond := ["not interfering with personal safety or duties"], scope := "outside cab of controlling locomotive", quote := "may use an electronic device only" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.311», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.311», "b/1", some 2⟩, rules := [{ kind := .duty, who := "railroad operating employee in deadhead status", what := "turn off electronic device and remove earpiece", when := "on a moving train", scope := "inside cab of controlling locomotive", refs := [⟨UsLaw.Cfr.T49.«s220.311», "b", some 1⟩], quote := "must have each electronic device turned" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.311», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.311», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "railroad operating employee in deadhead status", what := "turn off electronic device and remove earpiece", when := "any crewmember is on the ground", scope := "inside cab of controlling locomotive", refs := [⟨UsLaw.Cfr.T49.«s220.311», "b", some 1⟩], quote := "On the ground, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.311», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "railroad operating employee in deadhead status", what := "turn off electronic device and remove earpiece", when := "crewmember riding rolling equipment during switching", scope := "inside cab of controlling locomotive", refs := [⟨UsLaw.Cfr.T49.«s220.311», "b", some 1⟩], quote := "Riding rolling equipment during a switching" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.311», "b/3", some 6⟩, rules := [{ kind := .duty, who := "railroad operating employee in deadhead status", what := "turn off electronic device and remove earpiece", when := "employee assisting preparation of train for movement", scope := "inside cab of controlling locomotive", refs := [⟨UsLaw.Cfr.T49.«s220.311», "b", some 1⟩], quote := "assisting in preparation of the train" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s220_313 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.313»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain written instruction and examination program for operating employees", when := "beginning December 27, 2010", quote := "each railroad shall maintain a written" },
-        { kind := .permission, who := "railroad", what := "consolidate instruction or examination with 49 CFR 217.11 program", cond := ["all requirements of subpart C satisfied"], refs := [⟨UsLaw.Cfr.T49.«s217.11», "", none⟩], quote := "railroad may consolidate any portion of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "address subpart requirements and noncompliance consequences in written program", quote := "program of instruction and examination shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "explain when personal electronic devices must be turned off", refs := [⟨UsLaw.Cfr.T49.«s220.313», "a/2", some 2⟩], quote := "When a railroad operating employee must" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "explain permitted railroad-supplied device use and authorized business purpose", refs := [⟨UsLaw.Cfr.T49.«s220.313», "a/2", some 2⟩], quote := "employee must be instructed on what" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "explain potential FRA and railroad penalties, consequences, and distinctions", refs := [⟨UsLaw.Cfr.T49.«s220.313», "a/2", some 2⟩], quote := "potential penalties and other consequences of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "b", some 6⟩, rules := [{ kind := .duty, who := "railroad", what := "initially instruct each employee subject to subpart", when := "prior to March 28, 2011", quote := "initially instructed prior to March 28" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "b/1", some 7⟩, rules := [{ kind := .prohibition, who := "employee", what := "perform work requiring subpart compliance without instruction", exc := ["instructed on subpart within previous 3 years"], when := "beginning March 28, 2011", quote := "no employee shall perform work requiring" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "b/2", some 8⟩, rules := [{ kind := .duty, who := "railroad", what := "document instruction of each employee under this subpart", refs := [⟨UsLaw.Cfr.T49.«s220.313», "", none⟩], quote := "records of successful completion of instruction" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "c", some 9⟩, rules := [{ kind := .duty, who := "railroad", what := "make and retain employee and supervisor completion records", when := "for 3 calendar years after calendar year", refs := [⟨UsLaw.Cfr.T49.«s220.313», "c", some 9⟩], quote := "Written records documenting successful completion of" },
-        { kind := .permission, who := "railroad", what := "retain instruction program and compliance records electronically", refs := [⟨UsLaw.Cfr.T49.«s217.9», "g", some 34⟩, ⟨UsLaw.Cfr.T49.«s217.11», "c", some 7⟩], quote := "authorized to retain a program, or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "d", some 10⟩, rules := [{ kind := .power, who := "Associate Administrator for Railroad Safety/Chief Safety Officer", what := "disapprove instruction and examination program in writing for cause", refs := [⟨UsLaw.Cfr.T49.«s220.313», "", none⟩], quote := "may, for cause stated, disapprove" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "d/1/i", some 12⟩, rules := [{ kind := .duty, who := "railroad", what := "amend disapproved program and submit to Associate Administrator", when := "within 35 days from disapproval notice", refs := [⟨UsLaw.Cfr.T49.«s220.313», "d/1", some 11⟩], quote := "Amend its program and submit it" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "d/1/ii", some 13⟩, rules := [{ kind := .duty, who := "railroad", what := "provide written response supporting disapproved program to Associate Administrator", when := "within 35 days from disapproval notice", refs := [⟨UsLaw.Cfr.T49.«s220.313», "d/1", some 11⟩], quote := "Provide a written response in support" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.313», "d/2", some 14⟩, rules := [{ kind := .effect, who := "failure to submit program revisions", what := "deemed failure to implement program under this subpart", refs := [⟨UsLaw.Cfr.T49.«s220.313», "d", some 10⟩], quote := "considered a failure to implement a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s220_315 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.315», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "revise operational tests program to include subpart C", quote := "operational tests and inspections under part" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.315», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.315», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "railroad officer, manager, or supervisor", what := "call operating employee's electronic device during test", cond := ["employee's train is moving"], quote := "prohibited from calling the personal electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.315», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.315», "b/2/i", some 4⟩, rules := [{ kind := .prohibition, who := "railroad officer, manager, or supervisor", what := "call operating employee's electronic device during test", cond := ["employee is on the ground"], quote := "On the ground;" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.315», "b/2/ii", some 5⟩, rules := [{ kind := .prohibition, who := "railroad officer, manager, or supervisor", what := "call operating employee's electronic device during test", cond := ["employee riding rolling equipment during switching"], quote := "Riding rolling equipment during switching operations" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.315», "b/2/iii", some 6⟩, rules := [{ kind := .prohibition, who := "railroad officer, manager, or supervisor", what := "call operating employee's electronic device during test", cond := ["employee assisting preparation of train for movement"], quote := "Assisting in preparation of the train" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s220_33 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.33», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "promptly acknowledge call, identify station, and stand by", when := "upon receiving a radio call", refs := [⟨UsLaw.Cfr.T49.«s220.27», "", none⟩], quote := "promptly acknowledge the call, identifying the" },
-        { kind := .exemption, who := "employee", what := "attend radio", when := "would interfere with immediate safety duties", quote := "employee need not attend the radio" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.33», "b", some 1⟩, rules := [{ kind := .duty, who := "receiving employee", what := "repeat transmission to transmitting party", exc := ["b/1", "b/2", "b/3"], refs := [⟨UsLaw.Cfr.T49.«s220.33», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s220.33», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s220.33», "b/3", some 4⟩], quote := "employee who receives a transmission shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.33», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.33», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.33», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s220_35 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.35», "a", some 0⟩, rules := [{ kind := .duty, who := "transmitting employee", what := "say over at close of transmission", exc := ["transmissions relating to yard switching operations"], when := "response is expected", quote := "transmitting employee shall say “over” to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.35», "b", some 1⟩, rules := [{ kind := .duty, who := "transmitting employee", what := "state identification followed by out at close", exc := ["transmissions relating to yard switching operations"], when := "no response is expected", quote := "state the employee's identification followed by" }] }],
+      { loc := ⟨UsLaw.Cfr.T49.«s22.15», "a", some 0⟩, rules := [{ kind := .prohibition, who := "borrower", what := "be delinquent on Federal, State, or municipality debt", quote := "borrower must not be delinquent on" },
+        { kind := .prohibition, who := "borrower principals", what := "be delinquent on Federal, State, or municipality debt", quote := "none of the principals and/or owners" },
+        { kind := .duty, who := "borrower", what := "acknowledge debt status in writing in application", quote := "borrower must acknowledge its status in" },
+        { kind := .duty, who := "Participating Lender and DOT OSDBU", what := "verify borrower status via credit reports and databases", quote := "Participating Lenders and the DOT OSDBU" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.15», "b", some 1⟩, rules := [{ kind := .duty, who := "Participating Lender and DOT OSDBU", what := "suspend request consideration", cond := ["delinquencies determined during application"], quote := "consideration of the request must be" },
+        { kind := .duty, who := "Participating Lender and DOT OSDBU", what := "decline loan request", cond := ["delinquency cannot be resolved reasonably"], quote := "loan request must be declined." }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s220_37 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.37»,
+noncomputable def c_s22_17 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s22.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.37», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "test radio and wireless equipment before work assignment commences", refs := [⟨UsLaw.Cfr.T49.«s220.9», "", none⟩, ⟨UsLaw.Cfr.T49.«s220.11», "", none⟩], quote := "shall be tested as soon as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.37», "b", some 1⟩, rules := [{ kind := .duty, who := "receiving employee", what := "advise testing employee of transmission clarity", quote := "receiving the transmission shall advise the" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T49.«s22.17», "", none⟩, rules := [{ kind := .duty, who := "loan recipient 50% owner", what := "certify child support delinquency not over 60 days", amt := "50% interest, 60 days", refs := [⟨UsLaw.Cfr.T49.«s22.17», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s22.17», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s22.17», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s22.17», "d", some 3⟩], quote := "Any holder of 50% or more" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.17», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.17», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.17», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s22.17», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s220_38 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.38», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad employee", what := "remove nonfunctioning equipment from service and notify dispatcher", when := "found not functioning when tested", refs := [⟨UsLaw.Cfr.T49.«s220.37», "", none⟩], quote := "shall be removed from service and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.38», "b", some 1⟩, rules := [{ kind := .permission, who := "train", what := "continue until earlier of inspection or nearest repair point", cond := ["radio or wireless device fails en route"], refs := [⟨UsLaw.Cfr.T49.«s220.38», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s220.38», "b/2", some 3⟩], quote := "train may continue until the earlier" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.38», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.38», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s220_39 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.39», "", none⟩, rules := [{ kind := .duty, who := "user", what := "turn radio to designated channel and adjust to receive", refs := [⟨UsLaw.Cfr.T49.«s220.23», "", none⟩], quote := "Each radio used in a railroad" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_43 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.43», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "use radio communication conflicting with regulations or rules", quote := "Radio communication shall not be used" },
-        { kind := .prohibition, who := "person", what := "use citizen band radios for railroad operating purposes", quote := "The use of citizen band radios" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_45 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.45», "", none⟩, rules := [{ kind := .prohibition, who := "employee", what := "act upon incomplete or misunderstood radio communication", quote := "Any radio communication which is not" },
-        { kind := .effect, who := "incomplete communication", what := "treated as though not sent", quote := "treated as though not sent." }] }],
-    worded := [none] }
-
-noncomputable def c_s220_47 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.47», "", none⟩, rules := [{ kind := .duty, who := "transmitting party", what := "precede initial emergency transmission with emergency repeated three times", quote := "initial emergency radio transmission shall be" },
-        { kind := .effect, who := "emergency transmission", what := "priority over all other transmissions", quote := "emergency transmission shall have priority over" },
-        { kind := .duty, who := "users", what := "keep channel clear of non-emergency traffic during emergency", when := "duration of emergency communication", quote := "frequency or channel shall be kept" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_49 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.49», "", none⟩, rules := [{ kind := .duty, who := "directing employee", what := "specify distance of shoving, backing, or pushing movement", when := "radio used in shove/back/push movement", quote := "directing the movement shall specify the" },
-        { kind := .duty, who := "crew", what := "stop movement in one-half remaining distance", exc := ["additional instructions received"], quote := "movement shall stop in one-half the" },
-        { kind := .duty, who := "crew", what := "stop movement immediately", cond := ["instructions not understood"], quote := "movement shall be stopped immediately and" },
-        { kind := .prohibition, who := "crew", what := "resume movement until misunderstanding resolved or contact restored", quote := "may not be resumed until the" }] }],
-    worded := [none] }
-
-noncomputable def c_s220_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.5», "", none⟩, rules := [{ kind := .definition, who := "Adjacent tracks", what := "two or more tracks with track centers spaced under 25 feet", quote := "Adjacent tracks means two or more" },
-        { kind := .definition, who := "Associate Administrator for Railroad Safety/Chief Safety Officer", what := "designated FRA officer or delegate", quote := "Associate Administrator for Railroad Safety/Chief Safety" },
-        { kind := .definition, who := "Authorized business purpose", what := "purpose directly related to tasks crewmember expected to perform", quote := "Authorized business purpose means a purpose" },
-        { kind := .definition, who := "Control center", what := "locations on railroad from which instructions governing operations issue", quote := "Control center means the locations" },
-        { kind := .definition, who := "Division headquarters", what := "location designated by railroad where high-level operating manager offices", quote := "Division headquarters means the location designated" },
-        { kind := .definition, who := "Earpiece", what := "small speaker inserted in or held next to ear", quote := "Earpiece means a small speaker that" },
-        { kind := .definition, who := "Electronic device", what := "electronic or electrical device used for communications or media", exc := ["1", "2"], quote := "Electronic device means an electronic or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.5», "1", some 0⟩, rules := [{ kind := .definition, who := "Electronic device", what := "excludes locomotive cab control systems and information displays", quote := "Electronic control systems and information displays" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.5», "2", some 1⟩, rules := [{ kind := .definition, who := "Electronic device", what := "excludes digital watch whose only purpose is as timepiece", quote := "A digital watch whose only purpose" },
-        { kind := .definition, who := "Employee", what := "individual engaged or compensated authorized to use wireless communications", quote := "Employee means an individual who is" },
-        { kind := .definition, who := "Fouling a track", what := "placement of individual where could be struck by train", quote := "Fouling a track means the placement" },
-        { kind := .definition, who := "FRA", what := "Federal Railroad Administration", quote := "FRA means the Federal Railroad Administration." },
-        { kind := .definition, who := "Immediate access to a radio", what := "radio on person or sufficiently close to transmit", quote := "Immediate access to a radio means" },
-        { kind := .definition, who := "In deadhead status", what := "awaiting or in deadhead transport per railroad directive", quote := "In deadhead status means awaiting or" },
-        { kind := .definition, who := "Joint operations", what := "rail operations by multiple railroads subject to § 220.9(a)", exc := ["as necessary for purpose of interchange"], refs := [⟨UsLaw.Cfr.T49.«s220.9», "a", some 0⟩], quote := "Joint operations means rail operations conducted" },
-        { kind := .definition, who := "Locomotive", what := "on-track equipment with propelling motors or control stands", refs := [⟨UsLaw.Cfr.T49.«s220.5», "3", some 2⟩], quote := "Locomotive means a piece of on-track" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.5», "3", some 2⟩, rules := [{ kind := .definition, who := "Lone worker", what := "roadway worker without on-track safety or common task", quote := "Lone worker means an individual roadway" },
-        { kind := .definition, who := "Mandatory directive", what := "movement authority or speed restriction affecting railroad operation", quote := "Mandatory directive means any movement authority" },
-        { kind := .definition, who := "Medical device", what := "instrument, apparatus or implant intended for diagnosis or treatment", quote := "Medical device means an instrument, apparatus," },
-        { kind := .definition, who := "Personal electronic device", what := "electronic device not provided to operating employee for business", quote := "Personal electronic device means an electronic" },
-        { kind := .definition, who := "Railroad operating employee", what := "person performing duties subject to specified statutory provisions", refs := [⟨UsLaw.Usc.T49.«s21101», "5", some 4⟩, ⟨UsLaw.Usc.T49.«s21102», "c", some 6⟩, ⟨UsLaw.Usc.T49.«s21103», "", none⟩, ⟨UsLaw.Usc.T49.«s21109», "", none⟩, ⟨UsLaw.Usc.T49.«s24102», "", none⟩], quote := "Railroad operating employee means a person" },
-        { kind := .definition, who := "Railroad operation", what := "activity affecting movement of train, locomotive or equipment", quote := "Railroad operation means any activity which" },
-        { kind := .definition, who := "Railroad-supplied electronic device", what := "electronic device provided to railroad operating employee for business", quote := "Railroad-supplied electronic device means an electronic" },
-        { kind := .effect, who := "Railroad-supplied electronic device", what := "deemed personal electronic device when used without business purpose", quote := "considered a personal electronic device when" },
-        { kind := .definition, who := "Roadway worker", what := "employee or contractor inspecting, maintaining or constructing tracks or facilities", quote := "Roadway worker means any employee of" },
-        { kind := .definition, who := "Switching operation", what := "classifying, assembling, placing or moving cars not constituting train movement", quote := "Switching operation means the classification of" },
-        { kind := .definition, who := "System headquarters", what := "location designated by railroad as general office", quote := "System headquarters means the location designated" },
-        { kind := .definition, who := "Train", what := "coupled locomotives requiring air brake test under specified rules", scope := "subparts A and B", quote := "Train, for purposes of subparts A" },
-        { kind := .definition, who := "Train", what := "single, multiple, or coupled locomotives with or without cars", scope := "subpart C", quote := "The term, for purposes of subpart" },
-        { kind := .definition, who := "Working radio", what := "radio communicating with railroad control center from rail system", exc := ["tunnels", "temporary lapses of coverage"], quote := "Working radio means a radio that" },
-        { kind := .duty, who := "working radio", what := "reach host railroad control center during joint operations", when := "in case of joint operations", quote := "radio must be able to reach" },
-        { kind := .definition, who := "Working wireless communications", what := "capability communicating with control center or emergency responder", exc := ["tunnels", "temporary lapses of coverage"], quote := "Working wireless communications means the capability" },
-        { kind := .duty, who := "working wireless communications", what := "reach host railroad control center during joint operations", when := "in case of joint operations", quote := "radio must be able to reach the control center" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s220_51 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.51», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "give fixed signal aspect information by radio to crew", exc := ["crewmember communicating aspect to own crew"], quote := "No information may be given by" },
-        { kind := .permission, who := "train crew member", what := "communicate signal aspect information by radio to own crew", quote := "radio may be used by a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.51», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "use radio to convey instructions overriding fixed signal", exc := ["provided in railroad's operating rules"], quote := "radio communication shall not be used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s220_61 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "a", some 0⟩, rules := [{ kind := .permission, who := "anyone", what := "transmit mandatory directive by radio", cond := ["authorized by railroad's operating rules"], quote := "may be transmitted by radio only" },
-        { kind := .duty, who := "transmitter", what := "transmit directive according to operating rules and this part", quote := "directive shall be transmitted in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "b/1", some 2⟩, rules := [{ kind := .duty, who := "train dispatcher or operator", what := "call addressees and state intention to transmit directive", quote := "shall call the addressees of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "b/2", some 3⟩, rules := [{ kind := .duty, who := "employee to receive and copy", what := "state name, identification, location, and readiness to copy", when := "before mandatory directive is transmitted", quote := "shall state the employee's name, identification" },
-        { kind := .prohibition, who := "employee operating controls of moving equipment", what := "receive and copy mandatory directives", quote := "shall not receive and copy mandatory" },
-        { kind := .prohibition, who := "anyone", what := "transmit mandatory directive to employees on moving equipment", cond := ["cannot be received without impairing safe operation"], quote := "shall not be transmitted to employees" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "b/3", some 4⟩, rules := [{ kind := .duty, who := "receiving employee", what := "copy mandatory directive in writing in prescribed format", quote := "shall be copied in writing by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "b/4", some 5⟩, rules := [{ kind := .duty, who := "receiving employee", what := "immediately repeat mandatory directive in its entirety", when := "after directive has been received and copied", quote := "shall be immediately repeated in its" },
-        { kind := .duty, who := "train dispatcher or operator", what := "state time and name of authorized designated employee", when := "after verifying accuracy of repeated directive", quote := "shall then state the time and" },
-        { kind := .duty, who := "employee copying mandatory directive", what := "acknowledge by repeating time and name of designated employee", quote := "shall then acknowledge by repeating the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "b/5/i", some 7⟩, rules := [{ kind := .duty, who := "conductor and engineer", what := "have written copy of directive and ensure crew understands", when := "before mandatory directive is acted upon", scope := "train crews", quote := "shall each have a written copy" },
-        { kind := .duty, who := "train crew", what := "mark fulfilled or canceled directives and retain for assignment", scope := "train crews", quote := "shall be marked with an “X”" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "b/5/ii", some 8⟩, rules := [{ kind := .duty, who := "employee responsible for on-track safety", what := "have written copy and ensure directive acknowledged by employees", when := "before mandatory directive is acted upon", scope := "on-track equipment", quote := "shall have a written copy of" },
-        { kind := .duty, who := "employee responsible for on-track safety", what := "retain copy of mandatory directive while in effect", scope := "on-track equipment", quote := "shall retain a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.61», "b/6", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "act upon incomplete or noncompliant mandatory directive", quote := "may not be acted upon and" },
-        { kind := .effect, who := "mandatory directive", what := "treated as though not sent", cond := ["incomplete or not complying with rules"], quote := "shall be treated as though not" },
-        { kind := .prohibition, who := "person not addressed", what := "act upon information contained in mandatory directive", quote := "may not be acted upon by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9] }
-
-noncomputable def c_s220_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.7», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "civil penalty between minimum and ordinary maximum amounts", amt := "minimum to ordinary maximum", quote := "subject to a civil penalty of" },
-        { kind := .penalty, who := "individual", what := "civil penalty assessed only for willful violations", when := "assessed against individuals", quote := "penalties may be assessed against individuals" },
-        { kind := .penalty, who := "violator", what := "civil penalty up to aggravated maximum per violation", cond := ["a/1", "a/2"], amt := "up to aggravated maximum", refs := [⟨UsLaw.Cfr.T49.«s220.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s220.7», "a/2", some 2⟩], quote := "penalty not to exceed the aggravated" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.7», "b", some 3⟩, rules := [{ kind := .effect, who := "railroad", what := "each day a violation continues constitutes a separate offense", quote := "Each day a violation continues shall" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s220_8 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.8», "a", some 0⟩, rules := [{ kind := .right, who := "any person", what := "petition Administrator for waiver of compliance", quote := "may petition the Administrator for a" },
-        { kind := .effect, who := "petitioner", what := "filing petition does not affect responsibility for compliance", quote := "filing of such a petition does" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.8», "b", some 1⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition as required by part 211", quote := "Each petition for waiver must be" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.8», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "grant waiver subject to conditions", cond := ["in public interest and consistent with railroad safety"], quote := "Administrator may grant the waiver subject" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s220_9 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s220.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s220.9», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "provide working radio in controlling locomotive and communications redundancy", exc := ["b/1", "b/2", "b/3", "b/4"], when := "on and after July 1, 1999", refs := [⟨UsLaw.Cfr.T49.«s220.9», "b/1", some 2⟩, ⟨UsLaw.Cfr.T49.«s220.9», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s220.9», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s220.9», "b/4", some 5⟩], quote := "each occupied controlling locomotive in a" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.9», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.9», "b/1", some 2⟩, rules := [{ kind := .duty, who := "passenger train", what := "equipped with working radio and redundant working wireless communications", when := "on and after July 1, 2000", refs := [⟨UsLaw.Cfr.T49.«s220.9», "a", some 0⟩], quote := "equipped with a working radio in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.9», "b/2", some 3⟩, rules := [{ kind := .duty, who := "specified train", what := "equipped with working radio in occupied controlling locomotive", when := "on and after July 1, 2000", quote := "shall be equipped with a working" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.9», "b/3", some 4⟩, rules := [{ kind := .duty, who := "joint operations train", what := "equipped with working wireless communications in controlling locomotive", cond := ["maximum authorized speed 25 mph or less"], when := "on and after July 1, 2000", quote := "equipped with working wireless communications in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s220.9», "b/4", some 5⟩, rules := [{ kind := .duty, who := "placarded hazmat train", what := "equipped with working wireless communications in controlling locomotive", when := "on and after July 1, 2000", quote := "equipped with working wireless communications in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s221_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.1», "", none⟩, rules := [{ kind := .purpose, who := "FRA", what := "prescribe minimum requirements for rear car marking devices", quote := "part prescribes minimum requirements governing" },
-        { kind := .permission, who := "railroad", what := "adopt additional or more stringent rear end marking requirements", cond := ["minimum requirements of this part met"], quote := "railroads may adopt additional or more" }] }],
-    worded := [none] }
-
-noncomputable def c_s221_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.11», "", none⟩, rules := [{ kind := .permission, who := "State", what := "continue 1976 freight lighted marking device rules", exc := ["rule causes cars to violate part 221"], quote := "State may continue in force any" }] }],
-    worded := [none] }
-
-noncomputable def c_s221_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.13», "a", some 0⟩, rules := [{ kind := .duty, who := "train on main track", what := "equip, display, and illuminate prescribed marking device", when := "during periods prescribed in paragraph (b)", refs := [⟨UsLaw.Cfr.T49.«s221.13», "b", some 1⟩], quote := "shall (1) be equipped with" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.13», "b", some 1⟩, rules := [{ kind := .duty, who := "train on main track", what := "continuously illuminate or flash marking device", exc := ["equipped with functioning photoelectric cell under (c)"], when := "1hr pre-sunset to 1hr post-sunrise; restricted visibility", refs := [⟨UsLaw.Cfr.T49.«s221.13», "c", some 2⟩], quote := "shall be illuminated continuously or flash" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.13», "c", some 2⟩, rules := [{ kind := .duty, who := "train equipped with photoelectric cell", what := "illuminate or flash marking device continuously", when := "ambient light < 1.0 candela per square meter", amt := "< 1.0 cd/m2", quote := "illuminate or flash the device continuously" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.13», "d", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "locate centroid of marking device above coupler without obstruction", quote := "centroid of the marking device must" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s221_14 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "a", some 0⟩, rules := [{ kind := .duty, who := "passenger, commuter, and freight train", what := "be equipped with Administrator-approved marking device meeting characteristics", refs := [⟨UsLaw.Cfr.T49.«s221.13», "", none⟩, ⟨UsLaw.Cfr.T49.«s221.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s221.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s221.14», "a/3", some 3⟩, ⟨UsLaw.Cfr.T49.«s221.14», "a/4", some 4⟩], quote := "passenger, commuter and freight trains shall" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "b", some 5⟩, rules := [{ kind := .duty, who := "passenger and commuter train", what := "light marking devices under 49 CFR 221.13(b) and (c)", refs := [⟨UsLaw.Cfr.T49.«s221.13», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s221.13», "c", some 2⟩, ⟨UsLaw.Cfr.T49.«s221.14», "a", some 0⟩], quote := "shall be lighted under the conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "c/1", some 7⟩, rules := [{ kind := .permission, who := "railroad", what := "provide marking device using device complying with paragraph (a)", scope := "locomotive operated singly or rear of train", refs := [⟨UsLaw.Cfr.T49.«s221.14», "a", some 0⟩], quote := "At least one marking device that" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "c/2", some 8⟩, rules := [{ kind := .permission, who := "railroad", what := "provide marking device using rear red or amber classification light", cond := ["light complies with paragraph (a)"], scope := "locomotive operated singly or rear of train", refs := [⟨UsLaw.Cfr.T49.«s221.14», "a", some 0⟩], quote := "illuminated red or amber classification light" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.14», "c/3", some 9⟩, rules := [{ kind := .permission, who := "railroad", what := "provide marking device using rear headlight illuminated on low beam", scope := "locomotive operated singly or rear of train", quote := "rear headlight of the locomotive illuminated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s221_15 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.15», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "examine marking device at crew change point", quote := "Each marking device displayed in compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.15», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "railroad", what := "examine marking device by repositioning activation switch", quote := "Repositioning the activation switch or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.15», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "railroad", what := "examine marking device by covering photoelectric cell", quote := "Covering the photoelectric cell." }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.15», "c", some 4⟩, rules := [{ kind := .duty, who := "non-train crewmember", what := "communicate examination findings to new locomotive engineer", cond := ["non-train crewmember performs the examination"], refs := [⟨UsLaw.Cfr.T49.«s221.15», "a", some 0⟩], quote := "that person shall communicate his or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.15», "d", some 5⟩, rules := [{ kind := .permission, who := "railroad", what := "examine marker via cab telemetry readout", cond := ["marker equipped with radio telemetry capability"], quote := "may be examined by observing the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s221_16 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.16», "a", some 0⟩, rules := [{ kind := .duty, who := "non-train crew person", what := "determine protection against unexpected movement exists", when := "prior to switch operation or cell covering", refs := [⟨UsLaw.Cfr.T49.«s221.16», "b", some 1⟩], quote := "a non-train crew person shall determine" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.16», "b", some 1⟩, rules := [{ kind := .procedure, who := "railroad", what := "establish alternative means of protection", refs := [⟨UsLaw.Cfr.T49.«s221.16», "a", some 0⟩], quote := "In order to establish the alternative" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s221_17 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.17», "a", some 0⟩, rules := [{ kind := .permission, who := "railroad", what := "move train to next repair or replacement location", cond := ["marking device becomes inoperative enroute"], quote := "train may be moved to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.17», "b", some 1⟩, rules := [{ kind := .exemption, who := "defective rolling equipment", what := "need not be equipped with marking devices", cond := ["placed only at rear of train"], quote := "need not be equipped with marking" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.17», "c", some 2⟩, rules := [{ kind := .permission, who := "railroad", what := "move remainder of train to nearest terminal", cond := ["train portion derailed", "portable marking device not available"], quote := "remainder of the train may be" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s221_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.3», "a", some 0⟩, rules := [{ kind := .effect, who := "part 221", what := "applies to trains on standard gage general system main track", exc := ["exempt under paragraph (b)"], refs := [⟨UsLaw.Cfr.T49.«s221.3», "b", some 1⟩], quote := "applies to passenger, commuter and freight" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.3», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "railroad operating only historical or excursion equipment", what := "part 221 does not apply", quote := "operates only trains consisting of historical" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.3», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "train operating only on non-general system installation track", what := "part 221 does not apply", quote := "operates only on track inside an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.3», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "unconnected urban rapid transit operations", what := "part 221 does not apply", quote := "Rapid transit operations in an urban" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.3», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "railroad operating only one train at any given time", what := "part 221 does not apply", quote := "operates only one train at any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s221_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "a", some 0⟩, rules := [{ kind := .definition, who := "Train", what := "locomotive units coupled, with/without cars, on main track", scope := "49 CFR part 221", quote := "Train means a locomotive unit or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "b", some 1⟩, rules := [{ kind := .definition, who := "Commuter train", what := "short haul passenger train in urban/suburban area on general system", scope := "49 CFR part 221", quote := "Commuter train means a short haul" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "c", some 2⟩, rules := [{ kind := .definition, who := "Locomotive", what := "self-propelled unit designed for moving equipment in revenue service", scope := "49 CFR part 221", quote := "Locomotive means a self-propelled unit" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "d", some 3⟩, rules := [{ kind := .definition, who := "Main track", what := "non-auxiliary track governed by timetable, train order, or signals", scope := "49 CFR part 221", quote := "Main track means a track, other" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "e", some 4⟩, rules := [{ kind := .definition, who := "Train order", what := "mandatory directives authorized for operations outside yard limits", scope := "49 CFR part 221", quote := "Train order means mandatory directives issued" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "f", some 5⟩, rules := [{ kind := .definition, who := "Red-orange-amber color range", what := "chromaticity coordinates bounded by spectrum locus and specified equations", scope := "49 CFR part 221", quote := "Red-orange-amber color range means those" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "g", some 6⟩, rules := [{ kind := .definition, who := "Administrator", what := "Federal Railroad Administrator, Deputy Administrator, or delegated FRA official", scope := "49 CFR part 221", quote := "Administrator means the Federal Railroad Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "h", some 7⟩, rules := [{ kind := .definition, who := "Effective intensity", what := "light intensity in candela under 1964 IES Guide", scope := "49 CFR part 221", quote := "Effective intensity means that intensity of" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.5», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Qualified person", what := "person having skill for task and adequate instruction", scope := "49 CFR part 221", quote := "Qualified person means any person who" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s221_7 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.7», "a", some 0⟩, rules := [{ kind := .penalty, who := "person violating part 221", what := "civil monetary penalty per violation", quote := "subject to a civil penalty of" },
-        { kind := .penalty, who := "individual", what := "civil penalty assessed only for willful violations", quote := "penalties may be assessed against individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.7», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "person violating part 221", what := "aggravated maximum civil monetary penalty per violation", cond := ["gross negligence or pattern created imminent death/injury hazard"], quote := "grossly negligent violation, or a pattern" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.7», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "person violating part 221", what := "aggravated maximum civil monetary penalty per violation", cond := ["death or injury occurred"], quote := "death or injury has occurred" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.7», "b", some 3⟩, rules := [{ kind := .definition, who := "Person", what := "entity covered under 49 U.S.C. 21301", scope := "49 CFR part 221", refs := [⟨UsLaw.Usc.T49.«s21301», "", none⟩], quote := "“Person” means an entity of any" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.7», "c", some 4⟩, rules := [{ kind := .effect, who := "violation of part 221", what := "each day violation continues constitutes separate offense", quote := "Each day a violation continues shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s221_9 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s221.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s221.9», "a", some 0⟩, rules := [{ kind := .right, who := "railroad", what := "petition Administrator for waiver of compliance with part", quote := "petition the Federal Railroad Administrator for" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.9», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "file waiver petition under 49 CFR part 211", refs := [⟨UsLaw.Cfr.T49.«s221.9», "", none⟩], quote := "must be filed in the manner" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s221.9», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "grant waiver subject to conditions", cond := ["in public interest and consistent with railroad safety"], quote := "may grant the waiver subject to" },
-        { kind := .duty, who := "Administrator", what := "publish notice of granted waiver and reasons in Federal Register", quote := "Notice of each waiver granted, including" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s222_1 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.1», "", none⟩, rules := [{ kind := .purpose, who := "part 222", what := "provide crossing safety by requiring horn use", quote := "The purpose of this part is" }] }],
-    worded := [none] }
-
-noncomputable def c_s222_11 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.11», "a", some 0⟩, rules := [{ kind := .penalty, who := "person violating or causing violation of part", what := "civil penalty between minimum and ordinary maximum per violation", exc := ["willful violations", "a/1", "a/2"], refs := [⟨UsLaw.Cfr.T49.«s222.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s222.11», "a/2", some 2⟩], quote := "" },
-        { kind := .penalty, who := "person committing grossly negligent violation or repeat pattern", what := "civil penalty up to aggravated maximum per violation", cond := ["a/1"], refs := [⟨UsLaw.Cfr.T49.«s222.11», "a/1", some 1⟩], quote := "" },
-        { kind := .penalty, who := "person causing death or injury by violation", what := "civil penalty up to aggravated maximum per violation", cond := ["a/2"], refs := [⟨UsLaw.Cfr.T49.«s222.11», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.11», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.11», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.11», "b", some 3⟩, rules := [{ kind := .effect, who := "violation", what := "each day a violation continues constitutes separate offense", quote := "" },
-        { kind := .penalty, who := "person knowingly and willfully falsifying required record", what := "criminal penalties", refs := [⟨UsLaw.Usc.T49.«s21311», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s222_13 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.13», "", none⟩, rules := [{ kind := .duty, who := "person performing covered function", what := "perform function in accordance with this part", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s222_15 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.15», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad and public authority", what := "jointly file petition for waiver", exc := ["b"], refs := [⟨UsLaw.Cfr.T49.«s222.15», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.15», "b", some 1⟩, rules := [{ kind := .permission, who := "railroad or public authority", what := "file request for waiver", cond := ["parties cannot reach agreement to file joint petition"], refs := [⟨UsLaw.Cfr.T49.«s222.15», "c", some 2⟩], quote := "" },
-        { kind := .duty, who := "party filing unilateral waiver request", what := "specify attempted steps and explain public safety impact", cond := ["railroad and public authority cannot reach agreement"], quote := "" },
-        { kind := .duty, who := "Associate Administrator", what := "waive joint submission requirement and accept petition", cond := ["joint submission would not likely significantly contribute to safety"], quote := "" },
-        { kind := .duty, who := "unilateral filing party", what := "provide other party copy of petition filed with FRA", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.15», "c", some 2⟩, rules := [{ kind := .procedure, who := "petitioner for waiver", what := "file each petition in accordance with 49 CFR part 211", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.15», "d", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "grant waiver subject to conditions deemed necessary", cond := ["in public interest and consistent with safety"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s222_17 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.17», "a", some 0⟩, rules := [{ kind := .permission, who := "State agency responsible for crossing/road safety", what := "become recognized State agency by submitting application", refs := [⟨UsLaw.Cfr.T49.«s222.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s222.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s222.17», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.17», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.17», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.17», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.17», "b", some 4⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "approve application", cond := ["proposed scope facilitates safe and effective quiet zone development"], quote := "" },
-        { kind := .power, who := "Associate Administrator", what := "include necessary and appropriate conditions in approval decision", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s222_21 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "a", some 0⟩, rules := [{ kind := .duty, who := "train operator", what := "sound horn approaching public grade crossing with specified blast pattern", exc := ["varied for closely spaced crossings", "b/3", "d"], refs := [⟨UsLaw.Cfr.T49.«s222.21», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s222.21», "d", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "b/1", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "comply with all requirements in paragraph (b)", when := "beginning on December 15, 2006", refs := [⟨UsLaw.Cfr.T49.«s222.21», "b/2", some 3⟩, ⟨UsLaw.Cfr.T49.«s222.21», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "b/2", some 3⟩, rules := [{ kind := .duty, who := "train operator", what := "begin sounding horn 15 to 20 seconds before entering crossing", exc := ["b/3", "d", "horn defective and moved under section 229.9"], refs := [⟨UsLaw.Cfr.T49.«s222.21», "b/3", some 4⟩, ⟨UsLaw.Cfr.T49.«s222.21», "d", some 6⟩, ⟨UsLaw.Cfr.T49.«s229.9», "", none⟩], quote := "" },
-        { kind := .effect, who := "locomotive engineer", what := "good-faith sounding up to 25 seconds before entering crossing is non-violation", cond := ["unable to precisely estimate train arrival time"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "train traveling over 60 mph", what := "begin sounding horn over one-quarter mile in advance of crossing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "c", some 5⟩, rules := [{ kind := .exemption, who := "Chicago Region grade crossing", what := "section does not apply", cond := ["excused by ICC and horn not sounded as of December 18, 2003"], refs := [⟨UsLaw.Cfr.T49.«s222.3», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "d", some 6⟩, rules := [{ kind := .permission, who := "locomotive engineer of train stopped close to crossing", what := "sound horn under 15 seconds and vary sounding pattern", cond := ["crossing not obstructed", "d/1 or d/2"], refs := [⟨UsLaw.Cfr.T49.«s222.21», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s222.21», "d/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s222.21», "d/2", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "d/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "d/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.21», "e", some 9⟩, rules := [{ kind := .duty, who := "train operator", what := "sound required other audible warning device in accordance with paragraphs (b) and (d)", cond := ["State law requires device other than locomotive horn"], refs := [⟨UsLaw.Cfr.T49.«s222.21», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s222.21», "d", some 6⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s222_23 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "a/1", some 1⟩, rules := [{ kind := .permission, who := "locomotive engineer", what := "sound locomotive horn in emergency situation", cond := ["engineer deems appropriate to prevent imminent harm"], quote := "locomotive engineer may sound the locomotive horn" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "a/2", some 2⟩, rules := [{ kind := .effect, who := "this part", what := "not preclude horn sounding nor impose duty", scope := "emergency situations", quote := "does not preclude the sounding" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "b/1", some 4⟩, rules := [{ kind := .effect, who := "this part", what := "not restrict locomotive horn use", cond := ["wayside horn is malfunctioning"], quote := "Nothing in this part restricts the use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "b/2", some 5⟩, rules := [{ kind := .effect, who := "this part", what := "not restrict locomotive horn use", cond := ["active warning devices malfunctioned and horn required"], refs := [⟨UsLaw.Cfr.T49.«s234.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s234.106», "", none⟩, ⟨UsLaw.Cfr.T49.«s234.107», "", none⟩], quote := "When active grade crossing warning devices" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "b/3", some 6⟩, rules := [{ kind := .effect, who := "this part", what := "not restrict locomotive horn use", cond := ["warning systems out of service for maintenance"], quote := "When grade crossing warning systems are temporarily" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "b/4", some 7⟩, rules := [{ kind := .effect, who := "this part", what := "not restrict locomotive horn use", cond := ["SSMs no longer comply with requirements"], refs := [⟨UsLaw.Cfr.T49.«s222.39», "b", some 6⟩], quote := "When SSMs, modified SSMs or engineering SSMs" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "c", some 8⟩, rules := [{ kind := .effect, who := "this part", what := "not restrict locomotive horn for other purposes", quote := "Nothing in this part restricts the use" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.23», "d", some 9⟩, rules := [{ kind := .effect, who := "this part", what := "not require horn at station or other purposes", quote := "Nothing in this part requires the use" },
-        { kind := .power, who := "railroad", what := "sound locomotive horn at passenger station", exc := ["Federal regulation requires horn use"], quote := "subject to railroad discretion and railroad operating" },
-        { kind := .exemption, who := "locomotive horn used pursuant to discretion", what := "minimum sound level requirement does not apply", refs := [⟨UsLaw.Cfr.T49.«s229.129», "a", some 0⟩], quote := "not subject to the minimum sound level" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s222_25 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.25», "", none⟩, rules := [{ kind := .effect, who := "this rule", what := "not require routine horn at private crossings", quote := "does not require the routine sounding" },
-        { kind := .duty, who := "railroad", what := "sound locomotive horn per section 222.21", cond := ["State law requires horn at private crossings"], refs := [⟨UsLaw.Cfr.T49.«s222.21», "", none⟩], quote := "locomotive horn shall be sounded in accordance" },
-        { kind := .duty, who := "railroad", what := "sound locomotive audible warning device per section 222.21", cond := ["State law requires other audible warning device"], refs := [⟨UsLaw.Cfr.T49.«s222.21», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s222.21», "d", some 6⟩], quote := "locomotive audible warning device shall be sounded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.25», "a", some 0⟩, rules := [{ kind := .duty, who := "public authority", what := "include private crossings within quiet zone boundaries", quote := "must be included in the quiet zone" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.25», "b/1", some 2⟩, rules := [{ kind := .duty, who := "public authority", what := "evaluate private crossings and equip per recommendations", scope := "New Quiet Zones or New Partial Zones", quote := "must be evaluated by a diagnostic team" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.25», "b/2", some 3⟩, rules := [{ kind := .duty, who := "public authority", what := "provide State agency and railroads review opportunity", quote := "public authority shall provide the State agency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.25», "c/1", some 5⟩, rules := [{ kind := .duty, who := "public authority", what := "mark approaches with crossbuck, STOP, advance signs", scope := "New Quiet Zones or New Partial Zones", refs := [⟨UsLaw.Cfr.T49.«s222.35», "c", some 14⟩], quote := "each approach to every private highway-rail grade" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.25», "c/2", some 6⟩, rules := [{ kind := .duty, who := "public authority", what := "mark approaches with crossbuck, STOP, advance signs", when := "by June 24, 2008", scope := "Pre-Rule Quiet Zones or Partial Zones", refs := [⟨UsLaw.Cfr.T49.«s222.35», "c", some 14⟩], quote := "shall, by June 24, 2008, be" }] }],
-    worded := [none, some 0, some 2, some 3, some 5, some 6] }
-
-noncomputable def c_s222_27 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.27», "", none⟩, rules := [{ kind := .effect, who := "this rule", what := "not require routine horn at pedestrian crossings", quote := "does not require the routine sounding" },
-        { kind := .duty, who := "railroad", what := "sound locomotive horn per section 222.21", cond := ["State law requires horn at pedestrian crossings"], refs := [⟨UsLaw.Cfr.T49.«s222.21», "", none⟩], quote := "locomotive horn shall be sounded in accordance" },
-        { kind := .duty, who := "railroad", what := "sound locomotive audible warning device per section 222.21", cond := ["State law requires other audible warning device"], refs := [⟨UsLaw.Cfr.T49.«s222.21», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s222.21», "d", some 6⟩], quote := "locomotive audible warning device shall be sounded" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.27», "a", some 0⟩, rules := [{ kind := .duty, who := "public authority", what := "include pedestrian grade crossings within quiet zone", quote := "must be included in the quiet zone" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.27», "b", some 1⟩, rules := [{ kind := .duty, who := "public authority", what := "evaluate pedestrian crossings and equip per recommendations", scope := "New Quiet Zones or New Partial Zones", quote := "must be evaluated by a diagnostic team" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.27», "c", some 2⟩, rules := [{ kind := .duty, who := "public authority", what := "provide State agency and railroads review opportunity", quote := "public authority shall provide the State agency" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.27», "d/1", some 4⟩, rules := [{ kind := .duty, who := "public authority", what := "equip pedestrian approaches with horn advisory sign", scope := "New Quiet Zone", quote := "Each approach to every pedestrian grade crossing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.27», "d/2", some 5⟩, rules := [{ kind := .duty, who := "public authority", what := "equip pedestrian approaches with applicable advisory sign", scope := "New Partial Quiet Zone", quote := "Each approach to every pedestrian grade crossing" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.27», "d/3", some 6⟩, rules := [{ kind := .duty, who := "public authority", what := "equip pedestrian approaches with horn advisory sign", when := "by June 24, 2008", scope := "Pre-Rule Quiet Zone", quote := "equipped by June 24, 2008 with a sign" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.27», "d/4", some 7⟩, rules := [{ kind := .duty, who := "public authority", what := "equip pedestrian approaches with applicable advisory sign", when := "by June 24, 2008", scope := "Pre-Rule Partial Quiet Zone", quote := "equipped by June 24, 2008 with a sign" }] }],
-    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s222_3 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.3», "a", some 0⟩, rules := [{ kind := .purpose, who := "part 222", what := "prescribe standards for locomotive horns and quiet zones", quote := "This part prescribes standards for sounding" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.3», "b", some 1⟩, rules := [{ kind := .effect, who := "part 222 provisions", what := "are separate and severable from one another", quote := "The provisions of this part are" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.3», "c", some 2⟩, rules := [{ kind := .exemption, who := "Chicago Region crossing", what := "exempt from part 222", cond := ["railroad excused and silent as of 2003-12-18"], quote := "This part does not apply to" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s222_33 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.33», "a", some 0⟩, rules := [{ kind := .permission, who := "railroad", what := "cease sounding locomotive horn at crossing", cond := ["speed <= 15 mph and crossing flagged"], amt := "<= 15 mph", refs := [⟨UsLaw.Cfr.T49.«s234.5», "", none⟩], quote := "may, at its discretion, cease the sounding" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.33», "b", some 1⟩, rules := [{ kind := .exemption, who := "active warning device malfunction", what := "section 222.33 does not apply", cond := ["horn required by chapter sections"], refs := [⟨UsLaw.Cfr.T49.«s234.105», "", none⟩, ⟨UsLaw.Cfr.T49.«s234.106», "", none⟩, ⟨UsLaw.Cfr.T49.«s234.107», "", none⟩], quote := "This section does not apply where" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s222_35 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "", none⟩, rules := [{ kind := .effect, who := "quiet zones", what := "subject to minimum requirements of this section", quote := "following requirements apply to quiet zones established" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "public authority", what := "establish quiet zone at least one-half mile", exc := ["paragraph a/1/ii applies"], amt := ">= 0.5 mile", scope := "New Quiet Zone or New Partial Zone", refs := [⟨UsLaw.Cfr.T49.«s222.35», "a/1/ii", some 3⟩], quote := "minimum length of a New Quiet Zone" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "New Quiet Zone added to existing zone", what := "one-half mile minimum length requirement waived", cond := ["no routine horn crossing within half mile"], amt := "0.5 mile", quote := "minimum length requirement shall be waived" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "public authority", what := "separate quiet zones by at least one crossing", exc := ["zone is added onto existing zone"], scope := "same rail line within single jurisdiction", quote := "separated by at least one public highway-rail" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "a/2/i", some 6⟩, rules := [{ kind := .permission, who := "Pre-Rule Quiet Zone", what := "continue length unchanged from October 9, 1996", quote := "length of a Pre-Rule Quiet Zone" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "a/2/ii", some 7⟩, rules := [{ kind := .effect, who := "Pre-Rule Quiet Zone", what := "addition of crossing transforms into New Quiet Zone", exc := ["combining adjacent Pre-Rule Quiet Zones"], quote := "end the grandfathered status of that quiet" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "a/2/iii", some 8⟩, rules := [{ kind := .duty, who := "Pre-Rule Quiet Zone", what := "maintain length of at least one-half mile", cond := ["crossing deleted other than separation or closure"], amt := ">= 0.5 mile", quote := "must result in a quiet zone" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "a/3", some 9⟩, rules := [{ kind := .permission, who := "quiet zone", what := "include crossings in more than one political jurisdiction", quote := "may include grade crossings on a segment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "b/1", some 11⟩, rules := [{ kind := .duty, who := "public authority", what := "equip crossings with active warning devices by implementation", scope := "New Quiet Zone", quote := "must be equipped, no later than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "b/2", some 12⟩, rules := [{ kind := .duty, who := "public authority", what := "equip crossings with active warning devices by implementation", exc := ["crossings temporarily closed per appendix A"], scope := "New Partial Quiet Zone", quote := "must be equipped, no later than" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "b/3", some 13⟩, rules := [{ kind := .duty, who := "public authority", what := "retain safety warning system from December 18, 2003", scope := "Pre-Rule Quiet Zones or Partial Zones", quote := "must retain, and may upgrade" },
-        { kind := .duty, who := "public authority", what := "include constant warning time devices and power-out indicators", cond := ["upgrading automatic warning device system"], quote := "Any upgrade involving the installation or renewal" },
-        { kind := .prohibition, who := "public authority", what := "downgrade safety warning system from December 18, 2003", scope := "Pre-Rule Quiet Zones or Partial Zones", quote := "In no event may the grade crossing" },
-        { kind := .permission, who := "public authority", what := "credit risk reduction in Quiet Zone Risk Index", cond := ["upgrading to flashing lights or gates"], quote := "may be credited in calculating the Quiet" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "c/1", some 15⟩, rules := [{ kind := .duty, who := "public authority", what := "equip approaches with train horn advance warning signs", scope := "New Quiet Zone", quote := "Each highway approach to every public and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "c/2", some 16⟩, rules := [{ kind := .duty, who := "public authority", what := "equip approaches with applicable advance warning sign", scope := "New Partial Quiet Zone", quote := "Each highway approach to every public and" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "c/3", some 17⟩, rules := [{ kind := .duty, who := "public authority", what := "equip approaches with train horn advance warning signs", when := "by June 24, 2008", scope := "Pre-Rule Quiet Zone", quote := "equipped by June 24, 2008 with an advance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "c/4", some 18⟩, rules := [{ kind := .duty, who := "public authority", what := "equip approaches with applicable advance warning signs", when := "by June 24, 2008", scope := "Pre-Rule Partial Quiet Zone", quote := "equipped by June 24, 2008 with an advance" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "c/5", some 19⟩, rules := [{ kind := .exemption, who := "crossings equipped with compliant wayside horns", what := "advance warning signs requirement does not apply", refs := [⟨UsLaw.Cfr.T49.«s222.59», "", none⟩], quote := "paragraph (c) does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "d/1", some 21⟩, rules := [{ kind := .duty, who := "public authority", what := "retain automatic bells in working condition", cond := ["crossing subjected to pedestrian traffic with bells"], scope := "New Quiet Zone or Partial Zone", quote := "retain those bells in working condition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "d/2", some 22⟩, rules := [{ kind := .duty, who := "public authority", what := "retain automatic bells in working condition", cond := ["crossing subjected to pedestrian traffic with bells"], scope := "Pre-Rule Quiet Zone or Partial Zone", quote := "retain those bells in working condition" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "e", some 23⟩, rules := [{ kind := .duty, who := "public authority", what := "treat private crossings per section and section 222.25", refs := [⟨UsLaw.Cfr.T49.«s222.35», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.25», "", none⟩], quote := "All private highway-rail grade crossings within" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "f", some 24⟩, rules := [{ kind := .duty, who := "public authority", what := "treat pedestrian grade crossings per section 222.27", refs := [⟨UsLaw.Cfr.T49.«s222.27», "", none⟩], quote := "treated in accordance with § 222.27" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.35», "g", some 25⟩, rules := [{ kind := .duty, who := "public authority", what := "comply with MUTCD requirements for public crossings", scope := "within quiet zone", quote := "All public highway-rail grade crossings within" }] }],
-    worded := [none, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s222_37 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.37», "a", some 0⟩, rules := [{ kind := .power, who := "public authority", what := "establish quiet zones consistent with this part", quote := "public authority may establish quiet zones" },
-        { kind := .duty, who := "public authorities", what := "agree jointly to establish quiet zone across jurisdictions", cond := ["proposed quiet zone under multiple authorities"], quote := "both public authorities must agree to establishment" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.37», "b", some 1⟩, rules := [{ kind := .power, who := "public authority", what := "establish quiet zones irrespective of State horn laws", quote := "irrespective of State laws covering the subject" },
-        { kind := .effect, who := "this part", what := "not affect State or FHWA role in funding", quote := "Nothing in this part, however, is" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.37», "c", some 2⟩, rules := [{ kind := .power, who := "State agency", what := "provide administrative and technical services to public authorities", quote := "State agency may provide administrative and" },
-        { kind := .power, who := "public authority", what := "establish quiet zone if eligible under this part", quote := "any public authority eligible to establish a" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s222_38 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.38», "", none⟩, rules := [{ kind := .power, who := "eligible public authorities", what := "create New Quiet Zones in Chicago Region", exc := ["includes crossing described in section 222.3(c)"], scope := "Chicago Region", refs := [⟨UsLaw.Cfr.T49.«s222.3», "c", some 2⟩], quote := "may create New Quiet Zones or New" }] }],
-    worded := [none] }
-
-noncomputable def c_s222_39 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "a", some 0⟩, rules := [{ kind := .power, who := "public authority", what := "designate quiet zone without FRA review and approval", cond := ["complies with designated paragraph and section 222.43"], refs := [⟨UsLaw.Cfr.T49.«s222.39», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s222.39», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s222.39», "a/3", some 5⟩, ⟨UsLaw.Cfr.T49.«s222.43», "", none⟩], quote := "may designate a quiet zone without the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "a/1", some 1⟩, rules := [{ kind := .effect, who := "quiet zone", what := "established by implementing SSMs at every crossing", quote := "established by implementing, at every public highway-rail" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "quiet zone", what := "established if risk index already at or below threshold", quote := "Quiet Zone Risk Index is already at" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "quiet zone", what := "established if SSMs reduce risk index to threshold", quote := "if SSMs are implemented which are sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "a/3", some 5⟩, rules := [{ kind := .effect, who := "quiet zone", what := "established if SSMs reduce risk to horns level", quote := "reduce the Quiet Zone Risk Index to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/1", some 7⟩, rules := [{ kind := .power, who := "public authority", what := "apply to Associate Administrator for quiet zone approval", quote := "public authority may apply to the Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/1/i", some 8⟩, rules := [{ kind := .duty, who := "public authority", what := "submit inventory form for each crossing in application", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/1/ii", some 9⟩, rules := [{ kind := .duty, who := "public authority", what := "detail present safety measures at crossings in application", quote := "Contain sufficient detail concerning the present safety" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/1/iii", some 10⟩, rules := [{ kind := .duty, who := "public authority", what := "submit detailed diagnostic team review info in application", quote := "Contain detailed information about diagnostic team reviews" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/1/iv", some 11⟩, rules := [{ kind := .duty, who := "public authority", what := "submit statement addressing Notice of Intent comments", quote := "Contain a statement describing efforts taken by" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/1/v", some 12⟩, rules := [{ kind := .duty, who := "public authority", what := "submit details of proposed safety improvements", quote := "Contain detailed information as to which safety" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/1/vi", some 13⟩, rules := [{ kind := .duty, who := "public authority", what := "contain commitment to implement proposed safety improvements", quote := "Contain a commitment to implement the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/1/vii", some 14⟩, rules := [{ kind := .duty, who := "public authority", what := "demonstrate measures reduce risk index to horns or threshold", quote := "Demonstrate through data and analysis that the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/2", some 15⟩, rules := [{ kind := .duty, who := "public authority", what := "include five-year projected traffic counts for new crossings", cond := ["quiet zone contains newly established crossings"], quote := "include five-year projected vehicle and rail traffic" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/3/i", some 17⟩, rules := [{ kind := .duty, who := "public authority", what := "provide application to specified entities and electronically to FRA", quote := "application for FRA approval of the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/3/ii", some 18⟩, rules := [{ kind := .right, who := "recipient of application", what := "submit comments electronically to FRA within 60 days", exc := ["paragraph b/3/iii applies"], when := "within 60 days of sending", refs := [⟨UsLaw.Cfr.T49.«s222.39», "b/3/iii", some 19⟩], quote := "may submit comments on the public authority" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/3/iii", some 19⟩, rules := [{ kind := .effect, who := "60-day comment period", what := "waived upon written waiver from required entities", quote := "60-day comment period under paragraph (b)(3)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/4/i", some 21⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "approve quiet zone application if requirements demonstrated met", refs := [⟨UsLaw.Cfr.T49.«s222.39», "b/1", some 7⟩, ⟨UsLaw.Cfr.T49.«s222.39», "b/2", some 15⟩, ⟨UsLaw.Cfr.T49.«s222.39», "b/4/i/A", some 22⟩, ⟨UsLaw.Cfr.T49.«s222.39», "b/4/i/B", some 23⟩], quote := "Associate Administrator will approve the quiet zone" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/4/i/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/4/i/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "b/4/ii", some 24⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "include conditions in quiet zone approval decision", quote := "Associate Administrator may include in any decision" },
-        { kind := .duty, who := "Associate Administrator", what := "describe basis of decision when quiet zone disapproved", cond := ["Associate Administrator does not approve quiet zone"], quote := "describe, in the decision, the basis" },
-        { kind := .duty, who := "Associate Administrator", what := "provide quiet zone decision to all listed parties", refs := [⟨UsLaw.Cfr.T49.«s222.39», "b/3/i", some 17⟩, ⟨UsLaw.Cfr.T49.«s222.57», "b", some 1⟩, ⟨UsLaw.Cfr.T49.«s222.57», "d", some 3⟩], quote := "Decisions issued by the Associate Administrator on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.39», "c", some 25⟩, rules := [{ kind := .other, who := "FRA", what := "appendix C contains quiet zone creation guidance", quote := "Appendix C of this part contains guidance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s222_41 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "a/1", some 1⟩, rules := [{ kind := .permission, who := "public authority", what := "establish Pre-Rule Quiet Zone by automatic approval", cond := ["compliant with §§ 222.35 and 222.43", "a/1/i or a/1/ii or a/1/iii or a/1/iv"], refs := [⟨UsLaw.Cfr.T49.«s222.35», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.43», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.51», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.41», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T49.«s222.41», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T49.«s222.41», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T49.«s222.41», "a/1/iv", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "a/2", some 6⟩, rules := [{ kind := .duty, who := "public authority", what := "provide Notice of Quiet Zone Establishment", when := "no later than December 24, 2005", refs := [⟨UsLaw.Cfr.T49.«s222.43», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "b/1", some 8⟩, rules := [{ kind := .permission, who := "public authority", what := "establish Pre-Rule Partial Quiet Zone by automatic approval", cond := ["compliant with §§ 222.35 and 222.43", "b/1/i or b/1/ii or b/1/iii or b/1/iv"], refs := [⟨UsLaw.Cfr.T49.«s222.35», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.43», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.51», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/iii", some 11⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/iv", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "b/1/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "b/1/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "b/1/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "b/1/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "b/2", some 13⟩, rules := [{ kind := .duty, who := "public authority", what := "provide Notice of Quiet Zone Establishment", when := "no later than December 24, 2005", refs := [⟨UsLaw.Cfr.T49.«s222.43», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/1", some 15⟩, rules := [{ kind := .permission, who := "public authority", what := "keep existing horn restrictions until June 24, 2008", cond := ["quiet zone not established by automatic approval", "Notice of Quiet Zone Continuation provided"], refs := [⟨UsLaw.Cfr.T49.«s222.43», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.41», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/2/i", some 17⟩, rules := [{ kind := .permission, who := "public authority", what := "keep existing horn restrictions until June 24, 2010", cond := ["Notice of Intent mailed by February 24, 2008", "improvement plan filed by June 24, 2008"], refs := [⟨UsLaw.Cfr.T49.«s222.41», "c/2/i/A", some 18⟩, ⟨UsLaw.Cfr.T49.«s222.41», "c/2/i/B", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/2/i/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/2/i/B", some 19⟩, rules := [{ kind := .duty, who := "public authority", what := "include safety improvements explanation and timetable in detailed plan", refs := [⟨UsLaw.Cfr.T49.«s222.25», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.27», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.35», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.39», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/2/ii", some 20⟩, rules := [{ kind := .other, who := "public authority", what := "apply for FRA approval prior to December 24, 2007", cond := ["planned safety improvements require FRA approval"], refs := [⟨UsLaw.Cfr.T49.«s222.39», "b", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/3", some 21⟩, rules := [{ kind := .permission, who := "public authority", what := "continue horn restrictions for three years beyond June 24, 2010", cond := ["c/3/i", "c/3/ii"], refs := [⟨UsLaw.Cfr.T49.«s222.41», "c/3/i", some 22⟩, ⟨UsLaw.Cfr.T49.«s222.41», "c/3/ii", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/3/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/3/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/4", some 24⟩, rules := [{ kind := .permission, who := "public authority", what := "establish Pre-Rule Quiet Zone or Pre-Rule Partial Quiet Zone", cond := ["c/4/A", "c/4/B", "c/4/C"], refs := [⟨UsLaw.Cfr.T49.«s222.41», "c/4/A", some 25⟩, ⟨UsLaw.Cfr.T49.«s222.41», "c/4/B", some 26⟩, ⟨UsLaw.Cfr.T49.«s222.41», "c/4/C", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/4/A", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/4/B", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "c/4/C", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "d", some 28⟩, rules := [{ kind := .permission, who := "public authority", what := "convert Pre-Rule Partial Quiet Zone to 24-hour New Quiet Zone", cond := ["d/1", "d/2", "d/3"], refs := [⟨UsLaw.Cfr.T49.«s222.41», "d/1", some 29⟩, ⟨UsLaw.Cfr.T49.«s222.41», "d/2", some 30⟩, ⟨UsLaw.Cfr.T49.«s222.41», "d/3", some 31⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "d/1", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "d/2", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.41», "d/3", some 31⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
-
-noncomputable def c_s222_42 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "a/1", some 1⟩, rules := [{ kind := .permission, who := "public authority", what := "keep existing restrictions in place until June 24, 2006", cond := ["Notice of Quiet Zone Continuation provided"], refs := [⟨UsLaw.Cfr.T49.«s222.43», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "a/2", some 2⟩, rules := [{ kind := .permission, who := "public authority", what := "continue restrictions beyond June 24, 2006 by establishing New Quiet Zone", cond := ["a/2/i", "a/2/ii", "a/2/iii", "a/2/iv"], refs := [⟨UsLaw.Cfr.T49.«s222.42», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s222.42», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T49.«s222.42», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T49.«s222.42», "a/2/iv", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "b", some 7⟩, rules := [{ kind := .permission, who := "public authority", what := "convert Intermediate Partial Quiet Zone into 24-hour New Quiet Zone", cond := ["b/1", "b/2", "b/3", "b/4"], refs := [⟨UsLaw.Cfr.T49.«s222.42», "b/1", some 8⟩, ⟨UsLaw.Cfr.T49.«s222.42», "b/2", some 9⟩, ⟨UsLaw.Cfr.T49.«s222.42», "b/3", some 10⟩, ⟨UsLaw.Cfr.T49.«s222.42», "b/4", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.42», "b/4", some 11⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s222_43 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public authority", what := "provide written notice of intent to designated entities", refs := [⟨UsLaw.Cfr.T49.«s222.39», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.41», "c", some 14⟩, ⟨UsLaw.Cfr.T49.«s222.41», "d", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "a/2", some 2⟩, rules := [{ kind := .duty, who := "public authority", what := "provide written continuation notification and electronically submit copy to FRA", refs := [⟨UsLaw.Cfr.T49.«s222.41», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.42», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "a/3", some 3⟩, rules := [{ kind := .duty, who := "public authority", what := "provide written establishment notice and electronically submit copy to FRA", refs := [⟨UsLaw.Cfr.T49.«s222.39», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.41», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "b", some 4⟩, rules := [{ kind := .procedure, who := "public authority", what := "mail Notice of Intent at least 60 days before establishment notice", exc := ["comments or no-comment statements obtained from specified entities"], refs := [⟨UsLaw.Cfr.T49.«s222.43», "ii/v/A", some 11⟩, ⟨UsLaw.Cfr.T49.«s222.43», "ii/v/B", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii", some 5⟩, rules := [{ kind := .procedure, who := "public authority", what := "mail Notice of Intent no later than February 24, 2008", when := "no later than February 24, 2008", scope := "Pre-Rule Quiet Zones under §§ 222.41(c), (d)", refs := [⟨UsLaw.Cfr.T49.«s222.41», "c", some 14⟩, ⟨UsLaw.Cfr.T49.«s222.41», "d", some 28⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/iv", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/v", some 10⟩, rules := [{ kind := .right, who := "party receiving Notice of Intent", what := "submit information or comments during 60-day period", when := "during 60-day period after mailing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/v/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/v/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/c", some 13⟩, rules := [{ kind := .procedure, who := "public authority", what := "serve or mail Notice of Quiet Zone Continuation per timing and contents", refs := [⟨UsLaw.Cfr.T49.«s222.41», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.42», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/d", some 14⟩, rules := [{ kind := .procedure, who := "public authority", what := "mail Notice of Quiet Zone Establishment per timing and contents", refs := [⟨UsLaw.Cfr.T49.«s222.39», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.41», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/d/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.43», "ii/d/B", some 16⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s222_45 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.45», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "refrain from or cease routine locomotive horn sounding", when := "on date specified in complying Notice", refs := [⟨UsLaw.Cfr.T49.«s222.43», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s222_47 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.47», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.47», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public authority", what := "electronically affirm SSMs conform to appendix A", when := "between 4 1/2 and 5 years", scope := "quiet zones under paragraph (a)", refs := [⟨UsLaw.Cfr.T49.«s222.47», "a", some 0⟩, ⟨UsLaw.Cfr.T49.«s222.43», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.47», "a/2", some 2⟩, rules := [{ kind := .duty, who := "public authority", what := "electronically provide up-to-date Grade Crossing Inventory Form for crossings", when := "between 4 1/2 and 5 years", scope := "quiet zones under paragraph (a)", refs := [⟨UsLaw.Cfr.T49.«s222.47», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.47», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.47», "b/1", some 4⟩, rules := [{ kind := .duty, who := "public authority", what := "electronically affirm SSMs and ASMs conform to appendices or approval", when := "between 2 1/2 and 3 years", scope := "quiet zones under paragraph (b)", refs := [⟨UsLaw.Cfr.T49.«s222.47», "b", some 3⟩, ⟨UsLaw.Cfr.T49.«s222.43», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.47», "b/2", some 5⟩, rules := [{ kind := .duty, who := "public authority", what := "electronically provide up-to-date Grade Crossing Inventory Form for crossings", when := "between 2 1/2 and 3 years", scope := "quiet zones under paragraph (b)", refs := [⟨UsLaw.Cfr.T49.«s222.47», "b", some 3⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s222_49 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.49», "a", some 0⟩, rules := [{ kind := .permission, who := "public authority", what := "file Grade Crossing Inventory Forms", cond := ["forms are not timely submitted by State and railroad"], refs := [⟨UsLaw.Cfr.T49.«s222.39», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.43», "", none⟩, ⟨UsLaw.Cfr.T49.«s222.47», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.49», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "provide crossing and operations information to State and public authority", when := "within 30 days after written request", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s222_5 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.5», "", none⟩, rules := [{ kind := .effect, who := "part 222", what := "applies to all railroads", exc := ["a", "b", "c"], quote := "This part applies to all railroads" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.5», "a", some 0⟩, rules := [{ kind := .exemption, who := "non-general system freight railroad", what := "exempt from part 222", refs := [⟨UsLaw.Cfr.T49.«s222.5», "", none⟩], quote := "A railroad that exclusively operates freight" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.5», "b", some 1⟩, rules := [{ kind := .exemption, who := "non-general system passenger railroad", what := "exempt from part 222", cond := ["operates at 15 mph or less over crossings"], refs := [⟨UsLaw.Cfr.T49.«s222.5», "", none⟩], quote := "Passenger railroads that operate only on" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.5», "c", some 2⟩, rules := [{ kind := .exemption, who := "non-connected urban rapid transit", what := "exempt from part 222", refs := [⟨UsLaw.Cfr.T49.«s222.5», "", none⟩], quote := "Rapid transit operations within an urban" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s222_51 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "a/1", some 1⟩, rules := [{ kind := .duty, who := "FRA", what := "calculate Quiet Zone Risk Index annually and notify public authority", when := "annually", refs := [⟨UsLaw.Cfr.T49.«s222.39», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s222.39», "b", some 6⟩], quote := "FRA will annually calculate the Quiet Zone" },
-        { kind := .exemption, who := "FRA", what := "not conduct annual risk reviews", cond := ["quiet zone has SSM at every public crossing", "quiet zone reduced QZRI to Risk Index With Horns"], quote := "FRA will not conduct annual risk reviews" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "a/2", some 2⟩, rules := [{ kind := .effect, who := "quiet zone", what := "terminate six months from receipt of notification", cond := ["QZRI exceeds Nationwide Significant Risk Threshold"], exc := ["public authority takes actions specified in paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T49.«s222.51», "a/2/ii", some 4⟩], quote := "the quiet zone will terminate six months" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "public authority", what := "provide Associate Administrator written commitment to lower risk", when := "within six months of FRA notification", refs := [⟨UsLaw.Cfr.T49.«s222.51», "a/2", some 2⟩], quote := "provide to the Associate Administrator a written" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "public authority", what := "complete SSM or ASM implementation and receive Associate Administrator approval", when := "within three years of FRA notification", refs := [⟨UsLaw.Cfr.T49.«s222.51», "a/2", some 2⟩, ⟨UsLaw.Cfr.T49.«s222.39», "b", some 6⟩], quote := "complete implementation of SSMs or ASMs" },
-        { kind := .effect, who := "quiet zone", what := "deemed established under § 222.39(a)(3) and exempt from annual risk reviews", cond := ["QZRI reduced to Risk Index With Horns"], refs := [⟨UsLaw.Cfr.T49.«s222.39», "a/3", some 5⟩], quote := "quiet zone will be considered to have" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "a/2/iii", some 5⟩, rules := [{ kind := .penalty, who := "quiet zone", what := "terminate six months after receipt of notification", cond := ["public authority fails to comply with paragraph (a)(2)(i)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "a/2/i", some 3⟩], quote := "Failure to comply with paragraph (a)(2)(i)" },
-        { kind := .penalty, who := "quiet zone", what := "terminate three years after receipt of notification", cond := ["public authority fails to comply with paragraph (a)(2)(ii)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "a/2/ii", some 4⟩], quote := "Failure to comply with paragraph (a)(2)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/1", some 7⟩, rules := [{ kind := .duty, who := "FRA", what := "annually calculate QZRI and notify public authority of index and collisions", when := "annually", refs := [⟨UsLaw.Cfr.T49.«s222.41», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T49.«s222.41», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/iii", some 11⟩], quote := "FRA will annually calculate the Quiet Zone" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/2/i", some 9⟩, rules := [{ kind := .permission, who := "Pre-Rule Quiet Zone", what := "continue unchanged", cond := ["QZRI remains at or below Nationwide Significant Risk Threshold"], refs := [⟨UsLaw.Cfr.T49.«s222.41», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/ii", some 10⟩], quote := "the quiet zone may continue unchanged" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/2/ii", some 10⟩, rules := [{ kind := .permission, who := "Pre-Rule Quiet Zone", what := "continue as though approved under § 222.41(a)(1)(iii) or (b)(1)(iii)", cond := ["QZRI exceeds threshold but below twice threshold", "no relevant collisions in preceding five years"], refs := [⟨UsLaw.Cfr.T49.«s222.41», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/iii", some 11⟩], quote := "the quiet zone may continue as though" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/2/iii", some 11⟩, rules := [{ kind := .effect, who := "Pre-Rule Quiet Zone", what := "terminate six months after receipt of notification", cond := ["QZRI at or above twice threshold", "QZRI above threshold and collision occurred"], exc := ["public authority takes actions in paragraph (b)(4)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "b/4/i", some 16⟩, ⟨UsLaw.Cfr.T49.«s222.51», "b/4/ii", some 17⟩], quote := "the quiet zone will terminate six months" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/3/i", some 13⟩, rules := [{ kind := .permission, who := "Pre-Rule Quiet Zone", what := "continue unchanged", cond := ["QZRI remains below twice threshold", "no relevant collisions during preceding calendar year"], refs := [⟨UsLaw.Cfr.T49.«s222.41», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T49.«s222.41», "b/1/iii", some 11⟩], quote := "the quiet zone may continue unchanged" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/3/ii", some 14⟩, rules := [{ kind := .effect, who := "Pre-Rule Quiet Zone", what := "terminate six months after receipt of notification", cond := ["QZRI at or above twice threshold", "relevant collision occurred during preceding calendar year"], exc := ["public authority takes actions in paragraph (b)(4)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "b/4/i", some 16⟩, ⟨UsLaw.Cfr.T49.«s222.51», "b/4/ii", some 17⟩], quote := "the quiet zone will terminate six months" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/4/i", some 16⟩, rules := [{ kind := .duty, who := "public authority", what := "provide Associate Administrator written commitment to lower risk", when := "within six months after FRA notification", quote := "the public authority shall provide to the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/4/ii", some 17⟩, rules := [{ kind := .duty, who := "public authority", what := "complete SSM or ASM implementation and receive Associate Administrator approval", when := "within three years of FRA notification", refs := [⟨UsLaw.Cfr.T49.«s222.39», "b", some 6⟩], quote := "the public authority shall complete implementation of" },
-        { kind := .effect, who := "quiet zone", what := "deemed established under § 222.39(a)(3) and exempt from annual risk reviews", cond := ["QZRI fully compensates for absence of horn"], refs := [⟨UsLaw.Cfr.T49.«s222.39», "a/3", some 5⟩], quote := "quiet zone will be considered to have" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "b/4/iii", some 18⟩, rules := [{ kind := .penalty, who := "quiet zone", what := "terminate six months after receipt of notification", cond := ["public authority fails to comply with paragraph (b)(4)(i)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "b/4/i", some 16⟩], quote := "Failure to comply with paragraph (b)(4)(i)" },
-        { kind := .penalty, who := "quiet zone", what := "terminate three years after receipt of notification", cond := ["public authority fails to comply with paragraph (b)(4)(ii)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "b/4/ii", some 17⟩], quote := "Failure to comply with paragraph (b)(4)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "c/1", some 20⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "review status of any quiet zone", when := "at any time", quote := "The Associate Administrator may, at any time," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "c/2", some 21⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "provide written notice to listed parties and publish in Federal Register", cond := ["preliminary determination made under paragraphs (c)(2)(i)-(iii)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "c/2/i", some 22⟩, ⟨UsLaw.Cfr.T49.«s222.51», "c/2/ii", some 23⟩, ⟨UsLaw.Cfr.T49.«s222.51», "c/2/iii", some 24⟩], quote := "the Associate Administrator will provide written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "c/2/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "c/2/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "c/2/iii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "c/3", some 25⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "require additional safety measures or quiet zone termination", when := "after providing opportunity for comment", refs := [⟨UsLaw.Cfr.T49.«s222.51», "c/2", some 21⟩], quote := "Associate Administrator may require that additional safety" },
-        { kind := .duty, who := "Associate Administrator", what := "provide copy of decision to public authority and listed parties", refs := [⟨UsLaw.Cfr.T49.«s222.51», "c/2", some 21⟩], quote := "The Associate Administrator will provide a copy" },
-        { kind := .right, who := "public authority", what := "appeal Associate Administrator decision", refs := [⟨UsLaw.Cfr.T49.«s222.57», "c", some 2⟩], quote := "public authority may appeal the Associate Administrator's" },
-        { kind := .other, who := "Administrator", what := "preserves emergency authority under 49 U.S.C. 20104 and 49 CFR part 211", refs := [⟨UsLaw.Usc.T49.«s20104», "", none⟩], quote := "Nothing in this section is intended to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "d/1", some 27⟩, rules := [{ kind := .power, who := "public authority", what := "withdraw quiet zone status", when := "at any time", quote := "may, at any time, withdraw its" },
-        { kind := .procedure, who := "public authority", what := "provide written notice of termination to listed parties and FRA", refs := [⟨UsLaw.Cfr.T49.«s222.51», "d/1", some 27⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "d/3/i", some 29⟩, rules := [{ kind := .permission, who := "remaining quiet zones", what := "remain in effect", cond := ["certifying statements provided within six months of notice"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "d/1", some 27⟩], quote := "the remaining quiet zones may remain in" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "d/3/ii", some 30⟩, rules := [{ kind := .duty, who := "public authority", what := "submit written commitment to reduce QZRI within three years", cond := ["remaining quiet zone QZRI exceeds threshold and risk index with horns"], when := "within six months of termination notice", refs := [⟨UsLaw.Cfr.T49.«s222.51», "d/1", some 27⟩], quote := "the public authority responsible for the quiet" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "d/3/iii", some 31⟩, rules := [{ kind := .penalty, who := "remaining quiet zone", what := "terminate six months after termination notice was mailed", cond := ["failure to comply with paragraphs (d)(3)(i) and (d)(3)(ii)"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "d/3/i", some 29⟩, ⟨UsLaw.Cfr.T49.«s222.51», "d/3/ii", some 30⟩, ⟨UsLaw.Cfr.T49.«s222.51», "d/1", some 27⟩], quote := "Failure to comply with paragraphs (d)(3)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "d/3/iv", some 32⟩, rules := [{ kind := .penalty, who := "quiet zone status", what := "terminate three years after written commitment received by FRA", cond := ["failure to complete SSM or ASM implementation"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "d/3/ii", some 30⟩], quote := "Failure to complete implementation of SSMs and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "e/1", some 34⟩, rules := [{ kind := .duty, who := "public authority", what := "provide written notice of termination immediately to listed parties and FRA", when := "upon quiet zone termination", quote := "it shall be the responsibility of the" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "e/2", some 35⟩, rules := [{ kind := .duty, who := "FRA", what := "provide written notification to all parties listed in paragraph (e)(1)", when := "upon quiet zone termination", refs := [⟨UsLaw.Cfr.T49.«s222.51», "e/1", some 34⟩], quote := "FRA shall also provide written notification to" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.51», "f", some 36⟩, rules := [{ kind := .duty, who := "railroads", what := "sound locomotive horn at crossings within former quiet zone", when := "within seven days of receipt of termination notification", refs := [⟨UsLaw.Cfr.T49.«s222.51», "e/1", some 34⟩, ⟨UsLaw.Cfr.T49.«s222.51», "e/2", some 35⟩], quote := "railroads shall, within seven days, and" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 9, some 10, some 11, some 13, some 14, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 29, some 30, some 31, some 32, some 34, some 35, some 36] }
-
-noncomputable def c_s222_53 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.53», "a", some 0⟩, rules := [{ kind := .effect, who := "approved SSMs", what := "listed in appendix A and qualify for risk reduction credit", quote := "Approved SSMs are listed in appendix A" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.53», "b", some 1⟩, rules := [{ kind := .effect, who := "additional ASMs", what := "listed in appendix B and qualify for risk reduction credit", refs := [⟨UsLaw.Cfr.T49.«s222.39», "b", some 6⟩], quote := "Additional ASMs that may be included" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.53», "c", some 2⟩, rules := [{ kind := .definition, who := "SSMs or ASMs", what := "standard traffic control devices do not constitute SSMs or ASMs", quote := "The following do not, individually or in" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s222_55 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "a", some 0⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "add new SSMs, ASMs, and standards to appendices A and B", cond := ["measures are effective substitutes for locomotive horn"], quote := "The Associate Administrator may add new SSMs" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "b", some 1⟩, rules := [{ kind := .right, who := "interested parties", what := "apply for approval to demonstrate proposed new SSMs or ASMs", quote := "Interested parties may apply for approval from" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "c", some 2⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "order railroads to temporarily cease sounding locomotive horns for demonstration", cond := ["proposed measures had prior testing and evaluation"], when := "after notice and opportunity for comment", quote := "Associate Administrator may, after notice and opportunity" },
-        { kind := .power, who := "Associate Administrator", what := "impose conditions or limitations on demonstration use of SSMs or ASMs", quote := "Associate Administrator may impose any conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "d", some 3⟩, rules := [{ kind := .right, who := "interested parties", what := "apply to Associate Administrator for approval of new SSMs or ASMs", when := "upon completion of demonstration", refs := [⟨UsLaw.Cfr.T49.«s222.55», "d/1", some 4⟩, ⟨UsLaw.Cfr.T49.«s222.55», "d/2", some 5⟩, ⟨UsLaw.Cfr.T49.«s222.55», "d/3", some 6⟩, ⟨UsLaw.Cfr.T49.«s222.55», "d/4", some 7⟩, ⟨UsLaw.Cfr.T49.«s222.55», "d/5", some 8⟩], quote := "interested parties may apply to the Associate" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "e", some 9⟩, rules := [{ kind := .power, who := "Associate Administrator", what := "approve proposed safety measure as SSM or ASM and impose conditions", cond := ["satisfied measure fully compensates for absence of horn"], quote := "Associate Administrator will approve its use as" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "f", some 10⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "notify applicant, publish notice in Federal Register, and add measure", cond := ["Associate Administrator approves new SSM or ASM"], quote := "the Associate Administrator will: Notify the applicant," }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.55», "g", some 11⟩, rules := [{ kind := .right, who := "public authority or interested party", what := "appeal decision granting, denying, or conditioning SSM or ASM approval", refs := [⟨UsLaw.Cfr.T49.«s222.57», "", none⟩], quote := "may appeal to the Administrator from a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s222_57 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s222.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s222.57», "a", some 0⟩, rules := [{ kind := .right, who := "public authority or interested party", what := "petition Administrator for review of Associate Administrator SSM or ASM decision", when := "within 60 days of decision", refs := [⟨UsLaw.Cfr.T49.«s222.55», "", none⟩], quote := "petition the Administrator for review of any" },
-        { kind := .effect, who := "filing petition", what := "does not stay effectiveness of action", exc := ["Administrator specifically provides otherwise"], quote := "does not stay the effectiveness of the" },
-        { kind := .power, who := "Administrator", what := "reaffirm, modify, or revoke Associate Administrator decision without further proceedings", quote := "Administrator may reaffirm, modify, or revoke" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.57», "b", some 1⟩, rules := [{ kind := .right, who := "public authority", what := "petition Associate Administrator for reconsideration of quiet zone denial or conditions", when := "within 60 days of decision", refs := [⟨UsLaw.Cfr.T49.«s222.39», "b/3", some 16⟩], quote := "request reconsideration of a decision by the" },
-        { kind := .duty, who := "Associate Administrator", what := "provide opportunity to submit materials and request hearing, then issue decision", cond := ["timely and proper petition received"], quote := "Associate Administrator will provide the petitioner an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.57», "c", some 2⟩, rules := [{ kind := .right, who := "public authority", what := "petition Associate Administrator for reconsideration of quiet zone termination decision", when := "within 60 days of decision", refs := [⟨UsLaw.Cfr.T49.«s222.51», "c/2", some 21⟩], quote := "request reconsideration of a decision by the" },
-        { kind := .effect, who := "filing petition", what := "does not stay termination of quiet zone status", exc := ["Associate Administrator specifically stays decision by Federal Register notice"], quote := "will not stay the termination of quiet" },
-        { kind := .duty, who := "Associate Administrator", what := "provide opportunity for materials and hearing, issue decision, and serve parties", cond := ["timely and proper petition received"], refs := [⟨UsLaw.Cfr.T49.«s222.51», "c/2", some 21⟩], quote := "Associate Administrator will provide the petitioner an" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s222.57», "d", some 3⟩, rules := [{ kind := .right, who := "railroad", what := "petition Associate Administrator for reconsideration of quiet zone approval decision", when := "within 60 days of decision", refs := [⟨UsLaw.Cfr.T49.«s222.39», "b", some 6⟩], quote := "railroad may request reconsideration of a decision" },
-        { kind := .duty, who := "Associate Administrator", what := "provide opportunity for materials and hearing, then issue final decision", cond := ["timely and proper petition received"], quote := "Associate Administrator will provide the petitioner an" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def all : List Coverage := [c_s219_105, c_s219_107, c_s219_11, c_s219_12, c_s219_17, c_s219_201, c_s219_203, c_s219_205, c_s219_206, c_s219_207, c_s219_209, c_s219_211, c_s219_213, c_s219_23, c_s219_25, c_s219_3, c_s219_301, c_s219_303, c_s219_305, c_s219_4, c_s219_401, c_s219_403, c_s219_405, c_s219_407, c_s219_409, c_s219_5, c_s219_501, c_s219_502, c_s219_503, c_s219_505, c_s219_601, c_s219_603, c_s219_605, c_s219_607, c_s219_609, c_s219_611, c_s219_613, c_s219_615, c_s219_617, c_s219_619, c_s219_621, c_s219_623, c_s219_625, c_s219_7, c_s219_701, c_s219_800, c_s219_9, c_s219_901, c_s219_903, c_s220_1, c_s220_11, c_s220_13, c_s220_21, c_s220_23, c_s220_25, c_s220_27, c_s220_29, c_s220_3, c_s220_301, c_s220_302, c_s220_303, c_s220_305, c_s220_307, c_s220_309, c_s220_31, c_s220_311, c_s220_313, c_s220_315, c_s220_33, c_s220_35, c_s220_37, c_s220_38, c_s220_39, c_s220_43, c_s220_45, c_s220_47, c_s220_49, c_s220_5, c_s220_51, c_s220_61, c_s220_7, c_s220_8, c_s220_9, c_s221_1, c_s221_11, c_s221_13, c_s221_14, c_s221_15, c_s221_16, c_s221_17, c_s221_3, c_s221_5, c_s221_7, c_s221_9, c_s222_1, c_s222_11, c_s222_13, c_s222_15, c_s222_17, c_s222_21, c_s222_23, c_s222_25, c_s222_27, c_s222_3, c_s222_33, c_s222_35, c_s222_37, c_s222_38, c_s222_39, c_s222_41, c_s222_42, c_s222_43, c_s222_45, c_s222_47, c_s222_49, c_s222_5, c_s222_51, c_s222_53, c_s222_55, c_s222_57]
+noncomputable def all : List Coverage := [c_s217_3, c_s217_4, c_s217_5, c_s217_7, c_s217_9, c_s218_1, c_s218_101, c_s218_103, c_s218_105, c_s218_107, c_s218_109, c_s218_11, c_s218_121, c_s218_123, c_s218_125, c_s218_127, c_s218_129, c_s218_131, c_s218_133, c_s218_135, c_s218_137, c_s218_21, c_s218_22, c_s218_23, c_s218_24, c_s218_25, c_s218_27, c_s218_29, c_s218_3, c_s218_30, c_s218_31, c_s218_35, c_s218_37, c_s218_39, c_s218_4, c_s218_41, c_s218_5, c_s218_51, c_s218_53, c_s218_55, c_s218_57, c_s218_59, c_s218_61, c_s218_7, c_s218_71, c_s218_73, c_s218_75, c_s218_77, c_s218_79, c_s218_80, c_s218_9, c_s218_91, c_s218_93, c_s218_95, c_s218_97, c_s218_99, c_s219_1, c_s219_10, c_s219_1001, c_s219_1003, c_s219_1005, c_s219_1007, c_s219_101, c_s219_102, c_s219_103, c_s219_104, c_s219_105, c_s219_107, c_s219_11, c_s219_12, c_s219_17, c_s219_201, c_s219_203, c_s219_205, c_s219_206, c_s219_207, c_s219_209, c_s219_211, c_s219_213, c_s219_23, c_s219_25, c_s219_3, c_s219_301, c_s219_303, c_s219_305, c_s219_4, c_s219_401, c_s219_403, c_s219_405, c_s219_407, c_s219_409, c_s219_5, c_s219_501, c_s219_502, c_s219_503, c_s219_505, c_s219_601, c_s219_603, c_s219_605, c_s219_607, c_s219_609, c_s219_611, c_s219_613, c_s219_615, c_s219_617, c_s219_619, c_s219_621, c_s219_623, c_s219_625, c_s219_7, c_s219_701, c_s219_800, c_s219_9, c_s219_901, c_s219_903, c_s22_1, c_s22_11, c_s22_13, c_s22_15, c_s22_17]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s219_105, c_s219_107, c_s219_11, c_s219_12, c_s219_17, c_s219_201, c_s219_203, c_s219_205, c_s219_206, c_s219_207, c_s219_209, c_s219_211, c_s219_213, c_s219_23, c_s219_25, c_s219_3, c_s219_301, c_s219_303, c_s219_305, c_s219_4, c_s219_401, c_s219_403, c_s219_405, c_s219_407, c_s219_409, c_s219_5, c_s219_501, c_s219_502, c_s219_503, c_s219_505, c_s219_601, c_s219_603].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s219_605, c_s219_607, c_s219_609, c_s219_611, c_s219_613, c_s219_615, c_s219_617, c_s219_619, c_s219_621, c_s219_623, c_s219_625, c_s219_7, c_s219_701, c_s219_800, c_s219_9, c_s219_901, c_s219_903, c_s220_1, c_s220_11, c_s220_13, c_s220_21, c_s220_23, c_s220_25, c_s220_27, c_s220_29, c_s220_3, c_s220_301, c_s220_302, c_s220_303, c_s220_305, c_s220_307, c_s220_309, c_s220_31, c_s220_311, c_s220_313, c_s220_315, c_s220_33, c_s220_35, c_s220_37, c_s220_38, c_s220_39, c_s220_43, c_s220_45, c_s220_47, c_s220_49, c_s220_5, c_s220_51, c_s220_61, c_s220_7, c_s220_8, c_s220_9].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s221_1, c_s221_11, c_s221_13, c_s221_14, c_s221_15, c_s221_16, c_s221_17, c_s221_3, c_s221_5, c_s221_7, c_s221_9, c_s222_1, c_s222_11, c_s222_13, c_s222_15, c_s222_17, c_s222_21, c_s222_23, c_s222_25, c_s222_27, c_s222_3, c_s222_33, c_s222_35, c_s222_37, c_s222_38, c_s222_39, c_s222_41, c_s222_42, c_s222_43, c_s222_45, c_s222_47, c_s222_49, c_s222_5, c_s222_51, c_s222_53, c_s222_55, c_s222_57].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s217_3, c_s217_4, c_s217_5, c_s217_7, c_s217_9, c_s218_1, c_s218_101, c_s218_103, c_s218_105, c_s218_107, c_s218_109, c_s218_11, c_s218_121, c_s218_123, c_s218_125, c_s218_127, c_s218_129, c_s218_131, c_s218_133, c_s218_135, c_s218_137, c_s218_21, c_s218_22, c_s218_23, c_s218_24].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s218_25, c_s218_27, c_s218_29, c_s218_3, c_s218_30, c_s218_31, c_s218_35, c_s218_37, c_s218_39, c_s218_4, c_s218_41, c_s218_5, c_s218_51, c_s218_53, c_s218_55, c_s218_57, c_s218_59, c_s218_61, c_s218_7, c_s218_71, c_s218_73, c_s218_75, c_s218_77, c_s218_79, c_s218_80, c_s218_9, c_s218_91, c_s218_93, c_s218_95, c_s218_97, c_s218_99, c_s219_1, c_s219_10, c_s219_1001, c_s219_1003, c_s219_1005, c_s219_1007, c_s219_101].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s219_102, c_s219_103, c_s219_104, c_s219_105, c_s219_107, c_s219_11, c_s219_12, c_s219_17, c_s219_201, c_s219_203, c_s219_205, c_s219_206, c_s219_207, c_s219_209, c_s219_211, c_s219_213, c_s219_23, c_s219_25, c_s219_3, c_s219_301, c_s219_303, c_s219_305, c_s219_4, c_s219_401, c_s219_403, c_s219_405, c_s219_407, c_s219_409, c_s219_5, c_s219_501].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s219_502, c_s219_503, c_s219_505, c_s219_601, c_s219_603, c_s219_605, c_s219_607, c_s219_609, c_s219_611, c_s219_613, c_s219_615, c_s219_617, c_s219_619, c_s219_621, c_s219_623, c_s219_625, c_s219_7, c_s219_701, c_s219_800, c_s219_9, c_s219_901, c_s219_903, c_s22_1, c_s22_11, c_s22_13, c_s22_15, c_s22_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T49.N11

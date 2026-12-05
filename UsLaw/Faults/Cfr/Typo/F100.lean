@@ -1,14 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T48.S1
-import UsLaw.Cfr.T48.S10
-import UsLaw.Cfr.T48.S11
-import UsLaw.Cfr.T48.S19
-import UsLaw.Cfr.T48.S20
-import UsLaw.Cfr.T48.S21
-import UsLaw.Cfr.T48.S37
-import UsLaw.Cfr.T48.S7
-import UsLaw.Cfr.T48.S8
-import UsLaw.Cfr.T48.S9
+import UsLaw.Cfr.T48.S24
+import UsLaw.Cfr.T48.S25
+import UsLaw.Cfr.T48.S26
+import UsLaw.Cfr.T48.S27
+import UsLaw.Cfr.T48.S28
+import UsLaw.Cfr.T48.S29
+import UsLaw.Cfr.T48.S30
+import UsLaw.Cfr.T48.S31
+import UsLaw.Cfr.T48.S32
 
 namespace UsLaw.Faults.Cfr.Typo.F100
 open UsLaw

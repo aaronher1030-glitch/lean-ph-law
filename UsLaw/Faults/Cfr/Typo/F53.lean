@@ -1,17 +1,15 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T34.S0
-import UsLaw.Cfr.T34.S1
 import UsLaw.Cfr.T34.S10
+import UsLaw.Cfr.T34.S8
 import UsLaw.Cfr.T34.S9
+import UsLaw.Cfr.T36.A0
 import UsLaw.Cfr.T36.S0
 import UsLaw.Cfr.T36.S1
-import UsLaw.Cfr.T36.S10
+import UsLaw.Cfr.T36.S2
 import UsLaw.Cfr.T36.S3
 import UsLaw.Cfr.T36.S4
+import UsLaw.Cfr.T36.S5
 import UsLaw.Cfr.T36.S6
-import UsLaw.Cfr.T36.S7
-import UsLaw.Cfr.T36.S8
-import UsLaw.Cfr.T36.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F53
 open UsLaw
@@ -32,14 +30,14 @@ noncomputable def f_ca77eae9a612 : Fault := { id := "ca77eae9a612", kind := .typ
 noncomputable def f_8945518a48c4 : Fault := { id := "8945518a48c4", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s682.407», "a/7/i", some 19⟩, words := "In the buildings portions of", evidence := .reading "In the buildings portions of" "The phrase 'In the buildings portions of the buildings' omits the word 'or' between 'buildings' and 'portions'.", note := "The phrase 'In the buildings portions of the buildings' omits the word 'or' between 'buildings' and 'portions'." }
 /-- /us/cfr/t34/s682.711/a/2: Transposed digits cite Executive Order 12459 instead of Executive Order 12549 (Debarment and Suspension). -/
 noncomputable def f_cd481374e953 : Fault := { id := "cd481374e953", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s682.711», "a/2", some 2⟩, words := "Executive Order 12459", evidence := .reading "Executive Order 12459" "Transposed digits cite Executive Order 12459 instead of Executive Order 12549 (Debarment and Suspension).", note := "Transposed digits cite Executive Order 12459 instead of Executive Order 12549 (Debarment and Suspension)." }
-/-- /us/cfr/t34/s685.200/ii/3: Uses ungrammatical participles 'adding' and 'rounding' instead of finite verbs 'adds' and 'rounds' after 'the Secretary: ... (2) If...'. -/
-noncomputable def f_f501047bcc9b : Fault := { id := "f501047bcc9b", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s685.200», "ii/3", some 39⟩, words := "adding the adjustment to $2,085 threshold", evidence := .reading "adding the adjustment to $2,085 threshold" "Uses ungrammatical participles 'adding' and 'rounding' instead of finite verbs 'adds' and 'rounds' after 'the Secretary: ... (2) If...'.", note := "Uses ungrammatical participles 'adding' and 'rounding' instead of finite verbs 'adds' and 'rounds' after 'the Secretary: ... (2) If...'." }
-/-- /us/cfr/t34/s685.202/ii: Paragraph (a)(3) mistakenly duplicates 'Direct Subsidized Loans' instead of saying 'Direct Subsidized Loans and Direct Unsubsidized Loans'. -/
-noncomputable def f_e716004d3cee : Fault := { id := "e716004d3cee", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s685.202», "ii", some 1⟩, words := "Direct Subsidized Loans and Direct Subsidized Loans", evidence := .reading "Direct Subsidized Loans and Direct Subsidized Loans" "Paragraph (a)(3) mistakenly duplicates 'Direct Subsidized Loans' instead of saying 'Direct Subsidized Loans and Direct Unsubsidized Loans'.", note := "Paragraph (a)(3) mistakenly duplicates 'Direct Subsidized Loans' instead of saying 'Direct Subsidized Loans and Direct Unsubsidized Loans'." }
+/-- /us/cfr/t34/s685.200/c/2/viii/A/3: Uses ungrammatical participles 'adding' and 'rounding' instead of finite verbs 'adds' and 'rounds' after 'the Secretary: ... (2) If...'. -/
+noncomputable def f_f501047bcc9b : Fault := { id := "f501047bcc9b", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s685.200», "c/2/viii/A/3", some 48⟩, words := "adding the adjustment to $2,085 threshold", evidence := .reading "adding the adjustment to $2,085 threshold" "Uses ungrammatical participles 'adding' and 'rounding' instead of finite verbs 'adds' and 'rounds' after 'the Secretary: ... (2) If...'.", note := "Uses ungrammatical participles 'adding' and 'rounding' instead of finite verbs 'adds' and 'rounds' after 'the Secretary: ... (2) If...'." }
+/-- /us/cfr/t34/s685.202/a/2/ii: Paragraph (a)(3) mistakenly duplicates 'Direct Subsidized Loans' instead of saying 'Direct Subsidized Loans and Direct Unsubsidized Loans'. -/
+noncomputable def f_e716004d3cee : Fault := { id := "e716004d3cee", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s685.202», "a/2/ii", some 4⟩, words := "Direct Subsidized Loans and Direct Subsidized Loans", evidence := .reading "Direct Subsidized Loans and Direct Subsidized Loans" "Paragraph (a)(3) mistakenly duplicates 'Direct Subsidized Loans' instead of saying 'Direct Subsidized Loans and Direct Unsubsidized Loans'.", note := "Paragraph (a)(3) mistakenly duplicates 'Direct Subsidized Loans' instead of saying 'Direct Subsidized Loans and Direct Unsubsidized Loans'." }
 /-- /us/cfr/t34/s685.209/b/6/ii: "anCd" is an obvious typographical error for "and". -/
 noncomputable def f_e6fbb12ec21d : Fault := { id := "e6fbb12ec21d", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s685.209», "b/6/ii", some 35⟩, words := "through anCd including June 30, 2028", evidence := .reading "through anCd including June 30, 2028" "\"anCd\" is an obvious typographical error for \"and\".", note := "\"anCd\" is an obvious typographical error for \"and\"." }
 /-- /us/cfr/t34/s685.212/k/2/i/B: Missing the word 'or' in 'made on after July 1, 2017'. -/
-noncomputable def f_1b4499572619 : Fault := { id := "1b4499572619", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s685.212», "k/2/i/B", some 30⟩, words := "made on after July 1, 2017", evidence := .reading "made on after July 1, 2017" "Missing the word 'or' in 'made on after July 1, 2017'.", note := "Missing the word 'or' in 'made on after July 1, 2017'." }
+noncomputable def f_1b4499572619 : Fault := { id := "1b4499572619", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s685.212», "k/2/i/B", some 33⟩, words := "made on after July 1, 2017", evidence := .reading "made on after July 1, 2017" "Missing the word 'or' in 'made on after July 1, 2017'.", note := "Missing the word 'or' in 'made on after July 1, 2017'." }
 /-- /us/cfr/t34/s685.213/b: Uses 'permanent' instead of the adverb 'permanently' in 'totally and permanent disabled'. -/
 noncomputable def f_8e8206ed362c : Fault := { id := "8e8206ed362c", kind := .typo, site := ⟨UsLaw.Cfr.T34.«s685.213», "b", some 5⟩, words := "borrower claims to be totally and permanent disabled", evidence := .reading "borrower claims to be totally and permanent disabled" "Uses 'permanent' instead of the adverb 'permanently' in 'totally and permanent disabled'.", note := "Uses 'permanent' instead of the adverb 'permanently' in 'totally and permanent disabled'." }
 /-- /us/cfr/t34/s685.217/a/2/ii: The phrase 'only if for least one year' is an ungrammatical typo for 'only if at least one year'. -/
@@ -125,7 +123,7 @@ noncomputable def f_718f0121d8c4 : Fault := { id := "718f0121d8c4", kind := .typ
 /-- /us/cfr/t36/s1213.4/b/2/iv: Subdivision designation '(iv)' is erroneously duplicated in paragraph (b)(2). -/
 noncomputable def f_c645e9302ab9 : Fault := { id := "c645e9302ab9", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s1213.4», "b/2/iv", some 7⟩, words := "A concise title; (iv) The issuing", evidence := .reading "A concise title; (iv) The issuing" "Subdivision designation '(iv)' is erroneously duplicated in paragraph (b)(2).", note := "Subdivision designation '(iv)' is erroneously duplicated in paragraph (b)(2)." }
 /-- /us/cfr/t36/s1213.4/f: Paragraph designation '(f)' is erroneously duplicated instead of continuing with '(g)'. -/
-noncomputable def f_a1441fc05616 : Fault := { id := "a1441fc05616", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s1213.4», "f", some 14⟩, words := "issue them. (f) When we issue", evidence := .reading "issue them. (f) When we issue" "Paragraph designation '(f)' is erroneously duplicated instead of continuing with '(g)'.", note := "Paragraph designation '(f)' is erroneously duplicated instead of continuing with '(g)'." }
+noncomputable def f_a1441fc05616 : Fault := { id := "a1441fc05616", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s1213.4», "f", some 15⟩, words := "issue them. (f) When we issue", evidence := .reading "issue them. (f) When we issue" "Paragraph designation '(f)' is erroneously duplicated instead of continuing with '(g)'.", note := "Paragraph designation '(f)' is erroneously duplicated instead of continuing with '(g)'." }
 /-- /us/cfr/t36/s1235.42/a/1/ii: The word 'track' is erroneously duplicated in 'optical track sound track'. -/
 noncomputable def f_6d4760fec0f4 : Fault := { id := "6d4760fec0f4", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s1235.42», "a/1/ii", some 3⟩, words := "optical track sound track", evidence := .reading "optical track sound track" "The word 'track' is erroneously duplicated in 'optical track sound track'.", note := "The word 'track' is erroneously duplicated in 'optical track sound track'." }
 /-- /us/cfr/t36/s1235.46/a: The text contains the ungrammatical consecutive verbs 'is are' in 'media that is are sound'. -/
@@ -164,8 +162,8 @@ noncomputable def f_bbf7693a5eaa : Fault := { id := "bbf7693a5eaa", kind := .typ
 noncomputable def f_7e18185121c6 : Fault := { id := "7e18185121c6", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s223.133», "c", some 2⟩, words := "(16 U.S.C. 620, et seq. means", evidence := .reading "(16 U.S.C. 620, et seq. means" "The citation '(16 U.S.C. 620, et seq. means' is missing a closing parenthesis before 'means'.", note := "The citation '(16 U.S.C. 620, et seq. means' is missing a closing parenthesis before 'means'." }
 /-- /us/cfr/t36/s223.137/f: Typographical error: 'that if affects' should read 'that it affects'. -/
 noncomputable def f_9c11ae74638f : Fault := { id := "9c11ae74638f", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s223.137», "f", some 18⟩, words := "cause so serious or compelling that if affects", evidence := .reading "cause so serious or compelling that if affects" "Typographical error: 'that if affects' should read 'that it affects'.", note := "Typographical error: 'that if affects' should read 'that it affects'." }
-/-- /us/cfr/t36/s223.138/b/vi: "my" is a typographical error for "may" in "the respondent my submit". -/
-noncomputable def f_347cedd599d6 : Fault := { id := "347cedd599d6", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s223.138», "b/vi", some 7⟩, words := "the respondent my submit, in person", evidence := .reading "the respondent my submit, in person" "\"my\" is a typographical error for \"may\" in \"the respondent my submit\".", note := "\"my\" is a typographical error for \"may\" in \"the respondent my submit\"." }
+/-- /us/cfr/t36/s223.138/b/1/vi: "my" is a typographical error for "may" in "the respondent my submit". -/
+noncomputable def f_347cedd599d6 : Fault := { id := "347cedd599d6", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s223.138», "b/1/vi", some 8⟩, words := "the respondent my submit, in person", evidence := .reading "the respondent my submit, in person" "\"my\" is a typographical error for \"may\" in \"the respondent my submit\".", note := "\"my\" is a typographical error for \"may\" in \"the respondent my submit\"." }
 /-- /us/cfr/t36/s223.142/a/1/iii: "purchase" is a typographical error for "purchaser" in "present responsibility of a purchase of Government timber". -/
 noncomputable def f_bccfffb04b66 : Fault := { id := "bccfffb04b66", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s223.142», "a/1/iii", some 4⟩, words := "present responsibility of a purchase of", evidence := .reading "present responsibility of a purchase of" "\"purchase\" is a typographical error for \"purchaser\" in \"present responsibility of a purchase of Government timber\".", note := "\"purchase\" is a typographical error for \"purchaser\" in \"present responsibility of a purchase of Government timber\"." }
 /-- /us/cfr/t36/s223.142/a/3: "purchaser" is a typographical error for "purchase" in "suspension from the purchaser of timber". -/
@@ -193,7 +191,7 @@ noncomputable def f_ebd0826e4881 : Fault := { id := "ebd0826e4881", kind := .typ
 /-- /us/cfr/t36/s228.42: Doubled words 'of all' in 'some or all of all of the general land laws'. -/
 noncomputable def f_ba27b599faf6 : Fault := { id := "ba27b599faf6", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s228.42», "", none⟩, words := "some or all of all of the", evidence := .reading "some or all of all of the" "Doubled words 'of all' in 'some or all of all of the general land laws'.", note := "Doubled words 'of all' in 'some or all of all of the general land laws'." }
 /-- /us/cfr/t36/s228.58/c/1: Typographical error: 'that' should be 'than' in 'higher that the sealed bids'. -/
-noncomputable def f_fedf338513d6 : Fault := { id := "fedf338513d6", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s228.58», "c/1", some 3⟩, words := "higher that the sealed bids", evidence := .reading "higher that the sealed bids" "Typographical error: 'that' should be 'than' in 'higher that the sealed bids'.", note := "Typographical error: 'that' should be 'than' in 'higher that the sealed bids'." }
+noncomputable def f_fedf338513d6 : Fault := { id := "fedf338513d6", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s228.58», "c/1", some 6⟩, words := "higher that the sealed bids", evidence := .reading "higher that the sealed bids" "Typographical error: 'that' should be 'than' in 'higher that the sealed bids'.", note := "Typographical error: 'that' should be 'than' in 'higher that the sealed bids'." }
 /-- /us/cfr/t36/s242.3/b/3: "Latitute" in paragraph (b)(3) is a clear typographical error for "Latitude". -/
 noncomputable def f_9538a89582d0 : Fault := { id := "9538a89582d0", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s242.3», "b/3", some 9⟩, words := "Latitute", evidence := .reading "Latitute" "\"Latitute\" in paragraph (b)(3) is a clear typographical error for \"Latitude\".", note := "\"Latitute\" in paragraph (b)(3) is a clear typographical error for \"Latitude\"." }
 /-- /us/cfr/t36/s242.9: Publishes an unreplaced placeholder '0596-New' instead of an assigned OMB control number. -/
@@ -205,7 +203,7 @@ noncomputable def f_19f9c19298e0 : Fault := { id := "19f9c19298e0", kind := .typ
 /-- /us/cfr/t36/s251.50/h/2: Inside paragraph (h)(2), 'this paragraph or paragraphs (f) and (h)' redundantly cites (h) and omits (g). -/
 noncomputable def f_278db9be4ce7 : Fault := { id := "278db9be4ce7", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s251.50», "h/2", some 24⟩, words := "this paragraph or paragraphs (f) and (h)", evidence := .reading "this paragraph or paragraphs (f) and (h)" "Inside paragraph (h)(2), 'this paragraph or paragraphs (f) and (h)' redundantly cites (h) and omits (g).", note := "Inside paragraph (h)(2), 'this paragraph or paragraphs (f) and (h)' redundantly cites (h) and omits (g)." }
 /-- /us/cfr/t36/s251.50/l: Cites '16 U.S.C. 4601-6d' with numeral '1' instead of letter 'l' ('460l-6d'). -/
-noncomputable def f_b5b0058eabd2 : Fault := { id := "b5b0058eabd2", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s251.50», "l", some 37⟩, words := "at 16 U.S.C. 4601-6d", evidence := .reading "at 16 U.S.C. 4601-6d" "Cites '16 U.S.C. 4601-6d' with numeral '1' instead of letter 'l' ('460l-6d').", note := "Cites '16 U.S.C. 4601-6d' with numeral '1' instead of letter 'l' ('460l-6d')." }
+noncomputable def f_b5b0058eabd2 : Fault := { id := "b5b0058eabd2", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s251.50», "l", some 39⟩, words := "at 16 U.S.C. 4601-6d", evidence := .reading "at 16 U.S.C. 4601-6d" "Cites '16 U.S.C. 4601-6d' with numeral '1' instead of letter 'l' ('460l-6d').", note := "Cites '16 U.S.C. 4601-6d' with numeral '1' instead of letter 'l' ('460l-6d')." }
 /-- /us/cfr/t36/s254.3/b/1: Missing closing parenthesis after '(§ 254.4(c)(4)'. -/
 noncomputable def f_65f0d07f1a27 : Fault := { id := "65f0d07f1a27", kind := .typo, site := ⟨UsLaw.Cfr.T36.«s254.3», "b/1", some 2⟩, words := "(§ 254.4(c)(4); promotion", evidence := .reading "(§ 254.4(c)(4); promotion" "Missing closing parenthesis after '(§ 254.4(c)(4)'.", note := "Missing closing parenthesis after '(§ 254.4(c)(4)'." }
 /-- /us/cfr/t36/s261.10/b: Uses the noun 'Construction' instead of the participle 'Constructing' in a parallel list of prohibited gerunds. -/

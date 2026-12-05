@@ -1,2394 +1,2307 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T12.S0
 import UsLaw.Cfr.T12.S3
 import UsLaw.Cfr.T12.S4
-import UsLaw.Cfr.T12.S6
-import UsLaw.Cfr.T12.S8
+import UsLaw.Cfr.T31.S6
 import UsLaw.Usc.T12.S0
-import UsLaw.Usc.T12.S1
-import UsLaw.Usc.T12.S2
-import UsLaw.Usc.T12.S3
-import UsLaw.Usc.T12.S4
 import UsLaw.Usc.T12.S5
-import UsLaw.Usc.T12.S6
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T15.S7
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T15.S1
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T42.S22
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S26
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Cfr.T12.N45
 open UsLaw
 
-noncomputable def c_s192_610 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.610»,
+noncomputable def c_s1240_202 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.202»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.610», "", none⟩, rules := [{ kind := .exemption, who := "savings association members", what := "have no right to approve, participate, or hold ownership", exc := ["appropriate Federal banking agency provides otherwise"], quote := "do not have the right to" },
-        { kind := .right, who := "savings association members", what := "may have interests in established liquidation account", quote := "may have interests in a liquidation" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.202», "a", some 0⟩, rules := [{ kind := .effect, who := "terms in § 1240.2", what := "have definitions assigned in § 1240.2", refs := [⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "have the definitions assigned in § 1240.2." }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.202», "b", some 1⟩, rules := [{ kind := .definition, who := "Backtesting", what := "comparison of internal estimates with actual outcomes out-of-sample", quote := "Backtesting means the comparison of an" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.202», "b/i", some 2⟩, rules := [{ kind := .definition, who := "Covered position", what := "asset with more than de minimis spread risk", refs := [⟨UsLaw.Cfr.T12.«s1240.202», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.202», "b/iii", some 4⟩], quote := "Covered position means, any asset that" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.202», "b/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.202», "b/iii", some 4⟩, rules := [{ kind := .definition, who := "Market risk", what := "risk of loss from movements in market prices", quote := "Market risk means the risk of" },
+        { kind := .definition, who := "Private label security (PLS)", what := "single-family mortgage MBS not guaranteed by Enterprise or Ginnie Mae", quote := "Private label security (PLS) means any" },
+        { kind := .definition, who := "Reverse mortgage", what := "residential mortgage loan exchanging home equity for regular payments", quote := "Reverse mortgage means a mortgage loan" },
+        { kind := .definition, who := "Reverse mortgage security", what := "security collateralized by reverse mortgages", quote := "Reverse mortgage security means a security" },
+        { kind := .definition, who := "Spread risk", what := "risk of loss from price change relative to benchmark", quote := "Spread risk means the risk of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s192_625 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.625»,
+noncomputable def c_s1240_203 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.203»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "a", some 0⟩, rules := [{ kind := .effect, who := "insured savings association", what := "may be eligible to convert under subpart B", cond := ["meets one of conditions (a)(1) through (a)(4)"], refs := [⟨UsLaw.Cfr.T12.«s192.625», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s192.625», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s192.625», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s192.625», "a/4", some 4⟩], quote := "may be eligible to convert under" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "b", some 5⟩, rules := [{ kind := .effect, who := "savings association", what := "deemed viable entity following conversion if satisfying all conditions", refs := [⟨UsLaw.Cfr.T12.«s192.625», "b/1", some 6⟩, ⟨UsLaw.Cfr.T12.«s192.625», "b/2", some 7⟩, ⟨UsLaw.Cfr.T12.«s192.625», "b/3", some 8⟩, ⟨UsLaw.Cfr.T12.«s192.625», "b/4", some 9⟩], quote := "will be a viable entity following" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.625», "b/4", some 9⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "a", some 0⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "have policies and procedures for actively managing covered positions", refs := [⟨UsLaw.Cfr.T12.«s1240.203», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/vi", some 7⟩], quote := "An Enterprise must have clearly defined" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "maintain process for prudent valuation of covered positions", quote := "The Enterprise must have a process" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/1", some 10⟩, rules := [{ kind := .duty, who := "an independent risk control unit", what := "approve internal model to calculate spread risk requirement", quote := "must approve any internal model to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/2", some 11⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "meet section requirements ongoingly and promptly notify FHFA", refs := [⟨UsLaw.Cfr.T12.«s1240.203», "b/2/i", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "b/2/ii", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "b/2/iii", some 14⟩], quote := "An Enterprise must meet all of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/2/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/2/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/2/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/3", some 15⟩, rules := [{ kind := .power, who := "FHFA", what := "determine appropriate capital requirement for covered positions", cond := ["model noncompliant or fails to reflect risks"], quote := "FHFA may determine an appropriate capital" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/4", some 16⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "review and enhance internal models at least annually", quote := "The Enterprise must periodically, but no" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/5", some 17⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "integrate internal models into daily risk management process", quote := "The Enterprise must incorporate its internal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/6", some 18⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "maintain internal models commensurate with complexity of covered positions", quote := "The level of sophistication of an" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/7", some 19⟩, rules := [{ kind := .duty, who := "internal models", what := "properly measure all material risks in applied covered positions", quote := "The Enterprise's internal models must properly" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/8", some 20⟩, rules := [{ kind := .duty, who := "internal models", what := "conservatively assess risks from less liquid or transparent positions", quote := "The Enterprise's internal models must conservatively" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "b/9", some 21⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "maintain process for re-estimating and updating internal models", quote := "The Enterprise must have a rigorous" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "c/1", some 23⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "maintain independent risk control unit reporting to senior management", quote := "The Enterprise must have a risk" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "c/2", some 24⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "validate internal models initially and ongoingly", refs := [⟨UsLaw.Cfr.T12.«s1240.203», "c/2/i", some 25⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "c/2/ii", some 26⟩, ⟨UsLaw.Cfr.T12.«s1240.203», "c/2/iii", some 27⟩], quote := "The Enterprise must validate its internal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "c/2/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "c/2/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "c/2/iii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "c/3", some 28⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "stress test covered positions at least quarterly", quote := "The Enterprise must stress test the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "c/4", some 29⟩, rules := [{ kind := .duty, who := "internal audit function", what := "assess controls at least annually and report to board", quote := "The Enterprise must have an internal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "d", some 30⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "maintain process for assessing capital adequacy for market risk", quote := "The Enterprise must have a rigorous process" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.203», "e", some 31⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "adequately document models, management, valuation, controls, and assessments", quote := "The Enterprise must adequately document all" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s1240_204 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "a", some 0⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "calculate standardized and advanced measures for spread risk", refs := [⟨UsLaw.Cfr.T12.«s1240.204», "b", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.204», "b/2/ii", some 9⟩], quote := "An Enterprise must calculate its standardized" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "b", some 3⟩, rules := [{ kind := .effect, who := "spread risk capital requirement", what := "market value multiplied by applicable single point shock assumption", scope := "standardized measure for RPL, NPL, reverse mortgage", refs := [⟨UsLaw.Cfr.T12.«s1240.204», "b/1/i", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.204», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T12.«s1240.204», "b/2/i", some 8⟩, ⟨UsLaw.Cfr.T12.«s1240.204», "b/2/ii", some 9⟩], quote := "the spread risk capital requirement for" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "b/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "b/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "b/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "b/2/ii", some 9⟩, rules := [{ kind := .effect, who := "applicable single point shock assumption", what := "0.0475 for RPL/NPL, 0.0160 for reverse mortgage, 0.0410 for reverse security", refs := [⟨UsLaw.Cfr.T12.«s1240.204», "b/2/i", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "c/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "c/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.204», "c/1/iii", some 15⟩, rules := [{ kind := .effect, who := "spread risk capital requirement", what := "market value * spread duration * applicable spread shock assumption", scope := "standardized measure for multifamily exposure, PLS, or MBS", refs := [⟨UsLaw.Cfr.T12.«s1240.204», "c/1/i", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.204», "c/1/ii", some 14⟩], quote := "the spread risk capital requirement for a" },
+        { kind := .effect, who := "applicable spread shock assumption", what := "0.0015 for multifamily, 0.0265 for PLS, 0.0100 for multifamily MBS", quote := "The applicable spread shock is: (i)" }] }],
+    worded := [some 0, some 3, some 5, some 6, some 8, some 9, some 13, some 14, some 15] }
+
+noncomputable def c_s1240_205 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "a", some 0⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "make timely public market risk disclosures each calendar quarter", quote := "An Enterprise must make timely public" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "b", some 1⟩, rules := [{ kind := .permission, who := "an Enterprise's management", what := "provide disclosures on website or across financial reports with summary table", quote := "The Enterprise's management may provide all" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "c", some 2⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "maintain board-approved formal disclosure policy and officer attestations", quote := "The Enterprise must have a formal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "d/1", some 4⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "disclose quarterly exposure amounts and risk-weighted assets per product", refs := [⟨UsLaw.Cfr.T12.«s1240.205», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.205», "d/1/ii", some 6⟩], quote := "the Enterprise must provide timely public" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "d/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "d/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "d/2", some 7⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "disclose quarterly aggregate securitization positions by exposure type", quote := "the Enterprise must disclose publicly the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "e", some 8⟩, rules := [{ kind := .duty, who := "the Enterprise", what := "provide qualitative market risk disclosures at least annually", refs := [⟨UsLaw.Cfr.T12.«s1240.205», "e/1", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.205», "e/2", some 10⟩, ⟨UsLaw.Cfr.T12.«s1240.205», "e/3", some 11⟩, ⟨UsLaw.Cfr.T12.«s1240.205», "e/4", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.205», "e/5", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.205», "e/6", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.205», "e/7", some 15⟩], quote := "the Enterprise must provide timely public disclosures" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "e/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "e/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "e/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "e/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "e/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "e/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.205», "e/7", some 15⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1240_22 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "deduct specified items from common equity tier 1 capital elements", quote := "An Enterprise must deduct from the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "a/1", some 1⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital", what := "deduct goodwill net of associated DTLs", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "e", some 22⟩], quote := "Goodwill, net of associated deferred tax liabilities" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "a/2", some 2⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital", what := "deduct intangible assets other than MSAs net of associated DTLs", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "e", some 22⟩], quote := "Intangible assets, other than MSAs, net" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "a/3", some 3⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital", what := "deduct NOL and tax credit carryforward DTAs net of DTLs", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "e", some 22⟩], quote := "Deferred tax assets (DTAs) that arise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "a/4", some 4⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital", what := "deduct gain-on-sale in connection with a securitization exposure", quote := "Any gain-on-sale in connection with a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "a/5", some 5⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital", what := "deduct defined benefit pension fund net assets net of DTLs", exc := ["unrestricted access with FHFA prior approval"], refs := [⟨UsLaw.Cfr.T12.«s1240.22», "e", some 22⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "a", some 0⟩], quote := "Any defined benefit pension fund net asset" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "a/6", some 6⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital", what := "deduct expected credit loss that exceeds eligible credit reserves", quote := "The amount of expected credit loss that" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Enterprise", what := "adjust common equity tier 1 capital elements net of deferred taxes", quote := "An Enterprise must adjust the sum of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "b/1/i", some 9⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital", what := "deduct net gains and add net losses on specified cash flow hedges", quote := "deduct any accumulated net gains and add" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "b/1/ii", some 10⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital", what := "adjust for fair value changes in liabilities from own credit risk", quote := "deduct any net gain and add any" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "c", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "deduct investments in own capital instruments", quote := "An Enterprise must deduct an investment in" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "c/1", some 13⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital elements", what := "deduct investments in own common stock instruments unless already excluded", refs := [⟨UsLaw.Cfr.T12.«s1240.20», "b/1", some 7⟩], quote := "deduct an investment in the Enterprise's own common stock" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "c/2", some 14⟩, rules := [{ kind := .effect, who := "additional tier 1 capital elements", what := "deduct investments in own additional tier 1 capital instruments", quote := "deduct an investment in the Enterprise's own additional tier 1" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "c/3", some 15⟩, rules := [{ kind := .effect, who := "tier 2 capital elements", what := "deduct investments in own tier 2 capital instruments", quote := "deduct an investment in the Enterprise's own tier 2" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "d/1", some 17⟩, rules := [{ kind := .duty, who := "Enterprise", what := "deduct items individually exceeding 10 percent CET1 capital threshold", amt := "10 percent", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "b", some 7⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "c", some 12⟩], quote := "must deduct from common equity tier 1 capital elements the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "d/1/i", some 18⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital elements", what := "deduct non-carryback temporary difference DTAs exceeding threshold", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "e", some 22⟩], quote := "DTAs arising from temporary differences that the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "d/1/ii", some 19⟩, rules := [{ kind := .effect, who := "common equity tier 1 capital elements", what := "deduct MSAs net of associated DTLs exceeding threshold", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "e", some 22⟩], quote := "MSAs net of associated DTLs, in" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "d/2", some 20⟩, rules := [{ kind := .duty, who := "Enterprise", what := "deduct remaining threshold items that in aggregate exceed 17.65 percent threshold", amt := "17.65 percent", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "b", some 7⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "c", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "d/1", some 17⟩], quote := "must deduct from common equity tier 1 capital elements the items" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "d/3", some 21⟩, rules := [{ kind := .permission, who := "Enterprise", what := "exclude DTLs and DTAs relating to paragraph (b) adjustments", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "b", some 7⟩], quote := "Enterprise may exclude DTAs and DTLs" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "e/1", some 23⟩, rules := [{ kind := .permission, who := "Enterprise", what := "net DTLs against assets subject to deduction if conditions met", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "e/1/i", some 24⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "e/1/ii", some 25⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "e/3", some 27⟩], quote := "netting of DTLs against assets that are" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "e/1/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "e/1/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "e/2", some 26⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "must not net a DTL against more than a single asset", quote := "A DTL may only be netted against" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "e/3", some 27⟩, rules := [{ kind := .permission, who := "Enterprise", what := "offset specified carryforward and temporary DTAs with eligible DTLs", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "d", some 16⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "e/1", some 23⟩], quote := "may be offset by DTLs (that" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "e/3/i", some 28⟩, rules := [{ kind := .other, who := "DTA/DTL offset", what := "DTAs and DTLs must relate to same authority and be eligible", quote := "Only the DTAs and DTLs that relate" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "e/3/ii", some 29⟩, rules := [{ kind := .duty, who := "Enterprise", what := "allocate netted DTLs proportionally between carryforward and temporary difference DTAs", quote := "must be allocated in proportion to the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "e/4", some 30⟩, rules := [{ kind := .duty, who := "Enterprise", what := "net DTLs against assets consistently from period to period", quote := "An Enterprise must net DTLs against" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "f", some 31⟩, rules := [{ kind := .duty, who := "Enterprise", what := "deduct capital deduction shortfall from next higher regulatory capital component", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "d", some 16⟩], quote := "deduct the shortfall from the next higher" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.22», "g", some 32⟩, rules := [{ kind := .duty, who := "Enterprise", what := "exclude deducted items from standardized and advanced approaches risk-weighted assets", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "c", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "d", some 16⟩], quote := "An Enterprise must exclude from standardized" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s1240_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "a/1", some 1⟩, rules := [{ kind := .effect, who := "offsetting transaction", what := "must be identified by CCP for clearing member client", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "identified by the CCP as a transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "a/2", some 2⟩, rules := [{ kind := .effect, who := "transaction collateral", what := "must prevent Enterprise facing default loss", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "held in a manner that prevents" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "must conduct and document legal review supporting paragraph (a)(2)", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "must conduct sufficient legal review to conclude" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "a/4", some 4⟩, rules := [{ kind := .effect, who := "offsetting transaction", what := "must be transferable to another clearing member upon default", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "must be transferable under the transaction documents" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Enterprise", what := "must review and document agreement meets definition of eligible margin loan", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "b", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "must conduct sufficient legal review to conclude" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "b/2", some 7⟩, rules := [{ kind := .duty, who := "Enterprise", what := "must review and document agreement is legal, valid, binding, enforceable", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "b", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "Is legal, valid, binding, and enforceable" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "d/1/i", some 11⟩, rules := [{ kind := .duty, who := "Enterprise", what := "must review and document agreement meets QMNA definition paragraph (2)", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "d", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.3», "d/1", some 10⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "The agreement meets the requirements of paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "d/1/ii", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "must review and document QMNA enforceable upon legal challenge", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "d", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.3», "d/1", some 10⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "authorities would find the agreement to be" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "d/2", some 13⟩, rules := [{ kind := .duty, who := "Enterprise", what := "establish written procedures monitoring law and QMNA satisfaction", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "d", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "Establish and maintain written procedures to monitor" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "e", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "e/1", some 15⟩, rules := [{ kind := .duty, who := "Enterprise", what := "review and document repo-style agreement meets definition paragraph (3)", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "e", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "Meets the requirements of paragraph (3)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "e/2", some 16⟩, rules := [{ kind := .duty, who := "Enterprise", what := "review and document repo-style agreement is legal, valid, binding, enforceable", scope := "/us/cfr/t12/s1240/subpartD", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "e", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "Is legal, valid, binding, and enforceable" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.3», "f", some 17⟩, rules := [{ kind := .permission, who := "Enterprise", what := "may treat CCP as QCCP up to 3 months", cond := ["CCP ceased meeting requirements in definition paragraph (2)(i)–(iii)"], refs := [⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "may continue to treat the CCP as" },
+        { kind := .prohibition, who := "Enterprise", what := "must not treat CCP as QCCP", cond := ["CCP fails to remedy or fail requirements continuously", "until 3 months compliance"], refs := [⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "may not treat the CCP as a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1240_30 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.30», "a", some 0⟩, rules := [{ kind := .purpose, who := "Enterprise", what := "determine risk-weighted assets for capital requirements", quote := "sets forth methodologies for determining risk-weighted" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.30», "b", some 1⟩, rules := [{ kind := .other, who := "Enterprise", what := "subpart applies to covered positions", quote := "also applicable to covered positions" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1240_31 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "determine exposure amount of specified exposures", exc := ["subject to §§ 1240.36(d), 1240.37, 1240.40, 1240.41-1240.46, 1240.51-1240.52"], refs := [⟨UsLaw.Cfr.T12.«s1240.31», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/vi", some 7⟩], quote := "must determine the exposure amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "a/2", some 8⟩, rules := [{ kind := .duty, who := "Enterprise", what := "multiply exposure amount by appropriate risk weight", quote := "must multiply each exposure amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.31», "b", some 9⟩, rules := [{ kind := .effect, who := "total risk-weighted assets for general credit risk", what := "total = sum of risk-weighted assets calculated under section", refs := [⟨UsLaw.Cfr.T12.«s1240.31», "a/2", some 8⟩], quote := "equals the sum of the risk-weighted" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s192_630 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.630»,
+noncomputable def c_s1240_32 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.32»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.630», "", none⟩, rules := [{ kind := .effect, who := "State-chartered savings bank", what := "eligible to convert to Federal stock savings bank", cond := ["FDIC certifies under HOLA 5(o)(2)(C) or bank meets conditions"], refs := [⟨UsLaw.Cfr.T12.«s192.630», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s192.630», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s192.630», "b/2", some 3⟩, ⟨UsLaw.Usc.T12.«s1464», "o/2/C", some 218⟩], quote := "eligible to convert to a Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.630», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.630», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.630», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.630», "b/2", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 0 percent risk weight", amt := "0%", quote := "assign a zero percent risk weight to:" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 0 percent risk weight", amt := "0%", quote := "directly and unconditionally guaranteed by" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 20 percent risk weight", amt := "20%", quote := "assign a 20 percent risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "b", some 5⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 0 percent risk weight", amt := "0%", quote := "assign a zero percent risk weight to an exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 0 percent risk weight", exc := ["retained CRT exposure"], amt := "0%", quote := "assign a zero percent risk weight to any MBS" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 5 percent risk weight", amt := "5%", quote := "assign a 5 percent risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "c/3", some 9⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 20 percent risk weight", exc := ["exposures under paragraph (c)(2)"], amt := "20%", refs := [⟨UsLaw.Cfr.T12.«s1240.32», "c/2", some 8⟩], quote := "assign a 20 percent risk weight to an exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "d/1", some 11⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 20 percent risk weight", exc := ["provided under paragraph (d)(2)"], amt := "20%", refs := [⟨UsLaw.Cfr.T12.«s1240.32», "d/2", some 12⟩], quote := "assign a 20 percent risk weight to an exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "d/2", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 100 percent risk weight", cond := ["included in financial institution's capital"], exc := ["equity exposure", "deducted under § 1240.22"], amt := "100%", refs := [⟨UsLaw.Cfr.T12.«s1240.32», "d/2/i", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.32», "d/2/ii", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "", none⟩], quote := "assign a 100 percent risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "d/2/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "d/2/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "e/1", some 16⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 20 percent risk weight", amt := "20%", quote := "assign a 20 percent risk weight to a general" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "e/2", some 17⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 50 percent risk weight", amt := "50%", quote := "assign a 50 percent risk weight to a revenue" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "f/1", some 19⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 100 percent risk weight", exc := ["provided in paragraphs (f)(2) and (3)"], amt := "100%", refs := [⟨UsLaw.Cfr.T12.«s1240.32», "f/2", some 20⟩, ⟨UsLaw.Cfr.T12.«s1240.32», "f/3", some 21⟩], quote := "assign a 100 percent risk weight to all its" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "f/2", some 20⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 2 or 4 percent risk weight", amt := "2% or 4%", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/A", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/B", some 13⟩], quote := "assign a 2 percent risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "f/3", some 21⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 2 percent risk weight", amt := "2%", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "c/3/i", some 26⟩], quote := "assign a 2 percent risk weight to an exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "g", some 22⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign mortgage risk weights under §§ 1240.33, 1240.34", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.34», "", none⟩], quote := "assign a risk weight to a single-family" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "h", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "h/1", some 26⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 150 percent risk weight", cond := ["90 days past due or nonaccrual"], exc := ["sovereign or mortgage", "guaranteed or secured"], amt := "150%", quote := "assign a 150 percent risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "h/2", some 27⟩, rules := [{ kind := .permission, who := "Enterprise", what := "risk-weight guaranteed portion under § 1240.38", cond := ["guarantee or credit derivative meets requirements"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "", none⟩], quote := "may assign a risk weight to the guaranteed" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "h/3", some 28⟩, rules := [{ kind := .permission, who := "Enterprise", what := "risk-weight collateralized portion under § 1240.39", cond := ["collateral meets requirements"], refs := [⟨UsLaw.Cfr.T12.«s1240.39», "", none⟩], quote := "may assign a risk weight to the collateralized" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "i/4", some 33⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 250 percent risk weight", exc := ["deducted under § 1240.22(d)"], amt := "250%", refs := [⟨UsLaw.Cfr.T12.«s1240.32», "i/4/i", some 34⟩, ⟨UsLaw.Cfr.T12.«s1240.32», "i/4/ii", some 35⟩, ⟨UsLaw.Cfr.T12.«s1240.22», "d", some 16⟩], quote := "assign a 250 percent risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "i/4/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "i/4/ii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "i/5", some 36⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 20 percent risk weight", amt := "20%", quote := "assign a 20 percent risk weight to guarantee assets" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "i/6", some 37⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 100 percent risk weight", exc := ["specifically assigned different risk weight", "deducted"], amt := "100%", refs := [⟨UsLaw.Cfr.T12.«s1240.22», "", none⟩], quote := "assign a 100 percent risk weight to all assets" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "j/1", some 39⟩, rules := [{ kind := .duty, who := "Enterprise", what := "risk-weight assets in separate account as held directly", exc := ["qualifies as non-guaranteed separate account"], quote := "risk-weight the individual assets held in" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.32», "j/2", some 40⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 0 percent risk weight", amt := "0%", quote := "assign a zero percent risk weight to an asset" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 16, some 17, some 19, some 20, some 21, some 22, some 25, some 26, some 27, some 28, some 33, some 34, some 35, some 36, some 37, some 39, some 40] }
 
-noncomputable def c_s192_650 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.650»,
+noncomputable def c_s1240_33 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.33»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.650», "", none⟩, rules := [{ kind := .duty, who := "majority of savings association's board of directors", what := "adopt plan of voluntary supervisory conversion", quote := "board of directors of the savings" },
-        { kind := .duty, who := "savings association", what := "include required information and resolutions in conversion plan", refs := [⟨UsLaw.Cfr.T12.«s192.650», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s192.650», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s192.650», "c", some 2⟩], quote := "must include all of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.650», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.650», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.650», "c", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "a", some 0⟩, rules := [{ kind := .definition, who := "Adjusted MTMLTV", what := "MTMLTV (or OLTV if loan age < 6) divided by 1 plus countercyclical adjustment", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/i", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "a/ii", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "a/i", some 1⟩, rules := [{ kind := .effect, who := "Adjusted MTMLTV", what := "numerator is MTMLTV or (if loan age < 6) OLTV", quote := "The MTMLTV of the single-family" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "a/ii", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/A", some 3⟩, rules := [{ kind := .effect, who := "Adjusted MTMLTV", what := "denominator uses countercyclical adjustment at origination", cond := ["loan age of the exposure <= 5"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/ii", some 2⟩], quote := "origination if the loan age of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩, rules := [{ kind := .effect, who := "Adjusted MTMLTV", what := "denominator uses countercyclical adjustment as of that time", cond := ["loan age of the exposure >= 6"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/ii", some 2⟩], quote := "available as of that time if" },
+        { kind := .definition, who := "Approved insurer", what := "insurance company currently approved by Enterprise to guarantee or insure exposures", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a", some 0⟩], quote := "Approved insurer means an insurance company" },
+        { kind := .definition, who := "Cancelable mortgage insurance", what := "mortgage insurance policy that may or will be terminated before maturity", refs := [⟨UsLaw.Usc.T12.«s4901», "", none⟩], quote := "Cancelable mortgage insurance means a mortgage" },
+        { kind := .definition, who := "Charter-level coverage", what := "mortgage insurance satisfying minimum requirements of Enterprise authorizing statute", quote := "Charter-level coverage means mortgage insurance" },
+        { kind := .definition, who := "Cohort burnout", what := "refinance opportunities since loan age was 6 categorized into ranges", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a", some 0⟩], quote := "Cohort burnout means the number of" },
+        { kind := .definition, who := "Coverage percent", what := "percent of unpaid balance, lost interest, foreclosure costs determining policy benefit", quote := "Coverage percent means the percent of" },
+        { kind := .definition, who := "COVID-19-related forbearance", what := "forbearance under CARES Act s4022 or FHFA COVID-19 program", quote := "COVID-19-related forbearance means a forbearance" },
+        { kind := .definition, who := "Days past due", what := "number of days a single-family mortgage exposure is past due", quote := "Days past due means the number" },
+        { kind := .definition, who := "Debt-to-income ratio (DTI)", what := "borrower total monthly obligations divided by monthly income under Guide", quote := "Debt-to-income ratio (DTI) means the" },
+        { kind := .definition, who := "Deflated HPI", what := "expanded-data index divided by three-month average CPI less shelter", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i", some 5⟩], quote := "Deflated HPI means, as of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i", some 5⟩, rules := [{ kind := .effect, who := "Deflated HPI", what := "national not-seasonally adjusted Expanded-Data FHFA House Price Index end of quarter", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩], quote := "national, not-seasonally adjusted Expanded-Data FHFA" },
+        { kind := .effect, who := "Deflated HPI", what := "average of 3 monthly observations of preceding quarter CPI-U less shelter", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩], quote := "average of the three monthly observations" },
+        { kind := .definition, who := "Guide", what := "Fannie Mae Selling/Servicing Guides or Freddie Mac Seller/Servicers Guide", quote := "Guide means, as applicable, the Fannie" },
+        { kind := .definition, who := "Guide-level coverage", what := "mortgage insurance under Guide with coverage percent exceeding charter-level coverage", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩], quote := "Guide-level coverage means mortgage insurance" },
+        { kind := .definition, who := "Interest-only (IO)", what := "exposure requiring only interest without principal amortization during loan term", quote := "Interest-only (IO) means a single-family" },
+        { kind := .definition, who := "Loan age", what := "number of scheduled payment dates since origination of exposure", quote := "Loan age means the number of" },
+        { kind := .definition, who := "Loan-level credit enhancement", what := "mortgage insurance or a participation agreement", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/i", some 6⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩], quote := "Loan-level credit enhancement means" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/i", some 6⟩, rules := [{ kind := .effect, who := "Loan-level credit enhancement", what := "includes mortgage insurance", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i", some 5⟩], quote := "Mortgage insurance; or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩, rules := [{ kind := .effect, who := "Loan-level credit enhancement", what := "includes a participation agreement", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i", some 5⟩], quote := "A participation agreement." },
+        { kind := .definition, who := "Loan documentation", what := "completeness of documentation used to underwrite exposure under Guide", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i", some 5⟩], quote := "Loan documentation means the completeness of" },
+        { kind := .definition, who := "Loan purpose", what := "purpose of a single-family mortgage exposure at origination", quote := "Loan purpose means the purpose of" },
+        { kind := .definition, who := "Long-term HPI trend", what := "0.66112295 * e^(0.002619948 * t) where t is quarters from 1975Q1", amt := "0.66112295e(0.002619948*t)", quote := "Long-term HPI trend means, as" },
+        { kind := .definition, who := "Long-term trend departure", what := "deflated HPI divided by long-term HPI trend minus 1.0", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩], quote := "Long-term trend departure means, as" },
+        { kind := .definition, who := "MI cancelation feature", what := "indicator whether mortgage insurance is cancelable or non-cancelable", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a", some 0⟩], quote := "MI cancelation feature means an indicator" },
+        { kind := .definition, who := "Modification", what := "permanent change to terms or payment deferral, excluding repayment plans/COVID-19", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩], quote := "Modification means a permanent amendment or" },
+        { kind := .definition, who := "Modified re-performing loan (modified RPL)", what := "non-NPL exposure modified, excluding non-delinquent for 60 months post-modification", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "Modified re-performing loan (modified RPL)" },
+        { kind := .definition, who := "Months since last modification", what := "scheduled payment dates since effective date of last modification", quote := "Months since last modification means the" },
+        { kind := .definition, who := "Mortgage concentration risk", what := "extent mortgage insurer or counterparty is exposed to mortgage credit risk", quote := "Mortgage concentration risk means the extent" },
+        { kind := .definition, who := "MTMLTV", what := "unpaid principal balance divided by indexed origination property value", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/A", some 8⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/B", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/C", some 10⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "MTMLTV means, with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/A", some 8⟩, rules := [{ kind := .effect, who := "MTMLTV", what := "origination UPB divided by OLTV multiplied by state index ratio", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/B", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/C", some 10⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "unpaid principal balance of the single-family" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/B", some 9⟩, rules := [{ kind := .effect, who := "MTMLTV", what := "divided by OLTV of the exposure", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩], quote := "OLTV of the single-family mortgage" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/C", some 10⟩, rules := [{ kind := .effect, who := "MTMLTV", what := "multiplied by most recent FHFA state HPI", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩], quote := "most recently available FHFA Purchase-only" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩, rules := [{ kind := .effect, who := "MTMLTV", what := "divided by FHFA state HPI at origination", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩], quote := "FHFA Purchase-only State-level House Price" },
+        { kind := .definition, who := "Non-cancelable mortgage insurance", what := "mortgage insurance policy that may not terminate before maturity date", quote := "Non-cancelable mortgage insurance means a" },
+        { kind := .definition, who := "Non-modified re-performing loan (non-modified RPL)", what := "non-modified, non-NPL exposure previously an NPL within prior 48 months", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "Non-modified re-performing loan (non-modified RPL)" },
+        { kind := .definition, who := "Non-performing loan (NPL)", what := "single-family mortgage exposure that is 60 days or more past due", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "Non-performing loan (NPL) means a" },
+        { kind := .definition, who := "Occupancy type", what := "borrowers' intended use of property securing exposure", quote := "Occupancy type means the borrowers' intended" },
+        { kind := .definition, who := "Original credit score", what := "borrower's credit score as of origination date of exposure", quote := "Original credit score means the borrower's" },
+        { kind := .definition, who := "OLTV (original loan-to-value)", what := "origination UPB divided by lesser of appraised value and sale price", quote := "OLTV (original loan-to-value) means," },
+        { kind := .definition, who := "Origination channel", what := "type of institution that originated exposure pursuant to Table 1", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a", some 0⟩], quote := "Origination channel means the type of" },
+        { kind := .definition, who := "Participation agreement", what := "agreement where seller retains participation of not less than 10 percent", amt := ">= 10%", quote := "Participation agreement means, with respect to" },
+        { kind := .definition, who := "Past due", what := "any amount required from borrower under exposure has not been paid", quote := "Past due means, with respect to" },
+        { kind := .definition, who := "Payment change from modification", what := "(monthly payment post-modification divided by pre-modification payment) minus 1.0", quote := "Payment change from modification means the" },
+        { kind := .definition, who := "Performing loan", what := "exposure that is not an NPL, modified RPL, or non-modified RPL", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "Performing loan means any single-family" },
+        { kind := .definition, who := "Previous maximum days past due", what := "maximum days modified RPL or non-modified RPL was delinquent in prior 36 months", quote := "Previous maximum days past due means" },
+        { kind := .definition, who := "Product type", what := "indicator reflecting contractual terms at origination assigned pursuant to Table 1", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a", some 0⟩], quote := "Product type means an indicator reflecting" },
+        { kind := .definition, who := "Property type", what := "physical structure of property securing exposure", quote := "Property type means the physical structure" },
+        { kind := .definition, who := "Refinance opportunity", what := "calendar month where origination PMMS exceeds current month PMMS by >50 bps", amt := "> 50 bps", quote := "Refinance opportunity means, with respect to" },
+        { kind := .definition, who := "Refreshed credit score", what := "borrower's most recently available credit score", quote := "Refreshed credit score means the borrower's" },
+        { kind := .definition, who := "Single-family countercyclical adjustment", what := "zero percent, unless departure > 5% or < -5% where formula applies", amt := "0%", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩], quote := "Single-family countercyclical adjustment means, as" },
+        { kind := .definition, who := "Streamlined refi", what := "exposure refinanced through Enterprise streamlined refinance program", quote := "Streamlined refi means a single-family" },
+        { kind := .definition, who := "Subordination", what := "second lien UPB divided by lesser of appraised value or sale price", quote := "Subordination means, with respect to" },
+        { kind := .procedure, who := "Enterprise", what := "determine permissible values and fallback defaults per Table 1 instructions", scope := "Table 1 to paragraph (a)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a", some 0⟩], quote := "Permissible Values and Additional Instructions" },
+        { kind := .duty, who := "Enterprise", what := "assign risk weight equal to base * risk multiplier * CE multiplier", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/iii", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/c", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/d", some 18⟩], quote := "Enterprise must assign a risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/iii", some 12⟩, rules := [{ kind := .effect, who := "Enterprise", what := "minimum risk weight assigned to exposure is 20 percent", amt := "20%", quote := "may not be less than 20" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/c", some 13⟩, rules := [{ kind := .effect, who := "base risk weight", what := "base risk weight for performing loan set per Table 2", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/c", some 13⟩], quote := "base risk weight for a performing" },
+        { kind := .definition, who := "credit score", what := "original credit score if loan age < 6, otherwise refreshed credit score", scope := "paragraph (c)(1)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "credit score means, with respect to" },
+        { kind := .effect, who := "base risk weight", what := "base risk weight for non-modified RPL set per Table 3", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/c", some 13⟩], quote := "base risk weight for a non-modified" },
+        { kind := .definition, who := "re-performing duration", what := "scheduled payment dates since non-modified RPL was last an NPL", scope := "paragraph (c)(2)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "re-performing duration means, with respect" },
+        { kind := .effect, who := "base risk weight", what := "base risk weight for modified RPL set per Table 4", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/c", some 13⟩], quote := "base risk weight for a modified" },
+        { kind := .definition, who := "re-performing duration", what := "lesser of months since last modification and scheduled payment dates since last NPL", scope := "paragraph (c)(3)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii", some 7⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "re-performing duration means, with respect to a modified" },
+        { kind := .effect, who := "base risk weight", what := "base risk weight for an NPL set per Table 5", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/c", some 13⟩], quote := "base risk weight for an NPL" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/d", some 18⟩, rules := [{ kind := .effect, who := "combined risk multiplier", what := "product of applicable risk multipliers on Table 6, not exceeding 3.0", amt := "<= 3.0", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d", some 18⟩], quote := "combined risk multiplier for a single-family" },
+        { kind := .effect, who := "adjusted credit enhancement multiplier", what := "1.0 minus ((1.0 - credit enhancement multiplier) * (1.0 - counterparty haircut))", cond := ["exposure is subject to loan-level credit enhancement"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/A", some 21⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/B", some 22⟩], quote := "adjusted credit enhancement multiplier for a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/B", some 22⟩, rules := [{ kind := .effect, who := "adjusted credit enhancement multiplier", what := "adjusted credit enhancement multiplier is 1.0", exc := ["exposure is subject to loan-level credit enhancement"], quote := "not subject to loan-level credit enhancement" },
+        { kind := .effect, who := "credit enhancement multiplier", what := "credit enhancement multiplier is 1.0", cond := ["exposure is subject to a participation agreement"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩], quote := "subject to a participation agreement is" },
+        { kind := .effect, who := "credit enhancement multiplier", what := "multiplier for performing loan or RPL with non-cancelable MI set per Table 7", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "subject to non-cancelable mortgage insurance" },
+        { kind := .effect, who := "credit enhancement multiplier", what := "multiplier for performing loan or non-modified RPL with cancelable MI per Table 8", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "subject to cancelable mortgage insurance is" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/C", some 23⟩, rules := [{ kind := .effect, who := "credit enhancement multiplier", what := "multiplier for 30-year modified RPL with cancelable MI set per Table 9", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "modified RPL with a 30-year" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/D", some 24⟩, rules := [{ kind := .effect, who := "credit enhancement multiplier", what := "multiplier for 40-year modified RPL with cancelable MI set per Table 10", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "modified RPL with a 40-year" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩, rules := [{ kind := .effect, who := "credit enhancement multiplier", what := "multiplier for NPL with non-cancelable or cancelable MI set per Table 11", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "NPL, whether subject to non-cancelable" },
+        { kind := .effect, who := "OLTV", what := "OLTV deemed to be 80 percent", cond := ["OLTV is less than or equal to 80 percent"], amt := "80%", scope := "paragraph (e)(2)(ii)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/B", some 22⟩], quote := "OLTV of a single-family mortgage" },
+        { kind := .effect, who := "cancelable mortgage insurance", what := "deemed non-cancelable mortgage insurance", cond := ["exposure has an interest-only feature"], scope := "paragraph (e)(2)(ii)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/B", some 22⟩], quote := "cancelable mortgage insurance will be deemed" },
+        { kind := .effect, who := "credit enhancement multiplier", what := "linear interpolation between charter-level and guide-level coverage multipliers", cond := ["coverage percent > charter-level coverage and < guide-level coverage"], scope := "paragraph (e)(2)(ii)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/B", some 22⟩], quote := "linear interpolation between the credit enhancement" },
+        { kind := .effect, who := "credit enhancement multiplier", what := "midpoint of linear interpolation between 1.0 and charter-level coverage multiplier", cond := ["coverage percent < charter-level coverage"], scope := "paragraph (e)(2)(ii)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/B", some 22⟩], quote := "midpoint of a linear interpolation between" },
+        { kind := .effect, who := "credit enhancement multiplier", what := "determined as if coverage percent were guide-level coverage", cond := ["coverage percent > guide-level coverage"], scope := "paragraph (e)(2)(ii)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/B", some 22⟩], quote := "determined as if the coverage percent" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/A/1", some 29⟩, rules := [{ kind := .effect, who := "counterparty rating", what := "counterparty rating is 1", cond := ["Enterprise determined extremely strong capacity under severely adverse stress"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "extremely strong capacity to perform its" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/A/2", some 30⟩, rules := [{ kind := .effect, who := "counterparty rating", what := "counterparty rating is 2", cond := ["Enterprise determined very strong capacity under severely adverse stress"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "very strong capacity to perform its" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/A/3", some 31⟩, rules := [{ kind := .effect, who := "counterparty rating", what := "counterparty rating is 3", cond := ["Enterprise determined strong capacity under severely adverse stress"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "strong capacity to perform its financial" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/A/4", some 32⟩, rules := [{ kind := .effect, who := "counterparty rating", what := "counterparty rating is 4", cond := ["Enterprise determined adequate capacity under severely adverse stress"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "adequate capacity to perform its financial" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/A/5", some 33⟩, rules := [{ kind := .effect, who := "counterparty rating", what := "counterparty rating is 5", cond := ["Enterprise determined adequate capacity in adverse stress but not severely adverse"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "does not have adequate capacity to perform its financial obligations in a severely adverse stress but does" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/A/6", some 34⟩, rules := [{ kind := .effect, who := "counterparty rating", what := "counterparty rating is 6", cond := ["Enterprise determined not adequate capacity in adverse stress"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "does not have adequate capacity to perform its financial obligations in an adverse" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/A/7", some 35⟩, rules := [{ kind := .effect, who := "counterparty rating", what := "counterparty rating is 7", cond := ["Enterprise determined capacity is questionable under prevailing economic conditions"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "capacity to perform its financial obligations" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.33», "i/A/8", some 36⟩, rules := [{ kind := .effect, who := "counterparty rating", what := "counterparty rating is 8", cond := ["counterparty is in default or under resolution/regulatory proceeding"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "in default on a material contractual" },
+        { kind := .duty, who := "Enterprise", what := "consider likelihood of non-performance regarding collateral posting and payments", scope := "paragraph (e)(3)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "Enterprise must consider the likelihood that" },
+        { kind := .effect, who := "counterparty rating", what := "counterparty lacks adequate capacity under severely adverse stress", cond := ["material risk of failure to timely perform any financial obligation"], scope := "paragraph (e)(3)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "does not have an adequate capacity" },
+        { kind := .effect, who := "counterparty haircut", what := "counterparty haircut is set forth on Table 12", scope := "paragraph (e)(3)(ii)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/d/2/E", some 25⟩], quote := "counterparty haircut is set forth on" },
+        { kind := .effect, who := "base risk weight", what := "base risk weight for NPL is 0.45 multiplied by normal Table 5 risk weight", cond := ["NPL is under COVID-19 forbearance or trial modification within 6 months"], amt := "0.45", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/c", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩], quote := "product of 0.45 and the" },
+        { kind := .exemption, who := "Enterprise", what := "disregard past-due period during COVID-19 forbearance when assigning risk weight", cond := ["full past due amount repaid upon forbearance termination"], refs := [⟨UsLaw.Cfr.T12.«s1240.33», "i/ii/D", some 11⟩, ⟨UsLaw.Cfr.T12.«s1240.33», "a/ii/B", some 4⟩], quote := "past due while subject to a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 18, some 21, some 22, some 23, some 24, some 25, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s1240_34 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "a/i", some 1⟩, rules := [{ kind := .definition, who := "acquisition DSCR", what := "property NOI (or cash flow) divided by scheduled periodic payment", quote := "The net operating income (NOI)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "acquisition LTV", what := "unpaid principal balance divided by value of property", quote := "Acquisition loan-to-value (acquisition LTV) means" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i", some 3⟩, rules := [{ kind := .definition, who := "Affordable unit", what := "unit rentable by occupants with income <= 80 percent AMI", amt := "<= 80% AMI", quote := "" },
+        { kind := .definition, who := "DSCR", what := "acquisition DSCR if loan age < 6; else MTMDSCR", refs := [⟨UsLaw.Cfr.T12.«s1240.34», "i/i", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii", some 5⟩], quote := "Debt-service-coverage ratio (DSCR) means" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii", some 5⟩, rules := [{ kind := .definition, who := "Government subsidy", what := "property satisfies affordablility unit quota and benefits from program", refs := [⟨UsLaw.Cfr.T12.«s1240.34», "i/ii/A", some 6⟩, ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii/B", some 7⟩, ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii/C", some 8⟩, ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii/D", some 9⟩], quote := "Government subsidy means that the property" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii/B", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii/C", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/ii/D", some 9⟩, rules := [{ kind := .definition, who := "Interest-only (IO)", what := "exposure requiring only interest payment without principal amortization", quote := "Interest-only (IO) means a multifamily" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/iii", some 10⟩, rules := [{ kind := .definition, who := "Net operating income", what := "rental income minus vacancy and operating expenses", quote := "Net operating income means" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/c", some 11⟩, rules := [{ kind := .effect, who := "base risk weight", what := "set forth on table 2 or table 3", quote := "The base risk weight for a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.34», "i/d", some 14⟩, rules := [{ kind := .effect, who := "combined risk multiplier", what := "product of applicable risk multipliers on table 4", quote := "The combined risk multiplier for a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 14] }
+
+noncomputable def c_s1240_35 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate exposure amount using CCFs in paragraph (b)", refs := [⟨UsLaw.Cfr.T12.«s1240.35», "b", some 5⟩], quote := "calculate the exposure amount of an" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Enterprise", what := "apply the lower of the two applicable CCFs", when := "commits to provide a commitment", quote := "apply the lower of the two" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate exposure amount only for pro rata share", when := "provides commitment structured as syndication or participation", quote := "only required to calculate the exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "a/4", some 4⟩, rules := [{ kind := .effect, who := "exposure amount", what := "no greater than maximum contractual amount of commitment/agreement", quote := "exposure amount shall be no greater" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "b", some 5⟩, rules := [{ kind := .duty, who := "Enterprise", what := "apply 0 percent or 20 percent CCF", refs := [⟨UsLaw.Cfr.T12.«s1240.35», "b/3/i", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.35», "b/3/ii", some 10⟩], quote := "apply a zero percent CCF" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "b/3/i", some 9⟩, rules := [{ kind := .duty, who := "Enterprise", what := "apply 50 percent CCF to non-cancelable commitments > 1 year", quote := "The amount of commitments with an" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "b/3/ii", some 10⟩, rules := [{ kind := .duty, who := "Enterprise", what := "apply 50 percent CCF to commingled security guarantees", quote := "Guarantees on exposures to the other" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "b/4/i", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "apply 100 percent CCF to guarantees", exc := ["included in paragraph (b)(3)(ii)"], refs := [⟨UsLaw.Cfr.T12.«s1240.35», "b/3/ii", some 10⟩], quote := "Guarantees, except guarantees included in" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.35», "b/4/ii", some 13⟩, rules := [{ kind := .duty, who := "Enterprise", what := "apply 100 percent CCF to repos, lending, borrowing, forwards", quote := "Repurchase agreements (the off-balance sheet" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 9, some 10, some 12, some 13] }
+
+noncomputable def c_s1240_36 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.36»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate derivative contract exposure amount using standardized approach", scope := "standardized total risk-weighted assets", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.37», "", none⟩], quote := "An Enterprise must calculate the exposure" },
+        { kind := .duty, who := "Enterprise", what := "apply cleared transaction treatment to cleared derivative contracts and default funds", scope := "standardized total risk-weighted assets", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "", none⟩], quote := "An Enterprise must apply the treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Enterprise", what := "use collateral methodologies to recognize benefits of financial collateral", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "", none⟩], quote := "An Enterprise may use the methodologies" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate EAD for OTC derivative contracts using paragraph (c)", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c", some 5⟩], quote := "An Enterprise must use the methodology" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate risk-weighted asset amounts for CVA using paragraph (d)", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "d", some 108⟩], quote := "An Enterprise must also use the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c", some 5⟩, rules := [{ kind := .duty, who := "Enterprise", what := "determine derivative contract EAD using SA-CCR under paragraph (c)(5)", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/5", some 23⟩], quote := "An Enterprise must determine the EAD" },
+        { kind := .effect, who := "exposure amount", what := "is the EAD for derivative contract or contracts", quote := "The exposure amount determined under SA-CCR" },
+        { kind := .duty, who := "Enterprise", what := "use same methodology to calculate exposure amount across all derivative contracts", quote := "An Enterprise must use the same methodology" },
+        { kind := .permission, who := "Enterprise", what := "reduce EAD by recognized balance sheet credit valuation adjustment", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/5", some 23⟩], quote := "An Enterprise may reduce the EAD" },
+        { kind := .definition, who := "credit valuation adjustment", what := "does not include adjustments from changes in own credit risk", scope := "c/1", quote := "credit valuation adjustment does not include" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/i", some 8⟩, rules := [{ kind := .definition, who := "End date", what := "last date of period referenced by contract or underlying instrument", scope := "c", quote := "End date means the last date" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/ii", some 9⟩, rules := [{ kind := .definition, who := "Start date", what := "first date of period referenced by contract or underlying instrument", scope := "c", quote := "Start date means the first date" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/A", some 11⟩, rules := [{ kind := .definition, who := "Hedging set", what := "all interest rate derivative contracts referencing same reference currency", scope := "interest rate derivative contracts", quote := "all such contracts within a netting" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/B", some 12⟩, rules := [{ kind := .definition, who := "Hedging set", what := "all exchange rate derivative contracts referencing same currency pair", scope := "exchange rate derivative contracts", quote := "all such contracts within a netting set that reference the same currency pair" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/C", some 13⟩, rules := [{ kind := .definition, who := "Hedging set", what := "all credit derivative contracts within a netting set", scope := "credit derivative contracts", quote := "all such contracts within a netting" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/D", some 14⟩, rules := [{ kind := .definition, who := "Hedging set", what := "all equity derivative contracts within a netting set", scope := "equity derivative contracts", quote := "all such contracts within a netting" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/E", some 15⟩, rules := [{ kind := .definition, who := "Hedging set", what := "all commodity derivative contracts referencing same specified category", scope := "commodity derivative contracts", quote := "all such contracts within a netting" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/F", some 16⟩, rules := [{ kind := .definition, who := "Hedging set", what := "all basis derivative contracts referencing same risk factors and currency", scope := "basis derivative contracts", quote := "all such contracts within a netting" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/G", some 17⟩, rules := [{ kind := .definition, who := "Hedging set", what := "all volatility derivative contracts referencing specified risk factor category", scope := "volatility derivative contracts", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/A", some 11⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/B", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/C", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/D", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/E", some 15⟩], quote := "all such contracts within a netting" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/H", some 18⟩, rules := [{ kind := .power, who := "FHFA", what := "require including derivative contract in multiple appropriate hedging sets", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/A", some 11⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/B", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/C", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/D", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/2/iii/E", some 15⟩], quote := "FHFA may require an Enterprise to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/3/i", some 20⟩, rules := [{ kind := .exemption, who := "Enterprise purchasing recognized credit derivative", what := "exempt from separate counterparty credit risk capital requirement", cond := ["acts consistently", "consistently includes or excludes netting set contracts"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "", none⟩], quote := "is not required to calculate a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/3/ii", some 21⟩, rules := [{ kind := .duty, who := "Enterprise as protection provider", what := "treat credit derivative as exposure to reference obligor", quote := "must treat the credit derivative as" },
+        { kind := .exemption, who := "Enterprise as protection provider", what := "exempt from counterparty credit risk capital requirement", cond := ["acts consistently", "consistently includes or excludes netting set contracts"], quote := "is not required to calculate a counterparty" },
+        { kind := .duty, who := "Enterprise", what := "treat equity derivative as equity exposure and compute risk-weighted assets", refs := [⟨UsLaw.Cfr.T12.«s1240.51», "", none⟩], quote := "An Enterprise must treat an equity" },
+        { kind := .duty, who := "Enterprise", what := "calculate counterparty risk capital requirement under section for covered equity derivatives", cond := ["treating contract as covered position"], quote := "must also calculate a risk-based capital" },
+        { kind := .effect, who := "netting set exposure amount", what := "equals 1.4 * (replacement cost + potential future exposure)", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/6", some 30⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/7", some 40⟩], quote := "equal to 1.4 multiplied by the" },
+        { kind := .effect, who := "variation margin netting set exposure amount", what := "lesser of calculated exposure amount and unmargined exposure amount", exc := ["counterparty is not required to post variation margin"], quote := "equal to the lesser of the" },
+        { kind := .effect, who := "sold options netting set exposure amount", what := "is zero", cond := ["only sold options", "premiums fully paid", "no variation margin agreement"], quote := "exposure amount of a netting set" },
+        { kind := .effect, who := "commercial end-user netting set exposure amount", what := "equals replacement cost plus potential future exposure", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/6", some 30⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/7", some 40⟩], quote := "equal to the sum of replacement" },
+        { kind := .permission, who := "Enterprise", what := "elect to treat cleared contract with daily cash payments as margined", quote := "Enterprise may elect to treat a" },
+        { kind := .duty, who := "Enterprise", what := "treat all eligible contracts in netting set as subject to variation margin", cond := ["Enterprise elects margined treatment for one contract"], quote := "it must treat all other derivative" },
+        { kind := .permission, who := "Enterprise", what := "elect to treat index derivative as multiple constituent derivative contracts", quote := "Enterprise may elect to treat a" },
+        { kind := .effect, who := "replacement cost for variation margin netting set", what := "max of fair values net collateral, threshold plus MTA net collateral, zero", exc := ["counterparty is not required to post variation margin"], quote := "replacement cost of a netting set subject" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/6/i/A", some 32⟩, rules := [{ kind := .effect, who := "replacement cost component A", what := "sum of fair values less net independent collateral and variation margin", quote := "The sum of the fair values" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/6/i/B", some 33⟩, rules := [{ kind := .effect, who := "replacement cost component B", what := "variation margin threshold plus MTA less net independent collateral", quote := "The sum of the variation margin" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/6/i/C", some 34⟩, rules := [{ kind := .effect, who := "replacement cost component C", what := "zero, or unmargined replacement cost is max of fair values net collateral or zero", quote := "Zero. (ii) Netting sets not subject" },
+        { kind := .duty, who := "Enterprise", what := "calculate multiple netting sets replacement cost under paragraph (c)(10)(i)", cond := ["multiple netting sets subject to single variation margin agreement"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/10/i", some 99⟩], quote := "replacement cost for multiple netting sets" },
+        { kind := .duty, who := "Enterprise", what := "calculate replacement cost under paragraph (c)(11)(i)", cond := ["netting set subject to multiple agreements or hybrid"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/11/i", some 102⟩], quote := "replacement cost for a netting set" },
+        { kind := .effect, who := "potential future exposure", what := "equals PFE multiplier * aggregated amount", quote := "potential future exposure of a netting set" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/7/i", some 41⟩, rules := [{ kind := .effect, who := "PFE multiplier", what := "calculated according to given formula using fair values, collateral, and aggregated amount", quote := "PFE multiplier is calculated according to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/7/ii", some 42⟩, rules := [{ kind := .definition, who := "aggregated amount", what := "sum of all hedging set amounts within a netting set", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/8", some 45⟩], quote := "Aggregated amount. The aggregated amount is" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/7/iii", some 43⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate potential future exposure according to paragraph (c)(10)(ii)", cond := ["multiple netting sets subject to single variation margin agreement"], scope := "adjusted total assets", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/10/ii", some 100⟩], quote := "potential future exposure for multiple netting" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/7/iv", some 44⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate potential future exposure according to paragraph (c)(11)(ii)", cond := ["netting set subject to multiple agreements or hybrid"], scope := "adjusted total assets", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/11/ii", some 103⟩], quote := "potential future exposure for a netting" },
+        { kind := .permission, who := "Enterprise", what := "use Formula 1 or Formula 2 to calculate interest rate hedging set amount", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/9", some 53⟩], quote := "an Enterprise may use either of" },
+        { kind := .effect, who := "exchange rate hedging set amount", what := "equals absolute value of sum of adjusted derivative contract amounts", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/9", some 53⟩], quote := "hedging set amount equals the absolute" },
+        { kind := .effect, who := "credit or equity hedging set amount", what := "calculated by formula using reference entity addons and supervisory correlation factor", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/9", some 53⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/11/ii/B/2", some 107⟩], quote := "hedging set amount of a credit" },
+        { kind := .effect, who := "commodity hedging set amount", what := "calculated by formula using commodity type addons and supervisory correlation factor", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/9", some 53⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/11/ii/B/2", some 107⟩], quote := "hedging set amount of a commodity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/8/v", some 52⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate separate hedging set amount for basis and volatility hedging sets", quote := "Enterprise must calculate a separate hedging" },
+        { kind := .duty, who := "Enterprise", what := "calculate basis and volatility hedging set amounts using corresponding primary risk formula", quote := "Enterprise must calculate such hedging set" },
+        { kind := .duty, who := "Enterprise", what := "calculate adjusted derivative contract amount by multiplying adjusted notional, delta, maturity, supervisory factor", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/11/ii/B/2", some 107⟩], quote := "To calculate the adjusted derivative contract" },
+        { kind := .effect, who := "interest rate or credit adjusted notional amount", what := "equals U.S. dollar notional amount * supervisory duration", quote := "adjusted notional amount equals the product" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/9/ii/A/2/i", some 59⟩, rules := [{ kind := .effect, who := "variable notional swap notional amount", what := "equals time-weighted average of contractual notional amounts", quote := "notional amount is equal to the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/9/ii/A/2/ii", some 60⟩, rules := [{ kind := .effect, who := "leveraged swap notional amount", what := "equals notional amount of an equivalent unleveraged swap", quote := "notional amount is equal to the notional" },
+        { kind := .effect, who := "exchange rate adjusted notional amount", what := "notional amount of non-U.S. leg or largest non-U.S. leg in U.S. dollars", quote := "adjusted notional amount is the notional" },
+        { kind := .duty, who := "Enterprise", what := "set exchange rate adjusted notional to notional * number of principal exchanges", cond := ["contract has multiple exchanges of principal"], quote := "Enterprise must set the adjusted notional" },
+        { kind := .effect, who := "equity or commodity adjusted notional amount", what := "equals fair value of one unit * number of units", quote := "adjusted notional amount is the product" },
+        { kind := .duty, who := "Enterprise", what := "replace unit price with underlying volatility and units with notional amount", cond := ["equity or commodity derivative is volatility contract"], quote := "Enterprise must replace the unit price" },
+        { kind := .effect, who := "non-option non-CDO supervisory delta adjustment", what := "1 if fair value increases with risk factor, else −1", quote := "supervisory delta adjustment is 1 if" },
+        { kind := .effect, who := "option supervisory delta adjustment", what := "determined by formulas in Table 1", quote := "supervisory delta adjustment is determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/9/iii/B/2/iii", some 74⟩, rules := [{ kind := .effect, who := "strike price", what := "equals K in option supervisory delta formulas", quote := "K equals the strike price of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/9/iii/B/2/iv", some 75⟩, rules := [{ kind := .effect, who := "exercise business days", what := "equals T in option supervisory delta formulas", quote := "T equals the number of business" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/9/iii/B/2/v", some 76⟩, rules := [{ kind := .effect, who := "lambda", what := "equals zero, or max{-L + 0.1%, 0} for negative interest rate currencies", quote := "equals zero for all derivative contracts" },
+        { kind := .effect, who := "CDO tranche supervisory delta adjustment", what := "determined by formula based on attachment, detachment, and buy/sell sign", quote := "supervisory delta adjustment is determined by the following formula" },
+        { kind := .effect, who := "margined contract maturity factor", what := "determined by formula based on Margin Period of Risk", exc := ["counterparty is not required to post variation margin"], quote := "maturity factor of a derivative contract" },
+        { kind := .effect, who := "MPOR floor for non-client-facing derivative", what := "ten business days plus periodicity of re-margining minus one business day", quote := "MPOR cannot be less than ten" },
+        { kind := .effect, who := "MPOR floor for client-facing derivative", what := "five business days plus periodicity of re-margining minus one business day", quote := "cannot be less than five business" },
+        { kind := .effect, who := "MPOR floor for large or illiquid netting set", what := "twenty business days", cond := ["over 5,000 non-cleared trades, illiquid collateral, or hard-to-replace trade"], quote := "MPOR cannot be less than twenty" },
+        { kind := .effect, who := "MPOR floor for disputed margin netting set", what := "twice standard floor", cond := ["more than two disputes lasting over MPOR in prior two quarters"], quote := "applicable floor is twice the amount" },
+        { kind := .effect, who := "unmargined contract maturity factor", what := "determined by formula using M = max(10 business days, remaining maturity)", quote := "maturity factor of a derivative contract that is not subject" },
+        { kind := .duty, who := "Enterprise", what := "treat cleared contract as margined with maturity factor under paragraph (c)(9)(iv)(A)", cond := ["elected under paragraph (c)(5)(v)"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/5/v", some 28⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/9/iii/B/2/v", some 76⟩], quote := "Enterprise must treat the derivative contract" },
+        { kind := .duty, who := "Enterprise", what := "treat binary option as combination of bought and sold European options", quote := "option must be treated as two" },
+        { kind := .duty, who := "Enterprise", what := "treat each standard option component as a separate derivative contract", quote := "Enterprise must treat each standard option" },
+        { kind := .permission, who := "Enterprise", what := "represent multiple-payment option as combination of single-payment options", quote := "Enterprise may represent each payment option" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/9/v/D", some 97⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "decompose linear derivative contracts into components", quote := "Enterprise may not decompose linear derivative" },
+        { kind := .duty, who := "Enterprise", what := "assign single replacement cost to multiple netting sets under variation margin agreement", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/6", some 30⟩], quote := "Enterprise shall assign a single replacement" },
+        { kind := .duty, who := "Enterprise", what := "assign single potential future exposure to multiple netting sets equal to sum of unmargined PFEs", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/5", some 23⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/7", some 40⟩], quote := "Enterprise shall assign a single potential" },
+        { kind := .effect, who := "replacement cost for multiple agreements or hybrid netting set", what := "calculated under paragraph (c)(6)(i) summing thresholds and minimum transfer amounts", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/3/ii", some 21⟩], quote := "calculation for replacement cost is provided" },
+        { kind := .duty, who := "Enterprise", what := "divide netting set into sub-netting sets and sum aggregated amounts", quote := "Enterprise must divide the netting set" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/11/ii/B/1", some 106⟩, rules := [{ kind := .effect, who := "unmargined or unposted variation margin contracts", what := "form single sub-netting set with aggregated amount calculated as unmargined", quote := "form a single sub-netting set" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.36», "c/11/ii/B/2", some 107⟩, rules := [{ kind := .effect, who := "margined contracts sharing same MPOR", what := "form single sub-netting set using shared MPOR", quote := "form a single sub-netting set. The" },
+        { kind := .duty, who := "Enterprise", what := "calculate CVA risk-weighted asset amount using simple CVA approach", scope := "OTC derivative transactions subject to CVA", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/11/ii/B/2", some 107⟩], quote := "Enterprise must calculate a CVA risk-weighted" },
+        { kind := .permission, who := "Enterprise", what := "recognize eligible CDS and CDSind as CVA hedge", cond := ["managed as CVA hedge in accordance with hedging policies"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/11/ii/B/2", some 107⟩], quote := "Enterprise may recognize a single name" },
+        { kind := .prohibition, who := "Enterprise", what := "recognize tranched or nth-to-default credit derivative as CVA hedge", quote := "Enterprise shall not recognize as a" },
+        { kind := .effect, who := "Total CVA risk-weighted assets", what := "equals KCVA * 12.5", quote := "Total CVA risk-weighted assets is the" },
+        { kind := .effect, who := "KCVA", what := "calculated under simple CVA approach according to formula", quote := "CVA capital requirement, KCVA, is calculated" },
+        { kind := .permission, who := "Enterprise", what := "treat index notional attributable to counterparty as single name hedge", quote := "Enterprise may treat the notional amount" },
+        { kind := .duty, who := "Enterprise", what := "treat CDSind hedge with notional reduced by Bi as CVA hedge", quote := "Enterprise must treat the CDSind hedge" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 32, some 33, some 34, some 41, some 42, some 43, some 44, some 52, some 59, some 60, some 74, some 75, some 76, some 97, some 106, some 107] }
+
+noncomputable def c_s1240_37 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate risk-weighted assets using paragraph (b)", cond := ["Enterprise is clearing member client"], refs := [⟨UsLaw.Cfr.T12.«s1240.37», "b", some 3⟩], quote := "must use the methodologies described in paragraph (b)" },
+        { kind := .duty, who := "Enterprise", what := "calculate risk-weighted assets using paragraphs (c) and (b)", cond := ["Enterprise is clearing member"], refs := [⟨UsLaw.Cfr.T12.«s1240.37», "b", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/B", some 13⟩], quote := "must use the methodologies described in paragraph (c)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "b", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "multiply trade exposure amount by appropriate risk weight", cond := ["Enterprise is clearing member client"], refs := [⟨UsLaw.Cfr.T12.«s1240.37», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/A", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/B", some 13⟩], quote := "must multiply the trade exposure amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "Enterprise's total risk-weighted assets for cleared transactions", what := "sum of risk-weighted asset amounts for all cleared transactions", cond := ["Enterprise is clearing member client"], quote := "total risk-weighted assets for cleared transactions" },
+        { kind := .effect, who := "trade exposure amount", what := "derivative EAD under § 1240.36(c) plus non-bankruptcy-remote posted collateral", cond := ["cleared transaction is derivative contract or netting set"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c", some 5⟩], quote := "trade exposure amount equals the EAD" },
+        { kind := .effect, who := "trade exposure amount", what := "repo-style EAD under § 1240.39(b)(2) or (3) plus non-bankruptcy-remote posted collateral", cond := ["cleared transaction is repo-style transaction or netting set"], refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/3", some 38⟩], quote := "equals the EAD for the repo-style transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/A", some 12⟩, rules := [{ kind := .duty, who := "clearing member client Enterprise", what := "apply risk weight of 2 percent", cond := ["cleared transaction with QCCP", "arrangement prevents joint default loss and documented review"], amt := "2%", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/B", some 13⟩, rules := [{ kind := .duty, who := "clearing member client Enterprise", what := "apply risk weight of 4 percent", cond := ["cleared transaction with QCCP", "requirements of paragraph (b)(3)(i)(A) not met"], amt := "4%", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/A", some 12⟩], quote := "4 percent, if the requirements of paragraph (b)(3)(i)(A)" },
+        { kind := .duty, who := "clearing member client Enterprise", what := "apply risk weight applicable to CCP under subpart D", cond := ["cleared transaction with CCP that is not QCCP"], quote := "apply the risk weight applicable to the CCP" },
+        { kind := .exemption, who := "collateral posted by clearing member client Enterprise", what := "not subject to capital requirement under this section", cond := ["held by custodian bankruptcy remote from CCP and members"], quote := "not subject to a capital requirement under this section" },
+        { kind := .duty, who := "clearing member client Enterprise", what := "calculate risk-weighted asset amount for collateral provided", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "b/3/i/B", some 13⟩], quote := "must calculate a risk-weighted asset amount for any collateral provided" },
+        { kind := .duty, who := "clearing member Enterprise", what := "multiply trade exposure amount by appropriate risk weight", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "c/2/i", some 23⟩, ⟨UsLaw.Cfr.T12.«s1240.37», "c/2/ii", some 24⟩], quote := "must multiply the trade exposure amount for the cleared transaction" },
+        { kind := .effect, who := "clearing member Enterprise's total risk-weighted assets", what := "sum of risk-weighted asset amounts for all cleared transactions", quote := "total risk-weighted assets for cleared transactions is the sum" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "c/2/i", some 23⟩, rules := [{ kind := .effect, who := "trade exposure amount", what := "derivative EAD under § 1240.36(c) plus non-bankruptcy-remote posted collateral", cond := ["cleared transaction is derivative contract or netting set"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c", some 5⟩], quote := "trade exposure amount equals the EAD calculated" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "c/2/ii", some 24⟩, rules := [{ kind := .effect, who := "trade exposure amount", what := "repo-style EAD under § 1240.39(b)(2) or (3) plus non-bankruptcy-remote posted collateral", cond := ["cleared transaction is repo-style transaction or netting set"], refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/3", some 38⟩], quote := "trade exposure amount equals the EAD calculated under § 1240.39(b)(2)" },
+        { kind := .duty, who := "clearing member Enterprise", what := "apply risk weight of 2 percent to trade exposure amount", cond := ["cleared transaction with QCCP"], amt := "2%", quote := "apply a risk weight of 2 percent" },
+        { kind := .duty, who := "clearing member Enterprise", what := "apply risk weight applicable to CCP according to subpart D", cond := ["cleared transaction with CCP not a QCCP"], quote := "apply the risk weight applicable to the CCP according to this subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "c/3/iii", some 28⟩, rules := [{ kind := .permission, who := "clearing member Enterprise", what := "apply risk weight of zero percent", cond := ["transaction with QCCP", "acting as intermediary", "offsets transaction", "no reimbursement"], amt := "0%", refs := [⟨UsLaw.Cfr.T12.«s1240.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.37», "c/2/ii", some 24⟩], quote := "may apply a risk weight of zero percent" },
+        { kind := .exemption, who := "collateral posted by clearing member Enterprise", what := "not subject to capital requirement under this section", cond := ["held by custodian bankruptcy remote from CCP and members"], quote := "not subject to a capital requirement under this section." },
+        { kind := .duty, who := "clearing member Enterprise", what := "calculate risk-weighted asset amount for collateral provided", quote := "must calculate a risk-weighted asset amount for any collateral provided to a CCP" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.37», "d", some 32⟩, rules := [{ kind := .duty, who := "clearing member Enterprise", what := "determine risk-weighted asset amount for default fund contribution", when := "at least quarterly or on material change in CCP condition", quote := "must determine the risk-weighted asset amount" },
+        { kind := .effect, who := "risk-weighted asset amount for default fund contributions", what := "default fund contributions multiplied by 1,250 percent or FHFA-determined amount", cond := ["CCP is not QCCP"], amt := "1250%", quote := "equals the sum of such default fund contributions multiplied by 1,250 percent" },
+        { kind := .effect, who := "risk-weighted asset amount for default fund contributions to QCCPs", what := "sum of KCM for each QCCP multiplied by 12.5", amt := "12.5", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "d", some 32⟩], quote := "sum of its capital requirement, KCM for each QCCP" },
+        { kind := .effect, who := "KCM", what := "capital requirement for default fund contribution to QCCP", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "d", some 32⟩], quote := "capital requirement for its default fund contribution to a QCCP (KCM) is equal to" },
+        { kind := .duty, who := "Enterprise", what := "rely on disclosed figure from QCCP for KCCP", exc := ["Enterprise determines more conservative figure is appropriate"], refs := [⟨UsLaw.Cfr.T12.«s1240.37», "d", some 32⟩], quote := "must rely on such disclosed figure instead of calculating KCCP" },
+        { kind := .effect, who := "KCCP", what := "hypothetical capital requirement of QCCP determined by Enterprise", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "d", some 32⟩], quote := "hypothetical capital requirement of a QCCP (KCCP)" },
+        { kind := .effect, who := "EAD of QCCP to clearing member", what := "sum of derivative EAD and repo-style EAD", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "d", some 32⟩], quote := "equal to the sum of the EAD for derivative contracts" },
+        { kind := .effect, who := "derivative EAD of QCCP to clearing member", what := "derivative and guarantee exposure under SA-CCR less collateral and prefunded contribution", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c/9/iv", some 83⟩], quote := "EAD is equal to the exposure amount" },
+        { kind := .effect, who := "repo-style EAD of QCCP to clearing member", what := "max{EBRMi - IMi - DFi; 0}", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.37», "d", some 32⟩], quote := "EAD is equal to: EADi = max{EBRMi−IMi−DFi;0}" },
+        { kind := .duty, who := "Enterprise", what := "calculate EAD separately for sub-client and sub-house accounts", quote := "EAD must be calculated separately for each" },
+        { kind := .duty, who := "Enterprise", what := "allocate independent collateral in proportion to total independent collateral posted", cond := ["collateral held in same default fund contribution account"], quote := "independent collateral of the clearing member and its client must be allocated" },
+        { kind := .effect, who := "EAD of account with derivatives and repo-style transactions", what := "sum of EAD for derivative contracts and repo-style transactions", quote := "EAD of that account is the sum" },
+        { kind := .duty, who := "Enterprise", what := "allocate independent collateral in proportion to product specific exposure amounts", cond := ["account contains both derivative contracts and repo-style transactions"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "c/5", some 23⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b", some 5⟩], quote := "collateral must be allocated to the derivative contracts and repo-style transactions" }] }],
+    worded := [some 0, some 3, some 6, some 12, some 13, some 23, some 24, some 28, some 32] }
+
+noncomputable def c_s1240_38 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.38»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "a", some 0⟩, rules := [{ kind := .permission, who := "Enterprise", what := "substitute protection provider risk weight for exposure risk weight", cond := ["eligible guarantee or credit derivative recognized"], quote := "may recognize the credit risk mitigation benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "/us/cfr/t12/s1240.38", what := "applies", cond := ["credit risk is fully covered by eligible guarantee or credit derivative"], quote := "Credit risk is fully covered by an eligible guarantee" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "/us/cfr/t12/s1240.38", what := "applies", cond := ["credit risk covered pro rata by eligible guarantee or credit derivative"], quote := "Credit risk is covered on a pro rata basis" },
+        { kind := .effect, who := "tranched exposure", what := "securitization exposure subject to §§ 1240.41 through 1240.46", refs := [⟨UsLaw.Cfr.T12.«s1240.41», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.46», "", none⟩], quote := "generally are securitization exposures subject to §§ 1240.41 through 1240.46" },
+        { kind := .permission, who := "Enterprise", what := "treat hedged exposure as multiple exposures covered by single mitigants", cond := ["multiple eligible guarantees or credit derivatives cover single exposure"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "c", some 13⟩], quote := "may treat the hedged exposure as multiple separate exposures" },
+        { kind := .duty, who := "Enterprise", what := "treat each exposure as covered by separate guarantee or credit derivative", cond := ["single guarantee or credit derivative covers multiple hedged exposures"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "c", some 13⟩], quote := "must treat each hedged exposure as covered by a separate eligible guarantee" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "b/1", some 9⟩, rules := [{ kind := .permission, who := "Enterprise", what := "recognize credit risk mitigation benefits of guarantees and credit derivatives", cond := ["guarantees and credit derivatives are eligible"], quote := "may only recognize the credit risk mitigation benefits of eligible guarantees" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "b/2", some 10⟩, rules := [{ kind := .permission, who := "Enterprise", what := "recognize credit risk mitigation benefits of credit derivative on different reference", cond := ["conditions of paragraphs (b)(2)(i) and (ii) are met"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "b/2/ii", some 12⟩], quote := "may only recognize the credit risk mitigation benefits of an eligible credit derivative to hedge" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "b/2/i", some 11⟩, rules := [{ kind := .effect, who := "condition under paragraph (b)(2)", what := "reference exposure ranks pari passu with or subordinated to hedged exposure", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "b/2", some 10⟩], quote := "reference exposure ranks pari passu with, or is subordinated" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "b/2/ii", some 12⟩, rules := [{ kind := .effect, who := "condition under paragraph (b)(2)", what := "reference and hedged exposures to same entity with enforceable cross-clauses", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "b/2", some 10⟩], quote := "reference exposure and the hedged exposure are to the same legal entity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "c", some 13⟩, rules := [{ kind := .permission, who := "Enterprise", what := "substitute guarantor or protection provider risk weight for hedged exposure", cond := ["conditions met and protection amount >= exposure amount"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "b/1", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "b/2", some 10⟩], quote := "may recognize the guarantee or credit derivative in determining the risk-weighted asset" },
+        { kind := .duty, who := "Enterprise", what := "treat hedged exposure as two separate exposures", cond := ["conditions met and protection amount < exposure amount"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "b/1", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "b/2", some 10⟩], quote := "must treat the hedged exposure as two separate exposures (protected and unprotected)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "c/2/i", some 16⟩, rules := [{ kind := .permission, who := "Enterprise", what := "calculate protected exposure risk-weighted asset amount using provider risk weight", quote := "may calculate the risk-weighted asset amount for the protected exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "c/2/ii", some 17⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate unprotected exposure risk-weighted asset amount using unprotected portion weight", quote := "must calculate the risk-weighted asset amount for the unprotected exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "c/2/iii", some 18⟩, rules := [{ kind := .effect, who := "substitution treatment", what := "applicable to partial pro rata coverage and adjusted effective notional amounts", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "d/1", some 20⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "e", some 29⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "f/1", some 33⟩], quote := "treatment provided in this section is applicable when the credit risk" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/1", some 20⟩, rules := [{ kind := .duty, who := "Enterprise", what := "adjust effective notional amount to reflect maturity mismatch", cond := ["recognizing eligible guarantee or credit derivative for hedged exposure"], quote := "must adjust the effective notional amount of the credit risk mitigant" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/2", some 21⟩, rules := [{ kind := .definition, who := "maturity mismatch", what := "residual maturity of credit risk mitigant is less than hedged exposure's", quote := "residual maturity of a credit risk mitigant is less than that of the hedged exposure(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/3", some 22⟩, rules := [{ kind := .definition, who := "residual maturity of a hedged exposure", what := "longest possible remaining time before scheduled obligation fulfillment", quote := "longest possible remaining time before the obligated party" },
+        { kind := .duty, who := "Enterprise", what := "use shortest possible residual maturity for mitigant with embedded options", quote := "must use the shortest possible residual maturity for the credit risk mitigant" },
+        { kind := .effect, who := "residual maturity of credit risk mitigant", what := "first call date", cond := ["call is at discretion of protection provider"], quote := "residual maturity of the credit risk mitigant is at the first call date" },
+        { kind := .effect, who := "residual maturity of credit risk mitigant", what := "remaining time to first call date", cond := ["call at Enterprise discretion with positive call incentive at origination"], quote := "remaining time to the first call date is the residual maturity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/4", some 23⟩, rules := [{ kind := .permission, who := "Enterprise", what := "recognize credit risk mitigant with maturity mismatch", cond := ["original maturity >= 1 year and residual maturity > 3 months"], amt := "1 year, 3 months", quote := "may be recognized only if its original maturity is greater than or equal to one year" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/5", some 24⟩, rules := [{ kind := .duty, who := "Enterprise", what := "apply adjustment formula Pm = E × (t-0.25)/(T-0.25)", cond := ["maturity mismatch exists"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "d/5/i", some 25⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "d/5/ii", some 26⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "d/5/iii", some 27⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "d/5/iv", some 28⟩], quote := "must apply the following adjustment to reduce the effective notional amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/5/i", some 25⟩, rules := [{ kind := .definition, who := "Pm", what := "effective notional amount of credit risk mitigant adjusted for maturity mismatch", quote := "effective notional amount of the credit risk mitigant, adjusted for maturity mismatch" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/5/ii", some 26⟩, rules := [{ kind := .definition, who := "E", what := "effective notional amount of the credit risk mitigant", quote := "effective notional amount of the credit risk mitigant" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/5/iii", some 27⟩, rules := [{ kind := .definition, who := "t", what := "lesser of T or residual maturity of credit risk mitigant in years", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "d/5/iv", some 28⟩], quote := "lesser of T or the residual maturity of the credit risk mitigant" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "d/5/iv", some 28⟩, rules := [{ kind := .definition, who := "T", what := "lesser of five or residual maturity of hedged exposure in years", amt := "5", quote := "lesser of five or the residual maturity of the hedged exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "e", some 29⟩, rules := [{ kind := .duty, who := "Enterprise", what := "apply adjustment formula Pr = Pm × 0.60", cond := ["eligible credit derivative does not include qualifying restructuring credit event"], amt := "0.60", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "e/1", some 30⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "e/2", some 31⟩], quote := "must apply the following adjustment to reduce the effective notional amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "e/1", some 30⟩, rules := [{ kind := .definition, who := "Pr", what := "effective notional amount adjusted for lack of restructuring and maturity mismatch", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "d/5", some 24⟩], quote := "effective notional amount of the credit risk mitigant, adjusted for lack of restructuring" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "e/2", some 31⟩, rules := [{ kind := .definition, who := "Pm", what := "effective notional amount of credit risk mitigant adjusted for maturity mismatch", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "d/5", some 24⟩], quote := "effective notional amount of the credit risk mitigant (adjusted for maturity mismatch" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "f/1", some 33⟩, rules := [{ kind := .duty, who := "Enterprise", what := "apply formula Pc = Pr × (1-HFX)", cond := ["guarantee or credit derivative currency differs from hedged exposure currency"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "f/1/i", some 34⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "f/1/ii", some 35⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "f/1/iii", some 36⟩], quote := "must apply the following formula to the effective notional amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "f/1/i", some 34⟩, rules := [{ kind := .definition, who := "Pc", what := "effective notional amount adjusted for currency mismatch and other applicable adjustments", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "d/5", some 24⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "e", some 29⟩], quote := "effective notional amount of the credit risk mitigant, adjusted for currency mismatch" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "f/1/ii", some 35⟩, rules := [{ kind := .definition, who := "Pr", what := "effective notional amount adjusted for maturity mismatch and lack of restructuring", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "d/5", some 24⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "e", some 29⟩], quote := "effective notional amount of the credit risk mitigant (adjusted for maturity mismatch and lack of restructuring" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "f/1/iii", some 36⟩, rules := [{ kind := .definition, who := "HFX", what := "haircut appropriate for currency mismatch between mitigant and hedged exposure", quote := "haircut appropriate for the currency mismatch between the credit risk mitigant" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "f/2", some 37⟩, rules := [{ kind := .duty, who := "Enterprise", what := "set HFX equal to eight percent", exc := ["qualifies for and uses internal estimates of FX volatility"], amt := "8%", quote := "must set HFX equal to eight percent" },
+        { kind := .effect, who := "qualification for internal FX volatility estimates", what := "Enterprise qualifies for own-estimates haircuts under § 1240.39(c)(4)", quote := "qualifies for the use of its own-estimates haircuts" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.38», "f/3", some 38⟩, rules := [{ kind := .duty, who := "Enterprise", what := "adjust HFX upward using square root of time formula", cond := ["revaluation occurs less frequently than once every 10 business days"], amt := "10 business days", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "f/2", some 37⟩], quote := "must adjust HFX calculated in paragraph (f)(2) of this section upward" }] }],
+    worded := [some 0, some 3, some 4, some 9, some 10, some 11, some 12, some 13, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s1240_39 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.39»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "an Enterprise", what := "use collateral haircut approach for collateral recognition", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/1/i", some 7⟩], quote := "(i) The collateral haircut approach" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "a/1/ii", some 3⟩, rules := [{ kind := .permission, who := "an Enterprise", what := "use simple VaR methodology for netting sets", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/7", some 29⟩], quote := "(ii) For single product netting sets" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "a/2", some 4⟩, rules := [{ kind := .permission, who := "an Enterprise", what := "use any combination of the two methodologies", quote := "may use any combination of the two" },
+        { kind := .duty, who := "an Enterprise", what := "use same methodology for similar exposures", quote := "must use the same methodology for" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/1/i", some 7⟩, rules := [{ kind := .permission, who := "an Enterprise", what := "determine EAD using collateral haircut approach", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/1/ii", some 8⟩], quote := "(i) The collateral haircut approach described" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/1/ii", some 8⟩, rules := [{ kind := .permission, who := "an Enterprise", what := "determine EAD using simple VaR methodology", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/7", some 29⟩], quote := "(ii) For netting sets only, the" },
+        { kind := .effect, who := "an Enterprise", what := "EAD = max{0, [(ΣE−ΣC) + Σ(Es × Hs) + Σ(Efx × Hfx)]}", quote := "setting EAD equal to max{0, [(ΣE−ΣC)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/A", some 12⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "use haircuts Hs in table 1", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/C", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/D", some 15⟩], quote := "must use the haircuts for market" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/B", some 13⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "use 8 percent foreign exchange haircut Hfx", amt := "8%", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/C", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/D", some 15⟩], quote := "must use a haircut for foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/C", some 14⟩, rules := [{ kind := .permission, who := "an Enterprise", what := "multiply supervisory haircuts by sqrt(1/2)", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/A", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/B", some 13⟩], quote := "may multiply the supervisory haircuts provided" },
+        { kind := .duty, who := "an Enterprise", what := "use larger scaling factor under (b)(2)(ii)(F)", cond := ["longer holding period is appropriate"], refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/F", some 19⟩], quote := "must use a larger scaling factor" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/D", some 15⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "adjust supervisory haircuts upward via (b)(2)(ii)(F) formula", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/F", some 19⟩], quote := "must adjust the supervisory haircuts upward" },
+        { kind := .duty, who := "an Enterprise", what := "adjust supervisory haircuts upward to minimum 20 days", cond := ["netting set trades exceed 5,000", "or contains illiquid collateral"], exc := ["calculating EAD for cleared transaction"], amt := "20 business days", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "", none⟩], quote := "must adjust the supervisory haircuts upward on the basis of a minimum holding period of twenty" },
+        { kind := .duty, who := "an Enterprise", what := "adjust haircuts upward to at least double holding period", cond := ["over two previous quarters margin disputes exceed two"], quote := "must adjust the supervisory haircuts upward for that netting set on the basis of a minimum holding period that is at least two times" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/E/1", some 17⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "adjust supervisory haircuts upward for derivative collateral", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/F", some 19⟩], quote := "must adjust the supervisory haircuts upward on the basis of a holding period longer than ten" },
+        { kind := .duty, who := "an Enterprise", what := "use minimum holding period of 20 business days", cond := ["netting set has over 5,000 non-cleared derivatives", "or contains illiquid collateral"], amt := "20 business days", quote := "must use a minimum holding period of twenty business days." }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/E/2", some 18⟩, rules := [{ kind := .effect, who := "the minimum holding period", what := "holding period is twice normal amount", cond := ["over two previous quarters margin disputes exceed two"], refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/A", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/C", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/E/1", some 17⟩], quote := "the minimum holding period is twice the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/F", some 19⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "adjust standard supervisory haircuts upward using formula", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/C", some 14⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/D", some 15⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/E/1", some 17⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/E/2", some 18⟩], quote := "must adjust the standard supervisory haircuts" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/ii/G", some 20⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "use 25.0 percent market price volatility haircut", cond := ["lent or posted instrument not financial collateral"], amt := "25.0%", quote := "must use a 25.0 percent haircut" },
+        { kind := .permission, who := "an Enterprise", what := "calculate haircuts using own internal estimates", when := "prior written notice to FHFA", quote := "may calculate haircuts (Hs and Hfx)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/1", some 23⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "use 99th percentile one-tailed confidence interval", quote := "must use a 99th percentile one-tailed" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/2", some 24⟩, rules := [{ kind := .effect, who := "the minimum holding period", what := "minimum holding period is 5 or 10 days", exc := ["paragraph (b)(2)(iii)(A)(3) applies"], amt := "5 business days, 10 business days", refs := [⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/3", some 25⟩], quote := "The minimum holding period for a" },
+        { kind := .effect, who := "HM", what := "HM is calculated using square root of time formula", when := "own-estimates calculated on TN-day holding period", quote := "HM) is calculated using the following square" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/3", some 25⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "calculate haircut using minimum 20 business days", cond := ["netting set trades exceed 5,000", "or contains illiquid collateral"], exc := ["calculating EAD for cleared transaction"], amt := "20 business days", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "", none⟩], quote := "must calculate the haircut using a minimum" },
+        { kind := .duty, who := "an Enterprise", what := "calculate haircut based on at least double holding period", cond := ["over two previous quarters margin disputes exceed two"], quote := "must calculate the haircut for transactions in" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/4", some 26⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "calculate internal estimates calibrated to 12-month stress period", amt := "12-month", quote := "is required to calculate its own" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/5", some 27⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "maintain policies and procedures describing stress period", quote := "must have policies and procedures that" },
+        { kind := .duty, who := "an Enterprise", what := "obtain prior FHFA approval and notify FHFA of changes", quote := "must obtain the prior approval of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/6", some 28⟩, rules := [{ kind := .power, who := "FHFA", what := "require Enterprise to use different stress period", quote := "Nothing in this section prevents FHFA" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/2/iii/A/7", some 29⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "update data sets and calculate haircuts at least quarterly", quote := "must update its data sets and" },
+        { kind := .permission, who := "an Enterprise", what := "calculate haircuts for categories of investment grade debt", quote := "may calculate haircuts for categories of" },
+        { kind := .duty, who := "an Enterprise", what := "calculate haircut using representative internal volatility estimates", quote := "must calculate the haircut on the" },
+        { kind := .duty, who := "an Enterprise", what := "take into account issuer, credit, maturity, sensitivity", quote := "must at a minimum take into account" },
+        { kind := .duty, who := "an Enterprise", what := "calculate separate haircut for each individual security", scope := "non-investment grade debt and equity", quote := "must calculate a separate haircut for" },
+        { kind := .duty, who := "an Enterprise", what := "calculate separate currency mismatch haircut for net position", quote := "must calculate a separate currency mismatch" },
+        { kind := .prohibition, who := "an Enterprise", what := "take into account correlations among securities and forex", quote := "may not take into account the" },
+        { kind := .permission, who := "an Enterprise", what := "estimate EAD for netting set using VaR model", when := "prior written notice to FHFA", quote := "may estimate EAD for a netting" },
+        { kind := .duty, who := "an Enterprise", what := "set EAD equal to max {0, [(ΣE−ΣC) + PFE]}", quote := "must set EAD equal to max" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/3/i", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/3/ii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/3/iii", some 41⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "validate VaR model through backtesting regime", quote := "must validate its VaR model by" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.39», "b/3/iv", some 42⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "use 20-business-day holding period for following quarter", cond := ["netting set trades exceed 5,000", "or contains illiquid collateral"], exc := ["calculating EAD for cleared transaction"], amt := "20 business days", refs := [⟨UsLaw.Cfr.T12.«s1240.37», "", none⟩], quote := "must use a twenty-business-day holding" },
+        { kind := .duty, who := "an Enterprise", what := "set PFE based on at least double holding period", cond := ["over two previous quarters margin disputes exceed two"], quote := "must set its PFE for that" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s1240_4 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "a", some 0⟩, rules := [{ kind := .exemption, who := "Enterprise", what := "not subject to part requirement until compliance date", quote := "will not be subject to any requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "compliance date for § 1240.1(f) or § 1240.41 is January 1, 2022", refs := [⟨UsLaw.Cfr.T12.«s1240.1», "f", some 24⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "", none⟩], quote := "compliance date will be January 1, 2022" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "compliance date for §§ 1240.61–1240.63 within 10 days of Form 10-K", refs := [⟨UsLaw.Cfr.T12.«s1240.61», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.62», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.63», "", none⟩], quote := "compliance date will be no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "compliance date for § 1240.205 within 10 days of Form 10-K", refs := [⟨UsLaw.Cfr.T12.«s1240.205», "", none⟩], quote := "compliance date will be no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "c", some 5⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "compliance date for subpart E or F is later of January 1, 2028 or transition order", exc := ["requirement is § 1240.162(d) or standardized measure under § 1240.204"], scope := "/us/cfr/t12/s1240/subpartE, /us/cfr/t12/s1240/subpartF", refs := [⟨UsLaw.Cfr.T12.«s1240.162», "d", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.204», "", none⟩], quote := "compliance date of the later of January" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "d/1/i", some 8⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "§ 1240.10 compliance date is later of conservatorship termination or effective date", exc := ["later compliance date in transition order"], refs := [⟨UsLaw.Cfr.T12.«s1240.10», "", none⟩], quote := "compliance date of any requirement under § 1240.10" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "d/1/ii", some 9⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "§ 1240.11 compliance date is conservatorship termination date or effective date", refs := [⟨UsLaw.Cfr.T12.«s1240.11», "", none⟩], quote := "compliance date of any requirement under § 1240.11" },
+        { kind := .power, who := "Director", what := "may determine capital conservation buffer and leverage buffer amounts", cond := ["transition order provides § 1240.10 compliance date"], refs := [⟨UsLaw.Cfr.T12.«s1240.10», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.11», "", none⟩], quote := "the Director may determine that, for the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "d/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "d/3/i/A", some 13⟩, rules := [{ kind := .effect, who := "Enterprise", what := "prescribed capital conservation buffer amount includes required CET1 capital", cond := ["Director makes determination under paragraph (d)(3)"], refs := [⟨UsLaw.Cfr.T12.«s1240.10», "d", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.4», "d/1/ii", some 9⟩], quote := "common equity tier 1 capital that would" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "d/3/i/B", some 14⟩, rules := [{ kind := .effect, who := "Enterprise", what := "prescribed capital conservation buffer amount includes otherwise applying buffer", cond := ["Director makes determination under paragraph (d)(3)"], refs := [⟨UsLaw.Cfr.T12.«s1240.11», "a/5", some 7⟩, ⟨UsLaw.Cfr.T12.«s1240.4», "d/1/ii", some 9⟩], quote := "prescribed capital conservation buffer amount that would" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.4», "d/3/ii", some 15⟩, rules := [{ kind := .effect, who := "Enterprise", what := "prescribed leverage buffer amount equals 4.0 percent of adjusted total assets", cond := ["Director makes determination under paragraph (d)(3)"], amt := "4.0%", refs := [⟨UsLaw.Cfr.T12.«s1240.4», "d/1/ii", some 9⟩], quote := "prescribed leverage buffer amount of the Enterprise" },
+        { kind := .effect, who := "/us/cfr/t12/s1240.11", what := "§ 1240.11 is a prudential standard under 12 U.S.C. 4513b", cond := ["Director makes determination under paragraph (d)(3)"], when := "until § 1240.10 compliance date", refs := [⟨UsLaw.Cfr.T12.«s1240.10», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.11», "", none⟩, ⟨UsLaw.Usc.T12.«s4513b», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.4», "d/1/ii", some 9⟩], quote := "will be a prudential standard adopted under" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1240_40 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Delivery-versus-payment (DvP) transaction", what := "transaction where payment and delivery are conditional on each other", quote := "Delivery-versus-payment (DvP) transaction means" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Payment-versus-payment (PvP) transaction", what := "foreign exchange transaction where currency transfers are mutual conditions", quote := "Payment-versus-payment (PvP) transaction means" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "a/3", some 3⟩, rules := [{ kind := .definition, who := "normal settlement period", what := "contractual settlement period <= market standard and <= 5 days", amt := "5 business days", quote := "normal settlement period if the contractual" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Positive current exposure", what := "difference between agreed price and market price creating exposure", quote := "Positive current exposure of an Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "b", some 5⟩, rules := [{ kind := .other, who := "this section", what := "applies to securities, forex, and commodities with settlement risk", quote := "This section applies to all transactions" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "b/1", some 6⟩, rules := [{ kind := .exemption, who := "Cleared transactions", what := "section 1240.40 does not apply", cond := ["marked-to-market daily with variation margin"], refs := [⟨UsLaw.Cfr.T12.«s1240.40», "", none⟩], quote := "Cleared transactions that are marked-to-market" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "b/2", some 7⟩, rules := [{ kind := .exemption, who := "Repo-style transactions", what := "section 1240.40 does not apply", refs := [⟨UsLaw.Cfr.T12.«s1240.40», "", none⟩], quote := "Repo-style transactions, including unsettled repo-style" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "b/3", some 8⟩, rules := [{ kind := .exemption, who := "One-way cash payments on OTC derivative contracts", what := "section 1240.40 does not apply", refs := [⟨UsLaw.Cfr.T12.«s1240.40», "", none⟩], quote := "One-way cash payments on OTC" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "b/4", some 9⟩, rules := [{ kind := .exemption, who := "Transactions with contractual settlement longer than normal period", what := "section 1240.40 does not apply", refs := [⟨UsLaw.Cfr.T12.«s1240.40», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "", none⟩], quote := "Transactions with a contractual settlement period" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "c", some 10⟩, rules := [{ kind := .power, who := "FHFA", what := "waive risk-based capital requirements for unsettled transactions", cond := ["system-wide settlement failure"], quote := "FHFA may waive risk-based capital" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "d", some 11⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "hold risk-based capital against DvP or PvP transaction", cond := ["counterparty has not delivered within five days"], amt := "5 business days", quote := "must hold risk-based capital against" },
+        { kind := .duty, who := "an Enterprise", what := "multiply positive current exposure by table 1 risk weight", quote := "must determine its risk-weighted asset" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "e/1", some 13⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "hold risk-based capital against non-DvP/non-PvP transaction", cond := ["deliverables not received by end of delivery day"], quote := "must hold risk-based capital against" },
+        { kind := .duty, who := "an Enterprise", what := "continue holding risk-based capital until deliverables received", quote := "must continue to hold risk-based" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "e/2", some 14⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "calculate RWA by treating owed deliverables as exposure", when := "day after delivery until 5 days after due", amt := "5 business days", quote := "must calculate the risk-weighted asset" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "e/3", some 15⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "assign 1,250 percent risk weight to deliverables", cond := ["deliverables not received by fifth business day"], amt := "1,250%", quote := "must assign a 1,250 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.40», "f", some 16⟩, rules := [{ kind := .effect, who := "Total risk-weighted assets for unsettled transactions", what := "sum of RWA amounts of DvP, PvP, non-DvP/PvP", quote := "Total risk-weighted assets for unsettled transactions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s1240_400 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Mortgage assets", what := "sum of UPBs, carrying values, and exposure amounts", refs := [⟨UsLaw.Cfr.T12.«s1240.400», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.400», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.400», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.400», "a/1/iv", some 5⟩], quote := "Mortgage assets means, with respect to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "a/2", some 6⟩, rules := [{ kind := .definition, who := "Residential mortgage debt outstanding", what := "1-to-4 family or multifamily residential mortgage debt in US", quote := "Residential mortgage debt outstanding means the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "b", some 7⟩, rules := [{ kind := .duty, who := "an Enterprise", what := "calculate stability capital buffer annually by December 31", quote := "An Enterprise must calculate its stability" },
+        { kind := .effect, who := "stability capital buffer", what := "((mortgage assets / residential debt - 0.05) * 5 / 100) * adjusted total assets", refs := [⟨UsLaw.Cfr.T12.«s1240.400», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.400», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T12.«s1240.400», "b/2", some 11⟩, ⟨UsLaw.Cfr.T12.«s1240.400», "b/3", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.400», "b/4", some 13⟩, ⟨UsLaw.Cfr.T12.«s1240.400», "b/5", some 14⟩], quote := "The stability capital buffer of an" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "b/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "b/1/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "b/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "b/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "b/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.400», "c", some 15⟩, rules := [{ kind := .effect, who := "increase in stability capital buffer", what := "takes effect on January 1 one full calendar year after calculation", exc := ["decreased buffer calculated under (c)(2) applies"], refs := [⟨UsLaw.Cfr.T12.«s1240.11», "b/5", some 23⟩], quote := "An increase in the stability capital" },
+        { kind := .effect, who := "decrease in stability capital buffer", what := "takes effect on January 1 immediately following calculation year", refs := [⟨UsLaw.Cfr.T12.«s1240.11», "b/5", some 23⟩], quote := "A decrease in the stability capital" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1240_41 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "a", some 0⟩, rules := [{ kind := .permission, who := "Enterprise", what := "exclude transferred exposures from calculation of risk-weighted assets", cond := ["conditions in section satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/4", some 4⟩], quote := "may exclude the exposures from the" },
+        { kind := .duty, who := "Enterprise", what := "hold risk-based capital against retained credit risk", cond := ["conditions in section satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/4", some 4⟩], quote := "must hold risk-based capital against any" },
+        { kind := .duty, who := "Enterprise", what := "hold risk-based capital against transferred exposures as unsecuritized", exc := ["conditions in section satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/4", some 4⟩], quote := "must hold risk-based capital against the" },
+        { kind := .duty, who := "Enterprise", what := "deduct after-tax gain-on-sale from common equity tier 1 capital", exc := ["conditions in section satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "a/4", some 4⟩], quote := "must deduct from common equity tier" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "a/1", some 1⟩, rules := [{ kind := .other, who := "Enterprise", what := "underlying exposures are not reported on consolidated balance sheet under GAAP", scope := "/us/cfr/t12/s1240.41/a", quote := "exposures are not reported on the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "a/2", some 2⟩, rules := [{ kind := .other, who := "Enterprise", what := "Enterprise has transferred credit risk of underlying exposures to third parties", scope := "/us/cfr/t12/s1240.41/a", quote := "transferred to one or more third" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "a/3", some 3⟩, rules := [{ kind := .other, who := "Enterprise", what := "clean-up calls relating to securitization are eligible clean-up calls", scope := "/us/cfr/t12/s1240.41/a", quote := "clean-up calls relating to the securitization" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "securitization must not include exposures with variable drawn amounts under credit line", scope := "/us/cfr/t12/s1240.41/a", quote := "Include one or more underlying exposures" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "a/4/ii", some 6⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "securitization must not contain an early amortization provision", scope := "/us/cfr/t12/s1240.41/a", quote := "Contain an early amortization provision" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b", some 7⟩, rules := [{ kind := .permission, who := "Enterprise", what := "recognize credit risk mitigant to hedge underlying exposures", cond := ["each condition in paragraph (b) satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "b/1", some 8⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/2", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/3", some 18⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/4", some 19⟩], quote := "may recognize for risk-based capital purposes" },
+        { kind := .duty, who := "Enterprise", what := "hold risk-based capital against retained credit risk of exposures", cond := ["each condition in paragraph (b) satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "b/1", some 8⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/2", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/3", some 18⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/4", some 19⟩], quote := "must hold risk-based capital against any" },
+        { kind := .duty, who := "Enterprise", what := "hold risk-based capital against underlying exposures as if not synthetically securitized", exc := ["conditions satisfied and Enterprise chooses to recognize mitigant"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "b/1", some 8⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/2", some 12⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/3", some 18⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b/4", some 19⟩], quote := "must instead hold risk-based capital against" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/1/i", some 9⟩, rules := [{ kind := .definition, who := "credit risk mitigant", what := "financial collateral", scope := "/us/cfr/t12/s1240.41/b", quote := "Financial collateral" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/1/ii", some 10⟩, rules := [{ kind := .definition, who := "credit risk mitigant", what := "guarantee meeting eligible guarantee criteria except paragraph (3)", scope := "/us/cfr/t12/s1240.41/b", refs := [⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "A guarantee that meets all criteria" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/1/iii", some 11⟩, rules := [{ kind := .definition, who := "credit risk mitigant", what := "credit derivative meeting eligible credit derivative criteria except guarantee paragraph (3)", scope := "/us/cfr/t12/s1240.41/b", refs := [⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "A credit derivative that meets all" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/2/i", some 13⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "mitigant must not permit termination upon credit deterioration of underlying exposures", scope := "/us/cfr/t12/s1240.41/b", quote := "Allow for the termination of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/2/ii", some 14⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "mitigant must not require altering or replacing exposures to improve credit quality", scope := "/us/cfr/t12/s1240.41/b", quote := "Require the Enterprise to alter or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/2/iii", some 15⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "mitigant must not increase cost of credit protection upon credit deterioration", scope := "/us/cfr/t12/s1240.41/b", quote := "Increase the Enterprise's cost of credit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/2/iv", some 16⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "mitigant must not increase yield payable to other parties upon credit deterioration", scope := "/us/cfr/t12/s1240.41/b", quote := "Increase the yield payable to parties" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/2/v", some 17⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "mitigant must not provide post-inception increases in retained first loss or enhancement", scope := "/us/cfr/t12/s1240.41/b", quote := "Provide for increases in a retained" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/3", some 18⟩, rules := [{ kind := .duty, who := "Enterprise", what := "obtain legal opinion confirming enforceability of credit risk mitigant", scope := "/us/cfr/t12/s1240.41/b", quote := "obtains a well-reasoned opinion from legal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "b/4", some 19⟩, rules := [{ kind := .other, who := "Enterprise", what := "clean-up calls relating to securitization must be eligible clean-up calls", scope := "/us/cfr/t12/s1240.41/b", quote := "clean-up calls relating to the securitization" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c", some 20⟩, rules := [{ kind := .permission, who := "Enterprise", what := "recognize use of credit risk transfer for risk-based capital purposes", cond := ["each condition in paragraph (c) satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "c/1", some 21⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/2", some 27⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/3", some 28⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/4", some 34⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/5", some 35⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/6", some 36⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/7", some 37⟩], quote := "may recognize for risk-based capital purposes" },
+        { kind := .permission, who := "Enterprise", what := "recognize use of credit risk transfer entered into before February 16, 2021", cond := ["conditions in paragraphs (c)(2) and (3) satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "c/2", some 27⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/3", some 28⟩], quote := "entered into before February 16, 2021" },
+        { kind := .duty, who := "Enterprise", what := "hold risk-based capital against retained credit risk of CRT exposures", cond := ["applicable conditions in paragraph (c) satisfied"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "c/1", some 21⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/2", some 27⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/3", some 28⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/4", some 34⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/5", some 35⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/6", some 36⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/7", some 37⟩], quote := "must hold risk-based capital against any" },
+        { kind := .duty, who := "Enterprise", what := "hold risk-based capital against underlying exposures as if not subject to CRT", exc := ["conditions satisfied and Enterprise chooses to recognize CRT"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "c/1", some 21⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/2", some 27⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/3", some 28⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/4", some 34⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/5", some 35⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/6", some 36⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "c/7", some 37⟩], quote := "must instead hold risk-based capital against" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/1/i", some 22⟩, rules := [{ kind := .definition, who := "credit risk transfer", what := "eligible funded synthetic risk transfer", scope := "/us/cfr/t12/s1240.41/c", quote := "An eligible funded synthetic risk transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/1/ii", some 23⟩, rules := [{ kind := .definition, who := "credit risk transfer", what := "eligible reinsurance risk transfer", scope := "/us/cfr/t12/s1240.41/c", quote := "An eligible reinsurance risk transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/1/iii", some 24⟩, rules := [{ kind := .definition, who := "credit risk transfer", what := "eligible single-family lender risk share", scope := "/us/cfr/t12/s1240.41/c", quote := "An eligible single-family lender risk share" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/1/iv", some 25⟩, rules := [{ kind := .definition, who := "credit risk transfer", what := "eligible multifamily lender risk share", scope := "/us/cfr/t12/s1240.41/c", quote := "An eligible multifamily lender risk share" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/1/v", some 26⟩, rules := [{ kind := .definition, who := "credit risk transfer", what := "eligible senior-subordinated structure", scope := "/us/cfr/t12/s1240.41/c", quote := "An eligible senior-subordinated structure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/2", some 27⟩, rules := [{ kind := .duty, who := "FHFA", what := "approve credit risk transfer as effective in transferring credit risk", scope := "/us/cfr/t12/s1240.41/c", quote := "has been approved by FHFA as" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/3", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/3/i", some 29⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "CRT must not permit termination upon credit deterioration of underlying exposures", scope := "/us/cfr/t12/s1240.41/c", quote := "Allow for the termination of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/3/ii", some 30⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "CRT must not require altering or replacing exposures to improve credit quality", scope := "/us/cfr/t12/s1240.41/c", quote := "Require the Enterprise to alter or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/3/iii", some 31⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "CRT must not increase cost of credit protection upon credit deterioration", scope := "/us/cfr/t12/s1240.41/c", quote := "Increase the Enterprise's cost of credit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/3/iv", some 32⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "CRT must not increase yield payable to other parties upon credit deterioration", scope := "/us/cfr/t12/s1240.41/c", quote := "Increase the yield payable to parties" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/3/v", some 33⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "CRT must not provide post-inception increases in retained first loss or enhancement", scope := "/us/cfr/t12/s1240.41/c", quote := "Provide for increases in a retained" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/4", some 34⟩, rules := [{ kind := .duty, who := "Enterprise", what := "obtain legal opinion confirming enforceability of credit risk transfer", scope := "/us/cfr/t12/s1240.41/c", quote := "obtains a well-reasoned opinion from legal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/5", some 35⟩, rules := [{ kind := .other, who := "Enterprise", what := "clean-up calls relating to CRT must be eligible clean-up calls", scope := "/us/cfr/t12/s1240.41/c", quote := "clean-up calls relating to the credit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/6", some 36⟩, rules := [{ kind := .other, who := "Enterprise", what := "time-based calls relating to CRT must be eligible time-based calls", scope := "/us/cfr/t12/s1240.41/c", quote := "time-based calls relating to the credit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/7", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/7/i", some 38⟩, rules := [{ kind := .duty, who := "Enterprise", what := "disclose material recourse or other risks reducing effectiveness of CRT", scope := "/us/cfr/t12/s1240.41/c", quote := "includes in its periodic disclosures under" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "c/7/ii", some 39⟩, rules := [{ kind := .duty, who := "Enterprise", what := "disclose unsatisfied conditions under paragraphs (a) or (b) and reasons", scope := "/us/cfr/t12/s1240.41/c", refs := [⟨UsLaw.Cfr.T12.«s1240.41», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "b", some 7⟩], quote := "Each condition under paragraph (a) of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "d/1", some 41⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign securitization exposure risk weight of 1,250 percent", cond := ["unable to demonstrate comprehensive understanding of performance features"], exc := ["deducted from CET1 or subject to § 1240.42(h)"], amt := "1250 percent", refs := [⟨UsLaw.Cfr.T12.«s1240.42», "h", some 31⟩], quote := "must assign the securitization exposure a" },
+        { kind := .duty, who := "Enterprise", what := "conduct analysis commensurate with complexity and materiality in relation to capital", quote := "analysis must be commensurate with the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "d/2", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i", some 43⟩, rules := [{ kind := .duty, who := "Enterprise", what := "analyze risk characteristics prior to acquisition and document within three business days", when := "within three business days after acquisition", refs := [⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i/A", some 44⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i/B", some 45⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i/C", some 46⟩, ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i/D", some 47⟩], quote := "Conducting an analysis of the risk" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i/A", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i/B", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i/C", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/i/D", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.41», "d/2/ii", some 48⟩, rules := [{ kind := .duty, who := "Enterprise", what := "evaluate, review, and update securitization exposure analysis at least quarterly", when := "no less frequently than quarterly", refs := [⟨UsLaw.Cfr.T12.«s1240.41», "d/1", some 41⟩], quote := "evaluating, reviewing, and updating as appropriate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
+
+noncomputable def c_s1240_42 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "deduct after-tax gain-on-sale resulting from securitization from CET1 capital", quote := "must deduct from common equity tier" },
+        { kind := .duty, who := "Enterprise", what := "apply 1,250 percent risk weight to non-gain-on-sale CEIO portion", amt := "1250 percent", quote := "apply a 1,250 percent risk" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Enterprise", what := "assign risk weight using SSFA for non-CRT securitization exposure", exc := ["deduction required under paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T12.«s1240.42», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "c", some 15⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "d", some 22⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "e", some 11⟩], quote := "assign a risk weight to the" },
+        { kind := .permission, who := "Enterprise", what := "assign risk weight using CRTA for retained CRT exposure", exc := ["deduction required under paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T12.«s1240.42», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "e", some 11⟩], quote := "using the credit risk transfer approach" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign risk weight to exposure as described in § 1240.45", cond := ["SSFA or CRTA cannot be or is not applied"], exc := ["deduction required under paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T12.«s1240.42», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.45», "", none⟩], quote := "must assign a risk weight to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "a/4", some 4⟩, rules := [{ kind := .permission, who := "Enterprise", what := "set derivative contract risk-weighted asset amount to exposure amount", cond := ["derivative has first priority claim on underlying cash flows"], refs := [⟨UsLaw.Cfr.T12.«s1240.42», "c", some 6⟩], quote := "choose to set the risk-weighted asset" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "b", some 5⟩, rules := [{ kind := .effect, who := "Enterprise total risk-weighted assets for securitization exposures", what := "sum of risk-weighted assets under §§ 1240.41(d), 1240.42(a)(1), 1240.43, 1240.44, 1240.45, (e)–(h)", refs := [⟨UsLaw.Cfr.T12.«s1240.41», "d", some 40⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.45», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "e", some 11⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "f", some 16⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "g", some 17⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/C", some 30⟩], quote := "equals the sum of the risk-weighted" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "c", some 6⟩, rules := [{ kind := .effect, who := "on-balance sheet securitization exposure amount", what := "carrying value of exposure", exc := ["repo-style, margin loan, OTC derivative, cleared, or retained CRT"], refs := [⟨UsLaw.Cfr.T12.«s1240.44», "f", some 43⟩], quote := "is equal to the carrying value" },
+        { kind := .effect, who := "off-balance sheet securitization exposure amount", what := "notional amount of exposure", exc := ["repo-style, margin loan, cleared, OTC derivative, paragraph (h), or CRT"], refs := [⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/C", some 30⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "f", some 43⟩], quote := "is the notional amount of the" },
+        { kind := .effect, who := "repo-style, margin loan, and derivative contract exposure amount", what := "exposure amount calculated under § 1240.36 or § 1240.39", refs := [⟨UsLaw.Cfr.T12.«s1240.36», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "", none⟩], quote := "calculated under § 1240.36 or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "d", some 10⟩, rules := [{ kind := .exemption, who := "Enterprise", what := "not required to hold duplicative risk-based capital against overlapping positions", cond := ["multiple exposures provide duplicative coverage"], quote := "not required to hold duplicative risk-based" },
+        { kind := .permission, who := "Enterprise", what := "apply to overlapping position applicable treatment resulting in highest capital requirement", cond := ["multiple exposures provide duplicative coverage"], quote := "apply to the overlapping position the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "e/1", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include unsecuritized underlying exposures in risk-weighted assets upon implicit support", cond := ["Enterprise provides implicit support to securitization"], quote := "must include in risk-weighted assets all" },
+        { kind := .duty, who := "Enterprise", what := "deduct after-tax gain-on-sale from common equity tier 1 capital", cond := ["Enterprise provides implicit support to securitization"], quote := "must deduct from common equity tier" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "e/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "e/2/i", some 14⟩, rules := [{ kind := .duty, who := "Enterprise", what := "disclose publicly that it has provided implicit support", cond := ["Enterprise provides implicit support to securitization"], quote := "That it has provided implicit support" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "e/2/ii", some 15⟩, rules := [{ kind := .duty, who := "Enterprise", what := "disclose publicly risk-based capital impact of providing implicit support", cond := ["Enterprise provides implicit support to securitization"], quote := "The risk-based capital impact to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "f", some 16⟩, rules := [{ kind := .effect, who := "non-credit-enhancing interest-only MBS risk weight", what := "risk weight may not be less than 100 percent", exc := ["subject to § 1240.32(c)"], amt := ">= 100 percent", refs := [⟨UsLaw.Cfr.T12.«s1240.32», "c", some 6⟩], quote := "may not be less than 100" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "g", some 17⟩, rules := [{ kind := .permission, who := "Enterprise", what := "assign risk weight using SSFA to nth-to-default credit derivative", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "", none⟩], quote := "assign a risk weight using the" },
+        { kind := .duty, who := "Enterprise", what := "determine exposure in nth-to-default derivative as largest underlying notional amount", quote := "determine its exposure in the nth-to-default" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "g/2/i", some 20⟩, rules := [{ kind := .effect, who := "parameter A (attachment point)", what := "ratio of subordinated underlying notional amounts to total underlying notional amount", scope := "/us/cfr/t12/s1240.42/g", quote := "parameter A) is the ratio of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "g/2/ii", some 21⟩, rules := [{ kind := .effect, who := "parameter D (detachment point)", what := "parameter A + (Enterprise notional amount / total underlying notional amount)", scope := "/us/cfr/t12/s1240.42/g", quote := "parameter D) equals the sum of" },
+        { kind := .duty, who := "Enterprise", what := "assign 1,250 percent risk weight to nth-to-default credit derivative", exc := ["Enterprise uses SSFA to determine risk weight"], amt := "1250 percent", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "", none⟩], quote := "assign a risk weight of 1,250" },
+        { kind := .duty, who := "Enterprise", what := "determine capital requirement synthetically securitizing smallest risk-weighted underlying exposure", cond := ["protection obtained via first-to-default derivative meeting § 1240.38(b)"], refs := [⟨UsLaw.Cfr.T12.«s1240.38», "b", some 8⟩], quote := "synthetically securitized the underlying exposure with" },
+        { kind := .duty, who := "Enterprise", what := "calculate counterparty risk-based capital requirement according to § 1240.36", cond := ["first-to-default derivative does not meet § 1240.38(b)"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "b", some 8⟩], quote := "calculate a risk-based capital requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/A", some 26⟩, rules := [{ kind := .permission, who := "Enterprise", what := "recognize credit risk mitigation benefits of nth-to-default credit derivative", cond := ["first-through-(n-1) protection obtained or n-1 underlying exposures defaulted"], refs := [⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/A/1", some 27⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/A/2", some 28⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "b", some 8⟩], quote := "may recognize the credit risk mitigation" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/A/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/A/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/B", some 29⟩, rules := [{ kind := .duty, who := "Enterprise", what := "determine capital requirement synthetically securitizing nth smallest risk-weighted underlying exposure", cond := ["Enterprise satisfies requirements of paragraph (g)(4)(ii)(A)"], refs := [⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/A", some 26⟩], quote := "synthetically securitized the underlying exposure with" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.42», "g/4/ii/C", some 30⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate counterparty capital requirement under § 1240.36 for nth-to-default derivative", cond := ["derivative does not meet rules of recognition of § 1240.38(b)"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "b", some 8⟩], quote := "calculate a risk-based capital requirement" },
+        { kind := .duty, who := "Enterprise", what := "risk weight guarantee or derivative as if holding covered reference exposure", cond := ["guarantee or derivative covers full or pro rata principal and interest"], quote := "risk weight the guarantee or credit" },
+        { kind := .exemption, who := "Enterprise", what := "not required to compute separate counterparty credit risk capital requirement", cond := ["guarantee or OTC derivative recognized under § 1240.46"], refs := [⟨UsLaw.Cfr.T12.«s1240.46», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.31», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.36», "c", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "", none⟩], quote := "not required to compute a separate" },
+        { kind := .duty, who := "Enterprise", what := "determine exposure amount of purchased credit derivative under § 1240.36", exc := ["recognized as credit risk mitigant under § 1240.46"], refs := [⟨UsLaw.Cfr.T12.«s1240.36», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.46», "", none⟩], quote := "determine the exposure amount of the" },
+        { kind := .duty, who := "Enterprise", what := "determine risk weight for exposure according to subpart D", cond := ["counterparty is not securitization SPE and derivative unrecognized under § 1240.46"], refs := [⟨UsLaw.Cfr.T12.«s1240.46», "", none⟩], quote := "counterparty that is not a securitization" },
+        { kind := .duty, who := "Enterprise", what := "determine risk weight for exposure according to § 1240.42", cond := ["counterparty is securitization SPE and derivative unrecognized under § 1240.46"], refs := [⟨UsLaw.Cfr.T12.«s1240.46», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.42», "a/4", some 4⟩], quote := "counterparty that is a securitization SPE" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 20, some 21, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s1240_43 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "have data enabling accurate assignment of parameters", when := "using SSFA for securitization exposure", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "b", some 1⟩], quote := "must have data that enables it" },
+        { kind := .duty, who := "Enterprise", what := "use most currently available data", scope := "SSFA parameter assignment", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "b", some 1⟩], quote := "must be the most currently available" },
+        { kind := .duty, who := "Enterprise", what := "use data no more than 91 calendar days old", cond := ["underlying contracts require monthly or quarterly payments"], scope := "SSFA parameter assignment", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "b", some 1⟩], quote := "must be no more than 91" },
+        { kind := .duty, who := "Enterprise", what := "assign risk weight of 1,250 percent", exc := ["Enterprise has appropriate data for parameters"], amt := "1250%", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "b", some 1⟩], quote := "must assign a risk weight of 1,250 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/1", some 2⟩, rules := [{ kind := .definition, who := "KG", what := "weighted-average adjusted total capital requirement of underlying exposures", amt := "0 to 1", quote := "KG is the weighted-average" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Parameter W", what := "ratio of dollar amount of qualifying exposures to total balance", amt := "0 to 1", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/v", some 8⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/vi", some 11⟩], quote := "Parameter W is the ratio" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/i", some 4⟩, rules := [{ kind := .other, who := "underlying exposure", what := "90 days or more past due", scope := "Parameter W", quote := "Ninety days or more past due" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/ii", some 5⟩, rules := [{ kind := .other, who := "underlying exposure", what := "subject to bankruptcy or insolvency proceeding", scope := "Parameter W", quote := "Subject to a bankruptcy or insolvency proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/iii", some 6⟩, rules := [{ kind := .other, who := "underlying exposure", what := "in process of foreclosure", scope := "Parameter W", quote := "In the process of foreclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/iv", some 7⟩, rules := [{ kind := .other, who := "underlying exposure", what := "held as real estate owned", scope := "Parameter W", quote := "Held as real estate owned" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/v", some 8⟩, rules := [{ kind := .other, who := "underlying exposure", what := "has contractually deferred payments for 90 days or more", exc := ["deferred under (A) or (B)"], scope := "Parameter W", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "b/2/v/A", some 9⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/v/B", some 10⟩], quote := "Has contractually deferred payments for 90 days" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/v/A", some 9⟩, rules := [{ kind := .exemption, who := "student loan payments", what := "federally-guaranteed student loan deferrals per guarantee programs", scope := "deferred payment inclusion", quote := "Federally-guaranteed student loans, in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/v/B", some 10⟩, rules := [{ kind := .exemption, who := "consumer loan payments", what := "consumer loan deferrals per contractual provisions not based on creditworthiness", scope := "deferred payment inclusion", quote := "Consumer loans, including non-federally-guaranteed student loans" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/2/vi", some 11⟩, rules := [{ kind := .other, who := "underlying exposure", what := "in default", scope := "Parameter W", quote := "Is in default." }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/3", some 12⟩, rules := [{ kind := .effect, who := "Enterprise", what := "parameter A equals ratio of subordinated underlying exposures to total underlying exposures", exc := ["provided in § 1240.42(g) for nth-to-default derivatives"], amt := "0 to 1", refs := [⟨UsLaw.Cfr.T12.«s1240.42», "g", some 17⟩], quote := "parameter A equals the ratio of the current" },
+        { kind := .permission, who := "Enterprise", what := "include funded reserve account in parameter A calculation", cond := ["subordinated to exposure and cash is present"], refs := [⟨UsLaw.Cfr.T12.«s1240.43», "b/3", some 12⟩], quote := "Any reserve account funded by the accumulated" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/4", some 13⟩, rules := [{ kind := .effect, who := "Enterprise", what := "parameter D equals parameter A plus ratio of pari passu exposures to underlying exposures", exc := ["provided in § 1240.42(g) for nth-to-default derivatives"], amt := "0 to 1", refs := [⟨UsLaw.Cfr.T12.«s1240.42», "g", some 17⟩], quote := "parameter D equals parameter A plus the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "b/5", some 14⟩, rules := [{ kind := .effect, who := "Enterprise", what := "parameter p equals 0.5 for non-resecuritization and 1.5 for resecuritization", exc := ["p equals 0.5 for resecuritization secured by Enterprise MBS"], amt := "0.5, 1.5", quote := "A supervisory calibration parameter, p, is equal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "c", some 15⟩, rules := [{ kind := .effect, who := "Enterprise", what := "risk weight is larger of formula risk weight and 20 percent", amt := "min 20%", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "c", some 15⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "d/1", some 23⟩], quote := "larger of the risk weight determined in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "c/1", some 16⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign risk weight of 1,250 percent", cond := ["detachment point D <= KA"], amt := "1250%", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "c/1", some 16⟩], quote := "the exposure must be assigned a risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "c/2", some 17⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate risk weight under paragraph (d)", cond := ["attachment point A >= KA"], refs := [⟨UsLaw.Cfr.T12.«s1240.43», "d/1", some 23⟩], quote := "Enterprise must calculate the risk weight in" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "c/3", some 18⟩, rules := [{ kind := .effect, who := "Enterprise", what := "risk weight is weighted-average of 1,250% and 1,250% * KSSFA", cond := ["A < KA and D > KA"], refs := [⟨UsLaw.Cfr.T12.«s1240.43», "d/1", some 23⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "c/3/i", some 19⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "c/3/ii", some 20⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "c/3/iii", some 21⟩], quote := "the risk weight is a weighted-average of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "c/3/i", some 19⟩, rules := [{ kind := .effect, who := "Enterprise", what := "weight assigned to 1,250 percent equals (KA - A) / (D - A)", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "c/3", some 18⟩], quote := "The weight assigned to 1,250 percent equals" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "c/3/ii", some 20⟩, rules := [{ kind := .effect, who := "Enterprise", what := "weight assigned to 1,250% * KSSFA equals (D - KA) / (D - A)", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "c/3", some 18⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "d/1", some 23⟩], quote := "The weight assigned to 1,250 percent times" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "c/3/iii", some 21⟩, rules := [{ kind := .effect, who := "Enterprise", what := "risk weight set equal to specified weighted-average formula", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "c/3/i", some 19⟩, ⟨UsLaw.Cfr.T12.«s1240.43», "c/3/ii", some 20⟩], quote := "The risk weight will be set equal to:" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "d/1", some 23⟩, rules := [{ kind := .duty, who := "Enterprise", what := "define parameter e = 2.71828", amt := "2.71828", scope := "SSFA equation", quote := "The Enterprise must define the following parameters:" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "d/2", some 24⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate KSSFA according to the specified equation", scope := "SSFA equation", quote := "Then the Enterprise must calculate KSSFA according" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "d/3", some 25⟩, rules := [{ kind := .effect, who := "Enterprise", what := "risk weight for exposure equals KSSFA * 1,250", amt := "KSSFA * 1250", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "d/2", some 24⟩], quote := "risk weight for the exposure (expressed as a percent)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.43», "e", some 26⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign risk weight of not less than 20 percent", amt := "min 20%", quote := "assign a risk weight of not less than" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s1240_44 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "have data enabling accurate assignment of parameters", when := "using CRTA for retained CRT exposure", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b", some 1⟩], quote := "must have data that enables it to assign" },
+        { kind := .duty, who := "Enterprise", what := "use most currently available data", scope := "CRTA parameter assignment", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b", some 1⟩], quote := "must be the most currently available data" },
+        { kind := .duty, who := "Enterprise", what := "use data no more than 91 calendar days old", cond := ["underlying contracts require monthly or quarterly payments"], scope := "CRTA parameter assignment", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b", some 1⟩], quote := "must be no more than 91 calendar" },
+        { kind := .duty, who := "Enterprise", what := "assign risk weight of 1,250 percent", exc := ["Enterprise has appropriate data for parameters"], amt := "1250%", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b", some 1⟩], quote := "must assign a risk weight of 1,250 percent to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Enterprise", what := "parameter A equals ratio of subordinated underlying exposures to total underlying exposures", amt := "0% to 100%", quote := "Parameter A equals the ratio of the current" },
+        { kind := .permission, who := "Enterprise", what := "include funded reserve account in calculation of parameter A", cond := ["subordinated to exposure and cash is present"], quote := "Any reserve account funded by the accumulated cash" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Parameter AggUPB$", what := "aggregate unpaid principal balance of underlying mortgage exposures", quote := "Parameter AggUPB$ is the aggregate unpaid principal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Parameter CM%", what := "percentage of a tranche sold in the capital markets", amt := "0% to 100%", quote := "Parameter CM% is the percentage of a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Parameter Collat%RIF", what := "financial collateral posted by counterparty as percentage of risk in force", amt := "0% to 100%", quote := "Parameter Collat%RIF is the amount of financial" },
+        { kind := .permission, who := "Enterprise", what := "include up to 12 months estimated lender retained servicing fees", cond := ["multifamily lender loss sharing with right to future revenue"], amt := "max 12 months", scope := "Collat%RIF", quote := "Enterprise may include up to 12 months" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/5", some 6⟩, rules := [{ kind := .effect, who := "Enterprise", what := "parameter D equals parameter A plus ratio of pari passu exposures", amt := "0% to 100%", quote := "Parameter D equals parameter A plus the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/6", some 7⟩, rules := [{ kind := .definition, who := "Parameter EL$", what := "remaining lifetime net expected credit risk losses of underlying mortgage exposures", quote := "Parameter EL$ is the remaining lifetime net expected" },
+        { kind := .duty, who := "Enterprise", what := "calculate EL$ internally", quote := "EL$ must be calculated internally by an Enterprise." },
+        { kind := .duty, who := "Enterprise", what := "calculate EL$ assuming no counterparty haircuts", cond := ["CRT terms do not transfer counterparty credit risk"], quote := "Enterprise must calculate EL$ assuming no counterparty" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/7/i", some 9⟩, rules := [{ kind := .effect, who := "Enterprise", what := "single-family CRT counterparty haircut is set per table 12 in § 1240.33", quote := "counterparty haircut is set forth in table 12" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/7/ii", some 10⟩, rules := [{ kind := .effect, who := "Enterprise", what := "multifamily CRT counterparty haircut is set per table 1 to (b)(7)(ii)", refs := [⟨UsLaw.Cfr.T12.«s1240.33», "a", some 0⟩], quote := "counterparty haircut is set forth in table 1" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/8", some 11⟩, rules := [{ kind := .definition, who := "Parameter LS%", what := "percentage of tranche insured, reinsured, or covered by lender reimbursement", amt := "0% to 100%", quote := "Parameter LS% is the percentage of a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9", some 12⟩, rules := [{ kind := .definition, who := "Parameter LTF%", what := "loss timing factor accounting for maturity differences between CRT and underlying", amt := "0% to 100%", quote := "Parameter LTF% is the loss timing factor" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/i/A", some 14⟩, rules := [{ kind := .other, who := "Enterprise", what := "CRT remaining months to contractual maturity (CRTRMM)", scope := "multifamily LTF% calculation", quote := "remaining months to the contractual maturity of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/i/B", some 15⟩, rules := [{ kind := .other, who := "Enterprise", what := "UPB-weighted-average remaining months to maturity of exposures exceeding CRTRMM", scope := "multifamily LTF% calculation", quote := "UPB-weighted-average remaining months to maturity of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/i/C", some 16⟩, rules := [{ kind := .other, who := "Enterprise", what := "UPB sum of underlying exposures with terms <= CRTRMM as percent", scope := "multifamily LTF% calculation", quote := "sum of UPB on the underlying multifamily" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/i/D", some 17⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate LTF% for multifamily CRTs using specified method", scope := "multifamily LTF% calculation", quote := "Enterprise must use the following method to calculate" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/A", some 19⟩, rules := [{ kind := .other, who := "Enterprise", what := "original closing date or effective date and maturity date", scope := "single-family LTF% calculation", quote := "original closing date (or effective date) of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/B", some 20⟩, rules := [{ kind := .other, who := "Enterprise", what := "UPB share of single-family exposures with amortization <= 189 months", scope := "single-family LTF% calculation", quote := "UPB share of single-family mortgage exposures that" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/C", some 21⟩, rules := [{ kind := .other, who := "Enterprise", what := "UPB share of single-family exposures with amortization > 189 months and OLTV <= 80%", scope := "single-family LTF% calculation", quote := "UPB share of single-family mortgage exposures that have original amortization terms greater" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/D", some 22⟩, rules := [{ kind := .other, who := "Enterprise", what := "duration of seasoning", scope := "single-family LTF% calculation", quote := "The duration of seasoning." }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/1", some 24⟩, rules := [{ kind := .effect, who := "Enterprise", what := "CRTMthstoMaturity equals difference between maturity date and original closing date", exc := ["coverage based upon delinquency applies under (i) or (ii)"], scope := "single-family CRTs with delinquency reimbursement", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/1/i", some 25⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/1/ii", some 26⟩], quote := "CRTMthstoMaturity is the difference between the CRT's" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/1/i", some 25⟩, rules := [{ kind := .effect, who := "Enterprise", what := "add 24 months to difference between maturity date and closing date", cond := ["coverage based upon delinquency is 1 to 3 months"], amt := "24 months", quote := "add 24 months to the difference between" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/1/ii", some 26⟩, rules := [{ kind := .effect, who := "Enterprise", what := "add 18 months to difference between maturity date and closing date", cond := ["coverage based upon delinquency is 4 to 6 months"], amt := "18 months", quote := "add 18 months to the difference between" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/2", some 27⟩, rules := [{ kind := .effect, who := "Enterprise", what := "CRTMthstoMaturity equals difference between maturity date and original closing date", scope := "all other single-family CRTs", quote := "For all other single-family CRTs, CRTMthstoMaturity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/2/i", some 28⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify row matching CRTMthstoMaturity and take weighted average", cond := ["CRTMthstoMaturity is a multiple of 12"], refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/2/iii", some 30⟩], quote := "Enterprise must use the first column of Table" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/2/ii", some 29⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify two closest rows and interpolate loss timing factors", cond := ["CRTMthstoMaturity is not a multiple of 12"], refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/2/iii", some 30⟩], quote := "Enterprise must use the first column of Table 2 to paragraph (b)(9)(ii)(E)(2)(iii) of this section to identify the two rows" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/2/iii", some 30⟩, rules := [{ kind := .effect, who := "Enterprise", what := "LTF% for seasoned single-family CRTs calculated using specified formula", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/2/i", some 28⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "b/9/ii/E/2/ii", some 29⟩], quote := "For seasoned single-family CRTs, the LTF%," }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/10", some 31⟩, rules := [{ kind := .definition, who := "Parameter RWA$", what := "aggregate credit risk-weighted assets associated with underlying mortgage exposures", quote := "Parameter RWA$ is the aggregate credit risk-weighted" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/11", some 32⟩, rules := [{ kind := .definition, who := "Parameter CntptyRWA$", what := "difference between RWA$ and aggregate credit RWA with zero counterparty haircuts", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "b/11/i", some 33⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "b/11/ii", some 34⟩], quote := "Parameter CntptyRWA$ is the aggregate credit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/11/i", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "b/11/ii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "c", some 35⟩, rules := [{ kind := .effect, who := "Enterprise", what := "risk weight is larger of CRTA RW% and 5 percent", amt := "min 5%", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "d", some 41⟩], quote := "larger of RW% determined in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "c/1", some 36⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign risk weight of 1,250 percent", cond := ["detachment point D <= KA + AggEL%"], amt := "1250%", quote := "exposure must be assigned a risk weight of 1,250" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "c/2", some 37⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign risk weight of 5 percent", cond := ["attachment point A >= KA + AggEL%"], amt := "5%", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "d", some 41⟩], quote := "exposure must be assigned a risk weight of 5 percent." }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "c/3", some 38⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate risk weight as sum of (i) and (ii)", cond := ["A <= KA + AggEL% and D > KA + AggEL%"], refs := [⟨UsLaw.Cfr.T12.«s1240.44», "c/3/i", some 39⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "c/3/ii", some 40⟩], quote := "Enterprise must calculate the risk weight as the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "c/3/i", some 39⟩, rules := [{ kind := .effect, who := "Enterprise", what := "component equals 1,250% * ((KA + AggEL% - A) / (D - A))", amt := "1250%", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "c/3", some 38⟩], quote := "1,250 percent multiplied by the ratio" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "c/3/ii", some 40⟩, rules := [{ kind := .effect, who := "Enterprise", what := "component equals 5% * ((D - (KA + AggEL%)) / (D - A))", amt := "5%", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "c/3", some 38⟩], quote := "5 percent multiplied by the ratio" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "d", some 41⟩, rules := [{ kind := .duty, who := "Enterprise", what := "calculate KA according to specified formula", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "d", some 41⟩], quote := "Enterprise shall calculate KA as follows:" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "e", some 42⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign overall risk weight of not less than 5 percent", amt := "min 5%", quote := "assign an overall risk weight of not less" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "f", some 43⟩, rules := [{ kind := .effect, who := "Enterprise", what := "adjusted exposure amount (AEA) of retained CRT exposure equals specified formula", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "f/2/ii", some 47⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "i", some 51⟩], quote := "adjusted exposure amount (AEA) of a retained" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "f/2/ii", some 47⟩, rules := [{ kind := .effect, who := "Enterprise", what := "calculate expected loss share, risk weight, LTEA, and LSEA", refs := [⟨UsLaw.Cfr.T12.«s1240.44», "d", some 41⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "f", some 43⟩], quote := "expected loss share is the share of a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.44», "i", some 51⟩, rules := [{ kind := .duty, who := "Enterprise", what := "add RWASup$ to risk weighted assets for retained CRT exposure", cond := ["Enterprise uses CRTA and terms do not transfer counterparty risk"], exc := ["Enterprise shall add an RWASup$ of $0"], refs := [⟨UsLaw.Cfr.T12.«s1240.44», "i", some 51⟩], quote := "Enterprise must add the following risk-weighted assets" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 47, some 51] }
+
+noncomputable def c_s1240_45 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.45», "", none⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assign 1,250 percent risk weight to acquired CRT and non-SSFA/CRTA securitizations", amt := "1250%", refs := [⟨UsLaw.Cfr.T12.«s1240.43», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.44», "", none⟩], quote := "assign a 1,250 percent risk weight to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1240_46 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.46», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Enterprise", what := "recognize credit risk mitigant hedging synthetic or traditional securitization", cond := ["securitization satisfies § 1240.41 operational criteria"], refs := [⟨UsLaw.Cfr.T12.«s1240.41», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "", none⟩], quote := "may recognize the credit risk mitigant under" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.46», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Enterprise", what := "recognize credit risk mitigant hedging securitization exposure", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.39», "", none⟩], quote := "may recognize the credit risk mitigant under § 1240.38" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.46», "b", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "make applicable protection amount adjustments under § 1240.38(d)-(f) for hedged securitization", refs := [⟨UsLaw.Cfr.T12.«s1240.38», "d", some 19⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "e", some 29⟩, ⟨UsLaw.Cfr.T12.«s1240.38», "f", some 32⟩], quote := "must make any applicable adjustment to the" },
+        { kind := .duty, who := "Enterprise", what := "use longest residual maturity of hedged exposures as residual maturity", cond := ["synthetic securitization guarantee or credit derivative covers multiple exposures"], quote := "must use the longest residual maturity of any" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s1240_500 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "a", some 0⟩, rules := [{ kind := .purpose, who := "FHFA", what := "establish capital planning, prior notice, and buffer determination", quote := "This section establishes capital planning" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "b", some 1⟩, rules := [{ kind := .other, who := "Enterprises", what := "subject to capital planning and buffer determination", quote := "This section applies to the Enterprises." },
+        { kind := .power, who := "FHFA", what := "issue or enforce directives and supervisory actions", quote := "Nothing in this section shall limit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "c", some 4⟩, rules := [{ kind := .definition, who := "Adjusted total assets", what := "meaning under subpart A of this part", quote := "Adjusted total assets has the same" },
+        { kind := .definition, who := "Advanced approaches", what := "risk-weighted assets calculation methodologies in subpart E", quote := "Advanced approaches means the risk-weighted assets" },
+        { kind := .definition, who := "Capital action", what := "issuance of debt/equity, capital distribution, or similar", quote := "Capital action means any issuance" },
+        { kind := .definition, who := "Capital distribution", what := "redemption, repurchase, dividend payment, or similar transaction", quote := "Capital distribution means a redemption" },
+        { kind := .definition, who := "Capital plan", what := "written presentation of capital planning strategies and adequacy", refs := [⟨UsLaw.Cfr.T12.«s1240.500», "d", some 5⟩], quote := "Capital plan means a written presentation" },
+        { kind := .definition, who := "Capital plan cycle", what := "period from January 1 to December 31", quote := "Capital plan cycle means the period" },
+        { kind := .definition, who := "Capital policy", what := "written principles and guidelines for capital planning and distributions", quote := "Capital policy means an Enterprise's written principles" },
+        { kind := .definition, who := "Common equity tier 1 capital", what := "meaning under subpart C of this part", quote := "Common equity tier 1 capital has" },
+        { kind := .definition, who := "Effective capital distribution limitations", what := "limitations on capital distributions established by FHFA", quote := "Effective capital distribution limitations means any" },
+        { kind := .definition, who := "Final planned capital distributions", what := "planned capital distributions including adjustments under paragraph (g)", refs := [⟨UsLaw.Cfr.T12.«s1240.500», "f/6", some 59⟩], quote := "Final planned capital distributions means the" },
+        { kind := .definition, who := "Internal baseline scenario", what := "scenario reflecting Enterprise expectation of economic and financial outlook", quote := "Internal baseline scenario means a scenario" },
+        { kind := .definition, who := "Internal stress scenario", what := "scenario designed by Enterprise stressing specific vulnerabilities", quote := "Internal stress scenario means a scenario" },
+        { kind := .definition, who := "Planning horizon", what := "at least 9 quarters supervisory, 5 years internal", quote := "Planning horizon means the period" },
+        { kind := .definition, who := "Regulatory capital ratio", what := "capital ratio with minimum requirements established by FHFA", quote := "Regulatory capital ratio means a capital" },
+        { kind := .definition, who := "Severely adverse scenario", what := "meaning under 12 CFR part 1238", quote := "Severely adverse scenario has the same" },
+        { kind := .definition, who := "Stability capital buffer", what := "meaning under subpart G of this part", quote := "Stability capital buffer has the same" },
+        { kind := .definition, who := "Stress capital buffer", what := "amount calculated under paragraph (e) of this section", quote := "Stress capital buffer means the amount" },
+        { kind := .definition, who := "Supervisory stress test", what := "stress test conducted by FHFA using severely adverse scenario", quote := "Supervisory stress test means a stress" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d", some 5⟩, rules := [{ kind := .duty, who := "Enterprise", what := "develop and maintain a capital plan", quote := "An Enterprise must develop and maintain" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/1/ii", some 8⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit complete capital plan to FHFA by May 20", when := "annually by May 20", quote := "An Enterprise must submit its complete" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/1/iii/A", some 10⟩, rules := [{ kind := .duty, who := "Enterprise board of directors", what := "review robustness of capital adequacy assessment process", when := "annually prior to submission", quote := "Review the robustness of the Enterprise's" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/1/iii/B", some 11⟩, rules := [{ kind := .duty, who := "Enterprise board of directors", what := "ensure capital adequacy assessment process deficiencies are remedied", when := "annually prior to submission", quote := "Ensure that any deficiencies in the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/1/iii/C", some 12⟩, rules := [{ kind := .duty, who := "Enterprise board of directors", what := "approve the Enterprise's capital plan", when := "annually prior to submission", quote := "Approve the Enterprise's capital plan." }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/2/i", some 14⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include expected sources and uses assessment over planning horizon", quote := "An assessment of the expected uses" },
+        { kind := .duty, who := "Enterprise", what := "make planned capital actions consistent with effective distribution limitations", quote := "Planned capital actions must be consistent" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/2/i/C/1", some 18⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assume countercyclical capital buffer remains same level unless announced", quote := "Any countercyclical capital buffer amount currently" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/2/i/C/2", some 19⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assume stability capital buffer remains same except scheduled increases", refs := [⟨UsLaw.Cfr.T12.«s1240.400», "c/1", some 16⟩], quote := "Any stability capital buffer currently applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/2/ii", some 20⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include detailed description of capital adequacy assessment process", quote := "A detailed description of the Enterprise's" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/2/iii", some 23⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include the Enterprise's capital policy in capital plan", quote := "The Enterprise's capital policy; and" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/2/iv", some 24⟩, rules := [{ kind := .duty, who := "Enterprise", what := "discuss expected business plan changes materially impacting adequacy", quote := "A discussion of any expected changes" },
+        { kind := .duty, who := "Enterprise", what := "provide requested data regarding condition, structure, exposures, policies", when := "upon FHFA request", quote := "provide FHFA with information regarding:" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/3/v", some 30⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide liquidity profile and management information upon request", when := "upon FHFA request", quote := "The Enterprise's liquidity profile and management;" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/3/vi", some 31⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide stress models and supporting validation documentation upon request", when := "upon FHFA request", quote := "The loss, revenue, and expense estimation" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/3/vii", some 32⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide other relevant requested information to facilitate capital review", when := "upon FHFA request", quote := "Any other relevant qualitative or quantitative" },
+        { kind := .duty, who := "Enterprise", what := "update and resubmit capital plan within 30 days", cond := ["material change occurs or FHFA instructs"], refs := [⟨UsLaw.Cfr.T12.«s1240.500», "d/4/i/B/1", some 37⟩, ⟨UsLaw.Cfr.T12.«s1240.500», "d/4/i/B/2", some 38⟩, ⟨UsLaw.Cfr.T12.«s1240.500», "d/4/i/B/3", some 39⟩], quote := "An Enterprise must update and resubmit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/4/i/B/1", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/4/i/B/2", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "d/4/i/B/3", some 39⟩, rules := [{ kind := .power, who := "FHFA", what := "extend 30-day resubmission period up to 60 days", quote := "FHFA may extend the 30-day period" },
+        { kind := .permission, who := "Enterprise", what := "rely on previously submitted accurate capital plan information", quote := "an Enterprise may continue to rely" },
+        { kind := .procedure, who := "FHFA", what := "determine confidentiality under FOIA exemptions and part 1214", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "The confidentiality of information submitted to" },
+        { kind := .duty, who := "FHFA", what := "determine and calculate stress capital buffer requirement annually", refs := [⟨UsLaw.Cfr.T12.«s1240.11», "", none⟩], quote := "FHFA will calculate the Enterprise's stress" },
+        { kind := .effect, who := "Enterprise stress capital buffer", what := "Enterprise adjusted total assets * max(calculation, 0.75 percent)", quote := "An Enterprise's stress capital buffer is equal" },
+        { kind := .power, who := "FHFA", what := "recalculate stress capital buffer upon plan resubmission", refs := [⟨UsLaw.Cfr.T12.«s1240.500», "d/3/vii", some 32⟩], quote := "FHFA may recalculate the Enterprise's stress" },
+        { kind := .duty, who := "FHFA", what := "give notice whether recalculating buffer within 75 days", when := "within 75 days of resubmission", quote := "FHFA will provide notice of whether" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "f/1", some 54⟩, rules := [{ kind := .procedure, who := "FHFA", what := "consider plan comprehensiveness and capital policy when reviewing", quote := "The comprehensiveness of the capital plan," }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "f/2", some 55⟩, rules := [{ kind := .procedure, who := "FHFA", what := "consider plan reasonableness and robustness when reviewing", quote := "The reasonableness of the Enterprise's capital" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "f/3", some 56⟩, rules := [{ kind := .procedure, who := "FHFA", what := "consider supervisory information about Enterprise and subsidiaries", quote := "Relevant supervisory information about the Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "f/4", some 57⟩, rules := [{ kind := .procedure, who := "FHFA", what := "consider regulatory and financial reports and supporting data", quote := "The Enterprise's regulatory and financial reports," }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "f/5", some 58⟩, rules := [{ kind := .procedure, who := "FHFA", what := "consider results of Enterprise or FHFA stress tests", quote := "The results of any stress tests" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.500», "f/6", some 59⟩, rules := [{ kind := .procedure, who := "FHFA", what := "consider other requested or relevant information", quote := "Other information requested or required by" },
+        { kind := .duty, who := "FHFA", what := "provide notice of buffer and supervisory test results", when := "by August 15 or 90 days", quote := "FHFA will provide an Enterprise with" },
+        { kind := .permission, who := "Enterprise", what := "request reconsideration of stress capital buffer", refs := [⟨UsLaw.Cfr.T12.«s1240.500», "f/6", some 59⟩], quote := "An Enterprise may request reconsideration of" },
+        { kind := .duty, who := "Enterprise", what := "determine if quarters 4-7 distributions meet effective limitations", when := "within 2 business days of notice", quote := "Determine whether the planned capital distributions" },
+        { kind := .duty, who := "Enterprise", what := "adjust planned capital distributions to be consistent with limitations", cond := ["planned distributions would not be consistent"], quote := "the Enterprise must adjust its planned" },
+        { kind := .permission, who := "Enterprise", what := "adjust planned capital distributions consistent with limitations", cond := ["planned distributions would be consistent"], quote := "the Enterprise may adjust its planned" },
+        { kind := .prohibition, who := "Enterprise", what := "adjust distributions to be inconsistent with limitations", quote := "An Enterprise may not adjust its" },
+        { kind := .duty, who := "Enterprise", what := "notify FHFA of adjustments to planned capital distributions", when := "within 2 business days of notice", quote := "Notify FHFA of any adjustments made" },
+        { kind := .effect, who := "final planned capital distributions", what := "planned capital distributions on later of reconsideration or adjustment expiration", quote := "FHFA will consider the planned capital" },
+        { kind := .duty, who := "FHFA", what := "provide final stress capital buffer and confirmation by August 31", when := "by August 31", quote := "FHFA will provide an Enterprise with its final" },
+        { kind := .effect, who := "stress capital buffer", what := "not final agency action during reconsideration or before deadline", refs := [⟨UsLaw.Usc.T5.«s704», "", none⟩], quote := "A stress capital buffer will not be considered" },
+        { kind := .effect, who := "final distributions and buffer", what := "effective October 1 until superseded", when := "October 1", quote := "Be effective on October 1 of" },
+        { kind := .power, who := "FHFA", what := "disclose stress capital buffer, adjustments, and test results publicly", quote := "FHFA may disclose publicly any or" },
+        { kind := .duty, who := "Enterprise", what := "submit written request to request reconsideration of buffer", quote := "an Enterprise must submit a written" },
+        { kind := .procedure, who := "Enterprise", what := "submit reconsideration request within 15 days of notice", when := "within 15 calendar days of notice", quote := "must be received within 15 calendar" },
+        { kind := .duty, who := "Enterprise", what := "include detailed explanation for reconsideration in request", quote := "A request for reconsideration must include" },
+        { kind := .permission, who := "Enterprise", what := "request informal hearing on reconsideration request", quote := "A request for reconsideration may include" },
+        { kind := .power, who := "FHFA", what := "order informal hearing to resolve material factual disputes", quote := "FHFA may, in its sole discretion, order" },
+        { kind := .procedure, who := "FHFA", what := "hold informal hearing within 30 calendar days of request", when := "within 30 days of request", quote := "An informal hearing shall be held" },
+        { kind := .duty, who := "FHFA", what := "notify Enterprise of decision on reconsideration within 30 days", when := "within 30 days of request/hearing", quote := "FHFA will notify the Enterprise of" },
+        { kind := .permission, who := "Enterprise", what := "make capital distributions consistent with effective distribution limitations", exc := ["prior approval required under paragraph (i)(1)"], when := "during pendency of reconsideration decision", refs := [⟨UsLaw.Cfr.T12.«s1240.500», "f/6", some 59⟩], quote := "the Enterprise may make capital distributions" },
+        { kind := .prohibition, who := "Enterprise", what := "make capital distribution after resubmission trigger event", exc := ["prior approval received from FHFA"], refs := [⟨UsLaw.Cfr.T12.«s1240.500», "d/3/vii", some 32⟩], quote := "an Enterprise may not make a capital distribution" },
+        { kind := .duty, who := "Enterprise", what := "include plan, purpose, description, and requested info in request", quote := "A request for a capital distribution" },
+        { kind := .duty, who := "FHFA", what := "act on distribution prior approval request within 30 days", when := "within 30 days of receipt", quote := "FHFA will act on a request" },
+        { kind := .power, who := "FHFA", what := "disapprove capital distribution if required information not provided", quote := "FHFA may disapprove the transaction if" },
+        { kind := .duty, who := "FHFA", what := "notify Enterprise in writing of disapproval reasons", quote := "FHFA will notify the Enterprise in" },
+        { kind := .permission, who := "Enterprise", what := "submit written request for hearing within 15 days of disapproval", when := "within 15 days after receipt", quote := "the Enterprise may submit a written" },
+        { kind := .power, who := "FHFA", what := "order informal hearing on capital distribution disapproval", quote := "FHFA may, in its sole discretion, order an informal hearing" },
+        { kind := .procedure, who := "FHFA", what := "hold informal hearing within 30 calendar days of request", when := "within 30 days of request", quote := "An informal hearing shall be held within 30" },
+        { kind := .duty, who := "FHFA", what := "give written notice of decision within 60 days of hearing", when := "within 60 days of hearing", quote := "Written notice of the final decision" },
+        { kind := .prohibition, who := "Enterprise", what := "make capital distribution while FHFA decision is pending", when := "while decision is pending", quote := "the Enterprise may not make such capital distribution." },
+        { kind := .duty, who := "Enterprise", what := "notify FHFA within 15 days of making capital distribution", cond := ["approved under (i)(3) or exceeds planned distributions"], when := "within 15 days of distribution", quote := "An Enterprise must notify FHFA within" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 8, some 10, some 11, some 12, some 14, some 18, some 19, some 20, some 23, some 24, some 30, some 31, some 32, some 37, some 38, some 39, some 54, some 55, some 56, some 57, some 58, some 59] }
+
+noncomputable def c_s1240_51 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "use Simple Risk-Weight Approach in § 1240.52 for equity exposures", refs := [⟨UsLaw.Cfr.T12.«s1240.52», "", none⟩], quote := "Enterprise must use the Simple Risk-Weight Approach" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "treat separate account investment as equity exposure to investment fund", refs := [⟨UsLaw.Cfr.T12.«s1240.2», "", none⟩], quote := "must treat an investment in a separate account" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "b/1", some 4⟩, rules := [{ kind := .effect, who := "Enterprise", what := "adjusted carrying value of on-balance sheet equity equals carrying value", scope := "§§ 1240.51 and 1240.52", refs := [⟨UsLaw.Cfr.T12.«s1240.52», "", none⟩], quote := "Enterprise's carrying value of the exposure;" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "b/3", some 6⟩, rules := [{ kind := .effect, who := "Enterprise", what := "adjusted carrying value of off-balance sheet non-commitment equals effective notional minus on-balance value", scope := "§§ 1240.51 and 1240.52", refs := [⟨UsLaw.Cfr.T12.«s1240.51», "b/1", some 4⟩, ⟨UsLaw.Cfr.T12.«s1240.52», "", none⟩], quote := "effective notional principal amount of the exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "b/4", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "b/4/i", some 8⟩, rules := [{ kind := .effect, who := "Enterprise", what := "conversion factor is 20 percent", cond := ["conditional equity commitment with original maturity <= 1 year"], amt := "20%", scope := "equity commitment adjusted carrying value", quote := "original maturity of one year or less receive" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "b/4/ii", some 9⟩, rules := [{ kind := .effect, who := "Enterprise", what := "conversion factor is 50 percent", cond := ["conditional equity commitment with original maturity > 1 year"], amt := "50%", scope := "equity commitment adjusted carrying value", quote := "original maturity of over one year receive a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.51», "b/4/iii", some 10⟩, rules := [{ kind := .effect, who := "Enterprise", what := "conversion factor is 100 percent", cond := ["unconditional equity commitment"], amt := "100%", scope := "equity commitment adjusted carrying value", quote := "Unconditional equity commitments receive a CF of 100" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1240_52 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.52», "a", some 0⟩, rules := [{ kind := .effect, who := "Enterprise", what := "total RWA for equity exposures equals sum of individual equity RWAs", scope := "under the SRWA", refs := [⟨UsLaw.Cfr.T12.«s1240.52», "b", some 1⟩], quote := "total risk-weighted assets for equity exposures" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.52», "b", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "determine RWA amount by multiplying adjusted carrying value by risk weight", refs := [⟨UsLaw.Cfr.T12.«s1240.52», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s1240.52», "b/2", some 3⟩], quote := "determine the risk-weighted asset amount" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.52», "b/1", some 2⟩, rules := [{ kind := .effect, who := "equity exposure", what := "assigned 100 percent risk weight", cond := ["acquired with prior written FHFA approval", "designed primarily to promote community welfare"], exc := ["unconsolidated SBIC or SBIC under 15 USC 682"], refs := [⟨UsLaw.Usc.T15.«s682», "", none⟩], quote := "A 100 percent risk weight" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.52», "b/2", some 3⟩, rules := [{ kind := .effect, who := "equity exposure", what := "assigned 400 percent risk weight", cond := ["to operating company or separate account"], quote := "A 400 percent risk weight" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1240_61 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.61», "", none⟩, rules := [{ kind := .purpose, who := "Enterprise", what := "establish public disclosure requirements related to capital requirements and buffers", refs := [⟨UsLaw.Cfr.T12.«s1240.62», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.63», "", none⟩], quote := "establish public disclosure requirements related to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1240_62 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.62», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide timely public disclosures each calendar quarter of required tables", when := "within 10 business days of 10-K or 10-Q", refs := [⟨UsLaw.Cfr.T12.«s1240.63», "", none⟩], quote := "must provide timely public disclosures each" },
+        { kind := .duty, who := "Enterprise", what := "disclose brief discussion of material change and likely impact", cond := ["material change occurs"], when := "as soon as practicable, by next quarter end", quote := "disclose a brief discussion of this" },
+        { kind := .permission, who := "Enterprise", what := "omit qualitative disclosures that have not changed from prior quarter", exc := ["must disclose at least annually"], quote := "Qualitative disclosures that have not changed" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.62», "b", some 1⟩, rules := [{ kind := .permission, who := "Enterprise management", what := "provide all required disclosures in one place on website or multiple reports", cond := ["publicly provides summary table indicating locations"], exc := ["otherwise directed by FHFA"], refs := [⟨UsLaw.Cfr.T12.«s1240.61», "", none⟩, ⟨UsLaw.Cfr.T12.«s1240.63», "", none⟩], quote := "management may provide all of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.62», "c", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "have board-approved formal disclosure policy addressing disclosures and controls", quote := "must have a formal disclosure policy" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.62», "d", some 3⟩, rules := [{ kind := .duty, who := "Enterprise board and senior management", what := "establish and maintain effective internal control structure and review disclosures", quote := "responsible for establishing and maintaining an" },
+        { kind := .duty, who := "Chief Risk Officer and Chief Financial Officer", what := "attest that disclosures meet requirements of this subpart", quote := "must attest that the disclosures meet" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.62», "e", some 4⟩, rules := [{ kind := .exemption, who := "Enterprise", what := "not required to disclose specific items prejudicial, proprietary, or confidential", cond := ["discloses general info, fact, and reason why"], quote := "not required to disclose these specific" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1240_63 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1240.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.63», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "make disclosures in Tables 1 through 11 publicly available", exc := ["/us/cfr/t12/s1240.62 applies"], when := "for last 3 years or shorter period", refs := [⟨UsLaw.Cfr.T12.«s1240.62», "", none⟩], quote := "an Enterprise must make the disclosures" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.63», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.63», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "publicly disclose quarterly regulatory capital ratios and calculating elements", when := "each quarter", quote := "Regulatory capital ratios for common equity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.63», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "publicly disclose quarterly total risk-weighted assets and adjustments", when := "each quarter", quote := "Total risk-weighted assets, including the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.63», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Enterprise", what := "publicly disclose reconciliation of regulatory capital elements to balance sheet", when := "each quarter", quote := "A reconciliation of regulatory capital elements" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1240.63», "c", some 5⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe risk management objectives and policies for risk areas", scope := "Tables 4 through 9 risk areas", quote := "the Enterprise must, as a general" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1242_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1242.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FHFA", what := "require Enterprises to develop resolution plans for FHFA receivership planning", quote := "The purpose of this part is" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "b", some 6⟩, rules := [{ kind := .effect, who := "FHFA", what := "part is a prudential standard subject to 12 CFR part 1236", refs := [⟨UsLaw.Usc.T12.«s4513b», "", none⟩], quote := "This part is a prudential standard" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "b/1", some 7⟩, rules := [{ kind := .power, who := "FHFA", what := "deem deficiency determination a failure to meet a standard", refs := [⟨UsLaw.Cfr.T12.«s1236.4», "", none⟩], quote := "In its discretion, FHFA may deem" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.1», "b/2", some 8⟩, rules := [{ kind := .power, who := "FHFA", what := "deem failure or revised plan as standard failure or corrective plan", refs := [⟨UsLaw.Cfr.T12.«s1242.7», "b/1", some 6⟩, ⟨UsLaw.Cfr.T12.«s1236.4», "", none⟩], quote := "deem a revised, resubmitted resolution plan" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1242_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1242.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.2», "", none⟩, rules := [{ kind := .definition, who := "Core business line", what := "Enterprise business line plausibly continuing to operate in limited-life entity", quote := "Core business line means a business" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.2», "1", some 0⟩, rules := [{ kind := .definition, who := "Credible", what := "resolution plan meeting assumptions, analyses, and statutory purposes", refs := [⟨UsLaw.Cfr.T12.«s1242.2», "1", some 0⟩, ⟨UsLaw.Cfr.T12.«s1242.2», "2", some 1⟩, ⟨UsLaw.Cfr.T12.«s1242.2», "3", some 2⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "c", some 5⟩, ⟨UsLaw.Cfr.T12.«s1242.1», "a", some 0⟩], quote := "Credible, with regard to a resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.2», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.2», "3", some 2⟩, rules := [{ kind := .definition, who := "Material change", what := "event or change with material effect on resolvability, strategy, or implementation", quote := "Material change means an event" },
+        { kind := .definition, who := "Rapid and orderly resolution", what := "process for establishing a limited-life regulated entity mitigating adverse market effects", refs := [⟨UsLaw.Usc.T12.«s4617», "", none⟩], quote := "Rapid and orderly resolution means a" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s192_660 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.660»,
+noncomputable def c_s1242_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1242.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "a/1", some 1⟩, rules := [{ kind := .duty, who := "savings association", what := "include eligibility evidence in conversion application", refs := [⟨UsLaw.Cfr.T12.«s192.625», "", none⟩, ⟨UsLaw.Cfr.T12.«s192.630», "", none⟩], quote := "Evidence establishing that the savings association" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "a/2", some 2⟩, rules := [{ kind := .duty, who := "savings association", what := "include tax opinion or IRS ruling in conversion application", quote := "An opinion of qualified, independent counsel" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "a/3", some 3⟩, rules := [{ kind := .duty, who := "savings association", what := "include state law authorization opinion in conversion application", cond := ["converting to State stock form"], quote := "An opinion of independent counsel indicating" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "b", some 4⟩, rules := [{ kind := .duty, who := "savings association", what := "include conversion plan in conversion application", refs := [⟨UsLaw.Cfr.T12.«s192.650», "", none⟩], quote := "A plan of voluntary supervisory conversion" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "c", some 5⟩, rules := [{ kind := .duty, who := "savings association", what := "include business plan in conversion application", cond := ["required by Federal banking agency"], refs := [⟨UsLaw.Cfr.T12.«s192.105», "", none⟩], quote := "A business plan that complies with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "d/1", some 7⟩, rules := [{ kind := .duty, who := "savings association", what := "include financial statements and capital explanation in application", refs := [⟨UsLaw.Cfr.T12.«s192.625», "", none⟩, ⟨UsLaw.Cfr.T12.«s192.630», "", none⟩], quote := "The savings association's most recent audited" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "d/2", some 8⟩, rules := [{ kind := .duty, who := "savings association", what := "include estimated conversion expenses in conversion application", quote := "A description of the savings association's" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "d/3", some 9⟩, rules := [{ kind := .duty, who := "savings association", what := "include evidence supporting non-cash asset contribution values", quote := "Evidence supporting the value of any" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "d/4", some 10⟩, rules := [{ kind := .duty, who := "savings association", what := "include pro forma financial statements showing capital calculations", quote := "Pro forma financial statements that reflect" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "d/5", some 11⟩, rules := [{ kind := .duty, who := "savings association", what := "include statement of share purchases by insiders", quote := "A statement describing the aggregate number" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "e/1", some 13⟩, rules := [{ kind := .duty, who := "savings association", what := "include proposed charter and bylaws in conversion application", quote := "The savings association's proposed charter and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "e/2", some 14⟩, rules := [{ kind := .duty, who := "savings association", what := "include proposed stock certificate form in conversion application", quote := "The savings association's proposed stock certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "e/3", some 15⟩, rules := [{ kind := .duty, who := "savings association", what := "include securities disclosure materials in conversion application", quote := "Any securities offering circular and other" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "f/1", some 17⟩, rules := [{ kind := .duty, who := "savings association", what := "include purchaser agreements in conversion application", quote := "A copy of any agreements between" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "f/2", some 18⟩, rules := [{ kind := .duty, who := "savings association", what := "include employment contracts and related details in application", quote := "A copy and description of all" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "g/1", some 20⟩, rules := [{ kind := .duty, who := "savings association", what := "include securities offering filings in conversion application", quote := "All filings required under the securities" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "g/2", some 21⟩, rules := [{ kind := .duty, who := "savings association", what := "include control notices, rebuttals, or holding company applications", refs := [⟨UsLaw.Usc.T12.«s1817», "j", some 144⟩, ⟨UsLaw.Cfr.T12.«s5.50», "", none⟩], quote := "Any required Change in Bank Control" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "g/3", some 22⟩, rules := [{ kind := .duty, who := "savings association", what := "include subordinated debt application in conversion application", cond := ["applicable"], quote := "A subordinated debt application, if applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "g/4", some 23⟩, rules := [{ kind := .duty, who := "savings association", what := "include organization, merger, and insurance applications in conversion application", cond := ["applicable"], quote := "Applications for permission to organize a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "g/5", some 24⟩, rules := [{ kind := .duty, who := "savings association", what := "include related applications statement and copies in conversion application", quote := "A statement describing any other applications" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "h/1", some 26⟩, rules := [{ kind := .duty, who := "savings association", what := "include post-conversion roles of directors, officers, and affiliates", quote := "A statement indicating the role each" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "h/2", some 27⟩, rules := [{ kind := .duty, who := "savings association", what := "include additional information requested by OCC in conversion application", quote := "Any additional information requested by the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.660», "h/2/i", some 28⟩, rules := [{ kind := .duty, who := "savings association", what := "include nonconforming features description and waiver requests in application", quote := "A description of any of the" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Each Enterprise", what := "conduct periodic reviews to identify core business lines", refs := [⟨UsLaw.Cfr.T12.«s1242.3», "a/2", some 2⟩], quote := "Each Enterprise shall conduct periodic reviews" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Each Enterprise", what := "establish and implement a process to identify core business lines", refs := [⟨UsLaw.Cfr.T12.«s1242.3», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T12.«s1242.3», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T12.«s1242.3», "a/2/iii", some 5⟩], quote := "Each Enterprise shall establish and implement" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/3", some 6⟩, rules := [{ kind := .duty, who := "Each Enterprise", what := "provide notice of preliminary identification of core business lines to FHFA", quote := "Each Enterprise must provide a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/4", some 7⟩, rules := [{ kind := .duty, who := "board of directors of the Enterprise", what := "approve notice of preliminary identification before submission to FHFA", quote := "board of directors of the Enterprise shall approve" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/5", some 8⟩, rules := [{ kind := .duty, who := "Each Enterprise", what := "submit initial identification within three months and conduct periodic identification processes", when := "within three months after effective date", refs := [⟨UsLaw.Cfr.T12.«s1242.3», "b", some 10⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "", none⟩], quote := "Each Enterprise must conduct its initial" },
+        { kind := .power, who := "FHFA", what := "direct Enterprise on timeframe for subsequent identification processes", quote := "FHFA may also direct an Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "a/6", some 9⟩, rules := [{ kind := .duty, who := "Each Enterprise", what := "periodically review and update its identification process", quote := "Each Enterprise must periodically review its identification" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "b/1", some 11⟩, rules := [{ kind := .duty, who := "FHFA", what := "provide notice to Enterprise of core business line determination", when := "within three months of receiving notice", quote := "FHFA will provide notice to the Enterprise" },
+        { kind := .power, who := "FHFA", what := "identify operations, services, functions, or supports associated with core business line", quote := "FHFA may also identify operations, services" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "b/2", some 12⟩, rules := [{ kind := .power, who := "FHFA", what := "identify any business line as core business line on written notice", refs := [⟨UsLaw.Cfr.T12.«s1242.3», "a/2", some 2⟩], quote := "FHFA may identify any business line" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "b/3", some 13⟩, rules := [{ kind := .exemption, who := "Enterprise", what := "need not include newly identified core line in plan due within six months", when := "plan due within six months of notice", refs := [⟨UsLaw.Cfr.T12.«s1242.3», "b/2", some 12⟩], quote := "an Enterprise is not required to include" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "c", some 14⟩, rules := [{ kind := .permission, who := "Enterprise", what := "request that FHFA reconsider core business line identification", refs := [⟨UsLaw.Cfr.T12.«s1242.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1242.3», "b", some 10⟩], quote := "An Enterprise may request that FHFA" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.3», "c/1/ii", some 17⟩, rules := [{ kind := .duty, who := "board of directors of the Enterprise", what := "approve request for reconsideration before submission", quote := "The board of directors of the Enterprise shall approve" },
+        { kind := .duty, who := "FHFA", what := "respond to reconsideration request within three months of complete request", when := "within three months after complete request", quote := "FHFA will respond to an Enterprise" },
+        { kind := .power, who := "FHFA", what := "reconsider identification of any business line or associated function at any time", quote := "FHFA may reconsider the identification" },
+        { kind := .duty, who := "FHFA", what := "provide notice of reconsideration stating results to affected Enterprise", quote := "FHFA will provide a notice of reconsideration" },
+        { kind := .effect, who := "identification as a core business line", what := "continues in effect until notice of reconsideration removing it becomes effective", quote := "identification as a core business line continues" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 17] }
 
-noncomputable def c_s192_670 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.670»,
+noncomputable def c_s1242_4 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1242.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.670», "", none⟩, rules := [{ kind := .power, who := "appropriate Federal banking agency", what := "approve voluntary supervisory conversion application", exc := ["a", "b", "c", "d"], refs := [⟨UsLaw.Cfr.T12.«s192.670», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s192.670», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s192.670», "c", some 2⟩, ⟨UsLaw.Cfr.T12.«s192.670», "d", some 3⟩], quote := "The appropriate Federal banking agency will" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.670», "a", some 0⟩, rules := [{ kind := .effect, who := "appropriate Federal banking agency", what := "withhold approval of conversion application", cond := ["association ineligible or conversion proceeds insufficient"], refs := [⟨UsLaw.Cfr.T12.«s192.625», "", none⟩, ⟨UsLaw.Cfr.T12.«s192.630», "", none⟩], quote := "The savings association does not meet" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.670», "b", some 1⟩, rules := [{ kind := .effect, who := "appropriate Federal banking agency", what := "withhold approval of conversion application", cond := ["detrimental to institution, DIF, or public interest"], quote := "The transaction is detrimental to or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.670», "c", some 2⟩, rules := [{ kind := .effect, who := "appropriate Federal banking agency", what := "withhold approval of conversion application", cond := ["unsafe or unsound practices occurred"], quote := "The savings association or its acquiror" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.670», "d", some 3⟩, rules := [{ kind := .effect, who := "appropriate Federal banking agency", what := "withhold approval of conversion application", cond := ["employment contract unjustified, unsafe, or represents sale of control"], quote := "The savings association fails to justify" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Each Enterprise", what := "submit credible resolution plan to FHFA initially after 18 months, then biennially", when := "18 months after initial notice; then biennially", refs := [⟨UsLaw.Cfr.T12.«s1242.4», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1242.3», "a/2", some 2⟩], quote := "Each Enterprise is required to submit" },
+        { kind := .power, who := "FHFA", what := "alter resolution plan submission date upon at least 12 months' written notice", when := "no later than 12 months before due date", quote := "FHFA may determine that an Enterprise" },
+        { kind := .power, who := "FHFA", what := "require Enterprise to submit interim update to resolution plan in writing", refs := [⟨UsLaw.Cfr.T12.«s1242.4», "a/2", some 2⟩], quote := "FHFA may require that an Enterprise submit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "b", some 4⟩, rules := [{ kind := .duty, who := "Each Enterprise", what := "provide notice of extraordinary event to FHFA within 45 days", when := "no later than 45 days after event", quote := "Each Enterprise shall provide FHFA with" },
+        { kind := .duty, who := "Enterprise", what := "address noticed extraordinary event in next resolution plan due after 90 days", cond := ["plan required more than 90 days after notice"], quote := "The Enterprise shall address any such extraordinary" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "c", some 5⟩, rules := [{ kind := .duty, who := "board of directors of the Enterprise", what := "approve each resolution plan before submission to FHFA", quote := "board of directors of the Enterprise shall approve" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "d", some 6⟩, rules := [{ kind := .duty, who := "Each Enterprise", what := "identify senior management official and position as resolution plan contact", quote := "Each Enterprise shall identify an Enterprise senior" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "e", some 7⟩, rules := [{ kind := .permission, who := "Enterprise", what := "incorporate by reference information from prior resolution plan", cond := ["conditions met"], refs := [⟨UsLaw.Cfr.T12.«s1242.4», "e/1/i", some 9⟩, ⟨UsLaw.Cfr.T12.«s1242.4», "e/1/ii", some 10⟩, ⟨UsLaw.Cfr.T12.«s1242.4», "e/2", some 11⟩], quote := "Any resolution plan submitted by an Enterprise may" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "e/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "e/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "e/1/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "e/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.4», "f", some 12⟩, rules := [{ kind := .power, who := "FHFA", what := "extend any time period under this part upon initiative or written request", quote := "FHFA may extend any time period" },
+        { kind := .duty, who := "Enterprise", what := "support extension request with written statement of basis and justification", quote := "Each extension request by an Enterprise shall" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1242_5 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1242.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "reflect required and prohibited assumptions and include specified information and analysis", refs := [⟨UsLaw.Cfr.T12.«s1242.5», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "c", some 5⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "d", some 13⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "e", some 33⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "f", some 42⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "g", some 69⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "h", some 78⟩], quote := "An Enterprise resolution plan shall reflect" },
+        { kind := .power, who := "FHFA", what := "adjust or tailor scope or form of specified information", refs := [⟨UsLaw.Cfr.T12.«s1242.5», "c", some 5⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "d", some 13⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "e", some 33⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "f", some 42⟩, ⟨UsLaw.Cfr.T12.«s1242.5», "g", some 69⟩], quote := "FHFA may adjust or tailor the scope" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "consider receivership occurring under severely adverse economic conditions", quote := "Take into account that receivership of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "assume provision or continuation of extraordinary support by United States", quote := "Not assume the provision or continuation of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Enterprise", what := "reflect statutory provisions that obligations and securities are not US-guaranteed", quote := "Reflect statutory provisions that obligations and securities" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include summary of key elements of strategic analysis in executive summary", quote := "Summary of the key elements of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe material changes since prior plan submission or affirm none", quote := "A description of each material change experienced" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "c/3/i", some 9⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe plan changes resulting from change in law or regulation", quote := "Change in law or regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "c/3/ii", some 10⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe plan changes resulting from FHFA guidance or feedback", quote := "Guidance or feedback from FHFA" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "c/3/iii", some 11⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe plan changes resulting from material change under paragraph (c)(2)", refs := [⟨UsLaw.Cfr.T12.«s1242.5», "c/2", some 7⟩], quote := "Material change described pursuant to paragraph (c)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "c/4", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe actions taken to improve effectiveness or mitigate weaknesses and impediments", quote := "Any actions taken by the Enterprise since" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/i", some 15⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include detailed descriptions of key assumptions and supporting analysis", quote := "Key assumptions and supporting analysis underlying" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/ii", some 16⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include detailed descriptions of actions that could facilitate resolution", quote := "Actions, or ranges of actions, which if" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/iii", some 17⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe corporate governance framework supporting resolution action determinations", quote := "The corporate governance framework that supports determination" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/iv", some 18⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe funding, liquidity, capital needs, and resources mapped to business lines", quote := "Funding, liquidity, and capital needs of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/v", some 19⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe strategy for transferring assets, liabilities, operations, funding to bridge entity", quote := "a strategy for identifying assets and liabilities" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/vi", some 20⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe strategy for preventing core business line failure during bridge transfer", quote := "A strategy for preventing the failure or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/vii", some 21⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe strategy for mitigating another Enterprise's default or transfer of assets", quote := "A strategy for mitigating the effect on" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/viii", some 22⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe extent and satisfaction of claims under § 1237.9", refs := [⟨UsLaw.Cfr.T12.«s1237.9», "", none⟩], quote := "The extent to which claims against the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/1/ix", some 23⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe strategy for transferring or unwinding qualified financial contracts", refs := [⟨UsLaw.Usc.T12.«s4617», "d/8", some 269⟩], quote := "A strategy for transferring or unwinding qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/2", some 24⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify expected time periods and impediments for resolution actions", refs := [⟨UsLaw.Cfr.T12.«s1242.5», "d/1/ii", some 16⟩], quote := "Identify the time period(s) the Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/3", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/3/i", some 26⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify and describe potential material weaknesses or impediments to resolution", quote := "Any potential material weaknesses or impediments to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/3/ii", some 27⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify actions taken or proposed to mitigate weaknesses or impediments", quote := "Any actions or steps the Enterprise has" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/3/iii", some 28⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide timeline for proposed remedial or mitigating actions", quote := "A timeline for the remedial or other" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/4", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/4/i", some 30⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe processes for determining market values and marketability of assets", quote := "Determining the current market values and marketability" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/4/ii", some 31⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe processes for assessing feasibility of sales, restructurings, or divestitures", quote := "Assessing the feasibility of the Enterprise's plans" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "d/4/iii", some 32⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe processes for assessing impact of sales or restructurings", quote := "Assessing the impact of any sales, divestitures" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e/1/i", some 35⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe integration of resolution planning into corporate governance structure", quote := "How resolution planning is integrated into the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e/1/ii", some 36⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe process and methodology for identifying core business lines", refs := [⟨UsLaw.Cfr.T12.«s1242.3», "a", some 0⟩], quote := "The process for identifying core business lines" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e/1/iii", some 37⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe policies, procedures, and internal controls governing resolution plan", quote := "Enterprise policies, procedures, and internal controls" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e/1/iv", some 38⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe reporting to senior executives and board regarding resolution plan", quote := "The nature, extent, and frequency of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e/2", some 39⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide identity and position of senior official overseeing resolution plan", quote := "Provide the identity and position of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e/3", some 40⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe contingency planning or similar exercises conducted since prior plan", quote := "Describe the nature, extent, and results of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "e/4", some 41⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify and describe credit risk measures reported internally and externally", quote := "Identify and describe the relevant risk measures" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/1", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/1/i", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/1/i/A", some 45⟩, rules := [{ kind := .duty, who := "Enterprise", what := "list percentage of voting and nonvoting equity of listed entities", quote := "The percentage of voting and nonvoting equity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/1/i/B", some 46⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide location, jurisdiction, licensing, and key management of material entities", quote := "The location, jurisdiction of incorporation, licensing" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/1/ii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/1/ii/A", some 48⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify entity responsible for conducting operations supporting core business lines", quote := "The entity, including any third-party providers" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/1/ii/B", some 49⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify liabilities related to operations, services, and core business lines", quote := "Liabilities related to such operations, services, and" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/2", some 50⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide unconsolidated balance sheet and consolidating schedule for securitization trusts", quote := "Provide an unconsolidated balance sheet for the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/3", some 51⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide schedule of assets and liabilities of unconsolidated securitization trusts", quote := "Provide a schedule showing all assets and" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/4", some 52⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe material components of liabilities of Enterprise and core lines", quote := "Include a description of the material components" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/5", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/5/i", some 54⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe processes to determine to whom Enterprise pledged collateral", quote := "Determine to whom the Enterprise has pledged" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/5/ii", some 55⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe processes to identify person or entity holding pledged collateral", quote := "Identify the person or entity that holds" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/5/iii", some 56⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe processes to identify collateral location and enforceable jurisdiction", quote := "Identify the jurisdiction in which the collateral" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/6", some 57⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe material off-balance sheet exposures mapped to core business lines", quote := "Describe any material off-balance sheet exposures" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/7", some 58⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe practices related to booking of trading and derivatives activities", quote := "Describe the practices of the Enterprise and" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/8", some 59⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify material trading and derivative hedges mapped to legal entity", quote := "Identify material hedges of the Enterprise and" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/9", some 60⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe hedging strategies of Enterprise", quote := "Describe the hedging strategies of the Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/10", some 61⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe process undertaken to establish exposure limits", quote := "Describe the process undertaken by the Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/11", some 62⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify third-party providers with significant connections and describe relationships", quote := "Identify the third-party providers with which" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/12", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/12/i", some 64⟩, rules := [{ kind := .duty, who := "Enterprise", what := "report counterparty credit risk exposure to 20 largest single-family sellers/servicers", quote := "The 20 largest single-family mortgage sellers" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/12/ii", some 65⟩, rules := [{ kind := .duty, who := "Enterprise", what := "report counterparty credit risk exposure to all multifamily sellers and servicers", quote := "All multifamily sellers and servicers to the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/13", some 66⟩, rules := [{ kind := .duty, who := "Enterprise", what := "report on insurance, risk, and exposure for loan-level mortgage insurers", quote := "Report on insurance in force, risk in" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/14", some 67⟩, rules := [{ kind := .duty, who := "Enterprise", what := "analyze impact of third-party failure, alternative providers, and switching ability", quote := "Analyze whether the failure of a third-party" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "f/15", some 68⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify system memberships and map to Enterprise and core business lines", quote := "Identify each trading, payment, clearing, or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "g/1", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "g/1/i", some 71⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide detailed inventory and description of key management information systems", quote := "A detailed inventory and description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "g/1/ii", some 72⟩, rules := [{ kind := .duty, who := "Enterprise", what := "map key management information systems to core business lines", quote := "A mapping of the key management information" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "g/1/iii", some 73⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify scope, content, and frequency of key internal reports", quote := "An identification of the scope, content, and" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "g/1/iv", some 74⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe process for FHFA to access management information systems", refs := [⟨UsLaw.Cfr.T12.«s1242.5», "g/1", some 70⟩], quote := "A description of the process for FHFA" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "g/1/v", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "g/1/v/A", some 76⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe and analyze management information systems capabilities to report plan data", quote := "The capabilities of the Enterprise's management information" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "g/1/v/B", some 77⟩, rules := [{ kind := .duty, who := "Enterprise", what := "describe and analyze gaps or weaknesses and intended actions and timeframe", quote := "Any gaps or weaknesses in such capabilities" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.5», "h", some 78⟩, rules := [{ kind := .duty, who := "Enterprise", what := "identify senior management official responsible as point of contact in plan", quote := "The Enterprise senior management official responsible for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78] }
+
+noncomputable def c_s1242_6 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1242.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "divide resolution plan into public section and confidential section", refs := [⟨UsLaw.Cfr.T12.«s1242.5», "b", some 1⟩], quote := "Each resolution plan of an Enterprise shall" },
+        { kind := .duty, who := "Enterprise", what := "segregate and separately identify public section from confidential section", quote := "Each Enterprise shall segregate and separately identify" },
+        { kind := .duty, who := "Enterprise", what := "include required assumptions and executive summary in public section", refs := [⟨UsLaw.Cfr.T12.«s1242.5», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/vi", some 8⟩, ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/vii", some 9⟩, ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/viii", some 10⟩], quote := "The public section of a resolution plan" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include description of each core business line in public section", quote := "A description of each core business line" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include consolidated or segment financial information in public section", quote := "Consolidated or segment financial information regarding assets" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include description of derivative, hedging, and credit transfer activities", quote := "A description of derivative activities, hedging activities" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include list of memberships in material systems in public section", quote := "A list of memberships in material payment" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include identities of principal officers in public section", quote := "The identities of the principal officers" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/vi", some 8⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include description of corporate governance structure and processes", quote := "A description of the corporate governance structure" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/vii", some 9⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include description of material management information systems in public section", quote := "A description of material management information systems" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "a/2/viii", some 10⟩, rules := [{ kind := .duty, who := "Enterprise", what := "include high-level description of resolution strategies in public section", quote := "A description, at a high level, of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "b/1", some 12⟩, rules := [{ kind := .procedure, who := "FHFA", what := "determine confidentiality under FOIA exemptions, part 1202, and part 1214", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "The confidentiality of each resolution plan and" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "b/2", some 13⟩, rules := [{ kind := .permission, who := "Enterprise", what := "file request for confidential treatment under FOIA and regulations", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "may file a request for confidential treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "b/3", some 14⟩, rules := [{ kind := .effect, who := "confidential section of a resolution plan", what := "treated as confidential to extent permitted by law", quote := "information comprising the confidential section of a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.6», "b/4", some 15⟩, rules := [{ kind := .effect, who := "submission of nonpublic data or information", what := "does not waive privilege and is subject to examination privilege", quote := "shall not constitute a waiver of, or" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1242_7 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1242.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "FHFA", what := "acknowledge acceptance of resolution plan or return plan if incomplete", quote := "FHFA will either acknowledge acceptance of the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "FHFA", what := "notify Enterprise in writing of incomplete areas or required additional information", cond := ["plan determined incomplete or substantial information necessary"], quote := "FHFA shall provide notice to the Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "Enterprise", what := "resubmit complete resolution plan or requested information", when := "within 30 days after notice or established period", quote := "Within 30 days after receiving such notice" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "b/1/i", some 7⟩, rules := [{ kind := .duty, who := "FHFA", what := "identify deficiencies or shortcomings or confirm none in complete plan notification", when := "within 12 months after acceptance unless extenuating", quote := "Identifies any deficiencies or shortcomings in the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "FHFA", what := "identify planned actions or changes FHFA agrees could facilitate resolution", when := "within 12 months after acceptance unless extenuating", quote := "Identifies any planned actions or changes set" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "b/1/iii", some 9⟩, rules := [{ kind := .duty, who := "FHFA", what := "provide other feedback on plan within 12 months unless extenuating", quote := "Provides any other feedback on the resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "b/2", some 10⟩, rules := [{ kind := .definition, who := "deficiency", what := "aspect of resolution plan that presents weakness undermining plan feasibility", scope := "b/1", quote := "a “deficiency” is an aspect of an" },
+        { kind := .definition, who := "shortcoming", what := "weakness or gap raising questions about plan feasibility not reaching deficiency", scope := "b/1", quote := "A “shortcoming” is a weakness or gap" },
+        { kind := .effect, who := "shortcoming", what := "may be found to be deficiency in next resolution plan", cond := ["not satisfactorily explained or addressed before next plan"], quote := "it may be found to be a" },
+        { kind := .power, who := "FHFA", what := "identify aspect as deficiency even if not previously identified shortcoming", quote := "FHFA may identify an aspect of an" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "c", some 11⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit revised resolution plan addressing all deficiencies identified by FHFA", when := "within 90 days of notice or established period", refs := [⟨UsLaw.Cfr.T12.«s1242.7», "c/1", some 12⟩, ⟨UsLaw.Cfr.T12.«s1242.7», "c/2", some 13⟩, ⟨UsLaw.Cfr.T12.«s1242.7», "c/3", some 14⟩], quote := "an Enterprise shall submit a revised resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "c/1", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "discuss revisions to plan made to address identified deficiencies", quote := "Revisions to the plan made by the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Enterprise", what := "discuss proposed operational and structural changes and timeline", quote := "Any changes to the Enterprise's business operations" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.7», "c/3", some 14⟩, rules := [{ kind := .duty, who := "Enterprise", what := "discuss why revised plan is feasible and facilitates rapid resolution", quote := "Why the Enterprise believes that the revised" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1242_8 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1242.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.8», "a", some 0⟩, rules := [{ kind := .effect, who := "resolution plan", what := "has no binding effect on FHFA as conservator or receiver", refs := [⟨UsLaw.Usc.T12.«s4617», "", none⟩], quote := "shall not have any binding effect on" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1242.8», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "creates no private right of action based on resolution plan", quote := "Nothing in this part creates or is" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1248_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1248.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.1», "", none⟩, rules := [{ kind := .definition, who := "align", what := "produce conditional prepayment rate divergence below threshold", refs := [⟨UsLaw.Cfr.T12.«s1248.5», "c", some 2⟩], quote := "" },
+        { kind := .definition, who := "cohort", what := "TBA-eligible securities exceeding $10 billion combined unpaid balance", quote := "" },
+        { kind := .definition, who := "CPR", what := "rate investors receive principal before scheduled payments", quote := "" },
+        { kind := .definition, who := "Covered Programs, Policies, or Practices", what := "management decisions or actions affecting investor cash flows", quote := "" },
+        { kind := .definition, who := "fastest paying quartile of a cohort", what := "quartile of cohort having fastest prepayment speeds", quote := "" },
+        { kind := .definition, who := "material misalignment", what := "CPR divergence of 3 percentage points or more", refs := [⟨UsLaw.Cfr.T12.«s1248.5», "c", some 2⟩], quote := "" },
+        { kind := .definition, who := "misalign", what := "CPR divergence of 2 percentage points or more", refs := [⟨UsLaw.Cfr.T12.«s1248.5», "c", some 2⟩], quote := "" },
+        { kind := .definition, who := "mortgage-backed security", what := "securities collateralized by pool of single-family mortgages", quote := "" },
+        { kind := .definition, who := "specified pools", what := "pools backing TBA-eligible MBS meeting specified criteria", quote := "" },
+        { kind := .definition, who := "Supers", what := "single-class re-securitizations of UMBS", quote := "" },
+        { kind := .definition, who := "CPR3", what := "annualized measure of prepayments for three months", quote := "" },
+        { kind := .definition, who := "TBA-Eligible MBS", what := "Enterprise MBS sufficiently fungible for TBA market", quote := "" },
+        { kind := .definition, who := "UMBS", what := "single-class MBS backed by fixed-rate single-family mortgages", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s1248_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1248.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "FHFA", what := "enhance MBS marketplace liquidity and enable UMBS adoption", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.2», "b", some 1⟩, rules := [{ kind := .purpose, who := "FHFA", what := "provide transparency and durability for creating alignment", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1248_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1248.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.3», "", none⟩, rules := [{ kind := .duty, who := "each Enterprise", what := "align covered programs, policies, and practices with other", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the Enterprises", what := "consider effect on pricing and prepayment speeds", when := "aligning covered programs, policies, and practices", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the Enterprises", what := "consider options providing greatest benefit to stakeholders", when := "aligning covered programs, policies, and practices", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.3», "b", some 3⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s192_675 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.675»,
+noncomputable def c_s1248_4 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1248.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "a/1", some 1⟩, rules := [{ kind := .duty, who := "savings association", what := "complete conversion stock sale within three months of approval", quote := "The savings association must complete the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "a/2", some 2⟩, rules := [{ kind := .duty, who := "savings association", what := "comply with filing requirements of part 192 and part 16", quote := "The savings association must comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "a/3", some 3⟩, rules := [{ kind := .duty, who := "savings association", what := "submit independent legal counsel opinion on state securities compliance", quote := "The savings association must submit an opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "a/4", some 4⟩, rules := [{ kind := .duty, who := "savings association", what := "comply with all applicable laws, rules, and regulations", quote := "The savings association must comply with all applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "a/5", some 5⟩, rules := [{ kind := .duty, who := "savings association", what := "satisfy any other requirements imposed by Federal banking agency", quote := "The savings association must satisfy any other" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "b/1", some 7⟩, rules := [{ kind := .power, who := "appropriate Federal banking agency", what := "condition approval to protect safety, soundness, DIF, and public interest", quote := "The appropriate Federal banking agency may condition" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s192.675», "b/2", some 8⟩, rules := [{ kind := .power, who := "appropriate Federal banking agency", what := "require infusion of larger amount of capital", quote := "The savings association must infuse a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s192_680 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.680»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.680», "", none⟩, rules := [{ kind := .duty, who := "savings association", what := "offer and sell shares under parts 16 and 192", cond := ["converting under subpart"], quote := "If a savings association converts under" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.4», "", none⟩, rules := [{ kind := .duty, who := "the Enterprises", what := "consult each other and report results to FHFA", when := "instructed by FHFA", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s192_690 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.690»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.690», "", none⟩, rules := [{ kind := .prohibition, who := "savings association or controlling shareholder", what := "acquire shares from minority shareholders without agency approval", when := "for three years after conversion", quote := "neither the savings association nor its" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_7 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.7», "", none⟩, rules := [{ kind := .other, who := "OCC", what := "encourage electronic filing of conversion documents", scope := "Federal savings associations", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s192_8 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s192.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s192.8», "", none⟩, rules := [{ kind := .procedure, who := "OCC", what := "compute time periods excluding first day and rolling weekend deadlines", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s201_1 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Board of Governors", what := "issued under specified Federal Reserve Act authority", refs := [⟨UsLaw.Usc.T12.«s248», "i", some 10⟩, ⟨UsLaw.Usc.T12.«s248», "j", some 11⟩, ⟨UsLaw.Usc.T12.«s343», "", none⟩, ⟨UsLaw.Usc.T12.«s347a», "", none⟩, ⟨UsLaw.Usc.T12.«s347b», "", none⟩, ⟨UsLaw.Usc.T12.«s347c», "", none⟩, ⟨UsLaw.Usc.T12.«s348», "", none⟩, ⟨UsLaw.Usc.T12.«s357», "", none⟩, ⟨UsLaw.Usc.T12.«s374», "", none⟩, ⟨UsLaw.Usc.T12.«s374a», "", none⟩, ⟨UsLaw.Usc.T12.«s461», "", none⟩], quote := "This part is issued under the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Federal Reserve Bank", what := "establish rules for extending credit", quote := "This part establishes rules under which" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s201_104 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.104», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.104», "b", some 1⟩, rules := [{ kind := .power, who := "Federal Reserve Bank", what := "discount commercial notes, drafts, and bills of exchange", cond := ["arising from actual commercial transactions"], quote := "authorizes a Federal Reserve Bank, under" },
-        { kind := .right, who := "Board of Governors of the Federal Reserve System", what := "determine or define character of eligible paper", quote := "Board of Governors of the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.104», "c", some 2⟩, rules := [{ kind := .effect, who := "consumer purchase loans and finance company notes", what := "deemed eligible for discount and as advance security", cond := ["conforming to maturity and other requirements"], quote := "loans made to enable consumers to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.104», "d", some 3⟩, rules := [{ kind := .effect, who := "financial statement reflecting excess eligible notes receivable", what := "taken as indication of eligibility of note", cond := ["question whether proceeds are for eligible purpose"], quote := "may be taken as an indication" },
-        { kind := .effect, who := "direct consumer loans lacking purpose info", what := "assume 50 percent eligible for rediscount", cond := ["information is lacking"], quote := "assumed that 50 percent of such" },
-        { kind := .effect, who := "notes for purchase of mobile homes", what := "included as notes receivable appearing eligible", quote := "regarded as including notes given for" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.104», "e", some 4⟩, rules := [{ kind := .effect, who := "note of finance company making eligible agricultural loans", what := "eligible for discount or advance security", cond := ["paper has maturity not exceeding 9 months"], amt := "maturity up to 9 months", quote := "eligible for discount or as security" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s201_107 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.107», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.107», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.107», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.107», "d", some 3⟩, rules := [{ kind := .effect, who := "demand paper", what := "satisfies maturity requirements and is eligible for discount", cond := ["meeting other eligibility requirements of Act"], quote := "satisfies the maturity requirements of the" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s201_108 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.108»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Reserve Bank", what := "make advances to member banks secured by eligible obligations", quote := "authorize advances thereunder to member banks" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b", some 1⟩, rules := [{ kind := .effect, who := "direct obligations of or fully guaranteed by United States", what := "eligible for purchase by Reserve Banks", quote := "direct obligations of, and obligations fully" },
-        { kind := .effect, who := "direct obligations of or fully guaranteed by US agency", what := "eligible for purchase and collateral for advances", quote := "principal agency obligations eligible as collateral" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/10", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/11", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/12", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/13", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/14", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/15", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/16", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/17", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/18", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/19", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "b/20", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "c", some 22⟩, rules := [{ kind := .effect, who := "obligation lacking full federal agency guarantee", what := "not eligible as collateral for advances", quote := "Nothing less than a full guarantee" },
-        { kind := .effect, who := "obligations of international institutions", what := "not eligible as collateral for advances", quote := "Obligations of international institutions, such as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.108», "d", some 23⟩, rules := [{ kind := .effect, who := "certain tax and revenue anticipation paper", what := "eligible for purchase and advance collateral", cond := ["maturity not exceeding 6 months", "sufficient earmarked revenues available"], quote := "bills, notes, revenue bonds, and" },
-        { kind := .power, who := "Reserve Bank", what := "treat payments due from governmental units as assured revenues", quote := "in the Reserve Bank's discretion, be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s201_109 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.109», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.109», "b", some 1⟩, rules := [{ kind := .power, who := "Board of Governors of the Federal Reserve System", what := "define agricultural, industrial, or commercial purposes", quote := "Board has authority to define what" },
-        { kind := .prohibition, who := "Board of Governors of the Federal Reserve System", what := "include paper covering merely investments or securities trading", quote := "definition may not include paper “covering" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.109», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.109», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.109», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.109», "f", some 5⟩, rules := [{ kind := .effect, who := "mortgage company notes financing temporary holding of mortgages", what := "eligible for discount by Reserve Banks", cond := ["having not more than 90 days"], quote := "notes having not more than 90" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s201_110 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "b", some 1⟩, rules := [{ kind := .effect, who := "proceeds of discounted and sold ineligible acceptance", what := "deemed deposits subject to reserve requirements", quote := "proceeds are deemed to be “deposits”" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "c", some 2⟩, rules := [{ kind := .effect, who := "field warehouse receipt providing perfected security interest", what := "regarded as document securing title to goods", quote := "receipt should be regarded as a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "e", some 5⟩, rules := [{ kind := .effect, who := "warehouse receipts issued pursuant to field warehousing operation", what := "satisfy legal requirements of section 13", cond := ["operation is properly conducted"], quote := "satisfy the legal requirements of section" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "f", some 6⟩, rules := [{ kind := .effect, who := "written security agreement and filed financing statement", what := "cannot substitute for a warehouse receipt", quote := "cannot serve as a substitute for" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "g", some 7⟩, rules := [{ kind := .effect, who := "prior interpretation rulings on field warehousing", what := "maintain validity subject to inspection exception", quote := "maintain their validity with regard to" },
-        { kind := .prohibition, who := "borrower", what := "speculate or use acceptance proceeds for working capital", quote := "cannot be for speculation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.110», "h", some 8⟩, rules := [{ kind := .effect, who := "interpretation", what := "supersedes only previous paragraph 1445", refs := [⟨UsLaw.Cfr.T12.«s201.110», "", none⟩], quote := "supersedes only the previous ¶ 1445" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s201_2 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "a", some 0⟩, rules := [{ kind := .definition, who := "appropriate federal banking agency", what := "meaning in section 3 of FDI Act", refs := [⟨UsLaw.Usc.T12.«s1813», "q", some 63⟩], quote := "Appropriate federal banking agency has the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "b", some 1⟩, rules := [{ kind := .definition, who := "critically undercapitalized insured depository institution", what := "insured depository institution deemed critically undercapitalized under section 38", refs := [⟨UsLaw.Usc.T12.«s1813», "c/2", some 19⟩, ⟨UsLaw.Usc.T12.«s1831o», "b/1/E", some 9⟩], quote := "Critically undercapitalized insured depository institution means" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "c/1/i", some 4⟩, rules := [{ kind := .definition, who := "depository institution", what := "insured bank or eligible bank maintaining reservable accounts", refs := [⟨UsLaw.Usc.T12.«s1813», "h", some 33⟩, ⟨UsLaw.Usc.T12.«s1815», "", none⟩], quote := "An insured bank as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "c/1/ii", some 5⟩, rules := [{ kind := .definition, who := "depository institution", what := "mutual savings bank or eligible bank maintaining reservable accounts", refs := [⟨UsLaw.Usc.T12.«s1813», "f", some 31⟩, ⟨UsLaw.Usc.T12.«s1815», "", none⟩], quote := "A mutual savings bank as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "c/1/iii", some 6⟩, rules := [{ kind := .definition, who := "depository institution", what := "savings bank or eligible bank maintaining reservable accounts", refs := [⟨UsLaw.Usc.T12.«s1813», "g", some 32⟩, ⟨UsLaw.Usc.T12.«s1815», "", none⟩], quote := "A savings bank as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "c/1/iv", some 7⟩, rules := [{ kind := .definition, who := "depository institution", what := "credit union or eligible credit union maintaining reservable accounts", refs := [⟨UsLaw.Usc.T12.«s1752», "7", some 6⟩, ⟨UsLaw.Usc.T12.«s1781», "", none⟩], quote := "An insured credit union as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "c/1/v", some 8⟩, rules := [{ kind := .definition, who := "depository institution", what := "member defined in Federal Home Loan Bank Act maintaining reservable accounts", refs := [⟨UsLaw.Usc.T12.«s1422», "4", some 5⟩], quote := "A member as defined in section" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "c/1/vi", some 9⟩, rules := [{ kind := .definition, who := "depository institution", what := "savings association defined in FDI Act maintaining reservable accounts", refs := [⟨UsLaw.Usc.T12.«s1813», "b", some 8⟩, ⟨UsLaw.Usc.T12.«s1813», "c/2", some 19⟩], quote := "A savings association as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "c/2", some 10⟩, rules := [{ kind := .exemption, who := "financial institution", what := "excluded from depository institution definition", cond := ["exempt under § 204.1(c)(4)"], refs := [⟨UsLaw.Cfr.T12.«s204.1», "c/4", some 11⟩], quote := "The term depository institution does not" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "d", some 11⟩, rules := [{ kind := .definition, who := "transaction account and nonpersonal time deposit", what := "meanings specified in Regulation D", quote := "Transaction account and nonpersonal time deposit" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "e", some 12⟩, rules := [{ kind := .definition, who := "undercapitalized insured depository institution", what := "insured depository institution meeting condition (1) and (2)", refs := [⟨UsLaw.Cfr.T12.«s201.2», "e/1", some 13⟩, ⟨UsLaw.Cfr.T12.«s201.2», "e/2/i", some 15⟩, ⟨UsLaw.Cfr.T12.«s201.2», "e/2/ii", some 16⟩, ⟨UsLaw.Usc.T12.«s1813», "c/2", some 19⟩], quote := "Undercapitalized insured depository institution means" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "e/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "e/2/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "e/2/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.2», "f", some 17⟩, rules := [{ kind := .definition, who := "Viable", what := "determined not critically undercapitalized and not expected to enter receivership", refs := [⟨UsLaw.Usc.T12.«s1831o», "e/2", some 56⟩], quote := "Viable, with respect to a depository" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
-
-noncomputable def c_s201_3 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "a/1", some 1⟩, rules := [{ kind := .power, who := "Federal Reserve Bank", what := "lend to depository institution by advance or discount", refs := [⟨UsLaw.Cfr.T12.«s201.4», "", none⟩], quote := "A Federal Reserve Bank may lend" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "a/2", some 2⟩, rules := [{ kind := .duty, who := "depository institution", what := "secure advance to satisfaction of Federal Reserve Bank", quote := "An advance to a depository institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "a/3", some 3⟩, rules := [{ kind := .power, who := "Federal Reserve Bank", what := "discount indorsed paper of depository institution", refs := [⟨UsLaw.Usc.T12.«s349», "", none⟩], quote := "the Reserve Bank may discount any" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "b", some 4⟩, rules := [{ kind := .effect, who := "any person or entity", what := "not entitled to obtain credit or extension from Federal Reserve Bank", quote := "This section does not entitle any" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "Federal Reserve Bank", what := "determine capital category and follow lending procedures", refs := [⟨UsLaw.Cfr.T12.«s201.5», "", none⟩], quote := "Before extending credit to a depository" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Federal Reserve Bank", what := "require collateral and credit use information", quote := "Each Federal Reserve Bank shall require" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "c/3/i", some 9⟩, rules := [{ kind := .duty, who := "Federal Reserve Bank", what := "keep informed of loans and investments of depository institution", refs := [⟨UsLaw.Usc.T12.«s301», "", none⟩], quote := "Keep itself informed of the general" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "c/3/ii", some 10⟩, rules := [{ kind := .duty, who := "Federal Reserve Bank", what := "consider loan and investment information in extending credit", quote := "Consider such information in determining whether" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.3», "d", some 11⟩, rules := [{ kind := .prohibition, who := "depository institution", what := "act as medium or agent for Federal Reserve credit", exc := ["receives primary credit", "permitted by extending Bank"], refs := [⟨UsLaw.Cfr.T12.«s201.4», "a", some 0⟩], quote := "no depository institution shall act as" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s201_4 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "a", some 0⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "extend primary credit on very short-term basis", quote := "may extend primary credit on a" },
-        { kind := .permission, who := "Federal Reserve Bank", what := "extend primary credit with maturities up to few weeks", cond := ["sound financial condition", "cannot obtain credit on reasonable terms"], quote := "also may extend primary credit with" },
-        { kind := .effect, who := "credit extended under primary credit program", what := "granted at the primary credit rate", quote := "granted at the primary credit rate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "b", some 1⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "extend secondary credit on very short-term basis", cond := ["consistent with timely return to market"], quote := "may extend secondary credit on a" },
-        { kind := .permission, who := "Federal Reserve Bank", what := "extend longer-term secondary credit", cond := ["facilitate orderly resolution of serious difficulties"], quote := "also may extend longer-term secondary" },
-        { kind := .effect, who := "credit extended under secondary credit program", what := "granted at rate above primary credit rate", quote := "granted at a rate above the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "c", some 2⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "extend seasonal credit for longer periods", quote := "may extend seasonal credit for periods" },
-        { kind := .effect, who := "seasonal credit", what := "variable interest rate applies", quote := "An interest rate that varies with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "c/1/i", some 4⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "extend seasonal credit", cond := ["seasonal needs exceed threshold", "need is seasonal and persists four weeks"], refs := [⟨UsLaw.Cfr.T12.«s201.4», "c/1/ii", some 5⟩], quote := "may extend seasonal credit only if" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "c/1/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "c/2", some 6⟩, rules := [{ kind := .power, who := "Board", what := "establish special terms for seasonal credit", when := "experiencing unusual seasonal demands during strain", quote := "may establish special terms for seasonal" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "d", some 7⟩, rules := [{ kind := .power, who := "Board", what := "authorize Reserve Bank to extend broad-based credit", cond := ["unusual and exigent circumstances", "five affirmative votes"], quote := "may authorize any Federal Reserve Bank" },
-        { kind := .prohibition, who := "Board and Reserve Banks", what := "establish program or facility", exc := ["obtaining prior approval of Treasury Secretary"], quote := "may not be established under this" },
-        { kind := .duty, who := "Board and authorized Federal Reserve Bank", what := "make description and terms publicly available", when := "no later than 7 days", quote := "will make publicly available a description" },
-        { kind := .duty, who := "Board", what := "provide copy of information to congressional committees", when := "within same 7-day period", quote := "will provide a copy of this" },
-        { kind := .duty, who := "program or facility", what := "have broad-based eligibility", quote := "must have broad-based eligibility in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "ii", some 8⟩, rules := [{ kind := .definition, who := "broad-based eligibility", what := "designed to provide liquidity to identifiable market", quote := "has broad-based eligibility only if" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "ii/A", some 9⟩, rules := [{ kind := .effect, who := "program or facility", what := "not considered to have broad-based eligibility", cond := ["designed to assist specific companies avoid bankruptcy"], refs := [⟨UsLaw.Cfr.T12.«s201.4», "ii", some 8⟩], quote := "will not be considered to have" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "ii/B", some 10⟩, rules := [{ kind := .effect, who := "program or facility", what := "not considered to have broad-based eligibility", cond := ["designed to aid failing financial companies"], refs := [⟨UsLaw.Cfr.T12.«s201.4», "ii", some 8⟩], quote := "designed for the purpose of aiding" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.4», "ii/C", some 11⟩, rules := [{ kind := .effect, who := "program or facility", what := "not considered to have broad-based eligibility", cond := ["fewer than five entities eligible"], refs := [⟨UsLaw.Cfr.T12.«s201.4», "ii", some 8⟩], quote := "Fewer than five persons or entities" },
-        { kind := .permission, who := "Federal Reserve Bank", what := "extend broad-based credit through determined vehicle", quote := "may extend credit through a program" },
-        { kind := .prohibition, who := "Federal Reserve Bank", what := "extend credit to insolvent person or entity", quote := "may not extend credit through a" },
-        { kind := .duty, who := "Federal Reserve Bank", what := "obtain evidence that person is not insolvent", when := "before extending credit", quote := "must obtain evidence that the person" },
-        { kind := .definition, who := "insolvent", what := "in bankruptcy, not paying debts, or determined insolvent", quote := "A person or entity is “insolvent”" },
-        { kind := .permission, who := "Board or Federal Reserve Bank", what := "rely on written certification, statements, or other information", quote := "may rely on: (A) A written" },
-        { kind := .duty, who := "person or officer submitting certification", what := "immediately notify lending Federal Reserve Bank of changes", quote := "must immediately notify the lending Federal" },
-        { kind := .effect, who := "participant found insolvent", what := "not eligible for new extension of credit", quote := "not eligible for any new extension" },
-        { kind := .effect, who := "extensions of credit", what := "become immediately due and payable", cond := ["certification includes knowing material misrepresentation"], quote := "shall become immediately due and payable" },
-        { kind := .duty, who := "Board or lending Reserve Bank", what := "refer matter to relevant law enforcement authorities", cond := ["certification includes knowing material misrepresentation"], quote := "will also refer the matter to" },
-        { kind := .duty, who := "credit extended under program", what := "indorsed or otherwise secured", quote := "must be indorsed or otherwise secured" },
-        { kind := .duty, who := "Federal Reserve Bank", what := "assign lendable value to collateral", when := "prior to or at initial extension", quote := "must, prior to or at the" },
-        { kind := .power, who := "Board", what := "determine interest rate charged on credit", refs := [⟨UsLaw.Usc.T12.«s357», "", none⟩], quote := "will determine the interest rate to" },
-        { kind := .duty, who := "interest rate", what := "set at penalty level meeting criteria", quote := "will be set at a penalty" },
-        { kind := .duty, who := "Board", what := "consider listed factors in determining rate", quote := "will consider the condition of affected" },
-        { kind := .power, who := "Board", what := "require payment of fees, penalties, or charges", quote := "may require the payment of any" },
-        { kind := .duty, who := "lending Federal Reserve Bank", what := "obtain evidence participants cannot secure adequate credit", quote := "must obtain evidence that, under the" },
-        { kind := .effect, who := "evidence under paragraph (d)(8)", what := "may be based on economic conditions or certification", quote := "Evidence required under this paragraph (d)(8)" },
-        { kind := .duty, who := "program or facility", what := "cease extending new credit", when := "no later than one year", quote := "shall cease extending new credit no" },
-        { kind := .power, who := "Board", what := "renew program or facility", cond := ["affirmative vote of five members", "approval of Treasury Secretary"], quote := "may be renewed upon the vote" },
-        { kind := .duty, who := "Board", what := "make disclosures to public and committees", when := "no later than 7 days", refs := [⟨UsLaw.Cfr.T12.«s201.4», "d", some 7⟩], quote := "shall make the disclosures required under" },
-        { kind := .power, who := "Board", what := "terminate program or facility at any time", quote := "may at any time terminate a" },
-        { kind := .duty, who := "Board", what := "periodically review circumstances and usage", when := "no less frequently than six months", quote := "will periodically review, no less frequently" },
-        { kind := .duty, who := "Board", what := "terminate lending promptly upon adverse findings", quote := "will terminate lending under a program" },
-        { kind := .duty, who := "terminated program or facility", what := "cease extending new credit and collect existing loans", quote := "will cease extending new credit and" },
-        { kind := .duty, who := "Board", what := "comply with statutory reporting requirements", refs := [⟨UsLaw.Usc.T12.«s248», "s", some 36⟩, ⟨UsLaw.Usc.T12.«s343», "3/C", some 7⟩], quote := "will comply with the reporting requirements" },
-        { kind := .effect, who := "paragraph (d)", what := "does not entitle any person to credit", quote := "does not entitle any person or" },
-        { kind := .prohibition, who := "Federal Reserve Bank", what := "limit participation on legally prohibited basis", quote := "Participation in any program or facility" },
-        { kind := .prohibition, who := "Federal Reserve Bank", what := "select vendor based on prohibited basis", quote := "selection of any third-party vendor used" },
-        { kind := .permission, who := "Federal Reserve Bank", what := "extend credit under section 13(13)", cond := ["unusual and exigent circumstances", "secured by US obligations"], quote := "may extend credit under section 13(13)" },
-        { kind := .duty, who := "Federal Reserve Bank", what := "obtain evidence credit unavailable elsewhere", when := "prior to extending credit", quote := "must obtain evidence that credit is" },
-        { kind := .prohibition, who := "Federal Reserve Bank", what := "extend credit under paragraph (d)(13) exceeding 90 days", quote := "may not be extended for a" },
-        { kind := .effect, who := "credit under paragraph (d)(13)", what := "extended at rate above highest advance rate", refs := [⟨UsLaw.Usc.T12.«s357», "", none⟩], quote := "must be extended at a rate" },
-        { kind := .permission, who := "Federal Reserve Bank", what := "make advance pursuant to term auction facility", cond := ["sound financial condition"], refs := [⟨UsLaw.Cfr.T12.«s201.51», "e", some 8⟩], quote := "may make an advance to a" },
-        { kind := .effect, who := "term auction facility authorization", what := "expires on date set by Board", quote := "Authorization for the term auction facility" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s201_5 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.5», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "advance or discount to undercapitalized depository institution", cond := ["outstanding not more than 60 days"], scope := "in any 120-day period", refs := [⟨UsLaw.Cfr.T12.«s201.5», "a", some 0⟩], quote := "may make or have outstanding advances" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.5», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "advance or discount to undercapitalized depository institution", when := "during 60 days after viability certification", refs := [⟨UsLaw.Cfr.T12.«s201.5», "a", some 0⟩], quote := "During the 60 calendar days after" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.5», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "advance or discount to undercapitalized depository institution", cond := ["after consultation with Board of Governors"], refs := [⟨UsLaw.Cfr.T12.«s201.5», "a", some 0⟩], quote := "After consultation with the Board of" },
-        { kind := .duty, who := "Federal Reserve Bank", what := "consult with Board as soon as possible", cond := ["prior consultation not possible in unusual circumstances"], quote := "should consult with the Board as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.5», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.5», "b/1", some 5⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "advance or discount to critically undercapitalized institution", when := "during 5-day period after becoming critically undercapitalized", refs := [⟨UsLaw.Cfr.T12.«s201.5», "b", some 4⟩], quote := "During the 5-day period beginning" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.5», "b/2", some 6⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "advance or discount to critically undercapitalized institution", cond := ["after consultation with Board of Governors"], refs := [⟨UsLaw.Cfr.T12.«s201.5», "b", some 4⟩], quote := "After consultation with the Board of" },
-        { kind := .duty, who := "Federal Reserve Bank", what := "consult with Board as soon as possible", cond := ["prior consultation not possible in unusual circumstances"], quote := "should consult with the Board as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.5», "c", some 7⟩, rules := [{ kind := .duty, who := "Board of Governors", what := "assess Federal Reserve Banks for excess loss amount", quote := "will assess the Federal Reserve Banks" },
-        { kind := .duty, who := "Federal Reserve Bank", what := "assessed loss portion attributable to its credit extension", amt := "up to 1 percent of capital", quote := "Each Federal Reserve Bank shall be" },
-        { kind := .duty, who := "Board of Governors", what := "assess Reserve Banks remainder proportionally to capital", quote := "will assess all of the Federal" },
-        { kind := .power, who := "Board of Governors", what := "distribute excess assessment over 50 percent of capital", cond := ["assessment exceeds 50 percent total capital"], quote := "whether to distribute the excess over" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s201_51 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s201.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s201.51», "a", some 0⟩, rules := [{ kind := .effect, who := "interest rate for primary credit", what := "4.00 percent", amt := "4.00 percent", refs := [⟨UsLaw.Cfr.T12.«s201.4», "a", some 0⟩], quote := "interest rate at each Federal Reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.51», "b", some 1⟩, rules := [{ kind := .effect, who := "interest rate for secondary credit", what := "4.50 percent", amt := "4.50 percent", refs := [⟨UsLaw.Cfr.T12.«s201.4», "b", some 1⟩], quote := "interest rate at each Federal Reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.51», "c", some 2⟩, rules := [{ kind := .effect, who := "rate for seasonal credit", what := "flexible rate taking into account market rates", refs := [⟨UsLaw.Cfr.T12.«s201.4», "c", some 2⟩], quote := "flexible rate that takes into account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.51», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.51», "d/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.51», "d/1/ii", some 6⟩, rules := [{ kind := .effect, who := "primary credit rate", what := "target federal funds rate or top of range", cond := ["financial emergency rate established", "Chairman certifies lack of quorum"], refs := [⟨UsLaw.Cfr.T12.«s201.51», "d/1", some 4⟩, ⟨UsLaw.Cfr.T12.«s201.51», "d/1/i", some 5⟩], quote := "primary credit rate at a Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.51», "d/2", some 7⟩, rules := [{ kind := .definition, who := "financial emergency", what := "significant disruption to US money markets", quote := "financial emergency is a significant disruption" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s201.51», "e", some 8⟩, rules := [{ kind := .effect, who := "interest rate on term auction facility advances", what := "rate at which all bids fulfilled", quote := "rate at which all bids at" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s202_1 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.1», "a", some 0⟩, rules := [{ kind := .effect, who := "regulation", what := "applies to all persons who are creditors", exc := ["otherwise provided herein"], refs := [⟨UsLaw.Cfr.T12.«s202.2», "l", some 22⟩], quote := "applies to all persons who are" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Board of Governors of the Federal Reserve System", what := "promote credit availability without discrimination", quote := "promote the availability of credit to" },
-        { kind := .prohibition, who := "creditor", what := "discriminate based on prohibited factors", quote := "prohibits creditor practices that discriminate on" },
-        { kind := .duty, who := "creditor", what := "notify applicants of action taken on applications", quote := "requires creditors to notify applicants of" },
-        { kind := .duty, who := "creditor", what := "report credit history in names of both spouses", quote := "report credit history in the names" },
-        { kind := .duty, who := "creditor", what := "retain records of credit applications", quote := "retain records of credit applications; to" },
-        { kind := .duty, who := "creditor", what := "collect personal characteristic info for certain dwelling loans", quote := "collect information about the applicant's race" },
-        { kind := .duty, who := "creditor", what := "provide applicants with copies of appraisal reports", quote := "provide applicants with copies of appraisal" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s202_10 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "creditor", what := "designate new account to reflect participation of both spouses", cond := ["spouse permitted to use or contractually liable"], refs := [⟨UsLaw.Cfr.T12.«s202.10», "a", some 0⟩], quote := "Any new account to reflect the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "creditor", what := "designate existing account to reflect participation of both spouses", when := "within 90 days after receiving written request", refs := [⟨UsLaw.Cfr.T12.«s202.10», "a", some 0⟩], quote := "Any existing account to reflect such" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.10», "b", some 3⟩, rules := [{ kind := .duty, who := "creditor", what := "furnish information enabling agency access in each spouse name", cond := ["furnishing routine credit information on joint account"], quote := "creditor shall furnish the information in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.10», "c", some 4⟩, rules := [{ kind := .duty, who := "creditor", what := "furnish credit information in name of inquired spouse", cond := ["furnishing information in response to inquiry"], quote := "creditor shall furnish the information in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s202_11 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "a", some 0⟩, rules := [{ kind := .effect, who := "this regulation", what := "alters, affects, or preempts only inconsistent state laws", quote := "alters, affects, or preempts only those state" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "state law", what := "deemed inconsistent if requiring or permitting prohibited practice or act", refs := [⟨UsLaw.Cfr.T12.«s202.11», "b/1", some 2⟩], quote := "Requires or permits a practice or act" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "state law", what := "deemed inconsistent if prohibiting individual credit to both spouses", refs := [⟨UsLaw.Cfr.T12.«s202.11», "b/1", some 2⟩], quote := "Prohibits the individual extension of consumer" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "b/1/iii", some 5⟩, rules := [{ kind := .effect, who := "state law", what := "deemed inconsistent if prohibiting inquiries or data collection required", refs := [⟨UsLaw.Cfr.T12.«s202.11», "b/1", some 2⟩], quote := "Prohibits inquiries or collection of data" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "b/1/iv", some 6⟩, rules := [{ kind := .effect, who := "state law", what := "deemed inconsistent if prohibiting age use in sound scoring system", refs := [⟨UsLaw.Cfr.T12.«s202.11», "b/1", some 2⟩], quote := "Prohibits asking about or considering age" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "b/1/v", some 7⟩, rules := [{ kind := .effect, who := "state law", what := "deemed inconsistent if prohibiting inquiries for special purpose program", refs := [⟨UsLaw.Cfr.T12.«s202.11», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s202.8», "", none⟩], quote := "Prohibits inquiries necessary to establish or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "b/2", some 8⟩, rules := [{ kind := .permission, who := "creditor, state, or other interested party", what := "request Board determination whether state law is inconsistent", quote := "may request that the Board determine" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "c", some 9⟩, rules := [{ kind := .prohibition, who := "creditor", what := "not aggregate or combine individual accounts of married applicants", cond := ["voluntarily apply and obtain individual accounts"], quote := "accounts shall not be aggregated or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "d", some 10⟩, rules := [{ kind := .effect, who := "this section", what := "does not alter or annul specified state or federal laws", quote := "does not alter or annul any" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "e/i", some 12⟩, rules := [{ kind := .power, who := "Board", what := "grant exemption for class of credit transactions", cond := ["subject to substantially similar requirements or greater protection", "adequate state enforcement"], refs := [⟨UsLaw.Cfr.T12.«s202.11», "e", some 11⟩, ⟨UsLaw.Cfr.T12.«s202.11», "e/ii", some 13⟩], quote := "Board will grant such an exemption" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "e/ii", some 13⟩, rules := [{ kind := .effect, who := "exemption", what := "does not extend to civil liability or administrative enforcement provisions", quote := "No exemption will extend to the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.11», "ii", some 14⟩, rules := [{ kind := .effect, who := "applicable state law requirements", what := "constitute requirements of Act and regulation", exc := ["additional requirements not imposed by federal law"], when := "after an exemption has been granted", quote := "will constitute the requirements of the" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s202_12 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "a/1", some 1⟩, rules := [{ kind := .permission, who := "creditor", what := "retain prohibited information obtained prior to March 23, 1977", refs := [⟨UsLaw.Cfr.T12.«s202.12», "a", some 0⟩], quote := "From any source prior to March" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "a/2", some 2⟩, rules := [{ kind := .permission, who := "creditor", what := "retain prohibited information obtained without specific request", refs := [⟨UsLaw.Cfr.T12.«s202.12», "a", some 0⟩], quote := "without the specific request of the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "a/3", some 3⟩, rules := [{ kind := .permission, who := "creditor", what := "retain prohibited information obtained to monitor compliance", refs := [⟨UsLaw.Cfr.T12.«s202.12», "a", some 0⟩], quote := "As required to monitor compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "b/i", some 5⟩, rules := [{ kind := .duty, who := "creditor", what := "retain application, monitoring information, and evaluation records", when := "for 25 months after notification of action", refs := [⟨UsLaw.Cfr.T12.«s202.12», "b", some 4⟩], quote := "creditor shall retain in original form" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "b/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "b/ii/A", some 7⟩, rules := [{ kind := .duty, who := "creditor", what := "retain notification of action taken", when := "for 25 months after notification of action", refs := [⟨UsLaw.Cfr.T12.«s202.12», "b", some 4⟩, ⟨UsLaw.Cfr.T12.«s202.12», "b/ii", some 6⟩], quote := "The notification of action taken" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "b/ii/B", some 8⟩, rules := [{ kind := .duty, who := "creditor", what := "retain statement of specific reasons for adverse action", when := "for 25 months after notification of action", refs := [⟨UsLaw.Cfr.T12.«s202.12», "b", some 4⟩, ⟨UsLaw.Cfr.T12.«s202.12», "b/ii", some 6⟩], quote := "statement of specific reasons for adverse" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "b/iii", some 9⟩, rules := [{ kind := .duty, who := "creditor", what := "retain written statement by applicant alleging violation", when := "for 25 months after notification of action", refs := [⟨UsLaw.Cfr.T12.«s202.12», "b", some 4⟩], quote := "written statement submitted by the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "i", some 10⟩, rules := [{ kind := .duty, who := "creditor", what := "retain information and written statements concerning existing account adverse action", when := "for 25 months after notice of adverse action", refs := [⟨UsLaw.Cfr.T12.«s202.12», "b/iii", some 9⟩, ⟨UsLaw.Cfr.T12.«s202.12», "ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "ii/i", some 12⟩, rules := [{ kind := .duty, who := "creditor", what := "retain prescreened solicitation text, selection criteria, and complaint correspondence", when := "for 25 months after offer of credit", refs := [⟨UsLaw.Cfr.T12.«s202.12», "ii", some 11⟩, ⟨UsLaw.Cfr.T12.«s202.12», "ii/ii", some 13⟩, ⟨UsLaw.Cfr.T12.«s202.12», "ii/iii", some 14⟩], quote := "creditor shall retain in original form" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "ii/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.12», "ii/iii", some 14⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s202_13 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "creditor receiving dwelling-secured residence credit application", what := "request applicant ethnicity and race using specified categories", refs := [⟨UsLaw.Cfr.T12.«s202.13», "a/1", some 1⟩], quote := "request as part of the application" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "creditor receiving dwelling-secured residence credit application", what := "request applicant sex as part of application", refs := [⟨UsLaw.Cfr.T12.«s202.13», "a/1", some 1⟩], quote := "Sex;" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "creditor receiving dwelling-secured residence credit application", what := "request applicant marital status using specified categories", refs := [⟨UsLaw.Cfr.T12.«s202.13», "a/1", some 1⟩], quote := "Marital status, using the categories married," }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "creditor receiving dwelling-secured residence credit application", what := "request applicant age as part of application", refs := [⟨UsLaw.Cfr.T12.«s202.13», "a/1", some 1⟩], quote := "Age." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "a/2", some 6⟩, rules := [{ kind := .definition, who := "dwelling", what := "residential structure containing one to four units", quote := "Dwelling means a residential structure that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "b", some 7⟩, rules := [{ kind := .duty, who := "creditor", what := "note non-provision and note ethnicity, race, and sex by observation", cond := ["applicant chooses not to provide information"], quote := "creditor shall then also note on" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "c", some 8⟩, rules := [{ kind := .duty, who := "creditor", what := "inform applicant of government monitoring purpose and observation requirement", quote := "creditor shall inform the applicant(s) that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.13», "d", some 9⟩, rules := [{ kind := .permission, who := "agency charged with administrative enforcement", what := "substitute required monitoring program for paragraphs (a), (b), and (c)", refs := [⟨UsLaw.Cfr.T12.«s202.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.13», "b", some 7⟩, ⟨UsLaw.Cfr.T12.«s202.13», "c", some 8⟩], quote := "may be substituted for the requirements" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s202_14 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.14», "a", some 0⟩, rules := [{ kind := .duty, who := "creditor", what := "provide copy of appraisal report under paragraph (a)(1) or (a)(2)", refs := [⟨UsLaw.Cfr.T12.«s202.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.14», "a/2", some 2⟩], quote := "creditor shall provide a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.14», "a/1", some 1⟩, rules := [{ kind := .permission, who := "creditor", what := "routinely provide copy of appraisal report to applicant", quote := "may routinely provide a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.14», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.14», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "creditor providing appraisals only upon request", what := "notify applicant in writing of right to receive appraisal report", refs := [⟨UsLaw.Cfr.T12.«s202.14», "a/2", some 2⟩], quote := "creditor that provides appraisal reports only" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.14», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "creditor", what := "mail or deliver copy of appraisal report promptly", exc := ["request received over 90 days after notice or withdrawal"], when := "generally within 30 days of last triggering event", refs := [⟨UsLaw.Cfr.T12.«s202.14», "a/2", some 2⟩], quote := "creditor shall mail or deliver a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.14», "b", some 5⟩, rules := [{ kind := .exemption, who := "creditor subject to NCUA appraisal report regulations", what := "not subject to this section", quote := "is not subject to this section." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.14», "c", some 6⟩, rules := [{ kind := .definition, who := "dwelling", what := "residential structure containing one to four units", scope := "a", quote := "dwelling means a residential structure that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s202_15 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "a", some 0⟩, rules := [{ kind := .effect, who := "voluntary self-test report or results", what := "privileged if creditor has taken or is taking appropriate corrective action", quote := "voluntarily conducts (or authorizes) are privileged" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "b/i", some 2⟩, rules := [{ kind := .definition, who := "self-test", what := "program, practice, or study designed and used to determine compliance", refs := [⟨UsLaw.Cfr.T12.«s202.15», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.15», "b/ii", some 3⟩], quote := "self-test is any program, practice," }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "self-test report, results, data, analysis, opinions, conclusions, workpapers, draft documents", what := "privileged under this section", scope := "/us/cfr/t12/s202.15", quote := "The privilege under this section applies" },
-        { kind := .effect, who := "non-covered information", what := "not privileged under this section", scope := "/us/cfr/t12/s202.15", quote := "The privilege under this section does" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "i", some 4⟩, rules := [{ kind := .effect, who := "self-test metadata and underlying credit transaction records", what := "not privileged under this section", refs := [⟨UsLaw.Cfr.T12.«s202.15», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.15», "ii", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "ii/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "ii/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "ii/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.15», "ii/d", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "not obtain or use privileged self-test report or results", exc := ["limited penalty/remedy use under paragraph (d)(3)"], quote := "may not be obtained or used" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s202_16 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "a/1", some 1⟩, rules := [{ kind := .duty, who := "designated federal agencies", what := "administratively enforce Act and regulation regarding certain creditors", quote := "administrative enforcement of the Act and this" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Federal Trade Commission", what := "enforce compliance with requirements of Act and regulation", exc := ["administrative enforcement specifically assigned to other authorities"], quote := "compliance with the requirements imposed under" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "b/1", some 4⟩, rules := [{ kind := .penalty, who := "non-complying creditor", what := "civil liability for actual damages, punitive damages, and attorney's fees", amt := "max $10,000 individual, lesser of $500,000 or 1 percent net worth class", quote := "subject to civil liability for actual" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "civil action", what := "brought within two years of violation or one year of proceeding", quote := "civil action under the Act or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "b/3", some 6⟩, rules := [{ kind := .power, who := "enforcement agency", what := "refer non-compliance matter to Attorney General", quote := "may refer the matter to the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "b/4", some 7⟩, rules := [{ kind := .power, who := "Attorney General", what := "bring civil action for appropriate relief", quote := "Attorney General may bring a civil" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "b/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "b/5/i", some 9⟩, rules := [{ kind := .duty, who := "agency believing violation occurred", what := "notify Secretary of Housing and Urban Development", cond := ["violation also violates Fair Housing Act", "not referred to Attorney General"], refs := [⟨UsLaw.Cfr.T12.«s202.16», "b/5", some 8⟩], quote := "Notify the Secretary of Housing and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "b/5/ii", some 10⟩, rules := [{ kind := .duty, who := "agency believing violation occurred", what := "inform applicant of HUD notification and Fair Housing Act remedies", cond := ["violation also violates Fair Housing Act", "not referred to Attorney General"], refs := [⟨UsLaw.Cfr.T12.«s202.16», "b/5", some 8⟩], quote := "Inform the applicant that the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.16», "c", some 11⟩, rules := [{ kind := .exemption, who := "creditor", what := "inadvertent error failure of compliance is not a violation", refs := [⟨UsLaw.Cfr.T12.«s202.6», "b/6", some 11⟩, ⟨UsLaw.Cfr.T12.«s202.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.10», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.12», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.13», "", none⟩], quote := "failure to comply with §§ 202.6(b)(6)," }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s202_17 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.17», "", none⟩, rules := [{ kind := .exemption, who := "motor vehicle dealer covered by 12 U.S.C. 5519(a)", what := "not required to comply with 15 U.S.C. 1691c-2", when := "until effective date of final implementing rules", refs := [⟨UsLaw.Usc.T12.«s5519», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1691c–2», "", none⟩], quote := "No motor vehicle dealer covered by" }] }],
-    worded := [none] }
-
-noncomputable def c_s202_2 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Account", what := "extension of credit", quote := "Account means an extension of credit." },
-        { kind := .effect, who := "use", what := "refers only to open-end credit", scope := "when employed in relation to an account", quote := "word use refers only to open-end credit." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "Equal Credit Opportunity Act", quote := "Act means the Equal Credit Opportunity Act" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/1/i", some 4⟩, rules := [{ kind := .definition, who := "Adverse action", what := "refusal to grant credit requested in an application", exc := ["counteroffer made and applicant uses or accepts credit"], refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/1/ii", some 5⟩, rules := [{ kind := .definition, who := "Adverse action", what := "termination or unfavorable change not affecting substantially all accounts", refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩], quote := "termination of an account or an unfavorable" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/1/iii", some 6⟩, rules := [{ kind := .definition, who := "Adverse action", what := "refusal to increase available credit upon application", refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩], quote := "refusal to increase the amount of credit" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/2/i", some 8⟩, rules := [{ kind := .exemption, who := "Adverse action", what := "excludes terms change expressly agreed to by applicant", refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩], quote := "change in the terms of an account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/2/ii", some 9⟩, rules := [{ kind := .exemption, who := "Adverse action", what := "excludes action or forbearance taken for inactivity, default, or delinquency", refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩], quote := "action or forbearance relating to an account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/2/iii", some 10⟩, rules := [{ kind := .exemption, who := "Adverse action", what := "excludes refusal to authorize transaction at point of sale or loan", exc := ["termination, unfavorable change, or credit increase denial"], refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩], quote := "refusal or failure to authorize an account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/2/iv", some 11⟩, rules := [{ kind := .exemption, who := "Adverse action", what := "excludes refusal to extend credit prohibited by applicable law", refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩], quote := "refusal to extend credit because applicable law" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/2/v", some 12⟩, rules := [{ kind := .exemption, who := "Adverse action", what := "excludes refusal because creditor does not offer requested credit type", refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩], quote := "refusal to extend credit because the creditor" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "c/3", some 13⟩, rules := [{ kind := .effect, who := "action under both (c)(1) and (c)(2)", what := "governed by paragraph (c)(2)", refs := [⟨UsLaw.Cfr.T12.«s202.2», "c/1", some 3⟩, ⟨UsLaw.Cfr.T12.«s202.2», "c/2", some 7⟩], quote := "governed by paragraph (c)(2) of this section." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "d", some 14⟩, rules := [{ kind := .definition, who := "Age", what := "fully elapsed years from date of natural person's birth", quote := "Age refers only to the age of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "e", some 15⟩, rules := [{ kind := .definition, who := "Applicant", what := "person requesting, receiving credit, or contractually liable", quote := "Applicant means any person who requests or" },
-        { kind := .definition, who := "Applicant", what := "includes guarantors, sureties, endorsers, and similar parties", scope := "for purposes of § 202.7(d)", refs := [⟨UsLaw.Cfr.T12.«s202.7», "d", some 6⟩], quote := "term includes guarantors, sureties, endorsers, and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "f", some 16⟩, rules := [{ kind := .definition, who := "Application", what := "oral or written request made per creditor procedures", exc := ["use of account within credit limit"], quote := "Application means an oral or written request" },
-        { kind := .definition, who := "completed application", what := "application where creditor received all regularly obtained and considered info", quote := "completed application means an application in connection" },
-        { kind := .duty, who := "creditor", what := "exercise reasonable diligence in obtaining completed application information", quote := "creditor shall exercise reasonable diligence in obtaining" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "g", some 17⟩, rules := [{ kind := .definition, who := "Business credit", what := "extensions primarily for business, commercial, or agricultural purposes", exc := ["credit types described in § 202.3(a)-(d)"], refs := [⟨UsLaw.Cfr.T12.«s202.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩, ⟨UsLaw.Cfr.T12.«s202.3», "c", some 12⟩], quote := "Business credit refers to extensions of credit" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "h", some 18⟩, rules := [{ kind := .definition, who := "Consumer credit", what := "credit extended to natural person primarily for personal purposes", quote := "Consumer credit means credit extended to a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "i", some 19⟩, rules := [{ kind := .definition, who := "Contractually liable", what := "expressly obligated to repay all account debts by agreement", quote := "Contractually liable means expressly obligated to repay" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "j", some 20⟩, rules := [{ kind := .definition, who := "Credit", what := "right granted to defer debt payment or purchases", quote := "Credit means the right granted by a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "k", some 21⟩, rules := [{ kind := .definition, who := "Credit card", what := "card, plate, coupon book, or single credit device", quote := "Credit card means any card, plate, coupon" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "l", some 22⟩, rules := [{ kind := .definition, who := "Creditor", what := "person regularly participating in credit decisions in business course", quote := "Creditor means a person who, in the" },
-        { kind := .definition, who := "Creditor", what := "includes regular referral or credit-selector person", scope := "for purposes of § 202.4(a), (b)", refs := [⟨UsLaw.Cfr.T12.«s202.4», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s202.4», "b", some 1⟩], quote := "term creditor also includes a person who," },
-        { kind := .exemption, who := "person", what := "not a creditor regarding another creditor's violation", exc := ["knew or had notice before transaction involvement"], quote := "person is not a creditor regarding any" },
-        { kind := .exemption, who := "person", what := "not a creditor if only participation involves honoring credit card", quote := "does not include a person whose only" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "m", some 23⟩, rules := [{ kind := .definition, who := "Credit transaction", what := "every aspect of applicant's dealings regarding credit", quote := "Credit transaction means every aspect of an" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "n", some 24⟩, rules := [{ kind := .definition, who := "Discriminate against an applicant", what := "treat an applicant less favorably than other applicants", quote := "Discriminate against an applicant means to treat" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "o", some 25⟩, rules := [{ kind := .definition, who := "Elderly", what := "age 62 or older", quote := "Elderly means age 62 or older." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "p", some 26⟩, rules := [{ kind := .definition, who := "credit scoring system", what := "system mechanically evaluating creditworthiness based on key attributes", quote := "credit scoring system is a system that" },
-        { kind := .procedure, who := "credit scoring system", what := "meet criteria in (p)(1)(i) through (iv) to qualify", refs := [⟨UsLaw.Cfr.T12.«s202.2», "p/i", some 27⟩, ⟨UsLaw.Cfr.T12.«s202.2», "p/ii", some 28⟩, ⟨UsLaw.Cfr.T12.«s202.2», "p/iii", some 29⟩, ⟨UsLaw.Cfr.T12.«s202.2», "p/iv", some 30⟩], quote := "qualify as an empirically derived, demonstrably and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "p/i", some 27⟩, rules := [{ kind := .procedure, who := "credit scoring system", what := "be based on empirical comparison data of applicant groups", refs := [⟨UsLaw.Cfr.T12.«s202.2», "p", some 26⟩], quote := "Based on data that are derived from" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "p/ii", some 28⟩, rules := [{ kind := .procedure, who := "credit scoring system", what := "be developed to evaluate creditworthiness for legitimate business interests", refs := [⟨UsLaw.Cfr.T12.«s202.2», "p", some 26⟩], quote := "Developed for the purpose of evaluating the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "p/iii", some 29⟩, rules := [{ kind := .procedure, who := "credit scoring system", what := "be developed and validated using accepted statistical principles", refs := [⟨UsLaw.Cfr.T12.«s202.2», "p", some 26⟩], quote := "Developed and validated using accepted statistical principles" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "p/iv", some 30⟩, rules := [{ kind := .procedure, who := "credit scoring system", what := "be periodically revalidated and adjusted to maintain predictive ability", refs := [⟨UsLaw.Cfr.T12.«s202.2», "p", some 26⟩], quote := "Periodically revalidated by the use of appropriate" },
-        { kind := .permission, who := "creditor", what := "use sound credit scoring system from another or develop system", quote := "creditor may use an empirically derived, demonstrably" },
-        { kind := .duty, who := "creditor", what := "validate system when sufficient credit experience becomes available", cond := ["unable to validate during development process"], refs := [⟨UsLaw.Cfr.T12.«s202.2», "p/i", some 27⟩, ⟨UsLaw.Cfr.T12.«s202.2», "p/ii", some 28⟩, ⟨UsLaw.Cfr.T12.«s202.2», "p/iii", some 29⟩, ⟨UsLaw.Cfr.T12.«s202.2», "p/iv", some 30⟩], quote := "system must be validated when sufficient credit" },
-        { kind := .effect, who := "system failing validity test", what := "no longer empirically derived sound credit scoring system for creditor", refs := [⟨UsLaw.Cfr.T12.«s202.2», "p", some 26⟩], quote := "fails this validity test is no longer" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "q", some 31⟩, rules := [{ kind := .definition, who := "Extend credit", what := "granting of credit in any form", quote := "Extend credit and extension of credit mean" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "r", some 32⟩, rules := [{ kind := .definition, who := "Good faith", what := "honesty in fact in the conduct or transaction", quote := "Good faith means honesty in fact in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "s", some 33⟩, rules := [{ kind := .definition, who := "Inadvertent error", what := "unintentional error occurring despite procedures adapted to avoid errors", quote := "Inadvertent error means a mechanical, electronic," }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "t", some 34⟩, rules := [{ kind := .definition, who := "Judgmental system of evaluating applicants", what := "system evaluating applicant creditworthiness other than empirically sound system", refs := [⟨UsLaw.Cfr.T12.«s202.2», "p", some 26⟩], quote := "Judgmental system of evaluating applicants means any" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "u", some 35⟩, rules := [{ kind := .definition, who := "Marital status", what := "unmarried, married, or separated under state law", quote := "Marital status means the state of being" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "v", some 36⟩, rules := [{ kind := .definition, who := "Negative factor or value", what := "factor regarding elderly less favorable than warranted or than nonelderly", scope := "in relation to age of elderly applicants", quote := "Negative factor or value, in relation to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "w", some 37⟩, rules := [{ kind := .definition, who := "Open-end credit", what := "credit permitting purchases or loans from time to time", quote := "Open-end credit means credit extended under" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "x", some 38⟩, rules := [{ kind := .definition, who := "Person", what := "natural person, corporation, government, trust, estate, partnership, cooperative, association", quote := "Person means a natural person, corporation, government" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "y", some 39⟩, rules := [{ kind := .definition, who := "Pertinent element of creditworthiness", what := "information obtained demonstrable to creditworthiness determination", scope := "judgmental system of evaluating applicants", refs := [⟨UsLaw.Cfr.T12.«s202.2», "t", some 34⟩], quote := "Pertinent element of creditworthiness, in relation to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "z", some 40⟩, rules := [{ kind := .definition, who := "Prohibited basis", what := "race, color, religion, national origin, sex, marital status, age, assistance, rights", quote := "Prohibited basis means race, color, religion," }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.2», "aa", some 41⟩, rules := [{ kind := .definition, who := "State", what := "state, DC, Puerto Rico, or territory or possession", quote := "State means any state, the District of" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s202_3 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Public utilities credit", what := "credit involving utility services if charges regulated by government", quote := "Public utilities credit refers to extensions of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "a/i", some 1⟩, rules := [{ kind := .exemption, who := "public utilities credit", what := "exempt from § 202.5(d)(1) concerning marital status", refs := [⟨UsLaw.Cfr.T12.«s202.3», "a", some 0⟩], quote := "Section 202.5(d)(1) concerning information about" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "a/ii", some 2⟩, rules := [{ kind := .exemption, who := "public utilities credit", what := "exempt from § 202.12(b) relating to record retention", refs := [⟨UsLaw.Cfr.T12.«s202.12», "b", some 4⟩, ⟨UsLaw.Cfr.T12.«s202.3», "a", some 0⟩], quote := "Section 202.12(b) relating to record retention." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩, rules := [{ kind := .definition, who := "Securities credit", what := "credit subject to Securities Exchange Act section 7 or broker-dealer regulation", quote := "Securities credit refers to extensions of credit" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b/i", some 4⟩, rules := [{ kind := .exemption, who := "securities credit", what := "exempt from § 202.5(b) concerning sex of applicant", refs := [⟨UsLaw.Cfr.T12.«s202.5», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Section 202.5(b) concerning information about" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b/ii", some 5⟩, rules := [{ kind := .exemption, who := "securities credit", what := "exempt from § 202.5(c) concerning spouse or former spouse", refs := [⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Section 202.5(c) concerning information about" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b/iii", some 6⟩, rules := [{ kind := .exemption, who := "securities credit", what := "exempt from § 202.5(d)(1) concerning marital status", refs := [⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Section 202.5(d)(1) concerning information about" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b/iv", some 7⟩, rules := [{ kind := .exemption, who := "securities credit", what := "exempt from § 202.7(b) name designation to extent necessary to comply", refs := [⟨UsLaw.Cfr.T12.«s202.7», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Section 202.7(b) relating to designation of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b/v", some 8⟩, rules := [{ kind := .exemption, who := "securities credit", what := "exempt from § 202.7(c) open-end action based on name or marital change", refs := [⟨UsLaw.Cfr.T12.«s202.7», "c", some 2⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Section 202.7(c) relating to action concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b/vi", some 9⟩, rules := [{ kind := .exemption, who := "securities credit", what := "exempt from § 202.7(d) relating to signatures", refs := [⟨UsLaw.Cfr.T12.«s202.7», "d", some 6⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Section 202.7(d) relating to the signature" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b/vii", some 10⟩, rules := [{ kind := .exemption, who := "securities credit", what := "exempt from § 202.10 credit information furnishing", refs := [⟨UsLaw.Cfr.T12.«s202.10», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Section 202.10 relating to furnishing of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "b/viii", some 11⟩, rules := [{ kind := .exemption, who := "securities credit", what := "exempt from § 202.12(b) record retention", refs := [⟨UsLaw.Cfr.T12.«s202.12», "b", some 4⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Section 202.12(b) relating to record retention." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "c", some 12⟩, rules := [{ kind := .definition, who := "Incidental credit", what := "consumer credit not card, finance charge, or over four installments", refs := [⟨UsLaw.Cfr.T12.«s202.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s202.3», "b", some 3⟩], quote := "Incidental credit refers to extensions of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "c/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "c/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "c/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "i", some 16⟩, rules := [{ kind := .exemption, who := "incidental credit", what := "exempt from § 202.5(b) sex inquiry only as necessary for medical", refs := [⟨UsLaw.Cfr.T12.«s202.5», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.3», "c", some 12⟩], quote := "Section 202.5(b) concerning information about" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.3», "ii", some 17⟩, rules := [{ kind := .exemption, who := "incidental credit", what := "exempt from §§ 202.5(c), 202.5(d)(1), 202.5(d)(2), 202.7(d), 202.9, 202.10, and 202.12(b)", refs := [⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩, ⟨UsLaw.Cfr.T12.«s202.7», "d", some 6⟩, ⟨UsLaw.Cfr.T12.«s202.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.10», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.12», "b", some 4⟩, ⟨UsLaw.Cfr.T12.«s202.3», "c", some 12⟩], quote := "Section 202.5(c) concerning information about" },
-        { kind := .definition, who := "Government credit", what := "credit extended to governments, subdivisions, agencies, or instrumentalities", quote := "Government credit refers to extensions of credit" },
-        { kind := .exemption, who := "government credit", what := "exempt from regulation requirements", exc := ["§ 202.4(a) general rule against discrimination"], refs := [⟨UsLaw.Cfr.T12.«s202.4», "a", some 0⟩], quote := "Except for § 202.4(a), the general" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s202_4 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.4», "a", some 0⟩, rules := [{ kind := .prohibition, who := "creditor", what := "not discriminate against applicant on prohibited basis in credit transaction", refs := [⟨UsLaw.Cfr.T12.«s202.2», "z", some 40⟩], quote := "creditor shall not discriminate against an applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "creditor", what := "not make statements discouraging reasonable person on prohibited basis", refs := [⟨UsLaw.Cfr.T12.«s202.2», "z", some 40⟩], quote := "creditor shall not make any oral or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.4», "c", some 2⟩, rules := [{ kind := .duty, who := "creditor", what := "take written applications for dwelling-related credit covered by § 202.13(a)", refs := [⟨UsLaw.Cfr.T12.«s202.13», "a", some 0⟩], quote := "creditor shall take written applications for" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.4», "d", some 3⟩, rules := [{ kind := .duty, who := "creditor", what := "provide written disclosures clear, conspicuous, retainable", exc := ["disclosures required by §§ 202.5 and 202.13"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.13», "", none⟩], quote := "provide the disclosures in a clear and" },
-        { kind := .permission, who := "creditor", what := "provide required written disclosures in electronic form subject to E-Sign Act", refs := [⟨UsLaw.Usc.T15.«s7001», "", none⟩], quote := "may be provided to the applicant in" },
-        { kind := .permission, who := "creditor", what := "provide specified electronic disclosures on application form without E-Sign consent", refs := [⟨UsLaw.Cfr.T12.«s202.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s202.5», "b/2", some 7⟩, ⟨UsLaw.Cfr.T12.«s202.13», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.14», "a/2/i", some 3⟩], quote := "may be provided to the applicant in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.4», "e", some 4⟩, rules := [{ kind := .permission, who := "creditor", what := "make disclosures in languages other than English", cond := ["available in English upon request"], quote := "Disclosures may be made in languages other" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s202_5 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "a", some 0⟩, rules := [{ kind := .permission, who := "creditor", what := "request any information in connection with credit transaction", exc := ["provided in paragraphs (b) through (d)"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩, ⟨UsLaw.Cfr.T12.«s202.5», "d", some 14⟩], quote := "creditor may request any information in" },
-        { kind := .duty, who := "creditor", what := "request dwelling monitoring information required by § 202.13", refs := [⟨UsLaw.Cfr.T12.«s202.13», "", none⟩], quote := "creditor shall request information for monitoring" },
-        { kind := .permission, who := "creditor", what := "obtain information required by court or enforcement agency compliance order", quote := "creditor may obtain information required by" },
-        { kind := .permission, who := "creditor", what := "obtain restricted info for special purpose credit program eligibility", refs := [⟨UsLaw.Cfr.T12.«s202.8», "b", some 6⟩, ⟨UsLaw.Cfr.T12.«s202.8», "c", some 7⟩, ⟨UsLaw.Cfr.T12.«s202.8», "d", some 8⟩], quote := "creditor may obtain information that is otherwise" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "b", some 1⟩, rules := [{ kind := .prohibition, who := "creditor", what := "not inquire about race, color, religion, national origin, or sex", exc := ["provided in paragraphs (b)(1) and (b)(2)"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s202.5», "b/2", some 7⟩], quote := "creditor shall not inquire about the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "b/1", some 2⟩, rules := [{ kind := .permission, who := "creditor", what := "inquire about protected classes for conducting self-test under § 202.15", refs := [⟨UsLaw.Cfr.T12.«s202.15», "", none⟩, ⟨UsLaw.Cfr.T12.«s202.5», "b", some 1⟩], quote := "creditor may inquire about the race," },
-        { kind := .duty, who := "creditor", what := "disclose specified self-test notices at time information requested", refs := [⟨UsLaw.Cfr.T12.«s202.5», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T12.«s202.5», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T12.«s202.5», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T12.«s202.5», "b/1/iv", some 6⟩], quote := "creditor that makes such an inquiry shall" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "b/1/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "b/1/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "b/2", some 7⟩, rules := [{ kind := .permission, who := "creditor", what := "request applicant designate title if disclosed as optional", quote := "applicant may be requested to designate a" },
-        { kind := .duty, who := "creditor", what := "use only sex-neutral terms on application form", exc := ["optional title designation"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "b/2", some 7⟩], quote := "application form shall otherwise use only" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩, rules := [{ kind := .prohibition, who := "creditor", what := "not request information concerning spouse or former spouse", exc := ["permitted in paragraph (c)"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "c/i", some 9⟩, ⟨UsLaw.Cfr.T12.«s202.5», "c/ii", some 10⟩, ⟨UsLaw.Cfr.T12.«s202.5», "c/iii", some 11⟩, ⟨UsLaw.Cfr.T12.«s202.5», "c/iv", some 12⟩, ⟨UsLaw.Cfr.T12.«s202.5», "c/v", some 13⟩], quote := "creditor may not request any information" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "c/i", some 9⟩, rules := [{ kind := .permission, who := "creditor", what := "request information on applicant's spouse", cond := ["spouse will be permitted to use account"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩], quote := "spouse will be permitted to use" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "c/ii", some 10⟩, rules := [{ kind := .permission, who := "creditor", what := "request information on applicant's spouse", cond := ["spouse will be contractually liable on account"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩], quote := "spouse will be contractually liable on" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "c/iii", some 11⟩, rules := [{ kind := .permission, who := "creditor", what := "request information on applicant's spouse", cond := ["applicant relies on spouse's income for repayment"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩], quote := "applicant is relying on the spouse's" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "c/iv", some 12⟩, rules := [{ kind := .permission, who := "creditor", what := "request information on applicant's spouse", cond := ["applicant resides in community property state or relies on community property"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩], quote := "applicant resides in a community property state" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "c/v", some 13⟩, rules := [{ kind := .permission, who := "creditor", what := "request information on applicant's spouse or former spouse", cond := ["applicant relies on alimony, child support, or maintenance"], refs := [⟨UsLaw.Cfr.T12.«s202.5», "c", some 8⟩], quote := "applicant is relying on alimony, child support," },
-        { kind := .permission, who := "creditor", what := "request applicant list liable accounts and account holders' names and addresses", quote := "creditor may request that an applicant list" },
-        { kind := .permission, who := "creditor", what := "ask applicant to list names under which previously received credit", quote := "creditor may also ask an applicant to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "d", some 14⟩, rules := [{ kind := .prohibition, who := "creditor", what := "not inquire about marital status for individual unsecured credit", exc := ["applicant resides in or relies on community property state"], refs := [⟨UsLaw.Cfr.T12.«s202.2», "u", some 35⟩], quote := "creditor shall not inquire about the applicant's" },
-        { kind := .permission, who := "creditor", what := "inquire marital status using married, unmarried, and separated", cond := ["application is for other than individual unsecured credit"], refs := [⟨UsLaw.Cfr.T12.«s202.2», "u", some 35⟩], quote := "creditor may inquire about the applicant's marital" },
-        { kind := .prohibition, who := "creditor", what := "not inquire whether income derives from alimony, child support, or maintenance", exc := ["discloses such income need not be revealed"], quote := "creditor shall not inquire whether income stated" },
-        { kind := .prohibition, who := "creditor", what := "not inquire about birth control, childbearing, childrearing intentions or capability", quote := "creditor shall not inquire about birth control" },
-        { kind := .permission, who := "creditor", what := "inquire about number and ages of dependents and obligations", cond := ["requested without regard to prohibited basis"], refs := [⟨UsLaw.Cfr.T12.«s202.2», "z", some 40⟩], quote := "creditor may inquire about the number and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.5», "e", some 15⟩, rules := [{ kind := .permission, who := "creditor", what := "inquire about permanent residency and immigration status", quote := "creditor may inquire about the permanent residency" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s202_6 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "a", some 0⟩, rules := [{ kind := .permission, who := "creditor", what := "consider any information obtained", exc := ["used to discriminate on prohibited basis"], quote := "a creditor may consider any information" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "creditor", what := "take prohibited basis into account in evaluation", quote := "a creditor shall not take a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/2/i", some 4⟩, rules := [{ kind := .prohibition, who := "creditor", what := "consider applicant age or public assistance income", exc := ["as permitted in paragraph (b)(2)"], quote := "shall not take into account an" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "creditor", what := "use applicant age as predictive variable", cond := ["empirically derived statistically sound scoring system"], exc := ["elderly applicant assigned negative factor"], quote := "creditor may use an applicant's age" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/2/iii", some 6⟩, rules := [{ kind := .permission, who := "creditor", what := "consider age or public assistance income", cond := ["in a judgmental system"], quote := "creditor may consider an applicant's age" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/2/iv", some 7⟩, rules := [{ kind := .permission, who := "creditor", what := "consider age of elderly applicant", cond := ["used to favor elderly applicant"], quote := "creditor may consider the age of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/3", some 8⟩, rules := [{ kind := .prohibition, who := "creditor", what := "assume or use aggregate childbearing childrearing statistics", quote := "shall not make assumptions or use" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/4", some 9⟩, rules := [{ kind := .prohibition, who := "creditor", what := "consider telephone listing in consumer credit applicant's name", quote := "shall not take into account whether" },
-        { kind := .permission, who := "creditor", what := "consider telephone in applicant residence", quote := "may take into account whether there" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/5", some 10⟩, rules := [{ kind := .prohibition, who := "creditor", what := "discount or exclude income on prohibited basis", quote := "shall not discount or exclude from" },
-        { kind := .permission, who := "creditor", what := "consider amount and probable continuance of income", quote := "may consider the amount and probable" },
-        { kind := .duty, who := "creditor", what := "consider alimony child support separate maintenance as income", cond := ["likely to be consistently made"], quote := "creditor shall consider such payments as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/6/i", some 12⟩, rules := [{ kind := .duty, who := "creditor", what := "consider credit history of joint or authorized accounts", cond := ["creditor considers credit history for qualified applicants"], refs := [⟨UsLaw.Cfr.T12.«s202.6», "b/6", some 11⟩], quote := "The credit history, when available, of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/6/ii", some 13⟩, rules := [{ kind := .duty, who := "creditor", what := "consider information showing credit history does not reflect creditworthiness", cond := ["on applicant request"], refs := [⟨UsLaw.Cfr.T12.«s202.6», "b/6", some 11⟩], quote := "On the applicant's request, any" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/6/iii", some 14⟩, rules := [{ kind := .duty, who := "creditor", what := "consider credit history of spouse or former spouse", cond := ["on applicant request demonstrating it reflects creditworthiness"], refs := [⟨UsLaw.Cfr.T12.«s202.6», "b/6", some 11⟩], quote := "On the applicant's request, the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/7", some 15⟩, rules := [{ kind := .permission, who := "creditor", what := "consider immigration status or permanent resident status", quote := "creditor may consider the applicant's immigration" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/8", some 16⟩, rules := [{ kind := .duty, who := "creditor", what := "evaluate married and unmarried applicants by same standards", exc := ["otherwise permitted or required by law"], quote := "evaluate married and unmarried applicants by" },
-        { kind := .prohibition, who := "creditor", what := "treat joint applicants differently based on marital relationship", quote := "shall not treat applicants differently based" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "b/9", some 17⟩, rules := [{ kind := .prohibition, who := "creditor", what := "consider race color religion national origin or sex", exc := ["otherwise permitted or required by law"], quote := "creditor shall not consider race, color" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.6», "c", some 18⟩, rules := [{ kind := .effect, who := "creditor", what := "considering state property laws does not constitute unlawful discrimination", quote := "does not constitute unlawful discrimination for" }] }],
-    worded := [some 0, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s202_7 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "creditor", what := "refuse individual account on prohibited basis", quote := "shall not refuse to grant an" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "b", some 1⟩, rules := [{ kind := .prohibition, who := "creditor", what := "refuse account in birth-given spouse or combined surname", quote := "shall not refuse to allow an" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "c", some 2⟩, rules := [{ kind := .prohibition, who := "creditor", what := "take prohibited actions on existing open-end account", exc := ["evidence of inability or unwillingness to repay"], refs := [⟨UsLaw.Cfr.T12.«s202.7», "c/i", some 3⟩, ⟨UsLaw.Cfr.T12.«s202.7», "c/ii", some 4⟩, ⟨UsLaw.Cfr.T12.«s202.7», "c/iii", some 5⟩], quote := "creditor shall not take any of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "c/i", some 3⟩, rules := [{ kind := .prohibition, who := "creditor", what := "require reapplication on age retirement name or marital change", exc := ["as provided in paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T12.«s202.7», "c", some 2⟩], quote := "Require a reapplication, except as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "c/ii", some 4⟩, rules := [{ kind := .prohibition, who := "creditor", what := "change account terms on age retirement name marital change", refs := [⟨UsLaw.Cfr.T12.«s202.7», "c", some 2⟩], quote := "Change the terms of the account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "c/iii", some 5⟩, rules := [{ kind := .prohibition, who := "creditor", what := "terminate account on age retirement name or marital change", refs := [⟨UsLaw.Cfr.T12.«s202.7», "c", some 2⟩], quote := "Terminate the account" },
-        { kind := .permission, who := "creditor", what := "require reapplication on marital status change", cond := ["credit based on spouse income and income insufficient"], quote := "creditor may require a reapplication for" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "d", some 6⟩, rules := [{ kind := .prohibition, who := "creditor", what := "require signature of applicant spouse or other person", cond := ["applicant qualifies under creditor creditworthiness standards"], exc := ["applicant is a joint applicant"], quote := "creditor shall not require the signature" },
-        { kind := .prohibition, who := "creditor", what := "deem joint financial statement as joint credit application", quote := "creditor shall not deem the submission" },
-        { kind := .permission, who := "creditor", what := "require signature of co-owner on necessary instruments", cond := ["unsecured credit relies on jointly owned property"], quote := "creditor may require the signature of" },
-        { kind := .permission, who := "creditor", what := "require spouse signature on necessary community property instruments", cond := ["applicant requests unsecured credit in community property state"], refs := [⟨UsLaw.Cfr.T12.«s202.7», "d/i", some 7⟩, ⟨UsLaw.Cfr.T12.«s202.7», "d/ii", some 8⟩], quote := "creditor may require the signature of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "d/i", some 7⟩, rules := [{ kind := .effect, who := "applicant", what := "state law denies power to manage sufficient community property", refs := [⟨UsLaw.Cfr.T12.«s202.7», "d", some 6⟩], quote := "Applicable state law denies the applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "d/ii", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "applicant lacks sufficient separate property to qualify", refs := [⟨UsLaw.Cfr.T12.«s202.7», "d", some 6⟩], quote := "applicant does not have sufficient separate" },
-        { kind := .permission, who := "creditor", what := "require spouse or other signature on secured credit instruments", cond := ["applicant requests secured credit"], quote := "creditor may require the signature of" },
-        { kind := .permission, who := "creditor", what := "request cosigner guarantor endorser or similar additional party", cond := ["personal liability needed under creditworthiness standards"], quote := "creditor may request a cosigner, guarantor" },
-        { kind := .prohibition, who := "creditor", what := "require that applicant spouse be the additional party", quote := "creditor shall not require that the" },
-        { kind := .prohibition, who := "creditor", what := "impose prohibited requirements upon an additional party", quote := "creditor shall not impose requirements upon" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.7», "e", some 9⟩, rules := [{ kind := .prohibition, who := "creditor", what := "refuse credit or terminate account for unavailable insurance", cond := ["insurance unavailable based on applicant age"], quote := "creditor shall not refuse to extend" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s202_8 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "a", some 0⟩, rules := [{ kind := .permission, who := "creditor", what := "extend special purpose credit under eligible credit programs", refs := [⟨UsLaw.Cfr.T12.«s202.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s202.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s202.8», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s202.8», "b", some 6⟩], quote := "permit a creditor to extend special" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "a/1", some 1⟩, rules := [{ kind := .definition, who := "credit assistance program", what := "authorized by law for economically disadvantaged class", refs := [⟨UsLaw.Cfr.T12.«s202.8», "a", some 0⟩], quote := "Any credit assistance program expressly authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "a/2", some 2⟩, rules := [{ kind := .definition, who := "credit assistance program", what := "offered by 501(c) nonprofit for members or disadvantaged", refs := [⟨UsLaw.Cfr.T12.«s202.8», "a", some 0⟩], quote := "Any credit assistance program offered by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "special purpose credit program", what := "established under written plan identifying class and standards", refs := [⟨UsLaw.Cfr.T12.«s202.8», "a/3", some 3⟩], quote := "The program is established and administered" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "special purpose credit program", what := "administered to extend credit to disadvantaged class", refs := [⟨UsLaw.Cfr.T12.«s202.8», "a/3", some 3⟩], quote := "program is established and administered to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "b", some 6⟩, rules := [{ kind := .effect, who := "regulation", what := "applies to special purpose credit programs except as modified", refs := [⟨UsLaw.Cfr.T12.«s202.8», "a", some 0⟩], quote := "All the provisions of this regulation" },
-        { kind := .effect, who := "special purpose credit program", what := "qualifies only if not established to discriminate", refs := [⟨UsLaw.Cfr.T12.«s202.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s202.8», "a/3", some 3⟩], quote := "qualifies as a special purpose credit" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "c", some 7⟩, rules := [{ kind := .permission, who := "creditor", what := "request and consider common characteristic information for eligibility", cond := ["program participants required to possess common characteristic"], refs := [⟨UsLaw.Cfr.T12.«s202.8», "a", some 0⟩], quote := "creditor may request and consider information" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.8», "d", some 8⟩, rules := [{ kind := .permission, who := "creditor", what := "request and consider marital status and support income", cond := ["financial need is program criterion"], refs := [⟨UsLaw.Cfr.T12.«s202.8», "a", some 0⟩], quote := "creditor may request and consider, in" },
-        { kind := .permission, who := "creditor", what := "obtain spouse or other signature on program instrument", cond := ["signature required by federal or state law"], quote := "creditor may obtain the signature of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s202_9 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s202.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "a/i", some 1⟩, rules := [{ kind := .duty, who := "creditor", what := "notify applicant of approval counteroffer or adverse action", when := "within 30 days after completed application", refs := [⟨UsLaw.Cfr.T12.«s202.9», "a", some 0⟩], quote := "30 days after receiving a completed" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "a/ii", some 2⟩, rules := [{ kind := .duty, who := "creditor", what := "notify applicant of adverse action on incomplete application", exc := ["notice provided under paragraph (c)"], when := "within 30 days after adverse action", refs := [⟨UsLaw.Cfr.T12.«s202.9», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s202.9», "ii/c", some 14⟩], quote := "30 days after taking adverse action" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "a/iii", some 3⟩, rules := [{ kind := .duty, who := "creditor", what := "notify applicant of adverse action on existing account", when := "within 30 days after adverse action", refs := [⟨UsLaw.Cfr.T12.«s202.9», "a", some 0⟩], quote := "30 days after taking adverse action" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "a/iv", some 4⟩, rules := [{ kind := .duty, who := "creditor", what := "notify applicant after unaccepted counteroffer", when := "within 90 days after counteroffer notice", refs := [⟨UsLaw.Cfr.T12.«s202.9», "a", some 0⟩], quote := "90 days after notifying the applicant" },
-        { kind := .duty, who := "creditor", what := "provide written adverse action notification with required contents", cond := ["adverse action taken"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "i", some 5⟩, ⟨UsLaw.Cfr.T12.«s202.9», "ii", some 6⟩], quote := "notification given to an applicant when" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "i", some 5⟩, rules := [{ kind := .effect, who := "adverse action notification", what := "contains statement of specific reasons for action taken", refs := [⟨UsLaw.Cfr.T12.«s202.9», "a/iv", some 4⟩], quote := "A statement of specific reasons for" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii", some 6⟩, rules := [{ kind := .effect, who := "adverse action notification", what := "contains disclosure of right to statement of reasons", refs := [⟨UsLaw.Cfr.T12.«s202.9», "a/iv", some 4⟩], quote := "disclosure of the applicant's right to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/i/A", some 8⟩, rules := [{ kind := .permission, who := "creditor", what := "give statement of action taken orally or in writing", cond := ["business gross revenues $1 million or less"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "ii/i", some 7⟩], quote := "statement of the action taken may" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/i/B", some 9⟩, rules := [{ kind := .permission, who := "creditor", what := "disclose right to statement of reasons at application", cond := ["business gross revenues $1 million or less"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "ii/i", some 7⟩], quote := "Disclosure of an applicant's right to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/i/C", some 10⟩, rules := [{ kind := .effect, who := "creditor", what := "satisfies notification requirements by oral statements", cond := ["telephone application by qualifying small business"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "ii/i", some 7⟩], quote := "creditor satisfies the requirements of paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/ii/A", some 12⟩, rules := [{ kind := .duty, who := "creditor", what := "notify large business applicant of action taken", when := "within a reasonable time", refs := [⟨UsLaw.Cfr.T12.«s202.9», "ii/ii", some 11⟩], quote := "Notify the applicant, within a reasonable" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/ii/B", some 13⟩, rules := [{ kind := .duty, who := "creditor", what := "provide written reasons for adverse action upon request", cond := ["large business applicant requests within 60 days"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "ii/ii", some 11⟩], quote := "Provide a written statement of the" },
-        { kind := .duty, who := "creditor", what := "provide ECOA notice substantially in prescribed form", refs := [⟨UsLaw.Cfr.T12.«s202.9», "a/iv", some 4⟩], quote := "creditor shall provide a notice that" },
-        { kind := .duty, who := "creditor", what := "state specific principal reasons for adverse action", refs := [⟨UsLaw.Cfr.T12.«s202.9», "i", some 5⟩], quote := "statement of reasons for adverse action" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/c", some 14⟩, rules := [{ kind := .duty, who := "creditor", what := "notify applicant of action or incompleteness", when := "within 30 days after incomplete application", refs := [⟨UsLaw.Cfr.T12.«s202.9», "a", some 0⟩], quote := "creditor shall notify the applicant either" },
-        { kind := .duty, who := "creditor", what := "send written notice specifying needed information and deadline", cond := ["additional information needed from applicant"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "ii/c", some 14⟩], quote := "creditor shall send a written notice" },
-        { kind := .exemption, who := "creditor", what := "notification requirements under section", cond := ["applicant fails to respond within designated time"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "ii/c", some 14⟩], quote := "creditor shall have no further obligation" },
-        { kind := .duty, who := "creditor", what := "take action and notify applicant upon receiving information", cond := ["applicant supplies information within designated period"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s202.9», "ii/c", some 14⟩], quote := "creditor shall take action on the" },
-        { kind := .permission, who := "creditor", what := "inform applicant orally of need for additional information", quote := "creditor may inform the applicant orally" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s202.9», "ii/d", some 15⟩, rules := [{ kind := .effect, who := "creditor", what := "oral notifications satisfy section requirements", cond := ["creditor received at most 150 applications"], quote := "requirements of this section (including statements" },
-        { kind := .permission, who := "creditor", what := "treat application as withdrawn without notifying action taken", cond := ["approved application not inquired about in 30 days"], refs := [⟨UsLaw.Cfr.T12.«s202.9», "a/i", some 1⟩], quote := "creditor may treat the application as" },
-        { kind := .effect, who := "creditor", what := "notification to one applicant satisfies requirement", cond := ["application involves multiple applicants"], quote := "notification need only be given to" },
-        { kind := .exemption, who := "creditor", what := "notify action taken", cond := ["third party application accepted by another creditor"], quote := "notification of action taken by any" },
-        { kind := .duty, who := "creditor", what := "comply with section on adverse action directly or third party", cond := ["no credit offered or counteroffer unaccepted"], quote := "each creditor taking adverse action must" },
-        { kind := .duty, who := "third party", what := "disclose identity of each creditor on whose behalf notice given", quote := "notice given by a third party" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s204_1 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Board", what := "issue this part under Federal Reserve Act and International Banking Act", refs := [⟨UsLaw.Usc.T12.«s461», "", none⟩, ⟨UsLaw.Usc.T12.«s3105», "", none⟩], quote := "This part is issued under the authority" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "Board", what := "relate to reserve requirements facilitating implementation of monetary policy", quote := "This part relates to reserve requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "specified bank", what := "maintain reserves in accordance with this part", refs := [⟨UsLaw.Usc.T12.«s1813», "h", some 33⟩, ⟨UsLaw.Usc.T12.«s1815», "", none⟩], quote := "Any insured bank as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "specified savings bank", what := "maintain reserves in accordance with this part", refs := [⟨UsLaw.Usc.T12.«s1813», "f", some 31⟩, ⟨UsLaw.Usc.T12.«s1813», "g", some 32⟩], quote := "Any savings bank or mutual savings" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "specified credit union", what := "maintain reserves in accordance with this part", refs := [⟨UsLaw.Usc.T12.«s1752», "7", some 6⟩, ⟨UsLaw.Usc.T12.«s1781», "", none⟩], quote := "Any insured credit union as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "Federal Home Loan Bank member", what := "maintain reserves in accordance with this part", refs := [⟨UsLaw.Usc.T12.«s1422», "4", some 5⟩], quote := "Any member as defined in section" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/1/v", some 8⟩, rules := [{ kind := .duty, who := "specified insured institution", what := "maintain reserves in accordance with this part", quote := "Any insured institution as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/2", some 9⟩, rules := [{ kind := .duty, who := "foreign bank branch or agency", what := "comply as if a member bank", cond := ["parent bank or controlling group exceeds $1 billion assets"], exc := ["otherwise provided by the Board"], amt := "$1,000,000,000", scope := "United States", quote := "foreign bank's branch or agency located" },
-        { kind := .duty, who := "other eligible foreign bank branch", what := "maintain reserves as a nonmember depository institution", scope := "United States", refs := [⟨UsLaw.Usc.T12.«s1815», "", none⟩], quote := "In addition, any other foreign bank's" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/3", some 10⟩, rules := [{ kind := .duty, who := "Edge or Agreement Corporation", what := "comply in same manner as a member bank", exc := ["otherwise provided by the Board"], refs := [⟨UsLaw.Usc.T12.«s611», "", none⟩, ⟨UsLaw.Usc.T12.«s601», "", none⟩], quote := "required to comply with the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/4", some 11⟩, rules := [{ kind := .exemption, who := "banker's bank", what := "exempt from this part", cond := ["organized solely for financial institutions", "owned primarily by client institutions", "does no business with general public"], quote := "This part does not apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.1», "c/5", some 12⟩, rules := [{ kind := .exemption, who := "deposit payable outside US", what := "exempt from this part", quote := "do not apply to any deposit" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s204_10 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "a/1", some 1⟩, rules := [{ kind := .power, who := "Board", what := "establish interest on balances at rates not exceeding short-term interest rates", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T12.«s204.10», "c", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "a/2", some 2⟩, rules := [{ kind := .effect, who := "balance amount", what := "determined at close of Federal Reserve Bank's business day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "a/3", some 3⟩, rules := [{ kind := .definition, who := "short-term interest rates", what := "rates on obligations with maturities of no more than one year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "a/4", some 4⟩, rules := [{ kind := .power, who := "Board", what := "prescribe other terms and conditions for payment of interest on balances", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "b/1", some 6⟩, rules := [{ kind := .effect, who := "eligible institution master account interest", what := "equals IORB rate on a day multiplied by total balances maintained", amt := "3.90%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "b/2/i", some 8⟩, rules := [{ kind := .effect, who := "term deposit interest", what := "equals principal multiplied by Board advance rate consistent with monetary policy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "b/2/ii", some 9⟩, rules := [{ kind := .effect, who := "term deposit interest", what := "equals principal multiplied by rate determined by offering auction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "b/3", some 10⟩, rules := [{ kind := .definition, who := "master account", what := "record of debtor-creditor deposit relationship between Federal Reserve Bank and eligible institution", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "c", some 11⟩, rules := [{ kind := .permission, who := "pass-through correspondent", what := "pass back interest paid on reserve requirement balances to respondent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "d/1", some 13⟩, rules := [{ kind := .power, who := "Reserve Bank", what := "establish excess balance account for eligible institutions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "d/2", some 14⟩, rules := [{ kind := .duty, who := "participating eligible institutions", what := "authorize another institution to act as agent for general account management", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "d/3", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "use excess balance account balances for general payments or other activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "d/4", some 16⟩, rules := [{ kind := .effect, who := "excess balance account interest", what := "equals IORB rate multiplied by total balances maintained on that day", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "d/5", some 17⟩, rules := [{ kind := .power, who := "Reserve Bank", what := "establish additional terms and conditions for excess balance account operation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "e/1", some 19⟩, rules := [{ kind := .permission, who := "Federal Reserve Bank", what := "accept term deposits from eligible institutions subject to Board terms", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "e/2", some 20⟩, rules := [{ kind := .prohibition, who := "term deposit", what := "satisfy any institution's reserve balance requirement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "e/3", some 21⟩, rules := [{ kind := .prohibition, who := "person", what := "use term deposit for general payments or settlement activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.10», "f", some 22⟩, rules := [{ kind := .purpose, who := "Board", what := "anticipates notice and comment for rate changes will generally be impracticable", quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s204_121 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "a/1/i", some 2⟩, rules := [{ kind := .exemption, who := "depository institution", what := "exempt from reserve requirements", cond := ["organized solely to do business with other financial institutions", "meets ownership and public business tests"], refs := [⟨UsLaw.Cfr.T12.«s204.121», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«s204.121», "a/1/iii", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "depository institution", what := "exempt from reserve requirements", cond := ["owned primarily by financial institutions with which it does business"], refs := [⟨UsLaw.Cfr.T12.«s204.121», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T12.«s204.121», "a/1/iii", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "bankers' banks", what := "depository institutions satisfying business and ownership criteria under section 19(b)(9)", refs := [⟨UsLaw.Cfr.T12.«s204.121», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T12.«s204.121», "a/1/ii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "a/2/i", some 6⟩, rules := [{ kind := .effect, who := "depository institution", what := "regarded as organized solely for depository institutions despite limited incidental other business", refs := [⟨UsLaw.Cfr.T12.«s204.121», "a/2/iii", some 8⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "a/2/ii", some 7⟩, rules := [{ kind := .effect, who := "depository institution", what := "regarded as owned primarily by institutions if 75 percent capital is owned", amt := "75%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "a/2/iii", some 8⟩, rules := [{ kind := .effect, who := "depository institution", what := "regarded as not doing business with public under customer and asset limits", amt := "10%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.121», "b", some 9⟩, rules := [{ kind := .permission, who := "depository institution", what := "satisfy reserve requirements via pass-through arrangements approved by Board", quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s204_122 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.122», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.122», "b", some 1⟩, rules := [{ kind := .permission, who := "IBF", what := "purchase IBF-eligible assets from or sell them to domestic or foreign customers", cond := ["transactions are at arm's length without recourse"], refs := [⟨UsLaw.Cfr.T12.«s204.8», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "IBF of U.S. depository institution", what := "purchase assets from or sell them to U.S. affiliates of establishing institution", quote := "" },
-        { kind := .prohibition, who := "IBF of Edge or Agreement corporation", what := "purchase assets from or sell assets to affiliates or non-establishing U.S. branches", quote := "" },
-        { kind := .prohibition, who := "IBF of U.S. branch or agency of foreign bank", what := "purchase assets from or sell assets to affiliates or other U.S. branches", quote := "" },
-        { kind := .permission, who := "IBF", what := "enter into repurchase agreement transactions", cond := ["customer is otherwise eligible to deal with IBFs"], refs := [⟨UsLaw.Cfr.T12.«s204.8», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.122», "c", some 2⟩, rules := [{ kind := .procedure, who := "IBF", what := "satisfy use-of-proceeds requirement for asset purchases", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.122», "d", some 3⟩, rules := [{ kind := .permission, who := "IBF", what := "sell third-party issued negotiable Euro-CDs, acceptances, or similar instruments", cond := ["assets qualify as IBF-eligible", "institution and affiliates do not endorse or guarantee"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s204_123 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.123», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.123», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.123», "c", some 2⟩, rules := [{ kind := .effect, who := "investment company or trust", what := "eligible to participate in Federal funds market", cond := ["conduit conditions in (c)(1) through (c)(3) met"], refs := [⟨UsLaw.Cfr.T12.«s204.123», "c/1", some 3⟩, ⟨UsLaw.Cfr.T12.«s204.123», "c/2", some 4⟩, ⟨UsLaw.Cfr.T12.«s204.123», "c/3", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.123», "c/1", some 3⟩, rules := [{ kind := .effect, who := "investment company or trust", what := "regarded as conduit", cond := ["entire beneficial interest held exclusively by depository institutions"], refs := [⟨UsLaw.Cfr.T12.«s204.2», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.123», "c/2", some 4⟩, rules := [{ kind := .duty, who := "investment company or trust", what := "limit assets to investments all beneficial interest holders could make directly", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.123», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "holders of beneficial interest", what := "make third party payments from accounts with investment company or trust", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.123», "d", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s204_124 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.124», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.124», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.124», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.124», "d", some 3⟩, rules := [{ kind := .effect, who := "obligation arising from repurchase agreement", what := "deemed not a deposit", cond := ["involves shares of MMMF whose portfolio consists wholly of US securities"], refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/B", some 13⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s204_125 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.125», "", none⟩, rules := [{ kind := .definition, who := "foreign, international, and supranational entities", what := "listed European, Latin American, African, Asian, and Middle Eastern entities", refs := [⟨UsLaw.Cfr.T12.«s204.2», "c/1/iii/E", some 63⟩, ⟨UsLaw.Cfr.T12.«s204.2», "f/1/iv/E", some 87⟩, ⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B/5", some 10⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s204_126 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.126», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.126», "b", some 1⟩, rules := [{ kind := .definition, who := "exempt institutions", what := "listed entities in § 204.2(a)(1)(vii)(A) and specified subsidiaries of depository institutions", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/A", some 9⟩, ⟨UsLaw.Cfr.T12.«s204.126», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s204.126», "b/2", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.126», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.126», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.126», "c", some 4⟩, rules := [{ kind := .duty, who := "depository institution purchasing Federal funds", what := "ascertain character of actual seller", quote := "" },
-        { kind := .duty, who := "exempt institution executing Federal funds sales for others", what := "disclose nature of actual lender for each transaction", cond := ["exempt institution gave general assurance sales would be for own account"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s204_127 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.127», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.127», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.127», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.127», "c/1", some 3⟩, rules := [{ kind := .duty, who := "selling depository institution", what := "give notice of intention to participate out loan contract to nondepository", when := "at time of initial transaction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.127», "c/2", some 4⟩, rules := [{ kind := .duty, who := "selling depository institution", what := "provide full and prompt notice when participating out to nondepository", when := "upon subsequent sale or participation", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s204_2 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "deposit", what := "unpaid money or credit held by depository institution in business", quote := "unpaid balance of money or its" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "deposit", what := "money or credit received for special or specific purpose", quote := "Money received or held by a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "deposit", what := "outstanding teller's, cashier's, certified check or draft drawn on institution", quote := "outstanding teller's check, or an outstanding" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/iv", some 5⟩, rules := [{ kind := .definition, who := "deposit", what := "due bill or liability to deliver or buy customer securities", quote := "due bill or other liability or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/v", some 6⟩, rules := [{ kind := .definition, who := "deposit", what := "affiliate liability supplying funds with maturity under 1.5 years", exc := ["obligation would not constitute a deposit"], quote := "liability of a depository institution's affiliate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vi", some 7⟩, rules := [{ kind := .definition, who := "deposit", what := "credit balances", quote := "Credit balances" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/A/1", some 10⟩, rules := [{ kind := .definition, who := "deposit", what := "obligation held for office in US of eligible institution", quote := "An office located in the United" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/A/2", some 11⟩, rules := [{ kind := .definition, who := "deposit", what := "obligation held for US government or agency", quote := "United States government or an agency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/A/3", some 12⟩, rules := [{ kind := .definition, who := "deposit", what := "obligation held for specified bank, fund, or facility", quote := "Export-Import Bank of the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/B", some 13⟩, rules := [{ kind := .definition, who := "deposit", what := "obligation from transfer of US obligations under repurchase agreement", quote := "Arises from a transfer of direct" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/C", some 14⟩, rules := [{ kind := .definition, who := "deposit", what := "uninsured subordinated obligation approved by supervisor with 5+ year maturity", quote := "not insured by a Federal agency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/D", some 15⟩, rules := [{ kind := .definition, who := "deposit", what := "one-day borrowing from dealer in securities of Federal funds", quote := "Arises from a borrowing by a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/E", some 16⟩, rules := [{ kind := .definition, who := "deposit", what := "obligation from creation, discount, and sale of eligible bankers' acceptance", refs := [⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "sale by a depository institution of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/1/viii", some 17⟩, rules := [{ kind := .definition, who := "deposit", what := "post-June 20, 1983 liability from ineligible bankers' acceptance", exc := ["held for account of paragraph (a)(1)(vii)(A) entity"], refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/A", some 9⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "liability of a depository institution that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/i", some 19⟩, rules := [{ kind := .definition, who := "deposit", what := "segregated trust funds kept apart from general assets", quote := "Trust funds received or held by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/ii", some 20⟩, rules := [{ kind := .definition, who := "deposit", what := "conditional, contingent, or endorser's liability", quote := "obligation that represents a conditional" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/iii", some 21⟩, rules := [{ kind := .definition, who := "deposit", what := "obligation whose proceeds are not used for loans, investments, liquid assets", quote := "Obligations, the proceeds of which are" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/iv", some 22⟩, rules := [{ kind := .definition, who := "deposit", what := "accounts payable", quote := "Accounts payable" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/v", some 23⟩, rules := [{ kind := .definition, who := "deposit", what := "hypothecated deposits created by payments on installment loans meeting conditions", quote := "Hypothecated deposits created by payments on" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/vi", some 24⟩, rules := [{ kind := .definition, who := "deposit", what := "dealer reserve and differential accounts meeting specified restrictions", quote := "Dealer reserve and differential accounts that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/vii", some 25⟩, rules := [{ kind := .definition, who := "deposit", what := "declared dividend between declaration date and payment date", quote := "dividend declared by a depository institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/viii", some 26⟩, rules := [{ kind := .definition, who := "deposit", what := "obligation representing a pass-through account", refs := [⟨UsLaw.Cfr.T12.«s204.2», "l", some 127⟩], quote := "obligation representing a pass through account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/ix", some 27⟩, rules := [{ kind := .definition, who := "deposit", what := "obligation from retaining max 10 percent interest in sold mortgages", amt := "max 10 percent", quote := "retention by the depository institution of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/x", some 28⟩, rules := [{ kind := .definition, who := "deposit", what := "housing loan-to-lender obligation issued to State or municipal authority", quote := "obligation issued to a State or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/xi", some 29⟩, rules := [{ kind := .definition, who := "deposit", what := "credit union shares held by NCUA or CLF under assistance", refs := [⟨UsLaw.Usc.T12.«s1795», "", none⟩], quote := "Shares of a credit union held" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "a/2/xii", some 30⟩, rules := [{ kind := .definition, who := "deposit", what := "inter-branch liability of foreign bank or Edge Corporation within US", quote := "liability of a United States branch" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1", some 32⟩, rules := [{ kind := .definition, who := "demand deposit", what := "deposit payable on demand or with notice/maturity under 7 days", quote := "demand deposit means a deposit that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1/i", some 33⟩, rules := [{ kind := .definition, who := "demand deposit", what := "checking accounts", quote := "Checking accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1/ii", some 34⟩, rules := [{ kind := .definition, who := "demand deposit", what := "certified, cashier's, teller's, and officer's checks", quote := "Certified, cashier's, teller's, and officer's" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1/iii", some 35⟩, rules := [{ kind := .definition, who := "demand deposit", what := "traveler's checks and money orders that are primary obligations", quote := "Traveler's checks and money orders that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1/iv", some 36⟩, rules := [{ kind := .definition, who := "demand deposit", what := "checks drawn by non-US office on US office account", quote := "non-United States office of a depository" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1/v", some 37⟩, rules := [{ kind := .definition, who := "demand deposit", what := "letters of credit sold for cash or equivalent", quote := "Letters of credit sold for cash" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1/vi", some 38⟩, rules := [{ kind := .definition, who := "demand deposit", what := "withheld taxes, insurance, and other withheld funds", quote := "Withheld taxes, withheld insurance and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1/vii", some 39⟩, rules := [{ kind := .definition, who := "demand deposit", what := "unrenewed matured time deposits or expired-notice time deposits", quote := "Time deposits that have matured or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/1/viii", some 40⟩, rules := [{ kind := .definition, who := "demand deposit", what := "obligation to pay check within six days where account debited", quote := "obligation to pay, on demand or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/2", some 41⟩, rules := [{ kind := .definition, who := "demand deposit", what := "accounts with notice right exceeding transfer limitations not NOW/ATS", refs := [⟨UsLaw.Cfr.T12.«s204.2», "d/2", some 67⟩, ⟨UsLaw.Cfr.T12.«s204.2», "b/3/ii", some 44⟩, ⟨UsLaw.Cfr.T12.«s204.2», "b/3/iii", some 47⟩], quote := "demand deposit also means deposits or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/3", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/3/i", some 43⟩, rules := [{ kind := .definition, who := "demand deposit", what := "time deposit or savings deposit under this part", quote := "account that is a time deposit" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/3/ii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/3/ii/A", some 45⟩, rules := [{ kind := .definition, who := "demand deposit", what := "seven-day notice check/NOW account held by eligible depositor", refs := [⟨UsLaw.Cfr.T12.«s204.2», "d/2", some 67⟩, ⟨UsLaw.Usc.T12.«s1832», "a", some 0⟩], quote := "Is subject to check, draft, negotiable" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/3/ii/B", some 46⟩, rules := [{ kind := .definition, who := "demand deposit", what := "seven-day notice preauthorized transfer account held by eligible NOW depositor", refs := [⟨UsLaw.Usc.T12.«s1832», "a", some 0⟩], quote := "From which the depositor is authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/3/iii", some 47⟩, rules := [{ kind := .definition, who := "demand deposit", what := "seven-day notice automatic transfer account held by eligible depositor", refs := [⟨UsLaw.Usc.T12.«s371a», "", none⟩], quote := "automatic transfer account or ATS account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "b/3/iv", some 48⟩, rules := [{ kind := .definition, who := "demand deposit", what := "IBF time deposits meeting regulatory requirements", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2", some 2⟩], quote := "IBF time deposits meeting the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/i", some 51⟩, rules := [{ kind := .definition, who := "time deposit", what := "deposit without withdrawal right within six days absent early penalty", quote := "deposit that the depositor does not" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/i/A", some 52⟩, rules := [{ kind := .definition, who := "time deposit", what := "funds payable on date at least seven days after deposit", quote := "Payable on a specified date not" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/i/B", some 53⟩, rules := [{ kind := .definition, who := "time deposit", what := "funds payable at expiration of at least seven days", quote := "Payable at the expiration of a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/i/C", some 54⟩, rules := [{ kind := .definition, who := "time deposit", what := "funds payable upon required written notice of at least seven days", quote := "Payable only upon written notice that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/i/D", some 55⟩, rules := [{ kind := .definition, who := "time deposit", what := "club accounts held under contract prohibiting withdrawal for 3+ months", amt := "min 3 months", quote := "Held in club accounts (such as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/i/E", some 56⟩, rules := [{ kind := .definition, who := "time deposit", what := "share certificates, certificates of indebtedness, and certificate/notice accounts", quote := "Share certificates and certificates of indebtedness" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/ii", some 57⟩, rules := [{ kind := .definition, who := "time deposit", what := "IBF time deposit meeting regulatory requirements", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2", some 2⟩], quote := "IBF time deposit meeting the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/iii", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/iii/A", some 59⟩, rules := [{ kind := .definition, who := "time deposit", what := "borrowings or bankers' acceptance held by non-US depository or Edge office", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "office located outside the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/iii/B", some 60⟩, rules := [{ kind := .definition, who := "time deposit", what := "borrowings or bankers' acceptance held by non-US foreign bank office", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "office located outside the United States of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/iii/C", some 61⟩, rules := [{ kind := .definition, who := "time deposit", what := "borrowings or bankers' acceptance held by foreign government agency", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "foreign national government, or an agency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/iii/D", some 62⟩, rules := [{ kind := .definition, who := "time deposit", what := "borrowings or bankers' acceptance held by international entity", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "international entity of which the United" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/1/iii/E", some 63⟩, rules := [{ kind := .definition, who := "time deposit", what := "borrowings or bankers' acceptance held by entity designated by Board", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "entity specifically designated by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "c/2", some 64⟩, rules := [{ kind := .permission, who := "depository institution", what := "may represent time deposit by certificate, passbook, statement, or book entry", quote := "time deposit may be represented by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "d/1", some 66⟩, rules := [{ kind := .definition, who := "savings deposit", what := "deposit subject to seven-day notice right not payable on specified date", quote := "savings deposit means a deposit or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "d/2", some 67⟩, rules := [{ kind := .definition, who := "savings deposit", what := "savings deposit or MMDA permitting transfers or withdrawals without count limit", refs := [⟨UsLaw.Cfr.T12.«s204.2», "d/1", some 66⟩], quote := "term “savings deposit” also means" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "d/3", some 68⟩, rules := [{ kind := .effect, who := "savings deposit", what := "deposit remains savings deposit if institution exercises notice right", quote := "continue to be classified as a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "d/4", some 69⟩, rules := [{ kind := .definition, who := "savings deposit", what := "trust department funds used to cover checks or drafts", quote := "Savings deposit does not include funds" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "e", some 70⟩, rules := [{ kind := .definition, who := "transaction account", what := "deposit permitting third-party payments or withdrawals by negotiable instrument/electronic device", quote := "Transaction account means a deposit or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "e/1", some 71⟩, rules := [{ kind := .definition, who := "transaction account", what := "demand deposits", refs := [⟨UsLaw.Cfr.T12.«s204.2», "b/1", some 32⟩], quote := "Demand deposits" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "e/2", some 72⟩, rules := [{ kind := .definition, who := "transaction account", what := "seven-day notice accounts subject to check, NOW accounts, and savings deposits", refs := [⟨UsLaw.Cfr.T12.«s204.2», "d/2", some 67⟩, ⟨UsLaw.Usc.T12.«s1832», "a", some 0⟩], quote := "including accounts described in paragraph (d)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "e/3", some 73⟩, rules := [{ kind := .definition, who := "transaction account", what := "seven-day notice ATS accounts and automatic transfer accounts", refs := [⟨UsLaw.Usc.T12.«s371a», "", none⟩], quote := "automatic transfer accounts or ATS accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "e/4", some 74⟩, rules := [{ kind := .definition, who := "transaction account", what := "seven-day notice accounts permitting transfers to other accounts or third parties", quote := "permitted or authorized to make withdrawals" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "e/5", some 75⟩, rules := [{ kind := .definition, who := "transaction account", what := "accounts permitting credit via check, draft, telephone, or electronic order", quote := "maintained in connection with an arrangement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "e/6", some 76⟩, rules := [{ kind := .definition, who := "transaction account", what := "non-time deposits and accounts Board determines to be transaction accounts", quote := "All deposits other than time deposits" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1", some 78⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/i", some 79⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "time or savings deposit with beneficial interest held non-naturally", quote := "beneficial interest is held by a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/ii", some 80⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "time or savings deposit credited to entity not natural person", exc := ["entire beneficial interest held by natural persons"], quote := "funds deposited to the credit of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/iii", some 81⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "transferable time deposit", quote := "transferable time deposit. A time deposit" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/iv", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/iv/A", some 83⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "time deposit obligation or acceptance held by non-US depository/Edge office", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "office located outside the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/iv/B", some 84⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "time deposit obligation or acceptance held by non-US foreign bank office", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "office located outside the United States of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/iv/C", some 85⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "time deposit obligation or acceptance held by foreign government agency", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "foreign national government, or an agency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/iv/D", some 86⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "time deposit obligation or acceptance held by international entity", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "international entity of which the United" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/1/iv/E", some 87⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "time deposit obligation or acceptance held by Board-designated entity", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii", some 8⟩, ⟨UsLaw.Usc.T12.«s372», "", none⟩], quote := "entity specifically designated by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "f/2", some 88⟩, rules := [{ kind := .definition, who := "nonpersonal time deposit", what := "nontransferable time deposit in IRA, Keogh, 401(k), or deferred-compensation plan", refs := [⟨UsLaw.Usc.T26.«s401», "", none⟩, ⟨UsLaw.Usc.T26.«s401», "k", some 387⟩, ⟨UsLaw.Usc.T26.«s408», "", none⟩], quote := "Nonpersonal time deposit does not include" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "g", some 89⟩, rules := [{ kind := .definition, who := "natural person", what := "individual or sole proprietorship, excluding corporations, partnerships, and associations", quote := "Natural person means an individual or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h/1", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h/1/i", some 92⟩, rules := [{ kind := .definition, who := "Eurocurrency liabilities", what := "net balances due to non-US offices and IBFs from US offices", quote := "Net balances due to its non-United" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h/1/ii/A", some 94⟩, rules := [{ kind := .definition, who := "Eurocurrency liabilities", what := "assets acquired from US offices held by non-US offices, IBF, or Edge", scope := "depository institution organized in US", quote := "assets (including participations) acquired from its" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h/1/ii/B", some 95⟩, rules := [{ kind := .definition, who := "Eurocurrency liabilities", what := "assets acquired from US offices held by non-US offices, IBF, or parents", scope := "Edge or Agreement Corporation", quote := "assets (including participations) acquired from its United" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h/1/iii", some 96⟩, rules := [{ kind := .definition, who := "Eurocurrency liabilities", what := "non-US office credit outstanding to US residents", exc := ["credit $100k or less", "under $1m computation threshold", "to IBF", "reserves maintained"], amt := "$100,000; $1,000,000", quote := "Credit outstanding from its non-United States" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h/2", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h/2/i", some 98⟩, rules := [{ kind := .definition, who := "Eurocurrency liabilities", what := "net balances due to foreign bank and IBF minus 8 percent formula", amt := "8 percent", scope := "US branch or agency of foreign bank", quote := "Net balances due to its foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "h/2/ii", some 99⟩, rules := [{ kind := .definition, who := "Eurocurrency liabilities", what := "assets acquired from US branch/agency held by foreign bank, parent, or IBF", exc := ["assets required to be sold by supervisory authorities"], scope := "US branch or agency of foreign bank", quote := "Assets (including participations) acquired from the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1", some 101⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/i", some 102⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "checks drawn on depository institution payable immediately upon presentation in US", quote := "Checks in the process of collection" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/ii", some 103⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "government checks drawn on US Treasury in process of collection", quote := "Government checks drawn on the Treasury" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii", some 104⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii/A", some 105⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "drafts payable through another depository institution", quote := "Drafts payable through another depository institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii/B", some 106⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "matured and called bonds and coupons payable on presentation", quote := "Matured bonds and coupons (including bonds" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii/C", some 107⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "food coupons and certificates", quote := "Food coupons and certificates" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii/D", some 108⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "postal and other money orders, and traveler's checks", quote := "Postal and other money orders, and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii/E", some 109⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "automated payment credits made one business day prior to payment date", quote := "Amounts credited to deposit accounts in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii/F", some 110⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "commodity or bill of lading drafts payable immediately in US", quote := "Commodity or bill of lading drafts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii/G", some 111⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "returned items and unposted debits", quote := "Returned items and unposted debits" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/1/iii/H", some 112⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "broker security drafts", quote := "Broker security drafts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "i/2", some 113⟩, rules := [{ kind := .definition, who := "cash item in process of collection", what := "noncash collections and credit card sales slips and drafts", quote := "Cash item in process of collection" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "j", some 114⟩, rules := [{ kind := .effect, who := "depository institution", what := "net transaction accounts = total transaction accounts - deductions under § 204.3", refs := [⟨UsLaw.Cfr.T12.«s204.3», "", none⟩], quote := "Net transaction accounts means the total" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/1", some 116⟩, rules := [{ kind := .definition, who := "vault cash", what := "US currency and coin owned and booked as asset satisfying conditions", refs := [⟨UsLaw.Cfr.T12.«s204.2», "k/2/i", some 118⟩, ⟨UsLaw.Cfr.T12.«s204.2», "k/2/ii", some 119⟩], quote := "Vault cash means United States currency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/2", some 117⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/2/i", some 118⟩, rules := [{ kind := .definition, who := "vault cash", what := "currency and coin held at physical location where depositors withdraw cash", quote := "Held at a physical location of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/2/ii", some 119⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/2/ii/A", some 120⟩, rules := [{ kind := .definition, who := "vault cash", what := "coin and currency at alternate location where institution retains ownership rights", quote := "depository institution claiming the currency and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/2/ii/B", some 121⟩, rules := [{ kind := .definition, who := "vault cash", what := "coin and currency at alternate location booked at all times as asset", quote := "books the currency and coin held" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/2/ii/C", some 122⟩, rules := [{ kind := .definition, who := "vault cash", what := "coin and currency at alternate location not claimed by another institution", quote := "No other depository institution claims the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/2/ii/D", some 123⟩, rules := [{ kind := .definition, who := "vault cash", what := "coin and currency at alternate location recallable within specified transit hours", quote := "alternate physical location is considered “reasonably" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/2/ii/E", some 124⟩, rules := [{ kind := .duty, who := "depository institution", what := "must maintain cash delivery plan and provide copies upon request", quote := "depository institution shall provide copies of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/3", some 125⟩, rules := [{ kind := .definition, who := "vault cash", what := "currency and coin in transit to or from Reserve Bank or correspondent", quote := "“Vault cash” includes United States currency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "k/4", some 126⟩, rules := [{ kind := .definition, who := "vault cash", what := "silver, gold, and coin/currency with numismatic value exceeding face value", quote := "Silver and gold coin and other" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "l", some 127⟩, rules := [{ kind := .definition, who := "pass-through account", what := "balance maintained with correspondent institution under § 204.5(d)", refs := [⟨UsLaw.Cfr.T12.«s204.5», "d", some 9⟩], quote := "Pass-through account means a balance maintained" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "m/1", some 129⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "m/1/i", some 130⟩, rules := [{ kind := .definition, who := "depository institution", what := "insured bank or bank eligible to apply for FDIC insurance", refs := [⟨UsLaw.Usc.T12.«s1813», "h", some 33⟩, ⟨UsLaw.Usc.T12.«s1815», "", none⟩], quote := "Any insured bank as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "m/1/ii", some 131⟩, rules := [{ kind := .definition, who := "depository institution", what := "savings bank or mutual savings bank", refs := [⟨UsLaw.Usc.T12.«s1813», "f", some 31⟩, ⟨UsLaw.Usc.T12.«s1813», "g", some 32⟩], quote := "Any savings bank or mutual savings" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "m/1/iii", some 132⟩, rules := [{ kind := .definition, who := "depository institution", what := "insured credit union or credit union eligible to apply for insurance", refs := [⟨UsLaw.Usc.T12.«s1752», "7", some 6⟩, ⟨UsLaw.Usc.T12.«s1781», "", none⟩], quote := "Any insured credit union as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "m/1/iv", some 133⟩, rules := [{ kind := .definition, who := "depository institution", what := "member as defined in Federal Home Loan Bank Act", refs := [⟨UsLaw.Usc.T12.«s1422», "4", some 5⟩], quote := "Any member as defined in section" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "m/1/v", some 134⟩, rules := [{ kind := .definition, who := "depository institution", what := "insured institution under National Housing Act", quote := "Any insured institution as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "m/2", some 135⟩, rules := [{ kind := .definition, who := "depository institution", what := "international organizations such as World Bank, IDB, and ADB", quote := "Depository institution does not include international" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "n", some 136⟩, rules := [{ kind := .definition, who := "member bank", what := "depository institution that is member of Federal Reserve System", quote := "Member bank means a depository institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "o", some 137⟩, rules := [{ kind := .definition, who := "foreign bank", what := "bank or similar institution organized under non-US laws or US territories", quote := "Foreign bank means any bank or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "p", some 138⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "q", some 139⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "q/1", some 140⟩, rules := [{ kind := .definition, who := "affiliate", what := "organization whose majority voting shares or directors are controlled by institution", quote := "majority of the voting shares or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "q/2", some 141⟩, rules := [{ kind := .definition, who := "affiliate", what := "organization controlled by shareholders or trustees controlling depository institution", quote := "control is held, directly or indirectly" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "q/3", some 142⟩, rules := [{ kind := .definition, who := "affiliate", what := "organization with majority of directors serving as depository institution's directors", quote := "majority of its directors, trustees, or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "q/4", some 143⟩, rules := [{ kind := .definition, who := "affiliate", what := "entity owning majority shares or controlling majority directors of depository institution", quote := "owns or controls, directly or indirectly" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "r", some 144⟩, rules := [{ kind := .definition, who := "United States", what := "States of the United States and District of Columbia", quote := "United States means the States of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "s", some 145⟩, rules := [{ kind := .definition, who := "United States resident", what := "individual residing in US, domestic entity, or US branch/office", quote := "United States resident means (1) any" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "t", some 146⟩, rules := [{ kind := .definition, who := "deposit payable only at office located outside the United States", what := "non-US-payable deposit of US resident ($100k+) or non-resident", amt := "min $100,000", quote := "deposit that is payable only at" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "u", some 147⟩, rules := [{ kind := .definition, who := "teller's check", what := "check drawn by depository institution on another bank or payable through", quote := "Teller's check means a check drawn" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "v", some 148⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "y", some 149⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "y/1", some 150⟩, rules := [{ kind := .definition, who := "eligible institution", what := "depository institution described in § 204.1(c)", refs := [⟨UsLaw.Cfr.T12.«s204.1», "c", some 2⟩], quote := "Any depository institution as described in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "y/2", some 151⟩, rules := [{ kind := .definition, who := "eligible institution", what := "any trust company", quote := "Any trust company" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "y/3", some 152⟩, rules := [{ kind := .definition, who := "eligible institution", what := "corporation organized under 12 U.S.C. 611 or agreement under 12 U.S.C. 601", refs := [⟨UsLaw.Usc.T12.«s601», "", none⟩, ⟨UsLaw.Usc.T12.«s611», "", none⟩], quote := "corporation organized under section 25A of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "y/4", some 153⟩, rules := [{ kind := .definition, who := "eligible institution", what := "branch or agency of foreign bank", quote := "branch or agency of a foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "z", some 154⟩, rules := [{ kind := .definition, who := "excess balance", what := "average Reserve Bank balance exceeding top of penalty-free band", refs := [⟨UsLaw.Cfr.T12.«s204.2», "gg", some 161⟩], quote := "Excess balance means the average balance" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "aa", some 155⟩, rules := [{ kind := .definition, who := "excess balance account", what := "Reserve Bank account established by eligible institutions through agent", exc := ["pass-through account"], refs := [⟨UsLaw.Cfr.T12.«s204.10», "d", some 12⟩, ⟨UsLaw.Cfr.T12.«s204.2», "l", some 127⟩], quote := "Excess balance account means an account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "bb", some 156⟩, rules := [{ kind := .definition, who := "balance maintained to satisfy a reserve balance requirement", what := "average Reserve Bank balance maintained over maintenance period to satisfy requirement", refs := [⟨UsLaw.Cfr.T12.«s204.2», "ee", some 159⟩], quote := "Balance maintained to satisfy a reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "cc", some 157⟩, rules := [{ kind := .definition, who := "targeted federal funds rate", what := "federal funds rate established by Federal Open Market Committee", quote := "Targeted federal funds rate means the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "dd", some 158⟩, rules := [{ kind := .definition, who := "term deposit", what := "eligible institution funds maintained for specified maturity at Reserve Bank", refs := [⟨UsLaw.Cfr.T12.«s204.10», "e", some 18⟩], quote := "Term deposit means those funds of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "ee", some 159⟩, rules := [{ kind := .definition, who := "reserve balance requirement", what := "balance required over maintenance period if vault cash insufficient", quote := "Reserve balance requirement means the balance" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "ff", some 160⟩, rules := [{ kind := .definition, who := "deficiency", what := "bottom of penalty-free band minus average balance maintained at Reserve Bank", refs := [⟨UsLaw.Cfr.T12.«s204.2», "hh", some 162⟩], quote := "Deficiency means the bottom of the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "gg", some 161⟩, rules := [{ kind := .definition, who := "top of the penalty-free band", what := "reserve requirement + max(10 percent of requirement, $50,000)", amt := "$50,000; 10 percent", quote := "Top of the penalty-free band means" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.2», "hh", some 162⟩, rules := [{ kind := .definition, who := "bottom of the penalty-free band", what := "max(0, reserve requirement - max(10 percent of requirement, $50,000))", amt := "$50,000; 10 percent", quote := "Bottom of the penalty-free band means" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 94, some 95, some 96, some 97, some 98, some 99, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162] }
-
-noncomputable def c_s204_3 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.3», "a", some 0⟩, rules := [{ kind := .duty, who := "depository institution, foreign branch, Edge or Agreement corporation", what := "file report of deposits with Federal Reserve Bank", quote := "shall file a report of deposits" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.3», "b", some 1⟩, rules := [{ kind := .duty, who := "foreign bank branches or agencies, Edge or Agreement corporation", what := "prepare and file report of deposits on aggregated basis", scope := "operating in same State and District", quote := "shall prepare and file a report" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.3», "c", some 2⟩, rules := [{ kind := .effect, who := "parent depository institution", what := "obligations of majority-owned US subsidiary regarded as parent's obligations", exc := ["subsidiary is Edge or Agreement corporation"], quote := "shall be regarded as obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.3», "d", some 3⟩, rules := [{ kind := .duty, who := "depository institution, foreign bank, Edge or Agreement corporation", what := "assign low reserve tranche and exemption to one office if possible", refs := [⟨UsLaw.Cfr.T12.«s204.4», "f", some 5⟩], quote := "shall, if possible, assign the low" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.3», "e", some 4⟩, rules := [{ kind := .prohibition, who := "depository institution", what := "overdrafts not treated as negative deposits and not netted", exc := ["multiple accounts netted under cash management arrangement"], quote := "are not to be treated as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.3», "f", some 5⟩, rules := [{ kind := .prohibition, who := "Board and Federal Reserve Banks", what := "not hold pass-through correspondent responsible for respondent deposit report accuracy", quote := "will not hold a pass-through correspondent" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.3», "g/1", some 7⟩, rules := [{ kind := .definition, who := "location of institution", what := "District containing charter, license, or head office location", exc := ["otherwise determined by Board under (g)(2)"], refs := [⟨UsLaw.Cfr.T12.«s204.3», "g/2", some 8⟩], quote := "is located in the Federal Reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.3», "g/2", some 8⟩, rules := [{ kind := .power, who := "Board", what := "determine Federal Reserve District in which institution is located", cond := ["charter location is ambiguous or impedes operations"], refs := [⟨UsLaw.Cfr.T12.«s204.3», "g/1", some 7⟩], quote := "Board will determine the Federal Reserve" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s204_4 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.4», "a", some 0⟩, rules := [{ kind := .permission, who := "depository institution", what := "deduct cash items and immediate withdrawal balances from gross transaction accounts", quote := "may be deducted from the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.4», "b", some 1⟩, rules := [{ kind := .prohibition, who := "foreign branch or agency, Edge or Agreement office", what := "not deduct balances due from related US branch, agency, or office", quote := "may not deduct balances due from" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.4», "c", some 2⟩, rules := [{ kind := .definition, who := "balances due from other depository institutions", what := "excludes Reserve Bank, pass-through, foreign, or fiduciary trust balances", quote := "do not include balances due from" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.4», "d", some 3⟩, rules := [{ kind := .effect, who := "weekly filing institutions", what := "compute reserve requirements on daily average balances over 14-day period", quote := "reserve requirements are computed on the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.4», "e", some 4⟩, rules := [{ kind := .effect, who := "quarterly filing institutions", what := "compute reserve requirements on daily average balances over 7-day period", when := "beginning third Tuesday of quarter months", quote := "reserve requirements are computed on the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.4», "f", some 5⟩, rules := [{ kind := .effect, who := "all depository institutions", what := "compute required reserves by applying table 1 ratios", quote := "required reserves are computed by applying" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s204_5 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "depository institution, foreign branch, Edge or Agreement corporation", what := "satisfy reserve requirements with vault cash or Reserve Bank balance", refs := [⟨UsLaw.Cfr.T12.«s204.5», "d", some 9⟩], quote := "shall satisfy reserve requirements by maintaining" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "depository institution, foreign branch, Edge or Agreement corporation", what := "satisfy reserve requirements with pass-through correspondent", refs := [⟨UsLaw.Cfr.T12.«s204.5», "d", some 9⟩], quote := "With a pass-through correspondent in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "a/2", some 4⟩, rules := [{ kind := .duty, who := "individual institution", what := "satisfy reserve balance requirement directly or through pass-through correspondent", quote := "is responsible for satisfying its reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "b/1", some 6⟩, rules := [{ kind := .duty, who := "weekly filing institution", what := "maintain balances during 14-day period starting third Thursday after computation", quote := "shall be maintained during a 14-day" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "b/2", some 7⟩, rules := [{ kind := .duty, who := "quarterly filing institution", what := "maintain balances during interval of six or seven consecutive 14-day periods", quote := "shall be maintained during an interval" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "c", some 8⟩, rules := [{ kind := .effect, who := "depository institution", what := "uncollected cash items excluded from reserve balance until time schedule expires", quote := "are not included in an institution's" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "d/1", some 10⟩, rules := [{ kind := .permission, who := "respondent", what := "select only one pass-through correspondent", exc := ["permitted by Federal Reserve Bank"], quote := "may select only one pass-through" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "d/2", some 11⟩, rules := [{ kind := .permission, who := "respondent or correspondent", what := "institute, terminate, or change agreement by providing required documentation", quote := "may institute, terminate, or change" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "d/3", some 12⟩, rules := [{ kind := .effect, who := "pass-through correspondent", what := "respondent balances maintained in single commingled account owned by correspondent", quote := "shall be maintained along with the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "d/4/i", some 14⟩, rules := [{ kind := .duty, who := "pass-through correspondent", what := "maintain balances to satisfy own and respondent reserve requirements", quote := "shall be responsible for maintaining balances" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "d/4/ii", some 15⟩, rules := [{ kind := .duty, who := "pass-through correspondent", what := "maintain records and reports for each respondent and provide to Reserve Bank", quote := "is required to maintain detailed records" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "d/4/iii", some 16⟩, rules := [{ kind := .power, who := "Federal Reserve Bank", what := "terminate pass-through agreement if correspondent is deficient", quote := "may terminate any pass-through agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.5», "d/4/iv", some 17⟩, rules := [{ kind := .effect, who := "respondent", what := "interest on supplemental reserves credited to correspondent's account", refs := [⟨UsLaw.Cfr.T12.«s204.7», "", none⟩], quote := "will be credited to the account" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s204_6 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.6», "a", some 0⟩, rules := [{ kind := .power, who := "Federal Reserve Banks", what := "assess charges for deficiencies at 1 percentage point over primary credit rate", refs := [⟨UsLaw.Cfr.T12.«s201.51», "a", some 0⟩], quote := "are authorized to assess charges for" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.6», "b", some 1⟩, rules := [{ kind := .power, who := "Federal Reserve Banks", what := "waive charges for deficiencies based on individual circumstances", quote := "may waive the charges for deficiencies" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.6», "c", some 2⟩, rules := [{ kind := .duty, who := "Federal Reserve Bank", what := "waive reserve requirement when requested by Federal supervisory authority waiving liquidity", quote := "shall waive the reserve requirement imposed" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.6», "d", some 3⟩, rules := [{ kind := .power, who := "Board and Federal financial institution supervisory authorities", what := "assess civil money penalties or undertake cease and desist proceedings", refs := [⟨UsLaw.Usc.T12.«s505», "", none⟩], quote := "may be subject to assessment of" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s204_7 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "impose supplemental reserve requirement of not more than 4 percent", cond := ["5 members vote affirmatively after agency consultations and (1)-(4) met"], amt := "<= 4%", refs := [⟨UsLaw.Cfr.T12.«s204.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s204.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s204.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s204.7», "a/4", some 4⟩], quote := "Board may impose a supplemental reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "b/1", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "review need and transmit annual report to Congress", when := "supplemental reserve imposed for one year or more", quote := "Board shall review and determine the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "b/2", some 7⟩, rules := [{ kind := .effect, who := "supplemental reserve requirement", what := "terminates after 90-day period where average required is below baseline", quote := "shall terminate at the close of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "c", some 8⟩, rules := [{ kind := .duty, who := "Federal Reserve Banks", what := "maintain supplemental reserves in Earnings Participation Account and pay earnings quarterly", quote := "shall be maintained by the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "d", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "transmit report to Congress stating basis for supplemental reserve requirement", quote := "Board shall transmit promptly to the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.7», "e", some 10⟩, rules := [{ kind := .other, who := "Board", what := "no supplemental reserve requirements are currently imposed", quote := "there are no supplemental reserve requirements" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s204_8 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/1", some 1⟩, rules := [{ kind := .definition, who := "international banking facility", what := "segregated asset and liability accounts including only IBF deposits and credit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2", some 2⟩, rules := [{ kind := .definition, who := "international banking facility time deposit", what := "nonnegotiable nonbearer deposit, placement, borrowing, or similar obligation satisfying overnight or notice terms", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/A", some 4⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "must remain on deposit at IBF at least overnight", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B/1", some 6⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "may be issued to non-US office of US institution or Edge/Agreement Corporation", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/A", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B/2", some 7⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "may be issued to non-US office of a foreign bank", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/A", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B/3", some 8⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "may be issued to office of entity establishing the IBF", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/A", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B/4", some 9⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "may be issued to another IBF", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/A", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B/5", some 10⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "may be issued to designated foreign, international, or supranational governmental entity", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/A", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/ii/1", some 12⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "may be payable on specified date at least two business days post-deposit", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/ii/2", some 13⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "may be payable after specified period at least two business days post-deposit", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/ii", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/2/ii/3", some 14⟩, rules := [{ kind := .effect, who := "international banking facility time deposit", what := "requires two business days notice, non-US operations use, and $100,000 transaction minimum", amt := "$100,000", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/3", some 15⟩, rules := [{ kind := .definition, who := "international banking facility extension of credit", what := "transaction where an IBF supplies funds by loan or deposit placement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/3/i", some 16⟩, rules := [{ kind := .effect, who := "international banking facility extension of credit", what := "credit may be extended to non-US office of US depository institution", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/3/ii", some 17⟩, rules := [{ kind := .effect, who := "international banking facility extension of credit", what := "credit may be extended to non-US office of foreign bank", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/3/iii", some 18⟩, rules := [{ kind := .effect, who := "international banking facility extension of credit", what := "credit may be extended to office of institution establishing the IBF", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/3/iv", some 19⟩, rules := [{ kind := .effect, who := "international banking facility extension of credit", what := "credit may be extended to another IBF", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/3/v", some 20⟩, rules := [{ kind := .effect, who := "international banking facility extension of credit", what := "credit may be extended to designated foreign, international, or supranational governmental entity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "a/3/vi", some 21⟩, rules := [{ kind := .effect, who := "international banking facility extension of credit", what := "credit may be extended to foreign affiliate to finance operations outside US", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "b", some 22⟩, rules := [{ kind := .duty, who := "IBF", what := "provide written policy notice to customers upon establishing relationship", refs := [⟨UsLaw.Cfr.T12.«s204.8», "a/2/i/B", some 5⟩, ⟨UsLaw.Cfr.T12.«s204.8», "a/3/i", some 16⟩, ⟨UsLaw.Cfr.T12.«s204.8», "a/3/ii", some 17⟩, ⟨UsLaw.Cfr.T12.«s204.8», "a/3/iii", some 18⟩, ⟨UsLaw.Cfr.T12.«s204.8», "a/3/iv", some 19⟩, ⟨UsLaw.Cfr.T12.«s204.8», "a/3/v", some 20⟩, ⟨UsLaw.Cfr.T12.«s204.8», "a/2/ii/3", some 14⟩, ⟨UsLaw.Cfr.T12.«s204.8», "a/3/vi", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "c", some 23⟩, rules := [{ kind := .exemption, who := "institution subject to reserve requirements", what := "exempt from reserve requirements against IBF time deposits or IBF loans", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "d", some 24⟩, rules := [{ kind := .permission, who := "depository institution, Edge/Agreement Corporation, or foreign bank branch/agency", what := "establish one IBF per FR 2900 reporting entity where legally authorized", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "e", some 25⟩, rules := [{ kind := .duty, who := "institution intending to establish an IBF", what := "notify district Federal Reserve Bank at least 14 days prior", when := "14 days prior to first reserve computation period", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.8», "f", some 26⟩, rules := [{ kind := .duty, who := "depository institution", what := "segregate asset and liability accounts of IBF and submit required reports", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s204_9 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.9», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "impose additional reserve requirements on depository institutions", cond := ["at least five members find extraordinary circumstances"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.9», "b", some 1⟩, rules := [{ kind := .effect, who := "emergency reserve requirement", what := "valid up to 180 days, extendable by affirmative action of five members", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.9», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "transmit promptly to Congress report of authority exercise and reasons", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.9», "d", some 3⟩, rules := [{ kind := .other, who := "emergency reserve requirement", what := "states no emergency reserve requirements currently imposed under section", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_p205_app_Appendix_A_to_Part_205 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "a", some 0⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model unsolicited issuance card clause", refs := [⟨UsLaw.Cfr.T12.«s205.5», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "b", some 1⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model unsolicited issuance code clause", refs := [⟨UsLaw.Cfr.T12.«s205.5», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "c", some 2⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model business days disclosure clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/3", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "d/i", some 4⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model cash withdrawal access clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "d/ii", some 5⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model deposit access clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "d/iii", some 6⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model inter-account transfer clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "d/iv", some 7⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model purchase payment clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "d/v", some 8⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model bill payment clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "i", some 9⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model purchase check conversion clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii", some 10⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model bill check conversion clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/4", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/i", some 11⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model transfer completion disclosure clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/9", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/ii", some 12⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model account verification disclosure clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/9", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/iii", some 13⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model legal compliance disclosure clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/9", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/iv", some 14⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model written permission disclosure clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/9", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/iv/1", some 15⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model insufficient funds liability exception", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/8", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/iv/2", some 16⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model credit limit liability exception", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/8", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/iv/3", some 17⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model ATM cash liability exception", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/8", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/iv/4", some 18⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model system breakdown liability exception", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/8", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/iv/5", some 19⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model force majeure liability exception", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/8", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-A-to-Part-205», "ii/iv/6", some 20⟩, rules := [{ kind := .permission, who := "financial institution", what := "provide model other agreed exceptions clause", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/8", some 9⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_p205_app_Appendix_B_to_Part_205 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p205/app-Appendix-B-to-Part-205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-B-to-Part-205», "", none⟩, rules := [{ kind := .definition, who := "terms not defined in 12 U.S.C. 1813(s)", what := "meaning given in 12 U.S.C. 3101", refs := [⟨UsLaw.Usc.T12.«s1813», "s", some 83⟩, ⟨UsLaw.Usc.T12.«s3101», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_p205_app_Appendix_C_to_Part_205 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p205/app-Appendix-C-to-Part-205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Appendix-C-to-Part-205», "", none⟩, rules := [{ kind := .power, who := "Director and Division officials", what := "issue official staff interpretations of this part", quote := "“duly authorized” to issue, at their" },
-        { kind := .procedure, who := "Board", what := "incorporate interpretations into official commentary amended periodically", exc := ["in unusual circumstances"], quote := "incorporated in an official commentary to" },
-        { kind := .procedure, who := "requester", what := "submit written request addressed to the Director", quote := "shall be in writing and addressed" },
-        { kind := .duty, who := "requester", what := "include complete statement of relevant facts and documents", quote := "shall contain a complete statement of" },
-        { kind := .prohibition, who := "staff", what := "issue interpretations approving financial institutions' forms or statements", exc := ["use is required or sanctioned by agency"], quote := "No staff interpretations will be issued approving" }] }],
-    worded := [none] }
-
-noncomputable def c_p205_app_Supplement_I_to_Part_205 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p205/app-Supplement-I-to-Part-205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p205/app-Supplement-I-to-Part-205», "", none⟩, rules := [{ kind := .effect, who := "financial institutions and persons subject to Part 205", what := "official staff interpretations construing Regulation E requirements", quote := "Section 205.2—Definitions 2(a) Access Device" }] }],
-    worded := [none] }
-
-noncomputable def c_p208_app_Appendix_A_to_Subpart_H_of_Part_208 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p208/app-Appendix-A-to-Subpart-H-of-Part-208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-A-to-Subpart-H-of-Part-208», "", none⟩, rules := [{ kind := .procedure, who := "consumer", what := "contact Consumer Complaints Section regarding insurance violations", quote := "should contact the Consumer Complaints Section, Division" }] }],
-    worded := [none] }
-
-noncomputable def c_p208_app_Appendix_C_to_Part_208 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p208/app-Appendix-C-to-Part-208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-C-to-Part-208», "", none⟩, rules := [{ kind := .duty, who := "insured depository institution", what := "maintain written real estate lending policy", quote := "adopt and maintain a written policy" },
-        { kind := .duty, who := "insured depository institution", what := "ensure policies are comprehensive and safe", quote := "policies must be comprehensive, and consistent" },
-        { kind := .permission, who := "institution", what := "provide for prudently underwritten lending exceptions", quote := "provide for prudently underwritten exceptions" },
-        { kind := .definition, who := "construction loan", what := "credit for erecting or rehabilitating structures", quote := "Construction loan means an extension of" },
-        { kind := .definition, who := "land development loan", what := "credit for improving unimproved real property", quote := "" },
-        { kind := .definition, who := "loan origination", what := "time of inception of credit obligation", quote := "" },
-        { kind := .definition, who := "loan-to-value or loan-to-value ratio", what := "credit divided by property value plus collateral", quote := "" },
-        { kind := .definition, who := "other acceptable collateral", what := "perfected quantifiable collateral accepted under safe practices", quote := "" },
-        { kind := .definition, who := "owner-occupied", what := "owner occupies unit as principal residence", quote := "" },
-        { kind := .definition, who := "readily marketable collateral", what := "perfected insured deposits, instruments, or bullion", quote := "" },
-        { kind := .definition, who := "value", what := "appraisal estimate of real property market value", quote := "" },
-        { kind := .definition, who := "1- to 4-family residential property", what := "property containing fewer than five dwelling units", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-C-to-Part-208», "1", some 0⟩, rules := [{ kind := .definition, who := "extension of credit or loan", what := "total amount of real property lending commitment", quote := "total amount of any loan" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-C-to-Part-208», "2", some 1⟩, rules := [{ kind := .definition, who := "extension of credit or loan", what := "total amount paid for acquired lending commitment", quote := "total amount, based on the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-C-to-Part-208», "3", some 2⟩, rules := [{ kind := .definition, who := "improved property loan", what := "credit secured by five plus dwelling units", quote := "containing five or more individual dwelling" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-C-to-Part-208», "4", some 3⟩, rules := [{ kind := .definition, who := "improved property loan", what := "credit secured by completed commercial property", quote := "Completed commercial property" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-C-to-Part-208», "5", some 4⟩, rules := [{ kind := .definition, who := "improved property loan", what := "credit secured by completed income-producing property", quote := "Other income-producing property that has been" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_p208_app_Appendix_D_1_to_Part_208 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p208/app-Appendix-D-1-to-Part-208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-1-to-Part-208», "", none⟩, rules := [] }],
-    worded := [none] }
-
-noncomputable def c_p208_app_Appendix_D_2_to_Part_208 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208», "", none⟩, rules := [{ kind := .purpose, who := "Board", what := "set forth information security and disposal standards", refs := [⟨UsLaw.Usc.T15.«s6801», "", none⟩, ⟨UsLaw.Usc.T15.«s6805», "", none⟩, ⟨UsLaw.Usc.T12.«s1831p–1», "", none⟩, ⟨UsLaw.Usc.T15.«s1681s», "", none⟩, ⟨UsLaw.Usc.T15.«s1681w», "", none⟩], quote := "These Interagency Guidelines Establishing Standards for" },
-        { kind := .other, who := "Guidelines", what := "apply to customer information of banks, nonbank subsidiaries, Edge/agreement corporations, branches", refs := [⟨UsLaw.Cfr.T12.«s211.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s211.24», "", none⟩], quote := "The Guidelines apply to customer information" },
-        { kind := .power, who := "Board", what := "address unsafe or unsound practices independently or with other actions", refs := [⟨UsLaw.Usc.T12.«s1831p–1», "", none⟩], quote := "Neither section 39 nor these Guidelines" },
-        { kind := .definition, who := "terms", what := "meanings set forth in sections 3 and 39 FDI Act", refs := [⟨UsLaw.Usc.T12.«s1813», "", none⟩, ⟨UsLaw.Usc.T12.«s1831p–1», "", none⟩], quote := "terms used in these Guidelines have" },
-        { kind := .definition, who := "Board of directors", what := "managing official in charge of foreign bank branch or agency", quote := "Board of directors, in the case" },
-        { kind := .definition, who := "Consumer information", what := "record about individual that is or derives from consumer report", quote := "Consumer information means any record about" },
-        { kind := .definition, who := "Consumer report", what := "same meaning as set forth in 15 USC 1681a(d)", refs := [⟨UsLaw.Usc.T15.«s1681a», "d", some 3⟩], quote := "" },
-        { kind := .definition, who := "Customer", what := "any customer of bank defined in 12 CFR 1016.3(i)", quote := "" },
-        { kind := .definition, who := "Customer information", what := "record containing nonpublic personal information about customer maintained by bank", quote := "" },
-        { kind := .definition, who := "Customer information systems", what := "methods used to access, collect, store, use, transmit, protect, or dispose", quote := "" },
-        { kind := .definition, who := "Service provider", what := "entity permitted access to customer or consumer information providing bank services", quote := "" },
-        { kind := .definition, who := "Subsidiary", what := "company controlled by bank, with stated exceptions", quote := "" },
-        { kind := .duty, who := "bank", what := "implement comprehensive written information security program with appropriate safeguards", quote := "" },
-        { kind := .duty, who := "bank", what := "ensure each subsidiary is subject to comprehensive information security program", quote := "" },
-        { kind := .duty, who := "bank", what := "design information security program to meet four stated objectives", quote := "" },
-        { kind := .duty, who := "board of directors", what := "approve bank's written information security program", quote := "" },
-        { kind := .duty, who := "board of directors", what := "oversee development, implementation, and maintenance of information security program", quote := "" },
-        { kind := .duty, who := "bank", what := "identify reasonably foreseeable threats to customer information or systems", quote := "" },
-        { kind := .duty, who := "bank", what := "assess likelihood and potential damage of threats considering information sensitivity", quote := "" },
-        { kind := .duty, who := "bank", what := "assess sufficiency of policies, procedures, and systems to control risks", quote := "" },
-        { kind := .duty, who := "bank", what := "design program to control identified risks and consider listed security measures", quote := "" },
-        { kind := .duty, who := "bank", what := "train staff to implement the information security program", quote := "" },
-        { kind := .duty, who := "bank", what := "regularly test key controls, systems, and procedures of program", quote := "" },
-        { kind := .duty, who := "bank", what := "maintain appropriate measures to properly dispose of customer and consumer information", quote := "" },
-        { kind := .duty, who := "bank", what := "exercise appropriate due diligence in selecting service providers", quote := "" },
-        { kind := .duty, who := "bank", what := "require service providers by contract to implement measures meeting objectives", quote := "" },
-        { kind := .duty, who := "bank", what := "monitor service providers to confirm satisfaction of contract obligations", cond := ["indicated by bank's risk assessment"], quote := "" },
-        { kind := .duty, who := "bank", what := "monitor, evaluate, and adjust information security program as appropriate", quote := "" },
-        { kind := .duty, who := "bank", what := "report to board or appropriate committee at least annually", quote := "" },
-        { kind := .duty, who := "bank", what := "implement information security program pursuant to Guidelines", when := "by July 1, 2001", quote := "" },
-        { kind := .effect, who := "service provider contract", what := "satisfies section III.D without security requirement if entered by March 5, 2001", when := "until July 1, 2003", quote := "" },
-        { kind := .duty, who := "bank", what := "satisfy Guidelines regarding proper disposal of consumer information", when := "by July 1, 2005", quote := "" },
-        { kind := .duty, who := "bank", what := "ensure pre-July 1 2005 disposal service provider contracts comply with Guidelines", when := "by July 1, 2006", quote := "" },
-        { kind := .duty, who := "financial institution", what := "prohibit forgoing customer notification due to potential embarrassment or inconvenience", cond := ["customer notification is warranted"], quote := "" },
-        { kind := .permission, who := "financial institution", what := "delay customer notice", cond := ["law enforcement determines interference and requests delay in writing"], quote := "" },
-        { kind := .definition, who := "Sensitive customer information", what := "customer name, address, or phone with specified sensitive account numbers", quote := "" },
-        { kind := .permission, who := "financial institution", what := "limit notification to specific customers whose misuse occurred or is reasonably possible", cond := ["institution determines precisely which customers were accessed"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208», "A", some 0⟩, rules := [{ kind := .definition, who := "consumer information", what := "includes consumer report that a bank obtains", quote := "A consumer report that a bank" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208», "B", some 1⟩, rules := [{ kind := .definition, who := "consumer information", what := "includes affiliate-obtained consumer report after notice and no opt-out", quote := "Information from a consumer report that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208», "C", some 2⟩, rules := [{ kind := .definition, who := "consumer information", what := "includes consumer report about individual applying for but denied loan", quote := "Information from a consumer report that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208», "D", some 3⟩, rules := [{ kind := .definition, who := "consumer information", what := "includes consumer report about individual guaranteeing a loan", quote := "Information from a consumer report that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208», "E", some 4⟩, rules := [{ kind := .definition, who := "Consumer information", what := "includes information from consumer report bank obtains about employee or prospect", refs := [⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208», "E", some 4⟩], quote := "Information from a consumer report that" },
-        { kind := .definition, who := "Consumer information", what := "excludes aggregate information or non-identifiable blind data", refs := [⟨UsLaw.Cfr.T12.«p208/app-Appendix-D-2-to-Part-208», "E", some 4⟩], quote := "Consumer information does not include" },
-        { kind := .definition, who := "Consumer report", what := "has meaning set forth in Fair Credit Reporting Act", refs := [⟨UsLaw.Usc.T15.«s1681a», "d", some 3⟩], quote := "Consumer report has the same meaning" },
-        { kind := .definition, who := "Customer", what := "customer of bank as defined in § 1016.3(i)", quote := "Customer means any customer of the" },
-        { kind := .definition, who := "Customer information", what := "record containing nonpublic personal information about customer maintained by bank", quote := "Customer information means any record containing" },
-        { kind := .definition, who := "Customer information systems", what := "methods used to access, collect, store, transmit, protect, or dispose information", quote := "Customer information systems means any methods" },
-        { kind := .definition, who := "Service provider", what := "entity permitted access to customer or consumer information providing bank services", quote := "Service provider means any person or" },
-        { kind := .definition, who := "Subsidiary", what := "company controlled by bank, excluding specified financial entities", quote := "Subsidiary means any company controlled by" },
-        { kind := .duty, who := "Each bank", what := "implement comprehensive written information security program with appropriate safeguards", quote := "Each bank shall implement a comprehensive" },
-        { kind := .duty, who := "Each bank", what := "coordinate all elements of the information security program", quote := "all elements of the information security" },
-        { kind := .duty, who := "A bank", what := "ensure each subsidiary is subject to comprehensive information security program", quote := "bank also shall ensure that each" },
-        { kind := .duty, who := "A bank's information security program", what := "be designed to satisfy specified customer and consumer protection objectives", quote := "A bank's information security program shall" },
-        { kind := .duty, who := "The board of directors or appropriate committee", what := "approve the bank's written information security program", quote := "Approve the bank's written information security" },
-        { kind := .duty, who := "The board of directors or appropriate committee", what := "oversee development, implementation, and maintenance of information security program", quote := "Oversee the development, implementation, and" },
-        { kind := .duty, who := "Each bank", what := "assess risks to customer information and customer information systems", quote := "Each bank shall: 1. Identify reasonably" },
-        { kind := .duty, who := "Each bank", what := "design information security program to control identified risks", quote := "Design its information security program to" },
-        { kind := .duty, who := "Each bank", what := "consider appropriate security measures and adopt those concluded appropriate", quote := "Each bank must consider whether the" },
-        { kind := .duty, who := "Each bank", what := "train staff to implement information security program", quote := "Train staff to implement the bank's" },
-        { kind := .duty, who := "Each bank", what := "regularly test key controls, systems and procedures of program", quote := "Regularly test the key controls, systems" },
-        { kind := .duty, who := "Each bank", what := "develop, implement, and maintain appropriate disposal measures", quote := "Develop, implement, and maintain, as part" },
-        { kind := .duty, who := "Each bank", what := "exercise due diligence, contractually require objectives, and monitor providers", quote := "Each bank shall: 1. Exercise appropriate" },
-        { kind := .duty, who := "Each bank", what := "monitor, evaluate, and adjust information security program as appropriate", quote := "Each bank shall monitor, evaluate, and" },
-        { kind := .duty, who := "Each bank", what := "report to board or appropriate committee at least annually", when := "at least annually", quote := "Each bank shall report to its" },
-        { kind := .duty, who := "Each bank", what := "implement information security program pursuant to Guidelines by deadline", when := "by July 1, 2001", quote := "Each bank must implement an information" },
-        { kind := .effect, who := "contract with service provider", what := "satisfies section III.D without security requirement if entered by deadline", cond := ["entered on or before March 5, 2001"], when := "Until July 1, 2003", quote := "Until July 1, 2003, a" },
-        { kind := .duty, who := "Each bank", what := "satisfy Guidelines regarding proper disposal of consumer information by deadline", when := "by July 1, 2005", quote := "Each bank must satisfy these Guidelines" },
-        { kind := .duty, who := "bank's contracts with service providers", what := "comply with consumer information disposal provisions by deadline", cond := ["entered into before July 1, 2005"], when := "by July 1, 2006", quote := "must comply with the provisions of" },
-        { kind := .definition, who := "Sensitive customer information", what := "customer identifier with SSN, driver's license, account, card, PIN, password", scope := "Supplement A", quote := "sensitive customer information means a customer's" },
-        { kind := .permission, who := "financial institution", what := "limit notification to customers determined to face occurred or possible misuse", cond := ["precisely determined from logs or other data"], scope := "Supplement A", quote := "it may limit notification to those" },
-        { kind := .prohibition, who := "financial institution", what := "forgo notifying customers because of potential embarrassment or inconvenience", cond := ["customer notification is warranted"], scope := "Supplement A", quote := "institution may not forgo notifying its" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_p210_app_Appendix_A_to_Part_210 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "", none⟩, rules := [{ kind := .other, who := "Appendix A to Part 210", what := "sets forth Uniform Commercial Code Article 4A funds transfers rules", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/1", some 1⟩, rules := [{ kind := .definition, who := "payment order", what := "instruction of sender to receiving bank paying beneficiary", refs := [⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/1/iii", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "instruction condition", what := "states no payment condition other than time of payment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "receiving bank reimbursement", what := "receiving bank is reimbursed by debiting account or receiving payment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/1/iii", some 4⟩, rules := [{ kind := .other, who := "instruction transmittal", what := "instruction is transmitted directly or via agent or communication system", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/2", some 5⟩, rules := [{ kind := .definition, who := "beneficiary", what := "person to be paid by the beneficiary's bank", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/3", some 6⟩, rules := [{ kind := .definition, who := "beneficiary's bank", what := "bank identified in payment order to make payment to beneficiary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/4", some 7⟩, rules := [{ kind := .definition, who := "receiving bank", what := "bank to which the sender's instruction is addressed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "a/5", some 8⟩, rules := [{ kind := .definition, who := "sender", what := "person giving instruction to receiving bank", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "b", some 9⟩, rules := [{ kind := .effect, who := "multi-payment instruction", what := "instruction for multiple payments constitutes separate payment order per payment", cond := ["instruction complies with paragraph (a)(1)"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "c", some 10⟩, rules := [{ kind := .effect, who := "payment order", what := "payment order is issued when sent to receiving bank", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "d/1", some 12⟩, rules := [{ kind := .definition, who := "originator's bank", what := "receiving bank receiving originator payment order when originator not bank", cond := ["originator is not a bank"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "d/2", some 13⟩, rules := [{ kind := .definition, who := "originator's bank", what := "originator itself if originator is bank", cond := ["originator is a bank"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "d/3", some 14⟩, rules := [{ kind := .definition, who := "customer", what := "person having account or agreed to send orders", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "d/4", some 15⟩, rules := [{ kind := .definition, who := "funds-transfer business day", what := "part of day receiving bank is open for orders", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "d/5", some 16⟩, rules := [{ kind := .definition, who := "funds-transfer system", what := "wire network or system transmitting bank payment orders", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "d/6", some 17⟩, rules := [{ kind := .definition, who := "good faith", what := "honesty in fact and observance of reasonable commercial standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "d/7", some 18⟩, rules := [{ kind := .definition, who := "prove", what := "to meet the burden of establishing the fact", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "e", some 19⟩, rules := [{ kind := .effect, who := "section scope", what := "section applies to payment order amendments and cancellations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "f", some 20⟩, rules := [{ kind := .prohibition, who := "parties", what := "cannot vary section 4A-202 or 4A-203 rights by agreement", exc := ["as provided in section or section 4A-203(a)(1)"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "f/1", some 21⟩, rules := [{ kind := .permission, who := "receiving bank", what := "limit enforcement or retention of payment by express written agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "f/2", some 22⟩, rules := [{ kind := .right, who := "customer", what := "receiving bank not entitled to enforce or retain order payment", cond := ["customer proves order not caused by authorized/entrusted person"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "f/3", some 23⟩, rules := [{ kind := .right, who := "sender", what := "not obliged to pay excess amount of erroneously increased order", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "f/4", some 24⟩, rules := [{ kind := .effect, who := "receiving bank", what := "reliance on conflicting name or number is breach of obligation", cond := ["receiving bank knows name and number identify different persons"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "g", some 25⟩, rules := [{ kind := .effect, who := "payment order", what := "is not revoked by death or legal incapacity", exc := ["receiving bank knows and has reasonable opportunity"], quote := "A payment order is not revoked by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h", some 26⟩, rules := [{ kind := .effect, who := "funds-transfer system rule", what := "is ineffective to extent of conflict with subsection (c)(2)", refs := [⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "", none⟩], quote := "A funds-transfer system rule is not effective" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h/1", some 27⟩, rules := [{ kind := .duty, who := "receiving bank", what := "issue complying payment order on execution date and follow instructions", cond := ["receiving bank accepts payment order"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h/2", some 28⟩, rules := [{ kind := .duty, who := "receiving bank", what := "transmit payment order by most expeditious available means", cond := ["sender instructions specify most expeditious means"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h/3", some 29⟩, rules := [{ kind := .effect, who := "payment by sender", what := "payment occurs when debit made to covered withdrawable credit balance", cond := ["receiving bank debits sender's account"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h/3/i", some 30⟩, rules := [{ kind := .power, who := "court", what := "restrain person from issuing payment order initiating funds transfer", cond := ["for proper cause and in compliance with law"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h/3/ii", some 31⟩, rules := [{ kind := .power, who := "court", what := "restrain originator's bank from executing originator's payment order", cond := ["for proper cause and in compliance with law"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h/3/iii", some 32⟩, rules := [{ kind := .power, who := "court", what := "restrain beneficiary's bank from releasing or beneficiary from withdrawing funds", cond := ["for proper cause and in compliance with law"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h/3/c", some 33⟩, rules := [{ kind := .power, who := "funds-transfer system", what := "select governing law of jurisdiction by rule", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Part-210», "h/3/d", some 34⟩, rules := [{ kind := .effect, who := "governing law", what := "choice of law agreement under paragraph (b) prevails over rule", cond := ["inconsistency between agreement and system rule"], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_p210_app_Appendix_A_to_Subpart_B_of_Part_210 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "", none⟩, rules := [{ kind := .effect, who := "Commentary", what := "constitutes official Board interpretation of subpart B", quote := "Commentary constitutes an official Board interpretation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart B of this part", what := "supersedes or preempts inconsistent provisions of state law", quote := "supersedes or preempts inconsistent provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "b/1", some 2⟩, rules := [{ kind := .effect, who := "provisions of subpart B of this part", what := "supersede or preempt inconsistent provisions of Article 4A", quote := "supersede or preempt any inconsistent provisions" },
-        { kind := .effect, who := "subpart B of this part", what := "incorporates Article 4A set forth in appendix A", quote := "incorporates the provisions of Article 4A" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "b/2", some 3⟩, rules := [{ kind := .effect, who := "choice of law by agreement", what := "takes precedence over choice of law by funds-transfer system rule", quote := "agreement of the parties takes precedence" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "b/3", some 4⟩, rules := [{ kind := .effect, who := "subpart B of this part", what := "takes precedence over inconsistent funds-transfer system rules", quote := "take precedence over any funds-transfer system rule" },
-        { kind := .exemption, who := "funds transfer through another system", what := "exempt from subpart B if no Reserve Bank handles it", quote := "would not apply to a funds transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "portion of funds transfer", what := "exempt from subpart B if governed by EFTA or Regulation E", refs := [⟨UsLaw.Usc.T15.«s1693», "", none⟩], quote := "subpart B would not govern the portion" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "b/5", some 6⟩, rules := [{ kind := .effect, who := "section 919 of the EFTA", what := "prevails over subpart B of this part to extent of inconsistency", refs := [⟨UsLaw.Usc.T15.«s1693o–1», "", none⟩], quote := "section 919 of the EFTA shall prevail" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "b/6", some 7⟩, rules := [{ kind := .effect, who := "Expedited Funds Availability Act or Regulation CC", what := "applies over subpart B where both govern rights or obligations", refs := [⟨UsLaw.Usc.T12.«s4002», "a", some 0⟩], quote := "Expedited Funds Availability Act or Regulation CC provision shall apply" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "c", some 8⟩, rules := [{ kind := .effect, who := "Operating Circulars of Federal Reserve Banks", what := "supersede inconsistent provisions of Article 4A and bind covered parties", quote := "Operating Circulars supersede inconsistent provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "d", some 9⟩, rules := [{ kind := .effect, who := "subpart B of this part", what := "applies to governmental entities unless a US statute provides otherwise", exc := ["a statute of the United States provides otherwise"], quote := "applies to governmental entities, domestic or foreign" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "e", some 10⟩, rules := [{ kind := .effect, who := "financial messaging standards", what := "do not confer or connote legal status or responsibilities", quote := "do not confer or connote legal status" },
-        { kind := .effect, who := "subpart B of this part", what := "prevails over inconsistent financial messaging standard", refs := [⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-B-of-Part-210», "e", some 10⟩], quote := "subpart B of this part, including Article 4A as adopted in appendix B to subpart B of this part, will prevail" },
-        { kind := .definition, who := "Article 4A", what := "version of Uniform Commercial Code article set forth in appendix A", quote := "Article 4A means the version" },
-        { kind := .definition, who := "Fedwire Funds Service", what := "funds-transfer system owned and operated by Federal Reserve Banks", quote := "Fedwire Funds Service. This term refers to the funds-transfer system" },
-        { kind := .definition, who := "Off-line bank", what := "bank not linked electronically to its Federal Reserve Bank", quote := "bank that does not use either a terminal" },
-        { kind := .effect, who := "payment order", what := "includes only instructions transmitted through the Fedwire Funds Service", quote := "includes only instructions transmitted through the Fedwire" },
-        { kind := .duty, who := "originator or sender nonbank", what := "receives notice under 210.27 that Reserve Bank may rely on number", quote := "provides this notice to entities that are not banks" },
-        { kind := .power, who := "Federal Reserve Bank", what := "may debit account of sender to obtain payment", refs := [⟨UsLaw.Cfr.T12.«s210.28», "a", some 0⟩], quote := "authorizes the Federal Reserve Bank to debit" },
-        { kind := .effect, who := "overdraft in sender account", what := "becomes immediately due and payable at earliest specified occurrence", refs := [⟨UsLaw.Cfr.T12.«s210.28», "b", some 1⟩], quote := "becomes immediately due and payable at the earliest" },
-        { kind := .effect, who := "sender", what := "grants security interest in assets possessed or controlled by Reserve Bank", refs := [⟨UsLaw.Cfr.T12.«s210.28», "b/2", some 6⟩], quote := "sender grants a security interest to the Federal Reserve Bank" },
-        { kind := .procedure, who := "sender", what := "has 30 calendar days to notify receiving bank of unauthorized/erroneous order", refs := [⟨UsLaw.Cfr.T12.«s210.28», "c", some 10⟩], quote := "establishes 30 calendar days as the reasonable period" },
-        { kind := .effect, who := "off-line receiving bank", what := "warrants it does not act as intermediary/beneficiary's bank unless notified", refs := [⟨UsLaw.Cfr.T12.«s210.29», "b", some 1⟩], quote := "warrants to that Federal Reserve Bank that it does not act" },
-        { kind := .power, who := "Federal Reserve Bank", what := "may reject or impose conditions on acceptance of payment orders", refs := [⟨UsLaw.Cfr.T12.«s210.30», "a", some 0⟩], quote := "reserve the right to reject or impose conditions" },
-        { kind := .duty, who := "Federal Reserve Bank", what := "must select another Federal Reserve Bank as intermediary in interdistrict transfer", refs := [⟨UsLaw.Cfr.T12.«s210.30», "b", some 1⟩], quote := "authorized and directed to select another Federal Reserve Bank" },
-        { kind := .prohibition, who := "sender", what := "must not send order specifying future execution or payment date unless agreed", exc := ["agreed in writing with Federal Reserve Bank"], refs := [⟨UsLaw.Cfr.T12.«s210.30», "c", some 2⟩], quote := "sender may not send a payment order to a Federal Reserve Bank that specifies an execution date or payment date later" },
-        { kind := .effect, who := "payment by Federal Reserve Bank", what := "occurs when credited or payment order is sent, whichever is earlier", refs := [⟨UsLaw.Cfr.T12.«s210.31», "a", some 0⟩], quote := "occurs when the receiving bank's account is credited or when the payment order is sent" },
-        { kind := .prohibition, who := "Federal Reserve Bank", what := "must not agree to be liable for consequential damages", refs := [⟨UsLaw.Cfr.T12.«s210.32», "a", some 0⟩], quote := "may not agree to be liable for consequential damages" },
-        { kind := .duty, who := "Federal Reserve Bank", what := "must provide compensation through payment in the form of interest", refs := [⟨UsLaw.Cfr.T12.«s210.32», "b", some 1⟩], quote := "requires Federal Reserve Banks to provide compensation through payment" },
-        { kind := .duty, who := "sender or receiving bank", what := "must pass compensation benefit to party entitled under Article 4A", quote := "must pass the benefit of the payment made" },
-        { kind := .permission, who := "Federal Reserve Bank", what := "may waive claim of mistake and restitution by express written agreement", refs := [⟨UsLaw.Cfr.T12.«s210.32», "c", some 4⟩], quote := "may waive such a claim by express written agreement" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_p210_app_Appendix_A_to_Subpart_C_of_Part_210 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "", none⟩, rules := [{ kind := .effect, who := "Commentary", what := "constitute official Board interpretation of subpart C", quote := "Commentary constitutes an official Board interpretation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart C", what := "supersedes or preempts inconsistent provisions of state law", quote := "subpart C of this part supersedes" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/1", some 2⟩, rules := [{ kind := .effect, who := "subpart C", what := "incorporates provisions of Article 4A in appendix A", quote := "incorporates the provisions of Article 4A" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/2", some 3⟩, rules := [{ kind := .effect, who := "choice of law by agreement", what := "takes precedence over choice by funds-transfer system rule", refs := [⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/1", some 2⟩], quote := "takes precedence over a choice" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "remote parties", what := "subpart C does not supersede agreement selecting other law", cond := ["expressly selected law other than subpart C"], refs := [⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/2", some 3⟩], quote := "would not take precedence over" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/4", some 5⟩, rules := [{ kind := .effect, who := "EFTA", what := "prevails over subpart C to extent of inconsistency", cond := ["transfer subject to EFTA"], quote := "EFTA shall prevail to the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "depository institution", what := "comply with EFTA governing obligations to customer", when := "consumer gives timely unauthorized transfer notice", refs := [⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/4", some 5⟩], quote := "required to comply with the EFTA" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "depository institution", what := "comply with EFTA governing obligations to customer", when := "customer properly asserts EFTA error", refs := [⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "b/4", some 5⟩], quote := "required to comply with the EFTA" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "c", some 8⟩, rules := [{ kind := .effect, who := "Operating Circular", what := "supersedes inconsistent provisions of Article 4A", quote := "Operating Circular supersedes inconsistent provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "d", some 9⟩, rules := [{ kind := .effect, who := "subpart C", what := "applies to governmental entities", exc := ["statute of the United States provides otherwise"], quote := "applies to governmental entities" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p210/app-Appendix-A-to-Subpart-C-of-Part-210», "e", some 10⟩, rules := [{ kind := .effect, who := "financial messaging standards", what := "do not confer or connote legal status or responsibilities", quote := "do not confer or connote" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_p213_app_Appendix_A_to_Part_213 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p213/app-Appendix-A-to-Part-213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p213/app-Appendix-A-to-Part-213», "", none⟩, rules := [] }],
-    worded := [none] }
-
-noncomputable def c_p213_app_Appendix_B_to_Part_213 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p213/app-Appendix-B-to-Part-213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p213/app-Appendix-B-to-Part-213», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "direct compliance questions to appropriate enforcement agency", quote := "questions concerning compliance by a particular" },
-        { kind := .definition, who := "undefined terms", what := "meanings given in International Banking Act of 1978", exc := ["defined in Federal Deposit Insurance Act"], refs := [⟨UsLaw.Usc.T12.«s1813», "s", some 83⟩, ⟨UsLaw.Usc.T12.«s3101», "", none⟩], quote := "Terms that are not defined" },
-        { kind := .power, who := "Office of the Comptroller of the Currency", what := "enforce Regulation M for national banks and federal branches/agencies", quote := "District office of the Office" },
-        { kind := .power, who := "Federal Reserve Bank", what := "enforce Regulation M for state member banks and foreign branches/agencies", quote := "Federal Reserve Bank serving the District" },
-        { kind := .power, who := "Federal Deposit Insurance Corporation", what := "enforce Regulation M for nonmember insured banks and insured branches", quote := "Federal Deposit Insurance Corporation Regional" },
-        { kind := .power, who := "Office of Thrift Supervision", what := "enforce Regulation M for specified insured savings institutions", quote := "Office of Thrift Supervision regional" },
-        { kind := .power, who := "National Credit Union Administration", what := "enforce Regulation M for federal credit unions", quote := "Regional office of the National" },
-        { kind := .power, who := "Department of Transportation", what := "enforce Regulation M for air carriers", quote := "Assistant General Counsel for Aviation" },
-        { kind := .power, who := "Packers and Stockyards Administration", what := "enforce Regulation M for entities subject to Packers and Stockyards Act", quote := "Nearest Packers and Stockyards Administration" },
-        { kind := .power, who := "Farm Credit Administration", what := "enforce Regulation M for specified farm credit institutions", quote := "Farm Credit Administration, 490 L'Enfant" },
-        { kind := .power, who := "Federal Trade Commission", what := "enforce Regulation M for all other lessors", quote := "Division of Credit Practices, Bureau" }] }],
-    worded := [none] }
-
-noncomputable def c_p213_app_Appendix_C_to_Part_213 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p213/app-Appendix-C-to-Part-213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p213/app-Appendix-C-to-Part-213», "", none⟩, rules := [{ kind := .power, who := "Division of Consumer and Community Affairs officials", what := "issue official staff interpretations of Regulation M", quote := "authorized to issue official staff" },
-        { kind := .effect, who := "official staff interpretations", what := "provide formal protection afforded under section 130(f) of the Act", refs := [⟨UsLaw.Usc.T15.«s1640», "f", some 17⟩], quote := "provide the formal protection afforded" },
-        { kind := .procedure, who := "Division of Consumer and Community Affairs officials", what := "incorporate interpretations in official commentary to Regulation M", exc := ["unusual circumstances"], quote := "interpretations will not be issued separately" },
-        { kind := .prohibition, who := "Division of Consumer and Community Affairs officials", what := "must not issue staff interpretations approving lessor forms or tools", quote := "No staff interpretations will be issued" }] }],
-    worded := [none] }
-
-noncomputable def c_p213_app_Supplement_I_to_Part_213 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p213/app-Supplement-I-to-Part-213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p213/app-Supplement-I-to-Part-213», "", none⟩, rules := [{ kind := .effect, who := "commentary", what := "official staff interpretations of Regulation M issued by Division", quote := "vehicle by which the Division" },
-        { kind := .right, who := "lessor", what := "protected from civil liability for good-faith compliance with commentary", refs := [⟨UsLaw.Usc.T15.«s1640», "f", some 17⟩], quote := "affords protection from liability under" },
-        { kind := .permission, who := "person", what := "request an official staff interpretation under appendix C", quote := "anyone may request an official" },
-        { kind := .other, who := "Regulation M", what := "applies to persons offering consumer leases to residents of any state", quote := "applies to all persons (including" },
-        { kind := .exemption, who := "Regulation M", what := "does not apply to foreign branch of US bank or abroad", quote := "does not apply to a foreign branch" },
-        { kind := .definition, who := "advertisement", what := "messages inviting, offering, or announcing availability of consumer leases", quote := "includes messages inviting, offering, or" },
-        { kind := .exemption, who := "advertisement", what := "does not apply to specified direct contacts, business materials, or notices", quote := "term does not apply to the following" },
-        { kind := .definition, who := "closed-end lease", what := "lease where lessee not responsible for residual value at term end", quote := "lessee is not responsible for the residual" },
-        { kind := .duty, who := "lessor", what := "determine whether leased property used primarily for personal purposes", quote := "lessor must determine in each case" },
-        { kind := .effect, who := "consumer lease", what := "initial term must be more than four months", quote := "initial term of the lease must" },
-        { kind := .exemption, who := "Regulation M", what := "does not cover credit sale defined in Regulation Z", quote := "does not cover a lease that meets" },
-        { kind := .definition, who := "agricultural purpose", what := "purpose related to production, harvest, marketing, or processing of agricultural products", quote := "Agricultural purpose means a purpose related" },
-        { kind := .exemption, who := "consumer lease", what := "does not include lease made to organization", quote := "does not include a lease made" },
-        { kind := .exemption, who := "consumer lease", what := "leases of personal property incidental to a service not covered", quote := "deemed incidental to a service and thus" },
-        { kind := .exemption, who := "consumer lease", what := "safe deposit box lease is not a consumer lease", quote := "lease of a safe deposit box is" },
-        { kind := .exemption, who := "consumer lease", what := "exempt if total contractual obligation exceeds threshold amount at consummation", quote := "exempt from the requirements of this part" },
-        { kind := .effect, who := "threshold amount", what := "adjusted effective January 1 annually by percentage increase in CPI-W", quote := "adjusted effective January 1 of each" },
-        { kind := .effect, who := "threshold amount", what := "threshold amount for 2026 is $73,400", when := "from January 1, 2026, through December 31, 2026", amt := "$73400", quote := "threshold amount is $73,400" },
-        { kind := .definition, who := "lessee", what := "guarantors are not lessees for purposes of regulation", quote := "Guarantors are not lessees for purposes" },
-        { kind := .definition, who := "arrange for the lease of personal property", what := "provide lease extended by another under fee or document participation relationship", quote := "arrange” for the lease of personal" },
-        { kind := .effect, who := "lessor", what := "assignee may be lessor where it has substantial involvement", quote := "assignee may be a lessor for purposes" },
-        { kind := .definition, who := "organization", what := "includes joint ventures and persons operating under business name", quote := "organization” includes joint ventures and" },
-        { kind := .effect, who := "personal property", what := "characterization as personal property depends on state or applicable law", quote := "depends on state or other applicable" },
-        { kind := .definition, who := "realized value", what := "retail or wholesale value of leased property at termination or end", quote := "Realized value refers to either the" },
-        { kind := .definition, who := "security interest", what := "interest taken by lessor to secure performance of lessee's obligation", quote := "security interest is an interest taken" },
-        { kind := .exemption, who := "security interest", what := "lessor's right to insurance proceeds or unearned premiums is not security interest", quote := "unearned insurance premiums is not a" },
-        { kind := .duty, who := "lessor", what := "base disclosures on terms of legal obligation between parties", quote := "Disclosures must reflect the terms of" },
-        { kind := .duty, who := "lessor", what := "present disclosures clearly, conspicuously, and legibly", quote := "clear and conspicuous standard requires that" },
-        { kind := .duty, who := "lessor", what := "identify lessor by name in disclosures", quote := "lessor must be identified by name" },
-        { kind := .duty, who := "lessor", what := "provide all disclosures at the same time", quote := "long as all disclosures are given" },
-        { kind := .permission, who := "lessor", what := "use estimates if necessary information is unknown after reasonable effort", quote := "use estimates to make disclosures if" },
-        { kind := .duty, who := "lessor", what := "make estimates on best information reasonably available", quote := "Estimates must be made on the" },
-        { kind := .exemption, who := "lessor", what := "need not make new disclosures for subsequent occurrence unless required", quote := "lessor need not make new disclosures" },
-        { kind := .duty, who := "lessor", what := "equalize amount due at signing total and payment method total", quote := "must equal the total for the" },
-        { kind := .duty, who := "lessor", what := "disclose charges anticipated incident to normal operation of lease agreement", quote := "requires the disclosure of charges that" },
-        { kind := .duty, who := "lessor", what := "fully describe method of determining early termination charge", quote := "requires a full description of the" },
-        { kind := .duty, who := "lessor", what := "provide written explanation of named method upon consumer request", quote := "lessor must provide a written explanation" },
-        { kind := .duty, who := "lessor", what := "disclose affirmatively that lessee has no purchase option if inapplicable", quote := "lessor must disclose affirmatively that the" },
-        { kind := .duty, who := "lessor", what := "disclose purchase-option price as sum certain or determinable sum certain", quote := "disclose the purchase-option price as a" },
-        { kind := .duty, who := "lessor", what := "disclose lessee's right to independent appraisal if lessor obtains appraisal", quote := "lessor must disclose the lessee's right" },
-        { kind := .duty, who := "lessor", what := "pay lessee's attorney's fees in all actions under 213.4(m)", quote := "lessor pay the lessee's attorney's fees" },
-        { kind := .duty, who := "lessor", what := "disclose type, amount, and cost of insurance obtained through lessor", quote := "well as the cost, must" },
-        { kind := .duty, who := "lessor", what := "disclose automatic imposition of collection costs or attorney fees upon default", quote := "attorney fees upon default must be" },
-        { kind := .effect, who := "delinquency charge", what := "penalties or default charges must be reasonable under section 183(b)", quote := "only in an amount that is" },
-        { kind := .prohibition, who := "lessor", what := "include lease rate among segregated disclosures", quote := "rate may not be included among" },
-        { kind := .duty, who := "lessor", what := "provide new disclosures when consumer lease extended beyond six months", quote := "new disclosures are required at the" },
-        { kind := .duty, who := "person", what := "comply with advertising provisions when advertising consumer lease transactions", quote := "All “persons” must comply with" },
-        { kind := .exemption, who := "media owner", what := "not subject to civil liability for advertising violations under section 185(b)", quote := "are not subject to civil liability" },
-        { kind := .prohibition, who := "person", what := "advertise lease terms that are not and will not be available", quote := "prohibits the advertising of terms that" },
-        { kind := .duty, who := "person", what := "place percentage rate notice in close proximity without intervening language", quote := "placed in close proximity to the" },
-        { kind := .duty, who := "person", what := "direct consumer to table or schedule page when triggering term appears", quote := "must clearly direct the consumer to" },
-        { kind := .duty, who := "lessor", what := "retain evidence of performing required actions and making required disclosures", quote := "lessor must retain evidence of having" },
-        { kind := .exemption, who := "lease transaction", what := "Maine lease transactions exempt from chapters 2, 4, and 5", scope := "Maine", quote := "Maine Consumer Credit Code and its" },
-        { kind := .exemption, who := "lease transaction", what := "Oklahoma lease transactions exempt from chapters 2 and 5", scope := "Oklahoma", quote := "Oklahoma Consumer Credit Code are exempt" }] }],
-    worded := [none] }
-
-noncomputable def c_p215_app_Appendix_to_Part_215 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "national banking association", what := "not exceed 15 percent of capital and surplus", quote := "shall not exceed 15 per centum" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "national banking association", what := "not exceed 10 percent of capital and surplus", quote := "shall not exceed 10 per centum" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "b/1", some 4⟩, rules := [{ kind := .definition, who := "loans and extensions of credit", what := "direct or indirect advances of funds", quote := "loans and extensions of credit shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "b/2", some 5⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, corporation, sovereign government, or entity", quote := "person shall include an individual, sole" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/1", some 7⟩, rules := [{ kind := .exemption, who := "loans or extensions of credit", what := "not subject to capital and surplus limitation", cond := ["arises from discount of paper with recourse"], refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "shall not be subject to any limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/2", some 8⟩, rules := [{ kind := .exemption, who := "purchase of bankers' acceptances", what := "not subject to capital and surplus limitation", cond := ["described in section 372 and issued by banks"], refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "shall not be subject to any limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/3", some 9⟩, rules := [{ kind := .prohibition, who := "national banking association", what := "credit on staples not exceed 35 percent surplus", amt := "35 percent", refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "subject to a limitation of 35 per centum" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/4", some 10⟩, rules := [{ kind := .exemption, who := "loans or extensions of credit", what := "not subject to capital and surplus limitation", cond := ["secured by US obligations or US guaranteed"], refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "shall not be subject to any limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/5", some 11⟩, rules := [{ kind := .exemption, who := "loans or extensions of credit", what := "not subject to capital and surplus limitation", cond := ["secured by US unconditional takeout commitments"], refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "shall not be subject to any limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/6", some 12⟩, rules := [{ kind := .exemption, who := "loans or extensions of credit", what := "not subject to capital and surplus limitation", cond := ["secured by segregated deposit account in lending bank"], refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "shall not be subject to any limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/7", some 13⟩, rules := [{ kind := .exemption, who := "loans or extensions of credit", what := "not subject to capital and surplus limitation", cond := ["to financial institution and approved by Comptroller"], refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "shall not be subject to any limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/8/A", some 15⟩, rules := [{ kind := .prohibition, who := "national banking association", what := "credit on consumer paper not exceed 25 percent", amt := "25 percent", refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "maximum limitation equal to 25 per centum" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/8/B", some 16⟩, rules := [{ kind := .effect, who := "limitations of this section", what := "sole applicable loan limitations for each maker", cond := ["bank files adequate and officer certifies reliance"], refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/8/A", some 15⟩], quote := "shall be the sole applicable loan limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/9/A", some 18⟩, rules := [{ kind := .prohibition, who := "national banking association", what := "credit on livestock not exceed 25 percent surplus", amt := "25 percent", refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "maximum limitation equal to 25 per centum" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/9/B", some 19⟩, rules := [{ kind := .prohibition, who := "national banking association", what := "credit on dairy cattle paper not exceed 25 percent", amt := "25 percent", refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "limitation of 25 per centum of such" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "c/10", some 20⟩, rules := [{ kind := .exemption, who := "loans or extensions of credit", what := "not subject to capital and surplus limitation", cond := ["to the Student Loan Marketing Association"], refs := [⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "a/2", some 2⟩], quote := "shall not be subject to any limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "d/1", some 22⟩, rules := [{ kind := .power, who := "Comptroller of the Currency", what := "prescribe rules and regulations for this section", quote := "may prescribe rules and regulations to administer" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«p215/app-Appendix-to-Part-215», "d/2", some 23⟩, rules := [{ kind := .power, who := "Comptroller of the Currency", what := "determine attribution of loans between persons", quote := "authority to determine when a loan putatively" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 18, some 19, some 20, some 22, some 23] }
-
-noncomputable def c_s204_128 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.128»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.128», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.128», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.128», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.128», "d", some 3⟩, rules := [{ kind := .effect, who := "deposit in foreign branch guaranteed by domestic office", what := "subject to reserve requirements of Regulation D", refs := [⟨UsLaw.Cfr.T12.«s204.1», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s204_130 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "b/1", some 2⟩, rules := [{ kind := .permission, who := "any individual", what := "maintain a NOW account", quote := "Any individual may maintain a NOW account" },
-        { kind := .prohibition, who := "other entities organized or operated to make a profit", what := "maintain NOW accounts", quote := "may not maintain NOW accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "b/2", some 3⟩, rules := [{ kind := .effect, who := "funds held under agency agreements", what := "be classified as NOW accounts", cond := ["entire beneficial interest held by eligible entities"], quote := "may also be classified as NOW accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/1", some 5⟩, rules := [{ kind := .permission, who := "qualifying nonprofit organization", what := "maintain a NOW account", cond := ["not operated for profit"], quote := "may maintain a NOW account" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/1/i", some 6⟩, rules := [{ kind := .effect, who := "organizations described in IRC 501(c)(3) through (13) and (19)", what := "eligible for NOW accounts", cond := ["not operated for profit"], refs := [⟨UsLaw.Usc.T26.«s501», "c/3", some 9⟩], quote := "eligible for NOW accounts under this standard" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/1/ii", some 7⟩, rules := [{ kind := .effect, who := "political organizations described in IRC 527", what := "eligible for NOW accounts", cond := ["not operated for profit"], refs := [⟨UsLaw.Usc.T26.«s527», "", none⟩], quote := "eligible for NOW accounts under this standard" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/1/iii", some 8⟩, rules := [{ kind := .effect, who := "homeowners and condominium owners associations in IRC 528", what := "eligible for NOW accounts", cond := ["not operated for profit"], refs := [⟨UsLaw.Usc.T26.«s528», "", none⟩], quote := "eligible for NOW accounts under this standard" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "all organizations operated for profit", what := "maintain NOW accounts at depository institutions", quote := "not eligible to maintain NOW accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/3/i", some 11⟩, rules := [{ kind := .effect, who := "credit unions and mutual depository institutions under IRC 501(c)(14)", what := "not eligible to maintain NOW accounts", refs := [⟨UsLaw.Usc.T26.«s501», "c/14", some 73⟩], quote := "not eligible to maintain NOW accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/3/ii", some 12⟩, rules := [{ kind := .effect, who := "mutual insurance companies under IRC 501(c)(15)", what := "not eligible to maintain NOW accounts", refs := [⟨UsLaw.Usc.T26.«s501», "c/15", some 81⟩], quote := "not eligible to maintain NOW accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/3/iii", some 13⟩, rules := [{ kind := .effect, who := "crop financing organizations under IRC 501(c)(16)", what := "not eligible to maintain NOW accounts", refs := [⟨UsLaw.Usc.T26.«s501», "c/16", some 91⟩], quote := "not eligible to maintain NOW accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/3/iv", some 14⟩, rules := [{ kind := .effect, who := "qualified group legal services plan organizations under IRC 501(c)(20)", what := "not eligible to maintain NOW accounts", refs := [⟨UsLaw.Usc.T26.«s501», "c/20", some 119⟩], quote := "not eligible to maintain NOW accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "c/3/v", some 15⟩, rules := [{ kind := .effect, who := "farmers' cooperatives described in IRC 521", what := "not eligible to maintain NOW accounts", refs := [⟨UsLaw.Usc.T26.«s521», "", none⟩], quote := "not eligible to maintain NOW accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "d", some 16⟩, rules := [{ kind := .permission, who := "governmental units", what := "maintain NOW accounts at member banks", quote := "eligible to maintain NOW accounts at member banks" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "e", some 17⟩, rules := [{ kind := .permission, who := "fiduciary holding funds", what := "hold funds in form of NOW accounts", cond := ["all beneficiaries otherwise eligible"], quote := "may be held in the form of NOW" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.130», "f", some 18⟩, rules := [{ kind := .permission, who := "nonqualifying entity with account on or before August 31, 1981", what := "continue to maintain NOW account", when := "on or before August 31, 1981", quote := "may continue to be maintained in a NOW" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s204_131 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.131», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.131», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.131», "c", some 2⟩, rules := [{ kind := .duty, who := "depository institution purchasing own time deposit", what := "impose early withdrawal penalty on seller by deduction", quote := "required to impose any early withdrawal penalty" },
-        { kind := .permission, who := "purchasing depository institution", what := "sell deposit immediately in secondary market", cond := ["does not wish to assess early withdrawal penalty"], quote := "deposit may be sold immediately in the secondary" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.131», "d", some 3⟩, rules := [{ kind := .effect, who := "purchase of CD by affiliate of depository institution", what := "treated as early withdrawal made directly by institution", refs := [⟨UsLaw.Cfr.T12.«s204.2», "q", some 139⟩], quote := "treated as if the depository institution made" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.131», "e", some 4⟩, rules := [{ kind := .permission, who := "depository institution", what := "facilitate secondary market by finding a purchaser", quote := "permissible for a depository institution to facilitate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.131», "f", some 5⟩, rules := [{ kind := .permission, who := "depository institution", what := "establish and advertise arrangements with third party", quote := "may also establish and advertise arrangements" },
-        { kind := .duty, who := "depository institution providing interim financing to third party", what := "provide financing substantially on prevailing comparable terms", quote := "must be made substantially on the same" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.131», "g", some 6⟩, rules := [{ kind := .effect, who := "reciprocal arrangement for purchase of time deposits", what := "deemed circumvention of early withdrawal penalty rule", quote := "will regard a reciprocal arrangement with another" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s204_132 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.132», "a", some 0⟩, rules := [{ kind := .effect, who := "short-term loan participation arrangements", what := "treated as deposits for Regulation D", quote := "should be treated as deposits for purposes" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.132», "b", some 1⟩, rules := [{ kind := .effect, who := "short-term loan participation under long-term commitment", what := "reportable and reservable under Regulation D", quote := "are reportable and reservable under Regulation D" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.132», "c", some 2⟩, rules := [{ kind := .exemption, who := "loan strips sold to domestic offices of other depository institutions", what := "reserve requirements under Regulation D", refs := [⟨UsLaw.Cfr.T12.«s204.2», "a/1/vii/A/1", some 10⟩], quote := "are exempt from Regulation D under § 204.2(a)(1)(vii)(A)(1)" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s204_133 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.133», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.133», "b", some 1⟩, rules := [{ kind := .prohibition, who := "depository institution", what := "classify account as savings deposit", cond := ["more than six transfers permitted per cycle"], refs := [⟨UsLaw.Cfr.T12.«s204.2», "d/1", some 66⟩, ⟨UsLaw.Cfr.T12.«s204.2», "d/2", some 67⟩], quote := "may not classify the account as a savings" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.133», "c", some 2⟩, rules := [{ kind := .effect, who := "promoted multiple savings accounts with transfer capabilities", what := "considered transaction accounts", exc := ["legitimate purpose other than increasing transfers"], quote := "generally should be considered to be transaction" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.133», "d", some 3⟩, rules := [{ kind := .effect, who := "multiple accounts opened without bank promotion", what := "treated as savings deposits for Regulation D", quote := "may treat the multiple accounts as savings" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s204_134 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.134», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.134», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.134», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.134», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.134», "c", some 4⟩, rules := [{ kind := .effect, who := "commingled time deposits linked to transaction accounts", what := "considered transaction accounts for Regulation D", quote := "should be considered to be transaction accounts" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s204_135 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.135», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "prescribe regulations to implement section 19 requirements", refs := [⟨UsLaw.Usc.T12.«s461», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.135», "b/1", some 2⟩, rules := [{ kind := .permission, who := "depository institution", what := "deduct balances maintained in another US depository institution", refs := [⟨UsLaw.Cfr.T12.«s204.3», "f", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.135», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.135», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.135», "d", some 5⟩, rules := [{ kind := .prohibition, who := "larger depository institution", what := "take a due from deduction on deposited funds", cond := ["funds flow back by transaction exempt from reserve requirements"], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s204_136 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s204.136»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s204.136», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "determine by regulation or order account is transaction account", refs := [⟨UsLaw.Usc.T12.«s461», "b/1/F", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.136», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "depository institution", what := "net negative trust account balances against positive balances", exc := ["trust agreement or state law authorizes inter-trust lending"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.136», "b/2", some 3⟩, rules := [{ kind := .duty, who := "depository institution", what := "regard customer account negative balance as zero", when := "day loan is terminated", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s204.136», "c", some 4⟩, rules := [{ kind := .duty, who := "depository institution", what := "have procedures to determine aggregate trust transaction account balances", quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s205_1 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.1», "a", some 0⟩, rules := [{ kind := .power, who := "Board of Governors of the Federal Reserve System", what := "issue Regulation E", refs := [⟨UsLaw.Usc.T15.«s1693», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "part 205", what := "establish basic rights, liabilities, and responsibilities of consumers", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s205_10 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.10», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.10», "a/i", some 1⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide oral or written notice of transfer", cond := ["preauthorized transfers occur at least every 60 days"], when := "within two business days after transfer", quote := "Providing oral or written notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.10», "a/ii", some 2⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide oral or written notice that transfer did not occur", cond := ["preauthorized transfers occur at least every 60 days"], when := "within two business days after scheduled", quote := "Providing oral or written notice, within" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.10», "a/iii", some 3⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide readily available telephone line and disclose telephone number", cond := ["preauthorized transfers occur at least every 60 days"], quote := "Providing a readily available telephone line" },
-        { kind := .exemption, who := "financial institution", what := "preauthorized transfer notice requirement", cond := ["payor gives consumer positive notice of initiation"], quote := "need not provide notice of a" },
-        { kind := .duty, who := "financial institution", what := "credit preauthorized transfer as of date funds received", quote := "shall credit the amount of the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.10», "b", some 4⟩, rules := [{ kind := .effect, who := "preauthorized electronic fund transfer", what := "authorized only by writing signed or authenticated by consumer", quote := "authorized only by a writing signed" },
-        { kind := .duty, who := "person", what := "provide copy of preauthorized fund transfer authorization to consumer", quote := "shall provide a copy to the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.10», "c", some 5⟩, rules := [{ kind := .right, who := "consumer", what := "stop payment of preauthorized transfer by notifying institution", when := "at least three business days before", quote := "may stop payment of a preauthorized" },
-        { kind := .power, who := "financial institution", what := "require written confirmation of oral stop-payment order within 14 days", quote := "may require the consumer to give" },
-        { kind := .duty, who := "financial institution", what := "inform consumer of confirmation requirement and address upon oral notice", when := "when consumer gives oral notification", quote := "shall inform the consumer of the" },
-        { kind := .effect, who := "oral stop-payment order", what := "ceases to be binding after 14 days without written confirmation", when := "after 14 days", quote := "ceases to be binding after 14" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.10», "d", some 6⟩, rules := [{ kind := .duty, who := "designated payee", what := "send written notice of amount and date of varying transfer", when := "at least 10 days before transfer", quote := "designated payee or the financial institution" },
-        { kind := .duty, who := "financial institution", what := "send written notice of amount and date of varying transfer", when := "at least 10 days before transfer", quote := "designated payee or the financial institution" },
-        { kind := .duty, who := "designated payee", what := "inform consumer of right to receive notice of varying transfers", quote := "designated payee or the institution shall" },
-        { kind := .duty, who := "financial institution", what := "inform consumer of right to receive notice of varying transfers", quote := "designated payee or the institution shall" },
-        { kind := .permission, who := "designated payee", what := "give consumer option to receive notice only for specified variances", quote := "may give the consumer the option" },
-        { kind := .permission, who := "financial institution", what := "give consumer option to receive notice only for specified variances", quote := "may give the consumer the option" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.10», "e", some 7⟩, rules := [{ kind := .prohibition, who := "financial institution or other person", what := "condition credit extension on repayment by preauthorized electronic fund transfers", exc := ["overdraft credit plan", "maintaining specified minimum balance"], quote := "No financial institution or other person may condition" },
-        { kind := .prohibition, who := "financial institution or other person", what := "require consumer account for EFT receipt as condition of employment/benefit", quote := "No financial institution or other person may require" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s205_11 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "a/i", some 1⟩, rules := [{ kind := .definition, who := "error", what := "unauthorized electronic fund transfer", refs := [⟨UsLaw.Cfr.T12.«s205.11», "a", some 0⟩], quote := "An unauthorized electronic fund transfer;" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "a/ii", some 2⟩, rules := [{ kind := .definition, who := "error", what := "incorrect electronic fund transfer to or from consumer's account", refs := [⟨UsLaw.Cfr.T12.«s205.11», "a", some 0⟩], quote := "An incorrect electronic fund transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "a/iii", some 3⟩, rules := [{ kind := .definition, who := "error", what := "omission of electronic fund transfer from periodic statement", refs := [⟨UsLaw.Cfr.T12.«s205.11», "a", some 0⟩], quote := "The omission of an electronic fund transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "a/iv", some 4⟩, rules := [{ kind := .definition, who := "error", what := "computational or bookkeeping error relating to electronic fund transfer", refs := [⟨UsLaw.Cfr.T12.«s205.11», "a", some 0⟩], quote := "A computational or bookkeeping error made" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "a/v", some 5⟩, rules := [{ kind := .definition, who := "error", what := "consumer's receipt of incorrect amount from electronic terminal", refs := [⟨UsLaw.Cfr.T12.«s205.11», "a", some 0⟩], quote := "The consumer's receipt of an incorrect" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "a/vi", some 6⟩, rules := [{ kind := .definition, who := "error", what := "electronic fund transfer not identified per specified sections", refs := [⟨UsLaw.Cfr.T12.«s205.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.10», "a", some 0⟩], quote := "An electronic fund transfer not identified" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "a/vii", some 7⟩, rules := [{ kind := .definition, who := "error", what := "consumer's request for required documentation, clarification, or error determination", refs := [⟨UsLaw.Cfr.T12.«s205.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.10», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s205.11», "a/i", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.11», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.11», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T12.«s205.11», "a/iv", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.11», "a/v", some 5⟩, ⟨UsLaw.Cfr.T12.«s205.11», "a/vi", some 6⟩], quote := "The consumer's request for documentation required" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "i", some 8⟩, rules := [{ kind := .definition, who := "error", what := "excludes routine inquiry about consumer's account balance", refs := [⟨UsLaw.Cfr.T12.«s205.11», "a", some 0⟩], quote := "A routine inquiry about the consumer's" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii", some 9⟩, rules := [{ kind := .definition, who := "error", what := "excludes requests for tax or duplicate documentation purposes", refs := [⟨UsLaw.Cfr.T12.«s205.11», "a", some 0⟩], quote := "A request for information for tax" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/i", some 10⟩, rules := [{ kind := .duty, who := "financial institution", what := "comply with error resolution requirements for qualifying error notice", cond := ["received within 60 days of periodic statement", "enables identifying consumer", "indicates why error exists"], refs := [⟨UsLaw.Cfr.T12.«s205.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.11», "ii/ii", some 11⟩, ⟨UsLaw.Cfr.T12.«s205.11», "ii/iii", some 12⟩], quote := "A financial institution shall comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/ii", some 11⟩, rules := [{ kind := .procedure, who := "consumer", what := "provide notice enabling institution to identify name and account number", refs := [⟨UsLaw.Cfr.T12.«s205.11», "ii", some 9⟩, ⟨UsLaw.Cfr.T12.«s205.11», "ii/i", some 10⟩], quote := "Enables the institution to identify the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/iii", some 12⟩, rules := [{ kind := .procedure, who := "consumer", what := "indicate why error exists and include type, date, amount", exc := ["request is under paragraph (a)(1)(vii)"], refs := [⟨UsLaw.Cfr.T12.«s205.11», "a/vii", some 7⟩, ⟨UsLaw.Cfr.T12.«s205.11», "ii", some 9⟩, ⟨UsLaw.Cfr.T12.«s205.11», "ii/i", some 10⟩], quote := "Indicates why the consumer believes an error" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/c", some 13⟩, rules := [{ kind := .duty, who := "financial institution", what := "investigate, determine error within 10 days, report in three", refs := [⟨UsLaw.Cfr.T12.«s205.11», "ii/c/A", some 14⟩, ⟨UsLaw.Cfr.T12.«s205.11», "ii/c/B", some 15⟩, ⟨UsLaw.Cfr.T12.«s205.6», "a", some 0⟩], quote := "A financial institution shall investigate promptly" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/c/A", some 14⟩, rules := [{ kind := .exemption, who := "financial institution", what := "need not provisionally credit account if written confirmation not received", cond := ["required within 10 business days of oral notice"], refs := [⟨UsLaw.Cfr.T12.«s205.11», "ii/c", some 13⟩], quote := "The institution requires but does not receive" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/c/B", some 15⟩, rules := [{ kind := .exemption, who := "financial institution", what := "need not provisionally credit account for Regulation T account", refs := [⟨UsLaw.Cfr.T12.«s205.11», "ii/c", some 13⟩], quote := "The alleged error involves an account that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/c/C", some 16⟩, rules := [{ kind := .effect, who := "time period", what := "extended to 20 or 90 days for specified transfers", refs := [⟨UsLaw.Cfr.T12.«s205.11», "ii/c", some 13⟩, ⟨UsLaw.Cfr.T12.«s205.14», "", none⟩], quote := "Occurred within 30 days after the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/d", some 17⟩, rules := [{ kind := .duty, who := "financial institution", what := "follow additional procedures if no error or different error occurred", refs := [⟨UsLaw.Cfr.T12.«s205.11», "ii/c", some 13⟩, ⟨UsLaw.Cfr.T12.«s205.11», "ii/d/1", some 18⟩, ⟨UsLaw.Cfr.T12.«s205.11», "ii/d/2", some 19⟩], quote := "In addition to following the procedures specified" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/d/1", some 18⟩, rules := [{ kind := .duty, who := "financial institution", what := "include written explanation and promptly provide relied-upon documents upon request", refs := [⟨UsLaw.Cfr.T12.«s205.11», "ii/d", some 17⟩], quote := "The institution's report of the results" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.11», "ii/d/2", some 19⟩, rules := [{ kind := .duty, who := "financial institution", what := "notify consumer and honor certain items for five days upon debiting", refs := [⟨UsLaw.Cfr.T12.«s205.11», "ii/d", some 17⟩], quote := "Upon debiting a provisionally credited amount," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s205_12 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "EFTA and part 205", what := "govern adding electronic fund transfer capability to accepted credit card", refs := [⟨UsLaw.Cfr.T12.«s205.12», "a/1", some 1⟩], quote := "The addition to an accepted credit card" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "EFTA and part 205", what := "govern issuing access device permitting credit extensions solely for overdraft/minimum balance", refs := [⟨UsLaw.Cfr.T12.«s205.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.17», "a", some 0⟩], quote := "The issuance of an access device that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "EFTA and part 205", what := "govern adding overdraft service to accepted access device", refs := [⟨UsLaw.Cfr.T12.«s205.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.17», "a", some 0⟩], quote := "The addition of an overdraft service, as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "EFTA and part 205", what := "govern consumer liability and error investigation for specified credit extensions", refs := [⟨UsLaw.Cfr.T12.«s205.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.17», "a", some 0⟩], quote := "A consumer's liability for an unauthorized" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "a/2/i", some 7⟩, rules := [{ kind := .effect, who := "TILA and Regulation Z", what := "govern adding credit feature to accepted access device", refs := [⟨UsLaw.Cfr.T12.«s205.12», "a/2", some 6⟩], quote := "The addition of a credit feature to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "a/2/ii", some 8⟩, rules := [{ kind := .effect, who := "TILA and Regulation Z", what := "govern issuing credit card that is also access device", exc := ["governed by paragraph (a)(1)(ii)"], refs := [⟨UsLaw.Cfr.T12.«s205.12», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«s205.12», "a/2", some 6⟩], quote := "Except as provided in paragraph (a)(1)(ii)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "b", some 9⟩, rules := [{ kind := .power, who := "Board", what := "determine whether federal law preempts state electronic fund transfer laws", quote := "The Board shall determine, upon its own" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "b/i", some 10⟩, rules := [{ kind := .effect, who := "state law", what := "inconsistent if requiring or permitting act prohibited by federal law", refs := [⟨UsLaw.Cfr.T12.«s205.12», "b", some 9⟩], quote := "Requires or permits a practice or act" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "b/ii", some 11⟩, rules := [{ kind := .effect, who := "state law", what := "inconsistent if consumer liability exceeds federal limits", refs := [⟨UsLaw.Cfr.T12.«s205.12», "b", some 9⟩], quote := "Provides for consumer liability for unauthorized" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "b/iii", some 12⟩, rules := [{ kind := .effect, who := "state law", what := "inconsistent if longer investigation periods or lacking provisional credit", refs := [⟨UsLaw.Cfr.T12.«s205.12», "b", some 9⟩], quote := "Allows longer time periods than the federal" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "b/iv", some 13⟩, rules := [{ kind := .effect, who := "state law", what := "inconsistent if requiring different disclosures unless relating to state-granted rights", refs := [⟨UsLaw.Cfr.T12.«s205.12», "b", some 9⟩], quote := "Requires initial disclosures, periodic statements, or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "c", some 14⟩, rules := [{ kind := .power, who := "Board", what := "grant exemption for class of transfers subject to similar state law", cond := ["adequate provision for state enforcement exists"], refs := [⟨UsLaw.Cfr.T12.«s205.12», "c/i", some 15⟩, ⟨UsLaw.Cfr.T12.«s205.12», "c/ii", some 16⟩], quote := "The Board shall grant an exemption if" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "c/i", some 15⟩, rules := [{ kind := .procedure, who := "state", what := "apply for exemption from act or part requirements", refs := [⟨UsLaw.Cfr.T12.«s205.12», "c", some 14⟩], quote := "Under state law the class of electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "c/ii", some 16⟩, rules := [{ kind := .effect, who := "exemption", what := "does not extend to civil liability under section 915", refs := [⟨UsLaw.Cfr.T12.«s205.12», "c", some 14⟩, ⟨UsLaw.Cfr.T12.«s205.12», "i", some 17⟩, ⟨UsLaw.Cfr.T12.«s205.12», "ii", some 18⟩], quote := "There is adequate provision for state enforcement." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "i", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.12», "ii", some 18⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s205_13 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.13», "a", some 0⟩, rules := [{ kind := .duty, who := "agencies listed in Appendix B", what := "enforce compliance with this part", quote := "Compliance with this part is enforced by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.13», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person subject to act and part", what := "retain evidence of compliance for at least two years", amt := "2 years", quote := "retain evidence of compliance with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.13», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person subject to act and part", what := "retain records until final disposition upon notice of investigation or action", exc := ["earlier time allowed by court or agency"], quote := "shall retain the records that pertain to" }] }],
-    worded := [some 0, some 2, some 3] }
-
-noncomputable def c_s205_14 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "a", some 0⟩, rules := [{ kind := .effect, who := "person providing EFT service not holding account", what := "subject to all requirements of this part", cond := ["issues debit card/access device", "has no agreement with institution"], refs := [⟨UsLaw.Cfr.T12.«s205.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.14», "a/2", some 2⟩], quote := "A person that provides an electronic fund" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/1", some 4⟩, rules := [{ kind := .duty, who := "service provider", what := "give required disclosures and documentation within purview of relationship", refs := [⟨UsLaw.Cfr.T12.«s205.7», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.8», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.9», "", none⟩], quote := "The service provider shall give the disclosures" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/1/i", some 5⟩, rules := [{ kind := .exemption, who := "service provider", what := "need not furnish periodic statement if specified notice and transmission conditions met", refs := [⟨UsLaw.Cfr.T12.«s205.14», "b/1", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.14», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T12.«s205.14», "b/1/iii", some 7⟩, ⟨UsLaw.Cfr.T12.«s205.14», "b/1/iv", some 8⟩, ⟨UsLaw.Cfr.T12.«s205.14», "b/1/v", some 9⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b", some 10⟩], quote := "The debit card (or other access device)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/1/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/1/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/1/v", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/2/i", some 11⟩, rules := [{ kind := .duty, who := "service provider", what := "extend error notice period if delay resulted from notifying account-holding institution", quote := "The service provider shall extend by a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/2/ii", some 12⟩, rules := [{ kind := .duty, who := "service provider", what := "disclose to consumer initiation date of provisional credit transfer", quote := "The service provider shall disclose to the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/2/iii", some 13⟩, rules := [{ kind := .duty, who := "service provider", what := "transfer funds to or from account if error occurred", quote := "If the service provider determines an error" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "b/2/iv", some 14⟩, rules := [{ kind := .duty, who := "service provider", what := "notify institution and reimburse overdrafts upon reversing provisional credit", quote := "If funds were provisionally credited and the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "c", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "c/1", some 16⟩, rules := [{ kind := .duty, who := "account-holding institution", what := "provide periodic statement describing transfers initiated through service provider", quote := "The account-holding institution shall provide a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.14», "c/2", some 17⟩, rules := [{ kind := .duty, who := "account-holding institution", what := "provide error investigation information upon request and honor debits", quote := "Upon request, the account-holding institution shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s205_15 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "a/1", some 1⟩, rules := [{ kind := .effect, who := "government agency", what := "deemed financial institution if issuing access device for government benefits", exc := ["needs-tested benefits under state or local law"], quote := "A government agency is deemed to be" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "a/2", some 2⟩, rules := [{ kind := .definition, who := "account", what := "account established by government agency for distributing benefits electronically", quote := "the term account means an account established" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "b", some 3⟩, rules := [{ kind := .effect, who := "consumer", what := "deemed to request access device when applying for EFT-disbursed benefits", quote := "a consumer is deemed to request an" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "c", some 4⟩, rules := [{ kind := .exemption, who := "government agency", what := "need not furnish periodic statement if account balance and history provided", refs := [⟨UsLaw.Cfr.T12.«s205.15», "c/1", some 5⟩, ⟨UsLaw.Cfr.T12.«s205.15», "c/2", some 6⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b", some 10⟩], quote := "A government agency need not furnish the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "d/1", some 8⟩, rules := [{ kind := .duty, who := "government agency", what := "modify initial disclosures under § 205.7(b)", refs := [⟨UsLaw.Cfr.T12.«s205.15», "d/1/i", some 9⟩, ⟨UsLaw.Cfr.T12.«s205.15», "d/1/ii", some 10⟩, ⟨UsLaw.Cfr.T12.«s205.15», "d/1/iii", some 11⟩, ⟨UsLaw.Cfr.T12.«s205.7», "b", some 1⟩], quote := "The agency shall modify the disclosures under" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "d/1/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "d/1/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "d/1/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "d/2", some 12⟩, rules := [{ kind := .duty, who := "government agency", what := "provide annual error resolution notice substantially similar to Appendix A-5", refs := [⟨UsLaw.Cfr.T12.«s205.8», "b", some 5⟩], quote := "The agency shall provide an annual notice" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "d/3", some 13⟩, rules := [{ kind := .effect, who := "60-day reporting period", what := "begins with transmittal of written account history or information", refs := [⟨UsLaw.Cfr.T12.«s205.15», "c", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.6», "b/3", some 6⟩], quote := "the 60-day period shall begin with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.15», "d/4", some 14⟩, rules := [{ kind := .duty, who := "government agency", what := "comply with § 205.11 upon timely error notice", refs := [⟨UsLaw.Cfr.T12.«s205.15», "c", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.11», "", none⟩], quote := "The agency shall comply with the requirements" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s205_16 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "a", some 0⟩, rules := [{ kind := .definition, who := "automated teller machine operator", what := "person operating ATM for EFT or inquiry without holding account", quote := "Automated teller machine operator means any person" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "b", some 1⟩, rules := [{ kind := .duty, who := "automated teller machine operator", what := "provide notice of fee and disclose amount before imposing fee", refs := [⟨UsLaw.Cfr.T12.«s205.16», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.16», "b/2", some 3⟩], quote := "An automated teller machine operator that imposes" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "c/1", some 5⟩, rules := [{ kind := .duty, who := "automated teller machine operator", what := "post notice on or at machine regarding fee", refs := [⟨UsLaw.Cfr.T12.«s205.16», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T12.«s205.16», "c/1/ii", some 7⟩], quote := "Post in a prominent and conspicuous location" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "c/1/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "c/1/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "c/2", some 8⟩, rules := [{ kind := .duty, who := "automated teller machine operator", what := "provide on-screen or paper fee notice before consumer is committed", refs := [⟨UsLaw.Cfr.T12.«s205.16», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.16», "b/2", some 3⟩], quote := "Provide the notice required by paragraphs (b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "d", some 9⟩, rules := [{ kind := .exemption, who := "automated teller machine", what := "screen or paper notice requirement does not apply through December 31, 2004", cond := ["lacks technical capability"], when := "through December 31, 2004", refs := [⟨UsLaw.Cfr.T12.«s205.16», "c/2", some 8⟩], quote := "Through December 31, 2004, the notice" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "e", some 10⟩, rules := [{ kind := .permission, who := "automated teller machine operator", what := "impose fee", cond := ["required notices provided", "consumer elects to continue"], refs := [⟨UsLaw.Cfr.T12.«s205.16», "c", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.16», "e/1", some 11⟩, ⟨UsLaw.Cfr.T12.«s205.16», "e/2", some 12⟩], quote := "An automated teller machine operator may impose" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "e/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.16», "e/2", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s205_17 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "a", some 0⟩, rules := [{ kind := .definition, who := "overdraft service", what := "service assessing fee for paying transaction with insufficient funds", refs := [⟨UsLaw.Cfr.T12.«s205.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.17», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "line of credit", what := "not an overdraft service", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "transfer service", what := "not an overdraft service", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "exempt credit line", what := "not an overdraft service", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "b", some 4⟩, rules := [{ kind := .prohibition, who := "financial institution", what := "not assess overdraft fee for ATM or debit transactions", exc := ["b/i, b/ii, b/iii, b/iv"], refs := [⟨UsLaw.Cfr.T12.«s205.17», "i", some 9⟩, ⟨UsLaw.Cfr.T12.«s205.17», "ii", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "b/i", some 5⟩, rules := [{ kind := .procedure, who := "financial institution", what := "provide segregated written or electronic overdraft service notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "b/ii", some 6⟩, rules := [{ kind := .procedure, who := "financial institution", what := "provide reasonable opportunity to affirmatively consent to overdraft service", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "b/iii", some 7⟩, rules := [{ kind := .procedure, who := "financial institution", what := "obtain consumer affirmative consent to ATM or debit overdrafts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "b/iv", some 8⟩, rules := [{ kind := .procedure, who := "financial institution", what := "provide written or electronic confirmation of consent with revocation statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "i", some 9⟩, rules := [{ kind := .prohibition, who := "financial institution", what := "not condition payment of other overdrafts on debit consent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "ii", some 10⟩, rules := [{ kind := .prohibition, who := "financial institution", what := "not decline other overdrafts because consumer withheld debit consent", quote := "" },
-        { kind := .duty, who := "financial institution", what := "provide same terms to nonconsenting consumers except overdraft service", quote := "" },
-        { kind := .prohibition, who := "financial institution", what := "not assess overdraft fees on existing accounts without consent", when := "on or after August 15, 2010", refs := [⟨UsLaw.Cfr.T12.«s205.17», "b", some 4⟩], quote := "" },
-        { kind := .duty, who := "financial institution", what := "comply with opt-in and obtain consent before assessing fee", refs := [⟨UsLaw.Cfr.T12.«s205.17», "b", some 4⟩], quote := "" },
-        { kind := .duty, who := "financial institution", what := "format opt-in notice substantially similar to Model Form A-9", refs := [⟨UsLaw.Cfr.T12.«s205.17», "ii/1", some 11⟩, ⟨UsLaw.Cfr.T12.«s205.17», "ii/2", some 12⟩, ⟨UsLaw.Cfr.T12.«s205.17», "ii/3", some 13⟩, ⟨UsLaw.Cfr.T12.«s205.17», "ii/4", some 14⟩, ⟨UsLaw.Cfr.T12.«s205.17», "ii/5", some 15⟩, ⟨UsLaw.Cfr.T12.«s205.17», "ii/6", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "ii/1", some 11⟩, rules := [{ kind := .duty, who := "financial institution", what := "describe overdraft service and applicable transaction types in notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "ii/2", some 12⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose overdraft fee amounts or maximum fee in notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "ii/3", some 13⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose maximum daily overdraft fees or absence of limit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "ii/4", some 14⟩, rules := [{ kind := .duty, who := "financial institution", what := "explain opt-in right and consent methods in notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "ii/5", some 15⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose available alternative lines of credit or transfer plans", quote := "" },
-        { kind := .permission, who := "financial institution", what := "list additional overdraft payment alternatives in notice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.17», "ii/6", some 16⟩, rules := [{ kind := .permission, who := "financial institution", what := "modify opt-in notice to include other transaction choices", quote := "" },
-        { kind := .permission, who := "financial institution", what := "disclose right to revoke consent in notice", quote := "" },
-        { kind := .permission, who := "financial institution", what := "describe overdraft service for pre-July 2010 accounts with model statement", quote := "" },
-        { kind := .effect, who := "joint account", what := "affirmative consent or revocation by any joint consumer binds account", quote := "" },
-        { kind := .right, who := "consumer", what := "affirmatively consent or revoke consent to overdraft service at anytime", refs := [⟨UsLaw.Cfr.T12.«s205.17», "b/i", some 5⟩], quote := "" },
-        { kind := .duty, who := "financial institution", what := "implement revocation of consent as soon as reasonably practicable", quote := "" },
-        { kind := .effect, who := "affirmative consent", what := "effective until revoked by consumer or terminated by institution", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s205_18 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "a", some 0⟩, rules := [{ kind := .duty, who := "financial institution", what := "comply with act and part for payroll card accounts", refs := [⟨UsLaw.Cfr.T12.«s205.18», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.18», "c", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "financial institution", what := "need not furnish periodic statements under 205.9(b)", cond := ["b/1/i", "b/1/ii", "b/1/iii"], refs := [⟨UsLaw.Cfr.T12.«s205.9», "b", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "financial institution", what := "make account balance available through telephone line", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "b/1/ii", some 4⟩, rules := [{ kind := .procedure, who := "financial institution", what := "make 60-day electronic account transaction history available", amt := "at least 60 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "b/1/iii", some 5⟩, rules := [{ kind := .procedure, who := "financial institution", what := "promptly provide 60-day written history upon oral or written request", amt := "at least 60 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "b/2", some 6⟩, rules := [{ kind := .duty, who := "financial institution", what := "include section 205.9(b) information in transaction histories", refs := [⟨UsLaw.Cfr.T12.«s205.18», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.18», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b", some 10⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/1/i", some 9⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose balance phone, electronic history means, and history right", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/6", some 7⟩], quote := "" },
-        { kind := .permission, who := "financial institution", what := "provide initial disclosure notice substantially similar to paragraph A-7(a)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/1/ii", some 10⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide error resolution notice substantially similar to paragraph A-7(b)", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b/10", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/2", some 11⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide annual error resolution notice substantially similar to paragraph A-7(b)", refs := [⟨UsLaw.Cfr.T12.«s205.8», "b", some 5⟩], quote := "" },
-        { kind := .permission, who := "financial institution", what := "include modified abbreviated error resolution notice on transaction histories", refs := [⟨UsLaw.Cfr.T12.«s205.18», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/3/i", some 13⟩, rules := [{ kind := .effect, who := "60-day reporting period", what := "begins on earlier of electronic access or written history mailing", refs := [⟨UsLaw.Cfr.T12.«s205.6», "b/3", some 6⟩, ⟨UsLaw.Cfr.T12.«s205.18», "c/3/i/A", some 14⟩, ⟨UsLaw.Cfr.T12.«s205.18», "c/3/i/B", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/3/i/A", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/3/i/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/3/ii", some 16⟩, rules := [{ kind := .permission, who := "financial institution", what := "limit consumer liability for unauthorized transfers reported within 120 days", amt := "120 days", refs := [⟨UsLaw.Cfr.T12.«s205.6», "b/3", some 6⟩, ⟨UsLaw.Cfr.T12.«s205.18», "c/3/i", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/4/i", some 18⟩, rules := [{ kind := .duty, who := "financial institution", what := "comply with error resolution under 205.11 upon timely notice", refs := [⟨UsLaw.Cfr.T12.«s205.11», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.18», "c/4/i/A", some 19⟩, ⟨UsLaw.Cfr.T12.«s205.18», "c/4/i/B", some 20⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/4/i/A", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/4/i/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.18», "c/4/ii", some 21⟩, rules := [{ kind := .effect, who := "financial institution", what := "complies with 205.11 by investigating error noticed within 120 days", amt := "120 days", refs := [⟨UsLaw.Cfr.T12.«s205.11», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.18», "c/4/i", some 18⟩], quote := "" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s205_2 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Access device", what := "card, code, or other means of access to account", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "access device", what := "becomes an accepted access device", when := "consumer requests and receives, signs, or uses it", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "access device", what := "becomes an accepted access device", when := "consumer requests validation of unsolicited device", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "access device", what := "becomes an accepted access device", when := "consumer receives device in renewal or substitution", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "b/1", some 7⟩, rules := [{ kind := .definition, who := "Account", what := "demand deposit, savings, or other consumer asset account", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "b/2", some 8⟩, rules := [{ kind := .definition, who := "Account", what := "includes a payroll card account", refs := [⟨UsLaw.Cfr.T12.«s205.18», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "b/3", some 9⟩, rules := [{ kind := .exemption, who := "account held under bona fide trust agreement", what := "definition of account", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "c", some 10⟩, rules := [{ kind := .definition, who := "Act", what := "Electronic Fund Transfer Act", refs := [⟨UsLaw.Usc.T15.«s1693», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "d", some 11⟩, rules := [{ kind := .definition, who := "Business day", what := "day financial institution offices are open to the public", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "e", some 12⟩, rules := [{ kind := .definition, who := "Consumer", what := "natural person", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "f", some 13⟩, rules := [{ kind := .definition, who := "Credit", what := "right granted by financial institution to defer payment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "g", some 14⟩, rules := [{ kind := .definition, who := "Electronic fund transfer", what := "meaning defined in § 205.3", refs := [⟨UsLaw.Cfr.T12.«s205.3», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "h", some 15⟩, rules := [{ kind := .definition, who := "Electronic terminal", what := "electronic device through which consumer may initiate transfer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "i", some 16⟩, rules := [{ kind := .definition, who := "Financial institution", what := "bank, savings association, credit union, or account holder", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "j", some 17⟩, rules := [{ kind := .definition, who := "Person", what := "natural person or organization", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "k", some 18⟩, rules := [{ kind := .definition, who := "Preauthorized electronic fund transfer", what := "electronic fund transfer authorized in advance to recur regularly", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "l", some 19⟩, rules := [{ kind := .definition, who := "State", what := "any state, territory, possession, DC, PR, or subdivision", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "m", some 20⟩, rules := [{ kind := .definition, who := "Unauthorized electronic fund transfer", what := "transfer initiated without actual authority and without consumer benefit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "m/1", some 21⟩, rules := [{ kind := .exemption, who := "transfer by person furnished access device by consumer", what := "definition of unauthorized electronic fund transfer", exc := ["consumer notified institution transfers no longer authorized"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "m/2", some 22⟩, rules := [{ kind := .exemption, who := "transfer with fraudulent intent by consumer or concert party", what := "definition of unauthorized electronic fund transfer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.2», "m/3", some 23⟩, rules := [{ kind := .exemption, who := "transfer by financial institution or its employee", what := "definition of unauthorized electronic fund transfer", quote := "" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s205_20 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/1", some 1⟩, rules := [{ kind := .definition, who := "gift certificate", what := "prepaid device for consumer redeemable at single or affiliated merchants", refs := [⟨UsLaw.Cfr.T12.«s205.20», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.20», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T12.«s205.20», "b", some 21⟩], quote := "Gift certificate means a card" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "gift certificate", what := "issued prepaid for personal purposes in specified non-reloadable amount", quote := "Issued on a prepaid basis primarily" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "gift certificate", what := "redeemable at single merchant or affiliated group for goods or services", quote := "Redeemable upon presentation at a single" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/2", some 4⟩, rules := [{ kind := .definition, who := "store gift card", what := "prepaid device for consumer redeemable at single or affiliated merchants", refs := [⟨UsLaw.Cfr.T12.«s205.20», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T12.«s205.20», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T12.«s205.20», "b", some 21⟩], quote := "Store gift card means a card" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/2/i", some 5⟩, rules := [{ kind := .other, who := "store gift card", what := "issued prepaid for personal purposes whether reloadable or not", quote := "whether or not that amount may" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/2/ii", some 6⟩, rules := [{ kind := .other, who := "store gift card", what := "redeemable at single merchant or affiliated group for goods or services", quote := "Redeemable upon presentation at a single" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/3", some 7⟩, rules := [{ kind := .definition, who := "general-use prepaid card", what := "prepaid device for consumer redeemable at unaffiliated merchants or ATMs", refs := [⟨UsLaw.Cfr.T12.«s205.20», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T12.«s205.20», "a/3/ii", some 9⟩, ⟨UsLaw.Cfr.T12.«s205.20», "b", some 21⟩], quote := "General-use prepaid card means a card" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/3/i", some 8⟩, rules := [{ kind := .other, who := "general-use prepaid card", what := "issued prepaid for personal purposes whether reloadable or not", quote := "whether or not that amount may" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/3/ii", some 9⟩, rules := [{ kind := .other, who := "general-use prepaid card", what := "redeemable at multiple unaffiliated merchants or usable at ATMs", quote := "Redeemable upon presentation at multiple" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/4", some 10⟩, rules := [{ kind := .definition, who := "loyalty, award, or promotional gift card", what := "prepaid device issued under loyalty program meeting disclosure requirements", refs := [⟨UsLaw.Cfr.T12.«s205.20», "a/4/i", some 11⟩, ⟨UsLaw.Cfr.T12.«s205.20», "a/4/ii", some 12⟩, ⟨UsLaw.Cfr.T12.«s205.20», "a/4/iii", some 13⟩], quote := "Loyalty, award, or promotional gift card" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/4/i", some 11⟩, rules := [{ kind := .other, who := "loyalty, award, or promotional gift card", what := "issued prepaid for personal purposes in connection with loyalty program", quote := "Is issued on a prepaid basis" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/4/ii", some 12⟩, rules := [{ kind := .other, who := "loyalty, award, or promotional gift card", what := "redeemable at one or more merchants or usable at ATMs", quote := "Is redeemable upon presentation at one" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/4/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/4/iii/A", some 14⟩, rules := [{ kind := .duty, who := "issuer", what := "state on front device issued for loyalty, award, or promotional purposes", quote := "A statement indicating that the card" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/4/iii/B", some 15⟩, rules := [{ kind := .duty, who := "issuer", what := "include expiration date for underlying funds on front of device", quote := "The expiration date for the underlying" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/4/iii/C", some 16⟩, rules := [{ kind := .duty, who := "issuer", what := "provide fee amounts and conditions on or with device", quote := "The amount of any fees that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/4/iii/D", some 17⟩, rules := [{ kind := .duty, who := "issuer", what := "include toll-free telephone number and website for fee info on device", quote := "A toll-free telephone number and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/5", some 18⟩, rules := [{ kind := .definition, who := "dormancy fee, inactivity fee", what := "fee for non-use or inactivity on certificate or card", quote := "mean a fee for non-use of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/6", some 19⟩, rules := [{ kind := .definition, who := "service fee", what := "periodic fee for holding or using certificate or card", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "a/7", some 20⟩, rules := [{ kind := .definition, who := "activity", what := "action resulting in increase or decrease of underlying funds", quote := "any action that results in an" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "b", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "b/1", some 22⟩, rules := [{ kind := .exemption, who := "telephone service device", what := "excluded from gift certificate, store gift card, general-use prepaid card", quote := "Useable solely for telephone services" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "b/2", some 23⟩, rules := [{ kind := .exemption, who := "unmarketed reloadable device", what := "excluded if reloadable and not marketed as gift card or certificate", quote := "Reloadable and not marketed or labeled" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "b/3", some 24⟩, rules := [{ kind := .exemption, who := "loyalty card", what := "excluded from gift certificate, store gift card, general-use prepaid card", quote := "A loyalty, award, or promotional" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "b/4", some 25⟩, rules := [{ kind := .exemption, who := "non-public device", what := "excluded if not marketed to the general public", quote := "Not marketed to the general public" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "b/5", some 26⟩, rules := [{ kind := .exemption, who := "paper-only device", what := "excluded if issued in paper form only", quote := "Issued in paper form only" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "b/6", some 27⟩, rules := [{ kind := .exemption, who := "event admission device", what := "excluded if redeemable solely for venue admission or associated goods", quote := "Redeemable solely for admission to events" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "c", some 28⟩, rules := [{ kind := .duty, who := "person", what := "make required disclosures clear and conspicuous, written/electronic, retainable, prior and on-card", refs := [⟨UsLaw.Cfr.T12.«s205.20», "d/2", some 31⟩, ⟨UsLaw.Cfr.T12.«s205.20», "e/3", some 41⟩, ⟨UsLaw.Cfr.T12.«s205.20», "f/1", some 49⟩, ⟨UsLaw.Cfr.T12.«s205.20», "f/2", some 53⟩], quote := "Disclosures made under this section must" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "d", some 29⟩, rules := [{ kind := .prohibition, who := "person", what := "must not impose dormancy, inactivity, or service fee", exc := ["d/1", "d/2", "d/3"], quote := "No person may impose a dormancy" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "d/1", some 30⟩, rules := [{ kind := .other, who := "person", what := "impose fee only if no activity in one-year period preceding fee", quote := "There has been no activity with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "d/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "d/2/i", some 32⟩, rules := [{ kind := .duty, who := "person", what := "state amount of fee clearly and conspicuously on certificate or card", quote := "The amount of any dormancy, inactivity" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "d/2/ii", some 33⟩, rules := [{ kind := .duty, who := "person", what := "state fee frequency clearly and conspicuously on certificate or card", quote := "How often such fee may be" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "d/2/iii", some 34⟩, rules := [{ kind := .duty, who := "person", what := "state fee assessed for inactivity clearly and conspicuously on device", quote := "That such fee may be assessed" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "d/3", some 35⟩, rules := [{ kind := .prohibition, who := "person", what := "must not impose more than one fee in any calendar month", quote := "Not more than one dormancy, inactivity" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e", some 36⟩, rules := [{ kind := .prohibition, who := "person", what := "must not sell or issue certificate or card with expiration date", exc := ["e/1", "e/2", "e/3", "e/4"], quote := "No person may sell or issue" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/1", some 37⟩, rules := [{ kind := .duty, who := "person", what := "establish policies providing reasonable opportunity to purchase with five years remaining", quote := "The person has established policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/2", some 38⟩, rules := [{ kind := .effect, who := "underlying funds", what := "funds expiration date is at least the later of five years or card expiration", refs := [⟨UsLaw.Cfr.T12.«s205.20», "e/2/i", some 39⟩, ⟨UsLaw.Cfr.T12.«s205.20», "e/2/ii", some 40⟩], quote := "The expiration date for the underlying" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/2/i", some 39⟩, rules := [{ kind := .other, who := "underlying funds", what := "five years after initial issuance or last load date", quote := "Five years after the date the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/2/ii", some 40⟩, rules := [{ kind := .other, who := "underlying funds", what := "the certificate or card expiration date, if any", quote := "The certificate or card expiration date" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/3", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/3/i", some 42⟩, rules := [{ kind := .duty, who := "person", what := "disclose funds expiration date or non-expiration on certificate or card", quote := "The expiration date for the underlying" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/3/ii", some 43⟩, rules := [{ kind := .duty, who := "person", what := "disclose toll-free telephone number and website for replacement on device", quote := "A toll-free telephone number and, if" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/3/iii", some 44⟩, rules := [{ kind := .duty, who := "person", what := "disclose on card that card expires but funds do not or expire later", exc := ["e/3/iii"], refs := [⟨UsLaw.Cfr.T12.«s205.20», "e/3/iii/A", some 45⟩, ⟨UsLaw.Cfr.T12.«s205.20», "e/3/iii/B", some 46⟩], quote := "Except where a non-reloadable certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/3/iii/A", some 45⟩, rules := [{ kind := .other, who := "person", what := "statement that card expires but underlying funds do not or expire later", quote := "The certificate or card expires, but" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/3/iii/B", some 46⟩, rules := [{ kind := .other, who := "person", what := "statement that consumer may contact issuer for a replacement card", quote := "The consumer may contact the issuer" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "e/4", some 47⟩, rules := [{ kind := .prohibition, who := "person", what := "must not charge fee for replacing card or balance prior to funds expiration", exc := ["e/4"], quote := "No fee or charge is imposed" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "f", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "f/1", some 49⟩, rules := [{ kind := .duty, who := "person", what := "provide type, amount, and conditions of fees on or with card", refs := [⟨UsLaw.Cfr.T12.«s205.20», "f/1/i", some 50⟩, ⟨UsLaw.Cfr.T12.«s205.20», "f/1/ii", some 51⟩, ⟨UsLaw.Cfr.T12.«s205.20», "f/1/iii", some 52⟩], quote := "the following information must be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "f/1/i", some 50⟩, rules := [{ kind := .other, who := "person", what := "provide type of fee on or with certificate or card", quote := "The type of fee" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "f/1/ii", some 51⟩, rules := [{ kind := .other, who := "person", what := "provide amount or determination method of fee on or with device", quote := "The amount of the fee" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "f/1/iii", some 52⟩, rules := [{ kind := .other, who := "person", what := "provide conditions under which fee may be imposed on or with device", quote := "The conditions under which the fee" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "f/2", some 53⟩, rules := [{ kind := .duty, who := "person", what := "disclose toll-free number and website for fee information on device", refs := [⟨UsLaw.Cfr.T12.«s205.20», "d/2", some 31⟩, ⟨UsLaw.Cfr.T12.«s205.20», "f/1", some 49⟩], quote := "A toll-free telephone number and" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "g", some 54⟩, rules := [{ kind := .effect, who := "section requirements", what := "apply to certificates or cards sold or replaced on or after August 22, 2010", quote := "apply to any gift certificate, store" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "h", some 55⟩, rules := [{ kind := .exemption, who := "issuer", what := "delayed effective date to January 31, 2011 for pre-April 2010 cards", refs := [⟨UsLaw.Cfr.T12.«s205.20», "h/i", some 56⟩, ⟨UsLaw.Cfr.T12.«s205.20», "h/ii", some 57⟩, ⟨UsLaw.Cfr.T12.«s205.20», "h/iii", some 58⟩, ⟨UsLaw.Cfr.T12.«s205.20», "h/iv", some 59⟩], quote := "the effective date of the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "h/i", some 56⟩, rules := [{ kind := .other, who := "issuer", what := "complies with all other provisions of this section", quote := "Complies with all other provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "h/ii", some 57⟩, rules := [{ kind := .other, who := "issuer", what := "does not impose expiration date on underlying funds", quote := "Does not impose an expiration date" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "h/iii", some 58⟩, rules := [{ kind := .duty, who := "issuer", what := "replace certificate or card with remaining funds at no cost upon request", quote := "replaces such certificate or card if" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "h/iv", some 59⟩, rules := [{ kind := .duty, who := "issuer", what := "disclose through signage, customer calls, website, ads that funds do not expire", refs := [⟨UsLaw.Cfr.T12.«s205.20», "i", some 60⟩, ⟨UsLaw.Cfr.T12.«s205.20», "ii", some 61⟩], quote := "Satisfies the requirements of paragraph (h)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "i", some 60⟩, rules := [{ kind := .other, who := "issuer", what := "disclosure that underlying funds do not expire", quote := "The underlying funds of such certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "ii", some 61⟩, rules := [{ kind := .other, who := "issuer", what := "disclosure of right to replacement and non-compliant fees will not be charged", quote := "Consumers holding such certificate or card" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "ii/i", some 62⟩, rules := [{ kind := .effect, who := "issuer", what := "in-store signage and ad disclosures not required on or after January 31, 2011", quote := "Are not required to be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.20», "ii/ii", some 63⟩, rules := [{ kind := .effect, who := "issuer", what := "customer call and website disclosures not required on or after January 31, 2013", quote := "Are not required to be provided" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63] }
-
-noncomputable def c_s205_3 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "a", some 0⟩, rules := [{ kind := .effect, who := "part 205", what := "applies to electronic fund transfer debiting or crediting consumer account", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "b/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "b/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "b/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "b/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "b/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/1", some 8⟩, rules := [{ kind := .exemption, who := "transfer originated or payment made by paper instrument", what := "definition of electronic fund transfer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/2", some 9⟩, rules := [{ kind := .exemption, who := "check guarantee or authorization transfer not directly debiting account", what := "definition of electronic fund transfer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/3", some 10⟩, rules := [{ kind := .exemption, who := "wire transfer through Fedwire or similar inter-institution system", what := "definition of electronic fund transfer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/4", some 11⟩, rules := [{ kind := .exemption, who := "transfer primarily for purchase or sale of security or commodity", what := "definition of electronic fund transfer", cond := ["regulated, through broker-dealer, or in book-entry form"], refs := [⟨UsLaw.Cfr.T12.«s205.3», "ii/4/i", some 12⟩, ⟨UsLaw.Cfr.T12.«s205.3», "ii/4/ii", some 13⟩, ⟨UsLaw.Cfr.T12.«s205.3», "ii/4/iii", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/4/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/4/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/4/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/5", some 15⟩, rules := [{ kind := .exemption, who := "automatic transfer under agreement initiated without specific consumer request", what := "definition of electronic fund transfer", cond := ["between consumer accounts, to family, or to institution"], refs := [⟨UsLaw.Cfr.T12.«s205.3», "ii/5/i", some 16⟩, ⟨UsLaw.Cfr.T12.«s205.3», "ii/5/ii", some 17⟩, ⟨UsLaw.Cfr.T12.«s205.3», "ii/5/iii", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/5/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/5/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/5/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/6", some 19⟩, rules := [{ kind := .exemption, who := "non-plan transfer initiated by telephone between consumer and institution", what := "definition of electronic fund transfer", refs := [⟨UsLaw.Cfr.T12.«s205.3», "ii/6/i", some 20⟩, ⟨UsLaw.Cfr.T12.«s205.3», "ii/6/ii", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/6/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/6/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.3», "ii/7", some 22⟩, rules := [{ kind := .exemption, who := "preauthorized transfer to or from account of small institution", what := "definition of electronic fund transfer", cond := ["institution assets were $100 million or less"], amt := "$100 million", quote := "" }] }],
+noncomputable def c_s1248_5 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1248.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "a", some 0⟩, rules := [{ kind := .duty, who := "the Enterprises", what := "report any misalignment to FHFA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "b", some 1⟩, rules := [{ kind := .duty, who := "the Enterprises", what := "submit timely written report on material misalignment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c", some 2⟩, rules := [{ kind := .power, who := "FHFA", what := "temporarily adjust percentages in specified definitions", cond := ["market conditions dictate adjustment is appropriate"], refs := [⟨UsLaw.Cfr.T12.«s1248.1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider prevailing level and volatility of interest rates", when := "adjusting percentages", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider embedded credit risk in TBA-eligible MBS", when := "adjusting percentages", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider other factors determined appropriate", when := "adjusting percentages", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/2", some 7⟩, rules := [{ kind := .duty, who := "FHFA", what := "publicly announce temporary percentage adjustment timely", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/3", some 8⟩, rules := [{ kind := .duty, who := "FHFA", what := "amend definitions by Federal Register Notice", cond := ["adjusted percentages remain in effect six months"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/4", some 9⟩, rules := [{ kind := .effect, who := "adjusted percentages", what := "remain in effect for six months after announcement", exc := ["FHFA announces reversion", "FHFA initiates notice and comment"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/4/i", some 10⟩, rules := [{ kind := .effect, who := "adjusted percentages", what := "revert to previously prevailing percentages", when := "FHFA announces reversion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "c/4/ii", some 11⟩, rules := [{ kind := .effect, who := "adjusted percentages", what := "remain in effect until notice and comment concludes", when := "FHFA initiates notice and comment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d", some 12⟩, rules := [{ kind := .power, who := "FHFA", what := "temporarily adjust definitions of cohort, quartile, specified pools", cond := ["changes in market practices or conditions dictate"], refs := [⟨UsLaw.Cfr.T12.«s1248.1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/1/i", some 14⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider market practices identifying specified pools", when := "adjusting definitions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/1/ii", some 15⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider prevailing interest rates environment", when := "adjusting definitions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/1/iii", some 16⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider observed pool characteristics and prepayment behavior", when := "adjusting definitions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/1/iv", some 17⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider other factors determined appropriate", when := "adjusting definitions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/2", some 18⟩, rules := [{ kind := .duty, who := "FHFA", what := "publicly announce temporary definitions adjustment timely", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/3", some 19⟩, rules := [{ kind := .duty, who := "FHFA", what := "amend definitions by Federal Register Notice", cond := ["adjusted definitions remain in effect six months"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/4", some 20⟩, rules := [{ kind := .effect, who := "adjusted definitions", what := "remain in place for six months after announcement", exc := ["FHFA announces reversion", "FHFA initiates notice and comment"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/4/i", some 21⟩, rules := [{ kind := .effect, who := "adjusted definitions", what := "revert to previously prevailing definitions", when := "FHFA announces reversion", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.5», "d/4/ii", some 22⟩, rules := [{ kind := .effect, who := "adjusted definitions", what := "remain in effect until notice and comment concludes", when := "FHFA initiates notice and comment", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 
-noncomputable def c_s205_4 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.4»,
+noncomputable def c_s1248_6 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1248.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "financial institution", what := "make disclosures clearly, in writing, in retainable form", quote := "Disclosures required under this part shall" },
-        { kind := .permission, who := "financial institution", what := "provide disclosures to consumer in electronic form", refs := [⟨UsLaw.Usc.T15.«s7001», "", none⟩], quote := "may be provided to the consumer" },
-        { kind := .permission, who := "financial institution", what := "use commonly accepted or readily understandable abbreviations", quote := "may use commonly accepted or readily" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.4», "a/2", some 2⟩, rules := [{ kind := .permission, who := "financial institution", what := "make required disclosures in language other than English", cond := ["disclosures available in English upon request"], quote := "may be made in a language" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.4», "b", some 3⟩, rules := [{ kind := .permission, who := "financial institution", what := "include additional information and combine disclosures required by laws", refs := [⟨UsLaw.Usc.T12.«s4301», "", none⟩, ⟨UsLaw.Usc.T15.«s1601», "", none⟩], quote := "may include additional information and may" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.4», "c", some 4⟩, rules := [{ kind := .permission, who := "financial institution", what := "combine required disclosures into single statement for multiple accounts", quote := "may combine the required disclosures into" },
-        { kind := .duty, who := "financial institution", what := "provide one set of required disclosures for joint accounts", quote := "need provide only one set of" },
-        { kind := .permission, who := "financial institution", what := "provide required disclosures to any joint account holder", quote := "may provide them to any of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.4», "d", some 5⟩, rules := [{ kind := .permission, who := "financial institutions", what := "contract among themselves to comply with part requirements", quote := "may contract among themselves to comply" },
-        { kind := .duty, who := "financial institution", what := "make disclosures within its knowledge and relationship purview", refs := [⟨UsLaw.Cfr.T12.«s205.7», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.8», "", none⟩], quote := "need make only the disclosures required" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s205_5 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.5», "a", some 0⟩, rules := [{ kind := .prohibition, who := "financial institution", what := "issue access device to consumer", exc := ["requested", "or renewal or substitution", "or unsolicited under (b)"], refs := [⟨UsLaw.Cfr.T12.«s205.5», "b", some 3⟩, ⟨UsLaw.Cfr.T12.«s205.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.5», "a/2", some 2⟩], quote := "may issue an access device to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.5», "b", some 3⟩, rules := [{ kind := .permission, who := "financial institution", what := "distribute access device unsolicited", cond := ["device not validated", "notices provided", "validated only upon request"], refs := [⟨UsLaw.Cfr.T12.«s205.5», "b/1", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.5», "b/2", some 5⟩, ⟨UsLaw.Cfr.T12.«s205.5», "b/3", some 6⟩, ⟨UsLaw.Cfr.T12.«s205.5», "b/4", some 7⟩], quote := "may distribute an access device to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.5», "b/1", some 4⟩, rules := [{ kind := .definition, who := "Not validated", what := "procedures to initiate fund transfer not yet performed", quote := "Not validated, meaning that the institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.5», "b/2", some 5⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide clear explanation that device is not validated", quote := "Accompanied by a clear explanation that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.5», "b/3", some 6⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide initial disclosures of consumer rights and liabilities", refs := [⟨UsLaw.Cfr.T12.«s205.7», "", none⟩], quote := "Accompanied by the disclosures required by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.5», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "financial institution", what := "validate unsolicited access device", exc := ["consumer requests validation after verifying consumer identity"], quote := "Validated only in response to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s205_6 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "a", some 0⟩, rules := [{ kind := .effect, who := "consumer", what := "liable for unauthorized transfer only if disclosures and identification provided", refs := [⟨UsLaw.Cfr.T12.«s205.6», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.7», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.7», "b/2", some 3⟩, ⟨UsLaw.Cfr.T12.«s205.7», "b/3", some 4⟩], quote := "may be held liable, within the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/1", some 2⟩, rules := [{ kind := .effect, who := "consumer liability", what := "not exceed lesser of $50 or unauthorized transfers before notice", cond := ["notice given within two business days"], amt := "$50", quote := "liability shall not exceed the lesser" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/2", some 3⟩, rules := [{ kind := .effect, who := "consumer liability", what := "not exceed lesser of $500 or specified transfer sum", cond := ["notice not given within two business days"], amt := "$500", refs := [⟨UsLaw.Cfr.T12.«s205.6», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.6», "b/2/ii", some 5⟩], quote := "liability shall not exceed the lesser" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "consumer liability component", what := "lesser of $50 or transfers within two business days", amt := "$50", quote := "$50 or the amount of unauthorized" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "consumer liability component", what := "transfers occurring after two days preventable by timely notice", quote := "amount of unauthorized transfers that occur" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/3", some 6⟩, rules := [{ kind := .duty, who := "consumer", what := "report unauthorized electronic fund transfer within 60 days", when := "within 60 days of transmittal", quote := "must report an unauthorized electronic fund" },
-        { kind := .effect, who := "consumer liability", what := "not exceed preventable unauthorized transfers after 60 days", cond := ["consumer fails to report within 60 days"], refs := [⟨UsLaw.Cfr.T12.«s205.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.6», "b/2", some 3⟩], quote := "liability shall not exceed the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/4", some 7⟩, rules := [{ kind := .duty, who := "financial institution", what := "extend reporting time limits to a reasonable period", cond := ["delay due to extenuating circumstances"], quote := "institution shall extend the times specified" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/5/i", some 9⟩, rules := [{ kind := .effect, who := "notice to financial institution", what := "given when consumer takes steps reasonably necessary", quote := "Notice to a financial institution is" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/5/ii", some 10⟩, rules := [{ kind := .permission, who := "consumer", what := "notify institution in person, by telephone, or in writing", quote := "may notify the institution in person" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/5/iii", some 11⟩, rules := [{ kind := .effect, who := "written notice", what := "considered given when mailed or delivered for transmission", quote := "Written notice is considered given at" },
-        { kind := .effect, who := "notice", what := "constructively given when institution aware of unauthorized transfer circumstances", quote := "Notice may be considered constructively given" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.6», "b/6", some 12⟩, rules := [{ kind := .effect, who := "consumer liability", what := "not exceed amount imposed under state law or agreement", cond := ["state law or agreement imposes less liability"], quote := "liability shall not exceed the amount" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s205_7 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "a", some 0⟩, rules := [{ kind := .duty, who := "financial institution", what := "make disclosures at contracting or before first fund transfer", quote := "shall make the disclosures required by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose summary of consumer liability for unauthorized transfers", refs := [⟨UsLaw.Cfr.T12.«s205.6», "", none⟩], quote := "summary of the consumer's liability" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose telephone number and address for unauthorized transfer notifications", quote := "telephone number and address of the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/3", some 4⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose financial institution's business days", quote := "financial institution's business days" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/4", some 5⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose types of transfers and frequency or dollar limits", exc := ["confidentiality essential to maintain system security"], quote := "type of electronic fund transfers that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/5", some 6⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose fees imposed for fund transfers or transfer rights", quote := "Any fees imposed by the financial" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/6", some 7⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose summary of right to documentation and preauthorized notices", refs := [⟨UsLaw.Cfr.T12.«s205.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s205.10», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s205.10», "d", some 6⟩], quote := "summary of the consumer's right to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/7", some 8⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose summary of stop-payment rights and procedures", refs := [⟨UsLaw.Cfr.T12.«s205.10», "c", some 5⟩], quote := "summary of the consumer's right to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/8", some 9⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose summary of institution liability for failure regarding transfers", quote := "summary of the financial institution's liability" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/9", some 10⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose circumstances of account information disclosure to third parties", quote := "circumstances under which, in the ordinary" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/10", some 11⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide error resolution notice substantially similar to Model Form A-3", quote := "notice that is substantially similar to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "b/11", some 12⟩, rules := [{ kind := .duty, who := "financial institution", what := "disclose notice of potential ATM and network transaction fees", quote := "notice that a fee may be" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.7», "c", some 13⟩, rules := [{ kind := .duty, who := "financial institution", what := "provide disclosures for newly added electronic fund transfer service", cond := ["service subject to different terms and conditions"], quote := "disclosures for the new service are" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s205_8 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.8», "a/i", some 1⟩, rules := [{ kind := .duty, who := "financial institution", what := "mail or deliver written notice 21 days before change", when := "at least 21 days before effective date", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b", some 1⟩], quote := "shall mail or deliver a written" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.8», "a/ii", some 2⟩, rules := [{ kind := .duty, who := "financial institution", what := "mail or deliver written notice 21 days before change", when := "at least 21 days before effective date", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b", some 1⟩], quote := "shall mail or deliver a written" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.8», "a/iii", some 3⟩, rules := [{ kind := .duty, who := "financial institution", what := "mail or deliver written notice 21 days before change", when := "at least 21 days before effective date", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b", some 1⟩], quote := "shall mail or deliver a written" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.8», "a/iv", some 4⟩, rules := [{ kind := .duty, who := "financial institution", what := "mail or deliver written notice 21 days before change", when := "at least 21 days before effective date", refs := [⟨UsLaw.Cfr.T12.«s205.7», "b", some 1⟩], quote := "shall mail or deliver a written" },
-        { kind := .exemption, who := "financial institution", what := "prior notice of change in terms", cond := ["immediate change necessary for security"], quote := "need not give prior notice if" },
-        { kind := .duty, who := "financial institution", what := "notify consumer in writing of permanent security change", cond := ["change permanent", "security not jeopardized"], when := "on next periodic statement or within 30 days", quote := "shall notify the consumer in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.8», "b", some 5⟩, rules := [{ kind := .duty, who := "financial institution", what := "mail or deliver annual error resolution notice", when := "at least once each calendar year", refs := [⟨UsLaw.Cfr.T12.«s205.9», "b", some 10⟩], quote := "shall mail or deliver to the" },
-        { kind := .permission, who := "financial institution", what := "include abbreviated error resolution notice on each periodic statement", refs := [⟨UsLaw.Cfr.T12.«s205.9», "b", some 10⟩], quote := "may include an abbreviated notice substantially" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.6», "a", some 0⟩, rules := [{ kind := .duty, who := "each Enterprise", what := "maintain governance process to submit proposed changes", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each Enterprise", what := "include prepayment rate and removal projections", scope := "submissions to FHFA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each Enterprise", what := "include analysis of impact on borrowers and quartile", scope := "submissions to FHFA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "each Enterprise", what := "include analysis of identified risks", scope := "submissions to FHFA", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.6», "b", some 4⟩, rules := [{ kind := .duty, who := "each Enterprise", what := "report likely causes of unanticipated divergence promptly", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.6», "c", some 5⟩, rules := [{ kind := .duty, who := "FHFA", what := "monitor changes to covered programs, policies, and practices", quote := "" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s205_9 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s205.9»,
+noncomputable def c_s1248_7 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1248.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a", some 0⟩, rules := [{ kind := .duty, who := "financial institution", what := "make receipt available at electronic terminal", exc := ["exempt under paragraph (e)"], refs := [⟨UsLaw.Cfr.T12.«s205.9», "e", some 28⟩, ⟨UsLaw.Cfr.T12.«s205.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s205.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s205.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s205.9», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s205.9», "a/5", some 5⟩, ⟨UsLaw.Cfr.T12.«s205.9», "a/6", some 9⟩], quote := "shall make a receipt available to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth amount of transfer on terminal receipt", quote := "The amount of the transfer. A" },
-        { kind := .permission, who := "financial institution", what := "include disclosed transaction fee in receipt transfer amount", quote := "transaction fee may be included in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth transfer initiation date on terminal receipt", quote := "The date the consumer initiates the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth transfer type and account type on terminal receipt", quote := "type of transfer and the type" },
-        { kind := .permission, who := "financial institution", what := "omit account type if access device accesses single account", quote := "type of account may be omitted" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth identifying number or code on terminal receipt", quote := "number or code that identifies the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/5", some 5⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth terminal location or code on terminal receipt", refs := [⟨UsLaw.Cfr.T12.«s205.9», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T12.«s205.9», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T12.«s205.9», "a/5/iii", some 8⟩], quote := "location of the terminal where the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/5/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/5/ii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/5/iii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "a/6", some 9⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth third party name on terminal receipt", quote := "The name of any third party" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b", some 10⟩, rules := [{ kind := .duty, who := "financial institution", what := "send monthly periodic statement when electronic transfer occurred", when := "each monthly cycle transfer occurred", refs := [⟨UsLaw.Cfr.T12.«s205.9», "b/1", some 11⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/2", some 17⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/3", some 18⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/4", some 19⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/5", some 20⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/6", some 21⟩], quote := "shall send a periodic statement for" },
-        { kind := .duty, who := "financial institution", what := "send periodic statement quarterly when no electronic transfer occurred", when := "at least quarterly", refs := [⟨UsLaw.Cfr.T12.«s205.9», "b/1", some 11⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/2", some 17⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/3", some 18⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/4", some 19⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/5", some 20⟩, ⟨UsLaw.Cfr.T12.«s205.9», "b/6", some 21⟩], quote := "shall send a periodic statement at" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/1/i", some 12⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth amount of each electronic fund transfer", quote := "amount of the transfer;" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/1/ii", some 13⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth date transfer credited or debited to account", quote := "date the transfer was credited or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/1/iii", some 14⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth transfer type and account type on periodic statement", quote := "type of transfer and type of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/1/iv", some 15⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth terminal location on periodic statement", refs := [⟨UsLaw.Cfr.T12.«s205.9», "a/5", some 5⟩], quote := "terminal location described in paragraph (a)(5)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/1/v", some 16⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth name of third party on periodic statement", quote := "name of any third party to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/2", some 17⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth account number on periodic statement", quote := "The number of the account." }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/3", some 18⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth amount of fees assessed during statement period", quote := "amount of any fees assessed against" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/4", some 19⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth account balances at beginning and close of period", quote := "balance in the account at the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/5", some 20⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth address and telephone number for inquiries or errors", refs := [⟨UsLaw.Cfr.T12.«s205.8», "b", some 5⟩], quote := "address and telephone number to be" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "b/6", some 21⟩, rules := [{ kind := .duty, who := "financial institution", what := "set forth telephone number for preauthorized transfer inquiries", cond := ["telephone-notice option used under § 205.10(a)(1)(iii)"], quote := "telephone number the consumer may call" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "c", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "c/i", some 23⟩, rules := [{ kind := .exemption, who := "financial institution", what := "periodic statement requirement for passbook accounts", cond := ["passbook updated or separate document provided"], quote := "need not provide a periodic statement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "c/ii", some 24⟩, rules := [{ kind := .duty, who := "financial institution", what := "send periodic statement at least quarterly for other preauthorized accounts", when := "at least quarterly", quote := "must send a periodic statement at" },
-        { kind := .effect, who := "financial institution", what := "documenting intra-institutional transfer on one statement satisfies periodic statement requirement", quote := "documenting the transfer on a periodic" },
-        { kind := .effect, who := "qualifying account", what := "qualifies for periodic statement exceptions for preauthorized accounts", refs := [⟨UsLaw.Cfr.T12.«s205.9», "c/i", some 23⟩, ⟨UsLaw.Cfr.T12.«s205.9», "c/ii", some 24⟩], quote := "qualifies for the exceptions provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "d", some 25⟩, rules := [{ kind := .effect, who := "financial institution", what := "failure to provide terminal receipt or periodic statement not violation", cond := ["foreign-initiated", "inquiry treated as error notice"], refs := [⟨UsLaw.Cfr.T12.«s205.9», "d/1", some 26⟩, ⟨UsLaw.Cfr.T12.«s205.9», "d/2", some 27⟩, ⟨UsLaw.Cfr.T12.«s205.11», "", none⟩], quote := "does not violate this part if" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "d/1", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "d/2", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s205.9», "e", some 28⟩, rules := [{ kind := .exemption, who := "financial institution", what := "terminal receipt requirement under paragraph (a)", cond := ["transfer amount is $15 or less"], amt := "$15", refs := [⟨UsLaw.Cfr.T12.«s205.9», "a", some 0⟩], quote := "not subject to the requirement to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "a/1", some 1⟩, rules := [{ kind := .power, who := "FHFA", what := "require additional analysis, monitoring, or reporting", cond := ["misalignment or risk of misalignment determined"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "a/2", some 2⟩, rules := [{ kind := .power, who := "FHFA", what := "require change to covered programs, policies, and practices", cond := ["misalignment or risk of misalignment determined"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "b", some 3⟩, rules := [{ kind := .power, who := "FHFA", what := "require additional and expedient Enterprise actions", scope := "material misalignment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "c/1", some 8⟩, rules := [{ kind := .power, who := "FHFA", what := "require an Enterprise to terminate program, policy, practice", scope := "material misalignment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "c/2", some 9⟩, rules := [{ kind := .power, who := "FHFA", what := "require competing Enterprise implement comparable program, policy, practice", scope := "material misalignment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "d/1", some 11⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider effect on pricing and prepayment speeds", when := "requiring program termination or implementation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.7», "d/2", some 12⟩, rules := [{ kind := .duty, who := "FHFA", what := "consider costs and benefits to market participants", when := "requiring program termination or implementation", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s206_1 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s206.1»,
+noncomputable def c_s1248_8 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1248.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s206.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Board", what := "limit risks from depository institution failure to insured depository institutions", refs := [⟨UsLaw.Usc.T12.«s371b–2», "", none⟩], quote := "limit the risks that the failure" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.1», "b", some 1⟩, rules := [{ kind := .effect, who := "all depository institutions insured by the FDIC", what := "subject to 12 CFR part 206", quote := "applies to all depository institutions insured" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1248.8», "", none⟩, rules := [{ kind := .power, who := "FHFA", what := "exclude covered programs, policies, or practices", exc := ["affecting over $5 billion unpaid principal balance"], amt := "$5,000,000,000", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s1249_10 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.10», "a", some 0⟩, rules := [{ kind := .definition, who := "undefined terms", what := "meanings set forth in 31 CFR 357.2 and 1282.1", exc := ["context requires otherwise"], refs := [⟨UsLaw.Cfr.T31.«s357.2», "", none⟩, ⟨UsLaw.Cfr.T12.«s1282.1», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.10», "b", some 1⟩, rules := [{ kind := .definition, who := "Book-entry Enterprise Security", what := "Enterprise Security in Book-entry System or separate components", quote := "" },
+        { kind := .definition, who := "Book-entry System", what := "automated book-entry system operated by Federal Reserve Banks", quote := "" },
+        { kind := .definition, who := "Definitive Enterprise Security", what := "Enterprise Security in engraved, printed, or certificated form", quote := "" },
+        { kind := .definition, who := "Eligible Book-entry Enterprise Security", what := "Book-entry security eligible to convert to definitive form", quote := "" },
+        { kind := .definition, who := "Enterprise Security", what := "security or obligation issued under Enterprise Charter Act", quote := "" },
+        { kind := .definition, who := "Entitlement Holder", what := "Person or Enterprise credited on Securities Intermediary records", quote := "" },
+        { kind := .definition, who := "Federal Reserve Bank Operating Circular", what := "publication setting terms for maintaining and transferring securities", quote := "" },
+        { kind := .definition, who := "Participant", what := "Person or Enterprise maintaining Securities Account with Reserve Bank", quote := "" },
+        { kind := .definition, who := "Person", what := "individual or entity excluding US, Enterprise, Reserve Bank", quote := "" },
+        { kind := .definition, who := "Revised Article 8", what := "same meaning as in 31 CFR 357.2", refs := [⟨UsLaw.Cfr.T31.«s357.2», "", none⟩], quote := "" },
+        { kind := .definition, who := "Securities Documentation", what := "documents establishing terms of Book-entry Enterprise Security", quote := "" },
+        { kind := .definition, who := "Security", what := "any instrument commonly known as a security", quote := "" },
+        { kind := .definition, who := "Transfer message", what := "instruction of Participant to Reserve Bank effecting transfer", quote := "" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s206_2 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s206.2»,
+noncomputable def c_s1249_11 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Bank", what := "insured depository institution under 12 U.S.C. 1813 and specified entities", refs := [⟨UsLaw.Usc.T12.«s1813», "", none⟩], quote := "Bank means an insured depository institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Commonly-controlled correspondent", what := "correspondent commonly controlled with bank subject to FDIC Act section 5(e) liability", cond := ["b/1", "b/2"], quote := "Commonly-controlled correspondent means a correspondent that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "c", some 4⟩, rules := [{ kind := .definition, who := "Correspondent", what := "U.S. depository institution or foreign bank to which bank has exposure", exc := ["commonly controlled correspondent"], quote := "Correspondent means a U.S. depository institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "d", some 5⟩, rules := [{ kind := .definition, who := "Exposure", what := "potential that an obligation will not be paid timely or in full", quote := "Exposure means the potential that an obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "e", some 6⟩, rules := [{ kind := .definition, who := "Foreign bank", what := "institution organized foreign, banking business, recognized, deposits, demand deposits", quote := "Foreign bank means an institution that" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "f", some 7⟩, rules := [{ kind := .definition, who := "Primary federal supervisor", what := "appropriate Federal banking agency in 12 U.S.C. 1813", refs := [⟨UsLaw.Usc.T12.«s1813», "", none⟩], quote := "Primary federal supervisor has the same meaning" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "g", some 8⟩, rules := [{ kind := .definition, who := "Total capital", what := "Tier 1 plus Tier 2 capital under applicable capital rules", quote := "Total capital means the total of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.2», "h", some 9⟩, rules := [{ kind := .definition, who := "U.S. depository institution", what := "bank under § 206.2(a) other than foreign bank insured branch", refs := [⟨UsLaw.Cfr.T12.«s206.2», "a", some 0⟩], quote := "U.S. depository institution means a bank" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s206_3 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s206.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "a", some 0⟩, rules := [{ kind := .duty, who := "bank", what := "establish and maintain policies and procedures preventing excessive correspondent exposure", quote := "establish and maintain written policies and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "bank", what := "establish policies considering credit, liquidity, and operational risks selecting correspondents", quote := "establish policies and procedures that take into" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "bank", what := "periodically review financial condition of correspondent where exposure is significant", cond := ["exposure to correspondent is significant"], quote := "periodic reviews of the financial condition" },
-        { kind := .permission, who := "bank", what := "base financial condition review on available public information", quote := "base its review of the financial condition" },
-        { kind := .duty, who := "bank", what := "obtain information for review of foreign bank lacking public financial source", quote := "required to obtain information for its review" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "b/3", some 4⟩, rules := [{ kind := .permission, who := "bank", what := "rely on another party to assess condition or select correspondent", cond := ["board reviewed and approved criteria"], quote := "rely on another party, such as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "c/1", some 6⟩, rules := [{ kind := .duty, who := "bank", what := "limit exposure to correspondent by internal limits or other means", cond := ["significant risk payments not timely or in full"], quote := "limit the bank's exposure to the correspondent" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "c/2", some 7⟩, rules := [{ kind := .duty, who := "bank", what := "structure transactions or monitor exposure to ensure compliance with internal limits", exc := ["occasional excesses from unusual circumstances"], quote := "structure transactions with a correspondent or monitor" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "c/2/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "c/2/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "c/2/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "c/3", some 11⟩, rules := [{ kind := .duty, who := "bank", what := "establish appropriate procedures to address excesses over internal limits", quote := "establish appropriate procedures to address excesses" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.3», "d", some 12⟩, rules := [{ kind := .duty, who := "bank's board of directors", what := "review and approve established policies and procedures at least annually", when := "at least annually", quote := "reviewed and approved by the bank's board" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s206_4 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s206.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "bank", what := "limit interday credit exposure to correspondent to 25 percent of total capital", exc := ["correspondent is at least adequately capitalized"], amt := "<= 25%", refs := [⟨UsLaw.Cfr.T12.«s206.3», "c", some 5⟩, ⟨UsLaw.Cfr.T12.«s206.5», "a", some 0⟩], quote := "limit a bank's interday credit exposure" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "bank", what := "reduce credit exposure to comply with limit within 120 days", when := "within 120 days", refs := [⟨UsLaw.Cfr.T12.«s206.4», "a/1", some 1⟩], quote := "reduce its credit exposure to comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "b", some 3⟩, rules := [{ kind := .effect, who := "credit exposure", what := "bank assets and off-balance sheet items subject to capital requirements", refs := [⟨UsLaw.Cfr.T12.«s206.4», "c", some 4⟩, ⟨UsLaw.Cfr.T12.«s206.4», "d", some 5⟩], quote := "credit exposure of a bank to a" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "c", some 4⟩, rules := [{ kind := .permission, who := "bank", what := "net transactions covered by valid and enforceable netting agreements", quote := "netted in calculating credit exposure" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/1", some 6⟩, rules := [{ kind := .permission, who := "bank", what := "exclude transactions secured by government securities or readily marketable collateral", refs := [⟨UsLaw.Cfr.T12.«s206.4», "f", some 16⟩], quote := "exclude the following from the calculation" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/2", some 7⟩, rules := [{ kind := .permission, who := "bank", what := "exclude deposited checks and cash items proceeds not yet available", quote := "proceeds of checks and other cash items" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/3", some 8⟩, rules := [{ kind := .permission, who := "bank", what := "exclude quality assets or obligations with additional creditworthy obligor", refs := [⟨UsLaw.Cfr.T12.«s206.4», "f", some 16⟩], quote := "Quality assets, as defined in paragraph (f)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/3/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/3/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/3/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/3/iv", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/4", some 13⟩, rules := [{ kind := .permission, who := "bank", what := "exclude exposure from merger or acquisition for one year post-consummation", when := "for one year after merger or acquisition", quote := "exposure that results from the merger with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "d/5", some 14⟩, rules := [{ kind := .permission, who := "bank", what := "exclude portion of exposure covered by federal deposit insurance", quote := "portion of the bank's exposure to the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "e", some 15⟩, rules := [{ kind := .duty, who := "bank", what := "include correspondent credit exposure of consolidated entities in calculation", quote := "include credit exposure to the correspondent of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "f", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "f/1", some 17⟩, rules := [{ kind := .definition, who := "Government securities", what := "obligations of or guaranteed by U.S. or wholly owned corporations", quote := "Government securities means obligations of, or obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "f/2", some 18⟩, rules := [{ kind := .definition, who := "Readily marketable collateral", what := "financial instruments or bullion sold promptly at fair market value", quote := "Readily marketable collateral means financial instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "f/3/i", some 20⟩, rules := [{ kind := .definition, who := "Quality asset", what := "asset not in nonaccrual, not overdue, and not renegotiated", exc := ["primary obligor loans classified substandard, doubtful, or loss"], refs := [⟨UsLaw.Cfr.T12.«s206.4», "f/3/ii", some 24⟩], quote := "Quality asset means an asset" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "f/3/i/A", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "f/3/i/B", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "f/3/i/C", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.4», "f/3/ii", some 24⟩, rules := [{ kind := .effect, who := "asset", what := "not considered a quality asset if other primary obligor loans classified", quote := "not considered a “quality asset” if" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s206_5 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s206.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "correspondent", what := "considered adequately capitalized if total risk-based capital ratio 8.0 percent or greater", amt := ">= 8.0%", refs := [⟨UsLaw.Cfr.T12.«s206.5», "e/1", some 9⟩], quote := "total risk-based capital ratio, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "a/2", some 2⟩, rules := [{ kind := .effect, who := "correspondent", what := "considered adequately capitalized if Tier 1 risk-based capital ratio 4.0 percent or greater", amt := ">= 4.0%", refs := [⟨UsLaw.Cfr.T12.«s206.5», "e/2", some 10⟩], quote := "Tier 1 risk-based capital ratio, as" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "a/3", some 3⟩, rules := [{ kind := .effect, who := "correspondent", what := "considered adequately capitalized if leverage ratio 4.0 percent or greater", amt := ">= 4.0%", refs := [⟨UsLaw.Cfr.T12.«s206.5», "e/3", some 11⟩], quote := "leverage ratio, as defined in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "a/4", some 4⟩, rules := [{ kind := .effect, who := "qualifying community banking organization", what := "considered to meet minimum capital requirements of paragraph (a)", refs := [⟨UsLaw.Cfr.T12.«s217.12», "", none⟩, ⟨UsLaw.Cfr.T12.«s206.5», "a", some 0⟩], quote := "met the minimum capital requirements in this" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "b", some 5⟩, rules := [{ kind := .duty, who := "bank", what := "obtain information quarterly demonstrating correspondent is adequately capitalized", when := "quarterly basis", quote := "obtain information to demonstrate that a correspondent" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "c", some 6⟩, rules := [{ kind := .effect, who := "foreign bank correspondent", what := "may be considered adequately capitalized without meeting minimum leverage ratio", refs := [⟨UsLaw.Cfr.T12.«s206.5», "a/3", some 3⟩], quote := "without regard to the minimum leverage ratio" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "d", some 7⟩, rules := [{ kind := .permission, who := "bank", what := "rely on reasonably believed capital levels information", quote := "rely on information as to the capital" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "e/1", some 9⟩, rules := [{ kind := .definition, who := "Total risk-based capital ratio", what := "ratio of qualifying total capital to weighted risk assets", quote := "Total risk-based capital ratio means the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "e/2", some 10⟩, rules := [{ kind := .definition, who := "Tier 1 risk-based capital ratio", what := "ratio of Tier 1 capital to weighted risk assets", quote := "Tier 1 risk-based capital ratio means the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "e/3", some 11⟩, rules := [{ kind := .definition, who := "Leverage ratio", what := "ratio of Tier 1 capital to average total consolidated assets", quote := "Leverage ratio means the ratio of Tier" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "f/1", some 13⟩, rules := [{ kind := .effect, who := "capital ratios for U.S. depository institution", what := "calculated under primary federal supervisor capital adequacy guidelines", quote := "calculated in accordance with the capital adequacy" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "f/2", some 14⟩, rules := [{ kind := .effect, who := "capital ratios for Basel-adopting foreign bank", what := "calculated under foreign supervisory authority capital adequacy guidelines", quote := "calculated in accordance with the capital adequacy" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s206.5», "f/3", some 15⟩, rules := [{ kind := .effect, who := "capital ratios for non-Basel foreign bank", what := "calculated under provisions of Basel Capital Accord", quote := "calculated in accordance with the provisions of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15] }
-
-noncomputable def c_s206_6 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s206.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s206.6», "", none⟩, rules := [{ kind := .power, who := "Board", what := "waive application of § 206.4(a) to a bank", cond := ["supervisor advises bank cannot obtain necessary services"], refs := [⟨UsLaw.Cfr.T12.«s206.4», "a", some 0⟩], quote := "waive the application of § 206.4(a)" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.11», "", none⟩, rules := [{ kind := .permission, who := "Enterprise", what := "maintain Enterprise Security in definitive or book-entry form", quote := "" },
+        { kind := .duty, who := "Enterprise", what := "maintain Book-entry Enterprise Security in Book-entry System", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s207_1 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.1»,
+noncomputable def c_s1249_12 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.12»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "entity entering covered agreement", what := "make covered agreement available to public and appropriate Federal banking agency", refs := [⟨UsLaw.Usc.T12.«s1831y», "", none⟩], quote := "Make the covered agreement available to the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "entity entering covered agreement", what := "file annual report with appropriate Federal banking agency concerning covered agreement", refs := [⟨UsLaw.Usc.T12.«s1831y», "", none⟩], quote := "File an annual report with the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "b", some 3⟩, rules := [{ kind := .effect, who := "12 CFR part 207", what := "applies to specified banking entities, affiliates, and counterparties to covered agreements", refs := [⟨UsLaw.Cfr.T12.«s207.1», "b/1", some 4⟩, ⟨UsLaw.Cfr.T12.«s207.1», "b/2", some 5⟩, ⟨UsLaw.Cfr.T12.«s207.1», "b/3", some 6⟩, ⟨UsLaw.Cfr.T12.«s207.1», "b/4", some 7⟩, ⟨UsLaw.Cfr.T12.«s207.1», "b/5", some 8⟩], quote := "provisions of this part apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "b/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "c", some 9⟩, rules := [{ kind := .effect, who := "12 CFR part 207", what := "does not affect CRA 1977, Regulation BB, or Board interpretations thereof", refs := [⟨UsLaw.Usc.T12.«s2901», "", none⟩], quote := "does not affect in any way the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "d/1", some 11⟩, rules := [{ kind := .effect, who := "examples in this part", what := "non-exclusive, and compliance constitutes compliance with this part", quote := "Compliance with an example, to the extent" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.1», "d/2", some 12⟩, rules := [{ kind := .effect, who := "examples in a paragraph", what := "illustrate only issue described in that paragraph", quote := "illustrate only the issue described in the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "a", some 0⟩, rules := [{ kind := .effect, who := "specified rights and obligations", what := "governed solely by part regulations, documentation, and circulars", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T12.«s1249.12», "b", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "a/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "a/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "b", some 7⟩, rules := [{ kind := .effect, who := "security interest", what := "governed by law of Reserve Bank head office", refs := [⟨UsLaw.Cfr.T12.«s1249.13», "c/1", some 3⟩], quote := "" },
+        { kind := .effect, who := "security interest from non-Participant", what := "governed by law determined under paragraph (d)", refs := [⟨UsLaw.Cfr.T12.«s1249.12», "d", some 9⟩, ⟨UsLaw.Cfr.T12.«s1249.13», "c/1", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "c", some 8⟩, rules := [{ kind := .effect, who := "applicable State law", what := "treated as though State adopted Revised Article 8", cond := ["specified State has not adopted Revised Article 8"], refs := [⟨UsLaw.Cfr.T12.«s1249.12», "b", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.12», "d", some 9⟩, rules := [{ kind := .effect, who := "31 CFR 357.11 provisions", what := "apply as modified to apply to Enterprises", refs := [⟨UsLaw.Cfr.T31.«s357.11», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s207_10 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.10»,
+noncomputable def c_s1249_13 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "a", some 0⟩, rules := [{ kind := .other, who := "covered agreements", what := "transition disclosure rules apply", cond := ["entered after Nov 12, 1999 and terminated before Apr 1, 2001"], refs := [⟨UsLaw.Cfr.T12.«s207.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s207.10», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T12.«s207.10», "a/2/ii", some 4⟩], quote := "following disclosure requirements apply to covered agreements that were entered" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NGEP, insured depository institution, or affiliate", what := "make agreement available to public under § 207.6 until April 1, 2002", when := "until at least April 1, 2002", refs := [⟨UsLaw.Cfr.T12.«s207.6», "", none⟩], quote := "must make the agreement available to the public under § 207.6" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "NGEP", what := "make agreement available to relevant supervisory agency until April 1, 2002", when := "until at least April 1, 2002", refs := [⟨UsLaw.Cfr.T12.«s207.6», "", none⟩], quote := "must make the agreement available to the relevant supervisory agency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "insured depository institution or affiliate", what := "provide copy or information under § 207.6(d)(1) by June 30, 2001", when := "by June 30, 2001", refs := [⟨UsLaw.Cfr.T12.«s207.10», "a/2/ii/A", some 5⟩, ⟨UsLaw.Cfr.T12.«s207.10», "a/2/ii/B", some 6⟩], quote := "must, by June 30, 2001, provide each relevant supervisory agency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "a/2/ii/A", some 5⟩, rules := [{ kind := .other, who := "copy of agreement", what := "option for agency disclosure under § 207.6(d)(1)(i)", refs := [⟨UsLaw.Cfr.T12.«s207.10», "a/2/ii", some 4⟩], quote := "copy of the agreement under § 207.6(d)(1)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "a/2/ii/B", some 6⟩, rules := [{ kind := .other, who := "list information", what := "option for agency disclosure under § 207.6(d)(1)(ii)", refs := [⟨UsLaw.Cfr.T12.«s207.10», "a/2/ii", some 4⟩], quote := "information described in § 207.6(d)(1)(ii) for each agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "b", some 7⟩, rules := [{ kind := .duty, who := "NGEP, insured depository institution, or affiliate", what := "provide annual report for fiscal year ending on or before Dec 31, 2000", when := "no later than June 30, 2001", refs := [⟨UsLaw.Cfr.T12.«s207.7», "", none⟩, ⟨UsLaw.Cfr.T12.«s207.10», "b/1", some 8⟩, ⟨UsLaw.Cfr.T12.«s207.10», "b/2", some 9⟩], quote := "annual report for that fiscal year must be provided no later than" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "b/1", some 8⟩, rules := [{ kind := .other, who := "each relevant supervisory agency", what := "recipient of annual report filing", refs := [⟨UsLaw.Cfr.T12.«s207.10», "b", some 7⟩], quote := "Each relevant supervisory agency" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.10», "b/2", some 9⟩, rules := [{ kind := .other, who := "insured depository institution or affiliate", what := "recipient of NGEP annual report under § 207.7(f)(2)", refs := [⟨UsLaw.Cfr.T12.«s207.10», "b", some 7⟩], quote := "to an insured depository institution or affiliate that is a party" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.13», "a", some 0⟩, rules := [{ kind := .effect, who := "Participant's Security Entitlement", what := "created when Reserve Bank credits Book-entry Enterprise Security", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.13», "b", some 1⟩, rules := [{ kind := .effect, who := "security interest in favor of United States", what := "effected, perfected, and prioritized upon being marked", quote := "" },
+        { kind := .right, who := "Federal Reserve Bank", what := "rely exclusively on order directing security transfer", when := "US security interest marked on its books", quote := "" },
+        { kind := .definition, who := "authorized representative of the United States", what := "official designated in applicable regulations or agreement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.13», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "Enterprise and Federal Reserve Banks", what := "not required to act or recognize transferee interest", exc := ["required by law, regulation, circular, or agreement"], quote := "" },
+        { kind := .effect, who := "security interest marked on books", what := "created, perfected, and prioritized over other interests", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T12.«s1249.13», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.13», "c/2", some 4⟩, rules := [{ kind := .permission, who := "secured party", what := "perfect security interest under applicable law", refs := [⟨UsLaw.Cfr.T12.«s1249.12», "b", some 7⟩, ⟨UsLaw.Cfr.T12.«s1249.12», "d", some 9⟩], quote := "" },
+        { kind := .effect, who := "Reserve Bank security interest", what := "treated as interest in favor of clearing corporation", quote := "" },
+        { kind := .effect, who := "Federal Reserve Bank Operating Circular", what := "treated as rule adopted by clearing corporation", quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4] }
 
-noncomputable def c_s207_11 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.11»,
+noncomputable def c_s1249_14 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Affiliate", what := "company controlling, controlled by, or under common control", refs := [⟨UsLaw.Cfr.T12.«s207.11», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "a/2", some 2⟩, rules := [{ kind := .definition, who := "affiliate", what := "company under common control or merged upon pending transaction", when := "at time parties enter agreement and NGEP communicates", refs := [⟨UsLaw.Cfr.T12.«s207.11», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s207.2», "", none⟩, ⟨UsLaw.Cfr.T12.«s207.3», "", none⟩, ⟨UsLaw.Cfr.T12.«s207.11», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T12.«s207.11», "a/2/ii", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "b", some 5⟩, rules := [{ kind := .definition, who := "Control", what := "as defined in Bank Holding Company Act section 2(a)", refs := [⟨UsLaw.Usc.T12.«s1841», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "c", some 6⟩, rules := [{ kind := .definition, who := "CRA affiliate", what := "affiliate whose activities were considered at institution's recent CRA examination", quote := "" },
-        { kind := .permission, who := "insured depository institution or affiliate", what := "designate any company as a CRA affiliate", when := "prior to entering covered agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "d", some 7⟩, rules := [{ kind := .definition, who := "CRA public file", what := "public file maintained by institution and described in § 228.43", refs := [⟨UsLaw.Cfr.T12.«s228.43», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "e", some 8⟩, rules := [{ kind := .definition, who := "executive officer", what := "same meaning as in 12 CFR 215.2(e)(1)", refs := [⟨UsLaw.Cfr.T12.«s215.2», "e/1", some 34⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "f", some 9⟩, rules := [{ kind := .definition, who := "Federal banking agency; appropriate Federal banking agency", what := "same meanings as in Federal Deposit Insurance Act section 3", refs := [⟨UsLaw.Usc.T12.«s1813», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "g/1", some 11⟩, rules := [{ kind := .effect, who := "fiscal year", what := "calendar year for NGEP without a fiscal year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "g/2", some 12⟩, rules := [{ kind := .permission, who := "NGEP, insured depository institution, or affiliate", what := "elect calendar year as fiscal year for this part", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "h", some 13⟩, rules := [{ kind := .definition, who := "Insured depository institution", what := "same meaning as in Federal Deposit Insurance Act section 3", refs := [⟨UsLaw.Usc.T12.«s1813», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "i", some 14⟩, rules := [{ kind := .definition, who := "NGEP", what := "nongovernmental entity or person", refs := [⟨UsLaw.Cfr.T12.«s207.11», "j", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "j", some 15⟩, rules := [{ kind := .definition, who := "nongovernmental entity or person", what := "specified business organization, firm, society, other organization, or individual", exc := ["excluded under paragraphs (i) through (iv)"], refs := [⟨UsLaw.Cfr.T12.«s207.11», "j/i", some 16⟩, ⟨UsLaw.Cfr.T12.«s207.11», "j/ii", some 17⟩, ⟨UsLaw.Cfr.T12.«s207.11», "j/iii", some 18⟩, ⟨UsLaw.Cfr.T12.«s207.11», "j/iv", some 19⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "j/i", some 16⟩, rules := [{ kind := .exemption, who := "government entities and tribes", what := "excluded from nongovernmental entity or person", refs := [⟨UsLaw.Cfr.T12.«s207.11», "j", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "j/ii", some 17⟩, rules := [{ kind := .exemption, who := "funded federally-chartered public corporation", what := "excluded from nongovernmental entity or person", refs := [⟨UsLaw.Cfr.T12.«s207.11», "j", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "j/iii", some 18⟩, rules := [{ kind := .exemption, who := "insured depository institution or affiliate", what := "excluded from nongovernmental entity or person", refs := [⟨UsLaw.Cfr.T12.«s207.11», "j", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "j/iv", some 19⟩, rules := [{ kind := .exemption, who := "officer, director, employee, or representative", what := "excluded from nongovernmental entity or person when acting capacity", refs := [⟨UsLaw.Cfr.T12.«s207.11», "j", some 15⟩, ⟨UsLaw.Cfr.T12.«s207.11», "j/i", some 16⟩, ⟨UsLaw.Cfr.T12.«s207.11», "j/ii", some 17⟩, ⟨UsLaw.Cfr.T12.«s207.11», "j/iii", some 18⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "k", some 20⟩, rules := [{ kind := .definition, who := "party", what := "each NGEP and insured depository institution or affiliate entering agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "l", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "l/1", some 22⟩, rules := [{ kind := .definition, who := "relevant supervisory agency", what := "appropriate Federal banking agency for each insured depository institution party", refs := [⟨UsLaw.Cfr.T12.«s207.11», "l", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "l/2", some 23⟩, rules := [{ kind := .definition, who := "relevant supervisory agency", what := "appropriate Federal banking agency for providing institution or CRA affiliate", refs := [⟨UsLaw.Cfr.T12.«s207.11», "l", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "l/3", some 24⟩, rules := [{ kind := .definition, who := "relevant supervisory agency", what := "appropriate Federal banking agency for any company party", refs := [⟨UsLaw.Cfr.T12.«s207.11», "l", some 21⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.11», "m", some 25⟩, rules := [{ kind := .effect, who := "term of agreement", what := "agreement without fixed date terminates on last payment or resource date", exc := ["relevant supervisory agency otherwise notifies parties in writing"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.14», "a", some 0⟩, rules := [{ kind := .duty, who := "each Enterprise and the Federal Reserve Banks", what := "treat credited Participant as exclusively entitled to transfer and payments", exc := ["security interest in favor of US or Reserve Bank", "as provided in s1249.13(c)(1)"], refs := [⟨UsLaw.Cfr.T12.«s1249.13», "c/1", some 3⟩], quote := "shall treat the Participant to whose Securities Account" },
+        { kind := .exemption, who := "Federal Reserve Banks and Enterprises", what := "not liable to person asserting adverse claim", quote := "Neither the Federal Reserve Banks nor an Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.14», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.14», "b/1", some 2⟩, rules := [{ kind := .effect, who := "obligation to make payments", what := "discharged when interest or other payments are credited or paid", refs := [⟨UsLaw.Cfr.T12.«s1249.14», "b", some 1⟩], quote := "obligation of the Enterprise to make payments" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.14», "b/2", some 3⟩, rules := [{ kind := .effect, who := "obligation to make payments", what := "discharged when securities are redeemed and proceeds credited or paid", refs := [⟨UsLaw.Cfr.T12.«s1249.14», "b", some 1⟩], quote := "Book-entry Enterprise Securities are redeemed in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s207_2 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.2»,
+noncomputable def c_s1249_15 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a", some 0⟩, rules := [{ kind := .definition, who := "covered agreement", what := "contract, arrangement, or understanding meeting all specified criteria", quote := "A covered agreement is any contract" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "agreement", what := "must be in writing", scope := "/us/cfr/t12/s207.2/a", quote := "The agreement is in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "parties", what := "includes one or more insured depository institutions or affiliates", scope := "/us/cfr/t12/s207.2/a", quote := "One or more insured depository institutions" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "parties", what := "includes one or more nongovernmental entities or persons", scope := "/us/cfr/t12/s207.2/a", quote := "One or more nongovernmental entities" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/3/i", some 6⟩, rules := [{ kind := .effect, who := "agreement", what := "provides consideration exceeding $10,000 aggregate in calendar year", amt := "> $10,000", scope := "/us/cfr/t12/s207.2/a", quote := "aggregate value of more than $10,000" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/3/ii", some 7⟩, rules := [{ kind := .effect, who := "agreement", what := "provides loans exceeding $50,000 aggregate principal in calendar year", amt := "> $50,000", scope := "/us/cfr/t12/s207.2/a", quote := "aggregate principal amount of more than $50,000" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/4", some 8⟩, rules := [{ kind := .effect, who := "agreement", what := "made pursuant to or in connection with CRA fulfillment", scope := "/us/cfr/t12/s207.2/a", refs := [⟨UsLaw.Cfr.T12.«s207.4», "", none⟩], quote := "made pursuant to, or in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "a/5", some 9⟩, rules := [{ kind := .effect, who := "agreement", what := "made with NGEP having prior CRA communication", scope := "/us/cfr/t12/s207.2/a", refs := [⟨UsLaw.Cfr.T12.«s207.3», "", none⟩], quote := "agreement is with a NGEP" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "b", some 10⟩, rules := [{ kind := .other, who := "NGEP and institution", what := "examples concerning written arrangements or understandings", quote := "Examples concerning written arrangements or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "c/1", some 12⟩, rules := [{ kind := .exemption, who := "individual loan", what := "excluded from covered agreement if secured by real estate", refs := [⟨UsLaw.Cfr.T12.«s207.2», "a", some 0⟩], quote := "Any individual loan that is secured" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "c/2", some 13⟩, rules := [{ kind := .exemption, who := "specific contract or commitment", what := "excluded from covered agreement", cond := ["rates not substantially below market", "documentation does not indicate re-lending"], refs := [⟨UsLaw.Cfr.T12.«s207.2», "a", some 0⟩], quote := "Any specific contract or commitment" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "c/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "c/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "d", some 16⟩, rules := [{ kind := .other, who := "insured depository institution", what := "examples concerning loan agreements", quote := "Examples concerning loan agreements" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "e", some 17⟩, rules := [{ kind := .permission, who := "party", what := "may exclude exempt loan or commitment when evaluating agreement", cond := ["loan would be exempt under paragraph (c)"], refs := [⟨UsLaw.Cfr.T12.«s207.2», "c", some 11⟩], quote := "may be excluded for purposes of" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.2», "f", some 18⟩, rules := [{ kind := .effect, who := "multi-year agreement", what := "valued in first year at total consideration under agreement", cond := ["agreement lacks disbursement schedule"], refs := [⟨UsLaw.Cfr.T12.«s207.2», "a/3", some 5⟩], quote := "considered to have a value in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.15», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.15», "a/1", some 1⟩, rules := [{ kind := .power, who := "each Federal Reserve Bank", what := "service and maintain Book-entry Enterprise Securities in accounts", scope := "/us/cfr/t12/pt1249", refs := [⟨UsLaw.Cfr.T12.«s1249.15», "a", some 0⟩], quote := "To service and maintain Book-entry Enterprise Securities" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.15», "a/2", some 2⟩, rules := [{ kind := .power, who := "each Federal Reserve Bank", what := "make payments with respect to securities as directed", scope := "/us/cfr/t12/pt1249", refs := [⟨UsLaw.Cfr.T12.«s1249.15», "a", some 0⟩], quote := "To make payments with respect to such" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.15», "a/3", some 3⟩, rules := [{ kind := .power, who := "each Federal Reserve Bank", what := "effect transfer between Participants' Securities Accounts as directed", scope := "/us/cfr/t12/pt1249", refs := [⟨UsLaw.Cfr.T12.«s1249.15», "a", some 0⟩], quote := "To effect transfer of Book-entry Enterprise Securities" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.15», "a/4", some 4⟩, rules := [{ kind := .power, who := "each Federal Reserve Bank", what := "effect conversions between Book-entry and Definitive Enterprise Securities", scope := "/us/cfr/t12/pt1249", refs := [⟨UsLaw.Cfr.T12.«s1249.15», "a", some 0⟩], quote := "To effect conversions between Book-entry Enterprise Securities" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.15», "a/5", some 5⟩, rules := [{ kind := .power, who := "each Federal Reserve Bank", what := "perform other duties as fiscal agent requested by Enterprise", scope := "/us/cfr/t12/pt1249", refs := [⟨UsLaw.Cfr.T12.«s1249.15», "a", some 0⟩], quote := "To perform such other duties as fiscal" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.15», "b", some 6⟩, rules := [{ kind := .power, who := "each Federal Reserve Bank", what := "issue Federal Reserve Bank Operating Circulars", scope := "/us/cfr/t12/pt1249", quote := "may issue Federal Reserve Bank Operating Circulars" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s207_3 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.3»,
+noncomputable def c_s1249_16 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.16»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "CRA communication", what := "comment or testimony provided to Federal banking agency regarding CRA", quote := "Any written or oral comment or" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "a/2", some 2⟩, rules := [{ kind := .definition, who := "CRA communication", what := "written comment submitted to institution for its CRA public file", quote := "Any written comment submitted to the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "a/3/i", some 4⟩, rules := [{ kind := .definition, who := "CRA communication", what := "contact about providing comments or testimony to Federal banking agency", quote := "Providing (or refraining from providing) written" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "a/3/ii", some 5⟩, rules := [{ kind := .definition, who := "CRA communication", what := "contact about providing written comments for institution's CRA public file", quote := "Providing (or refraining from providing) written" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "a/3/iii", some 6⟩, rules := [{ kind := .definition, who := "CRA communication", what := "contact about adequacy of CRA performance of institution or affiliate", quote := "The adequacy of the performance under" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "b", some 7⟩, rules := [{ kind := .exemption, who := "communication with Federal agency", what := "not CRA communication if over 3 years before agreement", when := "> 3 years before agreement", quote := "not a CRA communication if it" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "b/i", some 8⟩, rules := [{ kind := .exemption, who := "written communication", what := "not CRA communication if over 3 years before agreement", when := "> 3 years before agreement", quote := "More than 3 years before the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "b/ii", some 9⟩, rules := [{ kind := .exemption, who := "oral communication regarding comments", what := "not CRA communication if over 3 years before agreement", when := "> 3 years before agreement", quote := "More than 3 years before the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "b/iii", some 10⟩, rules := [{ kind := .exemption, who := "other oral communication", what := "not CRA communication if over 1 year before agreement", when := "> 1 year before agreement", quote := "More than 1 year before the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii", some 11⟩, rules := [{ kind := .effect, who := "institution or affiliate", what := "has knowledge of NGEP communication only through specified representatives", refs := [⟨UsLaw.Cfr.T12.«s207.3», "ii/A", some 12⟩, ⟨UsLaw.Cfr.T12.«s207.3», "ii/B", some 13⟩], quote := "has knowledge of a communication by" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/A", some 12⟩, rules := [{ kind := .effect, who := "employee", what := "representative who approves, directs, authorizes, or negotiates agreement", quote := "An employee who approves, directs, authorizes" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/B", some 13⟩, rules := [{ kind := .effect, who := "compliance employee or executive", what := "representative if knowing of negotiations with NGEP", quote := "An employee designated with responsibility for" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/C", some 14⟩, rules := [{ kind := .effect, who := "NGEP", what := "has CRA communication only if specified individuals have knowledge", refs := [⟨UsLaw.Cfr.T12.«s207.3», "ii/C/i", some 15⟩, ⟨UsLaw.Cfr.T12.«s207.3», "ii/C/ii", some 16⟩, ⟨UsLaw.Cfr.T12.«s207.3», "ii/C/iii", some 17⟩], quote := "A NGEP has a CRA communication" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/C/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/C/ii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/C/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/C/c", some 18⟩, rules := [{ kind := .other, who := "NGEP and institution", what := "examples of CRA communications", quote := "Examples of CRA communications" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/C/d/1", some 20⟩, rules := [{ kind := .exemption, who := "NGEP", what := "exempt from part 207 in multiparty agreement", cond := ["NGEP had no communication", "representative lacks knowledge of other NGEP communication"], refs := [⟨UsLaw.Cfr.T12.«s207.3», "ii/C", some 14⟩], quote := "not required to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.3», "ii/C/d/2", some 21⟩, rules := [{ kind := .exemption, who := "institution or affiliate", what := "exempt from §§ 207.6 and 207.7 in multiparty agreement", cond := ["no communication concerning institution", "representative lacks knowledge of other communication"], refs := [⟨UsLaw.Cfr.T12.«s207.6», "", none⟩, ⟨UsLaw.Cfr.T12.«s207.7», "", none⟩], quote := "not required to comply with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.16», "a", some 0⟩, rules := [{ kind := .permission, who := "holder", what := "withdraw Eligible Book-entry Enterprise Securities by requesting delivery", quote := "Eligible Book-entry Enterprise Securities may be withdrawn" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.16», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal Reserve Bank", what := "convert securities into Definitive Enterprise Securities and deliver them", when := "upon receipt of appropriate instructions", quote := "A Federal Reserve Bank shall, upon receipt" },
+        { kind := .effect, who := "conversion", what := "does not affect existing interests in such Enterprise Securities", quote := "No such conversion shall affect existing interests" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.16», "c", some 2⟩, rules := [{ kind := .duty, who := "requester", what := "make requests for withdrawal prior to maturity or call date", when := "prior to maturity or date of call", quote := "All requests for withdrawal of Eligible Book-entry" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.16», "d", some 3⟩, rules := [{ kind := .permission, who := "Enterprise", what := "issue Enterprise Securities delivered upon withdrawal in registered or bearer form", quote := "Enterprise Securities which are to be delivered" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s207_4 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.4»,
+noncomputable def c_s1249_17 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/1", some 1⟩, rules := [{ kind := .definition, who := "fulfillment of the CRA", what := "providing or refraining from comments to agency or public file", scope := "/us/cfr/t12/pt207", quote := "Providing or refraining from providing written" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "fulfillment of the CRA", what := "home-purchase, improvement, small business, farm, community development, consumer lending", scope := "/us/cfr/t12/pt207", quote := "Home-purchase, home-improvement, small business, small" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "fulfillment of the CRA", what := "investments, deposits, grants, or membership shares for community development", scope := "/us/cfr/t12/pt207", quote := "Making investments, deposits, or grants" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "fulfillment of the CRA", what := "delivering retail banking services", scope := "/us/cfr/t12/pt207", quote := "Delivering retail banking services, as described" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/2/iv", some 6⟩, rules := [{ kind := .definition, who := "fulfillment of the CRA", what := "providing community development services", scope := "/us/cfr/t12/pt207", quote := "Providing community development services, as described" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/2/v", some 7⟩, rules := [{ kind := .definition, who := "fulfillment of the CRA", what := "community development lending, investments, or services by wholesale/limited-purpose institution", scope := "/us/cfr/t12/pt207", quote := "In the case of a wholesale" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/2/vi", some 8⟩, rules := [{ kind := .definition, who := "fulfillment of the CRA", what := "lending or other activity by small insured depository institution", scope := "/us/cfr/t12/pt207", quote := "In the case of a small" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "a/2/vii", some 9⟩, rules := [{ kind := .definition, who := "fulfillment of the CRA", what := "strategic plan element for institution evaluated under strategic plan", scope := "/us/cfr/t12/pt207", quote := "In the case of an insured" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.4», "b", some 10⟩, rules := [{ kind := .duty, who := "institution or affiliate", what := "notify each party NGEP that agreement concerns CRA affiliate", when := "prior to entering agreement", quote := "must, prior to the time the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s207_5 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.5», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "apply rules of this section to determine covered agreement", refs := [⟨UsLaw.Cfr.T12.«s207.2», "", none⟩], quote := "following rules must be applied in" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.5», "a", some 0⟩, rules := [{ kind := .effect, who := "written agreements", what := "considered single agreement", cond := ["same NGEP", "same 12-month period", "each fulfills CRA"], refs := [⟨UsLaw.Cfr.T12.«s207.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s207.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s207.5», "a/3", some 3⟩], quote := "considered to be a single agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.5», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.5», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.5», "b", some 4⟩, rules := [{ kind := .effect, who := "written contracts", what := "considered single agreement", cond := ["negotiated in coordinated fashion", "NGEP party to each"], quote := "considered to be a single agreement, without" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s207_6 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "a", some 0⟩, rules := [{ kind := .other, who := "covered agreements", what := "this section applies only to covered agreements", cond := ["entered into after November 12, 1999"], quote := "applies only to covered agreements entered into" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "b", some 1⟩, rules := [{ kind := .duty, who := "NGEP, insured depository institution, or affiliate", what := "promptly make copy of covered agreement available to requester", quote := "must promptly make a copy of the covered agreement" },
-        { kind := .permission, who := "NGEP, insured depository institution, or affiliate", what := "withhold confidential or proprietary information believed exempt under FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "may withhold from public disclosure confidential" },
-        { kind := .duty, who := "party to covered agreement", what := "disclose specified information contained in covered agreement", exc := ["/us/cfr/t12/s207.6/b/2"], quote := "a party must disclose any of the following" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "b/i", some 2⟩, rules := [{ kind := .other, who := "names and addresses", what := "information that must be disclosed", refs := [⟨UsLaw.Cfr.T12.«s207.6», "b", some 1⟩], quote := "names and addresses of the parties" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "b/ii", some 3⟩, rules := [{ kind := .other, who := "consideration amounts", what := "information that must be disclosed", refs := [⟨UsLaw.Cfr.T12.«s207.6», "b", some 1⟩], quote := "amount of any payments, fees, loans" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "b/iii", some 4⟩, rules := [{ kind := .other, who := "use descriptions", what := "information that must be disclosed", refs := [⟨UsLaw.Cfr.T12.«s207.6», "b", some 1⟩], quote := "description of how the funds or other resources" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "b/iv", some 5⟩, rules := [{ kind := .other, who := "term of agreement", what := "information that must be disclosed", refs := [⟨UsLaw.Cfr.T12.«s207.6», "b", some 1⟩], quote := "term of the agreement (if the agreement establishes" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "b/v", some 6⟩, rules := [{ kind := .other, who := "agency-determined non-exempt info", what := "information that must be disclosed", refs := [⟨UsLaw.Cfr.T12.«s207.6», "b", some 1⟩], quote := "any other information that the relevant supervisory agency" },
-        { kind := .right, who := "any individual or entity", what := "request relevant supervisory agency review whether withheld information must be disclosed", refs := [⟨UsLaw.Cfr.T12.«s261.12», "", none⟩], quote := "may request that the relevant supervisory agency review" },
-        { kind := .effect, who := "public disclosure obligation", what := "terminates 12 months after end of agreement term", quote := "obligation to disclose a covered agreement to the public terminates" },
-        { kind := .permission, who := "NGEP, insured depository institution, or affiliate", what := "charge requester reasonable fee not exceeding copying and mailing costs", quote := "may charge an individual or entity that requests" },
-        { kind := .permission, who := "insured depository institution or affiliate", what := "fulfill disclosure obligation by placing agreement copy in CRA public file", refs := [⟨UsLaw.Cfr.T12.«s228.43», "", none⟩], quote := "may fulfill its obligation under this paragraph (b)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "c/1", some 8⟩, rules := [{ kind := .duty, who := "NGEP party to covered agreement", what := "provide complete copy and public version within 30 days of request", when := "within 30 days of receiving request", refs := [⟨UsLaw.Cfr.T12.«s207.6», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T12.«s207.6», "c/1/ii", some 10⟩], quote := "must provide the following within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "c/1/i", some 9⟩, rules := [{ kind := .other, who := "complete copy", what := "required item to provide to relevant supervisory agency", refs := [⟨UsLaw.Cfr.T12.«s207.6», "c/1", some 8⟩], quote := "complete copy of the agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "c/1/ii", some 10⟩, rules := [{ kind := .other, who := "public version and explanation", what := "required item when proposing withholding under paragraph (b)(2)", refs := [⟨UsLaw.Cfr.T12.«s207.6», "c/1", some 8⟩, ⟨UsLaw.Cfr.T12.«s207.6», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s207.6», "b/i", some 2⟩], quote := "a public version of the agreement that excludes" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "c/2", some 11⟩, rules := [{ kind := .effect, who := "NGEP disclosure obligation", what := "terminates 12 months after end of term of covered agreement", quote := "obligation of a NGEP to provide a covered agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d", some 12⟩, rules := [{ kind := .duty, who := "insured depository institution or affiliate", what := "provide supervisory agency with copies or list within 60 days of quarter end", when := "within 60 days of calendar quarter end", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d/i/A", some 14⟩, ⟨UsLaw.Cfr.T12.«s207.6», "d/i/B", some 15⟩, ⟨UsLaw.Cfr.T12.«s207.6», "d/ii", some 16⟩], quote := "must provide each relevant supervisory agency with" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d/i/A", some 14⟩, rules := [{ kind := .other, who := "complete copy", what := "filing option for agreements entered into during quarter", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d", some 12⟩], quote := "complete copy of each covered agreement entered into" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d/i/B", some 15⟩, rules := [{ kind := .other, who := "public version and explanation", what := "required when withholding proposed under paragraph (b)(2)", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d", some 12⟩, ⟨UsLaw.Cfr.T12.«s207.6», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s207.6», "b/i", some 2⟩], quote := "public version of the agreement that excludes such information" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d/ii", some 16⟩, rules := [{ kind := .other, who := "list of covered agreements", what := "alternative filing option containing specified details", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d", some 12⟩, ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/A", some 17⟩, ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/B", some 18⟩, ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/C", some 19⟩, ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/D", some 20⟩, ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/E", some 21⟩], quote := "list of all covered agreements entered into" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/A", some 17⟩, rules := [{ kind := .other, who := "name and address", what := "required content in agreement list", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d/ii", some 16⟩], quote := "name and address of each insured depository institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/B", some 18⟩, rules := [{ kind := .other, who := "name and address", what := "required content in agreement list", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d/ii", some 16⟩], quote := "name and address of each NGEP that is" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/C", some 19⟩, rules := [{ kind := .other, who := "date entered into", what := "required content in agreement list", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d/ii", some 16⟩], quote := "date the agreement was entered into" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/D", some 20⟩, rules := [{ kind := .other, who := "estimated total value", what := "required content in agreement list", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d/ii", some 16⟩], quote := "estimated total value of all payments" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "d/ii/E", some 21⟩, rules := [{ kind := .other, who := "termination date", what := "required content in agreement list", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d/ii", some 16⟩], quote := "date the agreement terminates" },
-        { kind := .duty, who := "insured depository institution or affiliate", what := "provide copy and public version within 7 days of agency request", cond := ["institution filed list pursuant to paragraph (d)(1)(ii)"], when := "within 7 calendar days of request", refs := [⟨UsLaw.Cfr.T12.«s207.6», "d/ii", some 16⟩], quote := "must provide any relevant supervisory agency a complete copy" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.6», "ii", some 22⟩, rules := [{ kind := .effect, who := "insured depository institution or affiliate disclosure duty", what := "terminates 36 months after end of agreement term", quote := "obligation of an insured depository institution or affiliate to provide" },
-        { kind := .permission, who := "insured depository institutions or affiliates", what := "jointly file documents required by paragraph (d)", cond := ["2 or more institutions or affiliates party to agreement"], refs := [⟨UsLaw.Cfr.T12.«s207.6», "d", some 12⟩], quote := "may jointly file the documents required by this paragraph" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s207_7 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "a", some 0⟩, rules := [{ kind := .other, who := "covered agreements", what := "this section applies only to covered agreements", cond := ["entered into on or after May 12, 2000"], quote := "applies only to covered agreements entered into on" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "b", some 1⟩, rules := [{ kind := .duty, who := "NGEP, insured depository institution, or affiliate", what := "file annual report with each relevant supervisory agency", quote := "must file an annual report with each relevant supervisory" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "c", some 2⟩, rules := [{ kind := .duty, who := "NGEP", what := "file annual report for fiscal year funds or resources received or used", cond := ["NGEP receives or uses funds or resources under agreement"], quote := "must file an annual report for a covered agreement for any fiscal year" },
-        { kind := .duty, who := "insured depository institution or affiliate", what := "file annual report for fiscal year if payments or loan data exist", refs := [⟨UsLaw.Cfr.T12.«s207.7», "c/i", some 3⟩, ⟨UsLaw.Cfr.T12.«s207.7», "c/ii", some 4⟩], quote := "must file an annual report for a covered agreement for any fiscal year in which the institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "c/i", some 3⟩, rules := [{ kind := .other, who := "reportable payments or loans", what := "condition triggering annual report obligation", refs := [⟨UsLaw.Cfr.T12.«s207.7», "c", some 2⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/iii", some 19⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/iv", some 20⟩], quote := "provides or receives any payments, fees, or loans" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "c/ii", some 4⟩, rules := [{ kind := .other, who := "reportable external data", what := "condition triggering annual report obligation", refs := [⟨UsLaw.Cfr.T12.«s207.7», "c", some 2⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi", some 24⟩], quote := "has data to report on loans, investments, and services" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d", some 5⟩, rules := [{ kind := .duty, who := "NGEP", what := "include specified items in annual report filed under this section", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/i", some 6⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/ii", some 7⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iii", some 8⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "annual report filed by a NGEP under this section must include" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/i", some 6⟩, rules := [{ kind := .other, who := "NGEP name and mailing address", what := "required content of NGEP annual report", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d", some 5⟩], quote := "name and mailing address of the NGEP" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/ii", some 7⟩, rules := [{ kind := .other, who := "agreement identification info", what := "required content of NGEP annual report", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d", some 5⟩], quote := "Information sufficient to identify the covered agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/iii", some 8⟩, rules := [{ kind := .other, who := "received funds or resources amount", what := "required content of NGEP annual report", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d", some 5⟩], quote := "amount of funds or resources received under the covered" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩, rules := [{ kind := .other, who := "itemized list of fund uses", what := "required content of NGEP annual report", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d", some 5⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/A", some 10⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/B", some 11⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/C", some 12⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/D", some 13⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/E", some 14⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/F", some 15⟩], quote := "detailed, itemized list of how any funds or resources" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/A", some 10⟩, rules := [{ kind := .other, who := "compensation total", what := "required category in itemized list of uses", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "Compensation of officers, directors, and employees" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/B", some 11⟩, rules := [{ kind := .other, who := "administrative expenses total", what := "required category in itemized list of uses", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "Administrative expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/C", some 12⟩, rules := [{ kind := .other, who := "travel expenses total", what := "required category in itemized list of uses", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "Travel expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/D", some 13⟩, rules := [{ kind := .other, who := "entertainment expenses total", what := "required category in itemized list of uses", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "Entertainment expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/E", some 14⟩, rules := [{ kind := .other, who := "consulting and professional fees", what := "required category in itemized list of uses", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "Payment of consulting and professional fees" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/F", some 15⟩, rules := [{ kind := .other, who := "other expenses and uses", what := "required category in itemized list of uses", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "Other expenses and uses (specify expense or use)" },
-        { kind := .permission, who := "NGEP", what := "provide specific purpose description and amount in lieu of itemized list", cond := ["funds allocated and used for specific purpose"], refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "may fulfill the requirements of paragraph (d)(1)(iv)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩, rules := [{ kind := .definition, who := "specific purpose", what := "receiving and using funds for purpose more specific than paragraph (d)(1)(iv) categories", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩], quote := "receives and uses the funds for a purpose that is more specific" },
-        { kind := .permission, who := "NGEP", what := "consist of or incorporate reports prepared for other purposes", cond := ["report contains all information required by paragraph (d)"], refs := [⟨UsLaw.Cfr.T12.«s207.7», "d", some 5⟩], quote := "may consist of or incorporate a report prepared" },
-        { kind := .permission, who := "NGEP party to multiple agreements", what := "file single consolidated annual report covering all agreements", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d", some 5⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv", some 9⟩, ⟨UsLaw.Cfr.T12.«s207.7», "d/iv/F", some 15⟩], quote := "may file with each relevant supervisory agency a single consolidated" },
-        { kind := .duty, who := "insured depository institution or affiliate", what := "include specified items in annual report", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii/i", some 17⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/ii", some 18⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/iii", some 19⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/iv", some 20⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/v", some 21⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi", some 24⟩], quote := "annual report filed by an insured depository institution or affiliate must include" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/i", some 17⟩, rules := [{ kind := .other, who := "name and principal place of business", what := "required annual report item", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩], quote := "name and principal place of business of the insured" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/ii", some 18⟩, rules := [{ kind := .other, who := "agreement identification info", what := "required annual report item", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩], quote := "Information sufficient to identify the covered agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/iii", some 19⟩, rules := [{ kind := .other, who := "aggregate consideration provided", what := "required annual report item", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩], quote := "aggregate amount of payments, aggregate amount of fees, and aggregate amount of loans provided" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/iv", some 20⟩, rules := [{ kind := .other, who := "aggregate consideration received", what := "required annual report item", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩], quote := "aggregate amount of payments, aggregate amount of fees, and aggregate amount of loans received" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/v", some 21⟩, rules := [{ kind := .other, who := "general description of terms", what := "required annual report item", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/iii", some 19⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/iv", some 20⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/v/A", some 22⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/v/B", some 23⟩], quote := "general description of the terms and conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/v/A", some 22⟩, rules := [{ kind := .other, who := "statement identifying covered agreement", what := "alternative for terms set forth in covered agreement", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii/v", some 21⟩], quote := "statement identifying the covered agreement and the date" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/v/B", some 23⟩, rules := [{ kind := .other, who := "statement identifying report date", what := "alternative for terms set forth in previous annual report", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii/v", some 21⟩], quote := "statement identifying the date the report was filed" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi", some 24⟩, rules := [{ kind := .other, who := "aggregate loans, investments, and services", what := "required annual report item", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi/A", some 25⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi/B", some 26⟩], quote := "aggregate amount and number of loans, aggregate amount and number of investments" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi/A", some 25⟩, rules := [{ kind := .other, who := "consideration provided by institution", what := "required category of loans, investments, services", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii/vi", some 24⟩], quote := "By the insured depository institution or affiliate" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi/B", some 26⟩, rules := [{ kind := .other, who := "consideration provided by other party", what := "required category of loans, investments, services", exc := ["information unknown or contained in another party's report"], refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii/vi", some 24⟩], quote := "By any other party to the agreement" },
-        { kind := .permission, who := "insured depository institution or affiliate", what := "file single consolidated annual report concerning multiple covered agreements", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩], quote := "may file a single consolidated annual report with each relevant supervisory agency" },
-        { kind := .permission, who := "insured depository institution and affiliates", what := "file single consolidated annual report for same covered agreement", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩], quote := "may file a single consolidated annual report relating to the agreement" },
-        { kind := .duty, who := "consolidated annual report", what := "contain all information required by paragraph (e)", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii", some 16⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/iv", some 20⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi", some 24⟩], quote := "Any consolidated annual report must contain all" },
-        { kind := .duty, who := "party to covered agreement", what := "file annual report within six months after fiscal year end", when := "no later than six months following fiscal year end", quote := "must file its annual report with each relevant supervisory agency" },
-        { kind := .permission, who := "NGEP", what := "provide annual report and forwarding instructions to insured institution or affiliate", when := "no later than six months following fiscal year end", refs := [⟨UsLaw.Cfr.T12.«s207.7», "d", some 5⟩, ⟨UsLaw.Cfr.T12.«s207.7», "ii/vi/B", some 26⟩], quote := "may fulfill the filing requirements of this section by providing" },
-        { kind := .duty, who := "insured depository institution or affiliate", what := "file NGEP report with supervisory agencies within 30 days", when := "within 30 days of receiving annual report", refs := [⟨UsLaw.Cfr.T12.«s207.7», "ii/vi/B", some 26⟩], quote := "must file the report with the relevant supervisory agency" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s207_8 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.8», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "make covered agreements and annual reports available under FOIA and Part 261", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Board will make covered agreements and annual reports available" },
-        { kind := .permission, who := "party to covered agreement", what := "request confidential treatment of proprietary and confidential information", quote := "may request confidential treatment of proprietary and confidential" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.17», "", none⟩, rules := [{ kind := .power, who := "Director", what := "waive any provision of this part in case or cases", scope := "/us/cfr/t12/pt1249", quote := "reserves the right, in the Director's discretion" }] }],
     worded := [none] }
 
-noncomputable def c_s207_9 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s207.9»,
+noncomputable def c_s1249_18 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.18»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "notify NGEP in writing and provide at least 90 days to comply", cond := ["Board determines NGEP willfully failed to comply materially"], refs := [⟨UsLaw.Cfr.T12.«s207.6», "", none⟩, ⟨UsLaw.Cfr.T12.«s207.7», "", none⟩], quote := "Board will notify the NGEP in writing of that determination" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "a/2", some 2⟩, rules := [{ kind := .effect, who := "covered agreement", what := "unenforceable by NGEP by operation of section 48 FDI Act", cond := ["NGEP does not timely comply"], refs := [⟨UsLaw.Usc.T12.«s1831y», "", none⟩], quote := "agreement shall thereafter be unenforceable by that NGEP" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "a/3", some 3⟩, rules := [{ kind := .power, who := "Board", what := "assist insured institution or affiliate in identifying successor to NGEP", refs := [⟨UsLaw.Usc.T12.«s1831y», "", none⟩], quote := "Board may assist any insured depository institution" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "b", some 4⟩, rules := [{ kind := .power, who := "Board", what := "take specified actions upon determination of diverted funds", cond := ["court or competent body determines funds diverted for personal gain"], refs := [⟨UsLaw.Cfr.T12.«s207.9», "b/1", some 5⟩, ⟨UsLaw.Cfr.T12.«s207.9», "b/2", some 6⟩], quote := "Board may take either or both of the following actions" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "b/1", some 5⟩, rules := [{ kind := .other, who := "disgorgement order", what := "Board action against individual diverting funds", refs := [⟨UsLaw.Cfr.T12.«s207.9», "b", some 4⟩], quote := "Order the individual to disgorge the diverted funds" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "b/2", some 6⟩, rules := [{ kind := .other, who := "participation prohibition", what := "Board action prohibiting individual from covered agreements for up to 10 years", amt := "<= 10 years", refs := [⟨UsLaw.Cfr.T12.«s207.9», "b", some 4⟩], quote := "Prohibit the individual from being a party to any covered agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "c", some 7⟩, rules := [{ kind := .duty, who := "Board", what := "provide written notice and opportunity to present information before action", refs := [⟨UsLaw.Cfr.T12.«s207.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s207.9», "b", some 4⟩], quote := "Board will provide written notice and an opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "d", some 8⟩, rules := [{ kind := .exemption, who := "reporting party", what := "inadvertent or de minimis errors in filings not subject to penalty", refs := [⟨UsLaw.Cfr.T12.«s207.6», "", none⟩, ⟨UsLaw.Cfr.T12.«s207.7», "", none⟩], quote := "will not subject the reporting party to any penalty" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s207.9», "e", some 9⟩, rules := [{ kind := .prohibition, who := "Board", what := "not authorized by part 207 to enforce provisions of covered agreement", quote := "No provision of this part shall be construed" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.18», "", none⟩, rules := [{ kind := .permission, who := "Enterprise and Federal Reserve Banks", what := "rely on information provided in Transfer Message without verification", quote := "may rely on the information provided" },
+        { kind := .exemption, who := "Enterprise and Federal Reserve Banks", what := "not liable for action taken in accordance with Transfer Message", quote := "shall not be liable for any action" }] }],
+    worded := [none] }
 
-noncomputable def c_s208_1 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s208.1»,
+noncomputable def c_s1249_19 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1249.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s208.1», "a", some 0⟩, rules := [{ kind := .other, who := "Board of Governors", what := "issued Subpart A of Regulation H under cited authorities", refs := [⟨UsLaw.Usc.T12.«s24», "", none⟩, ⟨UsLaw.Usc.T12.«s36», "", none⟩, ⟨UsLaw.Usc.T12.«s321», "", none⟩, ⟨UsLaw.Usc.T12.«s248», "a", some 0⟩, ⟨UsLaw.Usc.T12.«s248», "c", some 4⟩, ⟨UsLaw.Usc.T12.«s481», "", none⟩, ⟨UsLaw.Usc.T12.«s601», "", none⟩, ⟨UsLaw.Usc.T12.«s611», "", none⟩, ⟨UsLaw.Usc.T12.«s1814», "", none⟩, ⟨UsLaw.Usc.T12.«s1816», "", none⟩, ⟨UsLaw.Usc.T12.«s1818», "", none⟩, ⟨UsLaw.Usc.T12.«s1831o», "", none⟩, ⟨UsLaw.Usc.T12.«s1831p–1», "", none⟩, ⟨UsLaw.Usc.T12.«s1831r–1», "", none⟩, ⟨UsLaw.Usc.T12.«s1835», "", none⟩, ⟨UsLaw.Usc.T12.«s3906», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.1», "b", some 1⟩, rules := [{ kind := .effect, who := "Part 208 requirements", what := "govern State member banks and state banks applying for membership", refs := [⟨UsLaw.Cfr.T12.«s208.7», "", none⟩], quote := "" },
-        { kind := .exemption, who := "Part 208", what := "does not govern banks eligible under section 2 or 19", quote := "" },
-        { kind := .procedure, who := "bank desiring admission under section 2 or 19", what := "communicate with desired Federal Reserve Bank", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.1», "c", some 2⟩, rules := [{ kind := .purpose, who := "Subpart A", what := "describes membership eligibility, conditions, capital, dividends, and branch requirements", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.19», "a", some 0⟩, rules := [{ kind := .power, who := "Enterprise", what := "require additional evidence and bond of indemnity", scope := "/us/cfr/t12/pt1249", quote := "may require such additional evidence and a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1249.19», "b", some 1⟩, rules := [{ kind := .effect, who := "debtor's interest", what := "reachable only by legal process upon Securities Intermediary or secured party", quote := "interest of a debtor in a Security Entitlement" },
+        { kind := .other, who := "regulations", what := "do not establish whether Reserve Bank must honor attachment order", quote := "These regulations do not purport to establish" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s208_110 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s208.110»,
+noncomputable def c_s1250_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1250.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s208.110», "a", some 0⟩, rules := [{ kind := .purpose, who := "Board of Governors", what := "state question considered regarding money orders as branch office", quote := "Board of Governors has been asked to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.110», "b", some 1⟩, rules := [{ kind := .purpose, who := "Board of Governors", what := "state statutory definition of branch and basic legal question", refs := [⟨UsLaw.Usc.T12.«s36», "", none⟩], quote := "defines the term branch as including" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.110», "c", some 2⟩, rules := [{ kind := .effect, who := "Board of Governors", what := "money orders by agent do not require branch permission", quote := "does not require the Board's permission to" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.1», "", none⟩, rules := [{ kind := .purpose, who := "FHFA", what := "set responsibilities of Enterprises under FDPA and CMP procedures", scope := "/us/cfr/t12/pt1250", refs := [⟨UsLaw.Usc.T42.«s4002», "", none⟩], quote := "purpose of this part is to set" }] }],
+    worded := [none] }
 
-noncomputable def c_s208_111 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s208.111»,
+noncomputable def c_s1250_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1250.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "a", some 0⟩, rules := [{ kind := .purpose, who := "Board of Governors", what := "provide guidance on institutional customer suitability obligations", refs := [⟨UsLaw.Usc.T15.«s78o–3», "", none⟩, ⟨UsLaw.Usc.T15.«s78o–5», "", none⟩], quote := "provide further guidance to banks on their" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "b", some 1⟩, rules := [{ kind := .purpose, who := "Board of Governors", what := "describe Suitability Rule and expected standards of conduct", refs := [⟨UsLaw.Cfr.T12.«s208.37», "d", some 10⟩], quote := "Board's Suitability Rule, § 208.37(d), is fundamental" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "c", some 2⟩, rules := [{ kind := .duty, who := "bank", what := "have reasonable grounds for believing government security recommendation suitable", quote := "bank shall have reasonable grounds for believing" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "d", some 3⟩, rules := [{ kind := .purpose, who := "Board of Governors", what := "state scope of interpretation under section 208.37(d)", refs := [⟨UsLaw.Cfr.T12.«s208.37», "d", some 10⟩], quote := "interpretation in this section concerns only the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "e", some 4⟩, rules := [{ kind := .purpose, who := "Board of Governors", what := "offer factors as guidance regarding suitability obligations", refs := [⟨UsLaw.Cfr.T12.«s208.37», "d", some 10⟩], quote := "offered merely as guidance in determining the" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "f", some 5⟩, rules := [{ kind := .duty, who := "bank", what := "determine customer capability to evaluate investment risk independently", refs := [⟨UsLaw.Cfr.T12.«s208.37», "d", some 10⟩], quote := "bank must determine, based on the information" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "g", some 6⟩, rules := [{ kind := .effect, who := "bank", what := "suitability obligations fulfilled if customer exercises independent judgement", quote := "obligations under § 208.25(d) for a particular" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "h", some 7⟩, rules := [{ kind := .other, who := "bank", what := "evaluate customer capability using listed relevant considerations", refs := [⟨UsLaw.Cfr.T12.«s208.111», "h/1", some 8⟩, ⟨UsLaw.Cfr.T12.«s208.111», "h/2", some 9⟩, ⟨UsLaw.Cfr.T12.«s208.111», "h/3", some 10⟩, ⟨UsLaw.Cfr.T12.«s208.111», "h/4", some 11⟩, ⟨UsLaw.Cfr.T12.«s208.111», "h/5", some 12⟩], quote := "determination of capability to evaluate investment risk" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "h/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "h/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "h/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "h/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "h/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "h/5/i", some 13⟩, rules := [{ kind := .other, who := "bank", what := "evaluate independent customer decisions using listed relevant considerations", quote := "determination that a customer is making independent" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "j", some 14⟩, rules := [{ kind := .purpose, who := "Board of Governors", what := "remind banks that factors are non-dispositive case-by-case guidelines", quote := "factors are merely guidelines that will be" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.111», "k", some 15⟩, rules := [{ kind := .definition, who := "institutional customer", what := "any entity other than a natural person", amt := "$10,000,000", quote := "institutional customer shall be any entity other" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "implement procedures ensuring flood insurance coverage for qualifying loans", refs := [⟨UsLaw.Usc.T42.«s4001», "", none⟩], quote := "An Enterprise shall implement procedures reasonably designed" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.2», "b/1", some 2⟩, rules := [{ kind := .effect, who := "a", what := "applies only to loan made, increased, extended, or renewed", cond := ["loan made, increased, extended, or renewed after September 22, 1995"], refs := [⟨UsLaw.Cfr.T12.«s1250.2», "a", some 0⟩], quote := "Paragraph (a) of this section shall apply" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.2», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "loan", what := "exempt from paragraph (a)", cond := ["balance $5,000 or less", "term one year or less"], amt := "$5000", refs := [⟨UsLaw.Cfr.T12.«s1250.2», "a", some 0⟩], quote := "Paragraph (a) of this section shall not apply" }] }],
+    worded := [some 0, some 2, some 3] }
 
-noncomputable def c_s208_112 : Coverage :=
-  { sec := UsLaw.Cfr.T12.«s208.112»,
+noncomputable def c_s1250_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1250.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T12.«s208.112», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "restrict State member bank principal activities not permissible nationally", refs := [⟨UsLaw.Usc.T12.«s330», "", none⟩, ⟨UsLaw.Usc.T12.«s1831a», "a", some 0⟩], quote := "authority to prohibit or otherwise restrict State" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.112», "b", some 1⟩, rules := [{ kind := .purpose, who := "Board", what := "facilitate innovation consistent with safety soundness and financial stability", refs := [⟨UsLaw.Usc.T12.«s330», "", none⟩], quote := "Board intends to interpret section 9(13)" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.112», "c", some 2⟩, rules := [{ kind := .effect, who := "Board", what := "presume restriction of principal activities to national bank permissible", refs := [⟨UsLaw.Usc.T12.«s330», "", none⟩, ⟨UsLaw.Usc.T12.«s1831a», "", none⟩], quote := "generally presumes that it will exercise its" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.112», "d", some 3⟩, rules := [{ kind := .permission, who := "State member bank", what := "conduct principal activity authorized for national banks", cond := ["permitted under State law", "adheres to OCC limits"], quote := "generally permissible for State member banks to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.112», "e", some 4⟩, rules := [{ kind := .permission, who := "State member bank", what := "conduct principal activity permitted by FDIC under section 24", cond := ["permitted under State law", "FDIC authorized", "compliant with capital requirements"], refs := [⟨UsLaw.Usc.T12.«s1831a», "", none⟩], quote := "generally permissible for State member banks to" }] },
-      { loc := ⟨UsLaw.Cfr.T12.«s208.112», "f", some 5⟩, rules := [{ kind := .prohibition, who := "uninsured State member bank", what := "engage in unauthorized principal activity", exc := ["Board provided otherwise", "received Board permission"], quote := "uninsured State member bank may not engage" }] }],
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.3», "a", some 0⟩, rules := [{ kind := .power, who := "Director of FHFA", what := "assess civil money penalties against Enterprise for pattern or practice", refs := [⟨UsLaw.Cfr.T12.«s1250.2», "", none⟩, ⟨UsLaw.Cfr.T12.«s1250.3», "c", some 2⟩], quote := "may assess civil money penalties against such" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "FHFA", what := "assess penalty only after notice and hearing opportunity provided", refs := [⟨UsLaw.Cfr.T12.«s1250.3», "a", some 0⟩], quote := "assessed only after notice and an opportunity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.3», "c", some 2⟩, rules := [{ kind := .effect, who := "civil money penalty", what := "maximum $691 per violation and $199,251 total", cond := ["occurs before January 15, 2025"], amt := "$691; $199251", quote := "maximum civil money penalty amount is $691" },
+        { kind := .effect, who := "civil money penalty", what := "maximum $709 per violation and $204,428 per year", cond := ["occurs on or after January 15, 2025"], amt := "$709; $204428", quote := "civil money penalty under this section may not exceed $709" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.3», "d", some 3⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "pay penalties into National Flood Mitigation Fund", refs := [⟨UsLaw.Usc.T42.«s4104d», "", none⟩], quote := "Any penalties under this section shall be paid" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.3», "e", some 4⟩, rules := [{ kind := .effect, who := "penalty under this section", what := "in addition to and does not preclude other remedies", quote := "shall be in addition to, and shall" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1250.3», "f", some 5⟩, rules := [{ kind := .prohibition, who := "FHFA", what := "impose civil money penalty after four years from violation", when := "after expiration of four-year period", quote := "No civil money penalty may be imposed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def all : List Coverage := [c_s192_610, c_s192_625, c_s192_630, c_s192_650, c_s192_660, c_s192_670, c_s192_675, c_s192_680, c_s192_690, c_s192_7, c_s192_8, c_s201_1, c_s201_104, c_s201_107, c_s201_108, c_s201_109, c_s201_110, c_s201_2, c_s201_3, c_s201_4, c_s201_5, c_s201_51, c_s202_1, c_s202_10, c_s202_11, c_s202_12, c_s202_13, c_s202_14, c_s202_15, c_s202_16, c_s202_17, c_s202_2, c_s202_3, c_s202_4, c_s202_5, c_s202_6, c_s202_7, c_s202_8, c_s202_9, c_s204_1, c_s204_10, c_s204_121, c_s204_122, c_s204_123, c_s204_124, c_s204_125, c_s204_126, c_s204_127, c_s204_2, c_s204_3, c_s204_4, c_s204_5, c_s204_6, c_s204_7, c_s204_8, c_s204_9, c_p205_app_Appendix_A_to_Part_205, c_p205_app_Appendix_B_to_Part_205, c_p205_app_Appendix_C_to_Part_205, c_p205_app_Supplement_I_to_Part_205, c_p208_app_Appendix_A_to_Subpart_H_of_Part_208, c_p208_app_Appendix_C_to_Part_208, c_p208_app_Appendix_D_1_to_Part_208, c_p208_app_Appendix_D_2_to_Part_208, c_p210_app_Appendix_A_to_Part_210, c_p210_app_Appendix_A_to_Subpart_B_of_Part_210, c_p210_app_Appendix_A_to_Subpart_C_of_Part_210, c_p213_app_Appendix_A_to_Part_213, c_p213_app_Appendix_B_to_Part_213, c_p213_app_Appendix_C_to_Part_213, c_p213_app_Supplement_I_to_Part_213, c_p215_app_Appendix_to_Part_215, c_s204_128, c_s204_130, c_s204_131, c_s204_132, c_s204_133, c_s204_134, c_s204_135, c_s204_136, c_s205_1, c_s205_10, c_s205_11, c_s205_12, c_s205_13, c_s205_14, c_s205_15, c_s205_16, c_s205_17, c_s205_18, c_s205_2, c_s205_20, c_s205_3, c_s205_4, c_s205_5, c_s205_6, c_s205_7, c_s205_8, c_s205_9, c_s206_1, c_s206_2, c_s206_3, c_s206_4, c_s206_5, c_s206_6, c_s207_1, c_s207_10, c_s207_11, c_s207_2, c_s207_3, c_s207_4, c_s207_5, c_s207_6, c_s207_7, c_s207_8, c_s207_9, c_s208_1, c_s208_110, c_s208_111, c_s208_112]
+noncomputable def c_s1251_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1251.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1251.1», "", none⟩, rules := [{ kind := .purpose, who := "FHFA", what := "prohibit Enterprise redirecting HTF or CMF allocation costs to originators", scope := "/us/cfr/t12/pt1251", quote := "purpose of this part is to implement" }] }],
+    worded := [none] }
+
+noncomputable def c_s1251_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1251.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1251.2», "", none⟩, rules := [{ kind := .definition, who := "Capital Magnet Fund", what := "Fund established at section 1339(a) of Safety and Soundness Act", scope := "/us/cfr/t12/pt1251", refs := [⟨UsLaw.Usc.T12.«s4569», "a", some 0⟩], quote := "Capital Magnet Fund means that Fund established" },
+        { kind := .definition, who := "Housing Trust Fund", what := "Fund established by section 1338(a) of Safety and Soundness Act", scope := "/us/cfr/t12/pt1251", refs := [⟨UsLaw.Usc.T12.«s4568», "a", some 0⟩], quote := "Housing Trust Fund means that Fund established" }] }],
+    worded := [none] }
+
+noncomputable def c_s1251_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1251.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1251.3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "redirect or pass through cost of HTF or CMF allocation", refs := [⟨UsLaw.Usc.T12.«s4567», "a", some 0⟩], quote := "No Enterprise shall re-direct or pass through" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1251.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "FHFA", what := "enforce prohibition under subpart 3 of part B of Act", refs := [⟨UsLaw.Usc.T12.«s4581», "", none⟩], quote := "Compliance by each Enterprise with the foregoing" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1251_4 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1251.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1251.4», "", none⟩, rules := [{ kind := .power, who := "Director", what := "issue guidance, orders, or notices on compliance including information submissions", refs := [⟨UsLaw.Usc.T12.«s4567», "", none⟩], quote := "Director may issue guidance, orders, or notices" }] }],
+    worded := [none] }
+
+noncomputable def c_s1252_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1252.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1252.1», "", none⟩, rules := [{ kind := .duty, who := "Enterprises", what := "comply with portfolio holdings criteria in Senior Preferred Stock Purchase Agreements", scope := "/us/cfr/t12/pt1252", quote := "Enterprises are required to comply with the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1252_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1252.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1252.2», "", none⟩, rules := [{ kind := .effect, who := "part 1252", what := "in effect while not superseded and Enterprise subject to Agreement", scope := "/us/cfr/t12/pt1252", refs := [⟨UsLaw.Cfr.T12.«s1252.2», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1252.2», "b", some 1⟩], quote := "This part shall be in effect for" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1252.2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1252.2», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1253_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.1», "", none⟩, rules := [{ kind := .purpose, who := "FHFA", what := "establish policies and procedures implementing prior approval for Enterprise products", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Usc.T12.«s4541», "", none⟩], quote := "purpose of this part is to establish" }] }],
+    worded := [none] }
+
+noncomputable def c_s1253_10 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.10», "", none⟩, rules := [{ kind := .procedure, who := "FHFA", what := "publish determination information within reasonable time after calendar year, omitting confidential data", quote := "FHFA will make public information related" }] }],
+    worded := [none] }
+
+noncomputable def c_s1253_11 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.11», "", none⟩, rules := [{ kind := .other, who := "Director", what := "exercise of prior approval authority does not restrict safety, soundness, or statutory review", refs := [⟨UsLaw.Usc.T12.«s4541», "", none⟩, ⟨UsLaw.Cfr.T12.«s1253.11», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1253.11», "b", some 1⟩], quote := "in no way restricts" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.11», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1253_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.2», "", none⟩, rules := [{ kind := .definition, who := "Activity", what := "business line, practice, offering, or service provided to the market", scope := "/us/cfr/t12/pt1253", quote := "Activity means a business line, business practice" },
+        { kind := .definition, who := "Authorizing statute", what := "FNMA Charter Act and FHLMC Act, as applicable", scope := "/us/cfr/t12/pt1253", quote := "Authorizing statute means the Federal National Mortgage" },
+        { kind := .definition, who := "Credit risk", what := "potential that borrower or counterparty will fail to meet obligations", scope := "/us/cfr/t12/pt1253", quote := "Credit risk is the potential that a" },
+        { kind := .definition, who := "Days", what := "calendar days", scope := "/us/cfr/t12/pt1253", quote := "Days means calendar days." },
+        { kind := .definition, who := "Market risk", what := "risk that market or estimated fair value of portfolio declines", scope := "/us/cfr/t12/pt1253", quote := "Market risk means the risk that the" },
+        { kind := .definition, who := "New activity", what := "meaning provided in § 1253.3", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.3», "", none⟩], quote := "New activity has the meaning provided in" },
+        { kind := .definition, who := "New product", what := "meaning provided in § 1253.4", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.4», "", none⟩], quote := "New product has the meaning provided in" },
+        { kind := .definition, who := "Operational risk", what := "risk of loss resulting from inadequate or failed processes or events", scope := "/us/cfr/t12/pt1253", quote := "Operational risk means the risk of loss" },
+        { kind := .definition, who := "Pilot", what := "activity with limited term and scope for evaluating viability", scope := "/us/cfr/t12/pt1253", quote := "Pilot means an activity that has a" }] }],
+    worded := [none] }
+
+noncomputable def c_s1253_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "new activity", what := "activity not engaged in by Enterprise on or before February 27, 2023", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.3», "a", some 0⟩], quote := "An activity;" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "a/2", some 2⟩, rules := [{ kind := .definition, who := "new activity", what := "qualifying enhancement, alteration, or modification not engaged in by 2023-02-27", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1253.3», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T12.«s1253.3», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T12.«s1253.3», "a/2/iii", some 5⟩], quote := "An enhancement, alteration, or modification to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "a/3", some 6⟩, rules := [{ kind := .definition, who := "new activity", what := "pilot or modification to pilot volume or duration", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.3», "a", some 0⟩], quote := "A pilot or a modification to the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "a/4", some 7⟩, rules := [{ kind := .definition, who := "new activity", what := "activity resulting from pilot or enhancement to such activity", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.3», "a", some 0⟩], quote := "An activity that results from a pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "b/1", some 9⟩, rules := [{ kind := .exemption, who := "automated loan underwriting system modification", what := "excluded from new activity", cond := ["system was in existence as of July 30, 2008"], scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.3», "b", some 8⟩], quote := "An enhancement, alteration, or modification (as" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "b/2", some 10⟩, rules := [{ kind := .exemption, who := "mortgage terms, conditions, or underwriting criteria modification", what := "excluded from new activity", exc := ["alters underlying transaction to include non-residential financing"], scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.3», "b", some 8⟩], quote := "An enhancement, alteration, or modification (as" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "b/3", some 11⟩, rules := [{ kind := .exemption, who := "substantially similar activity", what := "excluded from new activity", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.8», "", none⟩, ⟨UsLaw.Cfr.T12.«s1253.3», "b/3/i", some 12⟩, ⟨UsLaw.Cfr.T12.«s1253.3», "b/3/ii", some 13⟩, ⟨UsLaw.Cfr.T12.«s1253.3», "b/3/iii", some 14⟩], quote := "Pursuant to the requirements of § 1253.8" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "b/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "b/3/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "b/3/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.3», "b/4", some 15⟩, rules := [{ kind := .exemption, who := "internal administration practice, transaction, or conduct", what := "excluded from new activity", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.3», "b", some 8⟩], quote := "Any Enterprise business practice, transaction, or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1253_4 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "a", some 0⟩, rules := [{ kind := .definition, who := "new product", what := "new activity Director determines merits public notice and comment", scope := "/us/cfr/t12/pt1253", quote := "new product is any new activity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b", some 1⟩, rules := [{ kind := .effect, who := "public interest determination", what := "Director may consider factors (1) through (8)", scope := "/us/cfr/t12/pt1253", refs := [⟨UsLaw.Cfr.T12.«s1253.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s1253.4», "b/2", some 3⟩, ⟨UsLaw.Cfr.T12.«s1253.4», "b/3", some 4⟩, ⟨UsLaw.Cfr.T12.«s1253.4», "b/4", some 5⟩, ⟨UsLaw.Cfr.T12.«s1253.4», "b/5", some 6⟩, ⟨UsLaw.Cfr.T12.«s1253.4», "b/6", some 7⟩, ⟨UsLaw.Cfr.T12.«s1253.4», "b/7", some 8⟩, ⟨UsLaw.Cfr.T12.«s1253.4», "b/8", some 9⟩], quote := "factors that the Director may consider" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.4», "b/8", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1253_5 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit notice of new activity to FHFA", when := "before commencing a new activity", quote := "Enterprise must submit a notice of new" },
+        { kind := .permission, who := "Enterprise", what := "request prior consultation with FHFA regarding notice requirement", quote := "Enterprise may request prior consultation with FHFA" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit thorough, complete, and specific information with notice", refs := [⟨UsLaw.Cfr.T12.«s1253.9», "a", some 0⟩], quote := "Enterprise shall submit thorough, complete, and" },
+        { kind := .duty, who := "FHFA", what := "notify Enterprise submission is received once determined complete", refs := [⟨UsLaw.Usc.T12.«s4541», "e/2/B", some 24⟩], quote := "FHFA will notify the Enterprise that" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.5», "c", some 2⟩, rules := [{ kind := .power, who := "FHFA", what := "review notice under other applicable law, safety and soundness, or charter", quote := "Nothing in this regulation limits or restricts" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.5», "d", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "make determination on notice of new activity and notify Enterprise", when := "no later than 15 days after", amt := "15 days", quote := "Director will make a determination on the" },
+        { kind := .duty, who := "Enterprise", what := "request prior approval under § 1253.6 or discontinue new product", cond := ["Director determines new activity is a new product"], refs := [⟨UsLaw.Cfr.T12.«s1253.6», "", none⟩], quote := "Enterprise must elect to either submit a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.5», "e", some 4⟩, rules := [{ kind := .permission, who := "Enterprise", what := "commence new activity", cond := ["Director determines not new product or 15 days pass"], amt := "15 days", quote := "Enterprise may commence the new activity." },
+        { kind := .power, who := "Director", what := "establish terms, conditions, or limitations on new activity", quote := "Director may establish terms, conditions, or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.5», "f", some 5⟩, rules := [{ kind := .effect, who := "absence of 15-day determination", what := "does not limit safety and soundness or authorizing statute review", amt := "15 days", quote := "absence of such determination does not limit" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1253_6 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit request for prior approval of new product", when := "before offering to market", refs := [⟨UsLaw.Cfr.T12.«s1253.6», "a/1", some 1⟩], quote := "must submit a request for prior approval" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Enterprise", what := "submit request for prior approval of new product", cond := ["Director determines activity is new product", "or Director authorizes without notice"], refs := [⟨UsLaw.Cfr.T12.«s1253.5», "d", some 3⟩], quote := "may submit a request for prior approval" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit information described under section 1253.9(b)", refs := [⟨UsLaw.Cfr.T12.«s1253.9», "b", some 6⟩], quote := "shall submit thorough, complete, and specific information" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "FHFA", what := "evaluate request and notify Enterprise when submission is complete", refs := [⟨UsLaw.Usc.T12.«s4541», "c/2", some 8⟩], quote := "FHFA will evaluate the request to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "b", some 4⟩, rules := [{ kind := .procedure, who := "FHFA", what := "publish public notice soliciting comments on website and Federal Register", when := "without delay following completeness determination", quote := "FHFA will publish a public notice" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "public notice", what := "describe product, include necessary information, and provide comment instructions", quote := "public notice will describe the new product" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "b/2", some 6⟩, rules := [{ kind := .right, who := "the public", what := "have 30 days from Federal Register notice to provide comments", amt := "30 days", quote := "public will have 30 days from" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "b/3", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "consider all public comments received by closing date", quote := "Director will consider all public comments" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "c", some 8⟩, rules := [{ kind := .procedure, who := "Director", what := "provide Enterprise written determination specifying grounds", when := "no later than 30 days after comment period", amt := "30 days", quote := "Director will provide the Enterprise with" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "d", some 9⟩, rules := [{ kind := .power, who := "Director", what := "approve new product", cond := ["authorized by statute", "in public interest", "consistent with safety and soundness"], refs := [⟨UsLaw.Cfr.T12.«s1253.6», "d/1", some 10⟩, ⟨UsLaw.Cfr.T12.«s1253.6», "d/2", some 11⟩, ⟨UsLaw.Cfr.T12.«s1253.6», "d/3", some 12⟩, ⟨UsLaw.Cfr.T12.«s1253.6», "d/4", some 13⟩], quote := "Director may approve the new product" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "d/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "e", some 14⟩, rules := [{ kind := .power, who := "Director", what := "consider factors in section 1253.4(b) for public interest determination", refs := [⟨UsLaw.Cfr.T12.«s1253.4», "b", some 1⟩], quote := "Director may consider the factors provided" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "f", some 15⟩, rules := [{ kind := .power, who := "Director", what := "establish terms, conditions, or limitations on offering new product", quote := "Director may establish terms, conditions, or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "g", some 16⟩, rules := [{ kind := .prohibition, who := "Enterprise", what := "not offer new product", cond := ["Director disapproves new product"], quote := "Enterprise may not offer the new" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "h", some 17⟩, rules := [{ kind := .permission, who := "Enterprise", what := "offer new product", cond := ["Director makes no determination within 30 days of comment close"], amt := "30 days", quote := "Enterprise may offer the new product" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.6», "h/i", some 18⟩, rules := [{ kind := .power, who := "Director", what := "request additional information and disapprove product if not timely received", quote := "Director may request any information in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s1253_7 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.7», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "approve new product without prior public comment", cond := ["exigent circumstances exist making delay contrary to public interest"], refs := [⟨UsLaw.Cfr.T12.«s1253.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1253.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1253.6», "", none⟩], quote := "Director may approve a new product" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.7», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.7», "b", some 3⟩, rules := [{ kind := .power, who := "Director", what := "impose terms, conditions, or limitations on temporary approval", refs := [⟨UsLaw.Cfr.T12.«s1253.6», "d", some 9⟩], quote := "Director may impose terms, conditions, or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.7», "c", some 4⟩, rules := [{ kind := .procedure, who := "Director", what := "notify Enterprise in writing and publish request for public comment", when := "upon granting temporary approval", refs := [⟨UsLaw.Cfr.T12.«s1253.6», "", none⟩], quote := "Director will notify the Enterprise in" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.7», "d", some 5⟩, rules := [{ kind := .procedure, who := "Director", what := "notify Enterprise in writing and evaluate product under this section", cond := ["Director denies request for temporary approval"], quote := "Director will notify the Enterprise in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1253_8 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "notify FHFA of intent to commence substantially similar activity", when := "at least 15 days prior to offering", amt := "15 days", refs := [⟨UsLaw.Cfr.T12.«s1253.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1253.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1253.8», "a/3", some 3⟩], quote := "Enterprise shall notify FHFA of its" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "b", some 4⟩, rules := [{ kind := .power, who := "Director", what := "determine activity is substantially similar to automated underwriting or mortgage criteria", refs := [⟨UsLaw.Cfr.T12.«s1253.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1253.8», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1253.8», "b/1", some 5⟩, ⟨UsLaw.Cfr.T12.«s1253.8», "b/2", some 6⟩], quote := "Director may determine that an activity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "c", some 7⟩, rules := [{ kind := .power, who := "Director", what := "determine activity is substantially similar to previously approved new product", refs := [⟨UsLaw.Cfr.T12.«s1253.8», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1253.8», "c/1", some 8⟩, ⟨UsLaw.Cfr.T12.«s1253.8», "c/2", some 9⟩, ⟨UsLaw.Cfr.T12.«s1253.8», "c/3", some 10⟩], quote := "Director may determine that an activity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "d", some 11⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "include activity name, description, and explanation in notification", refs := [⟨UsLaw.Cfr.T12.«s1253.8», "a", some 0⟩], quote := "notification shall include the name and" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "e", some 12⟩, rules := [{ kind := .exemption, who := "Enterprise", what := "public notice and comment not required", scope := "offering substantially similar activities", quote := "Public notice and comment is not" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.8», "f", some 13⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit notice or request and not proceed with activity", cond := ["Director determines activity is not substantially similar"], refs := [⟨UsLaw.Cfr.T12.«s1253.5», "", none⟩, ⟨UsLaw.Cfr.T12.«s1253.6», "", none⟩], quote := "Enterprise must submit a notice of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1253_9 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1253.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide specified information and supporting documentation in notice of new activity", refs := [⟨UsLaw.Cfr.T12.«s1253.9», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "a/5", some 5⟩], quote := "notice of new activity must provide" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b", some 6⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide specified information and documentation in prior approval request", refs := [⟨UsLaw.Cfr.T12.«s1253.9», "b/1", some 7⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "b/2", some 8⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "b/3", some 9⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "b/4", some 12⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "b/5", some 13⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "b/6", some 14⟩, ⟨UsLaw.Cfr.T12.«s1253.9», "b/7", some 15⟩], quote := "request for prior approval of a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/4", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/5", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/6", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "b/7", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "c", some 16⟩, rules := [{ kind := .power, who := "FHFA", what := "require Enterprise to submit further information", quote := "FHFA may require an Enterprise to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1253.9», "d", some 17⟩, rules := [{ kind := .duty, who := "Enterprise", what := "certify through executive officer that submission contains no misrepresentations or omissions", quote := "Enterprise shall certify, through an executive" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1254_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Enterprise", what := "establish process to validate and approve credit score models required for purchases", quote := "purpose of this part is to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.1», "b", some 1⟩, rules := [{ kind := .other, who := "credit score model validation and approval process", what := "includes four specified evaluation phases", quote := "validation and approval process for a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1254_10 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.10», "", none⟩, rules := [{ kind := .right, who := "applicant", what := "withdraw application by notifying Enterprise", when := "anytime during validation and approval", quote := "an applicant may withdraw its application" },
+        { kind := .power, who := "Enterprise", what := "determine whether to return any application fee portion", quote := "may, in its sole discretion, determine" }] }],
+    worded := [none] }
+
+noncomputable def c_s1254_11 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.11», "a", some 0⟩, rules := [{ kind := .permission, who := "Enterprise", what := "undertake pilot programs to evaluate credit score models", quote := "may undertake pilot programs to evaluate" },
+        { kind := .exemption, who := "credit score model", what := "exempt from approval if in pilot and not currently used", quote := "is not required to be approved" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.11», "b", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit proposed pilot program to FHFA for approval", when := "before commencing pilot program", quote := "must submit the proposed pilot program" },
+        { kind := .duty, who := "Enterprise", what := "include description of purpose, duration, and scope in submission", refs := [⟨UsLaw.Cfr.T12.«s1254.11», "b", some 1⟩], quote := "submission to FHFA must include a" },
+        { kind := .power, who := "FHFA", what := "impose terms, conditions, or limitations on pilot", refs := [⟨UsLaw.Cfr.T12.«s1254.11», "b", some 1⟩], quote := "may impose such terms, conditions, or" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1254_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.2», "", none⟩, rules := [{ kind := .definition, who := "Credit score", what := "numerical value or categorization predicting likelihood of credit behaviors", quote := "Credit score means a numerical value" },
+        { kind := .definition, who := "Credit score model", what := "statistical tool or algorithm used to produce credit score", quote := "Credit score model means a statistical" },
+        { kind := .definition, who := "Credit score model developer", what := "person with ownership rights in model's intellectual property", quote := "Credit score model developer means any" },
+        { kind := .definition, who := "Days", what := "calendar days", quote := "Days means calendar days." },
+        { kind := .definition, who := "Mortgage", what := "residential mortgage as defined at 12 U.S.C. 1451(h)", refs := [⟨UsLaw.Usc.T12.«s1451», "h", some 7⟩], quote := "Mortgage means a residential mortgage as" },
+        { kind := .definition, who := "Person", what := "individual or legal entity", quote := "Person means an individual, sole proprietor" }] }],
+    worded := [none] }
+
+noncomputable def c_s1254_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.3», "", none⟩, rules := [{ kind := .procedure, who := "time periods", what := "begins day after event through last day, extending to next business day", quote := "each time period begins on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1254_4 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.4», "a", some 0⟩, rules := [{ kind := .exemption, who := "Enterprise", what := "use of credit score not required for any business purpose", quote := "Enterprise is not required to use" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "derive required credit score from model approved under this part", cond := ["Enterprise conditions mortgage purchase on credit score"], quote := "credit score must be derived from" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide for use of score by automated underwriting and purchase systems", cond := ["Enterprise conditions mortgage purchase on credit score"], quote := "Enterprise must provide for the use" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.4», "b", some 3⟩, rules := [{ kind := .permission, who := "Enterprise", what := "replace credit score model after new model approved under this part", quote := "Enterprise may replace any credit score" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.4», "c", some 4⟩, rules := [{ kind := .effect, who := "credit score model", what := "use does not create right or expectation of continuing use", quote := "does not create any right to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1254_5 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "a", some 0⟩, rules := [{ kind := .duty, who := "FHFA", what := "require Enterprises to periodically solicit applications from credit score model developers", refs := [⟨UsLaw.Cfr.T12.«s1254.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1254.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1254.5», "a/3", some 3⟩], quote := "FHFA periodically will require the Enterprises" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "b", some 4⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit Credit Score Solicitation to FHFA including specified elements", refs := [⟨UsLaw.Cfr.T12.«s1254.5», "b/1", some 5⟩, ⟨UsLaw.Cfr.T12.«s1254.5», "b/2", some 6⟩, ⟨UsLaw.Cfr.T12.«s1254.5», "b/3", some 7⟩, ⟨UsLaw.Cfr.T12.«s1254.5», "b/4", some 8⟩, ⟨UsLaw.Cfr.T12.«s1254.5», "b/5", some 9⟩], quote := "Enterprise must submit to FHFA a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "b/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "b/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "b/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "c", some 10⟩, rules := [{ kind := .procedure, who := "FHFA", what := "approve or disapprove Credit Score Solicitation within 45 days", amt := "45 days", quote := "FHFA will either approve or disapprove" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "d", some 11⟩, rules := [{ kind := .duty, who := "Enterprise", what := "publish Credit Score Solicitation on website for at least 90 days", when := "upon approval by FHFA, prior to solicitation period", amt := "90 days", quote := "Enterprise must publish the Credit Score" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.5», "e", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit initial Credit Score Solicitation to FHFA within 60 days", when := "within 60 days of regulation effective date", amt := "60 days", quote := "Each Enterprise must submit its initial" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1254_6 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit application meeting requirements of Credit Score Solicitation and this paragraph", refs := [⟨UsLaw.Cfr.T12.«s1254.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1254.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1254.6», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1254.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1254.6», "a/5", some 8⟩], quote := "Each application submitted in response to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "a/5", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "b", some 9⟩, rules := [{ kind := .power, who := "Enterprise", what := "obtain consumer credit data and assess applicant for costs", exc := ["costs included in up-front application fee"], quote := "Enterprise may obtain any historical consumer" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "c", some 10⟩, rules := [{ kind := .duty, who := "Enterprise", what := "review each timely application for acceptance", quote := "must be reviewed for acceptance by" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide applicant Application Status Notice within 60 days of submission", amt := "60 days", quote := "Enterprise must provide the applicant with" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.6», "c/2", some 12⟩, rules := [{ kind := .duty, who := "Enterprise", what := "notify applicant with Complete Application Notice upon determining completeness", quote := "Enterprise must notify the applicant upon" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1254_7 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "assess each complete application", quote := "will undertake a Credit Score Assessment" },
+        { kind := .duty, who := "Enterprise", what := "determine whether application passes Credit Score Assessment", quote := "must determine whether an application passes" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "b", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "conduct statistical tests for accuracy and reliability", quote := "must conduct statistical tests for accuracy" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "c/1", some 3⟩, rules := [{ kind := .definition, who := "accurate", what := "produces score reflecting borrower's propensity to repay", refs := [⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩], quote := "A credit score model is accurate" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "credit score model", what := "meets accuracy test if meeting initial benchmark", scope := "initial solicitation under § 1254.5(e)", refs := [⟨UsLaw.Cfr.T12.«s1254.5», "e", some 12⟩], quote := "meets the test for accuracy if" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "credit score model", what := "meets accuracy test if more accurate than required model", scope := "later solicitations under this part", quote := "meets the test for accuracy if" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "c/2", some 6⟩, rules := [{ kind := .definition, who := "reliable", what := "produces credit scores maintaining accuracy through economic cycle", refs := [⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩], quote := "credit score model is reliable if" },
+        { kind := .duty, who := "Enterprise", what := "evaluate if new model is as reliable as required model", refs := [⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩], quote := "Credit Score Assessment must evaluate whether" },
+        { kind := .duty, who := "Enterprise", what := "demonstrate accuracy at two points in economic cycle", refs := [⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩], quote := "must demonstrate accuracy at a minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "c/3", some 7⟩, rules := [{ kind := .definition, who := "integrity", what := "uses relevant data encompassing credit history and performance", refs := [⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩], quote := "credit score model has integrity if" },
+        { kind := .duty, who := "Enterprise", what := "evaluate whether applicant demonstrated model integrity", refs := [⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩], quote := "Credit Score Assessment must evaluate whether" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "c/4", some 8⟩, rules := [{ kind := .power, who := "Enterprise", what := "establish additional Credit Score Assessment requirements", refs := [⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩], quote := "may establish requirements for the Credit" },
+        { kind := .permission, who := "Enterprise or independent third party", what := "conduct testing required for Credit Score Assessment", refs := [⟨UsLaw.Cfr.T12.«s1254.7», "c", some 2⟩], quote := "Testing required for the Credit Score" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "d/1", some 13⟩, rules := [{ kind := .duty, who := "Enterprise", what := "notify applicant when Credit Score Assessment begins", quote := "must notify the applicant when the" },
+        { kind := .procedure, who := "Enterprise", what := "begin assessment no earlier than close of solicitation", exc := ["FHFA determines sooner start"], quote := "will begin no earlier than the" },
+        { kind := .effect, who := "Credit Score Assessment", what := "extends for 180 days", quote := "Assessment will extend for 180 days" },
+        { kind := .power, who := "FHFA", what := "authorize up to two 30-day extensions", cond := ["written request and good cause shown"], amt := "2 extensions, max 30 days each", quote := "may authorize not more than two" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.7», "d/2", some 14⟩, rules := [{ kind := .duty, who := "Enterprise", what := "notify applicant within 30 days of passing assessment", when := "within 30 days of determination", amt := "30 days", quote := "must provide notice to the applicant" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 13, some 14] }
+
+noncomputable def c_s1254_8 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "undertake Enterprise Business Assessment of passed application", quote := "will undertake an Enterprise Business Assessment" },
+        { kind := .duty, who := "Enterprise", what := "determine whether application passes Enterprise Business Assessment", quote := "must determine whether an application passes" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "evaluate accuracy and reliability versus models in use", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "b", some 1⟩], quote := "Enterprise Business Assessment must evaluate whether" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Enterprise", what := "evaluate fair lending risk, impact, and access", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1691», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s3605», "a", some 0⟩, ⟨UsLaw.Usc.T12.«s4545», "1", some 0⟩], quote := "must evaluate the fair lending risk" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Enterprise", what := "evaluate operational, risk management, and industry impacts", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "b", some 1⟩], quote := "must evaluate the impact using the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Enterprise", what := "evaluate competitive effects of using model", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "b", some 1⟩], quote := "must evaluate whether using the credit" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Enterprise", what := "evaluate developer under third-party provider approval standards", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "b", some 1⟩], quote := "must evaluate the credit score model" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "b/6", some 7⟩, rules := [{ kind := .power, who := "Enterprise", what := "establish additional Enterprise Business Assessment requirements", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "b", some 1⟩], quote := "may establish requirements for the Enterprise" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "c", some 8⟩, rules := [{ kind := .procedure, who := "Enterprise", what := "complete Enterprise Business Assessment within 240 days", amt := "240 days", quote := "must be completed within 240 days" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "d", some 9⟩, rules := [{ kind := .duty, who := "FHFA", what := "conduct independent analysis of impacts of model change", when := "no later than start of assessment", quote := "will conduct an independent analysis of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "d/1", some 10⟩, rules := [{ kind := .power, who := "FHFA", what := "require Enterprise to undertake additional analysis or reporting", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "d", some 9⟩], quote := "Require an Enterprise to undertake additional" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "d/2", some 11⟩, rules := [{ kind := .power, who := "FHFA", what := "require Enterprise to permit single or multiple models", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "d", some 9⟩], quote := "Require an Enterprise to permit the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.8», "d/3", some 12⟩, rules := [{ kind := .power, who := "FHFA", what := "require other change to credit score program or policy", refs := [⟨UsLaw.Cfr.T12.«s1254.8», "d", some 9⟩], quote := "Require any other change to an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1254_9 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1254.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.9», "a", some 0⟩, rules := [{ kind := .duty, who := "Enterprise", what := "submit proposed approval or disapproval determination to FHFA", quote := "must submit to FHFA a proposed" },
+        { kind := .duty, who := "FHFA", what := "approve or disapprove proposed determination within 45 days", when := "within 45 days of submission", amt := "45 days", quote := "must approve or disapprove the Enterprise's" },
+        { kind := .power, who := "FHFA", what := "extend time period for review as needed", quote := "may extend the time period for" },
+        { kind := .power, who := "FHFA", what := "impose terms, conditions, or limitations on determination", quote := "may impose such terms, conditions, or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.9», "b", some 1⟩, rules := [{ kind := .duty, who := "Enterprise", what := "implement approved credit score model in purchase systems", cond := ["Enterprise approves model following FHFA review"], quote := "must implement the credit score model" },
+        { kind := .duty, who := "Enterprise", what := "notify applicant and public within 30 days", when := "within 30 days after FHFA decision", amt := "30 days", quote := "must provide written notice to the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1254.9», "c", some 2⟩, rules := [{ kind := .duty, who := "Enterprise", what := "provide written notice of disapproval within 30 days", when := "within 30 days after FHFA decision", amt := "30 days", quote := "must provide written notice to the" },
+        { kind := .permission, who := "Enterprise", what := "disapprove application at any time based on solicitation criteria", quote := "application may be disapproved under this" },
+        { kind := .duty, who := "Enterprise", what := "describe reasons for disapproval in notice to applicant", quote := "notice to the applicant must provide" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1260_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1260.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.1», "", none⟩, rules := [{ kind := .definition, who := "Non-public information", what := "meaning set forth in § 1214.1 of this chapter", refs := [⟨UsLaw.Cfr.T12.«s1214.1», "", none⟩], quote := "Non-public information has the meaning set" },
+        { kind := .definition, who := "Proprietary information", what := "trade secrets or confidential information causing substantial competitive harm", quote := "Proprietary information means trade secrets, or" }] }],
+    worded := [none] }
+
+noncomputable def c_s1260_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1260.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.2», "a", some 0⟩, rules := [{ kind := .duty, who := "FHFA", what := "distribute or require Banks to distribute financial/supervisory info", quote := "FHFA shall distribute to each Bank" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.2», "b", some 1⟩, rules := [{ kind := .duty, who := "FHFA", what := "issue notice setting forth information categories to be distributed", quote := "FHFA shall prepare and issue to" },
+        { kind := .duty, who := "FHFA", what := "review and revise distribution notice periodically", quote := "which it shall review from time" },
+        { kind := .duty, who := "FHFA", what := "notify Banks and Office of Finance before issuing notice", when := "prior to issuing new or revised", quote := "shall notify each Bank and the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.2», "c", some 2⟩, rules := [{ kind := .power, who := "Director", what := "issue orders necessary to effect distribution of notice information", refs := [⟨UsLaw.Cfr.T12.«s1260.2», "b", some 1⟩], quote := "Director or his designee may issue" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1260_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1260.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.3», "a", some 0⟩, rules := [{ kind := .right, who := "Bank", what := "request FHFA withhold or permit withholding of proprietary information", refs := [⟨UsLaw.Cfr.T12.«s1260.2», "", none⟩], quote := "Bank may request in writing that" },
+        { kind := .duty, who := "Bank", what := "identify information and support assertions of proprietary and public interest", quote := "Any such request shall identify the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.3», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.3», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "Bank", what := "deliver withhold request no later than submission of information", scope := "information Bank submits to FHFA", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1260.3», "b/1", some 2⟩], quote := "request shall be delivered to FHFA" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.3», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "FHFA", what := "provide Bank copy of FHFA-created information prior to distribution", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "b/1", some 2⟩], quote := "FHFA shall provide that Bank with" },
+        { kind := .procedure, who := "Bank", what := "deliver withhold request within 10 business days of copy", amt := "10 business days", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "b/1", some 2⟩], quote := "Bank shall have ten (10) business" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.3», "b/1/iii", some 5⟩, rules := [{ kind := .procedure, who := "Bank", what := "deliver withhold request at least 10 business days before distribution", amt := "10 business days", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "b/1", some 2⟩], quote := "delivered to FHFA no later than" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.3», "b/2", some 6⟩, rules := [{ kind := .power, who := "FHFA", what := "establish different withholding request timing in § 1260.2(b) notice", refs := [⟨UsLaw.Cfr.T12.«s1260.2», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s1260.3», "b/1", some 2⟩], quote := "may establish requirements for the timing" },
+        { kind := .duty, who := "FHFA", what := "consider enumerated factors in establishing timing requirements", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "b/2", some 6⟩], quote := "FHFA shall give due regard to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.3», "c", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "promptly determine whether to withhold proprietary information", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1260.3», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s1260.3», "b/2", some 6⟩], quote := "Director or his designee shall promptly" },
+        { kind := .effect, who := "Director", what := "determination on withholding proprietary information is final", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "c", some 7⟩], quote := "which determination shall be final" },
+        { kind := .duty, who := "FHFA", what := "promptly notify affected Bank of withholding determination", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "c", some 7⟩], quote := "FHFA shall promptly notify the affected" },
+        { kind := .prohibition, who := "FHFA", what := "must not distribute subject information before providing notice to Bank", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "c", some 7⟩], quote := "shall not distribute any information that" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1260_4 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1260.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.4», "a", some 0⟩, rules := [{ kind := .permission, who := "FHFA", what := "distribute information after expiration of applicable request period", exc := ["affected Bank filed withholding request under § 1260.3"], refs := [⟨UsLaw.Cfr.T12.«s1260.2», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s1260.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1260.3», "b", some 1⟩], quote := "FHFA may distribute information as provided" },
+        { kind := .prohibition, who := "FHFA", what := "must not distribute requested information prior to determination and notice", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "c", some 7⟩], quote := "FHFA shall not distribute the information" },
+        { kind := .duty, who := "FHFA", what := "distribute or withhold information in conformity with determination", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "c", some 7⟩], quote := "shall distribute or withhold the subject" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Bank", what := "distribute required information at time specified in notice", exc := ["Bank submitted withholding request under § 1260.3(a)"], refs := [⟨UsLaw.Cfr.T12.«s1260.2», "b", some 1⟩, ⟨UsLaw.Cfr.T12.«s1260.3», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1260.3», "b/1/iii", some 5⟩], quote := "shall distribute that information at the" },
+        { kind := .exemption, who := "Bank", what := "need not distribute subject information pending determination and notice", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "c", some 7⟩], quote := "need not distribute the information that" },
+        { kind := .duty, who := "Bank", what := "distribute or withhold information in conformity with determination", refs := [⟨UsLaw.Cfr.T12.«s1260.3», "c", some 7⟩], quote := "Bank shall distribute or withhold the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.4», "c", some 2⟩, rules := [{ kind := .power, who := "FHFA", what := "distribute or require distribution in tangible or electronic form", quote := "FHFA may distribute information, or require" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1260_5 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1260.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.5», "a", some 0⟩, rules := [{ kind := .effect, who := "FHFA", what := "release of information does not waive privilege or control rights", quote := "does not constitute a waiver by" },
+        { kind := .effect, who := "information", what := "non-public information remains subject to part 1214 disclosure restrictions", quote := "information shall continue to qualify as" },
+        { kind := .exemption, who := "Bank", what := "non-public disclosure in SEC filings is not violation of § 1214.3", cond := ["factual recital", "advance notice provided"], refs := [⟨UsLaw.Cfr.T12.«s1214.3», "", none⟩, ⟨UsLaw.Cfr.T12.«s1260.5», "b", some 1⟩], quote := "shall not be deemed to have" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.5», "b", some 1⟩, rules := [{ kind := .duty, who := "Bank", what := "provide advance written notice to FHFA and Bank before SEC disclosure", cond := ["required by 1934 Act or 17 CFR II"], quote := "shall provide to FHFA and to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.5», "c", some 2⟩, rules := [{ kind := .permission, who := "Bank", what := "use shared non-public information only for Bank Act section 20A(a) purposes", quote := "Bank may use non-public information" },
+        { kind := .prohibition, who := "Office of Finance, Bank, officer, director, employee", what := "must not disclose or permit disclosure of received non-public information", exc := ["otherwise provided in this part"], quote := "may disclose or permit the use" },
+        { kind := .duty, who := "Bank and Office of Finance", what := "implement policies to prevent improper disclosure and limit personnel access", quote := "shall implement policies and procedures to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1260.5», "d", some 3⟩, rules := [{ kind := .permission, who := "Bank president", what := "share Office of Finance board info with Bank board, officers, employees", refs := [⟨UsLaw.Cfr.T12.«s1260.5», "d", some 3⟩], quote := "may share the information with the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1261_10 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.10», "a", some 0⟩, rules := [{ kind := .prohibition, who := "independent director", what := "serve as officer, employee, or director of member", when := "during term of service", quote := "such director shall not serve as an" },
+        { kind := .prohibition, who := "independent director", what := "serve as officer, employee, director of advance recipient", when := "during term of service", quote := "or of any recipient of advances from" },
+        { kind := .prohibition, who := "independent director", what := "serve as officer of any Bank", when := "during term of service", quote := "and shall not serve as an officer" },
+        { kind := .duty, who := "independent director or nominee", what := "disclose all prohibited employment interests to the Bank", quote := "An independent director or nominee for any" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.10», "b", some 1⟩, rules := [{ kind := .effect, who := "holding company service", what := "service not deemed service to member or recipient", cond := ["member/recipient assets constitute under 35 percent of holding assets"], amt := "< 35 percent", quote := "is not deemed to be service as" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.10», "c", some 2⟩, rules := [{ kind := .duty, who := "a Bank", what := "attribute spouse positions to independent director", quote := "a Bank shall attribute to the independent" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1261_11 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "a", some 0⟩, rules := [{ kind := .duty, who := "each Bank", what := "adopt written conflict-of-interests policy for directors", refs := [⟨UsLaw.Cfr.T12.«s1261.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1261.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1261.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1261.11», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1261.11», "a/5", some 5⟩, ⟨UsLaw.Cfr.T12.«s1261.11», "a/6", some 6⟩], quote := "Each Bank shall adopt a written conflict-of-interests" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "the conflict-of-interests policy", what := "require fair, impartial, non-discriminatory Bank administration", refs := [⟨UsLaw.Cfr.T12.«s1261.11», "a", some 0⟩], quote := "Require the directors to administer the affairs" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the conflict-of-interests policy", what := "require independent directors to comply with § 1261.10(a)", refs := [⟨UsLaw.Cfr.T12.«s1261.11», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1261.10», "a", some 0⟩], quote := "Require independent directors to comply with §" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the conflict-of-interests policy", what := "prohibit use of official position for personal gain", refs := [⟨UsLaw.Cfr.T12.«s1261.11», "a", some 0⟩], quote := "Prohibit the use of a director's" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "a/4", some 4⟩, rules := [{ kind := .duty, who := "the conflict-of-interests policy", what := "require conflict disclosures and establish procedures", refs := [⟨UsLaw.Cfr.T12.«s1261.11», "a", some 0⟩], quote := "Require directors to disclose actual or apparent" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "a/5", some 5⟩, rules := [{ kind := .duty, who := "the conflict-of-interests policy", what := "require internal controls for conflict reporting and resolution", refs := [⟨UsLaw.Cfr.T12.«s1261.11», "a", some 0⟩], quote := "Require the establishment of internal controls to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "a/6", some 6⟩, rules := [{ kind := .duty, who := "the conflict-of-interests policy", what := "establish procedures to monitor policy compliance", refs := [⟨UsLaw.Cfr.T12.«s1261.11», "a", some 0⟩], quote := "Establish procedures to monitor compliance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "b", some 7⟩, rules := [{ kind := .duty, who := "a director", what := "disclose financial interests in matters considered by board", quote := "A director shall disclose to the Bank's" },
+        { kind := .duty, who := "a director", what := "disclose nature of interest and provide requested information", quote := "A director shall disclose fully the nature" },
+        { kind := .prohibition, who := "a director", what := "consider or vote on issue involving financial interest", quote := "A director shall refrain from considering or" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "c", some 8⟩, rules := [{ kind := .prohibition, who := "directors", what := "disclose or use confidential information for personal/third-party benefit", quote := "Directors shall not disclose or use confidential" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "d", some 9⟩, rules := [{ kind := .prohibition, who := "Bank director", what := "accept gift intending to influence actions", quote := "No Bank director shall accept" },
+        { kind := .duty, who := "each Bank director", what := "discourage immediate family members from accepting influencing gifts", quote := "each Bank director shall discourage the director's" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "e", some 10⟩, rules := [{ kind := .prohibition, who := "directors", what := "accept compensation for Bank services from outside sources", quote := "Directors shall not accept compensation for services" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "f/1", some 12⟩, rules := [{ kind := .definition, who := "immediate family member", what := "parent, sibling, spouse, child, dependent, or cohabiting relative", quote := "Immediate family member means parent, sibling, spouse" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "f/2", some 13⟩, rules := [{ kind := .definition, who := "financial interest", what := "direct or indirect monetary interest excluding ordinary member accounts/loans", quote := "Financial interest means a direct or indirect" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "f/3", some 14⟩, rules := [{ kind := .definition, who := "business associate", what := "individual or entity with whom director has business relationship", refs := [⟨UsLaw.Cfr.T12.«s1261.11», "f/3/i", some 15⟩, ⟨UsLaw.Cfr.T12.«s1261.11», "f/3/ii", some 16⟩, ⟨UsLaw.Cfr.T12.«s1261.11», "f/3/iii", some 17⟩], quote := "Business associate means any individual or entity" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "f/3/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "f/3/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.11», "f/3/iii", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1261_12 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.12», "a", some 0⟩, rules := [{ kind := .duty, who := "each Bank", what := "require each director to execute and deliver certification", when := "annually", quote := "each Bank shall require each of its" },
+        { kind := .duty, who := "the Bank", what := "deliver copy of director certification form to FHFA", when := "promptly", quote := "The Bank promptly shall deliver to FHFA" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.12», "b", some 1⟩, rules := [{ kind := .duty, who := "any director", what := "notify Bank and FHFA of ineligibility", when := "promptly", quote := "the director promptly shall so notify the" },
+        { kind := .duty, who := "a Bank", what := "notify FHFA of director ineligibility", when := "promptly", quote := "the Bank promptly shall notify FHFA in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1261_13 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.13», "", none⟩, rules := [{ kind := .effect, who := "directorship", what := "immediately become vacant upon ineligibility determination", cond := ["determined no longer eligible or noncompliant with reporting"], refs := [⟨UsLaw.Cfr.T12.«s1261.12», "", none⟩], quote := "the directorship shall immediately become vacant" },
+        { kind := .prohibition, who := "ineligible director", what := "continue to serve as a Bank director", quote := "shall not continue to serve as a" },
+        { kind := .duty, who := "a Bank", what := "notify Bank director and FHFA in writing", when := "promptly upon determination", quote := "the Bank promptly shall notify the Bank" }] }],
+    worded := [none] }
+
+noncomputable def c_s1261_14 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.14», "a/1", some 1⟩, rules := [{ kind := .duty, who := "board of directors of the Bank", what := "elect individual to fill unexpired term by majority", cond := ["vacancy occurs on board"], quote := "the board of directors of the Bank" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.14», "a/2", some 2⟩, rules := [{ kind := .permission, who := "board of directors of the Bank", what := "fill anticipated vacancy prior to effective date", when := "no sooner than regularly scheduled board meeting", quote := "The board of directors of the Bank" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.14», "a/3", some 3⟩, rules := [{ kind := .duty, who := "the board of directors", what := "elect only individual satisfying predecessor eligibility and qualifications", quote := "The board of directors shall elect only" },
+        { kind := .duty, who := "the board of directors of the Bank", what := "designate directorship as public interest and elect qualified individual", cond := ["Bank lacks at least two sitting public directors"], quote := "the board of directors of the Bank" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.14», "b", some 4⟩, rules := [{ kind := .duty, who := "the Bank", what := "obtain executed eligibility certification or application form", when := "prior to election by board", refs := [⟨UsLaw.Cfr.T12.«s1261.7», "c", some 10⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "d", some 11⟩], quote := "the Bank shall obtain an executed member" },
+        { kind := .duty, who := "each Bank", what := "verify individual's eligibility and independent director qualifications", quote := "each Bank shall verify each individual's eligibility" },
+        { kind := .duty, who := "the Bank", what := "deliver application form copies to FHFA for review", when := "before independent director elected by board", quote := "the Bank shall deliver to FHFA for" },
+        { kind := .duty, who := "the Bank", what := "retain received information in accordance with § 1261.7(c)-(d)", refs := [⟨UsLaw.Cfr.T12.«s1261.7», "c", some 10⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "d", some 11⟩], quote := "The Bank shall retain the information it" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.14», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.14», "c/1", some 6⟩, rules := [{ kind := .duty, who := "a Bank", what := "notify FHFA and district members of member directorship details", when := "promptly after individual assumes directorship", refs := [⟨UsLaw.Cfr.T12.«s1261.14», "b", some 4⟩, ⟨UsLaw.Cfr.T12.«s1261.14», "c", some 5⟩], quote := "the name of the director, the name" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.14», "c/2", some 7⟩, rules := [{ kind := .duty, who := "a Bank", what := "notify FHFA and district members of independent directorship details", when := "promptly after individual assumes directorship", refs := [⟨UsLaw.Cfr.T12.«s1261.14», "b", some 4⟩, ⟨UsLaw.Cfr.T12.«s1261.14», "c", some 5⟩], quote := "the name of the director, the name" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s1261_15 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.15», "", none⟩, rules := [{ kind := .duty, who := "the Bank", what := "allocate member directorships at least equal to 1960 level", exc := ["Bank resulting from merger of Banks"], quote := "the number of member directorships allocated" }] }],
+    worded := [none] }
+
+noncomputable def c_s1261_2 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.2», "", none⟩, rules := [{ kind := .definition, who := "Advisory Council", what := "advisory council established under section 10(j)(11) and part 1291", refs := [⟨UsLaw.Usc.T12.«s1430», "j/11", some 70⟩], quote := "Advisory Council means the Advisory Council" },
+        { kind := .definition, who := "Bona fide resident of a Bank district", what := "individual meeting residence and employment criteria in district", refs := [⟨UsLaw.Cfr.T12.«s1261.2», "1", some 0⟩, ⟨UsLaw.Cfr.T12.«s1261.2», "2", some 1⟩], quote := "Bona fide resident of a Bank" },
+        { kind := .definition, who := "FHFA ID number", what := "number assigned to member by FHFA to identify member", quote := "" },
+        { kind := .definition, who := "Independent directorship", what := "directorship defined by 12 U.S.C. 1427(a)(4)(A) filled by members at large", refs := [⟨UsLaw.Usc.T12.«s1427», "a/4/A", some 14⟩, ⟨UsLaw.Usc.T12.«s1427», "a/3/B/i", some 10⟩, ⟨UsLaw.Usc.T12.«s1427», "a/3/B/ii", some 11⟩], quote := "" },
+        { kind := .definition, who := "Member directorship", what := "directorship defined by 12 U.S.C. 1427(a)(4)(A) filled by State members", refs := [⟨UsLaw.Usc.T12.«s1427», "a/4/A", some 14⟩], quote := "" },
+        { kind := .definition, who := "Method of equal proportions", what := "formula used by FHFA to allocate member directorships", quote := "" },
+        { kind := .definition, who := "Public interest director", what := "individual serving in a public interest directorship", quote := "" },
+        { kind := .definition, who := "Public interest directorship", what := "independent directorship filled by individual with over 4 years experience", amt := "4 years", quote := "" },
+        { kind := .definition, who := "Record date", what := "December 31 of calendar year immediately preceding election year", quote := "" },
+        { kind := .definition, who := "Voting State", what := "DC, PR, or US State where member principal place of business sits", quote := "" },
+        { kind := .effect, who := "US Virgin Islands member", what := "voting State is Puerto Rico", quote := "" },
+        { kind := .effect, who := "American Samoa, Guam, or CNMI member", what := "voting State is Hawaii", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.2», "1", some 0⟩, rules := [{ kind := .effect, who := "individual", what := "meets bona fide resident definition by maintaining principal residence", refs := [⟨UsLaw.Cfr.T12.«s1261.2», "", none⟩], quote := "Maintains a principal residence in the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.2», "2", some 1⟩, rules := [{ kind := .effect, who := "individual", what := "meets bona fide resident definition if independent director with residence and job", refs := [⟨UsLaw.Cfr.T12.«s1261.2», "", none⟩], quote := "If serving as an independent director" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1261_20 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.20», "", none⟩, rules := [{ kind := .definition, who := "Compensation", what := "payment of money or other value for director service", scope := "/us/cfr/t12/s1261/subpart/C", quote := "Compensation means any payment of money or" },
+        { kind := .definition, who := "Expenses", what := "necessary and reasonable travel, subsistence, related expenses excluding gifts/entertainment", scope := "/us/cfr/t12/s1261/subpart/C", quote := "Expenses means necessary and reasonable travel, subsistence" }] }],
+    worded := [none] }
+
+noncomputable def c_s1261_21 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "a", some 0⟩, rules := [{ kind := .permission, who := "each Bank", what := "pay directors reasonable compensation and necessary expenses", quote := "Each Bank may pay its directors reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/1", some 2⟩, rules := [{ kind := .duty, who := "each Bank", what := "report anticipated director compensation to Director", when := "by December 31 of each calendar year", quote := "each Bank shall report to the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/2", some 3⟩, rules := [{ kind := .duty, who := "each Bank", what := "report compensation, expenses, and meeting attendance to Director", when := "by tenth business day of calendar year", refs := [⟨UsLaw.Cfr.T12.«s1261.21», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/v", some 8⟩, ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/vi", some 9⟩, ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/vii", some 10⟩], quote := "each Bank shall report to the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.21», "b/2/vii", some 10⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1261_22 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.22», "a", some 0⟩, rules := [{ kind := .duty, who := "each Bank's board of directors", what := "adopt written compensation policy for directors annually", quote := "annually shall adopt a written compensation" },
+        { kind := .permission, who := "Bank's board of directors", what := "base payments on reasonably appropriate factors", quote := "may be based on any factors" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.22», "b", some 1⟩, rules := [{ kind := .duty, who := "compensation policy", what := "address necessary compensable activities and justify methodology", quote := "shall address the activities or functions" },
+        { kind := .duty, who := "compensation policy", what := "require compensation reflect time spent on official business", quote := "shall require that any compensation paid" },
+        { kind := .duty, who := "compensation policy", what := "require reduction for lesser attendance or performance", quote := "shall require that compensation be reduced" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.22», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Bank", what := "pay director regularly failing to attend meetings", quote := "shall not pay a director who" },
+        { kind := .prohibition, who := "Bank", what := "pay fees not reflecting prior official business", quote := "shall not pay fees to a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.22», "d", some 3⟩, rules := [{ kind := .duty, who := "each Bank", what := "submit policy and supporting materials to Director", when := "within 10 business days of adoption; 30 days before first payment", refs := [⟨UsLaw.Cfr.T12.«s1261.22», "a", some 0⟩], quote := "shall submit to the Director a" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1261_23 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.23», "", none⟩, rules := [{ kind := .power, who := "Director", what := "determine director compensation or expenses not reasonable", quote := "may determine, based upon his or" },
+        { kind := .power, who := "Director", what := "order Bank to refrain from further compensation payments", cond := ["compensation or expenses determined not reasonable"], quote := "may order the Bank to refrain" },
+        { kind := .effect, who := "order", what := "applies prospectively and excludes earned or prior payments", quote := "shall apply prospectively only and will" }] }],
+    worded := [none] }
+
+noncomputable def c_s1261_24 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.24», "a", some 0⟩, rules := [{ kind := .duty, who := "board of directors of each Bank", what := "hold necessary meetings to carry out fiduciary responsibilities", quote := "shall hold as many meetings each" },
+        { kind := .duty, who := "board of directors of each Bank", what := "hold minimum of six in-person meetings annually", quote := "must hold a minimum of six" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.24», "b", some 1⟩, rules := [{ kind := .duty, who := "Bank", what := "not hold meetings outside the United States", quote := "shall not hold board of director" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1261_3 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.3», "a", some 0⟩, rules := [{ kind := .duty, who := "FHFA Director", what := "determine size of board and designate directorships", when := "annually", quote := "FHFA Director will determine the size" },
+        { kind := .duty, who := "Bank board of directors", what := "determine public interest independent directorships ensuring minimum two", when := "annually", amt := "at least two", quote := "board of directors of each Bank shall determine" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.3», "b", some 1⟩, rules := [{ kind := .effect, who := "directorship office term", what := "four years commencing January 1 designated by FHFA", exc := ["adjusted under 12 U.S.C. 1427(d)"], refs := [⟨UsLaw.Usc.T12.«s1427», "d", some 25⟩], quote := "term of office of each directorship shall be four years" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Bank", what := "conduct annual election to fill designated directorships", when := "annually", quote := "Each Bank annually shall conduct an election" },
+        { kind := .duty, who := "disinterested Bank directors", what := "administer and conduct annual election of directors", refs := [⟨UsLaw.Cfr.T12.«s1261.3», "c", some 2⟩], quote := "disinterested members of the board of directors" },
+        { kind := .permission, who := "disinterested Bank directors", what := "use Bank staff or contractors for ministerial election functions", quote := "disinterested directors may use Bank staff" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.3», "d", some 3⟩, rules := [{ kind := .effect, who := "member location", what := "deemed located in voting state", exc := ["designated otherwise by Director"], refs := [⟨UsLaw.Usc.T12.«s1427», "c", some 24⟩], quote := "member is deemed to be located in its voting state" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.3», "e", some 4⟩, rules := [{ kind := .effect, who := "deadline", what := "extended to next business day if falling on weekend or holiday", quote := "relevant time period is deemed to be extended" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1261_4 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Bank", what := "deliver certified capital stock report to FHFA", when := "on or before April 10 annually", refs := [⟨UsLaw.Cfr.T12.«s1261.4», "a/2", some 2⟩], quote := "each Bank shall deliver to FHFA a capital stock report" },
+        { kind := .duty, who := "Bank", what := "report total shares of all stock classes required", cond := ["Bank has issued multiple classes"], quote := "it shall report the total shares of stock" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.4», "a/2", some 2⟩, rules := [{ kind := .effect, who := "required Bank stock shares", what := "determined per Bank capital plan minimum investment", quote := "determined in accordance with the minimum investment" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.4», "b", some 3⟩, rules := [{ kind := .duty, who := "FHFA Director", what := "designate member directorships using equal proportions method", when := "annually", refs := [⟨UsLaw.Cfr.T12.«s1261.4», "a/1", some 1⟩], quote := "Director annually will conduct a designation" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.4», "c", some 4⟩, rules := [{ kind := .duty, who := "FHFA Director", what := "allocate member directorships among States under Bank Act", refs := [⟨UsLaw.Usc.T12.«s1427», "b", some 16⟩, ⟨UsLaw.Usc.T12.«s1427», "c", some 24⟩], quote := "allocated among the States by the Director" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.4», "d", some 5⟩, rules := [{ kind := .duty, who := "FHFA", what := "notify each Bank in writing of directorship designations", when := "on or before June 1 annually", quote := "FHFA will notify each Bank in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.4», "e", some 6⟩, rules := [{ kind := .effect, who := "directorship", what := "terminated in previous State December 31 and begins in succeeding State January 1", cond := ["existing directorship redesignated to different State"], quote := "directorship shall be deemed to terminate" },
+        { kind := .procedure, who := "succeeding State members", what := "fill directorship by vote for remaining term of redesignated directorship", cond := ["existing directorship redesignated to different State"], quote := "new directorship shall be filled by vote" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1261_5 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "a/1", some 1⟩, rules := [{ kind := .duty, who := "member director or nominee", what := "be a United States citizen", quote := "A citizen of the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "member director or nominee", what := "be officer or director of district member meeting capital requirements", quote := "An officer or director of a member" },
+        { kind := .duty, who := "member director or nominee", what := "serve institution that was member as of record date", cond := ["elected by members"], quote := "institution of which the director is an officer" },
+        { kind := .duty, who := "member director or nominee", what := "serve institution that is member when board acts", cond := ["elected by board to fill vacancy"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "b", some 3⟩, rules := [{ kind := .duty, who := "member director or nominee", what := "be officer or director of member located in allocated State", refs := [⟨UsLaw.Cfr.T12.«s1261.4», "c", some 4⟩], quote := "shall be an officer or director of a member" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "c/1", some 5⟩, rules := [{ kind := .duty, who := "independent director or nominee", what := "be a United States citizen", quote := "A citizen of the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "c/2", some 6⟩, rules := [{ kind := .duty, who := "independent director or nominee", what := "be bona fide resident of Bank district", quote := "A bona fide resident of the district" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/1/i", some 9⟩, rules := [{ kind := .prohibition, who := "nominee", what := "be eligible if incumbent director", exc := ["term expires before new term and not barred by limits"], refs := [⟨UsLaw.Usc.T12.«s1427», "d", some 25⟩], quote := "nominee is not eligible if he or she" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/1/i/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/1/i/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/1/ii", some 12⟩, rules := [{ kind := .prohibition, who := "nominee", what := "be eligible if former director barred by term limits", refs := [⟨UsLaw.Usc.T12.«s1427», "d", some 25⟩], quote := "former director whose service would be barred" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/2/i", some 14⟩, rules := [{ kind := .effect, who := "adjusted term", what := "not deemed full term under term limits", cond := ["adjusted after July 30 2008 to under four years"], refs := [⟨UsLaw.Usc.T12.«s1427», "d", some 25⟩], quote := "not be deemed to be a full term" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/2/ii", some 15⟩, rules := [{ kind := .effect, who := "three year term", what := "deemed full term under term limits", cond := ["member director elected and served prior to July 30 2008"], refs := [⟨UsLaw.Usc.T12.«s1427», "d", some 25⟩], quote := "deemed to be a full term" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/2/iii", some 16⟩, rules := [{ kind := .effect, who := "adjoining terms", what := "constitute consecutive full terms under term limits", refs := [⟨UsLaw.Usc.T12.«s1427», "d", some 25⟩], quote := "shall constitute consecutive full terms of office" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "d/2/iv", some 17⟩, rules := [{ kind := .effect, who := "vacancy term", what := "not deemed full term under term limits", cond := ["elected by board of directors to fill vacancy"], refs := [⟨UsLaw.Usc.T12.«s1427», "d", some 25⟩], quote := "not be deemed to constitute a full term" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.5», "e", some 18⟩, rules := [{ kind := .effect, who := "director", what := "become ineligible after December 31 of year directorship eliminated", cond := ["directorship is eliminated during term"], quote := "director shall become ineligible to remain in office" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s1261_6 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Bank", what := "determine number of votes each member may cast", refs := [⟨UsLaw.Cfr.T12.«s1261.6», "", none⟩], quote := "Each Bank shall determine, in accordance with this section" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.6», "b", some 1⟩, rules := [{ kind := .right, who := "member", what := "cast one vote per required share up to State average", refs := [⟨UsLaw.Cfr.T12.«s1261.6», "b", some 1⟩], quote := "entitled to cast one vote for each share" },
+        { kind := .duty, who := "Bank", what := "calculate average shares separately by class using total State members", cond := ["Bank has issued multiple stock classes"], quote := "calculate the average number of shares separately" },
+        { kind := .effect, who := "required Bank stock shares", what := "determined per Bank capital plan minimum investment requirement", quote := "determined in accordance with the minimum investment requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.6», "c", some 2⟩, rules := [{ kind := .effect, who := "capital plan voting preferences", what := "supersede one vote per share rule", cond := ["included in approved capital plan"], refs := [⟨UsLaw.Cfr.T12.«s1261.6», "b", some 1⟩], quote := "preferences shall supersede the provisions of paragraph (b)" },
+        { kind := .prohibition, who := "voting member", what := "cast vote exceeding average shares required in its State", refs := [⟨UsLaw.Usc.T12.«s1427», "b", some 16⟩], quote := "prohibit any member from casting any vote in excess" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1261_7 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "", none⟩, rules := [{ kind := .duty, who := "Bank", what := "notify district members of election commencement with required contents", when := "reasonable time before election", refs := [⟨UsLaw.Cfr.T12.«s1261.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "a/3", some 3⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "a/5", some 5⟩], quote := "Bank shall notify each member in its district" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Bank", what := "include count of directorships in election announcement", quote := "number of member directorships designated" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Bank", what := "include incumbent director details in election announcement", quote := "name of each incumbent Bank director" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Bank", what := "include skills and experience statement in announcement", cond := ["assessment conducted under § 1261.9 and Bank elects to provide"], refs := [⟨UsLaw.Cfr.T12.«s1261.9», "", none⟩], quote := "brief statement describing the skills and experience" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Bank", what := "include member list and voting entitlements attachment in announcement", refs := [⟨UsLaw.Cfr.T12.«s1261.6», "", none⟩], quote := "attachment indicating the name, location, and FHFA ID" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Bank", what := "include nominating certificate in announcement", cond := ["member directorship is to be filled"], quote := "nominating certificate for those members" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "b/1", some 7⟩, rules := [{ kind := .permission, who := "voting member", what := "nominate eligible individual for member directorship by deadline", refs := [⟨UsLaw.Cfr.T12.«s1261.7», "a", some 0⟩], quote := "Any member that is entitled to vote" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "b/2", some 8⟩, rules := [{ kind := .duty, who := "nominating member", what := "include nominee name and member employer details in certificate", quote := "nominating certificate shall include the name" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "b/3", some 9⟩, rules := [{ kind := .duty, who := "Bank", what := "set nominating certificate deadline at least 30 days post-notice", amt := "at least 30 calendar days", refs := [⟨UsLaw.Cfr.T12.«s1261.7», "a", some 0⟩], quote := "establish a deadline for delivery of nominating certificates" },
+        { kind := .prohibition, who := "Bank", what := "accept nominating certificates received after deadline", quote := "Bank shall not accept certificates received after that deadline" },
+        { kind := .duty, who := "Bank", what := "retain accepted nominating certificates for at least two years", amt := "at least two years", quote := "Bank shall retain all accepted nominating certificates" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "c", some 10⟩, rules := [{ kind := .duty, who := "Bank", what := "notify member directorship nominees in writing promptly upon receipt", quote := "Bank shall notify in writing any individual" },
+        { kind := .procedure, who := "nominee", what := "accept nomination by delivering FHFA certification within 30 days", amt := "at least 30 calendar days", quote := "" },
+        { kind := .duty, who := "Bank", what := "retain member nominee acceptance information for at least two years", amt := "at least two years", quote := "Each Bank shall retain all information received under this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "d/1", some 12⟩, rules := [{ kind := .permission, who := "individual seeking directorship", what := "deliver executed application form to Bank on or before deadline", refs := [⟨UsLaw.Cfr.T12.«s1261.7», "d/1/i", some 13⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "d/1/ii", some 14⟩], quote := "deliver to the Bank, on or before the deadline" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "d/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "d/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "d/2", some 15⟩, rules := [{ kind := .prohibition, who := "Bank", what := "nominate independent director who did not submit executed application", quote := "Bank shall not nominate any individual unless" },
+        { kind := .duty, who := "Bank board of directors", what := "nominate for public interest directorship only applicant requesting consideration", quote := "board shall nominate for a public interest directorship only" },
+        { kind := .duty, who := "Bank board of directors", what := "consult with Advisory Council before nominating independent directors", quote := "board of directors of the Bank shall consult" },
+        { kind := .duty, who := "Bank", what := "include independent director nomination and election procedures in bylaws", quote := "include in its bylaws the procedures" },
+        { kind := .duty, who := "Bank", what := "retain independent nomination information for at least two years", amt := "at least two years", quote := "retain all information received under this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "d/3", some 16⟩, rules := [{ kind := .duty, who := "Bank", what := "determine and announce number of public interest directorships", amt := "at least two", refs := [⟨UsLaw.Cfr.T12.«s1261.7», "a", some 0⟩], quote := "determine the number of public interest directorships" },
+        { kind := .duty, who := "Bank", what := "nominate at least as many individuals as vacancies", quote := "nominate at least as many individuals as there are" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "e/1", some 18⟩, rules := [{ kind := .duty, who := "non-public-interest independent nominee", what := "have experience or knowledge in listed financial or legal areas", quote := "have experience in, or knowledge of, one or more" },
+        { kind := .duty, who := "Bank board of directors", what := "determine nominee knowledge or experience commensurate with Bank oversight", quote := "determine that such knowledge or experience of the nominee is commensurate" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "e/2", some 19⟩, rules := [{ kind := .duty, who := "public interest independent nominee", what := "have over four years experience representing consumer or community interests", amt := "more than four years", quote := "have more than four years of experience representing" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.7», "f", some 20⟩, rules := [{ kind := .duty, who := "Bank", what := "verify eligibility and qualifications of all nominees", quote := "each Bank shall verify that each nominee" },
+        { kind := .duty, who := "Bank", what := "deliver independent director application forms to FHFA prior to announcement", quote := "Bank shall deliver to FHFA, for the Director's review" },
+        { kind := .duty, who := "Bank board of directors", what := "consider FHFA comments received within two weeks of delivery", when := "within two weeks of delivery", quote := "board of directors of the Bank shall consider the FHFA's comments" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20] }
+
+noncomputable def c_s1261_8 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "a", some 0⟩, rules := [{ kind := .duty, who := "each Bank", what := "prepare and deliver ballot to each member", when := "promptly after § 1261.7(f)", refs := [⟨UsLaw.Cfr.T12.«s1261.7», "f", some 20⟩], quote := "each Bank shall prepare and deliver a ballot" },
+        { kind := .duty, who := "the Bank", what := "include closing date for receipt of ballots", when := "with each ballot", amt := ">= 30 calendar days", quote := "The Bank shall include with each ballot" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "the Bank", what := "include member directorship nominees and details on ballot", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "a/1", some 1⟩], quote := "an alphabetical listing of the names" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "the Bank", what := "include public interest nominee listing and experience description", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "a/1", some 1⟩], quote := "An alphabetical listing of the names of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "the Bank", what := "include independent directorship nominees and qualification descriptions", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "e", some 17⟩], quote := "An alphabetical listing of the names of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "the Bank", what := "state that write-in candidates are not permitted", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "a/1", some 1⟩], quote := "A statement that write-in candidates are not" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "the Bank", what := "include statement prohibiting disclosing member votes", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "a/1", some 1⟩], quote := "A confidentiality statement prohibiting the Bank" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "a/2", some 7⟩, rules := [{ kind := .permission, who := "the Bank", what := "include description of nominee skills and experience", quote := "a ballot also may include, in the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "b", some 8⟩, rules := [{ kind := .permission, who := "a Bank", what := "include statement of assessment results with ballot", cond := ["annual assessment conducted under § 1261.9", "results included in notice under § 1261.7(a)"], refs := [⟨UsLaw.Cfr.T12.«s1261.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "a", some 0⟩], quote := "it may include with each ballot a" },
+        { kind := .duty, who := "the Bank", what := "include explanation of why assessment statements differ", cond := ["statement differs from § 1261.7(a)(3) statement"], refs := [⟨UsLaw.Cfr.T12.«s1261.7», "a/3", some 3⟩], quote := "the Bank also shall include an explanation" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "c", some 9⟩, rules := [{ kind := .duty, who := "the Bank", what := "deliver notice that nominees are deemed elected", cond := ["nominees equal or fewer than directorships"], quote := "the Bank shall deliver a notice to" },
+        { kind := .duty, who := "the Bank", what := "declare elected all eligible nominees", cond := ["nominees equal or fewer than directorships"], quote := "Thereafter, the Bank shall declare elected all" },
+        { kind := .duty, who := "the Bank", what := "include declared nominees in election report", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "f/2/ii", some 18⟩], quote := "The nominees declared elected shall be included" },
+        { kind := .effect, who := "unfilled member directorship", what := "directorship deemed vacant and filled under § 1261.14(a)", when := "as of January 1 of following year", refs := [⟨UsLaw.Cfr.T12.«s1261.14», "a", some 0⟩], quote := "Any member directorship that is not filled" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "d", some 10⟩, rules := [{ kind := .permission, who := "a member", what := "cast votes determined pursuant to § 1261.6", refs := [⟨UsLaw.Cfr.T12.«s1261.6», "", none⟩], quote := "a member may cast the number of" },
+        { kind := .prohibition, who := "a member", what := "split votes among multiple nominees for directorship", quote := "A member may not split its votes" },
+        { kind := .prohibition, who := "a member", what := "cumulatively vote for a single nominee", quote := "a member may not cumulatively vote for" },
+        { kind := .duty, who := "any member", what := "authorize voting or delegate voting authority by resolution", cond := ["member votes"], quote := "it shall by resolution of its governing" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "d/1", some 11⟩, rules := [{ kind := .duty, who := "a member", what := "mark no more than one nominee per directorship", quote := "Mark on the ballot the name of" },
+        { kind := .effect, who := "selected nominee", what := "receive all votes member entitled to cast", quote := "Each nominee so selected shall receive all" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "d/2", some 12⟩, rules := [{ kind := .duty, who := "a member", what := "execute and deliver ballot on or before closing", quote := "Execute and deliver the ballot to the" },
+        { kind := .prohibition, who := "a Bank", what := "allow a member to change delivered ballot", quote := "A Bank shall not allow a member" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "e", some 13⟩, rules := [{ kind := .prohibition, who := "a Bank", what := "review ballot before closing date", quote := "A Bank shall not review any ballot" },
+        { kind := .prohibition, who := "a Bank", what := "include ballot received after closing date", quote := "and shall not include in the election" },
+        { kind := .duty, who := "each Bank", what := "tabulate votes cast in the election", when := "promptly after closing date", quote := "each Bank shall tabulate the votes cast" },
+        { kind := .effect, who := "ballots cast in violation of paragraph (d)", what := "ballots shall be void", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "d", some 10⟩], quote := "Any ballots cast in violation of paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "f", some 14⟩, rules := [{ kind := .duty, who := "the Bank", what := "declare elected member nominee with highest votes", quote := "The Bank shall declare elected the nominee" },
+        { kind := .duty, who := "the Bank", what := "declare elected successive member nominees with highest votes", cond := ["more than one directorship to be filled"], quote := "the Bank shall declare elected each successive" },
+        { kind := .duty, who := "the bank", what := "tabulate separately public interest and other independent votes", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "f/2/ii", some 18⟩], quote := "The bank shall tabulate separately the votes" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "f/2/ii", some 18⟩, rules := [{ kind := .duty, who := "the Bank", what := "declare elected independent nominee with highest votes", cond := ["nominees exceed directorships"], quote := "the Bank shall declare elected the nominee" },
+        { kind := .duty, who := "the Bank", what := "declare elected successive independent nominees with highest votes", cond := ["nominees exceed multiple directorships"], quote := "the Bank shall declare elected each successive" },
+        { kind := .duty, who := "the Bank", what := "declare elected nominee receiving at least twenty percent", cond := ["nominees not exceed directorships"], amt := ">= 20 percent", quote := "the Bank shall declare elected each nominee" },
+        { kind := .duty, who := "the Bank", what := "continue election process under paragraph (h)", cond := ["nominee fails to receive twenty percent"], refs := [⟨UsLaw.Cfr.T12.«s1261.8», "g/4", some 27⟩], quote := "the Bank shall continue the election process" },
+        { kind := .duty, who := "disinterested incumbent directors", what := "declare elected one of tied nominees by majority vote", cond := ["tie for last available directorship"], quote := "the disinterested incumbent members of the board" },
+        { kind := .prohibition, who := "a Bank", what := "declare elected or seat nominee known to be ineligible", quote := "A Bank shall not declare elected a" },
+        { kind := .duty, who := "the Bank", what := "retain ballots for at least two years", amt := ">= 2 years", quote := "The Bank shall retain all ballots it" },
+        { kind := .prohibition, who := "the Bank", what := "disclose how any member voted", quote := "and shall not disclose how any member" },
+        { kind := .duty, who := "each Bank", what := "deliver notice containing election report to members, nominees, FHFA", when := "promptly following election", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "g/1", some 24⟩, ⟨UsLaw.Cfr.T12.«s1261.8», "g/2", some 25⟩, ⟨UsLaw.Cfr.T12.«s1261.8», "g/3", some 26⟩, ⟨UsLaw.Cfr.T12.«s1261.8», "g/4", some 27⟩], quote := "each Bank shall deliver a notice to" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "g/1", some 24⟩, rules := [{ kind := .duty, who := "each Bank", what := "report specified member directorship details in notice", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "f/2/ii", some 18⟩], quote := "the name of the director-elect, the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "g/2", some 25⟩, rules := [{ kind := .duty, who := "each Bank", what := "report specified independent directorship details in notice", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "f/2/ii", some 18⟩, ⟨UsLaw.Cfr.T12.«s1261.7», "e", some 17⟩], quote := "the name of the director-elect, whether" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "g/3", some 26⟩, rules := [{ kind := .duty, who := "each Bank", what := "report member directorship vote totals by State", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "f/2/ii", some 18⟩], quote := "the total number of eligible votes, the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "g/4", some 27⟩, rules := [{ kind := .duty, who := "each Bank", what := "report independent directorship vote totals for district at-large", refs := [⟨UsLaw.Cfr.T12.«s1261.8», "f/2/ii", some 18⟩], quote := "the total number of eligible votes, the" },
+        { kind := .duty, who := "the Bank's board of directors", what := "nominate at least as many independent individuals as needed", cond := ["directorship unfilled under paragraph (f)(2)(iii)"], refs := [⟨UsLaw.Cfr.T12.«s1261.8», "f/2/ii", some 18⟩], quote := "The Bank's board of directors, after" },
+        { kind := .permission, who := "the Bank's board of directors", what := "nominate individuals failing initial election", quote := "It may nominate individuals who failed to" },
+        { kind := .duty, who := "the Bank", what := "deliver copy of executed nominee applications to FHFA", quote := "The Bank thereafter shall deliver to FHFA" },
+        { kind := .duty, who := "the Bank", what := "follow applicable independent director election provisions", exc := ["exceptions in paragraphs (h)(2)(i)-(ii) apply"], refs := [⟨UsLaw.Cfr.T12.«s1261.8», "h/2/i", some 31⟩, ⟨UsLaw.Cfr.T12.«s1261.8», "h/2/ii", some 32⟩], quote := "The Bank then shall follow the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "h/2/i", some 31⟩, rules := [{ kind := .prohibition, who := "the Bank", what := "place nominee name on ballot without FHFA approval", quote := "The Bank shall not place the name" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.8», "h/2/ii", some 32⟩, rules := [{ kind := .permission, who := "the Bank", what := "adopt closing date earlier than thirty calendar days", cond := ["earlier date provides reasonable voting time"], quote := "The Bank may adopt a closing date" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 18, some 24, some 25, some 26, some 27, some 31, some 32] }
+
+noncomputable def c_s1261_9 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1261.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.9», "a", some 0⟩, rules := [{ kind := .permission, who := "each Bank", what := "conduct annual board skills and experience assessment", quote := "Each Bank, acting through its board of" },
+        { kind := .permission, who := "each Bank", what := "identify qualifications and inform members in election announcement", cond := ["board determines Bank benefits from particular skills"], refs := [⟨UsLaw.Cfr.T12.«s1261.7», "a", some 0⟩], quote := "it may identify those qualifications and so" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.9», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Bank director, officer, attorney, employee, or agent", what := "support individual for member directorship in personal capacity", exc := ["individual purports to represent Bank or board"], quote := "may support the nomination or election of" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.9», "b/2", some 3⟩, rules := [{ kind := .permission, who := "Bank personnel, board, and Advisory Council", what := "support independent directorship candidate nominated by board", quote := "may support the candidacy of any individual" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.9», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.9», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "director, officer, attorney, employee, or agent", what := "communicate direct or indirect support/opposition for individual nominee", exc := ["permitted by paragraphs (a), (b), or § 1223.21(b)(7)"], refs := [⟨UsLaw.Cfr.T12.«s1261.9», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1261.9», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s1261.9», "b/2", some 3⟩, ⟨UsLaw.Cfr.T12.«s1223.21», "b/7", some 8⟩], quote := "Communicate in any manner that a director" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1261.9», "c/2", some 6⟩, rules := [{ kind := .prohibition, who := "director, officer, attorney, employee, or agent", what := "take action to influence voting for particular individual", exc := ["permitted by paragraphs (a), (b), or § 1223.21(b)(7)"], refs := [⟨UsLaw.Cfr.T12.«s1261.9», "a", some 0⟩, ⟨UsLaw.Cfr.T12.«s1261.9», "b/1", some 2⟩, ⟨UsLaw.Cfr.T12.«s1261.9», "b/2", some 3⟩, ⟨UsLaw.Cfr.T12.«s1223.21», "b/7", some 8⟩], quote := "Take any other action to influence the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1263_1 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1263.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩, rules := [{ kind := .definition, who := "Adjusted net income", what := "net income excluding extraordinary items on regulatory financial report", quote := "Adjusted net income means net income" },
+        { kind := .definition, who := "Affiliate", what := "entity controlling, controlled by, or under common control", quote := "Affiliate means any entity that controls" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "1", some 0⟩, rules := [{ kind := .definition, who := "controls", what := "owning or controlling 25 percent of voting securities", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Directly or indirectly, or acting through" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "1/i", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "1/ii", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "2", some 3⟩, rules := [{ kind := .definition, who := "controls", what := "controlling election of majority of directors or trustees", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Controls in any manner the election" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "3", some 4⟩, rules := [{ kind := .definition, who := "controls", what := "having power to exercise controlling influence over management", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Otherwise has the power to exercise" },
+        { kind := .definition, who := "Aggregate unpaid loan principal", what := "aggregate unpaid principal of home mortgage obligations", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Aggregate unpaid loan principal means the" },
+        { kind := .definition, who := "Allowance for loan and lease losses", what := "balance-sheet account held to fund potential losses", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Allowance for loan and lease losses" },
+        { kind := .definition, who := "Appropriate regulator", what := "appropriate Federal banking agency or State regulator", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Appropriate regulator means: (1) In the" },
+        { kind := .definition, who := "Captive", what := "entity licensed under State law not meeting insurance definition", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Captive means an entity that holds" },
+        { kind := .definition, who := "CDFI credit union", what := "State-chartered non-federally-insured credit union certified as CDFI", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "CDFI credit union means a State-chartered" },
+        { kind := .definition, who := "CDFI Fund", what := "Community Development Financial Institutions Fund", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "CDFI Fund means the Community Development" },
+        { kind := .definition, who := "CFI asset cap", what := "$1 billion adjusted annually by FHFA for CPI", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "CFI asset cap means $1 billion" },
+        { kind := .definition, who := "Class A stock", what := "Bank capital stock meeting 12 U.S.C. 1426(a)(4)(A)(i)", refs := [⟨UsLaw.Usc.T12.«s1426», "a/4/A/i", some 12⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Class A stock means capital stock" },
+        { kind := .definition, who := "Class B stock", what := "Bank capital stock meeting 12 U.S.C. 1426(a)(4)(A)(ii)", refs := [⟨UsLaw.Usc.T12.«s1426», "a/4/A/ii", some 13⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Class B stock means capital stock" },
+        { kind := .definition, who := "Combination business or farm property", what := "real property value attributable to residential and business/farm", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Combination business or farm property means" },
+        { kind := .definition, who := "Community development financial institution or CDFI", what := "institution certified by CDFI Fund excluding insured entities", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Community development financial institution or CDFI" },
+        { kind := .definition, who := "Community financial institution or CFI", what := "FDIC-insured institution with three-year average assets under cap", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Community financial institution or CFI means" },
+        { kind := .definition, who := "Composite regulatory examination rating", what := "composite rating assigned under Uniform Financial Institutions System", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Composite regulatory examination rating means a" },
+        { kind := .definition, who := "Consolidation", what := "combination of two or more business entities", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Consolidation means a combination of two" },
+        { kind := .definition, who := "CRA", what := "Community Reinvestment Act of 1977", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "CRA means the Community Reinvestment Act" },
+        { kind := .definition, who := "CRA performance evaluation", what := "formal performance evaluation of institution prepared under CRA", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "CRA performance evaluation means, unless otherwise" },
+        { kind := .definition, who := "De novo insured depository institution", what := "insured depository institution chartered within three preceding years", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "De novo insured depository institution means" },
+        { kind := .definition, who := "Dwelling unit", what := "single room or unified rooms for residential use", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Dwelling unit means a single room" },
+        { kind := .definition, who := "Enforcement action", what := "written notice, order, or agreement addressing deficiencies", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Enforcement action means any written notice" },
+        { kind := .definition, who := "Federal share insurance", what := "credit union account coverage under Federal Credit Union Act", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Federal share insurance means insurance coverage" },
+        { kind := .definition, who := "Funded residential construction loan", what := "disbursed portion of loan financing residential on-site construction", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Funded residential construction loan means the" },
+        { kind := .definition, who := "Gross revenues", what := "CDFI applicant total revenues from all sources", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Gross revenues means, in the case" },
+        { kind := .definition, who := "Home mortgage loan", what := "first lien loan or security meeting specified criteria", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "3/i", some 5⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "3/ii", some 6⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "3/iii", some 7⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Home mortgage loan means: (1) A" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "3/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "3/iii", some 7⟩, rules := [{ kind := .definition, who := "Insurance company", what := "State-licensed entity primarily underwriting insurance for non-affiliates", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Insurance company means an entity that" },
+        { kind := .definition, who := "Insured depository institution", what := "insured depository institution or specified non-federally-insured credit union", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Insured depository institution means: (1) An" },
+        { kind := .definition, who := "Long-term", what := "term to maturity of five years or greater", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Long-term means a term to maturity" },
+        { kind := .definition, who := "Manufactured housing", what := "manufactured home under 42 U.S.C. 5402(6)", refs := [⟨UsLaw.Usc.T42.«s5402», "6", some 5⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Manufactured housing means a manufactured home" },
+        { kind := .definition, who := "Multifamily property", what := "real property containing five or more dwelling units", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Multifamily property means: (1) Real" },
+        { kind := .definition, who := "NAIC", what := "National Association of Insurance Commissioners", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "NAIC means the National Association of" },
+        { kind := .definition, who := "Non-federally-insured credit union", what := "State credit union without Federal insurance and not CDFI", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Non-federally-insured credit union means a State-chartered" },
+        { kind := .definition, who := "Nonperforming loans and leases", what := "sum of past due, nonaccrual, and restructured", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Nonperforming loans and leases means the" },
+        { kind := .definition, who := "Nonresidential real property", what := "real property not used for residential purposes", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Nonresidential real property means real property" },
+        { kind := .definition, who := "One-to-four family property", what := "residential real property with one to four dwelling units", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "4", some 8⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "One-to-four family property means: (1)" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "4", some 8⟩, rules := [{ kind := .definition, who := "Operating expenses", what := "CDFI applicant business operating expenses in audited statements", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Operating expenses means, in the case" },
+        { kind := .definition, who := "Other real estate owned", what := "all foreclosed and repossessed real estate on report", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Other real estate owned means all" },
+        { kind := .definition, who := "Regulatory examination report", what := "written examination report containing composite rating", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Regulatory examination report means a written" },
+        { kind := .definition, who := "Regulatory financial report", what := "periodic financial report required by appropriate regulator", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Regulatory financial report means a financial" },
+        { kind := .definition, who := "Residential mortgage loan", what := "specified types of loans or securities", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "5", some 9⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "5/i", some 10⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "5/ii", some 11⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "6", some 12⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "7", some 13⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Residential mortgage loan means any one" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "5/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "5/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.1», "7", some 13⟩, rules := [{ kind := .definition, who := "Restricted assets", what := "permanently restricted assets and temporarily restricted assets", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Restricted assets means both permanently restricted" },
+        { kind := .definition, who := "Total assets", what := "total assets reported on regulatory report or statements", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Total assets means the total assets" },
+        { kind := .definition, who := "Unrestricted cash and cash equivalents", what := "CDFI applicant unrestricted cash and liquid assets", refs := [⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "Unrestricted cash and cash equivalents means" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1263_10 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1263.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.10», "", none⟩, rules := [{ kind := .effect, who := "insured depository institution applicant", what := "deemed compliant with 10 percent requirement", cond := ["report shows at least 10 percent assets in residential mortgages"], exc := ["assets secure mortgage-backed securities under § 1263.1"], refs := [⟨UsLaw.Usc.T12.«s1424», "a/2/A", some 6⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "b", some 8⟩, ⟨UsLaw.Cfr.T12.«s1263.1», "", none⟩], quote := "deemed to comply with that requirement" }] }],
+    worded := [none] }
+
+noncomputable def c_s1263_11 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1263.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a", some 0⟩, rules := [{ kind := .duty, who := "Bank", what := "obtain and review specified documents", refs := [⟨UsLaw.Usc.T12.«s1424», "a/2/B", some 7⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "a/3", some 10⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "a/4", some 11⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "a/5", some 12⟩], quote := "Bank shall obtain as a part of the membership application" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/2/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/2/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "a/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "b", some 13⟩, rules := [{ kind := .effect, who := "applicant", what := "deemed compliant with financial condition requirement", cond := ["composite rating within two years", "meets capital requirements", "satisfies performance standard"], refs := [⟨UsLaw.Usc.T12.«s1424», "a/2/B", some 7⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "b/1", some 14⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "b/2", some 15⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "b/3", some 16⟩], quote := "deemed to be in compliance with the financial condition requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "b/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "b/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "b/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "b/3/i/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "b/3/i/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "b/3/i/C", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.11», "b/3/ii", some 21⟩, rules := [{ kind := .permission, who := "non-quarterly reporting applicant", what := "report required information semi-annually", refs := [⟨UsLaw.Cfr.T12.«s1263.11», "b/3", some 16⟩], quote := "information required in paragraph (b)(3)(i) of this section may be reported" },
+        { kind := .duty, who := "CDFI credit union or non-federally-insured credit union", what := "meet performance trend criteria regardless of composite rating", refs := [⟨UsLaw.Cfr.T12.«s1263.11», "b/3", some 16⟩], quote := "must meet the performance trend criteria" },
+        { kind := .effect, who := "applicant collateral", what := "sufficient eligible collateral presumed and excluded from financial review", refs := [⟨UsLaw.Usc.T12.«s1424», "a/2/B", some 7⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩], quote := "collateral to secure advances to the applicant is presumed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s1263_12 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1263.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.12», "a", some 0⟩, rules := [{ kind := .effect, who := "applicant", what := "deemed compliant with character of management requirements", cond := ["provides unqualified written certification covering specified actions"], refs := [⟨UsLaw.Usc.T12.«s1424», "a/2/C", some 8⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "a/5", some 5⟩, ⟨UsLaw.Cfr.T12.«s1263.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1263.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T12.«s1263.12», "a/3", some 3⟩], quote := "deemed to be in compliance with the character of management requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.12», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.12», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.12», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.12», "b", some 4⟩, rules := [{ kind := .effect, who := "non-credit-union CDFI applicant", what := "deemed compliant with character of management requirement", cond := ["provides unqualified written certification covering specified actions"], refs := [⟨UsLaw.Cfr.T12.«s1263.6», "a/5", some 5⟩, ⟨UsLaw.Cfr.T12.«s1263.12», "b/1", some 5⟩, ⟨UsLaw.Cfr.T12.«s1263.12», "b/2", some 6⟩], quote := "deemed to be in compliance with the character of management requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.12», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.12», "b/2", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1263_13 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1263.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.13», "a", some 0⟩, rules := [{ kind := .effect, who := "applicant", what := "deemed compliant with home financing policy requirement", cond := ["received CRA rating of Satisfactory or better"], refs := [⟨UsLaw.Usc.T12.«s1424», "a/2/C", some 8⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "a/6", some 6⟩], quote := "deemed to be in compliance with the home financing policy requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.13», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant not subject to CRA", what := "file acceptable written justification of home financing policy consistency", quote := "shall file, as part of its application" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1263_14 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1263.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.14», "a", some 0⟩, rules := [{ kind := .effect, who := "de novo insured depository institution applicant", what := "deemed compliant with duly organized, inspection, financial, and management requirements", refs := [⟨UsLaw.Cfr.T12.«s1263.7», "", none⟩, ⟨UsLaw.Cfr.T12.«s1263.8», "", none⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "", none⟩, ⟨UsLaw.Cfr.T12.«s1263.12», "", none⟩], quote := "deemed to meet the duly organized" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.14», "b", some 1⟩, rules := [{ kind := .effect, who := "de novo insured depository institution applicant", what := "deemed to make long-term home mortgage loans", cond := ["files acceptable written justification of policy and practices"], refs := [⟨UsLaw.Usc.T12.«s1424», "a/1/C", some 4⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "a/3", some 3⟩], quote := "deemed to make long-term home mortgage loans" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.14», "c", some 2⟩, rules := [{ kind := .power, who := "Bank", what := "conditionally approve applicant unable yet to meet 10 percent requirement", cond := ["commenced operations under 1 year prior", "meets all other requirements"], refs := [⟨UsLaw.Usc.T12.«s1424», "a/2/A", some 6⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "b", some 8⟩, ⟨UsLaw.Cfr.T12.«s1263.10», "", none⟩], quote := "Bank may conditionally approve that applicant" },
+        { kind := .effect, who := "conditionally approved applicant", what := "membership approval becomes final", cond := ["supplies acceptable compliance evidence within one year of operations"], refs := [⟨UsLaw.Cfr.T12.«s1263.10», "", none⟩], quote := "membership approval shall become final" },
+        { kind := .effect, who := "conditionally approved applicant", what := "conditional membership approval becomes void", cond := ["fails to satisfy requirements of paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T12.«s1263.14», "c", some 2⟩], quote := "conditional membership approval shall become void" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.14», "d", some 6⟩, rules := [{ kind := .power, who := "Bank", what := "conditionally approve applicant lacking first CRA evaluation", cond := ["meets other requirements", "includes acceptable justification"], refs := [⟨UsLaw.Usc.T12.«s1424», "a/2/C", some 8⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "a/6", some 6⟩, ⟨UsLaw.Cfr.T12.«s1263.13», "", none⟩], quote := "Bank may conditionally approve that applicant for membership" },
+        { kind := .effect, who := "conditionally approved applicant", what := "membership approval ceases to be conditional", cond := ["receives CRA rating Satisfactory or better on first evaluation"], refs := [⟨UsLaw.Cfr.T12.«s1263.13», "", none⟩], quote := "membership approval shall cease to be conditional" },
+        { kind := .effect, who := "conditionally approved applicant", what := "conditional membership approval becomes void", cond := ["receives Needs to Improve or Substantial Non-Compliance and fails rebuttal"], refs := [⟨UsLaw.Cfr.T12.«s1263.17», "f", some 16⟩], quote := "conditional membership approval shall become void" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.14», "e", some 10⟩, rules := [{ kind := .effect, who := "conditionally approved applicant", what := "subject to all regulations applicable to members generally", refs := [⟨UsLaw.Cfr.T12.«s1263.14», "c", some 2⟩, ⟨UsLaw.Cfr.T12.«s1263.14», "d", some 6⟩], quote := "subject to all regulations applicable to members" },
+        { kind := .duty, who := "Bank", what := "liquidate indebtedness and redeem or repurchase stock under § 1263.29", cond := ["conditional membership approval becomes void"], refs := [⟨UsLaw.Cfr.T12.«s1263.29», "", none⟩, ⟨UsLaw.Cfr.T12.«s1263.14», "c", some 2⟩, ⟨UsLaw.Cfr.T12.«s1263.14», "d", some 6⟩], quote := "Bank shall liquidate any outstanding indebtedness" }] }],
+    worded := [some 0, some 1, some 2, some 6, some 10] }
+
+noncomputable def c_s1263_15 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1263.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.15», "", none⟩, rules := [{ kind := .effect, who := "recently consolidated applicant", what := "subject to requirements of §§ 1263.7 to 1263.13", exc := ["provided in this section"], refs := [⟨UsLaw.Cfr.T12.«s1263.7», "", none⟩, ⟨UsLaw.Cfr.T12.«s1263.13», "", none⟩], quote := "subject to the requirements of §§ 1263.7" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.15», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.15», "a/1", some 1⟩, rules := [{ kind := .duty, who := "recently consolidated applicant", what := "provide all regulatory financial reports filed as consolidated entity", cond := ["applicant has not filed reports for six quarters"], refs := [⟨UsLaw.Cfr.T12.«s1263.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "b/3/i/A", some 18⟩], quote := "All regulatory financial reports that the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.15», "a/2", some 2⟩, rules := [{ kind := .duty, who := "recently consolidated applicant", what := "provide pro forma combined financial statements for unavailable quarters", cond := ["applicant has not filed reports for six quarters"], refs := [⟨UsLaw.Cfr.T12.«s1263.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T12.«s1263.11», "b/3/i/A", some 18⟩], quote := "Pro forma combined financial statements for those" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.15», "b", some 3⟩, rules := [{ kind := .duty, who := "recently consolidated applicant", what := "file written justification of meeting community credit needs", cond := ["applicant has not received first CRA evaluation"], refs := [⟨UsLaw.Cfr.T12.«s1263.13», "", none⟩], quote := "shall file as part of its application" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.15», "c", some 4⟩, rules := [{ kind := .power, who := "Bank", what := "permit applicant to provide filed pro forma financial statement", cond := ["applicant has not filed consolidated regulatory report"], refs := [⟨UsLaw.Cfr.T12.«s1263.9», "", none⟩, ⟨UsLaw.Cfr.T12.«s1263.10», "", none⟩], quote := "may, in its discretion, permit a recently" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1263_16 : Coverage :=
+  { sec := UsLaw.Cfr.T12.«s1263.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "a", some 0⟩, rules := [{ kind := .effect, who := "insurance company applicant", what := "deemed to meet financial condition requirement of § 1263.6(a)(4)", cond := ["Bank makes determinations under (a)(1)(i) and (a)(1)(ii)"], refs := [⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "a/1/ii", some 3⟩], quote := "shall be deemed to meet the financial" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "Bank", what := "determine applicant meets capital requirements based on regulatory report", refs := [⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩], quote := "Based on the information contained in the" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "Bank", what := "determine financial condition allows safe advances based on audits", refs := [⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩], quote := "Based on the applicant's most recent audited" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "b", some 5⟩, rules := [{ kind := .duty, who := "CDFI applicant", what := "submit required documents with membership application", exc := ["applicant is CDFI credit union"], refs := [⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "b/1/iii", some 9⟩], quote := "the applicant shall submit, as a part" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "b/1/i", some 7⟩, rules := [{ kind := .duty, who := "CDFI applicant", what := "submit independent audit, prior statements, and affiliate disclosures", refs := [⟨UsLaw.Cfr.T12.«s1263.16», "b", some 5⟩], quote := "An independent audit conducted within the prior" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "CDFI applicant", what := "submit CDFI Fund certification and required material events attestation", refs := [⟨UsLaw.Cfr.T12.«s1263.16», "b", some 5⟩], quote := "The certification that the applicant has received" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "b/1/iii", some 9⟩, rules := [{ kind := .duty, who := "CDFI applicant", what := "submit requested financial documents and other information demonstrating compliance", refs := [⟨UsLaw.Cfr.T12.«s1263.16», "b", some 5⟩, ⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "b/2/i", some 11⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "b/2/ii", some 12⟩], quote := "Any other relevant document or information a" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "b/2/i", some 11⟩, rules := [{ kind := .effect, who := "CDFI applicant", what := "deemed in compliance with financial condition requirement", cond := ["net asset ratio at least 20 percent", "other standards met"], exc := ["applicant is CDFI credit union"], amt := "20 percent", refs := [⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "b/2/ii", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T12.«s1263.16», "b/2/ii", some 12⟩, rules := [{ kind := .effect, who := "CDFI applicant", what := "deemed in compliance with financial condition requirement", cond := ["positive net income", "reserves at least 30%", "liquidity ratio >= 1.0"], exc := ["applicant is CDFI credit union"], amt := "30 percent, 1.0", refs := [⟨UsLaw.Cfr.T12.«s1263.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T12.«s1263.16», "b/2/i", some 11⟩], quote := "The applicant has shown positive net income" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 7, some 8, some 9, some 11, some 12] }
+
+noncomputable def all : List Coverage := [c_s1240_202, c_s1240_203, c_s1240_204, c_s1240_205, c_s1240_22, c_s1240_3, c_s1240_30, c_s1240_31, c_s1240_32, c_s1240_33, c_s1240_34, c_s1240_35, c_s1240_36, c_s1240_37, c_s1240_38, c_s1240_39, c_s1240_4, c_s1240_40, c_s1240_400, c_s1240_41, c_s1240_42, c_s1240_43, c_s1240_44, c_s1240_45, c_s1240_46, c_s1240_500, c_s1240_51, c_s1240_52, c_s1240_61, c_s1240_62, c_s1240_63, c_s1242_1, c_s1242_2, c_s1242_3, c_s1242_4, c_s1242_5, c_s1242_6, c_s1242_7, c_s1242_8, c_s1248_1, c_s1248_2, c_s1248_3, c_s1248_4, c_s1248_5, c_s1248_6, c_s1248_7, c_s1248_8, c_s1249_10, c_s1249_11, c_s1249_12, c_s1249_13, c_s1249_14, c_s1249_15, c_s1249_16, c_s1249_17, c_s1249_18, c_s1249_19, c_s1250_1, c_s1250_2, c_s1250_3, c_s1251_1, c_s1251_2, c_s1251_3, c_s1251_4, c_s1252_1, c_s1252_2, c_s1253_1, c_s1253_10, c_s1253_11, c_s1253_2, c_s1253_3, c_s1253_4, c_s1253_5, c_s1253_6, c_s1253_7, c_s1253_8, c_s1253_9, c_s1254_1, c_s1254_10, c_s1254_11, c_s1254_2, c_s1254_3, c_s1254_4, c_s1254_5, c_s1254_6, c_s1254_7, c_s1254_8, c_s1254_9, c_s1260_1, c_s1260_2, c_s1260_3, c_s1260_4, c_s1260_5, c_s1261_10, c_s1261_11, c_s1261_12, c_s1261_13, c_s1261_14, c_s1261_15, c_s1261_2, c_s1261_20, c_s1261_21, c_s1261_22, c_s1261_23, c_s1261_24, c_s1261_3, c_s1261_4, c_s1261_5, c_s1261_6, c_s1261_7, c_s1261_8, c_s1261_9, c_s1263_1, c_s1263_10, c_s1263_11, c_s1263_12, c_s1263_13, c_s1263_14, c_s1263_15, c_s1263_16]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s192_610, c_s192_625, c_s192_630, c_s192_650, c_s192_660, c_s192_670, c_s192_675, c_s192_680, c_s192_690, c_s192_7, c_s192_8, c_s201_1, c_s201_104, c_s201_107, c_s201_108, c_s201_109, c_s201_110, c_s201_2, c_s201_3, c_s201_4, c_s201_5, c_s201_51, c_s202_1, c_s202_10, c_s202_11, c_s202_12, c_s202_13, c_s202_14, c_s202_15, c_s202_16, c_s202_17, c_s202_2, c_s202_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s202_4, c_s202_5, c_s202_6, c_s202_7, c_s202_8, c_s202_9, c_s204_1, c_s204_10, c_s204_121, c_s204_122, c_s204_123, c_s204_124, c_s204_125, c_s204_126, c_s204_127, c_s204_2, c_s204_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s204_4, c_s204_5, c_s204_6, c_s204_7, c_s204_8, c_s204_9, c_p205_app_Appendix_A_to_Part_205, c_p205_app_Appendix_B_to_Part_205, c_p205_app_Appendix_C_to_Part_205, c_p205_app_Supplement_I_to_Part_205, c_p208_app_Appendix_A_to_Subpart_H_of_Part_208, c_p208_app_Appendix_C_to_Part_208, c_p208_app_Appendix_D_1_to_Part_208, c_p208_app_Appendix_D_2_to_Part_208, c_p210_app_Appendix_A_to_Part_210, c_p210_app_Appendix_A_to_Subpart_B_of_Part_210, c_p210_app_Appendix_A_to_Subpart_C_of_Part_210, c_p213_app_Appendix_A_to_Part_213, c_p213_app_Appendix_B_to_Part_213, c_p213_app_Appendix_C_to_Part_213, c_p213_app_Supplement_I_to_Part_213, c_p215_app_Appendix_to_Part_215, c_s204_128, c_s204_130, c_s204_131, c_s204_132, c_s204_133, c_s204_134, c_s204_135, c_s204_136, c_s205_1, c_s205_10, c_s205_11, c_s205_12, c_s205_13, c_s205_14].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s205_15, c_s205_16, c_s205_17, c_s205_18, c_s205_2, c_s205_20, c_s205_3, c_s205_4, c_s205_5, c_s205_6, c_s205_7, c_s205_8, c_s205_9, c_s206_1, c_s206_2, c_s206_3, c_s206_4, c_s206_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s206_6, c_s207_1, c_s207_10, c_s207_11, c_s207_2, c_s207_3, c_s207_4, c_s207_5, c_s207_6, c_s207_7, c_s207_8, c_s207_9, c_s208_1, c_s208_110, c_s208_111, c_s208_112].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1240_202, c_s1240_203, c_s1240_204, c_s1240_205, c_s1240_22, c_s1240_3, c_s1240_30, c_s1240_31, c_s1240_32, c_s1240_33, c_s1240_34, c_s1240_35, c_s1240_36, c_s1240_37, c_s1240_38, c_s1240_39, c_s1240_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1240_40, c_s1240_400, c_s1240_41, c_s1240_42, c_s1240_43, c_s1240_44, c_s1240_45, c_s1240_46, c_s1240_500, c_s1240_51, c_s1240_52, c_s1240_61, c_s1240_62, c_s1240_63, c_s1242_1, c_s1242_2, c_s1242_3, c_s1242_4, c_s1242_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1242_6, c_s1242_7, c_s1242_8, c_s1248_1, c_s1248_2, c_s1248_3, c_s1248_4, c_s1248_5, c_s1248_6, c_s1248_7, c_s1248_8, c_s1249_10, c_s1249_11, c_s1249_12, c_s1249_13, c_s1249_14, c_s1249_15, c_s1249_16, c_s1249_17, c_s1249_18, c_s1249_19, c_s1250_1, c_s1250_2, c_s1250_3, c_s1251_1, c_s1251_2, c_s1251_3, c_s1251_4, c_s1252_1, c_s1252_2, c_s1253_1, c_s1253_10, c_s1253_11, c_s1253_2, c_s1253_3, c_s1253_4, c_s1253_5, c_s1253_6, c_s1253_7, c_s1253_8, c_s1253_9, c_s1254_1, c_s1254_10, c_s1254_11, c_s1254_2, c_s1254_3, c_s1254_4, c_s1254_5, c_s1254_6, c_s1254_7, c_s1254_8, c_s1254_9, c_s1260_1, c_s1260_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s1260_3, c_s1260_4, c_s1260_5, c_s1261_10, c_s1261_11, c_s1261_12, c_s1261_13, c_s1261_14, c_s1261_15, c_s1261_2, c_s1261_20, c_s1261_21, c_s1261_22, c_s1261_23, c_s1261_24, c_s1261_3, c_s1261_4, c_s1261_5, c_s1261_6, c_s1261_7, c_s1261_8, c_s1261_9, c_s1263_1, c_s1263_10, c_s1263_11, c_s1263_12, c_s1263_13, c_s1263_14, c_s1263_15, c_s1263_16].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T12.N45

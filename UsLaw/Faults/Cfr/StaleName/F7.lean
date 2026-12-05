@@ -1,48 +1,48 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T5.S16
-import UsLaw.Cfr.T5.S3
-import UsLaw.Cfr.T5.S4
-import UsLaw.Cfr.T5.S5
-import UsLaw.Cfr.T5.S6
-import UsLaw.Cfr.T5.S7
+import UsLaw.Cfr.T5.S10
+import UsLaw.Cfr.T5.S11
+import UsLaw.Cfr.T5.S12
+import UsLaw.Cfr.T5.S13
+import UsLaw.Cfr.T5.S14
 import UsLaw.Cfr.T5.S8
 import UsLaw.Cfr.T5.S9
-import UsLaw.Cfr.T50.S2
+import UsLaw.Cfr.T50.S3
 import UsLaw.Cfr.T50.S5
 import UsLaw.Cfr.T50.S8
-import UsLaw.Cfr.T6.S0
-import UsLaw.Cfr.T7.S1
-import UsLaw.Cfr.T7.S10
+import UsLaw.Cfr.T6.S1
+import UsLaw.Cfr.T7.A0
 import UsLaw.Cfr.T7.S13
 import UsLaw.Cfr.T7.S15
-import UsLaw.Cfr.T7.S16
-import UsLaw.Cfr.T7.S18
-import UsLaw.Cfr.T7.S2
+import UsLaw.Cfr.T7.S19
 import UsLaw.Cfr.T7.S20
 import UsLaw.Cfr.T7.S21
+import UsLaw.Cfr.T7.S23
+import UsLaw.Cfr.T7.S24
+import UsLaw.Cfr.T7.S25
 import UsLaw.Cfr.T7.S27
 import UsLaw.Cfr.T7.S28
+import UsLaw.Cfr.T7.S3
+import UsLaw.Cfr.T7.S30
 import UsLaw.Cfr.T7.S31
+import UsLaw.Cfr.T7.S32
+import UsLaw.Cfr.T7.S33
 import UsLaw.Cfr.T7.S34
-import UsLaw.Cfr.T7.S35
+import UsLaw.Cfr.T7.S37
+import UsLaw.Cfr.T7.S4
+import UsLaw.Cfr.T7.S41
+import UsLaw.Cfr.T7.S42
 import UsLaw.Cfr.T7.S43
-import UsLaw.Cfr.T7.S44
-import UsLaw.Cfr.T7.S48
-import UsLaw.Cfr.T7.S5
-import UsLaw.Cfr.T7.S50
-import UsLaw.Cfr.T7.S51
-import UsLaw.Cfr.T7.S52
+import UsLaw.Cfr.T7.S45
+import UsLaw.Cfr.T7.S46
 import UsLaw.Cfr.T7.S53
 import UsLaw.Cfr.T7.S54
-import UsLaw.Cfr.T7.S57
-import UsLaw.Cfr.T7.S9
+import UsLaw.Cfr.T7.S56
 import UsLaw.Cfr.T8.S0
 import UsLaw.Cfr.T8.S1
 import UsLaw.Cfr.T8.S2
-import UsLaw.Cfr.T8.S3
 import UsLaw.Cfr.T9.S2
 import UsLaw.Cfr.T9.S4
-import UsLaw.Cfr.T9.S6
+import UsLaw.Cfr.T9.S7
 
 namespace UsLaw.Faults.Cfr.StaleName.F7
 open UsLaw
@@ -145,8 +145,8 @@ noncomputable def f_3e5b527dccf6 : Fault := { id := "3e5b527dccf6", kind := .sta
 noncomputable def f_9a4bddd0b7b4 : Fault := { id := "9a4bddd0b7b4", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s277.17», "b/2", some 8⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
 /-- /us/cfr/t7/s277.17/f: The General Accounting Office was renamed the Government Accountability Office in 2004. -/
 noncomputable def f_a625bd975637 : Fault := { id := "a625bd975637", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s277.17», "f", some 41⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
-/-- /us/cfr/t7/s278.6/ii/8/iii/C: The Food and Consumer Service was renamed the Food and Nutrition Service (FNS) in 1997; the rest of the section uses FNS. -/
-noncomputable def f_23524e7005a0 : Fault := { id := "23524e7005a0", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s278.6», "ii/8/iii/C", some 46⟩, words := "Food and Consumer Service may request the Attorney General", evidence := .reading "Food and Consumer Service may request the Attorney General" "The Food and Consumer Service was renamed the Food and Nutrition Service (FNS) in 1997; the rest of the section uses FNS.", note := "The Food and Consumer Service was renamed the Food and Nutrition Service (FNS) in 1997; the rest of the section uses FNS." }
+/-- /us/cfr/t7/s278.6/e/8/iii/C: The Food and Consumer Service was renamed the Food and Nutrition Service (FNS) in 1997; the rest of the section uses FNS. -/
+noncomputable def f_23524e7005a0 : Fault := { id := "23524e7005a0", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s278.6», "e/8/iii/C", some 64⟩, words := "Food and Consumer Service may request the Attorney General", evidence := .reading "Food and Consumer Service may request the Attorney General" "The Food and Consumer Service was renamed the Food and Nutrition Service (FNS) in 1997; the rest of the section uses FNS.", note := "The Food and Consumer Service was renamed the Food and Nutrition Service (FNS) in 1997; the rest of the section uses FNS." }
 /-- /us/cfr/t7/s29.3112: AMS reorganized the Tobacco Division into Tobacco Programs and later merged it into the Cotton and Tobacco Program in 2013. -/
 noncomputable def f_a666d0d9e223 : Fault := { id := "a666d0d9e223", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s29.3112», "", none⟩, words := "Tobacco Division of the Agricultural Marketing Service", evidence := .reading "Tobacco Division of the Agricultural Marketing Service" "AMS reorganized the Tobacco Division into Tobacco Programs and later merged it into the Cotton and Tobacco Program in 2013.", note := "AMS reorganized the Tobacco Division into Tobacco Programs and later merged it into the Cotton and Tobacco Program in 2013." }
 /-- /us/cfr/t7/s2903.15: 7 CFR part 3019 was removed in December 2014 and replaced by 2 CFR parts 200 and 400. -/
@@ -175,8 +175,8 @@ noncomputable def f_d0709a8e5ed7 : Fault := { id := "d0709a8e5ed7", kind := .sta
 noncomputable def f_d3fa69fdb3ad : Fault := { id := "d3fa69fdb3ad", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s4290.1630», "a", some 0⟩, words := "National Association of Securities Dealers (NASD)", evidence := .reading "National Association of Securities Dealers (NASD)" "The National Association of Securities Dealers (NASD) was replaced by the Financial Industry Regulatory Authority (FINRA) in July 2007.", note := "The National Association of Securities Dealers (NASD) was replaced by the Financial Industry Regulatory Authority (FINRA) in July 2007." }
 /-- /us/cfr/t7/s52.82: The Department of Health, Education, and Welfare was reorganized into HHS and Education in 1979. -/
 noncomputable def f_070127d9ce8d : Fault := { id := "070127d9ce8d", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s52.82», "", none⟩, words := "U.S. Department of Health, Education, and Welfare", evidence := .reading "U.S. Department of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and Education in 1979." }
-/-- /us/cfr/t7/s58.128/ii/m: The National Bureau of Standards was renamed the National Institute of Standards and Technology in 1988. -/
-noncomputable def f_ddbe8e9e97aa : Fault := { id := "ddbe8e9e97aa", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s58.128», "ii/m", some 11⟩, words := "National Bureau of Standards Handbook 44", evidence := .reading "National Bureau of Standards Handbook 44" "The National Bureau of Standards was renamed the National Institute of Standards and Technology in 1988.", note := "The National Bureau of Standards was renamed the National Institute of Standards and Technology in 1988." }
+/-- /us/cfr/t7/s58.128/m: The National Bureau of Standards was renamed the National Institute of Standards and Technology in 1988. -/
+noncomputable def f_ddbe8e9e97aa : Fault := { id := "ddbe8e9e97aa", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s58.128», "m", some 20⟩, words := "National Bureau of Standards Handbook 44", evidence := .reading "National Bureau of Standards Handbook 44" "The National Bureau of Standards was renamed the National Institute of Standards and Technology in 1988.", note := "The National Bureau of Standards was renamed the National Institute of Standards and Technology in 1988." }
 /-- /us/cfr/t7/s6.6: The U.S. Tariff Commission was renamed the U.S. International Trade Commission by the Trade Act of 1974 (effective 1975). -/
 noncomputable def f_a864d27ca381 : Fault := { id := "a864d27ca381", kind := .staleName, site := ⟨UsLaw.Cfr.T7.«s6.6», "", none⟩, words := "Tariff Commission", evidence := .reading "Tariff Commission" "The U.S. Tariff Commission was renamed the U.S. International Trade Commission by the Trade Act of 1974 (effective 1975).", note := "The U.S. Tariff Commission was renamed the U.S. International Trade Commission by the Trade Act of 1974 (effective 1975)." }
 /-- /us/cfr/t7/s6.6: The U.S. Tariff Commission was renamed the U.S. International Trade Commission by the Trade Act of 1974 (effective 1975). -/
@@ -201,8 +201,8 @@ noncomputable def f_f8190f46f951 : Fault := { id := "f8190f46f951", kind := .sta
 noncomputable def f_40f286e0bf87 : Fault := { id := "40f286e0bf87", kind := .staleName, site := ⟨UsLaw.Cfr.T8.«s1240.49», "a", some 0⟩, words := "provided the Commissioner has determined", evidence := .reading "provided the Commissioner has determined" "The INS and its Commissioner were abolished in 2003 when functions transferred to DHS.", note := "The INS and its Commissioner were abolished in 2003 when functions transferred to DHS." }
 /-- /us/cfr/t8/s1292.18/d: OLAP was reorganized into the Office of Policy in 2019; paragraph (d) still names the OLAP Director instead of the Assistant Director for Policy. -/
 noncomputable def f_c42568a32a88 : Fault := { id := "c42568a32a88", kind := .staleName, site := ⟨UsLaw.Cfr.T8.«s1292.18», "d", some 6⟩, words := "reconsideration decisions by the OLAP Director", evidence := .reading "reconsideration decisions by the OLAP Director" "OLAP was reorganized into the Office of Policy in 2019; paragraph (d) still names the OLAP Director instead of the Assistant Director for Policy.", note := "OLAP was reorganized into the Office of Policy in 2019; paragraph (d) still names the OLAP Director instead of the Assistant Director for Policy." }
-/-- /us/cfr/t8/s204.4/ii/C: INS was abolished in 2003 and its functions transferred to DHS, yet the rule directs reports to INS. -/
-noncomputable def f_1649520196b1 : Fault := { id := "1649520196b1", kind := .staleName, site := ⟨UsLaw.Cfr.T8.«s204.4», "ii/C", some 17⟩, words := "Immigration and Naturalization Service, Washington, DC", evidence := .reading "Immigration and Naturalization Service, Washington, DC" "INS was abolished in 2003 and its functions transferred to DHS, yet the rule directs reports to INS.", note := "INS was abolished in 2003 and its functions transferred to DHS, yet the rule directs reports to INS." }
+/-- /us/cfr/t8/s204.4/f/1/ii/C: INS was abolished in 2003 and its functions transferred to DHS, yet the rule directs reports to INS. -/
+noncomputable def f_1649520196b1 : Fault := { id := "1649520196b1", kind := .staleName, site := ⟨UsLaw.Cfr.T8.«s204.4», "f/1/ii/C", some 25⟩, words := "Immigration and Naturalization Service, Washington, DC", evidence := .reading "Immigration and Naturalization Service, Washington, DC" "INS was abolished in 2003 and its functions transferred to DHS, yet the rule directs reports to INS.", note := "INS was abolished in 2003 and its functions transferred to DHS, yet the rule directs reports to INS." }
 /-- /us/cfr/t8/s208.13/b/1/ii: The Immigration and Naturalization Service ('the Service') was abolished on March 1, 2003, and its functions transferred to DHS. -/
 noncomputable def f_76d9e2896abf : Fault := { id := "76d9e2896abf", kind := .staleName, site := ⟨UsLaw.Cfr.T8.«s208.13», "b/1/ii", some 6⟩, words := "the Service shall bear the burden", evidence := .reading "the Service shall bear the burden" "The Immigration and Naturalization Service ('the Service') was abolished on March 1, 2003, and its functions transferred to DHS.", note := "The Immigration and Naturalization Service ('the Service') was abolished on March 1, 2003, and its functions transferred to DHS." }
 /-- /us/cfr/t8/s210.1/r: The Immigration and Naturalization Service (INS) was abolished in 2003 and its functions transferred to DHS. -/

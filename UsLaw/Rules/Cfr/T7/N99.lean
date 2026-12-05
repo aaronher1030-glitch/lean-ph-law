@@ -1,2817 +1,1849 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T2.S0
-import UsLaw.Cfr.T2.S1
-import UsLaw.Cfr.T47.S6
-import UsLaw.Cfr.T7.S43
-import UsLaw.Cfr.T7.S44
-import UsLaw.Cfr.T7.S46
-import UsLaw.Usc.T31.S1
-import UsLaw.Usc.T42.S20
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T7.S2
-import UsLaw.Usc.T7.S4
-import UsLaw.Usc.T7.S8
+import UsLaw.Cfr.T7.S47
+import UsLaw.Cfr.T7.S48
 
 namespace UsLaw.Rules.Cfr.T7.N99
 open UsLaw
 
-noncomputable def c_s1755_503 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.503»,
+noncomputable def c_s765_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "a", some 0⟩, rules := [{ kind := .definition, who := "NID", what := "device defined in § 1755.501 containing protector, plug and jack", refs := [⟨UsLaw.Cfr.T7.«s1755.501», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "a NID shall be as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "b", some 1⟩, rules := [{ kind := .definition, who := "BET", what := "device defined in § 1755.501 containing protectors and connector terminals", refs := [⟨UsLaw.Cfr.T7.«s1755.501», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "BET shall be as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "c", some 2⟩, rules := [{ kind := .other, who := "ANSI/NFPA 70-1999 and ANSI/IEEE C2-1997", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "incorporated by reference in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "d/1", some 4⟩, rules := [{ kind := .duty, who := "RUS borrowers", what := "ensure loan-financed construction complies with 1755.503-1755.510, NEC, and NESC or stricter codes", refs := [⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "make certain that all construction financed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "d/2", some 5⟩, rules := [{ kind := .duty, who := "RUS borrowers", what := "ensure loan-financed construction complies with 1755.503-1755.510 with borrower adjustments", refs := [⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "with borrower added adjustments to bring" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "e", some 6⟩, rules := [{ kind := .purpose, who := "§ 1755.503-1755.510", what := "intended primarily for the installer performing the work", refs := [⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "intended primarily for the installer who" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "f", some 7⟩, rules := [{ kind := .prohibition, who := "telecommunications provider", what := "assign non-qualified installer to installations without advance planning or direct supervision", refs := [⟨UsLaw.Cfr.T7.«s1755.501», "", none⟩], quote := "Only a qualified installer as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "g", some 8⟩, rules := [{ kind := .other, who := "§ 1755.503-1755.509", what := "contain information normally not provided on construction drawings in § 1755.510", refs := [⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.509», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "contain information which is normally not" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "h", some 9⟩, rules := [{ kind := .duty, who := "installer", what := "conduct all work carefully and avoid trampling or abusing wire", quote := "All work shall be conducted in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "i", some 10⟩, rules := [{ kind := .duty, who := "RUS borrower or engineer", what := "specify installation procedure when situation is not covered", refs := [⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.503», "j", some 11⟩], quote := "specify the installation procedure to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "j", some 11⟩, rules := [{ kind := .duty, who := "installer", what := "install and ground NIDs, BETs, and protectors per NEC or stricter laws", quote := "NIDs, BETs, and fused primary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "k", some 12⟩, rules := [{ kind := .duty, who := "installer", what := "maintain battery polarity, conductor identification, and color codes", refs := [⟨UsLaw.Cfr.T7.«s1755.504», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "Battery polarity and conductor identification shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "l", some 13⟩, rules := [{ kind := .duty, who := "RUS borrowers", what := "require contractor approval and cost savings for technically accepted materials", refs := [⟨UsLaw.Usc.T7.«s903», "", none⟩], quote := "All materials for which RUS makes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.503», "m", some 14⟩, rules := [{ kind := .duty, who := "RUS borrowers", what := "require installer to make all applicable tests on completion of installation", refs := [⟨UsLaw.Cfr.T7.«s1755.400», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.407», "", none⟩], quote := "require the installer to make all" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "/us/cfr/t7/pt765", what := "describe policies for servicing direct FLP loans", exc := ["borrowers delinquent, distressed, or in default"], quote := "describes the policies for servicing direct" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "/us/cfr/t7/pt765", what := "include limited resource reviews", quote := "Limited resource reviews" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "/us/cfr/t7/pt765", what := "include graduation to commercial credit", quote := "Graduation to commercial credit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "b/3", some 4⟩, rules := [{ kind := .purpose, who := "/us/cfr/t7/pt765", what := "include application of payments", quote := "Application of payments" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "b/4", some 5⟩, rules := [{ kind := .purpose, who := "/us/cfr/t7/pt765", what := "include maintaining and disposing of security", quote := "Maintaining and disposing of security" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "b/5", some 6⟩, rules := [{ kind := .purpose, who := "/us/cfr/t7/pt765", what := "include transfer of security and debt assumption", quote := "Transfer of security and assumption of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "b/6", some 7⟩, rules := [{ kind := .purpose, who := "/us/cfr/t7/pt765", what := "include servicing accounts of deceased borrowers", quote := "Servicing accounts of deceased borrowers." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.1», "c", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "service direct FLP loans under part policies", quote := "Agency services direct FLP loans under" },
+        { kind := .exemption, who := "Non-program loans", what := "part is not applicable to Non-program loans", quote := "not applicable to Non-program loans, except" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s1755_504 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.504»,
+noncomputable def c_s765_101 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.504», "a", some 0⟩, rules := [{ kind := .definition, who := "demarcation point (DP)", what := "physical and electrical interface between company facilities and premises wiring", quote := "demarcation point (DP) provides the physical" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.504», "b", some 1⟩, rules := [{ kind := .other, who := "FCC rules", what := "require telecommunications providers to establish a DP per 47 CFR 68", quote := "require telecommunications providers to establish a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.504», "c", some 2⟩, rules := [{ kind := .duty, who := "RUS borrowers", what := "observe DP requirement by installing NIDs, BETs, or protectors", quote := "observe the FCC DP requirement by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.504», "d", some 3⟩, rules := [{ kind := .duty, who := "RUS borrowers", what := "establish DPs using NIDs, BETs, or fused protectors depending on pair count", quote := "establish DPs by using either NIDs" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "graduate to another source of credit", cond := ["Agency determines borrower able and credit available"], refs := [⟨UsLaw.Cfr.T7.«s765.101», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.101», "a/2", some 2⟩], quote := "borrower must graduate to another source" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "b", some 3⟩, rules := [{ kind := .power, who := "Agency", what := "require partial or full graduation", refs := [⟨UsLaw.Cfr.T7.«s765.101», "b", some 3⟩], quote := "Agency may require partial or full" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "b/1", some 4⟩, rules := [{ kind := .effect, who := "borrower", what := "all FLP loans of one type paid full", scope := "partial graduation", refs := [⟨UsLaw.Cfr.T7.«s765.101», "b/1", some 4⟩], quote := "all FLP loans of one type" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "b/2", some 5⟩, rules := [{ kind := .effect, who := "borrower", what := "all FLP loans paid in full", scope := "full graduation", refs := [⟨UsLaw.Cfr.T7.«s765.101», "b/2", some 5⟩], quote := "all FLP loans are paid in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "b/3", some 6⟩, rules := [{ kind := .effect, who := "loan", what := "categorized by expenditure of majority of funds", refs := [⟨UsLaw.Cfr.T7.«s765.101», "b/3", some 6⟩], quote := "categorized according to how the majority" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "c", some 7⟩, rules := [{ kind := .duty, who := "borrower", what := "submit all requested financial condition review information", refs := [⟨UsLaw.Cfr.T7.«s765.101», "c", some 7⟩], quote := "borrower must submit all information that" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "d", some 8⟩, rules := [{ kind := .permission, who := "Agency", what := "provide borrower prospectus to lenders", refs := [⟨UsLaw.Cfr.T7.«s765.101», "d", some 8⟩], quote := "Agency may provide a borrower's prospectus" },
+        { kind := .duty, who := "Agency", what := "notify borrower when prospectus provided to lenders", refs := [⟨UsLaw.Cfr.T7.«s765.101», "d", some 8⟩], quote := "Agency will notify the borrower when" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "e/1", some 10⟩, rules := [{ kind := .duty, who := "borrower", what := "apply for loan from interested lender", cond := ["lender expresses refinancing interest"], when := "within 30 days of notice", refs := [⟨UsLaw.Cfr.T7.«s765.101», "e", some 9⟩], quote := "Apply for a loan from the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "e/2", some 11⟩, rules := [{ kind := .duty, who := "borrower", what := "seek guaranteed loan assistance under market placement", cond := ["lender expresses interest and borrower does not e/1"], refs := [⟨UsLaw.Cfr.T7.«s762.110», "g", some 33⟩, ⟨UsLaw.Cfr.T7.«s765.101», "e", some 9⟩], quote := "Seek guaranteed loan assistance under the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "f", some 12⟩, rules := [{ kind := .duty, who := "borrower", what := "pay application fees or stock purchase for graduation", refs := [⟨UsLaw.Cfr.T7.«s765.101», "f", some 12⟩], quote := "borrower will be responsible for any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.101», "g", some 13⟩, rules := [{ kind := .exemption, who := "CLs", what := "graduation requirements under this part do not apply", quote := "CLs are not subject to graduation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s1755_505 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.505»,
+noncomputable def c_s765_102 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use SEB assembly units and 22 AWG accepted wire for 2-3 pair buried services", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "", none⟩], quote := "Buried services of two or three" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use RUS accepted or technically accepted 22 AWG filled cable for 6+ pairs", refs := [⟨UsLaw.Cfr.T7.«s1755.390», "", none⟩], quote := "Buried services of six or more" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "c", some 2⟩, rules := [{ kind := .duty, who := "installer", what := "terminate buried service wire/cable in housings using splicing connectors or filled blocks", refs := [⟨UsLaw.Cfr.T7.«s1755.200», "", none⟩], quote := "Buried service wire or cable shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "d", some 3⟩, rules := [{ kind := .duty, who := "installer", what := "identify buried service wire or cable at housings per drawing 958", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "identified at buried plant housings in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "e/1", some 5⟩, rules := [{ kind := .duty, who := "installer", what := "use light weight lawn plows or trenchers", quote := "Light weight lawn plows or trenchers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "e/2", some 6⟩, rules := [{ kind := .duty, who := "installer", what := "follow shortest feasible route commensurate with requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "i", some 11⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "j", some 12⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "k", some 13⟩, ⟨UsLaw.Cfr.T7.«s1755.505», "f/1", some 11⟩], quote := "shortest feasible route commensurate with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "e/3", some 7⟩, rules := [{ kind := .duty, who := "installer", what := "plow or trench buried wire/cable to minimum specified depths by soil, ditches, or rock", amt := "12 in., 36 in., 3 in.", quote := "plowed or trenched to a depth" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "e/4", some 8⟩, rules := [{ kind := .permission, who := "installer", what := "use minimum depth in rock or minimum depth in soil for soil over rock", quote := "either the minimum depth in rock" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "e/5", some 9⟩, rules := [{ kind := .permission, who := "installer", what := "install telecommunications services jointly with electric power services", quote := "services may be installed using the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/1", some 11⟩, rules := [{ kind := .duty, who := "installer", what := "contact building as close to protector as practicable in single vertical run", quote := "contact the building as close to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/2", some 12⟩, rules := [{ kind := .duty, who := "installer", what := "locate buried service wire or cable to avoid damage", quote := "located so as to avoid damage" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/3", some 13⟩, rules := [{ kind := .duty, who := "installer", what := "install buried service wire or cable against foundation wall or pillar", quote := "installed against a foundation wall or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/4", some 14⟩, rules := [{ kind := .duty, who := "installer", what := "enclose service wire or cable in guard where likely subjected to mechanical damage", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "enclosed in a guard in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/5", some 15⟩, rules := [{ kind := .duty, who := "installer", what := "place first above-ground attachment no more than 4 inches above final grade", exc := ["enclosed in guard"], amt := "4 in.", quote := "unless it is enclosed in a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/6", some 16⟩, rules := [{ kind := .permission, who := "installer", what := "use uninsulated attachment devices under specified building or protector conditions", quote := "Uninsulated attachment devices may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/7", some 17⟩, rules := [{ kind := .duty, who := "installer", what := "use insulated attachments to separate wires from woodwork when fused protectors required", quote := "Insulated attachments shall be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/8", some 18⟩, rules := [{ kind := .duty, who := "installer", what := "maintain minimum separation between buried wire/cable and other facilities per Table 1", quote := "Minimum separation between buried service wire" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/9", some 19⟩, rules := [{ kind := .duty, who := "installer", what := "attach wire and cable to buildings for outside protectors per drawing 962", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "attachments to buildings for outside mounted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/10", some 20⟩, rules := [{ kind := .duty, who := "installer", what := "size and type fastening devices in accordance with manufacturer recommendation", quote := "size and type of fastening device" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/11", some 21⟩, rules := [{ kind := .duty, who := "installer", what := "obtain permission from owner before drilling holes in aluminum or vinyl siding", quote := "important to obtain permission from the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/12", some 22⟩, rules := [{ kind := .duty, who := "installer", what := "comply with NEC and seal service entrance if protector must be mounted inside", quote := "service entrance into the building shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "f/13", some 23⟩, rules := [{ kind := .duty, who := "installer", what := "make entrance hole below grade and seal when customer requests all-buried installation", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.505», "f/12", some 22⟩], quote := "entrance hole shall be made below" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "g", some 24⟩, rules := [{ kind := .duty, who := "installer", what := "install inside protector per NEC, bond shield to ground terminal, and connect to electrode", quote := "installation shall comply with section 800-12(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "h", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "h/1", some 26⟩, rules := [{ kind := .duty, who := "installer", what := "locate inside protector close to exterior wall and limit exposed wire to 50 feet", amt := "50 ft", quote := "length of outside plant wire or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "h/2", some 27⟩, rules := [{ kind := .duty, who := "installer", what := "splice outside wire to listed inside cable and limit exposed wire to 50 feet", amt := "50 ft", quote := "spliced, as close as practicable to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.505», "h/2/i", some 28⟩, rules := [{ kind := .duty, who := "installer", what := "maintain polarity of buried wire/cable tip and ring conductors per Table 2", quote := "polarity of buried wire or cable" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s1755_506 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.506»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "use SEA units complying with specifications for aerial services", scope := "aerial services of 1 through 6 pairs", refs := [⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "Aerial services of one through six" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "install and connect NIDs or fused protectors and grounds", cond := ["aerial wire services connected to aerial cable pairs"], when := "before wires attached to customer's structure", quote := "the NIDs or fused primary station" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "c", some 2⟩, rules := [{ kind := .prohibition, who := "borrower", what := "include kinks or splices in aerial service wire spans", quote := "Kinks or splices shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "d", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "run aerial service wires complying with drawings and clearance standards", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩, ⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Aerial service wires shall be run" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "e", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "install wire with maximum practicable sag not less than drawing 505", amt := "<= 250 ft span", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "Aerial service wire shall be installed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "f", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "twist aerial service wire one complete turn per 10 feet", when := "at time of installation", amt := "1 turn per 10 ft", quote := "aerial service wire shall be twisted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "g", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "attach aerial service wires at poles per drawings 503-2 and 504", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "methods of attaching aerial service wires" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "h", some 7⟩, rules := [{ kind := .duty, who := "borrower", what := "provide horizontal and vertical climbing spaces per Rule 236 NESC", cond := ["poles used jointly with power circuits"], quote := "Horizontal and vertical climbing spaces on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "i", some 8⟩, rules := [{ kind := .duty, who := "borrower", what := "limit wires per drive hook and maintain required spacings", amt := "<= 4 wires 7/16 hook; <= 2 wires 5/16 hook", quote := "Not more than four aerial service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "j", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "provide sufficient slack when connecting wires to cable pairs", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "sufficient slack shall be provided so" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "k", some 10⟩, rules := [{ kind := .duty, who := "borrower", what := "place attachments bridle rings and cable terminals per drawing 503-2", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "Aerial service wire attachments on utility" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "l", some 11⟩, rules := [{ kind := .duty, who := "borrower", what := "limit conductors to two per terminal binding post or bridge through terminals", amt := "<= 2 conductors per post", quote := "Not more than two conductors shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "m", some 12⟩, rules := [{ kind := .duty, who := "borrower", what := "bring wire directly into closure and terminate on binding posts", cond := ["wire attached to aerial plastic cable"], refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "Where aerial service wire is attached" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "n", some 13⟩, rules := [{ kind := .duty, who := "borrower", what := "use tracer-identified conductor as ring and connect to right or lower post", quote := "conductor of copper coated steel reinforced" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "o/1", some 15⟩, rules := [{ kind := .duty, who := "borrower", what := "identify tip and ring conductors in accordance with Table 3", quote := "tip and ring conductors of nonmetallic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "o/2", some 16⟩, rules := [{ kind := .duty, who := "borrower", what := "connect ring conductor normally to right or lower binding post", quote := "ring (negative battery) conductor of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "p", some 17⟩, rules := [{ kind := .duty, who := "borrower", what := "use span clamp attachments between poles supporting cable", cond := ["necessary to avoid intervening obstacles"], refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "span clamp attachments shall be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "q", some 18⟩, rules := [{ kind := .duty, who := "borrower", what := "place pole-to-pole wire entirely below or entirely above existing wire", quote := "Aerial service wire strung from pole" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "r", some 19⟩, rules := [{ kind := .duty, who := "borrower", what := "sag first wire per drawing 505 and succeedings with 2 inches more", amt := "2 in more sag each wire", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "first aerial service wire shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "s", some 20⟩, rules := [{ kind := .duty, who := "borrower", what := "follow shortest route, sag per drawing 505, and trim trees", amt := "2 ft clearance", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.506», "t", some 21⟩], quote := "Aerial service wire spans from pole" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "t", some 21⟩, rules := [{ kind := .duty, who := "borrower", what := "contact building directly above protector and limit horizontal run to 20 feet", amt := "<= 20 ft run", refs := [⟨UsLaw.Cfr.T7.«s1755.505», "f/11", some 21⟩], quote := "Aerial service wires shall contact buildings" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "u", some 22⟩, rules := [{ kind := .duty, who := "borrower", what := "locate first building attachment clear of roof drainage points", quote := "point of the first building attachment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "v", some 23⟩, rules := [{ kind := .duty, who := "borrower", what := "pass wires under electrical guys power secondaries and limbs where practicable", quote := "aerial service wires shall pass under" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "w", some 24⟩, rules := [{ kind := .prohibition, who := "borrower", what := "pass aerial service wire in front of windows or above doors", quote := "Aerial service wire shall not pass" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "x", some 25⟩, rules := [{ kind := .duty, who := "borrower", what := "route wires with minimum 2 feet clearance from antenna masts", amt := ">= 2 ft clearance", quote := "minimum clearance of 2 ft (600 mm)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "y", some 26⟩, rules := [{ kind := .duty, who := "borrower", what := "comply with most stringent clearances of NESC, NEC, or local laws", quote := "all clearances and separations comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "z", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "z/1", some 28⟩, rules := [{ kind := .duty, who := "borrower", what := "make first building attachments per drawings 506 507 or 508-1", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "First attachments on buildings shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "z/2", some 29⟩, rules := [{ kind := .duty, who := "borrower", what := "make intermediate building attachments per drawings 510 or 510-1", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "Intermediate attachments on buildings shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "z/3", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "z/3/i", some 31⟩, rules := [{ kind := .permission, who := "borrower", what := "use uninsulated attachments", cond := ["NIDS used as permitted by NEC section 800-30(a)(1)"], quote := "Wherever NIDS are used as permitted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "z/3/ii", some 32⟩, rules := [{ kind := .permission, who := "borrower", what := "use uninsulated attachments", scope := "on masonry and other nonflammable buildings", quote := "On masonry and other types of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "aa", some 33⟩, rules := [{ kind := .duty, who := "borrower", what := "use insulated attachments on combustible buildings where fused protectors used", quote := "Insulated attachments shall be used on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "bb", some 34⟩, rules := [{ kind := .duty, who := "borrower", what := "attach runs vertically and horizontally, avoiding diagonal runs", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "Aerial service wire runs on buildings" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "cc", some 35⟩, rules := [{ kind := .duty, who := "borrower", what := "locate building wire runs away from vehicles, pedestrians, or livestock", quote := "runs on buildings shall be located" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "dd", some 36⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain building separation from other facilities per Table 1", refs := [⟨UsLaw.Cfr.T7.«s1755.505», "f/8", some 18⟩], quote := "Minimum separation between aerial service wires" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "ee", some 37⟩, rules := [{ kind := .duty, who := "borrower", what := "use appropriate attachment devices per Table 4 and drawings 506-513", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "Appropriate devices for attaching aerial service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "ff", some 38⟩, rules := [{ kind := .duty, who := "borrower", what := "space fasteners on frame or masonry buildings at most 6 feet apart", amt := "<= 6 ft apart", quote := "Fastener spacings for vertical and horizontal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "gg", some 39⟩, rules := [{ kind := .duty, who := "borrower", what := "support wire with attachments within 6 inches of obstructions", amt := "<= 6 in", refs := [⟨UsLaw.Cfr.T7.«s1755.506», "hh", some 40⟩], quote := "placed not more than 6 in." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "hh", some 40⟩, rules := [{ kind := .duty, who := "borrower", what := "install aerial service wires around building projections per Figures 5 and 6", quote := "When passing around building projections of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "ii", some 41⟩, rules := [{ kind := .duty, who := "borrower", what := "locate wires clear of falling ice and snow from roof", quote := "aerial service wires shall be located" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "jj", some 42⟩, rules := [{ kind := .duty, who := "borrower", what := "attach both wires at same device or use additional devices nearby", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "both aerial service wires can be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "kk", some 43⟩, rules := [{ kind := .duty, who := "borrower", what := "use same type of attachment devices for multiple runs", cond := ["two or more wire runs required"], quote := "When two or more aerial service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "ll", some 44⟩, rules := [{ kind := .duty, who := "borrower", what := "conform building entrances to sketch B of drawing 510-2", exc := ["entrance made through conduit"], refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "entrances to buildings shall conform to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "mm", some 45⟩, rules := [{ kind := .duty, who := "borrower", what := "form minimum 1.5 inch drip loop", cond := ["wire approaches entrance hole from above"], amt := ">= 1.5 in drip loop", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "minimum drip loop shall be formed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.506», "nn", some 46⟩, rules := [{ kind := .duty, who := "borrower", what := "use entrance conduit for wire entrance", cond := ["conduit sloping upward from outside exists suitably"], quote := "it shall be used for the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
-
-noncomputable def c_s1755_507 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.507»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "use 22 AWG filled aerial cable complying with § 1755.390", cond := ["more than six pairs needed initially", "aerial service necessary"], refs := [⟨UsLaw.Cfr.T7.«s1755.390», "", none⟩], quote := "service shall consist of 22 AWG" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "construct aerial cable services per specifications prepared by borrower", quote := "constructed in accordance with specific installation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/1", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "use strand supported lashed construction", exc := ["otherwise specified in installation specifications"], quote := "Strand supported lashed construction shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/2", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "use 5/16 inch utility strand and automatic clamps in slack spans", exc := ["otherwise specified", "where impracticable"], amt := "5/16 in strand", quote := "5/16 in. (8 mm) utility" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/3", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "comply with line drawings and splice main cable per § 1755.200", exc := ["otherwise specified in installation specifications"], refs := [⟨UsLaw.Cfr.T7.«s1755.200», "", none⟩], quote := "Construction on poles shall comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/4", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "pass aerial cable under electrical guys distribution secondaries and services", exc := ["otherwise specified", "where impracticable"], quote := "aerial cable shall pass under electrical" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/5/i", some 8⟩, rules := [{ kind := .duty, who := "borrower", what := "comply with taut span pull angles, tension limits, and dimensions", cond := ["taut spans are necessary"], exc := ["otherwise specified in installation specifications"], amt := "<= 60% breaking strength; <= 100 ft; <= 1 lb/ft", refs := [⟨UsLaw.Cfr.T7.«s1755.507», "c/5", some 7⟩], quote := "If taut spans are necessary, appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/5/ii", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "use U type wall bracket, slack span, and thimble", cond := ["attachment made to wall away from corner"], exc := ["otherwise specified in installation specifications"], amt := "5/16 in strand", refs := [⟨UsLaw.Cfr.T7.«s1755.507», "c/5", some 7⟩], quote := "a “U” type wall bracket" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/6", some 10⟩, rules := [{ kind := .duty, who := "borrower", what := "locate cable on rear or side and run horizontally or vertically", exc := ["otherwise specified in installation specifications"], quote := "Aerial cable shall be located on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/7", some 11⟩, rules := [{ kind := .duty, who := "borrower", what := "locate cable attachment devices on solid masonry studs or reinforced sheet", exc := ["otherwise specified in installation specifications"], quote := "Cable attachment devices shall be located" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/8", some 12⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain minimum separation between cable and facilities per Table 1", exc := ["otherwise specified in installation specifications"], refs := [⟨UsLaw.Cfr.T7.«s1755.505», "f/8", some 18⟩], quote := "minimum separation on or in buildings" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/9", some 13⟩, rules := [{ kind := .duty, who := "borrower", what := "orient and position cable clamps as specified", exc := ["otherwise specified in installation specifications"], quote := "On horizontal runs, cable clamps shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/10", some 14⟩, rules := [{ kind := .duty, who := "borrower", what := "space horizontal cable clamps at specified maximum distances", exc := ["otherwise specified in installation specifications"], amt := "<= 16 in or <= 24 in", quote := "On horizontal runs, cable clamps shall be placed not" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/11", some 15⟩, rules := [{ kind := .duty, who := "borrower", what := "space vertical cable clamps approximately 24 inches apart", exc := ["otherwise specified in installation specifications"], amt := "approx 24 in apart", quote := "clamps shall be approximately 24 in." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/12", some 16⟩, rules := [{ kind := .duty, who := "borrower", what := "bore upward sloping entrance holes and apply accepted duct sealer", exc := ["otherwise specified in installation specifications"], quote := "holes shall be bored slightly larger" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.507», "c/13", some 17⟩, rules := [{ kind := .effect, who := "borrower", what := "apply § 1755.505(g) and (h) to aerial cable services", exc := ["otherwise specified in installation specifications"], refs := [⟨UsLaw.Cfr.T7.«s1755.505», "g", some 24⟩, ⟨UsLaw.Cfr.T7.«s1755.505», "h", some 25⟩], quote := "Section 1755.505(g) and (h) shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s1755_508 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.508»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "protect all customer access locations", quote := "All customer access locations shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "provide customer access location protection components", quote := "Customer access location protection shall consist" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "c", some 2⟩, rules := [{ kind := .duty, who := "RUS borrower", what := "use accepted NIDs or obtain RUS regional approval", quote := "All NIDs shall be RUS accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use RUS accepted or technically accepted BETs", quote := "All BETs shall be RUS accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use RUS accepted fused primary station protectors", quote := "All fused primary station protectors shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "f", some 5⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "mount NIDs, BETs, or protectors outside", exc := ["inside mounting permitted under (g)"], refs := [⟨UsLaw.Cfr.T7.«s1755.508», "g", some 6⟩], quote := "shall be mounted outside for all" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "g/1", some 7⟩, rules := [{ kind := .permission, who := "telecommunications provider", what := "mount NIDs, BETs, or protectors inside", cond := ["large buildings served and customer requests inside"], quote := "may be mounted inside when" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "g/2", some 8⟩, rules := [{ kind := .permission, who := "telecommunications provider", what := "mount NIDs, BETs, or protectors inside", cond := ["buried alarm circuits requested by subscriber"], quote := "may be mounted inside when" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "g/3", some 9⟩, rules := [{ kind := .permission, who := "telecommunications provider", what := "mount NIDs, BETs, or protectors inside", cond := ["customer requests all buried installation"], quote := "may be mounted inside when" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "h", some 10⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "locate outside mounted units 3 to 5 feet above grade", amt := "3 to 5 ft", quote := "shall be located between 3 to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "i", some 11⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "select protector locations prioritizing shortest grounding conductor", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "The locations of NIDs, BETs, or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "j", some 12⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "locate protector close to alternative specified electrodes", cond := ["access to building electric service ground unreasonable"], amt := "10 ft", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "i", some 11⟩], quote := "protector shall be located as close" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "k", some 13⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "locate protector close to service wire attachment point", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "i", some 11⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "j", some 12⟩], quote := "shall be located in, on, or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "l", some 14⟩, rules := [{ kind := .permission, who := "telecommunications provider", what := "connect grounding conductor to conduit, closure, or conductor", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "l/2", some 16⟩], quote := "permits the telecommunications grounding conductor to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "l/1", some 15⟩, rules := [{ kind := .procedure, who := "telecommunications provider", what := "connect to metallic conduits using ground straps", quote := "Connections to metallic conduits shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "l/2", some 16⟩, rules := [{ kind := .procedure, who := "telecommunications provider", what := "connect to metallic service closures using listed connector", quote := "Connections to metallic service equipment closures" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "m", some 17⟩, rules := [{ kind := .permission, who := "telecommunications provider", what := "use interior metallic pipes to access electric ground", cond := ["paragraphs (i), (j), and (k) not possible"], amt := "1.5 m", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "i", some 11⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "j", some 12⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "k", some 13⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "l", some 14⟩], quote := "interior metallic pipes may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "n", some 18⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "bond separate telecommunications electrode to electric grounding system", amt := "No. 6 AWG", quote := "this telecommunications grounding electrode must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "o", some 19⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "select pair size for five-year anticipated lines", amt := "5 years", quote := "pair size shall be selected for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "p", some 20⟩, rules := [{ kind := .permission, who := "RUS borrower", what := "consider maximum duty gas tube primary station protectors", cond := ["lightning damage probable or locations remote"], quote := "should be considered." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "q", some 21⟩, rules := [{ kind := .duty, who := "RUS borrower", what := "prefer fuseless station protectors over fused protectors", cond := ["NEC fuseless protector requirements met"], quote := "shall always be used in preference" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "r", some 22⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "provide specified copper fuse link between cable and drop", cond := ["NIDs or BETs with fuseless protectors used"], amt := "2 gauges", quote := "A fuse link consisting of a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "s", some 23⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "protect buried main line plant with fuse links", amt := "No. 24 AWG", quote := "require buried main line plant to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "t", some 24⟩, rules := [{ kind := .effect, who := "telecommunications provider", what := "terminal block fuse links deemed acceptable", cond := ["aerial wire ampacity sufficiently exceeds fuse link"], amt := "No. 24 AWG", quote := "This practice is acceptable if the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "u", some 25⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "install protector assembly in accordance with bulletin drawing", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "i", some 11⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "j", some 12⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "k", some 13⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "l", some 14⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "m", some 17⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "n", some 18⟩, ⟨UsLaw.Cfr.T7.«s1755.97», "", none⟩], quote := "The grounding and bonding of each" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "v", some 26⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "size grounding conductor in accordance with Table 5", quote := "size grounding conductor that can be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "w", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "w/1", some 28⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use shortest direct route practicable for grounding", quote := "The shortest, most direct route practicable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "w/2", some 29⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "avoid sharp bends in grounding conductor during installation", quote := "Sharp bends in the grounding conductor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "w/3", some 30⟩, rules := [{ kind := .prohibition, who := "telecommunications provider", what := "make splices in grounding conductor", quote := "No splices shall be made in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "w/4", some 31⟩, rules := [{ kind := .prohibition, who := "telecommunications provider", what := "fish conductor through walls without required bonding", exc := ["conductor bonded at both conduit ends"], quote := "Grounding conductors shall not be fished" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "w/5", some 32⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use station wire entrance for inside ground runs", quote := "shall use the same entrance as" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "w/6", some 33⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "attach outside grounding runs to building or bury", amt := "12 in.", quote := "shall be attached to the exterior" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "x", some 34⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use copper conductors and accepted connectors", quote := "Grounding and bonding conductors shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "y", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "y/1", some 36⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use specified nails, clamps, or staples for attachments", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "y/3", some 38⟩], quote := "Galvanized nails or clamps, or nickel-copper" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "y/2", some 37⟩, rules := [{ kind := .permission, who := "telecommunications provider", what := "share fastening device for parallel wire runs", cond := ["device specifically designed for two wires"], refs := [⟨UsLaw.Cfr.T7.«s1755.508», "y/3", some 38⟩], quote := "may share the same fastening device" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "y/3", some 38⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "space grounding conductor fasteners at specified intervals", amt := "12 to 18 in., 2 to 4 in.", quote := "Grounding conductor fasteners shall be placed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "z", some 39⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "separate grounding conductors from non-telecommunications company wires", quote := "Grounding conductors shall be separated from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "aa", some 40⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "bond grounding conductors run through conduit at ends", quote := "Grounding conductors run through metal conduits" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb/1", some 42⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "connect grounding conductor to cold water pipe", quote := "The connection shall be made to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb/2", some 43⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "locate water pipe connection point preferably inside building", quote := "The connection point shall be preferably" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb/3", some 44⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "allow six inches between last fastener and pipe", amt := "6 in.", quote := "Allow a minimum of 6 in." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb/4", some 45⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "leave two inches of slack in grounding conductor", amt := "2 in.", quote := "Leave 2 in. (50.8 mm)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb/5", some 46⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "clean pipe with fine sandpaper before connection", quote := "The pipe shall be cleaned with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb/6", some 47⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "attach and tighten connector without damaging pipe", quote := "Attach the pipe grounding conductor connector" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb/7", some 48⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "attach specified warning tag to ground clamp", quote := "A warning tag shall be attached" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "bb/8", some 49⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "connect to pipe within five feet of entrance", amt := "5 ft", quote := "only when the connections to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "cc", some 50⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "construct bonding conductors from insulated copper wire", quote := "Bonding conductors shall consist of either" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "cc/1", some 51⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "run and attach bonding conductors like grounding conductors", quote := "Bonding conductors shall be run and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "cc/2", some 52⟩, rules := [{ kind := .prohibition, who := "telecommunications provider", what := "terminate No. 6 AWG or larger by stud bending", amt := "No. 6 AWG", quote := "conductor or larger shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "dd", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "dd/1", some 54⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "locate ground rod one foot from obstructions", amt := "1 ft", quote := "Locate the ground rod at least" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "dd/2", some 55⟩, rules := [{ kind := .prohibition, who := "telecommunications provider", what := "install ground rods within six feet of electric rods", amt := "6 ft", quote := "Ground rods shall not be installed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "dd/3", some 56⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "dig hole fifteen inches deep and six wide", amt := "15 in., 6 in.", quote := "A hole, 15 in. (350" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "dd/4", some 57⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "place slip-on clamps and drive rod specified depth", amt := "12 in.", quote := "Where “slip-on” type ground rod" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "dd/5", some 58⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "use light hammer blows when manually driving rods", amt := "4 lbs", quote := "blows from a light hammer (4" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee", some 59⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "terminate station protectors and leave coiled spare wire", amt := "10 in.", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "ee/1", some 60⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "ee/4", some 63⟩, ⟨UsLaw.Cfr.T7.«s1755.508», "ee/6", some 65⟩], quote := "Terminations on fuseless primary station protectors" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee/1", some 60⟩, rules := [{ kind := .permission, who := "telecommunications provider", what := "connect buried service shields using accepted bond connectors", quote := "The shields of buried service wires" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee/2", some 61⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "terminate shields with accepted connectors on drops over 6 pairs", amt := "6 pairs", quote := "shields shall be terminated with a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee/3", some 62⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "terminate conductors at fuseless station protector per Figure 14", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "ee/4", some 63⟩], quote := "The shield and other conductors at" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee/4", some 63⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "position signaling ground conductor between flat washers", quote := "The station wire signaling ground conductor," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee/5", some 64⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "terminate conductors at fused station protector per Figure 15", refs := [⟨UsLaw.Cfr.T7.«s1755.508», "ee/6", some 65⟩], quote := "The shield and other conductors at" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee/6", some 65⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "position signaling ground conductor between flat washers", quote := "The station wire signaling ground conductor," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee/7", some 66⟩, rules := [{ kind := .prohibition, who := "telecommunications provider", what := "connect multiple wires or unapproved conductors to quick connect", quote := "shall not have more than one" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ee/8", some 67⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "make tip and ring connections per Figure 16", quote := "other connections in multipair NIDs or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.508», "ff", some 68⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "maintain polarity and conductor identification per drawings", refs := [⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "System polarity and conductor identification shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68] }
-
-noncomputable def c_s1755_509 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.509», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "install customer access locations at mobile homes under regulations", refs := [⟨UsLaw.Cfr.T7.«s1755.500», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.510», "", none⟩], quote := "Customer access location installations at mobile" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.509», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "locate station protectors in accordance with NEC requirements", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "requires primary station protectors to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.509», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.509», "c/1", some 3⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "install NID per Figure 17", cond := ["electric service disconnect within 35 feet of wall"], amt := "35 ft", quote := "the NID shall be installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.509», "c/2", some 4⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "install NID per Figure 18", cond := ["electric service disconnect more than 35 feet away"], amt := "35 ft", quote := "the NID shall be installed in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.509», "d", some 5⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "terminate service wire and station wire per Figure 19", refs := [⟨UsLaw.Cfr.T7.«s1755.509», "e", some 6⟩], quote := "The service wire and station wire" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.509», "e", some 6⟩, rules := [{ kind := .duty, who := "telecommunications provider", what := "install station wire and grounding conductor per Figure 20", quote := "Installation of the station wire and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1755_510 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.510», "a", some 0⟩, rules := [{ kind := .duty, who := "borrowers", what := "use drawings to assist installer in installations", quote := "shall be used by borrowers to assist" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.510», "b", some 1⟩, rules := [{ kind := .effect, who := "asterisks on construction drawings", what := "indicate items no longer listed in RUS IP 344-2", quote := "asterisks appearing on the construction drawings indicate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.510», "c", some 2⟩, rules := [] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1755_522 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.522»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/1", some 1⟩, rules := [{ kind := .duty, who := "switching system", what := "operate properly as integral part of telephone network", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "a/1", some 1⟩], quote := "switching system shall operate properly" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/2", some 2⟩, rules := [{ kind := .effect, who := "output of a digital-to-digital port", what := "be Pulse Code Modulation encoded in eight-bit words", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "a/2", some 2⟩], quote := "output of a digital-to-digital port shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/3", some 3⟩, rules := [{ kind := .effect, who := "ANSI Standard S1.4-1983", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/4", some 4⟩, rules := [{ kind := .effect, who := "ASTM Specification B 33-91", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Bellcore document SR-TSV-002275", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/6", some 6⟩, rules := [{ kind := .effect, who := "Bellcore TR-TSY-000508", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/7", some 7⟩, rules := [{ kind := .effect, who := "Federal Standard H28", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/8", some 8⟩, rules := [{ kind := .effect, who := "IEEE Std 455-1985", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/9", some 9⟩, rules := [{ kind := .effect, who := "IEEE Std 730-1989", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/10", some 10⟩, rules := [{ kind := .effect, who := "RUS Bulletin 345-50, PE-60", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/11", some 11⟩, rules := [{ kind := .effect, who := "RUS Bulletin 345-55, PE-61", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "a/12", some 12⟩, rules := [{ kind := .effect, who := "RUS Bulletin 345-87, PE-87", what := "be incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "b/1", some 14⟩, rules := [{ kind := .duty, who := "central office", what := "limit printed circuit board failure rate", amt := "<= 1.0 percent per month; <= 0.5 percent per month", quote := "Quality control and burn-in procedures shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "b/2", some 15⟩, rules := [{ kind := .duty, who := "central office switching system", what := "not exceed expected individual line downtime of 30 minutes per year", amt := "<= 30 minutes per year", quote := "expected individual line downtime does not" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "b/3", some 16⟩, rules := [{ kind := .duty, who := "central office switching system", what := "have no more than 1 hour total outages in 20 years", amt := "<= 1 hour in 20 years", quote := "no more than 1 hour of total" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "c/1", some 18⟩, rules := [{ kind := .duty, who := "system installation", what := "be capable of meeting any requirement on spot-check basis", quote := "any installation of a system provided in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "c/2", some 19⟩, rules := [{ kind := .duty, who := "testing party", what := "conduct completed call test meeting failure limits", amt := "<= 2 in 10,000 calls", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "c/3", some 20⟩, rules := [{ kind := .duty, who := "installed and operating system", what := "meet system type acceptance test requirements", exc := ["unusual circumstances", "specifically excluded by RUS requirements"], quote := "overall installed and operating system shall also" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "d/1", some 22⟩, rules := [{ kind := .effect, who := "requirements listed in section", what := "be fixed requirements", exc := ["otherwise indicated"], refs := [⟨UsLaw.Cfr.T7.«s1755.522», "", none⟩], quote := "requirements listed in this section are fixed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "d/2", some 23⟩, rules := [{ kind := .definition, who := "optional requirements", what := "requirements that may not be needed for every office", quote := "Optional requirements are those which may not" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "d/3", some 24⟩, rules := [{ kind := .effect, who := "noncompliant optional feature system", what := "be considered in compliance only for specific installation", cond := ["optional feature will not be required by owner"], refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e", some 27⟩], quote := "system which does not provide this feature" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "d/4", some 25⟩, rules := [{ kind := .permission, who := "owner", what := "request bids from any RUS accepted supplier", quote := "owner may request bids from any RUS" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "d/5", some 26⟩, rules := [{ kind := .other, who := "RUS TE&CM 322", what := "provide information about optional features and appendix instructions", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "d/5", some 26⟩], quote := "Application Guide, RUS TE&CM 322, provides" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/1", some 28⟩, rules := [{ kind := .duty, who := "equipment", what := "terminate and interconnect subscriber lines and trunks automatically", quote := "equipment shall provide for terminating and automatically" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/2", some 29⟩, rules := [{ kind := .duty, who := "central office equipment", what := "provide flexibility for assigning subscriber directory numbers by software", quote := "Complete flexibility shall be provided for assigning" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/3", some 30⟩, rules := [{ kind := .duty, who := "system", what := "handle at least 20-digit subscriber dialed numbers", amt := ">= 20 digits", quote := "system shall be equipped to handle at" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/4", some 31⟩, rules := [{ kind := .duty, who := "network and control equipment", what := "be comprised of solid-state and integrated circuitry components", quote := "network and the control equipment shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/5", some 32⟩, rules := [{ kind := .duty, who := "basic switching system", what := "include software and hardware for optional custom calling services", quote := "basic switching system shall include the provision" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/6", some 33⟩, rules := [{ kind := .effect, who := "specification requirements", what := "apply only to single party lines", quote := "requirements in this specification apply only to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/7", some 34⟩, rules := [{ kind := .duty, who := "system", what := "make provision for LAMA and TSPS trunks", quote := "Provision shall be made for local automatic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/8", some 35⟩, rules := [{ kind := .duty, who := "system", what := "provide tandem switching features", cond := ["specified in appendix A of section"], quote := "Tandem switching features shall be provided if" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/9", some 36⟩, rules := [{ kind := .duty, who := "system", what := "serve minimum of eight All Number Calling office codes", amt := ">= 8 codes", quote := "system shall be arranged to serve a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/10", some 37⟩, rules := [{ kind := .duty, who := "bidder", what := "provide busy hour capacity and traffic delay data", quote := "each bidder shall provide, in appendix C" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/11", some 38⟩, rules := [{ kind := .duty, who := "system", what := "make provision for hotel-motel message register arrangements", cond := ["required by owner"], quote := "Provision shall be made for hotel-motel" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/12", some 39⟩, rules := [{ kind := .duty, who := "system", what := "provide nuisance call identification", quote := "Provision shall be made to identify the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/13", some 40⟩, rules := [{ kind := .duty, who := "system", what := "provide full access from subscriber line to interoffice trunk", quote := "Full access from every subscriber line to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/14", some 41⟩, rules := [{ kind := .duty, who := "system", what := "provide remote facilities for service orders, traffic, and tests", cond := ["specified in Items 11.2 and 11.3"], quote := "Facilities shall be provided to implement service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/15", some 42⟩, rules := [{ kind := .duty, who := "system", what := "make provision to record subscriber originated calls", quote := "Provision shall be made for the addition" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/16", some 43⟩, rules := [{ kind := .duty, who := "system", what := "be capable of distributed switching operation using RSTs", quote := "system shall be capable of distributed switching" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/17", some 44⟩, rules := [{ kind := .duty, who := "switching system", what := "have means to synchronize clock with higher switches", cond := ["specified by owner in appendix A"], quote := "switching system shall have means to synchronize" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/18", some 45⟩, rules := [{ kind := .duty, who := "central office layout", what := "provide floor space and connectorized cables for future bays", quote := "space shall be provided on the floor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩, rules := [{ kind := .duty, who := "system", what := "process emergency calls to 911 service bureau", cond := ["specified in appendix A of this section"], quote := "system shall be capable of processing emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/i", some 47⟩, rules := [{ kind := .duty, who := "system", what := "permit reaching service bureau by dialing 911, 1+911, or 7-digits", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "shall be possible to reach the service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/ii", some 48⟩, rules := [{ kind := .duty, who := "system", what := "select idle 911 line or trunk", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "system shall select an idle 911" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/iii", some 49⟩, rules := [{ kind := .duty, who := "system", what := "provide ringing and ringback signal until 911 line answers", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "system shall provide usual ringing and ringback" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/iv", some 50⟩, rules := [{ kind := .duty, who := "system", what := "hold connection, return tone, and timeout after 45 minutes", amt := "45 minutes", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "system shall hold the connection from the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/v", some 51⟩, rules := [{ kind := .right, who := "service bureau attendant", what := "force disconnect of established connection with calling party", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "service bureau attendant shall have the ability" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/vi", some 52⟩, rules := [{ kind := .duty, who := "equipment", what := "not charge coin lines or local calls for 911", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "coin lines are not charged for the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/vii", some 53⟩, rules := [{ kind := .duty, who := "equipment", what := "ring back calling line upon flash signal from 911", amt := "200 to 1,100 milliseconds", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "possible for the 911 line to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/viii", some 54⟩, rules := [{ kind := .prohibition, who := "service bureau", what := "originate calls via dedicated 911 lines", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "Calls shall not be originated from the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "e/19/ix", some 55⟩, rules := [{ kind := .effect, who := "911 intermediate switching", what := "cause loss of forced-hold, ringback, and line monitoring", cond := ["911 calls pass through intermediate switching"], refs := [⟨UsLaw.Cfr.T7.«s1755.522», "e/19", some 46⟩], quote := "forced-hold control, emergency ringback, and calling" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "f", some 56⟩, rules := [{ kind := .duty, who := "subscriber loop equipment", what := "meet specified dc resistance and insulation resistance limits", amt := ">= 0-1900 ohms; >= 1900-3600 ohms; >= 25,000 ohms; >= 100,000 ohms", quote := "range of direct current (dc) resistances" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩, rules := [{ kind := .duty, who := "central office equipment", what := "function properly with loaded pairs, dial speeds, and interdigital times", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/11", some 11⟩], quote := "equipment shall function properly with D-66" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/i", some 58⟩, rules := [{ kind := .duty, who := "switching system", what := "provide dial tone on call origination", exc := ["special lines where dial tone is not applicable"], refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Provide dial tone in response to origination" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/ii", some 59⟩, rules := [{ kind := .duty, who := "switching system", what := "remove dial tone immediately after first digit dialed", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Remove dial tone immediately after the first" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/iii", some 60⟩, rules := [{ kind := .duty, who := "switching system", what := "recognize class of service of calling subscriber", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Recognize the class of service of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/iv", some 61⟩, rules := [{ kind := .duty, who := "switching system", what := "register digits dialed by calling subscriber", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Register the digits dialed by the calling" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/v", some 62⟩, rules := [{ kind := .duty, who := "switching system", what := "translate digits and select outgoing trunk channel", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Perform the necessary translation functions when the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/vi", some 63⟩, rules := [{ kind := .duty, who := "switching system", what := "provide transmission path from subscriber line to selected trunk", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Provide a transmission path from the calling" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/vii", some 64⟩, rules := [{ kind := .duty, who := "switching system", what := "provide alternate routing and reorder signal", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Provide for more than one alternate route" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/viii", some 65⟩, rules := [{ kind := .duty, who := "switching system", what := "translate tandem routing data and connect trunks", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Translate the proper part of the registered" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/ix", some 66⟩, rules := [{ kind := .duty, who := "switching system", what := "transmit stored information over selected trunk", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Transmit the proper stored information over the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/x", some 67⟩, rules := [{ kind := .duty, who := "switching system", what := "register digital information on incoming calls from distant office", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Register all the digital information on calls" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/xi", some 68⟩, rules := [{ kind := .duty, who := "switching system", what := "translate registered directory number into line location and class", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Translate internally a registered directory number into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/xii", some 69⟩, rules := [{ kind := .duty, who := "switching system", what := "test called line for busy condition", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Test the called line for a busy" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/xiii", some 70⟩, rules := [{ kind := .duty, who := "switching system", what := "connect incoming trunk or local call to idle line", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Connect the incoming trunk or locally originated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/xiv", some 71⟩, rules := [{ kind := .duty, who := "switching system", what := "connect ringing voltage to line and remove upon answer", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Permit any type of ringing voltage available" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/xv", some 72⟩, rules := [{ kind := .duty, who := "switching system", what := "test and monitor system continually during low traffic periods", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii", some 57⟩], quote := "Test and monitor the switching system continually" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/l", some 73⟩, rules := [{ kind := .duty, who := "equipment", what := "provide complete wiring, fusing, and fault printouts", quote := "equipment shall be completely wired and equipped" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩, rules := [{ kind := .duty, who := "switching network", what := "employ solid-state time division digital switching", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "All networks shall be comprised of solid-state" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/A", some 75⟩, rules := [{ kind := .effect, who := "catastrophic condition", what := "produce catastrophic alarm demanding immediate attention", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "Catastrophic alarms demand immediate attention and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/B", some 76⟩, rules := [{ kind := .effect, who := "major trouble condition", what := "produce major alarm demanding rapid action", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "Major alarms demand rapid action. Conditions such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/C", some 77⟩, rules := [{ kind := .effect, who := "minor trouble condition", what := "produce minor alarm indicating nonemergency condition", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/5", some 5⟩], quote := "Minor alarms indicate nonemergency conditions which cause" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/D", some 78⟩, rules := [{ kind := .effect, who := "no trouble condition", what := "return continuous 2-ring code ringback tone", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "No trouble—Continuous 2-ring code ringback tone" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/E", some 79⟩, rules := [{ kind := .duty, who := "maintenance system", what := "provide facilities to set up test calls", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "Facilities shall be provided so that test" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩, rules := [{ kind := .duty, who := "maintenance system", what := "permit maintenance personnel to test and busy equipment", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "maintenance personnel shall be able to make" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/1", some 81⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "test for bridged foreign electromotive force", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Test for bridged foreign electromotive force" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/2", some 82⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "test for regular line battery", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Test for regular line battery;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/3", some 83⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "test for booster battery voltage and polarity", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Test for booster battery voltage and polarity" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/4", some 84⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "test for opens, shorts, and grounds", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Test for open circuits, short, tip ground" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/5", some 85⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "test for tip or ring negative potential", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Test for tip or ring negative potential" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/6", some 86⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "test for capacitance of subscriber line", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Test for capacitance of a subscriber's line" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/7", some 87⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "supply talking battery with and without booster battery", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Supply talking battery to the line with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/8", some 88⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "ring subscriber through test access circuit or shoe", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Ring the subscriber through the test access" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/9", some 89⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "test in and out of central office", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩], quote := "Test in and out of the central" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F/10", some 90⟩, rules := [{ kind := .duty, who := "subscriber test system", what := "supply reverse polarity key for voltage readings", exc := ["positive or negative values are displayed directly"], refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/F", some 80⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/9", some 9⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/10", some 10⟩], quote := "Supply a reverse polarity key for voltage" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/G", some 91⟩, rules := [{ kind := .duty, who := "bidder", what := "supply software documentation to maintain and service system", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "Sufficient software documentation to maintain and service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/H", some 92⟩, rules := [{ kind := .duty, who := "bidder", what := "supply maintenance drawings or complete ordering instructions", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "Individual maintenance drawings covering each equipment item" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/I", some 93⟩, rules := [{ kind := .duty, who := "bidder", what := "supply job drawings individual to particular office involved", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "Job drawings including all drawings that are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/J", some 94⟩, rules := [{ kind := .duty, who := "bidder", what := "provide site specific master ground bar layout", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m", some 74⟩], quote := "site specific layout of the master ground" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/J/1", some 95⟩, rules := [{ kind := .duty, who := "owner", what := "perform specified installation site prep, power, and testing", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/J", some 94⟩], quote := "owner shall: (i) Allow the bidder" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/J/2", some 96⟩, rules := [{ kind := .duty, who := "bidder", what := "install equipment, correct defects, and conduct procedures", refs := [⟨UsLaw.Cfr.T7.«s1755.522», "ii/m/J", some 94⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/10", some 10⟩, ⟨UsLaw.Cfr.T7.«s1755.522», "a/12", some 12⟩], quote := "bidder shall: (i) Allow the owner" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96] }
-
-noncomputable def c_s1755_700 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.700»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, rules := [{ kind := .other, who := "§§ 1755.701 through 1755.704", what := "cover requirements for aerial service wires", refs := [⟨UsLaw.Cfr.T7.«s1755.701», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.702», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.703», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "cover the requirements for aerial service" }] }],
-    worded := [none] }
-
-noncomputable def c_s1755_701 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.701»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "a", some 0⟩, rules := [{ kind := .other, who := "this section", what := "covers requirements for aerial service wires for drops", quote := "covers the requirements for aerial service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "b", some 1⟩, rules := [{ kind := .other, who := "aerial service wires", what := "can be copper coated steel or nonmetallic", quote := "can be either copper coated steel" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "c", some 2⟩, rules := [{ kind := .other, who := "reinforcing members", what := "are the conductors for CCSR design", quote := "reinforcing members are the conductors" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "c/1", some 3⟩, rules := [{ kind := .other, who := "conductors", what := "are solid copper-covered steel wires", quote := "conductors are solid copper-covered steel wires" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "c/2", some 4⟩, rules := [{ kind := .other, who := "wire structure", what := "completed by insulating conductors with overall plastic compound", quote := "wire structure is completed by insulating" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "d", some 5⟩, rules := [{ kind := .other, who := "conductors", what := "are solid copper individually insulated with solid compound", quote := "conductors are solid copper individually insulated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "d/1", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may lay conductors parallel or twist into pairs", quote := "either laid parallel (two conductor design" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "d/2", some 7⟩, rules := [{ kind := .other, who := "wire structure", what := "completed by nonmetallic reinforcing members and plastic jacket", quote := "wire structure is completed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "e", some 8⟩, rules := [{ kind := .duty, who := "wires sold to RUS borrowers", what := "must be accepted by RUS Technical Standards Committee", cond := ["for projects involving RUS loan funds"], refs := [⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "must be accepted by RUS Technical" },
-        { kind := .duty, who := "wire manufacturer", what := "must submit all design changes for acceptance", cond := ["manufactured to specification of cited sections"], refs := [⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "all design changes to an accepted" },
-        { kind := .power, who := "RUS", what := "is sole authority on what constitutes design change", quote := "sole authority on what constitutes a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.701», "f", some 9⟩, rules := [{ kind := .permission, who := "RUS", what := "may allow materials, techniques, or wire designs", cond := ["accepted by RUS"], refs := [⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "not specifically addressed by §§ 1755.700" },
-        { kind := .duty, who := "applicant", what := "must provide justification to substantiate utility, stability, endurance", cond := ["seeking acceptance of modified materials or designs"], quote := "Justification for acceptance of modified materials" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "a", some 0⟩, rules := [{ kind := .effect, who := "borrower", what := "failure to fulfill graduation requirements constitutes default", refs := [⟨UsLaw.Cfr.T7.«s765.101», "c", some 7⟩], quote := "constitutes default on the loan" },
+        { kind := .duty, who := "Agency", what := "accelerate loan without offering 7 CFR 766 servicing", cond := ["outstanding direct loan closed before 2024-09-25", "borrower defaults"], exc := ["exception under paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T7.«s765.102», "b", some 1⟩], quote := "Agency will accelerate the borrower's loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "convert debt to non-program loan under listed conditions", cond := ["direct loans closed after 2024-09-25 or written request"], refs := [⟨UsLaw.Cfr.T7.«s765.102», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.102», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.102», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.102», "b/4", some 5⟩], quote := "Agency will convert the debt to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "schedule FO repayment over shortest of remaining/life/25 years", refs := [⟨UsLaw.Cfr.T7.«s765.102», "b/4/i", some 6⟩], quote := "schedule repayment in equal installments over" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "Agency", what := "schedule OL repayment over shortest of remaining/life/5 years", refs := [⟨UsLaw.Cfr.T7.«s765.102», "b/4/ii", some 7⟩], quote := "schedule repayment in equal installments over" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "schedule real estate EM over shortest remaining/life/25 years", refs := [⟨UsLaw.Cfr.T7.«s765.102», "b/4/iii", some 8⟩], quote := "schedule repayment in equal installments over" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.102», "b/4/iv", some 9⟩, rules := [{ kind := .duty, who := "Agency", what := "reschedule personal property EM over shortest remaining/life/5 years", refs := [⟨UsLaw.Cfr.T7.«s765.102», "b/4/iv", some 9⟩], quote := "reschedule repayment in equal installments over" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s1755_702 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.702»,
+noncomputable def c_s765_103 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "a/1", some 1⟩, rules := [{ kind := .duty, who := "conductor", what := "must comply with ANSI/ICEA S-89-648-1993 paragraphs 2.1-2.1.5", quote := "Each conductor shall comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "a/2", some 2⟩, rules := [{ kind := .duty, who := "factory joints", what := "must comply with ANSI/ICEA S-89-648-1993 paragraph 2.1.6", quote := "Factory joints in conductors shall comply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "b/1", some 4⟩, rules := [{ kind := .duty, who := "raw materials", what := "must comply with ANSI/ICEA S-89-648-1993 paragraph 3.1.1", quote := "raw materials used for the conductor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "b/2", some 5⟩, rules := [{ kind := .duty, who := "raw materials", what := "must be accepted by RUS prior to use", quote := "raw materials shall be accepted by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "b/3", some 6⟩, rules := [{ kind := .duty, who := "finished conductor insulation", what := "must be free from holes, splits, blisters, imperfections", quote := "finished conductor insulation shall be free" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "b/4", some 7⟩, rules := [{ kind := .duty, who := "finished conductor insulation", what := "must comply with ANSI/ICEA S-89-648-1993 paragraphs 3.1.5-3.1.5.4", quote := "finished conductor insulation shall comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "b/5", some 8⟩, rules := [{ kind := .duty, who := "conductor insulation", what := "must have minimum spot thickness not under 0.9 mm", amt := ">= 0.9 mm", quote := "minimum spot thickness of not less" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "c/1", some 10⟩, rules := [{ kind := .duty, who := "conductors", what := "must be insulated in parallel to form integral configuration", quote := "two conductors shall be insulated in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "c/2", some 11⟩, rules := [{ kind := .duty, who := "finished wire assembly", what := "must be flat or notched oval", exc := ["RUS accepts other finished wire assemblies"], quote := "finished wire assembly shall be either" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "c/3", some 12⟩, rules := [{ kind := .duty, who := "finished wire assembly", what := "must comply with diameter dimensions table", quote := "overall dimensions of the finished wire" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "d", some 13⟩, rules := [{ kind := .duty, who := "insulated conductors", what := "must be marked per ANSI/ICEA S-89-648-1993 paragraph 3.1.4", quote := "marked in accordance with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "e", some 14⟩, rules := [{ kind := .duty, who := "CCSR aerial service wire", what := "must comply with electrical requirements per cited ANSI/ICEA paragraphs", quote := "Electrical requirements—(1) Conductor resistance. The" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "ii", some 15⟩, rules := [{ kind := .duty, who := "CCSR aerial service wire", what := "must comply with ANSI/ICEA S-89-648-1993 mechanical and environmental tests", quote := "dry dielectric strength between conductors of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "ii/i/1", some 17⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may use sequentially numbered length marking", exc := ["specified by end user"], quote := "Sequentially numbered length marking of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.702», "ii/i/2", some 18⟩, rules := [{ kind := .duty, who := "length markings", what := "must comply with ANSI/ICEA S-89-648-1993 paragraph 9.1.5", cond := ["sequentially numbered length markings are used"], quote := "length markings shall be in accordance" },
-        { kind := .duty, who := "wire marking", what := "initial marking color must be white or silver", cond := ["sequentially numbered length markings are used"], quote := "color of the initial marking shall" },
-        { kind := .duty, who := "CCSR aerial service wire", what := "marking durability must comply with ANSI/ICEA S-89-648-1993 9.1.6", quote := "durability of the marking of the" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18] }
-
-noncomputable def c_s1755_703 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.703»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "a/1", some 1⟩, rules := [{ kind := .duty, who := "conductor", what := "must comply with ANSI/ICEA S-89-648-1993 paragraphs 2.2 and 2.2.1", quote := "Each conductor shall comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "a/2", some 2⟩, rules := [{ kind := .duty, who := "factory joints", what := "must comply with ANSI/ICEA S-89-648-1993 paragraph 2.2.2", quote := "Factory joints made in the conductors" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "b/1", some 4⟩, rules := [{ kind := .duty, who := "raw materials", what := "must comply with ANSI/ICEA S-89-648-1993 paragraphs 3.2-3.2.2", quote := "raw materials used for the conductor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "b/2", some 5⟩, rules := [{ kind := .duty, who := "finished conductor insulation", what := "must comply with ANSI/ICEA S-89-648-1993 paragraph 3.2.3", quote := "finished conductor insulation shall comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "b/3", some 6⟩, rules := [{ kind := .duty, who := "insulated conductors", what := "dimensions must comply with ANSI/ICEA S-89-648-1993 paragraph 3.2.3.1", quote := "dimensions of the insulated conductors shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "b/4", some 7⟩, rules := [{ kind := .duty, who := "insulation", what := "colors must comply with ANSI/ICEA S-89-648-1993 paragraph 3.2.3.2", quote := "colors of the insulation shall comply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "b/5", some 8⟩, rules := [{ kind := .duty, who := "conductor insulation", what := "fault performance level must comply with ANSI/ICEA S-89-648-1993 3.2.4.6", quote := "permissible overall performance level of faults" },
-        { kind := .duty, who := "manufacturer", what := "must record fault count and retain info for 6 months", amt := "6 months", quote := "length count and number of faults" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "b/6", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may repair conductor insulation during manufacture", cond := ["method accepted by RUS prior to use"], quote := "Repairs to the conductor insulation during" },
-        { kind := .duty, who := "repaired insulation", what := "must comply with ANSI/ICEA S-89-648-1993 paragraph 3.2.3.3", quote := "repaired insulation shall comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "b/7", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must retest repaired insulation sections for compliance with (b)(5)", refs := [⟨UsLaw.Cfr.T7.«s1755.703», "b/5", some 8⟩], quote := "All repaired sections of insulation shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "b/8", some 11⟩, rules := [{ kind := .duty, who := "colored insulating material", what := "must comply with ANSI/ICEA S-89-648-1993 paragraphs 3.2.4-3.2.4.5", quote := "colored insulating material removed from or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/1/i", some 14⟩, rules := [{ kind := .duty, who := "insulation", what := "must be color coded to identify tip and ring conductor", quote := "tip and ring conductor of each" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/1/ii", some 15⟩, rules := [{ kind := .duty, who := "insulation", what := "must be color coded to identify each pair", quote := "Each pair in the completed wire." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/2", some 16⟩, rules := [{ kind := .duty, who := "pair colors", what := "must comply with table in ANSI/ICEA S-89-648-1993 4.1.1", quote := "colors to be used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/3", some 17⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may lay insulated conductors parallel or twist into pairs", quote := "either layed parallel (two conductor design" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/4", some 18⟩, rules := [{ kind := .duty, who := "parallel conductors", what := "must enable wire to meet electrical requirements under paragraph (g)", refs := [⟨UsLaw.Cfr.T7.«s1755.703», "g", some 32⟩], quote := "parallel conductors shall be designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/5/i", some 20⟩, rules := [{ kind := .duty, who := "pair twists", what := "must enable wire to meet electrical requirements under paragraph (g)", refs := [⟨UsLaw.Cfr.T7.«s1755.703», "g", some 32⟩], quote := "pair twists shall be designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/5/ii", some 21⟩, rules := [{ kind := .duty, who := "pair twists", what := "average length must not exceed ANSI/ICEA S-89-648-1993 paragraph 4.1", amt := "<= ANSI/ICEA limit", quote := "average length of pair twists in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/6", some 22⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may form two-pair wire using star-quad configuration", quote := "alternative method of forming the two-pair" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/6/i", some 23⟩, rules := [{ kind := .duty, who := "star-quad assembly", what := "must enable wire to meet electrical requirements under paragraph (g)", refs := [⟨UsLaw.Cfr.T7.«s1755.703», "g", some 32⟩], quote := "assembly of the star-quad shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/6/ii", some 24⟩, rules := [{ kind := .duty, who := "star-quad configuration", what := "must be assembled per ANSI/ICEA S-89-648-1993 paragraph 4.1.2", quote := "star-quad configuration shall be assembled" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/6/iii", some 25⟩, rules := [{ kind := .duty, who := "star-quad twist", what := "average length must not exceed ANSI/ICEA S-89-648-1993 paragraph 4.1", amt := "<= ANSI/ICEA limit", quote := "average length of twist for the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "c/6/iv", some 26⟩, rules := [{ kind := .duty, who := "color scheme", what := "must comply with table in ANSI/ICEA S-89-648-1993 4.1.2", quote := "color scheme used to provide identification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "d", some 27⟩, rules := [{ kind := .duty, who := "strength members", what := "must comply with ANSI/ICEA S-89-648-1993 paragraphs 6.1-6.1.1", quote := "strength members shall comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "e/1", some 29⟩, rules := [{ kind := .duty, who := "jacket", what := "must comply with ANSI/ICEA S-89-648-1993 paragraphs 5.1-5.1.1", quote := "jacket shall comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "e/2", some 30⟩, rules := [{ kind := .duty, who := "jacket raw materials", what := "must be accepted by RUS prior to use", quote := "jacket raw materials shall be accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "f", some 31⟩, rules := [{ kind := .duty, who := "finished wire assembly", what := "must comply with ANSI/ICEA S-89-648-1993 5.1.3 and Figure 5-1", quote := "finished wire assembly shall be in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "g", some 32⟩, rules := [{ kind := .duty, who := "NMR aerial service wire", what := "must comply with electrical requirements per cited ANSI/ICEA paragraphs", quote := "Electrical requirements—(1) Conductor resistance. The" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "ii", some 33⟩, rules := [{ kind := .duty, who := "NMR aerial service wire", what := "must comply with mechanical requirements per § 1755.702", refs := [⟨UsLaw.Cfr.T7.«s1755.702», "", none⟩], quote := "Mechanical requirements—(1) Impact test. (i)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "ii/i", some 34⟩, rules := [{ kind := .duty, who := "NMR aerial service wire", what := "must comply with unaged cold test per § 1755.702(g)(1)(i)", quote := "unaged cold temperature handling test specified" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "ii/ii", some 35⟩, rules := [{ kind := .duty, who := "NMR aerial service wire", what := "must comply with environmental requirements per § 1755.702", refs := [⟨UsLaw.Cfr.T7.«s1755.702», "", none⟩], quote := "aged cold temperature handling test specified" },
-        { kind := .permission, who := "manufacturer", what := "may use ripcord in NMR aerial service wire", exc := ["specified by end user"], quote := "ripcord may be used in the" },
-        { kind := .duty, who := "ripcord", what := "must comply with ANSI/ICEA S-89-648-1993 paragraphs 4.2-4.2.3", cond := ["ripcord is used"], quote := "When a ripcord is used it" },
-        { kind := .duty, who := "NMR aerial service wire", what := "must be identified per ANSI/ICEA S-89-648-1993 9.1-9.1.4", quote := "Each length of NMR aerial service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "ii/l/1", some 37⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may use sequentially numbered length marking", exc := ["specified by end user"], quote := "Sequentially numbered length marking of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "ii/l/2", some 38⟩, rules := [{ kind := .duty, who := "length markings", what := "must be in accordance with § 1755.702(i)(2)", cond := ["sequentially numbered length markings are used"], quote := "length markings shall be in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.703», "ii/m", some 39⟩, rules := [{ kind := .duty, who := "NMR aerial service wire", what := "marking durability must comply with § 1755.702(j)", quote := "durability of the marking of the" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39] }
-
-noncomputable def c_s1755_704 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.704»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/1", some 1⟩, rules := [{ kind := .power, who := "RUS", what := "determine what constitutes a major modification", quote := "at the discretion of RUS" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "certify product complies with §§ 1755.700 through 1755.704", when := "for initial acceptance", refs := [⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.701», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.702», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.703», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "Certify that the product fully complies" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "agree to periodic plant inspections by RUS", when := "for initial acceptance", quote := "Agree to periodic plant inspections by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "certify compliance with REA Buy-American provision", when := "for initial acceptance", quote := "Certify whether the product complies with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit at least three written user testimonials", when := "for initial acceptance", amt := ">= 3 testimonials", quote := "Submit at least three written user" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/2/v", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide other nonproprietary data deemed necessary by RUS", when := "for initial acceptance", quote := "Provide any other nonpropriety data deemed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/3/i", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "certify that product fully complies with §§ 1755.700 through 1755.704", when := "not later than June 30 of requalification year", refs := [⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.701», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.702», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.703», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "Fully complies with each paragraph in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/3/ii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "certify whether product complies with REA Buy American provisions", when := "not later than June 30 of requalification year", quote := "Does or does not comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "a/4", some 11⟩, rules := [{ kind := .procedure, who := "person", what := "address initial and requalification acceptance requests to Technical Standards Committee", quote := "Initial and requalification acceptance requests should" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "b", some 12⟩, rules := [{ kind := .duty, who := "person", what := "test each completed wire conductor for continuity", refs := [⟨UsLaw.Cfr.T7.«s1755.704», "b", some 12⟩], quote := "Each conductor in the completed CCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii", some 13⟩, rules := [{ kind := .duty, who := "person", what := "test each conductor for shorts and insulation imperfections", refs := [⟨UsLaw.Cfr.T7.«s1755.703», "b/5", some 8⟩], quote := "Each conductor in the completed CCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/i", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct capability tests to determine compliance with conductor performance", quote := "Performance of the conductors;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/ii", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct capability tests for conductor insulation and jacket material", quote := "Performance of the conductor insulation and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/iii", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct capability tests for sequential marking and lettering", quote := "Sequential marking and lettering;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/iv", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct capability tests for capacitance, attenuation, and crosstalk", quote := "Mutual capacitance, capacitance unbalance, attenuation," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/v", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct capability tests for resistance and insulation resistance", quote := "Conductor resistance, resistance unbalance, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/vi", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct capability tests for dielectric strength and fusing coordination", quote := "Dielectric strength and fusing coordination;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/vii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct impact, abrasion, static load, elongation, and compatibility tests", quote := "Impact, abrasion, static load, elongation," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/viii", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conduct cold handling, light absorption, low temperature, and flammability tests", quote := "Cold temperature handling, light absorption, low" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/c/1", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain test summary records for at least 3 years", amt := ">= 3 years", refs := [⟨UsLaw.Cfr.T7.«s1755.704», "b", some 12⟩], quote := "maintain suitable summary records for a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/c/2", some 24⟩, rules := [{ kind := .duty, who := "person", what := "round measurements according to ANSI/ICEA S-89-648-1993 paragraph 1.3", quote := "Measurements and computed values shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/1", some 26⟩, rules := [{ kind := .prohibition, who := "person", what := "repair CCSR aerial service wire insulation supplied to end users", refs := [⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.701», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.702», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.703», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "Repairs to the insulation of CCSR" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/2", some 27⟩, rules := [{ kind := .duty, who := "person", what := "comply with ANSI/ICEA S-89-648-1993 paragraph 8.1.1 when splicing", refs := [⟨UsLaw.Cfr.T7.«s1755.700», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.701», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.702», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.703», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "", none⟩], quote := "Repairs to the jacket of NMR" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/2/A", some 28⟩, rules := [{ kind := .duty, who := "person", what := "stencil or label reel with customer order number", quote := "Customer order number;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/2/B", some 29⟩, rules := [{ kind := .duty, who := "person", what := "stencil or label reel with manufacturer's name and product code", quote := "Manufacturer's name and product code;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/2/C", some 30⟩, rules := [{ kind := .duty, who := "person", what := "stencil or label reel with factory reel number and year", quote := "Factory reel number and year of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/2/D", some 31⟩, rules := [{ kind := .duty, who := "person", what := "stencil or label reel with gauge of conductors and pair size", quote := "Gauge of conductors and pair size" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/2/E", some 32⟩, rules := [{ kind := .duty, who := "person", what := "stencil or label reel with length of wire", quote := "Length of wire; and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/2/F", some 33⟩, rules := [{ kind := .duty, who := "person", what := "stencil or label reel with RUS designation letter “K”", quote := "RUS designation letter “K.”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3", some 34⟩, rules := [{ kind := .duty, who := "person", what := "package and prepare wire coils for shipment", quote := "When CCSR and NMR aerial service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/A", some 35⟩, rules := [{ kind := .duty, who := "person", what := "tag coil with customer order number", quote := "Customer order number;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/B", some 36⟩, rules := [{ kind := .duty, who := "person", what := "tag coil with manufacturer's name and product code", quote := "Manufacturer's name and product code;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/C", some 37⟩, rules := [{ kind := .duty, who := "person", what := "tag coil with year of manufacture", quote := "Year of manufacture;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/D", some 38⟩, rules := [{ kind := .duty, who := "person", what := "tag coil with gauge of conductors and pair size", quote := "Gauge of conductors and pair size" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/E", some 39⟩, rules := [{ kind := .duty, who := "person", what := "tag coil with length of wire", quote := "Length of wire; and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/F", some 40⟩, rules := [{ kind := .duty, who := "person", what := "tag coil with RUS designation letter “K”", quote := "RUS designation letter “K.”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/4", some 41⟩, rules := [{ kind := .permission, who := "person", what := "package coil in moisture resistant carton in lieu of wrapping", quote := "In lieu of wrapping the coil" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/5", some 42⟩, rules := [{ kind := .duty, who := "person", what := "mark carton with information specified in paragraphs (f)(3)(v)(A) through (F)", cond := ["coils shipped in moisture resistant cartons"], refs := [⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/A", some 35⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/B", some 36⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/C", some 37⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/D", some 38⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/E", some 39⟩, ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/3/F", some 40⟩], quote := "each carton shall be marked with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/6", some 43⟩, rules := [{ kind := .permission, who := "person", what := "use other methods of shipment", cond := ["accepted by RUS prior to use"], quote := "Other methods of shipment may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.704», "ii/d/7", some 44⟩, rules := [{ kind := .duty, who := "person", what := "seal wire ends in accordance with ANSI/ICEA S-89-648-1993", when := "NMR aerial service wire is shipped", quote := "ends of the wire shall be" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s1755_860 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.860»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "this section", what := "covers requirements for filled buried wires for direct burial", quote := "This section covers the requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "conductors", what := "must be solid copper insulated with extruded solid insulating compound", quote := "The conductors are solid copper, individually" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "insulated conductors", what := "must be twisted into pairs forming cylindrical core", quote := "The insulated conductors are twisted into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "moisture resistant filling compound", what := "must be applied completely covering conductors and filling interstices", quote := "A moisture resistant filling compound is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "wire structure", what := "must be completed with jacket, flooding compound, and shield", quote := "The wire structure is completed by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/2", some 6⟩, rules := [{ kind := .duty, who := "conductors", what := "must use specified number of pairs and gauge size", quote := "number of pairs and gauge size" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/3", some 7⟩, rules := [{ kind := .duty, who := "seller", what := "must obtain acceptance by RUS Technical Standards Committee A", cond := ["sold to RUS borrowers for loan fund projects"], refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/3", some 7⟩], quote := "All wires sold to RUS borrowers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/4", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may use other materials, techniques, or wire designs", cond := ["accepted by RUS"], quote := "not specifically addressed by this section" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/5", some 9⟩, rules := [{ kind := .other, who := "ANSI/EIA 359-A-84", what := "is incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "referenced in this section is incorporated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩, rules := [{ kind := .other, who := "ASTM standards", what := "are incorporated by reference by RUS", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "referenced in this section are incorporated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/1", some 12⟩, rules := [{ kind := .duty, who := "each conductor", what := "must be solid round wire of commercially pure annealed copper", quote := "Each conductor must be a solid" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/2", some 13⟩, rules := [{ kind := .duty, who := "conductor elongation", what := "must comply with specified minimum elongation limits", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "minimum conductor elongation in the final" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/3", some 14⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may braze or weld joints made in conductors", quote := "Joints made in conductors during the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/4/i", some 16⟩, rules := [{ kind := .prohibition, who := "factory joint section of conductor", what := "must not have tensile strength under 85 percent adjacent", quote := "tensile strength of any section of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/4/ii", some 17⟩, rules := [{ kind := .duty, who := "wire sizes", what := "must have nominal diameters as shown in table", quote := "Engineering Information: The sizes of wire" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/5", some 18⟩, rules := [{ kind := .duty, who := "each conductor", what := "must be insulated with specified polyethylene or copolymer", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "b/5/i", some 19⟩, ⟨UsLaw.Cfr.T7.«s1755.860», "b/5/ii", some 20⟩], quote := "Each conductor must be insulated with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/5/i", some 19⟩, rules := [{ kind := .duty, who := "polyethylene raw material", what := "must be Type III Class A Category 4 or 5", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "polyethylene raw material selected to meet" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/5/ii", some 20⟩, rules := [{ kind := .duty, who := "crystalline propylene/ethylene raw material", what := "must be Class PP 200B 40003 E11", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "crystalline propylene/ethylene raw material selected" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/5/iii", some 21⟩, rules := [{ kind := .duty, who := "raw materials", what := "must be free from dirt, metallic particles, foreign matter", quote := "Raw materials intended as conductor insulation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/5/iv", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must obtain RUS acceptance for insulating raw materials", when := "prior to their use", quote := "All insulating raw materials must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/6", some 23⟩, rules := [{ kind := .duty, who := "conductors", what := "must be insulated with same material in any single length", quote := "All conductors in any single length" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/7", some 24⟩, rules := [{ kind := .duty, who := "conductor insulation", what := "must average not over one fault per 12,000 meters", amt := "1 fault per 12,000 meters", quote := "permissible overall performance level of faults" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/7/i", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must continuously test conductors for faults and retain records 6 months", quote := "All insulated conductors must be continuously" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/7/ii", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must determine compliance using specified direct current voltages", quote := "voltages for determining compliance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/8", some 27⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may repair conductor insulation during manufacturing", cond := ["method of repair is accepted by RUS"], quote := "Repairs to the conductor insulation during" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/9", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must retest repaired sections of insulation for compliance", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "b/7", some 24⟩], quote := "All repaired sections of insulation must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/10", some 29⟩, rules := [{ kind := .duty, who := "colored insulating material", what := "must meet specified performance requirements", quote := "Colored insulating material removed from or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/11", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/11/i", some 31⟩, rules := [{ kind := .duty, who := "tester", what := "must determine melt flow rate using ASTM D 1238-90b", when := "prior to the filling operation", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "melt flow rate must be determined" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/11/ii", some 32⟩, rules := [{ kind := .duty, who := "tester", what := "must test tensile strength and elongation per ASTM D 4565-90a", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "Samples of the insulation material, removed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/11/iii", some 33⟩, rules := [{ kind := .duty, who := "tester", what := "must perform cold bend testing per ASTM D 4565-90a", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "Samples of the insulation material on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/11/iv", some 34⟩, rules := [{ kind := .duty, who := "tester", what := "must perform shrinkback testing for four hours", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "Samples of insulation must be tested" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/11/v", some 35⟩, rules := [{ kind := .duty, who := "tester", what := "must test oxygen induction time per ASTM D 4565-90a", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "Samples of insulation, which have been" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "b/12", some 36⟩, rules := [{ kind := .permission, who := "tester", what := "may use other testing methods if acceptable to RUS", quote := "Other methods of testing may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/1", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/1/i", some 39⟩, rules := [{ kind := .duty, who := "insulation", what := "must be colored to identify tip and ring conductor", quote := "tip and ring conductor of each" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/1/ii", some 40⟩, rules := [{ kind := .duty, who := "insulation", what := "must be colored to identify each pair in completed wire", quote := "Each pair in the completed wire." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/2", some 41⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must use specified colors to identify tip and ring", quote := "colors to be used to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/3", some 42⟩, rules := [{ kind := .duty, who := "insulated conductor colors", what := "must comply with Table of Wire and Cable Limit Chips", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/5", some 9⟩, ⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "colors of the insulated conductors supplied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/4", some 43⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may positively identify tip and ring by mate color marking", cond := ["accepted by RUS prior to use"], quote := "Positive identification of the tip and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/5", some 44⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may employ other positive identification methods", cond := ["accepted by RUS prior to use"], quote := "Other methods of providing positive identification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/6", some 45⟩, rules := [{ kind := .duty, who := "insulated conductors", what := "must be twisted into pairs", quote := "insulated conductors must be twisted into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/7", some 46⟩, rules := [{ kind := .duty, who := "pair twists", what := "must be designed to meet unbalance and crosstalk requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "ii/m", some 103⟩], quote := "pair twists must be designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/8", some 47⟩, rules := [{ kind := .duty, who := "average length of pair twists", what := "must not exceed 152 mm in any pair", amt := "152 mm", quote := "average length of pair twists in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/9", some 48⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may use star-quad configuration for two pair wire", quote := "alternative method of forming the two" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/9/i", some 49⟩, rules := [{ kind := .duty, who := "star-quad assembly", what := "must enable wire to meet unbalance and crosstalk loss", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "ii/m", some 103⟩], quote := "assembly of the star-quad must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/9/ii", some 50⟩, rules := [{ kind := .duty, who := "four individual insulated conductors", what := "must be twisted together with diagonal tip and ring conductors", quote := "four individual insulated conductors must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/9/iii", some 51⟩, rules := [{ kind := .duty, who := "average length of twist for star-quad", what := "must not exceed 152 mm on any 3m length", amt := "152 mm", quote := "average length of twist for the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/9/iv", some 52⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must use specified color scheme for star-quad", quote := "following color scheme must be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "c/9/v", some 53⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may include white stripe on blue and orange conductors", quote := "blue and orange conductors may contain" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "d/1", some 55⟩, rules := [{ kind := .duty, who := "twisted pairs or star-quad", what := "must form substantially cylindrical group", quote := "Twisted pairs or star-quad configuration must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "d/2", some 56⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must apply filling compound to provide completely filled core", quote := "filling compound must be applied to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "d/3", some 57⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may apply white or colored binders over core", quote := "white or colored binders of nonhygroscopic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "e/1", some 59⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must apply homogeneous filling compound free of agglomerates", when := "after or during stranding and prior to jacket", quote := "homogeneous filling compound free of agglomerates" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "e/2", some 60⟩, rules := [{ kind := .duty, who := "filling compound", what := "must be free from dirt, metallic particles, and foreign matter", quote := "filling compound must be free from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "e/3", some 61⟩, rules := [{ kind := .duty, who := "filling compound", what := "must be nontoxic and present no dermal hazards", quote := "filling compound must be nontoxic and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "e/4", some 62⟩, rules := [{ kind := .duty, who := "filling compound", what := "must exhibit specified dielectric properties at 23 ±3 °C", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩, ⟨UsLaw.Cfr.T7.«s1755.860», "e/4/i", some 63⟩, ⟨UsLaw.Cfr.T7.«s1755.860», "e/4/ii", some 64⟩], quote := "filling compound must exhibit the following" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "e/4/i", some 63⟩, rules := [{ kind := .duty, who := "dissipation factor", what := "must not exceed 0.0015 at 1 MHz", amt := "0.0015", quote := "dissipation factor must not exceed 0.0015" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "e/4/ii", some 64⟩, rules := [{ kind := .duty, who := "dielectric constant", what := "must not exceed 2.30", amt := "2.30", quote := "dielectric constant must not exceed 2.30." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "e/5", some 65⟩, rules := [{ kind := .duty, who := "volume resistivity", what := "must not be less than 10^12 ohm-cm", amt := "10^12 ohm-cm", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "volume resistivity must not be less" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "e/6", some 66⟩, rules := [{ kind := .duty, who := "wire manufacturer", what := "must satisfy RUS that filling compound is suitable and compatible", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩], quote := "individual wire manufacturer must satisfy RUS" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "f/1", some 68⟩, rules := [{ kind := .duty, who := "core wrap", what := "must consist of nonhygroscopic dielectric material applied with overlap", cond := ["core wrap is used"], quote := "When a core wrap is used," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "f/2", some 69⟩, rules := [{ kind := .duty, who := "core wrap", what := "must provide sufficient heat barrier to prevent deformation or adhesion", quote := "core wrap must provide a sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "f/3", some 70⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may apply white or colored binders over core wrap", quote := "binders of nonhygroscopic and nonwicking material" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "f/4", some 71⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must apply sufficient filling compound to minimize voids under wrap", quote := "Sufficient filling compound must be applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "g/1", some 73⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must apply inner jacket over core and core wrap", quote := "An inner jacket must be applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "g/2", some 74⟩, rules := [{ kind := .duty, who := "inner jacket", what := "must be free from holes, splits, blisters, or imperfections", quote := "jacket must be free from holes," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "g/3", some 75⟩, rules := [{ kind := .duty, who := "inner jacket", what := "must meet outer jacket material and test requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "ii", some 83⟩], quote := "inner jacket material and test requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "g/4", some 76⟩, rules := [{ kind := .duty, who := "inner jacket thickness", what := "must not be less than 0.5 mm at any point", amt := "0.5 mm", quote := "inner jacket thickness at any point" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "h/1", some 78⟩, rules := [{ kind := .duty, who := "manufacturer", what := "must apply sufficient flooding compound on sheath interfaces", quote := "Sufficient flooding compound must be applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "h/2", some 79⟩, rules := [{ kind := .duty, who := "flooding compound", what := "must be compatible with jacket and prevent jacket slip", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "a/6", some 10⟩, ⟨UsLaw.Cfr.T7.«s1755.860», "ii/m", some 103⟩], quote := "flooding compound must be compatible with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "h/3", some 80⟩, rules := [{ kind := .duty, who := "wire manufacturer", what := "must satisfy RUS that flooding compound is acceptable", quote := "individual wire manufacturer must satisfy RUS" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "i", some 82⟩, rules := [{ kind := .duty, who := "manufacturer", what := "shield must be corrugated", cond := ["shield applied longitudinally"], quote := "it must be corrugated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii", some 83⟩, rules := [{ kind := .duty, who := "manufacturer", what := "shield must be smooth", cond := ["shield applied helically"], quote := "it must be smooth" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/i", some 84⟩, rules := [{ kind := .permission, who := "manufacturer", what := "join successive lengths of shielding tapes", quote := "may be joined during the manufacturing process" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/ii", some 85⟩, rules := [{ kind := .duty, who := "manufacturer", what := "clean metal surfaces where joining shield ends", quote := "care shall be taken to clean" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/iii", some 86⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test shields of each wire length for continuity", quote := "must be tested for continuity" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/iv", some 87⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet factory joint breaking strength minimum", amt := ">= 80% of adjacent breaking strength", quote := "must not be less than 80 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/v", some 88⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit reduction in shielding material thickness", amt := "<= 10% at any spot", quote := "must not exceed 10 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/vi", some 89⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply shielding material to pass bend test", quote := "must be applied in such a manner" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/vii", some 90⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure jacketing absorption coefficient meets minimum", amt := ">= 400", quote := "Absorption coefficient must be a minimum of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/1", some 92⟩, rules := [{ kind := .duty, who := "manufacturer", what := "permanently identify wire manufacturer and year", quote := "must be permanently identified as to manufacturer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/2", some 93⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark number of conductor pairs and gauge size", quote := "must be marked on the jacket" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/3", some 94⟩, rules := [{ kind := .duty, who := "manufacturer", what := "print marking on jacket at required intervals", amt := "<= 1.5 m (5 ft)", quote := "must be printed on the jacket" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/4", some 95⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use alternative marking method accepted by RUS", quote := "alternative method of marking may be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/5", some 96⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide sequentially numbered length markers on jacket", amt := "<= 1.5 m (5 ft)", quote := "must have sequentially numbered length markers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/6", some 97⟩, rules := [{ kind := .duty, who := "manufacturer", what := "employ continuous sequential numbering for length marking", quote := "continuous sequential numbering must be employed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/7", some 98⟩, rules := [{ kind := .duty, who := "manufacturer", what := "dimension and space numbers to produce legibility", amt := "approximately 3 mm (0.125 in.) height", quote := "numbers must be dimensioned and spaced" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/8", some 99⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark surface with contrasting marking acceptable to RUS", quote := "method of marking must be by means" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/9", some 100⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet accuracy requirements for length marking", amt := "0% to 1% greater than marked", quote := "accuracy of the length marking must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/10", some 101⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use permitted colors and conditions for re-marking", quote := "color of the initial marking must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/l/11", some 102⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label reel and wire containing multiple markings", quote := "must be labeled to indicate the color" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/m", some 103⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet mutual capacitance and conductance requirements", quote := "must not exceed 52 ±4 nanofarad/ kilometer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/m/A", some 104⟩, rules := [{ kind := .duty, who := "manufacturer", what := "withstand 5.0 kilovolts direct current potential", when := "for 3 seconds", amt := "5.0 kilovolts", quote := "5.0 kilovolts for 22-gauge conductors" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.860», "ii/m/B", some 105⟩, rules := [{ kind := .duty, who := "completed wire", what := "withstand dc potential specified in standards and rules", refs := [⟨UsLaw.Cfr.T7.«s1755.860», "ii/m", some 103⟩], quote := "4.0 kilovolts for 24-gauge conductors." }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 68, some 69, some 70, some 71, some 73, some 74, some 75, some 76, some 78, some 79, some 80, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105] }
-
-noncomputable def c_s1755_870 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.870»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "RUS", what := "establish terminating cable requirements", quote := "establishes the requirements for terminating cables" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use solid tinned copper insulated conductors", quote := "conductors are solid tinned copper" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "twist insulated conductors into core-forming pairs", quote := "insulated conductors are twisted into pairs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "complete cable with wrap, shield, jacket", quote := "cable structure is completed by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/2", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet section requirements for larger pair sizes", quote := "Cables larger in pair sizes from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/3", some 6⟩, rules := [{ kind := .duty, who := "seller", what := "obtain RUS committee acceptance for cables", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "", none⟩], quote := "" },
-        { kind := .duty, who := "manufacturer", what := "submit design changes for acceptance", quote := "all design changes to an accepted" },
-        { kind := .power, who := "RUS", what := "determine what constitutes a design change", quote := "RUS will be the sole authority" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/4", some 7⟩, rules := [{ kind := .permission, who := "RUS", what := "allow unaddressed materials, techniques, or designs", quote := "not specifically addressed by this section" },
-        { kind := .duty, who := "proponent", what := "justify modified materials, techniques, or designs", quote := "Justification for acceptance of modified materials" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/5", some 8⟩, rules := [{ kind := .other, who := "RUS", what := "incorporate by reference ANSI/EIA 359-A-84", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩, rules := [{ kind := .other, who := "RUS", what := "incorporate by reference listed ASTM standards", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/7", some 10⟩, rules := [{ kind := .other, who := "RUS", what := "incorporate by reference ANSI/NFPA NFPA 70-1993", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "NFPA 70-1993 National Electrical Code" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "a/8", some 11⟩, rules := [{ kind := .other, who := "RUS", what := "incorporate by reference UL 1666", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Underwriters Laboratories Inc. (UL) 1666" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/1", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use annealed tin coated copper conductors", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "Each conductor shall be a solid" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/2", some 14⟩, rules := [{ kind := .permission, who := "manufacturer", what := "braze or weld manufacturing joints in conductors", quote := "Joints made in conductors during the" },
-        { kind := .duty, who := "manufacturer", what := "butt uninsulated conductor ends in joints", quote := "two conductor ends shall be butted" },
-        { kind := .permission, who := "manufacturer", what := "join insulated conductors in acceptable manner", quote := "Splices made in insulated conductors need" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/3", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain at least 85 percent tensile strength", amt := ">= 85%", quote := "tensile strength of any section of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/4", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet specified wire sizes and diameters", quote := "sizes of wire used and their" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/5", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "insulate conductor with specified layers and materials", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "b/5/i", some 18⟩, ⟨UsLaw.Cfr.T7.«s1755.870», "b/5/ii", some 19⟩, ⟨UsLaw.Cfr.T7.«s1755.870», "b/5/iii", some 20⟩], quote := "Each conductor shall be insulated with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/5/i", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use conforming polyethylene raw material", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "polyethylene raw material selected to meet" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/5/ii", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use conforming crystalline propylene/ethylene raw material", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "crystalline propylene/ethylene raw material selected" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/5/iii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use conforming PVC raw material", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "PVC raw material selected to meet" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/5/iv", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "supply raw materials free from foreign matter", quote := "Raw materials intended as conductor insulation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/5/v", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "obtain RUS acceptance for raw materials", when := "prior to use", quote := "All insulating raw materials shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/6", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use same insulating material in cable length", quote := "All conductors in any single length" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/7", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit insulation faults to one per 12,000m", amt := "<= 1 fault / 12,000 m", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "b/8", some 25⟩], quote := "average not greater than one fault" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/8", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/8/i", some 26⟩, rules := [{ kind := .procedure, who := "tester", what := "select finished cable samples for testing", amt := ">= 300 m (< 50 pairs), >= 1500 m (>= 50 pairs)", quote := "Samples tested shall be taken from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/8/ii", some 27⟩, rules := [{ kind := .procedure, who := "tester", what := "immerse core in water and measure IR", amt := "100 V to 550 V dc", quote := "cable sample shall have its jacket" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/8/iii", some 28⟩, rules := [{ kind := .effect, who := "individual insulated conductor", what := "fails test if IR under 500 megohms", amt := "< 500 megohms", quote := "IR value of less than 500" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/8/iv", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "record and retain insulation fault test data", when := "6 month running basis", quote := "pair count, gauge, footage, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/8/v", some 30⟩, rules := [{ kind := .penalty, who := "reel", what := "reject reel for excessive fault rate", amt := "> 1 fault / 3,000 m", quote := "fault rate, in a continuous length" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/9", some 31⟩, rules := [{ kind := .permission, who := "manufacturer", what := "repair conductor insulation during manufacturing", quote := "Repairs to the conductor insulation during" },
-        { kind := .duty, who := "manufacturer", what := "obtain RUS acceptance for repair method", when := "prior to use", quote := "method of repair shall be accepted" },
-        { kind := .duty, who := "manufacturer", what := "ensure repaired insulation meets electrical requirements", quote := "repaired insulation shall be capable of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/10", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "retest repaired insulation sections", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "b/7", some 24⟩], quote := "All repaired sections of insulation shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/11", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet composite insulation performance requirements", quote := "colored composite insulating material removed from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/12", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/12/i", some 35⟩, rules := [{ kind := .procedure, who := "tester", what := "test tensile strength and elongation per ASTM", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "Tensile strength and ultimate elongation." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/12/ii", some 36⟩, rules := [{ kind := .procedure, who := "tester", what := "test cold bend per ASTM D 4565-90a", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "Cold bend. Samples of the insulation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/12/iii", some 37⟩, rules := [{ kind := .procedure, who := "tester", what := "test shrinkback per ASTM D 4565-90a", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "Shrinkback. Samples of insulation shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/12/iv", some 38⟩, rules := [{ kind := .procedure, who := "tester", what := "test adhesion per ASTM D 4565-90a", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "Adhesion. Samples of insulation material on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/12/v", some 39⟩, rules := [{ kind := .procedure, who := "tester", what := "test compression per ASTM D 4565-90a", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "Compression. Samples of the insulation material" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "b/13", some 40⟩, rules := [{ kind := .permission, who := "tester", what := "use other testing methods acceptable to RUS", quote := "Other methods of testing may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/1", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/1/i", some 43⟩, rules := [{ kind := .duty, who := "manufacturer", what := "color PVC skin to identify conductors", quote := "PVC skin shall be colored to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/1/ii", some 44⟩, rules := [{ kind := .duty, who := "manufacturer", what := "color PVC skin to identify pairs", quote := "Each pair in the completed cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/2", some 45⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use specified tip and ring conductor colors", quote := "colors used to provide identification of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/3", some 46⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with specified Munsell and ANSI/EIA standards", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "a/5", some 8⟩, ⟨UsLaw.Cfr.T7.«s1755.870», "a/6", some 9⟩], quote := "colors of the insulated conductors supplied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/4", some 47⟩, rules := [{ kind := .permission, who := "manufacturer", what := "mark conductor with mate color for identification", quote := "Positive identification of the tip and" },
-        { kind := .duty, who := "manufacturer", what := "obtain RUS acceptance for marking method", when := "prior to use", quote := "method of marking shall be accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/5", some 48⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ other RUS-accepted identification methods", when := "prior to use", quote := "Other methods of providing positive identification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/6", some 49⟩, rules := [{ kind := .duty, who := "manufacturer", what := "twist insulated conductors into pairs", quote := "insulated conductors shall be twisted into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/7", some 50⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design pair twists for crosstalk isolation", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "ii", some 107⟩, ⟨UsLaw.Cfr.T7.«s1755.870», "ii/A", some 108⟩, ⟨UsLaw.Cfr.T7.«s1755.870», "ii/B", some 109⟩, ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C", some 110⟩], quote := "pair twists shall be designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "c/8", some 51⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit average pair twist length to 152mm", amt := "<= 152 mm", quote := "average length of pair twists in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "d/1", some 53⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assemble twisted pairs into substantially cylindrical group", quote := "Twisted pairs shall be assembled in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "d/2", some 54⟩, rules := [{ kind := .permission, who := "manufacturer", what := "divide basic group into units", when := "desired for lay-up reasons", quote := "basic group may be divided into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "d/3", some 55⟩, rules := [{ kind := .duty, who := "manufacturer", what := "enclose group or unit in bindings per paragraph (d)(5)", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "d/5", some 57⟩], quote := "Each group, or unit in a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "d/4", some 56⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use nonhygroscopic nonwicking binders with lay under 100 mm", quote := "Threads or tapes used as binders" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "d/5", some 57⟩, rules := [{ kind := .effect, who := "/us/cfr/t7/s1755.870", what := "binding colors and pair count table established", quote := "colors of the bindings and their" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "d/6", some 58⟩, rules := [{ kind := .permission, who := "manufacturer", what := "omit white unit binder in cables of 100 pair or less", quote := "white unit binder in cables of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "d/7", some 59⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bind groups into super-units with uniquely identifying colored binders", when := "desired for manufacturing reasons", quote := "two or more 25 pair groups" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "d/8", some 60⟩, rules := [{ kind := .effect, who := "/us/cfr/t7/s1755.870", what := "super-unit binder colors per table established", quote := "Super-unit binders shall be of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "e/1", some 62⟩, rules := [{ kind := .duty, who := "manufacturer", what := "completely cover core with overlapping nonhygroscopic nonwicking dielectric material", quote := "core shall be completely covered with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "e/2", some 63⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide core wrap heat barrier preventing insulation deformation", quote := "core wrap shall provide a sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "e/3", some 64⟩, rules := [{ kind := .permission, who := "manufacturer", what := "apply white or uncolored binders over core or core wrap", when := "required for manufacturing reasons", quote := "white or uncolored binders of nonhygroscopic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/1", some 66⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply plastic-coated aluminum shield longitudinally over core wrap", quote := "aluminum shield, plastic coated on one" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/2", some 67⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bond shield to outer jacket, with or without corrugations", quote := "shield may be applied over the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/3", some 68⟩, rules := [{ kind := .definition, who := "core diameter", what := "diameter under core wrap and binding", quote := "core diameter is defined as the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/4", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/4/i", some 70⟩, rules := [{ kind := .permission, who := "manufacturer", what := "join successive shield lengths by welding, soldering, or acceptable means", quote := "Successive lengths of shielding tapes may" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/4/ii", some 71⟩, rules := [{ kind := .duty, who := "manufacturer", what := "remove coating before joining and restore coating void-free after", quote := "metal shield with the plastic coating" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/4/iii", some 72⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test shield continuity; jointed section resistance maximum 110% of unjointed", quote := "shields of each length of cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/4/iv", some 73⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain jointed section breaking strength at minimum 80% of unjointed", quote := "breaking strength of any section of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/4/v", some 74⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep shielding thickness reduction from corrugating or application under 10%", quote := "reduction in thickness of the shielding" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/4/vi", some 75⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply shielding material to pass bend test per paragraph (i)(1)", quote := "enable the cable to pass the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/5", some 76⟩, rules := [{ kind := .effect, who := "/us/cfr/t7/s1755.870", what := "uncoated aluminum tape dimensions must be 0.2030±0.0254 mm", quote := "dimensions of the uncoated aluminum tape" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/6", some 77⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform aluminum tape to AA-1100-0, AA-1145-0, or AA-1235-0", quote := "aluminum tape shall conform to either" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/7", some 78⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform plastic coated aluminum shield to ASTM B 736-92a requirements", quote := "single-sided plastic coated aluminum shield shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/8", some 79⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test plastic coated aluminum shield for resistance to water migration", quote := "plastic coated aluminum shield shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/8/i", some 80⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure no dye appears at interface after minimum 5 minutes", quote := "no dye shall appear between the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/8/ii", some 81⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use actual test method acceptable to RUS", quote := "actual test method shall be acceptable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/9", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/9/i", some 83⟩, rules := [{ kind := .procedure, who := "tester", what := "prepare jacket and shield test strips per specified procedure", quote := "Prepare test strips approximately 200 mm" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/9/ii", some 84⟩, rules := [{ kind := .procedure, who := "tester", what := "separate shield and jacket in tensile machine and record force", quote := "Separate the shield and jacket for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "f/9/iii", some 85⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain strip separation force minimum 9 N individual, 18 N average", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "f/9/ii", some 84⟩], quote := "force required to separate the jacket" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/1", some 87⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide jacket with tough, flexible, protective covering", quote := "jacket shall provide the cable with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/2", some 88⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep jacket free from holes, splits, blisters, or other imperfections", quote := "jacket shall be free from holes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/3", some 89⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/3/i", some 90⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use raw material Type PVC-55554EOXO per ASTM D 2287-81(1988)", quote := "Type PVC-55554EOXO in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/3/ii", some 91⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use raw material Type PVC-65554EOXO per ASTM D 2287-81(1988)", quote := "Type PVC-65554EOXO in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/3/iii", some 92⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use raw material Type PVC-55556EOXO per ASTM D 2287-81(1988)", quote := "Type PVC-55556EOXO in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/3/iv", some 93⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use raw material Type PVC-66554EOXO per ASTM D 2287-81(1988)", quote := "Type PVC-66554EOXO in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/4", some 94⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet jacket performance requirements for tensile strength, elongation, and impact", quote := "jacketing material removed from or tested" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/5", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/5/i", some 96⟩, rules := [{ kind := .procedure, who := "tester", what := "perform unaged tensile strength and elongation test per ASTM D 2633-82(1989)", quote := "Tensile strength and ultimate elongation-unaged." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/5/ii", some 97⟩, rules := [{ kind := .procedure, who := "tester", what := "perform aged tensile strength and elongation test after 7 days", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "g/5/i", some 96⟩], quote := "Tensile strength and ultimate elongation-aged." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/5/iii", some 98⟩, rules := [{ kind := .procedure, who := "tester", what := "perform impact test per ASTM D 4565-90a", quote := "Impact. The test shall be performed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/6", some 99⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/6/i", some 100⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet minimum average 90% and minimum 70% thickness under End Sample Method", quote := "End sample method. The jacket shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/6/ii/A", some 102⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet thickness and eccentricity requirements under continuous uniformity thickness gauge method", quote := "Continuous uniformity thickness gauge method. (A)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/6/ii/B", some 103⟩, rules := [{ kind := .duty, who := "manufacturer", what := "base maximum and minimum thickness values on average of axial section", quote := "maximum and minimum thickness values shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/7", some 104⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make jacket color black or dark grey per ASTM D 1535-89", quote := "color of the jacket shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "g/8", some 105⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "include water or other contaminants detrimental to cable in finished cable", quote := "There shall be no water or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "h", some 106⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet average mutual capacitance limits per table under ASTM D 4566-90", quote := "average mutual capacitance (corrected for length)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii", some 107⟩, rules := [{ kind := .duty, who := "manufacturer", what := "satisfy capacitance deviation, conductance, unbalance, crosstalk, insulation, and dc resistance", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "ii/A", some 108⟩, ⟨UsLaw.Cfr.T7.«s1755.870», "ii/B", some 109⟩], quote := "root mean square (rms) deviation of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/A", some 108⟩, rules := [{ kind := .effect, who := "/us/cfr/t7/s1755.870", what := "dielectric strength minimum is 3.6 kilovolts for 22-gauge conductors", quote := "3.6 kilovolts for 22-gauge conductors;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/B", some 109⟩, rules := [{ kind := .effect, who := "/us/cfr/t7/s1755.870", what := "dielectric strength minimum is 3.0 kilovolts for 24-gauge conductors", refs := [⟨UsLaw.Cfr.T7.«s1755.870», "ii/C", some 110⟩], quote := "3.0 kilovolts for 24-gauge conductors." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C", some 110⟩, rules := [{ kind := .effect, who := "/us/cfr/t7/s1755.870", what := "individual pair combination far end crosstalk variation limit is 52 dB/km", quote := "Far end crosstalk. Individual pair combination" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/i", some 111⟩, rules := [{ kind := .other, who := "terminating cables", what := "meet cold bend, flame, listing, marking, and slitting requirements", quote := "Mechanical requirements—(1) Cable cold bend test" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/l", some 112⟩, rules := [{ kind := .permission, who := "manufacturer", what := "factory terminate cables in 25 pair splicing modules", cond := ["requested by purchaser", "cable is 100 pairs and larger"], quote := "cables 100 pairs and larger may be factory terminated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/m/1", some 114⟩, rules := [{ kind := .purpose, who := "RUS", what := "acceptance testing shows capability to produce compliant cable products", quote := "The tests described in appendix A of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/m/2", some 115⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit required data, certifications, and submit to plant inspections", when := "for initial acceptance", quote := "the manufacturer shall submit: (i) An original signature certification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/m/3", some 116⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit compliance certification and Buy American certification every three years", when := "by June 30 every three years", refs := [⟨UsLaw.Usc.T7.«s901», "", none⟩], quote := "the manufacturer shall submit an original signature certification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/m/4", some 117⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform continuity, dielectric strength, and capacitance tests on completed cable", quote := "Tests on 100 percent of completed cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/m/6", some 119⟩, rules := [{ kind := .duty, who := "manufacturer", what := "perform capability tests, maintain compliance records, and prepare shipments safely", quote := "Capability tests. Tests on a quality assurance basis" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/m/7", some 120⟩, rules := [{ kind := .duty, who := "manufacturer", what := "stencil or label reel with manufacturer, length, and designation", quote := "Each reel shall be stenciled or labeled" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.870», "ii/C/m/8", some 121⟩, rules := [{ kind := .duty, who := "shipper", what := "protect splicing modules to prevent damage during shipment and handling", cond := ["preconnectorized cable is shipped"], quote := "splicing modules shall be protected to" },
-        { kind := .duty, who := "shipper", what := "use a protection method acceptable to RUS prior to its use", cond := ["preconnectorized cable is shipped"], refs := [⟨UsLaw.Cfr.T7.«s1755.870», "", none⟩], quote := "protection method shall be acceptable to" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 62, some 63, some 64, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 114, some 115, some 116, some 117, some 119, some 120, some 121] }
-
-noncomputable def c_s1755_890 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.890»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "RUS", what := "cover requirements for filled telephone cables with expanded insulation", quote := "This section covers the requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "solid copper conductors", what := "individually insulated with cellular insulating compound", quote := "The conductors are solid copper, individually" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "twist insulated conductors into pairs and strand or oscillate", quote := "insulated conductors are twisted into pairs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/1/iii", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "separate cable core into compartments with screening shields", when := "for high frequency applications", quote := "cable core may be separated into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/1/iv", some 5⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "apply moisture resistant filling compound covering conductors and interstices", quote := "moisture resistant filling compound is applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/1/v", some 6⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "complete cable structure with core wrap, floodant, shield, jacket", quote := "cable structure is completed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/2", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet section requirements for cables larger than shown in table", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "", none⟩], quote := "Cables larger in pair sizes than" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/3", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet all requirements of section for specified screened cable", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "", none⟩], quote := "Screened cable, when specified, must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/4", some 9⟩, rules := [{ kind := .duty, who := "seller", what := "obtain acceptance from RUS Technical Standards Committee A", quote := "All cables sold to RUS borrowers" },
-        { kind := .duty, who := "manufacturer", what := "submit all design changes to accepted design for acceptance", quote := "all design changes to an accepted" },
-        { kind := .power, who := "RUS", what := "decide what constitutes a design change", quote := "RUS will be the sole authority" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/5", some 10⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use materials, manufacturing techniques, or designs accepted by RUS", quote := "not specifically addressed by this section" },
-        { kind := .duty, who := "manufacturer", what := "provide justification for acceptance of modified materials, techniques, designs", quote := "Justification for acceptance of modified materials" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩, rules := [{ kind := .effect, who := "RUS", what := "incorporate by reference ANSI/ICEA S-84-608-1988", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "ANSI/ICEA) S-84-608-1988, Standard For Telecommunications" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "a/7", some 12⟩, rules := [{ kind := .effect, who := "RUS", what := "incorporate by reference referenced ASTM standards", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "referenced in this section are incorporated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/1", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use 19, 22, 24, or 26 AWG copper conductors", quote := "gauge sizes of the copper conductors" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/2", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 2.1 for each conductor", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Each conductor must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/3", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 2.2 for factory joints", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Factory joints made in conductors during" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/4", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 3.1 through 3.1.3", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "raw materials used for conductor insulation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/5", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 3.2.2, 3.2.3, and 3.3", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "finished conductor insulation must comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/6", some 19⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed overall insulated conductor diameter of 2 millimeters", amt := "2 mm", quote := "not have an overall diameter greater" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/7", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit insulation faults to average at most one per 12,000 meters", amt := "1 fault per 12000 m", quote := "average not greater than one fault" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/7/i", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "continuously test conductors for faults during twinning operation", quote := "All insulated conductors must be continuously" },
-        { kind := .duty, who := "manufacturer", what := "record length count and faults, retain for 6 months", when := "for a period of 6 months", quote := "length count and number of faults" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/7/ii", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply specified direct current voltages for fault testing by AWG", quote := "voltages for determining compliance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/8", some 23⟩, rules := [{ kind := .permission, who := "manufacturer", what := "repair conductor insulation during manufacture using RUS-accepted method", quote := "Repairs to the conductor insulation during" },
-        { kind := .duty, who := "manufacturer", what := "meet relevant electrical requirements with repaired insulation", quote := "repaired insulation must be capable of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/9", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "retest repaired insulation sections for compliance with paragraph (b)(7)", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "b/7", some 20⟩], quote := "All repaired sections of insulation must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "b/10", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 3.4.1 through 3.4.6", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "colored insulating material removed from or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/1", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/1/i", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "color insulation to identify tip and ring conductor of each pair", quote := "The insulation must be colored to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/1/ii", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "color insulation to identify each pair in completed cable", quote := "Each pair in the completed cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/2", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "color 25 pair group per ANSI/ICEA S-84-608-1988 paragraph 3.5", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "colors to be used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/3", some 31⟩, rules := [{ kind := .permission, who := "manufacturer", what := "mark each conductor of a pair with color of mate", cond := ["method of marking accepted by RUS"], quote := "Positive identification of the tip and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/4", some 32⟩, rules := [{ kind := .power, who := "RUS", what := "accept other methods for identifying tip and ring conductors", quote := "Other methods of providing positive identification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/5", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "twist insulated conductors into pairs", quote := "insulated conductors must be twisted into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/6", some 34⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design pair twists to meet capacitance unbalance and crosstalk requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "pair twists must be designed to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "c/7", some 35⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed average twist length specified in ANSI/ICEA S-84-608-1988 paragraph 3.5", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "must not exceed the requirement specified" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/1", some 37⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assemble twisted pairs to form substantially cylindrical group", quote := "Twisted pairs must be assembled in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/2", some 38⟩, rules := [{ kind := .permission, who := "manufacturer", what := "divide basic group into two or more unit subgroups", quote := "basic group may be divided into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/3", some 39⟩, rules := [{ kind := .duty, who := "manufacturer", what := "enclose each group or unit in bindings of specified colors", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "d/6", some 42⟩], quote := "Each group, or unit in a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/4", some 40⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply filling compound to cable core as nearly filled as practical", quote := "filling compound must be applied to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/5", some 41⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 4.2 and 4.2.1", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Threads and tapes used as binders" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/6", some 42⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use specified binding colors corresponding to group pair count", quote := "colors of the bindings and their" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/7", some 43⟩, rules := [{ kind := .permission, who := "manufacturer", what := "omit white unit binder in cables of 100 pairs or less", scope := "cables of 100 pairs or less", quote := "use of the white unit binder" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/8", some 44⟩, rules := [{ kind := .permission, who := "manufacturer", what := "bind two or more 25-pair groups into super-unit", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "d/5", some 41⟩], quote := "two or more 25 pair groups" },
-        { kind := .duty, who := "manufacturer", what := "use specified super-unit binder colors positively identifying each group", quote := "Super-unit binders must be of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/9", some 45⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "allow missing color binders exceeding 90 meters or three total", amt := "90 m", quote := "Color binders must not be missing" },
-        { kind := .prohibition, who := "manufacturer", what := "allow missing super-unit binders for any distance", quote := "Missing super-unit binders must not be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "d/10", some 46⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label cable and reel if cable contains missing binders", quote := "Any reel of cable which contains" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/1", some 48⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide internal metallic screens separating compartments in screened cable", quote := "Screened cable must be constructed such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/2", some 49⟩, rules := [{ kind := .permission, who := "user or manufacturer", what := "place identified service pairs in screened cables", quote := "identified service pairs providing for voice" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/2/i", some 50⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide one service pair per 25 operating pairs plus two", amt := "minimum of 4 pairs", quote := "number of service pairs provided must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/2/ii", some 51⟩, rules := [{ kind := .duty, who := "manufacturer", what := "equally divide service pairs among compartments and repeat color sequence", quote := "service pairs must be equally divided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/2/iii", some 52⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet all section requirements for electrical and physical service pair characteristics", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "", none⟩], quote := "electrical and physical characteristics of each" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/2/iv", some 53⟩, rules := [{ kind := .duty, who := "manufacturer", what := "follow specified color code table for service pairs", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "b/5", some 18⟩], quote := "colors used for the service pairs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/3", some 54⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 5.1 through 5.4", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "screen tape must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/4", some 55⟩, rules := [{ kind := .procedure, who := "tester", what := "test screen tape for dielectric strength by removing protective coating", quote := "screen tape must be tested for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/4/i", some 56⟩, rules := [{ kind := .procedure, who := "tester", what := "apply DC voltage over 30 cm at 500 V/sec until failure", amt := "500 V/sec", quote := "apply a direct current (dc) voltage" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "e/4/ii", some 57⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure no breakdown occurs below 8 kilovolts", amt := "8 kV", quote := "No breakdown should occur below 8" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "f/1", some 59⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply nearly colorless filling compound during or after stranding", quote := "After or during the stranding operation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "f/2", some 60⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 4.4 through 4.4.4", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "filling compound must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "f/3", some 61⟩, rules := [{ kind := .duty, who := "manufacturer", what := "satisfy RUS that filling compound is suitable and apply without degrading", quote := "individual cable manufacturer must satisfy RUS" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "g/1", some 63⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA-S-84-608-1988 paragraph 4.3 for core wrap", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "core wrap must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "g/2", some 64⟩, rules := [{ kind := .permission, who := "manufacturer", what := "apply nonhygroscopic and nonwicking binders over core or wrap", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "d/5", some 41⟩], quote := "white or colored binders of nonhygroscopic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "g/3", some 65⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply sufficient filling compound to minimize voids under core wrap", quote := "Sufficient filling compound must have been" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/1", some 67⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply sufficient flooding compound on all sheath interfaces", exc := ["uniform bonding per (i)(7) is achieved"], refs := [⟨UsLaw.Cfr.T7.«s1755.890», "h/7", some 89⟩], quote := "Sufficient flooding compound must be applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/2", some 68⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 4.5 and jacket slip test", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "flooding compound must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/3", some 69⟩, rules := [{ kind := .duty, who := "manufacturer", what := "satisfy RUS that flooding compound is acceptable for application", quote := "manufacturer must satisfy RUS that the" },
-        { kind := .duty, who := "manufacturer", what := "apply single corrugated shield longitudinally over core wrap", quote := "single corrugated shield must be applied" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.3.2 for unarmored cable", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "unarmored cable the shield overlap" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.3.2 for CACSP shield", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "cables containing the coated aluminum shield/coated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/4", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/4/i", some 72⟩, rules := [{ kind := .permission, who := "manufacturer", what := "join successive shield lengths by cold weld, electric weld, or soldering", quote := "lengths of shielding tapes may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/4/ii", some 73⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.3.3 for splices", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Shield splices must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/4/iii", some 74⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.3.1 for shield corrugations", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "corrugations and the application process" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/4/iv", some 75⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply shielding material to pass cold bend test", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "shielding material must be applied in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5", some 76⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use listed or RUS-accepted cable shielding materials", quote := "following is a list of acceptable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/i", some 77⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use double-plastic-coated 8-mil aluminum tape complying with ICEA 6.2.2", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "8-mil aluminum tape must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/ii", some 78⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.2.3 for 5-mil copper", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "5-mil copper tape must comply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/iii", some 79⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.2.4 for 10-mil copper", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "10-mil copper tape must comply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/iv", some 80⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.2.5 for 6-mil CCS", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "6-mil copper clad stainless steel" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/v", some 81⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use fully annealed 5-mil CCS tape conforming to ASTM B 694-86", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/7", some 12⟩], quote := "5-mil copper clad stainless steel" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/v/A", some 82⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure clad tape electrical conductivity is at least 28 percent IACS", amt := "28% IACS", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/7", some 12⟩], quote := "conductivity of the clad tape must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/v/B", some 83⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide CCS tape nominally 0.13 mm thick with 0.11 mm minimum", amt := "0.13 mm", quote := "tape must be nominally 0.13" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/vi", some 84⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use fully annealed 5-mil copper-clad alloy steel tape per ASTM standards", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/7", some 12⟩], quote := "5-mil copper clad alloy steel" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/vi/A", some 85⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with electrical conductivity requirement of paragraph (i)(5)(v)(A)", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "h/5/v/A", some 82⟩], quote := "conductivity of the copper clad alloy" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/vi/B", some 86⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with thickness requirement of paragraph (i)(5)(v)(B)", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "h/5/v/B", some 83⟩], quote := "thickness of the copper clad alloy" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/5/vii", some 87⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.2.6 for alloy 194 tapes", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "6-mil and 7-mil 194" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/6", some 88⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.4 for corrugation extensibility", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "corrugation extensibility of the coated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/7", some 89⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 7.2.6 for shield bond", when := "when jacket is bonded to shield", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "bond between the jacket and shield" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/8", some 90⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply plastic-coated steel corrugated armor over coated aluminum shield per ICEA", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩, ⟨UsLaw.Cfr.T7.«s1755.890», "h/5", some 76⟩], quote := "single plastic coated steel corrugated armor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/9", some 91⟩, rules := [{ kind := .permission, who := "manufacturer", what := "join successive steel armor lengths by cold/electric weld or soldering", quote := "lengths of steel armoring tapes may" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.3.3 for armor splices", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Armor splices must comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/10", some 92⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 6.3.1 for steel armor", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "corrugations and the application process" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/10/i", some 93⟩, rules := [{ kind := .duty, who := "manufacturer", what := "align armor corrugations with coated aluminum shield corrugations", quote := "corrugations of the armor tape must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/10/ii", some 94⟩, rules := [{ kind := .duty, who := "manufacturer", what := "register overlapped portions of armor tape in contact at outer edge", quote := "Overlapped portions of the armor tape" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/11", some 95⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply armoring material to enable cable to pass cold bend test", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "armoring material must be so applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/12", some 96⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use ECCS tape plastic-coated on both sides per ICEA 6.2.8", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "6-mil steel tape must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "h/13", some 97⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA-S-84-608-1988 paragraph 7.2.6 for armor bond", when := "when jacket bonded to steel armor", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "bond between the jacket and armor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "j/1", some 99⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 7.2 for jacket", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "jacket must comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "j/2", some 100⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 7.2.1 for raw materials", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "raw materials used for the cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "j/3", some 101⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 7.2.3 and 7.2.4", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Jacketing material removed from or tested" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "j/4", some 102⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 7.2.2 for jacket thickness", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "thickness of the jacket must comply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "k", some 103⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.1 for conductor resistance", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "resistance of any conductor in a" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.2 for resistance unbalance", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "direct current resistance unbalance between the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure resistance unbalance between tip and ring is random", quote := "resistance unbalance between tip and ring" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.3 for mutual capacitance", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "average mutual capacitance of all pairs" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.4 for capacitance difference", cond := ["cable has 75 pairs or greater"], refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "capacitance difference for completed cables having" },
-        { kind := .procedure, who := "tester", what := "select inner and outer pairs from both sides of screen", when := "measuring screened cable", quote := "inner and outer pairs must be" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.5 for capacitance unbalance", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "capacitance unbalance as measured on the" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.5 for compartment unbalances", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "within each group of multigroup cables" },
-        { kind := .procedure, who := "tester", what := "include in rms value all pair-to-pair unbalances measured separately", cond := ["cable has 25 pairs or less"], quote := "" },
-        { kind := .procedure, who := "tester", what := "include in rms value pair-to-pair unbalances in separate compartments", cond := ["cable has more than 25 pairs"], quote := "rms value must include the pair-to-pair" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.6 for pair-to-ground unbalance", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Pair-to-ground. The capacitance unbalance as" },
-        { kind := .procedure, who := "tester", what := "ground all pairs except pair under test to shield or armor", exc := ["super units", "ground within super unit"], quote := "all pairs except the pair under" },
-        { kind := .procedure, who := "tester", what := "leave screen tape floating during pair-to-ground unbalance test", quote := "screen tape must be left floating" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.7 attenuation requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "average attenuation of all pairs on" },
-        { kind := .duty, who := "manufacturer", what := "limit T1C cable maximum average attenuation per table at 1576 kHz", scope := "T1C cables over 12 pairs", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/7", some 12⟩], quote := "maximum average attenuation of all pairs" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.8 for FEXT loss", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "equal level far-end power sum" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.8 for NEXT loss", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "near-end power sum crosstalk loss (NEXT)" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 8.9 and 8.9.1 for NEXT", scope := "screened cables", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "NEXT as measured on the completed" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraphs 8.9 and 8.9.2 for T1C", scope := "T1C screened cable", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "For T1C screened cable the NEXT" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.11 for insulation resistance", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "insulation resistance of each insulated conductor" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.12 conductor insulation dielectric", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "insulation between conductors must comply with" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.13 core-to-shield dielectric", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "dielectric between the shield and/or armor" },
-        { kind := .procedure, who := "tester", what := "leave screen tape floating during core-to-shield dielectric test", quote := "screened cable the screen tape must" },
-        { kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-84-608-1988 paragraph 8.14 screen-to-core dielectric", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "dielectric between the screen tape and" },
-        { kind := .procedure, who := "tester", what := "leave cable shield and/or armor floating during screen-to-core test", quote := "cable shield and/or armor must be" },
-        { kind := .prohibition, who := "manufacturer", what := "allow ground, cross, short, or open circuit conditions in cable", quote := "having either a ground, cross, short" },
-        { kind := .permission, who := "tester", what := "exclude up to specified maximum number of varying pairs from calculations", quote := "maximum number of pairs in a" },
-        { kind := .permission, who := "tester", what := "eliminate allowable number of pairs if cable fails ground unbalance", cond := ["all individual pairs <= 3937 pF/km"], refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "capacitance unbalance-to-ground requirement and all" },
-        { kind := .duty, who := "manufacturer", what := "limit allowable individual pair resistance unbalance to 7 percent", amt := "7%", quote := "Resistance unbalance. Individual pair of 7" },
-        { kind := .duty, who := "manufacturer", what := "meet specified maximum conductor resistance limits by AWG", quote := "following table shows maximum conductor resistance" },
-        { kind := .permission, who := "manufacturer", what := "negotiate with customer for acceptance of defective cable <= 0.5% pairs", amt := "<= 0.5% pairs", scope := "cable 600 pair and above", quote := "negotiate with the customer for acceptance" },
-        { kind := .duty, who := "manufacturer", what := "meet compound flow test per ANSI/ICEA S-84-608-1988 at 80 °C", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "compound flow test specified in ANSI/ICEA" },
-        { kind := .duty, who := "manufacturer", what := "meet water penetration test specified in ANSI/ICEA S-84-608-1988 paragraph 9.2", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "water penetration test specified in ANSI/ICEA" },
-        { kind := .duty, who := "manufacturer", what := "meet cable cold bend test specified in ANSI/ICEA S-84-608-1988 paragraph 9.3", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "cable cold bend test specified in" },
-        { kind := .duty, who := "manufacturer", what := "meet cable impact test specified in ANSI/ICEA S-84-608-1988 paragraph 9.4", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "cable impact test specified in ANSI/ICEA" },
-        { kind := .duty, who := "manufacturer", what := "meet jacket notch test per ANSI/ICEA S-84-608-1988 paragraph 9.5", scope := "CACSP sheath design", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "jacket notch test specified in ANSI/ICEA" },
-        { kind := .duty, who := "manufacturer", what := "meet cable torsion test per ANSI/ICEA S-84-608-1988 paragraph 9.6", scope := "CACSP sheath design", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "cable torsion test specified in ANSI/ICEA" },
-        { kind := .permission, who := "manufacturer", what := "include sheath slitting cord in cable structure", exc := ["specified by end user"], quote := "Sheath slitting cord may be used" },
-        { kind := .duty, who := "manufacturer", what := "provide continuous, nonhygroscopic, nonwicking slitting cord with sufficient strength", when := "sheath slitting cord is used", quote := "continuous throughout a length of cable" },
-        { kind := .duty, who := "manufacturer", what := "identify cable per ANSI/ICEA S-84-608-1988 using white or silver ink", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Each length of cable must be" },
-        { kind := .duty, who := "manufacturer", what := "print jacket markings at intervals of not more than 0.6 meter", amt := "<= 0.6 m", quote := "regular intervals of not more than" },
-        { kind := .duty, who := "manufacturer", what := "provide sequentially numbered length markers per ICEA using white/silver ink", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "sequentially numbered length markers in accordance" },
-        { kind := .permission, who := "manufacturer", what := "factory terminate cables 100 pairs and larger in 25-pair modules", cond := ["requested by purchaser"], scope := "cables 100 pairs and larger", quote := "cables 100 pairs and larger may" },
-        { kind := .duty, who := "manufacturer", what := "use splicing modules meeting RUS Bulletin 345-54 and accepted by RUS", refs := [⟨UsLaw.Cfr.T7.«s1755.97», "", none⟩], quote := "splicing modules must meet the requirements" },
-        { kind := .purpose, who := "RUS", what := "describe acceptance tests for cable designs and major modifications", quote := "tests described in appendix A of" },
-        { kind := .power, who := "RUS", what := "determine what constitutes a major modification", quote := "What constitutes a major modification is" },
-        { kind := .duty, who := "manufacturer", what := "submit required certification and data for initial acceptance", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/i", some 108⟩, ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/ii", some 109⟩, ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/iii", some 110⟩, ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/iv", some 111⟩, ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/v", some 112⟩, ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/vi", some 113⟩], quote := "initial acceptance, the manufacturer must submit" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/A", some 105⟩, rules := [{ kind := .duty, who := "manufacturer", what := "consider pair-to-pair unbalance between adjacent pairs in layer in compartment", quote := "Between pairs adjacent in a layer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/B", some 106⟩, rules := [{ kind := .duty, who := "manufacturer", what := "consider unbalance between pairs in centers of 4 pairs or less", quote := "Between pairs in centers of 4" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C", some 107⟩, rules := [{ kind := .duty, who := "manufacturer", what := "consider unbalance between adjacent layers when inner layer has <= 6 pairs", quote := "Between pairs in adjacent layers in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/i", some 108⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit original signature certification of compliance with each specification section", quote := "original signature certification that the product" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/ii", some 109⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit Qualification Test Data per appendix A", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "Qualification Test Data, per appendix A" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/iii", some 110⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit to periodic plant inspections", quote := "To periodic plant inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/iv", some 111⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit certification regarding Buy American provisions of REA", refs := [⟨UsLaw.Usc.T7.«s901», "", none⟩], quote := "certification that the product does or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/v", some 112⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written user testimonials concerning field performance", quote := "Written user testimonials concerning field performance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/vi", some 113⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit other nonproprietary data deemed necessary by RUS branch chief", quote := "Other nonproprietary data deemed necessary by" },
-        { kind := .duty, who := "manufacturer", what := "submit compliance certification and Buy American certification annually by August 30", when := "by August 30 of each year", refs := [⟨UsLaw.Usc.T7.«s901», "", none⟩], quote := "requalification acceptance, the manufacturer must" },
-        { kind := .exemption, who := "manufacturer", what := "requalification submission for current year", cond := ["initial acceptance within 180 days of August 30"], quote := "requalification for that product will not" },
-        { kind := .procedure, who := "applicant", what := "address acceptance requests to Chairman, Technical Standards Committee A", quote := "Initial and requalification acceptance requests should" },
-        { kind := .duty, who := "manufacturer", what := "test shield and/or armor for continuity per ICEA paragraph 8.16", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "shield and/or armor of each length" },
-        { kind := .duty, who := "manufacturer", what := "test screen tape of screened cable for continuity per ICEA", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "screen tape of each length of" },
-        { kind := .duty, who := "manufacturer", what := "test dielectric strength between conductors and shield/armor per (k)(10)(ii)", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "Dielectric strength between conductors and shield" },
-        { kind := .duty, who := "manufacturer", what := "test dielectric strength between conductors and screen tape per (k)(10)(iii)", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "Dielectric strength between conductors and screen" },
-        { kind := .duty, who := "manufacturer", what := "test each conductor in completed cable for continuity per ICEA", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Each conductor in the completed cable" },
-        { kind := .duty, who := "manufacturer", what := "test dielectric strength between conductors per paragraph (k)(10)(i)", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "Dielectric strength between conductors, in each" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/vii", some 114⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test each conductor in preconnectorized cable for continuity", quote := "conductor in the completed preconnectorized cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/viii", some 115⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test each length of preconnectorized cable for split pairs", quote := "completed preconnectorized cable must be tested" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/ix", some 116⟩, rules := [{ kind := .duty, who := "manufacturer", what := "measure average mutual capacitance on all cables", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "average mutual capacitance must be measured" },
-        { kind := .exemption, who := "manufacturer", what := "testing remaining pairs on 100 percent basis", cond := ["first 100 pairs average 50 to 53 nF/km"], refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii", some 104⟩], quote := "remainder of the pairs need not" },
-        { kind := .duty, who := "manufacturer", what := "conduct quality assurance capability tests as frequently as required", quote := "Tests on a quality assurance basis" },
-        { kind := .duty, who := "manufacturer", what := "maintain electrical and physical test summary records for at least 3 years", when := "for at least 3 years", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/vi", some 113⟩, ⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/ix", some 116⟩], quote := "maintain suitable summary records for a" },
-        { kind := .procedure, who := "tester", what := "round off measurements per ANSI/ICEA S-84-608-1988 paragraph 1.3", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Measurements and computed values must be" },
-        { kind := .prohibition, who := "manufacturer", what := "repair shield or armor in cable supplied to end users", quote := "Repairs to the shield and/or armor" },
-        { kind := .permission, who := "manufacturer", what := "repair minor jacket defects 3 mm or less by heat fusing", amt := "<= 3 mm", quote := "Minor defects in jackets (defects having" },
-        { kind := .duty, who := "manufacturer", what := "ship cable on substantial reels preventing reeling and unreeling damage", quote := "cable must be shipped on reels" },
-        { kind := .duty, who := "manufacturer", what := "apply and secure thermal wrap to reel per ICEA paragraph 10.3", when := "when thermal reel wrap is supplied", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "thermal wrap must comply with the" },
-        { kind := .duty, who := "manufacturer", what := "securely fasten cable outer and inner ends to reel", quote := "outer end of the cable must" },
-        { kind := .prohibition, who := "manufacturer", what := "use spikes, staples, or fastening devices penetrating cable jacket", quote := "Spikes, staples, or other fastening devices" },
-        { kind := .duty, who := "manufacturer", what := "wind each length of cable on separate reel", exc := ["otherwise specified or agreed by purchaser"], quote := "Each length of cable must be" },
-        { kind := .duty, who := "manufacturer", what := "provide arbor hole admitting 63 mm spindle without binding", amt := "63 mm", quote := "arbor hole must admit a spindle" },
-        { kind := .duty, who := "manufacturer", what := "mark each reel plainly with rolling direction", quote := "Each reel must be plainly marked" },
-        { kind := .duty, who := "manufacturer", what := "stencil or label reel with ICEA 10.4 info and RUS designation", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "Each reel must be stenciled or" },
-        { kind := .duty, who := "manufacturer", what := "equip both cable ends with RUS-acceptable end caps upon shipment", quote := "both ends must be equipped with" },
-        { kind := .duty, who := "manufacturer", what := "protect preconnectorized splicing modules with RUS-accepted method during shipment", quote := "splicing modules must be protected to" },
-        { kind := .duty, who := "manufacturer", what := "equip underground duct cables with factory-installed pulling-eye per ICEA", scope := "underground duct applications", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/6", some 11⟩], quote := "factory-installed pulling-eye on the outer end" },
-        { kind := .duty, who := "tester", what := "perform qualification testing on sequential lengths of specified cable", scope := "Appendix A", quote := "All testing must be performed on" },
-        { kind := .prohibition, who := "tester", what := "expose qualification cable to temperatures exceeding 38 °C after cooldown", amt := "38 °C", scope := "Appendix A", quote := "not have been exposed to temperatures" },
-        { kind := .duty, who := "tester", what := "maintain Length A at 23 ±3 °C", amt := "10 ±0.2 m", scope := "Appendix A", quote := "Length A must be 10 ±0.2" },
-        { kind := .procedure, who := "tester", what := "prepare three coiled samples of Length B for electrical testing", amt := "12 ±0.2 m", scope := "Appendix A", quote := "Length B must be 12 ±0.2" },
-        { kind := .duty, who := "tester", what := "provide four lengths each of Lengths C, D, and E", scope := "Appendix A", quote := "Four lengths are required" },
-        { kind := .duty, who := "tester", what := "maintain two 3-meter lengths of Length F at 23 ±3 °C", amt := "3 m", scope := "Appendix A", quote := "Length F must be 3 meters" },
-        { kind := .procedure, who := "tester", what := "make qualification measurements at 23 ±3 °C unless specified otherwise", amt := "23 ±3 °C", scope := "Appendix A", quote := "Unless otherwise specified, all measurements" },
-        { kind := .procedure, who := "tester", what := "subject heat aged samples B, C, D, E to specified test sequence", scope := "Appendix A", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/ix", some 116⟩], quote := "samples are to be subjected to" },
-        { kind := .procedure, who := "tester", what := "measure initial capacitance and attenuation on Length B after 24-hour conditioning", scope := "Appendix A", quote := "measure the open circuit capacitance for" },
-        { kind := .procedure, who := "tester", what := "condition sample for 14 days at 65 ±2 °C and record filler exudation", amt := "14 days", scope := "Appendix A", quote := "condition the sample for 14 days" },
-        { kind := .duty, who := "manufacturer", what := "ensure heat-aged electrical parameters remain within specified 5 percent stability limits", amt := "<= 5%", scope := "Appendix A", quote := "stability of the electrical parameters after" },
-        { kind := .procedure, who := "tester", what := "prepare 10-meter section of Length B with 6 mm holes for water immersion", scope := "Appendix A", quote := "Prepare the sample by removing the" },
-        { kind := .procedure, who := "tester", what := "measure mutual capacitance initially, after 24 hours, and after 30 days", scope := "Appendix A", quote := "Remeasure the mutual capacitance after the" },
-        { kind := .duty, who := "manufacturer", what := "maintain average mutual capacitance within 5 percent after water immersion", amt := "<= 5%", scope := "Appendix A", quote := "average mutual capacitance must be within" },
-        { kind := .duty, who := "manufacturer", what := "limit core water penetration under Option A or Option B", amt := "<= 6 g (Option A), <= 127 mm (Option B)", scope := "Appendix A", quote := "weight of water that penetrated into" },
-        { kind := .procedure, who := "tester", what := "prepare Length D and apply 67 N load for one minute under 1.5 V", amt := "67 N", scope := "Appendix A", quote := "Apply a constant load of 67" },
-        { kind := .duty, who := "manufacturer", what := "attain minimum jacket slip strength of 67 newtons per ASTM D 4565-90a", amt := ">= 67 N", scope := "Appendix A", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "a/7", some 12⟩], quote := "minimum jacket slip strength of 67" },
-        { kind := .procedure, who := "tester", what := "expose separate samples to 100 cycles at 90 percent relative humidity", amt := "100 cycles", scope := "Appendix A", quote := "expose the test sample to 100" },
-        { kind := .procedure, who := "tester", what := "subject separate samples to 10 temperature cycles from -40 °C to +60 °C", amt := "10 cycles", scope := "Appendix A", quote := "10 cycles of temperature between" },
-        { kind := .procedure, who := "tester", what := "condition control sample lengths at 23 ±3 °C for at least 48 hours", amt := ">= 48 hours", scope := "Appendix A", quote := "maintained at 23 ±3 °C for" },
-        { kind := .procedure, who := "tester", what := "repeat tests (III)(2) through (III)(5)(c) on control sample using Length A", scope := "Appendix A", refs := [⟨UsLaw.Cfr.T7.«s1755.890», "ii/C/ix", some 116⟩], quote := "Repeat steps (III)(2) through (III)(5)(c)" },
-        { kind := .duty, who := "manufacturer", what := "withstand 15 kV peak surge between conductors and 25 kV to shield", amt := "15 kV, 25 kV", scope := "Appendix A", quote := "capable of withstanding without damage," },
-        { kind := .permission, who := "applicant", what := "use suggested reporting formats in section (V)", scope := "Appendix A", quote := "suggested formats that may to be" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 59, some 60, some 61, some 63, some 64, some 65, some 67, some 68, some 69, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116] }
-
-noncomputable def c_s1755_900 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/1", some 1⟩, rules := [{ kind := .definition, who := "ADSS", what := "all dielectric self-supporting", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/2", some 2⟩, rules := [{ kind := .definition, who := "ASTM", what := "American Society for Testing and Materials", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/3", some 3⟩, rules := [{ kind := .definition, who := "°C", what := "Centigrade temperature scale", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/4", some 4⟩, rules := [{ kind := .definition, who := "dB", what := "decibel", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/5", some 5⟩, rules := [{ kind := .definition, who := "CSM", what := "central strength member", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/6", some 6⟩, rules := [{ kind := .definition, who := "dB/km", what := "decibels per 1 kilometer", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/7", some 7⟩, rules := [{ kind := .definition, who := "ECCS", what := "electrolytic chrome coated steel", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/8", some 8⟩, rules := [{ kind := .definition, who := "EIA", what := "Electronic Industries Alliance", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/9", some 9⟩, rules := [{ kind := .definition, who := "EIA/TIA", what := "Electronic Industries Alliance/Telecommunications Industry Association", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/10", some 10⟩, rules := [{ kind := .definition, who := "FTTH", what := "fiber-to-the-home", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Gbps", what := "gigabit per second or Gbit/s", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/12", some 12⟩, rules := [{ kind := .definition, who := "GE", what := "General Electric", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/13", some 13⟩, rules := [{ kind := .definition, who := "HDPE", what := "high density polyethylene", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/14", some 14⟩, rules := [{ kind := .definition, who := "ICEA", what := "Insulated Cable Engineers Association, Inc.", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/15", some 15⟩, rules := [{ kind := .definition, who := "Km", what := "kilometer or kilometers", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/16", some 16⟩, rules := [{ kind := .definition, who := "LDPE", what := "low density polyethylene", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/17", some 17⟩, rules := [{ kind := .definition, who := "m", what := "meter or meters", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/18", some 18⟩, rules := [{ kind := .definition, who := "Max.", what := "maximum", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/19", some 19⟩, rules := [{ kind := .definition, who := "Mbit", what := "megabits", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/20", some 20⟩, rules := [{ kind := .definition, who := "MDPE", what := "medium density polyethylene", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/21", some 21⟩, rules := [{ kind := .definition, who := "MHz-km", what := "megahertz-kilometer", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/22", some 22⟩, rules := [{ kind := .definition, who := "Min.", what := "minimum", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/23", some 23⟩, rules := [{ kind := .definition, who := "MFD", what := "mode-field diameter", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/24", some 24⟩, rules := [{ kind := .definition, who := "nm", what := "nanometer or nanometers", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/25", some 25⟩, rules := [{ kind := .definition, who := "N", what := "newton or newtons", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/26", some 26⟩, rules := [{ kind := .definition, who := "NA", what := "numerical aperture", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/27", some 27⟩, rules := [{ kind := .definition, who := "NESC", what := "National Electrical Safety Code", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/28", some 28⟩, rules := [{ kind := .definition, who := "OC", what := "optical cable", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/29", some 29⟩, rules := [{ kind := .definition, who := "O.D.", what := "outside diameter", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/30", some 30⟩, rules := [{ kind := .definition, who := "OF", what := "optical fiber", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/31", some 31⟩, rules := [{ kind := .definition, who := "OSHA", what := "Occupational Safety and Health Administration", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/32", some 32⟩, rules := [{ kind := .definition, who := "OTDR", what := "optical time domain reflectometer", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/33", some 33⟩, rules := [{ kind := .definition, who := "%", what := "percent", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/34", some 34⟩, rules := [{ kind := .definition, who := "ps/(nm · km)", what := "picosecond per nanometer times kilometer", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/35", some 35⟩, rules := [{ kind := .definition, who := "ps/(nm 2 · km)", what := "picosecond per nanometer squared times kilometer", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/36", some 36⟩, rules := [{ kind := .definition, who := "PMD", what := "polarization mode dispersion", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/37", some 37⟩, rules := [{ kind := .definition, who := "RUS", what := "Rural Utilities Service", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/38", some 38⟩, rules := [{ kind := .definition, who := "s", what := "second or seconds", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/39", some 39⟩, rules := [{ kind := .definition, who := "SI", what := "International System (of Units)", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "a/40", some 40⟩, rules := [{ kind := .definition, who := "µm", what := "micrometer", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.900», "b", some 41⟩, rules := [{ kind := .definition, who := "Accept; Acceptance", what := "Agency notice by letter or fax that product meets requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Agency", what := "Rural Utilities Service", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Armor", what := "metal tape under outer cable jacket for protection", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Attenuation", what := "loss of power as light travels in fiber", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Bandwidth", what := "range of signal frequencies transmittable with defined loss", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Birefringence", what := "decomposition of light pulse into two polarized pulses", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Cable cutoff wavelength", what := "shortest wavelength for single mode transmission in optical cable", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Chromatic dispersion", what := "broadening of light pulse travelling down optical fiber", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Cladding", what := "outer layer of optical fiber fused to core", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Core", what := "central region of optical waveguide with higher refractive index", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Cutoff wavelength", what := "shortest wavelength where only fundamental mode can propagate", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Dielectric cable", what := "cable having neither metallic members nor conductive elements", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Differential group delay", what := "arrival time differential of two polarized light components", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Graded Refractive Index Profile", what := "optical fiber refractive index profile smoothly varying with radius", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "List of Acceptable Materials", what := "latest edition of RUS Informational Publication 344-2", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Loose tube buffer", what := "protective tube loosely containing optical fibers within cable", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Matched cable", what := "cable where splice loss calculated by formula is ≤0.06 dB", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Mil", what := "measurement unit indicating one thousandth of an inch", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Minimum bending diameter", what := "smallest diameter maintainable while bending cable without degrading performance", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Mode-field diameter", what := "diameter of cross-sectional area where majority of light travels", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Multimode fiber", what := "optical fiber where light travels in multiple bound modes", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Numerical Aperture (NA)", what := "parameter indicating acceptance angle of light into fiber", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Optical fiber", what := "any fiber made of dielectric material that guides light", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Optical point discontinuities", what := "localized deviations of optical fiber loss characteristic", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Optical waveguide", what := "any structure capable of guiding optical power", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Polarization mode dispersion", what := "average differential group delays of two polarized light components", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "PMDQ", what := "statistical upper bound for PMD coefficient of cable link", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Ribbon", what := "planar array of parallel optical fibers", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Shield", what := "conductive metal tape placed under jacket for protection", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Single mode fiber", what := "optical fiber in which only one mode propagates", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Step Refractive Index Profile", what := "index profile with uniform core, sharp decrease, uniform cladding", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" },
-        { kind := .definition, who := "Tight tube buffer", what := "buffer layer tightly surrounding fiber in contact with coating", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "", none⟩], quote := "" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s1755_901 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.901»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "a", some 0⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "listed materials are incorporated by reference where noted", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "b", some 1⟩, rules := [{ kind := .effect, who := "ANSI/IEEE C2-2007", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "p", some 119⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "k", some 75⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "n", some 87⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "c/1", some 3⟩, rules := [{ kind := .effect, who := "ICEA S-110-717", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.903», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "b", some 21⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "c", some 32⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "d", some 41⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "e", some 42⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "f", some 47⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "g", some 51⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "l", some 78⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "n", some 87⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "p", some 103⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "u", some 131⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "c/2", some 4⟩, rules := [{ kind := .effect, who := "ANSI/ICEA S-87-640", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "b", some 19⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "c", some 30⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "d", some 37⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "e", some 40⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "l", some 75⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "m", some 94⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "n", some 104⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "p", some 119⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "q", some 129⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "b", some 21⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "g", some 51⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "l", some 78⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "o", some 93⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "p", some 103⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "s", some 124⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "d/1", some 6⟩, rules := [{ kind := .effect, who := "ASTM A 640", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "n", some 104⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "d/2", some 7⟩, rules := [{ kind := .effect, who := "ASTM B 736", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "m", some 94⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "j", some 65⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "d/3", some 8⟩, rules := [{ kind := .effect, who := "ASTM D 4565", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "c", some 30⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "m", some 94⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "c", some 32⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "j", some 65⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "d/4", some 9⟩, rules := [{ kind := .effect, who := "ASTM D 4566", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "f", some 50⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "t", some 127⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "d/5", some 10⟩, rules := [{ kind := .effect, who := "ASTM D 4568", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "h", some 62⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "e/1", some 12⟩, rules := [{ kind := .effect, who := "TIA/EIA Standard 455-3A", what := "incorporated by reference", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "e/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "f", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "f/1", some 15⟩, rules := [{ kind := .effect, who := "ITU-T Recommendation G.652", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "b", some 19⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "q", some 129⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "b", some 21⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "o", some 93⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "f/2", some 16⟩, rules := [{ kind := .effect, who := "ITU-T Recommendation G.655", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "b", some 19⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "q", some 129⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "f/3", some 17⟩, rules := [{ kind := .effect, who := "ITU-T Recommendation G.656", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "b", some 19⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "q", some 129⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "f/4", some 18⟩, rules := [{ kind := .effect, who := "ITU-T Recommendation G.657", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "b", some 19⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "q", some 129⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.901», "f/5", some 19⟩, rules := [{ kind := .effect, who := "ITU-T Recommendation L.58", what := "incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "a", some 0⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1755_902 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.902»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a", some 0⟩, rules := [{ kind := .purpose, who := "RUS", what := "state scope and intended audience for fiber optic cable specification", quote := "Scope. This section is intended for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "SI units", what := "govern as controlling units in this part", quote := "Specification requirements are given in SI units" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "fibers", what := "glass optical waveguides having directly applied protective coatings", quote := "are called “fibers,” herein." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/1/iii", some 4⟩, rules := [{ kind := .permission, who := "cable core", what := "complete cable core with fillers, strength members, wraps, tapes", quote := "Fillers, strength members, core wraps, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "fill tubes and interstices with water-excluding material or swellable elements", quote := "are filled with a suitable material or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/1/v", some 6⟩, rules := [{ kind := .permission, who := "cable structure", what := "include shield, armor, or embedded strength members under jacket", quote := "A shield or armor or combination thereof" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "buried cable", what := "include armor under the outer jacket", quote := "Buried installation requires armor under the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/1/vii", some 8⟩, rules := [{ kind := .permission, who := "self-supporting cable", what := "extrude outer jacket over support messenger and core", quote := "outer jacket may be extruded over" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/1/viii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design mid-span cables for easy access and properly secure components", quote := "must be designed for easy mid-span" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/2", some 10⟩, rules := [{ kind := .duty, who := "cables", what := "meet ANSI/ICEA S-87-640 normal temperature ranges", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "normal temperature ranges for cables must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/3", some 11⟩, rules := [{ kind := .duty, who := "cables", what := "meet standard installation tensile rating of 2670 N", exc := ["micro type cables utilizing less stress"], amt := "2670 N", quote := "standard installation tensile rating for cables is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/4", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide cable design with sag and tension tables", quote := "manufacturer must provide a cable design with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/5", some 13⟩, rules := [{ kind := .duty, who := "cable", what := "maintain minimum bend diameters under loaded and unloaded conditions", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "cable must have the minimum bend" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/6", some 14⟩, rules := [{ kind := .duty, who := "cable", what := "fully color code fibers for individual and group identification", quote := "cable is fully color coded so that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/7", some 15⟩, rules := [{ kind := .duty, who := "cables", what := "demonstrate compliance with qualification testing requirements", quote := "Cables must demonstrate compliance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/8", some 16⟩, rules := [{ kind := .permission, who := "Agency", what := "allow optical cable designs not specifically addressed", cond := ["accepted by the Agency"], quote := "Optical cable designs not specifically addressed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/9", some 17⟩, rules := [{ kind := .duty, who := "cable vendor", what := "obtain Agency Technical Standards Committee acceptance for loan-funded sales", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "a/8", some 16⟩], quote := "All cables sold to RUS telecommunications" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "a/10", some 18⟩, rules := [{ kind := .purpose, who := "Agency", what := "intend optical fibers carry signals of wavelength range simultaneously", quote := "Agency intends that the optical fibers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/1", some 20⟩, rules := [{ kind := .duty, who := "solid glass optical fibers", what := "consist of cylindrical core and cladding covered by coating", quote := "solid glass optical fibers must consist" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/2", some 21⟩, rules := [{ kind := .duty, who := "optical fibers", what := "meet zero-dispersion fiber attributes of specified ITU-T standards", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "f", some 14⟩], quote := "Optical fibers must meet the fiber" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/3", some 22⟩, rules := [{ kind := .duty, who := "optical fibers", what := "meet non-zero-dispersion fiber attributes of specified ITU-T recommendations", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "f", some 14⟩], quote := "Non-zero-dispersion. Optical fibers must meet" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/4", some 23⟩, rules := [{ kind := .duty, who := "optical fibers", what := "meet multimode requirements of ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Multimode fibers. Optical fibers must meet" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/5", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "manufacture single mode fibers to matched cable MFD tolerance", exc := ["otherwise specified by the buyer"], refs := [⟨UsLaw.Cfr.T7.«s1755.900», "b", some 41⟩], quote := "single mode fiber cables delivered to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/6", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "manufacture fibers to 9.2 µm MFD when unspecified", exc := ["end user accepts different MFD"], amt := "9.2 µm, ±0.5 µm", quote := "fibers must be manufactured to an" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/7", some 26⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "include factory splices in optical fibers", quote := "Factory splices are not allowed." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/8", some 27⟩, rules := [{ kind := .duty, who := "optical fiber", what := "coat fiber with suitable protective material meeting dimensional requirements", amt := "250 ±15 µm, 1.0 N to 9.0 N", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "optical fiber must be coated with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/9", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain same type optical fibers in single cable length", exc := ["otherwise specified by end user"], quote := "All optical fibers in any single" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "b/10", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "report optical fiber dimensions per ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "dimensions and data reporting must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "c/1", some 31⟩, rules := [{ kind := .duty, who := "protective container", what := "maintain clearance and low friction allowing thermal expansion without constraint", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "c/2", some 32⟩, rules := [{ kind := .duty, who := "single mode loose tube cables", what := "design tubes for maximum 6.096 meters mid-span buffer exposure", amt := "6.096 m", quote := "tubes for single mode loose tube" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "c/3", some 33⟩, rules := [{ kind := .duty, who := "tight tube buffer", what := "include soft intermediate buffer and be strippable", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "must have an intermediate soft buffer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "c/4", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "c/4/i", some 35⟩, rules := [{ kind := .duty, who := "buffer tubes", what := "limit shrinkback to 5 percent under test", amt := "5 percent", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "Shrinkback must not exceed 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "c/4/ii", some 36⟩, rules := [{ kind := .duty, who := "buffer tube", what := "show no cracking after cold bend test at −30 °C", amt := "−30 ±1 °C", quote := "tube must show no evidence of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "d/1", some 38⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "identify each fiber and unit per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "d/2", some 39⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "designate identification colors compliant with cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/1", some 41⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "identify each ribbon per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/2", some 42⟩, rules := [{ kind := .duty, who := "end user", what := "specify ribbon fiber count", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/3", some 43⟩, rules := [{ kind := .duty, who := "end user and manufacturer", what := "agree on ribbon dimensions per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/4", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/4/i", some 45⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "measure ribbon dimension per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/4/ii", some 46⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "evaluate ribbon twist resistance per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/4/iii", some 47⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "evaluate cabled ribbon permanent twist per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/4/iv", some 48⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "evaluate ribbon fiber separability per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "e/5", some 49⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "ensure ribbons meet cited strippability standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "f/1", some 51⟩, rules := [{ kind := .effect, who := "strength members", what := "deemed not part of support messenger for self-supporting cable", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "f/2", some 52⟩, rules := [{ kind := .permission, who := "cable manufacturer", what := "use metallic or nonmetallic strength members", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "f/3", some 53⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "ensure combined strength members support stress and protect cable", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "f/4", some 54⟩, rules := [{ kind := .permission, who := "cable manufacturer", what := "incorporate strength members into core by specified methods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "f/5", some 55⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "limit support member or filler splices to one per kilometer", amt := "1 splice per kilometer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "f/6", some 56⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "ensure dielectric strength withstands 15 kilovolts for 3 seconds", amt := "15 kilovolts, 3 seconds", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "g/1", some 58⟩, rules := [{ kind := .permission, who := "cable manufacturer", what := "assemble protected fibers with optional members into cylindrical group", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "g/2", some 59⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "ensure cylindrical groups larger than 24 fibers meet section requirements", cond := ["group exceeds 24 fibers"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "g/3", some 60⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "use non-hygroscopic dielectric core binders or render by gel", cond := ["threads or tapes used with water-blocking elements"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "g/4", some 61⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "use non-hygroscopic dielectric unit binders and required colors", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "f/2", some 52⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "f/3", some 53⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "h/1", some 63⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "apply filling compound or water blocking elements to core", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "h/2", some 64⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "ensure water blocking materials are homogeneous, nontoxic, and stabilized", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "h/3", some 65⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "submit ASTM D 4568 test data and meet performance criteria", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩, ⟨UsLaw.Cfr.T7.«s1755.902», "m/9", some 103⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "j/1", some 68⟩, rules := [{ kind := .permission, who := "cable manufacturer", what := "apply one or more layers of dielectric material over core", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "j/2", some 69⟩, rules := [{ kind := .purpose, who := "core wrap", what := "provide heat barrier or contain core", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "k/1", some 71⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "apply inner jackets directly over core or strength members", cond := ["design has more than one jacket"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "k/2", some 72⟩, rules := [{ kind := .permission, who := "cable manufacturer", what := "include inner jacket for armored or unarmored cable", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "k/3", some 73⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "use outer jacket material for inner jacket per specifications", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "m/4", some 98⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "k/4", some 74⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "maintain minimum inner jacket thickness of 0.35 mm", amt := "0.35 mm min, 0.5 mm nominal", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/1", some 76⟩, rules := [{ kind := .duty, who := "outer jacket", what := "provide tough, flexible, protective covering withstanding environment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/2", some 77⟩, rules := [{ kind := .duty, who := "outer jacket", what := "be free from imperfections, smooth, and concentric", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/3", some 78⟩, rules := [{ kind := .duty, who := "outer jacket", what := "contain antioxidant and at least 2.35 percent furnace black", amt := "2.35 percent", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/4", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/4/i", some 80⟩, rules := [{ kind := .duty, who := "outer jacket raw material", what := "conform to cited standard for Type L1 LDPE", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/4/ii", some 81⟩, rules := [{ kind := .duty, who := "outer jacket raw material", what := "conform to cited standard for Type L2 LLDPE", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/4/iii", some 82⟩, rules := [{ kind := .duty, who := "outer jacket raw material", what := "conform to cited standard for Type M MDPE", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/4/iv", some 83⟩, rules := [{ kind := .duty, who := "outer jacket raw material", what := "conform to cited standard for Type H HDPE", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/5", some 84⟩, rules := [{ kind := .duty, who := "outer jacket raw material", what := "maintain average carbon particle size at or below 20 nm", amt := "20 nm", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/6", some 85⟩, rules := [{ kind := .duty, who := "outer jacket material", what := "meet performance requirements of Table 5.1 in cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/7", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/7/i", some 87⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "test jacket material density per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/7/ii", some 88⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "test tensile, yield strength, and elongation per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/7/iii", some 89⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "test jacket material absorption coefficient per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/7/iv", some 90⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "test environmental stress crack resistance per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/7/v", some 91⟩, rules := [{ kind := .procedure, who := "cable manufacturer", what := "test jacket shrinkage per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/8", some 92⟩, rules := [{ kind := .duty, who := "outer jacket", what := "meet jacket thickness requirements in cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "l/9", some 93⟩, rules := [{ kind := .permission, who := "cable manufacturer", what := "repair jackets per cited standard", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/1", some 95⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "apply plastic-coated steel armor with required overlap for buried cable", amt := "2 mm to 3.0 mm", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/2", some 96⟩, rules := [{ kind := .duty, who := "uncoated steel tape", what := "consist of ECCS meeting cited standard requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/3", some 97⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "limit armoring material thickness reduction to at most 10 percent", amt := "10 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/4", some 98⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "maintain electrical continuity of armor with at most one factory splice", exc := ["joint made in raw material"], amt := "1 splice per kilometer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/5", some 99⟩, rules := [{ kind := .duty, who := "armor tape section", what := "possess breaking strength at least 80 percent of unspliced section", cond := ["containing factory splice joint"], amt := "80 percent", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/6", some 100⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "bond overlap portions of armor tape to meet mechanical requirements", exc := ["flooding compound used over armor"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/7", some 101⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "apply armor tape enabling cable to pass temperature bend tests", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/8", some 102⟩, rules := [{ kind := .duty, who := "steel armor protective coating", what := "meet Type I, Class 2 coated metal requirements per ASTM B 736", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "m/9", some 103⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "ensure bond between armor and jacket is at least 525 N/m", cond := ["jacket bonded to armor"], amt := "525 N/m over 90 percent circumference", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/1", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/1/i", some 106⟩, rules := [{ kind := .duty, who := "support messenger strand section", what := "meet tensile strength and elongation requirements when tested", cond := ["strand contains joint"], amt := "29,500 N, 3.5 percent", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/1/ii", some 107⟩, rules := [{ kind := .duty, who := "support messenger wires", what := "resist fracture when tested per ASTM A 640 ductility procedures", cond := ["strand contains joints"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/1/iii", some 108⟩, rules := [{ kind := .duty, who := "cable manufacturer", what := "completely cover support strand with homogeneous flooding compound", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/1/iv", some 109⟩, rules := [{ kind := .duty, who := "flooding compound", what := "be nontoxic and present no dermal hazard", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/1/v", some 110⟩, rules := [{ kind := .duty, who := "flooding compound", what := "be free from dirt, metallic particles, and interfering foreign matter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/2", some 111⟩, rules := [{ kind := .permission, who := "Agency", what := "accept alternative self-supporting cable methods upon adequate justification", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/3", some 112⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/3/i", some 113⟩, rules := [{ kind := .duty, who := "jacket over support messenger", what := "meet minimum thickness requirements of ANSI/ICEA S-87-640 paragraph D.3", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "n/3/ii", some 114⟩, rules := [{ kind := .duty, who := "self-supporting aerial cable", what := "meet web dimension requirements of paragraph D.3", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "web dimension for self-supporting aerial cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "o/1", some 116⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include a sheath slitting cord or ripcord", quote := "sheath slitting cord or ripcord is optional" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "o/2", some 117⟩, rules := [{ kind := .duty, who := "sheath slitting cord", what := "slit jacket or armor without breaking", cond := ["sheath slitting cord is used"], amt := "1 meter, 23 ±5 °C", quote := "When a sheath slitting cord is used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "o/3", some 118⟩, rules := [{ kind := .duty, who := "sheath slitting cord", what := "meet sheath slitting cord test in paragraph (r)(1)", refs := [⟨UsLaw.Cfr.T7.«s1755.902», "ii/1", some 134⟩], quote := "meet the sheath slitting cord test described" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/1", some 120⟩, rules := [{ kind := .duty, who := "length of cable", what := "be permanently identified with compliant surface markings", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Each length of cable must be permanently identified" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/2", some 121⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use white or silver initial marking and follow remarking limits", quote := "color of the initial marking must be white" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/3", some 122⟩, rules := [{ kind := .duty, who := "length of cable", what := "be permanently labeled OPTICAL CABLE OC OPTICAL FIBER CABLE or OF", quote := "permanently labeled OPTICAL CABLE, OC" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/4", some 123⟩, rules := [{ kind := .duty, who := "length of cable", what := "be marked with telephone handset", cond := ["intended for direct burial installation"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "b", some 1⟩], quote := "intended for direct burial installation must be marked" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/5", some 124⟩, rules := [{ kind := .duty, who := "length of cable", what := "be identified as to manufacturer and year of manufacturing", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "identified as to the manufacturer and year" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/6", some 125⟩, rules := [{ kind := .duty, who := "length of cable", what := "mark number of fibers on jacket", quote := "number of fibers on the jacket must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/7", some 126⟩, rules := [{ kind := .duty, who := "completed cable", what := "have sequentially numbered length markers in METERS or FEET", amt := "2 feet, 1 meter, 3 millimeters", quote := "completed cable must have sequentially numbered length" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/8", some 127⟩, rules := [{ kind := .duty, who := "length marking", what := "agree with actual cable length within +1 percent and -0 percent", amt := "+ 1 percent, −0 percent", quote := "Agreement between the actual length of the cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "p/9", some 128⟩, rules := [{ kind := .duty, who := "cable", what := "meet Jacket Print Test of ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Cables must meet the Jacket Print Test" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "q", some 129⟩, rules := [{ kind := .duty, who := "finished cable", what := "comply with Table 2 G.652.B attributes", exc := ["otherwise specified by end user"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "f", some 14⟩], quote := "optical performance of a finished cable must comply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "q/i", some 130⟩, rules := [{ kind := .duty, who := "tester", what := "use attenuation methods per Table 8.4 of ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "attenuation methods must be per Table 8.4" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "q/ii", some 131⟩, rules := [{ kind := .duty, who := "cable", what := "have maximum attenuation of 0.1 dB at point of discontinuity", amt := "0.1 dB, 1310 nm, 1550 nm", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "maximum attenuation of 0.1 dB at a point" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "q/iii", some 132⟩, rules := [{ kind := .duty, who := "tester", what := "report cable cutoff wavelength per paragraph 8.5.1", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1755.901», "f", some 14⟩], quote := "cable cutoff wavelength (γcc) must be reported" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii", some 133⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test finished cables under standard mechanical conditions", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "tested by the manufacturer to determine compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/1", some 134⟩, rules := [{ kind := .duty, who := "cable", what := "meet Ripcord Functional Test of ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Ripcord Functional Test described in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/2", some 135⟩, rules := [{ kind := .duty, who := "cable", what := "meet Material Compatibility and Cable Aging Test", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Material Compatibility and Cable Aging" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/3", some 136⟩, rules := [{ kind := .duty, who := "cable", what := "meet Low and High Temperatures Bend Test", amt := "−30 °C, 60 °C", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable Low (−30 °C (−22 °F))" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/4", some 137⟩, rules := [{ kind := .duty, who := "cable", what := "meet compound flow test of ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the test described in paragraphs 7.23" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/5", some 138⟩, rules := [{ kind := .duty, who := "cable", what := "meet Flex Test described in ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Flex Test described in paragraphs 7.27" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/6", some 139⟩, rules := [{ kind := .duty, who := "cable", what := "meet water penetration test requirements of ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet paragraphs 7.28 through 7.28.2 of ANSI/ICEA" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/7", some 140⟩, rules := [{ kind := .duty, who := "cable", what := "meet Cable Impact Test described in ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable Impact Test described in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/8", some 141⟩, rules := [{ kind := .duty, who := "cable", what := "meet Cable Loading and Fiber Strain Test", exc := ["aerial self-supporting cables"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable Loading and Fiber Strain Test" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/9", some 142⟩, rules := [{ kind := .duty, who := "cable", what := "meet Cable Compressive Loading Test described in ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable Compressive Loading Test described" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/10", some 143⟩, rules := [{ kind := .duty, who := "cable", what := "meet Cable Twist Test described in ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable Twist Test described in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/11", some 144⟩, rules := [{ kind := .duty, who := "cable", what := "meet Cable Lighting Damage Susceptibility Test", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable Lighting Damage Susceptibility Test" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/12", some 145⟩, rules := [{ kind := .duty, who := "cable", what := "meet Cable External Freezing Test described in ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable External Freezing Test described" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/13", some 146⟩, rules := [{ kind := .duty, who := "cable", what := "meet Cable Temperature Cycling Test described in ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable Temperature Cycling Test described" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/14", some 147⟩, rules := [{ kind := .duty, who := "cable", what := "meet Cable Sheath Adherence Test described in ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "meet the Cable Sheath Adherence Test described" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15", some 148⟩, rules := [{ kind := .duty, who := "buried and underground loose tube single mode cable", what := "meet mid-span test attenuation limits", amt := "0.1 dB, 0.05 dB", scope := "mid-span applications with tube storage", quote := "meet the following mid-span test without exhibiting" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/i", some 149⟩, rules := [{ kind := .procedure, who := "tester", what := "install mid-span test specimen in pedestal or closure", amt := "6.096 meters, 3 inches, 12 inches", quote := "specimen must be installed in a commercially available" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/ii", some 150⟩, rules := [{ kind := .duty, who := "tester", what := "loosely constrain expressed buffer tubes during test", quote := "expressed buffer tubes must be loosely constrained" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/iii", some 151⟩, rules := [{ kind := .procedure, who := "tester", what := "place enclosure with installed cable in environmental chamber", amt := "20 feet", quote := "enclosure, with installed cable, must be placed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/iv", some 152⟩, rules := [{ kind := .duty, who := "manufacturer", what := "remove covers or demonstrate buffer tubes reach temperature equilibrium", quote := "manufacturer must demonstrate that the buffer tubes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/v", some 153⟩, rules := [{ kind := .duty, who := "tester", what := "measure attenuation of single mode fibers at 1550 ±10 nm", amt := "1550 ±10 nm", quote := "Measure the attenuation of single mode fibers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vi", some 154⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vi/A", some 155⟩, rules := [{ kind := .duty, who := "tester", what := "test loose tube single mode optical cable sample", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "e", some 11⟩], quote := "Loose tube single mode optical cable sample" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vi/B", some 156⟩, rules := [{ kind := .duty, who := "tester", what := "test Agency accepted 8 to 12 inch diameter pedestal or mimic", amt := "8 to 12 inch", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "e", some 11⟩], quote := "Agency accepted 8 to 12 inch" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vi/C", some 157⟩, rules := [{ kind := .duty, who := "tester", what := "use 6.096 meters mid-span opening for installation", amt := "6.096 meters", quote := "Mid-span opening for installation of loose" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vi/D", some 158⟩, rules := [{ kind := .duty, who := "tester", what := "apply 3 hours soak time", amt := "3 hours", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "e", some 11⟩], quote := "Section 5.1—3 hours soak time" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vi/E", some 159⟩, rules := [{ kind := .duty, who := "tester", what := "apply Test Condition C-2 temperature limits", amt := "−40 °C, 70 °Celsius", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "e", some 11⟩], quote := "minimum −40 °C (−40 °F) and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vi/F", some 160⟩, rules := [{ kind := .duty, who := "tester", what := "measure statistically representative transmitting fibers in express buffer tubes", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "e", some 11⟩], quote := "statistically representative amount of transmitting fibers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vi/G", some 161⟩, rules := [{ kind := .prohibition, who := "tester", what := "handle or move buffer tubes during cycling or measurements", quote := "buffer tubes in the closure or pedestal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/15/vii", some 162⟩, rules := [{ kind := .duty, who := "cable", what := "meet attenuation limits and show no fracture or degradation", amt := "0.1 dB, 0.05 dB, 23 °C", quote := "not exceed a maximum increase of 0.1" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16", some 163⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/i", some 164⟩, rules := [{ kind := .duty, who := "aerial self-supporting cable", what := "meet static tensile test of ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Aerial self-supporting cable must meet the test" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/ii", some 165⟩, rules := [{ kind := .duty, who := "aerial self-supporting cable", what := "meet ANSI/ICEA S-87-640 paragraphs D.4.2 through D.4.2.3", quote := "must meet the test described in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/iii", some 166⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit instructions for handling the cable", quote := "A set of instructions for handling" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/iv", some 167⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit OSHA Material Safety Data Sheets for all components", quote := "OSHA Material Safety Data Sheets for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/v", some 168⟩, rules := [{ kind := .duty, who := "manufacturer", what := "agree to periodic plant inspections", quote := "Agree to periodic plant inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/vi", some 169⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/vi/A", some 170⟩, rules := [{ kind := .duty, who := "manufacturer", what := "complete final assembly or manufacture in eligible countries", quote := "Final assembly or manufacture of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/vi/B", some 171⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure domestic and eligible country component cost exceeds 50 percent", quote := "more than 50 percent of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/vii", some 172⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written user testimonials concerning performance", quote := "Written user testimonials concerning performance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/viii", some 173⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit other nonproprietary data deemed necessary", quote := "Other nonproprietary data deemed necessary." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/ix", some 174⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/x", some 175⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/xi", some 176⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.902», "ii/16/xii", some 177⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 51, some 52, some 53, some 54, some 55, some 56, some 58, some 59, some 60, some 61, some 63, some 64, some 65, some 68, some 69, some 71, some 72, some 73, some 74, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 116, some 117, some 118, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 171, some 172, some 173, some 174, some 175, some 176, some 177] }
-
-noncomputable def c_s1755_903 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.903»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a", some 0⟩, rules := [{ kind := .purpose, who := "Agency", what := "cover requirements for fiber optic service entrance cables", scope := "aerial, underground, or buried installations", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "Agency", what := "SI units govern; English units are for information", quote := "SI units which are the controlling units" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "fibers", what := "glass fibers having directly-applied protective coatings", quote := "optical waveguides are glass fibers having" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/1/iii", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "complete cable core with fillers, strength members, wraps", quote := "may complete the cable core" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "fill core, buffer tubes, and interstices to exclude water", quote := "filled with a suitable material or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/1/v", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include shield, armor, or embedded strength members under jacket", quote := "may be included under the jacket" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/1/vi", some 7⟩, rules := [{ kind := .other, who := "Agency", what := "recommends use of armor under outer jacket for protection", quote := "recommended the use of armor under" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/1/vii", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "extrude outer jacket over support messenger and core", cond := ["self-supporting cable"], quote := "outer jacket may be extruded over" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/1/viii", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "embed or extrude toning elements with outer jacket", quote := "may have toning elements embedded or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/2", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "color code cable to distinguish each fiber individually", quote := "cable is fully color coded so" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/3", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "demonstrate compliance with qualification testing requirements", quote := "must demonstrate compliance with the qualification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/4", some 12⟩, rules := [{ kind := .permission, who := "Agency", what := "allow optical cable designs not specifically addressed", refs := [⟨UsLaw.Cfr.T7.«s1755.903», "a/9", some 17⟩], quote := "designs not specifically addressed by this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/5", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "design cable for specified ICEA temperature ranges", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "must be designed for the temperatures" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/6", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet or exceed ICEA tensile ratings", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "must have ratings that are no" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/7", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide design with sag and tension tables", cond := ["self-supporting cables"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "b", some 1⟩], quote := "manufacturer must provide a cable design" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/8", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain specified minimum bend diameters under loaded/unloaded conditions", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "must have the minimum bend diameters" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/9", some 17⟩, rules := [{ kind := .duty, who := "seller", what := "obtain Agency Technical Standards Committee A acceptance for cables", cond := ["sold to RUS borrowers for projects"], quote := "must be accepted by the Agency's" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/10", some 18⟩, rules := [{ kind := .purpose, who := "Agency", what := "optical fibers carry signals of wavelength range simultaneously", quote := "Agency intends that the optical fibers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/11", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "establish quality assurance system meeting ICEA standard 1.8", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "responsible to establish a quality assurance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "a/12", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure cable meets paragraph 1.10 of ICEA S-110-717", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "cable made must meet paragraph 1.10" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/1", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make solid optical fibers continuous with core, cladding, coating", quote := "solid glass optical fibers must consist" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/2", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet ITU-T G.652 Table 2 attributes", exc := ["end user specifically asks for another"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "f", some 14⟩], quote := "Optical fibers must meet the fiber" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/2/i", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet ICEA S-110-717 Part 3 paragraph 3.3", cond := ["optical ribbon fibers"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "optical ribbon fibers must meet paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/2/ii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/3", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet ANSI/ICEA S-87-640 paragraphs 2.1 and 2.3.1", cond := ["multimode fibers"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Optical fibers must meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/4", some 27⟩, rules := [{ kind := .duty, who := "manufacturer", what := "manufacture single mode fibers to matched cable MFD tolerance", exc := ["otherwise specified by the buyer"], refs := [⟨UsLaw.Cfr.T7.«s1755.900», "b", some 41⟩], quote := "single mode fiber cables delivered to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/5", some 28⟩, rules := [{ kind := .duty, who := "manufacturer", what := "manufacture fibers to 9.2 µm MFD within ±0.5 µm", exc := ["buyer accepts different MFD"], when := "buyer does not specify MFD at 1310 nm", quote := "fibers must be manufactured to an" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/6", some 29⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "include factory splices in cable", quote := "Factory splices are not allowed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/7", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make all optical fibers in single length same type", exc := ["otherwise specified by end user"], quote := "All optical fibers in any single" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "b/8", some 31⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform fiber dimensions and reporting to ANSI/ICEA S-87-640", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "dimensions and data reporting must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "c/1", some 33⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide clearance and low friction in loose buffer tubes", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "loosely packaged must have a clearance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "c/2", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "c/2/i", some 35⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit loose tube shrinkback to 5 percent at 95 °C", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "Shrinkback must not exceed 5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "c/2/ii", some 36⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure cold bend specimens show no evidence of cracking", quote := "tube must show no evidence of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "c/3", some 37⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet ICEA S-110-717 Part 2 paragraph 2.4 coating requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Optical fiber coating must meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "c/3/i", some 38⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide continuous protective coverings of same material per length", exc := ["at splice locations"], quote := "coverings in any single length of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "c/3/ii", some 39⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep protective coverings free from holes, splits, and blisters", quote := "protective coverings must be free from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "c/3/iii", some 40⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "repair fiber coatings", quote := "Repairs to the fiber coatings are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "d", some 41⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify fibers and units per ICEA S-110-717 paragraphs 4.2-4.3", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Fibers within a unit and the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "e/1", some 43⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure strength members support stress and meet ICEA S-110-717", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Combined strength of all the strength" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "e/2", some 44⟩, rules := [{ kind := .permission, who := "manufacturer", what := "incorporate strength members as central support, filler, serving, or embedded", quote := "Strength members may be incorporated into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "e/3", some 45⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit splices to at most one per kilometer", quote := "contain no more than one splice" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "e/4", some 46⟩, rules := [{ kind := .duty, who := "manufacturer", what := "withstand 15 kV DC for 3 seconds between central member and armor", cond := ["cable has metallic central member"], quote := "dielectric strength between the optional armor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "f/1", some 48⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assemble protected fibers and strength members per ICEA S-110-717", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Protected fibers must be assembled with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "f/2", some 49⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit standard cylindrical core designs to 12 fibers or fewer", quote := "standard cylindrical group or core designs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "f/3", some 50⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use white or natural non-hygroscopic core binder threads or tapes", cond := ["threads or tapes used as binders"], quote := "colored either white or natural and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "g/1", some 52⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use filling/flooding compounds or water blocking elements", quote := "compounds or water blocking elements must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "g/1/i", some 53⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply filling compounds to loose tubes, interstices, and wraps", quote := "Filling compounds must be applied into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "g/1/ii", some 54⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply flooding compound sufficiently between jackets and armor", exc := ["uniform bonding per paragraph is achieved"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Flooding compounds must be sufficiently applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "g/1/iii", some 55⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure water blocking elements match or exceed filling/flooding compound performance", quote := "Water blocking elements must achieve equal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "g/2", some 56⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use homogeneous, nontoxic, nonhazardous, easily removed water blocking materials", quote := "materials must be homogeneous and uniformly" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "g/3", some 57⟩, rules := [{ kind := .duty, who := "manufacturer", what := "satisfy Agency of suitability of filling/blocking materials", quote := "individual cable manufacturer must satisfy the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "g/3/i", some 58⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure filling/flooding compound compatibility under ICEA S-110-717 paragraph 7.16", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "materials must be compatible with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "g/3/ii", some 59⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure water blocking element compatibility under ICEA S-110-717 paragraph 7.16", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "elements must be compatible with the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "h/1", some 61⟩, rules := [{ kind := .permission, who := "manufacturer", what := "apply overlapping layers of non-hygroscopic dielectric core wrap", quote := "one or more layers of non-hygroscopic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "h/2", some 62⟩, rules := [{ kind := .purpose, who := "manufacturer", what := "use core wraps as heat barrier or to contain core", quote := "core wrap(s) can be used to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "h/3", some 63⟩, rules := [{ kind := .duty, who := "manufacturer", what := "minimize voids between core wraps and core with filling compound", cond := ["core wraps are used"], refs := [⟨UsLaw.Cfr.T7.«s1755.903», "l/3", some 81⟩], quote := "sufficient filling compound must be applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/1", some 66⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply plastic-coated steel armor longitudinally with overlapping edge", cond := ["armor is used"], quote := "plastic coated steel armor must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/2", some 67⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use electrolytic chrome coated steel tape of 0.155 ±0.015 mm", quote := "uncoated steel tape must be electrolytic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/3", some 68⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit armor thickness reduction from corrugation to 10 percent", quote := "must not exceed 10 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/4", some 69⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep armor continuous with at most one joint per kilometer", quote := "armor of each length of cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/5", some 70⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain spliced armor breaking strength at minimum 80 percent", quote := "breaking strength of any section of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/6", some 71⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bond armor overlap portions to meet testing requirements", cond := ["cable contains no floodant over armor"], refs := [⟨UsLaw.Cfr.T7.«s1755.903», "r/1", some 110⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "r/2", some 111⟩], quote := "overlap portions of the armor tape" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/7", some 72⟩, rules := [{ kind := .duty, who := "manufacturer", what := "apply armor tape to meet testing requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.903», "r/1", some 110⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "r/2", some 111⟩], quote := "armor tape must be so applied" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/8", some 73⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure steel armor protective coating meets ASTM B 736", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "protective coating on the steel armor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "j/9", some 74⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain armor-jacket bond of at least 525 N/m over 90 percent", cond := ["jacket is bonded to plastic coated armor"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "d", some 5⟩], quote := "bond between the plastic coated armor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "k/1", some 76⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure integrated messenger provides adequate strength under weather loading", cond := ["self-supporting cable"], quote := "Integrated messenger(s) for self-supporting cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "k/2", some 77⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide sag and tension tables based on ANSI/IEEE C2-2007", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "b", some 1⟩], quote := "manufacturer must provide a cable design" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "l/1", some 79⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide tough, flexible outer jacket withstanding weather and stresses", quote := "outer jacket must provide the cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "l/2", some 80⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide jacket free from holes, splits, and blisters", quote := "jacket must be free from holes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "l/3", some 81⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet ANSI/ICEA S-87-640 paragraph 5.4 and jacket thickness minimums", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Jacket materials must meet the stipulations" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "l/4", some 82⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ICEA S-110-717 paragraph 5.5 for jacket repairs", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Jacket Repairs must meet the stipulations" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "l/5", some 83⟩, rules := [{ kind := .duty, who := "manufacturer", what := "test jacket per ANSI/ICEA S-87-640 paragraphs 7.6-7.11.2", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "jacket must be tested to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "m/1", some 85⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include sheath slitting cord", quote := "sheath slitting cord is optional" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "m/2", some 86⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide continuous non-wicking sheath slitting cord opening 1 meter", cond := ["sheath slitting cord is used"], quote := "continuous throughout a length of cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "n/1", some 88⟩, rules := [{ kind := .duty, who := "manufacturer", what := "permanently label outer jacket with designated text, maker, and year", quote := "Each length of cable must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "n/2", some 89⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark direct burial cable with telephone handset per ANSI/IEEE C2-2007", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "b", some 1⟩], quote := "marked with a telephone handset in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "n/3", some 90⟩, rules := [{ kind := .duty, who := "manufacturer", what := "mark number of fibers on jacket", quote := "Mark the number of fibers on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "n/4", some 91⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform identification and date marking to ICEA S-110-717 paragraph 6.1", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "identification and date marking must conform" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "n/5", some 92⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform length marking to ICEA S-110-717 paragraph 6.3", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "length marking must conform to paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/1", some 94⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure finished cable optical performance complies with ITU-T G.652 Table 2", exc := ["otherwise specified by end user"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "f", some 14⟩], quote := "optical performance of a finished cable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/1/i", some 95⟩, rules := [{ kind := .duty, who := "manufacturer", what := "measure optical attenuation per ANSI/ICEA S-87-640 Table 8.4", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "attenuation methods must be per Table" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/1/ii", some 96⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit attenuation at point of discontinuity to 0.1 dB maximum", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "maximum attenuation of 0.1 dB" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/1/iii", some 97⟩, rules := [{ kind := .duty, who := "manufacturer", what := "report cable cutoff wavelength per ANSI/ICEA S-87-640 paragraph 8.5.1", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "cutoff wavelength (γcc) must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/2", some 98⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ANSI/ICEA S-87-640 Tables 8.1, 8.2, and 8.3", cond := ["multimode optical fiber cable"], exc := ["otherwise specified by end user"], refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "finished cable must comply with Table" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/3", some 99⟩, rules := [{ kind := .duty, who := "manufacturer", what := "measure single mode attenuation using characterization lengths on master reels", quote := "attenuation measurements are to be made" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/4", some 100⟩, rules := [{ kind := .permission, who := "manufacturer", what := "apply characterization attenuation values to ship lengths under 1 km", cond := ["multimode cable ship length under 1 km"], quote := "before cutting to the ship lengths" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/5", some 101⟩, rules := [{ kind := .duty, who := "manufacturer", what := "measure attenuation per ANSI/ICEA S-87-640 Table 8.4", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "Attenuation must be measured per Table" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "o/6", some 102⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet multimode bandwidth minimums in ANSI/ICEA S-87-640 Table 8.2", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "bandwidth of multimode fibers in a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "p/1", some 104⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with ICEA S-110-717 Part 7 cable test requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "designs must meet the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "p/2", some 105⟩, rules := [{ kind := .duty, who := "manufacturer", what := "pass ANSI/ICEA S-87-640 section 7.21 bend test", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "All cables manufactured must meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "q/1", some 107⟩, rules := [{ kind := .permission, who := "manufacturer", what := "factory-terminate cable with connectors upon request", quote := "may be factory terminated with connectors" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "q/2", some 108⟩, rules := [{ kind := .duty, who := "manufacturer", what := "obtain Agency acceptance for connectors prior to use", quote := "All connectors must be accepted by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/1", some 110⟩, rules := [{ kind := .power, who := "Agency", what := "decide what constitutes a major modification of accepted design", quote := "What constitutes a major modification is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2", some 111⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit initial acceptance application documents", quote := "For initial acceptance, the manufacturer must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/i", some 112⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit original signature certification of full compliance", quote := "original signature certification that the product" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/ii", some 113⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit qualification test data demonstrating compliance", quote := "Qualification Test Data for demonstrating that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/iii", some 114⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit cable handling instructions", quote := "set of instructions for handling the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/iv", some 115⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit OSHA MSDS for all components", quote := "OSHA Material Safety Data Sheets for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/v", some 116⟩, rules := [{ kind := .duty, who := "manufacturer", what := "agree to periodic plant inspections", quote := "Agree to periodic plant inspections" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/vi", some 117⟩, rules := [{ kind := .duty, who := "manufacturer", what := "certify compliance with Buy American domestic origin provisions", refs := [⟨UsLaw.Cfr.T7.«s1755.903», "r/2/vi/A", some 118⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/vi/B", some 119⟩], quote := "certification stating whether the cable complies" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/vi/A", some 118⟩, rules := [{ kind := .duty, who := "manufacturer", what := "assemble or manufacture product in US or eligible countries", scope := "Buy American", quote := "completed in the United States or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/vi/B", some 119⟩, rules := [{ kind := .duty, who := "manufacturer", what := "use over 50 percent US or eligible country components", scope := "Buy American", quote := "product is more than 50 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/vii", some 120⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit written user testimonials on product performance", quote := "Written user testimonials concerning performance of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/2/viii", some 121⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit other nonproprietary data requested by Chief, TSB", quote := "Other nonproprietary data deemed necessary by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/3", some 122⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit recertification and test data by January every 3 years", refs := [⟨UsLaw.Cfr.T7.«s1755.903», "r/2/vi", some 117⟩], quote := "submit an original signature certification that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "r/4", some 123⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "address initial and requalification acceptance requests to Technical Standards Committee A", quote := "acceptance requests should be addressed to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "s/1", some 125⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep test records for 3 years and provide optical data", quote := "maintain suitable summary records for a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "s/2", some 126⟩, rules := [{ kind := .duty, who := "manufacturer", what := "round off values per ANSI/ICEA S-87-640 paragraph 1.3", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "rounded off to the number of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "t/1", some 128⟩, rules := [{ kind := .prohibition, who := "seller", what := "supply cable with repaired armor to end user", quote := "Repairs to the armor, when present," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "t/2", some 129⟩, rules := [{ kind := .permission, who := "manufacturer", what := "repair inner and outer jacket minor defects 3 mm or less", quote := "Minor defects in the inner and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "t/3", some 130⟩, rules := [{ kind := .permission, who := "manufacturer", what := "repair buffer tubes only in conjunction with fiber splicing", quote := "repair is permitted only in conjunction" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/1", some 132⟩, rules := [{ kind := .duty, who := "manufacturer", what := "package and mark cable per ICEA S-110-717 paragraph 6.5", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "c", some 2⟩], quote := "comply with paragraph 6.5, Packaging" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/2", some 133⟩, rules := [{ kind := .duty, who := "shipper", what := "secure thermal wrap between reel flanges for reels over 75 lbs", refs := [⟨UsLaw.Cfr.T7.«s1755.903», "u/3", some 134⟩], quote := "circumferential thermal wrap or other means" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3", some 134⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet Thermal Reel Wrap Test requirements", refs := [⟨UsLaw.Cfr.T7.«s1755.903», "u/3/i", some 135⟩, ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/A", some 137⟩], quote := "thermal wrap must meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/i", some 135⟩, rules := [{ kind := .duty, who := "tester", what := "test two 450 mm sequentially removed unheated cable samples", quote := "All testing must be performed on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/A", some 137⟩, rules := [{ kind := .procedure, who := "tester", what := "place two samples on insulating material", quote := "Place the two samples on an" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/B", some 138⟩, rules := [{ kind := .procedure, who := "tester", what := "tape thermocouples to jackets to measure temperature", quote := "Tape thermocouples to the jackets of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/C", some 139⟩, rules := [{ kind := .procedure, who := "tester", what := "cover one sample with thermal reel wrap", quote := "Cover one sample with the thermal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/D", some 140⟩, rules := [{ kind := .procedure, who := "tester", what := "expose samples to radiant heat source reaching minimum 71 °C", quote := "Expose the samples to a radiant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/E", some 141⟩, rules := [{ kind := .procedure, who := "tester", what := "position lamp 380 mm above jacket or equivalent height", quote := "height of the lamp above the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/F", some 142⟩, rules := [{ kind := .procedure, who := "tester", what := "record jacket temperatures after one hour exposure", quote := "jacket temperatures of the samples must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/G", some 143⟩, rules := [{ kind := .procedure, who := "tester", what := "compute temperature difference between jackets", quote := "Compute the temperature difference between jackets" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/3/ii/H", some 144⟩, rules := [{ kind := .duty, who := "manufacturer", what := "achieve at least 17 °C jacket temperature difference with wrap", quote := "must be greater than or equal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/4", some 145⟩, rules := [{ kind := .duty, who := "shipper", what := "seal cable ends to prevent entrance of moisture", quote := "Cable must be sealed at the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/5", some 146⟩, rules := [{ kind := .duty, who := "shipper", what := "secure outer end and fasten inner end of cable", quote := "end-of-pull (outer end) of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/6", some 147⟩, rules := [{ kind := .duty, who := "shipper", what := "use fasteners in manner preventing penetration of cable", quote := "used in a manner which will" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/7", some 148⟩, rules := [{ kind := .duty, who := "shipper", what := "provide minimum 44.5 mm arbor hole admitting spindle freely", quote := "minimum size arbor hole must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/8", some 149⟩, rules := [{ kind := .duty, who := "shipper", what := "plainly mark roll direction on each reel", quote := "plainly marked to indicate the direction" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/9", some 150⟩, rules := [{ kind := .duty, who := "shipper", what := "stencil or letter manufacturer name on each reel", quote := "Each reel must be stenciled or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/10", some 151⟩, rules := [{ kind := .duty, who := "shipper", what := "stencil or tag required identification data on each reel", quote := "following information must be either stenciled" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.903», "u/11", some 152⟩, rules := [{ kind := .duty, who := "shipper", what := "protect splicing modules on pre-connectorized cable during shipment", quote := "splicing modules must be protected to" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 43, some 44, some 45, some 46, some 48, some 49, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 61, some 62, some 63, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 76, some 77, some 79, some 80, some 81, some 82, some 83, some 85, some 86, some 88, some 89, some 90, some 91, some 92, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 104, some 105, some 107, some 108, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 125, some 126, some 128, some 129, some 130, some 132, some 133, some 134, some 135, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152] }
-
-noncomputable def c_s1755_910 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.910»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "manufacturers and users of outside plant housings and serving area interface systems", what := "state engineering and technical requirements for satisfactory outside plant performance", quote := "The purpose of this specification is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "a/2", some 2⟩, rules := [{ kind := .other, who := "housing and terminal requirements", what := "may change due to advances in technology, economic conditions, or factors", quote := "may be subject to change due to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "a/3", some 3⟩, rules := [{ kind := .power, who := "RUS", what := "evaluate other standard or unique test procedures and results individually", cond := ["other test procedures serve the same function"], quote := "RUS shall evaluate the test procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "a/4", some 4⟩, rules := [{ kind := .other, who := "manufacturer", what := "should review test requirements to develop an efficient testing schedule", quote := "manufacturer should carefully review all the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "a/5", some 5⟩, rules := [{ kind := .other, who := "personnel", what := "must observe safety precautions to prevent injury during hazardous testing", quote := "Safety precautions are necessary to prevent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "a/6", some 6⟩, rules := [{ kind := .effect, who := "RUS", what := "incorporates Underwriters Laboratories UL 94 fourth edition by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "incorporated by reference by RUS. This" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "a/7", some 7⟩, rules := [{ kind := .effect, who := "RUS", what := "incorporates referenced ASTM standards by reference", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "are incorporated by reference by RUS." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "b/1", some 9⟩, rules := [{ kind := .definition, who := "housing", what := "enclosure protecting contents from environmental elements, rodents, insects, vandalism, unauthorized access", quote := "The purpose of a housing is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "b/2", some 10⟩, rules := [{ kind := .definition, who := "Pedestals", what := "housings primarily intended to house, organize, and protect cable terminations", quote := "Pedestals are housings primarily intended" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "b/3", some 11⟩, rules := [{ kind := .definition, who := "Serving area interface (SAI) cabinets", what := "housings primarily intended to serve as connecting terminal between cables", quote := "Serving area interface (SAI) cabinets are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "b/4", some 12⟩, rules := [{ kind := .duty, who := "outside plant housing manufacturers", what := "manufacture housings in accordance with NEC, UL, OSHA, and applicable requirements", quote := "Outside plant housings shall be manufactured" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "c", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide sufficient installation and maintenance instructions printed with waterproof ink", quote := "Each product shall have available a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "prepare training package for technicians if requested by RUS or borrower", cond := ["requested by RUS, or an RUS borrower"], quote := "manufacturer shall prepare a training package" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/A", some 15⟩, rules := [{ kind := .duty, who := "manufacturer", what := "submit original signature certification of compliance with each specification section", quote := "Submit an original signature certification that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/B", some 16⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide qualification test data for initial acceptance", quote := "Provide qualification test data;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/C", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide OSHA Material Safety Data Sheets for the product", quote := "Provide OSHA Material Safety Data Sheets" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/D", some 18⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide detailed explanation concerning intended use and capacity", quote := "Provide a detailed explanation concerning the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/E", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide complete set of instructions, equipment organization, and splicing recommendations", quote := "Provide a complete set of instructions," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/F", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "agree to periodic plant inspections", quote := "Agree to periodic plant inspections;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/G", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "certify whether product complies with Buy American domestic origin provisions", quote := "Provide a certification that the product" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/H", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide user testimonials concerning field performance", quote := "Provide user testimonials concerning field performance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/I", some 23⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide product samples if requested by RUS", cond := ["requested by RUS"], quote := "Provide product samples if requested by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "ii/J", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide other data required by Chief, Outside Plant Branch (Telephone)", quote := "Provide any other data required by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx", some 25⟩, rules := [{ kind := .duty, who := "housing manufacturer", what := "observe cable manufacturer recommendations and provide strain relief for stub cables", quote := "Housings equipped with stub cables shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/A", some 26⟩, rules := [{ kind := .duty, who := "housing manufacturer", what := "comply with ASTM A 109-91 for mill galvanized steel", quote := "ASTM A 109-91;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/B", some 27⟩, rules := [{ kind := .duty, who := "housing manufacturer", what := "comply with ASTM A 366/A 366M-91 for mill galvanized steel", quote := "ASTM A 366/A 366M-91;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/C", some 28⟩, rules := [{ kind := .duty, who := "housing manufacturer", what := "comply with ASTM A 525-91b for mill galvanized steel", quote := "ASTM A 525-91b; or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/D", some 29⟩, rules := [{ kind := .duty, who := "housing manufacturer", what := "comply with ASTM A 526/A 526M-90 for mill galvanized steel", quote := "ASTM A 526/A 526M-90." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E", some 30⟩, rules := [{ kind := .duty, who := "tester", what := "remove samples from water and impact test panels at specified temperatures", quote := "Remove the samples from the water" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/1", some 31⟩, rules := [{ kind := .procedure, who := "tester", what := "immerse nonmetallic material samples in 3% sulfuric acid for 72 hours", quote := "3% sulfuric acid;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/2", some 32⟩, rules := [{ kind := .procedure, who := "tester", what := "immerse nonmetallic material samples in 100 ppm trichloroethane in water", quote := "100 parts per million (ppm) trichloroethane" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/3", some 33⟩, rules := [{ kind := .procedure, who := "tester", what := "immerse nonmetallic material samples in 0.2 N sodium hydroxide", quote := "0.2 N sodium hydroxide; and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/4", some 34⟩, rules := [{ kind := .procedure, who := "tester", what := "immerse nonmetallic material samples in unleaded high octane gasoline", quote := "Unleaded high octane gasoline." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/4/i", some 35⟩, rules := [{ kind := .procedure, who := "tester", what := "perform environmental testing on cross-connect modules per referenced procedures", quote := "successfully complete environmental testing in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/4/ii", some 36⟩, rules := [{ kind := .effect, who := "cross-connect modules", what := "insulation resistance must not be less than 1 x 10^6 ohms", amt := "1x10^6 ohms", quote := "Insulation resistance measurements shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/4/iii", some 37⟩, rules := [{ kind := .effect, who := "cross-connect modules", what := "insulation resistance must not be less than 1 x 10^6 ohms", amt := "1x10^6 ohms", quote := "not be less than 1 × 10" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/4/iv", some 38⟩, rules := [{ kind := .effect, who := "cross-connect modules", what := "change in contact resistance should not exceed 2 milliohms", amt := "2 milliohms", quote := "contact resistance should not exceed 2" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/4/v", some 39⟩, rules := [{ kind := .duty, who := "tester", what := "test cross-connect module housing for fire resistance", quote := "shall be tested for fire resistance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/4/vi", some 40⟩, rules := [{ kind := .effect, who := "cross-connect wire insulation and hardware", what := "exhibit no visible material degradation when aged per ASTM D 4568-86", quote := "exhibit no visible material degradation when" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.910», "xx/E/4/vii", some 41⟩, rules := [{ kind := .effect, who := "cross-connect contact encapsulant", what := "drip no more than 0.5 gram during flow test", amt := "0.5 gram", quote := "encapsulant shall drip no more than" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s1755_97 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.97»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "a/1", some 1⟩, rules := [{ kind := .effect, who := "regulated party", what := "certain material is incorporated by reference into this part", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "a/2", some 2⟩, rules := [{ kind := .duty, who := "regulated party", what := "follow requirements in RUS telecommunications bulletins incorporated by reference", refs := [⟨UsLaw.Cfr.T7.«s1755.901», "", none⟩], quote := "you must follow the requirements set out" },
-        { kind := .definition, who := "RUS form, RUS standard form, RUS specification, RUS bulletin", what := "REA form, REA standards form, REA specification, REA bulletin, respectively", exc := ["otherwise indicated"], quote := "have the same meaning as the terms" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/1", some 4⟩, rules := [{ kind := .effect, who := "Bulletin 345-39", what := "incorporated by reference", quote := "Bulletin 345-39, RUS specification for telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/2", some 5⟩, rules := [{ kind := .effect, who := "Bulletin 345-50 PE-60", what := "incorporated by reference", quote := "Bulletin 345-50 PE-60, RUS specification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/3", some 6⟩, rules := [{ kind := .effect, who := "Bulletin 345-54 PE-52", what := "incorporated by reference", quote := "Bulletin 345-54 PE-52, RUS specification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/4", some 7⟩, rules := [{ kind := .effect, who := "Bulletin 345-55 PE-61", what := "incorporated by reference", quote := "Bulletin 345-55 PE-61, RUS specification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/5", some 8⟩, rules := [{ kind := .effect, who := "Bulletin 345-65, PE-65", what := "incorporated by reference", quote := "Bulletin 345-65, PE-65, Specification for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/6", some 9⟩, rules := [{ kind := .effect, who := "Bulletin 345-66 PE-64", what := "incorporated by reference", quote := "Bulletin 345-66 PE-64, RUS specification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/7", some 10⟩, rules := [{ kind := .effect, who := "Bulletin 345-69 PE-29", what := "incorporated by reference", quote := "Bulletin 345-69 PE-29, RUS specification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/8", some 11⟩, rules := [{ kind := .effect, who := "Bulletin 345-72 PE-74", what := "incorporated by reference", quote := "Bulletin 345-72 PE-74, RUS specification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/9", some 12⟩, rules := [{ kind := .effect, who := "Bulletin 345-78 PE-78", what := "incorporated by reference", quote := "Bulletin 345-78 PE-78, RUS specification" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/10", some 13⟩, rules := [{ kind := .effect, who := "Bulletin 345-180 Form 397a", what := "incorporated by reference", quote := "Bulletin 345-180 Form 397a, RUS specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/11", some 14⟩, rules := [{ kind := .effect, who := "Bulletin 345-183 Form 397d", what := "incorporated by reference", quote := "Bulletin 345-183 Form 397d, RUS design" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/12", some 15⟩, rules := [{ kind := .effect, who := "Bulletin 345-184 Form 397e", what := "incorporated by reference", quote := "Bulletin 345-184 Form 397e, RUS design" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/13", some 16⟩, rules := [{ kind := .effect, who := "Bulletin 1728F-700", what := "incorporated by reference", quote := "Bulletin 1728F-700, RUS Specification for Wood" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/14", some 17⟩, rules := [{ kind := .effect, who := "Bulletin 1753F-150 Form 515a", what := "incorporated by reference", quote := "Bulletin 1753F-150 Form 515a, Specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/15", some 18⟩, rules := [{ kind := .effect, who := "Bulletin 1753F-151 Form 515b", what := "incorporated by reference", quote := "Bulletin 1753F-151 Form 515b, Specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/16", some 19⟩, rules := [{ kind := .effect, who := "Bulletin 1753F-152 Form 515c", what := "incorporated by reference", quote := "Bulletin 1753F-152 Form 515c, Specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.97», "b/17", some 20⟩, rules := [{ kind := .effect, who := "Bulletin 1753F-153 Form 515d", what := "incorporated by reference", quote := "Bulletin 1753F-153 Form 515d, Specifications" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s1755_98 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1755.98»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1755.98», "", none⟩, rules := [{ kind := .definition, who := "RUS form, RUS standard form, RUS specification, RUS bulletin", what := "REA form, REA standard form, REA specification, REA bulletin, respectively", exc := ["otherwise indicated"], scope := "7 CFR chapter XVII", quote := "have the same meaning as the terms" },
-        { kind := .other, who := "Rural Utilities Service", what := "list specifications included throughout 7 CFR chapter XVII", scope := "7 CFR chapter XVII", refs := [⟨UsLaw.Cfr.T7.«s1728.202», "", none⟩], quote := "The following specifications are included throughout" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.103», "", none⟩, rules := [{ kind := .power, who := "Agency", what := "assign lien to new lender", when := "borrower graduating and FLP debt paid", refs := [⟨UsLaw.Cfr.T7.«s765.103», "", none⟩], quote := "Agency may assign its lien to" }] }],
     worded := [none] }
 
-noncomputable def c_s1767_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.10»,
+noncomputable def c_s765_151 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.151»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "", none⟩, rules := [{ kind := .definition, who := "Accounting borrower", what := "an RUS borrower", quote := "Accounting borrower is an RUS borrower." },
-        { kind := .definition, who := "Accounts", what := "accounts prescribed in this system of accounts", quote := "Accounts are the accounts prescribed" },
-        { kind := .definition, who := "Actually issued", what := "securities sold, issued as dividends, or to sinking funds", quote := "Actually issued as applied to securities" },
-        { kind := .definition, who := "Actually outstanding", what := "securities actually issued and neither retired nor held", quote := "Actually outstanding as applied to securities" },
-        { kind := .definition, who := "Amortization", what := "gradual extinguishment of an amount in an account", quote := "Amortization is the gradual extinguishment" },
-        { kind := .definition, who := "Amortization of gain on extinguished RUS long-term debt", what := "monthly recognition of gains realized from debt extinguishment", quote := "Amortization of gain on extinguished RUS" },
-        { kind := .definition, who := "Associated (affiliated) companies", what := "companies or persons under direct or indirect common control", quote := "Associated (affiliated) companies are companies" },
-        { kind := .definition, who := "Awardee", what := "recipient of an RUS loan or grant", quote := "Awardee is the recipient of a" },
-        { kind := .definition, who := "Book Cost", what := "amount recorded in accounts without related deductions", quote := "Book Cost means the amount at" },
-        { kind := .definition, who := "CFC", what := "National Rural Utilities Cooperative Finance Corporation", quote := "CFC is the National Rural Utilities" },
-        { kind := .definition, who := "Continuing property records", what := "company plant records providing specified retirement and mass information", refs := [⟨UsLaw.Cfr.T7.«s1767.10», "1/i", some 1⟩, ⟨UsLaw.Cfr.T7.«s1767.10», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T7.«s1767.10», "1/iii", some 3⟩, ⟨UsLaw.Cfr.T7.«s1767.10», "1/iv", some 4⟩, ⟨UsLaw.Cfr.T7.«s1767.10», "1/v", some 5⟩, ⟨UsLaw.Cfr.T7.«s1767.10», "2/i", some 7⟩, ⟨UsLaw.Cfr.T7.«s1767.10», "2/ii", some 8⟩, ⟨UsLaw.Cfr.T7.«s1767.10», "2/iii", some 9⟩, ⟨UsLaw.Cfr.T7.«s1767.10», "2/iv", some 10⟩], quote := "Continuing property records are company plant" },
-        { kind := .definition, who := "Control", what := "possession of power to direct management and policies", quote := "" },
-        { kind := .effect, who := "consideration value", what := "determined on a cash basis", cond := ["consideration given is other than cash"], quote := "" },
-        { kind := .definition, who := "Cost", what := "amount of money actually paid for property or services", quote := "" },
-        { kind := .definition, who := "Cost of removal", what := "cost of removing electric plant including incidental transportation", quote := "" },
-        { kind := .definition, who := "Customer", what := "a consumer or patron", quote := "" },
-        { kind := .definition, who := "Debt expense", what := "expenses incurred in issuing and initially selling debt", quote := "" },
-        { kind := .definition, who := "Depreciation", what := "loss in service value incurred in consumption or retirement", quote := "" },
-        { kind := .definition, who := "Discount", what := "excess of par value over consideration cash value", quote := "" },
-        { kind := .definition, who := "FASB", what := "Financial Accounting Standards Board", quote := "" },
-        { kind := .definition, who := "Form 7", what := "January 2004 or prescribed revision of Form 7", quote := "" },
-        { kind := .definition, who := "Form 12", what := "December 2002 or prescribed revision of Form 12", quote := "" },
-        { kind := .definition, who := "G&T", what := "generation and transmission cooperative", quote := "" },
-        { kind := .definition, who := "Investment advances", what := "advances agreed to be settled by securities or non-currently", quote := "" },
-        { kind := .definition, who := "Lease, capital", what := "lease meeting one or more criteria in § 1767.15(s)", quote := "" },
-        { kind := .definition, who := "Lease, operating", what := "lease not meeting any criteria in § 1767.15(s)", quote := "" },
-        { kind := .definition, who := "Minor items of property", what := "associated parts or items composing retirement units", quote := "" },
-        { kind := .definition, who := "Net salvage value", what := "salvage value of retired property less removal cost", quote := "" },
-        { kind := .definition, who := "Nominally issued", what := "executed securities held or pledged but not sold", quote := "" },
-        { kind := .definition, who := "Nominally outstanding", what := "reacquired actually issued securities held alive and not retired", quote := "" },
-        { kind := .definition, who := "NRECA", what := "National Rural Electric Cooperative Association", quote := "" },
-        { kind := .definition, who := "Original cost", what := "cost of property to person first devoting to service", quote := "" },
-        { kind := .definition, who := "Partially forgivable loan", what := "RUS loan with portion forgivable if conditions met", quote := "" },
-        { kind := .definition, who := "Person", what := "individual, corporation, partnership, association, trust, receiver, or group", quote := "" },
-        { kind := .definition, who := "Premium", what := "excess of consideration cash value over par value sum", quote := "" },
-        { kind := .definition, who := "Project", what := "complete unit of improvement or development including specified works", quote := "" },
-        { kind := .definition, who := "Property retired", what := "electric plant removed, sold, abandoned, destroyed, or withdrawn", quote := "" },
-        { kind := .definition, who := "REA", what := "Rural Electrification Administration", quote := "" },
-        { kind := .definition, who := "Regional Market", what := "organized energy market operated by a public utility", quote := "" },
-        { kind := .definition, who := "Regulatory Assets and Liabilities", what := "assets and liabilities resulting from regulatory rate actions", quote := "" },
-        { kind := .definition, who := "Replacing", what := "constructing or installing electric plant in place of retired", quote := "" },
-        { kind := .definition, who := "Research, Development, and Demonstration (RD&D)", what := "expenditures incurred in pursuing RD&D activities", quote := "" },
-        { kind := .definition, who := "Retirement units", what := "electric plant items credited to plant accounts when retired", quote := "" },
-        { kind := .definition, who := "RUS", what := "Rural Utilities Service", refs := [⟨UsLaw.Cfr.T7.«s1700.1», "", none⟩], quote := "" },
-        { kind := .definition, who := "RUS Form 7", what := "August 1988 or later prescribed revision of Form 7", quote := "" },
-        { kind := .definition, who := "RUS Form 12", what := "November 1979 or later prescribed revision of Form 12", quote := "" },
-        { kind := .definition, who := "RUS USoA", what := "USoA prescribed in this subpart", quote := "" },
-        { kind := .definition, who := "Salvage value", what := "amount received for retired property less expenses, or chargeable", quote := "" },
-        { kind := .definition, who := "Service life", what := "time between plant in service and retirement date", quote := "" },
-        { kind := .definition, who := "Service value", what := "difference between original cost and net salvage value", quote := "" },
-        { kind := .definition, who := "State", what := "State admitted, District of Columbia, or organized Territory", quote := "" },
-        { kind := .definition, who := "Subsidiary company", what := "company controlled by utility through voting stock ownership", refs := [⟨UsLaw.Cfr.T7.«s1767.10», "", none⟩], quote := "" },
-        { kind := .definition, who := "Unamortized gain on extinguished RUS long-term debt", what := "capture of extinguished RUS long-term debt for amortization", quote := "" },
-        { kind := .definition, who := "Utility", what := "an RUS borrower", quote := "" },
-        { kind := .definition, who := "Work order", what := "order authorizing construction of utility plant", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "1/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "1/iv", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "1/v", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.10», "2/iv", some 10⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1767_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.11», "a", some 0⟩, rules := [{ kind := .purpose, who := "RUS loan documents", what := "standard RUS loan documents require maintaining books and accounts", quote := "The standard form of RUS loan" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.11», "b", some 1⟩, rules := [{ kind := .purpose, who := "this subpart", what := "subpart implements loan document provisions by prescribing RUS USoA", quote := "This subpart implements these provisions of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.151», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "submit loan payments in form acceptable to Agency", refs := [⟨UsLaw.Cfr.T7.«s765.151», "a", some 0⟩], quote := "Borrowers must submit their loan payments" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.151», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "credit borrower account as of payment receipt date", refs := [⟨UsLaw.Cfr.T7.«s765.151», "b", some 1⟩], quote := "Agency credits the borrower's account as" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1767_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.12», "a", some 0⟩, rules := [{ kind := .duty, who := "Rural Development electric borrower", what := "maintain and keep books of accounts and supporting records", refs := [⟨UsLaw.Cfr.T7.«s1767.13», "", none⟩, ⟨UsLaw.Cfr.T7.«s1767.31», "", none⟩], quote := "Each Rural Development electric borrower must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.12», "b", some 1⟩, rules := [{ kind := .duty, who := "RUS electric borrower", what := "maintain books of accounts and supporting records", refs := [⟨UsLaw.Cfr.T7.«s1767.41», "", none⟩], quote := "Each RUS electric borrower shall maintain" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1767_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "depart from prescribed Rural Development USoA without prior written approval", quote := "No departures are to be made" },
-        { kind := .procedure, who := "requester", what := "address departure requests in writing to AA-PARA", quote := "Requests for departures from the Rural" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "RUS borrower subject to state regulatory authority", what := "request authority approval to use departing accounting methodologies", refs := [⟨UsLaw.Cfr.T7.«s1767.13», "b", some 1⟩], quote := "Request approval of such authority to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "RUS borrower subject to state regulatory authority", what := "file documents or information based upon inconsistent accounting methods", refs := [⟨UsLaw.Cfr.T7.«s1767.13», "b", some 1⟩], quote := "File with such authority, any documents" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "c", some 4⟩, rules := [{ kind := .duty, who := "RUS borrower", what := "notify Director, BAD, immediately if state prescribes inconsistent accounting", cond := ["state regulatory authority prescribes inconsistent accounting"], refs := [⟨UsLaw.Cfr.T7.«s1767.13», "c/1", some 5⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "c/2", some 6⟩], quote := "the borrower must immediately notify the" },
-        { kind := .duty, who := "RUS borrower", what := "provide requested documents, information, and reports to RUS", cond := ["state regulatory authority prescribes inconsistent accounting"], quote := "provide such documents, information, and reports" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "c/1", some 5⟩, rules := [{ kind := .permission, who := "RUS", what := "permit borrower to use state-prescribed accounting methods", cond := ["RUS determines no adverse impact on interests"], quote := "RUS will permit the borrower to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "c/2", some 6⟩, rules := [{ kind := .power, who := "RUS", what := "require borrower continue maintaining books under this subpart", cond := ["RUS determines potential adverse impact on interests"], quote := "RUS may require that, for the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "c/2/i", some 7⟩, rules := [{ kind := .power, who := "RUS", what := "approve borrower requests to maintain additional books for state", quote := "RUS may, however, approve requests" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "c/2/ii", some 8⟩, rules := [{ kind := .effect, who := "RUS approval under (c)(2)(i)", what := "does not waive, modify, or amend loan requirements", refs := [⟨UsLaw.Cfr.T7.«s1767.13», "c/2/i", some 7⟩], quote := "Such approval will not waive, modify" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "d", some 9⟩, rules := [{ kind := .prohibition, who := "RUS borrower", what := "implement SFAS No. 71, 90, or 92 without approval", exc := ["deferral meets d/1, d/2, d/3, d/4, or d/5"], refs := [⟨UsLaw.Cfr.T7.«s1767.13», "d/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "d/2", some 11⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "d/3", some 12⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "d/4", some 13⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "d/5", some 14⟩], quote := "RUS borrowers will not implement the" },
-        { kind := .procedure, who := "RUS borrower", what := "address approval requests in writing to Director, PASD", quote := "Requests for approval shall be addressed," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "d/1", some 10⟩, rules := [{ kind := .permission, who := "RUS borrower", what := "defer and amortize specified pension, remapping, and survey expenses", refs := [⟨UsLaw.Cfr.T7.«s1767.41», "", none⟩, ⟨UsLaw.Cfr.T7.«s1767.17», "", none⟩], quote := "The deferral and amortization of prior" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "d/2", some 11⟩, rules := [{ kind := .permission, who := "RUS borrower", what := "defer current period expense if covenanted ratios are met", cond := ["covenanted financial tests or ratios met"], quote := "The deferral of any current period" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "d/3", some 12⟩, rules := [{ kind := .permission, who := "RUS borrower", what := "defer cost fully amortized within next 12 succeeding months", quote := "The deferral of any cost that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "d/4", some 13⟩, rules := [{ kind := .permission, who := "RUS borrower", what := "accelerate amortization of previously deferred expense", quote := "The accelerated amortization of any previously" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "d/5", some 14⟩, rules := [{ kind := .permission, who := "RUS borrower", what := "defer revenues coincident with NRECA retirement moratorium to offset costs", quote := "The deferral of revenues coincident with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "e", some 15⟩, rules := [{ kind := .power, who := "RUS", what := "consider approval of departures upon submission of required items", refs := [⟨UsLaw.Cfr.T7.«s1767.13», "e/1", some 16⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "e/2", some 17⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "e/3", some 18⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "e/4", some 19⟩, ⟨UsLaw.Cfr.T7.«s1767.13», "e/5", some 20⟩], quote := "RUS will consider approval of specific" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "e/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "e/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "e/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "e/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "e/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "f", some 21⟩, rules := [{ kind := .duty, who := "RUS", what := "render decision on departure request within 90 days", when := "within 90 days of final receipt", quote := "RUS will, within 90 days" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "f/1", some 22⟩, rules := [{ kind := .duty, who := "RUS", what := "notify borrower of delay and provide projected date", cond := ["unable to decide within 90 days"], when := "within 90-day period", quote := "RUS will notify the borrower of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.13», "f/2", some 23⟩, rules := [{ kind := .prohibition, who := "borrower", what := "implement requested departure from RUS USoA until final approval", quote := "The requested departure from the prescribed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1767_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.14», "", none⟩, rules := [{ kind := .procedure, who := "borrower", what := "submit interpretation questions in writing to AA-PARA for decision", quote := "borrowers must submit questions concerning interpretations" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each utility", what := "keep books of account and supporting records", quote := "Each utility shall keep its books of account" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each utility", what := "support each entry with detailed verification information", quote := "Each entry shall be supported by such detailed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "a/3", some 3⟩, rules := [{ kind := .definition, who := "books and records", what := "accounting records and other useful transaction records", quote := "books and records referred to herein include" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "utility", what := "destroy books or records", exc := ["permitted by subpart D of this part"], quote := "No utility shall destroy any such books" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "a/5", some 5⟩, rules := [{ kind := .permission, who := "utility", what := "keep clearing, temporary, experimental, or subdivision accounts", cond := ["integrity of prescribed accounts not impaired"], quote := "clearing accounts, temporary or experimental accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "a/6", some 6⟩, rules := [{ kind := .duty, who := "utility", what := "credit Account 411.1 with tax effect", when := "utility recognizes reacquisition gain as taxable", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "a/6", some 6⟩], quote := "Account 411.1, Provision for Deferred Income Taxes—Credit" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "a/7", some 7⟩, rules := [{ kind := .effect, who := "sequence of accounts", what := "not control sequence in RUS report forms", quote := "arrangement or sequence of the accounts prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "b/1", some 9⟩, rules := [{ kind := .definition, who := "account numbering plan", what := "three-digit whole numbers system defined", quote := "account numbering plan used herein consists" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "b/2", some 10⟩, rules := [{ kind := .purpose, who := "RUS", what := "explain skipped numbers in account numbering plan", quote := "numbers have been skipped in order" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "b/3", some 11⟩, rules := [{ kind := .definition, who := "numbers prefixed to account titles", what := "parts of account titles", quote := "numbers prefixed to account titles are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "b/3/i", some 12⟩, rules := [{ kind := .permission, who := "each utility", what := "adopt different account numbers", cond := ["prescribed numbers appear in headings and sources"], quote := "Each utility, however, may adopt, for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "b/3/ii", some 13⟩, rules := [{ kind := .permission, who := "utility", what := "omit prescribed numbers from sources of original entry", cond := ["not practicable to show them"], quote := "reference to the prescribed account numbers may" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "b/3/iii", some 14⟩, rules := [{ kind := .duty, who := "each utility", what := "keep available account numbers list and reconciliation", when := "using different account numbers", quote := "Each utility using different account numbers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "b/3/iv", some 15⟩, rules := [{ kind := .duty, who := "utility", what := "keep records permitting ready analysis and statement preparation", quote := "records shall be so kept as to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "c/1", some 17⟩, rules := [{ kind := .duty, who := "each utility", what := "keep books on monthly basis", quote := "Each utility shall keep its books on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "c/2", some 18⟩, rules := [{ kind := .duty, who := "utility", what := "segregate monthly amounts assignable to specific departments", quote := "Amounts applicable or assignable to specific utility" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "c/3", some 19⟩, rules := [{ kind := .duty, who := "each utility", what := "close books at end of fiscal year", exc := ["otherwise authorized by RUS"], quote := "Each utility shall close its books at" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "d", some 20⟩, rules := [{ kind := .duty, who := "utilities", what := "submit questions of doubtful interpretation to RUS", quote := "utilities shall submit questions of doubtful interpretation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "e/1", some 22⟩, rules := [{ kind := .purpose, who := "RUS", what := "item lists indicate application of prescribed accounting", quote := "Lists of “items” appearing in the texts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "e/2", some 23⟩, rules := [{ kind := .purpose, who := "RUS", what := "item lists are representative but not exhaustive", quote := "lists are intended to be representative, but" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "e/3", some 24⟩, rules := [{ kind := .effect, who := "item appearance in list", what := "warrants inclusion only when account text indicates inclusion", quote := "appearance of an item in a list" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "e/4", some 25⟩, rules := [{ kind := .duty, who := "utility", what := "determine proper entry by texts of accounts", quote := "proper entry in each instance must be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "f/1", some 27⟩, rules := [{ kind := .duty, who := "utility", what := "reflect all profit and loss items in net income", exc := ["prior period adjustments or long-term debt exceptions"], refs := [⟨UsLaw.Cfr.T7.«s1767.15», "g/1", some 35⟩, ⟨UsLaw.Cfr.T7.«s1767.15», "q", some 68⟩], quote := "Net income shall reflect all items of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "f/2", some 28⟩, rules := [{ kind := .definition, who := "extraordinary items", what := "nontypical or noncustomary current period events and transactions", quote := "considered extraordinary items" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "f/3", some 29⟩, rules := [{ kind := .definition, who := "extraordinary items", what := "significant nonrecurring events not in ordinary operating processes", quote := "events and transactions of significant effect which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "f/3/i", some 30⟩, rules := [{ kind := .procedure, who := "utility", what := "consider items of similar nature in aggregate", quote := "items of a similar nature should be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "f/3/ii", some 31⟩, rules := [{ kind := .procedure, who := "utility", what := "consider dissimilar items individually or aggregated if few", quote := "Dissimilar items should be considered individually; however" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "f/3/iii", some 32⟩, rules := [{ kind := .procedure, who := "utility", what := "qualify item exceeding approximately 5 percent of income", quote := "item should be more than approximately 5" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "f/3/iv", some 33⟩, rules := [{ kind := .duty, who := "utility", what := "obtain RUS approval to treat under-5-percent item extraordinary", quote := "RUS approval must be obtained to treat" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "g/1", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "g/1/i", some 36⟩, rules := [{ kind := .duty, who := "utility", what := "account for prior year error correction as prior period adjustment", quote := "Items of profit and loss related to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "g/1/ii", some 37⟩, rules := [{ kind := .duty, who := "utility", what := "account for preacquisition loss carryforward benefits as prior adjustment", quote := "Adjustments that result from realization of income" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "g/2", some 38⟩, rules := [{ kind := .duty, who := "utility", what := "include other recognized profit and loss in net income", quote := "All other items of profit and loss" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "h/1", some 40⟩, rules := [{ kind := .duty, who := "utility", what := "estimate and record transaction amount affecting accounts", when := "financial statement required by RUS and amount uncertain", quote := "amount shall be estimated and such estimated" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "h/2", some 41⟩, rules := [{ kind := .exemption, who := "utility", what := "not required to anticipate minor items", quote := "utility is not required to anticipate minor" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "i", some 42⟩, rules := [{ kind := .duty, who := "utility", what := "base employee pay and expense charges on time", quote := "Charges to electric plant, operating expense, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "j/1", some 44⟩, rules := [{ kind := .duty, who := "utility", what := "maintain underlying payroll distribution accounting data", quote := "Underlying accounting data shall be maintained so" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "j/2", some 45⟩, rules := [{ kind := .duty, who := "utility", what := "maintain underlying data permitting labor cost classification", quote := "data shall permit a reasonably accurate distribution" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "k/1", some 47⟩, rules := [{ kind := .duty, who := "utility", what := "keep accounts on accrual basis", quote := "utility is required to keep its accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "k/1/i", some 48⟩, rules := [{ kind := .duty, who := "utility", what := "include all known appreciable transactions affecting accounts", quote := "requires the inclusion, in its accounts, of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "k/1/ii", some 49⟩, rules := [{ kind := .duty, who := "utility", what := "estimate unbilled amounts and adjust when bills received", quote := "amounts shall be estimated and appropriate adjustments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "k/2", some 50⟩, rules := [{ kind := .duty, who := "utility", what := "charge prepayments to Account 165 and spread periods", when := "payments are made in advance", quote := "amount applicable to future periods shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "l/1", some 52⟩, rules := [{ kind := .duty, who := "utility", what := "maintain separate electric plant accounts for each plant", quote := "Separate records shall be maintained by electric" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "l/2", some 53⟩, rules := [{ kind := .definition, who := "plant", what := "each generating station and transmission line or group", quote := "term “plant” as used herein includes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "m/1", some 55⟩, rules := [{ kind := .duty, who := "utility", what := "keep proper accounts for other utility departments", cond := ["utility operates other utility departments"], quote := "keep such accounts for the other departments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "m/2", some 56⟩, rules := [{ kind := .purpose, who := "RUS", what := "proprietary and whole-utility accounts need not departmentalize", quote := "not intended that proprietary and similar accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "n/1", some 58⟩, rules := [{ kind := .duty, who := "each utility", what := "keep accounts to furnish statements of associated transactions", quote := "Each utility shall keep its accounts and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "n/2", some 59⟩, rules := [{ kind := .duty, who := "utility", what := "record transactions with associated companies in appropriate accounts", quote := "Transactions with associated companies shall be recorded" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "o/1", some 61⟩, rules := [{ kind := .definition, who := "contingent assets", what := "possible source of value contingent on uncertain conditions", quote := "Contingent assets represent a possible source of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "o/2", some 62⟩, rules := [{ kind := .duty, who := "utility", what := "prepare complete statement of significant contingent items", quote := "utility shall be prepared to give a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "p", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "p/1", some 64⟩, rules := [{ kind := .duty, who := "borrower", what := "keep records showing actual legitimate original project cost", scope := "each licensed project", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "p", some 63⟩], quote := "actual legitimate original cost of the project" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "p/2", some 65⟩, rules := [{ kind := .duty, who := "borrower", what := "keep records showing directly assignable project O&M charges", scope := "each licensed project", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "p", some 63⟩], quote := "charges for operation and maintenance of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "p/3", some 66⟩, rules := [{ kind := .duty, who := "borrower", what := "keep records showing project depreciation and amortization credits/debits", scope := "each licensed project", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "p", some 63⟩], quote := "credits and debits to the depreciation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "p/4", some 67⟩, rules := [{ kind := .duty, who := "borrower", what := "keep records showing project operating revenue, income, retained earnings", scope := "each licensed project", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "p", some 63⟩], quote := "credits and debits to the operating" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "q", some 68⟩, rules := [{ kind := .duty, who := "utility", what := "maintain separate premium, discount, and expense debt accounts", quote := "separate premium, discount and expense account shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii", some 69⟩, rules := [{ kind := .duty, who := "utility", what := "record debt issuance items and amortize over life", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "q", some 68⟩], quote := "premium will be recorded in Account 225" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/A", some 70⟩, rules := [{ kind := .duty, who := "utility", what := "charge or credit debt discount and expense amortization", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii", some 69⟩], quote := "amortization shall be charged or credited on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/B", some 71⟩, rules := [{ kind := .duty, who := "utility", what := "credit premium and record non-refunding reacquisition differences", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii", some 69⟩], quote := "amounts relating to premium shall be credited" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C", some 72⟩, rules := [{ kind := .duty, who := "utility", what := "amortize debt reacquisition differences and record tax effects", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/B", some 71⟩], quote := "Amortize them by equal monthly amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/i", some 73⟩, rules := [{ kind := .duty, who := "utility", what := "record deferred tax effects of reacquired debt", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C", some 72⟩], quote := "Account 410.1, Provision for Deferred Income Taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/ii", some 74⟩, rules := [{ kind := .duty, who := "utility", what := "record debt accounting, lease criteria, and emissions allowances", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/i", some 73⟩], quote := "Account 282 shall be debited and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/iii", some 75⟩, rules := [{ kind := .duty, who := "utility", what := "apply 75 percent economic life lease criterion", exc := ["lease begins in last 25 percent"], refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/ii", some 74⟩], quote := "lease term is equal to 75 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/iv", some 76⟩, rules := [{ kind := .duty, who := "utility", what := "apply 90 percent present value lease criterion", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/ii", some 74⟩], quote := "present value at the beginning of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/v", some 77⟩, rules := [{ kind := .duty, who := "utilities", what := "use systematic depreciation and record other comprehensive income", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/iv", some 76⟩], quote := "Utilities must use a method of depreciation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/1", some 79⟩, rules := [{ kind := .duty, who := "utilities", what := "recognize and measure derivative instruments at fair value", quote := "Utilities shall recognize derivative instruments as either" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/2", some 80⟩, rules := [{ kind := .duty, who := "utility", what := "record changes in fair value of derivative instruments", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/1", some 79⟩], quote := "accounting for the changes in the fair" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/3", some 81⟩, rules := [{ kind := .duty, who := "company", what := "maintain hedge documentation at inception of hedge relationship", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/1", some 79⟩], quote := "company shall maintain documentation of the hedge" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/4", some 82⟩, rules := [{ kind := .duty, who := "utility", what := "record changes in fair value for fair value hedges", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/1", some 79⟩], quote := "record the change in fair value of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/5", some 83⟩, rules := [{ kind := .duty, who := "utility", what := "record cash flow hedges and asset retirement obligations", refs := [⟨UsLaw.Cfr.T7.«s1767.15», "ii/C/x/1", some 79⟩], quote := "record changes in the fair value of" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 44, some 45, some 47, some 48, some 49, some 50, some 52, some 53, some 55, some 56, some 58, some 59, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 79, some 80, some 81, some 82, some 83] }
-
-noncomputable def c_s1767_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "a/1", some 1⟩, rules := [{ kind := .duty, who := "utility", what := "carry forward prior plant account balances", exc := ["changes for nuclear production or general equipment classification"], quote := "balances in the various plant accounts" },
-        { kind := .duty, who := "utility", what := "classify unclassified plant balance per instructions", when := "not yet classified under prior system", quote := "Any remaining balance of plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "a/2", some 2⟩, rules := [{ kind := .duty, who := "utility", what := "ascertain cost of unclassified plant by records analysis", quote := "cost to the utility of its unclassified" },
-        { kind := .prohibition, who := "utility", what := "adjust plant accounts for amounts previously expensed", quote := "Adjustments shall not be made to record" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "a/3", some 3⟩, rules := [{ kind := .duty, who := "utility", what := "state detailed electric plant accounts on cost basis", quote := "detailed electric plant accounts (301 to 399" },
-        { kind := .duty, who := "utility", what := "record cost difference in Account 114", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "a/3", some 3⟩], quote := "recorded in Account 114, Electric Plant" },
-        { kind := .duty, who := "utility", what := "determine original cost by analyzing records", quote := "original cost of electric plant shall be" },
-        { kind := .duty, who := "utility", what := "record difference between cost and book cost in 116", cond := ["not properly includible in other accounts"], quote := "recorded in Account 116, Other Electric" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "a/4", some 4⟩, rules := [{ kind := .duty, who := "utility", what := "record capital lease plant in Account 101.1 or 120.6", cond := ["qualifies as capital lease property"], quote := "recorded in Account 101.1, Property Under" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "b/1", some 6⟩, rules := [{ kind := .duty, who := "utility", what := "state acquired operating plant at original cost", exc := ["otherwise provided in intangible plant texts"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "b/1", some 6⟩], quote := "stated at the cost incurred by the" },
-        { kind := .duty, who := "utility", what := "include other electric plant at utility cost", exc := ["capital lease property recorded in Account 101.1 or 120.6"], quote := "included in the accounts at the cost" },
-        { kind := .definition, who := "cost", what := "meaning stated in paragraph (b)", scope := "detailed plant accounts", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "b/1", some 6⟩], quote := "term “cost” is used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "b/2", some 7⟩, rules := [{ kind := .duty, who := "utility", what := "determine value of non-cash consideration on cash basis", cond := ["consideration given is other than cash"], refs := [⟨UsLaw.Cfr.T7.«s1767.10», "", none⟩], quote := "value of such consideration shall be determined" },
-        { kind := .duty, who := "utility", what := "describe actual non-cash consideration with particularity", cond := ["consideration given is other than cash"], quote := "actual consideration shall be described with" },
-        { kind := .duty, who := "utility", what := "be prepared to furnish RUS non-cash consideration particulars", cond := ["consideration is other than cash"], quote := "utility shall be prepared to furnish RUS" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "b/3", some 8⟩, rules := [{ kind := .prohibition, who := "utility", what := "charge deferred payment financing costs to electric plant", cond := ["property purchased under deferred payment plan"], quote := "no charge shall be made to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "b/4", some 9⟩, rules := [{ kind := .prohibition, who := "utility", what := "include contributed plant cost or value in plant accounts", quote := "electric plant accounts shall not include the" },
-        { kind := .duty, who := "utility", what := "credit monetary contributions to construction accounts", quote := "credited to accounts charged with the cost" },
-        { kind := .duty, who := "utility", what := "show contributed plant as reduction to gross plant", when := "assembling cost data in work orders", quote := "shown as a reduction to gross plant" },
-        { kind := .duty, who := "utility", what := "record gross costs as debit and contributions as credit", scope := "plant ledger of accounts", quote := "recorded as a debit in the plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c", some 10⟩, rules := [{ kind := .effect, who := "cost of construction", what := "direct and overhead costs listed and defined hereunder", quote := "include, where applicable, the direct and overhead" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/1", some 11⟩, rules := [{ kind := .definition, who := "Contract work", what := "amounts paid for work performed under contract and incidentals", quote := "Contract work includes amounts paid for work" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/2", some 12⟩, rules := [{ kind := .definition, who := "Labor", what := "pay, expenses, workers compensation, and payroll taxes of construction employees", exc := ["distributed through clearing accounts or included elsewhere"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/2", some 12⟩], quote := "Labor includes the pay and expenses of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/3", some 13⟩, rules := [{ kind := .definition, who := "Materials and supplies", what := "purchase price, taxes, inspection, transportation, stores, and fabrication", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/3", some 13⟩], quote := "Materials and supplies includes the purchase price" },
-        { kind := .duty, who := "utility", what := "allow for unused, recovered materials and purchase discounts", when := "determining construction materials and supplies cost", quote := "proper allowance shall be made for unused" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/4", some 14⟩, rules := [{ kind := .definition, who := "Transportation", what := "cost of transporting employees, materials, tools, and work equipment", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/5", some 15⟩], quote := "Transportation includes the cost of transporting employees" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/5", some 15⟩, rules := [{ kind := .definition, who := "Special machine service", what := "cost of operating, maintaining, renting special labor-saving machines", exc := ["small tools and small value items in materials/supplies"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/3", some 13⟩], quote := "Special machine service includes the cost of" },
-        { kind := .duty, who := "utility", what := "include net book cost less salvage in construction cost", cond := ["construction requires extended use of special machines"], quote := "net book cost thereof, less the appraised" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/6", some 16⟩, rules := [{ kind := .definition, who := "Shop service", what := "proportion of utility shop department expense assignable to construction", exc := ["fabricated materials included in materials and supplies"], quote := "Shop service includes the proportion of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/7", some 17⟩, rules := [{ kind := .definition, who := "Protection", what := "cost of protecting property from casualties and preventing damages", quote := "Protection includes the cost of protecting the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/8", some 18⟩, rules := [{ kind := .definition, who := "Injuries and damages", what := "expenditures, losses, and defense costs from construction injuries/damages", quote := "Injuries and damages includes expenditures or losses" },
-        { kind := .duty, who := "utility", what := "credit recovered injury insurance to compensation expense account", quote := "credited to the account or accounts to" },
-        { kind := .duty, who := "utility", what := "credit recovered property damage insurance to damage expense account", quote := "Insurance recovered or recoverable on account of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/9", some 19⟩, rules := [{ kind := .definition, who := "Privileges and permits", what := "payments and expenses securing temporary privileges, permits, rights", exc := ["rents or franchises and consents under Account 302"], quote := "Privileges and permits includes payments for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/10", some 20⟩, rules := [{ kind := .definition, who := "Rents", what := "amounts paid for construction quarters and shared facilities", quote := "Rents includes amounts paid for the use" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/11", some 21⟩, rules := [{ kind := .definition, who := "Engineers and supervision", what := "pay and expenses of engineers and supervisors on construction", quote := "Engineers and supervision includes the portion of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/12", some 22⟩, rules := [{ kind := .definition, who := "General administration capitalized", what := "general officers' pay and admin expenses applicable to construction", quote := "General administration capitalized includes the portion of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/13", some 23⟩, rules := [{ kind := .definition, who := "Engineering services", what := "amounts paid to external entities for construction planning/supervision", quote := "Engineering services includes amounts paid to other" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/14", some 24⟩, rules := [{ kind := .definition, who := "Insurance", what := "premiums and self-insurance reserves protecting construction from casualties", exc := ["workers' compensation or similar insurance under labor"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/2", some 12⟩], quote := "Insurance includes premiums paid or amounts provided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/15", some 25⟩, rules := [{ kind := .definition, who := "Law expenditures", what := "general law, court, and legal costs directly related", exc := ["law expenses included under protection or injuries/damages"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/7", some 17⟩, ⟨UsLaw.Cfr.T7.«s1767.16», "c/8", some 18⟩], quote := "Law expenditures includes the general law expenditures" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/16", some 26⟩, rules := [{ kind := .definition, who := "Taxes", what := "taxes on property and other construction taxes incurred", when := "during construction before facilities available for service", quote := "Taxes includes taxes on physical property (including" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/17", some 27⟩, rules := [{ kind := .definition, who := "Allowance for funds used during construction", what := "net borrowed funds cost and reasonable rate on other funds", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/17/i", some 28⟩], quote := "Allowance for funds used during construction includes" },
-        { kind := .prohibition, who := "utility", what := "exceed formula allowance without prior RUS approval", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/17/i", some 28⟩], quote := "not to exceed, without prior approval" },
-        { kind := .prohibition, who := "utility", what := "include funds allowance on abandoned construction project expenditures", quote := "No allowance for funds used during construction" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/17/i", some 28⟩, rules := [{ kind := .effect, who := "AFUDC formula", what := "formula and elements as specified", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/17/i", some 28⟩], quote := "formula and elements for the computation of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/17/ii", some 29⟩, rules := [{ kind := .duty, who := "utility", what := "determine AFUDC rate annually", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/17/i", some 28⟩], quote := "rate shall be determined annually" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/17/ii/A", some 30⟩, rules := [{ kind := .effect, who := "debt, stock, and patronage balances", what := "actual book balances as of prior year end", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/17/i", some 28⟩], quote := "actual book balances as of the end" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/17/ii/B", some 31⟩, rules := [{ kind := .effect, who := "debt and preferred stock cost rate", what := "weighted average cost", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/17/i", some 28⟩], quote := "cost rate for long-term debt and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/17/ii/C", some 32⟩, rules := [{ kind := .effect, who := "patronage capital assigned cost rate", what := "entity's incremental borrowing rate", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/17/i", some 28⟩], quote := "entity's incremental borrowing rate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/17/ii/D", some 33⟩, rules := [{ kind := .duty, who := "utility", what := "estimate short-term debt and CWIP balances annually", quote := "estimated for the current year with appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/18", some 34⟩, rules := [{ kind := .effect, who := "Earnings and expenses during construction", what := "component of construction costs", quote := "Earnings and expenses during construction shall constitute" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/18/i", some 35⟩, rules := [{ kind := .effect, who := "earnings", what := "revenues for power produced, sold, or used during construction", quote := "earnings shall include revenues received or earned" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/18/i/A", some 36⟩, rules := [{ kind := .effect, who := "credit for independently sold power", what := "selling price of energy", cond := ["sold to independent purchaser before intermingling"], quote := "credit shall consist of the selling price" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/18/i/B", some 37⟩, rules := [{ kind := .effect, who := "credit for system or affiliate power", what := "fair value of energy delivered", cond := ["delivered to system, associate, or non-distribution use"], quote := "credit shall be the fair value of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/18/i/C", some 38⟩, rules := [{ kind := .effect, who := "construction revenue", what := "includes rentals for lands, buildings, property, and miscellaneous", quote := "Revenue shall also include rentals for lands" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/18/ii", some 39⟩, rules := [{ kind := .effect, who := "construction expenses", what := "power plant operating costs and other production/delivery incidentals", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/18/i", some 35⟩], quote := "Expenses shall consist of the cost of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/19/i", some 41⟩, rules := [{ kind := .permission, who := "utility", what := "capitalize nonconventional or new facility employee training costs", quote := "costs may be capitalized as a component" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/19/ii", some 42⟩, rules := [{ kind := .duty, who := "utility", what := "cease capitalizing training costs upon service placement", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "d", some 35⟩], quote := "capitalization of training costs shall cease and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/20/i", some 44⟩, rules := [{ kind := .definition, who := "Studies", what := "operational, safety, seismic, or mandated environmental studies on construction", quote := "Studies include the costs of studies such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/20/ii", some 45⟩, rules := [{ kind := .duty, who := "utility", what := "charge in-service facility studies to Account 183", quote := "charged to Account 183, Preliminary Survey" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "c/21", some 46⟩, rules := [{ kind := .effect, who := "asset retirement obligations costs", what := "component of construction costs", cond := ["incurred during construction and testing of plant"], quote := "costs recognized as a result of asset" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "d/1", some 48⟩, rules := [{ kind := .duty, who := "utility", what := "charge overhead costs to particular jobs or units reasonably", quote := "charged to particular jobs or units on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "d/2", some 49⟩, rules := [{ kind := .duty, who := "utility", what := "base payroll construction overheads on time card distributions", exc := ["impractical"], quote := "determination of payroll charges includible in construction" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "d/2/i", some 50⟩, rules := [{ kind := .duty, who := "utility", what := "conduct periodic special supervisory time studies", cond := ["time card distribution impractical"], quote := "special studies shall be made periodically of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "d/2/ii", some 51⟩, rules := [{ kind := .prohibition, who := "utility", what := "add arbitrary percentages or amounts to cover assumed overheads", quote := "arbitrary percentages or amounts to cover assumed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "d/3", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "d/3/i", some 53⟩, rules := [{ kind := .duty, who := "utility", what := "keep records showing total overhead per year", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "d/3", some 52⟩], quote := "total amount of each overhead for each" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "d/3/ii", some 54⟩, rules := [{ kind := .duty, who := "utility", what := "keep records showing overhead nature and amount per account", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "d/3", some 52⟩], quote := "nature and amount of each overhead expenditure" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "d/3/iii", some 55⟩, rules := [{ kind := .duty, who := "utility", what := "keep records showing distribution bases of overhead costs", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "d/3", some 52⟩], quote := "bases of distribution of such costs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/1", some 57⟩, rules := [{ kind := .duty, who := "utility", what := "charge acquisition costs of operating unit to Account 102", when := "acquired after effective date of system of accounts", quote := "charged to Account 102, Electric Plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/2", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/2/i", some 59⟩, rules := [{ kind := .duty, who := "utility", what := "credit original cost to 102 and charge plant accounts", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "e/2", some 58⟩], quote := "credited to Account 102, Electric Plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/2/ii", some 60⟩, rules := [{ kind := .duty, who := "utility", what := "charge depreciation/amortization to 102 and credit accumulated reserves", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "e/2", some 58⟩], quote := "charged to Account 102, Electric Plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/2/iii", some 61⟩, rules := [{ kind := .duty, who := "utility", what := "transfer nonutility property cost to Account 121", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "e/2", some 58⟩], quote := "transferred thereto" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/2/iv", some 62⟩, rules := [{ kind := .duty, who := "utility", what := "close remaining balance in Account 102 to Account 114", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "e/2", some 58⟩], quote := "closed to Account 114, Electric Plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/3", some 63⟩, rules := [{ kind := .duty, who := "utility", what := "account for rehabilitation costs as part of purchase price", cond := ["acquired operating unit requires substantial rehabilitation"], exc := ["replacements"], quote := "accounted for as a part of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/4", some 64⟩, rules := [{ kind := .duty, who := "utility", what := "present proposed accounting for duplicate acquired plant to RUS", cond := ["duplicate plant will be retired during reconstruction/consolidation"], quote := "proposed accounting for such property shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/5", some 65⟩, rules := [{ kind := .duty, who := "utility", what := "procure and preserve all existing acquired plant records", cond := ["possible"], quote := "procure, if possible, all existing records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/6", some 66⟩, rules := [{ kind := .duty, who := "utility", what := "credit book cost and charge depreciation/advances to 102", when := "operating unit or system is sold, conveyed, or transferred", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "e/6/i", some 67⟩, ⟨UsLaw.Cfr.T7.«s1767.16», "e/6/ii", some 68⟩], quote := "credited to the appropriate utility plant accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/6/i", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "e/6/ii", some 68⟩, rules := [{ kind := .duty, who := "utility", what := "include net sale difference in Account 421.1 or 421.2", exc := ["otherwise ordered by RUS"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "e/6", some 66⟩, ⟨UsLaw.Cfr.T7.«s1767.16», "e/6/i", some 67⟩], quote := "included in Account 421.1, Gain on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "f/1", some 70⟩, rules := [{ kind := .duty, who := "utility", what := "charge substantial leased property improvement costs to plant accounts", cond := ["lease period exceeds one year"], quote := "charged to the electric plant account appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "f/1/i", some 71⟩, rules := [{ kind := .duty, who := "utility", what := "amortize improvements over lease life via Account 404", cond := ["service life of improvements terminable by lease action"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "f/1", some 70⟩], quote := "spread over the life of the lease" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "f/1/ii", some 72⟩, rules := [{ kind := .duty, who := "utility", what := "account for lease improvements as depreciable plant", cond := ["service life not terminated by lease action"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "f/1", some 70⟩], quote := "accounted for as depreciable plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "f/2", some 73⟩, rules := [{ kind := .duty, who := "utility", what := "charge minor or short-term leased property improvements to rent", cond := ["improvements minor or lease not more than one year"], quote := "charged to the account in which the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/1", some 75⟩, rules := [{ kind := .effect, who := "land and land rights accounts", what := "include cost of fee land and acquired rights/interests", quote := "include the cost of land owned in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/1/i", some 76⟩, rules := [{ kind := .prohibition, who := "utility", what := "include first clearing, grading, and damage costs in land", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/1/ii", some 77⟩], quote := "Do not include in the accounts for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/1/ii", some 77⟩, rules := [{ kind := .duty, who := "utility", what := "include clearing, grading, damage costs in benefited plant accounts", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/1/i", some 76⟩], quote := "included in the appropriate plant accounts directly" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/2", some 78⟩, rules := [{ kind := .duty, who := "utility", what := "charge full assessment to land and unpaid balance to liability", cond := ["special assessments provide for deferred payments"], quote := "full amount of the assessments shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/2/i", some 79⟩, rules := [{ kind := .duty, who := "utility", what := "charge interest on unpaid assessment balances to interest account", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/2", some 78⟩], quote := "Interest on unpaid balances shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/2/ii", some 80⟩, rules := [{ kind := .duty, who := "utility", what := "charge public improvement tax levy amounts to tax account", cond := ["part of cost included in general tax levy"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/2", some 78⟩], quote := "amount thereof shall be charged to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/3", some 81⟩, rules := [{ kind := .duty, who := "utility", what := "credit resource sale net profit to related plant account", exc := ["held long-term and recorded in 105 or service"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/3", some 81⟩], quote := "credited to the appropriate plant accounts to" },
-        { kind := .duty, who := "utility", what := "credit appreciated resource profits to operating income or 421", cond := ["land held considerable period and resources appreciate"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/3", some 81⟩], quote := "credited to the appropriate utility operating income" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/4", some 82⟩, rules := [{ kind := .duty, who := "utility", what := "make separate entries for acquisition, transfer, retirement of land", exc := ["distribution line rights-of-way"], when := "life exceeds one year", quote := "Separate entries shall be made for the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/4/i", some 83⟩, rules := [{ kind := .duty, who := "utility", what := "maintain detailed land ownership and description record", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/4", some 82⟩], quote := "record shall be maintained showing the nature" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/4/ii", some 84⟩, rules := [{ kind := .duty, who := "utility", what := "refer land transfer or retirement entries to acquisition entry", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/4", some 82⟩], quote := "refer to the original entry recording its" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/5", some 85⟩, rules := [{ kind := .duty, who := "utility", what := "record net land sale gain or loss in specified accounts", exc := ["reserve therefor authorized and provided"], quote := "included in Account 411.6, Gains from" },
-        { kind := .duty, who := "utility", what := "make adjustments for structures located on sold land", quote := "Appropriate adjustments of the accounts shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/6", some 86⟩, rules := [{ kind := .prohibition, who := "utility", what := "include buildings and non-public improvements in land accounts", quote := "cost of buildings and other improvements (other" },
-        { kind := .duty, who := "utility", what := "appraise and allocate cost separately between land and buildings", cond := ["acquired land interest extends to operating improvements"], quote := "separately appraised and a cost allocated to" },
-        { kind := .duty, who := "utility", what := "charge wrecking cost and credit salvage to land account", cond := ["acquired improvements removed without operational use"], quote := "removing or wrecking shall be charged and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/7", some 87⟩, rules := [{ kind := .duty, who := "utility", what := "deduct non-utility portion market value from land charge", cond := ["purchase requires more land than needed for operations"], quote := "based upon the cost of the land" },
-        { kind := .duty, who := "utility", what := "include unused land portion value in Account 105 or 121", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "g/7", some 87⟩], quote := "included in Account 105, Electric Plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/8", some 88⟩, rules := [{ kind := .duty, who := "utility", what := "amortize limited-term land interests equitably over life", quote := "Provisions shall be made for amortizing amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9", some 89⟩, rules := [{ kind := .effect, who := "land and land rights cost items", what := "items listed in paragraphs (g)(9)(i) through (xxii)", quote := "items of cost to be included in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/i", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/ii", some 91⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/iii", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/iv", some 93⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/v", some 94⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/vi", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/vii", some 96⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/viii", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/ix", some 98⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/x", some 99⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xi", some 100⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xii", some 101⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xiii", some 102⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xiv", some 103⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xv", some 104⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xvi", some 105⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xvii", some 106⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xix", some 107⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xx", some 108⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xxi", some 109⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "g/9/xxii", some 110⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/1", some 112⟩, rules := [{ kind := .effect, who := "structures and improvements accounts", what := "include costs of buildings, fixtures, and permanent land improvements", quote := "accounts for structures and improvements shall include" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/2", some 113⟩, rules := [{ kind := .duty, who := "utility", what := "include first clearing, grading, and damage costs in structures", quote := "Also include those costs incurred in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/3", some 114⟩, rules := [{ kind := .duty, who := "utility", what := "charge non-outlasting foundations and base angle irons to equipment", quote := "charged to the same account as the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/4", some 115⟩, rules := [{ kind := .effect, who := "minor structures connected with reservoir or waterway", what := "considered part of related facility and accounted for accordingly", quote := "considered a part of the facility in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/5", some 116⟩, rules := [{ kind := .duty, who := "utility", what := "charge furnace and boiler cost entirely to plant account", cond := ["used primarily for department and incidentally for heating"], quote := "entire cost of such furnaces and boilers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/6", some 117⟩, rules := [{ kind := .effect, who := "dam structure forming building foundation", what := "foundation considered a part of the dam", quote := "foundation shall be considered a part of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/7", some 118⟩, rules := [{ kind := .effect, who := "excavated material disposal cost", what := "considered part of structural construction work cost", exc := ["material used for filling or sold"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "h/7", some 118⟩], quote := "considered as a part of the cost" },
-        { kind := .duty, who := "utility", what := "apportion filling material costs between removal and use work", cond := ["excavated material used for filling"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "h/7", some 118⟩], quote := "cost of loading, hauling, and dumping" },
-        { kind := .duty, who := "utility", what := "credit net sales of excavated material to removal work", cond := ["excavated material is sold"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "h/7", some 118⟩], quote := "net amount realized from such sales shall" },
-        { kind := .duty, who := "utility", what := "credit excess excavation sale profit to land account", cond := ["net realization exceeds removal and sales costs"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "h/7", some 118⟩], quote := "excess shall be credited to the land" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/8", some 119⟩, rules := [{ kind := .prohibition, who := "utility", what := "include temporary display or demonstration fixtures in building cost", quote := "Lighting or other fixtures temporarily attached to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9", some 120⟩, rules := [{ kind := .effect, who := "structures and improvements cost items", what := "items listed in paragraphs (h)(9)(i) through (lxvi)", quote := "items of cost to be included in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/i", some 121⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/ii", some 122⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/iii", some 123⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/iv", some 124⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/v", some 125⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/vi", some 126⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/vii", some 127⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/viii", some 128⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/ix", some 129⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/x", some 130⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xi", some 131⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xii", some 132⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xiii", some 133⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xiv", some 134⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xv", some 135⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xvi", some 136⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xvii", some 137⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xix", some 138⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xx", some 139⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxi", some 140⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxii", some 141⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxiv", some 142⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxv", some 143⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxvi", some 144⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxix", some 145⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxx", some 146⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxxi", some 147⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xxxv", some 148⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xl", some 149⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xli", some 150⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xlii", some 151⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xliv", some 152⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xlv", some 153⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xlvi", some 154⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/xlix", some 155⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/l", some 156⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/li", some 157⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lii", some 158⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/liii", some 159⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/liv", some 160⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lv", some 161⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lvi", some 162⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lvii", some 163⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lix", some 164⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lx", some 165⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lxi", some 166⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lxii", some 167⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lxiv", some 168⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lxv", some 169⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "h/9/lxvi", some 170⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/1", some 172⟩, rules := [{ kind := .effect, who := "equipment cost", what := "net purchase price, taxes, transport, labor, and installation costs", exc := ["otherwise indicated in equipment account text"], quote := "cost of equipment chargeable to the electric" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/2", some 173⟩, rules := [{ kind := .duty, who := "utility", what := "include first clearing, grading, and installation damage in equipment", quote := "Also include those costs incurred in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/3", some 174⟩, rules := [{ kind := .prohibition, who := "utility", what := "charge short-life, small-value portable tools to equipment accounts", exc := ["electric plant accounting verified by current inventories"], quote := "Exclude from equipment accounts hand and other" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/3/i", some 175⟩, rules := [{ kind := .duty, who := "utility", what := "include equipment special tools in appropriate plant accounts", quote := "Special tools acquired and included in the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/3/ii", some 176⟩, rules := [{ kind := .duty, who := "utility", what := "charge department-specific portable tools to appropriate plant accounts", quote := "Portable drills and similar tool equipment when" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/4", some 177⟩, rules := [{ kind := .effect, who := "equipment accounts", what := "include angle irons and base items, excluding permanent building piers", quote := "equipment accounts shall include angle irons and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/5", some 178⟩, rules := [{ kind := .effect, who := "equipment accounts", what := "include testing and running costs during pre-service experimental period", quote := "equipment accounts shall include the necessary costs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/5/i", some 179⟩, rules := [{ kind := .duty, who := "utility", what := "furnish RUS particulars and justification for extended testing runs", cond := ["test exceeds 120 days for nuclear or 90 days otherwise"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "i/5/ii", some 180⟩], quote := "furnish RUS with full particulars of and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/5/ii", some 180⟩, rules := [{ kind := .duty, who := "utility", what := "include detailed operational and downtime log in test particulars", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "i/5/i", some 179⟩], quote := "particulars shall include a detailed operational and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "i/6", some 181⟩, rules := [{ kind := .duty, who := "utility", what := "charge post-service efficiency tests to expense accounts", exc := ["tests under contract specifications/guaranteescommenced post-operation"], quote := "cost of efficiency or other tests made" },
-        { kind := .permission, who := "utility", what := "charge post-operation guarantee tests to electric plant accounts", when := "within contract purchase period", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "i/6", some 181⟩], quote := "may be charged to the appropriate electric" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/1", some 183⟩, rules := [{ kind := .effect, who := "electric plant", what := "considered as consisting of retirement units and minor items", quote := "all property shall be considered as consisting" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/2", some 184⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/2/i", some 185⟩, rules := [{ kind := .duty, who := "utility", what := "add retirement unit cost to electric plant account", exc := ["units acquired in operating system acquisition"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "e/1", some 57⟩], quote := "cost thereof shall be added to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/2/ii", some 186⟩, rules := [{ kind := .duty, who := "utility", what := "credit retired unit book cost to electric plant account", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "j/4", some 191⟩], quote := "book cost thereof shall be credited to" },
-        { kind := .duty, who := "utility", what := "charge depreciable retired unit book cost to accumulated depreciation", cond := ["retirement unit is of depreciable class"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "j/2/ii", some 186⟩], quote := "charged to the accumulated provision for depreciation" },
-        { kind := .duty, who := "utility", what := "charge removal cost and credit salvage to depreciation account", cond := ["retirement unit is of depreciable class"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "j/2/ii", some 186⟩], quote := "cost of removal and the salvage shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/3", some 187⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/3/i", some 188⟩, rules := [{ kind := .duty, who := "utility", what := "account for minor item addition as retirement unit", cond := ["minor item did not previously exist and substantial addition results"], exc := ["not a substantial addition"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "j/2/i", some 185⟩], quote := "accounted for in the same manner as" },
-        { kind := .duty, who := "utility", what := "charge minor item addition to maintenance expense", cond := ["minor item addition does not result in substantial addition"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "j/3/i", some 188⟩], quote := "otherwise the charge shall be to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/3/ii", some 189⟩, rules := [{ kind := .duty, who := "utility", what := "credit electric plant and charge accumulated depreciation for minor retirement", cond := ["minor item retired and not replaced"], exc := ["accounted for in retirement unit book cost"], quote := "book cost thereof shall be credited to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/3/iii", some 190⟩, rules := [{ kind := .duty, who := "utility", what := "charge minor item replacement cost to maintenance account", cond := ["replaced independently of retirement unit"], exc := ["replacement effects substantial betterment"], quote := "cost of replacement shall be charged to" },
-        { kind := .duty, who := "utility", what := "charge excess betterment replacement cost to electric plant", cond := ["replacement effects substantial betterment"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "j/3/iii", some 190⟩], quote := "excess cost of the replacement over the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/4", some 191⟩, rules := [{ kind := .effect, who := "book cost of electric plant retired", what := "amount included in electric plant accounts, including construction costs", quote := "book cost of electric plant retired shall" },
-        { kind := .duty, who := "utility", what := "determine retired plant book cost from records or estimate", quote := "book cost shall be determined from the" },
-        { kind := .permission, who := "utility", what := "use average book cost for units retired", cond := ["impracticable to determine individual unit book cost"], quote := "appropriate average book cost of the units" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/5", some 192⟩, rules := [{ kind := .duty, who := "utility", what := "credit book cost of retired land to land accounts", quote := "book cost of land retired shall be" },
-        { kind := .duty, who := "utility", what := "record net land sale gain or loss in specified accounts", cond := ["retired land is sold"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "j/5", some 192⟩], quote := "recorded in Account 411.6, Gains from" },
-        { kind := .duty, who := "utility", what := "charge book cost of retained non-utility land to 105 or 121", cond := ["retired land retained but not used in utility service"], quote := "charged to Account 105, Electric Plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/6", some 193⟩, rules := [{ kind := .duty, who := "utility", what := "charge depreciable retired plant net cost to Account 108", quote := "charged in its entirety to Account 108" },
-        { kind := .duty, who := "utility", what := "credit Account 108 for amounts charged to Account 182.1", when := "approved or ordered by RUS", quote := "charged to Account 182.1, Extraordinary Property" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "j/7", some 194⟩, rules := [{ kind := .effect, who := "retirement accounting for Accounts 302, 303, and limited-term interests", what := "as provided in Accounts 111, 404, and 405 texts", quote := "accounting for the retirement of amounts included" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "k/1", some 196⟩, rules := [{ kind := .duty, who := "utility", what := "record all construction and retirements by work or job orders", quote := "Each utility shall record all construction and" },
-        { kind := .permission, who := "utility", what := "combine construction and retirements in single work order", cond := ["retirement and maintenance items segregated from construction"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "k/1", some 196⟩], quote := "retirements may be included with the construction" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "k/2", some 197⟩, rules := [{ kind := .duty, who := "utility", what := "maintain work order system showing nature, cost, source, accounts", quote := "keep its work order system so as" },
-        { kind := .permission, who := "utility", what := "clear short duration work orders monthly", quote := "covering jobs of short duration may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "k/3", some 198⟩, rules := [{ kind := .duty, who := "utility", what := "maintain records classifying annual additions and retirements by units", quote := "maintain records in which, for each plant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "l", some 199⟩, rules := [{ kind := .duty, who := "utility", what := "record transfer by transferring original cost between accounts", quote := "the transfer shall be recorded by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "m/1", some 201⟩, rules := [{ kind := .permission, who := "utility", what := "designate and classify property as common utility plant", cond := ["engaged in multiple utility services", "impracticable to segregate currently"], refs := [⟨UsLaw.Cfr.T7.«s1767.16», "m/1", some 201⟩], quote := "may be designated and classified as" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "m/2", some 202⟩, rules := [{ kind := .duty, who := "utility", what := "include common plant in Account 118 and segregate", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "m/2", some 202⟩], quote := "shall be included in Account 118" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "m/3", some 203⟩, rules := [{ kind := .duty, who := "utility", what := "show and report common utility plant book cost and allocations", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "m/3", some 203⟩], quote := "The utility shall be prepared to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "m/4", some 204⟩, rules := [{ kind := .duty, who := "utility", what := "segregate depreciation and amortization applicable to common utility plant", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "m/4", some 204⟩], quote := "shall be segregated so as to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "m/5", some 205⟩, rules := [{ kind := .duty, who := "utility", what := "record common plant expenses designated as common expenses", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "m/5", some 205⟩], quote := "shall be recorded in the accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "n", some 206⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "n/1", some 207⟩, rules := [{ kind := .definition, who := "transmission system", what := "facilities employed to change voltage or integrate power sources", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "n/1", some 207⟩], quote := "Transmission system is all land, conversion" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "n/2", some 208⟩, rules := [{ kind := .definition, who := "distribution system", what := "facilities employed between primary supply and delivery to customers", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "n/1", some 207⟩, ⟨UsLaw.Cfr.T7.«s1767.16», "n/2", some 208⟩], quote := "Distribution system is all land, structures," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "n/3", some 209⟩, rules := [{ kind := .effect, who := "utility property", what := "classify joint poles, towers, and rights-of-way as transmission system", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "n/3", some 209⟩], quote := "shall be classified as transmission system" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "n/4", some 210⟩, rules := [{ kind := .effect, who := "utility property", what := "classify joint underground conduit and right-of-way as distribution system", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "n/4", some 210⟩], quote := "shall be classified as distribution system" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "n/5", some 211⟩, rules := [{ kind := .effect, who := "utility property", what := "classify joint land and structures according to major use", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "n/5", some 211⟩], quote := "according to the major use thereof" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "o", some 212⟩, rules := [{ kind := .definition, who := "hydraulic production plant", what := "property and facilities used in connection with hydraulic power generation", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "o", some 212⟩], quote := "hydraulic production plant is all land" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "p", some 213⟩, rules := [{ kind := .duty, who := "utility", what := "keep records supporting entries to specified nuclear fuel accounts", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "p", some 213⟩], quote := "Each utility shall keep all the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.16», "q", some 214⟩, rules := [{ kind := .duty, who := "utility", what := "record integrated computer hardware, software, and communication equipment", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "q", some 214⟩], quote := "it shall be recorded in the" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 44, some 45, some 46, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 70, some 71, some 72, some 73, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119, some 120, some 121, some 122, some 123, some 124, some 125, some 126, some 127, some 128, some 129, some 130, some 131, some 132, some 133, some 134, some 135, some 136, some 137, some 138, some 139, some 140, some 141, some 142, some 143, some 144, some 145, some 146, some 147, some 148, some 149, some 150, some 151, some 152, some 153, some 154, some 155, some 156, some 157, some 158, some 159, some 160, some 161, some 162, some 163, some 164, some 165, some 166, some 167, some 168, some 169, some 170, some 172, some 173, some 174, some 175, some 176, some 177, some 178, some 179, some 180, some 181, some 183, some 184, some 185, some 186, some 187, some 188, some 189, some 190, some 191, some 192, some 193, some 194, some 196, some 197, some 198, some 199, some 201, some 202, some 203, some 204, some 205, some 206, some 207, some 208, some 209, some 210, some 211, some 212, some 213, some 214] }
-
-noncomputable def c_s1767_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a", some 0⟩, rules := [{ kind := .duty, who := "utility", what := "include specified costs in supervision and engineering operating expense accounts", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a", some 0⟩], quote := "shall consist of the salary, employee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "labor items", what := "special tests to determine efficiency of equipment operation", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/1/i", some 2⟩], quote := "Special tests to determine efficiency of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "labor items", what := "preparing or reviewing budgets, estimates, and drawings for approval", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/1/ii", some 3⟩], quote := "Preparing or reviewing budgets, estimates, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "labor items", what := "preparing instructions for operations and maintenance activities", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/1/iii", some 4⟩], quote := "Preparing instructions for operations and maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1/iv", some 5⟩, rules := [{ kind := .definition, who := "labor items", what := "reviewing and analyzing operating results", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/1/iv", some 5⟩], quote := "Reviewing and analyzing operating results" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1/v", some 6⟩, rules := [{ kind := .definition, who := "labor items", what := "establishing organizational setup of departments and executing changes", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/1/v", some 6⟩], quote := "Establishing organizational setup of departments and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1/vi", some 7⟩, rules := [{ kind := .definition, who := "labor items", what := "formulating and reviewing routines of departments and executing changes", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/1/vi", some 7⟩], quote := "Formulating and reviewing routines of departments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1/vii", some 8⟩, rules := [{ kind := .definition, who := "labor items", what := "general training and instruction of employees by supervisors", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/1/vii", some 8⟩], quote := "General training and instruction of employees" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/1/viii", some 9⟩, rules := [{ kind := .definition, who := "labor items", what := "secretarial work for supervisory personnel", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/1/viii", some 9⟩], quote := "Secretarial work for supervisory personnel, but" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/2/i", some 11⟩, rules := [{ kind := .definition, who := "expense items", what := "employee pensions and benefits", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/2/i", some 11⟩], quote := "Employee pensions and benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/2/ii", some 12⟩, rules := [{ kind := .definition, who := "expense items", what := "social security and other payroll taxes", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/2/ii", some 12⟩], quote := "Social security and other payroll taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/2/iii", some 13⟩, rules := [{ kind := .definition, who := "expense items", what := "injuries and damages", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/2/iii", some 13⟩], quote := "Injuries and damages" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/2/iv", some 14⟩, rules := [{ kind := .definition, who := "expense items", what := "consultants' fees and expenses", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/2/iv", some 14⟩], quote := "Consultants' fees and expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "a/2/v", some 15⟩, rules := [{ kind := .definition, who := "expense items", what := "meals, traveling, and incidental expenses", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a/2/v", some 15⟩], quote := "Meals, traveling, and incidental expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/1", some 17⟩, rules := [{ kind := .effect, who := "maintenance cost", what := "include labor, benefits, taxes, materials, overheads, and other expenses", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/1", some 17⟩], quote := "includes labor, employee pensions and benefits," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/2", some 18⟩, rules := [{ kind := .duty, who := "utility", what := "credit recovered maintenance materials to original maintenance cost account", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/2", some 18⟩], quote := "shall be credited to the same" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/3", some 19⟩, rules := [{ kind := .duty, who := "utility", what := "charge maintenance of Account 102 property to corresponding accounts", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/3", some 19⟩], quote := "shall be charged to the accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4/i", some 21⟩, rules := [{ kind := .definition, who := "maintenance items", what := "direct field supervision of maintenance", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/4/i", some 21⟩], quote := "Direct field supervision of maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4/ii", some 22⟩, rules := [{ kind := .definition, who := "maintenance items", what := "inspecting, testing, and reporting on condition of plant", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/4/ii", some 22⟩], quote := "Inspecting, testing, and reporting on condition" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4/iii", some 23⟩, rules := [{ kind := .definition, who := "maintenance items", what := "work performed to prevent failure, restore serviceability, or maintain life", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/4/iii", some 23⟩], quote := "Work performed specifically for the purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4/iv", some 24⟩, rules := [{ kind := .definition, who := "maintenance items", what := "rearranging and changing location of plant not retired", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/4/iv", some 24⟩], quote := "Rearranging and changing the location of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4/v", some 25⟩, rules := [{ kind := .definition, who := "maintenance items", what := "repairing for reuse materials recovered from plant", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/4/v", some 25⟩], quote := "Repairing for reuse materials recovered from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4/vi", some 26⟩, rules := [{ kind := .definition, who := "maintenance items", what := "testing for, locating, and clearing trouble", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/4/vi", some 26⟩], quote := "Testing for, locating, and clearing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4/vii", some 27⟩, rules := [{ kind := .definition, who := "maintenance items", what := "net cost of temporary facilities preventing service interruptions", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/4/vii", some 27⟩], quote := "Net cost of installing, maintaining, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "b/4/viii", some 28⟩, rules := [{ kind := .definition, who := "maintenance items", what := "replacing or adding minor non-retirement unit plant items", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "b/4/viii", some 28⟩], quote := "Replacing or adding minor items of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "c/1", some 30⟩, rules := [{ kind := .duty, who := "lessee", what := "include rent and taxes in functional rent expense accounts", exc := ["minor infrequent rent", "plant Accounts 391 to 398 equipment"], refs := [⟨UsLaw.Cfr.T7.«s1767.17», "c/1", some 30⟩], quote := "shall include all rents, including taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "c/2", some 31⟩, rules := [{ kind := .duty, who := "utility", what := "apportion shared property rents to appropriate rent or clearing accounts", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "c/2", some 31⟩], quote := "the rents shall be apportioned to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "c/3", some 32⟩, rules := [{ kind := .duty, who := "utility", what := "credit sublease revenue to rent revenue or clearing account", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "c/3", some 32⟩], quote := "shall be credited to the rent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "c/4", some 33⟩, rules := [{ kind := .duty, who := "lessee", what := "charge leased property operation and maintenance costs as if owned", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "c/4", some 33⟩], quote := "shall be charged to the accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "c/5", some 34⟩, rules := [{ kind := .duty, who := "lessee", what := "account for additions and replacements under § 1767.16(f)", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "f", some 69⟩], quote := "shall be account for as provided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "d/1", some 36⟩, rules := [{ kind := .duty, who := "utility", what := "account for training costs for plant under construction as O&M", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "d/1", some 36⟩], quote := "shall be accounted for as a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "d/2", some 37⟩, rules := [{ kind := .duty, who := "utility", what := "charge training expenses to functional accounts currently as incurred", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "d/2", some 37⟩], quote := "shall be charged to the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.17», "d/3", some 38⟩, rules := [{ kind := .effect, who := "training costs", what := "follow § 1767.16(c)(19) for nonconventional or new facility training", refs := [⟨UsLaw.Cfr.T7.«s1767.16», "c/19", some 40⟩], quote := "see § 1767.16 (c)(19), for the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 36, some 37, some 38] }
-
-noncomputable def c_s1767_18 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.18», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use asset and other debits accounts identified", quote := "accounts identified in this section shall be used" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_19 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.19», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use liabilities and other credit accounts identified in this section", quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.20», "", none⟩, rules := [{ kind := .duty, who := "all Rural Development borrowers", what := "use plant accounts identified in this section", quote := "plant accounts identified in this section" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.21», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use operating income accounts identified in this section", quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_22 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.22», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use other income and deductions accounts identified in this section", quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_23 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.23», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use interest charges accounts identified in this section", quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.24», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use extraordinary items accounts identified in this section", quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_25 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.25», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use retained earnings accounts identified in this section", quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_26 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.26», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use operating revenue accounts identified in this section", quote := "accounts identified in this section shall be used" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_27 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.27», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use operation and maintenance expense accounts identified in section", quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_28 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.28», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use customer accounts expense accounts identified in this section", quote := "shall be used by all RUS" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_29 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.29», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use customer service and informational expense accounts identified in this section", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a", some 0⟩], quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_30 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.30», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use sales expense accounts identified in this section", refs := [⟨UsLaw.Cfr.T7.«s1767.17», "a", some 0⟩], quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_31 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.31», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "use administrative and general expense accounts identified in this section", quote := "shall be used by all RUS borrowers" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_41 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.41», "", none⟩, rules := [{ kind := .duty, who := "all RUS borrowers", what := "maintain books and records according to prescribed accounting principles", quote := "All RUS borrowers shall maintain and keep" },
-        { kind := .duty, who := "borrower", what := "contact Director, PASD, to resolve FASB and RUS interpretation conflicts", cond := ["borrower believes FASB and RUS interpretation conflict exists"], quote := "the borrower shall contact the Director, PASD," }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_66 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.66»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.66», "", none⟩, rules := [{ kind := .purpose, who := "Rural Development", what := "establish record preservation policies for Electric borrowers", quote := "This subpart establishes policies and procedures" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_67 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.67», "a", some 0⟩, rules := [{ kind := .other, who := "Rural Development", what := "endorse FERC record preservation guidelines", quote := "Rural Development endorses the guidelines" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.67», "b", some 1⟩, rules := [{ kind := .effect, who := "borrower books and records", what := "subject to the regulations prescribed in this part", quote := "The regulations prescribed in this part apply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.67», "c", some 2⟩, rules := [{ kind := .effect, who := "this part", what := "not excuse compliance with other lawful preservation requirements", quote := "shall not be construed as excusing compliance" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1767_68 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.68», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "designate officials to supervise record preservation", quote := "Each borrower shall designate one or more" }] }],
-    worded := [none] }
-
-noncomputable def c_s1767_69 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.69», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain a master index of records", quote := "Each borrower shall maintain a master index" },
-        { kind := .power, who := "Rural Development", what := "add records or lengthen retention periods", cond := ["retention periods may be insufficient"], quote := "reserve the right to add records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.69», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "arrange file and index records at each office", quote := "the borrower shall arrange, file, and index" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1767_70 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.70», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.70», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "ensure storage media life expectancy equals retention period", exc := ["quality transfer with no loss of data"], quote := "storage media shall have a life expectancy" },
-        { kind := .duty, who := "borrower", what := "verify for accuracy and document each data transfer", quote := "Each transfer of data from one media" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.70», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "implement internal control procedures assuring reliability and access", quote := "implement internal control procedures that assure" },
-        { kind := .duty, who := "supervisory official", what := "document internal control procedures", quote := "internal control procedures shall be documented by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.70», "c", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "index and retain records for easy accessibility", quote := "Records shall be indexed and retained" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.70», "d", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "have hardware and software to reproduce readable records", quote := "borrower shall have the hardware and software" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.70», "e", some 4⟩, rules := [{ kind := .permission, who := "borrower", what := "use any appropriate method to destroy expired records", when := "expiration of retention period", quote := "may use any appropriate method to destroy" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.70», "f", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "add certified statement to master index for lost records", when := "records lost or destroyed before retention expires", quote := "certified statement shall be added to the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1767_71 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1767.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.71», "a", some 0⟩, rules := [{ kind := .other, who := "borrower", what := "govern unlisted records by closest similar FERC rules", quote := "Records of Rural Development borrowers of a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.71», "b", some 1⟩, rules := [{ kind := .other, who := "borrower", what := "keep consumer records for unallocated patronage capital years", quote := "Consumer accounts' records should be kept" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.71», "c", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "retain Rural Development construction records until audited and approved", quote := "Records supporting construction financed by Rural Development" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.71», "d", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "retain plant in service records until removed and retired", exc := ["accounting adjustments have been approved"], quote := "Records related to plant in service must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1767.71», "e", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "retain life and mortality study data for depreciation", amt := "max(25 years, 10 years after retirement)", quote := "Life and mortality study data for depreciation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1770_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "RUS", what := "establish record preservation policies for telecommunications borrowers", quote := "This subpart establishes RUS polices and procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.1», "b", some 1⟩, rules := [{ kind := .effect, who := "borrower books and records", what := "subject to the regulations prescribed in this part", quote := "The regulations prescribed in this part apply" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.1», "c", some 2⟩, rules := [{ kind := .effect, who := "this part", what := "not excuse compliance with other lawful preservation requirements", quote := "shall not be construed as excusing compliance" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1770_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.10», "", none⟩, rules := [{ kind := .purpose, who := "RUS", what := "implement loan document provisions regarding telecommunications accounts", quote := "This subpart implements provisions of the standard" }] }],
-    worded := [none] }
-
-noncomputable def c_s1770_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.11», "a", some 0⟩, rules := [{ kind := .duty, who := "RUS borrower", what := "maintain accounts under rules of FCC or State regulatory body", cond := ["subject to FCC or State jurisdiction"], quote := "Each RUS borrower subject to the jurisdiction" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.11», "b", some 1⟩, rules := [{ kind := .duty, who := "RUS borrower", what := "maintain accounts under FCC Uniform System of Accounts", exc := ["subject to regulatory control under paragraph (a)"], refs := [⟨UsLaw.Cfr.T7.«s1770.11», "a", some 0⟩], quote := "Each RUS borrower not subject to regulatory" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "RUS borrower", what := "continue maintaining 47 CFR part 32 Class A accounts", cond := ["maintaining Class A accounts as of 2005-06-15"], quote := "maintaining the accounts prescribed in 47 CFR" },
-        { kind := .power, who := "RUS", what := "suspend implementation of reduced Class A and B accounts", when := "until Federal-State Joint Conference reviews them", quote := "RUS suspends implementation of the reduced number" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "new borrower", what := "maintain accounts prescribed in 47 CFR part 32 Class A", quote := "New borrowers under the RUS telecommunications program" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.11», "b/3", some 4⟩, rules := [{ kind := .permission, who := "RUS borrower", what := "adopt Class A accounts", cond := ["maintaining accounts prescribed for Class B companies"], quote := "maintaining the accounts prescribed for Class B" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1770_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.12», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain supplementary accounts set forth in § 1770.15", refs := [⟨UsLaw.Cfr.T7.«s1770.15», "", none⟩], quote := "All borrowers shall maintain the supplementary accounts" },
-        { kind := .duty, who := "borrower", what := "change supplementary account numbers to conform with State system", cond := ["State prescribed system differs from FCC"], refs := [⟨UsLaw.Cfr.T7.«s1770.15», "", none⟩], quote := "supplementary account numbers shall be changed to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.12», "b", some 1⟩, rules := [{ kind := .duty, who := "cooperative or nonprofit borrower", what := "maintain supplementary accounts set forth in § 1770.16", refs := [⟨UsLaw.Cfr.T7.«s1770.15», "", none⟩, ⟨UsLaw.Cfr.T7.«s1770.16», "", none⟩], quote := "maintain the supplementary accounts set forth in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.12», "c", some 2⟩, rules := [{ kind := .permission, who := "borrower", what := "deviate from specific subaccount numbers in §§ 1770.15 and 1770.16", cond := ["primary account numbers and descriptions conform"], refs := [⟨UsLaw.Cfr.T7.«s1770.15», "", none⟩, ⟨UsLaw.Cfr.T7.«s1770.16», "", none⟩], quote := "permitted to deviate from the specific subaccount" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1770_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.13», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain books of accounts on accrual basis", quote := "Each borrower shall maintain its books of" },
-        { kind := .duty, who := "borrower", what := "record transactions in period occurring and reconcile monthly", quote := "All transactions shall be recorded in the" },
-        { kind := .duty, who := "borrower", what := "close books annually and prepare and audit financial statements", when := "at end of each fiscal year", quote := "books of accounts shall be closed at" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.13», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain books records and memoranda supporting journal entries", quote := "All books of accounts, records, and memoranda" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.13», "c", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "refer Federal or State requirement interpretations to jurisdictional commission", quote := "Interpretations of Federal or State requirements shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.13», "d", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "refer RUS accounting requirement interpretations to Assistant Administrator", quote := "Interpretations of RUS accounting requirements shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1770_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.14», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain continuing property records detailing property units", quote := "Each borrower shall maintain continuing property records" },
-        { kind := .duty, who := "borrower", what := "maintain property records permitting determination of retired plant cost", quote := "continuing property record and other underlying records" }] }],
-    worded := [none] }
-
-noncomputable def c_s1770_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.15», "", none⟩, rules := [{ kind := .duty, who := "stock companies and cooperatives", what := "maintain accounts prescribed in Stockholders' Equity and Patronage Capital section", quote := "Accounts prescribed in the Stockholders' Equity" }] }],
-    worded := [none] }
-
-noncomputable def c_s1770_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.16», "", none⟩, rules := [{ kind := .duty, who := "nonprofit organization", what := "maintain supplementary accounts by class and title", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1770_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "", none⟩, rules := [{ kind := .duty, who := "telecommunications companies", what := "maintain expense accounts by subsidiary record categories", quote := "expense accounts shall be maintained by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "a", some 0⟩, rules := [{ kind := .definition, who := "Salaries and wages", what := "compensation to employees including wages and salaries", quote := "Salaries and wages. This subsidiary record" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "b", some 1⟩, rules := [{ kind := .definition, who := "Benefits", what := "payroll related benefits on behalf of employees", quote := "Benefits. This subsidiary record category" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "c/1", some 8⟩, rules := [{ kind := .definition, who := "Rents", what := "amounts paid for use of operating property", quote := "Rents. (1) This subsidiary record" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "c/2", some 9⟩, rules := [{ kind := .duty, who := "telecommunications companies", what := "categorize incidental rents as Other Expenses", refs := [⟨UsLaw.Cfr.T7.«s1770.17», "d", some 10⟩], quote := "Incidental rents, e.g., short-term rental" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "d", some 10⟩, rules := [{ kind := .definition, who := "Other expenses", what := "costs not classifiable to other subsidiary categories", refs := [⟨UsLaw.Cfr.T47.«s32.6512», "", none⟩], quote := "Other expenses. This subsidiary record category" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.17», "e", some 11⟩, rules := [{ kind := .procedure, who := "telecommunications companies", what := "notify FCC within 30 days of clearing account", when := "within thirty (30) days", quote := "within thirty (30) days of" },
-        { kind := .permission, who := "telecommunications companies", what := "carry initial incurred category through without approval", quote := "initial incurred subsidiary record category identification" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s1770_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.2», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "designate officials to supervise record preservation", quote := "Each borrower shall designate one or more" }] }],
-    worded := [none] }
-
-noncomputable def c_s1770_25 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.25», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "submit extraordinary items and contingent liabilities to RUS", when := "before recording", quote := "shall be submitted to RUS for" },
-        { kind := .prohibition, who := "Class A company", what := "record correction exceeding threshold without prior approval", cond := ["correction exceeds 1% or $1,000,000"], amt := "$1,000,000", quote := "no correction in excess of one" }] }],
-    worded := [none] }
-
-noncomputable def c_s1770_26 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.26», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications borrower", what := "keep and safely preserve proper books and accounts", quote := "keep and safely preserve, proper books" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.26», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1770_27 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.27», "", none⟩, rules := [{ kind := .definition, who := "Borrower", what := "an RUS telecommunications borrower", quote := "Borrower is an RUS telecommunications borrower." },
-        { kind := .definition, who := "Cushion of Credit Account", what := "five percent interest bearing account established by RUS", when := "after October 1, 1987", quote := "Cushion of Credit Account is a" },
-        { kind := .definition, who := "FCC", what := "Federal Communications Commission", quote := "FCC is the Federal Communications Commission." },
-        { kind := .definition, who := "Part 32", what := "47 CFR part 32, Uniform System", quote := "Part 32 is 47 CFR" },
-        { kind := .definition, who := "RAO", what := "Responsible Accounting Officer of the FCC", quote := "RAO is the Responsible Accounting Officer" },
-        { kind := .definition, who := "RE Act", what := "Rural Electrification Act of 1936", refs := [⟨UsLaw.Usc.T7.«s901», "", none⟩], quote := "RE Act is the Rural Electrification" },
-        { kind := .definition, who := "RETRF", what := "Rural Electric and Telephone Revolving Fund", quote := "RETRF is the Rural Electric and" },
-        { kind := .definition, who := "RTB", what := "Rural Telephone Bank", quote := "RTB is the Rural Telephone Bank." },
-        { kind := .definition, who := "RUS", what := "Rural Utilities Service or its predecessor or successor", quote := "RUS is the Rural Utilities Service," }] }],
-    worded := [none] }
-
-noncomputable def c_s1770_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.3», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain a master index of records", quote := "Each borrower shall maintain a master index" },
-        { kind := .power, who := "RUS", what := "add records or lengthen retention periods", cond := ["retention periods may be insufficient"], quote := "reserve the right to add records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.3», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "arrange file and index records at each office", quote := "borrower shall arrange, file, and index" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1770_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.4», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "ensure storage media life expectancy equals retention period", exc := ["quality transfer with no loss of data"], quote := "storage media must have a life expectancy" },
-        { kind := .duty, who := "borrower", what := "verify for accuracy and document each data transfer", quote := "Each transfer of data from one media" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.4», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "implement internal control procedures assuring reliability and access", quote := "implement internal control procedures that assure" },
-        { kind := .duty, who := "supervisory official", what := "document internal control procedures", quote := "Internal control procedures must be documented by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.4», "c", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "index and retain records for easy accessibility", quote := "records shall be indexed and retained" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.4», "d", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "have hardware and software to reproduce readable records", quote := "borrower shall have the hardware and software" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.4», "e", some 4⟩, rules := [{ kind := .permission, who := "borrower", what := "use any appropriate method to destroy expired records", when := "expiration of retention period", quote := "may use any appropriate method to destroy" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.4», "f", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "add certified statement to master index for lost records", when := "records lost or destroyed before retention expires", quote := "certified statement shall be added to the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1770_5 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1770.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.5», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "retain records consistent with Prudent Utility Practice", exc := ["paragraphs (b), (c), or (d) apply"], refs := [⟨UsLaw.Cfr.T7.«s1770.5», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1770.5», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1770.5», "d", some 3⟩], quote := "record retention shall be consistent with Prudent" },
-        { kind := .definition, who := "Prudent Utility Practice", what := "practices methods and acts consistent with cost effectiveness reliability safety", quote := "Prudent Utility Practice shall mean any of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.5», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "retain RUS construction records until audited and approved", quote := "Records supporting construction financed by RUS shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.5», "c", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "retain plant in service records until removed and retired", exc := ["accounting adjustments have been approved"], quote := "Records related to plant in service must" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1770.5», "d", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "retain life and mortality study data for depreciation", amt := "max(25 years, 10 years after retirement)", quote := "Life and mortality study data for depreciation" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1773_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.1», "a", some 0⟩, rules := [{ kind := .duty, who := "auditee", what := "furnish complete report of financial condition to RUS", when := "at least once per 12-month period", refs := [⟨UsLaw.Cfr.T7.«s1773.5», "", none⟩, ⟨UsLaw.Cfr.T7.«s1773.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.1», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.1», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.1», "e", some 4⟩, rules := [{ kind := .power, who := "RUS", what := "suspend acceptance of audits performed by noncompliant auditors", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1773_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.10», "", none⟩, rules := [{ kind := .duty, who := "auditor", what := "make audit documentation available to RUS", refs := [⟨UsLaw.Cfr.T7.«s1773.10», "", none⟩], quote := "auditor must make all audit documentation available" }] }],
-    worded := [none] }
-
-noncomputable def c_s1773_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.2», "", none⟩, rules := [{ kind := .definition, who := "2 CFR part 200, subpart F", what := "2 CFR part 200, subpart F as adopted in 2 CFR 400", quote := "" },
-        { kind := .definition, who := "Administrator", what := "the Administrator of RUS", quote := "" },
-        { kind := .definition, who := "Affiliated company", what := "company controlling, controlled by, or under common control with auditee", quote := "" },
-        { kind := .definition, who := "Agency designated system", what := "electronic system designated by Agency to upload audit documents", quote := "" },
-        { kind := .definition, who := "AICPA", what := "American Institute of Certified Public Accountants", quote := "" },
-        { kind := .definition, who := "ASC", what := "Accounting Standards Codification issued by FASB", quote := "" },
-        { kind := .definition, who := "Audit", what := "examination of financial statements by independent auditor to express opinion", quote := "" },
-        { kind := .definition, who := "Audit date", what := "\"as of\" date established by auditee", quote := "" },
-        { kind := .definition, who := "Audit documentation", what := "meaning defined in AICPA professional auditing standards", quote := "" },
-        { kind := .definition, who := "Auditee", what := "RUS awardee required to submit annual audit", quote := "" },
-        { kind := .definition, who := "Auditor", what := "government auditors and CPA firms performing GAGAS audits", quote := "" },
-        { kind := .definition, who := "Awardee", what := "entity with outstanding RUS/FFB loan/guarantee or RUS grant responsibility", quote := "" },
-        { kind := .definition, who := "CPA", what := "Certified Public Accountant", quote := "" },
-        { kind := .definition, who := "FASB", what := "Financial Accounting Standards Board", quote := "" },
-        { kind := .definition, who := "FFB", what := "Federal Financing Bank", quote := "" },
-        { kind := .definition, who := "Financial statements", what := "comparative balance sheets, revenue/patronage capital, and cash flows", quote := "" },
-        { kind := .definition, who := "Fraud", what := "meaning defined in AICPA professional auditing standards", quote := "" },
-        { kind := .definition, who := "GAAP", what := "meaning defined in GASB and FASB accounting standards", quote := "" },
-        { kind := .definition, who := "GAGAS", what := "generally accepted government auditing standards issued by GAO", quote := "" },
-        { kind := .definition, who := "GAO", what := "United States Government Accountability Office", quote := "" },
-        { kind := .definition, who := "GASB", what := "Government Accounting Standards Board", quote := "" },
-        { kind := .definition, who := "Governance board", what := "auditee's board of directors, managing members, or official governing body", quote := "" },
-        { kind := .definition, who := "Illegal act", what := "meaning defined by Public Company Accounting Oversight Board", quote := "" },
-        { kind := .definition, who := "Material weakness", what := "meaning defined in AICPA professional auditing standards", quote := "" },
-        { kind := .definition, who := "OIG", what := "Office of the Inspector General, USDA", quote := "" },
-        { kind := .definition, who := "OMB", what := "Office of Management and Budget", quote := "" },
-        { kind := .definition, who := "Peer review", what := "external triennial accounting/auditing review by unaffiliated CPA firm", quote := "" },
-        { kind := .definition, who := "Regulatory asset", what := "asset resulting from regulator action as defined by FASB/GASB", quote := "" },
-        { kind := .definition, who := "Regulatory liability", what := "liability imposed on regulated enterprise as defined by FASB/GASB", quote := "" },
-        { kind := .definition, who := "Related party", what := "meaning defined by FASB and GASB", quote := "" },
-        { kind := .definition, who := "Reporting package", what := "reports, statements, schedule of findings, and required supplemental schedules", refs := [⟨UsLaw.Cfr.T7.«s1773.2», "1", some 0⟩, ⟨UsLaw.Cfr.T7.«s1773.2», "2", some 1⟩, ⟨UsLaw.Cfr.T7.«s1773.2», "3", some 2⟩, ⟨UsLaw.Cfr.T7.«s1773.2», "4", some 3⟩, ⟨UsLaw.Cfr.T7.«s1773.2», "5", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.2», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.2», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.2», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.2», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.2», "5", some 4⟩, rules := [{ kind := .definition, who := "RUS", what := "Rural Utilities Service, USDA", quote := "" },
-        { kind := .definition, who := "RUS security agreement", what := "agreement governing or securing RUS loan or grant funds", quote := "" },
-        { kind := .definition, who := "Significant deficiency", what := "meaning defined in AICPA professional auditing standards", quote := "" },
-        { kind := .definition, who := "Single Audit Act", what := "Single Audit Act of 1984 implemented by 2 CFR 200", refs := [⟨UsLaw.Usc.T31.«s7501», "", none⟩], quote := "" },
-        { kind := .definition, who := "State", what := "any state or territory of the United States, or DC", quote := "" },
-        { kind := .definition, who := "Uniform System of Accounts", what := "accounts under 7 CFR 1770 subpart B or 1767 subpart B", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1773_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.20», "a", some 0⟩, rules := [{ kind := .duty, who := "auditor", what := "deliver reporting package to governance board", when := "within 90 days of audit date", refs := [⟨UsLaw.Cfr.T7.«s1773.20», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1773.21», "", none⟩], quote := "auditor must deliver the reporting package" },
-        { kind := .duty, who := "auditor", what := "provide electronic copy meeting § 1773.21 requirements", refs := [⟨UsLaw.Cfr.T7.«s1773.21», "", none⟩], quote := "auditor must also provide an electronic copy" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.20», "b", some 1⟩, rules := [{ kind := .duty, who := "auditor", what := "communicate matters prescribed in AU-C Section 260", refs := [⟨UsLaw.Cfr.T7.«s1773.20», "b", some 1⟩], quote := "Matters communicated to those charged with governance" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1773_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.21», "a", some 0⟩, rules := [{ kind := .duty, who := "auditee governance board", what := "note and record reporting package receipt and action", refs := [⟨UsLaw.Cfr.T7.«s1773.21», "a", some 0⟩], quote := "auditee's governance board should note and record" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.21», "b", some 1⟩, rules := [{ kind := .duty, who := "auditee", what := "furnish RUS electronic copy of reporting package", when := "within 120 days of audit date", refs := [⟨UsLaw.Cfr.T7.«s1773.21», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s1773.3», "", none⟩], quote := "auditee must furnish RUS with an electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.21», "c", some 2⟩, rules := [{ kind := .duty, who := "auditee", what := "furnish RUS copy of corrective action plan", when := "within 180 days of audit date", refs := [⟨UsLaw.Cfr.T7.«s1773.21», "c", some 2⟩], quote := "auditee must furnish RUS with a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.21», "d", some 3⟩, rules := [{ kind := .duty, who := "auditee", what := "include complete reporting package", refs := [⟨UsLaw.Cfr.T7.«s1773.2», "", none⟩], quote := "auditee must include a complete reporting package" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.21», "e", some 4⟩, rules := [{ kind := .duty, who := "auditee", what := "furnish submissions electronically in unlocked unencrypted PDF", refs := [⟨UsLaw.Cfr.T7.«s1773.21», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1773.21», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s1773.21», "d", some 3⟩], quote := "electronic copy must be provided in an" },
-        { kind := .duty, who := "RUS electric and telecommunications auditees", what := "upload reporting package to Agency designated system", refs := [⟨UsLaw.Cfr.T7.«s1773.21», "e", some 4⟩], quote := "auditees shall upload the reporting package" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1773_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.3», "a", some 0⟩, rules := [{ kind := .duty, who := "auditee", what := "have financial statements audited annually by approved auditor", refs := [⟨UsLaw.Cfr.T7.«s1773.4», "", none⟩], quote := "" },
-        { kind := .duty, who := "auditee", what := "submit audited financial statements covering at least two consecutive periods", exc := ["subject to Single Audit Act", "not in existence for two consecutive periods"], refs := [⟨UsLaw.Usc.T31.«s7501», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.3», "b", some 1⟩, rules := [{ kind := .duty, who := "auditee", what := "establish annual audit date and prepare annual financial statements", when := "within 12 months of first advance", quote := "" },
-        { kind := .duty, who := "auditee", what := "notify RUS of audit date via written notification", when := "at least 90 days prior to audit date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.3», "c", some 2⟩, rules := [{ kind := .duty, who := "auditee", what := "furnish reporting package to RUS", cond := ["not subject to 2 CFR 200 subpart F"], when := "within 120 days of audit date", refs := [⟨UsLaw.Cfr.T7.«s1773.21», "", none⟩], quote := "" },
-        { kind := .duty, who := "auditee", what := "provide annual audited financial statements until loans repaid and obligations rescinded", quote := "" },
-        { kind := .duty, who := "auditee with grant funding only", what := "furnish annual audited financial statements until funds advanced/rescinded and satisfied", when := "in year of first advance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.3», "d", some 3⟩, rules := [{ kind := .exemption, who := "non-Federal entity auditee", what := "part 1773 does not apply; must meet 2 CFR 200 and Single Audit", refs := [⟨UsLaw.Cfr.T2.«s200.1», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.501», "", none⟩, ⟨UsLaw.Cfr.T2.«s200.502», "", none⟩, ⟨UsLaw.Usc.T31.«s7501», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.3», "d/1", some 4⟩, rules := [{ kind := .power, who := "RUS", what := "arrange for audit in accordance with this part", cond := ["auditee expends less than Federal award threshold"], refs := [⟨UsLaw.Cfr.T2.«s200.503», "b", some 1⟩, ⟨UsLaw.Cfr.T2.«s200.503», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.3», "d/2", some 5⟩, rules := [{ kind := .duty, who := "auditee subject to 2 CFR 200 subpart F", what := "notify RUS via email of awards expended and audit standard", when := "within 30 days after audit date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.3», "e", some 6⟩, rules := [{ kind := .exemption, who := "RUS electric and telecom co-ops and for-profit telecom awardees", what := "2 CFR 200 subpart F audit requirements do not apply", exc := ["contractually agreed with another Federal agency"], quote := "" },
-        { kind := .prohibition, who := "auditee", what := "submit separate audits under this part and 2 CFR 200 subpart F", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1773_31 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.31», "", none⟩, rules := [{ kind := .duty, who := "auditor", what := "form opinion and issue written report", refs := [⟨UsLaw.Cfr.T7.«s1773.31», "", none⟩], quote := "auditor should form an opinion on whether" },
-        { kind := .duty, who := "auditor", what := "include signature of audit firm in report", refs := [⟨UsLaw.Cfr.T7.«s1773.31», "", none⟩], quote := "report must include the manual, printed, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s1773_32 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.32», "a", some 0⟩, rules := [{ kind := .duty, who := "auditor", what := "prepare written report on internal control and compliance", refs := [⟨UsLaw.Cfr.T7.«s1773.32», "a", some 0⟩], quote := "auditor must prepare a written report describing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.32», "a/1", some 1⟩, rules := [{ kind := .duty, who := "auditor", what := "include significant deficiencies and material weaknesses", refs := [⟨UsLaw.Cfr.T7.«s1773.32», "a", some 0⟩], quote := "Significant deficiencies and material weaknesses in internal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.32», "a/2", some 2⟩, rules := [{ kind := .duty, who := "auditor", what := "include material or significant noncompliance instances", refs := [⟨UsLaw.Cfr.T7.«s1773.32», "a", some 0⟩], quote := "Identified or suspected instances of noncompliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.32», "a/3", some 3⟩, rules := [{ kind := .duty, who := "auditor", what := "include material fraud instances", refs := [⟨UsLaw.Cfr.T7.«s1773.32», "a", some 0⟩], quote := "Identified or suspected instances of fraud that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.32», "a/4", some 4⟩, rules := [{ kind := .duty, who := "auditor", what := "include material abuse instances", refs := [⟨UsLaw.Cfr.T7.«s1773.32», "a", some 0⟩], quote := "Identified or suspected instances of abuse that" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.32», "b", some 5⟩, rules := [{ kind := .duty, who := "auditor", what := "communicate immaterial noncompliance or abuse in writing", refs := [⟨UsLaw.Cfr.T7.«s1773.32», "b", some 5⟩], quote := "communicate those findings in writing to those" },
-        { kind := .duty, who := "auditor", what := "modify reports to reference separate immaterial communication", cond := ["auditor issued separate immaterial communication"], refs := [⟨UsLaw.Cfr.T7.«s1773.32», "b", some 5⟩], quote := "reports on internal control; compliance with provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.32», "c", some 6⟩, rules := [{ kind := .duty, who := "auditor", what := "modify reports to reference separate management letter", cond := ["auditor issued separate letter regarding controls"], refs := [⟨UsLaw.Cfr.T7.«s1773.32», "c", some 6⟩], quote := "reports on internal control; compliance with provisions" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1773_34 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.34», "", none⟩, rules := [{ kind := .duty, who := "auditor", what := "prepare schedule of findings and recommendations", refs := [⟨UsLaw.Cfr.T7.«s1773.34», "", none⟩], quote := "auditor must prepare a schedule of findings" },
-        { kind := .duty, who := "auditor", what := "include status of known uncorrected prior deficiencies", refs := [⟨UsLaw.Cfr.T7.«s1773.34», "", none⟩], quote := "report must contain the status of known" },
-        { kind := .duty, who := "auditor", what := "develop schedule using GAGAS elements with recommendations", refs := [⟨UsLaw.Cfr.T7.«s1773.34», "", none⟩], quote := "schedule of findings and recommendations shall be" },
-        { kind := .duty, who := "management", what := "submit management responses and corrective actions to RUS", cond := ["schedule excludes responses and corrective actions"], refs := [⟨UsLaw.Cfr.T7.«s1773.4», "j", some 21⟩], quote := "items must be submitted directly to RUS" }] }],
-    worded := [none] }
-
-noncomputable def c_s1773_38 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.38», "", none⟩, rules := [{ kind := .duty, who := "auditor", what := "meet audit requirements annually", refs := [⟨UsLaw.Cfr.T7.«s1773.38», "", none⟩], quote := "requirements set forth in this part should" },
-        { kind := .duty, who := "auditor", what := "exercise professional judgment regarding additional procedures", refs := [⟨UsLaw.Cfr.T7.«s1773.38», "", none⟩], quote := "auditor must exercise professional judgment in determining" }] }],
-    worded := [none] }
-
-noncomputable def c_s1773_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "a", some 0⟩, rules := [{ kind := .duty, who := "auditee governance board", what := "select qualified auditor meeting section 1773.5 requirements", refs := [⟨UsLaw.Cfr.T7.«s1773.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "b", some 4⟩, rules := [{ kind := .duty, who := "auditee board", what := "record auditor approval by board resolution with required representations", refs := [⟨UsLaw.Cfr.T7.«s1773.4», "b/1", some 5⟩, ⟨UsLaw.Cfr.T7.«s1773.4», "b/2", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "b/1", some 5⟩, rules := [{ kind := .duty, who := "auditee board", what := "state auditor represents meeting RUS qualifications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "b/2", some 6⟩, rules := [{ kind := .duty, who := "auditee board", what := "state auditee and auditor will enter into audit engagement", refs := [⟨UsLaw.Cfr.T7.«s1773.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "c", some 7⟩, rules := [{ kind := .duty, who := "auditee", what := "notify RUS in writing via email of auditor selection or change", when := "at least 90 days prior to audit date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "c/1", some 8⟩, rules := [{ kind := .duty, who := "RUS", what := "notify auditee in writing via email if auditor selection is unsatisfactory", when := "within 30 days of receipt of notice", refs := [⟨UsLaw.Cfr.T7.«s1773.5», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "c/2", some 9⟩, rules := [{ kind := .duty, who := "auditee", what := "follow selection procedures for each new auditor selected", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "d", some 10⟩, rules := [{ kind := .duty, who := "auditee", what := "enter into compliant audit agreement with auditor", when := "prior to initiation of audit", refs := [⟨UsLaw.Cfr.T7.«s1773.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "e", some 11⟩, rules := [{ kind := .duty, who := "auditee", what := "obtain lower tier covered transaction debarment certification from selected auditor", refs := [⟨UsLaw.Cfr.T2.«s180.300», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "f", some 12⟩, rules := [{ kind := .duty, who := "auditee", what := "obtain copy of most recently accepted peer review report from auditor", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "g", some 13⟩, rules := [{ kind := .duty, who := "auditee", what := "prepare schedules required by auditor to perform audit", refs := [⟨UsLaw.Cfr.T7.«s1773.4», "g/1", some 14⟩, ⟨UsLaw.Cfr.T7.«s1773.4», "g/2", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "g/1", some 14⟩, rules := [{ kind := .duty, who := "auditee", what := "include description and written approval notation in deferral schedule", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "g/2", some 15⟩, rules := [{ kind := .duty, who := "auditee", what := "list required entity, ownership, and investment details in investment schedule", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "h", some 16⟩, rules := [{ kind := .prohibition, who := "auditee", what := "limit audit scope causing auditor inability to provide unmodified opinion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "h/i", some 17⟩, rules := [{ kind := .duty, who := "auditee", what := "submit required reporting package to RUS via Agency designated system", refs := [⟨UsLaw.Cfr.T7.«s1773.21», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "h/i/1", some 18⟩, rules := [{ kind := .duty, who := "RUS", what := "return noncompliant reporting package to auditee via email with explanation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "h/i/2", some 19⟩, rules := [{ kind := .duty, who := "auditee", what := "submit corrected reporting package to RUS via Agency designated system", when := "within 30 days of email detailing noncompliance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "h/i/3", some 20⟩, rules := [{ kind := .power, who := "RUS", what := "take appropriate action upon failure to receive corrected reporting package", when := "after 30 days of email detailing noncompliance", refs := [⟨UsLaw.Cfr.T7.«s1773.1», "d", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "j", some 21⟩, rules := [{ kind := .duty, who := "auditee", what := "submit written corrective action responses via email to RUS", cond := ["report contains findings without auditee response"], when := "within 180 days of audit date", refs := [⟨UsLaw.Cfr.T7.«s1773.4», "j/1", some 22⟩, ⟨UsLaw.Cfr.T7.«s1773.4», "j/2", some 23⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "j/1", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.4», "j/2", some 23⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1773_40 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.40», "", none⟩, rules := [{ kind := .duty, who := "auditor", what := "support that regulatory assets comply with standards", refs := [⟨UsLaw.Cfr.T7.«s1773.40», "", none⟩], quote := "audit documentation shall support that the auditor" },
-        { kind := .duty, who := "auditor", what := "support that regulatory assets received RUS approval", scope := "Electric auditees only", refs := [⟨UsLaw.Cfr.T7.«s1773.40», "", none⟩], quote := "audit documentation shall support that all regulatory" }] }],
-    worded := [none] }
-
-noncomputable def c_s1773_45 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.45», "", none⟩, rules := [{ kind := .duty, who := "auditor", what := "support regulatory liabilities comply with accounting standards", refs := [⟨UsLaw.Cfr.T7.«s1773.45», "", none⟩], quote := "audit documentation shall support that all regulatory" },
-        { kind := .duty, who := "auditor", what := "document whether regulatory liabilities received RUS approval", scope := "electric auditees only", refs := [⟨UsLaw.Cfr.T7.«s1773.45», "", none⟩], quote := "audit documentation shall document whether all regulatory" }] }],
-    worded := [none] }
-
-noncomputable def c_s1773_49 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.49», "", none⟩, rules := [{ kind := .effect, who := "information collection requirements", what := "assigned OMB Control Number 0572-0095", refs := [⟨UsLaw.Cfr.T7.«s1773.49», "", none⟩], quote := "assigned the OMB Control Number 0572-0095" }] }],
-    worded := [none] }
-
-noncomputable def c_s1773_5 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.5», "", none⟩, rules := [{ kind := .duty, who := "auditor", what := "meet qualification criteria and enter into compliant audit engagement", refs := [⟨UsLaw.Cfr.T7.«s1773.6», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.5», "a", some 0⟩, rules := [{ kind := .duty, who := "auditor", what := "be licensed to perform attestation engagements in United States", quote := "" },
-        { kind := .duty, who := "auditor", what := "abide by professional conduct rules of auditee's state accountancy board", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.5», "b", some 1⟩, rules := [{ kind := .duty, who := "auditor", what := "be independent under AICPA and GAGAS standards", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.5», "c", some 2⟩, rules := [{ kind := .duty, who := "auditor", what := "enroll in, comply with approved peer review, and undergo satisfactory review", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.5», "d", some 3⟩, rules := [{ kind := .power, who := "RUS", what := "request peer review reports and evidence of corrective action from auditors", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1773_6 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a", some 0⟩, rules := [{ kind := .duty, who := "auditor", what := "communicate via audit engagement letter formally accepted by governance board", refs := [⟨UsLaw.Cfr.T7.«s1773.6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1773.6», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1773.6», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1773.6», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s1773.6», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s1773.6», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s1773.6», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s1773.6», "a/8", some 8⟩, ⟨UsLaw.Cfr.T7.«s1773.6», "a/9", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "auditor", what := "include planned work and assurance level in engagement letter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "auditor", what := "include mutual acknowledgment of RUS security instrument compliance in letter", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "auditee", what := "accept engagement letter granting auditor permission to report violations", refs := [⟨UsLaw.Cfr.T7.«s1773.9», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/4", some 4⟩, rules := [{ kind := .duty, who := "auditee", what := "accept engagement letter granting auditor permission to contact RUS regarding scope", refs := [⟨UsLaw.Cfr.T7.«s1773.7», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/5", some 5⟩, rules := [{ kind := .duty, who := "auditor", what := "include acknowledgment that failure to audit violates RUS agreement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/6", some 6⟩, rules := [{ kind := .duty, who := "auditor", what := "include representation in engagement letter of meeting qualification requirements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/7", some 7⟩, rules := [{ kind := .duty, who := "auditor", what := "include statement in letter that auditor and auditee will fulfill duties", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/8", some 8⟩, rules := [{ kind := .duty, who := "auditor", what := "include statement in letter to document audit work under GAGAS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "a/9", some 9⟩, rules := [{ kind := .duty, who := "auditor", what := "include statement in letter to make audit documentation available to RUS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.6», "b", some 10⟩, rules := [{ kind := .duty, who := "auditee", what := "retain copy of audit engagement letter and keep available for inspection", quote := "" },
-        { kind := .duty, who := "auditor", what := "retain copy of audit engagement letter", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1773_7 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.7», "a", some 0⟩, rules := [{ kind := .duty, who := "auditor", what := "perform financial statement audit under GAGAS and part 1773", exc := ["directed otherwise in writing via email by RUS"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.7», "b", some 1⟩, rules := [{ kind := .duty, who := "auditor", what := "include sufficient tests of records and auditing procedures to express opinion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.7», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.7», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "auditee", what := "limit scope preventing auditor from meeting RUS requirements", exc := ["prior written approval of RUS"], refs := [⟨UsLaw.Cfr.T7.«s1773.4», "h", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.7», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.7», "c/3", some 5⟩, rules := [{ kind := .duty, who := "auditor", what := "contact RUS immediately if scope limitation is not adequately resolved", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1773_8 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.8», "", none⟩, rules := [{ kind := .duty, who := "auditee", what := "perform annual audit as of end of same calendar month annually", exc := ["prior approval to change date is obtained from RUS"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.8», "a", some 0⟩, rules := [{ kind := .permission, who := "auditee", what := "request change in audit date by emailing RUS with justification", when := "at least 60 days prior to approved date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.8», "b", some 1⟩, rules := [{ kind := .duty, who := "auditee", what := "ensure period between prior and requested audit date is at most 23 months", amt := "<= 23 months", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.8», "c", some 2⟩, rules := [{ kind := .duty, who := "auditee", what := "prepare and audit comparative financial statements for specified 24-month period", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1773_9 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1773.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "a", some 0⟩, rules := [{ kind := .duty, who := "auditor", what := "plan and perform audit providing reasonable assurance", refs := [⟨UsLaw.Cfr.T7.«s1773.9», "a", some 0⟩], quote := "the auditor is responsible for planning" },
-        { kind := .duty, who := "auditor", what := "plan audit to detect material misstatements", refs := [⟨UsLaw.Cfr.T7.«s1773.9», "a", some 0⟩], quote := "auditor must also plan the audit" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "b", some 1⟩, rules := [{ kind := .duty, who := "auditor", what := "apply audit procedures for possible material violations", refs := [⟨UsLaw.Cfr.T7.«s1773.9», "b", some 1⟩], quote := "auditor should apply audit procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "c/1", some 3⟩, rules := [{ kind := .duty, who := "auditor", what := "report fraud and noncompliance to governance board", refs := [⟨UsLaw.Cfr.T7.«s1773.9», "c", some 2⟩], quote := "report through the methods indicated below" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "c/2", some 4⟩, rules := [{ kind := .duty, who := "auditor", what := "report fraud and noncompliance to RUS via email", refs := [⟨UsLaw.Cfr.T7.«s1773.9», "c", some 2⟩], quote := "RUS via email" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "c/3", some 5⟩, rules := [{ kind := .duty, who := "auditor", what := "report fraud and noncompliance to OC-ECD", refs := [⟨UsLaw.Cfr.T7.«s1773.9», "c", some 2⟩], quote := "OC-ECD via email" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "c/4/i", some 7⟩, rules := [{ kind := .duty, who := "auditor", what := "report fraud and noncompliance to USDA-OIG-Audit", cond := ["audit performed under § 1773.3(d)"], refs := [⟨UsLaw.Cfr.T7.«s1773.3», "d", some 3⟩], quote := "report to the USDA-OIG-Audit" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1773.9», "c/4/ii", some 8⟩, rules := [{ kind := .duty, who := "auditor", what := "report fraud and noncompliance to USDA OIG online", exc := ["audit performed under § 1773.3(d)"], refs := [⟨UsLaw.Cfr.T7.«s1773.3», "", none⟩], quote := "report to the USDA Office of Inspector General" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1774_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.1», "", none⟩, rules := [{ kind := .purpose, who := "SEARCH Grant program", what := "provide financial assistance to neediest eligible communities", refs := [⟨UsLaw.Cfr.T7.«s1774.1», "", none⟩], quote := "purpose of the Special Evaluation Assistance for" }] }],
-    worded := [none] }
-
-noncomputable def c_s1774_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a", some 0⟩, rules := [{ kind := .duty, who := "organization", what := "provide Unique Entity Identifier per 2 CFR 25", quote := "organization must provide their Unique Entity Identifier" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Standard Form 424", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a", some 0⟩], quote := "Standard Form 424, “Application for Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Standard Form 424A and B", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a", some 0⟩], quote := "Standard Form 424A & B, “Budget" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "submit supporting documentation for eligibility determination", exc := ["documents current and valid on file"], refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a", some 0⟩], quote := "Supporting documentation necessary to make an eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "submit project narrative detailing financed project", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a", some 0⟩], quote := "Project narrative detailing the project to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "submit IRS Taxpayer Identification Number", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a", some 0⟩], quote := "applicant's Internal Revenue Service Taxpayer Identification Number" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/6/i", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Form RD 442-7", when := "upon notification to develop full application", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a/6", some 6⟩], quote := "Form RD 442-7, “Operating Budget”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/6/ii", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Form RD 400-1", when := "upon notification to develop full application", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a/6", some 6⟩], quote := "Form RD 400-1, “Equal Opportunity Agreement”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/6/iii", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Form RD 400-4", when := "upon notification to develop full application", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a/6", some 6⟩], quote := "Form RD 400-4, “Assurance Agreement”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/6/iv", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Form AD-1047", when := "upon notification to develop full application", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a/6", some 6⟩], quote := "Form AD-1047, “Certification Regarding Debarment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/6/v", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Form AD-1049", when := "upon notification to develop full application", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a/6", some 6⟩], quote := "Form AD-1049, Certification regarding Drug-Free Workplace" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/6/vi", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Certifications for Contracts, Grants, and Loans", when := "upon notification to develop full application", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a/6", some 6⟩], quote := "Certifications for Contracts, Grants, and Loans" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "a/6/vii", some 13⟩, rules := [{ kind := .duty, who := "applicant providing electric service", what := "certify non-requirement of electric service for water assistance", when := "upon notification to develop full application", refs := [⟨UsLaw.Cfr.T7.«s1774.10», "a/6", some 6⟩], quote := "Applicants that provide electric service must provide" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.10», "b", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "send or deliver application to Processing Official", exc := ["application filed electronically"], refs := [⟨UsLaw.Cfr.T7.«s1774.10», "b", some 14⟩], quote := "application and supporting documentation must be sent" }] }],
+noncomputable def c_s765_152 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "a", some 0⟩, rules := [{ kind := .definition, who := "Regular payments", what := "payments derived from listed sources", refs := [⟨UsLaw.Cfr.T7.«s765.152», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.152», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.152», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.152», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.152», "a/5", some 5⟩], quote := "Regular payments are derived from, but" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "b", some 6⟩, rules := [{ kind := .definition, who := "Extra payments", what := "payments derived from listed transactions", refs := [⟨UsLaw.Cfr.T7.«s765.152», "b/1", some 7⟩, ⟨UsLaw.Cfr.T7.«s765.152», "b/2", some 8⟩, ⟨UsLaw.Cfr.T7.«s765.152», "b/3", some 9⟩, ⟨UsLaw.Cfr.T7.«s765.152», "b/4", some 10⟩, ⟨UsLaw.Cfr.T7.«s765.152», "b/5", some 11⟩, ⟨UsLaw.Cfr.T7.«s765.152», "b/6", some 12⟩, ⟨UsLaw.Cfr.T7.«s765.152», "b/7", some 13⟩], quote := "Extra payments are derived from any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "b/5", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "b/6", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "b/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.152», "c", some 14⟩, rules := [{ kind := .power, who := "Agency", what := "treat real estate sale payments as regular payments", cond := ["FLP loans will be adequately secured"], refs := [⟨UsLaw.Cfr.T7.«s765.152», "c", some 14⟩], quote := "treated as regular payments at the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
 
-noncomputable def c_s1774_100 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.100»,
+noncomputable def c_s765_153 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.153»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.100», "", none⟩, rules := [{ kind := .effect, who := "information collection requirements", what := "not effective until approved by OMB", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.153», "a", some 0⟩, rules := [{ kind := .effect, who := "regular payment", what := "credited to scheduled installment on program/non-program loans", refs := [⟨UsLaw.Cfr.T7.«s765.153», "a", some 0⟩], quote := "regular payment is credited to a" },
+        { kind := .duty, who := "Agency", what := "apply regular payments to loans in specified order", exc := ["different order agreed in writing"], refs := [⟨UsLaw.Cfr.T7.«s765.153», "a/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.153», "a/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.153», "a/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.153», "a/4", some 5⟩], quote := "Regular payments are applied to loans" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.153», "a/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.153», "a/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.153», "a/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.153», "a/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.153», "b", some 6⟩, rules := [{ kind := .effect, who := "extra payment", what := "not credited to scheduled installment but reduces indebtedness", refs := [⟨UsLaw.Cfr.T7.«s765.153», "b", some 6⟩], quote := "extra payment is not credited to" },
+        { kind := .duty, who := "Agency", what := "apply extra payments to loans by lien priority", exc := ["refunds of unused loan funds"], refs := [⟨UsLaw.Cfr.T7.«s765.153», "b", some 6⟩], quote := "Extra payments are applied to FLP" },
+        { kind := .duty, who := "Agency", what := "apply unused loan funds refund to advanced loan", refs := [⟨UsLaw.Cfr.T7.«s765.153», "b", some 6⟩], quote := "applied to the loan for which" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s765_154 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.154», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "apply payments to each loan in listed order", refs := [⟨UsLaw.Cfr.T7.«s765.154», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s765.154», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.154», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.154», "d", some 3⟩], quote := "applies both regular and extra payments" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.154», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.154», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.154», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.154», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s765_155 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "a/1", some 1⟩, rules := [{ kind := .power, who := "Agency", what := "release security instruments at payment time", cond := ["final payment by Treasury, cashier's, certified check"], exc := ["Agency has payment validity reservations"], refs := [⟨UsLaw.Cfr.T7.«s765.155», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.155», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.155», "a/1/iii", some 4⟩], quote := "Agency may release the borrower's security" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "a/2", some 5⟩, rules := [{ kind := .prohibition, who := "Agency", what := "release security instruments", exc := ["all secured loans paid in full"], refs := [⟨UsLaw.Cfr.T7.«s765.155», "a/2", some 5⟩], quote := "instruments will only be released when" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "a/3", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "return paid note and satisfied security instruments", when := "Agency processes final payment and total indebtedness paid", refs := [⟨UsLaw.Cfr.T7.«s765.155», "a/3", some 6⟩], quote := "Agency will return the paid note" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "b", some 7⟩, rules := [{ kind := .duty, who := "borrower", what := "pay interest from note date to receipt date", cond := ["borrower refunds entire loan after closing"], refs := [⟨UsLaw.Cfr.T7.«s765.155», "b", some 7⟩], quote := "borrower must pay interest from the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "c", some 8⟩, rules := [{ kind := .duty, who := "borrower", what := "request refund from Agency in writing", cond := ["final payment overpayment is under $10"], amt := "< $10", refs := [⟨UsLaw.Cfr.T7.«s765.155», "c", some 8⟩], quote := "borrower must request a refund from" },
+        { kind := .duty, who := "Agency", what := "automatically refund final payment overpayments", cond := ["overpayment is $10 or more"], amt := ">= $10", refs := [⟨UsLaw.Cfr.T7.«s765.155», "c", some 8⟩], quote := "Overpayments of $10 or more automatically" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.155», "d", some 9⟩, rules := [{ kind := .power, who := "Agency", what := "collect all account balances resulting from underpayment error", cond := ["calculation results in underpayment"], refs := [⟨UsLaw.Cfr.T7.«s765.155», "d", some 9⟩], quote := "Agency may collect all account balances" },
+        { kind := .duty, who := "Agency", what := "service underpayment debt under part 761 subpart F", cond := ["Agency cannot collect underpayment from borrower"], quote := "Agency will service the debt in" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s765_161 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.161», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "apply military loan servicing protections to Farm Loan borrowers", refs := [⟨UsLaw.Cfr.T7.«s765.161», "a", some 0⟩], quote := "Agency will apply those loan servicing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.161», "a/1", some 1⟩, rules := [{ kind := .effect, who := "borrower on active duty", what := "Servicemembers Civil Relief Act protections apply", when := "active duty at all times", refs := [⟨UsLaw.Cfr.T7.«s765.161», "a/1", some 1⟩], quote := "apply to borrowers on active duty" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.161», "a/2", some 2⟩, rules := [{ kind := .effect, who := "military borrower", what := "Ronald W. Reagan NDAA FY 2005 applies", when := "during declared war or national emergency", refs := [⟨UsLaw.Cfr.T7.«s765.161», "a/2", some 2⟩], quote := "apply during a time of a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.161», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.161», "b/1", some 4⟩, rules := [{ kind := .effect, who := "National Guard member borrower", what := "eligible for protections covered by section", cond := ["on duty at least 30 consecutive days"], refs := [⟨UsLaw.Cfr.T7.«s765.161», "b/1", some 4⟩], quote := "National Guard members must be on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.161», "b/2", some 5⟩, rules := [{ kind := .effect, who := "military reservist borrower", what := "eligible for protections from active duty orders date", refs := [⟨UsLaw.Cfr.T7.«s765.161», "b/2", some 5⟩], quote := "Military reservists are eligible from the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.161», "c", some 6⟩, rules := [{ kind := .permission, who := "Agency", what := "consider solely owned operating entity for paragraph (a) protections", refs := [⟨UsLaw.Cfr.T7.«s765.161», "a", some 0⟩], quote := "may be considered for protections specified" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s765_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.2», "", none⟩, rules := [{ kind := .definition, who := "abbreviations and definitions", what := "terms used in part provided in 761.2", refs := [⟨UsLaw.Cfr.T7.«s761.2», "", none⟩], quote := "Abbreviations and definitions for terms used" }] }],
     worded := [none] }
 
-noncomputable def c_s1774_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.12»,
+noncomputable def c_s765_201 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.201»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.12», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.12», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.12», "a/1", some 1⟩, rules := [{ kind := .right, who := "public body", what := "be eligible applicant", refs := [⟨UsLaw.Cfr.T7.«s1774.12», "", none⟩], quote := "public body, such as a municipality" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.12», "a/2", some 2⟩, rules := [{ kind := .right, who := "nonprofit organization", what := "be eligible applicant", refs := [⟨UsLaw.Cfr.T7.«s1774.12», "", none⟩], quote := "organization operated on a not-for-profit basis" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.12», "a/3", some 3⟩, rules := [{ kind := .right, who := "Indian Tribe", what := "be eligible applicant", refs := [⟨UsLaw.Cfr.T7.«s1774.12», "", none⟩], quote := "Indian Tribes on Federal and State reservations" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.12», "b", some 4⟩, rules := [{ kind := .effect, who := "area to be served", what := "must be financially distressed and rural", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "area to be served must be financially" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.201», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "ensure security preservation actions consistent with loan agreements", refs := [⟨UsLaw.Cfr.T7.«s765.201», "", none⟩], quote := "All Agency servicing actions regarding preservation" }] }],
+    worded := [none] }
 
-noncomputable def c_s1774_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.13»,
+noncomputable def c_s765_202 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.202»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for political or lobbying activities", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩], quote := "Fund political or lobbying activities" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "b", some 1⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for work already completed", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩], quote := "Pay for work already completed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "c", some 2⟩, rules := [{ kind := .prohibition, who := "grantee", what := "purchase real estate, vehicles, improve office, repair property", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩], quote := "Purchase real estate or vehicles, improve or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "d", some 3⟩, rules := [{ kind := .prohibition, who := "grantee", what := "construct or furnish a building", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩], quote := "Construct or furnish a building" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "e", some 4⟩, rules := [{ kind := .prohibition, who := "grantee", what := "intervene in Federal regulatory or adjudicatory proceedings", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩], quote := "Intervene in the Federal regulatory or adjudicatory" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "f", some 5⟩, rules := [{ kind := .prohibition, who := "grantee", what := "sue Federal Government or other government entities", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩], quote := "Sue the Federal Government or any other" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "g", some 6⟩, rules := [{ kind := .prohibition, who := "grantee", what := "pay unallowable costs under 2 CFR 200", quote := "Pay for any other costs that are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "h", some 7⟩, rules := [{ kind := .prohibition, who := "grantee", what := "make contributions or donations to others", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩], quote := "Make contributions or donations to others" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "i", some 8⟩, rules := [{ kind := .prohibition, who := "grantee", what := "fund projects duplicating Forest-Dependent Rural Communities assistance", refs := [⟨UsLaw.Usc.T7.«s6613», "", none⟩], quote := "Fund projects that duplicate technical assistance given" },
-        { kind := .prohibition, who := "applicant", what := "receive part grants and Forest Service grants concurrently", when := "within five continuous years of approval", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "i", some 8⟩], quote := "Applicants cannot receive both grants made under" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.13», "j", some 9⟩, rules := [{ kind := .prohibition, who := "grantee", what := "pay outstanding recorded Federal court judgment", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "", none⟩], quote := "To pay an outstanding judgment obtained by" },
-        { kind := .effect, who := "applicant", what := "ineligible until Federal court judgment satisfied", refs := [⟨UsLaw.Cfr.T7.«s1774.13», "j", some 9⟩], quote := "applicant will be ineligible to receive a" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "comply with all provisions of loan agreements", refs := [⟨UsLaw.Cfr.T7.«s765.202», "a", some 0⟩], quote := "Comply with all provisions of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "a/1", some 1⟩, rules := [{ kind := .effect, who := "borrower", what := "non-compliance with loan provisions constitutes non-monetary default", refs := [⟨UsLaw.Cfr.T7.«s765.202», "a/1", some 1⟩], quote := "constitutes non-monetary default on FLP loans" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "consider borrower non-compliance when making assistance eligibility determinations", refs := [⟨UsLaw.Cfr.T7.«s765.202», "a/2", some 2⟩], quote := "Borrower non-compliance will be considered by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "b", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain, protect, and account for all security", refs := [⟨UsLaw.Cfr.T7.«s765.202», "b", some 3⟩], quote := "Maintain, protect, and account for all" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "c", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "pay security instrument fees and lien search costs", exc := ["State law requires Agency to pay"], refs := [⟨UsLaw.Cfr.T7.«s765.202», "c/1", some 5⟩, ⟨UsLaw.Cfr.T7.«s765.202», "c/2", some 6⟩], quote := "Pay the following, unless State law" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "d", some 7⟩, rules := [{ kind := .duty, who := "borrower", what := "pay taxes on FLP loan security property", when := "due", refs := [⟨UsLaw.Cfr.T7.«s765.202», "d", some 7⟩], quote := "Pay taxes on property securing FLP" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "e", some 8⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain insurance coverage specified by Agency", refs := [⟨UsLaw.Cfr.T7.«s765.202», "e", some 8⟩], quote := "Maintain insurance coverage in an amount" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.202», "f", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "protect Agency interests against third-party actions affecting security", refs := [⟨UsLaw.Cfr.T7.«s765.202», "f", some 9⟩], quote := "Protect the interests of the Agency" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s1774_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.14»,
+noncomputable def c_s765_203 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.203»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.14», "a", some 0⟩, rules := [{ kind := .effect, who := "predevelopment planning costs", what := "must be agreed and accepted before disbursement", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩, ⟨UsLaw.Cfr.T7.«s1774.14», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1774.14», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1774.14», "a/3", some 3⟩], quote := "eligible predevelopment activities funded with these grant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.14», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.14», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.14», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.14», "b", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "fund up to 100% of eligible costs", amt := "<= $30,000", refs := [⟨UsLaw.Cfr.T7.«s1774.4», "", none⟩], quote := "Secretary, subject to the limitation in § 1774.4" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "charge security protection costs to borrower account", cond := ["necessary to protect Agency security interest"], refs := [⟨UsLaw.Cfr.T7.«s765.203», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s765.203», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.203», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.203», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.203», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.203», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s765.203», "g", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.203», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s765.203», "h/i", some 8⟩], quote := "costs incurred for the following actions" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.203», "h/i", some 8⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s1774_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.15»,
+noncomputable def c_s765_204 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.204»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.15», "", none⟩, rules := [{ kind := .effect, who := "project selection", what := "based primarily on 7 CFR 1780.17 priorities", refs := [⟨UsLaw.Cfr.T7.«s1780.17», "", none⟩], quote := "Projects will be selected based primarily on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.15», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.15», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.204», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "participate and comply with central filing systems", scope := "States where CFS organized", refs := [⟨UsLaw.Cfr.T7.«s765.204», "a", some 0⟩], quote := "Agency participates and complies with central" },
+        { kind := .exemption, who := "Agency", what := "exempt from notifying potential purchasers of lien", exc := ["required by State law"], scope := "States with CFS", refs := [⟨UsLaw.Cfr.T7.«s765.204», "a", some 0⟩], quote := "Agency is not required to additionally" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.204», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "follow State law personal property filing requirements", scope := "States without CFS", refs := [⟨UsLaw.Cfr.T7.«s765.204», "b", some 1⟩], quote := "Agency follows the filing requirements specified" },
+        { kind := .duty, who := "Agency", what := "distribute personal property and crop borrower list", scope := "States without CFS", refs := [⟨UsLaw.Cfr.T7.«s765.204», "b", some 1⟩], quote := "Agency will distribute the list of" },
+        { kind := .permission, who := "Agency", what := "provide borrower list to potential purchasers upon request", scope := "States without CFS", refs := [⟨UsLaw.Cfr.T7.«s765.204», "b", some 1⟩], quote := "Agency may provide the list of" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1774_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.16»,
+noncomputable def c_s765_205 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.205»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "arrange application conference through Processing Official", refs := [⟨UsLaw.Cfr.T7.«s1774.16», "a", some 0⟩], quote := "applicant should arrange through the Processing Official" },
-        { kind := .duty, who := "processing office", what := "explain program and public information requirements", refs := [⟨UsLaw.Cfr.T7.«s1774.16», "a", some 0⟩], quote := "processing office will explain program requirements, public" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "b", some 1⟩, rules := [{ kind := .duty, who := "Processing Official", what := "determine if application is properly assembled", refs := [⟨UsLaw.Cfr.T7.«s1774.16», "b", some 1⟩], quote := "Processing Official will determine if the application" },
-        { kind := .duty, who := "Processing Official", what := "notify applicant of needed submittal items", cond := ["application not properly assembled"], when := "within fifteen Federal working days", refs := [⟨UsLaw.Cfr.T7.«s1774.16», "b", some 1⟩], quote := "applicant will be notified within fifteen Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "c", some 2⟩, rules := [{ kind := .duty, who := "Processing Official and Approval Official", what := "coordinate reviews to advise applicant on eligibility", when := "within 45 days of completed application", refs := [⟨UsLaw.Cfr.T7.«s1774.16», "c", some 2⟩], quote := "coordinate their reviews to ensure that the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "d", some 3⟩, rules := [{ kind := .duty, who := "Processing Official", what := "submit listed application documents to Approval Official", refs := [⟨UsLaw.Cfr.T7.«s1774.16», "d/1", some 4⟩, ⟨UsLaw.Cfr.T7.«s1774.16», "d/2", some 5⟩, ⟨UsLaw.Cfr.T7.«s1774.16», "d/3", some 6⟩, ⟨UsLaw.Cfr.T7.«s1774.16», "d/4", some 7⟩, ⟨UsLaw.Cfr.T7.«s1774.16», "d/5", some 8⟩], quote := "Processing Official will submit the following to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.16», "d/5", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "submit listed subordination application items", exc := ["existing in file and current"], refs := [⟨UsLaw.Cfr.T7.«s765.205», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.205», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.205», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.205», "a/4", some 4⟩], quote := "borrower must submit the following, unless" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "b", some 5⟩, rules := [{ kind := .procedure, who := "Agency", what := "process incomplete applications under 7 CFR 764.52", refs := [⟨UsLaw.Cfr.T7.«s764.52», "", none⟩], quote := "Incomplete applications will be processed in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/1", some 7⟩, rules := [{ kind := .power, who := "Agency", what := "approve real estate subordination to acquire property", cond := ["requirements of (b)(3) met"], refs := [⟨UsLaw.Cfr.T7.«s765.205», "b", some 5⟩], quote := "request may be approved. The Agency" },
+        { kind := .duty, who := "Agency", what := "obtain mortgage and lien position on new property", refs := [⟨UsLaw.Cfr.T7.«s764.402», "", none⟩], quote := "Agency will obtain a valid mortgage" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/2", some 8⟩, rules := [{ kind := .power, who := "Agency", what := "approve member real estate subordination for separate farm", cond := ["meets (b)(3) and principal does not exceed value"], refs := [⟨UsLaw.Cfr.T7.«s765.205», "b", some 5⟩], quote := "subordination for any authorized loan purpose" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3", some 9⟩, rules := [{ kind := .duty, who := "Agency", what := "approve request for subordination of real estate", cond := ["conditions (i) through (xv) are met"], refs := [⟨UsLaw.Cfr.T7.«s765.205», "c/3/i", some 10⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/ii", some 11⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/iii", some 12⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/iv", some 13⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/v", some 14⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/vi", some 15⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/vii", some 16⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/viii", some 17⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/ix", some 18⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/x", some 19⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xi", some 20⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xii", some 21⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xiii", some 22⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xiv", some 23⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xv", some 24⟩], quote := "Agency will approve a request for subordination of real estate to a creditor" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/v", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/vi", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/vii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/viii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/ix", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/x", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xi", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xiii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xiv", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "c/4", some 25⟩, rules := [{ kind := .duty, who := "Agency", what := "approve subordination of real estate to lessee", cond := ["conditions (c)(3)(viii) through (xv) are met"], refs := [⟨UsLaw.Cfr.T7.«s765.205», "c/3/viii", some 17⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xv", some 24⟩], quote := "Agency will approve a request for subordination of real estate to a lessee" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "d", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "d/1", some 27⟩, rules := [{ kind := .duty, who := "Agency", what := "require personal property subordination to meet listed conditions", refs := [⟨UsLaw.Cfr.T7.«s765.205», "c/3/i", some 10⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xii", some 21⟩, ⟨UsLaw.Cfr.T7.«s765.205», "c/3/xv", some 24⟩], quote := "subordination must meet the conditions contained" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "d/2", some 28⟩, rules := [{ kind := .duty, who := "Agency", what := "approve second subordination for crop insurance", cond := ["conditions (i), (ii), and (iii) met"], refs := [⟨UsLaw.Cfr.T7.«s765.205», "d/2/i", some 29⟩, ⟨UsLaw.Cfr.T7.«s765.205», "d/2/ii", some 30⟩, ⟨UsLaw.Cfr.T7.«s765.205», "d/2/iii", some 31⟩], quote := "Agency will approve a request for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "d/2/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "d/2/ii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "d/2/iii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.205», "e", some 32⟩, rules := [{ kind := .duty, who := "Agency", what := "require appraisal in accordance with § 761.7", cond := ["necessary to protect Agency interest"], refs := [⟨UsLaw.Cfr.T7.«s761.7», "", none⟩], quote := "appraisal of the property that secures" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
 
-noncomputable def c_s1774_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.17»,
+noncomputable def c_s765_206 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.206»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.17», "a", some 0⟩, rules := [{ kind := .procedure, who := "RUS", what := "complete and execute RUS Bulletin 1780-12", quote := "" },
-        { kind := .effect, who := "grant", what := "considered closed when RUS Bulletin 1780-12 properly executed", quote := "" },
-        { kind := .power, who := "Processing officials or Approval officials", what := "sign grant agreement on behalf of RUS", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.17», "b", some 1⟩, rules := [{ kind := .procedure, who := "Agency", what := "disburse grant funds from Treasury only when needed", quote := "" },
-        { kind := .duty, who := "Agency", what := "disburse applicant or other contributions before Agency grant funds", cond := ["\"approved grant includes applicant or other contributions\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.17», "c", some 2⟩, rules := [{ kind := .duty, who := "RUS processing office", what := "monitor project costs", quote := "" },
-        { kind := .duty, who := "borrower", what := "approve invoices and submit to Processing Official", quote := "" },
-        { kind := .effect, who := "review and acceptance of project costs", what := "does not attest to correctness or performance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.17», "d", some 3⟩, rules := [{ kind := .effect, who := "funds remaining after basic project costs", what := "exclude applicant contributions if SEARCH funds under 100 percent", quote := "" },
-        { kind := .permission, who := "Agency", what := "consider remaining funds in direct proportion to source amounts", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.17», "d/1", some 4⟩, rules := [{ kind := .permission, who := "grantee", what := "use remaining funds for eligible grant purposes", refs := [⟨UsLaw.Cfr.T7.«s1774.14», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.17», "d/2", some 5⟩, rules := [{ kind := .effect, who := "grant funds not expended", what := "canceled", quote := "" },
-        { kind := .duty, who := "RUS", what := "notify borrower, attorney, and engineer of intent to cancel", when := "\"Prior to the actual cancellation\"", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.206», "a", some 0⟩, rules := [{ kind := .prohibition, who := "borrower", what := "give lien on Agency security without Agency consent", refs := [⟨UsLaw.Cfr.T7.«s765.206», "a", some 0⟩], quote := "borrower will not give a lien" },
+        { kind := .duty, who := "Agency", what := "consider failure to obtain consent in future requests", refs := [⟨UsLaw.Cfr.T7.«s765.206», "a", some 0⟩], quote := "Failure to obtain Agency consent will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.206», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "consent to terms of junior lien", cond := ["conditions (1) through (6) are met"], refs := [⟨UsLaw.Cfr.T7.«s765.206», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.206», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.206», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.206», "b/4", some 5⟩, ⟨UsLaw.Cfr.T7.«s765.206», "b/5", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.206», "b/6", some 7⟩], quote := "Agency will consent to the terms" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.206», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.206», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.206», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.206», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.206», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.206», "b/6", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s765_207 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.207», "", none⟩, rules := [{ kind := .permission, who := "borrower", what := "request consent to severance agreement or similar instrument", scope := "loans secured by real estate", refs := [⟨UsLaw.Cfr.T7.«s765.207», "", none⟩], quote := "borrower may request Agency consent to" },
+        { kind := .duty, who := "Agency", what := "consent to severance agreements", cond := ["conditions (a) through (e) are met"], scope := "loans secured by real estate", refs := [⟨UsLaw.Cfr.T7.«s765.207», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s765.207», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.207», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.207», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.207», "e", some 4⟩], quote := "Agency will consent to severance agreements" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.207», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.207», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.207», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.207», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.207», "e", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s765_251 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.251»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.251», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "be operator of Agency security", refs := [⟨UsLaw.Cfr.T7.«s765.251», "a", some 0⟩], quote := "borrower is required to be the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.251», "b", some 1⟩, rules := [{ kind := .effect, who := "borrower", what := "failure to operate security without consent constitutes violation", refs := [⟨UsLaw.Cfr.T7.«s765.251», "b", some 1⟩], quote := "fails to operate the security without" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.251», "c", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "consider request to lease or cease operation", refs := [⟨UsLaw.Cfr.T7.«s765.252», "", none⟩, ⟨UsLaw.Cfr.T7.«s765.253», "", none⟩], quote := "Agency will consider a borrower's request" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s765_252 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.252»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "request prior approval to lease surface real estate", quote := "borrower must request prior approval" },
+        { kind := .power, who := "Agency", what := "approve surface real estate lease requests", cond := ["conditions under paragraph (a) are met"], refs := [⟨UsLaw.Cfr.T7.«s765.252», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.252», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.252», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.252», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.252», "a/5", some 5⟩], quote := "Agency will approve requests provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Agency", what := "surface lease not adversely affect Agency security interest", quote := "lease will not adversely affect" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Agency", what := "consecutive agricultural lease term not exceed limit", amt := "3 years, 5 years", quote := "term of consecutive leases" },
+        { kind := .permission, who := "borrower", what := "lease nonfarm or unused farm surface for any term", quote := "can be for any term" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "borrower", what := "include option to purchase in surface lease", quote := "lease does not contain an option" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Agency", what := "lease not hinder farm operation or success", exc := ["requirements of 765.253 are met"], refs := [⟨UsLaw.Cfr.T7.«s765.253», "", none⟩], quote := "lease does not hinder the future" },
+        { kind := .prohibition, who := "borrower", what := "execute unauthorized nonfarm leases taking significant acreage", quote := "are not authorized" },
+        { kind := .permission, who := "Agency", what := "consider non-productive land for nonfarm enterprise lease", quote := "Non-productive land may be considered" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "a/5", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "submit surface lease and contracts for Agency approval", quote := "must be reviewed and approved" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "b", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "request Agency consent to lease mineral rights", quote := "borrower must request Agency consent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "b/1", some 7⟩, rules := [{ kind := .effect, who := "Agency", what := "mineral rights value required in appraisal for security", when := "FO loans 1985-12-23 to 2014-02-07; other loans 1985-12-23 to 2013-11-01", quote := "must have been included in the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "b/2", some 8⟩, rules := [{ kind := .effect, who := "Agency", what := "Agency obtains security interest in minerals under agreement", refs := [⟨UsLaw.Cfr.T7.«s765.252», "b/1", some 7⟩], quote := "Agency will obtain a security interest" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "b/3", some 9⟩, rules := [{ kind := .power, who := "Agency", what := "consent to mineral lease", cond := ["leased rights use will not adversely affect interests"], refs := [⟨UsLaw.Cfr.T7.«s765.252», "b/3/i", some 10⟩, ⟨UsLaw.Cfr.T7.«s765.252», "b/3/ii", some 11⟩], quote := "Agency may consent to a mineral" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "b/3/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "b/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "b/4", some 12⟩, rules := [{ kind := .effect, who := "borrower", what := "mineral lease term is not limited", quote := "term of the mineral lease is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "c", some 13⟩, rules := [{ kind := .duty, who := "borrower", what := "request prior approval to lease personal property", quote := "borrower must request prior approval" },
+        { kind := .power, who := "Agency", what := "approve personal property lease requests", cond := ["conditions under paragraph (c) are met"], refs := [⟨UsLaw.Cfr.T7.«s765.252», "c/1", some 14⟩, ⟨UsLaw.Cfr.T7.«s765.252», "c/2", some 15⟩, ⟨UsLaw.Cfr.T7.«s765.252», "c/3", some 16⟩, ⟨UsLaw.Cfr.T7.«s765.252», "c/4", some 17⟩, ⟨UsLaw.Cfr.T7.«s765.252», "c/5", some 18⟩, ⟨UsLaw.Cfr.T7.«s765.252», "c/6", some 19⟩], quote := "Agency will approve requests provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "c/1", some 14⟩, rules := [{ kind := .effect, who := "Agency", what := "personal property lease term not exceed 12 months", amt := "12 months", quote := "term of lease does not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "c/2", some 15⟩, rules := [{ kind := .prohibition, who := "borrower", what := "include option to purchase in personal property lease", quote := "lease does not contain an option" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "c/3", some 16⟩, rules := [{ kind := .effect, who := "Agency", what := "personal property lease not hinder farm operation", exc := ["requirements of 765.253 are met"], refs := [⟨UsLaw.Cfr.T7.«s765.253», "", none⟩], quote := "lease does not hinder the future" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "c/4", some 17⟩, rules := [{ kind := .effect, who := "Agency", what := "personal property lease must be in Agency's best interest", quote := "lease must be in the best" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "c/5", some 18⟩, rules := [{ kind := .duty, who := "borrower", what := "maintain leased security accessible and readily identifiable", quote := "Leased security must be accessible and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "c/6", some 19⟩, rules := [{ kind := .duty, who := "borrower", what := "submit personal property lease and contracts for approval", quote := "must be reviewed and approved" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "d", some 20⟩, rules := [{ kind := .effect, who := "lease proceeds", what := "considered normal income security usable under 765.303", refs := [⟨UsLaw.Cfr.T7.«s765.303», "", none⟩], quote := "Lease proceeds are considered normal income" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "e/1", some 22⟩, rules := [{ kind := .prohibition, who := "Agency", what := "approve allotment lease that adversely affects security interest", quote := "Agency will not approve any crop" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.252», "e/2", some 23⟩, rules := [{ kind := .duty, who := "borrower", what := "assign all rental proceeds from allotment lease", quote := "borrower must assign all rental proceeds" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23] }
+
+noncomputable def c_s765_253 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.253»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.253», "", none⟩, rules := [{ kind := .power, who := "Agency", what := "consent to borrower ceasing to operate security", cond := ["conditions in paragraphs (a) through (d) met"], refs := [⟨UsLaw.Cfr.T7.«s765.253», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s765.253», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.253», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.253», "d", some 3⟩], quote := "Agency will give consent if" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.253», "a", some 0⟩, rules := [{ kind := .effect, who := "Agency", what := "ceasing operation is in Agency's best interests", quote := "action is in the Agency's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.253», "b", some 1⟩, rules := [{ kind := .effect, who := "borrower", what := "unable to graduate on any program except CL", quote := "unable to graduate on any program" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.253», "c", some 2⟩, rules := [{ kind := .effect, who := "borrower", what := "not ineligible from crop insurance violation disqualification", quote := "borrower is not ineligible as a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.253», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.253», "d/1", some 4⟩, rules := [{ kind := .effect, who := "borrower", what := "reasonably involved in management and resides in community", quote := "borrower is involved in the day-to-day" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.253», "d/2", some 5⟩, rules := [{ kind := .effect, who := "borrower", what := "failure due to age or health and resides in community", quote := "failure to operate the security is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.253», "d/3", some 6⟩, rules := [{ kind := .effect, who := "borrower", what := "failure beyond control and resumes farming within 3 years", amt := "3 years", quote := "failure to operate the security is" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s765_301 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "account for personal property security and maintain records", quote := "borrower must account for all personal" },
+        { kind := .duty, who := "borrower", what := "make disposition records available to Agency upon request", quote := "borrower must make these records available" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "b", some 1⟩, rules := [{ kind := .prohibition, who := "borrower", what := "dispose of personal property security below market value", quote := "borrower may not dispose of personal" },
+        { kind := .duty, who := "borrower", what := "distribute proceeds to lienholders in lien priority order", quote := "proceeds, including any amount in excess" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "b/1", some 2⟩, rules := [{ kind := .definition, who := "market value of normal income security", what := "prevailing market price of commodity in area", quote := "prevailing market price of the commodity" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "b/2", some 3⟩, rules := [{ kind := .effect, who := "market value for basic security", what := "determined by appraisal under 761.7", refs := [⟨UsLaw.Cfr.T7.«s761.7», "", none⟩], quote := "market value for basic security is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "c", some 4⟩, rules := [{ kind := .effect, who := "Agency", what := "lien remains on property and proceeds until released", quote := "property and proceeds remain subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "d", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "obtain written consent before using proceeds out of priority", quote := "Agency and all other lienholders must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "e", some 6⟩, rules := [{ kind := .prohibition, who := "borrower", what := "execute transaction interfering with farming or repayment", quote := "transaction must not interfere with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "f", some 7⟩, rules := [{ kind := .effect, who := "disposition", what := "enhance program objectives of FLP loan", quote := "disposition must enhance the program objectives" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "g", some 8⟩, rules := [{ kind := .effect, who := "acquisition", what := "essential to farming operation and meets program objectives", quote := "acquisition must be essential to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.301», "h", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "make disposition payment instruments payable jointly to Agency", exc := ["all planned installments have been paid"], refs := [⟨UsLaw.Cfr.T7.«s765.302», "", none⟩], quote := "checks, drafts, or money orders" },
+        { kind := .permission, who := "borrower", what := "receive normal income proceeds payable solely to borrower", when := "all loan installments for agreement period paid", quote := "may be payable solely to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s765_302 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s765.302», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower and Agency", what := "execute agreement for use of proceeds", quote := "borrower and the Agency will execute" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.302», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "report disposition of security as specified in agreement", quote := "borrower must report any disposition" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.302», "c", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "obtain Agency consent before nonconforming disposition", exc := ["all planned FLP payments have been paid"], quote := "borrower must obtain the Agency's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.302», "d", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "notify Agency immediately upon sale to unlisted purchaser", quote := "borrower must immediately notify the Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.302», "e", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "provide information to update agreement for proceeds", quote := "borrower must provide the Agency with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.302», "f", some 5⟩, rules := [{ kind := .duty, who := "borrower and Agency", what := "record, date, and initial changes to agreement", quote := "Changes to the agreement on the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1774_18 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.18»,
+noncomputable def c_s765_303 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.303»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.18», "", none⟩, rules := [{ kind := .duty, who := "all Agency grantees", what := "follow reporting requirements outlined in 7 CFR 1780.47", refs := [⟨UsLaw.Cfr.T7.«s1780.47», "", none⟩], quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "remit sale proceeds to lienholders in priority order", quote := "must be remitted to lienholders in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "Agency", what := "apply remitted proceeds to FLP loan", quote := "Applied to the FLP loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "Agency", what := "use remitted proceeds to pay customary costs", quote := "Pay customary costs appropriate to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "a/3", some 5⟩, rules := [{ kind := .permission, who := "borrower", what := "use proceeds to preserve security after disaster", cond := ["concurrence of all lienholders is obtained"], quote := "proceeds may be used to preserve" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "a/4/i", some 7⟩, rules := [{ kind := .permission, who := "borrower", what := "consume security livestock for family subsistence", quote := "Livestock may be used by the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "a/4/ii", some 8⟩, rules := [{ kind := .power, who := "Agency", what := "allow crop security to be fed to livestock", cond := ["preferable to marketing and lien obtained"], quote := "Agency may allow such crops to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "b", some 9⟩, rules := [{ kind := .permission, who := "borrower", what := "use normal income proceeds for living and farm expenses", exc := ["account is accelerated"], refs := [⟨UsLaw.Cfr.T7.«s765.303», "a", some 0⟩], quote := "allow for release of proceeds from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "c/1", some 11⟩, rules := [{ kind := .prohibition, who := "borrower", what := "use basic security proceeds for living or farm expenses", quote := "may not be used for any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "c/2", some 12⟩, rules := [{ kind := .permission, who := "borrower", what := "exchange security for suited property if lien acquired", quote := "Security may be exchanged for personal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.303», "c/3", some 13⟩, rules := [{ kind := .permission, who := "borrower", what := "use proceeds to purchase suited property with lien", cond := ["value and applied proceeds equal Agency lien"], quote := "Proceeds may be used to purchase" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s1774_19 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.19»,
+noncomputable def c_s765_304 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.304»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.19», "", none⟩, rules := [{ kind := .duty, who := "processing office", what := "notify applicant in writing of reasons", cond := ["\"application is determined ineligible\""], quote := "" },
-        { kind := .duty, who := "processing office", what := "state in notification that appeal may be made", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.304», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.304», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "make restitution within 30 days of notification", cond := ["borrower disposes security or misuses proceeds without approval"], amt := "30 days", quote := "Make restitution to the Agency within" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.304», "a/2", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "provide disposition or use info within 30 days", cond := ["borrower disposes security or misuses proceeds without approval"], amt := "30 days", quote := "Provide disposition or use information to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.304», "b", some 3⟩, rules := [{ kind := .effect, who := "borrower", what := "uncured first or any second disposition constitutes default", refs := [⟨UsLaw.Cfr.T7.«s765.304», "a", some 0⟩], quote := "constitutes a non-monetary default" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1774_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.2»,
+noncomputable def c_s765_305 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.305»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩, rules := [{ kind := .definition, who := "Agency", what := "Rural Utilities Service of USDA", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "Rural Utilities Service of the United States" },
-        { kind := .definition, who := "Approval official", what := "Agency official delegated authority to approve grants", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "official at the State level who has" },
-        { kind := .definition, who := "ConAct", what := "Consolidated Farm and Rural Development Act", refs := [⟨UsLaw.Usc.T7.«s1926», "a/2", some 2⟩], quote := "Consolidated Farm and Rural Development Act" },
-        { kind := .definition, who := "Design assistance", what := "preliminary design and engineering analysis for funding application", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "Preliminary design and engineering analysis necessary for" },
-        { kind := .definition, who := "Eligible entity", what := "entity meeting eligibility under ConAct § 306(a)", refs := [⟨UsLaw.Usc.T7.«s1926», "a/1", some 1⟩, ⟨UsLaw.Usc.T7.«s1926», "a/2", some 2⟩, ⟨UsLaw.Usc.T7.«s1926», "a/24", some 89⟩], quote := "Entity that meets eligibility requirements to obtain" },
-        { kind := .definition, who := "Feasibility study", what := "documentation of objective technical or environmental analyses", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "Documentation associated with an objective analysis of" },
-        { kind := .definition, who := "Financially distressed area", what := "median household income below poverty line or 80%", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "area is considered financially distressed if the" },
-        { kind := .definition, who := "Grantee", what := "applicant receiving financial assistance directly from RUS", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "applicant receiving financial assistance directly from the" },
-        { kind := .definition, who := "Poverty line", what := "family of four income level under CSBGA", refs := [⟨UsLaw.Usc.T42.«s9902», "2", some 5⟩], quote := "level of income for a family of" },
-        { kind := .definition, who := "Processing Official", what := "Agency official designated to accept and process applications", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "Agency official designated by the approval official" },
-        { kind := .definition, who := "Rural area", what := "communities of 2,500 or fewer inhabitants", refs := [⟨UsLaw.Usc.T7.«s1991», "a/13/H", some 76⟩, ⟨UsLaw.Usc.T7.«s1991», "a/13/I", some 77⟩], quote := "communities in a city, town, or" },
-        { kind := .definition, who := "State", what := "any of the 50 States, DC, territories", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "Any of the 50 States, the" },
-        { kind := .definition, who := "Technical Assistance", what := "supervision, oversight, or training for application development", refs := [⟨UsLaw.Cfr.T7.«s1774.2», "", none⟩], quote := "Supervision, oversight, or training by an" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "release security interest upon conforming disposition", quote := "Agency will release its security interest" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "b", some 1⟩, rules := [{ kind := .power, who := "Agency", what := "release wool and mohair security interests on consignment", cond := ["conditions under paragraph (b) are met"], refs := [⟨UsLaw.Cfr.T7.«s765.305», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s765.305», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.305», "b/3", some 4⟩], quote := "Security interests on wool and mohair" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "b/1", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "assign proceeds of advances on wool or mohair", quote := "borrower assigns to the Agency the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "b/2", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "assign net proceeds of sale of wool or mohair", quote := "borrower assigns to the Agency the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "b/3", some 4⟩, rules := [{ kind := .duty, who := "borrower and broker", what := "agree net proceeds paid by joint checks", quote := "borrower and broker agree that the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "c", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "release personal property lien without compensation", cond := ["written request and criteria (1)-(6) are satisfied"], refs := [⟨UsLaw.Cfr.T7.«s765.305», "c/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.305», "c/2", some 7⟩, ⟨UsLaw.Cfr.T7.«s765.305», "c/3", some 8⟩, ⟨UsLaw.Cfr.T7.«s765.305», "c/4", some 9⟩, ⟨UsLaw.Cfr.T7.«s765.305», "c/5", some 10⟩, ⟨UsLaw.Cfr.T7.«s765.305», "c/6", some 11⟩], quote := "Agency will release its lien on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "c/1", some 6⟩, rules := [{ kind := .effect, who := "borrower", what := "current on loan accounts and no relief in 36 months", amt := "36 months", quote := "current on all loan accounts with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "c/2", some 7⟩, rules := [{ kind := .effect, who := "borrower", what := "paid direct term installments within 90 days for 3 years", amt := "90 days, 3 calendar years", quote := "paid in full scheduled direct term" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "c/3", some 8⟩, rules := [{ kind := .effect, who := "Agency", what := "direct loan security margin at least 125 percent", amt := "125 percent", refs := [⟨UsLaw.Cfr.T7.«s761.7», "", none⟩], quote := "security margin on each Agency direct" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "c/4", some 9⟩, rules := [{ kind := .effect, who := "asset", what := "serves only term loans outstanding at least 36 months", amt := "36 months", quote := "serve only as security for term" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "c/5", some 10⟩, rules := [{ kind := .effect, who := "borrower", what := "unable to fully graduate as specified in 765.101", exc := ["CL program"], refs := [⟨UsLaw.Cfr.T7.«s765.101», "", none⟩], quote := "unable to fully graduate as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.305», "c/6", some 11⟩, rules := [{ kind := .effect, who := "borrower", what := "not in non-monetary default", quote := "borrower is not in non-monetary default" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s1774_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.20»,
+noncomputable def c_s765_351 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.351»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.20», "", none⟩, rules := [{ kind := .effect, who := "processing or servicing activity", what := "subject to subpart D of part 1900", quote := "" },
-        { kind := .duty, who := "applicants", what := "identify any known relationship or association with RUS employee", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "obtain prior consent for transactions affecting real estate", quote := "borrower must obtain prior consent from" },
+        { kind := .power, who := "Agency", what := "consent to transactions affecting real estate security", cond := ["conditions in section are met"], quote := "Agency may consent to such transactions" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Agency", what := "transaction enhances FLP loan objectives", quote := "transaction will enhance the objectives for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Agency", what := "transaction does not jeopardize repayment or puts operation sound", quote := "transaction will not jeopardize the borrower's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Agency", what := "disposed security price not less than market value", exc := ["releases under paragraph (f)"], refs := [⟨UsLaw.Cfr.T7.«s765.351», "f", some 30⟩], quote := "amount paid for the security being" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Agency", what := "transaction must not interfere with farming operation", quote := "transaction must not interfere with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Agency", what := "remaining security adequate or Agency equity not diminished", quote := "market value of the remaining security" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/6", some 6⟩, rules := [{ kind := .effect, who := "Agency", what := "environmental requirements of part 1b must be met", quote := "environmental requirements of part 1b of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/7", some 7⟩, rules := [{ kind := .effect, who := "borrower", what := "cannot graduate to other credit except for CL", quote := "borrower cannot graduate to other credit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/8", some 8⟩, rules := [{ kind := .effect, who := "borrower", what := "not ineligible from crop insurance violation disqualification", quote := "borrower must not be ineligible due" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "a/9", some 9⟩, rules := [{ kind := .effect, who := "Agency", what := "ST loan security disposition authorized only upon full repayment", quote := "only be authorized if the transaction" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "b/1", some 11⟩, rules := [{ kind := .duty, who := "borrower", what := "obtain written consent before cutting, removing, or leasing minerals", exc := ["small amounts for ordinary household purposes"], quote := "borrower request and receive written consent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "b/1/i", some 12⟩, rules := [{ kind := .effect, who := "sale of timber", what := "considered disposition of a portion of security", quote := "considered a disposition of a portion" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "b/1/ii", some 13⟩, rules := [{ kind := .effect, who := "sale of minerals", what := "considered disposition of a portion of security", refs := [⟨UsLaw.Cfr.T7.«s765.252», "b", some 6⟩], quote := "considered a disposition of a portion" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "b/2", some 14⟩, rules := [{ kind := .duty, who := "borrower", what := "assign surface damage compensation to Agency", quote := "Any compensation the borrower may receive" },
+        { kind := .duty, who := "Agency", what := "use damage compensation to repair damage and remit excess", quote := "Such proceeds will be used to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "c/1", some 16⟩, rules := [{ kind := .duty, who := "borrower", what := "use proceeds resulting from exchange under 765.352", refs := [⟨UsLaw.Cfr.T7.«s765.352», "", none⟩], quote := "proceeds must be used in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "c/2", some 17⟩, rules := [{ kind := .effect, who := "property acquired", what := "meet program objectives, loan limitations, and title clearance", quote := "Property acquired by the borrower must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "d", some 18⟩, rules := [{ kind := .permission, who := "borrower", what := "sell security portion under contract for deed", cond := ["requirements of paragraph (d) are met"], refs := [⟨UsLaw.Cfr.T7.«s765.351», "d/1", some 19⟩, ⟨UsLaw.Cfr.T7.«s765.351», "d/2", some 20⟩, ⟨UsLaw.Cfr.T7.«s765.351», "d/3", some 21⟩, ⟨UsLaw.Cfr.T7.«s765.351», "d/4", some 22⟩, ⟨UsLaw.Cfr.T7.«s765.351», "d/5", some 23⟩, ⟨UsLaw.Cfr.T7.«s765.351», "d/6", some 24⟩, ⟨UsLaw.Cfr.T7.«s765.351», "d/7", some 25⟩], quote := "borrower may sell a portion of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "d/1", some 19⟩, rules := [{ kind := .duty, who := "borrower", what := "remit down payment of at least 10 percent", amt := "10 percent", quote := "Not less than 10 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "d/2", some 20⟩, rules := [{ kind := .effect, who := "payments", what := "installments and interest rate comply with specified limits", amt := "10 annual installments, 1 percent", quote := "Payments will not exceed 10 annual" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "d/3", some 21⟩, rules := [{ kind := .effect, who := "Agency", what := "security rights not impaired by contract for deed", quote := "Agency's security rights, including the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "d/4", some 22⟩, rules := [{ kind := .duty, who := "borrower", what := "assign subsequent payments to lienholders in priority order", refs := [⟨UsLaw.Cfr.T7.«s765.352», "", none⟩], quote := "subsequent payments must be assigned to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "d/5", some 23⟩, rules := [{ kind := .prohibition, who := "Agency", what := "release mortgage prior to full payment of debt", quote := "mortgage on the property sold will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "d/6", some 24⟩, rules := [{ kind := .effect, who := "borrower", what := "sale proceeds do not relieve borrower obligations", quote := "will not relieve the borrower from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "d/7", some 25⟩, rules := [{ kind := .effect, who := "transaction", what := "all other requirements of section are met", quote := "All other requirements of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "e/1", some 27⟩, rules := [{ kind := .prohibition, who := "Agency", what := "approve crop allotment lease adversely affecting security interest", quote := "Agency will not approve any crop" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "e/2", some 28⟩, rules := [{ kind := .effect, who := "sale of an allotment", what := "must comply with all subpart conditions", quote := "sale of an allotment must comply" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "e/3", some 29⟩, rules := [{ kind := .permission, who := "borrower", what := "transfer crop allotments to another owned or controlled farm", refs := [⟨UsLaw.Cfr.T7.«s765.252», "", none⟩], quote := "borrower may transfer crop allotments to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f", some 30⟩, rules := [{ kind := .power, who := "FSA", what := "release real estate security without compensation", cond := ["requirements of (a) except (a)(3) and criteria (1)-(9) met"], refs := [⟨UsLaw.Cfr.T7.«s765.351», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/1", some 31⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/2", some 32⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/3", some 33⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/4", some 34⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/5", some 35⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/6", some 36⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/7", some 37⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/8", some 38⟩, ⟨UsLaw.Cfr.T7.«s765.351», "f/9", some 39⟩], quote := "Real estate security may be released" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/1", some 31⟩, rules := [{ kind := .effect, who := "borrower", what := "current on FSA accounts and no PLS/DBSA/DSA in 36 months", amt := "36 months", quote := "current on all loan accounts with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/2", some 32⟩, rules := [{ kind := .effect, who := "borrower", what := "paid term installments within 90 days for 3 years", amt := "90 days, 3 calendar years", quote := "paid in full direct term loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/3", some 33⟩, rules := [{ kind := .effect, who := "property released", what := "will not interfere with operation of remaining farm", quote := "property released will not interfere with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/4", some 34⟩, rules := [{ kind := .prohibition, who := "FSA", what := "release essential buildings reducing remaining utility or marketability", quote := "Essential buildings and facilities will not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/5", some 35⟩, rules := [{ kind := .effect, who := "borrower", what := "responsible for issues and fees with no FSA payment", quote := "no costs or fees will be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/6", some 36⟩, rules := [{ kind := .effect, who := "Agency", what := "direct loan security margin at least 125 percent", amt := "125 percent", refs := [⟨UsLaw.Cfr.T7.«s761.7», "", none⟩], quote := "security margin on each Agency direct" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/7", some 37⟩, rules := [{ kind := .effect, who := "asset", what := "serves only term loans outstanding at least 36 months", amt := "36 months", quote := "serve only as security for term" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/8", some 38⟩, rules := [{ kind := .effect, who := "borrower", what := "unable to fully graduate under 765.101 except CL", refs := [⟨UsLaw.Cfr.T7.«s765.101», "", none⟩], quote := "unable to fully graduate as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.351», "f/9", some 39⟩, rules := [{ kind := .effect, who := "borrower", what := "not in non-monetary default", quote := "borrower is not in non-monetary default" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
 
-noncomputable def c_s1774_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.24»,
+noncomputable def c_s765_352 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.352»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.24», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "make an exception to requirement or provision of this part", cond := ["\"not inconsistent with the authorizing statute", "in the Government's interest\""], quote := "" },
-        { kind := .duty, who := "State Director", what := "make exception request in writing supported with required documentation", quote := "" },
-        { kind := .procedure, who := "Administrator", what := "document decision in writing, sign, and retain in files", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/1", some 1⟩, rules := [{ kind := .permission, who := "borrower", what := "apply proceeds on liens in priority order", quote := "Applied on liens in order of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/2", some 2⟩, rules := [{ kind := .permission, who := "borrower", what := "use proceeds to pay qualifying customary costs", refs := [⟨UsLaw.Cfr.T7.«s765.352», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/2/v", some 7⟩], quote := "To pay customary costs appropriate to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/3", some 8⟩, rules := [{ kind := .permission, who := "borrower", what := "use proceeds for development or enlargement of owned real estate", refs := [⟨UsLaw.Cfr.T7.«s765.352», "a/3/i", some 9⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/3/ii", some 10⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/3/iii", some 11⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/3/iv", some 12⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/3/v", some 13⟩], quote := "For development or enlargement of real" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/3/i", some 9⟩, rules := [{ kind := .effect, who := "development or enlargement", what := "necessary to improve repayment, sound operation, or loan objectives", quote := "must be necessary to improve the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/3/ii", some 10⟩, rules := [{ kind := .effect, who := "development or enlargement", what := "will not conflict with loan purposes or restrictions", quote := "use will not conflict with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/3/iii", some 11⟩, rules := [{ kind := .duty, who := "borrower", what := "deposit funds in supervised account under subpart B", quote := "Funds will be deposited in a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/3/iv", some 12⟩, rules := [{ kind := .effect, who := "Agency", what := "has or will obtain lien on developed real estate", quote := "Agency has, or will obtain, a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/3/v", some 13⟩, rules := [{ kind := .duty, who := "borrower", what := "complete construction and development under 761.10", refs := [⟨UsLaw.Cfr.T7.«s761.10», "", none⟩], quote := "Construction and development will be completed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4", some 14⟩, rules := [{ kind := .permission, who := "borrower", what := "use proceeds to pay capital gains taxes", cond := ["conditions (i) through (vi) are met"], refs := [⟨UsLaw.Cfr.T7.«s765.352», "a/4/i", some 15⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/4/ii", some 16⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/4/iii", some 17⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/4/iv", some 18⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/4/v", some 21⟩, ⟨UsLaw.Cfr.T7.«s765.352», "a/4/vi", some 22⟩], quote := "To pay capital gains taxes on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4/i", some 15⟩, rules := [{ kind := .effect, who := "borrower", what := "unable to obtain commercial credit to pay taxes", quote := "unable to obtain commercial credit at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4/ii", some 16⟩, rules := [{ kind := .power, who := "Agency", what := "approve amount retained for capital gains taxes", quote := "Agency approves the amount to be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4/iii", some 17⟩, rules := [{ kind := .effect, who := "Agency", what := "remaining debt is fully secured", quote := "remaining Agency debt is fully secured" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4/iv/A", some 19⟩, rules := [{ kind := .effect, who := "lienholders", what := "fully satisfied from the sale", quote := "Be fully satisfied from the sale" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4/iv/B", some 20⟩, rules := [{ kind := .effect, who := "lienholders", what := "consent to proceeds used for capital gains taxes", quote := "Consent to the use of proceeds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4/v", some 21⟩, rules := [{ kind := .duty, who := "borrower", what := "hold funds in escrow or supervised bank account", quote := "funds will be held in escrow" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "a/4/vi", some 22⟩, rules := [{ kind := .duty, who := "borrower", what := "remit funds unused after 18 months to Agency", amt := "18 months", quote := "Funds that are not used within" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.352», "b", some 23⟩, rules := [{ kind := .power, who := "Agency", what := "approve transactions after acceleration only if proceeds applied to liens", quote := "Agency may approve transactions only when" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
-noncomputable def c_s1774_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.3»,
+noncomputable def c_s765_353 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.353»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.3», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "obtain cited forms and publications from USDA offices", refs := [⟨UsLaw.Cfr.T7.«s1774.3», "", none⟩], quote := "Information about the forms, instructions, regulations" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.353», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "obtain valuation of security proposed for disposition", exc := ["releasing real estate security without compensation"], refs := [⟨UsLaw.Cfr.T7.«s765.351», "f", some 30⟩], quote := "Agency will obtain a valuation of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.353», "a/2", some 2⟩, rules := [{ kind := .power, who := "Agency", what := "waive appraisal when value below OMB threshold or $500,000", amt := "$500,000", quote := "Agency may waive the real estate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.353», "b", some 3⟩, rules := [{ kind := .duty, who := "Agency", what := "obtain appraisal or evaluation if remaining security value reduced", quote := "Agency will obtain a real estate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.353», "c", some 4⟩, rules := [{ kind := .effect, who := "valuations", what := "conducted in accordance with 761.7", refs := [⟨UsLaw.Cfr.T7.«s761.7», "", none⟩], quote := "Valuations, when required, will be" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1774_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.4»,
+noncomputable def c_s765_401 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.4», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "use up to 4% of funds for SEARCH", amt := "<= 4%", refs := [⟨UsLaw.Cfr.T7.«s1774.4», "", none⟩], quote := "Secretary may use not more than four" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.401», "a/1", some 1⟩, rules := [{ kind := .effect, who := "new borrower", what := "obligates new borrower to repay existing FLP debt", when := "upon approval", quote := "obligates a new borrower to repay" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.401», "a/2", some 2⟩, rules := [{ kind := .duty, who := "transferee", what := "assume personal liability and full debt obligations", when := "when transfer and assumption complete", quote := "become personally liable for the debt" },
+        { kind := .duty, who := "transferee entity and member", what := "assume personal liability for the loan", cond := ["transferee is an entity"], quote := "each entity member must assume personal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.401», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Agency", what := "approve transfer and assumption", exc := ["Agency determines it in financial interest"], quote := "only be approved if the Agency determines" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.401», "b", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "request and obtain written Agency consent", when := "prior to selling or transferring security", quote := "must request and obtain written Agency" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1774_7 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.7»,
+noncomputable def c_s765_402 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.402»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.7», "", none⟩, rules := [{ kind := .duty, who := "grantee", what := "comply with 7 CFR part 1970", quote := "Grants made under this part must comply" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "a", some 0⟩, rules := [{ kind := .permission, who := "eligible applicant", what := "assume FLP loan on original rates and terms", cond := ["borrower died", "non-obligated heir inherits security"], refs := [⟨UsLaw.Cfr.T7.«s765.402», "", none⟩], quote := "original borrower has died and the spouse" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "b", some 1⟩, rules := [{ kind := .permission, who := "eligible applicant", what := "assume FLP loan on original rates and terms", cond := ["relative or relatives entity assumes with borrower"], refs := [⟨UsLaw.Cfr.T7.«s765.402», "", none⟩], quote := "relative of the borrower or an entity" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "c", some 2⟩, rules := [{ kind := .permission, who := "individual owner", what := "assume FLP loan on original rates and terms", cond := ["buys others interests", "continues farm operation"], refs := [⟨UsLaw.Cfr.T7.«s765.402», "", none⟩], quote := "buys the entire ownership interest of the" },
+        { kind := .duty, who := "new owner", what := "assume personal liability for the loan", refs := [⟨UsLaw.Cfr.T7.«s765.402», "", none⟩], quote := "new owner must assume personal liability" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "d", some 3⟩, rules := [{ kind := .permission, who := "new entity", what := "assume FLP loan on original rates and terms", cond := ["same members buy entity", "continue farm operation"], refs := [⟨UsLaw.Cfr.T7.«s765.402», "", none⟩], quote := "new entity consisting of the same" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "e/1", some 5⟩, rules := [{ kind := .duty, who := "transferee", what := "be relative or entity solely of relatives", cond := ["original EM loss loan to individual borrower"], refs := [⟨UsLaw.Cfr.T7.«s765.402», "e", some 4⟩], quote := "transferee must be a relative of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "e/2", some 6⟩, rules := [{ kind := .duty, who := "transferee", what := "be original member/operator or entity solely of them", cond := ["original EM loss loan to trust/partnership/joint operation"], refs := [⟨UsLaw.Cfr.T7.«s765.402», "e", some 4⟩], quote := "transferee must have been a member" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "e/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "e/3/i", some 8⟩, rules := [{ kind := .duty, who := "transferee", what := "be original member or entity solely of them", cond := ["original EM loss loan to corporation/LLC/coop"], refs := [⟨UsLaw.Cfr.T7.«s765.402», "e", some 4⟩], quote := "Have been a corporate stockholder" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "e/3/ii", some 9⟩, rules := [{ kind := .duty, who := "transferee", what := "assume portion equal to ownership percentage", cond := ["original EM loss loan to corporation/LLC/coop"], refs := [⟨UsLaw.Cfr.T7.«s765.402», "e", some 4⟩], quote := "Assume only the portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "f", some 10⟩, rules := [{ kind := .duty, who := "transferee", what := "submit complete application", refs := [⟨UsLaw.Cfr.T7.«s764.51», "", none⟩], quote := "must submit a complete application in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.402», "g", some 11⟩, rules := [{ kind := .duty, who := "transferee", what := "transfer all security and take possession", quote := "All security must be transferred to the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s1774_8 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1774.8»,
+noncomputable def c_s765_403 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.403»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "", none⟩, rules := [{ kind := .effect, who := "grant", what := "subject to applicable Federal statutes and regulations", refs := [⟨UsLaw.Cfr.T7.«s1774.8», "", none⟩], quote := "Other Federal statutes and regulations are applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "j", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1774.8», "k", some 10⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "a", some 0⟩, rules := [{ kind := .power, who := "Agency", what := "approve security transfer and FLP debt assumption", cond := ["transferee eligible", "Part 764 met", "loan limit met"], exc := ["EM loans for physical/production losses"], refs := [⟨UsLaw.Cfr.T7.«s765.403», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.403», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s761.8», "", none⟩], quote := "may approve transfers of security with assumption" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "b", some 3⟩, rules := [{ kind := .permission, who := "eligible applicant", what := "assume Non-program real estate loans", cond := ["eligible for FO loans", "property meets requirements"], quote := "may assume Non-program loans made for" },
+        { kind := .duty, who := "Agency", what := "reclassify Non-program loan as FO loan", when := "upon assumption of Non-program loan", quote := "Agency will reclassify the Non-program loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "c", some 4⟩, rules := [{ kind := .permission, who := "eligible transferee", what := "assume and reclassify discontinued real estate loans", cond := ["eligible for FO loan", "property meets requirements"], quote := "may be assumed and reclassified as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "d", some 5⟩, rules := [{ kind := .duty, who := "transferee", what := "assume lesser of outstanding balance or market value", amt := "lesser of balance or market value", refs := [⟨UsLaw.Cfr.T7.«s765.403», "d/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.403», "d/2", some 7⟩], quote := "transferee must assume the lesser of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "d/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "e", some 8⟩, rules := [{ kind := .effect, who := "interest rate and term", what := "determined according to part 764 for loan type", quote := "interest rate and loan term will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "f", some 9⟩, rules := [{ kind := .duty, who := "transferee", what := "submit complete application", refs := [⟨UsLaw.Cfr.T7.«s764.51», "", none⟩], quote := "must submit a complete application in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.403», "g", some 10⟩, rules := [{ kind := .duty, who := "transferee", what := "transfer all security and take possession", quote := "All security must be transferred to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s1775_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.1»,
+noncomputable def c_s765_404 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.404»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.1», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "sets policies and procedures for specified grant programs", quote := "" },
-        { kind := .effect, who := "processing or servicing activity", what := "subject to subpart D of part 1900", quote := "" },
-        { kind := .duty, who := "applicants", what := "identify any known relationship or association with RUS employee", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "a/1", some 1⟩, rules := [{ kind := .power, who := "Agency", what := "allow security transfer to ineligible applicants", scope := "Non-program loan rates and terms only", quote := "allow the transfer of real estate and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "reclassify assumed loan as Non-program loan", quote := "will reclassify the assumed loan as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "b/1", some 4⟩, rules := [{ kind := .duty, who := "transferee", what := "provide written documentation of creditworthiness and repayment ability", quote := "Provide written documentation verifying their credit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "transferee", what := "have received debt forgiveness from the Agency", quote := "Not have received debt forgiveness from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "transferee", what := "be ineligible due to controlled substances conviction", quote := "Not be ineligible for loans as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "b/4", some 7⟩, rules := [{ kind := .prohibition, who := "transferee", what := "be ineligible due to crop insurance violation", quote := "Not be ineligible due to disqualification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "c", some 8⟩, rules := [{ kind := .duty, who := "transferee", what := "assume total FLP debt or security market value", amt := "lesser of debt or market value", quote := "must assume the total outstanding FLP" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "d", some 9⟩, rules := [{ kind := .duty, who := "transferee", what := "make down payment of at least 10 percent", amt := ">= 10 percent", quote := "must make a down payment to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "e", some 10⟩, rules := [{ kind := .effect, who := "interest rate", what := "Non-program interest rate in effect at loan approval", quote := "interest rate will be the Non-program" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "f/1", some 12⟩, rules := [{ kind := .duty, who := "Agency", what := "schedule repayment in 25 years or less", cond := ["Non-program loan secured by real estate"], quote := "schedules repayment in 25 years or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "f/2", some 13⟩, rules := [{ kind := .duty, who := "Agency", what := "schedule repayment in 5 years or less", cond := ["secured by personal property only"], quote := "schedules repayment in 5 years or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.404», "g", some 14⟩, rules := [{ kind := .duty, who := "transferee", what := "transfer all security and take possession", quote := "All security must be transferred to the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14] }
 
-noncomputable def c_s1775_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.10»,
+noncomputable def c_s765_405 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.405»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "file applications on or after October 1", when := "\"on or after October 1\"", quote := "" },
-        { kind := .duty, who := "applicant", what := "ensure application received by COB or postmarked by midnight Dec 31", when := "\"by close of business or postmarked\"", quote := "" },
-        { kind := .duty, who := "receiving office", what := "return application to applicant", cond := ["\"received before October 1 or after December 31\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "apply to appropriate State Office of RD", cond := ["\"project will serve a single state\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "apply to National Office at specified address", cond := ["\"project will serve multiple states\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "b/3", some 4⟩, rules := [{ kind := .permission, who := "applicant", what := "submit electronic applications prior to deadline through Grants.gov", quote := "" },
-        { kind := .duty, who := "applicant", what := "obtain UEI and CCR registration prior to electronic submission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "provide UEI in accordance with 2 CFR part 25", quote := "" },
-        { kind := .procedure, who := "applicant", what := "submit listed complete application information", refs := [⟨UsLaw.Cfr.T7.«s1775.10», "c/1", some 6⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/2", some 7⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/3", some 8⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/4", some 9⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/5", some 10⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/6", some 11⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/7", some 12⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/8", some 13⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/9", some 14⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/10", some 15⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/11", some 16⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "c/12", some 17⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/6", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/7", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/8", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/9", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/10", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/11", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "c/12", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "accompany all applications with listed supporting information", refs := [⟨UsLaw.Cfr.T7.«s1775.10», "d/1", some 19⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "d/2", some 24⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "d/3", some 25⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "d/4", some 26⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "d/5", some 27⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "d/6", some 28⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "d/7", some 29⟩, ⟨UsLaw.Cfr.T7.«s1775.10», "d/8", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/1", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/1/i", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/1/ii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/1/iii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/1/iv", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/2", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/3", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/4", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/5", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/6", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/7", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8/i", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8/iii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8/iv", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8/v", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8/vi", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8/vii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.10», "d/8/viii", some 38⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.405», "", none⟩, rules := [{ kind := .duty, who := "transferor and transferee", what := "pay transfer costs", quote := "responsible for paying transfer costs such as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.405», "a", some 0⟩, rules := [{ kind := .permission, who := "transferee", what := "pay transferor costs with Agency approval", cond := ["cash equity pays costs", "no excess cash"], refs := [⟨UsLaw.Cfr.T7.«s765.405», "", none⟩], quote := "Any cash equity due the transferor" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.405», "b", some 1⟩, rules := [{ kind := .permission, who := "transferee", what := "pay transferor costs with Agency approval", cond := ["payoff of junior liens <= $5,000"], amt := "<= $5,000", refs := [⟨UsLaw.Cfr.T7.«s765.405», "", none⟩], quote := "transferee's payoff of any junior liens" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.405», "c", some 2⟩, rules := [{ kind := .permission, who := "transferee", what := "pay transferor costs with Agency approval", cond := ["fees are customary and reasonable"], refs := [⟨UsLaw.Cfr.T7.«s765.405», "", none⟩], quote := "Fees are customary and reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.405», "d", some 3⟩, rules := [{ kind := .permission, who := "transferee", what := "pay transferor costs with Agency approval", cond := ["verified personal funds available for fees"], refs := [⟨UsLaw.Cfr.T7.«s765.405», "", none⟩], quote := "transferee can verify that personal funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.405», "e", some 4⟩, rules := [{ kind := .permission, who := "transferee", what := "pay transferor costs with Agency approval", cond := ["transferor equity escrowed and disbursed at closing"], refs := [⟨UsLaw.Cfr.T7.«s765.405», "", none⟩], quote := "Any equity due the transferor is" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1775_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.11»,
+noncomputable def c_s765_406 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.406»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "", none⟩, rules := [{ kind := .procedure, who := "RUS", what := "review and score applications according to RUS Guide 1775-2", quote := "" },
-        { kind := .procedure, who := "RUS", what := "give points only for documented factors meeting outlined objectives", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "a", some 0⟩, rules := [{ kind := .effect, who := "project", what := "receives priority for population under 5,500 or 2,500", amt := "5500, 2500", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "b", some 1⟩, rules := [{ kind := .effect, who := "project", what := "receives priority for available services to low-income communities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "c", some 2⟩, rules := [{ kind := .effect, who := "project", what := "receives priority for assistance in multi-State area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "d", some 3⟩, rules := [{ kind := .effect, who := "project", what := "awarded points for clearly describing goals, targets, and measurements", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "e", some 4⟩, rules := [{ kind := .effect, who := "project", what := "evaluated on data-supported needs assessment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "f", some 5⟩, rules := [{ kind := .effect, who := "project", what := "evaluated on specific, defined, measurable evaluation methods", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "g", some 6⟩, rules := [{ kind := .effect, who := "project", what := "evaluated on using 75 percent grant amount for own staff", amt := "75%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "h", some 7⟩, rules := [{ kind := .effect, who := "project", what := "evaluated on accomplishing objective within 12 months or less", amt := "12 months", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "i", some 8⟩, rules := [{ kind := .effect, who := "project", what := "evaluated on providing hands-on assistance or addressing unhealthful systems", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "j", some 9⟩, rules := [{ kind := .effect, who := "project", what := "evaluated on cash or in-kind non-federal support", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.11», "k", some 10⟩, rules := [{ kind := .effect, who := "project", what := "evaluated on demonstrating sustainability without Federal financial support", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.406», "a", some 0⟩, rules := [{ kind := .effect, who := "assumption approval", what := "does not automatically release transferor from liability", quote := "does not automatically release the transferor" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.406», "b/1", some 2⟩, rules := [{ kind := .power, who := "Agency", what := "release transferor from liability", cond := ["all security transferred", "total debt assumed"], quote := "may release the transferor from liability" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.406», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Agency", what := "approve release of liability", cond := ["debt remains", "only part security transferred"], exc := ["deficiency otherwise resolved to Agency satisfaction"], quote := "will not be approved, unless the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.406», "b/3", some 4⟩, rules := [{ kind := .permission, who := "transferor", what := "pay remaining balance or request debt settlement", cond := ["debt remains and all security transferred"], quote := "transferor may pay the remaining balance" },
+        { kind := .duty, who := "Agency", what := "service debt under part 3 using collection tools", cond := ["transferor does not pay or settle remaining debt"], quote := "Agency will service the debt in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.406», "b/4", some 5⟩, rules := [{ kind := .power, who := "Agency", what := "release withdrawing jointly liable party from liability", cond := ["divorce/settlement relieves party", "security conveyed", "continuation feasible"], exc := ["loans in default serviced under part 766"], refs := [⟨UsLaw.Cfr.T7.«s765.406», "b/4/i", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.406», "b/4/ii", some 7⟩, ⟨UsLaw.Cfr.T7.«s765.406», "b/4/iii", some 8⟩], quote := "withdrawing party may be released from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.406», "b/4/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.406», "b/4/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.406», "b/4/iii", some 8⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s1775_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.12»,
+noncomputable def c_s765_451 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.451»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "a/1", some 1⟩, rules := [{ kind := .duty, who := "State Office", what := "send receipt letter and notify applicant of missing information", quote := "" },
-        { kind := .right, who := "applicant", what := "have 14 business days to respond regarding missing information", amt := "14 business days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "a/2", some 2⟩, rules := [{ kind := .duty, who := "State Office", what := "review eligibility, notify ineligible applicants, forward eligible to National", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "a/3", some 3⟩, rules := [{ kind := .duty, who := "National Office", what := "review, score, rank, and select highest scoring applications", quote := "" },
-        { kind := .duty, who := "State Office", what := "notify selected applicants for single-State applications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "a/4", some 4⟩, rules := [{ kind := .duty, who := "State Office", what := "notify applicants not selected due to low priority rating", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "b/1", some 6⟩, rules := [{ kind := .duty, who := "National Office", what := "send receipt letter and notify applicant of missing information", quote := "" },
-        { kind := .right, who := "applicant", what := "have 14 business days to respond regarding missing information", amt := "14 business days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "b/2", some 7⟩, rules := [{ kind := .duty, who := "National Office", what := "review eligibility, notify ineligible, and score eligible multi-State applications", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "b/3", some 8⟩, rules := [{ kind := .duty, who := "National Office", what := "score, rank, select, notify, and conduct final processing", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "b/4", some 9⟩, rules := [{ kind := .duty, who := "National Office", what := "notify multi-State and National applicants not selected", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.12», "c", some 10⟩, rules := [{ kind := .effect, who := "application not funded in fiscal year received", what := "not retained for consideration in following fiscal year", quote := "" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.451», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "continue loan with liable individual", cond := ["individual complies with loan and security instruments"], when := "following death of borrower", quote := "Agency will continue the loan with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.451», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "continue loan with non-liable person", when := "following death of borrower", quote := "continue the loan with a person" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1775_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.13»,
+noncomputable def c_s765_452 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.452»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.13», "", none⟩, rules := [{ kind := .duty, who := "selected applicant", what := "complete grant agreement, RUS Guide 1775-1", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s765.452», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "continue Non-program loan with remaining borrower", cond := ["borrower pays in accordance with instruments"], when := "following death of borrower", quote := "continue the loan with a jointly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.452», "a/2", some 2⟩, rules := [{ kind := .power, who := "Agency", what := "continue Non-program loan with inheriting individual", cond := ["individual pays and fulfills borrower responsibilities"], when := "following death of borrower", quote := "may continue the loan with an" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.452», "b", some 3⟩, rules := [{ kind := .permission, who := "individual not liable", what := "assume deceased borrower loan", quote := "loan may be assumed by an" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.452», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "Agency", what := "continue loan for subsequent heir title transfer", quote := "Agency will not continue a loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.452», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "treat subsequent title transfer as sale", quote := "treats any subsequent transfer of title" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6] }
 
-noncomputable def c_s1775_18 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.18»,
+noncomputable def c_s765_501 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.501»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.18», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.18», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "complete SF-270 and submit no more frequently than monthly", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.18», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "request funds through field office terminal system upon receipt", quote := "" },
-        { kind := .procedure, who := "Agency", what := "ordinarily make payment within 30 days after proper request", amt := "30 days", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.18», "c", some 2⟩, rules := [{ kind := .permission, who := "grantee", what := "use women- and minority-owned banks for deposit and disbursement", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1775_19 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.19», "", none⟩, rules := [{ kind := .duty, who := "grantee", what := "report and obtain approval for project scope or budget changes", amt := "10%", quote := "" },
-        { kind := .penalty, who := "grantee", what := "grant termination for any change not approved", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1775_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.2», "", none⟩, rules := [{ kind := .definition, who := "Association", what := "entity eligible for RUS Water and Waste Disposal financial assistance", refs := [⟨UsLaw.Cfr.T7.«s1780.7», "a", some 0⟩], quote := "" },
-        { kind := .definition, who := "Approval official", what := "individual with administrative and legal responsibility for RD programs", quote := "" },
-        { kind := .definition, who := "Grant agreement", what := "RUS Guide 1775-1", quote := "" },
-        { kind := .definition, who := "Grantee", what := "entity receiving financial assistance directly from RUS under programs", quote := "" },
-        { kind := .definition, who := "Low Income", what := "median household income below 100 percent of SNMHI", amt := "100%", quote := "" },
-        { kind := .definition, who := "Regional", what := "multi-State area or multi-jurisdictional area within a State", quote := "" },
-        { kind := .definition, who := "Rural area", what := "area not in city or town exceeding 10,000 population", amt := "10000", refs := [⟨UsLaw.Usc.T7.«s1991», "a/13/H", some 76⟩, ⟨UsLaw.Usc.T7.«s1991», "a/13/I", some 77⟩], quote := "" },
-        { kind := .power, who := "RD", what := "determine applicable population figure based on available data", cond := ["\"figure cannot be obtained from Census\""], quote := "" },
-        { kind := .definition, who := "RUS", what := "Rural Utilities Service, Agency of USDA", quote := "" },
-        { kind := .definition, who := "Solid Waste Management", what := "operations, maintenance, and recycling of materials in landfills", quote := "" },
-        { kind := .definition, who := "State", what := "any of the 50 States, DC, territories, or freely associated states", quote := "" },
-        { kind := .definition, who := "Technical Assistance", what := "supervision, oversight, or training for practical solution of need", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s1775_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "a", some 0⟩, rules := [{ kind := .duty, who := "Grantees", what := "constantly monitor performance", quote := "Grantees shall constantly monitor performance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "b", some 1⟩, rules := [{ kind := .duty, who := "all grantees", what := "submit SF-425 and project performance activity report", when := "quarterly, 30 days after calendar quarter", quote := "SF-425,” Federal Financial Report,” and a project" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "c", some 2⟩, rules := [{ kind := .duty, who := "all grantees", what := "submit final project performance report with last SF-425", when := "90 days after end of last quarter", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "c", some 2⟩], quote := "final project performance report will be required" },
-        { kind := .permission, who := "all grantees", what := "use final report as last quarterly report", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "c", some 2⟩], quote := "final report may serve as the last" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "d", some 3⟩, rules := [{ kind := .duty, who := "multi-State grantees", what := "submit original of each report to National Office", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "d", some 3⟩], quote := "All multi-State grantees are to submit" },
-        { kind := .duty, who := "single-State grantees", what := "submit original of each report to State Office", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "d", some 3⟩], quote := "Grantees serving only one State are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "d/1", some 4⟩, rules := [{ kind := .duty, who := "all grantees", what := "include comparison of actual accomplishments to objectives", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "d", some 3⟩], quote := "comparison of actual accomplishments to the objectives" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "d/2", some 5⟩, rules := [{ kind := .duty, who := "all grantees", what := "include analysis of challenges or setbacks", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "d", some 3⟩], quote := "Analysis of challenges or setbacks that occurred" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "d/3", some 6⟩, rules := [{ kind := .duty, who := "all grantees", what := "include copies of promotional materials used", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "d", some 3⟩], quote := "Copies of fliers, news releases, news" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "d/4", some 7⟩, rules := [{ kind := .duty, who := "all grantees", what := "disclose problems, delays, or adverse conditions with planned action", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "d", some 3⟩], quote := "Problems, delays, or adverse conditions which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.20», "d/5", some 8⟩, rules := [{ kind := .duty, who := "all grantees", what := "include activities planned for next reporting period", refs := [⟨UsLaw.Cfr.T7.«s1775.20», "d", some 3⟩], quote := "Activities planned for the next reporting period." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1775_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.21», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.21», "a", some 0⟩, rules := [{ kind := .duty, who := "grantees expending at or above Single Audit threshold", what := "submit audit", cond := ["expending at or above Single Audit threshold"], when := "earlier of 30 days after report or 9 months", quote := "submit an audit. The audit will be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.21», "b", some 1⟩, rules := [{ kind := .duty, who := "grantees expending below Single Audit threshold", what := "submit annual financial statements", cond := ["expending less than Single Audit threshold"], when := "within 90 days after fiscal year end", quote := "provide annual financial statements covering the grant" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.501», "", none⟩, rules := [{ kind := .power, who := "Agency", what := "grant exception to regulatory requirement or policy", cond := ["lawful", "Agency financial interest adversely affected without it"], refs := [⟨UsLaw.Cfr.T7.«s765.501», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s765.501», "b", some 1⟩], quote := "may consider granting an exception to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.501», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.501», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1775_23 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.23»,
+noncomputable def c_s765_51 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s765.51»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.23», "", none⟩, rules := [{ kind := .procedure, who := "RUS and grantees", what := "service grants per RUS Guide 1775-1 and subpart E", quote := "Grants will be serviced in accordance with" },
-        { kind := .procedure, who := "RUS and grantees", what := "follow 7 CFR part 11 for cause termination", when := "grants are terminated for cause", quote := "When grants are terminated for cause, 7" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower with limited resource loans", what := "provide operation financial information to Agency", when := "at least every 3 years", refs := [⟨UsLaw.Cfr.T7.«s765.51», "a", some 0⟩], quote := "borrower with limited resource interest rate" },
+        { kind := .duty, who := "Agency", what := "review provided information under § 761.105", refs := [⟨UsLaw.Cfr.T7.«s761.105», "", none⟩], quote := "Agency will review the information provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "increase interest rate on limited resource loans", cond := ["operating plan debt service margin exceeds 110%"], exc := ["deferred under paragraph (d)"], refs := [⟨UsLaw.Cfr.T7.«s765.51», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s765.51», "d", some 9⟩], quote := "Agency will increase the interest rate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "c", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "increase limited resource rate to current loan rate", cond := ["borrower triggers c/1, c/2, c/3, or c/4"], exc := ["loans deferred under paragraph (d)"], refs := [⟨UsLaw.Cfr.T7.«s765.51», "c", some 4⟩, ⟨UsLaw.Cfr.T7.«s765.51», "c/1", some 5⟩, ⟨UsLaw.Cfr.T7.«s765.51», "c/2", some 6⟩, ⟨UsLaw.Cfr.T7.«s765.51», "c/3", some 7⟩, ⟨UsLaw.Cfr.T7.«s765.51», "c/4", some 8⟩, ⟨UsLaw.Cfr.T7.«s765.51», "d", some 9⟩], quote := "Agency will increase the limited resource" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "c/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "c/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s765.51», "d", some 9⟩, rules := [{ kind := .prohibition, who := "Agency", what := "change interest rate during the deferral period", cond := ["limited resource loans are deferred"], refs := [⟨UsLaw.Cfr.T7.«s765.51», "d", some 9⟩], quote := "Agency will not change the interest" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s766_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Agency", what := "describe servicing policies for direct loan borrowers", refs := [⟨UsLaw.Cfr.T7.«s766.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.1», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.1», "a/5", some 5⟩], quote := "describes the Agency's servicing policies for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "b/1/i", some 8⟩, rules := [{ kind := .prohibition, who := "youth loan", what := "receive DSA or DBSA", quote := "May not receive DSA under subpart" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "b/1/ii", some 9⟩, rules := [{ kind := .effect, who := "youth loan", what := "only considered for rescheduling or deferral", refs := [⟨UsLaw.Cfr.T7.«s766.107», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.109», "", none⟩], quote := "Will only be considered for rescheduling" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "b/2", some 10⟩, rules := [{ kind := .prohibition, who := "Agency", what := "service Non-program loans under this part", exc := ["noted otherwise"], quote := "Agency does not service Non-program loans" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.1», "c", some 11⟩, rules := [{ kind := .duty, who := "borrower", what := "make reasonable attempt to pay before special servicing", when := "before Agency considers special servicing", quote := "make every reasonable attempt to make" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s766_101 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "provide servicing information to specified borrowers", refs := [⟨UsLaw.Cfr.T7.«s766.101», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.101», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.101», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.101», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.101», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.101», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.101», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s766.101», "a/8", some 8⟩], quote := "Agency will provide servicing information under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "a/8", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "accelerate borrowers failing to graduate without servicing notification", cond := ["borrower fails to graduate when able"], quote := "will be accelerated without providing notification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "b/1", some 10⟩, rules := [{ kind := .duty, who := "Agency", what := "provide FSA-2512", cond := ["financially distressed or current requesting servicing"], quote := "financially distressed, or current and requesting" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "b/2", some 11⟩, rules := [{ kind := .duty, who := "Agency", what := "send FSA-2510 or FSA-2510-IA", cond := ["borrower is 90 days past due"], quote := "90 days past due will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "b/3", some 12⟩, rules := [{ kind := .duty, who := "Agency", what := "provide FSA-2514", cond := ["borrower in non-monetary or dual default"], quote := "non-monetary or both monetary and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "b/4", some 13⟩, rules := [{ kind := .duty, who := "Agency", what := "notify of available loan servicing", cond := ["borrower has only delinquent SA"], quote := "only delinquent SA will be notified" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "b/5", some 14⟩, rules := [{ kind := .duty, who := "Agency", what := "provide notification in accordance with subpart G", cond := ["borrower files bankruptcy"], quote := "borrower who files bankruptcy will be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "c", some 15⟩, rules := [{ kind := .duty, who := "Agency", what := "send notices by certified mail", cond := [">= 90 days past due or non-monetary default"], quote := "will be sent by certified mail" },
+        { kind := .duty, who := "Agency", what := "send immediately by first-class mail", cond := ["certified mail is not accepted"], quote := "sent immediately by first-class mail" },
+        { kind := .effect, who := "response timeframe", what := "begins three days after first-class mailing", cond := ["certified mail was not accepted"], quote := "response time will begin three days" },
+        { kind := .power, who := "Agency", what := "send notices by first-class mail or hand-deliver", cond := ["other borrowers requesting notices"], quote := "sent by first-class mail or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "d/1", some 17⟩, rules := [{ kind := .permission, who := "borrower", what := "submit complete application before becoming 90 days past due", cond := ["current or financially distressed"], quote := "submit a complete application any time" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "d/2", some 18⟩, rules := [{ kind := .duty, who := "borrower", what := "submit complete application within 60 days of receipt", cond := ["90 days past due"], when := "within 60 days from receipt", quote := "must submit a complete application within 60 days from receipt of FSA-2510" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "d/3", some 19⟩, rules := [{ kind := .duty, who := "borrower", what := "submit complete application within 60 days of receipt", cond := ["in non-monetary default"], when := "within 60 days from receipt", quote := "must submit a complete application within 60 days from receipt of FSA-2514" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.101», "e", some 20⟩, rules := [{ kind := .power, who := "SED", what := "extend application deadline", cond := ["extraordinary circumstances", "borrower requests in writing"], when := "after application period expired", refs := [⟨UsLaw.Cfr.T7.«s766.101», "d/2", some 18⟩, ⟨UsLaw.Cfr.T7.«s766.101», "d/3", some 19⟩], quote := "SED may extend the application deadline" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s766_102 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a", some 0⟩, rules := [{ kind := .procedure, who := "borrower", what := "submit listed items for complete application", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.102», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.102», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.102», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.102», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.102», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.102», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s766.102», "a/8", some 8⟩, ⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "must include the following to be considered complete" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide completed Agency application form", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "Completed Agency application form" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide financial records for 3 most recent years", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "Financial records for the 3 most recent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide farming operation's production records", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "The farming operation's production records" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide documentation of compliance with environmental regulations", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "Documentation of compliance with the Agency's environmental" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide verification of all non-farm income", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "Verification of all non-farm income" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide current financial statement and farm operating plan", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "A current financial statement and the operation's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide verification of all debts and collateral", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "Verification of all debts and collateral" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "a/8", some 8⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide requested leases, contracts, options, and agreements", exc := ["e"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩], quote := "Upon Agency request, any leases, contracts," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "b", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "submit aerial photo delineating conservation contract land", refs := [⟨UsLaw.Cfr.T7.«s766.102», "a", some 0⟩], quote := "the borrower must submit an aerial photo" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "c", some 10⟩, rules := [{ kind := .procedure, who := "borrower", what := "provide appropriate Agency form and required debt settlement information", quote := "the borrower must provide the appropriate Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "d", some 11⟩, rules := [{ kind := .procedure, who := "borrower", what := "submit only servicing request under paragraph (a)(1)", cond := ["complete application submitted", "renotified becoming 90 days past due", "other info less than 90 days old"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "a/1", some 1⟩], quote := "the borrower must only submit a request" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "e", some 12⟩, rules := [{ kind := .exemption, who := "borrower", what := "omit information already existing in Agency file and current", quote := "borrower need not submit any information under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "f", some 13⟩, rules := [{ kind := .power, who := "Agency", what := "release withdrawing individual from liability", cond := ["f/1", "f/2", "f/3", "f/4"], refs := [⟨UsLaw.Cfr.T7.«s766.102», "f/1", some 14⟩, ⟨UsLaw.Cfr.T7.«s766.102», "f/2", some 15⟩, ⟨UsLaw.Cfr.T7.«s766.102», "f/3", some 16⟩, ⟨UsLaw.Cfr.T7.«s766.102», "f/4", some 17⟩], quote := "the Agency may release the withdrawing individual" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "f/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "f/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "f/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.102», "f/4", some 17⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s766_103 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.103», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower in accordance with § 766.101(a)(2)", cond := ["received FSA-2512", "fails to respond timely", "becomes 90 days past due"], refs := [⟨UsLaw.Cfr.T7.«s766.101», "a/2", some 2⟩], quote := "the Agency will notify the borrower in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.103», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower by certified mail of intent and rights", cond := ["received FSA-2510, FSA-2510-IA, or FSA-2514", "fails to respond or complete application"], refs := [⟨UsLaw.Cfr.T7.«s766.103», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.103», "b/2", some 3⟩], quote := "Agency will notify the borrower by certified" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.103», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.103», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s766_104 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "have delinquency or distress caused by enumerated uncontrollable circumstances", refs := [⟨UsLaw.Cfr.T7.«s766.104», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.104», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.104», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.104», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.104», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.104», "a/1/vi", some 7⟩], quote := "The delinquency or financial distress is the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/2", some 8⟩, rules := [{ kind := .duty, who := "borrower", what := "lack non-essential assets with net recovery value resolving distress", quote := "The borrower does not have non-essential assets" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/3", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "resolve non-monetary default prior to closing servicing action", cond := ["borrower is in non-monetary default"], quote := "borrower will resolve the non-monetary default" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/4", some 10⟩, rules := [{ kind := .duty, who := "borrower", what := "act in good faith", quote := "The borrower has acted in good faith." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/5", some 11⟩, rules := [{ kind := .duty, who := "borrower", what := "pay portion of interest due on loans", cond := ["borrower is financially distressed or current"], quote := "must pay a portion of the interest" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "a/6", some 12⟩, rules := [{ kind := .duty, who := "borrower", what := "be eligible under Federal crop insurance violation provisions", quote := "The borrower must not be ineligible due" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "b", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "b/1", some 14⟩, rules := [{ kind := .duty, who := "borrower", what := "be delinquent due to circumstances beyond control", scope := "debtors with SA only", quote := "Be delinquent due to circumstances beyond their" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.104», "b/2", some 15⟩, rules := [{ kind := .duty, who := "borrower", what := "act in good faith", scope := "debtors with SA only", quote := "Have acted in good faith." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s766_105 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "consider loan servicing options in specified sequential order", refs := [⟨UsLaw.Cfr.T7.«s766.105», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/5", some 5⟩], quote := "The Agency will consider loan servicing options" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Agency", what := "attempt to achieve 110 percent debt service margin", refs := [⟨UsLaw.Cfr.T7.«s766.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/4", some 4⟩], quote := "Agency will attempt to achieve a 110" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "reduce debt service margin iteratively by one percent", cond := ["borrower cannot develop feasible plan at 110%"], quote := "the Agency will reduce the debt service" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "b/3", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "develop feasible plan with at least 100 percent margin", refs := [⟨UsLaw.Cfr.T7.«s766.105», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.105», "a/4", some 4⟩], quote := "borrower must be able to develop a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "c/1", some 11⟩, rules := [{ kind := .duty, who := "Agency", what := "obtain appraisal on security, non-essential assets, and real property", cond := ["write-down required or buyout offered"], refs := [⟨UsLaw.Cfr.T7.«s766.105», "c/1/i", some 12⟩, ⟨UsLaw.Cfr.T7.«s766.105», "c/1/ii", some 13⟩, ⟨UsLaw.Cfr.T7.«s766.112», "b", some 1⟩], quote := "The Agency will obtain an appraisal on:" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "c/1/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "c/1/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.105», "c/2", some 14⟩, rules := [{ kind := .duty, who := "Agency", what := "obtain appraisal on non-essential assets", cond := ["net recovery value may bring loans current"], quote := "borrower's non-essential assets when their net" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s766_106 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "send notification of decision", when := "within 60 or 90 calendar days", quote := "The Agency will send the borrower notification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "offer to service account", cond := ["borrower eligible and plan feasible"], scope := "financially distressed or current borrowers", refs := [⟨UsLaw.Cfr.T7.«s766.106», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.106», "a/1/ii", some 3⟩], quote := "the Agency will offer to service the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "borrower", what := "accept offer and execute loan agreements and security instruments", when := "within 45 days", quote := "The borrower will have 45 days" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Agency", what := "send another notification of servicing availability", cond := ["borrower does not accept and reaches 90 days past due"], refs := [⟨UsLaw.Cfr.T7.«s766.101», "a/2", some 2⟩], quote := "Agency will send the borrower another notification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "send calculations used and reasons for adverse decision", cond := ["cannot develop feasible plan or ineligible"], scope := "financially distressed or current borrowers", refs := [⟨UsLaw.Cfr.T7.«s766.106», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.106», "a/2/ii", some 6⟩], quote := "Agency will send the borrower the calculations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "a/2/i", some 5⟩, rules := [{ kind := .right, who := "borrower", what := "request reconsideration, mediation and appeal", quote := "The borrower may request reconsideration, mediation and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "a/2/ii", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "send notification of servicing availability upon 90 days past due", refs := [⟨UsLaw.Cfr.T7.«s766.101», "a/2", some 2⟩], quote := "Agency will send the borrower another notification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "offer to service account", cond := ["borrower eligible and plan feasible"], scope := "borrowers 90 days past due or in non-monetary default", refs := [⟨UsLaw.Cfr.T7.«s766.106», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T7.«s766.106», "b/1/ii", some 10⟩], quote := "the Agency will offer to service the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/1/i", some 9⟩, rules := [{ kind := .procedure, who := "borrower", what := "accept offer and execute loan agreements and security instruments", when := "within 45 days", quote := "The borrower will have 45 days" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/1/ii", some 10⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower of intent to accelerate account", cond := ["borrower does not timely accept or respond"], quote := "Agency will notify the borrower of its" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/2", some 11⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower of intent to accelerate account", cond := ["cannot develop feasible plan or ineligible"], when := "within 15 days", scope := "borrowers 90 days past due or in non-monetary default", refs := [⟨UsLaw.Cfr.T7.«s766.106», "b/2/i", some 12⟩, ⟨UsLaw.Cfr.T7.«s766.106», "b/2/ii", some 13⟩, ⟨UsLaw.Cfr.T7.«s766.106», "b/2/iii", some 14⟩, ⟨UsLaw.Cfr.T7.«s766.106», "b/2/iv", some 15⟩, ⟨UsLaw.Cfr.T7.«s766.106», "b/2/v", some 16⟩], quote := "send the borrower notification within 15 days" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/2/i", some 12⟩, rules := [{ kind := .right, who := "borrower", what := "request reconsideration, mediation, meeting of creditors, or appeal", quote := "borrower may request reconsideration, mediation or voluntary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/2/ii", some 13⟩, rules := [{ kind := .right, who := "borrower", what := "request negotiation of appraisal", when := "within 30 days", refs := [⟨UsLaw.Cfr.T7.«s766.115», "", none⟩], quote := "borrower may request negotiation of appraisal within" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/2/iii", some 14⟩, rules := [{ kind := .right, who := "borrower", what := "pay account current", cond := ["non-essential assets net recovery value is sufficient"], when := "within 90 days", quote := "borrower has 90 days to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/2/iv", some 15⟩, rules := [{ kind := .right, who := "borrower", what := "buy out loans at current market value", cond := ["eligible"], when := "within 90 days", refs := [⟨UsLaw.Cfr.T7.«s766.113», "", none⟩], quote := "may buy out the loans at the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.106», "b/2/v", some 16⟩, rules := [{ kind := .right, who := "borrower", what := "request homestead protection for primary residence pledged as security", refs := [⟨UsLaw.Cfr.T7.«s766.151», "", none⟩], quote := "The borrower may request homestead protection if" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s766_107 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a", some 0⟩, rules := [{ kind := .power, who := "Agency", what := "consolidate OL loans", cond := ["a/1", "a/2", "a/3", "a/4", "a/5", "a/6", "a/7", "a/8", "a/9"], refs := [⟨UsLaw.Cfr.T7.«s766.107», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.107», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.107», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.107», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.107», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.107», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.107», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s766.107», "a/8", some 8⟩, ⟨UsLaw.Cfr.T7.«s766.107», "a/9", some 9⟩], quote := "The Agency may consolidate OL loans if" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "b", some 10⟩, rules := [{ kind := .power, who := "Agency", what := "reschedule personal property loans", cond := ["b/1", "b/2", "b/3", "b/4", "b/5", "b/6"], refs := [⟨UsLaw.Cfr.T7.«s766.107», "b/1", some 11⟩, ⟨UsLaw.Cfr.T7.«s766.107», "b/2", some 12⟩, ⟨UsLaw.Cfr.T7.«s766.107», "b/3", some 13⟩, ⟨UsLaw.Cfr.T7.«s766.107», "b/4", some 14⟩, ⟨UsLaw.Cfr.T7.«s766.107», "b/5", some 15⟩, ⟨UsLaw.Cfr.T7.«s766.107», "b/6", some 16⟩], quote := "Agency may reschedule loans made for personal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "b/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "b/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "b/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "b/6", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "c/1", some 18⟩, rules := [{ kind := .power, who := "Agency", what := "determine repayment schedule according to borrower repayment ability", quote := "Agency determines the repayment schedule for consolidated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "c/2", some 19⟩, rules := [{ kind := .duty, who := "Agency", what := "limit repayment period to 15 years from consolidation date", exc := ["CL or RL loans"], quote := "repayment period cannot exceed 15 years" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "c/3", some 20⟩, rules := [{ kind := .duty, who := "Agency", what := "limit repayment schedule to 7 years from rescheduling date", scope := "RL loans", quote := "repayment schedule for RL loans may not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "c/4", some 21⟩, rules := [{ kind := .duty, who := "Agency", what := "limit repayment schedule to 20 years from original note", scope := "CLs", quote := "repayment schedule for CLs may not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/1", some 23⟩, rules := [{ kind := .effect, who := "regular loan interest rate", what := "lesser of application rate, restructure rate, or lowest note rate", refs := [⟨UsLaw.Cfr.T7.«s766.107», "d/1/i", some 24⟩, ⟨UsLaw.Cfr.T7.«s766.107», "d/1/ii", some 25⟩, ⟨UsLaw.Cfr.T7.«s766.107», "d/1/iii", some 26⟩], quote := "interest rate for loans made at the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/1/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/1/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/1/iii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/2", some 27⟩, rules := [{ kind := .effect, who := "limited resource loan interest rate", what := "lesser of limited resource application, restructure, or lowest note rate", refs := [⟨UsLaw.Cfr.T7.«s766.107», "d/2/i", some 28⟩, ⟨UsLaw.Cfr.T7.«s766.107», "d/2/ii", some 29⟩, ⟨UsLaw.Cfr.T7.«s766.107», "d/2/iii", some 30⟩], quote := "interest rate for loans made at the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/2/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/2/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/2/iii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/3", some 31⟩, rules := [{ kind := .power, who := "Agency", what := "reduce interest rate to available limited resource rate", cond := ["d/3/i", "d/3/ii"], refs := [⟨UsLaw.Cfr.T7.«s766.107», "d/3/i", some 32⟩, ⟨UsLaw.Cfr.T7.«s766.107», "d/3/ii", some 33⟩], quote := "Agency may reduce the interest rate to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/3/i", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "d/3/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "e/1", some 35⟩, rules := [{ kind := .duty, who := "Agency", what := "capitalize outstanding accrued interest at consolidation and rescheduling", quote := "Agency capitalizes the amount of outstanding accrued" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "e/2", some 36⟩, rules := [{ kind := .duty, who := "Agency", what := "add protective advances for real estate taxes to principal balance", quote := "Agency adds protective advances for the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "e/3", some 37⟩, rules := [{ kind := .duty, who := "borrower", what := "resolve non-capitalized protective advances prior to closing", quote := "borrower must resolve all other protective advances" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.107», "f", some 38⟩, rules := [{ kind := .duty, who := "Agency", what := "set first installment payment at least equal to accrued interest", cond := ["no deferred installments"], quote := "first installment payment under the consolidation and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s766_108 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "a", some 0⟩, rules := [{ kind := .power, who := "Agency", what := "reamortize real estate loans", cond := ["a/1", "a/2", "a/3", "a/4", "a/5", "a/6"], refs := [⟨UsLaw.Cfr.T7.«s766.108», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.108», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.108», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.108», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.108», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.108», "a/6", some 6⟩], quote := "The Agency may reamortize loans made" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "reamortize loans within remaining term of original loan", exc := ["feasible plan requires extension or debt forgiveness"], refs := [⟨UsLaw.Cfr.T7.«s766.108», "b/2", some 9⟩], quote := "Agency will reamortize loans within the remaining" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "b/2", some 9⟩, rules := [{ kind := .duty, who := "Agency", what := "limit repayment period to lesser of useful life or statutory cap", cond := ["loan term extended"], refs := [⟨UsLaw.Cfr.T7.«s766.108», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T7.«s766.108», "b/2/ii", some 11⟩, ⟨UsLaw.Cfr.T7.«s766.108», "b/2/iii", some 12⟩, ⟨UsLaw.Cfr.T7.«s766.108», "b/2/iv", some 13⟩, ⟨UsLaw.Cfr.T7.«s766.108», "b/2/v", some 14⟩], quote := "repayment period from the original loan date" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "b/2/i", some 10⟩, rules := [{ kind := .effect, who := "maximum loan term", what := "40 years from original note date", scope := "FO, SW, RL, EE real estate-type, and EM", quote := "may not exceed 40 years from the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "b/2/ii", some 11⟩, rules := [{ kind := .effect, who := "maximum loan term", what := "20 years from original note date", scope := "EE real estate secured by personal property", quote := "may not exceed 20 years from the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "b/2/iii", some 12⟩, rules := [{ kind := .effect, who := "maximum loan term", what := "33 years from original note date", scope := "RHF loans", quote := "RHF loans may not exceed 33 years" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "b/2/iv", some 13⟩, rules := [{ kind := .effect, who := "maximum loan term", what := "25 years from Shared Appreciation note date", scope := "SA loans", quote := "SA loans may not exceed 25 years" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "b/2/v", some 14⟩, rules := [{ kind := .effect, who := "maximum loan term", what := "20 years from original note date", scope := "CLs", quote := "CLs may not exceed 20 years from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/1", some 16⟩, rules := [{ kind := .effect, who := "regular loan interest rate", what := "lesser of application rate, restructure rate, or original note rate", refs := [⟨UsLaw.Cfr.T7.«s766.108», "c/1/i", some 17⟩, ⟨UsLaw.Cfr.T7.«s766.108», "c/1/ii", some 18⟩, ⟨UsLaw.Cfr.T7.«s766.108», "c/1/iii", some 19⟩], quote := "interest rate for loans made at the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/1/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/1/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/1/iii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/2", some 20⟩, rules := [{ kind := .effect, who := "limited resource loan interest rate", what := "lesser of limited resource application, restructure, or original note rate", refs := [⟨UsLaw.Cfr.T7.«s766.108», "c/2/i", some 21⟩, ⟨UsLaw.Cfr.T7.«s766.108», "c/2/ii", some 22⟩, ⟨UsLaw.Cfr.T7.«s766.108», "c/2/iii", some 23⟩], quote := "interest rate for loans made at the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/2/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/2/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/2/iii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/3", some 24⟩, rules := [{ kind := .power, who := "Agency", what := "reduce interest rate to available limited resource rate", cond := ["c/3/i", "c/3/ii"], refs := [⟨UsLaw.Cfr.T7.«s766.108», "c/3/i", some 25⟩, ⟨UsLaw.Cfr.T7.«s766.108», "c/3/ii", some 26⟩], quote := "Agency may reduce the interest rate to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/3/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/3/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "c/4", some 27⟩, rules := [{ kind := .effect, who := "SA payment agreement interest rate", what := "lesser of approval date SA rate or original agreement rate", quote := "SA payment agreements will be reamortized at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "d/1", some 29⟩, rules := [{ kind := .duty, who := "Agency", what := "capitalize outstanding accrued interest at reamortization", quote := "Agency capitalizes the amount of outstanding accrued" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "d/2", some 30⟩, rules := [{ kind := .duty, who := "Agency", what := "add real estate tax protective advances to principal balance", quote := "Agency adds protective advances for the payment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "d/3", some 31⟩, rules := [{ kind := .duty, who := "borrower", what := "resolve non-capitalized protective advances prior to closing", quote := "borrower must resolve all other protective advances" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.108», "e", some 32⟩, rules := [{ kind := .duty, who := "Agency", what := "set first installment payment at least equal to accrued interest", cond := ["no deferred installments"], quote := "first installment payment under the reamortization will" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s766_109 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "a", some 0⟩, rules := [{ kind := .power, who := "Agency", what := "consider deferral of loan payments", cond := ["a/1", "a/2", "a/3", "a/4"], refs := [⟨UsLaw.Cfr.T7.«s766.109», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.109», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.109», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.109», "a/4", some 4⟩], quote := "Agency will only consider deferral of loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "avoid creating excessive net cash reserves beyond feasible plan", quote := "deferral will not create excessive net cash" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "a/4/ii", some 6⟩, rules := [{ kind := .power, who := "Agency", what := "consider partial deferral", cond := ["total deferral develops excess cash availability"], quote := "The Agency will consider a partial deferral" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "b/1", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "limit deferral term to maximum 5 years", refs := [⟨UsLaw.Cfr.T7.«s766.109», "b/1/i", some 9⟩, ⟨UsLaw.Cfr.T7.«s766.109», "b/1/ii", some 10⟩], quote := "deferral term will not exceed 5 years" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "b/1/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "b/1/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "b/2", some 11⟩, rules := [{ kind := .duty, who := "Agency", what := "distribute accrued interest on deferred principal equally over remaining term", quote := "Agency will distribute interest accrued on the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "c/1", some 13⟩, rules := [{ kind := .duty, who := "borrower", what := "make supplemental payments as determined by Agency", cond := ["repayment ability increased during deferral period"], quote := "borrower must make supplemental payments, as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "c/2", some 14⟩, rules := [{ kind := .duty, who := "Agency", what := "require borrower to graduate in accordance with subpart C", cond := ["improved repayment ability allows graduation"], quote := "Agency will require the borrower to graduate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "d/1", some 16⟩, rules := [{ kind := .duty, who := "Agency", what := "cancel existing deferral upon approving new primary loan servicing", quote := "Agency must cancel an existing deferral if" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.109», "d/2", some 17⟩, rules := [{ kind := .duty, who := "Agency", what := "service deferred loans in accordance with specified sections", refs := [⟨UsLaw.Cfr.T7.«s766.107», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.108», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.111», "", none⟩], quote := "Loans deferred will also be serviced in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 13, some 14, some 16, some 17] }
+
+noncomputable def c_s766_110 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "debtor with only SA or Non-program loans", what := "ineligible for a Conservation Contract", quote := "is not eligible for a Conservation" },
+        { kind := .permission, who := "Agency", what := "consider SA or Non-program loan for Conservation Contract", cond := ["borrower also has program loans"], quote := "may be considered for a Conservation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "a/2", some 2⟩, rules := [{ kind := .permission, who := "current or financially distressed borrower", what := "request Conservation Contract at any time", when := "prior to becoming 90 days past due", quote := "may request a Conservation Contract at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "a/3", some 3⟩, rules := [{ kind := .permission, who := "delinquent borrower", what := "request Conservation Contract during 60-day loan servicing period", refs := [⟨UsLaw.Cfr.T7.«s766.104», "", none⟩], quote := "may request a Conservation Contract during" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "a/4", some 4⟩, rules := [{ kind := .purpose, who := "Conservation Contract", what := "established for conservation, recreation, and wildlife purposes", quote := "established for conservation, recreation, and wildlife" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "use Conservation Contract land for agricultural commodities production", when := "during term of contract", quote := "cannot be used for the production" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "a/6", some 6⟩, rules := [{ kind := .effect, who := "loans", what := "only loans secured by contract real estate considered", quote := "Only loans secured by the real" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/1", some 8⟩, rules := [{ kind := .effect, who := "wetlands or highly erodible lands", what := "eligible to be considered for Conservation Contract", quote := "Wetlands or highly erodible lands" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2/i", some 10⟩, rules := [{ kind := .effect, who := "uplands containing aquatic life, endangered species, or habitat", what := "eligible to be considered for Conservation Contract", quote := "Land containing aquatic life, endangered species" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2/ii", some 11⟩, rules := [{ kind := .effect, who := "uplands in 100-year floodplains", what := "eligible to be considered for Conservation Contract", quote := "Land in 100-year floodplains" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2/iii", some 12⟩, rules := [{ kind := .effect, who := "uplands of high water quality or scenic value", what := "eligible to be considered for Conservation Contract", quote := "Areas of high water quality or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2/iv", some 13⟩, rules := [{ kind := .effect, who := "uplands with historic or cultural properties listed or eligible", what := "eligible to be considered for Conservation Contract", quote := "Historic or cultural properties listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2/v", some 14⟩, rules := [{ kind := .effect, who := "uplands in aquifer recharge areas of importance", what := "eligible to be considered for Conservation Contract", quote := "Aquifer recharge areas of local, regional" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2/vi", some 15⟩, rules := [{ kind := .effect, who := "uplands serving as necessary protective buffer areas", what := "eligible to be considered for Conservation Contract", quote := "Buffer areas necessary for the adequate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2/vii", some 16⟩, rules := [{ kind := .effect, who := "uplands containing soils generally unsuited for cultivation", what := "eligible to be considered for Conservation Contract", quote := "Areas that contain soils generally not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "b/2/viii", some 17⟩, rules := [{ kind := .effect, who := "uplands within or adjacent to administered conservation areas", what := "eligible to be considered for Conservation Contract", quote := "Areas within or adjacent to Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "c", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "c/1", some 19⟩, rules := [{ kind := .effect, who := "acreage", what := "unsuitable if not suited or eligible due to legal restrictions", quote := "not suited or eligible for the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "c/2", some 20⟩, rules := [{ kind := .effect, who := "acreage", what := "unsuitable if conditions prohibit conservation, wildlife, or recreational use", quote := "conditions that prohibit the use of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "c/3", some 21⟩, rules := [{ kind := .effect, who := "acreage", what := "unsuitable if review team finds no measurable benefits", quote := "team determines that the land does" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "c/4", some 23⟩, rules := [{ kind := .effect, who := "acreage", what := "unsuitable if review team finds duplication of benefits", quote := "duplication of benefits as determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "c/5", some 24⟩, rules := [{ kind := .effect, who := "acreage", what := "unsuitable if encumbered by inconsistent cost share program", quote := "encumbered under a Federal, State, or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "c/6", some 25⟩, rules := [{ kind := .effect, who := "acreage", what := "unsuitable if lacking permanent access for contract term", quote := "does not contain a legal right" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "c/7", some 26⟩, rules := [{ kind := .effect, who := "acreage", what := "unsuitable if tract including buffers is under 10 acres", amt := "< 10 acres", quote := "is less than 10 acres" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "d", some 27⟩, rules := [{ kind := .right, who := "borrower", what := "select contract term of 10, 30, or 50 years", quote := "selects the term of the contract" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "e", some 28⟩, rules := [{ kind := .duty, who := "Agency", what := "develop conservation management plan with review team recommendations", quote := "responsible for developing a conservation management" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "e/1", some 29⟩, rules := [{ kind := .effect, who := "conservation management plan", what := "must address acres of eligible land and boundaries", quote := "acres of eligible land and the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "e/2", some 30⟩, rules := [{ kind := .effect, who := "conservation management plan", what := "must describe conservation, wildlife, or recreation benefits", quote := "description of the conservation, wildlife, or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "f", some 31⟩, rules := [{ kind := .power, who := "Agency", what := "enforce Conservation Contract and delegate management to another entity", quote := "has enforcement authority over the Conservation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "g", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "g/1", some 33⟩, rules := [{ kind := .effect, who := "Conservation Contract", what := "must result in feasible plan for current borrowers", quote := "Result in a feasible plan for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "g/2", some 34⟩, rules := [{ kind := .effect, who := "Conservation Contract", what := "must result in feasible plan for distressed or delinquent borrowers", quote := "Result in a feasible plan with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "g/3", some 35⟩, rules := [{ kind := .effect, who := "Conservation Contract", what := "must improve borrower's ability to repay remaining loan balance", quote := "Improve the borrower's ability to repay" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "h", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "h/1", some 37⟩, rules := [{ kind := .effect, who := "contract acres percentage", what := "contract acres / total acres securing FLP loans", quote := "Divide the contract acres by the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "h/2", some 38⟩, rules := [{ kind := .effect, who := "FLP debt secured by contract acreage", what := "unpaid FLP loan balance * contract acres percentage", refs := [⟨UsLaw.Cfr.T7.«s766.110», "h/1", some 37⟩], quote := "Multiply the borrower's total unpaid FLP" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "h/3", some 39⟩, rules := [{ kind := .effect, who := "33 percent loan balance limit", what := "unpaid FLP loan balance * 0.33", quote := "Multiply the borrower's total unpaid FLP loan balance (principal, interest, and recoverable costs already paid by the Agency) by 33 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "h/4", some 40⟩, rules := [{ kind := .effect, who := "maximum debt reduction for 50-year contract", what := "min(amount under (h)(2), amount under (h)(3))", refs := [⟨UsLaw.Cfr.T7.«s766.110», "h/2", some 38⟩, ⟨UsLaw.Cfr.T7.«s766.110», "h/3", some 39⟩], quote := "lesser of the amounts calculated in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "h/5", some 41⟩, rules := [{ kind := .effect, who := "maximum debt reduction for 30-year contract", what := "amount under (h)(4) * 0.60", refs := [⟨UsLaw.Cfr.T7.«s766.110», "h/4", some 40⟩], quote := "receive 60 percent of the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "h/6", some 42⟩, rules := [{ kind := .effect, who := "maximum debt reduction for 10-year contract", what := "amount under (h)(4) * 0.20", refs := [⟨UsLaw.Cfr.T7.«s766.110», "h/4", some 40⟩], quote := "receive 20 percent of the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "i", some 43⟩, rules := [{ kind := .effect, who := "maximum debt reduction for delinquent borrower 50-year contract", what := "min((i)(2), max((i)(3), (i)(4))) where (i)(2)=debt, (i)(3)=value, (i)(4)=(i)(2)-(i)(3)", quote := "lesser of the amounts calculated in paragraphs (i)(2) and (i)(5)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "i/7", some 50⟩, rules := [{ kind := .effect, who := "maximum debt reduction for delinquent borrower 30-year contract", what := "amount under (i)(6) * 0.60", refs := [⟨UsLaw.Cfr.T7.«s766.110», "i", some 43⟩], quote := "receive 60 percent of the amount calculated in paragraph (i)(6)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "i/8", some 51⟩, rules := [{ kind := .effect, who := "maximum debt reduction for delinquent borrower 10-year contract", what := "amount under (i)(6) * 0.20", refs := [⟨UsLaw.Cfr.T7.«s766.110», "i", some 43⟩], quote := "receive 20 percent of the amount calculated in paragraph (i)(6)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "j", some 52⟩, rules := [{ kind := .duty, who := "borrower", what := "sign Conservation Contract Agreement", quote := "must sign the Conservation Contract Agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "k", some 53⟩, rules := [{ kind := .effect, who := "Conservation Contract", what := "remains in effect if title is transferred", quote := "will remain in effect for the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "l", some 54⟩, rules := [{ kind := .procedure, who := "borrower appeals", what := "NRCS technical decisions handled under NRCS rules, others under 780", quote := "handled in accordance with applicable NRCS" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "m", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "m/1", some 56⟩, rules := [{ kind := .duty, who := "borrower", what := "subordinate all liens in prior position to Conservation Contract", quote := "Subordination will be required for all" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "m/2", some 57⟩, rules := [{ kind := .prohibition, who := "Agency", what := "subordinate Conservation Contracts to liens of other lenders or entities", quote := "will not subordinate Conservation Contracts to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "n", some 58⟩, rules := [{ kind := .duty, who := "Agency", what := "declare contract breached upon noncompliance", quote := "will declare the Conservation Contract breached" },
+        { kind := .duty, who := "borrower or subsequent owner", what := "restore land within 90 days after breach declaration", when := "within 90 days", quote := "must restore the land to be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "n/1", some 59⟩, rules := [{ kind := .power, who := "Agency", what := "reinstate cancelled debt plus interest, 25% damages, and expenses", refs := [⟨UsLaw.Cfr.T7.«s766.110», "n", some 58⟩], quote := "may reinstate the debt that was" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.110», "n/2", some 60⟩, rules := [{ kind := .duty, who := "subsequent landowner", what := "pay cancelled debt plus interest, 25% damages, and expenses", refs := [⟨UsLaw.Cfr.T7.«s766.110», "n", some 58⟩], quote := "must pay the Agency the amount" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60] }
+
+noncomputable def c_s766_111 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "a", some 0⟩, rules := [{ kind := .power, who := "Agency", what := "consider write-down only if borrower meets all conditions", refs := [⟨UsLaw.Cfr.T7.«s766.111», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.111», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.111», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.111», "a/4", some 4⟩], quote := "will only consider a write-down if" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "a/1", some 1⟩, rules := [{ kind := .effect, who := "write-down eligibility", what := "borrower must meet eligibility criteria in § 766.104", refs := [⟨UsLaw.Cfr.T7.«s766.104», "", none⟩], quote := "Meets the eligibility criteria in §" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "a/2", some 2⟩, rules := [{ kind := .effect, who := "write-down eligibility", what := "borrower must be delinquent", quote := "Is delinquent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "a/3", some 3⟩, rules := [{ kind := .effect, who := "write-down eligibility", what := "borrower must not have previously received FLP debt forgiveness", quote := "Has not previously received debt forgiveness" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "a/4", some 4⟩, rules := [{ kind := .effect, who := "write-down eligibility", what := "borrower must comply with 7 CFR part 12 requirements", quote := "Complies with the Highly Erodible Land" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "b/1", some 6⟩, rules := [{ kind := .effect, who := "write-down approval", what := "other restructuring options must not result in 110% margin feasible plan", quote := "would not result in a feasible" },
+        { kind := .permission, who := "Agency", what := "permit borrower to accept non-write-down servicing offer and waive write-down", cond := ["feasible plan achieved with >= 101% margin"], quote := "will permit a borrower to accept" },
+        { kind := .duty, who := "Agency", what := "offer both options and allow borrower choice", cond := ["feasible plan achieved with and without write-down"], quote := "both options will be offered, and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "b/2", some 7⟩, rules := [{ kind := .effect, who := "write-down approval", what := "present value of restructured loan must be >= net recovery value", quote := "must be greater than or equal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "b/3", some 8⟩, rules := [{ kind := .effect, who := "write-down approval", what := "write-down excluding Conservation Contract debt reduction must be <= $300,000", amt := "<= $300,000", quote := "does not exceed $300,000" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "b/4", some 9⟩, rules := [{ kind := .duty, who := "real-estate-owning borrower", what := "execute SAA in accordance with § 766.201", refs := [⟨UsLaw.Cfr.T7.«s766.201», "", none⟩], quote := "must execute an SAA in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.111», "c", some 10⟩, rules := [{ kind := .procedure, who := "Agency", what := "service written-down loans under §§ 766.107 and 766.108", refs := [⟨UsLaw.Cfr.T7.«s766.107», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.108», "", none⟩], quote := "will also be serviced in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s766_112 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.112», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "require additional available security to reach 125% margin", cond := ["borrower is delinquent prior to restructuring"], exc := ["paragraph (b) applies"], quote := "additional amount of security will be" },
+        { kind := .prohibition, who := "Agency", what := "take total loan security exceeding 125% margin", exc := ["not practicable to separate the security"], quote := "Total loan security in excess of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.112», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "take best lien obtainable on assets to meet 125% margin", exc := ["asset exempt under paragraphs (b)(1) to (b)(5)"], refs := [⟨UsLaw.Cfr.T7.«s766.112», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.112», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.112», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.112», "b/4", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.112», "b/5", some 6⟩], quote := "will take the best lien obtainable" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.112», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "asset", what := "exempt if lien prevents borrower obtaining credit from other sources", quote := "prevent the borrower from obtaining credit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.112», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "asset", what := "exempt if asset has significant environmental problems or costs", quote := "could have significant environmental problems or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.112», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "asset", what := "exempt if Agency cannot obtain valid lien", quote := "Agency cannot obtain a valid lien" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.112», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "asset", what := "exempt if subsistence livestock, cash, retirement, vehicle, household, small tools", quote := "subsistence livestock, cash, special collateral accounts" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.112», "b/5", some 6⟩, rules := [{ kind := .exemption, who := "asset", what := "exempt if contractor holds title or managed under share lease", quote := "contractor holds title to a livestock" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s766_113 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "a", some 0⟩, rules := [{ kind := .right, who := "delinquent borrower", what := "buy out FLP loans at current market value of security", cond := ["conditions (a)(1) through (a)(7) met"], refs := [⟨UsLaw.Cfr.T7.«s766.113», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.113», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.113», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.113», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.113», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.113», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.113», "a/7", some 7⟩], quote := "may buy out the borrower's FLP" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "a/1", some 1⟩, rules := [{ kind := .effect, who := "buyout condition", what := "borrower has not previously received FLP debt forgiveness", quote := "not previously received debt forgiveness on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "a/2", some 2⟩, rules := [{ kind := .effect, who := "buyout condition", what := "borrower has acted in good faith", quote := "borrower has acted in good faith" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "a/3", some 3⟩, rules := [{ kind := .effect, who := "buyout condition", what := "non-essential assets net recovery value insufficient to pay account current", quote := "not have non-essential assets for which" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "a/4", some 4⟩, rules := [{ kind := .effect, who := "buyout condition", what := "unable to develop feasible plan through servicing or Conservation Contract", quote := "unable to develop a feasible plan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "a/5", some 5⟩, rules := [{ kind := .effect, who := "buyout condition", what := "present value of restructured loans < net recovery value of security", quote := "present value of the restructured loans" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "a/6", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "pay required buyout amount in lump sum without Agency credit", quote := "pays the amount required in a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "a/7", some 7⟩, rules := [{ kind := .effect, who := "buyout condition", what := "amount of debt forgiveness <= $300,000", amt := "<= $300,000", quote := "debt forgiveness does not exceed $300,000" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.113», "b", some 8⟩, rules := [{ kind := .procedure, who := "borrower", what := "pay buyout amount within 90 days from Agency notification", when := "within 90 days from notification", quote := "has 90 days from the date" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s766_114 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.114»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.114», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.114», "a/1", some 1⟩, rules := [{ kind := .right, who := "borrower unable to develop feasible plan", what := "request State-certified mediation", cond := ["eligible for primary loan servicing"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.114», "a/2", some 2⟩, rules := [{ kind := .right, who := "borrower unable to develop feasible plan", what := "request voluntary meeting of creditors", cond := ["State lacks certified mediation program"], quote := "Voluntary meeting of creditors when a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.114», "b", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "complete appraisal negotiation before mediation or voluntary creditors meeting", quote := "negotiation of the Agency's appraisal must" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s766_115 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/1", some 1⟩, rules := [{ kind := .permission, who := "borrower considered for primary servicing", what := "obtain USPAP compliant technical appraisal review and submit within 90 days", when := "within 90 days of request", quote := "Obtain a USPAP compliant technical appraisal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/2", some 2⟩, rules := [{ kind := .permission, who := "borrower considered for primary servicing", what := "obtain independent appraisal within 90 days of request", when := "within 90 days of request", refs := [⟨UsLaw.Cfr.T7.«s761.7», "e/1", some 22⟩, ⟨UsLaw.Cfr.T7.«s761.7», "e/2", some 23⟩], quote := "Obtain an independent appraisal within 90" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "pay for independent appraisal", quote := "Pay for this appraisal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/2/ii", some 4⟩, rules := [{ kind := .right, who := "borrower", what := "choose appraisal used in calculations", cond := ["difference between appraisals is <= 5%"], amt := "<= 5%", quote := "Choose which appraisal will be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/3", some 5⟩, rules := [{ kind := .permission, who := "borrower", what := "use second appraisal to negotiate Agency's appraisal", refs := [⟨UsLaw.Cfr.T7.«s766.115», "a/2", some 2⟩], quote := "Use the second appraisal completed under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/3/i", some 6⟩, rules := [{ kind := .right, who := "borrower", what := "choose appraisal to be used in calculations", cond := ["difference between appraisals is <= 5%"], amt := "<= 5%", quote := "borrower will choose the appraisal to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/3/ii", some 7⟩, rules := [{ kind := .permission, who := "borrower", what := "request third appraisal within 30 days", cond := ["difference between appraisals is > 5%"], when := "within 30 days of second appraisal", amt := "> 5%", quote := "may request a third appraisal within" },
+        { kind := .duty, who := "Agency and borrower", what := "share cost of third appraisal equally", quote := "Agency and the borrower will share" },
+        { kind := .effect, who := "final value", what := "average of the two appraisals closest in value", quote := "average of the two appraisals closest" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/3/iii", some 8⟩, rules := [{ kind := .prohibition, who := "borrower", what := "request negotiated appraisal more than once per servicing application", quote := "may request a negotiated appraisal only" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "a/3/iv", some 9⟩, rules := [{ kind := .prohibition, who := "borrower", what := "appeal a negotiated appraisal", quote := "borrower may not appeal a negotiated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "b", some 10⟩, rules := [{ kind := .duty, who := "Agency", what := "reconsider primary loan servicing decision using new appraisal value", cond := ["appraised value changes from challenge"], quote := "will reconsider its previous primary loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.115», "c", some 11⟩, rules := [{ kind := .duty, who := "Agency", what := "use appeal decision information", cond := ["appeal determines borrower eligible for servicing"], exc := ["appeal decision letter states otherwise"], quote := "will use the information utilized to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s766_120 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a", some 0⟩, rules := [{ kind := .permission, who := "Agency", what := "extend maturity and installment schedule up to 8 additional years", cond := ["conditions (a)(1) through (a)(14) met"], when := "upon borrower's written request", amt := "<= 8 years", refs := [⟨UsLaw.Cfr.T7.«s766.120», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/8", some 8⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/9", some 9⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/10", some 10⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/11", some 11⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/12", some 12⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/13", some 13⟩, ⟨UsLaw.Cfr.T7.«s766.120», "a/14", some 14⟩], quote := "may be extended for up to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/1", some 1⟩, rules := [{ kind := .effect, who := "extension condition", what := "loan originally amortized <= 15 years with balloon payment final year", amt := "<= 15 years", quote := "originally amortized for no more than" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/2", some 2⟩, rules := [{ kind := .effect, who := "extension condition", what := "loan has not received PLS, DBSA, or DSA", quote := "Loan has not received PLS, DBSA" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/3", some 3⟩, rules := [{ kind := .effect, who := "extension condition", what := "borrower made all scheduled installments in last 36 months", when := "in last 36 months", quote := "made all scheduled loan installments in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/4", some 4⟩, rules := [{ kind := .effect, who := "extension condition", what := "balloon payment is due in less than 12 months", when := "< 12 months", quote := "Balloon payment is due in less" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/5", some 5⟩, rules := [{ kind := .effect, who := "extension condition", what := "borrower lacks outstanding DBSA or DSA on any loan", quote := "does not have an outstanding DBSA" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/6", some 6⟩, rules := [{ kind := .effect, who := "extension condition", what := "borrower has not received PLS on any loan in 36 months", when := "in last 36 months", quote := "not received PLS on any loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/7", some 7⟩, rules := [{ kind := .effect, who := "extension condition", what := "borrower only had equal installments scheduled on term loans in 36 months", when := "in last 36 months", quote := "only had equal installments scheduled on" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/8", some 8⟩, rules := [{ kind := .effect, who := "extension condition", what := "direct loans fully secured with security value >= 100% remaining balance", amt := ">= 100%", quote := "security value of at least 100" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/9", some 9⟩, rules := [{ kind := .effect, who := "extension condition", what := "borrower is unable to partially or fully graduate", quote := "unable to partially or fully graduate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/10", some 10⟩, rules := [{ kind := .effect, who := "extension condition", what := "borrower has acted in good faith", quote := "Borrower has acted in good faith" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/11", some 11⟩, rules := [{ kind := .effect, who := "extension condition", what := "borrower is not otherwise financially distressed or delinquent", quote := "not otherwise financially distressed or delinquent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/12", some 12⟩, rules := [{ kind := .duty, who := "borrower", what := "pay a portion of interest due on the loan", quote := "must pay a portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/13", some 13⟩, rules := [{ kind := .duty, who := "borrower", what := "sign addendum before original maturity date", when := "before original maturity date", quote := "Addendum is signed by the borrower" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "a/14", some 14⟩, rules := [{ kind := .effect, who := "extension condition", what := "written request received at least 30 days prior to balloon due date", when := ">= 30 days prior to due date", quote := "received at least 30 days prior" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.120», "b", some 15⟩, rules := [{ kind := .prohibition, who := "Agency", what := "extend loan beyond applicable term limits", quote := "In no event may the loan" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s766_151 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.151», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower of additional information needed for homestead protection", cond := ["borrower cannot develop feasible plan"], quote := "will notify the borrower of any" },
+        { kind := .duty, who := "borrower", what := "provide additional homestead protection information within 30 days", when := "within 30 days of notification", quote := "must provide this information within 30" },
+        { kind := .duty, who := "Agency", what := "deny request and provide appeal rights if information not timely provided", cond := ["borrower does not timely provide information"], quote := "will deny the homestead protection request" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.151», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "complete pre-acquisition homestead application", what := "must include updates under § 766.102", refs := [⟨UsLaw.Cfr.T7.«s766.102», "", none⟩], quote := "Updates to items required under §" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.151», "a/3/ii", some 5⟩, rules := [{ kind := .effect, who := "complete pre-acquisition homestead application", what := "must include information under § 766.353", refs := [⟨UsLaw.Cfr.T7.«s766.353», "", none⟩], quote := "Information required under § 766.353" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.151», "a/3/iii", some 6⟩, rules := [{ kind := .effect, who := "complete pre-acquisition homestead application", what := "must identify land and buildings to be considered", quote := "Identification of land and buildings to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.151», "b", some 7⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower of homestead protection availability after acquiring title", when := "after acquiring title", quote := "will notify the borrower of the" },
+        { kind := .duty, who := "borrower", what := "submit complete homestead protection application within 30 days", when := "within 30 days of notification", quote := "must submit a complete application within" },
+        { kind := .duty, who := "Agency", what := "dispose of property under part 767 if borrower does not respond", cond := ["borrower does not respond to notice"], quote := "will dispose of the property in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.151», "b/3/i", some 11⟩, rules := [{ kind := .effect, who := "complete post-acquisition homestead application", what := "must include updates under § 766.102", refs := [⟨UsLaw.Cfr.T7.«s766.102», "", none⟩], quote := "Updates to items required under §" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.151», "b/3/ii", some 12⟩, rules := [{ kind := .effect, who := "complete post-acquisition homestead application", what := "must identify land and buildings to be considered", quote := "Identification of land and buildings to" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7, some 11, some 12] }
+
+noncomputable def c_s766_152 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "a/1", some 1⟩, rules := [{ kind := .effect, who := "eligible property", what := "residence and adjoining land up to 10 acres securing FLP loan", amt := "<= 10 acres", quote := "residence and the adjoining land of" },
+        { kind := .exemption, who := "property", what := "homestead protection inapplicable if FLP loans secured only by personal property", quote := "does not apply if the FLP" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "a/2", some 2⟩, rules := [{ kind := .permission, who := "applicant", what := "propose homestead protection site subject to Agency approval", quote := "applicant may propose a homestead protection" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "a/3", some 3⟩, rules := [{ kind := .effect, who := "proposed site", what := "must meet State and local requirements for separate legal lot", quote := "must meet all State and local" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "Agency", what := "process voluntary conveyance request according to § 766.353", refs := [⟨UsLaw.Cfr.T7.«s766.353», "", none⟩], quote := "process any request for voluntary conveyance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/1", some 6⟩, rules := [{ kind := .effect, who := "applicant eligibility", what := "must be owner or former owner of pledged security property", quote := "Must be the owner, or former" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/1/i", some 7⟩, rules := [{ kind := .definition, who := "owner or former owner", what := "personally liable entity member when entity held fee title", quote := "personally liable for the FLP loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/1/ii", some 8⟩, rules := [{ kind := .definition, who := "owner or former owner", what := "personally liable entity member possessing and occupying separate dwelling", quote := "possessed and occupied a separate dwelling" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/2", some 9⟩, rules := [{ kind := .effect, who := "applicant eligibility", what := "earned gross farm income commensurate with farm size and location", when := "in >= 2 years during 6-year period", refs := [⟨UsLaw.Cfr.T7.«s766.152», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T7.«s766.152», "b/2/ii", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/2/i", some 10⟩, rules := [{ kind := .right, who := "applicant", what := "eligible for homestead protection based on gross farm income", cond := ["gross farm income commensurate with farm size and location"], refs := [⟨UsLaw.Cfr.T7.«s766.152», "b", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.152», "b/2", some 9⟩], quote := "The size and location of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/2/ii", some 11⟩, rules := [{ kind := .right, who := "applicant", what := "eligible for homestead protection based on gross farm income", cond := ["gross farm income commensurate with local conditions in 2 of 6 years"], refs := [⟨UsLaw.Cfr.T7.«s766.152», "b", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.152», "b/2", some 9⟩], quote := "The local agricultural conditions in at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/3", some 12⟩, rules := [{ kind := .effect, who := "applicant eligibility", what := "received 60% gross income from farming in >= 2 of 6 preceding years", when := "in >= 2 of preceding 6 years", amt := "60%", quote := "received 60 percent of gross income" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/4", some 13⟩, rules := [{ kind := .effect, who := "applicant eligibility", what := "lived in home during 6-year period preceding application", exc := ["left <= 12 months for circumstances beyond control"], when := "during 6-year period", amt := "<= 12 months", quote := "lived in the home during the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/5", some 14⟩, rules := [{ kind := .effect, who := "applicant eligibility", what := "demonstrate sufficient income for lease rent and property maintenance", quote := "demonstrate sufficient income to make rental" },
+        { kind := .duty, who := "lessee", what := "perform normal maintenance on property", quote := "lessee will be responsible for any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.152», "b/6", some 15⟩, rules := [{ kind := .effect, who := "applicant eligibility", what := "must not be disqualified for Federal crop insurance violation", quote := "disqualification resulting from Federal crop insurance" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s766_153 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.153», "", none⟩, rules := [{ kind := .prohibition, who := "eligible party", what := "transfer or assign homestead protection rights", exc := ["party dies or becomes incompetent, transfer to spouse agreeing to lease"], quote := "rights are not transferable or assignable" }] }],
     worded := [none] }
 
-noncomputable def c_s1775_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.24»,
+noncomputable def c_s766_154 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.154»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.24», "", none⟩, rules := [{ kind := .power, who := "USDA", what := "re-delegate authority under this part to Assistant Administrator", exc := ["discretionary authority in §§ 1775.34 and 1775.68"], refs := [⟨UsLaw.Cfr.T7.«s1775.34», "", none⟩, ⟨UsLaw.Cfr.T7.«s1775.68», "", none⟩], quote := "authority under this part is re-delegated to" },
-        { kind := .power, who := "Assistant Administrator, Water and Environmental Programs", what := "re-delegate authority in this part", quote := "Assistant Administrator, Water and Environmental Programs may" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "a/1", some 1⟩, rules := [{ kind := .power, who := "Agency", what := "approve a lease-purchase agreement", quote := "Agency may approve a lease-purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "applicant and property", what := "ineligible for homestead protection", cond := ["third party obtains title to property"], refs := [⟨UsLaw.Cfr.T7.«s766.154», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "a/2/ii", some 4⟩, rules := [{ kind := .prohibition, who := "Agency", what := "not implement any outstanding lease-purchase agreement", cond := ["third party obtains title to property"], refs := [⟨UsLaw.Cfr.T7.«s766.154», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "a/3", some 5⟩, rules := [{ kind := .permission, who := "borrower", what := "request homestead protection for property subject to third party redemption rights", quote := "borrower may request homestead protection" },
+        { kind := .effect, who := "homestead protection", what := "does not begin until Agency obtains title to property", cond := ["property subject to third party redemption rights"], quote := "homestead protection will not begin" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "b/1", some 7⟩, rules := [{ kind := .effect, who := "rent amount", what := "based on equivalent rents for similar residential properties", quote := "amount of rent will be based" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "include an option to purchase homestead protection property", scope := "all leases", refs := [⟨UsLaw.Cfr.T7.«s766.154», "c/1", some 13⟩, ⟨UsLaw.Cfr.T7.«s766.154», "c/2", some 14⟩, ⟨UsLaw.Cfr.T7.«s766.154», "c/3", some 15⟩, ⟨UsLaw.Cfr.T7.«s766.154», "c/4", some 16⟩, ⟨UsLaw.Cfr.T7.«s766.154», "c/5", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "b/3", some 9⟩, rules := [{ kind := .effect, who := "lease term", what := "between 3 years and 5 years", quote := "lease term will not be less" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "b/4", some 10⟩, rules := [{ kind := .duty, who := "lessee", what := "agree to make timely lease payments and maintain property", quote := "lessee must agree to make lease" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "b/5", some 11⟩, rules := [{ kind := .duty, who := "lessee", what := "cooperate with Agency efforts to sell remaining farm portion", quote := "lessee must cooperate with Agency efforts" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/1", some 13⟩, rules := [{ kind := .permission, who := "lessee", what := "exercise purchase option and complete homestead protection purchase", cond := ["all lease payments are current"], when := "prior to expiration of lease", quote := "lessee may exercise in writing the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/2", some 14⟩, rules := [{ kind := .permission, who := "lessee", what := "designate immediate family member to exercise purchase option", cond := ["lessee is member of socially disadvantaged group"], quote := "lessee may designate a member of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/3", some 15⟩, rules := [{ kind := .effect, who := "purchase price", what := "market value determined by current Agency appraisal", when := "option is exercised", quote := "purchase price is the market value" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/4", some 16⟩, rules := [{ kind := .permission, who := "lessee or designee", what := "purchase homestead protection property with cash or credit", quote := "lessee or designee may purchase homestead" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/5", some 17⟩, rules := [{ kind := .permission, who := "lessee or designee", what := "receive Agency program or non-program financing", cond := ["c/5/i", "c/5/ii", "c/5/iii", "c/5/iv"], quote := "lessee or designee may receive Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/5/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/5/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/5/iii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "c/5/iv", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "d", some 22⟩, rules := [{ kind := .power, who := "Agency", what := "terminate lease", cond := ["lessee fails to cure defaults within 30 days"], quote := "Agency may terminate the lease" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.154», "e", some 23⟩, rules := [{ kind := .duty, who := "Agency", what := "use appraisal obtained within six months of application", quote := "Agency will use an appraisal obtained" },
+        { kind := .duty, who := "applicant", what := "select independent appraiser from Agency-approved list", cond := ["current appraisal does not exist"], quote := "applicant will select an independent real" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s766_155 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.155», "", none⟩, rules := [{ kind := .effect, who := "State law", what := "prevails over borrower's homestead protection rights", cond := ["conflict between homestead rights and State law"], quote := "State law prevails" }] }],
     worded := [none] }
 
-noncomputable def c_s1775_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.3»,
+noncomputable def c_s766_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.3», "", none⟩, rules := [{ kind := .effect, who := "information about cited forms and regulations", what := "available from any USDA/RD office or RUS", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s766.2», "", none⟩, rules := [{ kind := .effect, who := "abbreviations and definitions", what := "provided in § 761.2", refs := [⟨UsLaw.Cfr.T7.«s761.2», "", none⟩], quote := "Abbreviations and definitions for terms used" }] }],
     worded := [none] }
 
-noncomputable def c_s1775_31 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1775.31»,
+noncomputable def c_s766_201 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.201»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1775.31», "", none⟩, rules := [{ kind := .purpose, who := "RUS", what := "set policies and procedures for TAT grants", refs := [⟨UsLaw.Usc.T7.«s1926», "a/14/A", some 44⟩, ⟨UsLaw.Usc.T7.«s1921», "", none⟩], quote := "sets forth additional policies and procedures for" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s766.201», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "enter into SAA covering all real estate security", cond := ["a/1", "a/2"], quote := "Agency requires a borrower to enter" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.201», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.201», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.201», "b", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "repay calculated shared appreciation", exc := ["b/1", "b/2", "b/3", "b/4"], when := "5 years from write-down date", quote := "borrower must repay the calculated amount" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.201», "b/1", some 4⟩, rules := [{ kind := .effect, who := "calculated shared appreciation", what := "becomes due earlier", cond := ["borrower sells or conveys Agency real estate security"], exc := ["conveyed on death to farming spouse"], quote := "borrower sells or conveys all or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.201», "b/2", some 5⟩, rules := [{ kind := .effect, who := "calculated shared appreciation", what := "becomes due earlier", cond := ["borrower repays or satisfies all FLP loans"], quote := "borrower repays or satisfies all FLP" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.201», "b/3", some 6⟩, rules := [{ kind := .effect, who := "calculated shared appreciation", what := "becomes due earlier", cond := ["borrower ceases farming"], quote := "borrower ceases farming" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.201», "b/4", some 7⟩, rules := [{ kind := .effect, who := "calculated shared appreciation", what := "becomes due earlier", cond := ["Agency accelerates borrower's loans"], quote := "Agency accelerates the borrower's loans" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s766_202 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "a", some 0⟩, rules := [{ kind := .effect, who := "market value of real estate security", what := "appraised value less contributory value of capital improvements", when := "maturity of SAA", quote := "value of the real estate security" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "identify capital improvements added since SAA execution", when := "prior to completion of appraisal", quote := "borrower will identify any capital improvements" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "a/2", some 2⟩, rules := [{ kind := .duty, who := "appraiser", what := "specifically identify contributory value of capital improvements", quote := "appraisal must specifically identify the contributory" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "a/3", some 3⟩, rules := [{ kind := .effect, who := "contributory value of capital improvements", what := "deducted from market value for shared appreciation recapture", cond := ["a/3/i or a/3/ii"], quote := "contributory value of capital improvements added" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "a/3/i", some 4⟩, rules := [{ kind := .effect, who := "value added to primary residence", what := "deducted from market value", refs := [⟨UsLaw.Cfr.T7.«s766.202», "a/3", some 3⟩], quote := "only the value added to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "a/3/ii/A", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "capitalize item and provide tax return copies", refs := [⟨UsLaw.Cfr.T7.«s766.202», "a/3/ii", some 5⟩], quote := "borrower must provide copies of appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "a/3/ii/B", some 7⟩, rules := [{ kind := .effect, who := "value added by replacement item", what := "deducted from market value", refs := [⟨UsLaw.Cfr.T7.«s766.202», "a/3/ii", some 5⟩], quote := "only the value added by the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.202», "b", some 8⟩, rules := [{ kind := .power, who := "Agency", what := "require appraisal of property being sold", cond := ["partial sale and value not otherwise obtainable"], quote := "appraisal of the property being sold" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s766_203 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.203», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.203», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "pay seventy-five percent of appreciation", cond := ["agreement triggered within 4 years or less"], when := "due date or 30 days after notice", amt := "75%", quote := "borrower must pay on the due" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.203», "a/2", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "pay fifty percent of appreciation", cond := ["triggered after 4 years or matures"], when := "due date or 30 days after notice", amt := "50%", quote := "Fifty percent of such appreciation if" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.203», "b", some 3⟩, rules := [{ kind := .duty, who := "borrower", what := "pay shared appreciation only on portion sold", cond := ["borrower sells portion of security"], refs := [⟨UsLaw.Cfr.T7.«s766.203», "a", some 0⟩], quote := "borrower must pay shared appreciation only" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.203», "c", some 4⟩, rules := [{ kind := .effect, who := "recapture amount", what := "capped at debt written off through write-down", quote := "amount of recapture cannot exceed the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s766_204 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.204», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "amortize recapture into Shared Appreciation Payment Agreement", cond := ["a/1", "a/2", "a/3", "a/4", "a/5", "a/6"], quote := "Agency will amortize the recapture into" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.204», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.204», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.204», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.204», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.204», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.204», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.204», "b", some 7⟩, rules := [{ kind := .power, who := "Agency", what := "consider reamortizing Shared Appreciation Payment Agreement", cond := ["borrower becomes delinquent or financially distressed"], quote := "reamortization of the Shared Appreciation Payment" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s766_205 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.205», "a", some 0⟩, rules := [{ kind := .effect, who := "interest rate", what := "Agency's SA amortization rate", scope := "Shared Appreciation Payment Agreements", quote := "interest rate for Shared Appreciation Payment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.205», "b", some 1⟩, rules := [{ kind := .effect, who := "agreement term", what := "based on repayment ability and security life up to 25 years", amt := "max 25 years", scope := "Shared Appreciation Payment Agreements", quote := "term will not exceed 25 years" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s766_251 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.251»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.251», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "repay unauthorized assistance in full", when := "within 90 days of Agency notice", quote := "borrower is responsible for repaying any" },
+        { kind := .power, who := "Agency", what := "reverse unauthorized loan servicing actions when possible", quote := "Agency may reverse any unauthorized loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.251», "b", some 1⟩, rules := [{ kind := .right, who := "borrower", what := "meet with Agency to discuss or refute findings", quote := "borrower has the opportunity to meet" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s766_252 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.252»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.252», "", none⟩, rules := [{ kind := .effect, who := "borrower", what := "ineligible for continued Agency assistance", cond := ["borrower or third party knowingly submits false information"], quote := "borrower is ineligible for continued Agency" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s1755_503, c_s1755_504, c_s1755_505, c_s1755_506, c_s1755_507, c_s1755_508, c_s1755_509, c_s1755_510, c_s1755_522, c_s1755_700, c_s1755_701, c_s1755_702, c_s1755_703, c_s1755_704, c_s1755_860, c_s1755_870, c_s1755_890, c_s1755_900, c_s1755_901, c_s1755_902, c_s1755_903, c_s1755_910, c_s1755_97, c_s1755_98, c_s1767_10, c_s1767_11, c_s1767_12, c_s1767_13, c_s1767_14, c_s1767_15, c_s1767_16, c_s1767_17, c_s1767_18, c_s1767_19, c_s1767_20, c_s1767_21, c_s1767_22, c_s1767_23, c_s1767_24, c_s1767_25, c_s1767_26, c_s1767_27, c_s1767_28, c_s1767_29, c_s1767_30, c_s1767_31, c_s1767_41, c_s1767_66, c_s1767_67, c_s1767_68, c_s1767_69, c_s1767_70, c_s1767_71, c_s1770_1, c_s1770_10, c_s1770_11, c_s1770_12, c_s1770_13, c_s1770_14, c_s1770_15, c_s1770_16, c_s1770_17, c_s1770_2, c_s1770_25, c_s1770_26, c_s1770_27, c_s1770_3, c_s1770_4, c_s1770_5, c_s1773_1, c_s1773_10, c_s1773_2, c_s1773_20, c_s1773_21, c_s1773_3, c_s1773_31, c_s1773_32, c_s1773_34, c_s1773_38, c_s1773_4, c_s1773_40, c_s1773_45, c_s1773_49, c_s1773_5, c_s1773_6, c_s1773_7, c_s1773_8, c_s1773_9, c_s1774_1, c_s1774_10, c_s1774_100, c_s1774_12, c_s1774_13, c_s1774_14, c_s1774_15, c_s1774_16, c_s1774_17, c_s1774_18, c_s1774_19, c_s1774_2, c_s1774_20, c_s1774_24, c_s1774_3, c_s1774_4, c_s1774_7, c_s1774_8, c_s1775_1, c_s1775_10, c_s1775_11, c_s1775_12, c_s1775_13, c_s1775_18, c_s1775_19, c_s1775_2, c_s1775_20, c_s1775_21, c_s1775_23, c_s1775_24, c_s1775_3, c_s1775_31]
+noncomputable def c_s766_253 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.253»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/1", some 1⟩, rules := [{ kind := .permission, who := "borrower", what := "repay unauthorized assistance in lump sum", when := "within 90 days of Agency notice", quote := "borrower may repay the amount of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "accept partial repayment to extent of repayment ability", cond := ["borrower unable to repay lump sum"], when := "within 90 days of Agency notice", quote := "Agency will accept partial repayment of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3", some 3⟩, rules := [{ kind := .effect, who := "remaining unauthorized loan portion", what := "converted to Non-program loan", cond := ["a/3/i", "a/3/ii", "a/3/iii", "a/3/iv", "a/3/v"], quote := "remaining unauthorized portion of the loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3/v/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3/v/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "a/3/v/C", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.253», "b", some 12⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower of loan servicing availability", cond := ["borrower able to pay unauthorized assistance but refuses"], quote := "Agency will notify the borrower of" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s766_301 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.301», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.301», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "provide notice of all subpart C servicing options", cond := ["borrower in bankruptcy not previously notified"], refs := [⟨UsLaw.Cfr.T7.«s766.301», "", none⟩], quote := "Agency will provide notice of all" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.301», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "provide notice of remaining available loan servicing options", cond := ["borrower received prior notice but servicing not completed"], refs := [⟨UsLaw.Cfr.T7.«s766.301», "", none⟩], quote := "Agency will provide notice of any" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s766_302 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.302», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower or borrower's attorney", what := "sign and return response form and requested information", when := "within 60 days of Agency notice receipt", quote := "borrower or borrower's attorney must sign" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.302», "b", some 1⟩, rules := [{ kind := .duty, who := "borrower or borrower's attorney", what := "sign and return response form and requested information", when := "within greater of b/1 or b/2", quote := "borrower or borrower's attorney must sign and return the appropriate response" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.302», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.302», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.302», "c", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "obtain court approval prior to exercising servicing rights", quote := "borrower is responsible for obtaining court" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s766_303 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.303», "a", some 0⟩, rules := [{ kind := .effect, who := "request for servicing", what := "acknowledges Agency will not interfere with bankruptcy stay", quote := "request for servicing is the borrower's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.303», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "complete servicing or appeals process", cond := ["plan confirmed before servicing and appeal completed"], quote := "Agency will complete the servicing or" },
+        { kind := .permission, who := "Agency", what := "consent to post-confirmation plan modification", cond := ["consistent with Bankruptcy Code and subpart C"], quote := "may consent to a post-confirmation modification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.303», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Agency", what := "grant primary loan servicing to chapter 7 borrower", exc := ["borrower reaffirms entire FLP debt"], quote := "borrower filing for bankruptcy under chapter" },
+        { kind := .exemption, who := "chapter 7 borrower", what := "need not reaffirm debt for homestead protection consideration", quote := "borrower who filed chapter 7 does" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s766_351 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.351»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "consider liquidating borrower's account", when := "borrower cannot or will not meet obligation", quote := "Agency will consider liquidating the borrower's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "charge protective advances against borrower account", refs := [⟨UsLaw.Cfr.T7.«s765.203», "", none⟩], quote := "Agency will charge protective advances against" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Agency", what := "liquidate security as quickly as possible", cond := ["deceased borrower's loan not assumed or repaid"], quote := "Agency will liquidate the security as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "accelerate borrower's account", cond := ["borrower ineligible/declines servicing and appeals concluded"], refs := [⟨UsLaw.Cfr.T7.«s766.355», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.356», "", none⟩], quote := "Agency will accelerate the borrower's account" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "b/2", some 6⟩, rules := [{ kind := .permission, who := "borrower", what := "voluntarily liquidate security", refs := [⟨UsLaw.Cfr.T7.«s766.352», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.353», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.354», "", none⟩], quote := "Borrowers may voluntarily liquidate their security" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "b/2/i", some 7⟩, rules := [{ kind := .prohibition, who := "Agency", what := "not delay involuntary liquidation action", refs := [⟨UsLaw.Cfr.T7.«s766.351», "b/2", some 6⟩], quote := "Not delay involuntary liquidation action" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "b/2/ii", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower under subpart C prior to acting", cond := ["conditions of paragraph (b)(1) not met"], refs := [⟨UsLaw.Cfr.T7.«s766.351», "b/1", some 5⟩], quote := "Notify the borrower in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "c", some 9⟩, rules := [{ kind := .effect, who := "borrower account with program and Non-program loans", what := "handled in accordance with paragraph (b)", refs := [⟨UsLaw.Cfr.T7.«s766.351», "b/1", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.351», "b/2", some 6⟩], quote := "borrower's account will be handled in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "c/1", some 10⟩, rules := [{ kind := .power, who := "Agency", what := "delay involuntary liquidation actions up to 60 days", cond := ["Non-program borrower in default and Agency interest"], amt := "max 60 days", quote := "Agency may delay involuntary liquidation actions" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "c/2", some 11⟩, rules := [{ kind := .duty, who := "Non-program borrower", what := "obtain Agency consent prior to property sale", cond := ["borrower liquidates voluntarily"], quote := "borrower must obtain the Agency's consent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "c/3", some 12⟩, rules := [{ kind := .effect, who := "minimum sales price", what := "market value determined by Agency", cond := ["borrower will not pay Agency in full"], quote := "minimum sales price must be the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "c/4", some 13⟩, rules := [{ kind := .duty, who := "Agency", what := "accept conveyance offer only when in financial interest", quote := "Agency will accept a conveyance offer" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.351», "c/5", some 14⟩, rules := [{ kind := .duty, who := "Agency", what := "accelerate Non-program loan", cond := ["borrower does not cure default or voluntarily liquidate"], quote := "Agency will accelerate the loan" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s766_352 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.352»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a", some 0⟩, rules := [{ kind := .permission, who := "borrower", what := "voluntarily sell real or personal property security", quote := "borrower may voluntarily sell real property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "sell all real and personal security until debt paid", quote := "borrower must sell all real property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "approve sale and approve use of proceeds", quote := "Agency must approve the sale and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/3", some 3⟩, rules := [{ kind := .effect, who := "sale proceeds", what := "applied in order of lien priority", exc := ["used for customary reasonable transaction costs"], refs := [⟨UsLaw.Cfr.T7.«s766.352», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.352», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.352», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.352», "a/3/iv", some 7⟩], quote := "sale proceeds are applied in order" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/4", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "approve sale not covering full debt", cond := ["a/4/i", "a/4/ii"], quote := "Agency will approve the sale of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/4/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/4/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "a/5", some 11⟩, rules := [{ kind := .duty, who := "Agency", what := "service unpaid loan balance remaining after sale", quote := "Agency will continue to service the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "b/1", some 13⟩, rules := [{ kind := .permission, who := "borrower", what := "sell personal property by public sale", cond := ["borrower obtains necessary lienholder agreements"], refs := [⟨UsLaw.Cfr.T7.«s766.352», "a", some 0⟩], quote := "Public sale if the borrower obtains" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "b/2", some 14⟩, rules := [{ kind := .permission, who := "borrower", what := "sell personal property by private sale", cond := ["b/2/i", "b/2/ii", "b/2/iii", "b/2/iv"], refs := [⟨UsLaw.Cfr.T7.«s766.352», "a", some 0⟩], quote := "Private sale if the borrower" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "b/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "b/2/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "b/2/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.352», "b/2/iv", some 18⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s766_353 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.353»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "supply Agency with listed conveyance items", refs := [⟨UsLaw.Cfr.T7.«s766.353», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.353», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.353», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.353», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.353», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.353», "a/6", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.353», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s766.353», "a/8", some 8⟩, ⟨UsLaw.Cfr.T7.«s766.353», "a/9", some 9⟩], quote := "borrower must supply the Agency with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "b", some 10⟩, rules := [{ kind := .duty, who := "Agency", what := "accept voluntary conveyance of real property", cond := ["b/1", "b/2", "b/3"], quote := "Agency will accept voluntary conveyance of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "b/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "c/1", some 15⟩, rules := [{ kind := .duty, who := "Agency", what := "pay prior liens consistent with Agency's financial interest", quote := "Agency will pay prior liens to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "c/2", some 16⟩, rules := [{ kind := .duty, who := "borrower", what := "pay or obtain releases of junior liens before conveyance", quote := "borrower must pay or obtain releases" },
+        { kind := .power, who := "Agency", what := "attempt to negotiate settlement with junior lienholder", cond := ["borrower unable to pay or obtain release"], quote := "Agency may attempt to negotiate a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "d/1", some 18⟩, rules := [{ kind := .duty, who := "Agency", what := "charge borrower account for recoverable conveyance costs", quote := "Agency will charge the borrower's account" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "d/2", some 19⟩, rules := [{ kind := .duty, who := "Agency", what := "credit borrower account with lesser of net value or debt", exc := ["American Indian reservation real estate"], quote := "Agency will credit the borrower's account" },
+        { kind := .duty, who := "Agency", what := "credit account with greater of market value or debt", cond := ["American Indian borrower with reservation real estate"], quote := "credit the borrower's account with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.353», "e", some 20⟩, rules := [{ kind := .effect, who := "borrower or former owner", what := "retains no possessory right after voluntary conveyance", exc := ["under approved lease-purchase or State law"], refs := [⟨UsLaw.Cfr.T7.«s766.154», "", none⟩], quote := "borrower or former owner retains no" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 18, some 19, some 20] }
+
+noncomputable def c_s766_354 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.354»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "a", some 0⟩, rules := [{ kind := .duty, who := "borrower", what := "supply Agency with listed personal property conveyance items", refs := [⟨UsLaw.Cfr.T7.«s766.354», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.354», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.354», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s766.354», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s766.354», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.354», "a/6", some 6⟩], quote := "borrower must supply the Agency with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "b", some 7⟩, rules := [{ kind := .duty, who := "Agency", what := "accept conveyance of personal property", cond := ["b/1", "b/2", "b/3", "b/4", "b/5"], quote := "Agency will accept conveyance of personal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "b/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "b/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "b/4", some 11⟩, rules := [{ kind := .duty, who := "Agency", what := "accept personal property conveyance only if all secured property conveyed", refs := [⟨UsLaw.Cfr.T7.«s766.354», "b", some 7⟩], quote := "The borrower conveys all personal property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "b/5", some 12⟩, rules := [{ kind := .duty, who := "Agency", what := "accept personal property conveyance only if loan servicing notification given", refs := [⟨UsLaw.Cfr.T7.«s766.354», "b", some 7⟩], quote := "The borrower has received prior notification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "c/1", some 14⟩, rules := [{ kind := .duty, who := "Agency", what := "charge borrower account for recoverable conveyance costs", quote := "Agency will charge the borrower's account" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.354», "c/2", some 15⟩, rules := [{ kind := .duty, who := "Agency", what := "credit borrower account with personal property market value", quote := "Agency will credit the borrower's account" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15] }
+
+noncomputable def c_s766_355 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.355»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "accelerate loans in accordance with this section", exc := ["a/1/i", "a/1/ii"], quote := "Agency accelerates loans in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "accelerate all borrower loans simultaneously", quote := "Agency accelerates all of the borrower's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "a/3", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "provide prior notification under subpart C to borrowers", exc := ["borrower fails to graduate under § 766.101(a)(8)"], refs := [⟨UsLaw.Cfr.T7.«s766.101», "a/8", some 8⟩], quote := "All borrowers must receive prior notification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "b", some 6⟩, rules := [{ kind := .duty, who := "borrower", what := "pay Agency in full within 30 days of notice", when := "within 30 days of acceleration notice", amt := "full payment", quote := "borrower has 30 days from the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "c", some 7⟩, rules := [{ kind := .permission, who := "borrower", what := "select from specified options upon acceleration", refs := [⟨UsLaw.Cfr.T7.«s766.355», "c/1", some 8⟩, ⟨UsLaw.Cfr.T7.«s766.355», "c/2", some 9⟩, ⟨UsLaw.Cfr.T7.«s766.355», "c/3", some 10⟩, ⟨UsLaw.Cfr.T7.«s766.355», "c/4", some 11⟩], quote := "borrower may" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "c/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "d", some 12⟩, rules := [{ kind := .power, who := "Agency", what := "accept partial payment from borrower selling security", exc := ["payment reverses acceleration"], quote := "Agency may accept a payment that" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.355», "e", some 13⟩, rules := [{ kind := .duty, who := "Agency", what := "liquidate borrower's account under § 766.357", cond := ["debt not paid within acceleration notice period"], refs := [⟨UsLaw.Cfr.T7.«s766.357», "", none⟩], quote := "Agency will liquidate the borrower's account" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s766_356 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.356»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Agency", what := "accelerate Indian borrower reservation loans per section", exc := ["State law imposes separate restrictions"], refs := [⟨UsLaw.Cfr.T7.«s766.356», "", none⟩], quote := "The Agency accelerates loans to American" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Agency", what := "accelerate all borrower's loans at same time", quote := "accelerates all of the borrower's loans" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "a/3", some 3⟩, rules := [{ kind := .right, who := "borrowers", what := "receive prior notification per subpart C", exc := ["borrowers fail to graduate per 766.101(a)(8)"], refs := [⟨UsLaw.Cfr.T7.«s766.101», "a/8", some 8⟩], quote := "All borrowers must receive prior notification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower and Tribe of foreclosure sale outcomes", when := "at time of acceleration", refs := [⟨UsLaw.Cfr.T7.«s766.356», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.356», "a/4/iii", some 7⟩], quote := "notify the borrower and the Tribe" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower and Tribe of property purchase priority", when := "at time of acceleration", quote := "priority for purchase of the property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "Agency", what := "notify borrower and Tribe of transfer to Interior", cond := ["purchase priority under (a)(4)(ii) not exercised"], when := "at time of acceleration", refs := [⟨UsLaw.Cfr.T7.«s766.356», "a/4/ii", some 6⟩], quote := "Transfer of acquired property to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/1", some 9⟩, rules := [{ kind := .right, who := "American Indian borrower", what := "request Tribe be assigned the loan", quote := "Request the Tribe, having jurisdiction over" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/1/i", some 10⟩, rules := [{ kind := .right, who := "Tribe", what := "have 30 days to accept loan assignment", when := "within 30 days of Agency notification", quote := "Tribe will have 30 calendar days" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/1/ii", some 11⟩, rules := [{ kind := .duty, who := "Tribe", what := "pay lesser of indebtedness or market value", quote := "Tribe must pay the Agency the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/1/iii", some 12⟩, rules := [{ kind := .permission, who := "Tribe", what := "pay lump sum or per part 770 terms", quote := "Tribe may pay the amount in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/1/iii/A", some 13⟩, rules := [{ kind := .duty, who := "Tribe", what := "execute promissory note within 90 days of receipt", when := "within 90 calendar days of receipt", quote := "Tribe must execute the promissory note" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/1/iii/B", some 14⟩, rules := [{ kind := .prohibition, who := "Agency", what := "consider loan for write-down under part 770", quote := "loan may not be considered for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/1/iv", some 15⟩, rules := [{ kind := .effect, who := "Tribe's failure", what := "treated as Tribe's denial of assignment request", quote := "treated as the Tribe's denial of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/2", some 16⟩, rules := [{ kind := .right, who := "American Indian borrower", what := "request loan assignment to Secretary of the Interior", quote := "Request the loan be assigned to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/3", some 17⟩, rules := [{ kind := .right, who := "American Indian borrower", what := "voluntarily convey real estate property to Agency", quote := "Voluntarily convey the real estate property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/3/i", some 18⟩, rules := [{ kind := .duty, who := "Agency", what := "conduct environmental review before accepting voluntary conveyance", when := "before accepting voluntary conveyance", quote := "Agency will conduct a environmental review" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/3/ii", some 19⟩, rules := [{ kind := .duty, who := "Agency", what := "credit account with greater of value or debt", quote := "Agency will credit the account with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/4", some 20⟩, rules := [{ kind := .right, who := "American Indian borrower", what := "sell the real estate", quote := "Sell the real estate;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/4/i", some 21⟩, rules := [{ kind := .duty, who := "buyer", what := "have financial ability to buy the property", quote := "buyer must have the financial ability" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/4/ii", some 22⟩, rules := [{ kind := .duty, who := "seller", what := "complete sale within 90 days of notification", when := "within 90 calendar days of notification", quote := "sale of the property must be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/4/iii", some 23⟩, rules := [{ kind := .permission, who := "eligible buyer", what := "assume transferred loan", quote := "loan can be transferred and assumed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/5", some 24⟩, rules := [{ kind := .right, who := "American Indian borrower", what := "pay FLP debt in full", quote := "Pay the FLP debt in full." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "b/6", some 25⟩, rules := [{ kind := .right, who := "American Indian borrower", what := "consult with Tribe regarding State or Tribal protections", quote := "Consult with the Tribe that has" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "c", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "c/1", some 27⟩, rules := [{ kind := .duty, who := "Agency", what := "notify Tribe of borrower's property sale", when := "at time of acceleration", quote := "Sale of the American Indian borrower's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "c/2", some 28⟩, rules := [{ kind := .duty, who := "Agency", what := "notify Tribe of market value of property", when := "at time of acceleration", quote := "Market value of the property;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "c/3", some 29⟩, rules := [{ kind := .duty, who := "Agency", what := "notify Tribe of required assignment payment amount", when := "at time of acceleration", quote := "Amount the Tribe would be required" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "d", some 30⟩, rules := [{ kind := .permission, who := "Agency", what := "accept partial payment during security sale", exc := ["payment reverses acceleration"], quote := "Agency may accept a payment that" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "e", some 31⟩, rules := [{ kind := .duty, who := "Agency", what := "liquidate borrower's account per 766.357", cond := ["debt unpaid, no conveyance, no assignment"], refs := [⟨UsLaw.Cfr.T7.«s766.357», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.356», "e/1", some 32⟩, ⟨UsLaw.Cfr.T7.«s766.356», "e/2", some 33⟩, ⟨UsLaw.Cfr.T7.«s766.356», "e/3", some 34⟩], quote := "Agency will liquidate the borrower's account" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "e/1", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "e/2", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.356», "e/3", some 34⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s766_357 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.357»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "liquidate borrower's security", cond := ["account unsatisfied and in Agency financial interest"], refs := [⟨UsLaw.Cfr.T7.«s766.357», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.357», "a/2", some 2⟩], quote := "Agency will liquidate the borrower's security" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "charge borrower's account for recoverable foreclosure costs", quote := "Agency will charge the borrower's account" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "credit borrower's account per bid or State law", quote := "Agency will credit the borrower's account" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "credit Indian borrower greater of value or debt", cond := ["reservation real property secures FLP loan"], refs := [⟨UsLaw.Cfr.T7.«s766.357», "b/3/i", some 7⟩, ⟨UsLaw.Cfr.T7.«s766.357», "b/3/ii", some 8⟩], quote := "Agency will credit the borrower's account" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "b/3/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "b/3/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "b/4", some 9⟩, rules := [{ kind := .effect, who := "borrower or former owner", what := "retains no possessory right beyond State law rights", when := "after date of foreclosure", quote := "retains no statutory, implied, or inherent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "b/5", some 10⟩, rules := [{ kind := .duty, who := "Agency", what := "service unpaid balance per subpart F and part 3", cond := ["unpaid balance remains after foreclosure sale"], quote := "service the account in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "c/1", some 12⟩, rules := [{ kind := .duty, who := "Agency", what := "charge borrower account for repossession sale costs", quote := "Agency will charge the borrower's account" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Agency", what := "apply repossession proceeds less liens and costs", quote := "Agency will apply the proceeds from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.357», "c/3", some 14⟩, rules := [{ kind := .duty, who := "Agency", what := "service remaining unpaid balance per subpart F", cond := ["unpaid balance remains after repossession sale"], quote := "service the account in accordance with" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14] }
+
+noncomputable def c_s766_358 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.358»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "a", some 0⟩, rules := [{ kind := .effect, who := "program loan borrower account", what := "moratorium on acceleration and liquidation during complaint", cond := ["complaint accepted by USDA and serviced to acceleration"], quote := "will not have their account accelerated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "reinstate moratorium interest and resume offsets and servicing", cond := ["Agency prevails on program discrimination complaint"], when := "when moratorium terminates", quote := "interest that would have accrued during" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "a/2", some 2⟩, rules := [{ kind := .effect, who := "moratorium interest", what := "not reinstated on account", cond := ["borrower prevails on complaint"], exc := ["required by settlement or court order"], quote := "interest that would have accrued during" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "b/1", some 4⟩, rules := [{ kind := .effect, who := "moratorium", what := "begins May 22, 2008", cond := ["complaint pending and account at acceleration"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "b/2", some 5⟩, rules := [{ kind := .effect, who := "moratorium", what := "begins on acceptance date after May 22, 2008", cond := ["complaint accepted and at acceleration point"], quote := "date after May 22, 2008" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "c/1", some 7⟩, rules := [{ kind := .effect, who := "point of acceleration", what := "day after rights expire without appeal", cond := ["borrower does not appeal intent notice"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "c/2", some 8⟩, rules := [{ kind := .effect, who := "point of acceleration", what := "day after appeals conclude if Agency prevails", cond := ["borrower appeals notice of intent"], quote := "day after all appeals resulting from" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "c/3", some 9⟩, rules := [{ kind := .effect, who := "point of acceleration", what := "day after non-graduation appeals conclude Agency prevailing", quote := "day after all appeal rights have" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "c/4", some 10⟩, rules := [{ kind := .effect, who := "point of acceleration", what := "time when acceleration is next servicing step", cond := ["litigation, third party action, unforeseen circumstances"], quote := "Any other time when, because of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "d", some 11⟩, rules := [{ kind := .definition, who := "borrower in foreclosure status", what := "anytime after acceleration of the account", quote := "considered to be in foreclosure status" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "e/1", some 13⟩, rules := [{ kind := .effect, who := "moratorium", what := "ends date discrimination claim resolved by USDA", quote := "date the program discrimination claim is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.358», "e/2", some 14⟩, rules := [{ kind := .effect, who := "moratorium", what := "ends date court renders final decision", cond := ["borrower appeals decision of USDA"], quote := "date that a court of competent" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s766_401 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.401», "", none⟩, rules := [{ kind := .power, who := "Agency", what := "grant individual exception to regulatory requirement", cond := ["lawful and protecting adverse financial interest"], refs := [⟨UsLaw.Cfr.T7.«s766.401», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s766.401», "b", some 1⟩], quote := "Agency may consider granting an exception" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.401», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.401», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s766_451 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.451»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.451», "a", some 0⟩, rules := [{ kind := .right, who := "delinquent or financially distressed borrower", what := "DBSA available for subtitle A, B, C loans", refs := [⟨UsLaw.Cfr.T7.«s766.451», "", none⟩], quote := "DBSA is available to borrowers with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.451», "b", some 1⟩, rules := [{ kind := .purpose, who := "Agency", what := "DBSA not to circumvent other servicing", quote := "DBSA is not intended to circumvent" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s766_452 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.452»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "currently operate the farm", quote := "borrower must currently be operating the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/2", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "act in good faith with uncontrollable nonpayment", quote := "borrower must have acted in good" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "borrower", what := "have more than one DBSA on each loan", quote := "cannot have more than one DBSA" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/4", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "lack sufficient income for expenses and debts", refs := [⟨UsLaw.Cfr.T7.«s766.452», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.452», "a/4/ii", some 6⟩], quote := "does not have sufficient income available" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/5", some 7⟩, rules := [{ kind := .duty, who := "borrower", what := "develop feasible plan for next production cycle", quote := "borrower must develop a feasible plan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/6", some 8⟩, rules := [{ kind := .duty, who := "borrower", what := "not be in non-monetary default", quote := "borrower must not be in non-monetary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/7", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "not be disqualified for crop insurance violation", quote := "not be ineligible due to disqualification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "a/8", some 10⟩, rules := [{ kind := .duty, who := "borrower", what := "not become 165 days past due before execution", when := "before appropriate Agency DBSA documents executed", quote := "must not become 165 days past" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "b", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "b/1", some 12⟩, rules := [{ kind := .duty, who := "loan", what := "be OL, FO, CL, SW, EM pre-dating 2024-09-25", quote := "outstanding prior to September 25, 2024" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "b/2", some 13⟩, rules := [{ kind := .duty, who := "loans", what := "all borrower loans current after DBSA completion", quote := "program and non-program loans must be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "b/3", some 14⟩, rules := [{ kind := .duty, who := "FLP loans", what := "be current or under 150 days past due", when := "at time complete DBSA application received", quote := "current or less than 150 days" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "b/4", some 15⟩, rules := [{ kind := .duty, who := "Agency", what := "not have accelerated borrower's account", quote := "Agency has not accelerated the borrower's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "b/5", some 16⟩, rules := [{ kind := .duty, who := "loan", what := "have remaining term at least 2 years", quote := "remaining term of the loan must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "b/6", some 17⟩, rules := [{ kind := .duty, who := "loan", what := "not have existing DBSA or DSA in place", quote := "must not have an existing DBSA" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.452», "b/7", some 18⟩, rules := [{ kind := .duty, who := "loan", what := "not be consolidated with ineligible loan", quote := "not have been consolidated with any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s766_453 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.453»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.453», "a", some 0⟩, rules := [{ kind := .effect, who := "DBSA amount", what := "limited to lesser of installment or inability", refs := [⟨UsLaw.Cfr.T7.«s766.453», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.453», "a/2", some 2⟩], quote := "DBSA amount is limited to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.453», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.453», "a/2", some 2⟩, rules := [{ kind := .duty, who := "borrowers", what := "pay portion of installment able to pay", quote := "Borrowers are required to pay any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.453», "b", some 3⟩, rules := [{ kind := .effect, who := "amount set aside", what := "unpaid balance remaining on installment at completion", quote := "amount set aside will be the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.453», "c", some 4⟩, rules := [{ kind := .prohibition, who := "Agency", what := "set aside recoverable cost items", quote := "Recoverable cost items may not be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s766_454 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.454»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.454», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.454», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "submit written DBSA request to Agency", quote := "submit a request for DBSA to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.454», "a/2", some 2⟩, rules := [{ kind := .duty, who := "liable borrowers", what := "all liable borrowers sign DBSA request", quote := "All borrowers liable for the loan" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.454», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.454», "b/1", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "submit production, income, expense records", exc := ["Agency already has information"], quote := "submit actual production, income, and expense" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.454», "b/2", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "provide additional information requested by Agency", quote := "provide any additional information requested by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s766_455 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.455»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.455», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "execute Agency documents within 45 days", when := "within 45 days after approval notification", refs := [⟨UsLaw.Cfr.T7.«s766.452», "a/8", some 10⟩], quote := "borrower must execute the appropriate Agency" }] }],
+    worded := [none] }
+
+noncomputable def c_s766_456 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.456»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.456», "a", some 0⟩, rules := [{ kind := .effect, who := "principal portion of DBSA installment", what := "accrues interest at one eighth of one percent", amt := "0.125%", quote := "accrue on any principal portion of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.456», "b", some 1⟩, rules := [{ kind := .effect, who := "DBSA amount", what := "due on or before final loan due date", when := "on or before final due date", quote := "due on or before the final" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.456», "c", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "apply payments first to interest then principal", quote := "apply borrower payments toward DBSA installments" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s766_457 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.457»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.457», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "cancel DBSA agreement upon PLS action", cond := ["Agency takes PLS action on loan"], quote := "Agency will cancel a DBSA agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.457», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "cancel DBSA agreement upon buyout or payment", cond := ["borrower pays buyout or set-aside installment"], refs := [⟨UsLaw.Cfr.T7.«s766.113», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.457», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s766.457», "b/2", some 3⟩], quote := "Agency will cancel a DBSA agreement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.457», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.457», "b/2", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s766_458 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.458»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.458», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "reverse DBSA agreement after appeals conclude", cond := ["borrower received unauthorized DBSA"], when := "after all appeals are concluded", quote := "Agency will reverse the DBSA agreement" }] }],
+    worded := [none] }
+
+noncomputable def c_s766_51 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.51», "a", some 0⟩, rules := [{ kind := .effect, who := "DSA", what := "available to program loan borrowers suffering disaster losses", quote := "DSA is available to borrowers with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.51», "b", some 1⟩, rules := [{ kind := .purpose, who := "DSA", what := "not intended to circumvent other servicing", quote := "not intended to circumvent other servicing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.51», "c", some 2⟩, rules := [{ kind := .power, who := "Agency", what := "service Non-program loans under DSA", cond := ["borrower also has program loans"], quote := "Non-program loans may be serviced under" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s766_52 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "have operated farm in designated disaster or contiguous county", quote := "must have operated the farm in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/2", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "have acted in good faith with uncontrollable payment inability", quote := "must have acted in good faith" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "borrower", what := "have more than one installment set aside per loan", quote := "cannot have more than one installment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/4", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "lack sufficient income to pay expenses and debts", refs := [⟨UsLaw.Cfr.T7.«s766.52», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T7.«s766.52», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T7.«s766.52», "a/4/iii", some 7⟩, ⟨UsLaw.Cfr.T7.«s766.52», "a/4/iv", some 8⟩], quote := "does not have sufficient income available" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/4/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/4/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/5", some 9⟩, rules := [{ kind := .duty, who := "borrower", what := "develop feasible plan and provide supporting documentation", when := "for next production cycle", quote := "must develop a feasible plan showing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/6", some 10⟩, rules := [{ kind := .prohibition, who := "borrower", what := "be in non-monetary default", quote := "must not be in non-monetary default" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/7", some 11⟩, rules := [{ kind := .prohibition, who := "borrower", what := "be ineligible due to Federal crop insurance violation", quote := "not be ineligible due to disqualification" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "a/8", some 12⟩, rules := [{ kind := .prohibition, who := "borrower", what := "become 165 days past due before DSA documents executed", quote := "not become 165 days past due" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "b/1", some 14⟩, rules := [{ kind := .duty, who := "FLP loan", what := "have been outstanding at time of disaster", quote := "must have been outstanding at the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "b/2", some 15⟩, rules := [{ kind := .duty, who := "borrower loans", what := "be current after DSA completed", quote := "must be current after the Agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "b/3", some 16⟩, rules := [{ kind := .duty, who := "FLP loan", what := "be current or under 150 days past due", when := "at time DSA application complete", quote := "current or less than 150 days" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "b/4", some 17⟩, rules := [{ kind := .prohibition, who := "Agency", what := "have accelerated or applied special servicing since disaster", quote := "has not accelerated or applied any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "b/5", some 18⟩, rules := [{ kind := .duty, who := "loan", what := "have remaining term of at least 2 years", amt := ">= 2 years", quote := "remaining term of the loan must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.52», "b/6", some 19⟩, rules := [{ kind := .prohibition, who := "loan", what := "have a DBSA or DSA in place", quote := "must not have a DBSA or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s766_53 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.53», "a", some 0⟩, rules := [{ kind := .effect, who := "DSA amount", what := "limited to lesser of designated installment or unpaid disaster amount", refs := [⟨UsLaw.Cfr.T7.«s766.53», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s766.53», "a/2", some 2⟩], quote := "DSA amount is limited to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.53», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.53», "a/2", some 2⟩, rules := [{ kind := .duty, who := "borrower", what := "pay any portion of installment able to pay", quote := "Borrowers are required to pay any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.53», "b", some 3⟩, rules := [{ kind := .effect, who := "amount set aside", what := "unpaid balance remaining on installment when DSA complete", quote := "amount set aside will be the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.53», "c", some 4⟩, rules := [{ kind := .prohibition, who := "recoverable cost items", what := "be set aside", quote := "Recoverable cost items may not be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s766_54 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.54», "a/1", some 1⟩, rules := [{ kind := .duty, who := "borrower", what := "submit written DSA request within 8 months of disaster designation", when := "within eight months from disaster designation", quote := "submit a request for DSA in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.54», "a/2", some 2⟩, rules := [{ kind := .duty, who := "all borrowers", what := "sign DSA request", quote := "All borrowers must sign the DSA" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.54», "b/1", some 4⟩, rules := [{ kind := .duty, who := "borrower", what := "submit actual production, income, and expense records", exc := ["Agency already has this information"], quote := "submit actual production, income, and expense" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.54», "b/2", some 5⟩, rules := [{ kind := .duty, who := "borrower", what := "provide additional information requested by Agency", quote := "provide any additional information requested by" }] }],
+    worded := [some 1, some 2, some 4, some 5] }
+
+noncomputable def c_s766_55 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.55», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "determine DSA eligibility within 30 days of complete application", when := "within 30 days of complete application", quote := "Within 30 days of a complete" }] }],
+    worded := [none] }
+
+noncomputable def c_s766_57 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.57», "", none⟩, rules := [{ kind := .duty, who := "borrower", what := "execute DSA documents within 45 days of approval notice", when := "within 45 days after receiving notice", quote := "execute the appropriate Agency documents within" }] }],
+    worded := [none] }
+
+noncomputable def c_s766_58 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.58», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "set aside first installment due immediately after disaster", quote := "Agency will set-aside the first installment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.58», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "set aside next annual installment", cond := ["borrower already paid first post-disaster installment"], quote := "set-aside the next annual installment" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s766_59 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.59», "a/1", some 1⟩, rules := [{ kind := .effect, who := "set-aside principal", what := "accrues interest at same rate charged on loan balance", quote := "Interest will accrue on any principal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.59», "a/2", some 2⟩, rules := [{ kind := .effect, who := "set-aside interest rate", what := "modified concurrently when limited resource rate is modified", quote := "interest rate on the set-aside portion" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.59», "b", some 3⟩, rules := [{ kind := .effect, who := "set-aside amount", what := "due on or before final loan due date", quote := "due on or before the final" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.59», "c", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "apply payments first to interest and then to principal", quote := "apply borrower payments toward set-aside installments" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s766_60 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.60», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.60», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "cancel DSA", cond := ["Agency takes primary loan servicing action"], refs := [⟨UsLaw.Cfr.T7.«s766.60», "", none⟩], quote := "takes any primary loan servicing action" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.60», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "cancel DSA", cond := ["borrower pays current market value buyout"], refs := [⟨UsLaw.Cfr.T7.«s766.60», "", none⟩, ⟨UsLaw.Cfr.T7.«s766.113», "", none⟩], quote := "borrower pays the current market value" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s766.60», "c", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "cancel DSA", cond := ["borrower pays set-aside installment"], refs := [⟨UsLaw.Cfr.T7.«s766.60», "", none⟩], quote := "borrower pays the set-aside installment" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s766_61 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s766.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s766.61», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "reverse DSA after appeals concluded", cond := ["borrower received unauthorized DSA"], when := "after all appeals are concluded", quote := "Agency will reverse the DSA after" }] }],
+    worded := [none] }
+
+noncomputable def c_s767_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Agency", what := "describe policies for managing, leasing, selling inventory", refs := [⟨UsLaw.Cfr.T7.«s767.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s767.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s767.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s767.1», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s767.1», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s767.1», "a/6", some 6⟩], quote := "describes the Agency's policies for:" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.1», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.1», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.1», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.1», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.1», "b", some 7⟩, rules := [{ kind := .power, who := "Agency", what := "maintain, manage, sell inventory property", quote := "maintains, manages and sells inventory property" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s767_101 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "a", some 0⟩, rules := [{ kind := .permission, who := "Agency", what := "lease real estate inventory property", refs := [⟨UsLaw.Cfr.T7.«s767.101», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s767.101», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s767.101», "a/3", some 3⟩], quote := "Agency may lease real estate inventory" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "b", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "lease real estate inventory in as is condition", quote := "lease real estate inventory property in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "lease property for homestead protection per subpart D", quote := "Homestead protection in accordance with part" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Agency", what := "lease property maximum 18 months to beginning farmer", amt := "18 months", quote := "maximum of 18 months to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "c/3/i", some 9⟩, rules := [{ kind := .effect, who := "lease term", what := "maximum lease term is 12 months", amt := "12 months", quote := "maximum lease term for such a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "c/3/ii", some 10⟩, rules := [{ kind := .prohibition, who := "Agency", what := "renew or extend lease", quote := "lease is not subject to renewal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "d", some 11⟩, rules := [{ kind := .permission, who := "lessee", what := "pay lump sum, annually, or crop-share", refs := [⟨UsLaw.Cfr.T7.«s767.101», "d/1", some 12⟩, ⟨UsLaw.Cfr.T7.«s767.101», "d/2", some 13⟩, ⟨UsLaw.Cfr.T7.«s767.101», "d/3", some 14⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "d/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "d/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "d/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "e", some 15⟩, rules := [{ kind := .duty, who := "Agency", what := "lease inventory property for market rent amount", quote := "leases real estate inventory property for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "f", some 16⟩, rules := [{ kind := .permission, who := "Agency", what := "require lessee to provide security deposit", quote := "Agency may require the lessee to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.101», "g", some 17⟩, rules := [{ kind := .effect, who := "option to purchase", what := "only leases to beginning farmer or Homestead contain", quote := "Only leases to a beginning farmer" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s767_102 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.102», "", none⟩, rules := [{ kind := .prohibition, who := "Agency", what := "lease non-real estate inventory property", exc := ["attached fixture essential to farming operation"], quote := "Agency does not lease non-real estate" }] }],
+    worded := [none] }
+
+noncomputable def c_s767_103 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.103», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "pay for repairs only if protecting Agency's interest", quote := "Agency will pay for repairs to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.103», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Agency", what := "credit lease payments to purchase price", cond := ["lessee purchases real estate inventory property"], quote := "Agency will not credit lease payments" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s767_151 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "combine or divide inventory to maximize purchase opportunity", refs := [⟨UsLaw.Cfr.T7.«s767.152», "", none⟩], quote := "Agency will combine or divide inventory" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "b", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "advertise real estate inventory to qualified farmers", when := "within 15 days after obtaining title", quote := "advertise all real estate inventory property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "c", some 2⟩, rules := [{ kind := .duty, who := "Agency", what := "select purchaser by open random selection process", cond := ["multiple eligible farmers apply"], quote := "select a purchaser by a random" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Agency", what := "advise all applicants of selection time and place", quote := "All applicants will be advised of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "number all drawn offers", quote := "All drawn offers will be numbered." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "hold offers drawn after first in suspense", quote := "Offers drawn after the first will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "c/4", some 6⟩, rules := [{ kind := .effect, who := "random selection", what := "final and not subject to administrative appeal", quote := "Random selection is final and not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "d", some 7⟩, rules := [{ kind := .duty, who := "Agency", what := "sell property by auction or sealed bid", cond := ["no offers from qualified farmers"], when := "within 165 days after title obtained", amt := "10% deposit", quote := "sell inventory property by auction or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "e", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "attempt negotiated sale at best price", cond := ["no acceptable bid received through auction"], quote := "attempt to sell the property through" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.151», "f", some 9⟩, rules := [{ kind := .permission, who := "Agency", what := "list property with licensed real estate broker", cond := ["unable to sell through negotiated sale"], quote := "Agency may list the property with" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s767_152 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Agency", what := "advertise property if financing available upon lease expiry", cond := ["beginning farmer lease expires and funds available"], refs := [⟨UsLaw.Cfr.T7.«s767.101», "a/2", some 2⟩], quote := "Agency will not advertise the property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Agency", what := "advertise property until homestead protection rights terminate", when := "until homestead protection rights have terminated", quote := "Agency will not advertise a property" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "c", some 2⟩, rules := [{ kind := .permission, who := "Agency", what := "allow additional 60 days for easements or reviews", amt := "60 days", quote := "Agency may allow an additional 60" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "offer purchase or lease under tribal priorities", cond := ["Indian borrower property on reservation"], when := "within 90 days after acquisition", refs := [⟨UsLaw.Cfr.T7.«s767.152», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T7.«s767.152», "d/1/ii", some 6⟩], quote := "offer the opportunity to purchase or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "d/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "d/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "d/1/ii/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "d/1/ii/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "d/1/ii/C", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "d/2", some 10⟩, rules := [{ kind := .duty, who := "Agency", what := "transfer property to Secretary of the Interior", cond := ["property not purchased or leased under (d)(1)"], refs := [⟨UsLaw.Cfr.T7.«s767.152», "d/1", some 4⟩], quote := "Transfer the property to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.152», "e", some 11⟩, rules := [{ kind := .permission, who := "Agency", what := "withhold inventory farm properties from market", cond := ["analysis indicates negative effect on local values"], quote := "Agency may withhold inventory farm properties" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s767_153 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "advertise property for sale at market value", refs := [⟨UsLaw.Cfr.T7.«s761.7», "", none⟩], quote := "Agency will advertise property for sale" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Agency", what := "sell property by auction or bid for best price", quote := "sold for the best obtainable price" },
+        { kind := .power, who := "Agency", what := "reject any and all bids", quote := "reserves the right to reject any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "b/1", some 4⟩, rules := [{ kind := .permission, who := "Agency", what := "finance sales to purchasers", cond := ["Agency has FO loan funds available", "b/2", "b/3"], refs := [⟨UsLaw.Cfr.T7.«s767.153», "b/2", some 5⟩, ⟨UsLaw.Cfr.T7.«s767.153», "b/3", some 6⟩], quote := "Agency may finance sales to purchasers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "b/2", some 5⟩, rules := [{ kind := .permission, who := "Agency", what := "finance sales to purchasers", cond := ["b/1", "loan making requirements are met", "b/3"], refs := [⟨UsLaw.Cfr.T7.«s767.153», "b/1", some 4⟩, ⟨UsLaw.Cfr.T7.«s767.153», "b/3", some 6⟩], quote := "All applicable loan making requirements are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "b/3", some 6⟩, rules := [{ kind := .permission, who := "Agency", what := "finance sales to purchasers", cond := ["b/1", "b/2", "non-beginning farmers make 10 percent down payment"], amt := "10 percent", refs := [⟨UsLaw.Cfr.T7.«s767.153», "b/1", some 4⟩, ⟨UsLaw.Cfr.T7.«s767.153», "b/2", some 5⟩], quote := "make a 10 percent down payment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "c/1", some 8⟩, rules := [{ kind := .effect, who := "Agency and purchaser", what := "prorate property taxes and assessments by conveyance date", quote := "Property taxes and assessments will be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "c/2", some 9⟩, rules := [{ kind := .duty, who := "purchaser", what := "pay all taxes and assessments after title conveyance", when := "after Agency conveys title", quote := "purchaser is responsible for paying all" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "d", some 10⟩, rules := [{ kind := .power, who := "Agency", what := "reappraise property and set sale price accordingly", cond := ["property lost or damaged before conveyance"], quote := "Agency may reappraise the property and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "e", some 11⟩, rules := [{ kind := .permission, who := "either party", what := "terminate the sales contract", quote := "Either party may terminate the sales" },
+        { kind := .duty, who := "Agency", what := "return any deposit to the bidder", when := "contract is terminated by Agency", quote := "Agency returns any deposit to the" },
+        { kind := .effect, who := "Agency", what := "retain deposit as full liquidated damages", exc := ["failure to close due to credit non-approval"], when := "contract terminated by purchaser", quote := "any deposit will be retained by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.153», "f", some 12⟩, rules := [{ kind := .prohibition, who := "Agency", what := "provide warranty on title or property condition", quote := "Agency will not provide any warranty" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s767_154 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.154»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "determine value of transferred property and interests", refs := [⟨UsLaw.Cfr.T7.«s761.7», "", none⟩], quote := "Agency will determine the value of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "b/1", some 2⟩, rules := [{ kind := .permission, who := "Agency", what := "grant or sell easement or right-of-way", cond := ["in public interest", "not adversely affecting property value"], quote := "Agency may grant or sell an" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "Agency", what := "sell easement or right-of-way without public notice", cond := ["sale would not prevent selling property", "b/2/ii"], refs := [⟨UsLaw.Cfr.T7.«s767.154», "b/2/ii", some 5⟩], quote := "Agency may sell an easement or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "Agency", what := "sell easement or right-of-way without public notice", cond := ["b/2/i", "sale value decrease not greater than price"], refs := [⟨UsLaw.Cfr.T7.«s767.154», "b/2/i", some 4⟩], quote := "not decrease the value of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "b/3", some 6⟩, rules := [{ kind := .prohibition, who := "Agency", what := "complete transfer of title", exc := ["adequate compensation and damages determined and paid"], when := "condemnation proceedings by State or subdivision", quote := "transfer of title will not be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "sell mineral and other lease interests with surface", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s767.154», "b/1", some 2⟩], quote := "Agency will sell mineral and water" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "c/2", some 9⟩, rules := [{ kind := .effect, who := "purchaser", what := "receive rights or interests applying to separate parcels", when := "Agency sells land in separate parcels", quote := "rights or interests that apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "c/3", some 10⟩, rules := [{ kind := .duty, who := "Agency", what := "assign lease or royalty interests not passing deed", when := "at the time of sale", quote := "Agency will assign lease or royalty" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.154», "c/4", some 11⟩, rules := [{ kind := .effect, who := "property appraisals", what := "reflect value of rights, interests, or leases", quote := "Appraisals of property will reflect the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s767_155 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.155», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "use sealed bid or established public auctions", quote := "Agency will use sealed bid or" },
+        { kind := .exemption, who := "Agency", what := "require public notice beyond auction facility notice", quote := "Agency does not require public notice" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.155», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Agency", what := "sell personal property concurrently with real estate", cond := ["Agency can obtain higher aggregate price"], quote := "Agency may sell personal property, including" },
+        { kind := .permission, who := "Agency", what := "accept offer based upon combined final sales price", quote := "Agency may accept an offer for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.155», "b", some 3⟩, rules := [{ kind := .permission, who := "Agency", what := "finance purchase of personal property", cond := ["OL loan funds available", "loan making requirements met"], quote := "Agency may finance the purchase of" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s767_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.2», "", none⟩, rules := [{ kind := .definition, who := "terms used in this part", what := "defined in § 761.2 of this chapter", refs := [⟨UsLaw.Cfr.T7.«s761.2», "", none⟩], quote := "Abbreviations and definitions for terms used" }] }],
+    worded := [none] }
+
+noncomputable def c_s767_201 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "", none⟩, rules := [{ kind := .effect, who := "inventory property with important resources", what := "subject to requirements of this section and part 1b", quote := "following apply to inventory property with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "establish permanent wetland conservation easements prior to sale", when := "prior to sale of property", quote := "Agency will establish permanent wetland conservation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Agency", what := "establish conservation easements on wetlands or converted wetlands", cond := ["a/1/i", "a/1/ii"], refs := [⟨UsLaw.Cfr.T7.«s767.201», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s767.201», "a/1/ii", some 3⟩], quote := "Agency establishes conservation easements on all" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "Agency", what := "condition wetlands not considered cropland at acquisition", quote := "Were not considered cropland on the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "Agency", what := "condition wetlands not used for farming within 5 years", quote := "Were not used for farming at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "a/1/ii/A", some 4⟩, rules := [{ kind := .definition, who := "used for farming", what := "property used for agricultural purposes", quote := "consider property to have been used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "a/1/ii/B", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "demonstrate property was harvested for crops", when := "cropland, hayland, orchards, vineyards, tree farms", quote := "Agency must be able to demonstrate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "a/1/ii/C", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "demonstrate property actively managed for grazing", when := "pastures", quote := "Agency must be able to demonstrate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "a/2", some 7⟩, rules := [{ kind := .effect, who := "wetland conservation easement", what := "provide access to other property portions for farming", quote := "easement will provide for access to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩, rules := [{ kind := .duty, who := "Agency", what := "establish conservation easements protecting 100-year floodplains and resources", quote := "Agency will establish conservation easements to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b/1", some 9⟩, rules := [{ kind := .definition, who := "Federally-designated important resources", what := "listed or proposed endangered or threatened species", refs := [⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩], quote := "Listed or proposed endangered or threatened" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b/2", some 10⟩, rules := [{ kind := .definition, who := "Federally-designated important resources", what := "listed or proposed critical habitats for endangered species", refs := [⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩], quote := "Listed or proposed critical habitats for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b/3", some 11⟩, rules := [{ kind := .definition, who := "Federally-designated important resources", what := "designated or proposed wilderness areas", refs := [⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩], quote := "Designated or proposed wilderness areas" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b/4", some 12⟩, rules := [{ kind := .definition, who := "Federally-designated important resources", what := "designated or proposed wild or scenic rivers", refs := [⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩], quote := "Designated or proposed wild or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b/5", some 13⟩, rules := [{ kind := .definition, who := "Federally-designated important resources", what := "historic or archeological sites on or eligible Register", refs := [⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩], quote := "Historic or archeological sites listed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b/6", some 14⟩, rules := [{ kind := .definition, who := "Federally-designated important resources", what := "coastal barriers in Coastal Barrier Resource Systems", refs := [⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩], quote := "Coastal barriers included in Coastal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b/7", some 15⟩, rules := [{ kind := .definition, who := "Federally-designated important resources", what := "natural landmarks listed on National Registry", refs := [⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩], quote := "Natural landmarks listed on National" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "b/8", some 16⟩, rules := [{ kind := .definition, who := "Federally-designated important resources", what := "sole source aquifer recharge areas designated EPA", refs := [⟨UsLaw.Cfr.T7.«s767.201», "b", some 8⟩], quote := "Sole source aquifer recharge areas" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "c", some 17⟩, rules := [{ kind := .permission, who := "Agency", what := "grant or sell conservation rights to eligible entities", quote := "Agency may grant or sell an" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "c/1", some 18⟩, rules := [{ kind := .permission, who := "Agency", what := "grant or sell discretionary easements separate from fee", quote := "Agency may grant or sell discretionary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "c/2", some 19⟩, rules := [{ kind := .permission, who := "Agency", what := "convey property interests by negotiation without public notice", cond := ["conveyance does not change intended use"], quote := "convey property interests under this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d", some 20⟩, rules := [{ kind := .permission, who := "Agency", what := "transfer real estate inventory property to agency", cond := ["d/1", "d/2", "d/3", "d/4", "d/5"], refs := [⟨UsLaw.Cfr.T7.«s767.201», "d/1", some 21⟩, ⟨UsLaw.Cfr.T7.«s767.201», "d/2", some 22⟩, ⟨UsLaw.Cfr.T7.«s767.201», "d/3", some 26⟩, ⟨UsLaw.Cfr.T7.«s767.201», "d/4", some 27⟩, ⟨UsLaw.Cfr.T7.«s767.201», "d/5", some 28⟩], quote := "Agency may transfer real estate inventory" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d/1", some 21⟩, rules := [{ kind := .other, who := "Agency", what := "condition transfer must serve conservation purpose", quote := "transfer of title must serve a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d/2", some 22⟩, rules := [{ kind := .other, who := "Agency", what := "condition predominance of property meets criteria", refs := [⟨UsLaw.Cfr.T7.«s767.201», "d/2/i", some 23⟩, ⟨UsLaw.Cfr.T7.«s767.201», "d/2/ii", some 24⟩, ⟨UsLaw.Cfr.T7.«s767.201», "d/2/iii", some 25⟩], quote := "predominance of the property must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d/2/i", some 23⟩, rules := [{ kind := .other, who := "Agency", what := "criterion property has marginal agricultural value", quote := "Have marginal value for agricultural" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d/2/ii", some 24⟩, rules := [{ kind := .other, who := "Agency", what := "criterion property is environmentally sensitive", quote := "Be environmentally sensitive" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d/2/iii", some 25⟩, rules := [{ kind := .other, who := "Agency", what := "criterion property has special management importance", quote := "Have special management importance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d/3", some 26⟩, rules := [{ kind := .other, who := "Agency", what := "condition previous owner homestead protection rights exhausted", quote := "homestead protection rights of the previous" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d/4", some 27⟩, rules := [{ kind := .duty, who := "Agency", what := "notify the public of proposed transfer", quote := "Agency will notify the public of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "d/5", some 28⟩, rules := [{ kind := .other, who := "Agency", what := "condition transfer is in Agency financial interest", quote := "transfer is in the Agency's financial" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "e/1", some 30⟩, rules := [{ kind := .duty, who := "lessees and purchasers", what := "follow conservation plan developed with NRCS assistance", cond := ["receiving Agency credit"], quote := "purchasers receiving Agency credit must follow" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.201», "e/2", some 31⟩, rules := [{ kind := .duty, who := "lessees and purchasers", what := "allow periodic Agency inspections for conservation use", quote := "must allow the Agency or its" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31] }
+
+noncomputable def c_s767_202 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.202», "a", some 0⟩, rules := [{ kind := .definition, who := "special hazard areas", what := "mudslide hazard areas, special flood areas, earthquake areas", refs := [⟨UsLaw.Cfr.T7.«s767.202», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s767.202», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s767.202», "a/3", some 3⟩], quote := "Agency considers the following to be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.202», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.202», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.202», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.202», "b", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "use deed restrictions prohibiting residential use of unsafe properties", scope := "special hazard areas", quote := "Agency will use deed restrictions to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.202», "c", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "incorporate use restrictions in leases in hazard areas", scope := "special hazard areas", quote := "Agency will incorporate use restrictions in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s767_251 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.251»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.251», "", none⟩, rules := [{ kind := .power, who := "Agency", what := "consider granting exception to regulatory requirement or policy", cond := ["a", "b"], refs := [⟨UsLaw.Cfr.T7.«s767.251», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s767.251», "b", some 1⟩], quote := "Agency may consider granting an exception" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.251», "a", some 0⟩, rules := [{ kind := .other, who := "Agency", what := "condition exception not inconsistent with statute or law", quote := "exception is not inconsistent with the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.251», "b", some 1⟩, rules := [{ kind := .other, who := "Agency", what := "condition financial interest adversely affected and reduced by exception", quote := "financial interest would be adversely affected" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s767_51 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.51», "", none⟩, rules := [{ kind := .duty, who := "Agency", what := "secure, maintain, manage, operate abandoned security", cond := ["in Agency's financial interest"], quote := "Agency will take actions necessary to" }] }],
+    worded := [none] }
+
+noncomputable def c_s767_52 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s767.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s767.52», "a", some 0⟩, rules := [{ kind := .duty, who := "Agency", what := "notify former owner and lienholders of disposal", cond := ["personal property left on real estate"], quote := "notify the former real estate owner" },
+        { kind := .permission, who := "Agency", what := "sell personal property of value at public sale", quote := "Property of value may be sold" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.52», "b", some 1⟩, rules := [{ kind := .right, who := "owner or lienholder", what := "reclaim personal property by paying expenses", when := "prior to property's sale or disposal", quote := "reclaim personal property at any time" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.52», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.52», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Agency", what := "distribute proceeds to lienholders by priority", quote := "To lienholders in order of lien" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.52», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "distribute proceeds to inventory account for expenses", quote := "To the inventory account up to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.52», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Agency", what := "distribute proceeds to outstanding FLP loan balance", quote := "To the outstanding balance on the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s767.52», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "distribute remaining proceeds to borrower if known", quote := "To the borrower, if the borrower's" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s768_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s768.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a", some 0⟩, rules := [{ kind := .power, who := "Agency", what := "consider equitable relief for direct FO, OL, EM borrower", cond := ["borrower not in compliance with requirements"], quote := "Agency may consider equitable relief as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a/1", some 1⟩, rules := [{ kind := .power, who := "Agency", what := "provide equitable relief to borrower", cond := ["a/1/i", "a/1/ii"], refs := [⟨UsLaw.Cfr.T7.«s768.1», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s768.1», "a/1/ii", some 3⟩], quote := "Agency may provide equitable relief to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "borrower", what := "condition borrower acted in good faith", quote := "Acted in good faith" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "borrower", what := "condition borrower relied on Agency action or advice", quote := "Relied on a material action, advice" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Agency", what := "document material action, advice, or response", exc := ["documentation not reasonably available"], quote := "response from an Agency official under" },
+        { kind := .power, who := "designated officials", what := "make determination for Agency to grant equitable relief", quote := "only the Secretary, FSA Administrator, Deputy" },
+        { kind := .duty, who := "designated officials", what := "document basis for equitable relief determination", quote := "must document the basis for that" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a/3/i", some 6⟩, rules := [{ kind := .permission, who := "borrower", what := "choose to keep loans at current rates or terms", cond := ["borrower meets requirements of (a)(1)"], refs := [⟨UsLaw.Cfr.T7.«s768.1», "a/1", some 1⟩], quote := "borrower may choose to keep loans" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a/3/ii", some 7⟩, rules := [{ kind := .right, who := "borrower", what := "receive other equitable relief determined appropriate by Agency", cond := ["borrower meets requirements of (a)(1)"], refs := [⟨UsLaw.Cfr.T7.«s768.1», "a/1", some 1⟩], quote := "borrower may receive other equitable relief" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "a/4", some 8⟩, rules := [{ kind := .power, who := "Agency", what := "require borrower to remedy noncompliance", cond := ["borrower agrees viability not adversely affected"], quote := "Agency may require the borrower to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s768.1», "b", some 9⟩, rules := [{ kind := .effect, who := "Agency determination or action", what := "final and not subject to appeal or review", refs := [⟨UsLaw.Cfr.T7.«s768.1», "", none⟩], quote := "final and not subject to administrative" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s769_101 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s769.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s769.101», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to intermediary lenders and ultimate recipients", quote := "applies to intermediary lenders and ultimate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.101», "b", some 1⟩, rules := [{ kind := .purpose, who := "HFIL Loan Program", what := "establish policies for revolving fund for HFIL purchase", quote := "purpose of the HFIL Loan Program" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s769_102 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s769.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s769.102», "a", some 0⟩, rules := [{ kind := .definition, who := "BIA", what := "The Department of the Interior's Bureau of Indian Affairs", quote := "BIA—The Department of the Interior's" },
+        { kind := .definition, who := "HFIL", what := "Highly Fractionated Indian Land", quote := "HFIL—Highly Fractionated Indian Land." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.102», "b", some 1⟩, rules := [{ kind := .definition, who := "Administrator", what := "head of the Farm Service Agency or designee", quote := "Administrator means the head of the" },
+        { kind := .definition, who := "Highly Fractionated Indian Land (HFIL)", what := "undivided interests held by four or more individuals", quote := "undivided interests held by four or" },
+        { kind := .definition, who := "Indian Country land, communities, and allotments", what := "land, communities, and allotments listed in (1)–(4)", refs := [⟨UsLaw.Cfr.T7.«s769.102», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s769.102», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s769.102», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s769.102», "b/4", some 5⟩], quote := "Indian Country land, communities, and" },
+        { kind := .definition, who := "Intermediary lender", what := "entity requesting or receiving HFIL loan funds", quote := "entity requesting or receiving HFIL loan" },
+        { kind := .definition, who := "Intermediary relending agreement", what := "signed agreement between FSA and intermediary specifying loan terms", quote := "signed agreement between FSA and the" },
+        { kind := .definition, who := "Native American tribe", what := "Indian tribe or Alaska community recognized by Interior", quote := "Native American tribe means the following" },
+        { kind := .definition, who := "Revolving funds", what := "fund with two types of specified deposit accounts", quote := "Revolving funds means a fund that" },
+        { kind := .effect, who := "Revolving funds", what := "not considered Federal funds", quote := "Revolving funds are not considered Federal" },
+        { kind := .definition, who := "Tribal entity", what := "eligible entity established pursuant to Indian Reorganization Act", quote := "eligible entity established pursuant to the" },
+        { kind := .definition, who := "Ultimate recipient", what := "tribe, tribal entity, or member receiving HFIL loan", quote := "Native American tribe, tribal entity, or" },
+        { kind := .definition, who := "Undivided interest", what := "common interest in whole parcel owned by multiple people", quote := "common interest in the whole parcel" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.102», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.102», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.102», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.102», "b/4", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s769_103 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s769.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "a", some 0⟩, rules := [{ kind := .definition, who := "eligible entity types", what := "private/Tribal nonprofits, public agencies, tribes, regulated lenders", refs := [⟨UsLaw.Cfr.T7.«s769.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s769.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s769.103», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s769.103», "a/4", some 4⟩], quote := "types of entities that may become" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "b/1", some 6⟩, rules := [{ kind := .duty, who := "intermediary lender", what := "have legal authority for loan purposes, security, repayment", quote := "Have the legal authority necessary for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "b/2", some 7⟩, rules := [{ kind := .duty, who := "intermediary lender", what := "have Indian Country lending record and BIA experience", quote := "Have a record of successful lending" },
+        { kind := .duty, who := "Agency", what := "assess applicant staff training and experience", quote := "Agency will assess the applicant staff's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "b/3", some 8⟩, rules := [{ kind := .duty, who := "intermediary lender", what := "have adequate assurance of repayment", quote := "Have an adequate assurance of repayment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "c", some 9⟩, rules := [{ kind := .duty, who := "intermediary lender and Agency", what := "enter into satisfactory Intermediary Relending Agreement", refs := [⟨UsLaw.Cfr.T7.«s769.103», "c/1", some 10⟩, ⟨UsLaw.Cfr.T7.«s769.103», "c/2", some 11⟩, ⟨UsLaw.Cfr.T7.«s769.103», "c/3", some 12⟩, ⟨UsLaw.Cfr.T7.«s769.103», "c/4", some 13⟩, ⟨UsLaw.Cfr.T7.«s769.103», "c/5", some 14⟩, ⟨UsLaw.Cfr.T7.«s769.103», "c/6", some 15⟩], quote := "intermediary lender and the Agency will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "c/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "c/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "c/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.103», "c/6", some 15⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s769_104 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s769.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s769.104», "a", some 0⟩, rules := [{ kind := .duty, who := "ultimate recipients", what := "be Tribal members, Tribes, or entities with debt authority", quote := "Ultimate recipients must be individual Tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s769.104», "b", some 1⟩, rules := [{ kind := .duty, who := "intermediary lender", what := "determine ultimate recipient eligibility per relending agreement", quote := "intermediary lender will make this determination" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def all : List Coverage := [c_s765_1, c_s765_101, c_s765_102, c_s765_103, c_s765_151, c_s765_152, c_s765_153, c_s765_154, c_s765_155, c_s765_161, c_s765_2, c_s765_201, c_s765_202, c_s765_203, c_s765_204, c_s765_205, c_s765_206, c_s765_207, c_s765_251, c_s765_252, c_s765_253, c_s765_301, c_s765_302, c_s765_303, c_s765_304, c_s765_305, c_s765_351, c_s765_352, c_s765_353, c_s765_401, c_s765_402, c_s765_403, c_s765_404, c_s765_405, c_s765_406, c_s765_451, c_s765_452, c_s765_501, c_s765_51, c_s766_1, c_s766_101, c_s766_102, c_s766_103, c_s766_104, c_s766_105, c_s766_106, c_s766_107, c_s766_108, c_s766_109, c_s766_110, c_s766_111, c_s766_112, c_s766_113, c_s766_114, c_s766_115, c_s766_120, c_s766_151, c_s766_152, c_s766_153, c_s766_154, c_s766_155, c_s766_2, c_s766_201, c_s766_202, c_s766_203, c_s766_204, c_s766_205, c_s766_251, c_s766_252, c_s766_253, c_s766_301, c_s766_302, c_s766_303, c_s766_351, c_s766_352, c_s766_353, c_s766_354, c_s766_355, c_s766_356, c_s766_357, c_s766_358, c_s766_401, c_s766_451, c_s766_452, c_s766_453, c_s766_454, c_s766_455, c_s766_456, c_s766_457, c_s766_458, c_s766_51, c_s766_52, c_s766_53, c_s766_54, c_s766_55, c_s766_57, c_s766_58, c_s766_59, c_s766_60, c_s766_61, c_s767_1, c_s767_101, c_s767_102, c_s767_103, c_s767_151, c_s767_152, c_s767_153, c_s767_154, c_s767_155, c_s767_2, c_s767_201, c_s767_202, c_s767_251, c_s767_51, c_s767_52, c_s768_1, c_s769_101, c_s769_102, c_s769_103, c_s769_104]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1755_503, c_s1755_504, c_s1755_505, c_s1755_506, c_s1755_507, c_s1755_508, c_s1755_509, c_s1755_510, c_s1755_522, c_s1755_700, c_s1755_701, c_s1755_702].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1755_703, c_s1755_704, c_s1755_860, c_s1755_870, c_s1755_890].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1755_900, c_s1755_901, c_s1755_902, c_s1755_903].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s1755_910, c_s1755_97, c_s1755_98, c_s1767_10, c_s1767_11, c_s1767_12, c_s1767_13, c_s1767_14, c_s1767_15, c_s1767_16].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s1767_17, c_s1767_18, c_s1767_19, c_s1767_20, c_s1767_21, c_s1767_22, c_s1767_23, c_s1767_24, c_s1767_25, c_s1767_26, c_s1767_27, c_s1767_28, c_s1767_29, c_s1767_30, c_s1767_31, c_s1767_41, c_s1767_66, c_s1767_67, c_s1767_68, c_s1767_69, c_s1767_70, c_s1767_71, c_s1770_1, c_s1770_10, c_s1770_11, c_s1770_12, c_s1770_13, c_s1770_14, c_s1770_15, c_s1770_16, c_s1770_17, c_s1770_2, c_s1770_25, c_s1770_26, c_s1770_27, c_s1770_3, c_s1770_4, c_s1770_5, c_s1773_1, c_s1773_10, c_s1773_2, c_s1773_20, c_s1773_21, c_s1773_3, c_s1773_31, c_s1773_32, c_s1773_34, c_s1773_38, c_s1773_4, c_s1773_40, c_s1773_45, c_s1773_49, c_s1773_5, c_s1773_6, c_s1773_7, c_s1773_8, c_s1773_9, c_s1774_1, c_s1774_10, c_s1774_100, c_s1774_12, c_s1774_13, c_s1774_14, c_s1774_15, c_s1774_16, c_s1774_17, c_s1774_18, c_s1774_19, c_s1774_2, c_s1774_20, c_s1774_24, c_s1774_3, c_s1774_4, c_s1774_7, c_s1774_8, c_s1775_1, c_s1775_10].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok5 : [c_s1775_11, c_s1775_12, c_s1775_13, c_s1775_18, c_s1775_19, c_s1775_2, c_s1775_20, c_s1775_21, c_s1775_23, c_s1775_24, c_s1775_3, c_s1775_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s765_1, c_s765_101, c_s765_102, c_s765_103, c_s765_151, c_s765_152, c_s765_153, c_s765_154, c_s765_155, c_s765_161, c_s765_2, c_s765_201, c_s765_202, c_s765_203, c_s765_204, c_s765_205, c_s765_206, c_s765_207, c_s765_251, c_s765_252, c_s765_253, c_s765_301, c_s765_302, c_s765_303, c_s765_304, c_s765_305, c_s765_351, c_s765_352, c_s765_353, c_s765_401, c_s765_402].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s765_403, c_s765_404, c_s765_405, c_s765_406, c_s765_451, c_s765_452, c_s765_501, c_s765_51, c_s766_1, c_s766_101, c_s766_102, c_s766_103, c_s766_104, c_s766_105, c_s766_106, c_s766_107, c_s766_108, c_s766_109, c_s766_110, c_s766_111].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s766_112, c_s766_113, c_s766_114, c_s766_115, c_s766_120, c_s766_151, c_s766_152, c_s766_153, c_s766_154, c_s766_155, c_s766_2, c_s766_201, c_s766_202, c_s766_203, c_s766_204, c_s766_205, c_s766_251, c_s766_252, c_s766_253, c_s766_301, c_s766_302, c_s766_303, c_s766_351, c_s766_352, c_s766_353, c_s766_354, c_s766_355, c_s766_356, c_s766_357, c_s766_358, c_s766_401, c_s766_451, c_s766_452].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s766_453, c_s766_454, c_s766_455, c_s766_456, c_s766_457, c_s766_458, c_s766_51, c_s766_52, c_s766_53, c_s766_54, c_s766_55, c_s766_57, c_s766_58, c_s766_59, c_s766_60, c_s766_61, c_s767_1, c_s767_101, c_s767_102, c_s767_103, c_s767_151, c_s767_152, c_s767_153, c_s767_154, c_s767_155, c_s767_2, c_s767_201, c_s767_202, c_s767_251, c_s767_51, c_s767_52, c_s768_1, c_s769_101, c_s769_102, c_s769_103, c_s769_104].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T7.N99

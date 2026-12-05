@@ -1,1079 +1,1418 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T27.S10
 import UsLaw.Cfr.T27.S11
-import UsLaw.Cfr.T27.S8
 import UsLaw.Cfr.T27.S9
-import UsLaw.Usc.T26.S3
+import UsLaw.Cfr.T49.S4
+import UsLaw.Usc.T10.S11
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T19.S0
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T22.S6
 import UsLaw.Usc.T26.S4
-import UsLaw.Usc.T26.S5
-import UsLaw.Usc.T26.S6
-import UsLaw.Usc.T42.S29
+import UsLaw.Usc.T27.S0
+import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Cfr.T27.N5
 open UsLaw
 
-noncomputable def c_s44_248 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.248»,
+noncomputable def c_s555_108 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.108»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.248», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "put up cigars in packages bearing required label classification mark", when := "before withdrawal under this part", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_249 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.249»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.249», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "include lottery device in or on package of cigars", when := "withdrawn under this subpart", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_250 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.250», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "include indecent or immoral picture on package of cigars", when := "withdrawn under this subpart", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_251 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.251»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.251», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "imprint name location of manufacturer on package or label", when := "before withdrawal from customs warehouse", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "state number of cigars on package", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_252 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.252»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.252», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "imprint tax-exempt wording on package or secure label", exc := ["foreign or US possession stamp or sticker affixed"], when := "before withdrawal from customs warehouse", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_253 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.253»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.253», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s44.253», "a", some 0⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "imprint the designation cigars on package or label", when := "before withdrawal of cigars", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s44.253», "b", some 1⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "imprint quantity of cigars contained on package or label", when := "before withdrawal of cigars", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s44.253», "c", some 2⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "imprint small or little classification for small cigars", when := "before withdrawal of cigars", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s44_254 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.254»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.254», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "assign and place distinguishing number on shipping container", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_255 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.255»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.255», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "consign tax-free cigars in manner provided by subpart J", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_256 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.256»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.256», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "prepare notice of removal Form 5200.14 for each shipment", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "assign serial numbers beginning with 1 each January 1", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_257 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.257»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.257», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "forward one copy of Form 5200.14 to TTB officer", exc := ["shipment is exported by parcel post"], when := "promptly after actual withdrawal", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "retain copy of notice for 3 years for inspection", when := "for 3 years following close of calendar year", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "dispose of other copies of Form 5200.14 as required", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_258 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.258»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.258», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "forward copy of Form 5200.14 to armed forces receiving officer", cond := ["cigars withdrawn for armed forces officers for exportation"], quote := "" },
-        { kind := .duty, who := "armed forces receiving officer", what := "execute certificate of receipt and return copy to proprietor", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file returned copy of Form 5200.14 with TTB officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_259 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.259»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.259», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "file two copies of Form 5200.14 with customs director", cond := ["cigars withdrawn for transport to noncontiguous country or possession"], quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "show particulars to associate notice with export declaration", cond := ["copies not filed with export declaration"], quote := "" },
-        { kind := .duty, who := "customs authority", what := "execute certificate of exportation, retain copy, and deliver copy", when := "after vessel or aircraft clears port", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file returned copy of Form 5200.14 with TTB officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_260 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.260», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "furnish copy of Form 5200.14 to Federal department or officer", cond := ["shipment delivered to agency for forwarding to destination"], quote := "" },
-        { kind := .duty, who := "Federal department, agency, or officer", what := "execute certificate of receipt and return copy to proprietor", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file returned copy of Form 5200.14 with TTB officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_261 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.261»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.261», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "furnish two copies of Form 5200.14 to customs director", cond := ["cigars withdrawn for export to contiguous foreign country"], quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "show particulars to associate notice with export declaration", cond := ["copies not filed with export declaration"], quote := "" },
-        { kind := .duty, who := "customs authority", what := "complete certificate of exportation retain copy and transmit copy", when := "after shipment cleared by customs", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file returned copy of Form 5200.14 with TTB officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_262 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.262»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.262», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "forward copy of Form 5200.14 to vessel or aircraft officer", cond := ["cigars withdrawn for Government vessel or aircraft supplies"], quote := "" },
-        { kind := .duty, who := "receiving officer of vessel or aircraft", what := "execute certificate of receipt and return copy to proprietor", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file returned copy of Form 5200.14 with TTB officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_263 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.263»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.263», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "file two copies of Form 5200.14 with customs director", cond := ["cigars withdrawn for commercial vessel or aircraft supplies"], quote := "" },
-        { kind := .duty, who := "customs officer", what := "note discrepancies complete certificate and return copies to director", when := "after inspection and lading", quote := "" },
-        { kind := .duty, who := "district director of customs", what := "execute certificate of clearance, retain copy, and forward copy", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file forwarded copy of Form 5200.14 with TTB officer", quote := "" },
-        { kind := .duty, who := "customs officer", what := "require authorized receiving person to execute certificate of receipt", cond := ["vessel or aircraft does not clear port"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_264 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.264»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.264», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "forward three copies of Form 5200.14 to export warehouse proprietor", cond := ["cigars withdrawn for delivery to export warehouse"], refs := [⟨UsLaw.Cfr.T27.«s44.200», "", none⟩], quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file executed copy of Form 5200.14 with TTB officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_264a : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.264a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.264a», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "forward two copies of Form 5200.14 to zone customs officer", cond := ["cigars withdrawn for delivery to foreign-trade zone"], quote := "" },
-        { kind := .duty, who := "customs officer", what := "execute certificate of receipt retain copy and forward other copy", when := "upon receipt of shipment", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file copy of Form 5200.14 with TTB officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_265 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.265»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.265», "", none⟩, rules := [{ kind := .duty, who := "customs warehouse proprietor", what := "present Form 5200.14 and containers to postal authorities", cond := ["cigars withdrawn for export by parcel post"], quote := "" },
-        { kind := .permission, who := "customs warehouse proprietor", what := "cover multiple cigars delivered at one time under one notice", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "file receipted copy of Form 5200.14 with TTB officer", when := "immediately", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_266 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.266»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.266», "", none⟩, rules := [{ kind := .duty, who := "officer in charge of customs warehouse", what := "execute certificate of receipt on Form 5200.14 copies", cond := ["cigars returned to customs warehouse from export warehouse"], quote := "" },
-        { kind := .duty, who := "officer in charge of customs warehouse", what := "turn over both copies of Form 5200.14 to proprietor", quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "return one copy of Form 5200.14 to export warehouse proprietor", refs := [⟨UsLaw.Cfr.T27.«s44.201», "", none⟩], quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "retain copy for 3 years and make available for inspection", when := "for 3 years following close of calendar year", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s44_267 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s44.267»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s44.267», "", none⟩, rules := [{ kind := .permission, who := "customs warehouse proprietor", what := "return previously withdrawn cigars to warehouse", cond := ["copy of Form 5200.14 promptly filed with TTB officer"], quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "state disposition of remainder and facts on form", cond := ["less than entire shipment returned"], quote := "" },
-        { kind := .duty, who := "customs warehouse proprietor", what := "retain copy for 3 years and make available for inspection", when := "for 3 years after close of calendar year", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_1 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.1», "", none⟩, rules := [{ kind := .other, who := "Part 45 regulations", what := "govern tax-free removal of tobacco products and papers for US use", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_11 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.11», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator Alcohol and Tobacco Tax and Trade Bureau", quote := "" },
-        { kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized under TTB Order 1135.45", quote := "" },
-        { kind := .definition, who := "Armed forces", what := "Army Navy Marine Corps Air Force and Coast Guard", quote := "" },
-        { kind := .definition, who := "Charge of the United States", what := "Federal hospital patient or prisoner cared for at Government expense", quote := "" },
-        { kind := .definition, who := "Chewing tobacco", what := "leaf tobacco not intended to be smoked", quote := "" },
-        { kind := .definition, who := "Cigar", what := "tobacco roll wrapped in tobacco leaf or substance containing tobacco", quote := "" },
-        { kind := .definition, who := "Cigarette", what := "roll of tobacco wrapped in non-tobacco paper or resembling cigarette", quote := "" },
-        { kind := .definition, who := "Cigarette paper", what := "non-tobacco paper or material prepared for cigarette wrapper", quote := "" },
-        { kind := .definition, who := "Cigarette tube", what := "cigarette paper made into hollow cylinder for making cigarettes", quote := "" },
-        { kind := .definition, who := "Factory", what := "premises of manufacturer of tobacco products or cigarette papers", quote := "" },
-        { kind := .definition, who := "Federal agency", what := "department or agency of US Government including Red Cross", quote := "" },
-        { kind := .definition, who := "Large cigarettes", what := "cigarettes weighing more than three pounds per thousand", quote := "" },
-        { kind := .definition, who := "Large cigars", what := "cigars weighing more than three pounds per thousand", quote := "" },
-        { kind := .definition, who := "Manufacturer of cigarette papers and tubes", what := "person manufacturing cigarette paper or tubes except for personal use", quote := "" },
-        { kind := .definition, who := "Manufacturer of tobacco products", what := "person manufacturing cigars cigarettes smokeless pipe or roll-your-own tobacco", quote := "" },
-        { kind := .definition, who := "Package", what := "immediate container of tobacco products offered to ultimate consumer", quote := "" },
-        { kind := .definition, who := "Person", what := "individual partnership association company corporation estate or trust", quote := "" },
-        { kind := .definition, who := "Pipe tobacco", what := "tobacco suitable and likely offered for smoking in pipe", quote := "" },
-        { kind := .definition, who := "Removal or remove", what := "removal of tobacco products or papers from factory", quote := "" },
-        { kind := .definition, who := "Roll-your-own tobacco", what := "tobacco suitable and likely offered for making cigarettes cigars wrappers", quote := "" },
-        { kind := .definition, who := "Sale price", what := "price for which large cigars are sold by manufacturer", refs := [⟨UsLaw.Cfr.T27.«s40.22», "", none⟩, ⟨UsLaw.Cfr.T27.«s41.39», "", none⟩], quote := "" },
-        { kind := .definition, who := "Small cigarettes", what := "cigarettes weighing not more than three pounds per thousand", quote := "" },
-        { kind := .definition, who := "Small cigars", what := "cigars weighing not more than three pounds per thousand", quote := "" },
-        { kind := .definition, who := "Smokeless tobacco", what := "chewing tobacco or snuff", quote := "" },
-        { kind := .definition, who := "Snuff", what := "finely cut ground or powdered non-smoked tobacco", quote := "" },
-        { kind := .definition, who := "This chapter", what := "Chapter I title 27 Code of Federal Regulations", quote := "" },
-        { kind := .definition, who := "Tobacco products", what := "cigars cigarettes smokeless tobacco pipe tobacco and roll-your-own tobacco", quote := "" },
-        { kind := .definition, who := "United States", what := "States and the District of Columbia", scope := "geographical", quote := "" },
-        { kind := .definition, who := "U.S.C.", what := "United States Code", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.11», "2", some 0⟩, rules := [] }],
-    worded := [none, some 0] }
-
-noncomputable def c_s45_21 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.21», "a", some 0⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use alternate method or procedure in lieu of prescribed method", cond := ["specifically approved by appropriate TTB officer"], refs := [⟨UsLaw.Cfr.T27.«s45.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s45.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s45.21», "a/3", some 3⟩], quote := "" },
-        { kind := .power, who := "appropriate TTB officer", what := "approve alternate method or procedure subject to stated conditions", cond := ["good cause", "affords equivalent security", "lawful and no increased cost"], refs := [⟨UsLaw.Cfr.T27.«s45.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s45.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s45.21», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.21», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.21», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.21», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.21», "b", some 4⟩, rules := [{ kind := .prohibition, who := "appropriate TTB officer", what := "authorize alternate method relating to bond or tax assessment payment", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "submit written application describing proposed alternate method", cond := ["manufacturer desires to employ alternate method"], quote := "" },
-        { kind := .prohibition, who := "manufacturer", what := "employ alternate method or procedure | until: application approved by appropriate TTB officer", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "comply with terms of approved application", when := "during authorization period", quote := "" },
-        { kind := .power, who := "appropriate TTB officer", what := "withdraw authorization for alternate method or procedure", when := "revenue jeopardized or administration hindered", quote := "" },
-        { kind := .duty, who := "manufacturer", what := "retain authorization as part of records for 3 years", when := "for 3 years following close of calendar year", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.108», "a", some 0⟩, rules := [{ kind := .permission, who := "customs officer", what := "release imported explosive materials upon proof of status", refs := [⟨UsLaw.Cfr.T27.«s555.103», "", none⟩], quote := "may be released from customs custody to" },
+        { kind := .duty, who := "licensed importer or user permittee", what := "furnish customs officer certified copy of license or permit", refs := [⟨UsLaw.Cfr.T27.«s555.103», "", none⟩], quote := "Proof of status must be made by" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.108», "b", some 1⟩, rules := [{ kind := .permission, who := "nonlicensee or nonpermittee", what := "import commercially manufactured black powder up to 50 pounds for antiques", amt := "at most 50 pounds", quote := "nonlicensee or nonpermittee may import or" },
+        { kind := .permission, who := "customs officer", what := "release black powder upon submission of completed ATF F 5400.3", quote := "black powder may be released from customs" },
+        { kind := .duty, who := "importer", what := "dispose of executed ATF F 5400.3 per form instructions", quote := "disposition of the executed ATF F 5400.3" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.108», "c", some 2⟩, rules := [{ kind := .other, who := "§", what := "section provisions are in addition to 27 CFR Part 447", quote := "provisions of this section are in addition" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.108», "d", some 3⟩, rules := [{ kind := .other, who := "§", what := "see § 555.183 for importation of plastic explosives", refs := [⟨UsLaw.Cfr.T27.«s555.183», "", none⟩], quote := "importation of plastic explosives into the United" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.108», "e", some 4⟩, rules := [{ kind := .other, who := "§", what := "see § 555.109 for marking of imported explosive materials", refs := [⟨UsLaw.Cfr.T27.«s555.109», "", none⟩], quote := "marking of imported explosive materials, see §" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s45_22 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.22», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "approve methods of operation other than specified", cond := ["officer finds emergency exists", "proposed variations are necessary", "a/1", "a/2", "a/3"], refs := [⟨UsLaw.Cfr.T27.«s45.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s45.22», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s45.22», "a/3", some 3⟩], quote := "may approve methods of operation other" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.22», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.22», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.22», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.22», "b", some 4⟩, rules := [{ kind := .effect, who := "authority for variations", what := "terminate automatically", cond := ["failure to comply in good faith"], quote := "Failure to comply in good faith" },
-        { kind := .duty, who := "manufacturer", what := "fully comply with prescribed regulatory requirements", cond := ["authority for variations terminated"], quote := "manufacturer thereupon shall fully comply with" },
-        { kind := .power, who := "appropriate TTB officer", what := "withdraw authority for variations", cond := ["revenue jeopardized or administration hindered"], quote := "Authority for any variations may be" },
-        { kind := .duty, who := "manufacturer", what := "submit written application to appropriate TTB officer", cond := ["manufacturer desires to employ variation"], quote := "manufacturer must submit a written application" },
-        { kind := .duty, who := "manufacturer", what := "describe proposed variations and set forth reasons", quote := "application shall describe the proposed variations" },
-        { kind := .prohibition, who := "manufacturer", what := "employ variations | until: application has been approved", quote := "Variations shall not be employed until" },
-        { kind := .duty, who := "manufacturer", what := "retain authorization for three years following year operation concluded", amt := "3 years", quote := "manufacturer shall retain, as part of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s45_23 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.23», "", none⟩, rules := [{ kind := .permission, who := "appropriate TTB officer", what := "enter premises in daytime to examine articles", scope := "premises where removed articles kept", quote := "may enter in the daytime any" },
-        { kind := .permission, who := "appropriate TTB officer", what := "enter premises open at night", when := "while so open", scope := "premises open at night", quote := "may enter them, while so" },
-        { kind := .penalty, who := "owner or superintendent of premises", what := "be liable to penalties prescribed by law", cond := ["refuses to admit officer or permit examination"], quote := "shall be liable to the penalties" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_24 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.24», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "be liable to penalties prescribed by law", cond := ["corruptly or forcibly hinders administration", "intimidates officer", "forcibly rescues seized property"], quote := "shall be liable to the penalties" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_25 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.25», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "be subject to criminal penalties and forfeiture", cond := ["with intent to defraud US", "purchases, receives, possesses, disposes diverted articles"], quote := "shall be subject to the criminal" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_26 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.26», "", none⟩, rules := [{ kind := .effect, who := "regulatory authorities of Administrator in part", what := "be delegated to appropriate TTB officers", quote := "authorities of the Administrator contained in" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_27 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.27», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "prescribe all forms required by this part", quote := "authorized to prescribe all forms required" },
-        { kind := .duty, who := "person", what := "furnish all information required by each form", quote := "You must furnish all of the" },
-        { kind := .duty, who := "person", what := "file each form in accordance with instructions", quote := "You must file each form in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.27», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s45_31 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.31», "a", some 0⟩, rules := [{ kind := .permission, who := "manufacturer", what := "remove tobacco articles without tax for Federal agency", cond := ["a/1 or a/2 or a/3"], refs := [⟨UsLaw.Cfr.T27.«s45.31», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s45.31», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s45.31», "a/3", some 5⟩], quote := "may remove tobacco products or cigarette" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.31», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.31», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.31», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.31», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.31», "a/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.31», "b", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "sell removed tobacco articles after removal", exc := ["articles described in a/3 sold incident to law enforcement"], refs := [⟨UsLaw.Cfr.T27.«s45.31», "a/3", some 5⟩], quote := "may not be sold after their" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s45_32 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.32», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make removals under bond covering factory operations", refs := [⟨UsLaw.Usc.T26.«s5711», "", none⟩], quote := "Removals of tobacco products, and cigarette" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_33 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.33», "", none⟩, rules := [{ kind := .permission, who := "person", what := "return removed articles to factory without supervision", quote := "may be returned to the factory" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_34 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.34», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "notify officer, furnish details, and pay tax or claim remission", when := "immediately upon receiving information of loss", refs := [⟨UsLaw.Cfr.T27.«s45.36», "", none⟩], quote := "manufacturer shall notify the appropriate TTB" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_35 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.35», "", none⟩, rules := [{ kind := .effect, who := "manufacturer removing articles", what := "be liable for tax until received by Federal agency", refs := [⟨UsLaw.Usc.T26.«s5701», "", none⟩], quote := "shall be liable for the taxes" },
-        { kind := .effect, who := "person possessing articles in violation", what := "be liable for tax equal to tax on articles", refs := [⟨UsLaw.Usc.T26.«s5751», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s5751», "a/2", some 4⟩], quote := "shall be liable for a tax" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_36 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.36», "", none⟩, rules := [{ kind := .duty, who := "taxpayer", what := "pay due tax to appropriate TTB officer with identification", quote := "Any tax which becomes due and" },
-        { kind := .permission, who := "manufacturer", what := "pay liability by adjustment in Form 5000.24", quote := "may pay any tax for which" },
-        { kind := .effect, who := "fractional part of a cent", what := "be disregarded unless one-half cent or more", quote := "fractional part of a cent shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_37 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.37», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "ascertain and assess unpaid tax against nonpaying person", refs := [⟨UsLaw.Usc.T26.«s6501», "", none⟩], quote := "tax shall be ascertained and assessed" },
-        { kind := .prohibition, who := "appropriate TTB officer", what := "assess tax before affording 45 days notice", exc := ["delay jeopardizes collection, amount nominal, or mathematical error"], amt := "45 days", quote := "no such assessment shall be made" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_41 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.41», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "package articles securely to contain items and marks", when := "before removal under this part", quote := "All tobacco products, and cigarette papers" },
-        { kind := .prohibition, who := "manufacturer", what := "include lottery devices or indecent representations on package", quote := "No package of tobacco products, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_42 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.42», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint or affix required mark on every package", when := "before removal from factory", refs := [⟨UsLaw.Cfr.T27.«s40.65», "", none⟩], quote := "Every package of tobacco products shall" },
-        { kind := .duty, who := "manufacturer", what := "notify officer of name and means to identify factory", when := "before using alternative mark", quote := "manufacturer shall notify the appropriate TTB" },
-        { kind := .duty, who := "appropriate TTB officer", what := "return approved copies of notice to manufacturer", cond := ["approved by officer"], quote := "that officer shall return approved copies" },
-        { kind := .duty, who := "manufacturer", what := "retain approved notice copy in factory records", scope := "each factory operated by manufacturer", quote := "copy of the approved notice shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_43 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.43», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint designation chewing tobacco or snuff on package", when := "before removal under this part", quote := "Every package of chewing tobacco or" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.43», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint clear statement of actual pounds and ounces", when := "before removal under this part", quote := "Every package of chewing tobacco or" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s45_44 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.44», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.44», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint designation cigars on package", when := "before removal under this part", quote := "The designation “cigars”;" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.44», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint quantity of cigars contained on package", when := "before removal under this part", quote := "The quantity of cigars contained in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.44», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint classification small or little on small cigar package", when := "before removal under this part", quote := "For small cigars, the classification of" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s45_45 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.45», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint cigarettes, quantity, and tax classification on package", when := "before removal under this part", quote := "Every package of cigarettes shall, before" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_45a : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.45a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.45a», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint designation pipe tobacco on package", when := "before removal subject to tax", quote := "Every package of pipe tobacco shall," }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.45a», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint pounds and ounces of pipe tobacco on package", when := "before removal subject to tax", quote := "Every package of pipe tobacco shall," }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s45_45b : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.45b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.45b», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint applicable designation on roll-your-own package", when := "before removal subject to tax", quote := "Every package of roll-your-own tobacco," }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.45b», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint statement of actual weight on package", when := "before removal subject to tax", quote := "Before removal subject to tax, roll-your-own" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s45_45c : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.45c»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.45c», "a", some 0⟩, rules := [{ kind := .permission, who := "manufacturer", what := "remove noncompliant packages bearing Class L or J", cond := ["packages were in use prior to June 22, 2009"], when := "June 22, 2009, through March 23, 2010", refs := [⟨UsLaw.Cfr.T27.«s45.45a», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s45.45b», "a", some 0⟩], quote := "may remove packages of pipe tobacco" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.45c», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "remove roll-your-own tobacco without compliant designations", when := "June 22, 2009, through March 23, 2010", refs := [⟨UsLaw.Cfr.T27.«s45.45b», "", none⟩], quote := "manufacturer may remove roll-your-own tobacco" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s45_46 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.46», "", none⟩, rules := [{ kind := .duty, who := "manufacturer", what := "imprint tax-exempt label on package", exc := ["articles described in s45.31(a)(3)"], refs := [⟨UsLaw.Cfr.T27.«s45.31», "a/3", some 5⟩], quote := "every package of tobacco products, and" }] }],
-    worded := [none] }
-
-noncomputable def c_s45_51 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s45.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s45.51», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "keep supporting record of removals with required entries", when := "at time of removal", refs := [⟨UsLaw.Cfr.T27.«s45.51», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s45.51», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s45.51», "a/3", some 3⟩, ⟨UsLaw.Cfr.T27.«s45.51», "a/4", some 4⟩], quote := "keep a supporting record of such" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.51», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.51», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.51», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.51», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.51», "b", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "note returned articles in supporting record", cond := ["articles returned to factory"], quote := "returns must be noted in the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.51», "c", some 6⟩, rules := [{ kind := .effect, who := "copies of invoices", what := "be considered supporting record", cond := ["kept at factory containing required removal information"], quote := "copies will be considered the supporting" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s45.51», "d", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "retain supporting record for 3 years following covered year", amt := "3 years", quote := "manufacturer must retain the supporting record" },
-        { kind := .duty, who := "manufacturer", what := "make supporting record available for inspection upon request", quote := "record must be made available for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s46_1 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.1», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "relate to limitations on refund or credit of tax", refs := [⟨UsLaw.Usc.T26.«s6423», "", none⟩, ⟨UsLaw.Usc.T26.«stE», "ch52", some 46⟩], quote := "The regulations in this subpart relate" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_10 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.10», "", none⟩, rules := [{ kind := .duty, who := "claimant or owner", what := "accompany claim with executed bond on TTB Form 5620.10", cond := ["articles not sold or contracted for sale"], quote := "must be accompanied by a bond" },
-        { kind := .effect, who := "bond", what := "be conditioned on no shifting of tax burden", quote := "Such bond shall be conditioned that" },
-        { kind := .effect, who := "penal sum", what := "be not less than claimed tax on unsold articles", quote := "penal sum shall not be less" },
-        { kind := .duty, who := "claimant or owner", what := "give bond with corporate surety or collateral security", quote := "Bonds required by this subpart shall" },
-        { kind := .duty, who := "claimant or owner", what := "file separate bond for each claim", quote := "separate bond must be filed for" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_101 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "a", some 0⟩, rules := [{ kind := .duty, who := "tobacco manufacturer or export proprietor", what := "pay special tax and file return on Form 5630.5t", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "TTB Form 5630.5t", what := "include name of taxpayer", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "TTB Form 5630.5t", what := "include trade names of taxable businesses", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "TTB Form 5630.5t", what := "include employer identification number", refs := [⟨UsLaw.Cfr.T27.«s46.102», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "TTB Form 5630.5t", what := "include exact location of place of business", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "TTB Form 5630.5t", what := "include classes of special tax to which subject", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "TTB Form 5630.5t", what := "include ownership and control information", exc := ["\"information previously provided to TTB remains current\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "b/1", some 8⟩, rules := [{ kind := .duty, who := "taxpayer", what := "file one Form 5630.5t covering all locations and tax classes", cond := ["\"subject to special tax at multiple locations\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "b/2", some 9⟩, rules := [{ kind := .duty, who := "taxpayer", what := "prepare in duplicate and attach list showing each location", cond := ["\"subject to special tax at multiple locations\""], quote := "" },
-        { kind := .duty, who := "taxpayer", what := "retain copy of list at principal business place for 3 years", cond := ["\"subject to special tax at multiple locations\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "c", some 10⟩, rules := [{ kind := .duty, who := "signing party", what := "sign Form 5630.5t as principal, fiduciary, or authorized agent", quote := "" },
-        { kind := .duty, who := "agent", what := "file power of attorney authorizing act for return to be accepted", cond := ["\"signed by an agent or attorney\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.101», "d", some 11⟩, rules := [{ kind := .duty, who := "taxpayer", what := "include written declaration that return is executed under perjury penalties", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s46_102 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.102», "a", some 0⟩, rules := [{ kind := .duty, who := "taxpayer", what := "show employer identification number on each special tax return", quote := "" },
-        { kind := .penalty, who := "taxpayer", what := "penalty under 27 CFR 70.113 for failure to include EIN", refs := [⟨UsLaw.Cfr.T27.«s70.113», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.102», "b", some 1⟩, rules := [{ kind := .duty, who := "taxpayer", what := "apply on Form SS-4 for EIN if not already assigned", when := "\"no later than 7 days after\"", quote := "" },
-        { kind := .prohibition, who := "taxpayer", what := "apply for or be assigned more than one EIN", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s46_103 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.103», "", none⟩, rules := [{ kind := .duty, who := "tobacco manufacturer or export proprietor", what := "file return and pay tax on commencing and annually by July 1", when := "\"on or before July 1\"", quote := "" },
-        { kind := .effect, who := "special tax return", what := "treated as timely filed if properly mailed before due date", quote := "" },
-        { kind := .effect, who := "postmark date", what := "established by registration date or sender certified mail receipt", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_104 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.104», "", none⟩, rules := [{ kind := .duty, who := "payer", what := "pay special tax in cash, check, or money order", quote := "Payment of special tax must be made" },
-        { kind := .effect, who := "tenderer", what := "remains liable if check or money order not honored", cond := ["check or money order is not honored"], quote := "will remain liable for the payment" },
-        { kind := .penalty, who := "tenderer", what := "pay 1 percent penalty, or $5 or amount", exc := ["issued in good faith with reasonable cause"], amt := "1 percent, min $5 or check amount", quote := "there must be paid as penalty" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_105 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.105», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "issue receipt to taxpayer", cond := ["cash received or taxpayer requests receipt"], refs := [⟨UsLaw.Cfr.T27.«s46.106», "", none⟩], quote := "will issue a receipt to a taxpayer" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_106 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.106», "", none⟩, rules := [{ kind := .prohibition, who := "appropriate TTB officer", what := "issue receipt in lieu of special tax stamp", refs := [⟨UsLaw.Cfr.T27.«s46.116», "", none⟩], quote := "No receipt will be issued in lieu" },
-        { kind := .permission, who := "appropriate TTB officer", what := "give receipt pending stamp or for prior tax year", quote := "A receipt may be given only" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_107 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.107», "a", some 0⟩, rules := [{ kind := .penalty, who := "required filer", what := "pay delinquency penalty for failure to file return", exc := ["failure due to reasonable cause"], amt := "5 percent per month, max 25 percent", refs := [⟨UsLaw.Cfr.T27.«s46.103», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.109», "", none⟩], quote := "must pay, in addition to the tax" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.107», "b", some 1⟩, rules := [{ kind := .penalty, who := "taxpayer", what := "pay penalty for failure to pay tax", exc := ["failure due to reasonable cause"], amt := "0.5 percent per month, max 25 percent", refs := [⟨UsLaw.Cfr.T27.«s46.103», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.109», "", none⟩], quote := "must pay a penalty, in addition" },
-        { kind := .penalty, who := "required payer", what := "fine not more than $5,000 or imprisonment", cond := ["willfully fails to pay tax"], amt := "max $5000, max 2 years imprisonment", quote := "shall be fined not more than $5,000" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.107», "c", some 2⟩, rules := [{ kind := .effect, who := "taxpayer", what := "reduce failure-to-file penalty by failure-to-pay penalty", when := "both penalties apply to same month", refs := [⟨UsLaw.Cfr.T27.«s46.107», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s46.107», "b", some 1⟩], quote := "will be reduced by the amount" },
-        { kind := .effect, who := "taxpayer", what := "substitute lower amount required if less than shown", cond := ["amount required is less than shown"], refs := [⟨UsLaw.Cfr.T27.«s46.107», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s46.107», "b", some 1⟩], quote := "will be applied by substituting that lower" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s46_108 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.108»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.108», "a", some 0⟩, rules := [{ kind := .effect, who := "taxpayer", what := "interest accrues daily on unpaid special tax", when := "from due date to date paid", quote := "Interest is due on unpaid special tax" },
-        { kind := .effect, who := "taxpayer", what := "interest accruing after December 31, 1982 compounds daily", when := "after December 31, 1982", quote := "is compounded daily" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.108», "b", some 1⟩, rules := [{ kind := .procedure, who := "appropriate TTB officer", what := "provide interest rate information when requested", refs := [⟨UsLaw.Usc.T26.«s6621», "b", some 7⟩], quote := "will provide information, when requested" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s46_109 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.109», "", none⟩, rules := [{ kind := .procedure, who := "appropriate TTB officer", what := "assert and collect delinquency penalties", exc := ["reasonable cause for delay is clearly established"], refs := [⟨UsLaw.Cfr.T27.«s46.103», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.107», "", none⟩], quote := "delinquency penalties specified in § 46.107" },
-        { kind := .procedure, who := "taxpayer", what := "submit written statement under penalty of perjury", cond := ["desires to have penalties waived"], quote := "must submit with the return a written" },
-        { kind := .power, who := "appropriate TTB officer", what := "waive addition to tax for reasonable cause", cond := ["delinquency due to reasonable cause without neglect"], quote := "the addition to the tax will" },
-        { kind := .effect, who := "taxpayer", what := "delay is due to reasonable cause", cond := ["exercised ordinary business care and prudence"], quote := "delay is due to reasonable cause" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_11 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.11», "a", some 0⟩, rules := [{ kind := .permission, who := "bond giver", what := "give surety bonds only with certified corporate sureties", quote := "" },
-        { kind := .power, who := "Secretary of the Treasury", what := "prescribe limitations concerning corporate sureties in Circular 570", quote := "" },
-        { kind := .prohibition, who := "surety", what := "have any interest whatever in the bonded business", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.11», "b", some 1⟩, rules := [{ kind := .duty, who := "bond filer", what := "accompany bond with power of attorney", when := "\"at the time of filing\"", quote := "" },
-        { kind := .power, who := "appropriate TTB officer", what := "require additional evidence of authority to execute bond", when := "\"whenever he or she deems it necessary\"", quote := "" },
-        { kind := .procedure, who := "power of attorney", what := "be prepared on surety form under corporate seal", quote := "" },
-        { kind := .duty, who := "bond filer", what := "accompany non-manually signed power of attorney with validity certificate", cond := ["\"submitted is other than manually signed\""], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.11», "c", some 2⟩, rules := [{ kind := .other, who := "Federal Register", what := "publish Circular 570 annually and supplemental changes periodically", when := "\"annually on the first business day\"", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s46_116 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.116», "a", some 0⟩, rules := [{ kind := .duty, who := "TTB", what := "issue designated special tax stamp upon proper return", refs := [⟨UsLaw.Cfr.T27.«s46.101», "b/2", some 9⟩], quote := "taxpayer will be issued an appropriately designated" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.116», "b", some 1⟩, rules := [{ kind := .duty, who := "taxpayer", what := "verify and forward stamps to designated businesses", refs := [⟨UsLaw.Cfr.T27.«s46.101», "b/2", some 9⟩], quote := "taxpayer must verify that there is one" },
-        { kind := .duty, who := "taxpayer", what := "return incorrect stamps to appropriate TTB officer", refs := [⟨UsLaw.Cfr.T27.«s46.120», "", none⟩], quote := "Incorrect stamps must be returned to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.116», "c", some 2⟩, rules := [{ kind := .duty, who := "person holding stamp", what := "keep stamp available for inspection during business hours", quote := "must be kept available for inspection" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s46_117 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.117», "", none⟩, rules := [{ kind := .duty, who := "taxpayer", what := "immediately notify issuing TTB officer of loss", cond := ["stamp has been lost or destroyed"], quote := "must immediately notify the TTB officer" },
-        { kind := .duty, who := "appropriate TTB officer", what := "issue certificate in lieu of lost stamp", cond := ["taxpayer submits satisfactory affidavit"], quote := "Certificate in Lieu of Lost or Destroyed" },
-        { kind := .duty, who := "taxpayer", what := "keep certificate available for inspection", refs := [⟨UsLaw.Cfr.T27.«s46.116», "c", some 2⟩], quote := "certificate must be kept available for inspection" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_118 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.118», "", none⟩, rules := [{ kind := .effect, who := "taxpayer", what := "subpart provisions apply to certificates in lieu", refs := [⟨UsLaw.Cfr.T27.«s46.117», "", none⟩], quote := "apply as well to certificates in lieu" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_119 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.119»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.119», "", none⟩, rules := [{ kind := .duty, who := "taxpayer", what := "examine stamp and return incorrect stamp with statement", quote := "taxpayer must examine it to ensure that" },
-        { kind := .duty, who := "appropriate TTB officer", what := "compare data, correct office error, and return stamp", cond := ["error was made in TTB office"], quote := "compare the data on the stamp" },
-        { kind := .duty, who := "appropriate TTB officer", what := "require taxpayer to file amended return and explanation", cond := ["error was in taxpayer's preparation"], quote := "will require the taxpayer to file" },
-        { kind := .duty, who := "appropriate TTB officer", what := "correct stamp and return to taxpayer", when := "on receipt of amended return and explanation", quote := "will make the proper correction on" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_12 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.12», "", none⟩, rules := [{ kind := .permission, who := "principal", what := "pledge and deposit guaranteed transferable securities instead of corporate surety", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_120 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.120», "", none⟩, rules := [{ kind := .duty, who := "TTB officer", what := "require taxpayer to surrender stamp and amend return", cond := ["officer discovers material error on stamp"], refs := [⟨UsLaw.Cfr.T27.«s46.101», "", none⟩], quote := "will require the taxpayer to surrender" },
-        { kind := .duty, who := "TTB officer", what := "make correction on stamp and return to taxpayer", when := "on receipt of amended return and explanation", quote := "officer will make the proper correction" },
-        { kind := .duty, who := "TTB officer", what := "instruct taxpayer to return stamp under § 46.119", cond := ["error is on multiple-location stamp"], refs := [⟨UsLaw.Cfr.T27.«s46.101», "b", some 7⟩, ⟨UsLaw.Cfr.T27.«s46.119», "", none⟩], quote := "will instruct the taxpayer to return" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_126 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.126», "a", some 0⟩, rules := [{ kind := .duty, who := "taxpayer", what := "file amended return and attach stamp for endorsement", cond := ["change in corporate, firm, or trade name"], quote := "taxpayer must file an amended special" },
-        { kind := .exemption, who := "taxpayer", what := "paying new special tax on name change", quote := "No new special tax is required" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.126», "b", some 1⟩, rules := [{ kind := .duty, who := "taxpayer", what := "file amended return and attach stamps within 30 days", cond := ["change in location of taxable business"], when := "within 30 days after change", quote := "taxpayer must, within 30 days after" },
-        { kind := .exemption, who := "taxpayer", what := "paying new special tax on location change", cond := ["amended return filed within 30 days"], quote := "No new special tax is required to be paid. However" },
-        { kind := .duty, who := "taxpayer", what := "pay new special tax and obtain new stamp", cond := ["amended return not filed within 30 days"], quote := "required to pay a new special tax" },
-        { kind := .permission, who := "taxpayer", what := "deliver amended single-location return and stamp locally", quote := "taxpayer may deliver the amended return" },
-        { kind := .duty, who := "taxpayer", what := "forward relocation attachment and old stamp with return", cond := ["original return covered multiple locations"], refs := [⟨UsLaw.Cfr.T27.«s46.101», "b", some 7⟩], quote := "must forward with the amended return" },
-        { kind := .duty, who := "appropriate TTB officer", what := "endorse stamp and return it to taxpayer", cond := ["return is submitted within 30 days"], when := "within 30 days", quote := "will, if the return is submitted" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s46_127 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "a", some 0⟩, rules := [{ kind := .effect, who := "special tax stamp", what := "personal to recipient and non-transferable", quote := "personal to the one to whom issued" },
-        { kind := .duty, who := "successor", what := "pay new special tax and obtain stamp", cond := ["change in ownership of special-tax payer"], quote := "successor must pay a new special" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "b", some 7⟩, rules := [{ kind := .exemption, who := "corporation", what := "paying new special tax on stock change", quote := "following changes do not require payment" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "c", some 10⟩, rules := [{ kind := .exemption, who := "successor", what := "carry on business without paying new special tax", cond := ["successor files Form 5630.5t within 30 days"], refs := [⟨UsLaw.Cfr.T27.«s46.127», "d", some 11⟩], quote := "without paying a new special tax" },
-        { kind := .effect, who := "successor", what := "liable for special tax from commencement month", cond := ["fails to register succession within 30 days"], quote := "liable for special tax computed from" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "d", some 11⟩, rules := [{ kind := .effect, who := "successor", what := "right of succession passes in specified circumstances", refs := [⟨UsLaw.Cfr.T27.«s46.127», "c", some 10⟩, ⟨UsLaw.Cfr.T27.«s46.127», "d/1", some 12⟩, ⟨UsLaw.Cfr.T27.«s46.127», "d/2", some 13⟩, ⟨UsLaw.Cfr.T27.«s46.127», "d/3", some 14⟩, ⟨UsLaw.Cfr.T27.«s46.127», "d/4", some 15⟩], quote := "right of succession referred to in paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "d/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "d/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "d/3", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.127», "d/4", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s46_13 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.13», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "approve all bonds required by this subpart", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_131 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.131», "", none⟩, rules := [{ kind := .duty, who := "taxpayer", what := "submit amended return and remittance for error", cond := ["return and tax paid for incorrect period or class"], refs := [⟨UsLaw.Cfr.T27.«s46.132», "", none⟩], quote := "taxpayer must prepare a corrected TTB" },
-        { kind := .permission, who := "appropriate TTB officer", what := "allow credit for incorrectly paid tax", cond := ["incorrect stamp surrendered with credit request"], refs := [⟨UsLaw.Usc.T26.«s6511», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.132», "", none⟩], quote := "may be allowed as a credit" },
-        { kind := .permission, who := "appropriate TTB officer", what := "refund excess incorrectly paid tax", cond := ["taxpayer files corrected return with remittance"], refs := [⟨UsLaw.Cfr.T27.«s46.132», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.136», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.137», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.138», "", none⟩], quote := "may be refunded pursuant to §§ 46.136" },
-        { kind := .effect, who := "TTB", what := "issue new stamp only for current liability period", quote := "new stamp will be issued only" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_132 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.132»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.132», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "credit tax paid for incorrect stamp", cond := ["amended return filed and incorrect stamp surrendered"], quote := "may credit the tax (including additions" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.132», "b", some 1⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "credit tax paid against correct tax upon difference remittance", cond := ["correct tax exceeds incorrect tax paid"], quote := "may credit the tax paid against" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.132», "c", some 2⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "advise taxpayer to file claim for refund", cond := ["tax paid exceeds amount due"], refs := [⟨UsLaw.Cfr.T27.«s46.136», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.137», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.138», "", none⟩], quote := "will advise the taxpayer to file" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s46_136 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.136»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.136», "", none⟩, rules := [{ kind := .procedure, who := "claimant", what := "file claim for abatement or refund on Form 5620.8", quote := "must be filed on TTB Form" },
-        { kind := .procedure, who := "claimant", what := "attach stamp or explain why stamp cannot be submitted", cond := ["refund is for special tax with stamp issued"], quote := "either the stamp must be attached" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_137 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.137», "", none⟩, rules := [{ kind := .prohibition, who := "appropriate TTB officer", what := "allow refund claim filed after statutory deadline", when := "later of 3 yrs filing or 2 yrs payment", quote := "No claim for the refund of" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_138 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.138»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.138», "", none⟩, rules := [{ kind := .right, who := "discontinuing dealer", what := "refund of special tax for unexpired portion", quote := "not entitled to a refund of" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_14 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.14», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "terminate liability on TTB Form 5620.10 upon satisfactory evidence", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_15 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.15», "", none⟩, rules := [{ kind := .procedure, who := "securities of the United States", what := "be released only under 31 CFR part 225", refs := [⟨UsLaw.Cfr.T27.«s46.12», "", none⟩], quote := "" },
-        { kind := .duty, who := "appropriate TTB officer", what := "fix release dates when satisfied securities may be released", quote := "" },
-        { kind := .power, who := "appropriate TTB officer", what := "extend date of release for proper cause", when := "\"prior to the release of such securities\"", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_16 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.16», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "fine and imprisonment for false claims, statements, or documents", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_161 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.161», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "govern dealer activities regarding tobacco products", quote := "The regulations in this subpart relate" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_162 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.162»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.162», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "applies in the States and District of Columbia", scope := "United States and District of Columbia", quote := "shall apply in the several States" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_163 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.163», "", none⟩, rules := [{ kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized under TTB Order 1135.46", quote := "An officer or employee of the" },
-        { kind := .definition, who := "Dealer", what := "person selling or offering cigars or cigarettes after removal", quote := "Any person who sells, or offers" },
-        { kind := .definition, who := "Manufacturer of tobacco products", what := "person manufacturing cigars, cigarettes, smokeless, pipe, or roll-your-own", refs := [⟨UsLaw.Cfr.T27.«s46.163», "1", some 0⟩, ⟨UsLaw.Cfr.T27.«s46.163», "2", some 1⟩], quote := "Any person who manufactures cigars" },
-        { kind := .definition, who := "Package", what := "container in which tobacco products are put up", quote := "" },
-        { kind := .definition, who := "Person", what := "individual, partnership, association, company, corporation, estate, or trust", quote := "" },
-        { kind := .definition, who := "Removal or remove", what := "removal from factory or release from Customs custody", quote := "" },
-        { kind := .definition, who := "Tobacco Products", what := "cigars, cigarettes, smokeless tobacco, pipe, and roll-your-own", quote := "Cigars, cigarettes, smokeless tobacco, pipe" },
-        { kind := .definition, who := "U.S.C.", what := "The United States Code", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.163», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.163», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s46_164 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.164»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.164», "", none⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "enter daytime premises to examine tobacco products", when := "daytime", quote := "may enter in the daytime any" },
-        { kind := .power, who := "appropriate TTB officer", what := "enter night-open premises to perform official duties", when := "open at night", quote := "may enter them, while so" },
-        { kind := .penalty, who := "owner or superintendent", what := "penalties prescribed by law for refusing officer entry", cond := ["refuses entry or examination of products"], quote := "shall be liable to the penalties" },
-        { kind := .duty, who := "vending machine operator", what := "make machine tobacco products available for inspection", when := "upon request of appropriate TTB officer", quote := "Operators of vending machines shall make" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_165 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.165», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "penalties prescribed by law for hindering administration or rescue", cond := ["obstructs officer or rescues seized property"], quote := "shall be liable to the penalties" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_166 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.166»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.166», "a", some 0⟩, rules := [{ kind := .duty, who := "dealer", what := "deal only in proper packages bearing marks or notices", quote := "must be in proper packages which" },
-        { kind := .permission, who := "dealer", what := "sell at retail from proper package", cond := ["products remain until removed by customer"], quote := "Tobacco products may be sold, or" },
-        { kind := .duty, who := "vending machine operator", what := "vend products in or directly from proper packages", quote := "must similarly be vended in proper" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.166», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "sell export-labeled tobacco products for domestic consumption", exc := ["repackaged without export label by original manufacturer"], quote := "may not be sold or held" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.166», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "cross-reference to penalty and forfeiture provisions", refs := [⟨UsLaw.Cfr.T27.«s41.83», "", none⟩], quote := "For penalty and forfeiture provisions applicable" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s46_167 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.167»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.167», "", none⟩, rules := [{ kind := .penalty, who := "dealer", what := "liable for tax equal to tax on products", cond := ["possesses illicit tobacco products intending fraud"], refs := [⟨UsLaw.Usc.T26.«s5704», "", none⟩], quote := "shall be liable for a tax" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_168 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.168»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.168», "", none⟩, rules := [{ kind := .penalty, who := "dealer", what := "liable to civil and criminal penalties and forfeitures", cond := ["fails to comply with subpart provisions"], quote := "becomes liable to the civil and" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_2 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.2», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator, Alcohol and Tobacco Tax and Trade Bureau", quote := "Administrator. The Administrator, Alcohol and Tobacco" },
-        { kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized by TTB Order 1135.46", quote := "Appropriate TTB officer. An officer or" },
-        { kind := .definition, who := "Article", what := "commodity in respect to which amount claimed was paid", quote := "Article. The commodity in respect to" },
-        { kind := .definition, who := "Claimant", what := "person filing claim for refund or credit of tax", quote := "Claimant. Any person who files a" },
-        { kind := .definition, who := "Owner", what := "person furnishing claimed amount to claimant to pay tax", quote := "Owner. A person who, by reason" },
-        { kind := .definition, who := "Person", what := "individual, trust, estate, partnership, association, company, or corporation", quote := "Person. An individual, a trust, estate," },
-        { kind := .definition, who := "Tax", what := "tax imposed by chapter 52, corresponding tax, or penalty", refs := [⟨UsLaw.Usc.T26.«stE», "ch52", some 46⟩], quote := "Tax. Any tax imposed by 26" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_21 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.21», "", none⟩, rules := [{ kind := .effect, who := "regulatory authorities of Administrator", what := "delegated to appropriate TTB officers specified in order", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_22 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.22», "a", some 0⟩, rules := [{ kind := .power, who := "appropriate TTB officer", what := "prescribe all forms required by this part", quote := "" },
-        { kind := .duty, who := "person", what := "furnish all required information on prescribed forms", quote := "" },
-        { kind := .duty, who := "person", what := "file each form in accordance with instructions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.22», "b", some 1⟩, rules := [{ kind := .other, who := "forms prescribed by this part", what := "be available for printing online or by mail", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s46_3 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.3», "", none⟩, rules := [{ kind := .effect, who := "subpart", what := "apply to claims that tax was assessed erroneously or excessively", refs := [⟨UsLaw.Cfr.T27.«s46.3», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s46.3», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s46.3», "c", some 2⟩], quote := "The provisions of this subpart apply" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.3», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.3», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s46_4 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.4», "", none⟩, rules := [{ kind := .effect, who := "claimant or owner", what := "be treated as having borne ultimate burden of tax", cond := ["a", "b", "c"], refs := [⟨UsLaw.Cfr.T27.«s46.4», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s46.4», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s46.4», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s46.10», "", none⟩], quote := "shall be treated as having borne" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.4», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.4», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s46_5 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.5», "", none⟩, rules := [{ kind := .prohibition, who := "appropriate TTB officer", what := "allow credit or refund unless claim filed and established", refs := [⟨UsLaw.Cfr.T27.«s46.5», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s46.5», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s46.5», "c", some 2⟩], quote := "No credit or refund to which" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.5», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.5», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s46_6 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.6», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.6», "a", some 0⟩, rules := [{ kind := .duty, who := "person intending to claim refund", what := "file claim as provided in s46.7", refs := [⟨UsLaw.Cfr.T27.«s46.7», "", none⟩], quote := "File a claim, as provided in" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.6», "b", some 1⟩, rules := [{ kind := .duty, who := "person intending to claim refund", what := "comply with other applicable laws or regulations", quote := "Comply with any other provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.6», "c", some 2⟩, rules := [{ kind := .duty, who := "person intending to claim refund", what := "file bond on TTB Form 5620.10", cond := ["articles not sold or contracted to sell"], refs := [⟨UsLaw.Cfr.T27.«s46.10», "", none⟩], quote := "file a bond on TTB Form" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s46_7 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.7», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "execute claim on form TTB F 5620.8", refs := [⟨UsLaw.Cfr.T27.«s70.304», "", none⟩], quote := "Claims to which this subpart is" },
-        { kind := .duty, who := "claimant", what := "set forth each ground in sufficient detail", quote := "claim shall set forth each ground" },
-        { kind := .duty, who := "claimant", what := "attach supporting data required by s46.8", refs := [⟨UsLaw.Cfr.T27.«s46.8», "", none⟩], quote := "attached to the form and made" },
-        { kind := .duty, who := "claimant", what := "clearly set forth and submit all supporting evidence", quote := "All evidence relied upon in support" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_71 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.71», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribe requirements to implement disaster tax and duty payments", refs := [⟨UsLaw.Usc.T26.«s5708», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_72 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.72», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Excise Tax Technical Changes Act of 1958", quote := "" },
-        { kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized by TTB Order 1135.46", quote := "" },
-        { kind := .definition, who := "Claimant", what := "person holding tobacco products or papers/tubes for sale", quote := "" },
-        { kind := .definition, who := "Commissioner of Customs", what := "Commissioner of U.S. Customs and Border Protection", quote := "" },
-        { kind := .definition, who := "Disaster", what := "flood, fire, or other catastrophe determined a major disaster", refs := [⟨UsLaw.Usc.T42.«s1855», "", none⟩], quote := "" },
-        { kind := .definition, who := "Duly authorized official", what := "government official vested with authority to condemn products", quote := "" },
-        { kind := .definition, who := "Duty or duties", what := "duty or duties paid under US customs laws", quote := "" },
-        { kind := .definition, who := "Removal or remove", what := "removal from factory or release from Customs custody", quote := "" },
-        { kind := .definition, who := "Sale price", what := "price for which large cigars sold under specified rules", refs := [⟨UsLaw.Cfr.T27.«s40.22», "", none⟩, ⟨UsLaw.Cfr.T27.«s41.39», "", none⟩], quote := "" },
-        { kind := .definition, who := "Tax paid or determined", what := "internal revenue tax paid or determined pursuant to law", refs := [⟨UsLaw.Usc.T26.«s5703», "b", some 3⟩], quote := "" },
-        { kind := .definition, who := "Tobacco Products", what := "cigars, cigarettes, smokeless tobacco, pipe tobacco, roll-your-own tobacco", quote := "" },
-        { kind := .definition, who := "United States", what := "the States and the District of Columbia", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_73 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.73»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.73», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "allow payment without interest of tax paid or determined", cond := ["\"held for sale by claimant at disaster\""], exc := ["\"claimed under any other provision of law\""], quote := "" },
-        { kind := .duty, who := "Commissioner of Customs", what := "allow payment without interest of customs duty paid", cond := ["\"held for sale by claimant at disaster\""], exc := ["\"claimed under any other provision of law\""], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_74 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.74», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "execute disaster loss claims on TTB F 5620.8", quote := "" },
-        { kind := .duty, who := "claimant", what := "show domestic and imported quantities separately in tax claims", cond := ["\"claim involves taxes on both products\""], quote := "" },
-        { kind := .duty, who := "claimant", what := "prepare separate claim in respect of customs duties", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_75 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.75», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.75», "a", some 0⟩, rules := [{ kind := .procedure, who := "claim", what := "state tax paid or determined and customs duty paid", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.75», "b", some 1⟩, rules := [{ kind := .procedure, who := "claim", what := "state products lost, unmarketable, or condemned by disaster", quote := "" },
-        { kind := .procedure, who := "claim", what := "state disaster type, occurrence date, and product location", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.75», "c", some 2⟩, rules := [{ kind := .procedure, who := "claimant", what := "report disaster type, date, and tobacco location", quote := "type and date of occurrence of" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.75», "d", some 3⟩, rules := [{ kind := .procedure, who := "claim", what := "state claimant not indemnified by insurance or otherwise", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.75», "e", some 4⟩, rules := [{ kind := .procedure, who := "claim", what := "state no amount has been or will be otherwise claimed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.75», "f", some 5⟩, rules := [{ kind := .procedure, who := "claim", what := "state claimant is entitled to payment under subpart", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.75», "g", some 6⟩, rules := [{ kind := .duty, who := "claimant", what := "set forth quantity and kind of products to calculate tax", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s46_76 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.76», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "support claim with available evidence on products at disaster", quote := "" },
-        { kind := .duty, who := "claimant", what := "furnish customs entry details if practicable for duty refund", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_77 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.77», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "file disaster loss claims within 6 months of determination", when := "\"within 6 months after the date\"", quote := "" },
-        { kind := .duty, who := "claimant", what := "file all forms with appropriate TTB officer", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_78 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.78»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.78», "", none⟩, rules := [{ kind := .duty, who := "appropriate TTB officer", what := "act upon each tax claim and notify claimant", quote := "" },
-        { kind := .duty, who := "appropriate TTB officer", what := "forward customs duty claims and findings to Commissioner of Customs", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_79 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.79»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.79», "", none⟩, rules := [{ kind := .duty, who := "claimant", what := "destroy unmarketable or condemned products under TTB supervision", exc := ["\"satisfied with previous destruction supervision\""], when := "\"Before payment is made under this\"", quote := "" },
-        { kind := .exemption, who := "claimant", what := "TTB destruction supervision not required if prior supervision satisfactory", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s46_8 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.8», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.8», "a", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "include statement that claimant paid amount as tax", refs := [⟨UsLaw.Cfr.T27.«s46.7», "", none⟩], quote := "A statement that the claimant paid" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.8», "b", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "fully identify tax forms or returns covering claimed payments", refs := [⟨UsLaw.Cfr.T27.«s46.7», "", none⟩], quote := "Full identification (by specific reference to" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.8», "c", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "include written consent of owner to allow refund", cond := ["owner furnished amount claimed to pay tax"], refs := [⟨UsLaw.Cfr.T27.«s46.7», "", none⟩], quote := "The written consent of the owner" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.8», "d", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "include non-shifting agreement statement", cond := ["claimant or owner has not sold articles"], refs := [⟨UsLaw.Cfr.T27.«s46.7», "", none⟩], quote := "statement that the claimant or the" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.8», "e", some 4⟩, rules := [{ kind := .duty, who := "claimant", what := "include statement regarding price increases", cond := ["claim is for floor stocks tax or rate increase"], refs := [⟨UsLaw.Cfr.T27.«s46.7», "", none⟩], quote := "statement as to whether the price" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.8», "f", some 5⟩, rules := [{ kind := .duty, who := "claimant", what := "submit specific evidence establishing s46.5 conditions", refs := [⟨UsLaw.Cfr.T27.«s46.5», "", none⟩, ⟨UsLaw.Cfr.T27.«s46.7», "", none⟩], quote := "Specific evidence (such as relevant records," },
-        { kind := .power, who := "appropriate TTB officer", what := "require claimant to furnish additional information", quote := "officer may require the claimant to" }] }],
+noncomputable def c_s555_109 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.109», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer and importer", what := "place required marks of identification on explosive materials", quote := "must contain certain marks of identification" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.109», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "place name, location, date, and shift on manufactured explosives", when := "at time of manufacture", quote := "must place the following marks of identification" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.109», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "mark manufacturer name on explosive materials", quote := "The name of the manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.109», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "mark location, date, and shift of manufacture", exc := ["plant operates for only one shift daily"], quote := "location, date, and shift of manufacture" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.109», "b/2/i/A", some 7⟩, rules := [{ kind := .duty, who := "licensed importer", what := "mark name and address (city and state) of importer", quote := "name and address (city and state) of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.109», "b/2/i/B", some 8⟩, rules := [{ kind := .duty, who := "licensed importer", what := "mark location, date, and shift of manufacture", exc := ["plant operates for only one shift daily"], quote := "location (city and country) where the explosive" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.109», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "licensed importer", what := "place marks prior to distribution and within 15 days of release", when := "within 15 days after release", quote := "must place the required marks on all" },
+        { kind := .duty, who := "licensed manufacturer and importer", what := "ensure required marks are permanent and legible", quote := "required marks prescribed in this section must" },
+        { kind := .duty, who := "licensed manufacturer and importer", what := "ensure marks are in English using Roman letters and Arabic numerals", quote := "required marks prescribed in this section must" },
+        { kind := .duty, who := "licensed manufacturer and importer", what := "place marks on immediate containers and outside packaging", quote := "must place the required marks on each" },
+        { kind := .permission, who := "licensed manufacturer and importer", what := "use any method affixing legible, permanent marks surviving storage", quote := "may use any method, or combination of" },
+        { kind := .duty, who := "licensed manufacturer or importer", what := "file letterhead application and obtain Director approval to use coding", quote := "must file with ATF a letterhead application" },
+        { kind := .power, who := "Director", what := "approve proposed coding system before use", quote := "Director must approve the application before the" },
+        { kind := .exemption, who := "licensed manufacturer and importer", what := "mark only packaging containers for blasting caps", quote := "only required to place the identification marks" },
+        { kind := .power, who := "Director", what := "authorize alternate means of identifying explosive materials upon letter application", quote := "Director may authorize other means of identifying" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 7, some 8, some 9] }
+
+noncomputable def c_s555_11 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.11», "", none⟩, rules := [{ kind := .definition, who := "terms defined", what := "defined as set forth in this section", scope := "/us/cfr/t27/p555", quote := "terms are defined as follows" },
+        { kind := .effect, who := "plural and singular", what := "words in plural include singular and vice versa", scope := "/us/cfr/t27/p555", quote := "plural form include the singular" },
+        { kind := .effect, who := "masculine gender", what := "words indicating masculine gender include feminine", scope := "/us/cfr/t27/p555", quote := "masculine gender include the feminine" },
+        { kind := .effect, who := "includes and including", what := "do not exclude unmentioned items of same class", scope := "/us/cfr/t27/p555", quote := "do not exclude other things" },
+        { kind := .definition, who := "Act", what := "18 U.S.C. Chapter 40", quote := "Act. 18 U.S.C. Chapter 40" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.11», "1", some 0⟩, rules := [{ kind := .definition, who := "Adjudicated as a mental defective", what := "determination of marked subnormal intelligence causing danger or incapacity", refs := [⟨UsLaw.Cfr.T27.«s555.11», "2", some 1⟩], quote := "Is a danger to himself" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.11», "2", some 1⟩, rules := [{ kind := .definition, who := "Adjudicated as a mental defective", what := "includes criminal insanity findings, incompetence, or lack of mental responsibility", refs := [⟨UsLaw.Usc.T10.«s850a», "", none⟩, ⟨UsLaw.Usc.T10.«s876b», "", none⟩], quote := "" },
+        { kind := .definition, who := "Alien", what := "person who is not citizen or national of United States", quote := "Any person who is not" },
+        { kind := .definition, who := "Ammunition", what := "small arms ammunition, cases, primers, bullets, smokeless propellants, fuses; not black powder", quote := "Small arms ammunition or cartridge cases" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.11», "2/a", some 2⟩, rules := [{ kind := .definition, who := "Appropriate identifying information", what := "full name, birth info, sex, race, address, citizenship, and employer position", quote := "full name, date of birth" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.11», "2/b", some 3⟩, rules := [{ kind := .definition, who := "Appropriate identifying information", what := "business name, address, and license or permit number", quote := "business name, address, and license" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.11», "2/c", some 4⟩, rules := [{ kind := .definition, who := "Appropriate identifying information", what := "INS-issued alien number or admission number", cond := ["alien"], quote := "INS-issued alien number or admission" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.11», "2/d", some 5⟩, rules := [{ kind := .definition, who := "Appropriate identifying information", what := "Social Security number provided as optional information", quote := "Social security number, as optional" },
+        { kind := .definition, who := "Approved storage facility", what := "place storing explosive materials conforming to requirements and covered by license/permit", quote := "A place where explosive materials" },
+        { kind := .definition, who := "Articles pyrotechnic", what := "professional pyrotechnic devices similar to consumer fireworks meeting certain DOT classifications", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩], quote := "Pyrotechnic devices for professional use" },
+        { kind := .definition, who := "Artificial barricade", what := "artificial mound, revetted wall of earth, or equivalent approved barricade", quote := "An artificial mound or revetted" },
+        { kind := .definition, who := "ATF", what := "Bureau of Alcohol, Tobacco, Firearms and Explosives, Department of Justice", quote := "The Bureau of Alcohol, Tobacco" },
+        { kind := .definition, who := "ATF officer", what := "officer or employee of ATF authorized to administer or enforce part", scope := "/us/cfr/t27/p555", quote := "authorized to perform any function" },
+        { kind := .definition, who := "Authority having jurisdiction for fire safety", what := "fire department having jurisdiction over explosives manufacturing or storage sites", quote := "The fire department having jurisdiction" },
+        { kind := .definition, who := "Barricaded", what := "effective screening of magazine from other magazines, buildings, railways, or highways", quote := "The effective screening of a" },
+        { kind := .definition, who := "Blasting agent", what := "fuel and oxidizer mixture for blasting not detonable by specified cap", quote := "Any material or mixture, consisting" },
+        { kind := .definition, who := "Bulk salutes", what := "salute components before final assembly and finished shells held separately", quote := "Salute components prior to final" },
+        { kind := .definition, who := "Bullet-sensitive explosive materials", what := "explosive materials explodable by 150-grain M2 ball ammunition under specified conditions", quote := "Explosive materials that can be" },
+        { kind := .definition, who := "Bureau", what := "Bureau of Alcohol, Tobacco, Firearms and Explosives, Department of Justice", quote := "Bureau. The Bureau of Alcohol" },
+        { kind := .definition, who := "Business premises", what := "property where explosive materials are handled or records kept", quote := "property on which explosive materials" },
+        { kind := .definition, who := "Chief, Firearms and Explosives Licensing Center", what := "ATF official responsible for issuing and renewing licenses and permits", scope := "/us/cfr/t27/p555", quote := "The ATF official responsible for" },
+        { kind := .definition, who := "Committed to a mental institution", what := "formal commitment to mental institution by lawful authority, excluding voluntary admissions", quote := "A formal commitment of a" },
+        { kind := .definition, who := "Common or contract carrier", what := "individual or organization engaged in business of transporting passengers or goods", quote := "Any individual or organization engaged" },
+        { kind := .definition, who := "Consumer fireworks", what := "small firework devices complying with CPSC regulations and specified DOT classifications", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩], quote := "Any small firework device designed" },
+        { kind := .definition, who := "Controlled substance", what := "drug, substance, or precursor under CSA, excluding alcohol and tobacco", refs := [⟨UsLaw.Usc.T21.«s802», "", none⟩], quote := "A drug or other substance" },
+        { kind := .definition, who := "Crime punishable by imprisonment for a term exceeding one year", what := "offense punishable by capital punishment or imprisonment exceeding one year, with exceptions", quote := "Any offense for which the" },
+        { kind := .definition, who := "Customs officer", what := "CBP officer, Coast Guard officer, or person authorized as customs officer", quote := "Any officer of U.S. Customs" },
+        { kind := .definition, who := "Dealer", what := "person engaged in business of distributing explosive materials at wholesale/retail", quote := "Any person engaged in the" },
+        { kind := .definition, who := "Detonator", what := "device containing detonating charge used for initiating detonation in explosive", quote := "Any device containing a detonating" },
+        { kind := .definition, who := "Director", what := "Director, Bureau of Alcohol, Tobacco, Firearms and Explosives, Department of Justice", quote := "The Director, Bureau of Alcohol" },
+        { kind := .definition, who := "Director, Industry Operations", what := "principal field division official responsible for administering regulations in this part", scope := "/us/cfr/t27/p555", quote := "The principal field division official" },
+        { kind := .definition, who := "Discharged under dishonorable conditions", what := "separation from Armed Forces resulting from dishonorable discharge or dismissal", quote := "Separation from the U.S. Armed" },
+        { kind := .definition, who := "Display fireworks", what := "large fireworks designed for visible/audible effects under DOT UN0333, UN0334, or UN0335", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩], quote := "Large fireworks designed primarily to" },
+        { kind := .definition, who := "Distribute", what := "to sell, issue, give, transfer, or dispose of, excluding mere agency changes", quote := "To sell, issue, give, transfer" },
+        { kind := .definition, who := "Executed under penalties of perjury", what := "signed with required declaration under penalties of perjury", quote := "Signed with the required declaration" },
+        { kind := .definition, who := "Explosive actuated device", what := "tool or special mechanized device actuated by explosives, not propellants", quote := "Any tool or special mechanized" },
+        { kind := .definition, who := "Explosive materials", what := "explosives, blasting agents, water gels, and detonators, including listed items", refs := [⟨UsLaw.Cfr.T27.«s555.23», "", none⟩], quote := "Explosives, blasting agents, water gels" },
+        { kind := .definition, who := "Explosives", what := "chemical compound, mixture, or device whose primary purpose is explosion", quote := "Any chemical compound, mixture, or" },
+        { kind := .definition, who := "Fireworks", what := "composition or device producing effect meeting definition of consumer or display fireworks", refs := [⟨UsLaw.Cfr.T27.«s555.11», "", none⟩], quote := "Any composition or device designed" },
+        { kind := .definition, who := "Fireworks mixing building", what := "building or area used for mixing pyrotechnic compositions except wet sparkler mix", quote := "Any building or area used" },
+        { kind := .definition, who := "Fireworks nonprocess building", what := "building or area in fireworks plant where no fireworks materials are processed/stored", quote := "Any office building or other" },
+        { kind := .definition, who := "Fireworks plant", what := "land and buildings used for assembly or processing of fireworks", quote := "All land and buildings thereon" },
+        { kind := .definition, who := "Fireworks plant warehouse", what := "structure used exclusively for storage of non-explosive, non-pyrotechnic fireworks materials", quote := "Any building or structure used" },
+        { kind := .definition, who := "Fireworks process building", what := "mixing building, prep building, or finishing/assembly building for pyrotechnics", quote := "Any mixing building; any building" },
+        { kind := .definition, who := "Fireworks shipping building", what := "building used for packing and loading assorted display fireworks for shipment", quote := "A building used for the" },
+        { kind := .definition, who := "Flash powder", what := "explosive material intended to produce report and flash of light when ignited", quote := "An explosive material intended to" },
+        { kind := .definition, who := "Fugitive from justice", what := "person fleeing court jurisdiction to avoid prosecution, testimony, or imprisonment", quote := "Any person who has fled" },
+        { kind := .definition, who := "Hardwood", what := "oak, maple, ash, hickory, or defect-free hard wood", quote := "Oak, maple, ash, hickory" },
+        { kind := .definition, who := "Highway", what := "public street, alley, or road, including publicly traveled private road", quote := "Any public street, public alley" },
+        { kind := .definition, who := "Identification document", what := "government-issued document containing name, residence address, date of birth, and photograph", quote := "A document containing the name" },
+        { kind := .definition, who := "Importer", what := "person importing explosive materials into United States for sale or distribution", quote := "Any person engaged in the" },
+        { kind := .definition, who := "Indictment", what := "indictment or information prosecuting crime punishable by imprisonment exceeding one year", quote := "Includes an indictment or information" },
+        { kind := .definition, who := "Inhabited building", what := "building regularly occupied as human habitation, church, school, or assembly structure", quote := "Any building regularly occupied in" },
+        { kind := .definition, who := "Interstate or foreign commerce", what := "commerce between States, possessions, DC, or through outside places", quote := "Commerce between any place in" },
+        { kind := .definition, who := "Licensed dealer", what := "dealer licensed under this part", scope := "/us/cfr/t27/p555", quote := "A dealer licensed under this" },
+        { kind := .definition, who := "Licensed importer", what := "importer licensed under this part", scope := "/us/cfr/t27/p555", quote := "An importer licensed under this" },
+        { kind := .definition, who := "Licensed manufacturer", what := "manufacturer licensed under this part to manufacture explosives for sale/distribution/use", scope := "/us/cfr/t27/p555", quote := "A manufacturer licensed under this" },
+        { kind := .definition, who := "Licensee", what := "importer, manufacturer, or dealer licensed under this part", scope := "/us/cfr/t27/p555", quote := "Any importer, manufacturer, or dealer" },
+        { kind := .definition, who := "Limited permit", what := "permit authorizing up to 6 receipts of explosives intrastate per 12 months", amt := "6 occasions per 12-month period", quote := "A permit issued to a" },
+        { kind := .definition, who := "Magazine", what := "building or structure used for storage of explosive materials, excluding manufacturing buildings", quote := "Any building or structure, other" },
+        { kind := .definition, who := "Manufacturer", what := "person manufacturing explosive materials for sale, distribution, or own use", quote := "Any person engaged in the" },
+        { kind := .definition, who := "Mass detonation (mass explosion)", what := "explosion of unit causing substantial part of remaining explosive material to detonate", quote := "Explosive materials mass detonate (mass" },
+        { kind := .definition, who := "Mental institution", what := "facilities diagnosing mental illness or retardation, including hospital psychiatric wards", quote := "Includes mental health facilities, mental" },
+        { kind := .definition, who := "Natural barricade", what := "terrain features or dense timber shielding exposures requiring protection from magazine", quote := "Natural features of the ground" },
+        { kind := .definition, who := "Number 8 test blasting cap", what := "term defined under blasting agent definition", refs := [⟨UsLaw.Cfr.T27.«s555.11», "", none⟩], quote := "Number 8 test blasting cap" },
+        { kind := .definition, who := "Permittee", what := "user of explosives who obtained user permit or limited permit", scope := "/us/cfr/t27/p555", quote := "Any user of explosives for" },
+        { kind := .definition, who := "Person", what := "individual, corporation, company, association, firm, partnership, society, or joint stock company", quote := "Any individual, corporation, company, association" },
+        { kind := .definition, who := "Plywood", what := "exterior, construction grade laminated wood plywood", quote := "Exterior, construction grade (laminated wood)" },
+        { kind := .definition, who := "Propellant actuated device", what := "tool, mechanized device, or gas generator actuated by propellant; excludes rocket motors/kits", quote := "Any tool or special mechanized" },
+        { kind := .definition, who := "Pyrotechnic compositions", what := "chemical mixture producing visible displays, bright lights, or sounds without explosion", quote := "A chemical mixture which, upon" },
+        { kind := .definition, who := "Railway", what := "railroad or railway carrying passengers for hire", quote := "Any steam, electric, or other" },
+        { kind := .definition, who := "Region", what := "geographical region of Bureau of Alcohol, Tobacco, Firearms, and Explosives", quote := "A geographical region of the" },
+        { kind := .definition, who := "Renounced U.S. citizenship", what := "renunciation before consular officer or designated officer during war, not reversed", refs := [⟨UsLaw.Usc.T8.«s1481», "a/5", some 6⟩, ⟨UsLaw.Usc.T8.«s1481», "a/6", some 7⟩], quote := "A person has renounced his" },
+        { kind := .definition, who := "Responsible person", what := "individual possessing power to direct applicant's management and explosive materials policies", quote := "An individual who has the" },
+        { kind := .definition, who := "Salute", what := "aerial shell display firework containing flash powder producing light and report", quote := "An aerial shell, classified as" },
+        { kind := .definition, who := "Screen barricade", what := "barrier containing embers and debris to prevent fire propagation between buildings", quote := "Any barrier that will contain" },
+        { kind := .definition, who := "Softwood", what := "fir, pine, or other defect-free soft wood", quote := "Fir, pine, or other soft" },
+        { kind := .definition, who := "State", what := "State of United States, District of Columbia, Puerto Rico, or possessions", quote := "A State of the United" },
+        { kind := .definition, who := "State of residence", what := "State where individual regularly resides or maintains home, excluding temporary stays", quote := "The State in which an" },
+        { kind := .definition, who := "Theatrical flash powder", what := "premeasured flash powder kits under 1 ounce mixed immediately prior to shows", amt := "1 ounce", quote := "Flash powder commercially manufactured in" },
+        { kind := .definition, who := "Unlawful user of or addicted to any controlled substance", what := "person lacking self-control regarding controlled substances or current non-prescribed user", quote := "A person who uses a" },
+        { kind := .definition, who := "U.S.C.", what := "United States Code", quote := "U.S.C. The United States" },
+        { kind := .definition, who := "User-limited permit", what := "user permit valid only for a single purchase transaction", quote := "A user permit valid only" },
+        { kind := .definition, who := "User permit", what := "permit authorizing acquisition from out-of-state/abroad and interstate or foreign transportation", quote := "A permit issued to a" },
+        { kind := .definition, who := "Water gels", what := "explosives or blasting agents containing substantial proportion of water", quote := "Explosives or blasting agents that" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s46_80 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.80»,
+noncomputable def c_s555_110 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.80», "", none⟩, rules := [{ kind := .penalty, who := "violator", what := "penalties under 26 U.S.C. 7206 and 7207 for fraud", refs := [⟨UsLaw.Usc.T26.«s7206», "", none⟩, ⟨UsLaw.Usc.T26.«s7207», "", none⟩], quote := "" },
-        { kind := .effect, who := "disaster loss payments", what := "subject to internal revenue laws and penalties as refunds", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.110», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer or importer", what := "furnish samples, chemical composition, and requested identification information", when := "when required by letter from Director", refs := [⟨UsLaw.Cfr.T27.«s555.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s555.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s555.110», "a/3", some 3⟩], quote := "must, when required by letter issued by" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.110», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.110», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.110», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.110», "b", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "reimburse fair market value of samples and reasonable shipment costs", refs := [⟨UsLaw.Cfr.T27.«s555.110», "a", some 0⟩], quote := "Director will reimburse the fair market value" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s555_121 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.121», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee and permittee", what := "keep explosive records in permanent form as required in subpart", quote := "shall keep records pertaining to explosive materials" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.121», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee and permittee", what := "keep required records on premises for 5 years or until discontinuance", when := "for 5 years from transaction date", refs := [⟨UsLaw.Cfr.T27.«s555.128», "", none⟩], quote := "shall keep records required by this part" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.121», "b", some 3⟩, rules := [{ kind := .power, who := "ATF officer", what := "enter premises of licensee or user permittee to examine records", refs := [⟨UsLaw.Cfr.T27.«s555.24», "", none⟩], quote := "ATF officers may enter the premises of" },
+        { kind := .duty, who := "licensee and user permittee", what := "make all required records available for inspection at reasonable times", quote := "make all required records available for examination" },
+        { kind := .duty, who := "licensee and permittee", what := "submit reports and information relating to required records as prescribed", quote := "submit all reports and information relating to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.121», "c", some 4⟩, rules := [{ kind := .duty, who := "licensee and permittee", what := "maintain all records of disposition of explosive materials as prescribed", quote := "shall maintain all records of importation, production" },
+        { kind := .prohibition, who := "licensee or permittee", what := "knowingly make false entry or fail to make entry in record", quote := "knowingly to make any false entry in" }] }],
+    worded := [some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s555_122 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed importer", what := "take true and accurate physical inventories of explosive materials on hand", refs := [⟨UsLaw.Cfr.T27.«s555.127», "", none⟩], quote := "take true and accurate physical inventories" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensed importer", what := "take special inventory upon commencing business", quote := "At the time of commencing business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensed importer", what := "take special inventory when changing business location to another region", quote := "changing the location of his business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensed importer", what := "take special inventory when discontinuing business", quote := "At the time of discontinuing business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensed importer", what := "take special inventory when Director, Industry Operations requires in writing", quote := "at any time the Director, Industry Operations" },
+        { kind := .duty, who := "licensed importer", what := "prepare special inventory in duplicate, submitting original and retaining duplicate", quote := "prepared in duplicate, the original of which" },
+        { kind := .duty, who := "licensed importer", what := "take at least one physical inventory per calendar year", exc := ["special inventory taken during calendar year"], quote := "at least one physical inventory will be taken" },
+        { kind := .duty, who := "licensed importer", what := "keep yearly inventory on file for inspection", refs := [⟨UsLaw.Cfr.T27.«s555.127», "", none⟩], quote := "will remain on file for inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "b", some 5⟩, rules := [{ kind := .duty, who := "licensed importer", what := "record required information in separate record", when := "by close of next business day", quote := "enter the following information in a separate record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "b/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "c", some 11⟩, rules := [{ kind := .duty, who := "licensed importer", what := "record required distribution information in separate record", when := "by close of next business day", quote := "enter in a separate record the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "c/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "c/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "c/5", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "c/6", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "d", some 18⟩, rules := [{ kind := .power, who := "Chief, Explosives Industry Programs Branch", what := "authorize alternate distribution records", when := "alternate records accurately and readily disclose information", quote := "may authorize alternate records to be maintained" },
+        { kind := .duty, who := "licensed importer", what := "submit letter application describing proposed alternate records and need", cond := ["proposing to use alternate records"], quote := "submit a letter application to the Chief" },
+        { kind := .prohibition, who := "licensed importer", what := "employ alternate records", exc := ["approval received from Chief, Explosives Industry Programs Branch"], quote := "not to be employed by the licensed importer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.122», "e", some 19⟩, rules := [{ kind := .duty, who := "licensed importer", what := "maintain separate records of distribution to nonlicensees or nonpermittees", refs := [⟨UsLaw.Cfr.T27.«s555.126», "", none⟩], quote := "maintain separate records of the sales" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s555_123 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "take true and accurate physical inventories of explosive materials on hand", refs := [⟨UsLaw.Cfr.T27.«s555.127», "", none⟩], quote := "take true and accurate physical inventories" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "take special inventory upon commencing business", quote := "At the time of commencing business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "take special inventory when changing premises location to another region", quote := "changing the location of his premises" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "take special inventory when discontinuing business", quote := "At the time of discontinuing business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "take special inventory when Director, Industry Operations requires in writing", quote := "at any other time the Director" },
+        { kind := .duty, who := "licensed manufacturer", what := "prepare special inventory in duplicate, submitting original and retaining duplicate", quote := "prepared in duplicate, the original of which" },
+        { kind := .duty, who := "licensed manufacturer", what := "take at least one physical inventory per calendar year", exc := ["special inventory taken during calendar year"], quote := "at least one physical inventory will be taken" },
+        { kind := .duty, who := "licensed manufacturer", what := "keep yearly inventory on file for inspection", refs := [⟨UsLaw.Cfr.T27.«s555.127», "", none⟩], quote := "will remain on file for inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "b", some 5⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "record required information in separate record", when := "by close of next business day", quote := "enter the following information in a separate record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "c", some 10⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "record required distribution information in separate record", when := "by close of next business day", quote := "enter in a separate record the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "c/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "c/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "c/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "c/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "c/6", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "d", some 17⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "record required use information in separate record", when := "by close of next business day", quote := "enter in a separate record the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "d/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "d/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "d/3", some 20⟩, rules := [{ kind := .exemption, who := "licensed manufacturer", what := "exempt from own-use recordkeeping requirements", cond := ["manufactured for own use and used within 24 hours at same site"], quote := "exempt from the recordkeeping requirements of this subsection" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "e", some 21⟩, rules := [{ kind := .power, who := "Chief, Explosives Industry Programs Branch", what := "authorize alternate distribution or use records", when := "alternate records accurately and readily disclose information", quote := "may authorize alternate records to be maintained" },
+        { kind := .duty, who := "licensed manufacturer", what := "submit letter application describing proposed alternate records and need", cond := ["proposing to use alternate records"], quote := "submit a letter application to the Chief" },
+        { kind := .prohibition, who := "licensed manufacturer", what := "employ alternate records", exc := ["approval received from Chief, Explosives Industry Programs Branch"], quote := "not to be employed by the licensed manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.123», "f", some 22⟩, rules := [{ kind := .duty, who := "licensed manufacturer", what := "maintain separate records of distribution to nonlicensees or nonpermittees", refs := [⟨UsLaw.Cfr.T27.«s555.126», "", none⟩], quote := "maintain separate records of the sales" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s555_124 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "take true and accurate physical inventories of explosive materials on hand", refs := [⟨UsLaw.Cfr.T27.«s555.127», "", none⟩], quote := "take true and accurate physical inventories" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "take special inventory upon commencing business", quote := "At the time of commencing business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "take special inventory when changing premises location to another region", quote := "changing the location of his premises" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "take special inventory when discontinuing business", quote := "At the time of discontinuing business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "a/4", some 4⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "take special inventory when Director, Industry Operations requires in writing", quote := "at any other time the Director" },
+        { kind := .duty, who := "licensed dealer", what := "prepare special inventory in duplicate, submitting original and retaining duplicate", quote := "prepared in duplicate, the original of which" },
+        { kind := .duty, who := "licensed dealer", what := "take at least one physical inventory per calendar year", exc := ["special inventory taken during calendar year"], quote := "at least one physical inventory will be taken" },
+        { kind := .duty, who := "licensed dealer", what := "keep yearly inventory on file for inspection", refs := [⟨UsLaw.Cfr.T27.«s555.127», "", none⟩], quote := "will remain on file for inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "b", some 5⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "record required acquisition information in separate record", exc := ["delayed under d"], when := "by close of next business day", refs := [⟨UsLaw.Cfr.T27.«s555.124», "d", some 19⟩], quote := "enter the following information in a separate record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "b/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "b/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "c", some 12⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "record required use or distribution information in separate record", exc := ["delayed under d"], when := "by close of next business day", refs := [⟨UsLaw.Cfr.T27.«s555.124», "d", some 19⟩], quote := "enter in a separate record the following information" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "c/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "c/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "c/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "c/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "c/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "c/6", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "d", some 19⟩, rules := [{ kind := .permission, who := "licensed dealer", what := "delay entry into permanent record for up to seven days", cond := ["commercial record contains required information"], amt := "7 days", refs := [⟨UsLaw.Cfr.T27.«s555.124», "b", some 5⟩, ⟨UsLaw.Cfr.T27.«s555.124», "c", some 12⟩], quote := "delay making the required entry into" },
+        { kind := .duty, who := "licensed dealer", what := "keep commercial record separate and readily available for inspection", when := "until required entry is made in permanent record", quote := "kept by the licensed dealer separate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "e", some 20⟩, rules := [{ kind := .power, who := "Chief, Explosives Industry Programs Branch", what := "authorize alternate acquisition or disposition records", when := "alternate records accurately and readily disclose information", quote := "may authorize alternate records to be maintained" },
+        { kind := .duty, who := "licensed dealer", what := "submit letter application describing proposed alternate records and need", cond := ["proposing to use alternate records"], quote := "submit a letter application to the Chief" },
+        { kind := .prohibition, who := "licensed dealer", what := "employ alternate records", exc := ["approval received from Chief, Explosives Industry Programs Branch"], quote := "not to be employed by the licensed dealer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.124», "f", some 21⟩, rules := [{ kind := .duty, who := "licensed dealer", what := "maintain separate records of distribution to nonlicensees or nonpermittees", refs := [⟨UsLaw.Cfr.T27.«s555.126», "", none⟩], quote := "maintain separate records of the sales" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s555_125 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/1", some 2⟩, rules := [{ kind := .duty, who := "holder of user permit", what := "take true and accurate physical inventories of explosive materials on hand", refs := [⟨UsLaw.Cfr.T27.«s555.127», "", none⟩], quote := "take true and accurate physical inventories" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "holder of user permit", what := "take special inventory upon commencing business", quote := "At the time of commencing business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "holder of user permit", what := "take special inventory when changing premises location", quote := "changing the location of his premises" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "holder of user permit", what := "take special inventory when discontinuing business", quote := "At the time of discontinuing business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "holder of user permit", what := "take special inventory when Director, Industry Operations requires in writing", quote := "at any other time the Director" },
+        { kind := .duty, who := "holder of user permit", what := "prepare special inventory in duplicate, submitting original and retaining duplicate", quote := "prepared in duplicate, the original of which" },
+        { kind := .duty, who := "holder of user permit", what := "take at least one physical inventory per calendar year", exc := ["special inventory taken during calendar year"], quote := "take at least one physical inventory" },
+        { kind := .duty, who := "holder of user permit", what := "keep yearly inventory on file for inspection", refs := [⟨UsLaw.Cfr.T27.«s555.127», "", none⟩], quote := "will remain on file for inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/2", some 7⟩, rules := [{ kind := .duty, who := "holder of limited permit", what := "take true and accurate physical inventories at least annually", quote := "physical inventories, at least annually" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/3", some 8⟩, rules := [{ kind := .duty, who := "holder of user permit or limited permit", what := "record required acquisition information in separate record", when := "by close of next business day", quote := "enter the following information in a separate record" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/3/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/3/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/3/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/3/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/3/v", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/3/vi", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/4", some 15⟩, rules := [{ kind := .duty, who := "holder of user permit or limited permit", what := "record required disposition information for surplus explosive materials", when := "by close of next business day", refs := [⟨UsLaw.Cfr.T27.«s555.124», "c", some 12⟩], quote := "enter in a separate record the information" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/5", some 16⟩, rules := [{ kind := .permission, who := "permittee", what := "delay entry for up to seven days", cond := ["commercial record contains required information"], amt := "7 days", refs := [⟨UsLaw.Cfr.T27.«s555.125», "b/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s555.125», "b/4", some 15⟩], quote := "delay entry of the required information" },
+        { kind := .permission, who := "permittee", what := "use commercial record as permanent record", cond := ["commercial record contains required information"], refs := [⟨UsLaw.Cfr.T27.«s555.125», "b/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s555.125», "b/4", some 15⟩], quote := "may be used instead of a record book" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/6", some 17⟩, rules := [{ kind := .duty, who := "holder of user permit or limited permit", what := "maintain separate records of disposition of surplus stocks to limited permittees", refs := [⟨UsLaw.Cfr.T27.«s555.126», "", none⟩], quote := "maintain separate records of disposition" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.125», "b/7", some 18⟩, rules := [{ kind := .power, who := "Chief, Explosives Industry Programs Branch", what := "authorize alternate acquisition records", when := "alternate records accurately and readily disclose information", quote := "may authorize alternate records to be maintained" },
+        { kind := .duty, who := "permittee", what := "submit letter application describing proposed alternate records and need", cond := ["proposing to use alternate records"], quote := "submit a letter application to the Chief" },
+        { kind := .prohibition, who := "permittee", what := "employ alternate records", exc := ["approval received from Chief, Explosives Industry Programs Branch"], quote := "not to be employed by the permittee" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s555_126 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.126», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.126», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "licensee or permittee", what := "distribute explosive materials to any person who is not licensee or permittee", quote := "may not distribute explosive materials to any person" },
+        { kind := .prohibition, who := "licensee or permittee", what := "distribute explosive materials to limited permittee", exc := ["transaction recorded on Form 5400.4"], quote := "distribute explosive materials to a limited permittee" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.126», "b/2", some 3⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "obtain executed Form 5400.4 with original coupon affixed before distribution", quote := "obtain an executed Form 5400.4" },
+        { kind := .duty, who := "licensee or permittee", what := "verify limited permit holder identity by examining identification document and note type", exc := ["delivery made by common or contract carrier agent"], refs := [⟨UsLaw.Cfr.T27.«s555.11», "", none⟩], quote := "verify the identity of the holder" },
+        { kind := .duty, who := "licensee or permittee", what := "complete required section, sign, and date Form 5400.4", quote := "complete the appropriate section on Form 5400.4" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.126», "b/3", some 4⟩, rules := [{ kind := .duty, who := "distributor", what := "retain one copy of Form 5400.4 in permanent records", refs := [⟨UsLaw.Cfr.T27.«s555.126», "b/4", some 5⟩, ⟨UsLaw.Cfr.T27.«s555.121», "", none⟩], quote := "retained by the distributor as part of" },
+        { kind := .duty, who := "distributor", what := "mail other copy of Form 5400.4 to ATF per instructions", quote := "mail the other copy of Form 5400.4" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.126», "b/4", some 5⟩, rules := [{ kind := .duty, who := "distributor", what := "retain Form 5400.4 in chronological order or alphabetical order", quote := "retained in chronological order by date" },
+        { kind := .prohibition, who := "licensee", what := "use both chronological and alphabetical filing methods in single system", quote := "may not, however, use both methods" },
+        { kind := .permission, who := "distributor", what := "continue filing forms together after limited permittee change in proprietorship", quote := "forms may continue to be filed together" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.126», "b/5", some 6⟩, rules := [{ kind := .effect, who := "§ 555.126 requirements", what := "apply in addition to other recordkeeping requirements in part 555", quote := "in addition to any other recordkeeping requirement" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s555_127 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.127», "", none⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "enter inventory in daily summary transactions record kept at magazine or central location", refs := [⟨UsLaw.Cfr.T27.«s555.122», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.123», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.124», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.125», "", none⟩], quote := "enter the inventory in a record of daily" },
+        { kind := .duty, who := "licensee or permittee", what := "record total quantity received, removed, and on hand", when := "by close of next business day", quote := "record by manufacturer's name or brand name" },
+        { kind := .permission, who := "licensee or permittee", what := "express display fireworks quantities as individual fireworks or packaged displays", quote := "may be expressed as the number and size" },
+        { kind := .duty, who := "licensee or permittee", what := "provide information on packaged display segments to ATF officer on request", quote := "shall be provided to any ATF officer" },
+        { kind := .duty, who := "licensee or permittee", what := "report explosive materials theft or loss discrepancy", refs := [⟨UsLaw.Cfr.T27.«s555.30», "", none⟩], quote := "reported in accordance with § 555.30" }] }],
     worded := [none] }
 
-noncomputable def c_s46_9 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.9»,
+noncomputable def c_s555_128 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.128»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.9», "", none⟩, rules := [{ kind := .prohibition, who := "appropriate TTB officer", what := "make credit or refund unless claim filed timely", quote := "No credit or refund of any" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.128», "", none⟩, rules := [{ kind := .duty, who := "discontinued business", what := "deliver records reflecting facts to successor", cond := ["business or operations succeeded by new licensee or permittee"], quote := "shall be delivered to the successor" },
+        { kind := .duty, who := "discontinued business", what := "deliver records within 30 days to regional ATF office or Out-of-Business Records Center", cond := ["discontinuance is absolute"], when := "within 30 days following discontinuance", amt := "30 days", refs := [⟨UsLaw.Cfr.T27.«s555.61», "", none⟩], quote := "must be delivered within 30 days following" },
+        { kind := .power, who := "Chief, Federal Explosives Licensing Center", what := "arrange delivery of records to other responsible authority under State or local law", quote := "may arrange for the delivery of the records" }] }],
     worded := [none] }
 
-noncomputable def c_s46_91 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.91»,
+noncomputable def c_s555_129 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.129»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.91», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "state special occupational tax rules for tobacco manufacturers and warehouses", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.129», "", none⟩, rules := [{ kind := .duty, who := "exporter of explosive materials", what := "comply with Arms Export Control Act and regulations", refs := [⟨UsLaw.Usc.T22.«s2778», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.180», "", none⟩], quote := "Exportation of explosive materials is to be" },
+        { kind := .duty, who := "licensed importer, manufacturer, or dealer", what := "maintain records of manufacture, acquisition, quantity, manufacturer, consignee, and export date", cond := ["exporting explosive materials"], quote := "shall maintain records showing the manufacture" }] }],
     worded := [none] }
 
-noncomputable def c_s46_92 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.92»,
+noncomputable def c_s555_141 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.141»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.92», "", none⟩, rules := [{ kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized by TTB Order 1135.46", quote := "" },
-        { kind := .definition, who := "CFR", what := "Code of Federal Regulations", quote := "" },
-        { kind := .definition, who := "Cigarette paper", what := "paper or non-tobacco material prepared for cigarette wrappers", quote := "" },
-        { kind := .definition, who := "Cigarette tube", what := "cigarette paper made into hollow cylinder for cigarettes", quote := "" },
-        { kind := .definition, who := "Export warehouse", what := "bonded internal revenue warehouse for untaxed tobacco storage", quote := "" },
-        { kind := .definition, who := "Export warehouse proprietor", what := "person operating an export warehouse", quote := "" },
-        { kind := .definition, who := "Manufacturer of cigarette papers and tubes", what := "person manufacturing cigarette paper or tubes except personal use", quote := "" },
-        { kind := .definition, who := "Manufacturer of tobacco products", what := "person manufacturing tobacco products", quote := "" },
-        { kind := .definition, who := "Person", what := "individual, trust, estate, partnership, association, corporation, or government", quote := "" },
-        { kind := .definition, who := "Special tax", what := "occupational tax imposed by 26 U.S.C. 5731", refs := [⟨UsLaw.Usc.T26.«s5731», "", none⟩], quote := "" },
-        { kind := .definition, who := "Tax year", what := "period from July 1 through following June 30", quote := "" },
-        { kind := .definition, who := "This chapter", what := "Chapter I of title 27 of CFR", quote := "" },
-        { kind := .definition, who := "Tobacco products", what := "cigars, cigarettes, smokeless tobacco, pipe tobacco, roll-your-own tobacco", quote := "" },
-        { kind := .definition, who := "U.S.C.", what := "United States Code", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for safety aspects of transporting explosives", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for medicinal use of explosive materials", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for explosives delivery to US or States", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for small arms ammunition and components", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for military explosives manufacture or distribution", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/6", some 6⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for arsenals, navy yards, or depots", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/7", some 7⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for consumer fireworks or articles pyrotechnic", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/8", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for gasoline, fertilizers, and propellant devices", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/9", some 9⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for reagent chemicals without hazard labels", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/10", some 10⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for qualifying model rocket motors", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/10/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/10/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "a/10/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.141», "b", some 14⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from this part for limited black powder for antique firearms", cond := ["black powder is intended solely for sporting, recreational, cultural purposes"], exc := ["person is required to be licensed under subpart D"], amt := "<= 50 pounds", refs := [⟨UsLaw.Usc.T18.«s921», "a/4", some 4⟩, ⟨UsLaw.Usc.T18.«s921», "a/16", some 25⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s555_142 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.142»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "a", some 0⟩, rules := [{ kind := .right, who := "person prohibited from shipping, transporting, receiving, or possessing explosives", what := "apply for relief from disabilities", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit ATF Form 5400.31 with data to Director", refs := [⟨UsLaw.Cfr.T27.«s555.142», "f", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/1", some 3⟩, rules := [{ kind := .power, who := "Director", what := "grant relief from disabilities", cond := ["applicant will not likely endanger public safety", "relief is not contrary to public interest"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "Director", what := "grant relief to specified ineligible applicants", exc := ["extraordinary circumstances or compelling need apply under c/3"], refs := [⟨UsLaw.Cfr.T27.«s555.142», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T27.«s555.142», "c/2/ii", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.142», "c/2/iii", some 7⟩, ⟨UsLaw.Cfr.T27.«s555.142», "c/2/iv", some 8⟩, ⟨UsLaw.Cfr.T27.«s555.142», "c/2/v", some 9⟩, ⟨UsLaw.Cfr.T27.«s555.142», "c/2/vi", some 10⟩, ⟨UsLaw.Cfr.T27.«s555.142», "c/3", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/2/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/2/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/2/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/3/i", some 12⟩, rules := [{ kind := .power, who := "Director", what := "grant relief to lawful aliens or certain parolees or probationers", cond := ["applicant has compelling need to possess explosives"], refs := [⟨UsLaw.Cfr.T27.«s555.142», "c/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "c/3/ii", some 13⟩, rules := [{ kind := .power, who := "Director", what := "grant relief to prohibited applicants in extraordinary circumstances", cond := ["consistent with the public interest"], refs := [⟨UsLaw.Cfr.T27.«s555.142», "c/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "d", some 14⟩, rules := [{ kind := .effect, who := "applicant", what := "relieved of disabilities imposed by Act disclosed in application", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "e/1", some 16⟩, rules := [{ kind := .permission, who := "licensee or permittee", what := "continue operations for 30 days or while relief application pending", cond := ["indicted or convicted of crime punishable over one year"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "e/2", some 17⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "file timely application for license or permit renewal", cond := ["license or permit expires during 30 days or pending relief"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "e/3", some 18⟩, rules := [{ kind := .prohibition, who := "licensee or permittee", what := "continue operations beyond 30 days after denial notice", cond := ["relief application denied"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "e/4", some 19⟩, rules := [{ kind := .duty, who := "Director, Industry Operations", what := "deny pending renewal application", cond := ["licensee or permittee may no longer continue operations"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "include specified information in relief application", refs := [⟨UsLaw.Cfr.T27.«s555.142», "f/1/i", some 22⟩, ⟨UsLaw.Cfr.T27.«s555.142», "f/1/ii", some 23⟩, ⟨UsLaw.Cfr.T27.«s555.142», "f/1/iii", some 24⟩, ⟨UsLaw.Cfr.T27.«s555.142», "f/1/iv", some 25⟩, ⟨UsLaw.Cfr.T27.«s555.142», "f/1/v", some 26⟩, ⟨UsLaw.Cfr.T27.«s555.142», "f/1/vi", some 27⟩, ⟨UsLaw.Cfr.T27.«s555.142», "f/1/vii", some 28⟩, ⟨UsLaw.Cfr.T27.«s555.142», "f/1/viii", some 29⟩, ⟨UsLaw.Cfr.T27.«s555.142», "f/1/ix", some 30⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/iii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/iv", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/v", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/vi", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/vii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/viii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/ix", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/ix/A", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "submit alien application documents in English", refs := [⟨UsLaw.Cfr.T27.«s555.142», "f/1/ix", some 30⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/1/ix/B", some 32⟩, rules := [{ kind := .right, who := "alien", what := "begin application process while outside United States", refs := [⟨UsLaw.Cfr.T27.«s555.142», "f/1/ix", some 30⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.142», "f/2", some 33⟩, rules := [{ kind := .duty, who := "applicant", what := "submit required court or government records certified as true copies", refs := [⟨UsLaw.Cfr.T27.«s555.142», "f/1", some 21⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s555_161 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.161», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined not more than $10,000, imprisoned not more than 10 years, or both", cond := ["engaging in explosive materials business without license"], amt := "fine <= $10,000, prison <= 10 years", quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s46_93 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.93»,
+noncomputable def c_s555_162 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.162»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.93», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "pay special tax for each business conducted at same place", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.93», "b", some 1⟩, rules := [{ kind := .effect, who := "person", what := "pay only one special tax for same business across premises", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.162», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined not more than $10,000, imprisoned not more than 10 years, or both", cond := ["knowingly withholding info or making false statements to deceive"], amt := "fine <= $10,000, prison <= 10 years", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_163 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.163», "", none⟩, rules := [{ kind := .penalty, who := "licensed importer, manufacturer, dealer, or permittee", what := "fined not more than $10,000, imprisoned not more than 10 years, or both", cond := ["knowingly making false entry in required subpart G record"], amt := "fine <= $10,000, prison <= 10 years", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_164 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.164»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.164», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined not more than $1,000, imprisoned not more than 1 year, or both", cond := ["storing explosive material not in conformity with part"], amt := "fine <= $1,000, prison <= 1 year", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_165 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.165», "a", some 0⟩, rules := [{ kind := .penalty, who := "person", what := "fined not more than $1,000, imprisoned not more than 1 year, or both", cond := ["failing to report explosives theft or loss within 24 hours"], amt := "fine <= $1,000, prison <= 1 year", refs := [⟨UsLaw.Cfr.T27.«s555.30», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.165», "b", some 1⟩, rules := [{ kind := .penalty, who := "licensee or permittee", what := "fined under title 18, imprisoned not more than 5 years, or both", cond := ["failing to report theft of explosive materials"], amt := "prison <= 5 years", refs := [⟨UsLaw.Cfr.T27.«s555.30», "", none⟩], quote := "" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s46_94 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.94»,
+noncomputable def c_s555_166 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.166»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.94», "a", some 0⟩, rules := [{ kind := .effect, who := "special tax payment", what := "does not exempt from State penalties or authorize illegal business", quote := "" },
-        { kind := .right, who := "State", what := "place additional duty or tax on same trade or business", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s46.94», "b", some 1⟩, rules := [{ kind := .prohibition, who := "TTB officers", what := "refuse special tax stamp to person violating State law", quote := "" },
-        { kind := .effect, who := "special tax stamp", what := "is merely tax receipt and affords no protection against prosecution", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.166», "", none⟩, rules := [{ kind := .effect, who := "explosive materials", what := "subject to seizure and forfeiture under title 26 firearm provisions", cond := ["involved or intended for violation of Act, part, or US criminal law"], refs := [⟨UsLaw.Usc.T26.«s5845», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s72.27», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_180 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.180»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "manufacture plastic explosive lacking detection agent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "import, bring into US, or export unmarked plastic explosive", exc := ["military/police explosives manufactured pre-April 24, 1996 exported/imported by June 21, 2013"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "ship, transport, transfer, receive, or possess unmarked plastic explosive", exc := ["pre-April 24, 1996 explosives possessed within exception periods"], refs := [⟨UsLaw.Cfr.T27.«s555.180», "c/1", some 3⟩, ⟨UsLaw.Cfr.T27.«s555.180», "c/2", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/1", some 6⟩, rules := [{ kind := .definition, who := "Convention on the Marking of Plastic Explosives", what := "Convention Done at Montreal on 1 March 1991", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/2", some 7⟩, rules := [{ kind := .definition, who := "“Date of entry into force” of the Convention on the Marking of Plastic Explosives", what := "date Convention enters into force for US, June 21, 1998", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/3", some 8⟩, rules := [{ kind := .definition, who := "Detection agent", what := "specified substance homogeneously distributed into plastic explosive", refs := [⟨UsLaw.Cfr.T27.«s555.180», "d/3/i", some 9⟩, ⟨UsLaw.Cfr.T27.«s555.180», "d/3/ii", some 10⟩, ⟨UsLaw.Cfr.T27.«s555.180», "d/3/iii", some 11⟩, ⟨UsLaw.Cfr.T27.«s555.180», "d/3/iv", some 12⟩, ⟨UsLaw.Cfr.T27.«s555.180», "d/3/v", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/3/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/3/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/3/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/3/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/3/v", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.180», "d/4", some 14⟩, rules := [{ kind := .definition, who := "Plastic explosive", what := "flexible explosive material formulated with high explosives and binder", refs := [⟨UsLaw.Cfr.T27.«s555.202», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s555_181 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.181»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩, rules := [{ kind := .duty, who := "person possessing plastic explosive on April 24, 1996", what := "submit report by certified mail to Director", exc := ["agency of US or National Guard of any State"], when := "by August 22, 1996", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_182 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.182»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.182», "", none⟩, rules := [{ kind := .right, who := "proponent", what := "assert affirmative defense against proceedings under §§ 555.180 and 555.181", refs := [⟨UsLaw.Cfr.T27.«s555.180», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.181», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.182», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s555.182», "b", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.182», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.182», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.182», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.182», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.182», "b", some 4⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s555_183 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.183»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.183», "", none⟩, rules := [{ kind := .duty, who := "person filing Form 6 to import plastic explosives", what := "attach required written statement executed under penalties of perjury", refs := [⟨UsLaw.Cfr.T27.«s555.183», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s555.183», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.183», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.183», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s555_184 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.184»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.184», "a", some 0⟩, rules := [{ kind := .duty, who := "licensed manufacturer or licensed importer", what := "submit complete statement of process to Director upon request", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.184», "b", some 1⟩, rules := [{ kind := .duty, who := "licensed manufacturer or licensed importer", what := "submit samples of plastic explosive or detection agent upon request", quote := "" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s46_95 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s46.95»,
+noncomputable def c_s555_185 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.185»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s46.95», "", none⟩, rules := [{ kind := .effect, who := "partners", what := "pay only one special tax for one partnership business", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.185», "", none⟩, rules := [{ kind := .penalty, who := "person", what := "fined under title 18, imprisoned not more than 10 years, or both", cond := ["violating 18 U.S.C. 842(l)-(o)"], amt := "prison <= 10 years", refs := [⟨UsLaw.Usc.T18.«s842», "l", some 50⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s53_1 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.1»,
+noncomputable def c_s555_186 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.186»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.1», "", none⟩, rules := [{ kind := .purpose, who := "regulations in part 53", what := "relate to firearms and ammunition excise taxes", refs := [⟨UsLaw.Usc.T26.«s4181», "", none⟩, ⟨UsLaw.Usc.T26.«stD», "ch32", some 4⟩], quote := "The regulations in this part (part" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.186», "", none⟩, rules := [{ kind := .effect, who := "unmarked plastic explosive", what := "subject to seizure and forfeiture under 19 U.S.C. 1595a", cond := ["in violation of 18 U.S.C. 842(l)-(n)"], refs := [⟨UsLaw.Usc.T19.«s1595a», "", none⟩, ⟨UsLaw.Usc.T18.«s842», "l", some 50⟩, ⟨UsLaw.Cfr.T27.«s72.27», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s53_100 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.100»,
+noncomputable def c_s555_2 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "a", some 0⟩, rules := [{ kind := .effect, who := "taxable price", what := "excludes qualifying charges for local advertising from sale price", refs := [⟨UsLaw.Cfr.T27.«s53.100», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "b", some 1⟩, rules := [{ kind := .definition, who := "local advertising", what := "advertising relating to taxable chapter 32 article meeting specified criteria", refs := [⟨UsLaw.Cfr.T27.«s53.100», "b/i", some 2⟩, ⟨UsLaw.Cfr.T27.«s53.100», "b/ii", some 3⟩, ⟨UsLaw.Cfr.T27.«s53.100», "b/iii", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "b/i", some 2⟩, rules := [{ kind := .definition, who := "local advertising", what := "must be initiated or obtained by purchaser or subsequent vendee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "b/ii", some 3⟩, rules := [{ kind := .definition, who := "local advertising", what := "names determinable article and retail purchase location", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "b/iii", some 4⟩, rules := [{ kind := .definition, who := "local advertising", what := "broadcast on radio or TV, in newspaper/magazine, or outdoor sign", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "i", some 5⟩, rules := [{ kind := .definition, who := "initiated or obtained", what := "includes active part in planning and development of form and content", scope := "/us/cfr/t27/s53.100/b/1", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "ii", some 6⟩, rules := [{ kind := .definition, who := "initiated or obtained", what := "includes contracting for placement of advertising", scope := "/us/cfr/t27/s53.100/b/1", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "ii/i", some 7⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "allocate costs among articles taxable at same rate", cond := ["advertisement identifies more than one article"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "ii/ii", some 8⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "allocate costs among articles not taxable under chapter 32", cond := ["advertisement identifies more than one article"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "ii/iii", some 9⟩, rules := [{ kind := .definition, who := "magazine", what := "published for dissemination of general or special interest information", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "ii/iv", some 10⟩, rules := [{ kind := .definition, who := "magazine", what := "excludes handbills, circulars, flyers, and advertising as general/special information", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "ii/c", some 11⟩, rules := [{ kind := .effect, who := "taxable price", what := "local advertising charge excluded up to 5 percent limit", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "ii/c/A", some 12⟩, rules := [{ kind := .effect, who := "taxable price", what := "limitation base includes taxable price without advertising exclusion", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.100», "ii/c/B", some 13⟩, rules := [{ kind := .effect, who := "taxable price", what := "limitation base excludes separate local advertising charge", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s53_101 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.101», "a", some 0⟩, rules := [{ kind := .effect, who := "exclusions and readjustments", what := "sum of local advertising exclusions and readjustments subject to 5% limit", amt := "5%", refs := [⟨UsLaw.Cfr.T27.«s53.100», "", none⟩, ⟨UsLaw.Cfr.T27.«s53.175», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.101», "b", some 1⟩, rules := [{ kind := .effect, who := "overall 5 percent limitation", what := "computed at close of each calendar quarter of calendar year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.101», "b/i", some 2⟩, rules := [{ kind := .effect, who := "overall 5 percent limitation", what := "5 percent of difference includes total hypothetical taxable price", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.101», "b/ii", some 3⟩, rules := [{ kind := .effect, who := "overall 5 percent limitation", what := "5 percent of difference subtracts separate local advertising charges", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.101», "b/iii", some 4⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "disregard refunds and exclude tax-free sales when computing limitation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.101», "c", some 5⟩, rules := [{ kind := .other, who := "overall 5 percent limitation", what := "illustrated by examples of quarterly calculations", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s53_102 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.102», "a", some 0⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "must not exclude advertising charge from taxable price", cond := ["charge meets paragraph (1) or (2)"], refs := [⟨UsLaw.Cfr.T27.«s53.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s53.102», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.102», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "must not exclude non-qualifying local advertising charge", refs := [⟨UsLaw.Cfr.T27.«s53.100», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s53.100», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.102», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "must not exclude charge failing conditions of § 53.100(c)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.102», "b", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "must not receive credit or refund for advertising reimbursement", cond := ["reimbursement meets paragraph (1) or (2)"], refs := [⟨UsLaw.Cfr.T27.«s53.102», "b/1", some 4⟩, ⟨UsLaw.Cfr.T27.«s53.102», "b/2", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.102», "b/1", some 4⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "must not claim readjustment for non-qualifying local advertising", refs := [⟨UsLaw.Cfr.T27.«s53.100», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.102», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "must not claim readjustment exceeding limitation under § 53.101", refs := [⟨UsLaw.Cfr.T27.«s53.101», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s53_103 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.103», "", none⟩, rules := [{ kind := .effect, who := "lease of an article", what := "treated as sale of the article", refs := [⟨UsLaw.Usc.T26.«stD», "ch32", some 4⟩], quote := "" },
-        { kind := .definition, who := "lease", what := "contract giving exclusive continuous right of possession or use", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.2», "", none⟩, rules := [{ kind := .effect, who := "provisions in this part", what := "are in addition to and not in lieu of other law", quote := "in addition to, and are not" }] }],
     worded := [none] }
 
-noncomputable def c_s53_104 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.104»,
+noncomputable def c_s555_201 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.201»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "a", some 0⟩, rules := [{ kind := .effect, who := "tax", what := "limitation applies if lessor sells same type and model", refs := [⟨UsLaw.Usc.T26.«s4217», "b", some 1⟩], quote := "" },
-        { kind := .duty, who := "lessor", what := "compute and pay tax under 4216(c) and 53.98(a)", exc := ["section 4217(b) applies"], refs := [⟨UsLaw.Usc.T26.«s4216», "c", some 20⟩, ⟨UsLaw.Cfr.T27.«s53.98», "a", some 0⟩, ⟨UsLaw.Usc.T26.«s4217», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "b", some 1⟩, rules := [{ kind := .effect, who := "lessor", what := "regarded as selling same type and model if periodically offering", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "c", some 2⟩, rules := [{ kind := .definition, who := "same type and model of article", what := "unused article essentially same in size, design, and function", quote := "\"same type and model of article\"" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "d", some 3⟩, rules := [{ kind := .duty, who := "lessor", what := "pay tax on each lease payment until total tax paid", cond := ["section 4217(b) applies"], refs := [⟨UsLaw.Usc.T26.«s4217», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s53.104», "e", some 4⟩], quote := "" },
-        { kind := .exemption, who := "lease payments", what := "exempt from tax after cumulative payments equal total tax", when := "cumulative tax payments equal total tax", quote := "" },
-        { kind := .effect, who := "new tax rate", what := "applies to lease payments on or after rate change", when := "tax rate changes", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "e", some 4⟩, rules := [{ kind := .definition, who := "total tax", what := "tax at first lease rate on constructive sale price", refs := [⟨UsLaw.Usc.T26.«s4216», "b", some 1⟩, ⟨UsLaw.Usc.T26.«s4217», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s53.95», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "f", some 5⟩, rules := [{ kind := .effect, who := "tax payable", what := "lesser of remaining unpaid tax or tax on sale price", refs := [⟨UsLaw.Cfr.T27.«s53.104», "f/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s53.104», "f/2", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "f/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "f/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "f/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "f/2", some 9⟩, rules := [{ kind := .effect, who := "tax on sale", what := "computed on constructive price if sale not arm's length", refs := [⟨UsLaw.Usc.T26.«s4216», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s53.95», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.104», "g", some 10⟩, rules := [{ kind := .exemption, who := "sale of article", what := "exempt from tax under chapter 32", cond := ["sold after total tax has become payable"], refs := [⟨UsLaw.Usc.T26.«stD», "ch32", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "a", some 0⟩, rules := [{ kind := .effect, who := "explosive materials storage standards", what := "confer no right to store contrary to State or local law", quote := "confer no right or privileges to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "b", some 1⟩, rules := [{ kind := .power, who := "Director", what := "may authorize alternate construction for explosives storage magazines", cond := ["substantially equivalent to standards of this subpart"], quote := "may authorize alternate construction for explosives" },
+        { kind := .effect, who := "alternate explosive magazine construction", what := "continues as approved", exc := ["notified in writing by the Director"], when := "approved prior to August 9, 1982", quote := "will continue as approved unless notified" },
+        { kind := .duty, who := "person intending to use alternate magazine construction", what := "submit letter application describing proposed magazine to Director, Industry Operations", quote := "shall submit a letter application to" },
+        { kind := .prohibition, who := "any person", what := "not store explosive materials in alternate magazines", when := "before notified that application has been approved", quote := "may not be stored in alternate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "comply with § 555.63", cond := ["intending to change, construct, or acquire magazines"], refs := [⟨UsLaw.Cfr.T27.«s555.63», "", none⟩], quote := "shall comply with § 555.63" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "d", some 3⟩, rules := [{ kind := .effect, who := "regulations in §§ 555.221 through 555.224", what := "pertain to storage of display fireworks, pyrotechnics, and related materials", refs := [⟨UsLaw.Cfr.T27.«s555.221», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.224», "", none⟩], quote := "pertain to the storage of display" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "f", some 5⟩, rules := [{ kind := .duty, who := "person storing explosive materials covered by part", what := "notify local fire safety authority of type, capacity, and location", quote := "must notify the authority having jurisdiction" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "f/1", some 6⟩, rules := [{ kind := .duty, who := "person storing explosive materials", what := "notify fire safety authority orally and in writing", when := "orally by day's end, written within 48 hours", refs := [⟨UsLaw.Cfr.T27.«s555.201», "f", some 5⟩], quote := "must make the notification in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "f/2", some 7⟩, rules := [{ kind := .duty, who := "person storing explosive materials", what := "submit written notice once every 12 months following initial notice", exc := ["no longer storing explosive materials at site"], when := "no later than end of completed month", quote := "must submit written notice once every" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "f/3", some 8⟩, rules := [{ kind := .duty, who := "person ceasing to store explosive materials", what := "notify fire safety authority in writing within 48 hours", when := "within 48 hours after discontinuing storage", quote := "must notify the authority having jurisdiction" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.201», "f/4", some 9⟩, rules := [{ kind := .duty, who := "person submitting notice", what := "include notice date and official's name, title, agency, and retain copy", when := "retain for five years from notice date", quote := "must also contain the notice date" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s53_11 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.11»,
+noncomputable def c_s555_202 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.202»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.11», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of Alcohol and Tobacco Tax and Trade Bureau", scope := "/us/cfr/t27/s53", quote := "Administrator. The Administrator, Alcohol and" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.202», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.202», "a", some 0⟩, rules := [{ kind := .definition, who := "high explosives", what := "explosive materials caused to detonate by blasting cap when unconfined", quote := "Explosive materials which can be caused" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.202», "b", some 1⟩, rules := [{ kind := .definition, who := "low explosives", what := "explosive materials caused to deflagrate when confined", refs := [⟨UsLaw.Cfr.T49.«s172.101», "", none⟩], quote := "Explosive materials which can be caused" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.202», "c", some 2⟩, rules := [{ kind := .definition, who := "blasting agents", what := "ammonium nitrate-fuel oil and certain water-gels", refs := [⟨UsLaw.Cfr.T27.«s555.11», "", none⟩], quote := "certain water-gels (see also § 555.11" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s555_203 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.203», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.203», "a", some 0⟩, rules := [{ kind := .definition, who := "type 1 magazines", what := "permanent magazines for storage of high explosives and other classes", refs := [⟨UsLaw.Cfr.T27.«s555.206», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.213», "", none⟩], quote := "Permanent magazines for the storage of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.203», "b", some 1⟩, rules := [{ kind := .definition, who := "type 2 magazines", what := "mobile and portable magazines for storage of high explosives and others", refs := [⟨UsLaw.Cfr.T27.«s555.206», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.208», "b", some 5⟩, ⟨UsLaw.Cfr.T27.«s555.213», "", none⟩], quote := "Mobile and portable indoor and outdoor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.203», "c", some 2⟩, rules := [{ kind := .definition, who := "type 3 magazines", what := "portable outdoor magazines for temporary storage of high explosives attended", refs := [⟨UsLaw.Cfr.T27.«s555.206», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.213», "", none⟩], quote := "Portable outdoor magazines for the temporary" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.203», "d", some 3⟩, rules := [{ kind := .definition, who := "type 4 magazines", what := "magazines for storage of low explosives, blasting agents, or non-mass-detonating detonators", refs := [⟨UsLaw.Cfr.T27.«s555.206», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s555.206», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s555.206», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s555.210», "b", some 5⟩, ⟨UsLaw.Cfr.T27.«s555.211», "b", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.213», "", none⟩], quote := "Magazines for the storage of low" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.203», "e", some 4⟩, rules := [{ kind := .definition, who := "type 5 magazines", what := "magazines for the storage of blasting agents", refs := [⟨UsLaw.Cfr.T27.«s555.206», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s555.211», "b", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.213», "", none⟩], quote := "Magazines for the storage of blasting" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s555_204 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.204», "", none⟩, rules := [{ kind := .duty, who := "person storing explosive materials", what := "inspect magazines at least every seven days", quote := "shall inspect his magazines at least" }] }],
     worded := [none] }
 
-noncomputable def c_s53_111 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.111»,
+noncomputable def c_s555_205 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.205»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.111», "a", some 0⟩, rules := [{ kind := .effect, who := "user of taxable article", what := "subject to tax on use of articles", refs := [⟨UsLaw.Usc.T26.«s4218», "", none⟩, ⟨UsLaw.Usc.T26.«stD», "ch32", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.111», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer, producer, or importer", what := "pay tax on use as if article were sold", exc := ["use described in paragraph (b)(3)"], refs := [⟨UsLaw.Usc.T26.«stD», "ch32", some 4⟩, ⟨UsLaw.Cfr.T27.«s53.111», "ii", some 2⟩], quote := "" },
-        { kind := .effect, who := "tax", what := "attaches when article used in manufacturing nontaxable article", refs := [⟨UsLaw.Usc.T26.«stD», "ch32", some 4⟩, ⟨UsLaw.Cfr.T27.«s53.115», "c", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.111», "ii", some 2⟩, rules := [{ kind := .exemption, who := "use in manufacture", what := "exempt when used to manufacture another taxable article", refs := [⟨UsLaw.Usc.T26.«stD», "ch32", some 4⟩], quote := "" },
-        { kind := .duty, who := "manufacturer, producer, or importer", what := "pay tax on use after lease as if sold", refs := [⟨UsLaw.Usc.T26.«s4217», "", none⟩], quote := "" },
-        { kind := .effect, who := "tax", what := "attaches when taxable use begins", quote := "" },
-        { kind := .effect, who := "tax", what := "attaches at time of sale of connection article", quote := "" },
-        { kind := .exemption, who := "use of article", what := "exempt if sale for similar use would be tax-free", quote := "" },
-        { kind := .exemption, who := "use of article", what := "exempt from tax payment if use qualifies for refund", refs := [⟨UsLaw.Usc.T26.«s6416», "b", some 24⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.205», "", none⟩, rules := [{ kind := .duty, who := "any person", what := "keep all explosive materials in locked magazines meeting subpart standards", exc := ["a", "b", "c", "d"], refs := [⟨UsLaw.Cfr.T27.«s555.205», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s555.205», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s555.205», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s555.205», "d", some 3⟩], quote := "All explosive materials must be kept" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.205», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.205», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.205», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.205», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s555_206 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.206», "a", some 0⟩, rules := [{ kind := .duty, who := "any person", what := "locate outdoor high explosives magazines at least minimum distances away", refs := [⟨UsLaw.Cfr.T27.«s555.218», "", none⟩], quote := "must be located no closer to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.206», "b", some 1⟩, rules := [{ kind := .duty, who := "any person", what := "locate outdoor low explosives magazines at least minimum distances away", refs := [⟨UsLaw.Cfr.T27.«s555.219», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.224», "", none⟩], quote := "must be located no closer to inhibited" },
+        { kind := .prohibition, who := "any person", what := "not reduce distances in § 555.219 by presence of barricades", refs := [⟨UsLaw.Cfr.T27.«s555.219», "", none⟩], quote := "may not be reduced by the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.206», "c/1", some 3⟩, rules := [{ kind := .duty, who := "any person", what := "locate outdoor magazines with over 50 pounds blasting agents per table", amt := "> 50 pounds", refs := [⟨UsLaw.Cfr.T27.«s555.218», "", none⟩], quote := "in quantities of more than 50" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.206», "c/2", some 4⟩, rules := [{ kind := .duty, who := "any person", what := "separate ammonium nitrate and blasting agent magazines according to distance tables", refs := [⟨UsLaw.Cfr.T27.«s555.218», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.220», "", none⟩], quote := "must be located no closer to magazines" }] }],
+    worded := [some 0, some 1, some 3, some 4] }
+
+noncomputable def c_s555_207 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "", none⟩, rules := [{ kind := .definition, who := "type 1 magazine", what := "permanent bullet-, fire-, weather-, theft-resistant, and ventilated structure", quote := "A type 1 magazine is a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a", some 0⟩, rules := [{ kind := .duty, who := "any person constructing building type magazine", what := "construct with specified materials, slope ground, and have only required openings", quote := "All building type magazines are to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/1", some 1⟩, rules := [{ kind := .duty, who := "any person constructing masonry wall", what := "build walls of masonry at least 6 inches thick, nonsparking interior", amt := ">= 6 inches", quote := "be not less than 6 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/2", some 2⟩, rules := [{ kind := .duty, who := "any person constructing metal wall", what := "build with 14-gauge sheets, frame, specified lining/fill, and nonsparking interior", quote := "not less than number 14-gauge" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/3", some 3⟩, rules := [{ kind := .duty, who := "any person constructing wood frame wall", what := "cover exterior with 26-gauge metal, fill 6-inch space, nonsparking interior", amt := ">= 6 inches", quote := "covered with iron or aluminum not" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/4", some 4⟩, rules := [{ kind := .duty, who := "any person constructing floors", what := "construct or cover floors with nonsparking material bearing maximum stored quantity", quote := "Floors are to be constructed of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/5", some 5⟩, rules := [{ kind := .duty, who := "any person constructing foundations", what := "construct foundation of specified materials and enclose space under piers with metal", quote := "Foundations are to be constructed of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/6", some 6⟩, rules := [{ kind := .duty, who := "any person constructing roof", what := "cover outer roof with 26-gauge iron/aluminum on 7/8-inch sheathing", exc := ["buildings with fabricated metal roofs"], amt := ">= 7/8 inch", quote := "outer roof is to be covered" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/7", some 7⟩, rules := [{ kind := .duty, who := "any person constructing type 1 magazine", what := "protect roof by sand tray or fabricated metal roof", cond := ["bullet can strike explosives directly through roof"], refs := [⟨UsLaw.Cfr.T27.«s555.207», "a/7/i", some 8⟩, ⟨UsLaw.Cfr.T27.«s555.207», "a/7/ii", some 9⟩], quote := "is to be protected by one" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/7/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/7/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/8", some 10⟩, rules := [{ kind := .duty, who := "any person constructing doors", what := "construct doors of 1/4-inch plate steel lined with 2-inch hardwood", amt := ">= 1/4 inch steel, >= 2 inches hardwood", quote := "not less than 1/4 inch plate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/9", some 11⟩, rules := [{ kind := .duty, who := "any person securing type 1 magazine door", what := "equip door with specified locks with 5-tumbler, 3/8-inch shackle, 1/4-inch hoods", exc := ["adequately secured inside by bolt, lock, bar"], amt := ">= 5 tumblers, >= 3/8 inch shackle, >= 1/4 inch hoods", quote := "Each door is to be equipped" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/10", some 12⟩, rules := [{ kind := .duty, who := "any person constructing type 1 magazine", what := "provide screened, offset/shielded ventilation preventing dampness and heating", quote := "Ventilation is to be provided to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "a/11", some 13⟩, rules := [{ kind := .prohibition, who := "any person constructing type 1 magazine", what := "not expose sparking material or ferrous nails to stored explosive materials", quote := "No sparking material is to be" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.207», "b", some 14⟩, rules := [{ kind := .duty, who := "any person constructing igloo, tunnel, or dugout", what := "construct of specified materials with 24-inch earthmound and nonsparking interior", exc := ["magazine meets requirements of paragraph (a)(7)"], amt := ">= 24 inches", refs := [⟨UsLaw.Cfr.T27.«s555.207», "a/4", some 4⟩, ⟨UsLaw.Cfr.T27.«s555.207», "a/7", some 7⟩, ⟨UsLaw.Cfr.T27.«s555.207», "a/8", some 10⟩, ⟨UsLaw.Cfr.T27.«s555.207», "a/9", some 11⟩, ⟨UsLaw.Cfr.T27.«s555.207», "a/10", some 12⟩, ⟨UsLaw.Cfr.T27.«s555.207», "a/11", some 13⟩], quote := "must have an earthmound covering of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s555_208 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.208»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.208», "", none⟩, rules := [{ kind := .definition, who := "type 2 magazine", what := "box, trailer, semitrailer, or other mobile facility", quote := "A type 2 magazine is a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.208», "a", some 0⟩, rules := [{ kind := .duty, who := "any person constructing or maintaining outdoor type 2 magazine", what := "comply with construction, fastening, immobilization, door, and lock requirements", amt := ">= 1/4-inch steel, >= 2 inches hardwood, >= 3/8-inch shackle", quote := "Outdoor magazines are to be bullet-resistant" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.208», "b", some 5⟩, rules := [{ kind := .duty, who := "any person constructing or maintaining indoor type 2 magazine", what := "comply with fire/theft resistance, location, quantity limits, construction, and lock requirements", amt := "<= 50 pounds explosives, <= 5000 detonators", refs := [⟨UsLaw.Cfr.T27.«s555.208», "b/2/i", some 8⟩, ⟨UsLaw.Cfr.T27.«s555.208», "b/2/ii", some 9⟩, ⟨UsLaw.Cfr.T27.«s555.213», "", none⟩], quote := "Indoor magazines are to be fire-resistant" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.208», "b/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.208», "b/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.208», "c", some 12⟩, rules := [{ kind := .duty, who := "any person constructing detonator box", what := "construct 12-gauge metal box lined with nonsparking material and padlock", cond := ["detonators in quantities of 100 or less"], amt := "<= 100 detonators, >= 12-gauge metal, >= 3/8-inch shackle", quote := "Magazines for detonators in quantities of" }] }],
+    worded := [none, some 0, some 5, some 8, some 9, some 12] }
+
+noncomputable def c_s555_209 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.209»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.209», "", none⟩, rules := [{ kind := .definition, who := "type 3 magazine", what := "day-box or other portable magazine", quote := "A type 3 magazine is a" },
+        { kind := .duty, who := "any person constructing type 3 magazine", what := "build of 12-gauge steel lined with 1/2-inch plywood or hardboard", amt := ">= 12-gauge steel, >= 1/2-inch lining", quote := "constructed of not less than number" },
+        { kind := .duty, who := "any person using type 3 magazine", what := "secure with 5-tumbler padlock and attend or remove explosives to types 1-2", amt := ">= 5 tumblers, >= 3/8-inch shackle", quote := "Explosive materials are not to be" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_21 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.21», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "prescribe all forms required by this part", scope := "/us/cfr/t27/p555", quote := "authorized to prescribe all forms" },
+        { kind := .duty, who := "person submitting form", what := "furnish all information indicated by form headings and instructions", scope := "/us/cfr/t27/p555", quote := "shall be furnished as indicated" },
+        { kind := .duty, who := "person submitting form", what := "furnish information called for in form as required by this part", scope := "/us/cfr/t27/p555", quote := "shall be furnished as required" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.21», "b", some 1⟩, rules := [{ kind := .procedure, who := "person requesting forms", what := "submit requests to ATF Distribution Center or by phone", quote := "Requests for forms should be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s555_210 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.210», "", none⟩, rules := [{ kind := .definition, who := "type 4 magazine", what := "building, igloo, tunnel, dugout, box, trailer, semitrailer, or mobile magazine", quote := "A type 4 magazine is a" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.210», "a", some 0⟩, rules := [{ kind := .duty, who := "any person constructing or maintaining outdoor type 4 magazine", what := "comply with drainage, immobilization, materials, nonsparking interior, hinges, and lock rules", amt := ">= 5 tumblers, >= 3/8 inch shackle, >= 1/4 inch hoods", quote := "Outdoor magazines are to be fire-resistant" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.210», "b", some 5⟩, rules := [{ kind := .duty, who := "any person constructing or maintaining indoor type 4 magazine", what := "comply with location, quantity limits, construction materials, hinges, and lock rules", amt := "<= 50 pounds, <= 5000 electric detonators, >= 5 tumblers, >= 3/8 inch shackle", quote := "Indoor magazines are to be fire-resistant" }] }],
+    worded := [none, some 0, some 5] }
+
+noncomputable def c_s555_211 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.211», "", none⟩, rules := [{ kind := .definition, who := "type 5 magazine", what := "building, igloo, tunnel, dugout, bin, box, trailer, semitrailer, mobile facility", quote := "A type 5 magazine is a building" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.211», "a", some 0⟩, rules := [{ kind := .duty, who := "person maintaining outdoor type 5 magazine", what := "construct outdoor magazine weather-resistant, theft-resistant, sloped, immobilized if vehicular", scope := "outdoor type 5 magazines", quote := "Outdoor magazines are to be weather-resistant" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.211», "b", some 6⟩, rules := [{ kind := .duty, who := "person maintaining indoor type 5 magazine", what := "construct indoor magazine theft-resistant, outside dwellings, properly locked", scope := "indoor type 5 magazines", refs := [⟨UsLaw.Cfr.T27.«s555.206», "", none⟩], quote := "Indoor magazines are to be theft-resistant" }] }],
+    worded := [none, some 0, some 6] }
+
+noncomputable def c_s555_212 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.212», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.212», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not smoke, use matches, open flames, spark devices", scope := "in any magazine", quote := "Smoking, matches, open flames, and spark" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.212», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not smoke, use matches, open flames, spark devices", scope := "within 50 feet of outdoor magazine", quote := "Within 50 feet of any outdoor" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.212», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "not smoke, use matches, open flames, spark devices", scope := "within room containing indoor magazine", quote := "Within any room containing an indoor magazine" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s555_213 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.213», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not store over 300,000 lbs explosives or 20M detonators", exc := ["approved by the Director"], amt := "300,000 lbs, 20,000,000 detonators", quote := "Explosive materials in excess of 300,000" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.213», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.213», "b/1", some 2⟩, rules := [{ kind := .permission, who := "any person", what := "store non-mass detonating detonators with specified squibs, fuses, tubes, igniters", scope := "type 4 magazine", refs := [⟨UsLaw.Cfr.T27.«s555.213», "b", some 1⟩], quote := "In a type 4 magazine, detonators" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.213», "b/2", some 3⟩, rules := [{ kind := .permission, who := "any person", what := "store detonators with delay devices and paragraph (b)(1) items", scope := "type 1 or type 2 magazine", refs := [⟨UsLaw.Cfr.T27.«s555.213», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s555.213», "b/1", some 2⟩], quote := "In a type 1 or type" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s555_214 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.214»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.214», "a", some 0⟩, rules := [{ kind := .duty, who := "any person storing explosives", what := "keep explosive materials off interior walls and maintain ventilation", scope := "types 1, 2, 3, 4 magazines", quote := "Explosive materials within a magazine are" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.214», "b", some 1⟩, rules := [{ kind := .duty, who := "any person storing explosives", what := "store containers with marks visible and stocks easily countable", scope := "types 1, 2, 3, 4 magazines", quote := "Containers of explosive materials are to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.214», "c", some 2⟩, rules := [{ kind := .duty, who := "any person storing explosives", what := "close stored containers, unpack nonmetal containers only away from magazines", scope := "types 1, 2, 3, 4 magazines", quote := "Except with respect to fiberboard or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.214», "d", some 3⟩, rules := [{ kind := .duty, who := "any person handling containers", what := "use nonsparking tools to open or close containers", scope := "types 1, 2, 3, 4 magazines", quote := "Tools used for opening or closing" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s555_215 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.215», "", none⟩, rules := [{ kind := .duty, who := "person maintaining magazine", what := "keep magazine clean, maintain grounds, remove volatile materials", quote := "Magazines are to be kept clean" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_216 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.216»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.216», "", none⟩, rules := [{ kind := .duty, who := "person repairing magazine", what := "remove explosives and clean interior before repair; safeguard removed explosives", quote := "Before repairing the interior of magazines" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_217 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.217»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.217», "a", some 0⟩, rules := [{ kind := .permission, who := "any person", what := "use battery-activated safety lights or lanterns", scope := "explosives storage magazines", quote := "Battery-activated safety lights or battery-activated" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.217», "b", some 1⟩, rules := [{ kind := .duty, who := "person using electric lighting", what := "meet NFPA 70-81 National Electrical Code; place switches outside", scope := "explosives storage magazines", quote := "Electric lighting used in any explosives" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.217», "c", some 2⟩, rules := [{ kind := .duty, who := "explosives magazine operator", what := "keep lighting compliance documents available for ATF inspection", quote := "Copies of invoices, work orders or" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s53_112 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.112»,
+noncomputable def c_s555_218 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.218»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.112», "a", some 0⟩, rules := [{ kind := .effect, who := "business use", what := "subject to tax under section 4218", refs := [⟨UsLaw.Usc.T26.«s4218», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T27.«s53.112», "b", some 1⟩, rules := [{ kind := .exemption, who := "personal use", what := "exempt from tax on incidental manufacture, production, or importation", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.218», "", none⟩, rules := [{ kind := .duty, who := "person storing explosive materials", what := "maintain required table distances from buildings, railways, highways, other magazines", refs := [⟨UsLaw.Cfr.T27.«s555.11», "", none⟩], quote := "Quantity of explosives Distances in feet" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_219 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.219»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.219», "", none⟩, rules := [{ kind := .duty, who := "person storing low explosives", what := "maintain required distances from buildings, railroads, highways, aboveground magazines", quote := "Pounds From inhabited building distance" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_22 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "a", some 0⟩, rules := [{ kind := .permission, who := "permittee or licensee", what := "use alternate method or procedure", cond := ["approved by Director"], quote := "may use an alternate method or procedure" },
+        { kind := .power, who := "Director", what := "approve alternate method or procedure", cond := ["criteria in paragraphs (a)(1) through (3) met"], refs := [⟨UsLaw.Cfr.T27.«s555.22», "a/1", some 1⟩, ⟨UsLaw.Cfr.T27.«s555.22», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s555.22», "a/3", some 3⟩], quote := "Director may approve an alternate method or procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "a/3", some 3⟩, rules := [{ kind := .duty, who := "permittee or licensee", what := "submit written application to Director Industry Operations", cond := ["desiring alternate method or procedure"], refs := [⟨UsLaw.Cfr.T27.«s555.22», "a", some 0⟩], quote := "he shall submit a written application to the Director" },
+        { kind := .duty, who := "permittee or licensee", what := "specifically describe proposed method and reasons", refs := [⟨UsLaw.Cfr.T27.«s555.22», "a", some 0⟩], quote := "application shall specifically describe the proposed alternate method" },
+        { kind := .prohibition, who := "person", what := "employ alternate method or procedure", exc := ["approved by Director"], refs := [⟨UsLaw.Cfr.T27.«s555.22», "a", some 0⟩], quote := "Alternate methods or procedures may not be employed until" },
+        { kind := .duty, who := "permittee or licensee", what := "comply with terms of approved application", when := "during period of authorization", refs := [⟨UsLaw.Cfr.T27.«s555.22», "a", some 0⟩], quote := "comply with the terms of the approved application" },
+        { kind := .power, who := "Director", what := "withdraw authorization of alternate method or procedure", when := "effective administration hindered", refs := [⟨UsLaw.Cfr.T27.«s555.22», "a", some 0⟩], quote := "Authorization of any alternate method or procedure may be withdrawn" },
+        { kind := .definition, who := "alternate methods or procedures", what := "alternate construction or equipment", quote := "alternate methods or procedures include alternate construction or equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "b", some 4⟩, rules := [{ kind := .power, who := "Director", what := "approve emergency variations from specified requirements", cond := ["emergency exists and conditions met"], refs := [⟨UsLaw.Cfr.T27.«s555.22», "b/1", some 5⟩, ⟨UsLaw.Cfr.T27.«s555.22», "b/2", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.22», "b/3", some 7⟩], quote := "Director may approve construction, equipment, and methods" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "b/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "b/3", some 7⟩, rules := [{ kind := .effect, who := "authority for variations", what := "terminate automatically", cond := ["failure to comply in good faith"], refs := [⟨UsLaw.Cfr.T27.«s555.22», "b", some 4⟩], quote := "shall automatically terminate the authority for the variations" },
+        { kind := .duty, who := "licensee or permittee", what := "comply fully with prescribed requirements of regulations", cond := ["authority for variations terminates"], refs := [⟨UsLaw.Cfr.T27.«s555.22», "b", some 4⟩], quote := "licensee or permittee shall fully comply with the prescribed" },
+        { kind := .power, who := "Director", what := "withdraw authority for emergency variation", when := "effective administration hindered", refs := [⟨UsLaw.Cfr.T27.«s555.22», "b", some 4⟩], quote := "Authority for any variation may be withdrawn whenever" },
+        { kind := .duty, who := "licensee or permittee", what := "submit written application for emergency variation", cond := ["desiring to employ emergency variation"], refs := [⟨UsLaw.Cfr.T27.«s555.22», "b", some 4⟩], quote := "he shall submit a written application to the Director" },
+        { kind := .duty, who := "licensee or permittee", what := "describe proposed variation and set forth reasons", refs := [⟨UsLaw.Cfr.T27.«s555.22», "b", some 4⟩], quote := "application shall describe the proposed variation" },
+        { kind := .prohibition, who := "person", what := "employ variations", exc := ["application is approved"], quote := "Variations may not be employed until the application is" },
+        { kind := .permission, who := "licensee or permittee", what := "take corrective action concurrent with filing", cond := ["emergency requires immediate action for threatening situation"], refs := [⟨UsLaw.Cfr.T27.«s555.22», "b", some 4⟩], quote := "Corrective action may then be taken concurrent with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.22», "c", some 8⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "retain approved application as part of records", refs := [⟨UsLaw.Cfr.T27.«s555.22», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s555.22», "b", some 4⟩], quote := "licensee or permittee shall retain, as part of his" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s555_220 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.220», "", none⟩, rules := [{ kind := .duty, who := "person storing ammonium nitrate or blasting agents", what := "maintain required separation distances and barricades from donor stores", refs := [⟨UsLaw.Cfr.T27.«s555.218», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.202», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s555.11», "", none⟩], quote := "Donor weight (pounds) Minimum separation distance" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_221 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.221»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.221», "a", some 0⟩, rules := [{ kind := .duty, who := "any person storing display fireworks or pyrotechnics", what := "store display fireworks, compositions, and explosive materials as required", exc := ["manufacturing, assembling, packaging, or transporting"], quote := "Display fireworks, pyrotechnic compositions, and explosive" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.221», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not exceed 500 lbs pyrotechnic compositions or explosives; store in non-ferrous containers", amt := "500 lbs", quote := "No more than 500 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.221», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "not exceed 10 pounds flash powder in fireworks process building", amt := "10 lbs", scope := "fireworks process building", quote := "The maximum quantity of flash powder" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.221», "d", some 3⟩, rules := [{ kind := .duty, who := "fireworks operator", what := "remove dry powders, mixtures, and display fireworks daily to magazines", when := "conclusion of day's operations", quote := "All dry explosive powders and mixtures" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s555_222 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.222»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.222», "", none⟩, rules := [{ kind := .duty, who := "fireworks plant operator", what := "maintain specified separation distances between fireworks buildings", amt := "500 lbs pyrotechnic, 10 lbs flash powder", quote := "Net weight of fireworks 1 (pounds)" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_223 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.223»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.223», "", none⟩, rules := [{ kind := .duty, who := "fireworks plant operator", what := "maintain specified separation distances between process buildings and specified areas", refs := [⟨UsLaw.Cfr.T27.«s555.222», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.218», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.224», "", none⟩], quote := "Distance from Passenger Railways, Public Highways" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_224 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.224»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.224», "", none⟩, rules := [{ kind := .duty, who := "person storing display fireworks", what := "maintain specified separation distances for display fireworks magazines", refs := [⟨UsLaw.Cfr.T27.«s555.218», "", none⟩], quote := "Net weight of firework 1 (pounds)" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_23 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.23», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "compile list of explosive materials", when := "annually", quote := "Director shall compile a list of explosive materials" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_24 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.24», "a", some 0⟩, rules := [{ kind := .right, who := "ATF officer", what := "enter premises and inspect records and facilities", when := "during business hours", quote := "Any ATF officer may enter during business hours" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.24», "b", some 1⟩, rules := [{ kind := .right, who := "ATF officer", what := "inspect places of storage of limited permit applicant", exc := ["exempted under paragraph (c)"], refs := [⟨UsLaw.Cfr.T27.«s555.24», "c", some 2⟩], quote := "Any ATF officer may inspect the places of storage" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.24», "c", some 2⟩, rules := [{ kind := .exemption, who := "applicant for renewal of limited permit", what := "inspection under paragraph (b)", cond := ["storage inspected and verified within preceding 3 years"], refs := [⟨UsLaw.Cfr.T27.«s555.24», "b", some 1⟩], quote := "provisions of paragraph (b) of this section do not apply" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s555_25 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.25», "", none⟩, rules := [{ kind := .power, who := "Director, Industry Operations", what := "make information available to State or locality", cond := ["upon written request"], quote := "Director, Industry Operations may make available to the State" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_26 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "transport ship cause transported or receive explosives", exc := ["licensee or permittee", "black powder exception applies"], amt := "50 pounds", refs := [⟨UsLaw.Usc.T18.«s921», "a/4", some 4⟩, ⟨UsLaw.Usc.T18.«s921», "a/16", some 25⟩], quote := "No person, other than a licensee or permittee knowingly" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "holder of limited permit", what := "transport ship or receive explosives in interstate commerce", refs := [⟨UsLaw.Cfr.T27.«s555.26», "b", some 1⟩], quote := "Transport, ship, cause to be transported, or receive" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "holder of limited permit", what := "receive explosives from out-of-state licensee or permittee", refs := [⟨UsLaw.Cfr.T27.«s555.26», "b", some 1⟩], quote := "Receive explosive materials from a licensee or permittee" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "holder of limited permit", what := "receive explosives on over 6 occasions", amt := "6 separate occasions", refs := [⟨UsLaw.Cfr.T27.«s555.26», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s555.105», "b", some 1⟩], quote := "Receive explosive materials on more than 6 separate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c", some 5⟩, rules := [{ kind := .prohibition, who := "person described in c/1 through c/7", what := "ship transport receive or possess interstate explosives", refs := [⟨UsLaw.Cfr.T27.«s555.26», "c/1", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.26», "c/2", some 7⟩, ⟨UsLaw.Cfr.T27.«s555.26», "c/3", some 8⟩, ⟨UsLaw.Cfr.T27.«s555.26», "c/4", some 9⟩, ⟨UsLaw.Cfr.T27.«s555.26», "c/5", some 10⟩, ⟨UsLaw.Cfr.T27.«s555.26», "c/6", some 17⟩, ⟨UsLaw.Cfr.T27.«s555.26», "c/7", some 18⟩], quote := "No person may ship or transport any explosive material" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/5/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/5/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/5/ii/A", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/5/ii/B", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/5/ii/C", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/5/ii/D", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/6", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "c/7", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "knowingly distribute explosive materials to prohibited individuals", refs := [⟨UsLaw.Cfr.T27.«s555.26», "d/1", some 20⟩, ⟨UsLaw.Cfr.T27.«s555.26», "d/2", some 21⟩, ⟨UsLaw.Cfr.T27.«s555.26», "d/3", some 22⟩, ⟨UsLaw.Cfr.T27.«s555.26», "d/4", some 23⟩, ⟨UsLaw.Cfr.T27.«s555.26», "d/5", some 24⟩, ⟨UsLaw.Cfr.T27.«s555.26», "d/6", some 25⟩, ⟨UsLaw.Cfr.T27.«s555.26», "d/7", some 32⟩, ⟨UsLaw.Cfr.T27.«s555.26», "d/8", some 33⟩], quote := "No person may knowingly distribute explosive materials to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/3", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/5", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/6", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/6/i", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/6/ii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/6/ii/A", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/6/ii/B", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/6/ii/C", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/6/ii/D", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/7", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "d/8", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.26», "e", some 34⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s555_28 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.28»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.28», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "deal with stolen explosive materials", cond := ["knowing or having reason to believe stolen"], quote := "No person shall receive, conceal, transport, ship, store" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_29 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.29», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "store explosive materials not in conformity", quote := "No person shall store any explosive materials in a manner" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_30 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "report theft or loss by telephone and form", when := "within 24 hours of discovery", quote := "shall, within 24 hours of discovery, report the theft" },
+        { kind := .duty, who := "licensee or permittee", what := "report theft or loss to local authorities", quote := "Theft or loss of any explosive materials shall also" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "b", some 1⟩, rules := [{ kind := .duty, who := "person other than carrier", what := "report theft or loss by telephone and in writing", exc := ["carrier of explosive materials"], when := "within 24 hours of discovery", quote := "shall, within 24 hours of discovery, report the theft or loss by telephoning" },
+        { kind := .duty, who := "person other than carrier", what := "report theft or loss to local authorities", exc := ["carrier of explosive materials"], quote := "Theft or loss shall be reported to appropriate local" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "d", some 8⟩, rules := [{ kind := .duty, who := "carrier of explosive materials", what := "report theft or loss by telephone and to authorities", when := "within 24 hours of discovery", quote := "carrier of explosive materials who has knowledge of the theft" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "d/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.30», "d/3", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s555_31 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.31», "", none⟩, rules := [{ kind := .right, who := "ATF officer", what := "inspect site of accident or fire", cond := ["reason to believe explosives involved"], quote := "Any ATF officer may inspect the site of any accident" },
+        { kind := .right, who := "ATF officer", what := "enter property where explosives used or found", quote := "Any ATF officer may enter into or upon any property" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_32 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.32», "", none⟩, rules := [{ kind := .power, who := "Director", what := "exempt special explosive devices from part", quote := "Director may exempt certain explosive actuated devices" },
+        { kind := .duty, who := "person seeking exemption", what := "submit written request under perjury with details", quote := "shall submit a written request to the Director" },
+        { kind := .power, who := "Director", what := "require sample of device for examination", quote := "Director may require that a sample of the device" },
+        { kind := .duty, who := "person seeking exemption", what := "advise Director and designate place for examination", cond := ["not possible to submit device"], quote := "shall advise the Director and designate the place where" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_33 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.33», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "conduct background check", cond := ["names and identifying info received"], quote := "Director will conduct a background check in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.33», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "determine whether person described in section 842(i)", refs := [⟨UsLaw.Cfr.T27.«s555.26», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.33», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T27.«s555.33», "a/3/ii", some 5⟩], quote := "Director will determine whether the responsible person or employee" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.33», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "notify employer and issue letter of clearance", cond := ["person not described in section 842(i)"], refs := [⟨UsLaw.Cfr.T27.«s555.26», "", none⟩], quote := "Director will notify the employer in writing or electronically" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.33», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "ATF", what := "notify employer and issue document explaining determination", cond := ["person described in section 842(i)"], refs := [⟨UsLaw.Cfr.T27.«s555.26», "", none⟩], quote := "ATF will notify the employer in writing or electronically" },
+        { kind := .duty, who := "employer", what := "retain notification as part of permanent records", refs := [⟨UsLaw.Cfr.T27.«s555.121», "", none⟩], quote := "employer will retain the notification as part of his" },
+        { kind := .duty, who := "employer", what := "remove responsible person or employee from position", cond := ["adverse determination issued"], quote := "employer will take immediate steps to remove the responsible" },
+        { kind := .duty, who := "employer", what := "remove employee from list and notify distributors", when := "within second business day after change", refs := [⟨UsLaw.Cfr.T27.«s555.103», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.105», "", none⟩], quote := "employer must remove the employee from such list and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.33», "b", some 6⟩, rules := [{ kind := .right, who := "responsible person or employee", what := "challenge adverse determination", when := "within 45 days of issuance", quote := "may challenge the adverse determination set out in the" },
+        { kind := .duty, who := "Director", what := "advise individual in writing of decision and reasons", quote := "Director will advise the individual in writing of his" },
+        { kind := .duty, who := "ATF", what := "close appeal", cond := ["additional documentation not received within 45 days"], when := "within 45 days of upholding decision", quote := "ATF will close the appeal" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s555_34 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.34», "", none⟩, rules := [{ kind := .duty, who := "person losing possession", what := "report theft loss or destruction by telephone", when := "within 24 hours of discovery", quote := "person losing possession will, upon discovery of the theft" },
+        { kind := .power, who := "Director", what := "investigate and issue duplicate document", cond := ["report received"], quote := "Director will make such investigation as appears appropriate and" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_41 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.41»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.41», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.41», "b", some 1⟩, rules := [{ kind := .duty, who := "person intending to engage in business as importer, manufacturer, or dealer", what := "obtain license required by this subpart", when := "before commencing business", quote := "must, before commencing business, obtain the license" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.41», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "person intending to acquire explosive materials within State <= 6 occasions", what := "obtain a limited permit under this subpart", quote := "must obtain a limited permit under this subpart" },
+        { kind := .duty, who := "person acquiring out of state, foreign, interstate transport, or > 6 occasions", what := "obtain a user permit under this subpart", quote := "must obtain a user permit under this subpart" },
+        { kind := .exemption, who := "user purchasing <= 50 lbs black powder solely for antique firearms/devices", what := "permit requirement under this subpart", quote := "not necessary to obtain a permit if the user" },
+        { kind := .duty, who := "person intending to engage in business as importer, manufacturer, or dealer", what := "file application with required fee with ATF", refs := [⟨UsLaw.Cfr.T27.«s555.42», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.45», "", none⟩], quote := "must file an application, with the required fee" },
+        { kind := .right, who := "licensee", what := "transport, ship, receive explosive materials and engage in business at location", quote := "entitle the licensee to transport, ship, and receive" },
+        { kind := .duty, who := "applicant", what := "obtain separate license for each business premises", exc := ["circumstances in (b)(2)(i)-(iv)"], quote := "separate license must be obtained for each business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.41», "b/2/i", some 8⟩, rules := [{ kind := .exemption, who := "licensee", what := "separate license for integral storage facilities or recordkeeping location", quote := "separate license will not be required for storage" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.41», "b/2/ii", some 9⟩, rules := [{ kind := .exemption, who := "licensed manufacturer", what := "separate license with respect to on-site manufacturing", quote := "separate license will not be required of a licensed manufacturer" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.41», "b/2/iii", some 10⟩, rules := [{ kind := .exemption, who := "licensed importer or licensed manufacturer", what := "dealer's license to engage in business as dealer on premises", quote := "not be necessary for a licensed importer" },
+        { kind := .exemption, who := "licensee", what := "user permit to lawfully transport, ship, or receive interstate or foreign", quote := "No licensee will be required to obtain a user permit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.41», "b/2/iv", some 11⟩, rules := [{ kind := .exemption, who := "licensed manufacturer", what := "separate license for on-site manufacture of theatrical flash powder", quote := "separate license will not be required of licensed manufacturers" },
+        { kind := .right, who := "limited permit holder", what := "receive for use explosive materials in residence state <= 6 occasions", quote := "entitle the holder of such permit to receive" },
+        { kind := .prohibition, who := "limited permit holder", what := "receive or transport explosive materials in interstate or foreign commerce", quote := "limited permit does not authorize the receipt or transportation" },
+        { kind := .duty, who := "limited permit holder needing receipt on > 6 occasions in 12 months", what := "obtain a user permit in accordance with this subpart", quote := "must obtain a user permit in accordance with this subpart" },
+        { kind := .duty, who := "person acquiring interstate, foreign, or transporting in commerce", what := "file application for user permit with required fee with ATF", refs := [⟨UsLaw.Cfr.T27.«s555.43», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.45», "", none⟩], quote := "must file an application for a user permit" },
+        { kind := .right, who := "user permittee", what := "transport, ship, and receive in interstate or foreign commerce", quote := "entitle the permittee to transport, ship, and receive" },
+        { kind := .effect, who := "user permit", what := "only one user permit per person required under this part", quote := "Only one user permit per person is required" }] }],
+    worded := [some 0, some 1, some 4, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s555_42 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.42»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.42», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.42», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant for manufacturer license", what := "pay fee for three year license", amt := "$200", quote := "Manufacturer—$200." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.42», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant for importer license", what := "pay fee for three year license", amt := "$200", quote := "Importer—$200." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.42», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant for dealer license", what := "pay fee for three year license", amt := "$200", quote := "Dealer—$200." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.42», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.42», "b/1", some 5⟩, rules := [{ kind := .duty, who := "applicant for renewal of manufacturer license", what := "pay fee for three year license", amt := "$100", quote := "Manufacturer—$100." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.42», "b/2", some 6⟩, rules := [{ kind := .duty, who := "applicant for renewal of importer license", what := "pay fee for three year license", amt := "$100", quote := "Importer—$100." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.42», "b/3", some 7⟩, rules := [{ kind := .duty, who := "applicant for renewal of dealer license", what := "pay fee for three year license", amt := "$100", quote := "Dealer—$100." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s555_43 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.43»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.43», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.43», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant for user permit", what := "pay fee for obtaining permit", amt := "$100 for three-year period", quote := "User—$100 for a three-year period." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.43», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant for user-limited permit", what := "pay fee for obtaining nonrenewable permit", amt := "$75", quote := "User-limited (nonrenewable)—$75." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.43», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant for limited permit", what := "pay fee for obtaining permit", amt := "$25 for one-year period", quote := "Limited—$25 for a one-year period." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.43», "b/1", some 5⟩, rules := [{ kind := .duty, who := "applicant for renewal of user permit", what := "pay fee for three-year period", amt := "$50", quote := "pay a fee of $50 for a three-year period." }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.43», "b/2", some 6⟩, rules := [{ kind := .duty, who := "applicant for renewal of limited permit", what := "pay fee for one-year period", amt := "$12", quote := "pay a fee of $12 for a one-year period." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
+
+noncomputable def c_s555_44 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.44»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.44», "", none⟩, rules := [{ kind := .prohibition, who := "ATF", what := "refund license or permit fee when operations discontinued during period", quote := "No refund of any part of the amount" },
+        { kind := .effect, who := "applicant or licensee", what := "license or permit fee refunded", cond := ["application denied, withdrawn, abandoned, or license cancelled for error"], quote := "license or permit fee submitted with an application" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_45 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "c", some 2⟩, rules := [{ kind := .duty, who := "person intending business or not timely renewing license", what := "file application for License, ATF F 5400.13, with ATF", quote := "must file an application for License, Explosives" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "applicant for license", what := "execute application under penalties of perjury and 18 U.S.C. 844(a)", refs := [⟨UsLaw.Usc.T18.«s844», "a", some 0⟩], quote := "Be executed under the penalties of perjury" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "applicant for license", what := "include appropriate identifying information concerning each responsible person", quote := "Include appropriate identifying information concerning each" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "applicant for license", what := "include photograph and fingerprints for each responsible person", quote := "Include a photograph and fingerprints for each" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "applicant for license", what := "include names and identifying info for authorized employees via ATF F 5400.28", quote := "submitting ATF F 5400.28 for each employee" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "c/1/v", some 8⟩, rules := [{ kind := .duty, who := "applicant for license", what := "include fee via money order or check to Bureau", quote := "Include the appropriate fee in the form" },
+        { kind := .duty, who := "person acquiring, transporting, or not timely renewing permit", what := "file application for Permit, ATF F 5400.16 or 5400.21, with ATF", exc := ["exception in § 555.41(b)(1)(iv)"], refs := [⟨UsLaw.Cfr.T27.«s555.41», "b", some 1⟩], quote := "must file an application for Permit, Explosives" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "c/2/i", some 10⟩, rules := [{ kind := .duty, who := "applicant for permit", what := "execute application under penalties of perjury and 18 U.S.C. 844(a)", refs := [⟨UsLaw.Usc.T18.«s844», "a", some 0⟩], quote := "Be executed under the penalties of perjury" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.45», "c/2/ii", some 11⟩, rules := [{ kind := .duty, who := "applicant for permit", what := "include photograph, fingerprints, and identifying info for each responsible person", quote := "Include a photograph, fingerprints, and appropriate identifying" },
+        { kind := .duty, who := "applicant for permit", what := "include names and identifying info for authorized employees via ATF F 5400.28", quote := "submitting ATF F 5400.28 for each employee" },
+        { kind := .duty, who := "applicant for permit", what := "include fee via money order or check to Bureau", quote := "Include the appropriate fee in the form" },
+        { kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "conduct background checks on responsible persons and authorized employees", refs := [⟨UsLaw.Cfr.T27.«s555.33», "", none⟩], quote := "will conduct background checks on responsible persons" },
+        { kind := .duty, who := "applicant", what := "submit amended application showing removal/reassignment of section 842(i) person", cond := ["responsible person or employee described in 18 U.S.C. 842(i)"], when := "before license or permit will be issued", quote := "must submit an amended application indicating removal" }] }],
+    worded := [some 0, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11] }
+
+noncomputable def c_s555_46 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.46»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.46», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or permittee intending to continue business after expiration", what := "file renewal application ATF F 5400.14/15 with fee with ATF", exc := ["notified otherwise in writing by Chief, FELC"], when := "prior to expiration of license or permit", quote := "shall, unless otherwise notified in writing by" },
+        { kind := .duty, who := "licensee or permittee not timely filing renewal application", what := "file original application under § 555.45 and obtain license or permit", refs := [⟨UsLaw.Cfr.T27.«s555.45», "", none⟩], quote := "shall file an original application as required" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.46», "b", some 1⟩, rules := [{ kind := .effect, who := "user-limited permit", what := "is not renewable and is valid for single purchase transaction", quote := "user-limited permit is not renewable and is" },
+        { kind := .duty, who := "applicant for user-limited permit", what := "file application on ATF F 5400.16 or ATF F 5400.21", refs := [⟨UsLaw.Cfr.T27.«s555.45», "", none⟩], quote := "Applications for all user-limited permits must be" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s53_113 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.113»,
+noncomputable def c_s555_47 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.47»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.113», "", none⟩, rules := [{ kind := .effect, who := "tax liability on use", what := "not extinguished or reduced by subsequent sale or lease", quote := "" },
-        { kind := .exemption, who := "sale or lease", what := "exempt from tax if use tax liability already incurred", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.47», "", none⟩, rules := [{ kind := .duty, who := "ATF", what := "return application and fee if filed with insufficient fee", quote := "application and fee submitted will be returned" }] }],
     worded := [none] }
 
-noncomputable def c_s53_114 : Coverage :=
-  { sec := UsLaw.Cfr.T27.«s53.114»,
+noncomputable def c_s555_48 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.48»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T27.«s53.114», "", none⟩, rules := [{ kind := .effect, who := "article", what := "deemed used in manufacture if incorporated into other article", refs := [⟨UsLaw.Usc.T26.«s4218», "", none⟩, ⟨UsLaw.Cfr.T27.«s53.111», "", none⟩], quote := "" },
-        { kind := .effect, who := "article", what := "deemed used in manufacture if consumed in testing", quote := "" },
-        { kind := .effect, who := "tax", what := "attaches to sale or use of article partly consumed", quote := "" },
-        { kind := .effect, who := "article", what := "not used as material if non-testing process consumed", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T27.«s555.48», "", none⟩, rules := [{ kind := .duty, who := "ATF", what := "notify applicant of deficiency upon receipt of incomplete/improper application", quote := "applicant will be notified of the deficiency" },
+        { kind := .effect, who := "application", what := "considered abandoned and fee returned", cond := ["not corrected and returned within 30 days of notification"], quote := "application will be considered as having been" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s44_248, c_s44_249, c_s44_250, c_s44_251, c_s44_252, c_s44_253, c_s44_254, c_s44_255, c_s44_256, c_s44_257, c_s44_258, c_s44_259, c_s44_260, c_s44_261, c_s44_262, c_s44_263, c_s44_264, c_s44_264a, c_s44_265, c_s44_266, c_s44_267, c_s45_1, c_s45_11, c_s45_21, c_s45_22, c_s45_23, c_s45_24, c_s45_25, c_s45_26, c_s45_27, c_s45_31, c_s45_32, c_s45_33, c_s45_34, c_s45_35, c_s45_36, c_s45_37, c_s45_41, c_s45_42, c_s45_43, c_s45_44, c_s45_45, c_s45_45a, c_s45_45b, c_s45_45c, c_s45_46, c_s45_51, c_s46_1, c_s46_10, c_s46_101, c_s46_102, c_s46_103, c_s46_104, c_s46_105, c_s46_106, c_s46_107, c_s46_108, c_s46_109, c_s46_11, c_s46_116, c_s46_117, c_s46_118, c_s46_119, c_s46_12, c_s46_120, c_s46_126, c_s46_127, c_s46_13, c_s46_131, c_s46_132, c_s46_136, c_s46_137, c_s46_138, c_s46_14, c_s46_15, c_s46_16, c_s46_161, c_s46_162, c_s46_163, c_s46_164, c_s46_165, c_s46_166, c_s46_167, c_s46_168, c_s46_2, c_s46_21, c_s46_22, c_s46_3, c_s46_4, c_s46_5, c_s46_6, c_s46_7, c_s46_71, c_s46_72, c_s46_73, c_s46_74, c_s46_75, c_s46_76, c_s46_77, c_s46_78, c_s46_79, c_s46_8, c_s46_80, c_s46_9, c_s46_91, c_s46_92, c_s46_93, c_s46_94, c_s46_95, c_s53_1, c_s53_100, c_s53_101, c_s53_102, c_s53_103, c_s53_104, c_s53_11, c_s53_111, c_s53_112, c_s53_113, c_s53_114]
+noncomputable def c_s555_49 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.49»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "issue license or permit", cond := ["properly executed application received", "applicant found entitled"], quote := "will issue a license or permit if" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/vi", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/vii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/viii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/2/ix", some 14⟩, rules := [{ kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "approve properly executed application for license or permit", cond := ["conditions in (b)(2)(i)-(ix) are met"], quote := "will approve a properly executed application for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/3", some 15⟩, rules := [{ kind := .duty, who := "Chief, Federal Explosives Licensing Center or Director, Industry Operations", what := "approve or deny application for license or permit", exc := ["renewal action held in abeyance under § 555.83 or § 555.142"], when := "within 90 days of receiving properly executed application", refs := [⟨UsLaw.Cfr.T27.«s555.83», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.142», "", none⟩], quote := "will approve or the Director, Industry Operations" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/4", some 16⟩, rules := [{ kind := .duty, who := "ATF", what := "forward license or permit and one copy to applicant", exc := ["user-limited permit, where original only issued"], quote := "license or permit and one copy will" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.49», "b/5", some 17⟩, rules := [{ kind := .effect, who := "license or permit", what := "bears serial number assignable for continuity of renewal in region", quote := "Each license or permit will bear a" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s555_50 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.50», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "examine license or permit upon receipt to insure accurate information", quote := "each licensee or permittee shall examine the" },
+        { kind := .duty, who := "licensee or permittee", what := "return incorrect license or permit with statement showing error", cond := ["license or permit is incorrect"], quote := "licensee or permittee shall return the license" },
+        { kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "correct office error and return license or permit", cond := ["error was made in his office"], quote := "Chief, Federal Explosives Licensing Center, shall correct" },
+        { kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "require amended application with explanation from licensee or permittee", cond := ["error resulted from information in application"], quote := "shall require the licensee or permittee to" },
+        { kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "make correction on license or permit and return it", when := "upon receipt of amended application and satisfactory explanation", quote := "shall make the correction on the license" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.50», "b", some 1⟩, rules := [{ kind := .power, who := "Chief, Federal Explosives Licensing Center", what := "require holder to return incorrect license or permit for correction", cond := ["found incorrect other than through licensee/permittee notice"], quote := "may require the holder of the incorrect" },
+        { kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "require amended application and explanation if error resulted from application", quote := "shall require the licensee or permittee to" },
+        { kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "make correction on license or permit and return it", quote := "then shall make the correction on the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s555_51 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.51», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.51», "b/1", some 2⟩, rules := [{ kind := .effect, who := "original or renewal license or user permit", what := "issued for period of three years", quote := "issued for a period of three years." },
+        { kind := .effect, who := "user-limited permit", what := "valid only for a single purchase transaction", quote := "user-limited permit is valid only for" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.51», "b/2", some 3⟩, rules := [{ kind := .effect, who := "original or renewal limited permit", what := "issued for period of one year", quote := "limited permit is issued for a period" }] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def c_s555_52 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.52», "a", some 0⟩, rules := [{ kind := .effect, who := "license", what := "covers explosive materials business specified at licensee's business premises", refs := [⟨UsLaw.Cfr.T27.«s555.41», "b", some 1⟩], quote := "license covers the business of explosive materials" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.52», "b", some 1⟩, rules := [{ kind := .effect, who := "permit", what := "valid for type of explosive materials operations specified in permit", quote := "permit is valid with respect to the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s555_53 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.53», "", none⟩, rules := [{ kind := .prohibition, who := "licensee or permittee", what := "transfer license or permit to another person", quote := "Licenses and permits issued under this part" },
+        { kind := .duty, who := "successor upon lease, sale, or transfer of business/operations", what := "obtain required license or permit before commencing business or operations", exc := ["succession under § 555.59 applies"], refs := [⟨UsLaw.Cfr.T27.«s555.59», "", none⟩], quote := "successor must obtain the license or permit" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_54 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.54», "a", some 0⟩, rules := [{ kind := .permission, who := "licensee or permittee", what := "move business or operations to new address without procuring new license/permit", quote := "may move his business or operations to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.54», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee or permittee moving business or operations", what := "notify Chief, FELC of new location at least 10 days before move", quote := "Give notification of the new location of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.54», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee or permittee moving business or operations", what := "submit license or permit to Chief, Federal Explosives Licensing Center", quote := "Submit the license or permit to the" },
+        { kind := .duty, who := "Chief, Federal Explosives Licensing Center", what := "issue amended license or permit containing new address", quote := "will issue an amended license or permit" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.54», "b", some 3⟩, rules := [{ kind := .duty, who := "licensee or permittee whose mailing address will change", what := "notify Chief, FELC at least 10 days before change", quote := "must notify the Chief, Federal Explosives Licensing" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s555_56 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.56», "", none⟩, rules := [{ kind := .exemption, who := "licensee or permittee continuing business at same location", what := "obtaining new license or permit due to mere change in trade name", quote := "not required to obtain a new license" },
+        { kind := .duty, who := "licensee or permittee changing trade name", what := "furnish license, permit, and copies to Chief, FELC within 30 days", when := "within 30 days from beginning under new trade name", quote := "shall furnish his license or permit and" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_57 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "a", some 0⟩, rules := [{ kind := .duty, who := "corporation or association licensee/permittee whose control changes", what := "give written notification under penalties of perjury to Chief, FELC", when := "within 30 days of change", quote := "shall, within 30 days of the" },
+        { kind := .duty, who := "corporation or association whose control changed", what := "file ATF F 5400.13 and pay fee upon license/permit expiration", refs := [⟨UsLaw.Cfr.T27.«s555.45», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.42», "b", some 4⟩, ⟨UsLaw.Cfr.T27.«s555.43», "b", some 4⟩], quote := "must file an ATF F 5400.13" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "b/1", some 2⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "report added responsible person on ATF Form 5400.27 with photos/fingerprints", when := "within 30 days after hiring person", quote := "must report to the Chief, FELC, each" },
+        { kind := .duty, who := "licensee or permittee", what := "notify Chief, FELC in writing when responsible person leaves", when := "within 30 days after person ceases to be responsible person", quote := "notify the Chief, FFLC, in writing that the individual is no longer their responsible person" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Chief, FELC", what := "conduct background check in accordance with § 555.33 upon receiving Form 5400.27", refs := [⟨UsLaw.Cfr.T27.«s555.33», "", none⟩], quote := "will conduct a background check, in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "c/1", some 5⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "report employee authorized to possess explosives on ATF Form 5400.28", when := "within 30 days after hiring or authorizing", quote := "must report to the Chief, FELC, each employee" },
+        { kind := .duty, who := "licensee or permittee", what := "notify Chief, FELC in writing when employee ceases authorization", when := "within 30 days after ceasing authorization", quote := "notify the Chief, FFLC, in writing that the individual is no longer an employee authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Chief, FELC", what := "conduct background check in accordance with § 555.33 upon receiving Form 5400.28", refs := [⟨UsLaw.Cfr.T27.«s555.33», "", none⟩], quote := "will conduct a background check, in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "d", some 7⟩, rules := [{ kind := .prohibition, who := "ATF", what := "initiate action to revoke/suspend license or permit for prohibited employee", cond := ["conditions in (d)(1)-(3) are met"], quote := "ATF will not initiate action to revoke" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.57», "e", some 11⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "retain reports required by (b) and (c) for § 555.121 period", refs := [⟨UsLaw.Cfr.T27.«s555.121», "", none⟩], quote := "must retain reports required by paragraphs (b)" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s555_58 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.58», "", none⟩, rules := [{ kind := .permission, who := "surviving partner", what := "continue business or operations under partnership license/permit during liquidation", cond := ["partnership not terminated under State law and surviving partner has exclusive control"], quote := "surviving partner may continue to conduct the" },
+        { kind := .duty, who := "surviving partner acquiring business upon settlement", what := "obtain license or permit in own name from date of acquisition", refs := [⟨UsLaw.Cfr.T27.«s555.45», "", none⟩], quote := "shall obtain a license or permit in" },
+        { kind := .effect, who := "section rule", what := "applies where there is more than one surviving partner", quote := "also apply where there is more than" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_59 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.59», "a", some 0⟩, rules := [{ kind := .right, who := "successor person specified in (a)(1) or (a)(2)", what := "secure right to carry on business/operations for remainder of term", quote := "Certain persons other than the licensee or" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.59», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.59», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.59», "b", some 3⟩, rules := [{ kind := .duty, who := "person continuing business or operations", what := "submit license, permit, and copies to Chief, FELC for endorsement", when := "within 30 days from beginning business/operations", quote := "shall submit the license or permit and" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s555_60 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.60», "", none⟩, rules := [{ kind := .permission, who := "licensee or permittee furnishing license/permit for correction/amendment/endorsement", what := "continue business or operations while awaiting return", quote := "may continue his business or operations while" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_61 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.61», "", none⟩, rules := [{ kind := .duty, who := "owner of discontinued or succeeded business or operations", what := "furnish notification and submit license/permit to Chief, FELC", when := "within 30 days of discontinuance or succession", refs := [⟨UsLaw.Cfr.T27.«s555.128», "", none⟩], quote := "shall, within 30 days, furnish notification" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_62 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.62», "", none⟩, rules := [{ kind := .effect, who := "license or permit", what := "confers no right contrary to State or other law", quote := "confers no right or privilege" },
+        { kind := .effect, who := "license or permit holder", what := "is not immune from State punishment", quote := "not, by reason of the rights" },
+        { kind := .effect, who := "State law compliance", what := "affords no immunity under Federal law", quote := "compliance with the provisions of any" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_63 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.63»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.63», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "applies to non-temporary explosives magazines", quote := "applicable to magazines used for other" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.63», "a/2", some 2⟩, rules := [{ kind := .effect, who := "magazine", what := "is suitable if meeting construction requirements while storing", quote := "considered suitable for the storage" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.63», "a/3", some 3⟩, rules := [{ kind := .effect, who := "magazine", what := "is suitable if positioned per distance table", quote := "considered suitable for the storage of" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.63», "a/4", some 4⟩, rules := [{ kind := .permission, who := "notifier", what := "may notify Director by telephone or in writing", refs := [⟨UsLaw.Cfr.T27.«s555.63», "c", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.63», "d", some 7⟩], quote := "notification of the Director, Industry Operations" },
+        { kind := .procedure, who := "written notifier", what := "notify at least 3 business days in advance", when := "before making construction changes or constructing", amt := "3 business days", refs := [⟨UsLaw.Cfr.T27.«s555.63», "c", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.63», "d", some 7⟩], quote := "at least three business days" },
+        { kind := .procedure, who := "written notifier", what := "notify at least 5 business days in advance", when := "before using reconstructed or added magazine", amt := "5 business days", refs := [⟨UsLaw.Cfr.T27.«s555.63», "c", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.63», "d", some 7⟩], quote := "at least five business days" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.63», "b", some 5⟩, rules := [{ kind := .exemption, who := "mobile or portable type 5 magazines", what := "exempt from paragraphs c and d", refs := [⟨UsLaw.Cfr.T27.«s555.63», "c", some 6⟩, ⟨UsLaw.Cfr.T27.«s555.63», "d", some 7⟩], quote := "exempt from the requirements of paragraphs" },
+        { kind := .duty, who := "mobile or portable type 5 magazine user", what := "comply with paragraphs a 2 and 3", when := "while explosives are stored", refs := [⟨UsLaw.Cfr.T27.«s555.63», "a/2", some 2⟩, ⟨UsLaw.Cfr.T27.«s555.63», "a/3", some 3⟩], quote := "must otherwise be in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.63», "c", some 6⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "notify Director describing proposed changes before making them", when := "before making construction changes", refs := [⟨UsLaw.Cfr.T27.«s555.63», "a/4", some 4⟩], quote := "notify the Director, Industry Operations describing" },
+        { kind := .permission, who := "licensee or permittee", what := "may commence construction changes after removing explosives", exc := ["otherwise advised by Director"], when := "after explosives are removed", quote := "changes in construction may commence" },
+        { kind := .prohibition, who := "person", what := "must not store explosives before notifying completion", when := "before notifying completion", refs := [⟨UsLaw.Cfr.T27.«s555.63», "a/4", some 4⟩], quote := "Explosives may not be stored in" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.63», "d", some 7⟩, rules := [{ kind := .duty, who := "licensee or permittee", what := "notify Director describing additional magazines and explosives", refs := [⟨UsLaw.Cfr.T27.«s555.63», "a/4", some 4⟩], quote := "notify the Director, Industry Operations in" },
+        { kind := .permission, who := "licensee or permittee", what := "may construct or use acquired magazines", exc := ["otherwise advised by Director"], quote := "additional magazines may be constructed" },
+        { kind := .prohibition, who := "person", what := "must not store explosives in magazine under construction", quote := "Explosives must not be stored in" },
+        { kind := .duty, who := "licensee or permittee", what := "notify Director that construction has been completed", quote := "Director, Industry Operations must be notified" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s555_71 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.71», "", none⟩, rules := [{ kind := .prohibition, who := "Director, Industry Operations", what := "must not revoke or deny renewal without advance notice", exc := ["willfulness or public interest requires otherwise"], refs := [⟨UsLaw.Cfr.T27.«s555.74», "", none⟩], quote := "no license or permit will be" },
+        { kind := .duty, who := "Director, Industry Operations", what := "afford 15 days from notice receipt to respond", amt := "15 days", quote := "afford the licensee or permittee 15" },
+        { kind := .duty, who := "Director, Industry Operations", what := "proceed under section 555.74", cond := ["no response or permittee unlikely to abide"], refs := [⟨UsLaw.Cfr.T27.«s555.74», "", none⟩], quote := "he will proceed as provided in" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_72 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.72»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.72», "", none⟩, rules := [{ kind := .duty, who := "Director, Industry Operations", what := "issue notice of denial on ATF F 5400.11", cond := ["applicant not eligible under section 555.49"], refs := [⟨UsLaw.Cfr.T27.«s555.49», "", none⟩], quote := "shall issue a notice of denial" },
+        { kind := .duty, who := "Director, Industry Operations", what := "afford applicant 15 days to request hearing", amt := "15 days", quote := "afford the applicant 15 days" },
+        { kind := .duty, who := "Director, Industry Operations", what := "return disapproved application copy if no hearing requested", cond := ["no request for hearing filed"], amt := "15 days", quote := "marked “Disapproved”, will be returned" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_73 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.73», "", none⟩, rules := [{ kind := .procedure, who := "applicant", what := "file hearing request within 15 days of notice", when := "within 15 days after notice receipt", amt := "15 days", quote := "file a request with the Director" },
+        { kind := .duty, who := "Director, Industry Operations", what := "refer matter to administrative law judge", when := "upon receipt of hearing request", quote := "refer the matter to an administrative" },
+        { kind := .duty, who := "administrative law judge", what := "set time and place and serve 10 days notice", amt := "10 days", refs := [⟨UsLaw.Cfr.T27.«s555.77», "", none⟩], quote := "serve notice of the hearing upon" },
+        { kind := .procedure, who := "administrative law judge", what := "conduct hearing under part 771", refs := [⟨UsLaw.Cfr.T27.«s555.82», "", none⟩], quote := "conducted in accordance with the hearing" },
+        { kind := .duty, who := "administrative law judge", what := "render recommended decision within reasonable time", quote := "render his recommended decision" },
+        { kind := .duty, who := "administrative law judge", what := "certify record and forward with 4 decision copies", quote := "forward the complete certified record, together" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_74 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.74»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.74», "", none⟩, rules := [{ kind := .duty, who := "Director, Industry Operations", what := "issue notice of denial or revocation", cond := ["licensee or permittee not likely to comply"], refs := [⟨UsLaw.Cfr.T27.«s555.71», "", none⟩], quote := "shall issue a notice of denial" },
+        { kind := .duty, who := "Director, Industry Operations", what := "specify grounds, dates, places, and legal violations", quote := "notice will set forth the matters" },
+        { kind := .duty, who := "Director, Industry Operations", what := "specify revocation effective date on or after service", quote := "specify the date on which the" },
+        { kind := .duty, who := "Director, Industry Operations", what := "advise licensee or permittee of 15-day hearing request", amt := "15 days", quote := "advise the licensee or permittee that" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_75 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.75», "", none⟩, rules := [{ kind := .procedure, who := "licensee or permittee", what := "file hearing request with Director", quote := "file a request for a hearing" },
+        { kind := .permission, who := "licensee or permittee", what := "may request stay of revocation effective date", quote := "include a request for a stay" },
+        { kind := .duty, who := "Director, Industry Operations", what := "advise whether stay is granted", quote := "advise the licensee or permittee whether" },
+        { kind := .duty, who := "Director, Industry Operations", what := "refer matter to ALJ if stay is granted", cond := ["stay granted"], refs := [⟨UsLaw.Cfr.T27.«s555.77», "", none⟩], quote := "refer the matter to an administrative law judge who" },
+        { kind := .duty, who := "administrative law judge", what := "set hearing and serve 10 days advance notice", cond := ["stay granted"], amt := "10 days", refs := [⟨UsLaw.Cfr.T27.«s555.77», "", none⟩], quote := "serve notice of the hearing upon the licensee" },
+        { kind := .permission, who := "licensee or permittee", what := "may request immediate hearing", cond := ["stay denied"], quote := "may request an immediate hearing" },
+        { kind := .duty, who := "Director, Industry Operations", what := "immediately refer matter to ALJ", cond := ["immediate hearing requested"], quote := "immediately refer the matter to an" },
+        { kind := .duty, who := "administrative law judge", what := "set hearing date within 10 days of request", cond := ["immediate hearing requested"], amt := "10 days", quote := "no later than 10 days from" },
+        { kind := .procedure, who := "administrative law judge", what := "hold hearing per part 771", quote := "held in accordance with the applicable" },
+        { kind := .duty, who := "administrative law judge", what := "render decision within reasonable time", quote := "administrative law judge shall render his decision" },
+        { kind := .duty, who := "administrative law judge", what := "certify record, forward 2 copies, serve parties", quote := "forward the complete certified record, together" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_76 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.76»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.76», "a", some 0⟩, rules := [{ kind := .duty, who := "Director, Industry Operations", what := "approve application and state reasons", cond := ["decides license or permit should issue"], quote := "cause the application to be approved" },
+        { kind := .duty, who := "Director, Industry Operations", what := "serve ALJ decision and afford up to 10 days", cond := ["contemplates denial should stand"], amt := "10 days", quote := "affording the applicant not more than" },
+        { kind := .duty, who := "Director, Industry Operations", what := "issue license or permit or disapprove application", cond := ["approves ALJ findings and recommended decision"], quote := "cause the license or permit to" },
+        { kind := .duty, who := "Director, Industry Operations", what := "issue order with findings if disapproving ALJ recommendation", cond := ["disapproves ALJ recommendation in whole or part"], quote := "by order make such findings and" },
+        { kind := .duty, who := "Director, Industry Operations", what := "state findings, conclusions, reasons, and rulings in order", cond := ["ordering disapproval of initial application"], quote := "Any decision of the Director, Industry" },
+        { kind := .duty, who := "Director, Industry Operations", what := "serve duplicate original decision on applicant", quote := "signed duplicate original of the decision" },
+        { kind := .duty, who := "Director, Industry Operations", what := "issue license or permit effective on issuance", cond := ["decision is in favor of applicant"], quote := "issue the license or permit, to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.76», "b", some 1⟩, rules := [{ kind := .duty, who := "Director, Industry Operations", what := "enter order confirming revocation or disapproving application", exc := ["disagrees with ALJ findings and decision"], refs := [⟨UsLaw.Cfr.T27.«s555.79», "", none⟩], quote := "enter an order confirming the revocation" },
+        { kind := .duty, who := "Director, Industry Operations", what := "serve duplicate original order on licensee or permittee", quote := "signed duplicate original of the order" },
+        { kind := .duty, who := "Director, Industry Operations", what := "file petition with Director for review", cond := ["disagrees with ALJ findings and decision"], refs := [⟨UsLaw.Cfr.T27.«s555.79», "", none⟩], quote := "file a petition with the Director" },
+        { kind := .duty, who := "Director, Industry Operations", what := "return application copy marked Disapproved", cond := ["renewal application denial is sustained"], quote := "Disapproved” will be returned to the" },
+        { kind := .duty, who := "Director, Industry Operations", what := "issue license or permit", cond := ["renewal application denial is reversed"], quote := "license or permit will be issued" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.76», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director, Industry Operations", what := "issue license or permit effective on issuance", cond := ["renewal timely and stay granted"], refs := [⟨UsLaw.Cfr.T27.«s555.76», "b", some 1⟩], quote := "cause to be issued a license" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.76», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Director, Industry Operations", what := "request renewal application and issue license or permit", cond := ["renewal not timely but stay granted"], refs := [⟨UsLaw.Cfr.T27.«s555.76», "b", some 1⟩], quote := "request that a renewal application be" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.76», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Director, Industry Operations", what := "request new application under section 555.45", cond := ["stay had not been granted"], refs := [⟨UsLaw.Cfr.T27.«s555.76», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s555.45», "", none⟩], quote := "request that an application be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s555.76», "c", some 5⟩, rules := [{ kind := .power, who := "Director, Industry Operations", what := "withdraw stay approval effective on issuance", cond := ["contrary to public interest to continue"], refs := [⟨UsLaw.Cfr.T27.«s555.81», "", none⟩], quote := "issue a notice of withdrawal of" },
+        { kind := .duty, who := "Director, Industry Operations", what := "serve notice of withdrawal per section 555.81", refs := [⟨UsLaw.Cfr.T27.«s555.81», "", none⟩], quote := "Notice of withdrawal will be served" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s555_77 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.77», "", none⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "set hearing at location convenient to aggrieved party", refs := [⟨UsLaw.Cfr.T27.«s555.73», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.75», "", none⟩], quote := "convenient to the aggrieved party" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_78 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.78»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.78», "", none⟩, rules := [{ kind := .right, who := "applicant, licensee, or permittee", what := "represent self or be represented under power of attorney", quote := "represent himself, or be represented by" },
+        { kind := .duty, who := "applicant, licensee, or permittee", what := "file Privacy Act and tax disclosure waivers", cond := ["applicable"], refs := [⟨UsLaw.Usc.T26.«s6103», "c", some 44⟩], quote := "file waivers, if applicable, under" },
+        { kind := .power, who := "attorney in Office of Chief Counsel", what := "represent Director of Industry Operations", refs := [⟨UsLaw.Cfr.T27.«s555.73», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.75», "", none⟩], quote := "represented in proceedings under §§ 555.73" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_79 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.79»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.79», "", none⟩, rules := [{ kind := .effect, who := "appeal to Director", what := "is not required before judicial review", quote := "not required prior to filing an" },
+        { kind := .right, who := "applicant, licensee, or permittee", what := "appeal hearing decision to Director", refs := [⟨UsLaw.Cfr.T27.«s555.73», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.75», "", none⟩], quote := "appeal may be taken by the" },
+        { kind := .right, who := "Director, Industry Operations", what := "appeal section 555.75 hearing decision to Director", refs := [⟨UsLaw.Cfr.T27.«s555.75», "", none⟩, ⟨UsLaw.Cfr.T27.«s555.76», "b", some 1⟩], quote := "appeal may also be taken by" },
+        { kind := .procedure, who := "appellant", what := "file review petition within 15 days of service", amt := "15 days", quote := "within 15 days of the service" },
+        { kind := .duty, who := "appellant", what := "set forth facts showing arbitrary, unwarranted, or unlawful action", quote := "set forth facts tending to show" },
+        { kind := .duty, who := "appellant", what := "file petition copy with Director or serve applicant", quote := "copy of the petition will be" },
+        { kind := .duty, who := "Director, Industry Operations", what := "immediately forward complete record by certified mail", cond := ["appeal taken"], quote := "immediately forward the complete original record" },
+        { kind := .effect, who := "initial decision", what := "is final when affirmed by Director", quote := "initial decision will be final" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_80 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.80», "", none⟩, rules := [{ kind := .right, who := "applicant, licensee, or permittee", what := "file judicial review petition within 60 days", when := "within 60 days after decision receipt", amt := "60 days", quote := "file a petition for a judicial" },
+        { kind := .duty, who := "Director", what := "prepare complete transcript of record", when := "upon notification of petition filing", quote := "" },
+        { kind := .duty, who := "Director, Industry Operations or Director", what := "certify transcript, send copy to Government attorney, file record", quote := "certify to the correctness of the" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_81 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.81»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.81», "", none⟩, rules := [{ kind := .procedure, who := "serving party", what := "serve notices by certified mail or personal delivery", quote := "served by certified mail or by" },
+        { kind := .procedure, who := "serving party", what := "deliver signed duplicate original to person or agent", cond := ["service is by personal delivery"], quote := "delivered to the applicant, licensee, or" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_82 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.82»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.82», "", none⟩, rules := [{ kind := .other, who := "Bureau of Alcohol, Tobacco, Firearms, and Explosives", what := "practice rules for license proceedings are in part 771", quote := "contained in part 771 of this" }] }],
+    worded := [none] }
+
+noncomputable def c_s555_83 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s555.83»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s555.83», "", none⟩, rules := [{ kind := .prohibition, who := "licensee or permittee", what := "must not engage in licensed activities pending proceedings", cond := ["stay not granted"], quote := "shall not engage in the activities" },
+        { kind := .permission, who := "licensee or permittee", what := "may continue activities pending proceedings", cond := ["stay granted"], exc := ["formally notified to contrary"], quote := "may continue to engage in the" },
+        { kind := .duty, who := "licensee or permittee", what := "file timely renewal application", cond := ["license would expire before proceedings end"], quote := "timely renewal application must have been" },
+        { kind := .permission, who := "licensee or permittee", what := "may continue activities after expiration until proceedings end", cond := ["notice of renewal denial issued"], quote := "may continue to engage in the activities covered" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_1 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.1», "", none⟩, rules := [{ kind := .purpose, who := "anyone", what := "specify means to induce and exceptions under FAA Act section 105(b)", refs := [⟨UsLaw.Usc.T27.«s205», "b", some 1⟩], quote := "specify practices that are means to" },
+        { kind := .effect, who := "anyone", what := "does not exempt any person from State law or regulation", quote := "Nothing in this part shall operate" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_100 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.100», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.100», "a", some 0⟩, rules := [{ kind := .effect, who := "industry member", what := "displaying products at convention or trade show does not constitute inducement", quote := "Displaying its products at a convention" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.100», "b", some 1⟩, rules := [{ kind := .effect, who := "industry member", what := "renting booth at uniform exhibitor fee does not constitute inducement", quote := "Renting display booth space" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.100», "c", some 2⟩, rules := [{ kind := .effect, who := "industry member", what := "providing hospitality independent from association does not constitute inducement", quote := "Providing its own hospitality" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.100», "d", some 3⟩, rules := [{ kind := .effect, who := "industry member", what := "purchasing tickets at uniform attendee fees does not constitute inducement", quote := "Purchasing tickets to functions" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.100», "e", some 4⟩, rules := [{ kind := .effect, who := "industry member", what := "ad payments up to $300 yearly per association do not induce", amt := "<= $300 per year", quote := "payments for advertisements in programs" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s6_101 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.101», "a", some 0⟩, rules := [{ kind := .effect, who := "industry member", what := "selling other merchandise to retailer does not constitute inducement", cond := ["a/1", "a/2", "a/3", "a/4"], refs := [⟨UsLaw.Cfr.T27.«s6.93», "", none⟩], quote := "does not constitute a means to induce" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.101», "a/1", some 1⟩, rules := [{ kind := .effect, who := "merchandise", what := "merchandise sold at fair market value", quote := "sold at its fair market value" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.101», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "industry member", what := "sell merchandise in combination with alcohol", exc := ["provided in § 6.93"], refs := [⟨UsLaw.Cfr.T27.«s6.93», "", none⟩], quote := "not sold in combination with" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.101», "a/3", some 3⟩, rules := [{ kind := .effect, who := "industry member", what := "acquisition or production costs appear on invoices or records", quote := "acquisition or production costs of the merchandise" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.101», "a/4", some 4⟩, rules := [{ kind := .effect, who := "transaction", what := "individual selling prices determinable from commercial documents", quote := "individual selling prices of merchandise" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.101», "b", some 5⟩, rules := [{ kind := .effect, who := "industry member", what := "providing things of value does not induce only as provided herein", quote := "does not constitute a means to induce" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s6_102 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.102», "", none⟩, rules := [{ kind := .effect, who := "industry member", what := "giving or selling outside signs does not constitute inducement", cond := ["a", "b", "c"], quote := "does not constitute a means to induce" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.102», "a", some 0⟩, rules := [{ kind := .duty, who := "industry member", what := "permanently inscribe or securely affix conspicuous advertising matter on sign", quote := "must bear conspicuous and substantial" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.102», "b", some 1⟩, rules := [{ kind := .prohibition, who := "industry member", what := "compensate retailer directly or indirectly for displaying signs", quote := "retailer is not compensated" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.102», "c", some 2⟩, rules := [{ kind := .prohibition, who := "industry member", what := "provide outside signs exceeding $400 cost", amt := "<= $400", quote := "may not exceed $400" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s6_11 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.11», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Federal Alcohol Administration Act", quote := "Act. The Federal Alcohol Administration Act." },
+        { kind := .definition, who := "Administrator", what := "Administrator of the Alcohol and Tobacco Tax and Trade Bureau", quote := "Administrator. The Administrator, Alcohol and Tobacco" },
+        { kind := .definition, who := "Appropriate TTB officer", what := "officer or employee authorized under TTB Order 1135.6", quote := "Appropriate TTB officer. An officer or" },
+        { kind := .definition, who := "Brand", what := "differences in brand name or nature of a product", quote := "Brand. For purposes of administering this" },
+        { kind := .definition, who := "Equipment", what := "all functional items used in conduct of a retailer's business", quote := "Equipment. All functional items such as" },
+        { kind := .definition, who := "Industry member", what := "producer, importer, wholesaler, or bottler of alcohol excluding State agencies", quote := "Industry member. Any person engaged in" },
+        { kind := .definition, who := "Product", what := "distilled spirits, wine or malt beverages defined in FAA Act", quote := "Product. Distilled spirits, wine or" },
+        { kind := .definition, who := "Retail establishment", what := "premises where distilled spirits, wine or malt beverages sold to consumers", quote := "Retail establishment. Any premises where distilled" },
+        { kind := .definition, who := "Retailer", what := "person engaged in selling distilled spirits, wine, malt beverages to consumers", quote := "Retailer. Any person engaged in the" },
+        { kind := .exemption, who := "wholesaler", what := "excluded as retailer for incidental retail sales under five percent volume", quote := "shall not be considered a retailer" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_151 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.151», "a", some 0⟩, rules := [{ kind := .effect, who := "exclusion", what := "exclusion occurs when retailer independence risked and competitor purchases reduced", cond := ["a/1", "a/2"], quote := "Exclusion, in whole or in part" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.151», "a/1", some 1⟩, rules := [{ kind := .effect, who := "practice", what := "practice risks retailer independence via tie, link, or control", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.151», "a/2", some 2⟩, rules := [{ kind := .effect, who := "practice", what := "practice results in retailer purchasing less competitor product", quote := "purchasing less than it would have" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.151», "b", some 3⟩, rules := [{ kind := .other, who := "section 6.152 and 6.153", what := "reference lists of tie/link practices and risk criteria", refs := [⟨UsLaw.Cfr.T27.«s6.152», "", none⟩, ⟨UsLaw.Cfr.T27.«s6.153», "", none⟩], quote := "lists practices that create a tie" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s6_152 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.152»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.152», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.152», "a", some 0⟩, rules := [{ kind := .effect, who := "practice", what := "resetting retailer stock other than member's own risks retailer independence", quote := "resetting stock on a retailer's premises" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.152», "b", some 1⟩, rules := [{ kind := .effect, who := "practice", what := "purchasing or renting display, shelf, storage, or warehouse space risks independence", quote := "purchasing or renting display, shelf" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.152», "c", some 2⟩, rules := [{ kind := .effect, who := "practice", what := "owning under 100 percent retailer interest to influence purchases risks independence", quote := "less than a 100 percent interest" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.152», "d", some 3⟩, rules := [{ kind := .effect, who := "practice", what := "requiring purchase of one alcoholic product to purchase another risks independence", quote := "requiring a retailer to purchase one" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s6_153 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.153», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.153», "a", some 0⟩, rules := [{ kind := .effect, who := "criterion", what := "practice restricts retailer economic choice of product or quantity", quote := "restricts or hampers the free economic" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.153», "b", some 1⟩, rules := [{ kind := .effect, who := "criterion", what := "member obligates retailer participation in promotion to obtain product", quote := "obligates the retailer to participate" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.153», "c", some 2⟩, rules := [{ kind := .effect, who := "criterion", what := "retailer has continuing obligation to purchase or promote product", quote := "continuing obligation to purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.153», "d", some 3⟩, rules := [{ kind := .effect, who := "criterion", what := "retailer is committed not to terminate relationship with member", quote := "commitment not to terminate its relationship" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.153», "e", some 4⟩, rules := [{ kind := .effect, who := "criterion", what := "practice involves member in retailer day-to-day operations", quote := "involves the industry member in the" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.153», "f", some 5⟩, rules := [{ kind := .effect, who := "criterion", what := "practice discriminates among local market retailers without business justification", quote := "is discriminatory in that it is" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s6_2 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.2», "", none⟩, rules := [{ kind := .effect, who := "this part", what := "applies to States, District of Columbia, and Puerto Rico", scope := "States, DC, Puerto Rico", quote := "applies to the several States of" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_21 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.21», "", none⟩, rules := [{ kind := .prohibition, who := "industry member", what := "must not induce retailer purchase to exclusion of competing products", exc := ["provided in subpart D"], refs := [⟨UsLaw.Cfr.T27.«s6.21», "a", some 0⟩, ⟨UsLaw.Cfr.T27.«s6.21», "b", some 1⟩, ⟨UsLaw.Cfr.T27.«s6.21», "c", some 2⟩, ⟨UsLaw.Cfr.T27.«s6.21», "d", some 3⟩, ⟨UsLaw.Cfr.T27.«s6.21», "e", some 4⟩, ⟨UsLaw.Cfr.T27.«s6.21», "f", some 5⟩, ⟨UsLaw.Cfr.T27.«s6.21», "g", some 6⟩], quote := "unlawful for any industry member to" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.21», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.21», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.21», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.21», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.21», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.21», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.21», "g", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s6_25 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.25», "", none⟩, rules := [{ kind := .effect, who := "industry member", what := "acquiring or holding retail license interest constitutes means to induce", quote := "acquiring or holding any interest in" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_26 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.26», "", none⟩, rules := [{ kind := .effect, who := "retail license interest", what := "includes interest acquired by representatives or affiliated corporation", quote := "interest in retail licenses includes any" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_27 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.27», "a", some 0⟩, rules := [{ kind := .exemption, who := "industry member", what := "outright ownership of retail business cannot violate section 105(b)(1)", quote := "Outright ownership of a retail business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.27», "b", some 1⟩, rules := [{ kind := .effect, who := "partial ownership", what := "less than complete ownership of retail business constitutes retail license interest", quote := "Less than complete ownership of a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s6_3 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.3», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies only to transactions between industry members and retailers", quote := "applies only to transactions between industry" },
+        { kind := .exemption, who := "two industry members", what := "exempt from this part", quote := "does not apply to transactions between" },
+        { kind := .exemption, who := "retailer wholly owned by industry member", what := "exempt from this part for transactions with that industry member", quote := "transactions between an industry member and" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.3», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "applies to transactions with State agencies operating as retailers", quote := "apply only to transactions between industry" },
+        { kind := .exemption, who := "State agencies", what := "exempt from this part regarding wholesale dealings with retailers", quote := "do not apply to State agencies" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s6_31 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.31», "", none⟩, rules := [{ kind := .effect, who := "industry member", what := "acquiring interest in retailer's real or personal property constitutes inducement", quote := "acquiring an interest in real or" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_32 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.32»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.32», "", none⟩, rules := [{ kind := .effect, who := "retail property interest", what := "includes interest acquired by representatives or affiliated corporation", quote := "interest in retail property includes any" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_33 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.33», "a", some 0⟩, rules := [{ kind := .exemption, who := "industry member", what := "outright ownership of retail business cannot violate section 105(b)(2)", quote := "Outright ownership of a retail business" }] },
+      { loc := ⟨UsLaw.Cfr.T27.«s6.33», "b", some 1⟩, rules := [{ kind := .effect, who := "partial ownership", what := "less than complete ownership of retail business constitutes property interest", quote := "Less than complete ownership of a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s6_34 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.34»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.34», "", none⟩, rules := [{ kind := .effect, who := "mortgage", what := "acquiring mortgage on retailer's property constitutes interest in retailer's property", quote := "acquisition of a mortgage on a" }] }],
+    worded := [none] }
+
+noncomputable def c_s6_35 : Coverage :=
+  { sec := UsLaw.Cfr.T27.«s6.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T27.«s6.35», "", none⟩, rules := [{ kind := .effect, who := "renting display space", what := "renting display space at retail establishment constitutes interest in retailer's property", quote := "renting of display space by an" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s555_108, c_s555_109, c_s555_11, c_s555_110, c_s555_121, c_s555_122, c_s555_123, c_s555_124, c_s555_125, c_s555_126, c_s555_127, c_s555_128, c_s555_129, c_s555_141, c_s555_142, c_s555_161, c_s555_162, c_s555_163, c_s555_164, c_s555_165, c_s555_166, c_s555_180, c_s555_181, c_s555_182, c_s555_183, c_s555_184, c_s555_185, c_s555_186, c_s555_2, c_s555_201, c_s555_202, c_s555_203, c_s555_204, c_s555_205, c_s555_206, c_s555_207, c_s555_208, c_s555_209, c_s555_21, c_s555_210, c_s555_211, c_s555_212, c_s555_213, c_s555_214, c_s555_215, c_s555_216, c_s555_217, c_s555_218, c_s555_219, c_s555_22, c_s555_220, c_s555_221, c_s555_222, c_s555_223, c_s555_224, c_s555_23, c_s555_24, c_s555_25, c_s555_26, c_s555_28, c_s555_29, c_s555_30, c_s555_31, c_s555_32, c_s555_33, c_s555_34, c_s555_41, c_s555_42, c_s555_43, c_s555_44, c_s555_45, c_s555_46, c_s555_47, c_s555_48, c_s555_49, c_s555_50, c_s555_51, c_s555_52, c_s555_53, c_s555_54, c_s555_56, c_s555_57, c_s555_58, c_s555_59, c_s555_60, c_s555_61, c_s555_62, c_s555_63, c_s555_71, c_s555_72, c_s555_73, c_s555_74, c_s555_75, c_s555_76, c_s555_77, c_s555_78, c_s555_79, c_s555_80, c_s555_81, c_s555_82, c_s555_83, c_s6_1, c_s6_100, c_s6_101, c_s6_102, c_s6_11, c_s6_151, c_s6_152, c_s6_153, c_s6_2, c_s6_21, c_s6_25, c_s6_26, c_s6_27, c_s6_3, c_s6_31, c_s6_32, c_s6_33, c_s6_34, c_s6_35]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s44_248, c_s44_249, c_s44_250, c_s44_251, c_s44_252, c_s44_253, c_s44_254, c_s44_255, c_s44_256, c_s44_257, c_s44_258, c_s44_259, c_s44_260, c_s44_261, c_s44_262, c_s44_263, c_s44_264, c_s44_264a, c_s44_265, c_s44_266, c_s44_267, c_s45_1, c_s45_11, c_s45_21, c_s45_22, c_s45_23, c_s45_24, c_s45_25, c_s45_26, c_s45_27, c_s45_31, c_s45_32, c_s45_33, c_s45_34, c_s45_35, c_s45_36, c_s45_37, c_s45_41, c_s45_42, c_s45_43, c_s45_44, c_s45_45, c_s45_45a, c_s45_45b, c_s45_45c, c_s45_46, c_s45_51, c_s46_1, c_s46_10, c_s46_101, c_s46_102, c_s46_103, c_s46_104, c_s46_105, c_s46_106, c_s46_107, c_s46_108, c_s46_109, c_s46_11, c_s46_116, c_s46_117, c_s46_118, c_s46_119, c_s46_12, c_s46_120, c_s46_126, c_s46_127, c_s46_13, c_s46_131, c_s46_132, c_s46_136, c_s46_137, c_s46_138, c_s46_14, c_s46_15, c_s46_16, c_s46_161, c_s46_162, c_s46_163, c_s46_164, c_s46_165, c_s46_166, c_s46_167, c_s46_168, c_s46_2, c_s46_21, c_s46_22, c_s46_3, c_s46_4, c_s46_5, c_s46_6, c_s46_7, c_s46_71, c_s46_72, c_s46_73, c_s46_74, c_s46_75, c_s46_76, c_s46_77, c_s46_78, c_s46_79, c_s46_8, c_s46_80, c_s46_9, c_s46_91, c_s46_92, c_s46_93, c_s46_94, c_s46_95, c_s53_1, c_s53_100, c_s53_101, c_s53_102, c_s53_103, c_s53_104, c_s53_11, c_s53_111, c_s53_112, c_s53_113, c_s53_114].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s555_108, c_s555_109, c_s555_11, c_s555_110, c_s555_121, c_s555_122, c_s555_123, c_s555_124, c_s555_125, c_s555_126, c_s555_127, c_s555_128, c_s555_129, c_s555_141, c_s555_142, c_s555_161, c_s555_162, c_s555_163, c_s555_164, c_s555_165, c_s555_166, c_s555_180, c_s555_181, c_s555_182, c_s555_183, c_s555_184, c_s555_185, c_s555_186, c_s555_2, c_s555_201, c_s555_202, c_s555_203, c_s555_204, c_s555_205, c_s555_206, c_s555_207, c_s555_208, c_s555_209, c_s555_21, c_s555_210, c_s555_211, c_s555_212, c_s555_213, c_s555_214, c_s555_215, c_s555_216, c_s555_217, c_s555_218, c_s555_219, c_s555_22, c_s555_220, c_s555_221, c_s555_222, c_s555_223, c_s555_224, c_s555_23].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s555_24, c_s555_25, c_s555_26, c_s555_28, c_s555_29, c_s555_30, c_s555_31, c_s555_32, c_s555_33, c_s555_34, c_s555_41, c_s555_42, c_s555_43, c_s555_44, c_s555_45, c_s555_46, c_s555_47, c_s555_48, c_s555_49, c_s555_50, c_s555_51, c_s555_52, c_s555_53, c_s555_54, c_s555_56, c_s555_57, c_s555_58, c_s555_59, c_s555_60, c_s555_61, c_s555_62, c_s555_63, c_s555_71, c_s555_72, c_s555_73, c_s555_74, c_s555_75, c_s555_76, c_s555_77, c_s555_78, c_s555_79, c_s555_80, c_s555_81, c_s555_82, c_s555_83, c_s6_1, c_s6_100, c_s6_101, c_s6_102, c_s6_11, c_s6_151, c_s6_152, c_s6_153, c_s6_2, c_s6_21, c_s6_25, c_s6_26, c_s6_27, c_s6_3, c_s6_31, c_s6_32, c_s6_33, c_s6_34, c_s6_35].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T27.N5

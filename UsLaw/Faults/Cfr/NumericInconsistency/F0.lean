@@ -1,63 +1,63 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T10.S16
-import UsLaw.Cfr.T10.S9
-import UsLaw.Cfr.T12.S18
-import UsLaw.Cfr.T12.S4
-import UsLaw.Cfr.T14.S12
-import UsLaw.Cfr.T16.S5
-import UsLaw.Cfr.T2.S2
-import UsLaw.Cfr.T20.S13
-import UsLaw.Cfr.T21.S11
-import UsLaw.Cfr.T21.S12
+import UsLaw.Cfr.T10.A0
+import UsLaw.Cfr.T10.S0
+import UsLaw.Cfr.T12.S23
+import UsLaw.Cfr.T12.S8
+import UsLaw.Cfr.T14.A0
+import UsLaw.Cfr.T16.S2
+import UsLaw.Cfr.T2.S0
+import UsLaw.Cfr.T2.S4
+import UsLaw.Cfr.T20.A0
 import UsLaw.Cfr.T21.S13
-import UsLaw.Cfr.T21.S6
-import UsLaw.Cfr.T22.S1
-import UsLaw.Cfr.T22.S3
-import UsLaw.Cfr.T24.S0
-import UsLaw.Cfr.T25.S0
-import UsLaw.Cfr.T25.S11
-import UsLaw.Cfr.T25.S3
-import UsLaw.Cfr.T26.S18
-import UsLaw.Cfr.T26.S7
-import UsLaw.Cfr.T26.S9
-import UsLaw.Cfr.T27.S1
-import UsLaw.Cfr.T27.S5
-import UsLaw.Cfr.T28.S3
-import UsLaw.Cfr.T29.S15
-import UsLaw.Cfr.T29.S16
-import UsLaw.Cfr.T29.S17
-import UsLaw.Cfr.T29.S18
-import UsLaw.Cfr.T29.S8
+import UsLaw.Cfr.T21.S14
+import UsLaw.Cfr.T21.S7
+import UsLaw.Cfr.T22.S2
+import UsLaw.Cfr.T22.S9
+import UsLaw.Cfr.T24.S9
+import UsLaw.Cfr.T25.S1
+import UsLaw.Cfr.T25.S10
+import UsLaw.Cfr.T25.S14
+import UsLaw.Cfr.T26.S0
+import UsLaw.Cfr.T26.S10
+import UsLaw.Cfr.T26.S15
+import UsLaw.Cfr.T27.S12
+import UsLaw.Cfr.T27.S13
+import UsLaw.Cfr.T27.S2
+import UsLaw.Cfr.T28.S5
+import UsLaw.Cfr.T29.A0
+import UsLaw.Cfr.T29.S20
+import UsLaw.Cfr.T29.S5
+import UsLaw.Cfr.T29.S7
 import UsLaw.Cfr.T31.S6
-import UsLaw.Cfr.T33.S0
-import UsLaw.Cfr.T33.S10
 import UsLaw.Cfr.T33.S11
-import UsLaw.Cfr.T34.S8
-import UsLaw.Cfr.T36.S10
-import UsLaw.Cfr.T38.S5
-import UsLaw.Cfr.T40.S12
-import UsLaw.Cfr.T40.S13
-import UsLaw.Cfr.T40.S16
-import UsLaw.Cfr.T40.S17
-import UsLaw.Cfr.T40.S19
-import UsLaw.Cfr.T40.S21
-import UsLaw.Cfr.T40.S22
-import UsLaw.Cfr.T40.S43
-import UsLaw.Cfr.T40.S50
-import UsLaw.Cfr.T40.S54
-import UsLaw.Cfr.T40.S58
-import UsLaw.Cfr.T40.S59
-import UsLaw.Cfr.T40.S6
-import UsLaw.Cfr.T40.S60
-import UsLaw.Cfr.T40.S62
-import UsLaw.Cfr.T40.S63
-import UsLaw.Cfr.T40.S64
-import UsLaw.Cfr.T40.S65
-import UsLaw.Cfr.T40.S68
-import UsLaw.Cfr.T40.S69
-import UsLaw.Cfr.T40.S81
-import UsLaw.Cfr.T40.S82
-import UsLaw.Cfr.T40.S9
+import UsLaw.Cfr.T33.S3
+import UsLaw.Cfr.T33.S7
+import UsLaw.Cfr.T33.S9
+import UsLaw.Cfr.T34.A0
+import UsLaw.Cfr.T36.S3
+import UsLaw.Cfr.T38.S4
+import UsLaw.Cfr.T40.A0
+import UsLaw.Cfr.T40.S0
+import UsLaw.Cfr.T40.S14
+import UsLaw.Cfr.T40.S18
+import UsLaw.Cfr.T40.S24
+import UsLaw.Cfr.T40.S25
+import UsLaw.Cfr.T40.S26
+import UsLaw.Cfr.T40.S28
+import UsLaw.Cfr.T40.S29
+import UsLaw.Cfr.T40.S30
+import UsLaw.Cfr.T40.S31
+import UsLaw.Cfr.T40.S34
+import UsLaw.Cfr.T40.S35
+import UsLaw.Cfr.T40.S40
+import UsLaw.Cfr.T40.S41
+import UsLaw.Cfr.T40.S44
+import UsLaw.Cfr.T40.S47
+import UsLaw.Cfr.T40.S48
+import UsLaw.Cfr.T40.S49
+import UsLaw.Cfr.T40.S5
+import UsLaw.Cfr.T40.S51
+import UsLaw.Cfr.T40.S53
 
 namespace UsLaw.Faults.Cfr.NumericInconsistency.F0
 open UsLaw
@@ -70,10 +70,10 @@ noncomputable def f_b1becd5f362e : Fault := { id := "b1becd5f362e", kind := .num
 noncomputable def f_a6322e83ff3c : Fault := { id := "a6322e83ff3c", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T12.«s211.601», "", none⟩, words := "prior to June 27, 1978, is a branch", evidence := .reading "prior to June 27, 1978, is a branch" "Consecutive sentences state conflicting grandfather dates of 'July 27, 1978' and 'June 27, 1978' for the same statutory provision.", note := "Consecutive sentences state conflicting grandfather dates of 'July 27, 1978' and 'June 27, 1978' for the same statutory provision." }
 /-- /us/cfr/t12/s790.2/a: Paragraph (a) states NCUA has five Regional Offices, whereas paragraph (c)(1)(i) states it has three. -/
 noncomputable def f_839bea586ddf : Fault := { id := "839bea586ddf", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T12.«s790.2», "a", some 0⟩, words := "five Regional Offices", evidence := .reading "five Regional Offices" "Paragraph (a) states NCUA has five Regional Offices, whereas paragraph (c)(1)(i) states it has three.", note := "Paragraph (a) states NCUA has five Regional Offices, whereas paragraph (c)(1)(i) states it has three." }
-/-- /us/cfr/t14/p141/app-Appendix-I-to-Part-141/ii/d/3: The sentence caps total simulator/FTD use at 6 hours, contradicting "of the 9 hours permitted". -/
-noncomputable def f_42a63b14bd00 : Fault := { id := "42a63b14bd00", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T14.«p141/app-Appendix-I-to-Part-141», "ii/d/3", some 41⟩, words := "limited to 6 hours of the 9 hours permitted", evidence := .reading "limited to 6 hours of the 9 hours permitted" "The sentence caps total simulator/FTD use at 6 hours, contradicting \"of the 9 hours permitted\".", note := "The sentence caps total simulator/FTD use at 6 hours, contradicting \"of the 9 hours permitted\"." }
-/-- /us/cfr/t16/s1207.5/ii/4: 1 foot-pound equals approximately 1.356 newton-meters, not 1,356 newton-meters; a comma replaced the decimal point. -/
-noncomputable def f_6d6b58cc56ce : Fault := { id := "6d6b58cc56ce", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T16.«s1207.5», "ii/4", some 7⟩, words := "1-foot-pound (1,356-newton meter)", evidence := .reading "1-foot-pound (1,356-newton meter)" "1 foot-pound equals approximately 1.356 newton-meters, not 1,356 newton-meters; a comma replaced the decimal point.", note := "1 foot-pound equals approximately 1.356 newton-meters, not 1,356 newton-meters; a comma replaced the decimal point." }
+/-- /us/cfr/t14/p141/app-Appendix-I-to-Part-141/i/iii: The sentence caps total simulator/FTD use at 6 hours, contradicting "of the 9 hours permitted". -/
+noncomputable def f_42a63b14bd00 : Fault := { id := "42a63b14bd00", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T14.«p141/app-Appendix-I-to-Part-141», "i/iii", some 26⟩, words := "limited to 6 hours of the 9 hours permitted", evidence := .reading "limited to 6 hours of the 9 hours permitted" "The sentence caps total simulator/FTD use at 6 hours, contradicting \"of the 9 hours permitted\".", note := "The sentence caps total simulator/FTD use at 6 hours, contradicting \"of the 9 hours permitted\"." }
+/-- /us/cfr/t16/s1207.5/d/4: 1 foot-pound equals approximately 1.356 newton-meters, not 1,356 newton-meters; a comma replaced the decimal point. -/
+noncomputable def f_6d6b58cc56ce : Fault := { id := "6d6b58cc56ce", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T16.«s1207.5», "d/4", some 21⟩, words := "1-foot-pound (1,356-newton meter)", evidence := .reading "1-foot-pound (1,356-newton meter)" "1 foot-pound equals approximately 1.356 newton-meters, not 1,356 newton-meters; a comma replaced the decimal point.", note := "1 foot-pound equals approximately 1.356 newton-meters, not 1,356 newton-meters; a comma replaced the decimal point." }
 /-- /us/cfr/t2/s1125.40/b: Paragraph (b) states the part supplements eight sections, but the following table lists only seven. -/
 noncomputable def f_9e78f4c86d7a : Fault := { id := "9e78f4c86d7a", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T2.«s1125.40», "b", some 1⟩, words := "supplements eight sections of the guidance, as shown in the following table", evidence := .reading "supplements eight sections of the guidance, as shown in the following table" "Paragraph (b) states the part supplements eight sections, but the following table lists only seven.", note := "Paragraph (b) states the part supplements eight sections, but the following table lists only seven." }
 /-- /us/cfr/t2/s902.30/b: Paragraph (b) states the part supplements four sections, but the immediately following table lists six sections. -/
@@ -84,18 +84,18 @@ noncomputable def f_eca7561a73c7 : Fault := { id := "eca7561a73c7", kind := .num
 noncomputable def f_a03427e0be7e : Fault := { id := "a03427e0be7e", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T21.«s177.1330», "d/2/ii", some 10⟩, words := "0.05 milligram/square inch 3 (0.078 mg/square centimeter)", evidence := .reading "0.05 milligram/square inch 3 (0.078 mg/square centimeter)" "0.05 mg/sq in converts to 0.0078 mg/sq cm, not 0.078 mg/sq cm, creating a tenfold discrepancy in the extractives limit.", note := "0.05 mg/sq in converts to 0.0078 mg/sq cm, not 0.078 mg/sq cm, creating a tenfold discrepancy in the extractives limit." }
 /-- /us/cfr/t21/s520.1330/a: Five milligrams per gram equals 0.5 percent, not 5 percent. -/
 noncomputable def f_e8a3d0bffc73 : Fault := { id := "e8a3d0bffc73", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T21.«s520.1330», "a", some 0⟩, words := "5 milligrams (5 percent)", evidence := .reading "5 milligrams (5 percent)" "Five milligrams per gram equals 0.5 percent, not 5 percent.", note := "Five milligrams per gram equals 0.5 percent, not 5 percent." }
-/-- /us/cfr/t21/s520.2240b/ii: Paragraph (a)(2) specifies 5-gram extended-release tablets, contradicting '15-gram extended-release tablets' in paragraph (d)(2). -/
-noncomputable def f_3b6d82273ab9 : Fault := { id := "3b6d82273ab9", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T21.«s520.2240b», "ii", some 6⟩, words := "15-gram extended-release tablets", evidence := .reading "15-gram extended-release tablets" "Paragraph (a)(2) specifies 5-gram extended-release tablets, contradicting '15-gram extended-release tablets' in paragraph (d)(2).", note := "Paragraph (a)(2) specifies 5-gram extended-release tablets, contradicting '15-gram extended-release tablets' in paragraph (d)(2)." }
-/-- /us/cfr/t21/s520.38a/i: Paragraph (a) specifies a 4.55 percent suspension, which disagrees with the 4.45 percent stated for sheep in paragraph (e)(2). -/
-noncomputable def f_59ebf1ab984f : Fault := { id := "59ebf1ab984f", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T21.«s520.38a», "i", some 8⟩, words := "Administer 4.45 or 11.36 percent suspension", evidence := .reading "Administer 4.45 or 11.36 percent suspension" "Paragraph (a) specifies a 4.55 percent suspension, which disagrees with the 4.45 percent stated for sheep in paragraph (e)(2).", note := "Paragraph (a) specifies a 4.55 percent suspension, which disagrees with the 4.45 percent stated for sheep in paragraph (e)(2)." }
+/-- /us/cfr/t21/s520.2240b/d/1/ii: Paragraph (a)(2) specifies 5-gram extended-release tablets, contradicting '15-gram extended-release tablets' in paragraph (d)(2). -/
+noncomputable def f_3b6d82273ab9 : Fault := { id := "3b6d82273ab9", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T21.«s520.2240b», "d/1/ii", some 8⟩, words := "15-gram extended-release tablets", evidence := .reading "15-gram extended-release tablets" "Paragraph (a)(2) specifies 5-gram extended-release tablets, contradicting '15-gram extended-release tablets' in paragraph (d)(2).", note := "Paragraph (a)(2) specifies 5-gram extended-release tablets, contradicting '15-gram extended-release tablets' in paragraph (d)(2)." }
+/-- /us/cfr/t21/s520.38a/e/2/i: Paragraph (a) specifies a 4.55 percent suspension, which disagrees with the 4.45 percent stated for sheep in paragraph (e)(2). -/
+noncomputable def f_59ebf1ab984f : Fault := { id := "59ebf1ab984f", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T21.«s520.38a», "e/2/i", some 10⟩, words := "Administer 4.45 or 11.36 percent suspension", evidence := .reading "Administer 4.45 or 11.36 percent suspension" "Paragraph (a) specifies a 4.55 percent suspension, which disagrees with the 4.45 percent stated for sheep in paragraph (e)(2).", note := "Paragraph (a) specifies a 4.55 percent suspension, which disagrees with the 4.45 percent stated for sheep in paragraph (e)(2)." }
 /-- /us/cfr/t21/s522.772/d: 0.2 mg/kg equals approximately 0.091 mg/lb, not 0.91 mg/lb, a tenfold dosage discrepancy. -/
 noncomputable def f_5f5554214dbc : Fault := { id := "5f5554214dbc", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T21.«s522.772», "d", some 3⟩, words := "0.2 mg doramectin (0.91 mg/lb)", evidence := .reading "0.2 mg doramectin (0.91 mg/lb)" "0.2 mg/kg equals approximately 0.091 mg/lb, not 0.91 mg/lb, a tenfold dosage discrepancy.", note := "0.2 mg/kg equals approximately 0.091 mg/lb, not 0.91 mg/lb, a tenfold dosage discrepancy." }
 /-- /us/cfr/t22/s138.400/e: Paragraph (e) sets a $24,726 first-offender penalty, below the $25,132 minimum penalty mandated in paragraphs (a) and (b). -/
 noncomputable def f_505a3cac21d8 : Fault := { id := "505a3cac21d8", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T22.«s138.400», "e", some 4⟩, words := "civil penalty of $24,726, absent aggravating circumstances", evidence := .reading "civil penalty of $24,726, absent aggravating circumstances" "Paragraph (e) sets a $24,726 first-offender penalty, below the $25,132 minimum penalty mandated in paragraphs (a) and (b).", note := "Paragraph (e) sets a $24,726 first-offender penalty, below the $25,132 minimum penalty mandated in paragraphs (a) and (b)." }
 /-- /us/cfr/t22/s62.21/a: Paragraph (a) states a period of up to four months, whereas paragraph (g) authorizes up to six months. -/
 noncomputable def f_4105fd55a4f7 : Fault := { id := "4105fd55a4f7", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T22.«s62.21», "a", some 0⟩, words := "period of up to four months", evidence := .reading "period of up to four months" "Paragraph (a) states a period of up to four months, whereas paragraph (g) authorizes up to six months.", note := "Paragraph (a) states a period of up to four months, whereas paragraph (g) authorizes up to six months." }
-/-- /us/cfr/t24/s5.518/b/iii/A: Paragraph (b)(2) lists three conditions ((i), (ii), and (iii)), contradicting the reference to 'one of the two conditions'. -/
-noncomputable def f_0329412a6191 : Fault := { id := "0329412a6191", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T24.«s5.518», "b/iii/A", some 8⟩, words := "one of the two conditions specified", evidence := .reading "one of the two conditions specified" "Paragraph (b)(2) lists three conditions ((i), (ii), and (iii)), contradicting the reference to 'one of the two conditions'.", note := "Paragraph (b)(2) lists three conditions ((i), (ii), and (iii)), contradicting the reference to 'one of the two conditions'." }
+/-- /us/cfr/t24/s5.518/b/5/i/A: Paragraph (b)(2) lists three conditions ((i), (ii), and (iii)), contradicting the reference to 'one of the two conditions'. -/
+noncomputable def f_0329412a6191 : Fault := { id := "0329412a6191", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T24.«s5.518», "b/5/i/A", some 16⟩, words := "one of the two conditions specified", evidence := .reading "one of the two conditions specified" "Paragraph (b)(2) lists three conditions ((i), (ii), and (iii)), contradicting the reference to 'one of the two conditions'.", note := "Paragraph (b)(2) lists three conditions ((i), (ii), and (iii)), contradicting the reference to 'one of the two conditions'." }
 /-- /us/cfr/t25/s11.314/c: Paragraph (c) allows any jury of at least six, conflicting with paragraph (e)'s reference to 'the eight jurors'. -/
 noncomputable def f_cf7f19dd4909 : Fault := { id := "cf7f19dd4909", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T25.«s11.314», "c", some 4⟩, words := "not less than six residents", evidence := .reading "not less than six residents" "Paragraph (c) allows any jury of at least six, conflicting with paragraph (e)'s reference to 'the eight jurors'.", note := "Paragraph (c) allows any jury of at least six, conflicting with paragraph (e)'s reference to 'the eight jurors'." }
 /-- /us/cfr/t25/s11.314/e: Paragraph (e) assumes a fixed jury of eight jurors, conflicting with paragraph (c)'s minimum of six. -/
@@ -174,8 +174,8 @@ noncomputable def f_d62a4429e3b5 : Fault := { id := "d62a4429e3b5", kind := .num
 noncomputable def f_6a8b847a5266 : Fault := { id := "6a8b847a5266", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s1031.60», "e/3", some 17⟩, words := "(iii) rPR ≥ 82.6 All", evidence := .reading "(iii) rPR ≥ 82.6 All" "Table 3 jumps from rPR < 62.5 to rPR ≥ 82.6, leaving engines with 62.5 ≤ rPR < 82.6 without a standard.", note := "Table 3 jumps from rPR < 62.5 to rPR ≥ 82.6, leaving engines with 62.5 ≤ rPR < 82.6 without a standard." }
 /-- /us/cfr/t40/s1037.534/d: Paragraph (d) specifies five consecutive test segments, but paragraph (d)(2) lists six segments ((i) through (vi)). -/
 noncomputable def f_6fe3eeb197ff : Fault := { id := "6fe3eeb197ff", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s1037.534», "d", some 8⟩, words := "five consecutive constant-speed test segments with three", evidence := .reading "five consecutive constant-speed test segments with three" "Paragraph (d) specifies five consecutive test segments, but paragraph (d)(2) lists six segments ((i) through (vi)).", note := "Paragraph (d) specifies five consecutive test segments, but paragraph (d)(2) lists six segments ((i) through (vi))." }
-/-- /us/cfr/t40/s131.35/ii/D/3: Paragraph (ii)(D) sets a 16.0 degrees C base limit, conflicting with the 10.3 degrees C nonpoint maximum in (ii)(D)(3). -/
-noncomputable def f_5666436f3b16 : Fault := { id := "5666436f3b16", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s131.35», "ii/D/3", some 66⟩, words := "maximum water temperature shall not exceed 10.3 degrees C", evidence := .reading "maximum water temperature shall not exceed 10.3 degrees C" "Paragraph (ii)(D) sets a 16.0 degrees C base limit, conflicting with the 10.3 degrees C nonpoint maximum in (ii)(D)(3).", note := "Paragraph (ii)(D) sets a 16.0 degrees C base limit, conflicting with the 10.3 degrees C nonpoint maximum in (ii)(D)(3)." }
+/-- /us/cfr/t40/s131.35/f/1/ii/D/3: Paragraph (ii)(D) sets a 16.0 degrees C base limit, conflicting with the 10.3 degrees C nonpoint maximum in (ii)(D)(3). -/
+noncomputable def f_5666436f3b16 : Fault := { id := "5666436f3b16", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s131.35», "f/1/ii/D/3", some 67⟩, words := "maximum water temperature shall not exceed 10.3 degrees C", evidence := .reading "maximum water temperature shall not exceed 10.3 degrees C" "Paragraph (ii)(D) sets a 16.0 degrees C base limit, conflicting with the 10.3 degrees C nonpoint maximum in (ii)(D)(3).", note := "Paragraph (ii)(D) sets a 16.0 degrees C base limit, conflicting with the 10.3 degrees C nonpoint maximum in (ii)(D)(3)." }
 /-- /us/cfr/t40/s201.13: 45 mph is converted as 75 km/hr in clause (1) and 72 km/hr in clause (2), creating an overlapping speed range. -/
 noncomputable def f_12254bc7bca5 : Fault := { id := "12254bc7bca5", kind := .numericInconsistency, site := ⟨UsLaw.Cfr.T40.«s201.13», "", none⟩, words := "up to and including 75 km/hr (45 mph); or (2) 93 dB(A) at rail car speeds greater than 72 km/hr (45 mph)", evidence := .reading "up to and including 75 km/hr (45 mph); or (2) 93 dB(A) at rail car speeds greater than 72 km/hr (45 mph)" "45 mph is converted as 75 km/hr in clause (1) and 72 km/hr in clause (2), creating an overlapping speed range.", note := "45 mph is converted as 75 km/hr in clause (1) and 72 km/hr in clause (2), creating an overlapping speed range." }
 /-- /us/cfr/t40/s264.1080/f/2/ii/B/1: Deadline states 'sixty' in words but '(120)' in numerals, creating an ambiguous compliance period. -/

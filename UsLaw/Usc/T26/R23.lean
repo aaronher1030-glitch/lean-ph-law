@@ -1,9 +1,9 @@
 import UsLaw.Usc.T12.S5
 import UsLaw.Usc.T15.S1
-import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S3
-import UsLaw.Usc.T19.S1
+import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T26.S1
 import UsLaw.Usc.T26.S2
@@ -12,11 +12,11 @@ import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T26.S5
 import UsLaw.Usc.T26.S6
 import UsLaw.Usc.T26.S7
-import UsLaw.Usc.T28.S0
+import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T38.S0
-import UsLaw.Usc.T43.S3
+import UsLaw.Usc.T43.S1
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 

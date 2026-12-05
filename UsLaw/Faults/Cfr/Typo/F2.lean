@@ -1,14 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T10.S1
+import UsLaw.Cfr.T10.S10
+import UsLaw.Cfr.T10.S11
 import UsLaw.Cfr.T10.S12
 import UsLaw.Cfr.T10.S13
 import UsLaw.Cfr.T10.S14
 import UsLaw.Cfr.T10.S15
-import UsLaw.Cfr.T10.S4
-import UsLaw.Cfr.T10.S5
-import UsLaw.Cfr.T10.S6
-import UsLaw.Cfr.T10.S7
-import UsLaw.Cfr.T10.S8
+import UsLaw.Cfr.T10.S16
+import UsLaw.Cfr.T10.S17
+import UsLaw.Cfr.T10.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F2
 open UsLaw
@@ -181,8 +180,8 @@ noncomputable def f_a1774737a7c1 : Fault := { id := "a1774737a7c1", kind := .typ
 noncomputable def f_99f7636104cc : Fault := { id := "99f7636104cc", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s9.107», "b", some 1⟩, words := "The subject matter of as meeting", evidence := .reading "The subject matter of as meeting" "Typo 'as meeting' should be 'a meeting'.", note := "Typo 'as meeting' should be 'a meeting'." }
 /-- /us/cfr/t10/s9.53/a: Text contains the typo 'equests' instead of 'requests'. -/
 noncomputable def f_9110eac9a57e : Fault := { id := "9110eac9a57e", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s9.53», "a", some 0⟩, words := "Assistance regarding equests or other", evidence := .reading "Assistance regarding equests or other" "Text contains the typo 'equests' instead of 'requests'.", note := "Text contains the typo 'equests' instead of 'requests'." }
-/-- /us/cfr/t10/s900.6/ii: The word 'in' is duplicated in 'identified in in paragraph (i)(1)(vi)'. -/
-noncomputable def f_5eca7504f93d : Fault := { id := "5eca7504f93d", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s900.6», "ii", some 70⟩, words := "identified in in paragraph (i)(1)(vi)", evidence := .reading "identified in in paragraph (i)(1)(vi)" "The word 'in' is duplicated in 'identified in in paragraph (i)(1)(vi)'.", note := "The word 'in' is duplicated in 'identified in in paragraph (i)(1)(vi)'." }
+/-- /us/cfr/t10/s900.6/i/1/ii: The word 'in' is duplicated in 'identified in in paragraph (i)(1)(vi)'. -/
+noncomputable def f_5eca7504f93d : Fault := { id := "5eca7504f93d", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s900.6», "i/1/ii", some 71⟩, words := "identified in in paragraph (i)(1)(vi)", evidence := .reading "identified in in paragraph (i)(1)(vi)" "The word 'in' is duplicated in 'identified in in paragraph (i)(1)(vi)'.", note := "The word 'in' is duplicated in 'identified in in paragraph (i)(1)(vi)'." }
 /-- /us/cfr/t10/s903.23/a: 'comtemplated' is a misspelling of 'contemplated'. -/
 noncomputable def f_a79175c1f145 : Fault := { id := "a79175c1f145", kind := .typo, site := ⟨UsLaw.Cfr.T10.«s903.23», "a", some 0⟩, words := "no adjustment is comtemplated:", evidence := .reading "no adjustment is comtemplated:" "'comtemplated' is a misspelling of 'contemplated'.", note := "'comtemplated' is a misspelling of 'contemplated'." }
 /-- /us/cfr/t10/s904.3/c: Capital 'A' in 'section 105(A)(1)(B)' is a typo for lowercase 'a', as shown in paragraph (j). -/

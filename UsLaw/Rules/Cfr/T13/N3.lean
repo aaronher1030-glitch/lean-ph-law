@@ -2,18 +2,37 @@ import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T13.S1
 import UsLaw.Cfr.T13.S2
 import UsLaw.Cfr.T13.S4
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T20.S10
-import UsLaw.Usc.T20.S3
-import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T29.S0
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T15.S7
+import UsLaw.Usc.T20.S2
+import UsLaw.Usc.T20.S9
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T29.S1
 import UsLaw.Usc.T38.S0
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S9
+import UsLaw.Usc.T42.S12
 
 namespace UsLaw.Rules.Cfr.T13.N3
 open UsLaw
+
+noncomputable def c_s113_115 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s113.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "a", some 0⟩, rules := [{ kind := .duty, who := "Federal agencies", what := "ensure applications or awards contain satisfactory assurance of compliance", refs := [⟨UsLaw.Cfr.T13.«s113.110», "a", some 0⟩], quote := "Federal agencies must ensure that applications" },
+        { kind := .effect, who := "assurance of compliance", what := "deemed not satisfactory if applicant fails to commit to remedial action", refs := [⟨UsLaw.Cfr.T13.«s113.110», "a", some 0⟩], quote := "assurance of compliance with these Title" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "b/1", some 2⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient or transferee while real property provides education program", cond := ["assistance extended to provide real property"], quote := "such assurance shall obligate the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "b/2", some 3⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient while retaining ownership or possession of personal property", cond := ["assistance extended to provide personal property"], quote := "such assurance shall obligate the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "b/3", some 4⟩, rules := [{ kind := .effect, who := "assurance", what := "obligates recipient for period during which assistance is extended", exc := ["assistance provides real or personal property"], quote := "such assurance shall obligate the recipient" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "c/1", some 6⟩, rules := [{ kind := .duty, who := "applicant or recipient", what := "include in assurance statement of compliance with nondiscrimination statutes", refs := [⟨UsLaw.Cfr.T13.«s113.115», "a", some 0⟩], quote := "shall include that the applicant or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s113.115», "c/2", some 7⟩, rules := [{ kind := .power, who := "designated agency official", what := "specify extent assurances are required of subgrantees, contractors, or successors", refs := [⟨UsLaw.Cfr.T13.«s113.115», "a", some 0⟩], quote := "designated agency official will specify the" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7] }
+
+noncomputable def c_s113_120 : Coverage :=
+  { sec := UsLaw.Cfr.T13.«s113.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T13.«s113.120», "", none⟩, rules := [{ kind := .effect, who := "transferor and transferee", what := "deemed recipients subject to 13 CFR 113.205 through 113.235(a)", cond := ["property transferred without properly accounting for Federal share"], refs := [⟨UsLaw.Cfr.T13.«s113.205», "", none⟩, ⟨UsLaw.Cfr.T13.«s113.235», "a", some 0⟩], quote := "both the transferor and the transferee" }] }],
+    worded := [none] }
 
 noncomputable def c_s113_125 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s113.125»,
@@ -738,8 +757,8 @@ noncomputable def c_s115_10 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s115.10», "", none⟩, rules := [{ kind := .definition, who := "Affiliate", what := "defined in 13 CFR 121.301(f)", refs := [⟨UsLaw.Cfr.T13.«s121.301», "f", some 17⟩], quote := "Affiliate is defined in § 121.301(f)" },
         { kind := .definition, who := "Ancillary Bond", what := "bond incidental and essential to guaranteed Final Bond", quote := "Ancillary Bond means a bond incidental" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s115.10», "1", some 0⟩, rules := [{ kind := .definition, who := "Applicable Statutory Limit", what := "maximum amount of Contract or Order guaranteed", amt := "$9,000,000", refs := [⟨UsLaw.Usc.T41.«s1908», "", none⟩], quote := "Applicable Statutory Limit means the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.10», "2", some 1⟩, rules := [{ kind := .effect, who := "Applicable Statutory Limit", what := "$14,000,000 upon federal contracting officer certification", amt := "$14,000,000", quote := "$14 million if a contracting officer" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.10», "3", some 2⟩, rules := [{ kind := .effect, who := "Applicable Statutory Limit", what := "governed by section 115.12(e)(4) for major disaster procurements", quote := "major disaster pursuant to section 12079" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.10», "2", some 1⟩, rules := [{ kind := .effect, who := "Applicable Statutory Limit", what := "$14,000,000 upon federal contracting officer certification", amt := "$14,000,000", refs := [⟨UsLaw.Cfr.T13.«s115.12», "e/3", some 12⟩], quote := "$14 million if a contracting officer" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.10», "3", some 2⟩, rules := [{ kind := .effect, who := "Applicable Statutory Limit", what := "governed by section 115.12(e)(4) for major disaster procurements", refs := [⟨UsLaw.Cfr.T13.«s115.12», "e/4", some 16⟩], quote := "major disaster pursuant to section 12079" },
         { kind := .definition, who := "Bid Bond", what := "bond conditioned upon bidder entering contract and furnishing bonds", quote := "Bid Bond means a bond conditioned" },
         { kind := .definition, who := "Contract", what := "written obligation requiring services, supplies, labor, or construction", quote := "Contract means a written obligation of" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s115.10», "3/i", some 3⟩, rules := [{ kind := .effect, who := "Contract", what := "may include 2-year maintenance agreement ancillary to bond", quote := "maintenance agreement is ancillary to a" }] },
@@ -803,21 +822,21 @@ noncomputable def c_s115_12 : Coverage :=
         { kind := .effect, who := "requirements Contract amount", what := "price of total estimated quantity to be ordered", quote := "amount of the Contract is the price of the total estimated" },
         { kind := .effect, who := "indefinite quantity Contract amount", what := "price of specified minimum quantity plus price of Orders", quote := "amount of the Contract is the price of the specified minimum" },
         { kind := .prohibition, who := "bonded Contract or Order amount", what := "must not exceed Applicable Statutory Limit", quote := "amount of the Contract or Order to be bonded must not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/iii", some 7⟩, rules := [{ kind := .effect, who := "separate Contracts for single construction project", what := "aggregated to determine Contract amount", exc := ["performed in phases and prior bond released"], quote := "Contracts for a single construction project are aggregated" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/1/iii", some 8⟩, rules := [{ kind := .effect, who := "separate Contracts for single construction project", what := "aggregated to determine Contract amount", exc := ["performed in phases and prior bond released"], quote := "Contracts for a single construction project are aggregated" },
         { kind := .definition, who := "single construction project", what := "Contracts with one Obligee for performance at same location", quote := "single construction project” means one represented by" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "ii", some 8⟩, rules := [{ kind := .effect, who := "Contracts or Orders for supplies and services", what := "aggregated if SBA determines single award could satisfy requirement", quote := "Contracts or Orders for supplies and services awarded" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/2/ii", some 11⟩, rules := [{ kind := .effect, who := "Contracts or Orders for supplies and services", what := "aggregated if SBA determines single award could satisfy requirement", quote := "Contracts or Orders for supplies and services awarded" },
         { kind := .power, who := "SBA", what := "guarantee bonds on Federal Contracts or Orders exceeding $9,000,000", cond := ["Federal contracting officer signs necessary certification"], amt := "> $9,000,000, <= $14,000,000", refs := [⟨UsLaw.Usc.T41.«s1908», "", none⟩], quote := "SBA is authorized to guarantee bonds on" },
         { kind := .procedure, who := "Federal contracting officer", what := "send certification to OSG containing specified small business and contract information", quote := "certification must be either express mailed to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "ii/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "ii/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "ii/iii", some 11⟩, rules := [{ kind := .power, who := "SBA", what := "guarantee disaster-related Contract or Order bonds up to $5,000,000", cond := ["funds appropriated in advance"], amt := "<= $5,000,000", quote := "SBA may, as an alternative to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "ii/iii/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "ii/iii/B", some 13⟩, rules := [{ kind := .power, who := "SBA", what := "guarantee disaster-related Federal Contract or Order bonds", cond := ["requested by involved Agency Head"], amt := "> $5,000,000, <= $10,000,000", quote := "SBA may guarantee bonds on Federal Contracts" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/3/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/3/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/3/iii", some 15⟩, rules := [{ kind := .power, who := "SBA", what := "guarantee disaster-related Contract or Order bonds up to $5,000,000", cond := ["funds appropriated in advance"], amt := "<= $5,000,000", quote := "SBA may, as an alternative to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/4/i/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.12», "e/4/i/B", some 19⟩, rules := [{ kind := .power, who := "SBA", what := "guarantee disaster-related Federal Contract or Order bonds", cond := ["requested by involved Agency Head"], amt := "> $5,000,000, <= $10,000,000", quote := "SBA may guarantee bonds on Federal Contracts" },
         { kind := .effect, who := "disaster-related bond guarantee", what := "issued only if offer or award within 12 months", exc := ["SBA extends time period by Federal Register notice"], when := "within 12 months from designation", quote := "A guarantee may be issued under this" },
         { kind := .prohibition, who := "Sureties", what := "must not transfer files or accounts without prior written approval", exc := ["sale of entire business division subsidiary or operation"], quote := "Sureties must not sell or otherwise transfer" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 11, some 13, some 14, some 15, some 18, some 19] }
 
 noncomputable def c_s115_13 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.13»,
@@ -898,12 +917,12 @@ noncomputable def c_s115_17 : Coverage :=
         { kind := .power, who := "Surety or SBA", what := "require indemnity agreements from other Persons", quote := "Indemnity agreements from other Persons, secured or" },
         { kind := .prohibition, who := "Surety", what := "must not obtain indemnity agreement from itself or representatives", quote := "No indemnity agreement may be obtained from" },
         { kind := .prohibition, who := "Surety", what := "must not separately collateralize non-guaranteed bond portion", quote := "Surety must not separately collateralize the portion" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.17», "b", some 1⟩, rules := [{ kind := .duty, who := "Surety", what := "pursue all possible sources of salvage and recovery", quote := "Surety must pursue all possible sources of" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.17», "b", some 3⟩, rules := [{ kind := .duty, who := "Surety", what := "pursue all possible sources of salvage and recovery", quote := "Surety must pursue all possible sources of" },
         { kind := .effect, who := "Salvage and recovery", what := "includes all settlement payments despite other non-reimbursable losses", quote := "Salvage and recovery includes all payments made" },
         { kind := .right, who := "SBA", what := "guaranteed percentage of salvage and recovery from defaulted Principal", exc := ["unquestionably related solely to non-guaranteed bond"], quote := "SBA is entitled to its guaranteed percentage" },
         { kind := .duty, who := "Surety", what := "reimburse or credit SBA within 45 days of recovery", when := "within 45 days of receipt", quote := "Surety must reimburse or credit SBA (in" },
         { kind := .duty, who := "Sureties", what := "submit recovery dispute to OSG for mediation before action", quote := "dispute must first be brought to the" }] }],
-    worded := [some 0, some 1] }
+    worded := [some 0, some 3] }
 
 noncomputable def c_s115_18 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.18»,
@@ -911,19 +930,19 @@ noncomputable def c_s115_18 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s115.18», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Cfr.T13.«s115.18», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "refuse further guarantees, suspend or terminate preferred status", refs := [⟨UsLaw.Cfr.T13.«s115.11», "", none⟩, ⟨UsLaw.Cfr.T13.«s115.19», "d", some 5⟩, ⟨UsLaw.Cfr.T13.«s115.19», "h", some 20⟩], quote := "SBA may refuse to issue further guarantees" },
         { kind := .power, who := "SBA", what := "require renegotiation of guarantee percentage or Surety charges", quote := "SBA may also require the renegotiation" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b", some 1⟩, rules := [{ kind := .power, who := "SBA", what := "deny, suspend, or terminate Surety participation", refs := [⟨UsLaw.Cfr.T13.«s115.18», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/3", some 4⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/4", some 5⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/5", some 6⟩], quote := "Surety's participation in the Surety Bond Guarantee" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/1", some 2⟩, rules := [{ kind := .power, who := "SBA", what := "deny, terminate, or suspend right to participate", when := "for at least license suspension duration", quote := "right of such Person to participate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/2", some 3⟩, rules := [{ kind := .power, who := "SBA", what := "suspend, deny, or terminate participation", quote := "participation of such Person may be suspended" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/3", some 4⟩, rules := [{ kind := .power, who := "SBA", what := "deny or terminate participation", quote := "participation may be denied or terminated." }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/4", some 5⟩, rules := [{ kind := .power, who := "SBA", what := "deny or terminate participation", refs := [⟨UsLaw.Cfr.T13.«s115.19», "", none⟩], quote := "participation may be denied or terminated." }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/5", some 6⟩, rules := [{ kind := .power, who := "SBA", what := "deny or terminate participation", quote := "participation may be denied or terminated." }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "c", some 7⟩, rules := [{ kind := .duty, who := "Prior Approval or PSB Surety", what := "notify SBA promptly of integrity events or disqualifications", refs := [⟨UsLaw.Cfr.T13.«s115.18», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/3", some 4⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/4", some 5⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/5", some 6⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b", some 1⟩], quote := "Surety must promptly notify SBA" },
-        { kind := .power, who := "SBA", what := "require submission of Statement of Personal History", refs := [⟨UsLaw.Cfr.T13.«s115.18», "b", some 1⟩], quote := "SBA may require submission of a Statement" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "d", some 8⟩, rules := [{ kind := .power, who := "D/SG", what := "make decisions to suspend, terminate, or deny participation", quote := "Decisions to suspend, terminate, deny participation" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b", some 5⟩, rules := [{ kind := .power, who := "SBA", what := "deny, suspend, or terminate Surety participation", refs := [⟨UsLaw.Cfr.T13.«s115.18», "b/1", some 6⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/2", some 7⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/3", some 8⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/4", some 9⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/5", some 10⟩], quote := "Surety's participation in the Surety Bond Guarantee" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/1", some 6⟩, rules := [{ kind := .power, who := "SBA", what := "deny, terminate, or suspend right to participate", when := "for at least license suspension duration", quote := "right of such Person to participate" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/2", some 7⟩, rules := [{ kind := .power, who := "SBA", what := "suspend, deny, or terminate participation", quote := "participation of such Person may be suspended" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/3", some 8⟩, rules := [{ kind := .power, who := "SBA", what := "deny or terminate participation", quote := "participation may be denied or terminated." }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/4", some 9⟩, rules := [{ kind := .power, who := "SBA", what := "deny or terminate participation", refs := [⟨UsLaw.Cfr.T13.«s115.19», "", none⟩], quote := "participation may be denied or terminated." }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "b/5", some 10⟩, rules := [{ kind := .power, who := "SBA", what := "deny or terminate participation", quote := "participation may be denied or terminated." }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "c", some 11⟩, rules := [{ kind := .duty, who := "Prior Approval or PSB Surety", what := "notify SBA promptly of integrity events or disqualifications", refs := [⟨UsLaw.Cfr.T13.«s115.18», "b/1", some 6⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/2", some 7⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/3", some 8⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/4", some 9⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/5", some 10⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b", some 5⟩], quote := "Surety must promptly notify SBA" },
+        { kind := .power, who := "SBA", what := "require submission of Statement of Personal History", refs := [⟨UsLaw.Cfr.T13.«s115.18», "b", some 5⟩], quote := "SBA may require submission of a Statement" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "d", some 12⟩, rules := [{ kind := .power, who := "D/SG", what := "make decisions to suspend, terminate, or deny participation", quote := "Decisions to suspend, terminate, deny participation" },
         { kind := .right, who := "Surety", what := "file petition for review with SBA OHA", quote := "Surety may file a petition for review" },
-        { kind := .power, who := "SBA Administrator", what := "suspend participation pending OHA decision", refs := [⟨UsLaw.Cfr.T13.«s115.18», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/3", some 4⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/4", some 5⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/5", some 6⟩], quote := "SBA's Administrator may, pending a decision" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "e", some 9⟩, rules := [{ kind := .effect, who := "guarantee issued by SBA", what := "remain in effect subject to right to deny liability", quote := "remains in effect, subject to SBA's right" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+        { kind := .power, who := "SBA Administrator", what := "suspend participation pending OHA decision", refs := [⟨UsLaw.Cfr.T13.«s115.18», "b/1", some 6⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/2", some 7⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/3", some 8⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/4", some 9⟩, ⟨UsLaw.Cfr.T13.«s115.18», "b/5", some 10⟩], quote := "SBA's Administrator may, pending a decision" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.18», "e", some 13⟩, rules := [{ kind := .effect, who := "guarantee issued by SBA", what := "remain in effect subject to right to deny liability", quote := "remains in effect, subject to SBA's right" }] }],
+    worded := [none, some 0, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s115_19 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.19»,
@@ -974,25 +993,25 @@ noncomputable def c_s115_20 : Coverage :=
 noncomputable def c_s115_21 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "audit relevant materials of Surety, attorneys, or Principal", quote := "SBA may audit in the office of" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "a", some 0⟩, rules := [{ kind := .power, who := "SBA", what := "audit relevant materials of Surety, attorneys, or Principal", refs := [⟨UsLaw.Cfr.T13.«s115.18», "a/3", some 3⟩], quote := "SBA may audit in the office of" },
         { kind := .effect, who := "PSB Surety", what := "be subject to audit at least triennially", quote := "Each PSB Surety is subject to an" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b", some 1⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain listed records for specified retention period", refs := [⟨UsLaw.Cfr.T13.«s115.21», "b/1", some 2⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/2", some 3⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/3", some 4⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/4", some 5⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/5", some 6⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/6", some 7⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/7", some 8⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/8", some 9⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/9", some 10⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/10", some 11⟩], quote := "Surety must maintain the records listed in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain copy of bond", quote := "A copy of the bond;" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain copy of bonded Contract", quote := "A copy of the bonded Contract;" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain documentation submitted by Principal", quote := "All documentation submitted by the Principal" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain information gathered in reviewing application", quote := "All information gathered by the Surety in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain documentation of specified notification events", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "All documentation of any of the events" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain records of payment transactions", quote := "All records of any transaction for which" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain documentation relating to Loss mitigation", refs := [⟨UsLaw.Cfr.T13.«s115.34», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s115.69», "", none⟩], quote := "All documentation relating to efforts to mitigate" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/8", some 9⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain records of mitigation accounts and reconciliations", quote := "All records of any accounts into which" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/9", some 10⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain Obligee status reports and documentation of requests", quote := "Job status reports received from Obligees and" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/10", some 11⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain documentation relating to collateral", quote := "All documentation relating to any collateral held" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "c", some 12⟩, rules := [{ kind := .effect, who := "audit", what := "determine adequacy of underwriting, mitigation, and loss ratio", refs := [⟨UsLaw.Cfr.T13.«s115.21», "c/1", some 13⟩, ⟨UsLaw.Cfr.T13.«s115.21», "c/2", some 14⟩, ⟨UsLaw.Cfr.T13.«s115.21», "c/3", some 15⟩], quote := "SBA's audit will determine, but not" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "c/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "d", some 16⟩, rules := [{ kind := .power, who := "SBA", what := "conduct investigations into statutory or regulatory violations", quote := "SBA may conduct investigations to inquire into" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b", some 3⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain listed records for specified retention period", refs := [⟨UsLaw.Cfr.T13.«s115.21», "b/1", some 4⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/2", some 5⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/3", some 6⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/4", some 7⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/5", some 8⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/6", some 9⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/7", some 10⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/8", some 11⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/9", some 12⟩, ⟨UsLaw.Cfr.T13.«s115.21», "b/10", some 13⟩], quote := "Surety must maintain the records listed in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain copy of bond", quote := "A copy of the bond;" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain copy of bonded Contract", quote := "A copy of the bonded Contract;" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/3", some 6⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain documentation submitted by Principal", quote := "All documentation submitted by the Principal" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/4", some 7⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain information gathered in reviewing application", quote := "All information gathered by the Surety in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/5", some 8⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain documentation of specified notification events", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s115.65», "c/2", some 4⟩], quote := "All documentation of any of the events" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/6", some 9⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain records of payment transactions", quote := "All records of any transaction for which" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/7", some 10⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain documentation relating to Loss mitigation", refs := [⟨UsLaw.Cfr.T13.«s115.34», "a", some 0⟩, ⟨UsLaw.Cfr.T13.«s115.69», "", none⟩], quote := "All documentation relating to efforts to mitigate" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/8", some 11⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain records of mitigation accounts and reconciliations", quote := "All records of any accounts into which" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/9", some 12⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain Obligee status reports and documentation of requests", quote := "Job status reports received from Obligees and" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "b/10", some 13⟩, rules := [{ kind := .duty, who := "Surety", what := "maintain documentation relating to collateral", quote := "All documentation relating to any collateral held" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "c", some 14⟩, rules := [{ kind := .effect, who := "audit", what := "determine adequacy of underwriting, mitigation, and loss ratio", refs := [⟨UsLaw.Cfr.T13.«s115.21», "c/1", some 15⟩, ⟨UsLaw.Cfr.T13.«s115.21», "c/2", some 16⟩, ⟨UsLaw.Cfr.T13.«s115.21», "c/3", some 17⟩], quote := "SBA's audit will determine, but not" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "c/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "c/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "c/3", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.21», "d", some 18⟩, rules := [{ kind := .power, who := "SBA", what := "conduct investigations into statutory or regulatory violations", quote := "SBA may conduct investigations to inquire into" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s115_22 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.22»,
@@ -1027,16 +1046,16 @@ noncomputable def c_s115_30 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d", some 3⟩, rules := [{ kind := .duty, who := "Prior Approval Surety", what := "submit Form 990 and select application type", refs := [⟨UsLaw.Cfr.T13.«s115.30», "d/1", some 4⟩, ⟨UsLaw.Cfr.T13.«s115.30», "d/2", some 5⟩], quote := "Prior Approval Surety must submit a Surety" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Prior Approval Surety", what := "obtain SBA approval prior to bond Execution", refs := [⟨UsLaw.Cfr.T13.«s115.32», "", none⟩], quote := "Form must be approved by SBA prior" },
         { kind := .permission, who := "Prior Approval Surety", what := "submit Form 990 Regular application", quote := "Prior Approval Surety may complete and submit" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2", some 5⟩, rules := [{ kind := .permission, who := "Prior Approval Surety", what := "submit Quick Bond Agreement application", exc := ["circumstances in ii apply"], amt := "not exceed $500,000", refs := [⟨UsLaw.Cfr.T13.«s115.30», "ii", some 6⟩, ⟨UsLaw.Cfr.T13.«s115.32», "", none⟩], quote := "Prior Approval Surety may complete and submit" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2", some 5⟩, rules := [{ kind := .permission, who := "Prior Approval Surety", what := "submit Quick Bond Agreement application", exc := ["circumstances in ii apply"], amt := "not exceed $500,000", refs := [⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii", some 7⟩, ⟨UsLaw.Cfr.T13.«s115.32», "", none⟩], quote := "Prior Approval Surety may complete and submit" },
         { kind := .duty, who := "Prior Approval Surety", what := "obtain SBA approval prior to bond Execution", quote := "form must be approved by SBA prior" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "ii", some 6⟩, rules := [{ kind := .prohibition, who := "Prior Approval Surety", what := "use Quick Bond application type", cond := ["any condition in ii/A through ii/F applies"], refs := [⟨UsLaw.Cfr.T13.«s115.30», "ii/A", some 7⟩, ⟨UsLaw.Cfr.T13.«s115.30», "ii/B", some 8⟩, ⟨UsLaw.Cfr.T13.«s115.30», "ii/C", some 9⟩, ⟨UsLaw.Cfr.T13.«s115.30», "ii/D", some 10⟩, ⟨UsLaw.Cfr.T13.«s115.30», "ii/E", some 11⟩, ⟨UsLaw.Cfr.T13.«s115.30», "ii/F", some 12⟩], quote := "Quick Bond application type may not be" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "ii/A", some 7⟩, rules := [{ kind := .effect, who := "Principal defaults, claims, or complaints", what := "bar Quick Bond application type", quote := "Principal has previously defaulted on any contract" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "ii/B", some 8⟩, rules := [{ kind := .effect, who := "contract work commenced before execution", what := "bar Quick Bond application type", quote := "Work on the Contract commenced before a" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "ii/C", some 9⟩, rules := [{ kind := .effect, who := "completion time exceeding 12 months", what := "bar Quick Bond application type", quote := "time for completion of the Contract exceeds" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "ii/D", some 10⟩, rules := [{ kind := .effect, who := "liquidated damages exceeding $2,500 daily", what := "bar Quick Bond application type", amt := "exceeds $2,500 per day", quote := "liquidated damages that exceed $2,500 per" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "ii/E", some 11⟩, rules := [{ kind := .effect, who := "asbestos, hazardous waste, or timber sales", what := "bar Quick Bond application type", quote := "Contract involves asbestos abatement, hazardous waste" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "ii/F", some 12⟩, rules := [{ kind := .effect, who := "bond under approved bonding line", what := "bar Quick Bond application type", refs := [⟨UsLaw.Cfr.T13.«s115.33», "", none⟩], quote := "bond would be issued under a surety" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii", some 7⟩, rules := [{ kind := .prohibition, who := "Prior Approval Surety", what := "use Quick Bond application type", cond := ["any condition in ii/A through ii/F applies"], refs := [⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/A", some 8⟩, ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/B", some 9⟩, ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/C", some 10⟩, ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/D", some 11⟩, ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/E", some 12⟩, ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/F", some 13⟩], quote := "Quick Bond application type may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/A", some 8⟩, rules := [{ kind := .effect, who := "Principal defaults, claims, or complaints", what := "bar Quick Bond application type", quote := "Principal has previously defaulted on any contract" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/B", some 9⟩, rules := [{ kind := .effect, who := "contract work commenced before execution", what := "bar Quick Bond application type", quote := "Work on the Contract commenced before a" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/C", some 10⟩, rules := [{ kind := .effect, who := "completion time exceeding 12 months", what := "bar Quick Bond application type", quote := "time for completion of the Contract exceeds" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/D", some 11⟩, rules := [{ kind := .effect, who := "liquidated damages exceeding $2,500 daily", what := "bar Quick Bond application type", amt := "exceeds $2,500 per day", quote := "liquidated damages that exceed $2,500 per" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/E", some 12⟩, rules := [{ kind := .effect, who := "asbestos, hazardous waste, or timber sales", what := "bar Quick Bond application type", quote := "Contract involves asbestos abatement, hazardous waste" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.30», "d/2/ii/F", some 13⟩, rules := [{ kind := .effect, who := "bond under approved bonding line", what := "bar Quick Bond application type", refs := [⟨UsLaw.Cfr.T13.«s115.33», "", none⟩], quote := "bond would be issued under a surety" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s115_31 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.31»,
@@ -1061,9 +1080,9 @@ noncomputable def c_s115_32 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s115.32», "b", some 1⟩, rules := [{ kind := .prohibition, who := "SBA", what := "not charge Principals application or Bid Bond guarantee fees", quote := "SBA does not charge Principals application" },
         { kind := .duty, who := "Principal", what := "pay guarantee fee percentage of Contract amount to SBA", cond := ["SBA guarantees a Final Bond"], refs := [⟨UsLaw.Cfr.T13.«s115.30», "d", some 3⟩, ⟨UsLaw.Cfr.T13.«s115.32», "d", some 3⟩], quote := "Principal must pay a guarantee fee" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s115.32», "c", some 2⟩, rules := [{ kind := .prohibition, who := "SBA", what := "not charge Sureties application or Bid Bond guarantee fees", quote := "SBA does not charge Sureties application" },
-        { kind := .duty, who := "Surety", what := "pay SBA guarantee fee on guaranteed bond", when := "within 60 calendar days after approval", refs := [⟨UsLaw.Cfr.T13.«s115.32», "d", some 3⟩], quote := "Surety must pay SBA a guarantee fee" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.32», "d", some 3⟩, rules := [{ kind := .duty, who := "Prior Approval Surety", what := "notify SBA of Contract or bond amount changes", cond := ["changes aggregate 25% or $500,000, whichever less"], when := "as soon as Surety acquires knowledge", quote := "must notify SBA of any increases" },
-        { kind := .duty, who := "Prior Approval Surety", what := "obtain prior written approval on supplemental Prior Approval Agreement", cond := ["bond increases by 25% or $500,000"], quote := "prior written approval of such increase" },
+        { kind := .duty, who := "Surety", what := "pay SBA guarantee fee on guaranteed bond", when := "within 60 calendar days after approval", refs := [⟨UsLaw.Cfr.T13.«s115.18», "a/4", some 4⟩, ⟨UsLaw.Cfr.T13.«s115.32», "d", some 3⟩], quote := "Surety must pay SBA a guarantee fee" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.32», "d", some 3⟩, rules := [{ kind := .duty, who := "Prior Approval Surety", what := "notify SBA of Contract or bond amount changes", cond := ["changes aggregate 25% or $500,000, whichever less"], when := "as soon as Surety acquires knowledge", refs := [⟨UsLaw.Cfr.T13.«s115.32», "d/2", some 5⟩], quote := "must notify SBA of any increases" },
+        { kind := .duty, who := "Prior Approval Surety", what := "obtain prior written approval on supplemental Prior Approval Agreement", cond := ["bond increases by 25% or $500,000"], refs := [⟨UsLaw.Cfr.T13.«s115.32», "d/2", some 5⟩], quote := "prior written approval of such increase" },
         { kind := .duty, who := "Prior Approval Surety", what := "use SBA Form 990 for change notification", quote := "must use SBA Form 990 and" },
         { kind := .duty, who := "Principal", what := "pay increase in Principal's guarantee fee", exc := ["increase in Principal's fee under $250"], when := "upon notification under this paragraph", quote := "payment for the increase in the Principal's" },
         { kind := .duty, who := "Surety", what := "submit payment of increase in Surety's guarantee fee", exc := ["increased guarantee fee under $250"], when := "within 60 calendar days of approval", quote := "Surety's payment of the increase" },
@@ -1091,14 +1110,14 @@ noncomputable def c_s115_33 : Coverage :=
         { kind := .duty, who := "Surety", what := "submit SBA Form 990 for Final Bonds", when := "within 15 business days after Execution", refs := [⟨UsLaw.Cfr.T13.«s115.32», "", none⟩], quote := "Surety must submit a Surety Bond Guarantee Agreement (SBA Form 990)" },
         { kind := .effect, who := "Final Bond guarantee", what := "void from inception", cond := ["untimely Form 990 or fees unpaid"], exc := ["SBA determines Contract not in default, valid reason"], refs := [⟨UsLaw.Cfr.T13.«s115.32», "", none⟩], quote := "bond will be void from its inception unless SBA determines" },
         { kind := .duty, who := "Surety", what := "submit any other data SBA requests", quote := "Surety must submit any other data" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.33», "e", some 10⟩, rules := [{ kind := .permission, who := "SBA or Surety", what := "cancel bonding line at any time upon written notice", quote := "Either SBA or the Surety may cancel" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.33», "e", some 13⟩, rules := [{ kind := .permission, who := "SBA or Surety", what := "cancel bonding line at any time upon written notice", quote := "Either SBA or the Surety may cancel" },
         { kind := .duty, who := "Surety", what := "promptly notify SBA upon receipt of adverse information", quote := "Surety must promptly notify SBA" },
         { kind := .power, who := "SBA", what := "cancel bonding line upon receipt of adverse information", quote := "SBA may cancel the bonding line" },
         { kind := .duty, who := "Surety", what := "immediately cancel bonding line", when := "upon occurrence of default by Principal", quote := "Surety must immediately cancel the bonding" },
         { kind := .effect, who := "cancellation by SBA", what := "effective upon receipt of written notice by Surety", quote := "Cancellation of a bonding line by SBA is effective" },
         { kind := .effect, who := "bonds issued before cancellation", what := "remain guaranteed by SBA", quote := "Bonds issued before the effective date of cancellation remain guaranteed" },
         { kind := .duty, who := "Surety", what := "promptly notify Principal in writing of cancellation", when := "upon cancellation by SBA or Surety", quote := "Surety must promptly notify the Principal" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 13] }
 
 noncomputable def c_s115_34 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.34»,
@@ -1108,33 +1127,33 @@ noncomputable def c_s115_34 : Coverage :=
         { kind := .prohibition, who := "SBA", what := "not make Imminent Breach payments exceeding 10% of Contract", exc := ["Administrator finds greater payment necessary and reasonable"], amt := "10% of Contract", quote := "aggregate of the payments by SBA to avoid Imminent Breach cannot exceed" },
         { kind := .prohibition, who := "SBA", what := "not make duplicate payment", quote := "no event will SBA make any duplicate" },
         { kind := .duty, who := "Surety", what := "keep records of payments made to avoid Imminent Breach", quote := "Surety must keep records of payments" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.34», "b", some 1⟩, rules := [{ kind := .duty, who := "Prior Approval Surety", what := "pursue salvage and recovery until SBA concurs with discontinuance", refs := [⟨UsLaw.Cfr.T13.«s115.17», "b", some 1⟩], quote := "Prior Approval Surety must pursue all possible" },
-        { kind := .duty, who := "Surety", what := "certify continued salvage pursuit not economically feasible nor viable", refs := [⟨UsLaw.Cfr.T13.«s115.17», "b", some 1⟩], quote := "Surety must certify that continued pursuit" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T13.«s115.34», "b", some 4⟩, rules := [{ kind := .duty, who := "Prior Approval Surety", what := "pursue salvage and recovery until SBA concurs with discontinuance", refs := [⟨UsLaw.Cfr.T13.«s115.17», "b", some 3⟩], quote := "Prior Approval Surety must pursue all possible" },
+        { kind := .duty, who := "Surety", what := "certify continued salvage pursuit not economically feasible nor viable", refs := [⟨UsLaw.Cfr.T13.«s115.17», "b", some 3⟩], quote := "Surety must certify that continued pursuit" }] }],
+    worded := [some 0, some 4] }
 
 noncomputable def c_s115_35 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.35»,
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s115.35», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩, rules := [{ kind := .duty, who := "Prior Approval Surety", what := "notify OSG in writing of listed events", when := "earlier of guarantee application or 30 days of knowledge", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a/i", some 1⟩, ⟨UsLaw.Cfr.T13.«s115.35», "a/ii", some 2⟩, ⟨UsLaw.Cfr.T13.«s115.35», "a/iii", some 3⟩, ⟨UsLaw.Cfr.T13.«s115.35», "a/iv", some 4⟩], quote := "Prior Approval Surety must notify OSG" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a/i", some 1⟩, rules := [{ kind := .other, who := "Prior Approval Surety", what := "report legal action under bond initiated", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Legal action under the bond has been" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a/ii", some 2⟩, rules := [{ kind := .other, who := "Prior Approval Surety", what := "report Obligee declared Principal in default under Contract", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Obligee has declared the Principal to be" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a/iii", some 3⟩, rules := [{ kind := .other, who := "Prior Approval Surety", what := "report Surety established claim reserve for bond", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Surety has established a claim reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a/iv", some 4⟩, rules := [{ kind := .other, who := "Prior Approval Surety", what := "report adverse information on Principal financial condition or performance", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Surety has received any adverse information" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "b", some 5⟩, rules := [{ kind := .duty, who := "Surety", what := "take necessary steps to mitigate Losses resulting from events", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Surety must take all necessary steps" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩, rules := [{ kind := .duty, who := "Prior Approval Surety", what := "notify OSG in writing of listed events", when := "earlier of guarantee application or 30 days of knowledge", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T13.«s115.35», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T13.«s115.35», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T13.«s115.35», "a/1/iv", some 5⟩], quote := "Prior Approval Surety must notify OSG" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "Prior Approval Surety", what := "report legal action under bond initiated", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Legal action under the bond has been" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "Prior Approval Surety", what := "report Obligee declared Principal in default under Contract", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Obligee has declared the Principal to be" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a/1/iii", some 4⟩, rules := [{ kind := .other, who := "Prior Approval Surety", what := "report Surety established claim reserve for bond", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Surety has established a claim reserve" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "a/1/iv", some 5⟩, rules := [{ kind := .other, who := "Prior Approval Surety", what := "report adverse information on Principal financial condition or performance", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Surety has received any adverse information" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "b", some 7⟩, rules := [{ kind := .duty, who := "Surety", what := "take necessary steps to mitigate Losses resulting from events", refs := [⟨UsLaw.Cfr.T13.«s115.35», "a", some 0⟩], quote := "Surety must take all necessary steps" },
         { kind := .duty, who := "Surety", what := "take charge of, compromise, settle, and defend claims", exc := ["SBA notifies Surety otherwise"], quote := "Surety must take charge of all claims" },
         { kind := .duty, who := "Surety", what := "handle claims, settlements, and recoveries like non-guaranteed bonds", quote := "Surety must handle and process all claims" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/1", some 7⟩, rules := [{ kind := .duty, who := "Surety", what := "submit reimbursement claims to OSG on SBA Form 994H", when := "within 90 days from disbursement", quote := "Claims for reimbursement for Losses which the Surety has paid must" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Surety", what := "submit reimbursement claims to OSG on SBA Form 994H", when := "within 90 days from disbursement", quote := "Claims for reimbursement for Losses which the Surety has paid must" },
         { kind := .effect, who := "claim for reimbursement date", what := "date of receipt by SBA or later information receipt", quote := "date of the claim for reimbursement is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/2", some 8⟩, rules := [{ kind := .duty, who := "Surety", what := "submit evidence of disposal of collateral at fair market value", quote := "Surety must also submit evidence of the" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/3", some 9⟩, rules := [{ kind := .power, who := "SBA", what := "request additional information prior to reimbursing Surety", quote := "SBA may request additional information prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/4", some 10⟩, rules := [{ kind := .duty, who := "SBA", what := "pay share of Loss incurred and paid by Surety", when := "within 45 days of requisite information", quote := "SBA pays its share of the Loss" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/5", some 11⟩, rules := [{ kind := .effect, who := "claims and information submitted", what := "subject to review and audit by SBA", quote := "Claims for reimbursement and any additional information" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "d", some 12⟩, rules := [{ kind := .duty, who := "Surety", what := "submit semiannual status reports on each claim", when := "6 months after default notice, then semiannually", quote := "Surety must submit semiannual status reports" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Surety", what := "submit evidence of disposal of collateral at fair market value", quote := "Surety must also submit evidence of the" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/3", some 11⟩, rules := [{ kind := .power, who := "SBA", what := "request additional information prior to reimbursing Surety", quote := "SBA may request additional information prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/4", some 12⟩, rules := [{ kind := .duty, who := "SBA", what := "pay share of Loss incurred and paid by Surety", when := "within 45 days of requisite information", quote := "SBA pays its share of the Loss" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "c/5", some 13⟩, rules := [{ kind := .effect, who := "claims and information submitted", what := "subject to review and audit by SBA", quote := "Claims for reimbursement and any additional information" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "d", some 14⟩, rules := [{ kind := .duty, who := "Surety", what := "submit semiannual status reports on each claim", when := "6 months after default notice, then semiannually", quote := "Surety must submit semiannual status reports" },
         { kind := .duty, who := "Surety", what := "notify SBA immediately of substantial changes in claim or reserves", quote := "Surety must notify SBA immediately of any" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "e", some 13⟩, rules := [{ kind := .effect, who := "claim payment by SBA", what := "does not waive terms, regulations, or defenses", quote := "payment by SBA of a Surety's claim does not waive" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.35», "e", some 15⟩, rules := [{ kind := .effect, who := "claim payment by SBA", what := "does not waive terms, regulations, or defenses", quote := "payment by SBA of a Surety's claim does not waive" },
         { kind := .duty, who := "Surety", what := "repay improperly paid amounts to SBA", when := "within 30 days of notification", quote := "Surety must repay the specified amounts" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s115_36 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.36»,
@@ -1222,7 +1241,7 @@ noncomputable def c_s115_66 : Coverage :=
 noncomputable def c_s115_67 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s115.67»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s115.67», "a", some 0⟩, rules := [{ kind := .duty, who := "PSB Surety", what := "process Contract or bond increases within allotment as initial issuances", quote := "PSB Surety must process Contract or bond" },
+      { loc := ⟨UsLaw.Cfr.T13.«s115.67», "a", some 0⟩, rules := [{ kind := .duty, who := "PSB Surety", what := "process Contract or bond increases within allotment as initial issuances", refs := [⟨UsLaw.Cfr.T13.«s115.65», "c/1", some 3⟩], quote := "PSB Surety must process Contract or bond" },
         { kind := .duty, who := "Surety", what := "present checks for additional fees on qualifying increases with bordereau", cond := ["increases aggregate 25% or $500,000, whichever less"], exc := ["additional fee under $250 until aggregate reaches $250"], amt := "$500,000", quote := "Surety must present checks for additional fees" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s115.67», "b", some 1⟩, rules := [{ kind := .duty, who := "SBA", what := "refund proportionate fee to Principal and adjust Premium share", cond := ["Contract or bond amount decreased"], exc := ["amount to refund or rebate under $250"], quote := "SBA will refund to the Principal a" }] }],
     worded := [some 0, some 1] }
@@ -1566,59 +1585,10 @@ noncomputable def c_s120_1 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s120.1», "", none⟩, rules := [{ kind := .effect, who := "SBA", what := "regulates financial assistance under 7(a), Microloan, and 504 loan programs", refs := [⟨UsLaw.Usc.T15.«s636», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s636», "m", some 1072⟩, ⟨UsLaw.Usc.T15.«s695», "", none⟩], quote := "This part regulates SBA's financial assistance" }] }],
     worded := [none] }
 
-noncomputable def c_s120_10 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.10», "", none⟩, rules := [{ kind := .definition, who := "Acceptable Risk Rating", what := "SBA-assigned Risk Rating representing acceptable level of risk", quote := "Acceptable Risk Rating is an SBA-assigned" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.10», "i", some 0⟩, rules := [{ kind := .definition, who := "Associate of a Lender or CDC", what := "officer, director, key employee, 20% holder, or loan agent", quote := "Associate of a Lender or CDC" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.10», "ii", some 1⟩, rules := [{ kind := .definition, who := "Associate of a Lender or CDC", what := "entity owned or controlled at least 20 percent by Associate", quote := "Any entity in which one or more" },
-        { kind := .definition, who := "Associate of a small business", what := "officer, director, 20% equity owner, or key employee", quote := "Associate of a small business is" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.10», "iii", some 2⟩, rules := [{ kind := .definition, who := "Associate of a small business", what := "entity in control of or controlled by small business", exc := ["SBIC licensed by SBA"], quote := "in control of or controlled by" },
-        { kind := .definition, who := "Associate relationship duration", what := "commences six months before specified date and continues while outstanding", quote := "commences six months before the following dates" },
-        { kind := .definition, who := "Authorized CDC Liquidator", what := "CDC in good standing authorized to conduct liquidation and litigation", refs := [⟨UsLaw.Cfr.T13.«s120.975», "", none⟩], quote := "Authorized CDC Liquidator is a CDC" },
-        { kind := .definition, who := "Borrower", what := "obligor of an SBA business loan", quote := "Borrower is the obligor of" },
-        { kind := .definition, who := "Certified Development Company", what := "entity authorized by SBA to deliver 504 financing", quote := "Certified Development Company (“CDC”) is an entity" },
-        { kind := .definition, who := "Close Relative", what := "spouse, parent, child, sibling, or spouse thereof", quote := "Close Relative is a spouse" },
-        { kind := .definition, who := "Community Advantage Small Business Lending Company", what := "nonprofit lending institution licensed and authorized to make 7(a) loans", refs := [⟨UsLaw.Usc.T15.«s636», "a", some 0⟩], quote := "Community Advantage Small Business Lending Company" },
-        { kind := .definition, who := "Eligible Passive Company", what := "small entity or trust leasing property to Operating Company", refs := [⟨UsLaw.Cfr.T13.«s120.111», "", none⟩], quote := "Eligible Passive Company is a small entity" },
-        { kind := .definition, who := "Federal Financial Institution Regulator", what := "Federal banking regulator of a 7(a) Lender", quote := "Federal Financial Institution Regulator is the Federal" },
-        { kind := .definition, who := "Intermediary", what := "entity receiving Microloan assistance and lending up to $50,000", amt := "<= $50,000", quote := "Intermediary is the entity in" },
-        { kind := .definition, who := "Lender or 7(a) Lender", what := "institution executing participation agreement with SBA under guaranteed program", quote := "Lender or 7(a) Lender is an" },
-        { kind := .definition, who := "Lender Oversight Committee", what := "committee established within SBA meeting quarterly with statutory duties", quote := "Lender Oversight Committee (LOC) is" },
-        { kind := .definition, who := "Less Than Acceptable Risk Rating", what := "SBA-assigned Risk Rating representing higher level of risk", quote := "Less Than Acceptable Risk Rating is" },
-        { kind := .definition, who := "Loan Instruments", what := "note, hypothecation instruments, and all loan-related agreements", quote := "Loan Instruments are the note" },
-        { kind := .definition, who := "Loan Program Requirements", what := "requirements imposed upon Lenders, CDCs, or Intermediaries", quote := "Loan Program Requirements or SBA Loan Program" },
-        { kind := .definition, who := "Management Official", what := "officer, director, partner, manager, or management participant of Supervised Lender", quote := "Management Official is an officer" },
-        { kind := .definition, who := "Non-Federally Regulated Lender", what := "state-regulated lender authorized under 7(a) not federally regulated", refs := [⟨UsLaw.Usc.T15.«s636», "a", some 0⟩], quote := "Non-Federally Regulated Lender (NFRL) is" },
-        { kind := .definition, who := "Operating Company", what := "eligible small business operating on or using EPC property", quote := "Operating Company is an eligible small business" },
-        { kind := .definition, who := "Other Regulated SBLC", what := "SBLC receiving regular safety examinations and meeting specified requirements", refs := [⟨UsLaw.Cfr.T13.«s120.1511», "", none⟩], quote := "Other Regulated SBLC is a" },
-        { kind := .definition, who := "Person", what := "individual, corporation, partnership, association, unit of government, or legal entity", quote := "Person is any individual, corporation" },
-        { kind := .definition, who := "Preference", what := "arrangement giving Lender or CDC preferred position over SBA", quote := "Preference is any arrangement giving" },
-        { kind := .definition, who := "Rentable Property", what := "total square footage of buildings or facilities used for operations", quote := "Rentable Property is the total" },
-        { kind := .definition, who := "Risk Rating", what := "internal composite rating assigned reflecting portfolio risk", quote := "Risk Rating is an SBA internal" },
-        { kind := .definition, who := "Rural Area", what := "non-metropolitan political subdivision or designated metropolitan area under 20,000", amt := "< 20000", quote := "Rural Area is a political subdivision" },
-        { kind := .definition, who := "SBA Lender", what := "7(a) Lender or a CDC", quote := "SBA Lender is a 7(a) Lender" },
-        { kind := .definition, who := "SBA Supervised Lender", what := "7(a) Lender that is an SBLC or NFRL", quote := "SBA Supervised Lender is a 7(a)" },
-        { kind := .definition, who := "Service Provider", what := "entity contracting with Lender or CDC for services", quote := "Service Provider is an entity that" },
-        { kind := .definition, who := "Small Business Lending Company", what := "non-depository lending institution licensed to make 7(a) and Microloans", refs := [⟨UsLaw.Usc.T15.«s636», "a", some 0⟩], quote := "Small Business Lending Company (SBLC) is" },
-        { kind := .definition, who := "SOPs", what := "SBA Standard Operating Procedures issued and revised by SBA", quote := "SOPs are SBA Standard Operating Procedures" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s120_100 : Coverage :=
-  { sec := UsLaw.Cfr.T13.«s120.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T13.«s120.100», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.100», "a", some 0⟩, rules := [{ kind := .duty, who := "small business applicant", what := "be an operating business", exc := ["loans to Eligible Passive Companies"], quote := "Be an operating business" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.100», "b", some 1⟩, rules := [{ kind := .duty, who := "small business applicant", what := "be organized for profit", quote := "Be organized for profit" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.100», "c", some 2⟩, rules := [{ kind := .duty, who := "small business applicant", what := "be located in the United States", quote := "Be located in the United States" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.100», "d", some 3⟩, rules := [{ kind := .duty, who := "small business applicant", what := "be small under size requirements of part 121", quote := "Be small under the size requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s120.100», "e", some 4⟩, rules := [{ kind := .duty, who := "small business applicant", what := "be able to demonstrate need for credit", quote := "demonstrate a need for the desired credit" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def all : List Coverage := [c_s113_125, c_s113_130, c_s113_135, c_s113_140, c_s113_2, c_s113_200, c_s113_205, c_s113_210, c_s113_215, c_s113_220, c_s113_225, c_s113_230, c_s113_235, c_s113_3, c_s113_3_1, c_s113_3_2, c_s113_3_3, c_s113_300, c_s113_305, c_s113_310, c_s113_4, c_s113_400, c_s113_405, c_s113_410, c_s113_415, c_s113_420, c_s113_425, c_s113_430, c_s113_435, c_s113_440, c_s113_445, c_s113_450, c_s113_455, c_s113_5, c_s113_500, c_s113_505, c_s113_510, c_s113_515, c_s113_520, c_s113_525, c_s113_530, c_s113_535, c_s113_540, c_s113_545, c_s113_550, c_s113_6, c_s113_600, c_s113_605, c_s113_7, c_s113_8, c_s114_100, c_s114_101, c_s114_102, c_s114_103, c_s114_104, c_s114_105, c_s114_106, c_s114_107, c_s114_108, c_s114_109, c_s114_110, c_s114_111, c_s115_1, c_s115_10, c_s115_11, c_s115_12, c_s115_13, c_s115_14, c_s115_15, c_s115_16, c_s115_17, c_s115_18, c_s115_19, c_s115_2, c_s115_20, c_s115_21, c_s115_22, c_s115_3, c_s115_30, c_s115_31, c_s115_32, c_s115_33, c_s115_34, c_s115_35, c_s115_36, c_s115_60, c_s115_62, c_s115_63, c_s115_64, c_s115_65, c_s115_66, c_s115_67, c_s115_68, c_s115_69, c_s115_70, c_s115_71, c_s117_1, c_s117_10, c_s117_11, c_s117_12, c_s117_13, c_s117_14, c_s117_15, c_s117_16, c_s117_17, c_s117_18, c_s117_19, c_s117_2, c_s117_20, c_s117_3, c_s117_4, c_s117_5, c_s117_6, c_s117_7, c_s117_8, c_s117_9, c_s119_1, c_s120_1, c_s120_10, c_s120_100]
+noncomputable def all : List Coverage := [c_s113_115, c_s113_120, c_s113_125, c_s113_130, c_s113_135, c_s113_140, c_s113_2, c_s113_200, c_s113_205, c_s113_210, c_s113_215, c_s113_220, c_s113_225, c_s113_230, c_s113_235, c_s113_3, c_s113_3_1, c_s113_3_2, c_s113_3_3, c_s113_300, c_s113_305, c_s113_310, c_s113_4, c_s113_400, c_s113_405, c_s113_410, c_s113_415, c_s113_420, c_s113_425, c_s113_430, c_s113_435, c_s113_440, c_s113_445, c_s113_450, c_s113_455, c_s113_5, c_s113_500, c_s113_505, c_s113_510, c_s113_515, c_s113_520, c_s113_525, c_s113_530, c_s113_535, c_s113_540, c_s113_545, c_s113_550, c_s113_6, c_s113_600, c_s113_605, c_s113_7, c_s113_8, c_s114_100, c_s114_101, c_s114_102, c_s114_103, c_s114_104, c_s114_105, c_s114_106, c_s114_107, c_s114_108, c_s114_109, c_s114_110, c_s114_111, c_s115_1, c_s115_10, c_s115_11, c_s115_12, c_s115_13, c_s115_14, c_s115_15, c_s115_16, c_s115_17, c_s115_18, c_s115_19, c_s115_2, c_s115_20, c_s115_21, c_s115_22, c_s115_3, c_s115_30, c_s115_31, c_s115_32, c_s115_33, c_s115_34, c_s115_35, c_s115_36, c_s115_60, c_s115_62, c_s115_63, c_s115_64, c_s115_65, c_s115_66, c_s115_67, c_s115_68, c_s115_69, c_s115_70, c_s115_71, c_s117_1, c_s117_10, c_s117_11, c_s117_12, c_s117_13, c_s117_14, c_s117_15, c_s117_16, c_s117_17, c_s117_18, c_s117_19, c_s117_2, c_s117_20, c_s117_3, c_s117_4, c_s117_5, c_s117_6, c_s117_7, c_s117_8, c_s117_9, c_s119_1, c_s120_1]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s113_125, c_s113_130, c_s113_135, c_s113_140, c_s113_2, c_s113_200, c_s113_205, c_s113_210, c_s113_215, c_s113_220, c_s113_225, c_s113_230, c_s113_235, c_s113_3, c_s113_3_1, c_s113_3_2, c_s113_3_3, c_s113_300, c_s113_305, c_s113_310, c_s113_4, c_s113_400, c_s113_405, c_s113_410, c_s113_415, c_s113_420, c_s113_425, c_s113_430, c_s113_435, c_s113_440, c_s113_445, c_s113_450, c_s113_455, c_s113_5, c_s113_500, c_s113_505, c_s113_510, c_s113_515, c_s113_520, c_s113_525, c_s113_530, c_s113_535, c_s113_540, c_s113_545, c_s113_550, c_s113_6, c_s113_600, c_s113_605, c_s113_7, c_s113_8, c_s114_100, c_s114_101, c_s114_102, c_s114_103, c_s114_104].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s113_115, c_s113_120, c_s113_125, c_s113_130, c_s113_135, c_s113_140, c_s113_2, c_s113_200, c_s113_205, c_s113_210, c_s113_215, c_s113_220, c_s113_225, c_s113_230, c_s113_235, c_s113_3, c_s113_3_1, c_s113_3_2, c_s113_3_3, c_s113_300, c_s113_305, c_s113_310, c_s113_4, c_s113_400, c_s113_405, c_s113_410, c_s113_415, c_s113_420, c_s113_425, c_s113_430, c_s113_435, c_s113_440, c_s113_445, c_s113_450, c_s113_455, c_s113_5, c_s113_500, c_s113_505, c_s113_510, c_s113_515, c_s113_520, c_s113_525, c_s113_530, c_s113_535, c_s113_540, c_s113_545, c_s113_550, c_s113_6, c_s113_600, c_s113_605, c_s113_7, c_s113_8, c_s114_100, c_s114_101, c_s114_102, c_s114_103, c_s114_104].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s114_105, c_s114_106, c_s114_107, c_s114_108, c_s114_109, c_s114_110, c_s114_111, c_s115_1, c_s115_10, c_s115_11, c_s115_12, c_s115_13, c_s115_14, c_s115_15, c_s115_16, c_s115_17, c_s115_18, c_s115_19, c_s115_2, c_s115_20, c_s115_21, c_s115_22, c_s115_3, c_s115_30, c_s115_31, c_s115_32, c_s115_33, c_s115_34, c_s115_35, c_s115_36, c_s115_60, c_s115_62, c_s115_63, c_s115_64, c_s115_65, c_s115_66, c_s115_67, c_s115_68, c_s115_69, c_s115_70, c_s115_71, c_s117_1, c_s117_10, c_s117_11, c_s117_12, c_s117_13, c_s117_14, c_s117_15, c_s117_16, c_s117_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s117_18, c_s117_19, c_s117_2, c_s117_20, c_s117_3, c_s117_4, c_s117_5, c_s117_6, c_s117_7, c_s117_8, c_s117_9, c_s119_1, c_s120_1, c_s120_10, c_s120_100].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s117_18, c_s117_19, c_s117_2, c_s117_20, c_s117_3, c_s117_4, c_s117_5, c_s117_6, c_s117_7, c_s117_8, c_s117_9, c_s119_1, c_s120_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T13.N3

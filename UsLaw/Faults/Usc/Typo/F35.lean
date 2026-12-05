@@ -1,10 +1,10 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T33.S0
 import UsLaw.Usc.T33.S1
 import UsLaw.Usc.T33.S2
 import UsLaw.Usc.T33.S3
 import UsLaw.Usc.T33.S4
 import UsLaw.Usc.T33.S5
+import UsLaw.Usc.T33.S6
 
 namespace UsLaw.Faults.Usc.Typo.F35
 open UsLaw

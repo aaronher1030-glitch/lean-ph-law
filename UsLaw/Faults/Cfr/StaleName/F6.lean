@@ -1,48 +1,45 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T46.S10
+import UsLaw.Cfr.T46.S17
+import UsLaw.Cfr.T46.S18
 import UsLaw.Cfr.T46.S19
-import UsLaw.Cfr.T46.S24
-import UsLaw.Cfr.T46.S25
-import UsLaw.Cfr.T46.S26
-import UsLaw.Cfr.T46.S27
-import UsLaw.Cfr.T46.S3
+import UsLaw.Cfr.T46.S22
 import UsLaw.Cfr.T47.S0
 import UsLaw.Cfr.T47.S10
 import UsLaw.Cfr.T47.S5
 import UsLaw.Cfr.T47.S7
 import UsLaw.Cfr.T47.S8
 import UsLaw.Cfr.T47.S9
-import UsLaw.Cfr.T48.S14
-import UsLaw.Cfr.T48.S17
+import UsLaw.Cfr.T48.S13
+import UsLaw.Cfr.T48.S18
 import UsLaw.Cfr.T48.S20
-import UsLaw.Cfr.T48.S21
-import UsLaw.Cfr.T48.S24
-import UsLaw.Cfr.T48.S25
+import UsLaw.Cfr.T48.S26
+import UsLaw.Cfr.T48.S27
 import UsLaw.Cfr.T48.S29
+import UsLaw.Cfr.T48.S3
 import UsLaw.Cfr.T48.S30
-import UsLaw.Cfr.T48.S33
-import UsLaw.Cfr.T48.S35
+import UsLaw.Cfr.T48.S32
+import UsLaw.Cfr.T48.S34
 import UsLaw.Cfr.T48.S36
-import UsLaw.Cfr.T48.S37
+import UsLaw.Cfr.T48.S4
 import UsLaw.Cfr.T48.S8
-import UsLaw.Cfr.T48.S9
-import UsLaw.Cfr.T49.S0
-import UsLaw.Cfr.T49.S1
+import UsLaw.Cfr.T49.A0
 import UsLaw.Cfr.T49.S10
-import UsLaw.Cfr.T49.S13
+import UsLaw.Cfr.T49.S12
 import UsLaw.Cfr.T49.S16
-import UsLaw.Cfr.T49.S24
-import UsLaw.Cfr.T49.S30
-import UsLaw.Cfr.T49.S4
+import UsLaw.Cfr.T49.S17
+import UsLaw.Cfr.T49.S26
+import UsLaw.Cfr.T49.S28
+import UsLaw.Cfr.T49.S29
+import UsLaw.Cfr.T49.S3
 import UsLaw.Cfr.T49.S5
-import UsLaw.Cfr.T49.S9
-import UsLaw.Cfr.T5.S0
+import UsLaw.Cfr.T49.S8
 import UsLaw.Cfr.T5.S1
-import UsLaw.Cfr.T5.S12
-import UsLaw.Cfr.T5.S13
-import UsLaw.Cfr.T5.S14
-import UsLaw.Cfr.T5.S16
 import UsLaw.Cfr.T5.S2
 import UsLaw.Cfr.T5.S3
+import UsLaw.Cfr.T5.S6
+import UsLaw.Cfr.T5.S7
+import UsLaw.Cfr.T5.S8
 
 namespace UsLaw.Faults.Cfr.StaleName.F6
 open UsLaw
@@ -65,20 +62,20 @@ noncomputable def f_bdad1bc9c79f : Fault := { id := "bdad1bc9c79f", kind := .sta
 noncomputable def f_b0c66b9296be : Fault := { id := "b0c66b9296be", kind := .staleName, site := ⟨UsLaw.Cfr.T46.«s381.2», "c/18", some 24⟩, words := "(18) Veterans Administration.", evidence := .reading "(18) Veterans Administration." "The Veterans Administration was elevated and renamed the Department of Veterans Affairs in 1989.", note := "The Veterans Administration was elevated and renamed the Department of Veterans Affairs in 1989." }
 /-- /us/cfr/t46/s381.2/c/4: The Post Office Department was reorganized into the United States Postal Service in 1971. -/
 noncomputable def f_ae09dacb1db2 : Fault := { id := "ae09dacb1db2", kind := .staleName, site := ⟨UsLaw.Cfr.T46.«s381.2», "c/4", some 10⟩, words := "(4) Post Office Department.", evidence := .reading "(4) Post Office Department." "The Post Office Department was reorganized into the United States Postal Service in 1971.", note := "The Post Office Department was reorganized into the United States Postal Service in 1971." }
-/-- /us/cfr/t46/s393.4/a/iv: The Saint Lawrence Seaway Development Corporation was renamed the Great Lakes St. Lawrence Seaway Development Corporation in 2020 (Pub. L. 116-260). -/
-noncomputable def f_3a6c7db660c0 : Fault := { id := "3a6c7db660c0", kind := .staleName, site := ⟨UsLaw.Cfr.T46.«s393.4», "a/iv", some 4⟩, words := "Saint Lawrence Seaway Development Corporation", evidence := .reading "Saint Lawrence Seaway Development Corporation" "The Saint Lawrence Seaway Development Corporation was renamed the Great Lakes St. Lawrence Seaway Development Corporation in 2020 (Pub. L. 116-260).", note := "The Saint Lawrence Seaway Development Corporation was renamed the Great Lakes St. Lawrence Seaway Development Corporation in 2020 (Pub. L. 116-260)." }
+/-- /us/cfr/t46/s393.4/a/1/iv: The Saint Lawrence Seaway Development Corporation was renamed the Great Lakes St. Lawrence Seaway Development Corporation in 2020 (Pub. L. 116-260). -/
+noncomputable def f_3a6c7db660c0 : Fault := { id := "3a6c7db660c0", kind := .staleName, site := ⟨UsLaw.Cfr.T46.«s393.4», "a/1/iv", some 5⟩, words := "Saint Lawrence Seaway Development Corporation", evidence := .reading "Saint Lawrence Seaway Development Corporation" "The Saint Lawrence Seaway Development Corporation was renamed the Great Lakes St. Lawrence Seaway Development Corporation in 2020 (Pub. L. 116-260).", note := "The Saint Lawrence Seaway Development Corporation was renamed the Great Lakes St. Lawrence Seaway Development Corporation in 2020 (Pub. L. 116-260)." }
 /-- /us/cfr/t46/s531.10/b/2: The Military Transportation Management Command was redesignated as the Military Surface Deployment and Distribution Command in 2004. -/
 noncomputable def f_ed9ac9476896 : Fault := { id := "ed9ac9476896", kind := .staleName, site := ⟨UsLaw.Cfr.T46.«s531.10», "b/2", some 8⟩, words := "Military Transportation Management Command", evidence := .reading "Military Transportation Management Command" "The Military Transportation Management Command was redesignated as the Military Surface Deployment and Distribution Command in 2004.", note := "The Military Transportation Management Command was redesignated as the Military Surface Deployment and Distribution Command in 2004." }
 /-- /us/cfr/t47/s0.191/d: The National Communications System was dissolved by Executive Order 13618 in July 2012. -/
 noncomputable def f_14d01fc05413 : Fault := { id := "14d01fc05413", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s0.191», "d", some 3⟩, words := "National Communications System", evidence := .reading "National Communications System" "The National Communications System was dissolved by Executive Order 13618 in July 2012.", note := "The National Communications System was dissolved by Executive Order 13618 in July 2012." }
 /-- /us/cfr/t47/s25.114/d/14/v/B: The 18th Space Control Squadron was redesignated as the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact. -/
-noncomputable def f_c31d460695f3 : Fault := { id := "c31d460695f3", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s25.114», "d/14/v/B", some 74⟩, words := "18th Space Control Squadron or successor entity", evidence := .reading "18th Space Control Squadron or successor entity" "The 18th Space Control Squadron was redesignated as the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact.", note := "The 18th Space Control Squadron was redesignated as the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact." }
+noncomputable def f_c31d460695f3 : Fault := { id := "c31d460695f3", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s25.114», "d/14/v/B", some 78⟩, words := "18th Space Control Squadron or successor entity", evidence := .reading "18th Space Control Squadron or successor entity" "The 18th Space Control Squadron was redesignated as the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact.", note := "The 18th Space Control Squadron was redesignated as the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact." }
 /-- /us/cfr/t47/s25.114/d/14/v/C: The 18th Space Control Squadron was redesignated the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact. -/
-noncomputable def f_ea0ba34ba74e : Fault := { id := "ea0ba34ba74e", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s25.114», "d/14/v/C", some 75⟩, words := "18th Space Control Squadron or successor entity", evidence := .reading "18th Space Control Squadron or successor entity" "The 18th Space Control Squadron was redesignated the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact.", note := "The 18th Space Control Squadron was redesignated the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact." }
+noncomputable def f_ea0ba34ba74e : Fault := { id := "ea0ba34ba74e", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s25.114», "d/14/v/C", some 79⟩, words := "18th Space Control Squadron or successor entity", evidence := .reading "18th Space Control Squadron or successor entity" "The 18th Space Control Squadron was redesignated the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact.", note := "The 18th Space Control Squadron was redesignated the 18th Space Defense Squadron in April 2022, though 'or successor entity' mitigates impact." }
 /-- /us/cfr/t47/s27.6/c/3/ii: The Minerals Management Service was reorganized in 2010–2011 into BOEM and BSEE, and the cited MMS website is defunct. -/
 noncomputable def f_0b8c0abdac15 : Fault := { id := "0b8c0abdac15", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s27.6», "c/3/ii", some 15⟩, words := "Mineral Management Services Bureau of the Department", evidence := .reading "Mineral Management Services Bureau of the Department" "The Minerals Management Service was reorganized in 2010–2011 into BOEM and BSEE, and the cited MMS website is defunct.", note := "The Minerals Management Service was reorganized in 2010–2011 into BOEM and BSEE, and the cited MMS website is defunct." }
-/-- /us/cfr/t47/s52.15/ii/B: The FCC renamed the Common Carrier Bureau to the Wireline Competition Bureau in 2002. -/
-noncomputable def f_3690801901ec : Fault := { id := "3690801901ec", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s52.15», "ii/B", some 19⟩, words := "Common Carrier Bureau", evidence := .reading "Common Carrier Bureau" "The FCC renamed the Common Carrier Bureau to the Wireline Competition Bureau in 2002.", note := "The FCC renamed the Common Carrier Bureau to the Wireline Competition Bureau in 2002." }
+/-- /us/cfr/t47/s52.15/f/4/ii/B: The FCC renamed the Common Carrier Bureau to the Wireline Competition Bureau in 2002. -/
+noncomputable def f_3690801901ec : Fault := { id := "3690801901ec", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s52.15», "f/4/ii/B", some 27⟩, words := "Common Carrier Bureau", evidence := .reading "Common Carrier Bureau" "The FCC renamed the Common Carrier Bureau to the Wireline Competition Bureau in 2002.", note := "The FCC renamed the Common Carrier Bureau to the Wireline Competition Bureau in 2002." }
 /-- /us/cfr/t47/s54.722/b: The FCC reorganized the Common Carrier Bureau into the Wireline Competition Bureau (named in paragraph (a)) in 2002. -/
 noncomputable def f_311eb3c34c7e : Fault := { id := "311eb3c34c7e", kind := .staleName, site := ⟨UsLaw.Cfr.T47.«s54.722», "b", some 1⟩, words := "decision issued under delegated authority by the Common Carrier Bureau", evidence := .reading "decision issued under delegated authority by the Common Carrier Bureau" "The FCC reorganized the Common Carrier Bureau into the Wireline Competition Bureau (named in paragraph (a)) in 2002.", note := "The FCC reorganized the Common Carrier Bureau into the Wireline Competition Bureau (named in paragraph (a)) in 2002." }
 /-- /us/cfr/t47/s63.03/a: The FCC's Common Carrier Bureau was reorganized and renamed the Wireline Competition Bureau in 2002. -/
@@ -105,8 +102,8 @@ noncomputable def f_7745c510304c : Fault := { id := "7745c510304c", kind := .sta
 noncomputable def f_ee90583dc671 : Fault := { id := "ee90583dc671", kind := .staleName, site := ⟨UsLaw.Cfr.T48.«s1352.237-72», "", none⟩, words := "Defense Investigative Service Coordinating Office (DISCO)", evidence := .reading "Defense Investigative Service Coordinating Office (DISCO)" "DISCO was consolidated into the DoD CAF in 2012, and the Defense Investigative Service was renamed DSS in 1997 and DCSA in 2019.", note := "DISCO was consolidated into the DoD CAF in 2012, and the Defense Investigative Service was renamed DSS in 1997 and DCSA in 2019." }
 /-- /us/cfr/t48/s1501.105-3: The Government Printing Office was renamed the Government Publishing Office in December 2014 by Pub. L. 113-235. -/
 noncomputable def f_b92b220cd2d0 : Fault := { id := "b92b220cd2d0", kind := .staleName, site := ⟨UsLaw.Cfr.T48.«s1501.105-3», "", none⟩, words := "Government Printing Office (GPO)", evidence := .reading "Government Printing Office (GPO)" "The Government Printing Office was renamed the Government Publishing Office in December 2014 by Pub. L. 113-235.", note := "The Government Printing Office was renamed the Government Publishing Office in December 2014 by Pub. L. 113-235." }
-/-- /us/cfr/t48/s1501.602-3/ii/d/3: The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271. -/
-noncomputable def f_efd20264264e : Fault := { id := "efd20264264e", kind := .staleName, site := ⟨UsLaw.Cfr.T48.«s1501.602-3», "ii/d/3", some 25⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271." }
+/-- /us/cfr/t48/s1501.602-3/i/d/3: The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271. -/
+noncomputable def f_efd20264264e : Fault := { id := "efd20264264e", kind := .staleName, site := ⟨UsLaw.Cfr.T48.«s1501.602-3», "i/d/3", some 24⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271." }
 /-- /us/cfr/t48/s1901.101: 'IAAR' is a leftover acronym for the Information Agency Acquisition Regulation; USIA was abolished in 1999. -/
 noncomputable def f_a66055f321fc : Fault := { id := "a66055f321fc", kind := .staleName, site := ⟨UsLaw.Cfr.T48.«s1901.101», "", none⟩, words := "relationship of the IAAR to the", evidence := .reading "relationship of the IAAR to the" "'IAAR' is a leftover acronym for the Information Agency Acquisition Regulation; USIA was abolished in 1999.", note := "'IAAR' is a leftover acronym for the Information Agency Acquisition Regulation; USIA was abolished in 1999." }
 /-- /us/cfr/t48/s1901.103: 'IAAR' is a leftover acronym for the Information Agency Acquisition Regulation; USIA was abolished in 1999. -/
@@ -163,8 +160,8 @@ noncomputable def f_5f65821c6b69 : Fault := { id := "5f65821c6b69", kind := .sta
 noncomputable def f_3014136bc0f7 : Fault := { id := "3014136bc0f7", kind := .staleName, site := ⟨UsLaw.Cfr.T49.«s195.9», "", none⟩, words := "Bureau of Ocean Energy Management, Regulation and Enforcement", evidence := .reading "Bureau of Ocean Energy Management, Regulation and Enforcement" "BOEMRE was abolished and split into BOEM and BSEE on October 1, 2011.", note := "BOEMRE was abolished and split into BOEM and BSEE on October 1, 2011." }
 /-- /us/cfr/t49/s228.101/a: The Hours of Service Act (45 U.S.C. 61-64b) was repealed and recodified at 49 U.S.C. chapter 211 in 1994. -/
 noncomputable def f_ad985675733a : Fault := { id := "ad985675733a", kind := .staleName, site := ⟨UsLaw.Cfr.T49.«s228.101», "a", some 0⟩, words := "45 U.S.C. 61-64b", evidence := .reading "45 U.S.C. 61-64b" "The Hours of Service Act (45 U.S.C. 61-64b) was repealed and recodified at 49 U.S.C. chapter 211 in 1994.", note := "The Hours of Service Act (45 U.S.C. 61-64b) was repealed and recodified at 49 U.S.C. chapter 211 in 1994." }
-/-- /us/cfr/t49/s241.7/ii/vi/F: The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS. -/
-noncomputable def f_eb3ac979a5ba : Fault := { id := "eb3ac979a5ba", kind := .staleName, site := ⟨UsLaw.Cfr.T49.«s241.7», "ii/vi/F", some 21⟩, words := "Immigration and Naturalization Service", evidence := .reading "Immigration and Naturalization Service" "The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS.", note := "The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS." }
+/-- /us/cfr/t49/s241.7/c/3/v/F: The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS. -/
+noncomputable def f_eb3ac979a5ba : Fault := { id := "eb3ac979a5ba", kind := .staleName, site := ⟨UsLaw.Cfr.T49.«s241.7», "c/3/v/F", some 35⟩, words := "Immigration and Naturalization Service", evidence := .reading "Immigration and Naturalization Service" "The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS.", note := "The Immigration and Naturalization Service was abolished in 2003 and its functions transferred to DHS." }
 /-- /us/cfr/t49/s26.53/f/3/v: 2 CFR part 215 was removed and superseded by 2 CFR part 200 in December 2013. -/
 noncomputable def f_649cba7235c3 : Fault := { id := "649cba7235c3", kind := .staleName, site := ⟨UsLaw.Cfr.T49.«s26.53», "f/3/v", some 39⟩, words := "2 CFR parts 180, 215, and 1200", evidence := .reading "2 CFR parts 180, 215, and 1200" "2 CFR part 215 was removed and superseded by 2 CFR part 200 in December 2013.", note := "2 CFR part 215 was removed and superseded by 2 CFR part 200 in December 2013." }
 /-- /us/cfr/t49/s27.5/d/3: Coast Guard moved to DHS in 2003 and RSPA was abolished in 2004, so neither is a DOT operating administration. -/

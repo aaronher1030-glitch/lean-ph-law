@@ -1,52 +1,49 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Cfr.T1.S0
-import UsLaw.Cfr.T10.S1
+import UsLaw.Cfr.T10.S0
+import UsLaw.Cfr.T10.S10
 import UsLaw.Cfr.T10.S11
-import UsLaw.Cfr.T10.S15
 import UsLaw.Cfr.T10.S16
-import UsLaw.Cfr.T10.S18
-import UsLaw.Cfr.T10.S5
-import UsLaw.Cfr.T10.S6
-import UsLaw.Cfr.T10.S9
+import UsLaw.Cfr.T10.S3
+import UsLaw.Cfr.T10.S4
+import UsLaw.Cfr.T10.S8
 import UsLaw.Cfr.T11.S0
 import UsLaw.Cfr.T11.S1
+import UsLaw.Cfr.T12.A0
+import UsLaw.Cfr.T12.S0
+import UsLaw.Cfr.T12.S1
 import UsLaw.Cfr.T12.S10
-import UsLaw.Cfr.T12.S12
 import UsLaw.Cfr.T12.S13
 import UsLaw.Cfr.T12.S14
-import UsLaw.Cfr.T12.S18
+import UsLaw.Cfr.T12.S16
+import UsLaw.Cfr.T12.S17
 import UsLaw.Cfr.T12.S19
 import UsLaw.Cfr.T12.S2
 import UsLaw.Cfr.T12.S20
-import UsLaw.Cfr.T12.S21
-import UsLaw.Cfr.T12.S24
-import UsLaw.Cfr.T12.S3
 import UsLaw.Cfr.T12.S4
 import UsLaw.Cfr.T12.S5
 import UsLaw.Cfr.T12.S6
+import UsLaw.Cfr.T12.S7
 import UsLaw.Cfr.T12.S9
 import UsLaw.Cfr.T13.S0
-import UsLaw.Cfr.T13.S1
 import UsLaw.Cfr.T13.S5
-import UsLaw.Cfr.T14.S1
-import UsLaw.Cfr.T14.S13
-import UsLaw.Cfr.T14.S15
+import UsLaw.Cfr.T14.A0
+import UsLaw.Cfr.T14.S10
+import UsLaw.Cfr.T14.S7
+import UsLaw.Cfr.T15.A0
 import UsLaw.Cfr.T15.S1
 import UsLaw.Cfr.T15.S2
 import UsLaw.Cfr.T15.S3
 import UsLaw.Cfr.T15.S6
 import UsLaw.Cfr.T16.S0
 import UsLaw.Cfr.T16.S1
-import UsLaw.Cfr.T16.S2
 import UsLaw.Cfr.T16.S3
-import UsLaw.Cfr.T16.S4
-import UsLaw.Cfr.T16.S7
-import UsLaw.Cfr.T17.S3
+import UsLaw.Cfr.T16.S5
+import UsLaw.Cfr.T16.S6
+import UsLaw.Cfr.T17.S1
+import UsLaw.Cfr.T17.S2
 import UsLaw.Cfr.T17.S4
 import UsLaw.Cfr.T17.S5
-import UsLaw.Cfr.T17.S6
-import UsLaw.Cfr.T17.S7
-import UsLaw.Cfr.T17.S8
 
 namespace UsLaw.Faults.Cfr.StaleName.F0
 open UsLaw
@@ -93,8 +90,8 @@ noncomputable def f_2cdc7d065608 : Fault := { id := "2cdc7d065608", kind := .sta
 noncomputable def f_12587c544c14 : Fault := { id := "12587c544c14", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«p226/app-Appendix-I-to-Part-226», "", none⟩, words := "Office of Thrift Supervision Regional Director", evidence := .reading "Office of Thrift Supervision Regional Director" "The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act.", note := "The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act." }
 /-- /us/cfr/t12/s1002.16/a/1: The Civil Aeronautics Board was abolished on January 1, 1985, with its functions transferred primarily to DOT. -/
 noncomputable def f_c61b48bd5f36 : Fault := { id := "c61b48bd5f36", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s1002.16», "a/1", some 1⟩, words := "Civil Aeronautics Board", evidence := .reading "Civil Aeronautics Board" "The Civil Aeronautics Board was abolished on January 1, 1985, with its functions transferred primarily to DOT.", note := "The Civil Aeronautics Board was abolished on January 1, 1985, with its functions transferred primarily to DOT." }
-/-- /us/cfr/t12/s1026.35/ii/F: Title 50 Appendix was eliminated in 2015; 50 U.S.C. App. 511(1) was reclassified to 50 U.S.C. 3911(1). -/
-noncomputable def f_3c8e94ce9593 : Fault := { id := "3c8e94ce9593", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s1026.35», "ii/F", some 56⟩, words := "50 U.S.C. App. 511(1)", evidence := .reading "50 U.S.C. App. 511(1)" "Title 50 Appendix was eliminated in 2015; 50 U.S.C. App. 511(1) was reclassified to 50 U.S.C. 3911(1).", note := "Title 50 Appendix was eliminated in 2015; 50 U.S.C. App. 511(1) was reclassified to 50 U.S.C. 3911(1)." }
+/-- /us/cfr/t12/s1026.35/c/4/vii/F: Title 50 Appendix was eliminated in 2015; 50 U.S.C. App. 511(1) was reclassified to 50 U.S.C. 3911(1). -/
+noncomputable def f_3c8e94ce9593 : Fault := { id := "3c8e94ce9593", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s1026.35», "c/4/vii/F", some 104⟩, words := "50 U.S.C. App. 511(1)", evidence := .reading "50 U.S.C. App. 511(1)" "Title 50 Appendix was eliminated in 2015; 50 U.S.C. App. 511(1) was reclassified to 50 U.S.C. 3911(1).", note := "Title 50 Appendix was eliminated in 2015; 50 U.S.C. App. 511(1) was reclassified to 50 U.S.C. 3911(1)." }
 /-- /us/cfr/t12/s1073.103: The Financial Management Service was consolidated into the Bureau of the Fiscal Service in October 2012, yet is named as a current bureau. -/
 noncomputable def f_b9799de8aea8 : Fault := { id := "b9799de8aea8", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s1073.103», "", none⟩, words := "Financial Management Service (FMS) is a Bureau", evidence := .reading "Financial Management Service (FMS) is a Bureau" "The Financial Management Service was consolidated into the Bureau of the Fiscal Service in October 2012, yet is named as a current bureau.", note := "The Financial Management Service was consolidated into the Bureau of the Fiscal Service in October 2012, yet is named as a current bureau." }
 /-- /us/cfr/t12/s1101.2/a: The Federal Home Loan Bank Board was abolished in 1989 by FIRREA (Pub. L. 101-73), yet is listed as a current FFIEC member. -/
@@ -141,8 +138,8 @@ noncomputable def f_1334592561eb : Fault := { id := "1334592561eb", kind := .sta
 noncomputable def f_259829c4e215 : Fault := { id := "259829c4e215", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s219.4», "k", some 10⟩, words := "Federal Housing Finance Board", evidence := .reading "Federal Housing Finance Board" "The Federal Housing Finance Board was abolished and replaced by the Federal Housing Finance Agency in 2008.", note := "The Federal Housing Finance Board was abolished and replaced by the Federal Housing Finance Agency in 2008." }
 /-- /us/cfr/t12/s225.2/m/3: The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act. -/
 noncomputable def f_14df7a7c50f2 : Fault := { id := "14df7a7c50f2", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s225.2», "m/3", some 50⟩, words := "director of the Office of Thrift Supervision", evidence := .reading "director of the Office of Thrift Supervision" "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act.", note := "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act." }
-/-- /us/cfr/t12/s225.43/ii/D: The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act. -/
-noncomputable def f_5fe362858bc0 : Fault := { id := "5fe362858bc0", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s225.43», "ii/D", some 15⟩, words := "and the Office of Thrift Supervision.", evidence := .reading "and the Office of Thrift Supervision." "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act.", note := "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act." }
+/-- /us/cfr/t12/s225.43/d/2/ii/D: The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act. -/
+noncomputable def f_5fe362858bc0 : Fault := { id := "5fe362858bc0", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s225.43», "d/2/ii/D", some 27⟩, words := "and the Office of Thrift Supervision.", evidence := .reading "and the Office of Thrift Supervision." "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act.", note := "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act." }
 /-- /us/cfr/t12/s229.3/a/2: The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act, yet is still listed as an enforcement agency. -/
 noncomputable def f_d9263c7c74eb : Fault := { id := "d9263c7c74eb", kind := .staleName, site := ⟨UsLaw.Cfr.T12.«s229.3», "a/2", some 5⟩, words := "Director of the Office of Thrift Supervision", evidence := .reading "Director of the Office of Thrift Supervision" "The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act, yet is still listed as an enforcement agency.", note := "The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act, yet is still listed as an enforcement agency." }
 /-- /us/cfr/t12/s303.163/b/1: The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act, yet is cited as a current regulator. -/
@@ -232,7 +229,7 @@ noncomputable def f_f581cfbbc300 : Fault := { id := "f581cfbbc300", kind := .sta
 /-- /us/cfr/t16/s6.170/b: 29 CFR part 1613 was replaced by 29 CFR part 1614 in 1992 and no longer exists. -/
 noncomputable def f_d187eed7aeb1 : Fault := { id := "d187eed7aeb1", kind := .staleName, site := ⟨UsLaw.Cfr.T16.«s6.170», "b", some 1⟩, words := "29 CFR part 1613", evidence := .reading "29 CFR part 1613" "29 CFR part 1613 was replaced by 29 CFR part 1614 in 1992 and no longer exists.", note := "29 CFR part 1613 was replaced by 29 CFR part 1614 in 1992 and no longer exists." }
 /-- /us/cfr/t17/s146.6/a/10: The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271. -/
-noncomputable def f_1b12612421f7 : Fault := { id := "1b12612421f7", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s146.6», "a/10", some 10⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271." }
+noncomputable def f_1b12612421f7 : Fault := { id := "1b12612421f7", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s146.6», "a/10", some 11⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004 by Pub. L. 108-271." }
 /-- /us/cfr/t17/s165.6/a/1: The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act. -/
 noncomputable def f_21f59c932043 : Fault := { id := "21f59c932043", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s165.6», "a/1", some 1⟩, words := "Director of the Office of Thrift Supervision", evidence := .reading "Director of the Office of Thrift Supervision" "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act.", note := "The Office of Thrift Supervision was abolished in 2011 under the Dodd-Frank Act." }
 /-- /us/cfr/t17/s200.24: The General Accounting Office was renamed the Government Accountability Office in 2004 by P.L. 108-271. -/
@@ -247,8 +244,8 @@ noncomputable def f_d302eb09e853 : Fault := { id := "d302eb09e853", kind := .sta
 noncomputable def f_1e7e99790a6f : Fault := { id := "1e7e99790a6f", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s230.461», "b/6", some 7⟩, words := "National Association of Securities Dealers, Inc. (NASD)", evidence := .reading "National Association of Securities Dealers, Inc. (NASD)" "The NASD was succeeded by the Financial Industry Regulatory Authority (FINRA) in 2007.", note := "The NASD was succeeded by the Financial Industry Regulatory Authority (FINRA) in 2007." }
 /-- /us/cfr/t17/s230.602: The U.S. Post Office Department was abolished and replaced by the United States Postal Service in 1971. -/
 noncomputable def f_ad0eca720d87 : Fault := { id := "ad0eca720d87", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s230.602», "", none⟩, words := "U.S. Post Office fraud order", evidence := .reading "U.S. Post Office fraud order" "The U.S. Post Office Department was abolished and replaced by the United States Postal Service in 1971.", note := "The U.S. Post Office Department was abolished and replaced by the United States Postal Service in 1971." }
-/-- /us/cfr/t17/s240.10b-17/e: The National Association of Securities Dealers, Inc. (NASD) was succeeded by FINRA in 2007. -/
-noncomputable def f_54161a5f3725 : Fault := { id := "54161a5f3725", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s240.10b-17», "e", some 11⟩, words := "National Association of Securities Dealers, Inc.", evidence := .reading "National Association of Securities Dealers, Inc." "The National Association of Securities Dealers, Inc. (NASD) was succeeded by FINRA in 2007.", note := "The National Association of Securities Dealers, Inc. (NASD) was succeeded by FINRA in 2007." }
+/-- /us/cfr/t17/s240.10b-17/b/1/v/e: The National Association of Securities Dealers, Inc. (NASD) was succeeded by FINRA in 2007. -/
+noncomputable def f_54161a5f3725 : Fault := { id := "54161a5f3725", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s240.10b-17», "b/1/v/e", some 15⟩, words := "National Association of Securities Dealers, Inc.", evidence := .reading "National Association of Securities Dealers, Inc." "The National Association of Securities Dealers, Inc. (NASD) was succeeded by FINRA in 2007.", note := "The National Association of Securities Dealers, Inc. (NASD) was succeeded by FINRA in 2007." }
 /-- /us/cfr/t17/s240.13e-3/g/5: Bankruptcy Act of 1898 (Chapter XI) was repealed and replaced by the Bankruptcy Code (Title 11) in 1978. -/
 noncomputable def f_97ab1798edee : Fault := { id := "97ab1798edee", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s240.13e-3», "g/5", some 55⟩, words := "Chapter XI of the Bankruptcy Act", evidence := .reading "Chapter XI of the Bankruptcy Act" "Bankruptcy Act of 1898 (Chapter XI) was repealed and replaced by the Bankruptcy Code (Title 11) in 1978.", note := "Bankruptcy Act of 1898 (Chapter XI) was repealed and replaced by the Bankruptcy Code (Title 11) in 1978." }
 

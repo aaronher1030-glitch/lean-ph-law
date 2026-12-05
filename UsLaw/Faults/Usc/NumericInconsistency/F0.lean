@@ -1,16 +1,16 @@
 import UsLaw.Kernel.Fault
 import UsLaw.Usc.T12.S4
 import UsLaw.Usc.T14.S1
-import UsLaw.Usc.T16.S12
-import UsLaw.Usc.T16.S16
-import UsLaw.Usc.T22.S8
+import UsLaw.Usc.T16.S14
+import UsLaw.Usc.T16.S18
+import UsLaw.Usc.T22.S10
 import UsLaw.Usc.T26.S5
 import UsLaw.Usc.T38.S3
-import UsLaw.Usc.T42.S19
-import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S1
+import UsLaw.Usc.T42.S31
 import UsLaw.Usc.T47.S1
-import UsLaw.Usc.T7.S5
-import UsLaw.Usc.T7.S7
+import UsLaw.Usc.T7.S3
+import UsLaw.Usc.T7.S8
 
 namespace UsLaw.Faults.Usc.NumericInconsistency.F0
 open UsLaw

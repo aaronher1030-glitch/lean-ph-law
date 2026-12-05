@@ -1,1119 +1,1230 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T41.S2
 import UsLaw.Cfr.T41.S3
-import UsLaw.Usc.T2.S3
-import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T16.S13
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T22.S3
+import UsLaw.Usc.T22.S4
+import UsLaw.Usc.T22.S6
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T28.S1
 import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T33.S2
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T42.S17
-import UsLaw.Usc.T42.S3
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T5.S1
-import UsLaw.Usc.T54.S0
+import UsLaw.Usc.T31.S1
+import UsLaw.Usc.T38.S0
+import UsLaw.Usc.T40.S0
+import UsLaw.Usc.T42.S11
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T49.S2
+import UsLaw.Usc.T49.S3
 
 namespace UsLaw.Rules.Cfr.T41.N7
 open UsLaw
 
-noncomputable def c_s101_42_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s101-42.000»,
+noncomputable def c_s102_34_210 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.210»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s101-42.000», "", none⟩, rules := [{ kind := .effect, who := "person", what := "refer to FMR part 102-40 for special handling personal property disposition", quote := "see FMR part 102-40 (41 CFR part 102-40)" }] }],
-    worded := [none] }
-
-noncomputable def c_s101_43_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s101-43.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s101-43.000», "", none⟩, rules := [{ kind := .effect, who := "person", what := "refer to FMR part 102-36 for excess personal property disposition", quote := "see FMR part 36 (41 CFR part 102-36)" }] }],
-    worded := [none] }
-
-noncomputable def c_s101_44_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s101-44.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s101-44.000», "", none⟩, rules := [{ kind := .effect, who := "person", what := "refer to FMR part 102-37 for surplus personal property donation", quote := "see FMR part 102-37 (41 CFR part 102-37)" }] }],
-    worded := [none] }
-
-noncomputable def c_s101_45_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s101-45.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s101-45.000», "", none⟩, rules := [{ kind := .effect, who := "person", what := "refer to FMR part 102-38 for personal property sale", quote := "see FMR part 38 (41 CFR part 102-38)" },
-        { kind := .effect, who := "person", what := "refer to FMR part 102-40 for demilitarization, gold, and ATVs", quote := "see FMR part 102-40 (41 CFR part 102-40)" }] }],
-    worded := [none] }
-
-noncomputable def c_s101_46_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s101-46.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s101-46.000», "", none⟩, rules := [{ kind := .effect, who := "person", what := "refer to FMR part 102-39 for replacement of personal property", quote := "see FMR part 39 (41 CFR part 102-39)" }] }],
-    worded := [none] }
-
-noncomputable def c_s101_47_0 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s101-47.0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s101-47.0», "", none⟩, rules := [{ kind := .effect, who := "person", what := "refer to FMR part 102-75 for real property utilization and disposal", quote := "see FMR part 102-75 (41 CFR part 102-75)" }] }],
-    worded := [none] }
-
-noncomputable def c_s101_48_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s101-48.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s101-48.000», "", none⟩, rules := [{ kind := .effect, who := "person", what := "refer to FMR part 102-41 for seized, forfeited, abandoned, unclaimed property", quote := "see FMR part 102-41 (41 CFR part 102-41)" }] }],
-    worded := [none] }
-
-noncomputable def c_s101_49_000 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s101-49.000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s101-49.000», "", none⟩, rules := [{ kind := .effect, who := "person", what := "refer to FMR part 102-42 for foreign gifts and decorations", quote := "see FMR part 42 (41 CFR part 102-42)" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_10 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.10», "", none⟩, rules := [{ kind := .purpose, who := "FMR", what := "prescribe policies concerning property management and related administrative activities", quote := "prescribes policies concerning property management" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.100», "", none⟩, rules := [{ kind := .duty, who := "agencies deviating from FMR", what := "write to GSA program office describing experiences using deviation", refs := [⟨UsLaw.Cfr.T41.«s102-2.90», "", none⟩], quote := "agencies that deviate from the FMR must also write" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_105 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.105», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "include actions, outcomes, impacts, and advantages/disadvantages in follow-up analysis", quote := "In your follow-up analysis, provide" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_110 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.110», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "provide follow-up letter once individual deviation action is complete", quote := "once the action is complete" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.110», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "provide follow-up letter each twelve months and at end of class deviation", quote := "at the end of each twelve-month" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_2_115 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.115», "", none⟩, rules := [{ kind := .effect, who := "GSA", what := "publish non-regulatory material in customer guides, handbooks, websites, and bulletins", quote := "non-regulatory materials in the FPMR, such" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_120 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.120», "", none⟩, rules := [{ kind := .duty, who := "GSA", what := "periodically issue FMR bulletin listing program contacts", quote := "Periodically, GSA will issue for your" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_125 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.125», "", none⟩, rules := [{ kind := .duty, who := "GSA", what := "issue FMR bulletins identifying sources describing how to do business", quote := "GSA will issue FMR bulletins to" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_130 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.130», "", none⟩, rules := [{ kind := .power, who := "FMR", what := "prescribe forms and requirements for using them", quote := "FMR may prescribe forms and the" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_135 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.135», "", none⟩, rules := [{ kind := .procedure, who := "agency", what := "obtain FMR forms by mail, email, or website", refs := [⟨UsLaw.Cfr.T41.«s102-2.135», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-2.135», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-2.135», "c", some 2⟩], quote := "copies of the forms prescribed by" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.135», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.135», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.135», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s102_2_140 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.140», "", none⟩, rules := [{ kind := .other, who := "FMR", what := "written in plain language regulatory style", quote := "FMR is written in a “plain" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_145 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.145», "", none⟩, rules := [{ kind := .effect, who := "pronoun", what := "refer to who or what must perform action", scope := "FMR", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_15 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.15», "", none⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "prescribe and issue FMR", quote := "prescribes and issues the FMR under" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_20 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.20», "", none⟩, rules := [{ kind := .effect, who := "executive agencies", what := "subject to FMR unless extended to Federal agencies", refs := [⟨UsLaw.Cfr.T41.«s102-2.20», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-2.20», "b", some 1⟩], quote := "FMR applies to executive agencies unless" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.20», "a", some 0⟩, rules := [{ kind := .definition, who := "executive agency", what := "executive department, independent executive establishment, or wholly-owned Government corporation", quote := "executive agency is any executive department" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.20», "b", some 1⟩, rules := [{ kind := .definition, who := "Federal agency", what := "executive agency or legislative/judicial establishment, excluding Congress and Architect", quote := "Federal agency is any executive agency" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s102_2_25 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.25», "", none⟩, rules := [{ kind := .other, who := "GSA", what := "normally asks agencies to collaborate in developing FMR", quote := "Normally, GSA will ask agencies to" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_30 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.30», "", none⟩, rules := [{ kind := .procedure, who := "GSA", what := "publish proposed rules in Federal Register and bulletins looseleaf", refs := [⟨UsLaw.Cfr.T41.«s102-2.30», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-2.30», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-2.30», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-2.30», "d", some 3⟩], quote := "Proposed rules are published in the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.30», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.30», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.30», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.30», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s102_2_35 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.35», "a", some 0⟩, rules := [{ kind := .procedure, who := "agency liaison", what := "submit GSA Form 2053 for looseleaf FMR requirements to GSA", quote := "Agencies must submit GSA Form 2053" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.35», "b", some 1⟩, rules := [{ kind := .procedure, who := "agency", what := "order Federal Register and CFR copies through authorizing officer", quote := "Order Federal Register and Code of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_2_40 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.40», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "issue implementing and supplementing regulations for FMR", refs := [⟨UsLaw.Cfr.T41.«s102-2.50», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-2.55», "", none⟩], quote := "agency may issue implementing regulations" },
-        { kind := .duty, who := "Office of the Federal Register", what := "assign Title 41 CFR chapters for agency implementing and supplementing regulations", quote := "assigns chapters in Title 41" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_45 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.45», "a", some 0⟩, rules := [{ kind := .effect, who := "FMR sections", what := "designated by three numbers: chapter 102, part, section", quote := "All FMR sections are designated by" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.45», "b", some 1⟩, rules := [{ kind := .effect, who := "looseleaf version", what := "displays month, year, and number of FMR amendments at bottom", quote := "appear at the bottom of each page" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_2_5 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.5», "", none⟩, rules := [{ kind := .definition, who := "Federal Management Regulation (FMR)", what := "successor regulation to FPMR containing updated regulatory policies", refs := [⟨UsLaw.Cfr.T41.«s102-2.125», "", none⟩], quote := "FMR) is the successor regulation to" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.50», "", none⟩, rules := [{ kind := .procedure, who := "agency", what := "number implementing regulations using assigned chapter, matching FMR part and section", refs := [⟨UsLaw.Cfr.T41.«s102-2.60», "", none⟩], quote := "part and section numbers correspond to" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_55 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.55», "", none⟩, rules := [{ kind := .procedure, who := "agency", what := "number supplementing regulations 601 or higher", quote := "number the supplementing material “601” or" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_60 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.60», "", none⟩, rules := [{ kind := .definition, who := "deviation from the FMR", what := "agency action or policy inconsistent with the regulation", quote := "deviation from the FMR is an" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_65 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.65», "", none⟩, rules := [{ kind := .permission, who := "agencies", what := "deviate from FMR after following § 102-2.80 steps", refs := [⟨UsLaw.Cfr.T41.«s102-2.80», "", none⟩], quote := "may be able to deviate from" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_70 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.70», "", none⟩, rules := [{ kind := .definition, who := "individual deviation", what := "deviation intended to affect only one action", quote := "individual deviation is intended to affect" },
-        { kind := .definition, who := "class deviation", what := "deviation intended to affect more than one action", quote := "class deviation is intended to affect" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_75 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.75», "", none⟩, rules := [{ kind := .prohibition, who := "agencies", what := "establish open-ended deviations", quote := "deviations cannot be open-ended" },
-        { kind := .duty, who := "agency", what := "set timeframe for deviation's duration when consulting GSA", quote := "you must set a timeframe for" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_80 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.80», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "consult informally with appropriate GSA program personnel", quote := "Consult informally with appropriate GSA program" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.80», "b", some 1⟩, rules := [{ kind := .procedure, who := "agency head or designated official", what := "write to GSA Regulatory Secretariat formally requesting deviation", cond := ["consultations indicate need"], refs := [⟨UsLaw.Cfr.T41.«s102-2.90», "", none⟩], quote := "head of your agency or a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_2_85 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.85»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.85», "", none⟩, rules := [{ kind := .purpose, who := "agency", what := "write to GSA regarding deviations to explain rationale, clarify constraints, set timeframes", refs := [⟨UsLaw.Cfr.T41.«s102-2.85», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-2.85», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-2.85», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-2.85», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-2.85», "e", some 4⟩], quote := "reasons for writing are to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.85», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.85», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.85», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.85», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.85», "e", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s102_2_90 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.90», "", none⟩, rules := [{ kind := .procedure, who := "agency", what := "send FMR deviation correspondence to GSA Regulatory Secretariat", quote := "Send correspondence to: General Services Administration" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_2_95 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-2.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.95», "", none⟩, rules := [{ kind := .duty, who := "agencies", what := "include required citation, contact, reasons, benefits, duration in deviation letters", refs := [⟨UsLaw.Cfr.T41.«s102-2.95», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-2.95», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-2.95», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-2.95», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-2.95», "e", some 4⟩, ⟨UsLaw.Cfr.T41.«s102-2.95», "f", some 5⟩], quote := "Agencies must include" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.95», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.95», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.95», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.95», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.95», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-2.95», "f", some 5⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.210», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.210», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head", what := "make annual written determination supporting transit transportation", amt := "1 year", refs := [⟨UsLaw.Cfr.T41.«s102-34.210», "", none⟩], quote := "must make a determination in writing," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.210», "b", some 1⟩, rules := [{ kind := .other, who := "agencies", what := "provide transit transportation only if no commercial service", refs := [⟨UsLaw.Cfr.T41.«s102-34.210», "", none⟩], quote := "There is no safe and reliable" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.210», "c", some 2⟩, rules := [{ kind := .duty, who := "agencies", what := "make transit transportation available to other employees", refs := [⟨UsLaw.Cfr.T41.«s102-34.210», "", none⟩], quote := "This transportation is made available, space" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.210», "d", some 3⟩, rules := [{ kind := .procedure, who := "agencies", what := "use alternative fuel vehicles to maximum extent", refs := [⟨UsLaw.Cfr.T41.«s102-34.210», "", none⟩], quote := "Alternative fuel vehicles should be used" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.210», "e", some 4⟩, rules := [{ kind := .procedure, who := "agencies", what := "provide transportation without resulting in gross income", refs := [⟨UsLaw.Cfr.T41.«s102-34.210», "", none⟩], quote := "should be provided in a manner" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.210», "f", some 5⟩, rules := [{ kind := .duty, who := "agencies", what := "monitor motor vehicle ridership levels frequently", refs := [⟨UsLaw.Cfr.T41.«s102-34.210», "", none⟩], quote := "ridership levels must be frequently monitored" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s102_3_10 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.10»,
+noncomputable def c_s102_34_220 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.220»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.10», "", none⟩, rules := [{ kind := .purpose, who := "FACA", what := "govern advisory committees within executive branch and ensure public reporting", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.220», "", none⟩, rules := [{ kind := .procedure, who := "reporting party", what := "report willful vehicle misuse to agency or AG", refs := [⟨UsLaw.Usc.T31.«s1349», "", none⟩, ⟨UsLaw.Usc.T18.«s641», "", none⟩], quote := "Willful misuse of a Government motor" }] }],
     worded := [none] }
 
-noncomputable def c_s102_3_100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.100»,
+noncomputable def c_s102_34_330 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.330»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "a", some 0⟩, rules := [{ kind := .effect, who := "Administrator responsibilities", what := "delegated to the Secretariat", refs := [⟨UsLaw.Usc.T5.«s1006», "", none⟩], quote := "delegated by the Administrator to the Secretariat" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretariat", what := "engage in consultations with agencies on discretionary committees", quote := "Engaging in consultations with agencies on" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretariat", what := "prescribe guidance and regulations applicable to advisory committees", quote := "Prescribing guidance and regulations applicable to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretariat", what := "assist other agencies in implementing and interpreting the Act", quote := "Assisting other agencies in implementing and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Secretariat", what := "conduct annual comprehensive review of advisory committees", quote := "Conducting a Government-wide annual comprehensive review" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Secretariat", what := "collect and analyze cost data for committees and programs", quote := "Collecting and analyzing data relating to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Secretariat", what := "design and maintain a FACA database", quote := "Designing and maintaining a FACA database" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.100», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Secretariat", what := "provide recommendations for transmittal regarding FACA actions", quote := "Providing recommendations for transmittal by the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s102_3_105 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head", what := "issue administrative guidelines consistent with Administrator guidance", cond := ["committee utilized or established by agency"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩], quote := "Issue administrative guidelines and management controls" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "b", some 1⟩, rules := [{ kind := .duty, who := "agency head", what := "maintain information on advisory committees within its jurisdiction", cond := ["committee utilized or established by agency"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩], quote := "Maintain information on the nature, functions" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "c", some 2⟩, rules := [{ kind := .duty, who := "agency head", what := "designate a CMO and a DFO for committees", cond := ["committee utilized or established by agency"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩], quote := "Designate a CMO for the agency" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "d", some 3⟩, rules := [{ kind := .duty, who := "agency head", what := "approve advisory committee charters", cond := ["committee utilized or established by agency"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩], quote := "Approve the advisory committee charters for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "e", some 4⟩, rules := [{ kind := .duty, who := "agency head", what := "provide written determination stating reasons for closing meeting", cond := ["committee utilized or established by agency"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩, ⟨UsLaw.Usc.T5.«s552b», "c", some 5⟩], quote := "Provide a written determination stating the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "f", some 5⟩, rules := [{ kind := .duty, who := "agency head", what := "review annually the need to continue each advisory committee", cond := ["committee utilized or established by agency"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-3.60», "", none⟩], quote := "Review, at least annually, the need" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "g", some 6⟩, rules := [{ kind := .duty, who := "agency head", what := "develop procedures assuring advice is not inappropriately influenced", cond := ["committee utilized or established by agency"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩], quote := "Develop procedures to assure that the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "h", some 7⟩, rules := [{ kind := .duty, who := "agency head", what := "assure committee member interests are reviewed for conflicts", cond := ["committee utilized or established by agency"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩], quote := "Assure that the interests and affiliations" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.105», "h/i", some 8⟩, rules := [{ kind := .power, who := "agency head", what := "appoint or invite individuals to serve on committees", cond := ["committee utilized or established by agency"], exc := ["otherwise provided by statute or directive"], refs := [⟨UsLaw.Cfr.T41.«s102-3.105», "", none⟩], quote := "Appoint or invite individuals to serve" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s102_3_110 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.110», "a", some 0⟩, rules := [{ kind := .duty, who := "chairperson of independent Presidential advisory committee", what := "consult with Secretariat concerning designation of CMO and DFO", quote := "Consult with the Secretariat concerning the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.110», "b", some 1⟩, rules := [{ kind := .duty, who := "chairperson of independent Presidential advisory committee", what := "consult with Secretariat in advance regarding proposed meeting closure", quote := "Consult with the Secretariat in advance regarding" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s102_3_115 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.115», "", none⟩, rules := [{ kind := .duty, who := "CMO", what := "carry out delegated responsibilities and manage agency FACA program", refs := [⟨UsLaw.Usc.T5.«s1007», "b", some 1⟩, ⟨UsLaw.Usc.T5.«s1009», "b", some 4⟩, ⟨UsLaw.Usc.T5.«s1011», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s1012», "", none⟩], quote := "the CMO will carry out all" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.115», "a", some 0⟩, rules := [{ kind := .duty, who := "CMO", what := "keep filed charters and membership lists", refs := [⟨UsLaw.Cfr.T41.«s102-3.115», "", none⟩], quote := "A set of filed charters for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.115», "b", some 1⟩, rules := [{ kind := .duty, who := "CMO", what := "keep copies of agency annual comprehensive review information", refs := [⟨UsLaw.Cfr.T41.«s102-3.115», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-3.175», "b", some 1⟩], quote := "Copies of the information provided as" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.115», "c", some 2⟩, rules := [{ kind := .duty, who := "CMO", what := "keep maintained and updated agency administrative guidelines", refs := [⟨UsLaw.Cfr.T41.«s102-3.115», "", none⟩], quote := "Agency administrative guidelines maintained and updated" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.115», "d", some 3⟩, rules := [{ kind := .duty, who := "CMO", what := "keep determinations to close or partially close meetings", refs := [⟨UsLaw.Cfr.T41.«s102-3.115», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-3.105», "e", some 4⟩], quote := "determinations to close or partially close" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s102_3_120 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head or Secretariat", what := "designate a Federal officer or employee as DFO", quote := "must designate a Federal officer or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a/1", some 1⟩, rules := [{ kind := .duty, who := "DFO", what := "ensure committee activities comply with Act and applicable rules", quote := "Ensure that their committee activities comply" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a/2", some 2⟩, rules := [{ kind := .duty, who := "DFO", what := "approve or call all committee or subcommittee meetings", quote := "Approve or call all meetings of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a/3", some 3⟩, rules := [{ kind := .duty, who := "DFO", what := "approve the agenda", exc := ["Presidential advisory committee"], quote := "Approve the agenda, except that this" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a/4", some 4⟩, rules := [{ kind := .duty, who := "DFO", what := "attend all committee and subcommittee meetings for duration", quote := "Attend all advisory committee and subcommittee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a/5", some 5⟩, rules := [{ kind := .power, who := "DFO", what := "adjourn any meeting when in the public interest", quote := "Adjourn any meeting when he or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a/6", some 6⟩, rules := [{ kind := .duty, who := "DFO", what := "chair any meeting when directed by agency head", quote := "Chair any meeting when so directed" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a/7", some 7⟩, rules := [{ kind := .duty, who := "DFO", what := "maintain and provide information on committee activities", quote := "Maintain information on advisory committee activities" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "a/8", some 8⟩, rules := [{ kind := .duty, who := "DFO", what := "ensure members receive appropriate compliance training", quote := "Ensure advisory committee members and subcommittee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.120», "b", some 9⟩, rules := [{ kind := .duty, who := "DFO", what := "ensure public website is created and maintained for committee", refs := [⟨UsLaw.Usc.T5.«s1009», "b", some 4⟩], quote := "The DFO should ensure a public-facing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s102_3_125 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.125», "", none⟩, rules := [{ kind := .purpose, who := "agency administrative guidelines", what := "provide details to implement FACA requirements", quote := "provide the details that advisory committee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.125», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "specify content of advisory committee operating procedures in guidelines", quote := "Agency administrative guidelines should specify the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.125», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.125», "b/1", some 2⟩, rules := [{ kind := .duty, who := "agency administrative guidelines", what := "provide instructions to identify, calculate, and document costs", quote := "Provide instructions on how to identify" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.125», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agency administrative guidelines", what := "ensure committee cost records match FACA database data", quote := "Ensure agency committee cost records match" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s102_3_130 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.130», "", none⟩, rules := [{ kind := .duty, who := "agency head", what := "address issues when developing guidelines", quote := "agency heads should address the following" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.130», "a", some 0⟩, rules := [{ kind := .effect, who := "advisory committee member", what := "serves at pleasure of appointing or inviting authority", exc := ["otherwise provided by statute or directive"], quote := "advisory committee members serve at the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.130», "b", some 1⟩, rules := [{ kind := .power, who := "agency head", what := "establish member pay rates not exceeding Executive Schedule level III", amt := "<= Executive Schedule level III", refs := [⟨UsLaw.Usc.T5.«s5314», "", none⟩], quote := "establish appropriate rates of pay not" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.130», "c", some 2⟩, rules := [{ kind := .effect, who := "assigned Federal employee", what := "remains covered by compensation system of employing agency", quote := "remain covered during the assignment by" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.130», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "appoint non-employee advisory committee staff per agency procedures", quote := "must be appointed in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.130», "e", some 4⟩, rules := [{ kind := .permission, who := "advisory committee member", what := "receive reimbursement for travel expenses", amt := "5 U.S.C. 5702 rates", refs := [⟨UsLaw.Usc.T5.«s5702», "", none⟩], quote := "may be allowed reimbursement for travel" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.130», "f", some 5⟩, rules := [{ kind := .permission, who := "advisory committee member with disabilities", what := "be provided personal assistant services", refs := [⟨UsLaw.Usc.T5.«s3102», "", none⟩], quote := "may be provided the same services" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s102_3_135 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.135», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "establish policies, procedures, and records requirements for committees", quote := "This subpart establishes policies and procedures" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.330», "", none⟩, rules := [{ kind := .definition, who := "Federal Fleet Report", what := "annual summary of Federal fleet statistics", quote := "Federal Fleet Report (FFR) is an" },
+        { kind := .duty, who := "agencies", what := "submit comprehensive vehicle data to GSA annually", when := "annually", quote := "Annually, agencies are required to submit" },
+        { kind := .duty, who := "agencies", what := "provide detailed asset-level data for each vehicle", quote := "Agencies must provide detailed asset-level data" },
+        { kind := .duty, who := "GSA", what := "publish FFR aggregate metrics", quote := "GSA publishes the FFR aggregate metrics" }] }],
     worded := [none] }
 
-noncomputable def c_s102_3_140 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.140»,
+noncomputable def c_s102_34_340 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.340»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.140», "a", some 0⟩, rules := [{ kind := .duty, who := "advisory committee", what := "hold meeting at reasonable time and place accessible", quote := "Each advisory committee meeting must be" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.140», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "provide meeting room sufficient to accommodate attendees", quote := "The physical or electronic meeting room" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.140», "c", some 2⟩, rules := [{ kind := .right, who := "member of the public", what := "file a written statement with advisory committee", quote := "Any member of the public is" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.140», "d", some 3⟩, rules := [{ kind := .permission, who := "member of the public", what := "speak to committee if agency guidelines permit", quote := "Any member of the public may" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.140», "e", some 4⟩, rules := [{ kind := .duty, who := "advisory committee", what := "comply with subpart for meetings via electronic medium", quote := "must meet the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.140», "f", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "post notices, agendas, and materials on committee website", quote := "The Federal Register notices, agendas, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s102_3_145 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.145», "", none⟩, rules := [{ kind := .duty, who := "subcommittee", what := "conduct meetings in accordance with requirements of subpart", cond := ["provides direct advice or parent adopts without deliberation"], quote := "subcommittee's meetings must be conducted in" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.340», "", none⟩, rules := [{ kind := .duty, who := "each agency", what := "maintain fleet management information system capturing lifecycle", quote := "Each agency must have a fleet" }] }],
     worded := [none] }
 
-noncomputable def c_s102_3_150 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.150»,
+noncomputable def c_s102_34_345 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.345»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "publish meeting notice in Federal Register at least 7 days prior", when := ">= 7 calendar days prior", quote := "A notice in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a/1", some 1⟩, rules := [{ kind := .duty, who := "meeting notice", what := "include committee or subcommittee name", refs := [⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩], quote := "The name of the advisory committee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a/2", some 2⟩, rules := [{ kind := .duty, who := "meeting notice", what := "include time, date, place or electronic instructions, purpose", refs := [⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩], quote := "The time, date, physical place" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a/3", some 3⟩, rules := [{ kind := .duty, who := "meeting notice", what := "state whether meeting registration is required", refs := [⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩], quote := "Whether meeting registration is required;" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a/4", some 4⟩, rules := [{ kind := .duty, who := "meeting notice", what := "summarize agenda or topics and give material access instructions", refs := [⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩], quote := "A summary of the agenda, and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a/5", some 5⟩, rules := [{ kind := .duty, who := "meeting notice", what := "state open or closed status and cite Sunshine exemptions", refs := [⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552b», "c", some 5⟩], quote := "A statement whether all or part" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a/6", some 6⟩, rules := [{ kind := .duty, who := "meeting notice", what := "provide instructions for submitting written and oral comments", refs := [⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩], quote := "Instructions for submitting written comments, and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a/7", some 7⟩, rules := [{ kind := .duty, who := "meeting notice", what := "provide instructions for submitting accommodation requests", refs := [⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩, ⟨UsLaw.Usc.T29.«s794», "", none⟩], quote := "Instructions on how to submit a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "a/8", some 8⟩, rules := [{ kind := .duty, who := "meeting notice", what := "provide contact information for DFO or official", refs := [⟨UsLaw.Cfr.T41.«s102-3.150», "a", some 0⟩], quote := "The contact information for the DFO" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "b", some 9⟩, rules := [{ kind := .permission, who := "agency or Presidential committee", what := "give less than 7 calendar days notice", cond := ["national security or exceptional circumstances determined"], quote := "may give less than 7 calendar" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.150», "c", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "announce meetings through additional notification methods", quote := "agencies should announce meetings through additional" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s102_3_155 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.155», "a", some 0⟩, rules := [{ kind := .duty, who := "DFO", what := "submit closure request citing Sunshine Act exemptions", refs := [⟨UsLaw.Usc.T5.«s552b», "c", some 5⟩, ⟨UsLaw.Cfr.T41.«s102-3.150», "", none⟩], quote := "the DFO must submit a request" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.155», "b", some 1⟩, rules := [{ kind := .duty, who := "appropriate agency official", what := "issue determination closing meeting upon finding statutory consistency", refs := [⟨UsLaw.Usc.T5.«s552b», "", none⟩], quote := "must issue a determination that all" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_3_160 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.160», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.160», "a", some 0⟩, rules := [{ kind := .exemption, who := "preparatory work meetings", what := "excluded from procedural requirements of this subpart", refs := [⟨UsLaw.Cfr.T41.«s102-3.160», "", none⟩], quote := "excluded from the procedural requirements contained" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.160», "b", some 1⟩, rules := [{ kind := .exemption, who := "administrative work meetings", what := "excluded from procedural requirements of this subpart", refs := [⟨UsLaw.Cfr.T41.«s102-3.160», "", none⟩], quote := "Meetings of two or more advisory" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s102_3_165 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.165», "a", some 0⟩, rules := [{ kind := .duty, who := "advisory committee", what := "keep detailed minutes and have chairperson certify accuracy", quote := "Detailed minutes of each advisory committee" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.165», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.165», "b/1", some 2⟩, rules := [{ kind := .duty, who := "advisory committee", what := "include meeting time, date, and place in minutes", refs := [⟨UsLaw.Cfr.T41.«s102-3.165», "b", some 1⟩], quote := "The time, date, and place" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.165», "b/2", some 3⟩, rules := [{ kind := .duty, who := "advisory committee", what := "include attendee list in minutes", refs := [⟨UsLaw.Cfr.T41.«s102-3.165», "b", some 1⟩], quote := "A list of the persons who" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.165», "b/3", some 4⟩, rules := [{ kind := .duty, who := "advisory committee", what := "include description of matters discussed and resolutions in minutes", refs := [⟨UsLaw.Cfr.T41.«s102-3.165», "b", some 1⟩], quote := "An accurate description of each matter" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.165», "b/4", some 5⟩, rules := [{ kind := .duty, who := "advisory committee", what := "include copies of reports or materials in minutes", refs := [⟨UsLaw.Cfr.T41.«s102-3.165», "b", some 1⟩], quote := "Copies of each report or other" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.165», "c", some 6⟩, rules := [{ kind := .duty, who := "DFO", what := "ensure minutes are certified within 90 calendar days", when := "<= 90 calendar days of meeting", quote := "DFO must ensure that minutes are" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s102_3_170 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.170», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "require public to use FOIA procedures for FACA records", refs := [⟨UsLaw.Usc.T5.«s1009», "b", some 4⟩], quote := "agencies may not require members of" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.345», "", none⟩, rules := [{ kind := .duty, who := "each agency", what := "develop and keep adequate vehicle accounting procedures", quote := "Each agency is responsible for developing" }] }],
     worded := [none] }
 
-noncomputable def c_s102_3_175 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.175»,
+noncomputable def c_s102_34_35 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.175», "a", some 0⟩, rules := [{ kind := .duty, who := "President or delegate", what := "transmit follow-up report to Congress within one year", when := "<= 1 year after committee public report", refs := [⟨UsLaw.Usc.T5.«s1005», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-3.75», "f", some 5⟩], quote := "a follow-up report required by sec." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.175», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "conduct annual comprehensive review of Federal advisory committees", refs := [⟨UsLaw.Usc.T5.«s1006», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-3.60», "a", some 0⟩], quote := "GSA is required to conduct an" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.175», "c", some 2⟩, rules := [{ kind := .duty, who := "advisory committee", what := "issue report at least annually on closed meetings", when := "at least annually", refs := [⟨UsLaw.Usc.T5.«s1009», "d", some 6⟩, ⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "advisory committees holding closed or partially" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.175», "d", some 3⟩, rules := [{ kind := .duty, who := "advisory committee", what := "file copies of advisory committee reports with Library of Congress", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s1012», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-3.175», "c", some 2⟩], quote := "must be filed with the Library" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.175», "e", some 4⟩, rules := [{ kind := .duty, who := "advisory committee", what := "retain official records for committee duration then process per law", quote := "Official records generated by or for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s102_3_180 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.180», "", none⟩, rules := [{ kind := .definition, who := "NAS", what := "includes NAE, NAM, and National Research Council", scope := "this subpart", refs := [⟨UsLaw.Usc.T5.«s1014», "", none⟩], quote := "NAS also includes the National Academy" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_3_185 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.185», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "use NAS or NAPA committee advice under agreement", exc := ["a/1", "a/2", "a/3"], refs := [⟨UsLaw.Cfr.T41.«s102-3.185», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-3.185», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-3.185», "a/3", some 3⟩], quote := "An agency may not use any" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.185», "a/1", some 1⟩, rules := [{ kind := .other, who := "committee", what := "not subject to actual management or control by Federal Government", refs := [⟨UsLaw.Cfr.T41.«s102-3.185», "a", some 0⟩], quote := "The committee was not subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.185», "a/2", some 2⟩, rules := [{ kind := .other, who := "NAS", what := "certifies substantial compliance with sec. 15(b) of the Act", refs := [⟨UsLaw.Cfr.T41.«s102-3.185», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s1014», "b", some 6⟩], quote := "the academy certifies that it has" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.185», "a/3", some 3⟩, rules := [{ kind := .other, who := "NAPA", what := "certifies substantial compliance with sec. 15(b)(1), (2), and (5)", refs := [⟨UsLaw.Cfr.T41.«s102-3.185», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s1014», "b/1", some 7⟩, ⟨UsLaw.Usc.T5.«s1014», "b/2", some 11⟩, ⟨UsLaw.Usc.T5.«s1014», "b/5", some 14⟩], quote := "the academy certifies that it has complied" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.185», "b", some 4⟩, rules := [{ kind := .prohibition, who := "agency", what := "manage or control specific procedures adopted by NAS or NAPA", refs := [⟨UsLaw.Usc.T5.«s1014», "", none⟩], quote := "Agencies must not manage or control" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.185», "c", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "enter into funding agreements with NAS or NAPA", refs := [⟨UsLaw.Cfr.T41.«s102-3.185», "c/1", some 6⟩, ⟨UsLaw.Cfr.T41.«s102-3.185», "c/2", some 7⟩], quote := "Agencies may enter into contracts, grants" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.185», "c/1", some 6⟩, rules := [{ kind := .other, who := "written certification", what := "academy adopted policies complying with sec. 15 of Act", refs := [⟨UsLaw.Cfr.T41.«s102-3.185», "c", some 5⟩, ⟨UsLaw.Usc.T5.«s1014», "", none⟩], quote := "The academy has adopted policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.185», "c/2", some 7⟩, rules := [{ kind := .other, who := "written certification", what := "policies and procedures substantially complied with in performing work", refs := [⟨UsLaw.Cfr.T41.«s102-3.185», "c", some 5⟩], quote := "these policies and procedures substantially have" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s102_3_190 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.190»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.190», "", none⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "separate and severable from one another", quote := "All provisions of this part are" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_3_25 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.25», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Federal Advisory Committee Act, 5 U.S.C. chapter 10", quote := "" },
-        { kind := .definition, who := "Administrator", what := "Administrator of General Services", quote := "" },
-        { kind := .definition, who := "Advisory committee", what := "group established or utilized for advice to President or agency", refs := [⟨UsLaw.Usc.T5.«s1001», "", none⟩], quote := "" },
-        { kind := .definition, who := "Agency", what := "same meaning as in 5 U.S.C. 551(1)", refs := [⟨UsLaw.Usc.T5.«s551», "1", some 0⟩], quote := "" },
-        { kind := .definition, who := "Agency head", what := "head of executive branch agency, department, commission, or designated delegate", quote := "" },
-        { kind := .definition, who := "Chairperson", what := "member serving in chairperson role on committee or subcommittee", quote := "" },
-        { kind := .definition, who := "Committee Management Officer", what := "individual designated by agency head under section 8(b) of Act", refs := [⟨UsLaw.Usc.T5.«s1007», "b", some 1⟩], quote := "" },
-        { kind := .definition, who := "Committee Management Secretariat", what := "organization established under section 7(a) of the Act", refs := [⟨UsLaw.Usc.T5.«s1006», "a", some 0⟩], quote := "" },
-        { kind := .definition, who := "Committee meeting", what := "gathering of advisory committee members to deliberate on advice", quote := "" },
-        { kind := .definition, who := "Committee member", what := "individual serving by appointment or invitation on committee or subcommittee", quote := "" },
-        { kind := .definition, who := "Committee staff", what := "person serving in support capacity who is not committee member", quote := "" },
-        { kind := .definition, who := "Designated Federal Officer", what := "individual designated by agency head under sections 10(e) and (f)", refs := [⟨UsLaw.Usc.T5.«s1009», "e", some 7⟩, ⟨UsLaw.Usc.T5.«s1009», "f", some 8⟩], quote := "" },
-        { kind := .definition, who := "Discretionary advisory committee", what := "advisory committee established or terminated within legal discretion of agency head", quote := "" },
-        { kind := .definition, who := "Independent Presidential advisory committee", what := "Presidential advisory committee not assigned to agency for support", quote := "" },
-        { kind := .definition, who := "Non-discretionary advisory committee", what := "advisory committee required by statute or Presidential directive", quote := "" },
-        { kind := .definition, who := "Presidential advisory committee", what := "advisory committee authorized by Congress or President to advise President", quote := "" },
-        { kind := .definition, who := "Subcommittee", what := "group reporting to advisory committee and not directly to agency", quote := "" },
-        { kind := .definition, who := "Utilized by", what := "committee over which President or Federal entity exercises management or control", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_3_35 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.35», "", none⟩, rules := [{ kind := .exemption, who := "subcommittee", what := "Act and part requirements do not apply", cond := ["subcommittee reports only to parent advisory committee"], quote := "" },
-        { kind := .duty, who := "head of the agency", what := "follow consultation process and document need under § 102-3.60(a)", cond := ["establishing subcommittee under discretionary committee", "not all members from parent committee"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_3_40 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "a", some 0⟩, rules := [{ kind := .exemption, who := "advisory committee", what := "not covered by Act or this part", cond := ["established or utilized by ODNI", "DNI determines national security exemption"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "b", some 1⟩, rules := [{ kind := .exemption, who := "committee", what := "not covered by Act or this part", cond := ["specifically exempted by statute"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "c", some 2⟩, rules := [{ kind := .exemption, who := "committee", what := "not covered by Act or this part", cond := ["created by non-Federal entities", "not managed or controlled by executive branch"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "d", some 3⟩, rules := [{ kind := .exemption, who := "group", what := "not covered by Act or this part", cond := ["attendees provide individual advice to Federal official"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "e", some 4⟩, rules := [{ kind := .exemption, who := "group", what := "not covered by Act or this part", cond := ["assembled to exchange facts or information with Federal official"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "f", some 5⟩, rules := [{ kind := .exemption, who := "committee", what := "not covered by Act or this part", cond := ["composed wholly of Federal, State, local, Tribal officials", "discussing shared programs"], refs := [⟨UsLaw.Usc.T2.«s1534», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "g", some 6⟩, rules := [{ kind := .exemption, who := "committee", what := "not covered by Act or this part", cond := ["composed wholly of full-time or permanent part-time Federal employees"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "h", some 7⟩, rules := [{ kind := .exemption, who := "local civic group", what := "not covered by Act or this part", cond := ["primary function renders public service regarding Federal program"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "i", some 8⟩, rules := [{ kind := .exemption, who := "group", what := "not covered by Act or this part", cond := ["established to advise State or local officials"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "j", some 9⟩, rules := [{ kind := .exemption, who := "committee", what := "not covered by Act or this part", cond := ["established to perform primarily operational functions"], exc := ["committee becomes primarily advisory in nature"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "k", some 10⟩, rules := [{ kind := .exemption, who := "meeting", what := "not covered by Act or this part", cond := ["individual rather than consensus advice is sought"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "l", some 11⟩, rules := [{ kind := .exemption, who := "public engagement", what := "not covered by Act or this part", cond := ["required by statute"], refs := [⟨UsLaw.Usc.T42.«s4321», "", none⟩, ⟨UsLaw.Usc.T42.«s6974», "b", some 1⟩, ⟨UsLaw.Usc.T33.«s1251», "e", some 11⟩, ⟨UsLaw.Usc.T42.«s300j–9», "", none⟩, ⟨UsLaw.Usc.T54.«s306108», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "m", some 12⟩, rules := [{ kind := .exemption, who := "meeting", what := "not covered by Act or this part", cond := ["with pre-existing non-governmental groups having formulated views"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.40», "n", some 13⟩, rules := [{ kind := .exemption, who := "meeting", what := "not covered by Act or this part", cond := ["agency provides views to or assists private sector"], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s102_3_45 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.45», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "cover procedures for advisory committee establishment, renewal, merger, and termination", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_3_5 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.5», "", none⟩, rules := [{ kind := .purpose, who := "this part", what := "establish minimum requirements for applying FACA to advisory committees", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_3_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.50», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.50», "a", some 0⟩, rules := [{ kind := .definition, who := "Required by statute", what := "committee established or directed by Congress (non-discretionary)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.50», "b", some 1⟩, rules := [{ kind := .definition, who := "Presidential authority", what := "committee established by Presidential directive (non-discretionary)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.50», "c", some 2⟩, rules := [{ kind := .definition, who := "Authorized by statute", what := "committee authorized but not directed by Congress (discretionary)", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.50», "d", some 3⟩, rules := [{ kind := .definition, who := "Agency authority", what := "committee established under general or authorizing statutes (discretionary)", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s102_3_55 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.55», "a", some 0⟩, rules := [{ kind := .effect, who := "advisory committee", what := "automatically terminates two years after establishment date", exc := ["§ 102-3.55(a)(1)", "§ 102-3.55(a)(2)", "§ 102-3.55(a)(3)", "§ 102-3.55(a)(4)"], refs := [⟨UsLaw.Cfr.T41.«s102-3.55», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-3.55», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-3.55», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-3.55», "a/4", some 4⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.55», "a/1", some 1⟩, rules := [{ kind := .effect, who := "advisory committee", what := "statutory authority provides different duration or termination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.55», "a/2", some 2⟩, rules := [{ kind := .power, who := "President or agency head", what := "terminate advisory committee earlier if purpose fulfilled", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.55», "a/3", some 3⟩, rules := [{ kind := .power, who := "President or agency head", what := "terminate advisory committee earlier if no longer carrying out purpose", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.55», "a/4", some 4⟩, rules := [{ kind := .power, who := "President or agency head", what := "renew or reestablish advisory committee in accordance with § 102-3.60", when := "within 2 years of establishment", refs := [⟨UsLaw.Cfr.T41.«s102-3.60», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.55», "b", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "notify Secretariat of effective date of committee termination", when := "advisory committee terminates", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s102_3_60 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head", what := "consult with Secretariat and provide approved public interest determination", cond := ["establishing, renewing, reestablishing, or merging discretionary committee"], refs := [⟨UsLaw.Cfr.T41.«s102-3.60», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-3.60», "a/2", some 5⟩, ⟨UsLaw.Cfr.T41.«s102-3.60», "a/3", some 6⟩, ⟨UsLaw.Cfr.T41.«s102-3.60», "a/4", some 7⟩, ⟨UsLaw.Cfr.T41.«s102-3.60», "a/5", some 8⟩, ⟨UsLaw.Cfr.T41.«s102-3.60», "a/6", some 9⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "a/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "b/1", some 11⟩, rules := [{ kind := .procedure, who := "agency", what := "consider potential recommendation impacts and ensure needed expertise during recruitment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.60», "b/2", some 12⟩, rules := [{ kind := .procedure, who := "agency", what := "conduct broad outreach for fairly balanced advisory committee membership", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s102_3_65 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.65», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "publish Federal Register notice when discretionary advisory committee formed or merged", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.65», "a", some 0⟩, rules := [{ kind := .power, who := "Secretariat", what := "provide assessment to agency and OMB on public interest", when := "after receiving determination and information under § 102-3.60(a)", refs := [⟨UsLaw.Cfr.T41.«s102-3.60», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "agency", what := "publish Federal Register notice including determination and any Secretariat assessment", when := "after receiving assessment or notice none produced", refs := [⟨UsLaw.Cfr.T41.«s102-3.60», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.65», "b", some 1⟩, rules := [{ kind := .procedure, who := "required notice", what := "appear at least 7 calendar days before charter filed", exc := ["Secretariat approves shorter time in exceptional circumstances"], amt := "7 calendar days", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s102_3_70 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.70», "", none⟩, rules := [{ kind := .prohibition, who := "advisory committee", what := "meet or take action until charter filed", refs := [⟨UsLaw.Cfr.T41.«s102-3.70», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-3.70», "b", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.70», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "file charter with agency head, congressional committees, LC, Secretariat, OMB", cond := ["amending, establishing, renewing, reestablishing discretionary committee"], refs := [⟨UsLaw.Cfr.T41.«s102-3.70», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-3.70», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-3.70», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-3.70», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s102-3.70», "a/5", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.70», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.70», "a/2", some 2⟩, rules := [{ kind := .effect, who := "advisory committee", what := "filing date with congressional committees constitutes official date of establishment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.70», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.70», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.70», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.70», "b", some 6⟩, rules := [{ kind := .effect, who := "Presidential advisory committee", what := "establishment, renewal, merger, or reestablishment date is Secretariat filing date", refs := [⟨UsLaw.Cfr.T41.«s102-3.70», "a", some 0⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s102_3_75 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "a", some 0⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain official designation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "b", some 1⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain legal authority permitting establishment", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "c", some 2⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain objectives and scope of activities", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "d", some 3⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "describe duties and specify authority for non-advisory functions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "e", some 4⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "identify agency or Federal officer receiving recommendations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "f", some 5⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "identify support agency and reporting entity under section 6(b)", refs := [⟨UsLaw.Usc.T5.«s1005», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "g", some 6⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain estimated annual operating costs broken down per § 102-3.60(a)", refs := [⟨UsLaw.Cfr.T41.«s102-3.60», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "h", some 7⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain estimated number and frequency of meetings", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "i", some 8⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain period of time necessary to carry out purpose", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "j", some 9⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain planned termination date if less than two years", amt := "2 years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "k", some 10⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain member count, expertise required, and member designations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "l", some 11⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain whether subcommittees may be created and by whom", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.75», "m", some 12⟩, rules := [{ kind := .duty, who := "advisory committee charter", what := "contain date charter is filed under § 102-3.70", refs := [⟨UsLaw.Cfr.T41.«s102-3.70», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s102_3_80 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.80», "", none⟩, rules := [{ kind := .effect, who := "amending charter", what := "does not constitute renewal of advisory committee under § 102-3.60", refs := [⟨UsLaw.Cfr.T41.«s102-3.60», "", none⟩], quote := "" },
-        { kind := .duty, who := "agency head", what := "amend charter of advisory committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.80», "a", some 0⟩, rules := [{ kind := .duty, who := "agency head or chairperson", what := "amend charter affected by statute or directive and file under § 102-3.70", when := "authorizing language changed", refs := [⟨UsLaw.Cfr.T41.«s102-3.70», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.80», "b", some 1⟩, rules := [{ kind := .duty, who := "agency head", what := "amend discretionary committee charter and file under § 102-3.70", when := "charter inaccurate, obsolete, changed, or committees merged", refs := [⟨UsLaw.Cfr.T41.«s102-3.70», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.80», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "post announcement and copy of charter amendment on committee website", quote := "" },
-        { kind := .duty, who := "agency", what := "publish notice of charter amendment in Federal Register", cond := ["advisory committee website is not available"], exc := ["non-discretionary committee amended by legislation or directive"], quote := "" },
-        { kind := .permission, who := "agency", what := "publish Federal Register notice and post on website concurrently with filing", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s102_3_90 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.90», "", none⟩, rules := [{ kind := .purpose, who := "this subpart", what := "outline responsibilities and functions under FACA for GSA and officials", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_3_95 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-3.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.95», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.95», "a", some 0⟩, rules := [{ kind := .procedure, who := "agency", what := "identify requirements and ensure adequate support before establishing committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.95», "b", some 1⟩, rules := [{ kind := .procedure, who := "agency", what := "practice openness and create public-facing websites", refs := [⟨UsLaw.Usc.T5.«s1009», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-3.95», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "keep records fully disclosing budgeted amounts and detailed committee expenditures", quote := "" },
-        { kind := .procedure, who := "agency", what := "provide accurate annual committee expenditure information and justifications on website", cond := ["committee has website"], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s102_33_10 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.10», "a", some 0⟩, rules := [{ kind := .other, who := "executive agencies", what := "see §§ 102-2.60 through 102-2.110 regarding deviations", refs := [⟨UsLaw.Cfr.T41.«s102-2.60», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-2.110», "", none⟩], quote := "See §§ 102-2.60 through 102-2.110" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.10», "b", some 1⟩, rules := [{ kind := .prohibition, who := "General Services Administration", what := "must not grant deviations from OMB Circular A-126", quote := "may not grant deviations from the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_33_100 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.100», "a", some 0⟩, rules := [{ kind := .exemption, who := "Armed Forces", what := "exempt from establishing Flight Program Standards", quote := "Armed Forces (including the U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.100», "b", some 1⟩, rules := [{ kind := .exemption, who := "Intelligence Community agencies", what := "exempt from establishing Flight Program Standards", quote := "Agencies in the Intelligence Community;" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.100», "c", some 2⟩, rules := [{ kind := .exemption, who := "non-executive loanees", what := "exempt from establishing Flight Program Standards", exc := ["conducting official Government business", "loan agreement requires compliance"], refs := [⟨UsLaw.Cfr.T41.«s102-33.105», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-33.135», "", none⟩], quote := "Entities outside the executive branch when" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.100», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.100», "c/2", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s102_33_105 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.105», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "publish and comply with Flight Program Standards", quote := "write, publish, implement, and comply" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.105», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.105», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.105», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.105», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.105», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.105», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.105», "g", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s102_33_110 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.110», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish management structure for flight program", quote := "A management structure overseeing operations," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.110», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish guidance on flight personnel roles and authority", quote := "Guidance on roles, responsibilities, and authority" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s102_33_115 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish qualifications and currency requirements", quote := "Qualifications and currency requirements for pilots," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish duty and flight time limitations", quote := "Duty and flight time limitations for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "c", some 2⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish tracking procedures for time, training, medicals", quote := "Procedures to track flight time, duty" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "d", some 3⟩, rules := [{ kind := .duty, who := "executive agencies", what := "require compliance with safety and operational bulletins", quote := "Compliance with safety notices and operational" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "e", some 4⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish flight-following procedures for lost aircraft", quote := "Flight-following procedures for lost or downed" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "f", some 5⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish disclosure statement for personnel flying", quote := "Disclosure statement for crewmembers and qualified" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "g", some 6⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish flight manifest requirements", quote := "Manifest with full names, contact info," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "h", some 7⟩, rules := [{ kind := .duty, who := "executive agencies", what := "retain manifest changes for two years", quote := "Documentation and retention of manifest changes" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "i", some 8⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish procedures to reconcile and test manifests", quote := "Procedures to reconcile manifests and test" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "j", some 9⟩, rules := [{ kind := .duty, who := "executive agencies", what := "retain weight, balance, and cargo manifest for 30 days", quote := "Weight, balance, and cargo-loading manifest" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "k", some 10⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish emergency procedures and equipment", quote := "Emergency procedures and equipment for specific" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "l", some 11⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish ALSE inspection and serviceability procedures", quote := "ALSE inspection and serviceability procedures; and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.115», "m", some 12⟩, rules := [{ kind := .duty, who := "executive agencies", what := "require pre-flight risk assessments", quote := "Pre-flight risk assessment, including weather," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s102_33_120 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish tracking procedures for maintenance duty and training", quote := "Procedures to record and track duty" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish aircraft maintenance and inspection program", quote := "Aircraft maintenance and inspection programs that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "c", some 7⟩, rules := [{ kind := .duty, who := "executive agencies", what := "require compliance with safety notices, directives, bulletins", quote := "Compliance with owning-agency or military safety" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "d", some 8⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish procedures for inoperable instruments and equipment", quote := "Procedures for operating aircraft with inoperable" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "e", some 9⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish technical support and engineering documentation", quote := "Technical support, including appropriate engineering" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "f", some 10⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish quality control system for replacement parts", quote := "A quality control system to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.120», "g", some 11⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish tracking procedures for maintenance and life-limited parts", quote := "Procedures for recording and tracking maintenance" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s102_33_125 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.125», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish training standards for flight personnel", quote := "establish or require training standards, including" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_130 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish or require compliant safety management system", refs := [⟨UsLaw.Cfr.T41.«s102-33.130», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-33.130», "a/2", some 4⟩], quote := "establish or require the following aviation safety" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/2/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/2/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "a/2/v", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "b", some 10⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish or require risk management procedures", quote := "Risk management procedures that identify and reduce" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "c", some 11⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish policies requiring independent inspectors to verify compliance", quote := "Policies requiring independent inspectors to verify" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "d", some 12⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish procedures allowing reprisal-free reporting of unsafe operations", quote := "Procedures allowing reprisal-free reporting" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "e", some 13⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish system to collect and report accident data", refs := [⟨UsLaw.Cfr.T41.«s102-33.270», "", none⟩], quote := "A system to collect and report information" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "f", some 14⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish policies identifying clear standards for acceptable behavior", quote := "Policies that identify clear standards" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "g", some 15⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish security program with specified components", refs := [⟨UsLaw.Cfr.T41.«s102-33.130», "g/1", some 16⟩, ⟨UsLaw.Cfr.T41.«s102-33.130», "g/2", some 17⟩, ⟨UsLaw.Cfr.T41.«s102-33.130», "g/3", some 18⟩, ⟨UsLaw.Cfr.T41.«s102-33.130», "g/4", some 19⟩, ⟨UsLaw.Cfr.T41.«s102-33.130», "g/5", some 20⟩, ⟨UsLaw.Cfr.T41.«s102-33.130», "g/6", some 21⟩], quote := "A security program that includes" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "g/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "g/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "g/3", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "g/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "g/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.130», "g/6", some 21⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s102_33_135 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.135», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.135», "a/1", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish policy ensuring compliance with NTSB and GSA reporting", refs := [⟨UsLaw.Cfr.T41.«s102-33.270», "", none⟩], quote := "A policy ensuring compliance with NTSB" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.135», "a/2", some 2⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish accident response plan with exercises and hazard identification", quote := "An accident/incident response plan based" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.135», "a/3", some 3⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish procedures for participating in and conducting accident investigations", quote := "Procedures for participating in NTSB investigations" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.135», "a/4", some 4⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish investigation training for personnel involved in investigations", quote := "Accident/incident investigation training for personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.135», "a/5", some 5⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish procedures for disseminating disaster benefit eligibility information", quote := "Procedures for disseminating, in the event" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.135», "b", some 6⟩, rules := [{ kind := .effect, who := "this section", what := "does not supersede 49 CFR parts 830 and 831", quote := "This section does not supersede 49" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s102_33_140 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.140», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.140», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "justify acquisitions to support aviation program", quote := "Justify acquisitions to support the agency's" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.140», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "justify use of Government aircraft over alternatives", quote := "Justify the use of Government aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.140», "c", some 2⟩, rules := [{ kind := .duty, who := "executive agencies", what := "develop variable cost rate for each aircraft or type", quote := "Develop a variable cost rate" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.140», "d", some 3⟩, rules := [{ kind := .duty, who := "executive agencies", what := "recover costs of operating Government aircraft", quote := "Recover the costs of operating Government" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.140», "e", some 4⟩, rules := [{ kind := .duty, who := "executive agencies", what := "determine cost effectiveness of aircraft programs", quote := "Determine the cost effectiveness of various" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.140», "f", some 5⟩, rules := [{ kind := .duty, who := "executive agencies", what := "accumulate aircraft program costs per CAG procedures", quote := "Accumulate aircraft program costs following" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s102_33_145 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.145», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "use automated system to track aircraft costs", cond := ["owning Federal aircraft or operating bailed aircraft"], quote := "you must use an automated system" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.145», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "keep records sufficient for FAIRS reporting", cond := ["using only CAS aircraft"], refs := [⟨UsLaw.Cfr.T41.«s102-33.260», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-33.265», "", none⟩], quote := "must keep records sufficient for FAIRS" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_33_15 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "", none⟩, rules := [{ kind := .definition, who := "Acquisition date", what := "date acquiring executive agency took responsibility for aircraft", quote := "Acquisition date means the date that" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "1", some 0⟩, rules := [{ kind := .definition, who := "Bailed aircraft", what := "aircraft owned by one agency, operated by another", quote := "Bailed aircraft: aircraft owned by one" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "2", some 1⟩, rules := [{ kind := .definition, who := "Borrowed aircraft", what := "non-executive agency aircraft used without compensation", quote := "Borrowed aircraft: aircraft owned by a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "3", some 2⟩, rules := [{ kind := .definition, who := "Forfeited aircraft", what := "aircraft seized through legal process", quote := "Forfeited aircraft: aircraft seized by the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "4", some 3⟩, rules := [{ kind := .definition, who := "Loaned aircraft", what := "executive agency aircraft in non-executive agency custody", quote := "Loaned aircraft: aircraft owned by an" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "5", some 4⟩, rules := [{ kind := .definition, who := "Owned aircraft", what := "aircraft title held by executive agency", quote := "Owned aircraft: aircraft title held by an" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "5/i", some 5⟩, rules := [{ kind := .definition, who := "Leased aircraft", what := "leased for exclusive use for agreed period", quote := "Leased aircraft for exclusive use for" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "5/ii", some 6⟩, rules := [{ kind := .definition, who := "Capital lease aircraft", what := "leasing agency holds option to take title", quote := "Capital lease aircraft for which the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "5/iii", some 7⟩, rules := [{ kind := .definition, who := "Charter aircraft", what := "hired for one-time exclusive use specifying performance", quote := "Charter aircraft for hire under a" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "5/iv", some 8⟩, rules := [{ kind := .definition, who := "Rental aircraft", what := "commercially obtained with exclusive use for period", quote := "Rental aircraft obtained commercially under an" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "5/v", some 9⟩, rules := [{ kind := .definition, who := "Contracting for full services", what := "full-service contract aircraft included as Government aircraft", quote := "Contracting for full services; or" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.15», "5/vi", some 10⟩, rules := [{ kind := .definition, who := "Related aviation services", what := "commercial contract aviation services excluding support of Federal", quote := "Obtaining related aviation services by commercial" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "", none⟩, rules := [{ kind := .definition, who := "agency head", what := "highest official of a Federal agency", quote := "Agency head means the highest official" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "3", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "4", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "5", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "6", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "8", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "9", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "10", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.35», "11", some 10⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s102_33_150 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.150»,
+noncomputable def c_s102_34_40 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.40»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.150», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.150», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "justify owning and operating aircraft using specified OMB procedures", when := "after holding Federal aircraft for five years", quote := "Justify owning and operating the aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.150», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "review continuing need and cost-effectiveness every five years", when := "every five years", quote := "Review the continuing need for each" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.40», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.40», "a/1", some 1⟩, rules := [{ kind := .duty, who := "executive agencies operating domestic fleets", what := "obtain minimum size motor vehicle necessary", refs := [⟨UsLaw.Cfr.T41.«s102-34.40», "a", some 0⟩], quote := "Obtain the minimum size of motor" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.40», "a/2", some 2⟩, rules := [{ kind := .duty, who := "executive agencies operating domestic fleets", what := "obtain motor vehicles achieving maximum fuel efficiency", refs := [⟨UsLaw.Cfr.T41.«s102-34.40», "a", some 0⟩], quote := "Obtain motor vehicles that achieve maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.40», "a/3", some 3⟩, rules := [{ kind := .duty, who := "executive agencies operating domestic fleets", what := "limit vehicle size and equipment to essential", refs := [⟨UsLaw.Cfr.T41.«s102-34.40», "a", some 0⟩], quote := "Limit motor vehicle body size, engine" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.40», "a/4", some 4⟩, rules := [{ kind := .duty, who := "executive agencies operating domestic fleets", what := "obtain midsize or smaller sedans", exc := ["used by President or Vice President", "security and highly essential needs"], refs := [⟨UsLaw.Cfr.T41.«s102-34.40», "a", some 0⟩], quote := "obtain midsize or smaller sedans" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.40», "a/5", some 5⟩, rules := [{ kind := .duty, who := "executive agencies operating domestic fleets", what := "obtain large sedans only when essential", refs := [⟨UsLaw.Cfr.T41.«s102-34.40», "a", some 0⟩], quote := "Obtain large sedans only when such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.40», "b", some 6⟩, rules := [{ kind := .duty, who := "agencies", what := "establish and document vehicle allocation methodology", quote := "Agencies must establish and document a" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.40», "c", some 7⟩, rules := [{ kind := .exemption, who := "motor vehicles exempted by law", what := "subpart does not apply", quote := "This subpart does not apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s102_33_155 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.155»,
+noncomputable def c_s102_34_5 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.155», "a", some 0⟩, rules := [{ kind := .power, who := "executive agencies", what := "recover aircraft operating costs for supporting other agencies", refs := [⟨UsLaw.Usc.T31.«s1535», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-33.155», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-33.155», "a/2", some 2⟩], quote := "you may need to recover aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.155», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.155», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.155», "b", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s102_33_160 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.160», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "document all flights and retain documentation for two years", refs := [⟨UsLaw.Cfr.T41.«s102-33.160», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-33.160», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-33.160», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-33.160», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-33.160», "e", some 4⟩, ⟨UsLaw.Cfr.T41.«s102-33.160», "f", some 5⟩, ⟨UsLaw.Cfr.T41.«s102-33.160», "g", some 6⟩], quote := "you must document all flights and" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.160», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.160», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.160», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.160», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.160», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.160», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.160», "g", some 6⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s102_33_165 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.165», "a", some 0⟩, rules := [{ kind := .prohibition, who := "executive agencies", what := "carry passengers on aircraft not operated per 14 CFR", quote := "may carry passengers only on aircraft" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.165», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agency", what := "justify passengers' presence on Government aircraft", scope := "certain kinds of travel", quote := "your agency must justify passengers' presence" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_33_170 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.170», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "manage aircraft parts through proper storage, maintenance, and recordkeeping", quote := "You must manage aircraft parts by" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_175 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.175», "", none⟩, rules := [{ kind := .permission, who := "executive agencies", what := "use dual-use military FSCAP on non-military aircraft", cond := ["inspected and approved by FAA"], quote := "You may use dual-use military FSCAP" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_180 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.180», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "hold, update, and transfer documentation for life-limited parts and FSCAP", quote := "hold and update the documentation that" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_185 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.185», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "determine if aircraft or parts are excess before disposal", when := "before disposing of aircraft or parts", quote := "determine if they are excess to" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_190 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.190»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.190», "", none⟩, rules := [{ kind := .permission, who := "executive agencies", what := "report excess or replace operational and non-operational aircraft", quote := "You may report as excess, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_195 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.195»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.195», "a", some 0⟩, rules := [{ kind := .definition, who := "declassified aircraft", what := "a set of parts for ground use only", quote := "A declassified aircraft is no longer" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.195», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "retain documentation and traceability for replacement parts under FSC", quote := "Retain documentation and traceability for all" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.195», "c", some 2⟩, rules := [{ kind := .duty, who := "executive agencies", what := "follow property disposal regulations for remaining declassified aircraft property", quote := "you must follow the property disposal" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.5», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "comply with entire part for owned or leased motor vehicles", quote := "Executive agencies must comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.5», "b", some 1⟩, rules := [{ kind := .other, who := "home-to-work transportation rules", what := "applies to Federal employees excluding Congress, Architect, and DC government", quote := "applies to Federal agency employees in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.5», "c", some 2⟩, rules := [{ kind := .other, who := "General Services Administration", what := "publishes customer service guides at designated website", quote := "Implementing guidance and related policies are" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s102_33_20 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.20»,
+noncomputable def c_s102_34_55 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.55»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "acquire, manage, and dispose of aircraft and CAS", quote := "Acquire, manage, and dispose of Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "b/1", some 2⟩, rules := [{ kind := .duty, who := "executive agencies", what := "document and report types and numbers of aircraft", quote := "Types and numbers of your Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "b/2", some 3⟩, rules := [{ kind := .duty, who := "executive agencies", what := "document and report acquisition and operation costs", quote := "Costs of acquiring and operating Government" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "b/3", some 4⟩, rules := [{ kind := .duty, who := "executive agencies", what := "document and report time of aircraft use", quote := "Amount of time of use of" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "b/4", some 5⟩, rules := [{ kind := .duty, who := "executive agencies", what := "document and report accidents and incidents", quote := "Accidents and incidents involving Government aircraft;" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "c", some 6⟩, rules := [{ kind := .duty, who := "executive agencies", what := "ensure aircraft used only for official Government business", quote := "Ensure that Government aircraft are used" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "d", some 7⟩, rules := [{ kind := .duty, who := "executive agencies", what := "ensure all aircraft passengers are authorized", quote := "Ensure all passengers on your agency's" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.20», "e", some 8⟩, rules := [{ kind := .duty, who := "executive agencies", what := "appoint SAMO by letter to GSA", exc := ["only occasionally rent aircraft for specific"], refs := [⟨UsLaw.Cfr.T41.«s102-33.25», "", none⟩], quote := "Appoint a SAMO by sending a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s102_33_200 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.200», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "comply with documentation procedures if disposing parts-installed aircraft", refs := [⟨UsLaw.Cfr.T41.«s102-33.175», "", none⟩], quote := "You must comply with the documentation" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_205 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.205», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report inventory change to FAIRS", when := "when reporting excess or replacing aircraft", quote := "you must report the change in" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.205», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report disposal method, date, and recipient to FAIRS", when := "within 14 calendar days of disposal", amt := "14 calendar days", refs := [⟨UsLaw.Cfr.T41.«s102-33.205», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-33.205», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-33.205», "b/3", some 4⟩], quote := "you must report" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.205», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.205», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.205», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s102_33_210 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.210», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.210», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "reassign excess aircraft within agency", cond := ["sub-agency can use them"], quote := "Reassign them within your agency if" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.210», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report excess aircraft to GSA", cond := ["no sub-agencies can use them"], quote := "Report them as excess property to" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s102_33_215 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.215», "", none⟩, rules := [{ kind := .power, who := "executive agencies", what := "exchange or sell aircraft to executive agency or SASP", quote := "Exchange/sell an aircraft to another executive" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_220 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.220», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "include required warning disclaimer in non-certificated aircraft offering", when := "when exchanging or selling non-certificated aircraft", quote := "offering must include the following statement" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_225 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.225», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report aircraft information to GSA", cond := ["executive agency owns, bails, borrows, leases, or contracts aircraft"], refs := [⟨UsLaw.Cfr.T41.«s102-33.225», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-33.225», "b", some 1⟩], quote := "You must report information to GSA" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.225», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.225», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s102_33_230 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.230», "", none⟩, rules := [{ kind := .exemption, who := "Armed Forces and Intelligence Community", what := "exempt from reporting aircraft information to GSA", refs := [⟨UsLaw.Cfr.T41.«s102-33.230», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-33.230», "b", some 1⟩], quote := "exempt from the requirement to report" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.230», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.230», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s102_33_235 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.235»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.235», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report inventory, cost, utilization, accident, and OMB study data", refs := [⟨UsLaw.Cfr.T41.«s102-33.235», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-33.235», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-33.235», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-33.235», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-33.235», "e", some 4⟩], quote := "Report the following to GSA via" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.235», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.235», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.235», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.235», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.235», "e", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s102_33_240 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.240», "", none⟩, rules := [{ kind := .definition, who := "FAIRS", what := "secure website operated by GSA collecting aircraft inventory and usage data", quote := "FAIRS, is a secure website operated" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_245 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.245»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.245», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report Federal aircraft inventory changes within 14 calendar days", amt := "14 calendar days", quote := "Report any changes in your Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.245», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report cost and utilization data to FAIRS quarterly", when := "end of each fiscal quarter", quote := "Report cost and utilization data to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s102_33_25 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "a", some 0⟩, rules := [{ kind := .duty, who := "SAMOs", what := "represent agency views to ICAP and vote", quote := "Represent the agency's views to the" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "b", some 1⟩, rules := [{ kind := .duty, who := "SAMOs", what := "contribute policy expertise to ICAP", quote := "Contribute technical and operational policy expertise" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "c", some 2⟩, rules := [{ kind := .duty, who := "SAMOs", what := "serve as designated approving official for FAIRS", cond := ["agency elects one person for both roles"], exc := ["DoD"], quote := "Serve as the designated approving official" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "d", some 3⟩, rules := [{ kind := .duty, who := "SAMOs", what := "appoint agency representatives to ICAP subcommittees", quote := "Appoint representatives of the agency as" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "e/1", some 5⟩, rules := [{ kind := .other, who := "SAMO", what := "should have experience as pilot or crew", quote := "Experience as a pilot or crew" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "e/2", some 6⟩, rules := [{ kind := .other, who := "SAMO", what := "should have management experience in aviation operations", quote := "Management experience within an aviation operations" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "f", some 7⟩, rules := [{ kind := .duty, who := "executive agencies", what := "designate official to certify FAIRS reports", exc := ["Armed Forces", "U.S. Coast Guard"], quote := "Designate an official (by letter to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "g", some 8⟩, rules := [{ kind := .duty, who := "SAMOs", what := "appoint agency representatives to ICAP subcommittees", quote := "Appoint representatives of the agency as members" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "h", some 9⟩, rules := [{ kind := .duty, who := "executive agencies", what := "ensure internal policies consistent with named circulars", quote := "Ensure that your agency's internal policies" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "h/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "h/i/1", some 11⟩, rules := [{ kind := .duty, who := "executive agencies", what := "establish aviation program complying with Circular A-126", cond := ["only hire aircraft occasionally", "agency chooses option 1"], quote := "Establish an aviation program that complies" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.25», "h/i/2", some 12⟩, rules := [{ kind := .duty, who := "executive agencies", what := "hire aircraft through policy-compliant aviation program", cond := ["only hire aircraft occasionally", "agency chooses option 2"], quote := "Hire those aircraft through an agency" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s102_33_250 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.250», "", none⟩, rules := [{ kind := .definition, who := "Federal inventory data", what := "operational and non-operational aircraft and UAS owned, bailed, borrowed, or loaned", quote := "Federal inventory data includes information on" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_255 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.255»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.255», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "send declassification approval request letter to GSA", refs := [⟨UsLaw.Cfr.T41.«s102-33.255», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-33.255», "a/2", some 2⟩], quote := "you must send a letter to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.255», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.255», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.255», "b", some 3⟩, rules := [{ kind := .permission, who := "executive agencies", what := "declassify and remove aircraft from inventory", cond := ["lost, destroyed, or non-operational and agency retains it"], quote := "you may declassify it and remove" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s102_33_260 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.260», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report costs and flight hours for Federal aircraft", refs := [⟨UsLaw.Cfr.T41.«s102-33.260», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-33.260», "c", some 2⟩], quote := "You must report costs and flight" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.260», "b", some 1⟩, rules := [{ kind := .exemption, who := "Armed Forces and Intelligence Community", what := "exempt from reporting Federal aircraft cost and utilization data", quote := "excluding the Armed Forces and Intelligence" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.260», "c", some 2⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report loaned aircraft data", cond := ["Federal funds were used"], quote := "Report data for loaned aircraft only" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.55», "a", some 0⟩, rules := [{ kind := .duty, who := "each executive agency", what := "meet fleet average fuel economy standards", when := "as of January 1 each fiscal year", refs := [⟨UsLaw.Usc.T49.«s32917», "", none⟩, ⟨UsLaw.Usc.T49.«s32902», "b", some 1⟩], quote := "require that each executive agency meet" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.55», "b", some 1⟩, rules := [{ kind := .other, who := "GSA", what := "provide guidance on fuel economy standards", quote := "Guidance on fleet average fuel economy" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.55», "c", some 2⟩, rules := [{ kind := .exemption, who := "military, law enforcement, or emergency rescue vehicles", what := "this section does not apply", quote := "This section does not apply to" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s102_33_265 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.265»,
+noncomputable def c_s102_34_90 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.90»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report CAS cost and utilization data", exc := ["Armed Forces or Intelligence Community"], refs := [⟨UsLaw.Cfr.T41.«s102-33.265», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-33.265», "a/2", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-33.265», "a/3", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-33.265», "a/4", some 4⟩, ⟨UsLaw.Cfr.T41.«s102-33.265», "b", some 5⟩], quote := "must report CAS cost and utilization" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.265», "c", some 8⟩, rules := [{ kind := .prohibition, who := "executive agencies", what := "report CAS used to support Federal owned aircraft", quote := "Do not report CAS used to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s102_33_270 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.270»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.270», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "report NTSB-reportable accidents and incidents to GSA", when := "within 14 days", amt := "14 days", quote := "Report all NTSB-reportable aviation accidents" }] }],
-    worded := [none] }
-
-noncomputable def c_s102_33_275 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.275»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.275», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "develop performance indicators to measure aviation program objectives", refs := [⟨UsLaw.Cfr.T41.«s102-33.275», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-33.275», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-33.275», "c", some 2⟩], quote := "Your agency must develop performance indicators" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.275», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.275», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.275», "c", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.90», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.90», "a", some 0⟩, rules := [{ kind := .duty, who := "Government motor vehicles", what := "display “For Official Use Only”", exc := ["exempted under this subpart"], refs := [⟨UsLaw.Cfr.T41.«s102-34.90», "", none⟩], quote := "“For Official Use Only”" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.90», "b", some 1⟩, rules := [{ kind := .duty, who := "Government motor vehicles", what := "display “U.S. Government”", exc := ["exempted under this subpart"], refs := [⟨UsLaw.Cfr.T41.«s102-34.90», "", none⟩], quote := "“U.S. Government”" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.90», "c", some 2⟩, rules := [{ kind := .duty, who := "Government motor vehicles", what := "display identification identifying owning agency", exc := ["exempted under this subpart"], refs := [⟨UsLaw.Cfr.T41.«s102-34.90», "", none⟩], quote := "Identification that readily identifies the agency" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s102_33_30 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.30»,
+noncomputable def c_s102_34_95 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-34.95»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.30», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.30», "a", some 0⟩, rules := [{ kind := .duty, who := "General Services Administration", what := "maintain single office publishing Governmentwide aircraft policy", quote := "A single office to carry out" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.30», "b", some 1⟩, rules := [{ kind := .duty, who := "General Services Administration", what := "maintain interagency committee on Government aircraft management", quote := "An interagency committee, whose members represent" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.30», "c", some 2⟩, rules := [{ kind := .duty, who := "General Services Administration", what := "maintain management information system for aircraft reporting", quote := "A management information system to collect," }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.30», "d", some 3⟩, rules := [{ kind := .duty, who := "General Services Administration", what := "establish performance indicators, policy recommendations, and guidance", quote := "A set of performance indicators, policy" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-34.95», "", none⟩, rules := [{ kind := .duty, who := "agencies", what := "use US Government license plates on vehicles", exc := ["exempted under this subpart"], quote := "U.S. Government license plates must be" },
+        { kind := .prohibition, who := "anyone", what := "use US plates on non-Government vehicles", quote := "may not be used on motor" },
+        { kind := .permission, who := "domestic fleets", what := "obtain US Government license plates from UNICOR", quote := "domestic fleets may be obtained from" },
+        { kind := .duty, who := "each agency", what := "execute MOU addendum before ordering license plates", when := "before ordering license plates", quote := "Each agency must execute an addendum" },
+        { kind := .effect, who := "US Government license plates", what := "numbers preceded by owning agency letter code", quote := "license plate design will have numbers" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_35_10 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-35.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.10», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "screen personal property internally before excess reporting", quote := "must first be offered for use" },
+        { kind := .duty, who := "agency", what := "report unneeded property as excess to GSA", cond := ["not needed internally"], quote := "agency must report the property as" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.10», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "declare property surplus and offer for donation", cond := ["no Federal agencies request excess property"], quote := "GSA declares the property to be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.10», "c", some 2⟩, rules := [{ kind := .duty, who := "agency or GSA", what := "offer surplus property for competitive public sale", cond := ["not selected for donation"], quote := "offered for sale to the public" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.10», "d", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "abandon, destroy, or donate property to public", cond := ["determined to have no commercial value"], quote := "you may dispose of the property" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s102_35_15 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-35.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.15», "", none⟩, rules := [{ kind := .effect, who := "provisions in parts 102-36 through 102-42", what := "subject to deviation with adequate justification", exc := ["mandated by statute"], refs := [⟨UsLaw.Cfr.T41.«s102-39.20», "a/2", some 7⟩, ⟨UsLaw.Cfr.T41.«s102-39.30», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-2.60», "", none⟩], quote := "All provisions in parts 102-36 through" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_35_20 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-35.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.20», "", none⟩, rules := [{ kind := .definition, who := "Accountability", what := "ability to account for personal property by audit trail", scope := "/us/cfr/t41/c102/scB", quote := "Accountability means the ability to account" },
+        { kind := .definition, who := "Acquire", what := "to procure or otherwise obtain personal property", scope := "/us/cfr/t41/c102/scB", quote := "Acquire means to procure or otherwise" },
+        { kind := .definition, who := "Acquisition cost", what := "original purchase price of an item", scope := "/us/cfr/t41/c102/scB", quote := "Acquisition cost means the original purchase" },
+        { kind := .definition, who := "Allocation", what := "process by which GSA identifies excess/surplus property recipient", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Cfr.T41.«s102-36.140», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-37.40», "", none⟩], quote := "Allocation means the process by which" },
+        { kind := .definition, who := "Ammunition", what := "ammunition or cartridge components for firearm under referenced statute", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Usc.T18.«s921», "a/17", some 31⟩], quote := "Ammunition as defined in 18 U.S.C." },
+        { kind := .definition, who := "Ammunition components", what := "individual parts of ammunition", scope := "/us/cfr/t41/c102/scB", quote := "Ammunition components mean the individual parts" },
+        { kind := .definition, who := "Auction", what := "competitive sale where bidder bid amounts are disclosed", scope := "/us/cfr/t41/c102/scB", quote := "Auction means a competitive sale where" },
+        { kind := .definition, who := "Bid", what := "response to offer to sell binding bidder to terms", scope := "/us/cfr/t41/c102/scB", quote := "Bid means a response to an" },
+        { kind := .definition, who := "Bidder", what := "any entity responding to an offer to sell", scope := "/us/cfr/t41/c102/scB", quote := "Bidder means any entity that is" },
+        { kind := .definition, who := "Biologicals", what := "hazardous materials associated with products/operations of applied biology", scope := "/us/cfr/t41/c102/scB", quote := "Biologicals means hazardous materials associated with" },
+        { kind := .definition, who := "Cannibalization", what := "removing serviceable parts from one item to another", scope := "/us/cfr/t41/c102/scB", quote := "Cannibalization means to remove serviceable parts" },
+        { kind := .definition, who := "Combat material", what := "arms, ammunition, and implements of war on munitions list", scope := "/us/cfr/t41/c102/scB", quote := "Combat material means arms, ammunition, and" },
+        { kind := .definition, who := "Commerce Control List Items (CCLIs)", what := "dual use items subject to Commerce export control", scope := "/us/cfr/t41/c102/scB", quote := "Commerce Control List Items (CCLIs) are" },
+        { kind := .definition, who := "Control", what := "ongoing function of maintaining physical oversight and surveillance", scope := "/us/cfr/t41/c102/scB", quote := "Control means the ongoing function of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.20», "1", some 0⟩, rules := [{ kind := .definition, who := "Controlled substances", what := "scheduled drugs under Controlled Substances Act excluding exempt preparations", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Usc.T21.«s812», "", none⟩], quote := "Any narcotic, depressant, stimulant, or hallucinogenic" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.20», "2", some 1⟩, rules := [{ kind := .definition, who := "Controlled substances", what := "drug or substance Attorney General determines controlled under Subchapter I", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Usc.T21.«s801», "", none⟩], quote := "Any other drug or substance that" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.20», "3", some 2⟩, rules := [{ kind := .definition, who := "Controlled substances", what := "drug or substance controlled by international treaty, convention, protocol", scope := "/us/cfr/t41/c102/scB", quote := "Any other drug or substance that by" },
+        { kind := .definition, who := "Cooperative", what := "organization or entity having cooperative agreement with Federal agency", scope := "/us/cfr/t41/c102/scB", quote := "Cooperative means the organization or entity" },
+        { kind := .definition, who := "Cooperative agreement", what := "legal instrument between agency and non-Federal recipient under statute", scope := "/us/cfr/t41/c102/scB", quote := "Cooperative agreement means a legal instrument" },
+        { kind := .definition, who := "Demilitarization", what := "act of destroying military capabilities inherent in equipment/material", scope := "/us/cfr/t41/c102/scB", quote := "Demilitarization means, as defined by the" },
+        { kind := .definition, who := "Donee", what := "service educational activity receiving surplus property through SASP", scope := "/us/cfr/t41/c102/scB", quote := "Donee means any of the following" },
+        { kind := .definition, who := "Donee", what := "qualifying public agency receiving surplus property through SASP", scope := "/us/cfr/t41/c102/scB", quote := "A public agency which uses surplus" },
+        { kind := .definition, who := "Donee", what := "eligible nonprofit tax-exempt educational or public health institution", scope := "/us/cfr/t41/c102/scB", quote := "An eligible nonprofit tax-exempt educational or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.20», "4", some 3⟩, rules := [{ kind := .definition, who := "Donee", what := "qualifying older individuals program recipient receiving surplus property", scope := "/us/cfr/t41/c102/scB", quote := "A State or local government agency," },
+        { kind := .definition, who := "Estimated fair market value", what := "selling agency's best estimate of public sale price", scope := "/us/cfr/t41/c102/scB", quote := "Estimated fair market value means the selling" },
+        { kind := .definition, who := "Excess personal property", what := "agency-controlled personal property no longer required for agency needs", scope := "/us/cfr/t41/c102/scB", quote := "Excess personal property means any personal" },
+        { kind := .definition, who := "Exchange", what := "to replace personal property by trade with supplier", scope := "/us/cfr/t41/c102/scB", quote := "Exchange means to replace personal property" },
+        { kind := .definition, who := "Exchange/sale", what := "exchange or sell property and apply proceeds toward similar property", scope := "/us/cfr/t41/c102/scB", quote := "Exchange/sale means to exchange or sell" },
+        { kind := .definition, who := "Executive agency", what := "executive department, independent establishment, or wholly owned corporation", scope := "/us/cfr/t41/c102/scB", quote := "Executive agency means any executive department" },
+        { kind := .definition, who := "Extremely hazardous personal property", what := "perilous property requiring special handling threatening life or property", scope := "/us/cfr/t41/c102/scB", quote := "Extremely hazardous personal property means property" },
+        { kind := .definition, who := "Fair market value", what := "best estimate of gross public sale proceeds", scope := "/us/cfr/t41/c102/scB", quote := "Fair market value means the best" },
+        { kind := .definition, who := "Federal agency", what := "executive agency or legislative/judicial establishment excluding specified entities", scope := "/us/cfr/t41/c102/scB", quote := "Federal agency means any executive agency" },
+        { kind := .definition, who := "Firearm", what := "projectile expelling weapon, silencer, or destructive device excluding antiques", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Usc.T26.«s5845», "", none⟩, ⟨UsLaw.Usc.T18.«s921», "a/3", some 3⟩], quote := "Firearm means any weapon, silencer, or" },
+        { kind := .definition, who := "Flight Safety Critical Aircraft Part (FSCAP)", what := "meaning set forth in § 102-33.20", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Cfr.T41.«s102-33.20», "", none⟩], quote := "Flight Safety Critical Aircraft Part (FSCAP)" },
+        { kind := .definition, who := "Foreign excess personal property", what := "excess personal property located outside U.S. and listed territories", scope := "/us/cfr/t41/c102/scB", quote := "Foreign excess personal property is any" },
+        { kind := .definition, who := "Forfeited property", what := "personal property acquired by Government by court order/summary process", scope := "/us/cfr/t41/c102/scB", quote := "Forfeited property means personal property that" },
+        { kind := .definition, who := "Grant", what := "assistance award instrument transferring value with no substantial involvement", scope := "/us/cfr/t41/c102/scB", quote := "Grant means a type of assistance" },
+        { kind := .definition, who := "Hazardous personal property", what := "property deemed hazardous under HMTA, RCRA, or TSCA", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Usc.T49.«s5101», "", none⟩], quote := "Hazardous personal property means property that" },
+        { kind := .definition, who := "Holding agency", what := "agency having accountability and generally possession of property involved", scope := "/us/cfr/t41/c102/scB", quote := "Holding agency refers to the agency" },
+        { kind := .definition, who := "Intangible personal property", what := "personal property whose existence/value is represented by descriptive document", scope := "/us/cfr/t41/c102/scB", quote := "Intangible personal property means personal property" },
+        { kind := .duty, who := "agency", what := "conduct inventory using physical count, electronic means, or statistical methods", scope := "/us/cfr/t41/c102/scB", quote := "an inventory must be conducted using" },
+        { kind := .definition, who := "Inventory", what := "formal listing of accountable property items and verification process", scope := "/us/cfr/t41/c102/scB", quote := "Inventory includes a formal listing of" },
+        { kind := .definition, who := "Life-limited part", what := "meaning set forth in § 102-33.20", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Cfr.T41.«s102-33.20», "", none⟩], quote := "Life-limited part (see § 102-33.20" },
+        { kind := .definition, who := "Line item", what := "single line entry for property items of same type", scope := "/us/cfr/t41/c102/scB", quote := "Line item means a single line" },
+        { kind := .definition, who := "Munitions List Item (MLI)", what := "property and technical data designated defense articles/services", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Usc.T22.«s2778», "", none⟩, ⟨UsLaw.Usc.T22.«s2794», "7", some 12⟩], quote := "Munitions List Item (MLI) means" },
+        { kind := .definition, who := "National property management officer", what := "official designated under § 102-36.10(b) responsible for property lifecycle", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Cfr.T41.«s102-36.10», "b", some 1⟩], quote := "National property management officer means an" },
+        { kind := .definition, who := "Negotiated sale", what := "sale with price arrived at between seller and buyer", scope := "/us/cfr/t41/c102/scB", quote := "Negotiated sale means a sale where" },
+        { kind := .definition, who := "Nonappropriated fund activity", what := "activity not funded by Treasury appropriations whose property isn't Federal", scope := "/us/cfr/t41/c102/scB", quote := "Nonappropriated fund activity means an activity" },
+        { kind := .definition, who := "Offer to sell", what := "notice listing terms and conditions for bidding on upcoming sale", scope := "/us/cfr/t41/c102/scB", quote := "Offer to sell means a notice" },
+        { kind := .definition, who := "Period of restriction", what := "time period for keeping donated property in authorized use", scope := "/us/cfr/t41/c102/scB", quote := "Period of restriction means the period" },
+        { kind := .definition, who := "Perishable", what := "item subject to rapid deterioration, spoilage or death outside storage", scope := "/us/cfr/t41/c102/scB", quote := "Perishable means an item subject to" },
+        { kind := .definition, who := "Personal property", what := "any property except real property, Government records, and listed naval vessels", scope := "/us/cfr/t41/c102/scB", quote := "Personal property means any property, except" },
+        { kind := .definition, who := "Project grantee", what := "recipient of grant made for specific purpose and termination date", scope := "/us/cfr/t41/c102/scB", quote := "Project grantee means a recipient of" },
+        { kind := .definition, who := "Property management", what := "system of acquiring, maintaining, using, and disposing personal property", scope := "/us/cfr/t41/c102/scB", quote := "Property management means the system of" },
+        { kind := .definition, who := "Public agency", what := "State, local government, economic development district, or Indian Tribe", scope := "/us/cfr/t41/c102/scB", quote := "Public agency means any state, political" },
+        { kind := .definition, who := "Public body", what := "instrumentality of State/local government, Indian Tribe, or Federal agency", scope := "/us/cfr/t41/c102/scB", quote := "Public body means any department, agency," },
+        { kind := .definition, who := "Reagent", what := "hazardous material used to detect, measure, or convert another substance", scope := "/us/cfr/t41/c102/scB", quote := "Reagent means any hazardous material used" },
+        { kind := .definition, who := "Replacement", what := "acquiring personal property to replace needed property performing inadequately", scope := "/us/cfr/t41/c102/scB", quote := "Replacement means the process of acquiring" },
+        { kind := .definition, who := "Salvage", what := "property with value above material content where repair is impractical", scope := "/us/cfr/t41/c102/scB", quote := "Salvage means property that has value" },
+        { kind := .definition, who := "Scrap", what := "property that has no value except for basic material content", scope := "/us/cfr/t41/c102/scB", quote := "Scrap means property that has no" },
+        { kind := .definition, who := "Screening", what := "inspecting or reviewing property to determine usability for donation", scope := "/us/cfr/t41/c102/scB", quote := "Screening means the process of physically" },
+        { kind := .definition, who := "Screening period", what := "period excess/surplus property is available for transfer or donation", scope := "/us/cfr/t41/c102/scB", quote := "Screening period means the period in" },
+        { kind := .definition, who := "Sealed bid sale", what := "competitive sale keeping bids confidential until designated public opening", scope := "/us/cfr/t41/c102/scB", quote := "Sealed bid sale means a competitive" },
+        { kind := .definition, who := "Seized property", what := "personal property confiscated by Federal agency pending judicial determination", scope := "/us/cfr/t41/c102/scB", quote := "Seized property means personal property that" },
+        { kind := .definition, who := "Service educational activity (SEA)", what := "educational activity designated by Defense Secretary of special armed-forces interest", scope := "/us/cfr/t41/c102/scB", quote := "Service educational activity (SEA) means any" },
+        { kind := .definition, who := "Shelf-life item", what := "item deteriorating over time requiring assigned storage period", scope := "/us/cfr/t41/c102/scB", quote := "Shelf-life item is any item that" },
+        { kind := .definition, who := "Similar", what := "acquired and replaced items identical, in same FSC, or similar purpose", scope := "/us/cfr/t41/c102/scB", quote := "Similar means the acquired item(s) and" },
+        { kind := .prohibition, who := "selling agency", what := "disclose spot bid sale bids prior to announcement of award", scope := "/us/cfr/t41/c102/scB", quote := "must not be disclosed prior to" },
+        { kind := .definition, who := "Spot bid sale", what := "competitive sale where bids are examined and awarded on the spot", scope := "/us/cfr/t41/c102/scB", quote := "Spot bid sale means a competitive" },
+        { kind := .definition, who := "State", what := "50 States, DC, and designated insular areas", scope := "/us/cfr/t41/c102/scB", quote := "State means one of the 50" },
+        { kind := .definition, who := "State Agency for Surplus Property (SASP)", what := "designated State agency receiving Federal surplus personal property under statute", scope := "/us/cfr/t41/c102/scB", refs := [⟨UsLaw.Usc.T40.«s549», "", none⟩], quote := "State Agency for Surplus Property (SASP)" },
+        { kind := .definition, who := "State or local government", what := "State, territory, possession, political subdivision, or tax-supported agency", scope := "/us/cfr/t41/c102/scB", quote := "State or local government means a" },
+        { kind := .definition, who := "Surplus personal property (surplus)", what := "excess personal property not required by any Federal agency", scope := "/us/cfr/t41/c102/scB", quote := "Surplus personal property (surplus) means excess" },
+        { kind := .definition, who := "Surplus release date", what := "date Federal utilization screening completes and property becomes surplus", scope := "/us/cfr/t41/c102/scB", quote := "Surplus release date means the date" },
+        { kind := .definition, who := "Transfer with reimbursement", what := "excess property transfer between agencies where recipient reimburses holding agency", scope := "/us/cfr/t41/c102/scB", quote := "Transfer with reimbursement means a transfer" },
+        { kind := .definition, who := "Transferee", what := "public airport receiving surplus property from holding agency via FAA/SASP", scope := "/us/cfr/t41/c102/scB", quote := "Transferee means a public airport receiving" },
+        { kind := .definition, who := "Unclaimed property", what := "unknowingly abandoned personal property found on Government-owned or leased premises", scope := "/us/cfr/t41/c102/scB", quote := "Unclaimed property means personal property unknowingly" },
+        { kind := .definition, who := "United States (U.S.)", what := "50 States and District of Columbia", scope := "/us/cfr/t41/c102/scB", quote := "United States (U.S.) means all" },
+        { kind := .definition, who := "Utilization", what := "identification, reporting, and transfer of excess personal property among agencies", scope := "/us/cfr/t41/c102/scB", quote := "Utilization means the identification, reporting, and" },
+        { kind := .definition, who := "Vessels", what := "watercraft designed for navigation propelled by oars, sail, or power", scope := "/us/cfr/t41/c102/scB", quote := "Vessels means ships, boats and craft" },
+        { kind := .definition, who := "Voluntarily abandoned property", what := "personal property intentionally and voluntarily abandoned immediately vesting Government title", scope := "/us/cfr/t41/c102/scB", quote := "Voluntarily abandoned property means personal property" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s102_33_35 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.35»,
+noncomputable def c_s102_35_5 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-35.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a/1", some 1⟩, rules := [{ kind := .permission, who := "executive agencies", what := "acquire Federal aircraft", cond := ["in-house aviation requirements met", "conditions in (i)-(iv) satisfied"], refs := [⟨UsLaw.Cfr.T41.«s102-33.35», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-33.35», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-33.35», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T41.«s102-33.35», "a/1/iv", some 5⟩], quote := "Acquire Federal aircraft when—" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a/2", some 6⟩, rules := [{ kind := .permission, who := "executive agencies", what := "acquire CAS", cond := ["in-house aviation requirements met", "conditions in (i)-(ii) satisfied"], refs := [⟨UsLaw.Cfr.T41.«s102-33.35», "a/2/i", some 7⟩, ⟨UsLaw.Cfr.T41.«s102-33.35», "a/2/ii", some 8⟩], quote := "Acquire CAS when—" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "a/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.35», "b", some 9⟩, rules := [{ kind := .duty, who := "executive agencies", what := "base aircraft selection on need, business case, analysis", quote := "aircraft selection must be based on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s102_33_40 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.40», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "follow listed statutory and circular requirements", refs := [⟨UsLaw.Usc.T31.«s1343», "", none⟩], quote := "follow the requirements in:" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.40», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.40», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.40», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.40», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.40», "e", some 4⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s102_33_45 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.45», "", none⟩, rules := [{ kind := .permission, who := "executive agencies", what := "budget for CAS out of operating budget", exc := ["leases and capital leases lacking congressional authorization"], refs := [⟨UsLaw.Usc.T31.«s1343», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-33.40», "", none⟩], quote := "you may budget to fund your" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-35.5», "", none⟩, rules := [{ kind := .effect, who := "this part and parts 102-36 through 102-42", what := "cover executive personal property disposal in specified locations", scope := "United States and specified territories", refs := [⟨UsLaw.Cfr.T41.«s102-36.210», "", none⟩], quote := "covers the disposal of personal property" },
+        { kind := .duty, who := "all executive agencies", what := "comply with part and parts 102-36 through 102-42", exc := ["authorized by specific separate statutory authority"], quote := "All executive agencies must comply with" }] }],
     worded := [none] }
 
-noncomputable def c_s102_33_5 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.5»,
+noncomputable def c_s102_36_10 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.10»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "a", some 0⟩, rules := [{ kind := .other, who := "federally funded aviation activities", what := "applies to aviation activities using Government aircraft", quote := "applies to all federally funded aviation" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "Armed Forces", what := "part does not apply to Armed Forces", exc := ["/us/cfr/t41/s102-33.20/e", "Subpart D of this part"], refs := [⟨UsLaw.Cfr.T41.«s102-33.20», "e", some 8⟩], quote := "Armed Forces, except for:" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "b/1/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "President or Vice President", what := "part does not apply to offices", quote := "President or Vice President and their" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "b/3", some 6⟩, rules := [{ kind := .exemption, who := "aircraft with furnished avionics", what := "part does not apply for demonstration testing", quote := "Aircraft when an executive agency provides" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "b/4", some 7⟩, rules := [{ kind := .exemption, who := "privately owned aircraft", what := "part does not apply to official travel", quote := "Privately owned aircraft that agency personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.5», "c", some 8⟩, rules := [{ kind := .other, who := "regulation", what := "does not supersede regulations in 14 CFR", quote := "does not supersede any of the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agency", what := "require consideration of excess personal property before authorizing new procurement", quote := "Agency procurement policies must require consideration" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "b", some 1⟩, rules := [{ kind := .permission, who := "executive agency", what := "designate national and regional property management officials for excess property", refs := [⟨UsLaw.Cfr.T41.«s102-36.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-36.10», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-36.10», "b/3", some 4⟩], quote := "You are encouraged to designate national" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "c/1", some 6⟩, rules := [{ kind := .duty, who := "executive agency", what := "limit acquired excess personal property quantity to agency mission needs", when := "acquiring excess personal property", quote := "Limit the quantity acquired to that" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "c/2", some 7⟩, rules := [{ kind := .duty, who := "executive agency", what := "establish controls over processing excess personal property transfer orders", when := "acquiring excess personal property", quote := "Establish controls over the processing of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "c/3", some 8⟩, rules := [{ kind := .duty, who := "executive agency", what := "facilitate timely pickup of acquired excess personal property from holding agency", when := "acquiring excess personal property", quote := "Facilitate the timely pickup of acquired" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "d/1", some 10⟩, rules := [{ kind := .duty, who := "executive agency and non-Federal recipient", what := "establish and maintain system for property accountability", when := "holding acquired excess property with Government retaining title", quote := "Establish and maintain a system for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "d/2", some 11⟩, rules := [{ kind := .duty, who := "executive agency and non-Federal recipient", what := "protect acquired excess personal property against hazards", when := "holding acquired excess property with Government retaining title", quote := "Protect the property against hazards." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "d/3", some 12⟩, rules := [{ kind := .duty, who := "executive agency and non-Federal recipient", what := "perform care and handling of personal property", when := "holding acquired excess property with Government retaining title", quote := "Perform the care and handling of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "d/4", some 13⟩, rules := [{ kind := .duty, who := "executive agency and non-Federal recipient", what := "maintain appropriate inventory levels", when := "holding acquired excess property with Government retaining title", quote := "Maintain appropriate inventory levels." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "d/5", some 14⟩, rules := [{ kind := .duty, who := "executive agency and non-Federal recipient", what := "continuously monitor property to assure maximum use and detect improper disposal", when := "holding acquired excess property with Government retaining title", quote := "Continuously monitor the personal property under" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "e", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "e/1", some 16⟩, rules := [{ kind := .duty, who := "executive agency", what := "offer unneeded personal property for reassignment within agency", when := "personal property no longer needed for mission", quote := "Offer the property for reassignment to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "e/2", some 17⟩, rules := [{ kind := .duty, who := "executive agency", what := "promptly report excess personal property to GSA for reuse", when := "personal property no longer needed by agency", quote := "Promptly report excess personal property to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "e/3", some 18⟩, rules := [{ kind := .duty, who := "executive agency", what := "continue care and handling of excess personal property during disposal", when := "personal property no longer needed for mission", quote := "Continue the care and handling of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "e/4", some 19⟩, rules := [{ kind := .duty, who := "executive agency", what := "facilitate timely transfer of excess personal property to eligible recipients", when := "personal property no longer needed for mission", quote := "Facilitate the timely transfer of excess" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "e/5", some 20⟩, rules := [{ kind := .duty, who := "executive agency", what := "provide reasonable inspection and removal access to authorized personnel", when := "personal property no longer needed for mission", quote := "Provide reasonable access to authorized personnel" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.10», "e/6", some 21⟩, rules := [{ kind := .duty, who := "executive agency", what := "ensure final disposition complies with environmental, health, safety, and security regulations", when := "personal property no longer needed for mission", quote := "Ensure that final disposition complies with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s102_33_50 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.50»,
+noncomputable def c_s102_36_100 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.50», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "follow 48 CFR chapter 1 when contracting", exc := ["agency is exempt"], quote := "you must follow 48 CFR chapter" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.100», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.100», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "furnish excess personal property to project grantee", cond := ["grantee holds federally sponsored project grant"], quote := "grantee holds a federally sponsored project grant" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.100», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "furnish excess personal property to project grantee", cond := ["grantee is public agency or 501 tax-exempt entity"], refs := [⟨UsLaw.Usc.T26.«s501», "", none⟩], quote := "grantee is a public agency or a nonprofit" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.100», "c", some 2⟩, rules := [{ kind := .permission, who := "agency", what := "furnish excess personal property to project grantee", cond := ["property is for use in connection with grant"], quote := "property is for use in connection with the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.100», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "pay 25 percent of original acquisition cost to Treasury", exc := ["exceptions listed in § 102-36.105"], amt := "25%", refs := [⟨UsLaw.Cfr.T41.«s102-36.105», "", none⟩], quote := "You pay 25% of the original acquisition" },
+        { kind := .effect, who := "title to grantee property", what := "vests in grantee after 25 percent funds are deposited", quote := "Title vests in the grantee after funds are" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s102_36_105 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.105», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.105», "a", some 0⟩, rules := [{ kind := .exemption, who := "agency", what := "acquire excess personal property for grantee without 25 percent fee", cond := ["property used officially for at least one year"], quote := "and has been placed into official use by" },
+        { kind := .effect, who := "title to property", what := "remains with Federal Government", scope := "a", quote := "Federal Government retains title to such property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.105», "b", some 1⟩, rules := [{ kind := .exemption, who := "agency", what := "acquire excess property for grantee without fee for forest fire control", refs := [⟨UsLaw.Usc.T16.«s580a», "", none⟩], quote := "furnished under section 203 of the Department" },
+        { kind := .effect, who := "title to property", what := "remains with Federal Government", scope := "b", quote := "Federal Government retains title to such property." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.105», "c", some 2⟩, rules := [{ kind := .exemption, who := "agency", what := "acquire excess property for grantee without fee for USDA extension services", quote := "property is furnished by the U.S. Department" },
+        { kind := .effect, who := "title to property", what := "remains with Federal Government", scope := "c", quote := "The Federal Government retains title to such property." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.105», "d", some 3⟩, rules := [{ kind := .exemption, who := "agency", what := "acquire excess property for grantee without fee under Foreign Assistance Act", refs := [⟨UsLaw.Usc.T22.«s2358», "", none⟩], quote := "transferred under section 608 of the Foreign" },
+        { kind := .effect, who := "title to property", what := "transfers to grantee", scope := "d", quote := "Title to such property transfers to the grantee" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.105», "e", some 4⟩, rules := [{ kind := .exemption, who := "agency", what := "acquire excess scientific equipment for grantee without fee under NSF Act", refs := [⟨UsLaw.Usc.T42.«s1870», "e", some 4⟩], quote := "scientific equipment transferred under section 11(e) of" },
+        { kind := .duty, who := "GSA", what := "limit NSF scientific equipment transfers to specified FSC groups", scope := "FSC groups 12, 14, 43, 48, 58, 59, 65-68, 70", quote := "GSA will limit such transfers to property" },
+        { kind := .power, who := "GSA", what := "approve transfers without reimbursement under other FSC groups upon NSF certification", quote := "GSA may approve transfers without reimbursement for" },
+        { kind := .prohibition, who := "GSA", what := "approve transfers of common-use or general-purpose items without reimbursement", quote := "GSA will not approve transfers of common-use" },
+        { kind := .effect, who := "title to property", what := "transfers to grantee", scope := "e", quote := "Title to such property transfers to the grantee." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.105», "f", some 5⟩, rules := [{ kind := .exemption, who := "agency", what := "acquire excess property for Indian Tribe grantee without fee", quote := "furnished in connection with grants to Indian Tribes" },
+        { kind := .effect, who := "title passage", what := "determined under authorities of administering agency", scope := "f", quote := "Title passage is determined under the authorities of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s102_36_110 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.110», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "furnish necessary and usable property to project grantees", exc := ["property is consumable items"], quote := "may furnish to your project grantees any property" },
+        { kind := .power, who := "GSA", what := "approve transfers of excess consumable items accompanied by adequate justification", quote := "GSA may approve transfers of excess consumable items" },
+        { kind := .definition, who := "consumable items", what := "items intended for one-time use and actually consumed in that use", quote := "“consumable items” are items which are intended" }] }],
     worded := [none] }
 
-noncomputable def c_s102_33_55 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.55»,
+noncomputable def c_s102_36_115 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.115»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.55», "", none⟩, rules := [{ kind := .duty, who := "executive agencies", what := "require CAS providers comply with civil, military, or agency standards", quote := "At a minimum, your CAS contracts" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.55», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.55», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.55», "c", some 2⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.115», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "acquire excess personal property for cannibalization purposes", cond := ["GSA approves acquisition"], quote := "may acquire excess personal property for cannibalization purposes" },
+        { kind := .duty, who := "agency", what := "provide supporting statement demonstrating secondary use savings and benefit", cond := ["required by GSA"], quote := "required to provide a supporting statement that indicates" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_120 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.120», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "ensure total acquisition cost of property does not exceed grant value", quote := "total original acquisition cost of property transferred does" },
+        { kind := .duty, who := "agency", what := "obtain higher-level official approval for transfers exceeding grant value", cond := ["transfer exceeds grant amount"], quote := "Any transfers above the grant amount must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_125 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "report all excess personal property to GSA on SF 120", exc := ["authorized in § 102-36.65 or exempted in (b)"], refs := [⟨UsLaw.Cfr.T41.«s102-36.65», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-36.125», "b", some 1⟩], quote := "Report all excess personal property to GSA on" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "agency", what := "report abandonment or destruction property to GSA for screening", quote := "Property determined appropriate for abandonment/destruction" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "agency", what := "report nonappropriated fund property to GSA for screening", quote := "Nonappropriated fund property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/3", some 4⟩, rules := [{ kind := .exemption, who := "agency", what := "report foreign excess personal property to GSA for screening", quote := "Foreign excess personal property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/4", some 5⟩, rules := [{ kind := .exemption, who := "agency", what := "report scrap property to GSA for screening", exc := ["scrap aircraft"], quote := "Scrap, except aircraft in scrap condition" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/5", some 6⟩, rules := [{ kind := .exemption, who := "agency", what := "report perishable property to GSA for screening", quote := "Perishables, defined for the purposes of this" },
+        { kind := .definition, who := "Perishables", what := "any personal property subject to spoilage or decay", quote := "defined for the purposes of this section as" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/6", some 7⟩, rules := [{ kind := .exemption, who := "agency", what := "report trading stamps and bonus goods to GSA for screening", quote := "Trading stamps and bonus goods" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/7", some 8⟩, rules := [{ kind := .exemption, who := "agency", what := "report hazardous waste to GSA for screening", quote := "Hazardous waste" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/8", some 9⟩, rules := [{ kind := .exemption, who := "agency", what := "report controlled substances to GSA for screening", quote := "Controlled substances" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/9", some 10⟩, rules := [{ kind := .exemption, who := "agency", what := "report Nuclear Regulatory Commission-controlled materials to GSA for screening", quote := "Nuclear Regulatory Commission-controlled materials" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/10", some 11⟩, rules := [{ kind := .exemption, who := "agency", what := "report property dangerous to public health and safety to GSA", quote := "Property dangerous to public health and safety" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.125», "b/11", some 12⟩, rules := [{ kind := .exemption, who := "agency", what := "report classified or national security sensitive property to GSA", quote := "Classified items or property determined to be sensitive" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s102_36_130 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.130», "", none⟩, rules := [{ kind := .duty, who := "holding agency", what := "remain accountable for excess personal property until recipient pickup", quote := "accountable for the excess personal property until the" },
+        { kind := .duty, who := "holding agency", what := "bear care and handling charges during screening and disposal process", quote := "responsible for all care and handling charges while" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_135 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.135», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "retain physical custody of excess personal property prior to final disposition", quote := "Generally, you retain physical custody of the excess" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_140 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.140», "a", some 0⟩, rules := [{ kind := .power, who := "GSA", what := "approve transfers on first-come first-served basis or weigh competing factors", quote := "GSA will generally approve transfers on a first-come" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.140», "b", some 1⟩, rules := [{ kind := .effect, who := "cannibalization request", what := "normally subordinate to requests for use in existing form", quote := "cannibalization will normally be subordinate to requests for" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s102_36_145 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.145», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "dispose of excess personal property without GSA approval", exc := ["situation under paragraph (a), (b), or (c)"], refs := [⟨UsLaw.Cfr.T41.«s102-36.145», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-36.145», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-36.145», "c", some 2⟩], quote := "You cannot dispose of excess personal property without" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.145», "a", some 0⟩, rules := [{ kind := .exemption, who := "agency", what := "obtain GSA approval before disposal", cond := ["direct transfer procedures apply"], quote := "Direct transfer procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.145», "b", some 1⟩, rules := [{ kind := .exemption, who := "agency", what := "obtain GSA approval before disposal", cond := ["property not required to be reported to GSA"], quote := "Excess personal property not required to be reported" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.145», "c", some 2⟩, rules := [{ kind := .exemption, who := "agency", what := "obtain GSA approval before disposal", cond := ["disposal is otherwise authorized by law"], quote := "When such disposal is otherwise authorized by law" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s102_33_60 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.60»,
+noncomputable def c_s102_36_15 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.60», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.60», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "inspect and verify parts safe for flight", quote := "Inspect and verify that all incoming" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.60», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agencies", what := "obtain all logbooks and maintenance records", quote := "Obtain all logbooks (if applicable) and" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.15», "", none⟩, rules := [{ kind := .permission, who := "executive agency", what := "use service contracts to perform non-inherently governmental disposal functions", quote := "You may use service contracts to" },
+        { kind := .duty, who := "executive agency", what := "ensure disposal contractor conforms with title 40 and applicable regulations", quote := "You are responsible for ensuring that" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_150 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.150», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "withdraw excess personal property from disposal process for internal agency requirement", quote := "may withdraw excess personal property from the disposal" },
+        { kind := .permission, who := "agency", what := "return transfer, donation, or sale property to agency control", cond := ["GSA approves with proper justification", "prior to sales award"], quote := "returned to your control with proper justification and" },
+        { kind := .prohibition, who := "GSA", what := "grant request to withdraw excess property after sales award", when := "after sales award", quote := "GSA will only grant such requests prior to" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_155 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.155», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.155», "a/1", some 1⟩, rules := [{ kind := .power, who := "agency", what := "require and retain excess property reimbursement", cond := ["agency has statutory reimbursement authority"], quote := "agency has the statutory authority to require and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.155», "a/2", some 2⟩, rules := [{ kind := .power, who := "agency", what := "require and retain excess property reimbursement", cond := ["property acquired with non-appropriated or reimbursable funds"], exc := ["working capital fund property"], quote := "acquired the property with funds not appropriated from" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.155», "a/3", some 3⟩, rules := [{ kind := .power, who := "agency", what := "require and retain excess property reimbursement", cond := ["agency or recipient is U.S. Postal Service"], quote := "You or the recipient is the U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.155», "a/4", some 4⟩, rules := [{ kind := .power, who := "agency", what := "require and retain excess property reimbursement", cond := ["agency or recipient is DC Government"], quote := "You or the recipient is the DC Government" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.155», "a/5", some 5⟩, rules := [{ kind := .power, who := "agency", what := "require and retain excess property reimbursement", cond := ["agency or recipient is Government corporation"], quote := "wholly owned or mixed-ownership Government corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.155», "b", some 6⟩, rules := [{ kind := .power, who := "agency", what := "charge recipient direct costs incident to transfer", quote := "may charge for direct costs you incurred incident" },
+        { kind := .duty, who := "recipient", what := "pay transfer direct costs", exc := ["agency waives amount"], quote := "recipient is responsible for such charges unless you" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.155», "c", some 7⟩, rules := [{ kind := .prohibition, who := "agency", what := "charge for overhead, administrative expenses, or care and handling costs", quote := "You may not charge for overhead or administrative" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s102_36_160 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.160», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "require reimbursement up to fair market value", cond := ["conditions in § 102-36.155(a)(1) or (a)(2) met"], refs := [⟨UsLaw.Cfr.T41.«s102-36.155», "a/1", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-36.155», "a/2", some 2⟩], quote := "may require reimbursement in an amount up to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.160», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "require only fair value reimbursement", cond := ["agency or recipient is DC or Government corporation"], quote := "may only require fair value reimbursement" },
+        { kind := .definition, who := "Fair value reimbursement", what := "20 percent of acquisition cost for new property, else zero", amt := "20%", quote := "Fair value reimbursement is 20% of the original" },
+        { kind := .permission, who := "agency", what := "use higher fair value if recipient agency agrees", quote := "higher fair value may be used if you" },
+        { kind := .power, who := "agency", what := "use other fair value criteria if approved or directed by GSA", quote := "may use other criteria for establishing fair value" },
+        { kind := .duty, who := "agency", what := "refer any fair value disagreements to GSA", quote := "You must refer any disagreements to GSA" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s102_36_165 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.165», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "abandon or destroy excess personal property", cond := ["written determination of no value or high handling costs"], quote := "may abandon or destroy excess personal property when" },
+        { kind := .duty, who := "agency", what := "obtain abandonment/destruction approval from reviewing official not accountable for property", quote := "approved by a reviewing official who is not" },
+        { kind := .definition, who := "no commercial value", what := "neither utility nor monetary value as an item or scrap", quote := "no commercial value when it has neither utility" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_170 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.170»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.170», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "abandon or destroy property endangering public health, safety, or national security", quote := "must not abandon or destroy property in a" },
+        { kind := .duty, who := "agency", what := "implement sales procedures in lieu of abandonment or destruction", cond := ["entity is interested in purchasing property"], quote := "must implement sales procedures in lieu of abandonment/destruction" },
+        { kind := .permission, who := "agency", what := "donate abandonable excess personal property only to public body without GSA", quote := "donate such excess personal property only to a" },
+        { kind := .duty, who := "agency", what := "contact GSA and implement donation procedures under part 102-37", cond := ["eligible non-public non-profit is interested in property"], quote := "contact GSA and implement donation procedures in" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_175 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.175»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "report all excess aircraft to GSA on SF 120", quote := "must report to GSA all excess aircraft," }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/3/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "a/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.175», "b", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "remove and return aircraft data plate to GSA", cond := ["recipient's intended use is for non-flight purposes"], when := "prior to releasing aircraft to recipient", quote := "remove and return the data plate to GSA" },
+        { kind := .duty, who := "GSA", what := "forward received non-flight aircraft data plates to FAA", quote := "GSA will forward the data plates to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s102_36_180 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.180»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.180», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "dispose of excess FSCAP under part 102-33", cond := ["adequate documentation is available"], quote := "may dispose of excess FSCAP if you determine" },
+        { kind := .duty, who := "agency", what := "mutilate undocumented FSCAP lacking OEM traceability and scrap it", exc := ["adequate documentation available for disposal"], quote := "must mutilate undocumented FSCAP that has no" },
+        { kind := .duty, who := "agency", what := "annotate FSCAP details and Criticality Code on SF 120", when := "reporting excess FSCAP", quote := "annotate the manufacturer, date of manufacture, part number," },
+        { kind := .duty, who := "agency", what := "ensure historical and maintenance records accompany FSCAP upon issue", quote := "Ensure all available historical and maintenance records accompany" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_185 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.185»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.185», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "perpetuate FSCAP Criticality Code on all personal property records", quote := "must perpetuate the appropriate FSCAP Criticality Code" },
+        { kind := .permission, who := "agency", what := "query owning agency or FLIS using NSN to determine code", quote := "may contact the Federal agency or military service" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_190 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.190»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.190», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_195 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.195»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.195», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "ensure tags, labels, historical data, and maintenance records accompany part", scope := "non-FSCAP life-limited aircraft parts", quote := "ensure that tags and labels, historical data," }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_20 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.20», "a", some 0⟩, rules := [{ kind := .duty, who := "GSA", what := "screen and offer excess personal property to eligible recipients", quote := "Screen and offer available excess personal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.20», "b", some 1⟩, rules := [{ kind := .duty, who := "GSA", what := "approve and process transfers of excess personal property", quote := "Approve and process transfers of excess" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.20», "c", some 2⟩, rules := [{ kind := .duty, who := "GSA", what := "determine reimbursement amount for transfers of excess personal property when appropriate", quote := "Determine the amount of reimbursement for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.20», "d", some 3⟩, rules := [{ kind := .duty, who := "GSA", what := "conduct sales of surplus and exchange/sale property when requested", quote := "Conduct sales of surplus and exchange/sale" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.20», "e", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "maintain automated system to facilitate reporting and transferring excess property", quote := "Maintain an automated system to facilitate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s102_36_200 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.200», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "loan excess property to State and local governments for disasters", when := "President declares emergency or major disaster", quote := "may loan excess personal property to State and" },
+        { kind := .permission, who := "agency", what := "withdraw reported excess property for disaster relief loan", cond := ["approved by GSA"], quote := "may withdraw the item from the disposal process" },
+        { kind := .permission, who := "agency", what := "withdraw excess personal property for agency use in disaster assistance", quote := "may also withdraw excess personal property for use" },
+        { kind := .duty, who := "agency", what := "remain accountable and develop procedures for property recovery", quote := "still accountable for this property and your agency" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_205 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.205», "", none⟩, rules := [{ kind := .prohibition, who := "agency", what := "transfer excess firearms to entities unauthorized to acquire official firearms", exc := ["specific statutory authority permits otherwise"], quote := "excess firearms may be transferred only to those" },
+        { kind := .duty, who := "agency", what := "destroy untransferred excess firearms and sell them as scrap", quote := "Firearms not transferred must be destroyed and sold" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_210 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.210», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "determine whether to return foreign excess property or dispose overseas", quote := "Determine whether it is in the interest of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.210», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "ensure overseas disposal conforms to US foreign policy and agreements", quote := "Ensure that any disposal of property overseas conforms" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.210», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "ensure foreign donation/sales conditions mandate compliance with CFR titles 7/15", quote := "donation/sales conditions include a requirement for compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.210», "d", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "inform State Department of property disposal to foreign governments/entities", refs := [⟨UsLaw.Cfr.T41.«s102-42.10», "", none⟩], quote := "Inform the U.S. State Department of any" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s102_36_215 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.215», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "offer foreign excess personal property for overseas Federal re-use", quote := "Offer the property for re-use by U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.215», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "return foreign excess personal property to US for eligible recipients", quote := "Return the property to the U.S. for" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.215», "c", some 2⟩, rules := [{ kind := .permission, who := "agency", what := "sell, exchange, lease, or transfer foreign excess personal property", quote := "Sell, exchange, lease, or transfer such property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.215», "d", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "donate foreign medical materials/supplies to nonprofit medical/health organizations", refs := [⟨UsLaw.Usc.T22.«s2174», "", none⟩, ⟨UsLaw.Usc.T22.«s2357», "", none⟩], quote := "Donate medical materials or supplies to nonprofit medical" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.215», "e", some 4⟩, rules := [{ kind := .permission, who := "agency", what := "abandon, destroy, or donate foreign property lacking commercial value", refs := [⟨UsLaw.Usc.T40.«s527», "", none⟩], quote := "Abandon, destroy, or donate such property when" },
+        { kind := .duty, who := "agency", what := "comply with laws of country where foreign property is located", scope := "abandonment, destruction, or donation", quote := "must also comply with the laws of the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s102_36_220 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.220», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "request GSA screening assistance for foreign excess property", quote := "may request GSA's assistance in the screening" },
+        { kind := .power, who := "GSA", what := "designate foreign excess property for return to US after consultation", quote := "GSA may, after consultation with you, designate" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_225 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.225»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.225», "", none⟩, rules := [{ kind := .duty, who := "recipient", what := "bear direct costs of returning foreign excess property to US", refs := [⟨UsLaw.Usc.T40.«s549», "", none⟩, ⟨UsLaw.Usc.T40.«s551», "", none⟩], quote := "receiving the property is responsible for all direct" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_230 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.230», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "retain gifts from public", cond := ["agency has gift retention authority"], quote := "may retain gifts from the public" },
+        { kind := .duty, who := "agency", what := "report received gifts on SF 120 to GSA", exc := ["agency has gift retention authority"], quote := "you must report gifts you receive on an" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_235 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.235»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.235», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "report intangible personal property to GSA", quote := "Report intangible personal property to GSA" },
+        { kind := .prohibition, who := "agency", what := "transfer or dispose of intangible personal property without GSA approval", quote := "must not transfer or dispose of this property" },
+        { kind := .duty, who := "Secretary of the Treasury", what := "dispose of money and negotiable instruments", refs := [⟨UsLaw.Usc.T31.«s324», "", none⟩], quote := "Secretary of the Treasury will dispose of money" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_240 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.240», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "report gift to GSA", cond := ["offered to reduce public debt via sale"], quote := "Report the gift to GSA when it" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.240», "b", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "use unrestricted gift without reporting to GSA", cond := ["agency has gift retention authority"], quote := "may use the gift for an authorized official" },
+        { kind := .duty, who := "agency", what := "report unrestricted gift to GSA as excess when unneeded", quote := "must report the property to GSA as" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.240», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "report unrestricted gift to GSA", cond := ["agency lacks gift retention authority"], quote := "must report the gift to GSA when" },
+        { kind := .duty, who := "GSA", what := "screen gift for transfer or convert to money for Treasury", quote := "GSA will offer the property for screening" },
+        { kind := .duty, who := "agency", what := "annotate interest on SF 120 and submit SF 122", cond := ["agency desires to keep gift for official purpose"], quote := "annotate your interest on the SF 120" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s102_36_245 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.245»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.245», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "dispose of excess MLIs/CCLIs", cond := ["complying with part 102-40 disposal/demilitarization requirements"], quote := "may dispose of excess MLIs/CCLIs only when" },
+        { kind := .duty, who := "agency", what := "obtain appropriate licensing when exporting MLIs or transporting CCLIs", quote := "will require appropriate licensing when exported from" },
+        { kind := .duty, who := "agency", what := "demilitarize MLIs", cond := ["issued to any non-DoD entity"], quote := "MLIs may require demilitarization when issued" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_25 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.25», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.25», "a", some 0⟩, rules := [{ kind := .right, who := "Federal agency", what := "eligible to acquire excess personal property", quote := "Federal agencies (including for authorized use" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.25», "b", some 1⟩, rules := [{ kind := .right, who := "Senate", what := "eligible to acquire excess personal property", quote := "The Senate." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.25», "c", some 2⟩, rules := [{ kind := .right, who := "House of Representatives", what := "eligible to acquire excess personal property", quote := "The House of Representatives." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.25», "d", some 3⟩, rules := [{ kind := .right, who := "Architect of the Capitol", what := "eligible to acquire excess personal property", quote := "The Architect of the Capitol and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.25», "e", some 4⟩, rules := [{ kind := .right, who := "DC Government", what := "eligible to acquire excess personal property", quote := "The DC Government." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.25», "f", some 5⟩, rules := [{ kind := .right, who := "mixed-ownership Government corporation", what := "eligible to acquire excess personal property", refs := [⟨UsLaw.Usc.T31.«s9101», "", none⟩], quote := "Mixed-ownership Government corporations as defined in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s102_36_250 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.250», "", none⟩, rules := [{ kind := .procedure, who := "agency", what := "identify DEMIL requirements by assigned DEMIL code for item", quote := "identify MLIs/CCLIs requiring DEMIL by the DEMIL" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_255 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.255»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.255», "a", some 0⟩, rules := [{ kind := .duty, who := "holding agency", what := "report expected overage as excess", cond := ["unutilized by expiration", "cannot return to vendor"], quote := "you must report such expected overage" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.255», "b", some 1⟩, rules := [{ kind := .exemption, who := "holding agency", what := "reporting expired shelf-life items", quote := "You need not report expired shelf-life" },
+        { kind := .permission, who := "holding agency", what := "dispose of property by abandonment or destruction", quote := "You may dispose of property with expired" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s102_36_260 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.260»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.260», "", none⟩, rules := [{ kind := .duty, who := "holding agency", what := "make excess determinations leaving sufficient shelf-life time", quote := "You must make such excess determinations" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_265 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.265»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.265», "", none⟩, rules := [{ kind := .permission, who := "holding agency", what := "transfer or exchange excess emergency medical items", quote := "You may transfer or exchange excess medical" },
+        { kind := .duty, who := "holding agencies", what := "agree to transaction terms and prices", quote := "You and the transferee agency will agree" },
+        { kind := .permission, who := "holding agency", what := "credit transaction proceeds to current appropriation", quote := "You may credit any proceeds derived from" },
+        { kind := .duty, who := "holding agency", what := "use credited proceeds only for emergency medical supplies", quote := "use the funds only for the purchase" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_270 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.270»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.270», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.270», "a/1", some 1⟩, rules := [{ kind := .duty, who := "holding agency", what := "indicate if Coast Guard inspected vessel", refs := [⟨UsLaw.Cfr.T41.«s102-36.270», "a", some 0⟩], quote := "Whether the vessel has been inspected" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.270», "a/2", some 2⟩, rules := [{ kind := .duty, who := "holding agency", what := "indicate hazardous material testing and test results", refs := [⟨UsLaw.Cfr.T41.«s102-36.270», "a", some 0⟩], quote := "Whether testing for hazardous materials has been" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.270», "a/3", some 3⟩, rules := [{ kind := .duty, who := "holding agency", what := "indicate if clean-up required and completion timeframe", refs := [⟨UsLaw.Cfr.T41.«s102-36.270», "a", some 0⟩], quote := "Whether hazardous materials clean-up is required" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.270», "b", some 4⟩, rules := [{ kind := .duty, who := "Federal Maritime Administration", what := "dispose of qualifying surplus merchant vessels", amt := ">= 1500 gross tons", refs := [⟨UsLaw.Usc.T40.«s548», "", none⟩], quote := "the Federal Maritime Administration (FMA), Department" },
+        { kind := .duty, who := "holding agency", what := "forward SF 120 to GSA for FMA", refs := [⟨UsLaw.Usc.T40.«s548», "", none⟩], quote := "The SF 120 for such vessels" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.270», "c", some 5⟩, rules := [{ kind := .exemption, who := "specified vessels", what := "vessel disposal instructions in this part", refs := [⟨UsLaw.Cfr.T41.«s102-36.270», "", none⟩], quote := "Disposal instructions regarding vessels in this part" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s102_36_275 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.275»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.275», "", none⟩, rules := [{ kind := .duty, who := "holding agency", what := "certify proper packaging and labeling of hazardous property", quote := "certify that the property has been packaged" },
+        { kind := .duty, who := "holding agency", what := "annotate handling requirements and describe hazard", quote := "Annotate any special requirements for handling" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_30 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.30», "", none⟩, rules := [{ kind := .duty, who := "executive agency", what := "check with GSA for available excess property before purchasing new property", quote := "Before purchasing new property, check with" },
+        { kind := .duty, who := "executive agency", what := "use excess personal property", exc := ["causing serious hardship", "being impractical", "impairing agency operations"], quote := "You must use excess personal property" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_35 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.35», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.35», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agency", what := "ensure authorized requirement exists when acquiring excess personal property", quote := "There must be an authorized requirement." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.35», "b", some 1⟩, rules := [{ kind := .duty, who := "executive agency", what := "ensure acquiring/maintenance costs do not exceed purchasing and maintaining new material", quote := "The cost of acquiring and maintaining" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.35», "c", some 2⟩, rules := [{ kind := .duty, who := "executive agency", what := "ensure spare parts or repair sources are readily accessible", quote := "The sources of spare parts or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.35», "d", some 3⟩, rules := [{ kind := .prohibition, who := "executive agency", what := "acquire excess parts exceeding life expectancy of supported equipment", quote := "supply of excess parts acquired must" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.35», "e", some 4⟩, rules := [{ kind := .duty, who := "executive agency", what := "ensure excess property fulfills required need without sacrificing mission or schedule", quote := "The excess personal property will fulfill" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.35», "f", some 5⟩, rules := [{ kind := .prohibition, who := "executive agency", what := "acquire excess personal property with intent to sell or trade", quote := "You must not acquire excess personal" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s102_36_40 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.40»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "a", some 0⟩, rules := [{ kind := .exemption, who := "acquiring agency", what := "do not pay for transferred excess personal property", exc := ["situations listed in paragraph (b) apply"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "You do not pay for the" },
+        { kind := .duty, who := "acquiring agency", what := "pay shipping and transportation costs for transferred excess personal property", quote := "you are responsible for shipping and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "b/1", some 2⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency for excess personal property", cond := ["reimbursement is directed by GSA"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "Reimbursement is directed by GSA." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "b/2", some 3⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency for excess personal property", cond := ["holding agency requests reimbursement for property acquired with non-appropriated/reimbursable funds"], exc := ["property is working capital fund property"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "and the holding agency requests reimbursement." }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "b/3", some 4⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency for excess personal property", cond := ["property was acquired with appropriated funds and reimbursement is required/authorized"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "reimbursement is required or authorized by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "b/4", some 5⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency for excess personal property", cond := ["acquiring agency or holding agency is USPS"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "You or the holding agency is" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "b/5", some 6⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency for excess personal property", cond := ["acquiring property for use by tax-exempt project grantee"], refs := [⟨UsLaw.Usc.T26.«s501», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "acquiring excess personal property for use" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "b/6", some 7⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency for excess personal property", cond := ["acquiring agency or holding agency is DC Government"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "You or the holding agency is" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.40», "b/7", some 8⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency for excess personal property", cond := ["acquiring or holding agency is wholly owned or mixed-ownership Government corporation"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "wholly owned or mixed-ownership Government corporation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s102_36_45 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.45»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.45», "a", some 0⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency fair market value", cond := ["transfer involves conditions in § 102-36.40(b)(1)-(4)"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-36.40», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-36.40», "b/3", some 4⟩, ⟨UsLaw.Cfr.T41.«s102-36.40», "b/4", some 5⟩], quote := "may be required to reimburse the holding agency" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.45», "b", some 1⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "deposit 25 percent of original acquisition cost into Treasury", cond := ["acquiring excess property for project grantees"], exc := ["transfer under conditions in § 102-36.105"], amt := "25%", refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b/5", some 6⟩, ⟨UsLaw.Cfr.T41.«s102-36.105», "", none⟩], quote := "required to deposit into the miscellaneous receipts fund" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.45», "c", some 2⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "reimburse holding agency using fair value reimbursement", cond := ["acquiring or holding agency is DC or Gov corporation"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b/6", some 7⟩, ⟨UsLaw.Cfr.T41.«s102-36.40», "b/7", some 8⟩], quote := "required to reimburse the holding agency using fair" },
+        { kind := .definition, who := "Fair value reimbursement", what := "20 percent of original acquisition cost for new property, else zero", amt := "20%", quote := "Fair value reimbursement is 20% of the original" },
+        { kind := .permission, who := "concerned agencies", what := "agree to use higher fair value where circumstances warrant", quote := "higher fair value may be used if the" },
+        { kind := .power, who := "holding agency", what := "use other criteria for establishing fair value", cond := ["approved or directed by GSA"], quote := "holding agency may use other criteria for establishing" },
+        { kind := .duty, who := "agency", what := "refer any fair value disagreements to GSA", quote := "must refer any disagreements to GSA" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s102_36_5 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.5», "", none⟩, rules := [{ kind := .effect, who := "/us/cfr/t41/pt102-36", what := "governs excess personal property disposal located in specified areas by executive agencies", scope := "/us/cfr/t41/pt102-36", quote := "This part covers excess personal property" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_50 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.50»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.50», "", none⟩, rules := [{ kind := .effect, who := "screening period", what := "starts when GSA receives report of excess personal property", quote := "screening period starts when GSA receives the report" },
+        { kind := .power, who := "GSA", what := "determine duration of screening period", quote := "GSA determines the duration of the screening period" },
+        { kind := .power, who := "GSA", what := "adjust screening period in coordination with holding agency", quote := "GSA may adjust the screening period in" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_55 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.55», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.55», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "ensure only authorized agency officials sign SF 122", when := "prior to submission to GSA for approval", quote := "Ensure that only authorized Federal officials of your" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.55», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "ensure transferred excess personal property used for official purposes", quote := "Ensure that excess personal property approved for transfer" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.55», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "advise GSA of authorized SF 122 officials and notify changes", quote := "Advise GSA of names of agency officials" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s102_36_60 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.60», "", none⟩, rules := [{ kind := .duty, who := "acquiring agency", what := "schedule and coordinate removal with holding agency and request time", quote := "responsible for scheduling and coordinating the property removal" },
+        { kind := .procedure, who := "acquiring agency", what := "pick up excess personal property within 10 days normally", when := "within 10 days of complete approval", quote := "have 10 days from the date the" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_65 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.65», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "obtain excess personal property directly from another agency without GSA approval", cond := ["property not yet reported to GSA"], quote := "may obtain excess personal property directly from another" },
+        { kind := .duty, who := "agency", what := "complete SF 122 signed by authorized official", cond := ["total acquisition cost does not exceed $10,000"], amt := "$10,000", quote := "you must complete an SF 122 and" },
+        { kind := .duty, who := "agency", what := "receive GSA approval and annotate SF 122 before transfer", cond := ["total acquisition cost exceeds $10,000 per item"], amt := "$10,000", quote := "must first receive approval from GSA, annotate" },
+        { kind := .duty, who := "acquiring agency", what := "provide copy of completed SF 122 to GSA", when := "within 10 workdays from transaction date", quote := "provide a copy of the completed SF 122" },
+        { kind := .duty, who := "acquiring agency", what := "pay reimbursement under direct transfer", cond := ["conditions in § 102-36.40(b) apply"], refs := [⟨UsLaw.Cfr.T41.«s102-36.40», "b", some 1⟩], quote := "subject to the requirement to pay reimbursement" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_70 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.70», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "acquire and furnish excess personal property for non-Federal activities", cond := ["agency has specific statutory authority"], quote := "may acquire and furnish excess personal property for" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_75 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.75», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.75», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "ensure non-Federal recipient use is authorized and complies with regulations", quote := "Ensure the use of excess personal property by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.75», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "determine property use reduces Government costs or serves best interest", quote := "Determine that the use of excess personal property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.75», "c", some 2⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "review and approve transfer documents as sponsoring agency", quote := "Review and approve transfer documents for excess personal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.75», "d", some 3⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "ensure non-Federal recipient is aware of obligations", quote := "Ensure the non-Federal recipient is aware of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.75», "e", some 4⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "ensure non-Federal recipient avoids stockpiling, deploys property, maintains controls", quote := "Ensure the non-Federal recipient does not stockpile the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.75», "f", some 5⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "establish accountability and disposition procedures when Government retains title", quote := "Establish provisions and procedures for property accountability and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.75», "g", some 6⟩, rules := [{ kind := .duty, who := "authorized agency official", what := "report excess property furnished to non-Federal recipients to GSA annually", refs := [⟨UsLaw.Usc.T40.«s529», "", none⟩], quote := "Report annually to GSA excess personal property furnished" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s102_36_80 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.80»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.80», "", none⟩, rules := [{ kind := .effect, who := "title to excess personal property", what := "remains with Federal Government when furnished to nonappropriated fund activity", quote := "Title to excess personal property furnished to a" },
+        { kind := .duty, who := "agency", what := "establish controls over excess property in accordance with § 102-36.10(d)", refs := [⟨UsLaw.Cfr.T41.«s102-36.10», "d", some 9⟩], quote := "accountable for establishing controls over the use of" },
+        { kind := .duty, who := "agency", what := "reuse or dispose of property under this part when no longer required", quote := "must reuse or dispose of the property in" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_85 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.85»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.85», "", none⟩, rules := [{ kind := .effect, who := "property purchased by nonappropriated fund activity", what := "is not Federal property", quote := "Property purchased by a nonappropriated fund activity is" },
+        { kind := .permission, who := "nonappropriated fund activity", what := "make privately owned personal property available for transfer to Federal agency", quote := "has the option of making its privately owned" },
+        { kind := .permission, who := "nonappropriated fund activity", what := "offer reimbursable personal property for sale if not transferred", cond := ["not transferred to another Federal agency"], quote := "may be offered for sale" },
+        { kind := .prohibition, who := "nonappropriated fund activity", what := "donate privately owned personal property under this part", quote := "Such property is not available for donation" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_90 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.90»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.90», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "acquire and furnish excess personal property for contractor use", scope := "FAR 48 CFR part 45", quote := "may acquire and furnish excess personal property for" },
+        { kind := .duty, who := "agency", what := "dispose of excess personal property when no longer needed", quote := "must dispose of the excess personal property in" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_36_95 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-36.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-36.95», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "limit original acquisition cost to cooperative agreement dollar value", quote := "must limit the total original acquisition cost of" },
+        { kind := .duty, who := "agency", what := "ensure official higher than administering officer approves excess transfers", cond := ["transfers exceed agreement dollar value"], quote := "ensure that an official of your agency at" },
+        { kind := .effect, who := "title to cooperative property", what := "remains with Federal Government unless statutory authority provides otherwise", quote := "Federal Government retains title to such property, except" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_10 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "", none⟩, rules := [{ kind := .effect, who := "surplus property", what := "available for donation to eligible recipients", exc := ["a", "b", "c", "d", "e", "f", "g", "h"], refs := [⟨UsLaw.Cfr.T41.«s102-37.10», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-37.10», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-37.10», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-37.10», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-37.10», "e", some 4⟩, ⟨UsLaw.Cfr.T41.«s102-37.10», "f", some 5⟩, ⟨UsLaw.Cfr.T41.«s102-37.10», "g", some 6⟩, ⟨UsLaw.Cfr.T41.«s102-37.10», "h", some 7⟩], quote := "All surplus property (including property held by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.10», "h", some 7⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s102_37_100 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.100», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "maintain current record of authorized screeners", quote := "You must maintain a current record of" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_105 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.105», "", none⟩, rules := [{ kind := .other, who := "SASP", what := "should have firm requirement or anticipated demand", quote := "Generally, you should have a firm requirement" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_110 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.110», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.110», "a", some 0⟩, rules := [{ kind := .duty, who := "SASP", what := "certify legal authority under State law", refs := [⟨UsLaw.Usc.T40.«s549», "", none⟩], quote := "You are the agency of the State" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.110», "b", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "certify managerial personnel not debarred or excluded", quote := "No person with supervisory or managerial duties" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.110», "c", some 2⟩, rules := [{ kind := .duty, who := "SASP", what := "certify property usable and needed in State", refs := [⟨UsLaw.Cfr.T41.«s102-37.275», "", none⟩], quote := "The property is usable and needed within" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.110», "d", some 3⟩, rules := [{ kind := .duty, who := "SASP", what := "certify adequate funds facilities and personnel for distribution", cond := ["property picked up or shipped"], quote := "you have adequate and available funds, facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.110», "e", some 4⟩, rules := [{ kind := .duty, who := "SASP", what := "certify donee eligibility need and usability of property", cond := ["SASP distributes or delivers property"], quote := "you have determined that the donee acquiring" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s102_37_115 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "a", some 0⟩, rules := [{ kind := .duty, who := "SASP", what := "agree to make prompt fair statewide distribution", refs := [⟨UsLaw.Usc.T40.«s549», "", none⟩], quote := "You will make prompt statewide distribution of" },
+        { kind := .prohibition, who := "SASP", what := "distribute property before donee executes agreements", quote := "You will distribute property only after such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "b", some 1⟩, rules := [{ kind := .effect, who := "property title", what := "remains in US Government despite donee possession", quote := "Title to the property remains in the" },
+        { kind := .effect, who := "conditional title", what := "passes to eligible donee upon execution and possession", quote := "Conditional title to the property will pass" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "c/1", some 3⟩, rules := [{ kind := .duty, who := "SASP", what := "promptly pay possession care handling and shipping costs", quote := "Promptly pay the cost of care, handling" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "c/2", some 4⟩, rules := [{ kind := .effect, who := "SASP", what := "responsible as bailee while US holds title", quote := "be responsible as a bailee for the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "c/3", some 5⟩, rules := [{ kind := .duty, who := "SASP", what := "seek third-party restitution for loss or damage", quote := "take the necessary action to obtain restitution" },
+        { kind := .duty, who := "SASP", what := "repair replace or pay FMV for negligent loss", cond := ["loss due to SASP negligence"], quote := "repair, replace, or pay to the GSA" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "d", some 6⟩, rules := [{ kind := .permission, who := "SASP", what := "retain property for program functions under agreement", cond := ["authorized by GSA"], quote := "You may retain property to perform your" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "e/1", some 8⟩, rules := [{ kind := .duty, who := "SASP", what := "make required certifications on adjacent SASP's behalf", cond := ["acting under interstate distribution agreement"], refs := [⟨UsLaw.Cfr.T41.«s102-37.110», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-37.115», "", none⟩], quote := "Make the certifications and agreements required in" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "e/2", some 9⟩, rules := [{ kind := .duty, who := "SASP", what := "require donee execution of home State distribution documents", cond := ["acting under interstate distribution agreement"], quote := "Require the donee to execute the distribution" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "e/3", some 10⟩, rules := [{ kind := .duty, who := "SASP", what := "forward distribution documents to adjacent SASP", cond := ["acting under interstate distribution agreement"], quote := "Forward copies of the distribution documents to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "f", some 11⟩, rules := [{ kind := .prohibition, who := "SASP", what := "discriminate on protected bases in property distribution", quote := "You will not discriminate on the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.115», "g", some 12⟩, rules := [{ kind := .prohibition, who := "SASP", what := "seek to hold US Government liable for damages", refs := [⟨UsLaw.Usc.T28.«s2671», "", none⟩], quote := "You will not seek to hold the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s102_37_120 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.120», "a", some 0⟩, rules := [{ kind := .duty, who := "SASP", what := "certify drug-free workplace only if retaining property", quote := "You must certify that you will provide" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.120», "b", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "comply with anti-lobbying certification and disclosure rules", cond := ["b/1", "b/2", "b/3"], when := "executed after December 23 1989", amt := "> $100000", refs := [⟨UsLaw.Cfr.T41.«s102-37.120», "b/1", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-37.120», "b/2", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-37.120», "b/3", some 4⟩], quote := "You are subject to the anti-lobbying" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.120», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.120», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.120», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s102_37_125 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.125», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "submit donee written justification to GSA", when := "prior to allocation", refs := [⟨UsLaw.Cfr.T41.«s102-37.125», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-37.125», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-37.125», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-37.125», "d", some 3⟩], quote := "A SASP must obtain written justification" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.125», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.125», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.125», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.125», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s102_37_130 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.130», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.130», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "include donee letter of intent with SF 123", refs := [⟨UsLaw.Cfr.T41.«s102-37.350», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-37.130», "a", some 0⟩], quote := "A letter of intent signed and dated" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.130», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SASP", what := "include SASP eligibility certification letter with SF 123", refs := [⟨UsLaw.Cfr.T41.«s102-37.350», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-37.130», "a", some 0⟩], quote := "A letter, signed and dated by you" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.130», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.130», "b/1", some 4⟩, rules := [{ kind := .duty, who := "SASP", what := "include signed distribution document for approved transfer", refs := [⟨UsLaw.Cfr.T41.«s102-37.130», "b", some 3⟩], quote := "Your distribution document, signed and dated by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.130», "b/2", some 5⟩, rules := [{ kind := .duty, who := "SASP", what := "include signed conditional transfer document for approved transfer", refs := [⟨UsLaw.Cfr.T41.«s102-37.130», "b", some 3⟩], quote := "A conditional transfer document (CTD), signed by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s102_37_135 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.135»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.135», "", none⟩, rules := [{ kind := .duty, who := "donee", what := "include required vehicle descriptions in intent letter", refs := [⟨UsLaw.Cfr.T41.«s102-37.135», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-37.135», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-37.135», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-37.135», "d", some 3⟩], quote := "A letter of intent must include" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.135», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.135», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.135», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.135», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s102_37_140 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.140», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "notify GSA and provide cannibalization justification", cond := ["donee requests cannibalization"], quote := "The SASP must notify GSA if a" },
+        { kind := .power, who := "GSA", what := "approve cannibalization request showing greater potential benefit", quote := "GSA will approve requests for cannibalization only" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_145 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.145»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.145», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "provide adequate protection against property hazards", quote := "you must provide adequate protection of property" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_15 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.15», "", none⟩, rules := [{ kind := .permission, who := "authorized entities", what := "screen property concurrently with Federal agencies", refs := [⟨UsLaw.Cfr.T41.«s102-36.60», "", none⟩], quote := "Authorized entities may screen property concurrently with" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_150 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.150», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "notify GSA of damaged or lost property", quote := "you must always notify GSA and notify" },
+        { kind := .duty, who := "SASP", what := "notify law enforcement if crime appears committed", cond := ["crime appears committed"], quote := "notify the appropriate law enforcement officials if" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_155 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.155», "", none⟩, rules := [{ kind := .exemption, who := "SASP", what := "carrying insurance on Federal surplus property", quote := "You are not required to carry insurance" },
+        { kind := .duty, who := "SASP", what := "remit excess insurance proceeds to GSA", cond := ["SASP insures and receives proceeds exceeding costs"], quote := "you must submit a check made payable" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_160 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.160», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "document distribution on prenumbered forms containing requirements", refs := [⟨UsLaw.Cfr.T41.«s102-37.160», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-37.160», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-37.340», "", none⟩, ⟨UsLaw.Cfr.T41.«s102-37.345», "", none⟩], quote := "All SASPs must document the distribution of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.160», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.160», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s102_33_65 : Coverage :=
-  { sec := UsLaw.Cfr.T41.«s102-33.65»,
+noncomputable def c_s102_37_165 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.165»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.65», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.65», "a", some 0⟩, rules := [{ kind := .duty, who := "executive agencies", what := "accept FSCAP only if traceable and marked", quote := "Accept FSCAP only if traceable to" }] },
-      { loc := ⟨UsLaw.Cfr.T41.«s102-33.65», "b", some 1⟩, rules := [{ kind := .prohibition, who := "executive agencies", what := "must not install untraceable FSCAP without OEM/FAA recertification", quote := "Not install untraceable FSCAP unless inspected" }] }],
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.165», "", none⟩, rules := [{ kind := .permission, who := "SASP", what := "distribute surplus property to other State donees", cond := ["mutual benefit determined", "agreement approved"], refs := [⟨UsLaw.Cfr.T41.«s102-37.235», "", none⟩], quote := "You may distribute surplus property to eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.165», "a", some 0⟩, rules := [{ kind := .duty, who := "SASP", what := "require donee execute home SASP distribution documents", cond := ["acting under interstate distribution agreement"], quote := "Require the donee recipient to execute the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.165», "b", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "forward executed distribution documents to home SASP", cond := ["acting under interstate distribution agreement"], quote := "Forward copies of executed distribution documents to" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s101_42_000, c_s101_43_000, c_s101_44_000, c_s101_45_000, c_s101_46_000, c_s101_47_0, c_s101_48_000, c_s101_49_000, c_s102_2_10, c_s102_2_100, c_s102_2_105, c_s102_2_110, c_s102_2_115, c_s102_2_120, c_s102_2_125, c_s102_2_130, c_s102_2_135, c_s102_2_140, c_s102_2_145, c_s102_2_15, c_s102_2_20, c_s102_2_25, c_s102_2_30, c_s102_2_35, c_s102_2_40, c_s102_2_45, c_s102_2_5, c_s102_2_50, c_s102_2_55, c_s102_2_60, c_s102_2_65, c_s102_2_70, c_s102_2_75, c_s102_2_80, c_s102_2_85, c_s102_2_90, c_s102_2_95, c_s102_3_10, c_s102_3_100, c_s102_3_105, c_s102_3_110, c_s102_3_115, c_s102_3_120, c_s102_3_125, c_s102_3_130, c_s102_3_135, c_s102_3_140, c_s102_3_145, c_s102_3_150, c_s102_3_155, c_s102_3_160, c_s102_3_165, c_s102_3_170, c_s102_3_175, c_s102_3_180, c_s102_3_185, c_s102_3_190, c_s102_3_25, c_s102_3_35, c_s102_3_40, c_s102_3_45, c_s102_3_5, c_s102_3_50, c_s102_3_55, c_s102_3_60, c_s102_3_65, c_s102_3_70, c_s102_3_75, c_s102_3_80, c_s102_3_90, c_s102_3_95, c_s102_33_10, c_s102_33_100, c_s102_33_105, c_s102_33_110, c_s102_33_115, c_s102_33_120, c_s102_33_125, c_s102_33_130, c_s102_33_135, c_s102_33_140, c_s102_33_145, c_s102_33_15, c_s102_33_150, c_s102_33_155, c_s102_33_160, c_s102_33_165, c_s102_33_170, c_s102_33_175, c_s102_33_180, c_s102_33_185, c_s102_33_190, c_s102_33_195, c_s102_33_20, c_s102_33_200, c_s102_33_205, c_s102_33_210, c_s102_33_215, c_s102_33_220, c_s102_33_225, c_s102_33_230, c_s102_33_235, c_s102_33_240, c_s102_33_245, c_s102_33_25, c_s102_33_250, c_s102_33_255, c_s102_33_260, c_s102_33_265, c_s102_33_270, c_s102_33_275, c_s102_33_30, c_s102_33_35, c_s102_33_40, c_s102_33_45, c_s102_33_5, c_s102_33_50, c_s102_33_55, c_s102_33_60, c_s102_33_65]
+noncomputable def c_s102_37_170 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.170»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.170», "", none⟩, rules := [{ kind := .permission, who := "SASP", what := "retain surplus property for donation operations", cond := ["authorized by cooperative agreement with GSA"], quote := "You can retain surplus property for use" },
+        { kind := .duty, who := "SASP", what := "obtain prior written GSA approval before use", quote := "You must obtain prior written GSA approval" },
+        { kind := .duty, who := "SASP", what := "submit list of needed property to GSA", quote := "Make your needs known by submitting a" },
+        { kind := .duty, who := "GSA", what := "review property list for reasonableness and utility", quote := "GSA will review the list to ensure" },
+        { kind := .duty, who := "GSA", what := "notify SASP of decision within 30 days", when := "within 30 calendar days", quote := "GSA will notify you within 30 calendar" },
+        { kind := .effect, who := "property title", what := "vests in SASP upon approved retention", quote := "Title to any surplus property GSA approves" },
+        { kind := .duty, who := "SASP", what := "maintain separate records for retained property", quote := "You must maintain separate records for such" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_175 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.175»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.175», "", none⟩, rules := [{ kind := .duty, who := "donee institution", what := "readily identify donee institution on service charge payments", quote := "Service charge payments must readily identify the" },
+        { kind := .prohibition, who := "payer", what := "pay service charges using personal checks or cards", quote := "Personal checks, personal cashier checks, personal money" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_180 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.180»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.180», "", none⟩, rules := [{ kind := .permission, who := "SASP", what := "use service charge funds for authorized operations", refs := [⟨UsLaw.Cfr.T41.«s102-37.180», "a", some 0⟩, ⟨UsLaw.Cfr.T41.«s102-37.180», "b", some 1⟩, ⟨UsLaw.Cfr.T41.«s102-37.180», "c", some 2⟩, ⟨UsLaw.Cfr.T41.«s102-37.180», "d", some 3⟩, ⟨UsLaw.Cfr.T41.«s102-37.180», "e", some 4⟩, ⟨UsLaw.Cfr.T41.«s102-37.180», "f", some 5⟩], quote := "Funds accumulated from service charges may be" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.180», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.180», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.180», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.180», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.180», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.180», "f", some 5⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s102_37_185 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.185»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.185», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "use specified funds solely for SASP and donees", exc := ["§ 102-37.390 applies"], refs := [⟨UsLaw.Cfr.T41.«s102-37.390», "", none⟩], quote := "you must use funds collected from" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_190 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.190»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.190», "a", some 0⟩, rules := [{ kind := .procedure, who := "SASP", what := "determine whether undistributed surplus property is usable", when := "clear surplus property cannot be donated", quote := "you should first determine whether the property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.190», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "SASP", what := "seek GSA approval to abandon or destroy property", cond := ["undistributed surplus property is not usable"], refs := [⟨UsLaw.Cfr.T41.«s102-37.220», "", none⟩], quote := "seek GSA approval to abandon or destroy" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.190», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "SASP", what := "promptly report usable undistributed surplus property to GSA", cond := ["undistributed surplus property is usable"], quote := "promptly report it to GSA for redisposal" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.190», "b", some 3⟩, rules := [{ kind := .procedure, who := "SASP", what := "process property not donated within 1 year accordingly", when := "not donated within 1-year period", quote := "should be processed in this manner" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s102_37_195 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.195»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.195», "", none⟩, rules := [{ kind := .duty, who := "requesting SASP", what := "submit SF 123 to GSA", quote := "requesting SASP must submit an SF 123" },
+        { kind := .duty, who := "GSA", what := "respond to transfer order within 30 calendar days", when := "within 30 days of receipt", quote := "GSA will respond to the request within" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_20 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.20», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.20», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant SASP or airport", what := "submit requests to GSA on SF 123", quote := "Requests must be submitted on Standard Form" },
+        { kind := .duty, who := "Federal Aviation Administration", what := "approve public airport transfer requests", quote := "The Federal Aviation Administration (FAA) must approve" },
+        { kind := .power, who := "GSA", what := "request additional supporting information for property transfer", quote := "GSA may ask SASPs or public airports" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.20», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.20», "d", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s102_37_200 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.200», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.200», "a", some 0⟩, rules := [{ kind := .duty, who := "SASP", what := "provide description, condition, quantity, costs, codes, handling conditions", when := "reporting unneeded usable property for disposal", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.200», "b", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "provide date line item property was received", when := "reporting unneeded usable property for disposal", quote := "Date you received each line item" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.200», "c", some 2⟩, rules := [{ kind := .duty, who := "SASP", what := "provide certification of reimbursement requested under § 102-37.215", when := "reporting unneeded usable property for disposal", refs := [⟨UsLaw.Cfr.T41.«s102-37.215», "", none⟩], quote := "Certification of reimbursement requested under § 102-37.215" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s102_37_205 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.205», "", none⟩, rules := [{ kind := .permission, who := "SASP", what := "act as GSA agent selling undistributed surplus property", cond := ["cooperative agreement with GSA permits"], quote := "You may act as GSA's agent" },
+        { kind := .duty, who := "SASP", what := "notify GSA each proposed sale under cooperative agreement", quote := "You must notify GSA each time you" },
+        { kind := .permission, who := "SASP", what := "request sale approval when reporting property for disposal", quote := "You may request approval to conduct a" },
+        { kind := .permission, who := "SASP", what := "submit formal agreement for approval when reporting property", cond := ["no formal agreement exists"], quote := "you may submit such an agreement at" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_210 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.210», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.210», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "include proposed sale date in request", quote := "Your request to sell undistributed surplus property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.210», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SASP", what := "include listing of property in request", quote := "A listing of the property" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.210», "a/3", some 3⟩, rules := [{ kind := .duty, who := "SASP", what := "include location of sale in request", quote := "Location of the sale" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.210», "a/4", some 4⟩, rules := [{ kind := .duty, who := "SASP", what := "include method of sale in request", quote := "Method of sale" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.210», "a/5", some 5⟩, rules := [{ kind := .duty, who := "SASP", what := "include proposed advertising in request", quote := "Proposed advertising to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.210», "b", some 6⟩, rules := [{ kind := .duty, who := "GSA", what := "provide necessary forms and instructions for sale", cond := ["request is approved"], quote := "GSA will provide the necessary forms and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s102_37_215 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.215», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.215», "a/1", some 1⟩, rules := [{ kind := .right, who := "SASP", what := "recoup direct initial costs paid to holding agency", exc := ["actions followed receipt of property"], when := "property transferred or publicly sold", quote := "direct costs you initially paid to the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.215», "a/2", some 2⟩, rules := [{ kind := .right, who := "SASP", what := "recoup unreimbursed initial transportation costs", when := "property transferred or publicly sold", quote := "Transportation costs you incurred, but were not" },
+        { kind := .duty, who := "SASP", what := "document and certify amount of reimbursement requested", quote := "You must document and certify the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.215», "b", some 3⟩, rules := [{ kind := .procedure, who := "SASP", what := "make reimbursable arrangements prior to property transfer", quote := "Reimbursable arrangements should be made prior" },
+        { kind := .duty, who := "GSA", what := "secure agreement and annotate reimbursement for Federal transfer", when := "Federal transfer occurs", quote := "GSA will secure agreement of the Federal" },
+        { kind := .duty, who := "SASP", what := "coordinate and arrange reimbursement when transferring between SASPs", when := "property transferred to another SASP", quote := "You must coordinate and make arrangements for" },
+        { kind := .power, who := "GSA", what := "determine reimbursement if SASPs cannot agree", cond := ["transferring and receiving SASPs disagree"], quote := "GSA will determine appropriate reimbursement" },
+        { kind := .duty, who := "receiving SASP", what := "annotate reimbursement amount on transfer document before submission", quote := "receiving SASP must annotate the reimbursement amount" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.215», "c", some 4⟩, rules := [{ kind := .duty, who := "GSA", what := "approve sales proceeds SASP may receive for costs", when := "undistributed property disposed of publicly", quote := "GSA must approve the amount of sales" },
+        { kind := .effect, who := "sales proceeds SASP receives", what := "reimbursement generally not exceeding 50 percent of total", when := "undistributed property disposed of publicly", amt := "<= 50%", quote := "Generally, this will not exceed 50%" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s102_37_220 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.220», "a", some 0⟩, rules := [{ kind := .permission, who := "SASP", what := "abandon or destroy undistributed surplus property", cond := ["written finding of no commercial value made"], quote := "You may abandon or destroy undistributed surplus" },
+        { kind := .duty, who := "SASP", what := "send abandonment or destruction finding to GSA", quote := "abandonment or destruction finding must be sent" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.220», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "include basis for abandonment or destruction in request", quote := "basis for the abandonment or destruction" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.220», "a/2", some 2⟩, rules := [{ kind := .duty, who := "SASP", what := "include detailed description, condition, acquisition cost in request", quote := "detailed description of the property, its condition" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.220», "a/3", some 3⟩, rules := [{ kind := .duty, who := "SASP", what := "include proposed destruction method or abandonment location", quote := "proposed method of destruction or the abandonment" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.220», "a/4", some 4⟩, rules := [{ kind := .duty, who := "SASP", what := "include public safety and rights non-infringement statement", quote := "statement confirming that the proposed abandonment or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.220», "a/5", some 5⟩, rules := [{ kind := .duty, who := "SASP", what := "include signature of SASP director in request", quote := "signature of the SASP director" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.220», "b", some 6⟩, rules := [{ kind := .duty, who := "GSA", what := "notify SASP on request within 30 calendar days", when := "within 30 days of receipt", quote := "GSA will notify you within 30" },
+        { kind := .duty, who := "GSA", what := "provide alternate disposition instructions upon disapproving request", cond := ["request is disapproved"], quote := "GSA will provide alternate disposition instructions if" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s102_37_225 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.225»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.225», "", none⟩, rules := [{ kind := .power, who := "GSA and designated Federal agencies", what := "enter cooperative agreements with SASPs for surplus donation", refs := [⟨UsLaw.Usc.T40.«s549», "f", some 64⟩], quote := "enter into cooperative agreements with SASPs to" },
+        { kind := .effect, who := "cooperative agreement", what := "permits sharing property, facilities, personnel, or services", quote := "allow GSA, or the designated Federal agencies" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.225», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.225», "a/1", some 1⟩, rules := [{ kind := .permission, who := "GSA and designated Federal agencies", what := "furnish office space, furniture, and IT support", quote := "Furnishing the SASP with available GSA or" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.225», "a/2", some 2⟩, rules := [{ kind := .permission, who := "GSA and designated Federal agencies", what := "permit SASP retention of needed transferred surplus items", quote := "Permitting the SASP to retain items of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.225», "b", some 3⟩, rules := [{ kind := .permission, who := "GSA", what := "help SASP enter telecommunications and real property agreements", quote := "GSA may help the SASP to enter" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s102_37_230 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.230», "", none⟩, rules := [{ kind := .duty, who := "parties to cooperative agreement", what := "decide extent of service cost reimbursement", quote := "parties to a cooperative agreement must decide" },
+        { kind := .duty, who := "Federal agency", what := "credit SASP reimbursement to fund incurring costs", cond := ["reimbursed by SASP under cooperative agreement"], refs := [⟨UsLaw.Usc.T31.«s1535», "", none⟩], quote := "it must credit that payment to the" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_235 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.235»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.235», "", none⟩, rules := [{ kind := .permission, who := "SASP", what := "enter agreement with adjacent State to dispose property", cond := ["GSA concurs and State law authorizes"], quote := "a SASP may enter into an agreement" },
+        { kind := .duty, who := "SASP and adjacent SASP", what := "agree on donee service charges and § 102-37.115(e)", refs := [⟨UsLaw.Cfr.T41.«s102-37.115», "e", some 7⟩], quote := "You and the other SASP must agree" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_240 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.240», "", none⟩, rules := [{ kind := .permission, who := "SASP", what := "terminate cooperative agreement with GSA after written notice", when := "60 calendar days after notice", quote := "You may terminate a cooperative agreement with" },
+        { kind := .permission, who := "parties to cooperative agreement", what := "terminate agreement with other parties as mutually agreed", quote := "terminate the agreement as mutually agreed" },
+        { kind := .duty, who := "SASP", what := "promptly notify GSA when non-GSA agreements terminate", quote := "You must promptly notify GSA when such" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_245 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.245»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.245», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "undergo audit under 2 CFR part 200", when := "receiving $1,000,000 or more surplus property annually", amt := "$1,000,000", quote := "it must be audited in accordance with" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_25 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.25», "", none⟩, rules := [{ kind := .duty, who := "transferee", what := "pay packing shipping or transportation charges", quote := "The transferee is responsible for any packing" },
+        { kind := .permission, who := "transferee", what := "pass transportation costs on to donees", quote := "Those costs may be passed on to" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_250 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.250», "", none⟩, rules := [{ kind := .power, who := "GAO, GSA, and authorized Federal activities", what := "audit or review SASP operations", quote := "may audit or review the operations of" },
+        { kind := .duty, who := "GSA", what := "notify state chief executive officer of audit reasons", when := "GSA conducts audit", quote := "GSA will notify the chief executive officer" },
+        { kind := .duty, who := "SASP", what := "make financial and other records available for inspection", when := "requested by GSA, GAO, or activities", quote := "you must make available financial records and" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_255 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.255»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.255», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "ensure donee audit performed under 2 CFR 200", cond := ["donating $1,000,000 or more in fiscal year"], amt := "$1,000,000", quote := "it must ensure that the donee has" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_260 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.260»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.260», "a", some 0⟩, rules := [{ kind := .duty, who := "SASP", what := "submit GSA Form 3040 by 25th following quarter", when := "by 25th of month following quarter", quote := "Submit GSA Form 3040 by the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.260», "b", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "make additional reports required by GSA for Congress", quote := "Make other reports as GSA may require" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s102_37_265 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.265»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.265», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.265», "a", some 0⟩, rules := [{ kind := .duty, who := "SASP", what := "submit reasons for liquidation in liquidation plan", when := "before suspending operations", quote := "Reasons for the liquidation" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.265», "b", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "submit liquidation schedule and estimated termination date", when := "before suspending operations", quote := "A schedule for liquidating the SASP and" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.265», "c", some 2⟩, rules := [{ kind := .duty, who := "SASP", what := "submit method of disposing of property on hand", when := "before suspending operations", quote := "Method of disposing of property on hand" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.265», "d", some 3⟩, rules := [{ kind := .duty, who := "SASP", what := "submit method of disposing of SASP assets", when := "before suspending operations", quote := "Method of disposing of the SASP's" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.265», "e", some 4⟩, rules := [{ kind := .duty, who := "SASP", what := "include 2-year retention plan for all SASP records", when := "before suspending operations", quote := "Retention of all available records of the" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.265», "f", some 5⟩, rules := [{ kind := .duty, who := "SASP", what := "designate governmental entity as successor in function", when := "before suspending operations", quote := "Designation of another governmental entity to serve" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s102_37_270 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.270»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.270», "", none⟩, rules := [{ kind := .effect, who := "liquidation plan", what := "constitutes major plan amendment requiring public notice", quote := "liquidation plan constitutes a major amendment of" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_275 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.275»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "a", some 0⟩, rules := [{ kind := .power, who := "DoD", what := "donate surplus property through SASPs to SEAs", refs := [⟨UsLaw.Usc.T40.«s549», "d", some 35⟩], quote := "authorizes surplus property under the control of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b", some 1⟩, rules := [{ kind := .power, who := "SASP", what := "donate surplus property to public agencies and institutions", refs := [⟨UsLaw.Usc.T40.«s549», "c/3", some 19⟩], quote := "authorizes SASPs to donate surplus property to" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/16", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "b/17", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "c", some 19⟩, rules := [{ kind := .power, who := "SASP", what := "donate surplus property to older individual program entities", refs := [⟨UsLaw.Usc.T42.«s3020d», "", none⟩], quote := "authorizes donations of surplus property to State" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "d", some 20⟩, rules := [{ kind := .power, who := "SASP", what := "donate surplus property to eligible veterans organizations", refs := [⟨UsLaw.Usc.T40.«s549», "c/3/C", some 31⟩, ⟨UsLaw.Usc.T38.«s101», "", none⟩], quote := "authorizes SASPs to donate property to veterans" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "d/1", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.275», "d/2", some 22⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s102_37_280 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.280»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.280», "a", some 0⟩, rules := [{ kind := .power, who := "SASP", what := "determine eligibility of public and nonprofit applicant activities", quote := "SASP determines if an applicant is eligible" },
+        { kind := .permission, who := "SASP", what := "request GSA assistance or guidance on eligibility determinations", quote := "SASP may request GSA assistance or guidance" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.280», "b", some 1⟩, rules := [{ kind := .power, who := "DoD", what := "determine eligibility of military arts and sciences applicants", quote := "DoD will determine eligibility to receive surplus" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s102_37_285 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.285»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.285», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.285», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "conform to an eligible entity category in § 102-37.275", refs := [⟨UsLaw.Cfr.T41.«s102-37.275», "", none⟩], quote := "Conform to the definition of one of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.285», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate meeting approval, accreditation, or licensing requirements", quote := "Demonstrate that it meets any approval, accreditation" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.285», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "prove public agency status or IRC 501 exemption", refs := [⟨UsLaw.Usc.T26.«s501», "", none⟩], quote := "Prove that it is a public agency" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.285», "d", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "certify it is not debarred, suspended, or excluded", quote := "Certify that it is not debarred, suspended" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.285», "e", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "operate in compliance with Federal nondiscrimination statutes", quote := "Operate in compliance with applicable Federal nondiscrimination" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s102_37_290 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.290»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.290», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.290», "a", some 0⟩, rules := [{ kind := .permission, who := "SASP", what := "accept accrediting agency certificate or letter as evidence", quote := "certificate or letter from a nationally recognized" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.290», "b", some 1⟩, rules := [{ kind := .permission, who := "SASP", what := "accept published accrediting list appearance as evidence", quote := "applicant's appearance on a list with other" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.290», "c", some 2⟩, rules := [{ kind := .permission, who := "SASP", what := "accept state or local authority letters as evidence", quote := "Letters from state or local authorities, such" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.290», "d", some 3⟩, rules := [{ kind := .permission, who := "SASP", what := "accept letters from three accredited institutions as evidence", quote := "letters from three accredited or State-approved institutions" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.290», "e", some 4⟩, rules := [{ kind := .permission, who := "SASP", what := "accept public health licensing prescribing medical standards", quote := "licensing may be accepted as evidence of" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.290», "f", some 5⟩, rules := [{ kind := .permission, who := "SASP", what := "accept research grants awarded by recognized authority", quote := "awarding of research grants to the institution" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s102_37_295 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.295»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.295», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "maintain State plan records documenting donee eligibility", quote := "you must maintain the records required by" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.295», "a", some 0⟩, rules := [{ kind := .duty, who := "SASP", what := "maintain documentation of SEA designation by DoD", scope := "SEAs", quote := "Documentation verifying that the activity has been" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.295», "b", some 1⟩, rules := [{ kind := .duty, who := "SASP", what := "maintain statement designating SEA donee representatives", scope := "SEAs", quote := "statement designating one or more donee representative(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.295», "c", some 2⟩, rules := [{ kind := .duty, who := "SASP", what := "maintain listing of needed or authorized property types", scope := "SEAs", quote := "listing of the types of property that" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s102_37_30 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.30», "", none⟩, rules := [{ kind := .duty, who := "transferee or agent", what := "remove property from holding agency premises", exc := ["coordinated otherwise with holding agency"], when := "within 15 calendar days of notice", quote := "The transferee or transferee's agent must remove" },
+        { kind := .duty, who := "transferee", what := "notify GSA if property no longer needed", quote := "The transferee must notify GSA if it" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_300 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.300», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "update donee eligibility records at least every 3 years", when := "at least every 3 years", quote := "update donee eligibility records as needed, at" },
+        { kind := .duty, who := "SASP", what := "update annually files of conditionally funded/licensed non-profits", when := "annually", quote := "Annually, you must update files for nonprofit" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_305 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.305», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "terminate property distribution to non-qualifying donee", cond := ["donee fails to maintain eligibility status"], quote := "you must terminate distribution of property to" },
+        { kind := .duty, who := "SASP", what := "recover usable restricted property and take compliance actions", cond := ["donee fails to maintain eligibility status"], quote := "recover any usable property still under Federal" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_310 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.310», "", none⟩, rules := [{ kind := .duty, who := "SASP", what := "forward appeal documentation and recommendations to GSA", cond := ["applicant appeals negative eligibility determination"], quote := "forward complete documentation on the appeal request" },
+        { kind := .effect, who := "GSA decision", what := "final decision on negative eligibility determination appeal", quote := "GSA's decision will be final" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_315 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.315»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.315», "", none⟩, rules := [{ kind := .permission, who := "SASP", what := "grant conditional eligibility for at most one year", cond := ["applicant submits qualifying statement from authority"], amt := "<= 1 year", quote := "You may grant conditional eligibility to such" }] }],
+    worded := [none] }
+
+noncomputable def c_s102_37_320 : Coverage :=
+  { sec := UsLaw.Cfr.T41.«s102-37.320»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T41.«s102-37.320», "", none⟩, rules := [{ kind := .prohibition, who := "SASP", what := "grant conditional eligibility before IRS determination letter received", refs := [⟨UsLaw.Usc.T26.«s501», "", none⟩], quote := "Under no circumstances may you grant conditional" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s102_34_210, c_s102_34_220, c_s102_34_330, c_s102_34_340, c_s102_34_345, c_s102_34_35, c_s102_34_40, c_s102_34_5, c_s102_34_55, c_s102_34_90, c_s102_34_95, c_s102_35_10, c_s102_35_15, c_s102_35_20, c_s102_35_5, c_s102_36_10, c_s102_36_100, c_s102_36_105, c_s102_36_110, c_s102_36_115, c_s102_36_120, c_s102_36_125, c_s102_36_130, c_s102_36_135, c_s102_36_140, c_s102_36_145, c_s102_36_15, c_s102_36_150, c_s102_36_155, c_s102_36_160, c_s102_36_165, c_s102_36_170, c_s102_36_175, c_s102_36_180, c_s102_36_185, c_s102_36_190, c_s102_36_195, c_s102_36_20, c_s102_36_200, c_s102_36_205, c_s102_36_210, c_s102_36_215, c_s102_36_220, c_s102_36_225, c_s102_36_230, c_s102_36_235, c_s102_36_240, c_s102_36_245, c_s102_36_25, c_s102_36_250, c_s102_36_255, c_s102_36_260, c_s102_36_265, c_s102_36_270, c_s102_36_275, c_s102_36_30, c_s102_36_35, c_s102_36_40, c_s102_36_45, c_s102_36_5, c_s102_36_50, c_s102_36_55, c_s102_36_60, c_s102_36_65, c_s102_36_70, c_s102_36_75, c_s102_36_80, c_s102_36_85, c_s102_36_90, c_s102_36_95, c_s102_37_10, c_s102_37_100, c_s102_37_105, c_s102_37_110, c_s102_37_115, c_s102_37_120, c_s102_37_125, c_s102_37_130, c_s102_37_135, c_s102_37_140, c_s102_37_145, c_s102_37_15, c_s102_37_150, c_s102_37_155, c_s102_37_160, c_s102_37_165, c_s102_37_170, c_s102_37_175, c_s102_37_180, c_s102_37_185, c_s102_37_190, c_s102_37_195, c_s102_37_20, c_s102_37_200, c_s102_37_205, c_s102_37_210, c_s102_37_215, c_s102_37_220, c_s102_37_225, c_s102_37_230, c_s102_37_235, c_s102_37_240, c_s102_37_245, c_s102_37_25, c_s102_37_250, c_s102_37_255, c_s102_37_260, c_s102_37_265, c_s102_37_270, c_s102_37_275, c_s102_37_280, c_s102_37_285, c_s102_37_290, c_s102_37_295, c_s102_37_30, c_s102_37_300, c_s102_37_305, c_s102_37_310, c_s102_37_315, c_s102_37_320]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s101_42_000, c_s101_43_000, c_s101_44_000, c_s101_45_000, c_s101_46_000, c_s101_47_0, c_s101_48_000, c_s101_49_000, c_s102_2_10, c_s102_2_100, c_s102_2_105, c_s102_2_110, c_s102_2_115, c_s102_2_120, c_s102_2_125, c_s102_2_130, c_s102_2_135, c_s102_2_140, c_s102_2_145, c_s102_2_15, c_s102_2_20, c_s102_2_25, c_s102_2_30, c_s102_2_35, c_s102_2_40, c_s102_2_45, c_s102_2_5, c_s102_2_50, c_s102_2_55, c_s102_2_60, c_s102_2_65, c_s102_2_70, c_s102_2_75, c_s102_2_80, c_s102_2_85, c_s102_2_90, c_s102_2_95, c_s102_3_10, c_s102_3_100, c_s102_3_105, c_s102_3_110, c_s102_3_115, c_s102_3_120, c_s102_3_125, c_s102_3_130, c_s102_3_135, c_s102_3_140, c_s102_3_145, c_s102_3_150, c_s102_3_155, c_s102_3_160, c_s102_3_165, c_s102_3_170, c_s102_3_175, c_s102_3_180, c_s102_3_185, c_s102_3_190, c_s102_3_25, c_s102_3_35, c_s102_3_40, c_s102_3_45, c_s102_3_5, c_s102_3_50, c_s102_3_55, c_s102_3_60, c_s102_3_65, c_s102_3_70, c_s102_3_75, c_s102_3_80, c_s102_3_90, c_s102_3_95, c_s102_33_10, c_s102_33_100, c_s102_33_105, c_s102_33_110, c_s102_33_115, c_s102_33_120, c_s102_33_125, c_s102_33_130].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s102_33_135, c_s102_33_140, c_s102_33_145, c_s102_33_15, c_s102_33_150, c_s102_33_155, c_s102_33_160, c_s102_33_165, c_s102_33_170, c_s102_33_175, c_s102_33_180, c_s102_33_185, c_s102_33_190, c_s102_33_195, c_s102_33_20, c_s102_33_200, c_s102_33_205, c_s102_33_210, c_s102_33_215, c_s102_33_220, c_s102_33_225, c_s102_33_230, c_s102_33_235, c_s102_33_240, c_s102_33_245, c_s102_33_25, c_s102_33_250, c_s102_33_255, c_s102_33_260, c_s102_33_265, c_s102_33_270, c_s102_33_275, c_s102_33_30, c_s102_33_35, c_s102_33_40, c_s102_33_45, c_s102_33_5, c_s102_33_50, c_s102_33_55, c_s102_33_60, c_s102_33_65].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s102_34_210, c_s102_34_220, c_s102_34_330, c_s102_34_340, c_s102_34_345, c_s102_34_35, c_s102_34_40, c_s102_34_5, c_s102_34_55, c_s102_34_90, c_s102_34_95, c_s102_35_10, c_s102_35_15, c_s102_35_20, c_s102_35_5, c_s102_36_10, c_s102_36_100, c_s102_36_105, c_s102_36_110, c_s102_36_115, c_s102_36_120, c_s102_36_125, c_s102_36_130, c_s102_36_135, c_s102_36_140, c_s102_36_145, c_s102_36_15, c_s102_36_150, c_s102_36_155, c_s102_36_160, c_s102_36_165, c_s102_36_170, c_s102_36_175, c_s102_36_180, c_s102_36_185, c_s102_36_190, c_s102_36_195, c_s102_36_20, c_s102_36_200, c_s102_36_205, c_s102_36_210, c_s102_36_215, c_s102_36_220, c_s102_36_225, c_s102_36_230, c_s102_36_235, c_s102_36_240, c_s102_36_245, c_s102_36_25, c_s102_36_250, c_s102_36_255, c_s102_36_260, c_s102_36_265, c_s102_36_270, c_s102_36_275, c_s102_36_30, c_s102_36_35, c_s102_36_40, c_s102_36_45, c_s102_36_5, c_s102_36_50, c_s102_36_55, c_s102_36_60, c_s102_36_65, c_s102_36_70, c_s102_36_75, c_s102_36_80, c_s102_36_85, c_s102_36_90, c_s102_36_95, c_s102_37_10, c_s102_37_100, c_s102_37_105, c_s102_37_110, c_s102_37_115, c_s102_37_120, c_s102_37_125, c_s102_37_130, c_s102_37_135, c_s102_37_140, c_s102_37_145, c_s102_37_15, c_s102_37_150, c_s102_37_155, c_s102_37_160, c_s102_37_165, c_s102_37_170, c_s102_37_175, c_s102_37_180, c_s102_37_185, c_s102_37_190].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s102_37_195, c_s102_37_20, c_s102_37_200, c_s102_37_205, c_s102_37_210, c_s102_37_215, c_s102_37_220, c_s102_37_225, c_s102_37_230, c_s102_37_235, c_s102_37_240, c_s102_37_245, c_s102_37_25, c_s102_37_250, c_s102_37_255, c_s102_37_260, c_s102_37_265, c_s102_37_270, c_s102_37_275, c_s102_37_280, c_s102_37_285, c_s102_37_290, c_s102_37_295, c_s102_37_30, c_s102_37_300, c_s102_37_305, c_s102_37_310, c_s102_37_315, c_s102_37_320].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T41.N7

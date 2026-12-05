@@ -1,79 +1,33 @@
 import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
 
 namespace UsLaw.Usc.T29
 open UsLaw
 
-noncomputable def «s2851» : Sec := ⟨"/us/usc/t29/s2851", .repealed, []⟩
-noncomputable def «s2852» : Sec := ⟨"/us/usc/t29/s2852", .repealed, []⟩
-noncomputable def «s2853» : Sec := ⟨"/us/usc/t29/s2853", .repealed, []⟩
-noncomputable def «s2854» : Sec := ⟨"/us/usc/t29/s2854", .repealed, []⟩
-noncomputable def «s2861» : Sec := ⟨"/us/usc/t29/s2861", .repealed, []⟩
-noncomputable def «s2862» : Sec := ⟨"/us/usc/t29/s2862", .repealed, []⟩
-noncomputable def «s2863» : Sec := ⟨"/us/usc/t29/s2863", .repealed, []⟩
-noncomputable def «s2864» : Sec := ⟨"/us/usc/t29/s2864", .repealed, []⟩
-noncomputable def «s2881» : Sec := ⟨"/us/usc/t29/s2881", .repealed, []⟩
-noncomputable def «s2882» : Sec := ⟨"/us/usc/t29/s2882", .repealed, []⟩
-noncomputable def «s2883» : Sec := ⟨"/us/usc/t29/s2883", .repealed, []⟩
-noncomputable def «s2884» : Sec := ⟨"/us/usc/t29/s2884", .repealed, []⟩
-noncomputable def «s2885» : Sec := ⟨"/us/usc/t29/s2885", .repealed, []⟩
-noncomputable def «s2886» : Sec := ⟨"/us/usc/t29/s2886", .repealed, []⟩
-noncomputable def «s2887» : Sec := ⟨"/us/usc/t29/s2887", .repealed, []⟩
-noncomputable def «s2888» : Sec := ⟨"/us/usc/t29/s2888", .repealed, []⟩
-noncomputable def «s2889» : Sec := ⟨"/us/usc/t29/s2889", .repealed, []⟩
-noncomputable def «s2890» : Sec := ⟨"/us/usc/t29/s2890", .repealed, []⟩
-noncomputable def «s2891» : Sec := ⟨"/us/usc/t29/s2891", .repealed, []⟩
-noncomputable def «s2892» : Sec := ⟨"/us/usc/t29/s2892", .repealed, []⟩
-noncomputable def «s2893» : Sec := ⟨"/us/usc/t29/s2893", .repealed, []⟩
-noncomputable def «s2894» : Sec := ⟨"/us/usc/t29/s2894", .repealed, []⟩
-noncomputable def «s2895» : Sec := ⟨"/us/usc/t29/s2895", .repealed, []⟩
-noncomputable def «s2896» : Sec := ⟨"/us/usc/t29/s2896", .repealed, []⟩
-noncomputable def «s2897» : Sec := ⟨"/us/usc/t29/s2897", .repealed, []⟩
-noncomputable def «s2898» : Sec := ⟨"/us/usc/t29/s2898", .repealed, []⟩
-noncomputable def «s2899» : Sec := ⟨"/us/usc/t29/s2899", .repealed, []⟩
-noncomputable def «s2900» : Sec := ⟨"/us/usc/t29/s2900", .repealed, []⟩
-noncomputable def «s2901» : Sec := ⟨"/us/usc/t29/s2901", .repealed, []⟩
-noncomputable def «s2911» : Sec := ⟨"/us/usc/t29/s2911", .repealed, []⟩
-noncomputable def «s2912» : Sec := ⟨"/us/usc/t29/s2912", .repealed, []⟩
-noncomputable def «s2913» : Sec := ⟨"/us/usc/t29/s2913", .repealed, []⟩
-noncomputable def «s2914» : Sec := ⟨"/us/usc/t29/s2914", .repealed, []⟩
-noncomputable def «s2915» : Sec := ⟨"/us/usc/t29/s2915", .repealed, []⟩
-noncomputable def «s2916» : Sec := ⟨"/us/usc/t29/s2916", .repealed, []⟩
-noncomputable def «s2917» : Sec := ⟨"/us/usc/t29/s2917", .repealed, []⟩
-noncomputable def «s2918a» : Sec := ⟨"/us/usc/t29/s2918a", .repealed, []⟩
-noncomputable def «s2931» : Sec := ⟨"/us/usc/t29/s2931", .repealed, []⟩
-noncomputable def «s2932» : Sec := ⟨"/us/usc/t29/s2932", .repealed, []⟩
-noncomputable def «s2933» : Sec := ⟨"/us/usc/t29/s2933", .repealed, []⟩
-noncomputable def «s2934» : Sec := ⟨"/us/usc/t29/s2934", .repealed, []⟩
-noncomputable def «s2935» : Sec := ⟨"/us/usc/t29/s2935", .repealed, []⟩
-noncomputable def «s2936» : Sec := ⟨"/us/usc/t29/s2936", .repealed, []⟩
-noncomputable def «s2937» : Sec := ⟨"/us/usc/t29/s2937", .repealed, []⟩
-noncomputable def «s2938» : Sec := ⟨"/us/usc/t29/s2938", .repealed, []⟩
-noncomputable def «s2939» : Sec := ⟨"/us/usc/t29/s2939", .repealed, []⟩
-noncomputable def «s2940» : Sec := ⟨"/us/usc/t29/s2940", .repealed, []⟩
-noncomputable def «s2941» : Sec := ⟨"/us/usc/t29/s2941", .repealed, []⟩
-noncomputable def «s2942» : Sec := ⟨"/us/usc/t29/s2942", .repealed, []⟩
-noncomputable def «s2943» : Sec := ⟨"/us/usc/t29/s2943", .repealed, []⟩
-noncomputable def «s2944» : Sec := ⟨"/us/usc/t29/s2944", .repealed, []⟩
-noncomputable def «s2945» : Sec := ⟨"/us/usc/t29/s2945", .repealed, []⟩
-noncomputable def «s3011» : Sec := ⟨"/us/usc/t29/s3011", .omitted, []⟩
-noncomputable def «s3012» : Sec := ⟨"/us/usc/t29/s3012", .omitted, []⟩
-noncomputable def «s3013» : Sec := ⟨"/us/usc/t29/s3013", .omitted, []⟩
-noncomputable def «s3014» : Sec := ⟨"/us/usc/t29/s3014", .omitted, []⟩
-noncomputable def «s3015» : Sec := ⟨"/us/usc/t29/s3015", .omitted, []⟩
-noncomputable def «s3031» : Sec := ⟨"/us/usc/t29/s3031", .omitted, []⟩
-noncomputable def «s3032» : Sec := ⟨"/us/usc/t29/s3032", .omitted, []⟩
-noncomputable def «s3033» : Sec := ⟨"/us/usc/t29/s3033", .omitted, []⟩
-noncomputable def «s3034» : Sec := ⟨"/us/usc/t29/s3034", .omitted, []⟩
-noncomputable def «s3035» : Sec := ⟨"/us/usc/t29/s3035", .omitted, []⟩
-noncomputable def «s3036» : Sec := ⟨"/us/usc/t29/s3036", .omitted, []⟩
-noncomputable def «s3037» : Sec := ⟨"/us/usc/t29/s3037", .omitted, []⟩
-noncomputable def «s3051» : Sec := ⟨"/us/usc/t29/s3051", .omitted, []⟩
-noncomputable def «s3052» : Sec := ⟨"/us/usc/t29/s3052", .omitted, []⟩
-noncomputable def «s3053» : Sec := ⟨"/us/usc/t29/s3053", .omitted, []⟩
-noncomputable def «s3054» : Sec := ⟨"/us/usc/t29/s3054", .omitted, []⟩
-noncomputable def «s3055» : Sec := ⟨"/us/usc/t29/s3055", .omitted, []⟩
-noncomputable def «s3056» : Sec := ⟨"/us/usc/t29/s3056", .omitted, []⟩
-noncomputable def «s3057» : Sec := ⟨"/us/usc/t29/s3057", .omitted, []⟩
-noncomputable def «s3058» : Sec := ⟨"/us/usc/t29/s3058", .omitted, []⟩
+noncomputable def «s969» : Sec := ⟨"/us/usc/t29/s969", .repealed, []⟩
+noncomputable def «s970» : Sec := ⟨"/us/usc/t29/s970", .repealed, []⟩
+noncomputable def «s981» : Sec := ⟨"/us/usc/t29/s981", .repealed, []⟩
+noncomputable def «s982» : Sec := ⟨"/us/usc/t29/s982", .repealed, []⟩
+noncomputable def «s983» : Sec := ⟨"/us/usc/t29/s983", .repealed, []⟩
+noncomputable def «s984» : Sec := ⟨"/us/usc/t29/s984", .repealed, []⟩
+noncomputable def «s985» : Sec := ⟨"/us/usc/t29/s985", .repealed, []⟩
+noncomputable def «s986» : Sec := ⟨"/us/usc/t29/s986", .repealed, []⟩
+noncomputable def «s991» : Sec := ⟨"/us/usc/t29/s991", .repealed, []⟩
+noncomputable def «s992» : Sec := ⟨"/us/usc/t29/s992", .repealed, []⟩
+noncomputable def «s993» : Sec := ⟨"/us/usc/t29/s993", .repealed, []⟩
+noncomputable def «s994» : Sec := ⟨"/us/usc/t29/s994", .repealed, []⟩
+noncomputable def «s995» : Sec := ⟨"/us/usc/t29/s995", .repealed, []⟩
+noncomputable def «s996» : Sec := ⟨"/us/usc/t29/s996", .repealed, []⟩
+noncomputable def «s997» : Sec := ⟨"/us/usc/t29/s997", .repealed, []⟩
+noncomputable def «s998» : Sec := ⟨"/us/usc/t29/s998", .repealed, []⟩
+noncomputable def «s999» : Sec := ⟨"/us/usc/t29/s999", .repealed, []⟩
+
+namespace S4
+/-- The sections of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«s969», «s970», «s981», «s982», «s983», «s984», «s985», «s986», «s991», «s992», «s993», «s994», «s995», «s996», «s997», «s998», «s999»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/usc/t29/s", "/us/usc/t29/s968", "", secs,
+  [⟨"969", ["969"]⟩, ⟨"970", ["970"]⟩, ⟨"981", ["981"]⟩, ⟨"982", ["982"]⟩, ⟨"983", ["983"]⟩, ⟨"984", ["984"]⟩, ⟨"985", ["985"]⟩, ⟨"986", ["986"]⟩, ⟨"991", ["991"]⟩, ⟨"992", ["992"]⟩, ⟨"993", ["993"]⟩, ⟨"994", ["994"]⟩, ⟨"995", ["995"]⟩, ⟨"996", ["996"]⟩, ⟨"997", ["997"]⟩, ⟨"998", ["998"]⟩, ⟨"999", ["999"]⟩], by decide +kernel⟩
+end S4
 
 end UsLaw.Usc.T29

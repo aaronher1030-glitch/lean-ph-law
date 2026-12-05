@@ -1,21 +1,132 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T31.S4
+import UsLaw.Cfr.T13.S2
 import UsLaw.Cfr.T39.S0
 import UsLaw.Cfr.T39.S2
-import UsLaw.Cfr.T5.S16
-import UsLaw.Cfr.T5.S6
-import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T28.S1
+import UsLaw.Cfr.T39.S3
+import UsLaw.Cfr.T5.S10
+import UsLaw.Cfr.T5.S5
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T39.S0
-import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T42.S0
 import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T39.N1
 open UsLaw
+
+noncomputable def c_s264_2 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s264.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s264.2», "", none⟩, rules := [{ kind := .duty, who := "Postal Service", what := "routinely maintain vital records at predesignated off-site locations", quote := "Vital records shall be routinely" }] }],
+    worded := [none] }
+
+noncomputable def c_s264_3 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s264.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s264.3», "a", some 0⟩, rules := [{ kind := .duty, who := "Manager, Records Office", what := "categorize vital records and maintain program with Emergency Coordinator", quote := "responsible for categorizing records as" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s264.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Chief Postal Inspector", what := "establish and maintain program for off-site vital records", quote := "Chief Postal Inspector shall establish" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s264.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Custodians", what := "follow vital records program procedures and forward records off-site", quote := "responsible for following vital records" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s264_4 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s264.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s264.4», "", none⟩, rules := [{ kind := .procedure, who := "Corporate Accounting / Emergency Coordinator", what := "provide procedures on vital records identification, processing, and transfer", quote := "Complete procedures concerning the identification" }] }],
+    worded := [none] }
+
+noncomputable def c_s265_1 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s265.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Postal Service", what := "FOIA regulations implement 5 U.S.C. 552 for Postal Service", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "regulations that implement the Freedom" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Postal Service", what := "process individual records requests under part 266 and this subpart", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "processed under part 266 of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "a/3", some 3⟩, rules := [{ kind := .purpose, who := "Postal Service", what := "make official records available to public to maximum extent", refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩, ⟨UsLaw.Usc.T39.«s410», "c", some 15⟩], quote := "make its official records available" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "a/4", some 4⟩, rules := [{ kind := .effect, who := "any person", what := "subpart confers no right to service or disclosure beyond FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "Nothing in this subpart shall" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "b", some 5⟩, rules := [{ kind := .definition, who := "Record", what := "discrete grouping of recorded information in Postal Service custody", quote := "a discrete, distinct, or segregable" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "b/A", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.1», "b/B", some 7⟩, rules := [{ kind := .definition, who := "Component", what := "any department or facility maintaining records, OIG, or Inspection Service", quote := "component means any department or" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s265_11 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s265.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "produce records without subpoena duces tecum or court order", exc := ["required by Part 262"], quote := "produce other records of the Postal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/2", some 2⟩, rules := [{ kind := .effect, who := "employee time, leave, and payroll records", what := "subject to production under subpoena or court order", quote := "Time, leave, and payroll records" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Postal Service", what := "address injury record production requests to OWCP and notify attorney", cond := ["subpoena involves a job-connected injury"], quote := "Requests for authorization to produce these" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4", some 4⟩, rules := [{ kind := .power, who := "Postal Service and Regional Directors", what := "release medical information under delegated authority", quote := "Commission has delegated authority to the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "release employee medical information without employee authorization", exc := ["in response to subpoena or court order"], quote := "do not release any medical information" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/ii/A", some 7⟩, rules := [{ kind := .prohibition, who := "Postal Service official", what := "release severe condition medical information to employee or designee", cond := ["prudent physician would hesitate to inform person"], exc := ["to physician designated in writing"], quote := "do not release the medical information" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/ii/B", some 8⟩, rules := [{ kind := .duty, who := "Postal Service official", what := "release medical information upon subpoena, court order, or written authorization", cond := ["condition would not cause hesitation to inform"], quote := "release it in response to a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/4/ii/C", some 9⟩, rules := [{ kind := .duty, who := "Postal Service official", what := "refer request to Civil Service Commission regional office", cond := ["Federal medical officer is not available"], quote := "refer the request to the Civil" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/5", some 10⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "release records containing employee security or loyalty information", quote := "Do not release any records containing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/6", some 11⟩, rules := [{ kind := .duty, who := "Postal Service", what := "honor subpoenas or court orders only when authorized", quote := "Honor subpoenas or court orders only" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "a/7", some 12⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "leave original records with court when complying with subpoena", quote := "do not leave the original records" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.11», "b", some 13⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s265_12 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s265.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Postal Service", what := "establish procedures for employee receiving demand for testimony or records", quote := "This section establishes procedures to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/2", some 5⟩, rules := [{ kind := .effect, who := "person", what := "confers no substantive or procedural right or benefit against Postal Service", quote := "does not create any right or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3/i", some 7⟩, rules := [{ kind := .exemption, who := "section", what := "does not apply to legal proceeding where United States is party", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩], quote := "legal proceeding in which the United" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3/ii", some 8⟩, rules := [{ kind := .exemption, who := "section", what := "does not apply to demand made by Congress or committee", quote := "demand for testimony or records made" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3/iii", some 9⟩, rules := [{ kind := .exemption, who := "section", what := "does not apply to private capacity appearance unrelated to official duties", quote := "appearance by an employee in his" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/3/iv", some 10⟩, rules := [{ kind := .exemption, who := "section", what := "does not apply to demand submitted to Postal Inspection Service", refs := [⟨UsLaw.Cfr.T39.«s265.13», "", none⟩], quote := "demand for testimony or records submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "a/4", some 11⟩, rules := [{ kind := .effect, who := "request", what := "not exempt from confidentiality requirements including Privacy Act", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "does not exempt a request from" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/1", some 13⟩, rules := [{ kind := .definition, who := "Adjudicative authority", what := "court of law, judicial forums, mediation, arbitration, dispute resolution forums", quote := "Adjudicative authority includes, but is" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/1/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/1/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/2", some 16⟩, rules := [{ kind := .definition, who := "Demand", what := "subpoena, subpoena duces tecum, request, order, or legal proceeding notice", quote := "Demand includes a subpoena, subpoena duces" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/3", some 17⟩, rules := [{ kind := .definition, who := "Employee", what := "current employee or official of Postal Service", quote := "Employee means a current employee or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩, rules := [{ kind := .definition, who := "General Counsel", what := "Postal Service General Counsel, Chief Field Counsels, or authorized delegate", quote := "General Counsel means the General Counsel" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/5", some 19⟩, rules := [{ kind := .definition, who := "Legal proceeding", what := "proceeding before adjudicative authority, non-Congressional legislative proceeding, or administrative proceeding", quote := "Legal proceeding means:" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/5/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/5/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/5/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/6", some 23⟩, rules := [{ kind := .definition, who := "Private litigation", what := "legal proceeding to which United States is not party", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩], quote := "Private litigation means a legal proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/7", some 24⟩, rules := [{ kind := .definition, who := "Records custodian", what := "employee who maintains requested record", quote := "Records custodian means the employee who" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/8", some 25⟩, rules := [{ kind := .definition, who := "Testimony", what := "statements made in connection with legal proceeding", quote := "Testimony means statements made in connection" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩, rules := [{ kind := .definition, who := "United States", what := "federal government, agencies, establishments, instrumentalities, and Postal Service", quote := "United States means the federal government" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/1", some 28⟩, rules := [{ kind := .procedure, who := "party", what := "should submit request under FOIA or Privacy Act regulations", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Cfr.T39.«s265.1», "", none⟩, ⟨UsLaw.Cfr.T39.«s265.14», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Cfr.T39.«s266.1», "", none⟩], quote := "should submit a request in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/2/i", some 30⟩, rules := [{ kind := .duty, who := "requester", what := "demand must be in writing", quote := "Be in writing;" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/2/ii", some 31⟩, rules := [{ kind := .duty, who := "requester", what := "demand must identify record or testimony, describe relevance, and explain unavailability", quote := "Identify the requested record and/or state" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/2/iii", some 32⟩, rules := [{ kind := .duty, who := "requester", what := "demand must contain summary and show documents cannot substitute", cond := ["testimony is requested"], quote := "contain a summary of the requested" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/3/i", some 34⟩, rules := [{ kind := .procedure, who := "requester", what := "serve employee or custodian, copy District Manager, 10 working days prior", cond := ["relating to current or former employee"], quote := "Service of a demand for testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "c/3/ii", some 35⟩, rules := [{ kind := .procedure, who := "requester", what := "serve employee or custodian, copy General Counsel, 10 working days prior", exc := ["described in paragraph (c)(3)(i)"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "c/3/i", some 34⟩], quote := "Service of a demand for testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/1", some 37⟩, rules := [{ kind := .duty, who := "employee", what := "immediately notify General Counsel or Chief Field Counsel and request instructions", when := "after employee receives demand", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "employee shall immediately notify the General" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/2", some 38⟩, rules := [{ kind := .prohibition, who := "employee", what := "must not give testimony or produce records without prior authorization", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "may not give testimony or produce" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/3/i", some 40⟩, rules := [{ kind := .permission, who := "General Counsel", what := "allow employee to testify or produce records", cond := ["appropriate under procedural rules", "not contrary to US interest"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "d/3/i/A", some 41⟩, ⟨UsLaw.Cfr.T39.«s265.12», "d/3/i/B", some 42⟩], quote := "may allow an employee to testify" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/3/i/A", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/3/i/B", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/3/ii", some 43⟩, rules := [{ kind := .prohibition, who := "employee", what := "must not give expert, opinion, hypothetical, speculative, or privileged testimony", exc := ["General Counsel waives expert prohibition on exceptional circumstances"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "c/2", some 29⟩, ⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "prohibited from giving expert or opinion" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/4", some 44⟩, rules := [{ kind := .power, who := "General Counsel", what := "establish conditions under which employee may testify", quote := "may establish conditions under which the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/5", some 45⟩, rules := [{ kind := .duty, who := "employee", what := "inform authority of regulations and request demand be stayed", when := "response required before General Counsel determines authorization", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "employee or counsel for the employee" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/5/i", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/5/ii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/6", some 48⟩, rules := [{ kind := .duty, who := "employee", what := "respectfully decline to comply citing Touhy and section regulations", cond := ["stay declined or compliance ordered regardless of instructions"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "respectfully decline to comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/7", some 49⟩, rules := [{ kind := .power, who := "General Counsel", what := "request assistance of Department of Justice or U.S. Attorney", quote := "may request the assistance of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/8", some 50⟩, rules := [{ kind := .power, who := "General Counsel", what := "grant waiver of any procedure described by this section", cond := ["necessary to promote significant US interest or good cause"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩], quote := "grant a waiver of any procedure" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "d/9", some 51⟩, rules := [{ kind := .permission, who := "records custodian", what := "authenticate copies of records upon request", exc := ["strict compliance with subpoena duces tecum without General Counsel authorization"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩, ⟨UsLaw.Cfr.T39.«s265.12», "b/7", some 24⟩], quote := "records custodian may authenticate, upon the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "e", some 52⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "must not testify as expert or opinion witness for non-US party", exc := ["extraordinary circumstances and General Counsel expressly authorizes"], refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩, ⟨UsLaw.Cfr.T39.«s265.12», "b/6", some 23⟩, ⟨UsLaw.Cfr.T39.«s265.12», "b/9", some 26⟩], quote := "No Postal Service employee may testify" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "f", some 53⟩, rules := [{ kind := .power, who := "General Counsel", what := "designate substitute Postal Service employee or permit named employee", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/4", some 18⟩], quote := "General Counsel, where appropriate, may" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1", some 55⟩, rules := [{ kind := .power, who := "Postal Service", what := "charge private litigants fees not to exceed actual costs", amt := "<= actual costs", refs := [⟨UsLaw.Cfr.T39.«s265.12», "b/6", some 23⟩], quote := "Postal Service may charge fees, not" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1/i", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1/ii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1/iii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/1/iv", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/2", some 60⟩, rules := [{ kind := .effect, who := "Postal Service", what := "employee time costs calculated on hourly pay, allowances, and benefits", refs := [⟨UsLaw.Cfr.T39.«s265.12», "g/1", some 55⟩], quote := "calculated on the hourly pay of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "g/3", some 61⟩, rules := [{ kind := .power, who := "Postal Service", what := "estimate and collect costs before testimony is given", when := "before testimony is given", refs := [⟨UsLaw.Cfr.T39.«s265.12», "g/1", some 55⟩], quote := "costs may be estimated and collected" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.12», "h", some 62⟩, rules := [{ kind := .effect, who := "section", what := "does not abrogate or modify Federal Rules of Civil Procedure service requirements", quote := "does not in any way abrogate" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62] }
 
 noncomputable def c_s265_13 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s265.13»,
@@ -236,7 +347,7 @@ noncomputable def c_s265_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s265.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "requester", what := "submit written request clearly captioned as FOIA request", quote := "must be in writing and bear" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s265.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "describe sought records in sufficient detail", refs := [⟨UsLaw.Cfr.T39.«s265.9», "e/2", some 34⟩], quote := "must describe the records sought in" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s265.3», "d", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "provide identity verification for first-party requests", refs := [⟨UsLaw.Cfr.T39.«s266.5», "", none⟩], quote := "must provide verification of identity sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.3», "e", some 4⟩, rules := [{ kind := .power, who := "component", what := "require notarized authorization, declaration, or waiver for third-party requests", quote := "can require a requester to supply" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.3», "e", some 4⟩, rules := [{ kind := .power, who := "component", what := "require notarized authorization, declaration, or waiver for third-party requests", refs := [⟨UsLaw.Cfr.T39.«s266.5», "b/2/iii", some 8⟩], quote := "can require a requester to supply" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s265.3», "f", some 5⟩, rules := [{ kind := .effect, who := "noncompliant request", what := "deemed improper FOIA request and subject to closure", when := "within 30 calendar days", quote := "will be deemed to be an improper" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
@@ -290,37 +401,37 @@ noncomputable def c_s265_7 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T39.«s265.7», "a", some 0⟩, rules := [{ kind := .definition, who := "confidential commercial information", what := "commercial or financial information obtained from submitter possibly Exemption 4 protected", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "Confidential commercial information means commercial" },
         { kind := .definition, who := "submitter", what := "any person or entity providing information directly or indirectly", exc := ["entity is another Federal Government entity"], quote := "Submitter means any person or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "b", some 1⟩, rules := [{ kind := .duty, who := "submitter of confidential commercial information", what := "use good faith efforts to designate protected portions by markings", quote := "must use good faith efforts" },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "b", some 3⟩, rules := [{ kind := .duty, who := "submitter of confidential commercial information", what := "use good faith efforts to designate protected portions by markings", quote := "must use good faith efforts" },
         { kind := .procedure, who := "Postal Service", what := "not determine validity of confidential treatment request until disclosure requested", quote := "Postal Service will not determine" },
         { kind := .effect, who := "designations of confidential commercial information", what := "expire 10 years after submission date", exc := ["submitter requests and justifies longer period"], amt := "10 years", quote := "designations shall expire 10 years" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "Postal Service", what := "promptly provide written notice to submitter of requested records", cond := ["records requested under FOIA", "Postal Service may be required to disclose", "requested info designated in good faith"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "shall promptly provide written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "Postal Service", what := "promptly provide written notice to submitter of requested records", cond := ["records requested under FOIA", "Postal Service may be required to disclose", "reason to believe Exemption 4 applies"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "shall promptly provide written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "notice", what := "describe commercial info requested or include copy of records", quote := "notice shall either describe the" },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "c/1/i", some 6⟩, rules := [{ kind := .duty, who := "Postal Service", what := "promptly provide written notice to submitter of requested records", cond := ["records requested under FOIA", "Postal Service may be required to disclose", "requested info designated in good faith"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "shall promptly provide written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "c/1/ii", some 7⟩, rules := [{ kind := .duty, who := "Postal Service", what := "promptly provide written notice to submitter of requested records", cond := ["records requested under FOIA", "Postal Service may be required to disclose", "reason to believe Exemption 4 applies"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "shall promptly provide written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "notice", what := "describe commercial info requested or include copy of records", quote := "notice shall either describe the" },
         { kind := .permission, who := "Postal Service", what := "make notice by posting or publishing", cond := ["case involves voluminous submitters"], quote := "notice may be made by" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d/1", some 8⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "submitter notice requirements do not apply", cond := ["info is exempt under FOIA or 39 USC 410(c)"], refs := [⟨UsLaw.Usc.T39.«s410», "c", some 15⟩, ⟨UsLaw.Cfr.T39.«s265.7», "d", some 7⟩], quote := "notice requirements of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d/2", some 9⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "submitter notice requirements do not apply", cond := ["info lawfully published or officially made available"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "d", some 7⟩], quote := "notice requirements of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d/3", some 10⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "submitter notice requirements do not apply", cond := ["disclosure required by statute or Postal Service regulation"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "d", some 7⟩], quote := "notice requirements of this section" },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d/1", some 10⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "submitter notice requirements do not apply", cond := ["info is exempt under FOIA or 39 USC 410(c)"], refs := [⟨UsLaw.Usc.T39.«s410», "c", some 15⟩, ⟨UsLaw.Cfr.T39.«s265.7», "d", some 9⟩], quote := "notice requirements of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d/2", some 11⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "submitter notice requirements do not apply", cond := ["info lawfully published or officially made available"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "d", some 9⟩], quote := "notice requirements of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d/3", some 12⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "submitter notice requirements do not apply", cond := ["disclosure required by statute or Postal Service regulation"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "d", some 9⟩], quote := "notice requirements of this section" },
         { kind := .duty, who := "Postal Service", what := "provide advance written notice of disclosure to submitter", cond := ["disclosure required by regulation", "submitter provided timely written justification"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "advanced written notice of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d/4", some 11⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "submitter notice requirements do not apply", cond := ["designation under paragraph (b) appears obviously frivolous"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "b", some 1⟩, ⟨UsLaw.Cfr.T39.«s265.7», "d", some 7⟩], quote := "notice requirements of this section" },
-        { kind := .duty, who := "component", what := "give submitter written notice of final decision to disclose", cond := ["designation under paragraph (b) appears obviously frivolous"], when := "reasonable days prior to specified disclosure", refs := [⟨UsLaw.Cfr.T39.«s265.7», "b", some 1⟩], quote := "component shall give the submitter" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "e/1", some 13⟩, rules := [{ kind := .duty, who := "Postal Service", what := "specify reasonable time period for submitter to respond", quote := "Postal Service shall specify a" },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "d/4", some 13⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "submitter notice requirements do not apply", cond := ["designation under paragraph (b) appears obviously frivolous"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "b", some 3⟩, ⟨UsLaw.Cfr.T39.«s265.7», "d", some 9⟩], quote := "notice requirements of this section" },
+        { kind := .duty, who := "component", what := "give submitter written notice of final decision to disclose", cond := ["designation under paragraph (b) appears obviously frivolous"], when := "reasonable days prior to specified disclosure", refs := [⟨UsLaw.Cfr.T39.«s265.7», "b", some 3⟩], quote := "component shall give the submitter" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "e/1", some 15⟩, rules := [{ kind := .duty, who := "Postal Service", what := "specify reasonable time period for submitter to respond", quote := "Postal Service shall specify a" },
         { kind := .duty, who := "submitter", what := "explain trade secret or commercial/financial privileged status to rely on Exemption 4", cond := ["submitter relies on Exemption 4"], refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "submitter must explain why the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "e/2", some 14⟩, rules := [{ kind := .effect, who := "submitter", what := "considered to have no objection to disclosure", cond := ["submitter fails to respond within time"], quote := "shall be considered to have" },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "e/2", some 16⟩, rules := [{ kind := .effect, who := "submitter", what := "considered to have no objection to disclosure", cond := ["submitter fails to respond within time"], quote := "shall be considered to have" },
         { kind := .prohibition, who := "Postal Service", what := "not consider information received after date of disclosure decision", quote := "shall not be considered by" },
         { kind := .effect, who := "submitter information", what := "subject to disclosure under FOIA", quote := "may itself be subject to" },
         { kind := .duty, who := "Postal Service", what := "consider submitter's objections and grounds in deciding disclosure", quote := "Postal Service must consider a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "f", some 15⟩, rules := [{ kind := .duty, who := "Postal Service", what := "inform requester in writing and advise of right to appeal", cond := ["Postal Service determines confidential treatment is warranted"], quote := "must inform the requester in" },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "f", some 17⟩, rules := [{ kind := .duty, who := "Postal Service", what := "inform requester in writing and advise of right to appeal", cond := ["Postal Service determines confidential treatment is warranted"], quote := "must inform the requester in" },
         { kind := .duty, who := "Postal Service", what := "provide copy of letter of denial to submitter", cond := ["confidential treatment warranted", "submitter was notified of request"], quote := "copy of the letter of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g/1", some 17⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide submitter written notice stating why objections not sustained", cond := ["Postal Service decides to disclose over objection"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 16⟩], quote := "provide the submitter written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g/2", some 18⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide submitter written notice describing or copying info disclosed", cond := ["Postal Service decides to disclose over objection"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 16⟩], quote := "provide the submitter written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g/3", some 19⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide submitter written notice specifying disclosure date", cond := ["Postal Service decides to disclose over objection"], when := "reasonable time subsequent to notice", refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 16⟩], quote := "provide the submitter written notice" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "h", some 20⟩, rules := [{ kind := .duty, who := "component", what := "promptly notify submitter", cond := ["requester files lawsuit to compel disclosure"], quote := "component shall promptly notify the" },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g/1", some 19⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide submitter written notice stating why objections not sustained", cond := ["Postal Service decides to disclose over objection"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 18⟩], quote := "provide the submitter written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g/2", some 20⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide submitter written notice describing or copying info disclosed", cond := ["Postal Service decides to disclose over objection"], refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 18⟩], quote := "provide the submitter written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "g/3", some 21⟩, rules := [{ kind := .duty, who := "Postal Service", what := "provide submitter written notice specifying disclosure date", cond := ["Postal Service decides to disclose over objection"], when := "reasonable time subsequent to notice", refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 18⟩], quote := "provide the submitter written notice" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "h", some 22⟩, rules := [{ kind := .duty, who := "component", what := "promptly notify submitter", cond := ["requester files lawsuit to compel disclosure"], quote := "component shall promptly notify the" },
         { kind := .duty, who := "component", what := "promptly notify requester", cond := ["submitter files lawsuit to prevent disclosure"], quote := "component shall promptly notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "h/i", some 21⟩, rules := [{ kind := .duty, who := "Postal Service", what := "notify requester", when := "Postal Service notifies submitter of intent to disclose", refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 16⟩], quote := "Postal Service shall notify a" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+      { loc := ⟨UsLaw.Cfr.T39.«s265.7», "h/i", some 23⟩, rules := [{ kind := .duty, who := "Postal Service", what := "notify requester", when := "Postal Service notifies submitter of intent to disclose", refs := [⟨UsLaw.Cfr.T39.«s265.7», "g", some 18⟩], quote := "Postal Service shall notify a" }] }],
+    worded := [some 0, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s265_8 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s265.8»,
@@ -420,14 +531,14 @@ noncomputable def c_s266_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s266.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Privacy and Records Management Office", what := "ensure Postal Service-wide compliance with this part", quote := "will ensure Postal Service-wide compliance" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s266.2», "b", some 1⟩, rules := [{ kind := .duty, who := "Records Custodians", what := "ensure compliance within units and afford individual rights", quote := "Records Custodians are responsible for" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s266.2», "c", some 2⟩, rules := [{ kind := .duty, who := "Corporate Information Security Office", what := "ensure information security compliance and protect resources", quote := "responsible for ensuring compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d", some 3⟩, rules := [{ kind := .duty, who := "Data Integrity Board", what := "oversee computer matching and review agreements", when := "annually", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/i", some 4⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/ii", some 5⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/iii", some 6⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/iv", some 7⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/v", some 8⟩], quote := "Data Integrity Board oversees Postal Service" },
-        { kind := .duty, who := "Chief Privacy and Records Management Officer", what := "serve as Secretary and perform Board administrative functions", refs := [⟨UsLaw.Cfr.T39.«s266.2», "d/v", some 8⟩], quote := "serves as Secretary of the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/v", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d", some 3⟩, rules := [{ kind := .duty, who := "Data Integrity Board", what := "oversee computer matching and review agreements", when := "annually", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/2/i", some 6⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/2/ii", some 7⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/2/iii", some 8⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/2/iv", some 9⟩, ⟨UsLaw.Cfr.T39.«s266.2», "d/2/v", some 10⟩], quote := "Data Integrity Board oversees Postal Service" },
+        { kind := .duty, who := "Chief Privacy and Records Management Officer", what := "serve as Secretary and perform Board administrative functions", refs := [⟨UsLaw.Cfr.T39.«s266.2», "d/2/v", some 10⟩], quote := "serves as Secretary of the Board" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/2/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/2/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.2», "d/2/v", some 10⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 6, some 7, some 8, some 9, some 10] }
 
 noncomputable def c_s266_3 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s266.3»,
@@ -441,21 +552,21 @@ noncomputable def c_s266_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s266.3», "a/3", some 6⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "maintain record describing First Amendment rights exercise", exc := ["authorized by statute or individual", "scope of authorized law enforcement"], quote := "will maintain no record describing" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s266.3», "a/4", some 7⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "require SSN or deny benefit for refusal", exc := ["required by Federal law"], quote := "will not require an individual" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b", some 8⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "disclose information about an individual", exc := ["reasonable efforts made assure accuracy", "exceptions under (b)(1) or (b)(2)"], quote := "will not disclose information about" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/i", some 9⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose record upon written request or consent", exc := ["individual not entitled to access"], quote := "requested in writing, or with" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/ii", some 10⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose record with requester prior written consent", exc := ["individual not entitled to access"], quote := "requester has obtained the prior" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/iii", some 11⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose personal information in system of records", cond := ["in accordance with paragraph (b)(2)"], quote := "The disclosure is in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "i", some 12⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose personal information pursuant to FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "To a person pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii", some 13⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose personal information to employees or contractor employees", quote := "To those officers and employees" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/i", some 14⟩, rules := [{ kind := .permission, who := "Postal Service", what := "make list available to Secretary of Commerce", refs := [⟨UsLaw.Usc.T39.«s412», "b", some 1⟩], quote := "In accordance with 39 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/ii", some 15⟩, rules := [{ kind := .permission, who := "Postal Service", what := "make list available under enforceable contract", refs := [⟨UsLaw.Usc.T39.«s401», "3", some 2⟩, ⟨UsLaw.Usc.T5.«s552a», "n", some 134⟩], quote := "As required by the terms" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/iii", some 16⟩, rules := [{ kind := .permission, who := "Postal Service", what := "make list available under enforceable interagency agreement", refs := [⟨UsLaw.Usc.T39.«s411», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "n", some 134⟩], quote := "As required by the terms" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/iv", some 17⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose list of names and addresses", cond := ["written request or consent received"], refs := [⟨UsLaw.Usc.T5.«s552a», "b", some 32⟩, ⟨UsLaw.Usc.T5.«s552a», "a", some 0⟩], quote := "In accordance with 5 U.S.C." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/v", some 18⟩, rules := [{ kind := .permission, who := "Postal Service", what := "make list available as authorized by federal law", quote := "As otherwise expressly authorized by" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/c", some 19⟩, rules := [{ kind := .duty, who := "Postal Service", what := "inform recipient of amendments or dispute notations", when := "within 30 days of modification", quote := "must be informed of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/d/1", some 21⟩, rules := [{ kind := .duty, who := "Postal Service", what := "keep accurate accounting of each disclosure", exc := ["disclosure to subject, employees, public, FOIA"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "accurate accounting of each disclosure" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/d/2", some 22⟩, rules := [{ kind := .duty, who := "Postal Service", what := "maintain disclosure accounting", when := "at least 5 years or life", quote := "accounting will be maintained for" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "ii/d/3", some 23⟩, rules := [{ kind := .right, who := "individual named in record", what := "obtain disclosure accounting upon inquiry", exc := ["disclosure under paragraph (b)(2)(viii)"], refs := [⟨UsLaw.Cfr.T39.«s266.3», "ii", some 13⟩], quote := "accounting will be made available" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23] }
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/1/i", some 10⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose record upon written request or consent", exc := ["individual not entitled to access"], quote := "requested in writing, or with" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/1/ii", some 11⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose record with requester prior written consent", exc := ["individual not entitled to access"], quote := "requester has obtained the prior" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/1/iii", some 12⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose personal information in system of records", cond := ["in accordance with paragraph (b)(2)"], quote := "The disclosure is in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/2/i", some 14⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose personal information pursuant to FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "To a person pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/2/ii", some 15⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose personal information to employees or contractor employees", quote := "To those officers and employees" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/3/i", some 26⟩, rules := [{ kind := .permission, who := "Postal Service", what := "make list available to Secretary of Commerce", refs := [⟨UsLaw.Usc.T39.«s412», "b", some 1⟩], quote := "In accordance with 39 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/3/ii", some 27⟩, rules := [{ kind := .permission, who := "Postal Service", what := "make list available under enforceable contract", refs := [⟨UsLaw.Usc.T39.«s401», "3", some 2⟩, ⟨UsLaw.Usc.T5.«s552a», "n", some 134⟩], quote := "As required by the terms" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/3/iii", some 28⟩, rules := [{ kind := .permission, who := "Postal Service", what := "make list available under enforceable interagency agreement", refs := [⟨UsLaw.Usc.T39.«s411», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "n", some 134⟩], quote := "As required by the terms" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/3/iv", some 29⟩, rules := [{ kind := .permission, who := "Postal Service", what := "disclose list of names and addresses", cond := ["written request or consent received"], refs := [⟨UsLaw.Usc.T5.«s552a», "b", some 32⟩, ⟨UsLaw.Usc.T5.«s552a», "a", some 0⟩], quote := "In accordance with 5 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "b/3/v", some 30⟩, rules := [{ kind := .permission, who := "Postal Service", what := "make list available as authorized by federal law", quote := "As otherwise expressly authorized by" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "c", some 37⟩, rules := [{ kind := .duty, who := "Postal Service", what := "inform recipient of amendments or dispute notations", when := "within 30 days of modification", quote := "must be informed of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "d/1", some 39⟩, rules := [{ kind := .duty, who := "Postal Service", what := "keep accurate accounting of each disclosure", exc := ["disclosure to subject, employees, public, FOIA"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "accurate accounting of each disclosure" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "d/2", some 40⟩, rules := [{ kind := .duty, who := "Postal Service", what := "maintain disclosure accounting", when := "at least 5 years or life", quote := "accounting will be maintained for" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.3», "d/3", some 41⟩, rules := [{ kind := .right, who := "individual named in record", what := "obtain disclosure accounting upon inquiry", exc := ["disclosure under paragraph (b)(2)(viii)"], refs := [⟨UsLaw.Cfr.T39.«s266.3», "b/2/ii", some 15⟩], quote := "accounting will be made available" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 26, some 27, some 28, some 29, some 30, some 37, some 39, some 40, some 41] }
 
 noncomputable def c_s266_4 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s266.4»,
@@ -475,15 +586,15 @@ noncomputable def c_s266_5 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T39.«s266.5», "", none⟩, rules := [{ kind := .purpose, who := "individual", what := "provide procedures to request notification access or amendment", quote := "purpose of this section is" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s266.5», "a", some 0⟩, rules := [{ kind := .procedure, who := "individual", what := "submit inquiries or requests in writing", refs := [⟨UsLaw.Cfr.T39.«s266.5», "a", some 0⟩], quote := "Inquiries regarding the contents of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "custodian", what := "ensure record available promptly and notify requester", quote := "custodian must ensure that the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b/i", some 2⟩, rules := [{ kind := .procedure, who := "requester", what := "provide completed Certification of Identity", cond := ["records pertain to requester"], quote := "Provision of a completed Certification" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b/ii", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "provide official photo identification", cond := ["records pertain to requester"], quote := "Provision of official photo identification" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b/iii", some 4⟩, rules := [{ kind := .procedure, who := "requester", what := "provide completed Privacy Waiver", cond := ["records pertain to another individual"], quote := "Provision of a completed Privacy" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "i", some 5⟩, rules := [{ kind := .duty, who := "requester", what := "agree not to leave premises with official records", exc := ["specifically given copy"], quote := "must agree not to leave" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "ii", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "sign statement indicating records review", when := "at conclusion of inspection", quote := "requester must sign a statement" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "ii/1", some 7⟩, rules := [{ kind := .duty, who := "custodian", what := "correct or eliminate improper information and notify requester", quote := "Correct or eliminate any information" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "ii/2", some 8⟩, rules := [{ kind := .duty, who := "custodian", what := "notify requester of amendment refusal and appeal right", when := "not later than 30 working", quote := "Not later than 30 working" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b", some 3⟩, rules := [{ kind := .procedure, who := "custodian", what := "ensure record available promptly and notify requester", quote := "custodian must ensure that the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b/2/i", some 6⟩, rules := [{ kind := .procedure, who := "requester", what := "provide completed Certification of Identity", cond := ["records pertain to requester"], quote := "Provision of a completed Certification" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b/2/ii", some 7⟩, rules := [{ kind := .procedure, who := "requester", what := "provide official photo identification", cond := ["records pertain to requester"], quote := "Provision of official photo identification" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b/2/iii", some 8⟩, rules := [{ kind := .procedure, who := "requester", what := "provide completed Privacy Waiver", cond := ["records pertain to another individual"], quote := "Provision of a completed Privacy" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b/3/i", some 10⟩, rules := [{ kind := .duty, who := "requester", what := "agree not to leave premises with official records", exc := ["specifically given copy"], quote := "must agree not to leave" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "b/3/ii", some 11⟩, rules := [{ kind := .duty, who := "requester", what := "sign statement indicating records review", when := "at conclusion of inspection", quote := "requester must sign a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "d/1", some 18⟩, rules := [{ kind := .duty, who := "custodian", what := "correct or eliminate improper information and notify requester", quote := "Correct or eliminate any information" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s266.5», "d/2", some 19⟩, rules := [{ kind := .duty, who := "custodian", what := "notify requester of amendment refusal and appeal right", when := "not later than 30 working", quote := "Not later than 30 working" }] }],
+    worded := [none, some 0, some 3, some 6, some 7, some 8, some 10, some 11, some 18, some 19] }
 
 noncomputable def c_s266_6 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s266.6»,
@@ -668,12 +779,12 @@ noncomputable def c_s267_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s267.5», "d/2", some 35⟩, rules := [{ kind := .duty, who := "Postal Service", what := "verify information's current classification level before applying markings", when := "applying derivative classifications", quote := "Verify the information's current level of" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s267.5», "d/3", some 36⟩, rules := [{ kind := .duty, who := "Postal Service", what := "carry forward assigned dates, events, and authorized markings", when := "applying derivative classifications", quote := "Carry forward to any newly created documents" }] },
       { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e", some 37⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "not disseminate received national security information to another agency", exc := ["consent of originating agency obtained"], quote := "shall not be further disseminated to any" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/i", some 38⟩, rules := [{ kind := .procedure, who := "requester", what := "submit FOIA or mandatory review requests to Records Office", quote := "should be submitted to: Manager, Records" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/ii", some 39⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "not refuse to confirm existence or non-existence of document", exc := ["fact of existence is itself classifiable"], quote := "shall not refuse to confirm the existence" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/iii", some 40⟩, rules := [{ kind := .duty, who := "Postal Service", what := "forward FOIA and mandatory review requests to originating agency", exc := ["agency objects that its association requires protection"], refs := [⟨UsLaw.Cfr.T39.«s267.5», "e", some 37⟩], quote := "The Postal Service shall forward all" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/iii/A", some 41⟩, rules := [{ kind := .duty, who := "Postal Service", what := "forward requests to originating agency and notify requester of referral", exc := ["originating agency objects"], quote := "shall forward all FOIA and mandatory" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/iii/B", some 42⟩, rules := [{ kind := .duty, who := "Postal Service", what := "refer research requests to originating agency", quote := "Requests from historical researchers for access to" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/3/i", some 41⟩, rules := [{ kind := .procedure, who := "requester", what := "submit FOIA or mandatory review requests to Records Office", quote := "should be submitted to: Manager, Records" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/3/ii", some 42⟩, rules := [{ kind := .prohibition, who := "Postal Service", what := "not refuse to confirm existence or non-existence of document", exc := ["fact of existence is itself classifiable"], quote := "shall not refuse to confirm the existence" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/3/iii", some 43⟩, rules := [{ kind := .duty, who := "Postal Service", what := "forward FOIA and mandatory review requests to originating agency", exc := ["agency objects that its association requires protection"], refs := [⟨UsLaw.Cfr.T39.«s267.5», "e", some 37⟩], quote := "The Postal Service shall forward all" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/3/iii/A", some 44⟩, rules := [{ kind := .duty, who := "Postal Service", what := "forward requests to originating agency and notify requester of referral", exc := ["originating agency objects"], quote := "shall forward all FOIA and mandatory" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s267.5», "e/3/iii/B", some 45⟩, rules := [{ kind := .duty, who := "Postal Service", what := "refer research requests to originating agency", quote := "Requests from historical researchers for access to" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 41, some 42, some 43, some 44, some 45] }
 
 noncomputable def c_s268_1 : Coverage :=
   { sec := UsLaw.Cfr.T39.«s268.1»,
@@ -1000,929 +1111,906 @@ noncomputable def c_s3_9 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T39.«s3.9», "d", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish Governors' decision, analysis, and record in Federal Register", when := "at least 30 days before effective date", quote := "" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s310_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s310.1»,
+noncomputable def c_s3000_101 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Letter", what := "message directed to specific person or address on tangible object", refs := [⟨UsLaw.Cfr.T39.«s310.1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T39.«s310.1», "a/2", some 2⟩, ⟨UsLaw.Cfr.T39.«s310.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T39.«s310.1», "a/4", some 4⟩, ⟨UsLaw.Cfr.T39.«s310.1», "a/5", some 5⟩, ⟨UsLaw.Cfr.T39.«s310.1», "a/6", some 6⟩, ⟨UsLaw.Cfr.T39.«s310.1», "a/7", some 7⟩], quote := "Letter is a message directed to a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "tangible objects used for letters", what := "media for communication excluding non-correspondence objects and outsized rigid objects", quote := "Tangible objects used for letters include, but" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Message", what := "any information or intelligence that can be recorded", refs := [⟨UsLaw.Cfr.T39.«s310.1», "a/4", some 4⟩], quote := "Message means any information or intelligence that" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "directed to a specific person or address", what := "marked for delivery or delivered under selective delivery plan", quote := "A message is directed to a “specific" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "methods by which messages are recorded", what := "use of written characters, drawing, holes, or magnetic particle orientations", quote := "Methods by which messages are recorded on" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/5", some 5⟩, rules := [{ kind := .effect, who := "tangible object", what := "whether bearing message determined objectively regardless of intended or actual use", quote := "Whether a tangible object bears a message" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/6", some 6⟩, rules := [{ kind := .definition, who := "separate letters", what := "identical messages directed to multiple persons or separately to same person", quote := "Identical messages directed to more than one" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/i", some 8⟩, rules := [{ kind := .exemption, who := "Telegrams", what := "are not letters", quote := "(i) Telegrams." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/ii", some 9⟩, rules := [{ kind := .exemption, who := "financial instruments and policies", what := "are not letters when shipped between financial institutions", refs := [⟨UsLaw.Cfr.T39.«s310.1», "a/7/ii/A", some 10⟩, ⟨UsLaw.Cfr.T39.«s310.1», "a/7/ii/B", some 11⟩], quote := "Checks, drafts, promissory notes, bonds, other" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/ii/A", some 10⟩, rules := [{ kind := .definition, who := "checks and drafts", what := "includes intrinsically related documents but excludes non-institution materials and bank statements", refs := [⟨UsLaw.Cfr.T39.«s310.3», "a", some 0⟩], quote := "As used above, checks and drafts include" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/ii/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/ii/B/1", some 12⟩, rules := [{ kind := .definition, who := "financial institutions", what := "banks, savings banks, savings and loan institutions, and credit unions", quote := "As to checks and drafts: banks, savings" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/ii/B/2", some 13⟩, rules := [{ kind := .definition, who := "financial institutions", what := "institutions performing bulk generation, clearance, and transfer of instruments", quote := "As to other instruments: institutions performing functions" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/iii", some 14⟩, rules := [{ kind := .exemption, who := "legal documents and court orders", what := "are not letters", quote := "Abstracts of title, mortgages and other liens," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/iv", some 15⟩, rules := [{ kind := .exemption, who := "Newspapers and periodicals", what := "are not letters", quote := "(iv) Newspapers and periodicals." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/v", some 16⟩, rules := [{ kind := .exemption, who := "Books and catalogs", what := "are not letters if meeting bound page requirements", exc := ["nature, limited copies, or distribution suggests not book"], amt := "24 bound pages, 22 printed pages", quote := "Books and catalogs consisting of 24 or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/vi", some 17⟩, rules := [{ kind := .exemption, who := "Printer or stationer matter", what := "is not a letter when sent to ordering customer", quote := "Matter sent from a printer, stationer, or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/vii", some 18⟩, rules := [{ kind := .exemption, who := "Storage, destruction, or relocation letters", what := "are not letters", quote := "Letters sent to a records storage center exclusively" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/viii", some 19⟩, rules := [{ kind := .exemption, who := "Tags, labels, stickers, signs or posters", what := "are not letters if intended to be attached to objects", quote := "Tags, labels, stickers, signs or posters" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/ix", some 20⟩, rules := [{ kind := .exemption, who := "Photographic material", what := "is not a letter when sent to or from processor", quote := "Photographic material being sent by a person" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/x", some 21⟩, rules := [{ kind := .exemption, who := "Copy and proofs", what := "are not letters when between sender and printer/compositor", quote := "Copy sent from a person to an independent" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/xi", some 22⟩, rules := [{ kind := .exemption, who := "Public dissemination recordings and letters", what := "are not letters", refs := [⟨UsLaw.Cfr.T39.«s310.1», "g", some 34⟩], quote := "Sound recordings, films, and packets of identical" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "a/7/xii", some 23⟩, rules := [{ kind := .exemption, who := "Computer programs", what := "direct input programs are not letters", refs := [⟨UsLaw.Cfr.T39.«s320.2», "", none⟩], quote := "Computer programs recorded on media suitable for" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "b", some 24⟩, rules := [{ kind := .definition, who := "Packet", what := "two or more letters or packets bound together under one cover", quote := "Packet means two or more letters, identical" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "c", some 25⟩, rules := [{ kind := .definition, who := "Person", what := "individual, corporation, association, partnership, governmental agency, or other organization", quote := "Person means an individual, corporation, association, partnership," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "d", some 26⟩, rules := [{ kind := .definition, who := "Post routes", what := "routes on which mail is carried, including statutory post roads", refs := [⟨UsLaw.Cfr.T39.«s310.1», "d/1", some 27⟩, ⟨UsLaw.Cfr.T39.«s310.1», "d/2", some 28⟩, ⟨UsLaw.Cfr.T39.«s310.1», "d/3", some 29⟩, ⟨UsLaw.Cfr.T39.«s310.1», "d/4", some 30⟩, ⟨UsLaw.Cfr.T39.«s310.1», "d/5", some 31⟩, ⟨UsLaw.Usc.T39.«s5003», "", none⟩], quote := "Post routes are routes on which mail" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "d/1", some 27⟩, rules := [{ kind := .definition, who := "Post routes", what := "waters of the US during time mail is carried thereon", quote := "The waters of the United States, during" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "d/2", some 28⟩, rules := [{ kind := .definition, who := "Post routes", what := "railroads, parts of railroads, and air routes in operation", quote := "Railroads or parts of railroads and air" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "d/3", some 29⟩, rules := [{ kind := .definition, who := "Post routes", what := "canals during the time mail is carried thereon", quote := "Canals, during the time the mail is" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "d/4", some 30⟩, rules := [{ kind := .definition, who := "Post routes", what := "public roads, highways, and toll roads during carriage", quote := "Public roads, highways, and toll roads during" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "d/5", some 31⟩, rules := [{ kind := .definition, who := "Post routes", what := "letter-carrier routes established for mail collection and delivery", quote := "Letter-carrier routes established for the collection and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "e", some 32⟩, rules := [{ kind := .definition, who := "Private carriage", what := "carriage by anyone other than the Postal Service", quote := "Private carriage, private carrier, and terms of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "f", some 33⟩, rules := [{ kind := .definition, who := "Private Express Statutes", what := "provisions set forth in 18 USC 1693-1699 and 39 USC 601-606", refs := [⟨UsLaw.Usc.T18.«s1693», "", none⟩, ⟨UsLaw.Usc.T18.«s1694», "", none⟩, ⟨UsLaw.Usc.T18.«s1695», "", none⟩, ⟨UsLaw.Usc.T18.«s1696», "", none⟩, ⟨UsLaw.Usc.T18.«s1697», "", none⟩, ⟨UsLaw.Usc.T18.«s1698», "", none⟩, ⟨UsLaw.Usc.T18.«s1699», "", none⟩, ⟨UsLaw.Usc.T39.«s601», "", none⟩, ⟨UsLaw.Usc.T39.«s602», "", none⟩, ⟨UsLaw.Usc.T39.«s603», "", none⟩, ⟨UsLaw.Usc.T39.«s604», "", none⟩, ⟨UsLaw.Usc.T39.«s605», "", none⟩, ⟨UsLaw.Usc.T39.«s606», "", none⟩], quote := "The Private Express Statutes are set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.1», "g", some 34⟩, rules := [{ kind := .definition, who := "identical printed letters", what := "letters that differ only in name, address or serial number", quote := "The term identical printed letters includes letters" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s310_2 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s310.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "send or carry letter on post route or cause or assist", refs := [⟨UsLaw.Cfr.T39.«s310.5», "", none⟩], quote := "It is generally unlawful under the Private" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "carrier", what := "enclose letter in envelope or other suitable cover", quote := "The letter is enclosed in an envelope" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/1/ii", some 4⟩, rules := [{ kind := .procedure, who := "sender", what := "pay proper Postal Service postage amount by stamps or approved method", quote := "The amount of postage which would have" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/1/iii", some 5⟩, rules := [{ kind := .procedure, who := "sender", what := "state intended recipient's name and address on cover", quote := "The name and address of the person" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/1/iv", some 6⟩, rules := [{ kind := .procedure, who := "sender", what := "seal cover so letter cannot be removed without defacing cover", quote := "The cover is so sealed that the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/1/v", some 7⟩, rules := [{ kind := .procedure, who := "sender", what := "cancel stamps on cover in ink", quote := "Any stamps on the cover are canceled" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/1/vi", some 8⟩, rules := [{ kind := .procedure, who := "sender or carrier", what := "endorse date on cover in ink", quote := "The date of the letter, or of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/2/i", some 10⟩, rules := [{ kind := .permission, who := "shipper or carrier", what := "carry letters pursuant to written agreement with Postal Service", refs := [⟨UsLaw.Cfr.T39.«s310.2», "b/2/i/A", some 11⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/2/i/B", some 12⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/2/i/C", some 13⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/2/ii", some 14⟩], quote := "The activity is in accordance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/2/i/A", some 11⟩, rules := [{ kind := .procedure, who := "shipper or carrier", what := "adequately ensure payment equivalent to mail postage", quote := "Adequately ensure payment of an amount equal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/2/i/B", some 12⟩, rules := [{ kind := .procedure, who := "shipper or carrier", what := "specify agreement effective duration subject to renewals", quote := "Remain in effect for a specified period" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/2/i/C", some 13⟩, rules := [{ kind := .procedure, who := "shipper or carrier", what := "provide for periodic review, audit, and inspection", quote := "Provide for periodic review, audit, and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/2/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/2/ii/A", some 15⟩, rules := [{ kind := .permission, who := "shipper", what := "pay fixed sum at intervals based on projected shipments", quote := "Payment of a fixed sum at specified" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "b/2/ii/B", some 16⟩, rules := [{ kind := .permission, who := "shipper or carrier", what := "use computer records to determine volume and remitted postage", quote := "Utilization of a computer record to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "c", some 17⟩, rules := [{ kind := .power, who := "Postal Service", what := "suspend operation of any part of paragraph (b)", cond := ["public interest requires suspension"], refs := [⟨UsLaw.Cfr.T39.«s310.2», "b", some 1⟩], quote := "The Postal Service may suspend the operation" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "d", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "d/1", some 19⟩, rules := [{ kind := .permission, who := "person", what := "carry letters relating to conveyance cargo or simultaneously carried articles", refs := [⟨UsLaw.Cfr.T39.«s310.2», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s310.3», "a", some 0⟩], quote := "Relate to some part of the cargo" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "d/2", some 20⟩, rules := [{ kind := .permission, who := "person", what := "carry letters sent by or addressed to the carrier", refs := [⟨UsLaw.Cfr.T39.«s310.2», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s310.3», "b", some 1⟩], quote := "Are sent by or addressed to the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "d/3", some 21⟩, rules := [{ kind := .permission, who := "person", what := "convey or transmit letters without compensation", refs := [⟨UsLaw.Cfr.T39.«s310.2», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s310.3», "c", some 5⟩], quote := "Are conveyed or transmitted without compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "d/4", some 22⟩, rules := [{ kind := .permission, who := "special messenger", what := "convey up to twenty-five letters for particular occasion only", amt := "25 letters", refs := [⟨UsLaw.Cfr.T39.«s310.2», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s310.3», "d", some 6⟩], quote := "Are conveyed or transmitted by special messenger" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.2», "d/5", some 23⟩, rules := [{ kind := .permission, who := "person", what := "carry letters prior or subsequent to mailing", refs := [⟨UsLaw.Cfr.T39.«s310.2», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s310.3», "e", some 9⟩], quote := "Are carried prior or subsequent to mailing" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s310_3 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s310.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "a", some 0⟩, rules := [{ kind := .permission, who := "sender or carrier", what := "send or carry letters accompanying cargo", cond := ["letters accompany and relate to cargo"], refs := [⟨UsLaw.Cfr.T39.«s310.3», "a", some 0⟩], quote := "sending or carrying of letters is permissible" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "b/1", some 2⟩, rules := [{ kind := .permission, who := "sender or carrier", what := "send or carry letters of carrier", cond := ["sent by or addressed to carrier"], refs := [⟨UsLaw.Cfr.T39.«s310.3», "b/2", some 3⟩], quote := "sending or carrying of letters is permissible" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "b/2", some 3⟩, rules := [{ kind := .effect, who := "carrier", what := "employee qualifications determine exception eligibility", refs := [⟨UsLaw.Cfr.T39.«s310.3», "b/1", some 2⟩], quote := "factors bear on qualifications for the exception" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "b/3", some 4⟩, rules := [{ kind := .effect, who := "separately incorporated carrier", what := "treat as separate entity for exception", refs := [⟨UsLaw.Cfr.T39.«s310.3», "b/1", some 2⟩], quote := "Separately incorporated carriers are separate entities" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "c", some 5⟩, rules := [{ kind := .permission, who := "person", what := "send or carry letters without compensation", refs := [⟨UsLaw.Cfr.T39.«s310.3», "c", some 5⟩], quote := "sending or carrying of letters without compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "d/1", some 7⟩, rules := [{ kind := .permission, who := "sender or addressee", what := "use special messenger to transmit letters", cond := ["not more than twenty-five letters involved"], refs := [⟨UsLaw.Cfr.T39.«s310.3», "d/2", some 8⟩], quote := "use of a special messenger employed" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "d/2", some 8⟩, rules := [{ kind := .definition, who := "special messenger", what := "person picking up letter at home or business", quote := "special messenger is a person who" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "e/1", some 10⟩, rules := [{ kind := .permission, who := "person", what := "privately carry letters entering mail stream", exc := ["carried from opened place or consolidated"], refs := [⟨UsLaw.Cfr.T39.«s310.3», "e/3", some 12⟩], quote := "private carriage of letters which enter" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "e/2", some 11⟩, rules := [{ kind := .purpose, who := "Postal Service", what := "identify examples of permitted prior or subsequent carriage", refs := [⟨UsLaw.Cfr.T39.«s310.3», "e/1", some 10⟩], quote := "Examples of permitted activities are" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.3», "e/3", some 12⟩, rules := [{ kind := .effect, who := "organization", what := "branch carriage does not constitute consolidation or separation", refs := [⟨UsLaw.Cfr.T39.«s310.3», "e/1", some 10⟩], quote := "does not constitute a consolidation" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12] }
-
-noncomputable def c_s310_4 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s310.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s310.4», "", none⟩, rules := [{ kind := .duty, who := "private carrier", what := "take reasonable measures to inform customers of regulations", quote := "should take reasonable measures to inform" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.101», "", none⟩, rules := [{ kind := .purpose, who := "Postal Regulatory Commission", what := "describe the Postal Regulatory Commission under 5 U.S.C. 552(a)(1)", refs := [⟨UsLaw.Usc.T5.«s552», "a/1", some 1⟩], quote := "constitutes a general description of the" }] }],
     worded := [none] }
 
-noncomputable def c_s310_5 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s310.5»,
+noncomputable def c_s3000_102 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s310.5», "a", some 0⟩, rules := [{ kind := .power, who := "Postal Service", what := "require payment of postage upon violation", refs := [⟨UsLaw.Cfr.T39.«s310.5», "b", some 1⟩], quote := "may require any person or persons" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.5», "b", some 1⟩, rules := [{ kind := .procedure, who := "violator", what := "pay postage within 15 days of demand", exc := ["appeal taken to Judicial Officer Department"], quote := "due and payable not later than 15" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.5», "c", some 2⟩, rules := [{ kind := .effect, who := "violator", what := "subject to civil suit upon refusal to pay", refs := [⟨UsLaw.Cfr.T39.«s310.5», "b", some 1⟩], quote := "subject the violator to civil suit" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s310.5», "d", some 3⟩, rules := [{ kind := .effect, who := "Postal Service", what := "postage payment does not limit other enforcement actions", quote := "payment of amounts equal to postage" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.102», "a", some 0⟩, rules := [{ kind := .power, who := "Postal Regulatory Commission", what := "regulate rates, consult on standards, and adjudicate complaints", refs := [⟨UsLaw.Usc.T39.«s3622», "", none⟩, ⟨UsLaw.Usc.T39.«s3633», "", none⟩, ⟨UsLaw.Usc.T39.«s3662», "", none⟩, ⟨UsLaw.Usc.T39.«s3661», "", none⟩, ⟨UsLaw.Usc.T39.«s3651», "", none⟩, ⟨UsLaw.Usc.T39.«s3653», "", none⟩, ⟨UsLaw.Usc.T39.«s404», "d/5", some 23⟩], quote := "Commission develops and maintains regulations for" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.102», "b", some 1⟩, rules := [{ kind := .right, who := "interested persons", what := "participate in proceedings and lodge rate and service complaints", refs := [⟨UsLaw.Usc.T39.«s3662», "a", some 0⟩], quote := "Interested persons may participate in proceedings" },
+        { kind := .right, who := "persons served by post office", what := "appeal determinations to close or consolidate post offices", refs := [⟨UsLaw.Usc.T39.«s404», "d", some 11⟩], quote := "appeal such determinations in accordance with" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s310_6 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s310.6»,
+noncomputable def c_s3000_103 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s310.6», "", none⟩, rules := [{ kind := .procedure, who := "person", what := "obtain advisory opinion by writing General Counsel", quote := "advisory opinion on any question arising" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.103», "a", some 0⟩, rules := [{ kind := .establishment, who := "Postal Regulatory Commission", what := "official seal of the Postal Regulatory Commission", quote := "established as the official seal of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.103», "b/1", some 2⟩, rules := [{ kind := .definition, who := "official seal", what := "described visual composition and devices", quote := "On a gold color (yellow) pentagon" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.103», "b/2", some 3⟩, rules := [{ kind := .effect, who := "official seal", what := "modified when reproduced in black and white or embossed", quote := "modified when reproduced in black and" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.103», "c/1", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use official seal only as provided in this part", quote := "use is permitted only as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.103», "c/2", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain custody of seal to authenticate records", quote := "seal shall be kept in the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.103», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "person or organization outside Commission", what := "use seal without Commission's prior written approval", quote := "Use by any person or organization" },
+        { kind := .procedure, who := "person or organization outside Commission", what := "make request in writing to Secretary", quote := "Such request must be made in" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7] }
 
-noncomputable def c_s310_7 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s310.7»,
+noncomputable def c_s3000_110 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s310.7», "", none⟩, rules := [{ kind := .procedure, who := "Postal Service", what := "amend regulations only under Administrative Procedure Act", quote := "Amendments of the regulations in this part" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.1», "", none⟩, rules := [{ kind := .effect, who := "person", what := "apply definitions in § 310.1 to part 320", refs := [⟨UsLaw.Cfr.T39.«s310.1», "", none⟩], quote := "definitions in § 310.1 apply" }] }],
-    worded := [none] }
-
-noncomputable def c_s320_2 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.2», "a", some 0⟩, rules := [{ kind := .effect, who := "data processing materials", what := "suspend private express restrictions", refs := [⟨UsLaw.Cfr.T39.«s320.2», "b", some 1⟩, ⟨UsLaw.Cfr.T39.«s320.2», "c", some 2⟩, ⟨UsLaw.Cfr.T39.«s320.3», "", none⟩], quote := "operation of 39 U.S.C. 601(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.2», "b", some 1⟩, rules := [{ kind := .exemption, who := "data processing materials", what := "qualify for suspension under specific conveyance conditions", exc := ["originating offices neither firm nor customers"], refs := [⟨UsLaw.Cfr.T39.«s320.2», "a", some 0⟩], quote := "suspension referred to in paragraph (a)" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.2», "c", some 2⟩, rules := [{ kind := .definition, who := "data processing materials", what := "defined terms for data processing suspension", refs := [⟨UsLaw.Cfr.T39.«s320.2», "b", some 1⟩], quote := "For purposes of this suspension" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.110», "a", some 0⟩, rules := [{ kind := .establishment, who := "Postal Regulatory Commission", what := "independent establishment created by PAEA under 39 U.S.C. 501", refs := [⟨UsLaw.Usc.T39.«s501», "", none⟩], quote := "independent establishment of the executive branch" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.110», "b", some 1⟩, rules := [{ kind := .power, who := "Chairman", what := "assign Commission business to Commissioners, offices, and employees", quote := "Chairman has the administrative responsibility for" },
+        { kind := .duty, who := "Chairman", what := "preside at meetings and represent Commission", quote := "Chairman has the administrative duty to" },
+        { kind := .duty, who := "Commission", what := "elect annually a Commissioner as Vice Chairman", quote := "Commission shall elect annually a member" },
+        { kind := .power, who := "Vice Chairman", what := "exercise administrative duties of Chairman during vacancy or absence", quote := "Vice Chairman, unless otherwise directed by" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.110», "c", some 2⟩, rules := [{ kind := .procedure, who := "Commission", what := "maintain offices, docket room, reading room, and website", quote := "Commission's offices are located at 901" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s320_3 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.3»,
+noncomputable def c_s3000_111 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.111»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.3», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "notify Mailing Standards before establishing operations", refs := [⟨UsLaw.Cfr.T39.«s320.2», "", none⟩], quote := "notify the Manager, Mailing Standards" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.3», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "make containers available and maintain sufficient delivery records", refs := [⟨UsLaw.Cfr.T39.«s320.2», "", none⟩], quote := "containers or covers of any matter" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.3», "c", some 2⟩, rules := [{ kind := .effect, who := "operator", what := "filing notification does not relieve statutory responsibility", refs := [⟨UsLaw.Cfr.T39.«s320.3», "a", some 0⟩], quote := "filing of notifications under this section" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.3», "d", some 3⟩, rules := [{ kind := .penalty, who := "carrier", what := "administrative revocation of suspension for at least one year", cond := ["noncompliance or carriage violation"], refs := [⟨UsLaw.Cfr.T39.«s320.3», "a", some 0⟩], quote := "grounds for administrative revocation of the suspension" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.111», "a", some 0⟩, rules := [{ kind := .other, who := "head of office", what := "utilize title of Secretary", quote := "incumbent head of the office utilizes" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.111», "b", some 1⟩, rules := [{ kind := .other, who := "Office of Secretary and Administration", what := "be responsible for strategic planning and audit contacts", quote := "responsible for the Commission's strategic planning" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.111», "c", some 2⟩, rules := [{ kind := .other, who := "Office of Secretary and Administration", what := "manage human resources, EEO, and continuity operations", quote := "responsible for the Commission's human resources" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.111», "d", some 3⟩, rules := [{ kind := .other, who := "Office of Secretary and Administration", what := "manage records, seal, dockets, docket room, and website", quote := "manages the Commission's records, including" },
+        { kind := .duty, who := "Secretary", what := "authenticate or sign orders and actions of Commission", quote := "All orders and other actions of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.111», "e", some 4⟩, rules := [{ kind := .other, who := "Office of Secretary and Administration", what := "manage operations, facilities, infrastructure, IT, and cybersecurity", quote := "responsible for managing the Commission's operational" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s320_4 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.4»,
+noncomputable def c_s3000_112 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.112»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.4», "", none⟩, rules := [{ kind := .exemption, who := "college or university", what := "carry student or faculty organization letters in internal mail", refs := [⟨UsLaw.Cfr.T39.«s310.3», "b", some 1⟩], quote := "suspended on all post routes to permit" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.112», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of Accountability and Compliance", what := "formulate policy recommendations and perform technical analysis", quote := "is responsible for technical analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.112», "b", some 1⟩, rules := [{ kind := .duty, who := "Office of Accountability and Compliance", what := "provide analytic support to the Commission", refs := [⟨UsLaw.Cfr.T39.«s3000.112», "b/1", some 2⟩, ⟨UsLaw.Cfr.T39.«s3000.112», "b/2", some 3⟩, ⟨UsLaw.Cfr.T39.«s3000.112», "b/3", some 4⟩], quote := "provides the analytic support to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.112», "b/1", some 2⟩, rules := [{ kind := .other, who := "Office of Accountability and Compliance", what := "maintain expertise in economic analysis of postal markets", quote := "economic analysis of the market for postal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.112», "b/2", some 3⟩, rules := [{ kind := .other, who := "Office of Accountability and Compliance", what := "maintain expertise in postal system operational characteristics", quote := "analysis of the operational characteristics of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.112», "b/3", some 4⟩, rules := [{ kind := .other, who := "Office of Accountability and Compliance", what := "maintain expertise in analyzing Postal Service operating costs", quote := "analysis of the costs of operating" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.112», "c", some 5⟩, rules := [{ kind := .duty, who := "Office of Accountability and Compliance", what := "combine functional activities to evaluate postal proposals and filings", quote := "functional activities are combined in the evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.112», "d", some 6⟩, rules := [{ kind := .duty, who := "Office of Accountability and Compliance", what := "collect, analyze, and periodically summarize statistical information", quote := "collects, analyzes, and periodically summarizes financial" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s320_5 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.5»,
+noncomputable def c_s3000_113 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.113»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.5», "", none⟩, rules := [{ kind := .exemption, who := "ocean carrier or shipper", what := "carry international ocean carrier-related documents on post routes", refs := [⟨UsLaw.Cfr.T39.«s310.3», "a", some 0⟩], quote := "suspended on all post routes for documents" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.113», "a", some 0⟩, rules := [{ kind := .duty, who := "General Counsel", what := "direct and coordinate functions of Office of General Counsel", quote := "directs and coordinates the functions" },
+        { kind := .prohibition, who := "General Counsel", what := "appear as attorney or prepare evidence before Commission", quote := "does not appear as an attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.113», "b", some 1⟩, rules := [{ kind := .duty, who := "Office of the General Counsel", what := "provide legal assistance, defend decisions, and advise Commission", quote := "provides legal assistance on matters involving" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s320_6 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.6»,
+noncomputable def c_s3000_114 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.114»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.6», "a", some 0⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "statutes and regulations on letter carriage suspended for extremely urgent letters", cond := ["conditions of (b) or (c) met", "other paragraph conditions met"], scope := "all post routes", refs := [⟨UsLaw.Usc.T39.«s601», "a/1", some 1⟩, ⟨UsLaw.Usc.T39.«s601», "a/2", some 2⟩, ⟨UsLaw.Usc.T39.«s601», "a/3", some 3⟩, ⟨UsLaw.Usc.T39.«s601», "a/4", some 4⟩, ⟨UsLaw.Usc.T39.«s601», "a/5", some 5⟩, ⟨UsLaw.Usc.T39.«s601», "a/6", some 6⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/2", some 9⟩, ⟨UsLaw.Cfr.T39.«s320.6», "b", some 1⟩, ⟨UsLaw.Cfr.T39.«s320.6», "c", some 5⟩], quote := "operation of 39 U.S.C. 601(a) (1) through (6)" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.6», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "carrier", what := "complete delivery within specified time limits", quote := "delivery of those dispatched by noon" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.6», "b/2", some 3⟩, rules := [{ kind := .effect, who := "letter", what := "deemed delivered or dispatched at carrier custody points", quote := "deemed “delivered” when they are" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.6», "b/3", some 4⟩, rules := [{ kind := .effect, who := "time limits in (b)(1)", what := "inapplicable outside 48 contiguous states with specified exceptions", refs := [⟨UsLaw.Cfr.T39.«s320.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T39.«s320.6», "b/2", some 3⟩], quote := "times and time limits specified in paragraph (b)(1)" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.6», "c", some 5⟩, rules := [{ kind := .effect, who := "letter", what := "conclusively presumed extremely urgent if carriage amount meets threshold", amt := "at least $3 or twice applicable U.S. postage", quote := "conclusively presumed that a letter is extremely urgent" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.6», "d", some 6⟩, rules := [{ kind := .duty, who := "sender", what := "mark outside covers or containers with specified urgency legend", quote := "sender must prominently mark the outside covers" },
-        { kind := .duty, who := "carrier", what := "maintain sufficient records showing timely delivery and permit inspection", cond := ["carried under authority of paragraph (b)"], refs := [⟨UsLaw.Cfr.T39.«s320.6», "b", some 1⟩], quote := "Carrier records must be sufficient to show" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.6», "e", some 7⟩, rules := [{ kind := .power, who := "General Counsel", what := "institute administrative revocation of suspension for one year", quote := "grounds for administrative revocation of the suspension" },
-        { kind := .power, who := "Judicial Officer", what := "reduce or extend revocation period up to one additional year", amt := "not to exceed 1 additional year", quote := "period of the revocation may be reduced" },
-        { kind := .effect, who := "shipper or carrier", what := "failure to cooperate creates presumption of violation shifting burden", quote := "failure of a shipper or carrier to cooperate" },
-        { kind := .effect, who := "Postal Service", what := "revocation does not limit other enforcement actions", refs := [⟨UsLaw.Cfr.T39.«s310.5», "", none⟩], quote := "Revocation of this suspension as to a shipper" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.6», "f", some 8⟩, rules := [] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.114», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "appoint staff member as Public Representative in proceedings", refs := [⟨UsLaw.Usc.T39.«s505», "", none⟩, ⟨UsLaw.Usc.T39.«s3653», "", none⟩, ⟨UsLaw.Usc.T39.«s3661», "", none⟩, ⟨UsLaw.Usc.T39.«s3662», "", none⟩, ⟨UsLaw.Usc.T39.«s3705», "", none⟩], quote := "Commission appoints a staff member" },
+        { kind := .power, who := "Chairman", what := "appoint staff member as Public Representative in other proceedings", refs := [⟨UsLaw.Usc.T39.«s504», "a", some 0⟩], quote := "Chairman may appoint a staff member" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.114», "b", some 1⟩, rules := [{ kind := .duty, who := "Public Representative", what := "comply with ex parte prohibitions applicable to interested persons", quote := "subject to the same ex parte prohibitions" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s320_7 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.7»,
+noncomputable def c_s3000_115 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.115»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.7», "a", some 0⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "statutes and regulations suspended for advertisements accompanying parcels or periodicals", refs := [⟨UsLaw.Usc.T39.«s601», "a/1", some 1⟩, ⟨UsLaw.Usc.T39.«s601», "a/2", some 2⟩, ⟨UsLaw.Usc.T39.«s601», "a/3", some 3⟩, ⟨UsLaw.Usc.T39.«s601», "a/4", some 4⟩, ⟨UsLaw.Usc.T39.«s601», "a/5", some 5⟩, ⟨UsLaw.Usc.T39.«s601», "a/6", some 6⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/2", some 9⟩], quote := "operation of 39 U.S.C. 601(a) (1) through (6)" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.7», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "sender", what := "mark advertisements with names or addresses of recipients", quote := "advertisements must not be marked" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.7», "a/2", some 2⟩, rules := [{ kind := .effect, who := "advertisements", what := "must be incidental to shipment of merchandise or periodical", quote := "advertisements must be incidental to the shipment" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.7», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "incidental to the shipment", what := "ordered or sent to recipient even without accompanying advertisement", quote := "incidental to the shipment of the accompanying merchandise" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.7», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "advertisement", what := "not incidental when primary purpose is conveyance of advertisement", refs := [⟨UsLaw.Cfr.T39.«s320.7», "a/2/i", some 3⟩], quote := "advertisement is not incidental to the merchandise" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.7», "b", some 5⟩, rules := [{ kind := .definition, who := "advertisement", what := "item whose primary purpose is inducing purchase of goods/services", quote := "item is an advertisement if its primary purpose" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.115», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of Public Affairs and Government Relations", what := "facilitate prompt and responsive communications for the Commission", quote := "facilitates prompt and responsive communications" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.115», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.115», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Office of Public Affairs and Government Relations", what := "serve as Congressional liaison and advise Commission on legislation", quote := "principal liaison between the Commission and" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.115», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Office of Public Affairs and Government Relations", what := "provide public outreach, handle inquiries, and assist appeals", quote := "provides information to postal consumers and assists" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.115», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Office of Public Affairs and Government Relations", what := "develop outreach strategies, handle media inquiries, disseminate information", quote := "develops public outreach strategies for the Commission" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s3000_116 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.116»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.116», "a", some 0⟩, rules := [{ kind := .duty, who := "Inspector General of the Postal Service", what := "function as Inspector General for the Commission", quote := "function as the Inspector General for" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.116», "b", some 1⟩, rules := [{ kind := .power, who := "Governors and members of the Commission", what := "appoint the Inspector General", quote := "appoint, by a favorable vote of" },
+        { kind := .power, who := "Governors and members of the Commission", what := "remove the Inspector General for cause", cond := ["written concurrence of 7 Governors, 3 members"], quote := "may be removed for cause with" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.116», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Inspector General", what := "comply with Commission information release procedures", exc := ["procedures conflict with part 3000"], quote := "comply with and adhere to the procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.116», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Inspector General", what := "release Commission proprietary records without consulting responsible official", quote := "will not be released by the Inspector" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.116», "e", some 4⟩, rules := [{ kind := .duty, who := "Commission employees", what := "cooperate with all Office of Inspector General audits", quote := "shall cooperate with all audits, reviews" },
+        { kind := .penalty, who := "Commission employees", what := "disciplinary or legal action for noncooperation or false submissions", quote := "may be grounds for disciplinary or other" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.116», "f", some 5⟩, rules := [{ kind := .prohibition, who := "employee with personnel authority", what := "retaliate against any employee for assisting Inspector General", quote := "shall not retaliate against any employee" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s320_8 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.8»,
+noncomputable def c_s3000_117 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3000.117»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.8», "a", some 0⟩, rules := [{ kind := .exemption, who := "Postal Service", what := "statutes and regulations suspended for uninterrupted international remailing", refs := [⟨UsLaw.Usc.T39.«s601», "a/1", some 1⟩, ⟨UsLaw.Usc.T39.«s601», "a/2", some 2⟩, ⟨UsLaw.Usc.T39.«s601», "a/3", some 3⟩, ⟨UsLaw.Usc.T39.«s601», "a/4", some 4⟩, ⟨UsLaw.Usc.T39.«s601», "a/5", some 5⟩, ⟨UsLaw.Usc.T39.«s601», "a/6", some 6⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/1", some 2⟩, ⟨UsLaw.Cfr.T39.«s310.2», "b/2", some 9⟩], quote := "suspended on all post routes to permit" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.8», "b", some 1⟩, rules := [{ kind := .prohibition, who := "carrier", what := "carry letters out of mails for delivery within United States", quote := "shall not permit the shipment or carriage" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s320.8», "c", some 2⟩, rules := [{ kind := .power, who := "General Counsel", what := "institute administrative revocation of suspension for one year", quote := "grounds for administrative revocation of the suspension" },
-        { kind := .effect, who := "shipper or carrier", what := "failure to cooperate creates presumption of violation shifting burden", quote := "failure of a shipper or carrier to cooperate" },
-        { kind := .effect, who := "Postal Service", what := "revocation does not limit other enforcement actions", refs := [⟨UsLaw.Cfr.T39.«s310.5», "", none⟩], quote := "Revocation of this suspension as to a shipper" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.117», "a", some 0⟩, rules := [{ kind := .duty, who := "Office of Budget and Finance", what := "ensure planning, establishment, execution, and presentation of budget", quote := "responsible for ensuring the strategic and operational" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.117», "b", some 1⟩, rules := [{ kind := .duty, who := "Office of Budget and Finance", what := "manage budget planning and determine future funding needs", quote := "manages budget planning. In this role" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.117», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Budget and Finance", what := "establish and execute budget and enforce fiscal policies", quote := "responsible for budget establishment and execution" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.117», "d", some 3⟩, rules := [{ kind := .duty, who := "Office of Budget and Finance", what := "manage accounting and perform financial management activities", quote := "manages accounting and performs financial management" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3000.117», "e", some 4⟩, rules := [{ kind := .duty, who := "Office of Budget and Finance", what := "monitor, analyze, and present Commission budget data", quote := "responsible for the monitoring and presentation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s320_9 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s320.9»,
+noncomputable def c_s3001_105 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3001.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s320.9», "", none⟩, rules := [{ kind := .power, who := "Postal Service", what := "revoke or amend suspensions under § 310.7", refs := [⟨UsLaw.Cfr.T39.«s310.7», "", none⟩], quote := "suspensions may be revoked or amended" },
-        { kind := .prohibition, who := "Postal Service", what := "curtail existing carrier operations below prior level upon § 320.2 revocation", refs := [⟨UsLaw.Cfr.T39.«s320.2», "", none⟩], quote := "No revocation of the suspension provided" },
-        { kind := .duty, who := "carrier", what := "provide data supporting past operating levels upon § 320.2 revocation", cond := ["suspension in § 320.2 revoked"], refs := [⟨UsLaw.Cfr.T39.«s320.2», "", none⟩], quote := "carriers, as a condition to continuing operations" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s4.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s4.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s4.1», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Governors", what := "elect Chairman at annual meeting for term commencing Dec 1", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s4.1», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Chairman", what := "preside at Board meetings and set agenda", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s4.1», "a/3", some 3⟩, rules := [{ kind := .power, who := "Chairman", what := "select and appoint committee chairs, vice chairs, and members", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s4.1», "b", some 4⟩, rules := [{ kind := .duty, who := "Governors", what := "elect Governor to preside over Governors-only voting matters", cond := ["Postmaster General is elected Chairman"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s4.1», "c", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "elect replacement Chairman upon Chairman's death, departure, or resignation", when := "as soon as practicable", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s4_2 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s4.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s4.2», "", none⟩, rules := [{ kind := .procedure, who := "Governors", what := "elect Vice Chairman from Board members at annual meeting", quote := "" },
-        { kind := .power, who := "Vice Chairman", what := "perform duties and powers of Chairman during absence or disability", quote := "" },
-        { kind := .duty, who := "Board", what := "elect replacement Vice Chairman upon death, departure, or resignation", when := "as soon as practicable", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_3 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s4.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s4.3», "", none⟩, rules := [{ kind := .other, who := "Postmaster General", what := "appointment and role described at 39 U.S.C. 202(c), 203", refs := [⟨UsLaw.Usc.T39.«s202», "c", some 6⟩, ⟨UsLaw.Usc.T39.«s203», "", none⟩], quote := "" },
-        { kind := .power, who := "Governors", what := "set Postmaster General compensation and benefits by resolution", refs := [⟨UsLaw.Usc.T39.«s1003», "a", some 0⟩, ⟨UsLaw.Usc.T39.«s3686», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_4 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s4.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s4.4», "", none⟩, rules := [{ kind := .other, who := "Deputy Postmaster General", what := "appointment and role described at 39 U.S.C. 202(d), 203", refs := [⟨UsLaw.Usc.T39.«s202», "d", some 7⟩, ⟨UsLaw.Usc.T39.«s203», "", none⟩], quote := "" },
-        { kind := .power, who := "Deputy Postmaster General", what := "act as Postmaster General during PMG absence, disability, or vacancy", quote := "" },
-        { kind := .power, who := "Governors", what := "set compensation and benefits of Deputy Postmaster General", refs := [⟨UsLaw.Usc.T39.«s1003», "a", some 0⟩, ⟨UsLaw.Usc.T39.«s3686», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_5 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s4.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s4.5», "", none⟩, rules := [{ kind := .establishment, who := "Postal Service officers", what := "General Counsel, Judicial Officer, Chief Postal Inspector, Assistant Postmasters General", refs := [⟨UsLaw.Usc.T39.«s204», "", none⟩], quote := "" },
-        { kind := .power, who := "Postmaster General", what := "appoint officers who serve at PMG pleasure", quote := "" },
-        { kind := .duty, who := "Chief Postal Inspector", what := "report to and be under general supervision of PMG", quote := "" },
-        { kind := .duty, who := "Postmaster General", what := "promptly notify Governors and Congress in writing of removal/transfer", quote := "" },
-        { kind := .power, who := "Governors", what := "ratify appointment of Judicial Officer and Judicial Officer Department judges", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s4_6 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s4.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s4.6», "", none⟩, rules := [{ kind := .power, who := "Governors", what := "appoint Secretary of the Board to serve at Governors' pleasure", quote := "" },
-        { kind := .duty, who := "Secretary of the Board", what := "manage Office of Board of Governors under Chairman's direction", quote := "" },
-        { kind := .duty, who := "Secretary of the Board", what := "issue meeting notices, keep minutes, and ensure public observation compliance", quote := "" },
-        { kind := .duty, who := "Secretary of the Board", what := "perform duties assigned by Board or Chairman", quote := "" },
-        { kind := .power, who := "Chairman", what := "designate number and qualifications of assistant secretaries or staff", cond := ["with concurrence of Board"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s447_11 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.11», "", none⟩, rules := [{ kind := .duty, who := "Postal Service employee", what := "comply with rules of conduct in part 447", quote := "Employees are required to comply" }] }],
-    worded := [none] }
-
-noncomputable def c_s447_12 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.12», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.12», "a", some 0⟩, rules := [{ kind := .definition, who := "Postal Service", what := "United States Postal Service established by 39 U.S.C. 201", refs := [⟨UsLaw.Usc.T39.«s201», "", none⟩], quote := "United States Postal Service as established" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩, rules := [{ kind := .definition, who := "Employee", what := "individual appointed, hired as executive, or special employee", exc := ["Governors of the Postal Service"], refs := [⟨UsLaw.Usc.T18.«s202», "a", some 0⟩], quote := "individual appointed to a position, temporary or permanent" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3001.105», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3001.105», "a", some 0⟩, rules := [{ kind := .prohibition, who := "former Commission employee", what := "represent any participant regarding matter handled during Commission service", quote := "may practice or act as an attorney" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3001.105», "b", some 1⟩, rules := [{ kind := .prohibition, who := "former Commission employee", what := "represent any participant regarding matter under former official responsibility", when := "within one year after employment ceased", refs := [⟨UsLaw.Usc.T18.«s202», "b", some 1⟩], quote := "may within one year after the" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s447_21 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.21»,
+noncomputable def c_s3001_110 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3001.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "prepare persons for certain civil service exams using nonpublic information", exc := ["public info", "written PMG authorization"], refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "employee must not engage, either on a paid" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "take sick leave to engage in outside work", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "No employee shall take sick leave" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "discriminate in official capacity based on protected characteristics", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "No employee while acting in his official capacity" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "d", some 3⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "engage in criminal, dishonest, disgraceful, immoral, or prejudicial conduct", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "No employee shall engage in criminal" },
-        { kind := .penalty, who := "Postal Service employee", what := "disciplinary action by Postal Service upon conviction of criminal violation", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "Conviction of a violation of any criminal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "e/1", some 5⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "drink intoxicating beverages on duty or in uniform publicly", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "employees must not drink beer, wine" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "e/2", some 6⟩, rules := [{ kind := .permission, who := "nonbargaining employee", what := "consume beer or wine at Officer Approved Event", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "nonbargaining employee may consume beer or wine" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "e/3", some 7⟩, rules := [{ kind := .permission, who := "nonbargaining employee", what := "consume intoxicating beverages at Postmaster General Approved Event", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "nonbargaining employee may consume beer, wine" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "e/4", some 8⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "become intoxicated at Officer or PMG Approved Event", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "No employee may become intoxicated while" },
-        { kind := .prohibition, who := "Postal Service employee", what := "bring intoxicating beverages onto Postal Service facility or premises", exc := ["beer or wine at approved event"], refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "no employee shall have or bring any" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "f", some 9⟩, rules := [{ kind := .penalty, who := "Postal Service employee", what := "removal from Postal Service for illegal use of drugs", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "Illegal use of drugs may be grounds" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.21», "g", some 10⟩, rules := [{ kind := .prohibition, who := "Postal Service employee", what := "participate in gambling activity on postal property or on duty", refs := [⟨UsLaw.Cfr.T39.«s447.12», "b", some 1⟩], quote := "No employee while on property owned or leased" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s447_31 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.31», "a", some 0⟩, rules := [{ kind := .duty, who := "Ethical Conduct Officer", what := "administer ethics program and provide advice and guidance", quote := "is responsible for the administration" },
-        { kind := .duty, who := "Ethical Conduct Officer", what := "render final rulings on employee appeals", quote := "render final rulings on behalf" },
-        { kind := .power, who := "Ethical Conduct Officer", what := "delegate authority to Assistant Ethical Conduct Officer", quote := "may delegate to an Assistant" },
-        { kind := .effect, who := "General Counsel", what := "designated Ethical Conduct Officer of Postal Service", quote := "General Counsel is the Ethical" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.31», "b", some 1⟩, rules := [{ kind := .effect, who := "Deputy Postmaster General", what := "designated Associate Ethical Conduct Officer", quote := "Deputy Postmaster General is the" },
-        { kind := .effect, who := "officials named", what := "designated Associate Ethical Conduct Officers", quote := "Chief Operating Officer, Senior Vice Presidents" },
-        { kind := .power, who := "Ethical Conduct Officer", what := "designate additional Associate Ethical Conduct Officers", quote := "such other persons as the" },
-        { kind := .duty, who := "Associate Ethical Conduct Officer", what := "designate liaison employee to coordinate ethics program", quote := "Each Associate Ethical Conduct Officer shall" },
-        { kind := .power, who := "Associate Ethical Conduct Officer", what := "designate other employees to assist", quote := "Each Associate may designate other" },
-        { kind := .duty, who := "Associate Ethical Conduct Officer", what := "ensure adequate Qualified Ethics Trainers", quote := "shall ensure that there is" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.31», "c", some 2⟩, rules := [{ kind := .power, who := "Ethical Conduct Officer and Associates", what := "delegate authority to make determinations under Standards", refs := [⟨UsLaw.Cfr.T5.«s2635.102», "b", some 1⟩], quote := "may delegate to additional persons" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.31», "d", some 3⟩, rules := [{ kind := .right, who := "employee", what := "obtain advice and guidance on conflicts", quote := "employee may obtain advice and" },
-        { kind := .other, who := "Postal Service", what := "withhold advisory service during pending grievance or discipline", quote := "advisory service under this subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.31», "e", some 4⟩, rules := [{ kind := .right, who := "employee", what := "request ruling by submitting written request", quote := "employee may request any ruling" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.31», "f", some 5⟩, rules := [{ kind := .right, who := "employee", what := "appeal agency designee ruling within thirty days", when := "within 30 days from ruling", quote := "employee may appeal to the" },
-        { kind := .procedure, who := "employee", what := "address appeal in writing with facts", quote := "appeal must be in writing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s447_32 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.32», "a", some 0⟩, rules := [{ kind := .duty, who := "Postal Service employees", what := "comply with post-employment restrictions of statute", refs := [⟨UsLaw.Usc.T18.«s207», "", none⟩], quote := "Restrictions on the post-employment activities" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.32», "b", some 1⟩, rules := [{ kind := .permission, who := "former Postal Service employees", what := "refer to 5 CFR part 2637", cond := ["terminated prior to January 1 1991"], refs := [⟨UsLaw.Cfr.T39.«s447.32», "a", some 0⟩], quote := "may refer to 5 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.32», "c", some 2⟩, rules := [{ kind := .duty, who := "former Postal Service employees", what := "comply with amended post-employment statute", cond := ["terminated on or after January 1 1991"], refs := [⟨UsLaw.Usc.T18.«s207», "", none⟩, ⟨UsLaw.Cfr.T39.«s447.32», "a", some 0⟩], quote := "subject to 18 U.S.C. 207" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s447_41 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.41», "a", some 0⟩, rules := [{ kind := .duty, who := "Postal Service employees", what := "observe political activity restrictions at all times", exc := ["mentioned in paragraph (b)"], refs := [⟨UsLaw.Cfr.T39.«s447.41», "b", some 1⟩, ⟨UsLaw.Usc.T18.«s602», "", none⟩, ⟨UsLaw.Usc.T18.«s603», "", none⟩, ⟨UsLaw.Usc.T18.«s607», "", none⟩], quote := "subject, at all times to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.41», "b", some 1⟩, rules := [{ kind := .duty, who := "irregular or occasional employees", what := "observe restrictions only while on active duty status", refs := [⟨UsLaw.Cfr.T39.«s447.41», "a", some 0⟩], quote := "subject to the restrictions mentioned" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3001.110», "a", some 0⟩, rules := [{ kind := .duty, who := "employee seeking Postal Service employment", what := "provide written notice of disqualification to DAEO", refs := [⟨UsLaw.Cfr.T5.«s2635.603», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s5601.103», "a", some 0⟩], quote := "must provide written notice of disqualification" },
+        { kind := .duty, who := "DAEO", what := "inform employee and supervisor in writing of disqualifications", quote := "DAEO will inform the employee and" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3001.110», "b", some 1⟩, rules := [{ kind := .permission, who := "employee seeking Postal Service employment", what := "withdraw written notice of disqualification", refs := [⟨UsLaw.Cfr.T39.«s3001.110», "a", some 0⟩, ⟨UsLaw.Cfr.T5.«s5601.103», "b", some 1⟩], quote := "may withdraw written notice under paragraph" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s447_42 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.42»,
+noncomputable def c_s3001_115 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3001.115»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.42», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.42», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "employee", what := "display political picture or sticker on postal property", exc := ["picture has no campaign language"], refs := [⟨UsLaw.Cfr.T39.«s447.51», "", none⟩], quote := "Display a political picture or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.42», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "employee", what := "wear political badge or button while in public view", refs := [⟨UsLaw.Cfr.T39.«s447.51», "", none⟩], quote := "Wear a political badge or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.42», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "employee", what := "display political picture or sticker on official vehicle", refs := [⟨UsLaw.Cfr.T39.«s447.51», "", none⟩], quote := "Display a political picture or" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s447_43 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.43», "", none⟩, rules := [{ kind := .power, who := "Office of the Special Counsel and MSPB", what := "investigate and adjudicate political activity violations", refs := [⟨UsLaw.Cfr.T5.«s734.102», "", none⟩], quote := "investigate and adjudicate allegations of" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3001.115», "", none⟩, rules := [{ kind := .prohibition, who := "Commission employee", what := "accept a gift from the Postal Service", exc := ["exception or exclusion applies", "waiver granted by DAEO"], refs := [⟨UsLaw.Cfr.T5.«s2635.203», "b/7", some 8⟩, ⟨UsLaw.Cfr.T5.«s2635.203», "", none⟩], quote := "may not accept a gift from" }] }],
     worded := [none] }
 
-noncomputable def c_s447_51 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.51»,
+noncomputable def c_s3001_150 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3001.150»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.51», "", none⟩, rules := [{ kind := .permission, who := "employee", what := "participate in community affairs and nonpolitical organizations", quote := "permitted to participate in community" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3001.150», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission personnel", what := "comply with ex parte policy and inform non-employees", quote := "responsibility of all Commission personnel to comply" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3001.150», "b", some 1⟩, rules := [{ kind := .other, who := "any person", what := "refer to part 3012 for specific ex parte rules", quote := "described in part 3012 of this" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3005_101 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3005.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.101», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "implement Privacy Act of 1974 for systems of records", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "implements the Privacy Act of 1974" }] }],
     worded := [none] }
 
-noncomputable def c_s447_52 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.52»,
+noncomputable def c_s3005_102 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3005.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "a", some 0⟩, rules := [{ kind := .permission, who := "employee", what := "seek, accept, or hold nonpartisan office", quote := "employee may seek, accept, or" },
-        { kind := .definition, who := "nonpartisan office", what := "office filled by election with no party candidates", quote := "“nonpartisan” office is one filled" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "b/1", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "ascertain whether office is nonpartisan", refs := [⟨UsLaw.Cfr.T39.«s447.52», "a", some 0⟩], quote := "Whether the office is “nonpartisan”" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "b/2", some 3⟩, rules := [{ kind := .duty, who := "employee", what := "ascertain whether law permits holding office", quote := "Whether State or local law" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "b/3", some 4⟩, rules := [{ kind := .duty, who := "employee", what := "ascertain whether office creates employment conflict", quote := "Whether the duties of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "b/4", some 5⟩, rules := [{ kind := .duty, who := "employee", what := "ascertain whether discharge interferes with postal duties", quote := "Whether the discharge of the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "c", some 6⟩, rules := [{ kind := .duty, who := "employee superior", what := "advise employee to eliminate non-postal interference", quote := "shall be advised by his" },
-        { kind := .penalty, who := "employee", what := "disciplinary proceedings for failing to eliminate interference", cond := ["fails to comply and interference continues"], quote := "subject to disciplinary proceedings" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "d", some 7⟩, rules := [{ kind := .power, who := "Postal Service", what := "grant permission to campaign on leave", exc := ["postmaster EAS-25 or higher"], refs := [⟨UsLaw.Cfr.T39.«s447.52», "b/1", some 2⟩, ⟨UsLaw.Cfr.T39.«s447.52», "b/2", some 3⟩, ⟨UsLaw.Cfr.T39.«s447.52», "d/1", some 8⟩, ⟨UsLaw.Cfr.T39.«s447.52», "d/2", some 9⟩, ⟨UsLaw.Cfr.T39.«s447.52», "e", some 10⟩], quote := "may be granted permission to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "d/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "d/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.52», "e", some 10⟩, rules := [{ kind := .prohibition, who := "postmaster EAS-25 or higher", what := "take leave to campaign for nonpartisan office", quote := "shall not be authorized to" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.102», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.102», "a", some 0⟩, rules := [{ kind := .definition, who := "Commission", what := "Postal Regulatory Commission", quote := "Commission means the Postal Regulatory Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.102», "b", some 1⟩, rules := [{ kind := .definition, who := "individual, record, and system of records", what := "definitions specified in 5 U.S.C. 552a(a)", refs := [⟨UsLaw.Usc.T5.«s552a», "a", some 0⟩], quote := "meanings specified in 5 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.102», "c", some 2⟩, rules := [{ kind := .definition, who := "Day", what := "calendar day excluding Saturdays, Sundays, and legal holidays", quote := "Day means a calendar day and" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s3005_103 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3005.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "a/3", some 3⟩, rules := [{ kind := .permission, who := "individual", what := "file written Privacy Act request with chief administrative officer", refs := [⟨UsLaw.Cfr.T39.«s3005.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T39.«s3005.103», "a/2", some 2⟩], quote := "may file a written request with" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "b", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "describe information sought to be amended and reasons", quote := "request for amendment must describe the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "c/1", some 6⟩, rules := [{ kind := .permission, who := "requester", what := "request appointment to inspect records during specified office hours", quote := "May request an appointment to inspect" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "c/2", some 7⟩, rules := [{ kind := .duty, who := "requester", what := "present suitable identification", quote := "Must present suitable identification, such as" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "c/3", some 8⟩, rules := [{ kind := .duty, who := "requester accompanied by another", what := "sign statement authorizing discussion of record if requested", quote := "must sign a statement, if requested" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "c/4", some 9⟩, rules := [{ kind := .duty, who := "mailed requester", what := "include birth date, employment dates, and proof of identity", quote := "must include the individual's date of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.103», "c/5", some 10⟩, rules := [{ kind := .duty, who := "requester", what := "provide additional proof of identification if requested", quote := "Must, if requested by the chief" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s447_61 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s447.61»,
+noncomputable def c_s3005_104 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3005.104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s447.61», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.61», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employee", what := "report immediately bribe undue influence or coercion", quote := "report immediately to the General" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s447.61», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "report violations of criminal statute or postal law", quote := "Any information that causes him" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "a", some 0⟩, rules := [{ kind := .duty, who := "chief administrative officer", what := "respond to existence request within 10 days of receipt", when := "within 10 days of receipt", quote := "shall respond within 10 days of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "b", some 1⟩, rules := [{ kind := .duty, who := "chief administrative officer", what := "acknowledge access or copy request within 10 days", when := "within 10 days", quote := "shall acknowledge the request within 10" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "b/1", some 2⟩, rules := [{ kind := .duty, who := "chief administrative officer", what := "fulfill access request by mail or arrange office inspection", quote := "Fulfill the request by mail or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "b/2", some 3⟩, rules := [{ kind := .duty, who := "chief administrative officer", what := "notify requester of denial, reasons, and appeal procedures", quote := "notify the requester of the denial" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "c/1", some 5⟩, rules := [{ kind := .duty, who := "chief administrative officer", what := "acknowledge amendment request in writing within 10 days", when := "within 10 days", quote := "Acknowledge the request in writing within" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "c/2", some 6⟩, rules := [{ kind := .duty, who := "chief administrative officer", what := "promptly review record subject to amendment request", quote := "Promptly review the record" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "c/3/i", some 8⟩, rules := [{ kind := .duty, who := "chief administrative officer", what := "amend inaccurate record and notify requester and prior recipients", quote := "Make any requested amendment of a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.104», "c/3/ii", some 9⟩, rules := [{ kind := .duty, who := "chief administrative officer", what := "inform requester of amendment refusal, reasons, and appeal procedures", quote := "Inform the requester of a refusal" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s3005_105 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3005.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.105», "a", some 0⟩, rules := [{ kind := .permission, who := "requester", what := "file written appeal with Chairman upon denial", quote := "requester may file a written appeal" },
+        { kind := .duty, who := "Chairman", what := "decide appeal within 30 days unless extended", when := "within 30 days of receipt", quote := "Chairman will decide each appeal within" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.105», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "notify requester of denied appeal, reasons, and disagreement rights", quote := "requester will be notified of the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3005_106 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3005.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.106», "", none⟩, rules := [{ kind := .exemption, who := "requester", what := "receive first copy of Privacy Act record without charge", quote := "will be provided without charge" },
+        { kind := .effect, who := "requester", what := "pay reproduction cost for additional copies", quote := "Additional copies will be charged at" }] }],
+    worded := [none] }
+
+noncomputable def c_s3005_107 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3005.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3005.107», "", none⟩, rules := [{ kind := .other, who := "Postal Regulatory Commission", what := "has established no exempt systems of records", quote := "has not established any exempt system" }] }],
+    worded := [none] }
+
+noncomputable def c_s3006_100 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.100», "a", some 0⟩, rules := [{ kind := .other, who := "FOIA requester", what := "read FOIA rules with FOIA statute and OMB Guidelines", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "rules in this part apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.100», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "process individual Privacy Act requests under part 3005 and 3006.204", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩, ⟨UsLaw.Cfr.T39.«s3006.204», "", none⟩], quote := "processed in accordance with the Commission's" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3006_101 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.101», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "identify and post public and frequently requested records proactively", quote := "Commission shall be proactive and timely" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.101», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "administer FOIA requests with presumption of openness", quote := "FOIA requests shall be administered with" },
+        { kind := .prohibition, who := "Commission", what := "withhold information under FOIA", exc := ["foreseeable harm to protected interest", "disclosure prohibited by law"], refs := [⟨UsLaw.Usc.T39.«s410», "c", some 15⟩], quote := "will only withhold information if it" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.101», "c", some 2⟩, rules := [{ kind := .effect, who := "Commission policy", what := "creates no right enforceable in court", quote := "does not create any right enforceable" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s491_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.1»,
+noncomputable def c_s3006_102 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.1», "", none⟩, rules := [{ kind := .effect, who := "Manager Payroll Processing Branch", what := "sole agent to receive garnishment process", refs := [⟨UsLaw.Cfr.T39.«s2.2», "", none⟩], quote := "sole agent for service of" },
-        { kind := .prohibition, who := "Authorized Agent", what := "receive or transmit process in private legal matter", quote := "Authorized Agent may not receive" },
-        { kind := .effect, who := "legal process", what := "not effectively served until received by Authorized Agent", quote := "No process shall be effectively" }] }],
-    worded := [none] }
-
-noncomputable def c_s491_2 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.2», "", none⟩, rules := [{ kind := .procedure, who := "serving party", what := "serve process in person, mail, or courier", refs := [⟨UsLaw.Usc.T39.«s601», "", none⟩, ⟨UsLaw.Usc.T39.«s606», "", none⟩], quote := "Service of process on the" },
-        { kind := .power, who := "employee", what := "return process marked Not Effectively Served", quote := "may, at the sole discretion" },
-        { kind := .prohibition, who := "employee", what := "redirect or forward garnishment process to Authorized Agent", quote := "Employees are not authorized to" }] }],
-    worded := [none] }
-
-noncomputable def c_s491_3 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.3», "", none⟩, rules := [{ kind := .effect, who := "document purporting to garnish wages", what := "insufficient unless satisfying specified legal form criteria", quote := "No document purporting to garnish" },
-        { kind := .duty, who := "creditor", what := "prove garnishment does not violate bankruptcy jurisdiction", cond := ["employee under bankruptcy proceeding"], quote := "creditor must provide documentary evidence" },
-        { kind := .power, who := "Postal Service", what := "return deficient documents inscribed Insufficient", quote := "Documents deficient in any of" }] }],
-    worded := [none] }
-
-noncomputable def c_s491_4 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.4», "", none⟩, rules := [{ kind := .effect, who := "garnishment", what := "not processed without exact match of name and SSN", quote := "exact match of both name" }] }],
-    worded := [none] }
-
-noncomputable def c_s491_5 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.5», "", none⟩, rules := [{ kind := .effect, who := "Postal Service", what := "administrative costs added to garnishment and retained", quote := "administrative costs in executing the" },
-        { kind := .power, who := "Postal Service", what := "redetermine and add extra costs to garnishment", quote := "reserves the right to redetermine" }] }],
-    worded := [none] }
-
-noncomputable def c_s491_6 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "send notice of process to affected employee", when := "within fifteen days after receipt", quote := "Authorized Agent shall send written" },
-        { kind := .duty, who := "Authorized Agent", what := "respond in writing to garnishment within thirty days", when := "within thirty days of receipt", quote := "Authorized Agent shall respond, in" },
-        { kind := .exemption, who := "Authorized Agent and employees", what := "excused from responding in person to garnishment", refs := [⟨UsLaw.Usc.T5.«s5520a», "", none⟩], quote := "Neither the Authorized Agent nor" },
-        { kind := .power, who := "Postal Service", what := "respond to insufficient legal process", quote := "Postal Service may, in its" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s491.6», "b", some 1⟩, rules := [{ kind := .effect, who := "Postal Service", what := "periodic check, label, or return constitutes sufficient answer", refs := [⟨UsLaw.Cfr.T39.«s491.6», "a", some 0⟩], quote := "considered to be a legally" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.102», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "make FOIA-required records available on website", exc := ["exempt under 3006.101(b) or part 3011"], refs := [⟨UsLaw.Cfr.T39.«s3006.102», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s3006.101», "b", some 1⟩], quote := "will be made available on the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.102», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "publish organization descriptions, operations, rules in Federal Register and online", quote := "are published in the Federal Register" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s491_7 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.7»,
+noncomputable def c_s3006_103 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "employee", what := "release information before sufficient information is received", refs := [⟨UsLaw.Cfr.T39.«s491.4», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "release information in response to" },
-        { kind := .power, who := "Authorized Agent", what := "accept or initiate telephone or telefax inquiries", quote := "Authorized Agent may, at his" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s491.7», "b", some 1⟩, rules := [{ kind := .exemption, who := "Postal Service and Postal Rate Commission", what := "not required to answer interrogatories before process", quote := "Neither the Postal Service nor" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s491_8 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Authorized Agent", what := "date and time stamp all garnishment process", quote := "date and time stamped by" },
-        { kind := .effect, who := "child support and alimony", what := "prioritized over commercial garnishments", refs := [⟨UsLaw.Usc.T5.«s5520a», "", none⟩, ⟨UsLaw.Usc.T5.«s5520a», "h/2", some 25⟩], quote := "Child support and alimony garnishments" },
-        { kind := .exemption, who := "Postal Service", what := "excused from varying normal pay or disbursement cycles", quote := "In no event shall the" },
-        { kind := .power, who := "Postal Service", what := "process multiple garnishments within restrictions", refs := [⟨UsLaw.Cfr.T39.«s491.9», "", none⟩], quote := "Postal Service, in its sole" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s491.8», "b", some 1⟩, rules := [{ kind := .duty, who := "Postal Service", what := "process legal process only for current employees", quote := "Postal Service will only accept" },
-        { kind := .exemption, who := "Postal Service", what := "excused from calculating interest, charges, or variables", quote := "Postal Service will not calculate" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s491.8», "c", some 2⟩, rules := [{ kind := .exemption, who := "Postal Service, Postal Rate Commission, disbursing officer", what := "immune from liability for regular payments under process", quote := "Neither the Postal Service, the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s491.8», "d", some 3⟩, rules := [{ kind := .exemption, who := "Postal Service and employees", what := "immune from damages for failure to comply", quote := "not be liable to pay" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.103», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "maintain electronic reading room at website", quote := "maintains an electronic reading room at" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.103», "b", some 1⟩, rules := [{ kind := .other, who := "public", what := "inspect specified Commission decisions, reports, orders, and indexes", quote := "records available for public inspection include" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.103», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "make released records of significant public interest available electronically", quote := "shall make available, in an electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.103», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "make records requested three or more times available online", quote := "requested three or more times will" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s491_9 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s491.9»,
+noncomputable def c_s3006_104 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.104»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s491.9», "", none⟩, rules := [{ kind := .duty, who := "Postal Service", what := "subject garnishments to federal limits and priorities", refs := [⟨UsLaw.Usc.T15.«s1671», "", none⟩, ⟨UsLaw.Usc.T15.«s1677», "", none⟩], quote := "subject to the restrictions in" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.104», "", none⟩, rules := [{ kind := .establishment, who := "General Counsel of the Commission", what := "designated as Chief FOIA Officer", quote := "designates the General Counsel of the" },
+        { kind := .duty, who := "Chief FOIA Officer", what := "administer and report on Freedom of Information Act program", quote := "responsible for the administration of and" }] }],
     worded := [none] }
 
-noncomputable def c_s492_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s492.1»,
+noncomputable def c_s3006_105 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.105»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s492.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "Postal Service", what := "collect nontax debt by administrative wage garnishment", refs := [⟨UsLaw.Usc.T31.«s3720D», "", none⟩, ⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "provides procedures for the Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s492.1», "b", some 1⟩, rules := [{ kind := .power, who := "Postal Service", what := "authorize Bureau of Fiscal Service to collect debts", refs := [⟨UsLaw.Usc.T31.«s3720D», "", none⟩, ⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "authorizes the U. S. Department" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s492.1», "c", some 2⟩, rules := [{ kind := .effect, who := "Postal Service", what := "adopts 31 CFR 285.11 in its entirety", refs := [⟨UsLaw.Cfr.T31.«s285.11», "", none⟩], quote := "adopts the provisions of 31" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.105», "", none⟩, rules := [{ kind := .establishment, who := "Director of PAGR", what := "designated as FOIA Public Liaison", quote := "designates the Director of the Office" },
+        { kind := .duty, who := "FOIA Public Liaison", what := "assist in resolving disputes between requesters and Commission", quote := "shall assist in the resolution of" }] }],
+    worded := [none] }
+
+noncomputable def c_s3006_106 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.106», "", none⟩, rules := [{ kind := .prohibition, who := "officer or employee of Commission", what := "produce non-public material under subpoena without General Counsel authorization", quote := "shall be produced only as authorized" },
+        { kind := .duty, who := "officer or employee of Commission", what := "immediately report service of subpoena duces tecum to General Counsel", quote := "immediately be reported to the General" },
+        { kind := .power, who := "General Counsel", what := "enter order or instructions regarding served subpoena", quote := "will thereupon enter such order or" }] }],
+    worded := [none] }
+
+noncomputable def c_s3006_200 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "a", some 0⟩, rules := [{ kind := .permission, who := "requester", what := "submit electronic request via online form, email, or portal", quote := "An electronic request may be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "a/1", some 1⟩, rules := [{ kind := .duty, who := "electronic request", what := "reasonably describe the records sought", quote := "Reasonably describe the records sought" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "a/2", some 2⟩, rules := [{ kind := .duty, who := "electronic request", what := "identify the request category under § 3006.301", refs := [⟨UsLaw.Cfr.T39.«s3006.301», "", none⟩], quote := "Identify the request category under § 3006.301" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "a/3", some 3⟩, rules := [{ kind := .duty, who := "electronic request", what := "include requester name, daytime phone, and valid address", quote := "Include the requester's name, daytime telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "b", some 4⟩, rules := [{ kind := .permission, who := "requester", what := "submit request for records via hard copy", quote := "requester may also submit a request" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "b/1", some 5⟩, rules := [{ kind := .duty, who := "hard copy request", what := "be in writing", quote := "Be in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "b/2", some 6⟩, rules := [{ kind := .duty, who := "hard copy request", what := "be clearly identified as specified in text and envelope", quote := "Be clearly identified as “Freedom of Information" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "b/3", some 7⟩, rules := [{ kind := .duty, who := "hard copy request", what := "be submitted to the Commission's office", quote := "Be submitted to the Commission's office" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "b/4", some 8⟩, rules := [{ kind := .duty, who := "hard copy request", what := "reasonably describe the records sought", quote := "Reasonably describe the records sought" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "b/5", some 9⟩, rules := [{ kind := .duty, who := "hard copy request", what := "include requester name, daytime phone, and valid address", quote := "Include the requester's name, daytime telephone" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "c", some 10⟩, rules := [{ kind := .duty, who := "each request", what := "describe records sought in sufficient detail to locate them", quote := "describe the records sought in sufficient detail" },
+        { kind := .permission, who := "requester", what := "contact Chief FOIA Officer or Liaison to receive assistance", quote := "requester may contact the Chief FOIA Officer" },
+        { kind := .permission, who := "request", what := "specify preferred communication method and preferred format", quote := "request may also specify the requester's preferred" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d", some 11⟩, rules := [{ kind := .effect, who := "noncompliant request", what := "deemed to be an improper FOIA request", quote := "deemed to be an improper FOIA request" },
+        { kind := .duty, who := "Commission", what := "administratively close file", exc := ["additional needed information reasonably describing records received"], quote := "Commission will administratively close the file" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/1", some 12⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "provide one written notification to requester informing of specified items", cond := ["Commission determines request is improper"], quote := "will provide one written notification to the requester" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/1/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/1/iv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/1/v", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/1/vi", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/2", some 19⟩, rules := [{ kind := .duty, who := "Commission", what := "confirm receipt of information and process request", cond := ["requester timely provides additional needed information"], quote := "Commission will confirm receipt of the information" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "d/3", some 20⟩, rules := [{ kind := .duty, who := "Commission", what := "notify requester that request will be processed as new", cond := ["Commission receives additional needed information"], when := "after administrative closure", quote := "will notify the requester that the request" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "e", some 21⟩, rules := [{ kind := .permission, who := "qualified requester", what := "seek expedited processing of request or administrative appeal", when := "at any time", quote := "may seek expedited processing of a request" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "e/1", some 22⟩, rules := [{ kind := .duty, who := "requester seeking expedited processing", what := "include specified expedited wording in body of submission", quote := "Include “Expedited Freedom of Information Act Request”" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "e/2", some 23⟩, rules := [{ kind := .duty, who := "requester seeking expedited processing", what := "include specified expedited wording on envelope", cond := ["submission is hard copy"], quote := "include “Expedited Freedom of Information Act Request”" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "e/3", some 24⟩, rules := [{ kind := .duty, who := "requester seeking expedited processing", what := "demonstrate compelling need as defined in 5 U.S.C. 552(a)(6)(E)(v)", refs := [⟨UsLaw.Usc.T5.«s552», "a/6/E/v", some 99⟩], quote := "Demonstrate a compelling need as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.200», "e/4", some 25⟩, rules := [{ kind := .duty, who := "requester seeking expedited processing", what := "certify statement of compelling need to be true and correct", quote := "Certify the statement of compelling need to" },
+        { kind := .power, who := "Commission", what := "waive certification requirement", quote := "discretion to waive the certification requirement" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s3006_201 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "a", some 0⟩, rules := [{ kind := .effect, who := "request", what := "ordinarily responded to according to order of receipt", quote := "ordinarily be responded to according to their" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "place each request in simple or complex track", exc := ["expedited processing has been granted"], quote := "Commission places each request in simple or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "process requests in order received within each track", quote := "processes requests in the order in which" },
+        { kind := .duty, who := "Chief FOIA Officer or designee", what := "notify requester of Complex track and provide opportunity to limit scope", when := "appropriate", quote := "will notify the requester of placing a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "c/1", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "process requests and appeals on expedited basis", cond := ["circumstances pose imminent threat to life or urgent public information"], quote := "processed on an expedited basis whenever it" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "c/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "c/1/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "c/2", some 13⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "notify requester of expedited decision within 10 calendar days", quote := "Within 10 calendar days of the receipt" },
+        { kind := .duty, who := "Commission", what := "give priority and process request as soon as practicable", cond := ["expedited processing is granted"], quote := "shall be processed as soon as practicable" },
+        { kind := .duty, who := "Chief FOIA Officer or designee", what := "inform requester of denial in writing, right and procedures to appeal", cond := ["request for expedited processing is denied"], quote := "will inform the requester of the denial" },
+        { kind := .effect, who := "denied expedited request", what := "processed in same manner as non-expedited request", quote := "processed in the same manner as a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "c/3", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "grant expedited processing at its discretion", cond := ["compelling need not shown"], refs := [⟨UsLaw.Cfr.T39.«s3006.200», "e", some 21⟩], quote := "grant the request for expedited processing at" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "d", some 15⟩, rules := [{ kind := .duty, who := "Commission", what := "notify requester in writing of unusual circumstances and expected date", cond := ["statutory time limit cannot be met for unusual circumstances"], when := "before expiration of 20 business day period", refs := [⟨UsLaw.Usc.T5.«s552», "a/6/B/iii", some 77⟩], quote := "notify the requester in writing of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "d/1", some 16⟩, rules := [{ kind := .duty, who := "Commission", what := "provide requester opportunity to modify request or arrange alternative timeframe", cond := ["extension will exceed 10 business days"], quote := "Provide the requester with an opportunity to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "d/2", some 17⟩, rules := [{ kind := .duty, who := "Commission", what := "make Liaison available and apprise requester of dispute resolution right", cond := ["extension will exceed 10 business days"], quote := "Make its FOIA Public Liaison available to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.201», "e", some 18⟩, rules := [{ kind := .power, who := "Commission", what := "aggregate requests constituting single request with unusual circumstances", quote := "Commission may aggregate requests in cases where" },
+        { kind := .prohibition, who := "Commission", what := "aggregate multiple requests involving unrelated matters", quote := "Multiple requests that involve unrelated matters shall" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s3006_202 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "communicate with requester electronically to extent practicable", exc := ["request indicates different preferred communication method"], quote := "Commission will communicate with the requester electronically" },
+        { kind := .duty, who := "Commission", what := "include only records in possession and control on search start date", quote := "include only records in its possession and" },
+        { kind := .duty, who := "Commission", what := "inform requester of date used", cond := ["any other date is used"], quote := "Commission shall inform the requester of that" },
+        { kind := .effect, who := "record excluded under 5 U.S.C. 552(c)", what := "not considered responsive to request", refs := [⟨UsLaw.Usc.T5.«s552», "c", some 133⟩], quote := "not considered responsive to the request" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "acknowledge request and assign individualized tracking number", cond := ["processing will take longer than 10 days"], quote := "Commission shall acknowledge the request and assign" },
+        { kind := .duty, who := "acknowledgment", what := "include brief description of records sought", quote := "acknowledgment must include a brief description of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "c", some 2⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "notify requester in writing of grant determination", quote := "designee shall notify the requester in writing" },
+        { kind := .duty, who := "Commission", what := "inform requester of fees and disclose records promptly upon payment", quote := "disclose the requested records to the requester" },
+        { kind := .duty, who := "Commission", what := "inform requester of availability of FOIA Public Liaison", quote := "inform the requester of the availability of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "d", some 3⟩, rules := [{ kind := .duty, who := "Chief FOIA Officer or designee", what := "notify requester in writing of adverse determination", cond := ["Commission makes adverse determination"], quote := "notify the requester of that determination in" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "e", some 4⟩, rules := [{ kind := .duty, who := "denial", what := "be signed by Chief FOIA Officer or designee and include items", refs := [⟨UsLaw.Cfr.T39.«s3006.203», "", none⟩], quote := "signed by the Chief FOIA Officer or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "e/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "e/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "e/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "e/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "e/5", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "f", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "ensure markings on released documents are clearly visible", quote := "Markings on released documents must be clearly" },
+        { kind := .duty, who := "Commission", what := "mark partial disclosures showing amount deleted and exemption", exc := ["doing so harms interest protected by exemption"], quote := "Records disclosed in part shall be marked" },
+        { kind := .duty, who := "Commission", what := "indicate location of deleted information on record", cond := ["technically feasible"], quote := "location of the information deleted shall also" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "g/1", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "confer with DOJ OIP to obtain approval for exclusion", cond := ["records identified subject to 5 U.S.C. 552(c) exclusion"], refs := [⟨UsLaw.Usc.T5.«s552», "c", some 133⟩], quote := "must confer with the Department of Justice" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.202», "g/2", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "maintain administrative record of invocation and approval of exclusion", when := "upon invoking an exclusion", quote := "Commission must maintain an administrative record of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13] }
+
+noncomputable def c_s3006_203 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "review any decision of Chief FOIA Officer or designee", when := "within 90 calendar days", quote := "Commission (on its own initiative) may review" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "b", some 1⟩, rules := [{ kind := .permission, who := "requester", what := "appeal adverse FOIA decision by hard copy or email", quote := "requester may appeal an adverse decision on" },
+        { kind := .duty, who := "requester", what := "submit written appeal postmarked or transmitted within 90 calendar days", quote := "requester must make the appeal in writing" },
+        { kind := .duty, who := "requester", what := "mark appeal letter, envelope, or subject line as specified", quote := "requester must mark both the appeal letter" },
+        { kind := .duty, who := "appeal", what := "include specified materials as applicable", quote := "appeal must include, as applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "c/1", some 9⟩, rules := [{ kind := .effect, who := "Commission decision", what := "constitutes final decision on issue being appealed", quote := "constitutes the final decision on the issue" },
+        { kind := .duty, who := "Commission", what := "give prompt consideration to appeal for expedited processing", quote := "Commission will give prompt consideration to an" },
+        { kind := .duty, who := "Commission", what := "make decisions within 20 business days of receipt", quote := "decisions normally will be made within 20" },
+        { kind := .power, who := "Commission", what := "extend response period up to 10 additional business days", cond := ["unusual circumstances reasonably necessitate extension"], amt := "10 business days", refs := [⟨UsLaw.Usc.T5.«s552», "a/6/B/iii", some 77⟩], quote := "response period may be extended by the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "c/2", some 10⟩, rules := [{ kind := .effect, who := "appeal", what := "ordinarily not adjudicated if request becomes FOIA litigation", quote := "ordinarily will not be adjudicated if the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "c/3", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "take appropriate action to ensure compliance with classification rules", cond := ["appeal involves classified information"], quote := "Commission must take appropriate action to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "d", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "make decision on appeal in writing containing specified notifications", quote := "decision on an appeal must be made" },
+        { kind := .duty, who := "Chief FOIA Officer or designee", what := "further process request and respond directly to requester", cond := ["adverse determination is remanded or modified"], quote := "will further process the request in accordance" },
+        { kind := .power, who := "Commission", what := "direct disclosure of record", exc := ["prohibited by or under law"], quote := "Commission may direct the disclosure of a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "e", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "actively engage as partner to resolve dispute", cond := ["Commission agrees to participate in OGIS dispute resolution"], quote := "actively engage as a partner to the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.203», "f", some 14⟩, rules := [{ kind := .duty, who := "requester", what := "submit timely administrative appeal before seeking judicial review", quote := "requester generally must first submit a timely" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s3006_204 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "a", some 0⟩, rules := [{ kind := .effect, who := "FOIA", what := "applies to all Commission records", quote := "FOIA applies to all Commission records" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "consider release under Privacy Act pursuant to part 3005", cond := ["individual requests own records in system of records"], quote := "Release will first be considered under the" },
+        { kind := .duty, who := "Commission", what := "consider request under FOIA and release if FOIA requires", cond := ["record need not be released under Privacy Act"], quote := "Commission will also consider the request under" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "consider request under FOIA", cond := ["request for individual's records not granted under Privacy Act"], quote := "Request for records of individuals which may" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "rely on Privacy Act to govern disclosure", cond := ["disclosure is permitted by 5 U.S.C. 552a(b)"], refs := [⟨UsLaw.Usc.T5.«s552a», "b", some 32⟩], quote := "Commission will rely on the Privacy Act" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "c/2", some 4⟩, rules := [{ kind := .effect, who := "Privacy Act", what := "may prohibit release of records releasable under FOIA", quote := "Privacy Act may prohibit the Commission's" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "d", some 5⟩, rules := [{ kind := .duty, who := "Postal Service", what := "follow procedures in part 3011 subpart B", cond := ["submitting materials believed exempt from disclosure"], exc := ["submission connected with 39 U.S.C. 407(b)(2)(A) activities"], refs := [⟨UsLaw.Usc.T39.«s407», "b/2/A", some 8⟩], quote := "Postal Service shall follow the procedures described" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "refer FOIA request for Postal Service records to Postal Service", quote := "shall be referred to the Postal Service" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "d/2", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "consider request for non-public Postal Service records under part 3011", quote := "considered under the applicable standards set forth" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e/1", some 9⟩, rules := [{ kind := .duty, who := "FOIA request", what := "adhere to applicable procedures of § 3006.205", refs := [⟨UsLaw.Cfr.T39.«s3006.205», "", none⟩], quote := "shall adhere to the applicable procedures of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e/1/i", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "follow procedures in § 3006.206(b) through (d)", cond := ["materials submitted by non-Postal person are designated non-public"], refs := [⟨UsLaw.Cfr.T39.«s3006.206», "b", some 1⟩, ⟨UsLaw.Cfr.T39.«s3006.206», "c", some 2⟩, ⟨UsLaw.Cfr.T39.«s3006.206», "d", some 3⟩], quote := "Commission shall follow the procedures appearing in" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e/1/ii", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "determine request after notifying submitter and providing 7 days to respond", cond := ["commercial info may be protected and disclosure may be required"], amt := "7 days", refs := [⟨UsLaw.Usc.T5.«s552», "b/4", some 127⟩], quote := "determine the FOIA request after notifying the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e/1/ii/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e/1/ii/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e/1/ii/B/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e/1/ii/B/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.204», "e/2", some 16⟩, rules := [{ kind := .duty, who := "Commission", what := "consider request for non-public non-Postal records under part 3011", quote := "considered under the applicable standards set forth" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s3006_205 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.205», "a", some 0⟩, rules := [{ kind := .procedure, who := "Commission", what := "consult with originating entity before release determination", cond := ["records contain information significant to entity"], quote := "will typically consult with that other" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.205», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "refer responding responsibility to agency best able", cond := ["Commission believes agency best able"], refs := [⟨UsLaw.Cfr.T39.«s3006.204», "d/1", some 6⟩], quote := "typically refer responsibility for responding" },
+        { kind := .duty, who := "Commission", what := "notify requester of referral with agency contact info", when := "Commission refers responding responsibility", quote := "will notify the requester of the referral" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.205», "c", some 2⟩, rules := [{ kind := .procedure, who := "Commission", what := "coordinate with originating agency to seek views", cond := ["referral would disclose agency identity harming exemption"], quote := "will coordinate with the originating agency" },
+        { kind := .duty, who := "Commission", what := "notify requester of coordination release determination", when := "after coordinating with originating agency", quote := "will notify the requester of the release" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.205», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "determine whether information is currently properly classified", when := "receipt of request involving classified information", quote := "determine whether the information is currently" },
+        { kind := .duty, who := "Commission", what := "refer responding responsibility to classifying agency", cond := ["record contains information classified by another agency"], quote := "must refer the responsibility for responding" },
+        { kind := .duty, who := "Commission", what := "refer responding responsibility to underlying classifying agency", cond := ["record contains derivatively classified information"], quote := "must refer the responsibility for responding to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.205», "e", some 4⟩, rules := [{ kind := .procedure, who := "Commission", what := "handle consultations and referrals by initial perfected receipt date", quote := "handled according to the date that" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.205», "f", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "establish agreements eliminating consultations or referrals", quote := "may establish agreements with other agencies" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s3006_206 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.206», "a", some 0⟩, rules := [{ kind := .duty, who := "submitter", what := "follow procedures in part 3011 subpart B", exc := ["submitted in connection with 39 USC 407(b)(2)(A)"], refs := [⟨UsLaw.Usc.T39.«s407», "b/2/A", some 8⟩], quote := "shall follow the procedures described in" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.206», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "provide submitter notice of request", cond := ["request seeks non-public materials"], exc := ["provided in § 3006.204(d)"], refs := [⟨UsLaw.Cfr.T39.«s3006.204», "d", some 5⟩], quote := "will provide the submitter with notice" },
+        { kind := .permission, who := "Commission", what := "provide notice when materials possibly exempt", cond := ["submitter is not Postal Service"], quote := "may also provide notice when it has" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.206», "c", some 2⟩, rules := [{ kind := .permission, who := "submitter", what := "file written objections specifying withholding grounds under FOIA", when := "within 7 days of notice date", quote := "may file written objections to the" },
+        { kind := .effect, who := "submitter", what := "deemed to have no objection beyond initial application", cond := ["submitter fails to respond to notice"], refs := [⟨UsLaw.Cfr.T39.«s3011.201», "", none⟩], quote := "considered to have no objection, beyond" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.206», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "give submitter written notice of decision and explanation", cond := ["Commission decides to disclose information"], quote := "will give the submitter written notice" },
+        { kind := .prohibition, who := "Commission", what := "make actual disclosure before 3 days after decision publication", quote := "actual disclosure will not be made" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3006_300 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.300», "a", some 0⟩, rules := [{ kind := .definition, who := "Commercial use", what := "request seeking info furthering commercial, trade, or profit interests", quote := "Commercial use means a request from" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.300», "b", some 1⟩, rules := [{ kind := .definition, who := "Direct costs", what := "expenditures Commission incurs in searching, duplicating, and reviewing", quote := "Direct costs means the expenditures the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.300», "c", some 2⟩, rules := [{ kind := .definition, who := "Duplication", what := "copying the documents necessary to respond to a request", quote := "Duplication means copying the documents necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.300», "d", some 3⟩, rules := [{ kind := .definition, who := "Educational institution", what := "school or institution operating scholarly research program", quote := "Educational institution means a preschool, a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.300», "e", some 4⟩, rules := [{ kind := .definition, who := "Noncommercial scientific institution", what := "noncommercial institution operated solely for non-promotional scientific research", quote := "Noncommercial scientific institution means an institution" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.300», "f", some 5⟩, rules := [{ kind := .definition, who := "Representative of the news media", what := "entity gathering info, using editorial skills, distributing news", quote := "Representative of the news media means" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.300», "g", some 6⟩, rules := [{ kind := .definition, who := "Review", what := "examining located documents to determine exemption and processing release", quote := "Review means examining documents located in" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.300», "h", some 7⟩, rules := [{ kind := .definition, who := "Search", what := "all time spent looking for material responsive to request", quote := "Search includes all time spent looking" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s3006_301 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.301», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.301», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "charge full direct costs of searching, reviewing, and duplicating", cond := ["request appears for commercial use"], quote := "will be charged the full direct" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.301», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "charge cost of duplication only excluding first 100 pages", cond := ["requester shows qualified educational or noncommercial scientific research"], amt := "100 pages", quote := "charged for the cost of duplication" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.301», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "charge cost of duplication only excluding first 100 pages", cond := ["request from representative of news media"], amt := "100 pages", quote := "charged the cost of duplication only" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.301», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "charge full direct costs of search, review, and duplication", exc := ["first 100 duplication pages and 2 search/review hours"], amt := "100 pages; 2 hours", quote := "charged the full direct cost of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.301», "b", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "charge Privacy Act fees under part 3005", cond := ["individual requests own records in system of records"], quote := "will be charged fees as provided" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s3006_302 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.302»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "a", some 0⟩, rules := [{ kind := .permission, who := "Commission", what := "charge search fees even if no records found or exempt", quote := "may charge search fees even if" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "b", some 1⟩, rules := [{ kind := .right, who := "requester", what := "first 100 duplication pages and 2 search hours free", exc := ["requester is commercial use requester"], amt := "100 pages; 2 hours", quote := "first 100 pages of duplication" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "b/1", some 2⟩, rules := [{ kind := .definition, who := "page", what := "letter- or legal-size sheet or non-paper medium equivalent", quote := "A page for these purposes is" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "b/2", some 3⟩, rules := [{ kind := .effect, who := "search time", what := "equals 2 hours salary of person performing computer search", cond := ["search performed by computer"], amt := "2 hours", quote := "equal to 2 hours' salary" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "c", some 4⟩, rules := [{ kind := .prohibition, who := "Commission", what := "charge fee if collection cost equals or exceeds fee", quote := "No requester will be charged a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "d", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "provide records without charge or at reduced charge", cond := ["disclosure is in public interest and not commercial"], quote := "Records will be provided without charge" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "e", some 6⟩, rules := [{ kind := .prohibition, who := "Commission", what := "charge fee after untimely search or response", exc := ["exception under e/1, e/2, or e/3 applies"], refs := [⟨UsLaw.Cfr.T39.«s3006.202», "", none⟩, ⟨UsLaw.Cfr.T39.«s3006.203», "", none⟩], quote := "No requester will be charged a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "e/1", some 7⟩, rules := [{ kind := .exemption, who := "Commission", what := "prohibition against untimely fees", cond := ["time extended under § 3006.201(d) and response completed"], refs := [⟨UsLaw.Cfr.T39.«s3006.201», "d", some 15⟩, ⟨UsLaw.Cfr.T39.«s3006.302», "e", some 6⟩], quote := "completes its response within the extension" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "e/2", some 8⟩, rules := [{ kind := .exemption, who := "Commission", what := "prohibition against untimely fees", cond := ["time extended, over 5,000 pages, and scoping discussed"], amt := "5000 pages", refs := [⟨UsLaw.Cfr.T39.«s3006.302», "e", some 6⟩], quote := "more than 5,000 pages are" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "e/3", some 9⟩, rules := [{ kind := .exemption, who := "Commission", what := "prohibition against untimely fees", cond := ["court determined exceptional circumstances and excused Commission"], refs := [⟨UsLaw.Cfr.T39.«s3006.302», "e", some 6⟩], quote := "court has determined that exceptional circumstances" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.302», "f", some 10⟩, rules := [{ kind := .permission, who := "Commission", what := "charge review and duplication fees for timely partial grant", quote := "may, however, charge fees for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s3006_303 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.303», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.303», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "calculate manual search fees at salary plus 16 percent", amt := "116% salary rate", quote := "At the salary rate (basic pay" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.303», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "calculate computer search fees at direct cost", quote := "At the direct cost of providing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.303», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "calculate commercial review fees at initial level salary rate", amt := "116% salary rate", quote := "At the salary rate (basic pay" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.303», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "charge duplication at 10 cents per page or direct cost", amt := "$0.10/page", quote := "At 10 cents per page for" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.303», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "charge additional services at actually incurred cost", quote := "charged at actually incurred cost" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.303», "b", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "waive fees at its discretion", refs := [⟨UsLaw.Cfr.T39.«s3006.302», "d", some 5⟩], quote := "may be waived at the discretion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3006_304 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3006.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.304», "a", some 0⟩, rules := [{ kind := .permission, who := "Commission", what := "require advance payment", cond := ["requester failed paying previously or fees exceed $250"], amt := "$250", quote := "Advance payment may be required if" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.304», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "require advance payment plus past due fees with interest", cond := ["requester failed paying within 30 days of billing"], refs := [⟨UsLaw.Cfr.T39.«s3006.304», "a", some 0⟩], quote := "may require the requester to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.304», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Commission", what := "begin administrative time limits only after receiving advance payment", when := "advance payment required", refs := [⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩, ⟨UsLaw.Cfr.T39.«s3006.201», "", none⟩, ⟨UsLaw.Cfr.T39.«s3006.304», "a", some 0⟩], quote := "begin only after such payment has" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3006.304», "b", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "charge interest on unpaid bills starting 31st day", amt := "rate under 31 USC 3717", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "Interest at the rate published by" },
+        { kind := .effect, who := "fee receipt", what := "stays accrual of interest on fee bill", quote := "Receipt of a fee by the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3007_100 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3007.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "a", some 0⟩, rules := [{ kind := .definition, who := "Commission meeting", what := "deliberations of at least three Commissioners determining or conducting business", quote := "deliberations of at least three Commissioners" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "Commissioners", what := "not conduct agency business except under this section", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "b/1", some 2⟩], quote := "shall not jointly conduct or dispose" },
+        { kind := .duty, who := "Commission", what := "open every portion of every meeting to public", exc := ["d applies"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d", some 5⟩], quote := "every portion of every meeting" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "Members of the public", what := "not participate in open meetings", quote := "may not participate in open meetings" },
+        { kind := .permission, who := "Members of the public", what := "record proceedings with battery-operated recording devices at seats", quote := "may record the proceedings" },
+        { kind := .permission, who := "Observers", what := "photograph proceedings from seats without flash or lighting", quote := "Cameras may be used by observers" },
+        { kind := .permission, who := "Persons", what := "electronically record or photograph meeting without disturbing proceedings", quote := "Persons may electronically record or photograph" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "c", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure ample space, visibility, and acoustics for public observation", quote := "Secretary shall be responsible for seeing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d", some 5⟩, rules := [{ kind := .exemption, who := "Commission", what := "meeting portions and information exempt from open meeting requirements", cond := ["Commission properly determines disclosure meets criteria", "public interest does not require otherwise"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "b/1", some 2⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "f", some 32⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "g", some 43⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/1", some 6⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/2", some 9⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/3", some 10⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/4", some 13⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/5", some 14⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/6", some 15⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/7", some 16⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/8", some 23⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/9", some 24⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/10", some 25⟩], quote := "shall not apply to any portion" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/1/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/1/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/3/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/3/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/5", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/6", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/7", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/7/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/7/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/7/iii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/7/iv", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/7/v", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/7/vi", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/8", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/9", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "d/10", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "e/1", some 27⟩, rules := [{ kind := .procedure, who := "Commissioners", what := "close meeting only by vote of three Commissioners", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d", some 5⟩], quote := "Action under paragraph (d) of this" },
+        { kind := .procedure, who := "Commissioners", what := "take separate vote per meeting or information proposed closed", exc := ["single vote for series within 30 days"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d", some 5⟩], quote := "A separate vote of the Commissioners" },
+        { kind := .procedure, who := "Commissioners", what := "record vote of each Commissioner without proxies", quote := "vote of each Commissioner participating in such" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "e/2", some 28⟩, rules := [{ kind := .duty, who := "Commission", what := "vote by recorded vote on requested closing upon member request", cond := ["directly affected person requests closing under (d)(5)-(7)"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d/5", some 14⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/6", some 15⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/7", some 16⟩], quote := "shall vote by recorded vote whether" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "e/3", some 29⟩, rules := [{ kind := .duty, who := "Commission", what := "make written copy of vote publicly available", when := "within one day of vote", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "e/1", some 27⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "e/2", some 28⟩], quote := "within one day of any vote" },
+        { kind := .duty, who := "Commission", what := "publicly disclose explanation and attendee list with affiliations", cond := ["portion of meeting closed to public"], when := "within one day of vote", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "e/1", some 27⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "e/2", some 28⟩], quote := "make publicly available a full written explanation" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "e/4", some 30⟩, rules := [{ kind := .right, who := "Any person", what := "protest closed meeting decision by filing motion to open", when := "no later than 24 hours prior", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "e/1", some 27⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "e/2", some 28⟩], quote := "Any person may protest a Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "e/5", some 31⟩, rules := [{ kind := .procedure, who := "Commission", what := "close meetings under (d)(4), (8), or (10) by three-member recorded vote", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d/4", some 13⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/8", some 23⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/10", some 25⟩], quote := "Commission meetings shall be closed to the" },
+        { kind := .exemption, who := "Commission", what := "paragraphs (e)(1)-(3) and (f) do not apply to (e)(5) closings", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "e/1", some 27⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "e/2", some 28⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "e/3", some 29⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "f", some 32⟩], quote := "provisions of paragraphs (e)(1) through (3)" },
+        { kind := .duty, who := "Commission", what := "announce time, place, and subject matter at earliest practicable time", exc := ["exempt under paragraph (d)"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d", some 5⟩], quote := "provide the public with public announcement" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/1", some 33⟩, rules := [{ kind := .duty, who := "Commission", what := "publicly announce meeting details and contact official", exc := ["three Commissioners vote earlier meeting date needed"], when := "at least one week before meeting", quote := "make public announcement, at least one" },
+        { kind := .duty, who := "Commission", what := "publicly announce meeting details at earliest practicable time", cond := ["three Commissioners vote earlier meeting date needed"], quote := "make public announcement of the time" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/2", some 34⟩, rules := [{ kind := .power, who := "Commission", what := "change time or place if announced at earliest practicable time", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "f/1", some 33⟩], quote := "The time or place of a" },
+        { kind := .power, who := "Commission", what := "change subject matter or open/close determination if voted and announced", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "f/1", some 33⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "f/2/i", some 35⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "f/2/ii", some 36⟩], quote := "subject matter of a meeting, or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/2/i", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/2/ii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/3", some 37⟩, rules := [{ kind := .duty, who := "Commission", what := "submit meeting announcement and changes for Federal Register publication", when := "immediately following each public announcement", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "f", some 32⟩], quote := "shall also be submitted for publication" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/4", some 38⟩, rules := [{ kind := .permission, who := "Secretary", what := "make public announcement through listed posting, mailing, phone, or other means", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "f/4/i", some 39⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "f/4/ii", some 40⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "f/4/iii", some 41⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "f/4/iv", some 42⟩], quote := "public announcement required by this section may" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/4/i", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/4/ii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/4/iii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "f/4/iv", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "g/1", some 44⟩, rules := [{ kind := .duty, who := "General Counsel of the Commission", what := "publicly certify meeting may be closed and state exemptive provision", when := "before meeting closed under (d)(1)-(10)", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d/1", some 6⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/2", some 9⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/3", some 10⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/4", some 13⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/5", some 14⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/6", some 15⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/7", some 16⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/8", some 23⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/9", some 24⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/10", some 25⟩], quote := "should publicly certify that, in the" },
+        { kind := .duty, who := "Commission", what := "retain certification copy and presiding officer statement", quote := "shall be retained by the Commission" },
+        { kind := .duty, who := "Commission", what := "maintain transcript or electronic recording of closed meeting", exc := ["closed under (d)(8) or (10) permitting minutes"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d/8", some 23⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "d/10", some 25⟩], quote := "maintain a complete transcript or electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "g/2", some 45⟩, rules := [{ kind := .duty, who := "Commission", what := "promptly make available accessible transcript, recording, or minutes", exc := ["majority determines exempt under (d) without public interest need"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "d", some 5⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "g/1", some 44⟩], quote := "make promptly available to the public" },
+        { kind := .duty, who := "Commission", what := "furnish copies of transcript, minutes, or transcription at actual cost", quote := "shall be furnished to any person" },
+        { kind := .duty, who := "Commission", what := "retain closed meeting transcript, minutes, or recording", when := "at least 2 years or 1 year post-proceeding", quote := "maintain a complete verbatim copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/1/i", some 48⟩, rules := [{ kind := .right, who := "Any person", what := "request in writing that Commission open previously closed matter", quote := "Any person may request in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/1/ii", some 49⟩, rules := [{ kind := .procedure, who := "Any person", what := "caption and format request to open with reasons and contact details", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "h/1/i", some 48⟩], quote := "Such requests shall be captioned “Request" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/1/iii", some 50⟩, rules := [{ kind := .procedure, who := "Any person", what := "submit ten copies of request to open", when := "no later than 3 working days", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "h/1/i", some 48⟩], quote := "Ten copies of such requests must" },
+        { kind := .duty, who := "Office of Secretary and Administration", what := "return untimely request with statement", cond := ["request received after deadline"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "h/1/i", some 48⟩], quote := "Requests received after that time will" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/2/i", some 52⟩, rules := [{ kind := .right, who := "Any person", what := "request in writing that Commission close previously opened matter", cond := ["person's interests may be directly affected"], refs := [⟨UsLaw.Cfr.T39.«s3007.100», "e/2", some 28⟩], quote := "Any person whose interests may be" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/2/ii", some 53⟩, rules := [{ kind := .procedure, who := "Any person", what := "caption and format request to close with reasons and contact details", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "h/2/i", some 52⟩], quote := "Such requests shall be captioned “Request" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/2/iii", some 54⟩, rules := [{ kind := .procedure, who := "Any person", what := "file ten copies (or single copy) of request to close", when := "no later than scheduled meeting time", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "h/2/i", some 52⟩], quote := "Ten copies of such requests should" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/3", some 55⟩, rules := [{ kind := .duty, who := "Secretary", what := "retain one copy of timely request and distribute copies", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "h/1/i", some 48⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "h/2/i", some 52⟩], quote := "Secretary shall retain one copy of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/4", some 56⟩, rules := [{ kind := .prohibition, who := "Office of Secretary and Administration", what := "not accept pleadings replying to requests to open or close", quote := "Pleadings replying to requests to open" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/5", some 57⟩, rules := [{ kind := .power, who := "Any Commissioner", what := "require Commission vote on request to open or close", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "h/1/i", some 48⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "h/2/i", some 52⟩], quote := "Any Commissioner may require that the" },
+        { kind := .duty, who := "Secretary", what := "issue change notice, notify requester, and post vote on notice board", cond := ["request supported by majority vote"], when := "before close of business next working day", refs := [⟨UsLaw.Cfr.T39.«s3007.100», "e", some 26⟩, ⟨UsLaw.Cfr.T39.«s3007.100», "f", some 32⟩], quote := "Secretary shall immediately notify the requester" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3007.100», "h/6", some 58⟩, rules := [{ kind := .duty, who := "Secretary", what := "certify no vote taken, notify requester, and post on notice board", cond := ["no Commissioner requests vote"], when := "by close of next working day", quote := "Secretary shall by the close of" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 48, some 49, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58] }
+
+noncomputable def c_s3010_100 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.100», "a", some 0⟩, rules := [{ kind := .effect, who := "Part rules", what := "apply to practice before Postal Regulatory Commission", scope := "/us/cfr/t39/pt3010", quote := "apply to practice before the Postal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.100», "b", some 1⟩, rules := [{ kind := .effect, who := "Specific practice rule", what := "takes precedence over conflicting general rule", scope := "/us/cfr/t39/pt3010", quote := "rule governing the specific practice area" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.100», "c", some 2⟩, rules := [{ kind := .effect, who := "Part rules", what := "liberally construed to secure just and speedy determination", scope := "/us/cfr/t39/pt3010", quote := "liberally construed to secure a just" },
+        { kind := .permission, who := "Commission", what := "informally dispose of matters not requiring statutory formal procedures", scope := "/us/cfr/t39/pt3010", quote := "permit the informal disposition of any" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.100», "d", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "waive rules for good cause and prescribe alternative procedures", exc := ["specifically required by statute"], scope := "/us/cfr/t39/pt3010", quote := "rules in this part may be" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.100», "e", some 4⟩, rules := [{ kind := .effect, who := "Part rules", what := "designated rules of practice and cited by suffix", scope := "/us/cfr/t39/pt3010", quote := "shall be referred to as the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s3010_101 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "a", some 0⟩, rules := [{ kind := .definition, who := "Act", what := "title 39 of the United States Code, as amended", quote := "Act means title 39 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "b", some 1⟩, rules := [{ kind := .definition, who := "Commission or Commissioner", what := "Postal Regulatory Commission or member thereof", quote := "Commission or Commissioner means, respectively, the" },
+        { kind := .effect, who := "Commission", what := "regular business hours from 8 a.m. to 4:30 p.m. Eastern", quote := "regular business hours are from 8" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "c", some 2⟩, rules := [{ kind := .definition, who := "Complainant", what := "person filing complaint with Commission under section 3662", refs := [⟨UsLaw.Usc.T39.«s3662», "", none⟩], quote := "Complainant means a person who files" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "d", some 3⟩, rules := [{ kind := .definition, who := "Effective date", what := "date document posted on Daily Listing page of website", quote := "Effective date, when used with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "e", some 4⟩, rules := [{ kind := .definition, who := "Hearing on the record", what := "hearing conducted under 5 U.S.C. 556 and 557", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩, ⟨UsLaw.Usc.T39.«s3661», "", none⟩], quote := "Hearing on the record means a" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "f", some 5⟩, rules := [{ kind := .definition, who := "Negotiated service agreement", what := "written contract between Postal Service and mailer providing customer-specific terms", quote := "Negotiated service agreement means a written" },
+        { kind := .effect, who := "Negotiated service agreement rate", what := "not a rate of general applicability", quote := "is not a rate of general" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "g", some 6⟩, rules := [{ kind := .definition, who := "Participant", what := "person participating or seeking to participate in Commission proceeding", quote := "Participant means any person who participates" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "h", some 7⟩, rules := [{ kind := .definition, who := "Party", what := "Postal Service, Public Representative, complainant, or intervenor in hearing", quote := "Party means the Postal Service, the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "i", some 8⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, LLC, trust, association, organization, or governmental entity", quote := "Person means an individual, a partnership" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "j", some 9⟩, rules := [{ kind := .definition, who := "Petitioner", what := "person permitted to appeal post office closing or consolidation", refs := [⟨UsLaw.Usc.T39.«s404», "d/5", some 23⟩], quote := "Petitioner means a person who is" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "k", some 10⟩, rules := [{ kind := .definition, who := "Postal Service", what := "United States Postal Service established by title 39", quote := "Postal Service means the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "l", some 11⟩, rules := [{ kind := .definition, who := "Postal service", what := "delivery of mailable items and ancillary functions", quote := "Postal service refers to the delivery" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "m", some 12⟩, rules := [{ kind := .definition, who := "Presiding officer", what := "person designated to preside over proceeding or hearing", quote := "Presiding officer means a person designated" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "n", some 13⟩, rules := [{ kind := .definition, who := "Proceeding", what := "Commission process initiated by notice or order establishing docket", quote := "Proceeding means a Commission process initiated" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "o", some 14⟩, rules := [{ kind := .definition, who := "Product", what := "postal service with distinct cost or market characteristic", quote := "Product means a postal service with" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "p", some 15⟩, rules := [{ kind := .definition, who := "Public proceeding", what := "proceeding developing rules or materially affecting general public interests", quote := "Public proceeding means a proceeding developing" },
+        { kind := .exemption, who := "Negotiated service agreement proceeding", what := "summary approval or extension request not a public proceeding", quote := "is not a public proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "q", some 16⟩, rules := [{ kind := .definition, who := "Public Representative or PR", what := "officer designated to represent general public interests", refs := [⟨UsLaw.Cfr.T39.«s3010.101», "q/1", some 17⟩, ⟨UsLaw.Cfr.T39.«s3010.101», "q/2", some 18⟩, ⟨UsLaw.Cfr.T39.«s3010.101», "q/3", some 23⟩], quote := "Public Representative or PR means an" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "q/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "q/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "q/2/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "q/2/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "q/2/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "q/2/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "q/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "r", some 24⟩, rules := [{ kind := .definition, who := "Rate or class of general applicability", what := "rate or class available to all mailers equally", quote := "Rate or class of general applicability" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "s", some 25⟩, rules := [{ kind := .definition, who := "Record", what := "all documents and material in a docket", quote := "Record means all documents and other" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "t", some 26⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Commission, Acting Secretary, or designee", quote := "Secretary means the Secretary of the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "u", some 27⟩, rules := [{ kind := .definition, who := "Small business concern", what := "independently owned for-profit entity qualifying as small under SBA standards", refs := [⟨UsLaw.Cfr.T39.«s3010.101», "u/1", some 28⟩, ⟨UsLaw.Cfr.T39.«s3010.101», "u/2", some 29⟩, ⟨UsLaw.Cfr.T39.«s3010.101», "u/3", some 30⟩, ⟨UsLaw.Cfr.T39.«s3010.101», "u/4", some 31⟩, ⟨UsLaw.Cfr.T39.«s3010.101», "u/5", some 32⟩, ⟨UsLaw.Cfr.T13.«s121.201», "", none⟩], quote := "Small business concern means a for-profit" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "u/1", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "u/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "u/3", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "u/4", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "u/5", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.101», "v", some 33⟩, rules := [{ kind := .definition, who := "Website", what := "Commission's website located at https://www.prc.gov", quote := "Website means the Commission's website located" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s3010_102 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "initiate proceeding by issuing notice or order establishing docket", quote := "may initiate a proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "b", some 1⟩, rules := [{ kind := .right, who := "any person", what := "seek initiation of proceeding by filing request", cond := ["permitted by statute or regulation"], refs := [⟨UsLaw.Cfr.T39.«s3010.102», "b", some 1⟩], quote := "may seek the initiation" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain docket for all Commission matters", quote := "Secretary shall maintain a docket" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "assign docket designations reflecting nature, fiscal year, sequential number", refs := [⟨UsLaw.Cfr.T39.«s3010.102», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/ii", some 6⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/iii", some 7⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/iv", some 8⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/v", some 9⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/vi", some 10⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/vii", some 11⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/viii", some 12⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/ix", some 13⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/x", some 14⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xi", some 15⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xii", some 16⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xiii", some 17⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xiv", some 18⟩, ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xv", some 19⟩], quote := "Secretary shall assign docket designations" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/v", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/vi", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/vii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/viii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/ix", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/x", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xi", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xiii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xiv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/1/xv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "d/2", some 20⟩, rules := [{ kind := .power, who := "Commission", what := "modify list of docket types and document formats", quote := "may modify the list of docket" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "e", some 21⟩, rules := [{ kind := .effect, who := "Secretary assignment", what := "does not alone establish docket or initiate proceeding", refs := [⟨UsLaw.Cfr.T39.«s3010.102», "e", some 21⟩], quote := "does not, by itself, establish" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "f", some 22⟩, rules := [{ kind := .effect, who := "matter substance", what := "governs procedural requirements rather than docket type", quote := "substance of the matter presented" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "g", some 23⟩, rules := [{ kind := .duty, who := "filer", what := "include assigned docket designation on material filed", when := "following Secretary assignment of designation", quote := "shall include the assigned docket designation" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "h", some 24⟩, rules := [{ kind := .right, who := "person", what := "view public filed material at Docket Section", when := "during regular business hours", quote := "Public material filed within a docket" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.102», "h/i", some 25⟩, rules := [{ kind := .power, who := "Commission", what := "close active dockets exclusively", quote := "Active dockets may only be closed" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s3010_103 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.103», "", none⟩, rules := [{ kind := .procedure, who := "Commission", what := "establish and periodically modify procedural schedules for designated dockets", quote := "Procedural schedules shall be established" }] }],
+    worded := [none] }
+
+noncomputable def c_s3010_104 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.104», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "order consolidation or severance of proceedings", quote := "Commission may order proceedings" }] }],
+    worded := [none] }
+
+noncomputable def c_s3010_105 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.105», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "sit en banc in all matters", exc := ["Commission orders otherwise"], quote := "Commission shall sit en banc" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.105», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commission", what := "decide docket establishment, closure, or final decision by majority vote", exc := ["certain negotiated service agreement dockets"], quote := "shall be by majority vote" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3010_106 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "a", some 0⟩, rules := [{ kind := .power, who := "Chairman", what := "designate Commissioner, staff, ALJ, or contractor as presiding officer", quote := "Chairman, in consultation with all other" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "b", some 1⟩, rules := [{ kind := .duty, who := "Chairman", what := "issue notice of decision designating presiding officer", quote := "Chairman shall issue a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/1", some 3⟩, rules := [{ kind := .power, who := "presiding officer", what := "regulate course of proceeding and rule on non-reserved matters", refs := [⟨UsLaw.Cfr.T39.«s3010.106», "c/1", some 3⟩], quote := "Regulate the course of a proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/2", some 4⟩, rules := [{ kind := .power, who := "presiding officer", what := "regulate public hearing recess, reconvening, and adjournment", refs := [⟨UsLaw.Cfr.T39.«s3010.106», "c/2", some 4⟩], quote := "Regulate the course of a public" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/3", some 5⟩, rules := [{ kind := .power, who := "presiding officer", what := "issue presiding officer information requests", refs := [⟨UsLaw.Cfr.T39.«s3010.106», "c/3", some 5⟩], quote := "Issue presiding officer information requests" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/4", some 6⟩, rules := [{ kind := .power, who := "presiding officer", what := "administer oaths and affirmations", refs := [⟨UsLaw.Cfr.T39.«s3010.106», "c/4", some 6⟩], quote := "Administer oaths and affirmations" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/5", some 7⟩, rules := [{ kind := .power, who := "presiding officer", what := "issue subpoenas authorized by law", scope := "Commissioners and ALJs designated as presiding officers", refs := [⟨UsLaw.Cfr.T39.«s3010.106», "c/5", some 7⟩], quote := "Issue subpoenas authorized by law" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/6", some 8⟩, rules := [{ kind := .power, who := "presiding officer", what := "rule upon offers of proof and receive relevant evidence", refs := [⟨UsLaw.Cfr.T39.«s3010.106», "c/6", some 8⟩], quote := "Rule upon offers of proof" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/7", some 9⟩, rules := [{ kind := .power, who := "presiding officer", what := "take or authorize depositions", refs := [⟨UsLaw.Cfr.T39.«s3010.324», "", none⟩], quote := "Take or authorize that depositions" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/8", some 10⟩, rules := [{ kind := .power, who := "presiding officer", what := "hold conferences and rule on matters raised thereat", refs := [⟨UsLaw.Cfr.T39.«s3010.302», "", none⟩], quote := "Hold appropriate conferences before or during" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/9", some 11⟩, rules := [{ kind := .power, who := "presiding officer", what := "dispose of procedural requests or similar matters", exc := ["motions to dismiss or make final determination"], refs := [⟨UsLaw.Cfr.T39.«s3010.106», "c/11", some 13⟩], quote := "Dispose of procedural requests" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/10", some 12⟩, rules := [{ kind := .power, who := "presiding officer", what := "certify questions to the Commission", refs := [⟨UsLaw.Cfr.T39.«s3010.106», "c/11", some 13⟩], quote := "Certify, within their discretion, or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/11", some 13⟩, rules := [{ kind := .duty, who := "presiding officer", what := "submit intermediate decision in accordance with § 3010.335", when := "directed", refs := [⟨UsLaw.Cfr.T39.«s3010.335», "", none⟩], quote := "Submit an intermediate decision" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "c/12", some 14⟩, rules := [{ kind := .power, who := "presiding officer", what := "take necessary action to discharge duties", quote := "Take any other action necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "d", some 15⟩, rules := [{ kind := .duty, who := "presiding officer", what := "conduct fair hearings, maintain order, and report misconduct", quote := "duty of the presiding officer to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.106», "e", some 16⟩, rules := [{ kind := .permission, who := "presiding officer", what := "withdraw due to disqualification or be removed for cause", quote := "presiding officer may withdraw from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s3010_107 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "refuse interlocutory review of presiding officer rulings", exc := ["extraordinary circumstances"], quote := "Commission will not review interlocutory" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "presiding officer", what := "certify appeal unless specified statutory criteria are met", refs := [⟨UsLaw.Cfr.T39.«s3010.107», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T39.«s3010.107», "b/1/ii", some 4⟩], quote := "shall not certify an appeal unless" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "participant", what := "request appeal certification by motion within five days of ruling", refs := [⟨UsLaw.Cfr.T39.«s3010.107», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T39.«s3010.107», "b/1/ii", some 4⟩], quote := "request for the presiding officer to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "b/3", some 6⟩, rules := [{ kind := .permission, who := "presiding officer", what := "request responsive pleadings prior to ruling on certification request", refs := [⟨UsLaw.Cfr.T39.«s3010.107», "b/3", some 6⟩], quote := "presiding officer may request responsive" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "c", some 7⟩, rules := [{ kind := .procedure, who := "participant", what := "request Commission review within five or twenty days", refs := [⟨UsLaw.Cfr.T39.«s3010.107», "b", some 1⟩], quote := "participant may request Commission review" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "d/1", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "dismiss certified interlocutory appeal", refs := [⟨UsLaw.Cfr.T39.«s3010.107», "d/1/i", some 10⟩, ⟨UsLaw.Cfr.T39.«s3010.107», "d/1/ii", some 11⟩], quote := "Commission may dismiss an appeal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "d/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "d/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "d/2", some 12⟩, rules := [{ kind := .prohibition, who := "Commission", what := "permit interlocutory appeal if uncertified unless requirements met", refs := [⟨UsLaw.Cfr.T39.«s3010.107», "d/2/i", some 13⟩, ⟨UsLaw.Cfr.T39.«s3010.107», "d/2/ii", some 14⟩, ⟨UsLaw.Cfr.T39.«s3010.107», "d/2/iii", some 15⟩], quote := "Commission will not permit an interlocutory" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "d/2/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "d/2/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "d/2/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "d/3", some 16⟩, rules := [{ kind := .effect, who := "interlocutory appeal", what := "deemed denied if Commission issues no order within 15 days", quote := "appeal shall be deemed denied" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "e", some 17⟩, rules := [{ kind := .effect, who := "certification or filing", what := "does not stay proceeding or ruling", exc := ["presiding officer or Commission orders stay"], quote := "shall not stay the proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "f", some 18⟩, rules := [{ kind := .right, who := "participant", what := "raise objection to ruling at conclusion of proceeding", refs := [⟨UsLaw.Cfr.T39.«s3010.107», "f/1", some 19⟩, ⟨UsLaw.Cfr.T39.«s3010.107», "f/2", some 20⟩], quote := "objection to the ruling may be" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "f/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.107», "f/2", some 20⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s3010_108 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.108», "a", some 0⟩, rules := [{ kind := .definition, who := "day", what := "calendar day", quote := "term “day” shall mean calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.108», "b", some 1⟩, rules := [{ kind := .procedure, who := "person", what := "exclude day of triggering act when computing time period", exc := ["otherwise provided by law"], quote := "day of the act, event, or" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.108», "c", some 2⟩, rules := [{ kind := .procedure, who := "person", what := "include last day unless non-business day extending to next day", quote := "last day of the period so" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.108», "d", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "exclude weekends, holidays, and closed days for 5-day periods", exc := ["changes in postal services proceedings"], quote := "computing a period of time which" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3010_109 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.109», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "automatically close docket inactive for 12 consecutive months", exc := ["required to remain open or good cause"], quote := "Commission shall automatically close a docket" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.109», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "post monthly list of dockets subject to closure next month", quote := "Commission shall post on its website" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.109», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "person", what := "file motion to stay closure at least 15 days prior", amt := "max 12 months", quote := "file a motion to stay automatic" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.109», "c/2", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "order docket remain open for up to 12 months", when := "at least 15 days prior", amt := "max 12 months", quote := "Commission may order a docket remain" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.109», "d/1", some 6⟩, rules := [{ kind := .procedure, who := "person", what := "file motion to reopen automatically closed docket with good cause", quote := "file a motion to reopen the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.109», "d/2", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "order closed docket reopened setting forth basis", quote := "Commission may order a closed docket" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 6, some 7] }
+
+noncomputable def c_s3010_120 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.120», "a", some 0⟩, rules := [{ kind := .duty, who := "filer", what := "transmit material electronically via Filing Online system", exc := ["exceptions in paragraphs (a)(1) through (a)(5)"], refs := [⟨UsLaw.Cfr.T39.«s3010.120», "a/1", some 1⟩, ⟨UsLaw.Cfr.T39.«s3010.120», "a/2", some 2⟩, ⟨UsLaw.Cfr.T39.«s3010.120», "a/3", some 3⟩, ⟨UsLaw.Cfr.T39.«s3010.120», "a/4", some 4⟩, ⟨UsLaw.Cfr.T39.«s3010.120», "a/5", some 5⟩], quote := "All material filed with the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.120», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.120», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.120», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.120», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.120», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.120», "b", some 6⟩, rules := [{ kind := .procedure, who := "filer", what := "file excepted material by mail, hand delivery, or approved system", refs := [⟨UsLaw.Cfr.T39.«s3010.120», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s3011.203», "c/2", some 4⟩], quote := "Material subject to the exceptions specified" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3010_121 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.121», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "file material using Filing Online without being registered user", quote := "Only registered users of the Filing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.121», "b", some 1⟩, rules := [{ kind := .effect, who := "temporary account", what := "allows immediate filing but expires after 35 days", quote := "temporary account allows a user to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.121», "c", some 2⟩, rules := [{ kind := .duty, who := "principal account holder", what := "maintain authorization and inform Secretary of representative changes", refs := [⟨UsLaw.Cfr.T39.«s3010.143», "", none⟩], quote := "principal account holder must promptly inform" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.121», "d", some 3⟩, rules := [{ kind := .procedure, who := "filer", what := "file conforming material through account holder; deemed filed per receipt", quote := "Material submitted through the Filing Online" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3010_122 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.122», "a", some 0⟩, rules := [{ kind := .procedure, who := "filer", what := "date hardcopy or non-Filing Online material and attach notice", quote := "hardcopy document is filed on the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.122», "b", some 1⟩, rules := [{ kind := .permission, who := "participant", what := "submit document on approved media with printed original", cond := ["prior approval of Secretary"], quote := "participant may submit a document on" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3010_123 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.123», "", none⟩, rules := [{ kind := .effect, who := "noncomplying filing", what := "may be rejected and deemed not filed", quote := "Any filing that does not comply" }] }],
+    worded := [none] }
+
+noncomputable def c_s3010_124 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.124», "a", some 0⟩, rules := [{ kind := .procedure, who := "person filing document", what := "produce paper document on letter-size paper with specified margins", exc := ["tables, charts, special documents attached"], refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "Each document filed in paper form" },
+        { kind := .procedure, who := "person filing document", what := "fold oversized attached tables or charts to document size", cond := ["attached tables or charts are larger"], refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "provided that they are folded" },
+        { kind := .permission, who := "person filing document", what := "fasten multiple page document by clip", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "may be fastened together by paper" },
+        { kind := .procedure, who := "person filing document", what := "bind document on left side", cond := ["document is bound"], refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "it shall be bound on the" },
+        { kind := .duty, who := "person filing document", what := "ensure electronic document meets requirements when printed from text-based pdf", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "Each document filed in electronic form" },
+        { kind := .power, who := "Commission", what := "consider alternative file formats where necessary", quote := "Consideration may be given to alternative" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.124», "b", some 1⟩, rules := [{ kind := .procedure, who := "person filing document", what := "format text in not less than one and one-half lines", exc := ["tables of content, captions, footnotes, quotations"], refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "shall be formatted in not less" },
+        { kind := .procedure, who := "person filing document", what := "submit document in sans-serif font such as Arial", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "Documents shall be submitted in a" },
+        { kind := .procedure, who := "person filing document", what := "use 12 point body text", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "Body text shall be 12 point" },
+        { kind := .permission, who := "person filing document", what := "use font as small as 10 point for footnotes", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "footnotes and quotations may appear as" },
+        { kind := .permission, who := "person filing document", what := "use font as small as 9 point for special text", cond := ["necessary, in tables or charts"], refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "special text such as in tables" },
+        { kind := .power, who := "Commission", what := "waive formatting requirements on case-by-case basis", quote := "These requirements may be waived on" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.124», "c", some 2⟩, rules := [{ kind := .procedure, who := "person filing document", what := "show docket designation and proceeding title in caption", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "caption of each document filed with" },
+        { kind := .procedure, who := "person filing document", what := "identify participants and brief description of document in title", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "The title of such document shall" },
+        { kind := .procedure, who := "person filing document", what := "consecutively number each page after first page", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "Each page, after the first page" },
+        { kind := .permission, who := "person filing document", what := "use unique page numbers for introductory material and appendixes", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩], quote := "Unique page numbers are permissible for" },
+        { kind := .duty, who := "person filing document", what := "include table of contents with page references", cond := ["document consists of 20 or more pages"], refs := [⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩, ⟨UsLaw.Cfr.T39.«s3010.330», "", none⟩], quote := "Each document filed with the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.124», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person filing document", what := "not include defamatory, scurrilous, or unethical matter", quote := "Defamatory, scurrilous, or unethical matter" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.124», "e", some 4⟩, rules := [{ kind := .exemption, who := "participant other than Postal Service", what := "need not comply with paragraphs (a) through (c)", scope := "post office closing or consolidation appeals", refs := [⟨UsLaw.Cfr.T39.«s3010.124», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s3010.124», "b", some 1⟩, ⟨UsLaw.Cfr.T39.«s3010.124», "c", some 2⟩], quote := "requirements of paragraphs (a) through (c)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s3010_125 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "a", some 0⟩, rules := [{ kind := .effect, who := "library reference", what := "constitutes filing accepted for material not conducive to text filings", quote := "A library reference is a special" },
+        { kind := .procedure, who := "person filing document", what := "file library references in electronic format whenever possible", quote := "Whenever possible, library references are to" },
+        { kind := .power, who := "Commission", what := "refuse acceptance of library reference material in docket room", quote := "reserves the right to refuse acceptance" },
+        { kind := .power, who := "Commission", what := "take action to ensure persons can obtain access to material", quote := "right to take other action to" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Category 1 library reference", what := "consists of Postal Service statistical cost and revenue reporting systems material", quote := "Category 1—Reporting Systems Material" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Category 2 library reference", what := "consists of witness foundational material", quote := "Category 2—Witness Foundational Material" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Category 3 library reference", what := "consists of previously published reference material provided for convenience", quote := "Category 3—Reference Material" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "b/4", some 5⟩, rules := [{ kind := .effect, who := "Category 4 library reference", what := "consists of material provided in response to discovery", quote := "Category 4—Material Provided in Response" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "b/5", some 6⟩, rules := [{ kind := .effect, who := "Category 5 library reference", what := "consists of disassociated material filed at request of another", quote := "Category 5—Disassociated Material" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "b/6", some 7⟩, rules := [{ kind := .effect, who := "Category 6 library reference", what := "consists of library references not fitting other categories", quote := "Category 6—All Other Material" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "c", some 8⟩, rules := [{ kind := .procedure, who := "person filing document", what := "label library reference consistent with standard Commission notation", quote := "Material filed as a library reference" },
+        { kind := .procedure, who := "person filing document", what := "identify each library reference by unique identification number", quote := "Each library reference shall be identified" },
+        { kind := .permission, who := "person filing document", what := "use alternative formats for identification number when required", quote := "Alternative formats may be used when" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩, rules := [{ kind := .duty, who := "participant", what := "file contemporaneous written notice when filing library reference", quote := "Participants filing material as a library" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d/1", some 10⟩, rules := [{ kind := .duty, who := "participant", what := "set forth reasons material is designated library reference in notice", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩], quote := "Set forth the reason(s) why" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d/2", some 11⟩, rules := [{ kind := .duty, who := "participant", what := "identify category and describe material in detail in notice", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩], quote := "Identify the category into which the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d/3", some 12⟩, rules := [{ kind := .duty, who := "participant", what := "explain in detail how material relates to case or issues", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩], quote := "Explain in detail how the material" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d/4", some 13⟩, rules := [{ kind := .duty, who := "participant", what := "identify authors or material contributors in notice", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩], quote := "Identify authors or others materially contributing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d/5", some 14⟩, rules := [{ kind := .duty, who := "participant", what := "identify related documents or requests to extent practicable in notice", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩], quote := "Identify the documents (such as testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d/6", some 15⟩, rules := [{ kind := .duty, who := "participant", what := "identify other library references or testimony relied upon in notice", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩], quote := "Identify other library references or testimony" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d/7", some 16⟩, rules := [{ kind := .duty, who := "participant", what := "indicate whether library reference is update or revision in notice", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩], quote := "Indicate whether the library reference is" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "d/8", some 17⟩, rules := [{ kind := .duty, who := "participant", what := "identify expected record portions and sponsor or relevant portions in notice", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d", some 9⟩], quote := "To the extent feasible, for" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.125», "e", some 18⟩, rules := [{ kind := .permission, who := "participant", what := "include preface or summary addressing matters in paragraphs (d)(1) through (8)", refs := [⟨UsLaw.Cfr.T39.«s3010.125», "d/1", some 10⟩, ⟨UsLaw.Cfr.T39.«s3010.125», "d/2", some 11⟩, ⟨UsLaw.Cfr.T39.«s3010.125», "d/3", some 12⟩, ⟨UsLaw.Cfr.T39.«s3010.125», "d/4", some 13⟩, ⟨UsLaw.Cfr.T39.«s3010.125», "d/5", some 14⟩, ⟨UsLaw.Cfr.T39.«s3010.125», "d/6", some 15⟩, ⟨UsLaw.Cfr.T39.«s3010.125», "d/7", some 16⟩, ⟨UsLaw.Cfr.T39.«s3010.125», "d/8", some 17⟩], quote := "Inclusion of a preface or summary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s3010_126 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.126»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.126», "a", some 0⟩, rules := [{ kind := .duty, who := "person filing document", what := "subscribe each document filed with Commission", quote := "Each document filed with the Commission" },
+        { kind := .effect, who := "subscription", what := "constitutes certification of specified knowledge, truth, authority, and proper purpose", quote := "Subscription constitutes a certification that the" },
+        { kind := .effect, who := "subscription requirement", what := "extends to notices of filing and referenced underlying materials", quote := "This requirement extends to notices of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.126», "b", some 1⟩, rules := [{ kind := .effect, who := "subscription requirement", what := "is met when document or notice is filed via Filing Online", quote := "subscription requirement is met when the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.126», "c", some 2⟩, rules := [{ kind := .effect, who := "subscription requirement", what := "is met for hardcopy by signing, electronic signature, or typed name", quote := "subscription requirement is met by signing" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s5_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s5.1»,
+noncomputable def c_s3010_127 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.127»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s5.1», "", none⟩, rules := [{ kind := .power, who := "Board", what := "establish special and standing committees by resolution", quote := "Board may establish by resolution special" },
-        { kind := .duty, who := "Board", what := "specify committee authority in the establishing resolution", quote := "Board shall specify, in the resolution" },
-        { kind := .effect, who := "each committee", what := "exercise only prescribed duties, functions, and powers", quote := "Each committee may exercise only those" },
-        { kind := .power, who := "Board", what := "affirm, alter, or revoke any committee action", quote := "Board may affirm, alter, or revoke" },
-        { kind := .right, who := "each member of the Board", what := "access all committee information and records at any time", quote := "Each member of the Board may have access" },
-        { kind := .duty, who := "Chairman of the Board", what := "appoint chairman, vice chairman, and committee members", quote := "Chairman of the Board shall appoint" },
-        { kind := .effect, who := "committee appointees", what := "serve terms expiring at end of each annual meeting", quote := "serve terms which expire at the end" },
-        { kind := .power, who := "each committee chairman", what := "assign responsibilities to committee members", quote := "committee chairman may assign responsibilities" },
-        { kind := .duty, who := "committee chairman, or designee", what := "preside at all meetings of the committee", quote := "chairman's designee, shall preside at all" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.127», "a", some 0⟩, rules := [{ kind := .effect, who := "filed material", what := "deemed served on docket participants when posted on Commission's website", exc := ["persons served by Secretary under (b)"], refs := [⟨UsLaw.Cfr.T39.«s3010.127», "b", some 1⟩], quote := "shall be deemed served on all" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.127», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide service by First-Class Mail to eligible persons unable to use Filing Online", refs := [⟨UsLaw.Cfr.T39.«s3010.127», "b/1", some 2⟩, ⟨UsLaw.Cfr.T39.«s3010.127», "b/2", some 3⟩, ⟨UsLaw.Cfr.T39.«s3010.127», "b/3", some 4⟩], quote := "The Secretary shall provide service by" },
+        { kind := .effect, who := "service by First-Class Mail", what := "is deemed complete upon mailing", refs := [⟨UsLaw.Cfr.T39.«s3010.127», "b", some 1⟩], quote := "is deemed complete upon mailing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.127», "b/1", some 2⟩, rules := [{ kind := .right, who := "petitioner appealing post office closing or consolidation", what := "receive First-Class Mail service upon demonstrating inability to use Filing Online", refs := [⟨UsLaw.Cfr.T39.«s3010.127», "b", some 1⟩], quote := "Petitioners in dockets appealing Postal" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.127», "b/2", some 3⟩, rules := [{ kind := .right, who := "party intervening in hearing on record", what := "receive First-Class Mail service upon demonstrating inability to use Filing Online", refs := [⟨UsLaw.Cfr.T39.«s3010.127», "b", some 1⟩], quote := "Parties that have intervened in proceedings" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.127», "b/3", some 4⟩, rules := [{ kind := .right, who := "active participant affecting substantial rights", what := "receive First-Class Mail service upon demonstration of inability", refs := [⟨UsLaw.Cfr.T39.«s3010.127», "b", some 1⟩], quote := "an active participant in a proceeding" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.127», "c", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "maintain current service list in proceeding docketed for hearing on record", quote := "The Secretary shall maintain a current" },
+        { kind := .duty, who := "party with internet access", what := "ensure accuracy of listing on Commission's website", quote := "Each party who has internet access" },
+        { kind := .duty, who := "party with internet access", what := "promptly notify Secretary of any listing errors", quote := "should promptly notify the Secretary of" },
+        { kind := .duty, who := "Secretary or designee", what := "ensure accuracy of listings of parties lacking internet access", quote := "Secretary or the Secretary's designee shall" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s3010_140 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.140»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.140», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "submit comments in public proceedings before Commission", exc := ["proceeding involves appeal of post office closing or consolidation"], quote := "any person may submit comments in" },
+        { kind := .power, who := "Commission or presiding officer", what := "grant opportunity to provide reply to comments", quote := "An opportunity to provide a reply" },
+        { kind := .power, who := "Commission or presiding officer", what := "specify scope and timing of comments and reply comments", quote := "scope and timing of comments and" },
+        { kind := .exemption, who := "person submitting comments", what := "need not intervene in proceeding as party to submit comments", quote := "There is no requirement to intervene" }] }],
     worded := [none] }
 
-noncomputable def c_s5_2 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s5.2»,
+noncomputable def c_s3010_141 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.141»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s5.2», "", none⟩, rules := [{ kind := .power, who := "each committee", what := "establish its own rules of procedure", quote := "Each committee establishes its own rules" },
-        { kind := .duty, who := "each committee", what := "meet as provided in its rules", quote := "meets as provided in its rules" },
-        { kind := .effect, who := "quorum", what := "majority of the members of a committee constitute quorum", quote := "majority of the members of a committee" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.141», "a", some 0⟩, rules := [{ kind := .right, who := "person served by post office", what := "file appeal of Postal Service decision to close or consolidate", quote := "Only a person served by the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.141», "b", some 1⟩, rules := [{ kind := .permission, who := "person served by post office under review", what := "participate in appeal by submitting comments", refs := [⟨UsLaw.Cfr.T39.«s3010.141», "a", some 0⟩], quote := "participate in an appeal by submitting" },
+        { kind := .permission, who := "representative authorized by Postal Service", what := "participate in appeal by submitting comments", refs := [⟨UsLaw.Cfr.T39.«s3010.141», "a", some 0⟩], quote := "Postmaster, counsel, agent, or other" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.141», "c", some 2⟩, rules := [{ kind := .prohibition, who := "unauthorized person", what := "not participate in post office closing or consolidation appeal proceeding", refs := [⟨UsLaw.Cfr.T39.«s3010.141», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s3010.141», "b", some 1⟩], quote := "no other person may participate" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.141», "d", some 3⟩, rules := [{ kind := .procedure, who := "person opposing participation", what := "oppose person asserting eligibility within three days of first filing", when := "within three days of first filing", quote := "Opposition to a person asserting eligibility" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s501_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.1»,
+noncomputable def c_s3010_142 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.142»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.1», "a", some 0⟩, rules := [{ kind := .definition, who := "Postage Evidencing System", what := "device or system used to generate and print postage payment evidence", quote := "A Postage Evidencing System is" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.1», "b", some 1⟩, rules := [{ kind := .definition, who := "postage meter", what := "USPS-approved Postage Evidencing System using co-located PSD to account for postage", quote := "A postage meter is a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.1», "c", some 2⟩, rules := [{ kind := .definition, who := "PC Postage products", what := "USPS-approved Postage Evidencing Systems using computer interface and remote accounting", quote := "PC Postage products are USPS-approved" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.1», "d", some 3⟩, rules := [{ kind := .definition, who := "provider", what := "person or entity authorized to manufacture or distribute Postage Evidencing Systems", quote := "A provider is a person" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.1», "e", some 4⟩, rules := [{ kind := .definition, who := "manufacturer of postage meters", what := "entity that produces postage meters", quote := "A manufacturer of postage meters" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.1», "f", some 5⟩, rules := [{ kind := .definition, who := "distributor of postage meters", what := "manufacturer or independent entity leasing postage meters to end-user customers", quote := "A distributor of postage meters" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.1», "g", some 6⟩, rules := [{ kind := .definition, who := "customer", what := "person or entity authorized by Postal Service to use PES", quote := "A customer is a person" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.1», "h", some 7⟩, rules := [{ kind := .definition, who := "Postal Requirements", what := "39 CFR 501, DMM, IMM, and IMIPC", quote := "Postal Requirements include the Code" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.142», "a", some 0⟩, rules := [{ kind := .right, who := "interested person", what := "become party to hearing on record by filing notice of intervention", quote := "Any interested person may become a" },
+        { kind := .effect, who := "Postal Service and Public Representative", what := "automatically deemed parties without filing notice of intervention", quote := "automatically deemed parties in such proceedings" },
+        { kind := .effect, who := "person filing complaint", what := "automatically deemed party to complaint proceeding without notice of intervention", quote := "automatically deemed a party to a" },
+        { kind := .permission, who := "party", what := "participate in discovery, file testimony, examine witnesses, file briefs, argue", quote := "Parties may be provided an opportunity" },
+        { kind := .permission, who := "non-intervening person", what := "participate in hearing on record limited to submitting comments", refs := [⟨UsLaw.Cfr.T39.«s3010.140», "", none⟩], quote := "participation shall be limited to providing" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.142», "b", some 1⟩, rules := [{ kind := .duty, who := "intervenor", what := "set forth nature and extent of interest in notice of intervention", quote := "A notice of intervention shall clearly" },
+        { kind := .duty, who := "intervenor", what := "state whether hearing or conference requested and intent to participate", quote := "Such notice shall state whether or" },
+        { kind := .duty, who := "intervenor", what := "include name and address of up to two service recipients", quote := "Such notice shall also include on" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.142», "c", some 2⟩, rules := [{ kind := .duty, who := "intervenor", what := "file notice of intervention no later than date fixed by Commission", exc := ["Commission authorizes late filing for good cause"], quote := "Notices of intervention shall be filed" },
+        { kind := .prohibition, who := "late intervenor without good cause", what := "not challenge Commission or presiding officer decisions made prior to acceptance", quote := "may not challenge decisions by the" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.142», "d/1", some 4⟩, rules := [{ kind := .permission, who := "party", what := "file opposition to notice of intervention within ten days after filing", exc := ["proceeding pursuant to part 3020"], when := "no later than ten days", refs := [⟨UsLaw.Cfr.T39.«s3010.142», "d/2", some 5⟩], quote := "oppositions to notices of intervention may" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.142», "d/2", some 5⟩, rules := [{ kind := .permission, who := "party", what := "file opposition to notice of intervention within three days after filing", when := "no later than three days", scope := "service change proceedings under part 3020", quote := "Oppositions to notices of interventions in" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.142», "d/3", some 6⟩, rules := [{ kind := .effect, who := "opposition to intervention", what := "delays discovery response date day-for-day pending Commission action", exc := ["service change proceedings under part 3020"], quote := "delay on a day-for-day basis" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.142», "e", some 7⟩, rules := [{ kind := .effect, who := "person filing notice of intervention", what := "is party to proceeding subject to Commission determination", quote := "person filing a notice of intervention" },
+        { kind := .power, who := "Commission or presiding officer", what := "require intervenors with substantially like interests to join together", refs := [⟨UsLaw.Cfr.T39.«s3010.104», "", none⟩], quote := "require two or more intervenors having" },
+        { kind := .effect, who := "intervention", what := "does not constitute decision that intervenor is aggrieved for appeal", quote := "No intervention shall be deemed to" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s501_10 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.10»,
+noncomputable def c_s3010_143 : Coverage :=
+  { sec := UsLaw.Cfr.T39.«s3010.143»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.10», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized provider", what := "obtain written approval from director, Commercial Payment, for system changes", refs := [⟨UsLaw.Cfr.T39.«s501.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T39.«s501.10», "a/2", some 2⟩, ⟨UsLaw.Cfr.T39.«s501.10», "a/3", some 3⟩], quote := "must receive prior written approval from" },
-        { kind := .duty, who := "Commercial Payment", what := "review changes and decide on testing, documentation, and evaluation needs", when := "upon receipt of the notification", refs := [⟨UsLaw.Cfr.T39.«s501.10», "a/1", some 1⟩, ⟨UsLaw.Cfr.T39.«s501.10», "a/2", some 2⟩, ⟨UsLaw.Cfr.T39.«s501.10», "a/3", some 3⟩], quote := "will review the summary of changes" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.10», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.10», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.10», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.10», "b", some 4⟩, rules := [{ kind := .duty, who := "Commercial Payment", what := "issue written acknowledgement or approval of change to provider", when := "upon receipt and review", quote := "will issue a written acknowledgement and/or" }] }],
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.143», "a", some 0⟩, rules := [{ kind := .permission, who := "individual", what := "participate on individual's own behalf", quote := "An individual may participate on the" },
+        { kind := .permission, who := "member of partnership", what := "represent partnership", quote := "member of a partnership may represent" },
+        { kind := .permission, who := "officer", what := "represent corporation, LLC, trust, unincorporated association, or government entity", quote := "officer may represent a corporation, limited" },
+        { kind := .permission, who := "attorney in good standing", what := "represent person before Commission", quote := "A person may be represented in" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.143», "b", some 1⟩, rules := [{ kind := .effect, who := "appearance, online submission, or signature", what := "constitutes representation that individual is authorized to represent person", quote := "personal appearance, online submission, or signature" },
+        { kind := .power, who := "Commission or presiding officer", what := "require individual to file evidence of representative authority", quote := "may be required by the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.143», "c", some 2⟩, rules := [{ kind := .duty, who := "representative", what := "file notice of appearance in form prescribed by Secretary", exc := ["named in initial filing as contact individual"], quote := "shall file with the Commission a" },
+        { kind := .duty, who := "representative", what := "file timely notice of withdrawal of appearance upon termination", when := "when authority terminated", quote := "shall file a timely notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.143», "d", some 3⟩, rules := [{ kind := .duty, who := "individual practicing before Commission", what := "conform to District of Columbia Rules of Professional Conduct", quote := "Individuals practicing before the Commission shall" }] },
+      { loc := ⟨UsLaw.Cfr.T39.«s3010.143», "e", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "disqualify and deny appearance privilege after hearing", quote := "Commission may disqualify and deny, temporarily" },
+        { kind := .power, who := "Commission or presiding officer", what := "exclude individual and summarily suspend for contumacious conduct", quote := "exclusion of any individual from such" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s501_11 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.11», "a", some 0⟩, rules := [{ kind := .definition, who := "provider", what := "Postage Evidencing System provider, affiliates, subsidiaries, assigns, dealers, employees, parents", refs := [⟨UsLaw.Cfr.T39.«s501.2», "", none⟩], quote := "provider refers to the Postage Evidencing" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.11», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.11», "b/1", some 2⟩, rules := [{ kind := .duty, who := "authorized provider", what := "notify Postal Service of testing findings concerning security or revenue protection", when := "within 24 hours of discovery", quote := "notify the Postal Service within twenty-four" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.11», "b/2", some 3⟩, rules := [{ kind := .duty, who := "authorized provider", what := "notify Postal Service of potential security weaknesses, tampering methods, and models", when := "within 24 hours of discovery", quote := "notify the Postal Service within twenty-four" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.11», "b/3", some 4⟩, rules := [{ kind := .duty, who := "authorized provider", what := "notify Postal Service of cyber attacks and describe material risks", when := "within 24 hours of discovery", quote := "notify the Postal Service within twenty-four" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.11», "c", some 5⟩, rules := [{ kind := .duty, who := "authorized provider", what := "submit written report, investigative procedure, and anticipated completion date", when := "within time limit determined by Postal Service", quote := "must submit a written report to" },
-        { kind := .duty, who := "authorized provider", what := "provide periodic status reports and summary of investigative findings", when := "during investigation and on completion", quote := "must also provide periodic status reports" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.11», "d", some 6⟩, rules := [{ kind := .duty, who := "authorized provider", what := "establish, adhere to internal reporting procedures, and submit for review", quote := "establish and adhere to timely and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.11», "e", some 7⟩, rules := [{ kind := .effect, who := "failure to comply", what := "may result in suspension or imposition of sanctions", refs := [⟨UsLaw.Cfr.T39.«s501.6», "", none⟩, ⟨UsLaw.Cfr.T39.«s501.12», "", none⟩], quote := "may result in suspension of approval" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s501_12 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.12», "a", some 0⟩, rules := [{ kind := .effect, who := "authorized provider", what := "may be responsible to Postal Service for revenue losses", cond := ["failure to comply with § 501.11"], refs := [⟨UsLaw.Cfr.T39.«s501.11», "", none⟩], quote := "may be responsible to the Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.12», "b", some 1⟩, rules := [{ kind := .duty, who := "Postal Service", what := "determine costs and revenue losses from date provider knew of weakness", refs := [⟨UsLaw.Cfr.T39.«s501.11», "", none⟩], quote := "shall determine all costs and revenue" },
-        { kind := .duty, who := "Postal Service", what := "issue written demand for reimbursement of costs and losses with interest", quote := "issues a written demand for reimbursement" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.12», "c", some 2⟩, rules := [{ kind := .permission, who := "authorized provider", what := "present Postal Service with written defense to proposed action", when := "within 30 calendar days of receipt", quote := "may present the Postal Service with" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.12», "d", some 3⟩, rules := [{ kind := .duty, who := "Postal Service", what := "advise provider of decision, facts, reasons, and appeal rights", when := "after receipt and consideration of defense", quote := "shall advise the provider of the" },
-        { kind := .right, who := "authorized provider", what := "appeal determination to Chief Information Officer of Postal Service", when := "within 30 calendar days of notice", quote := "may, within thirty (30) calendar days" },
-        { kind := .duty, who := "Chief Information Officer of Postal Service", what := "issue written decision upon appeal constituting final Postal Service decision", quote := "shall issue a written decision upon" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.12», "e", some 4⟩, rules := [{ kind := .effect, who := "administrative sanction", what := "does not preclude any other criminal, civil, statutory, or administrative remedy", quote := "does not preclude any other criminal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.12», "f", some 5⟩, rules := [{ kind := .effect, who := "authorized provider", what := "subject to administrative sanction for failure to follow procedures or controls", refs := [⟨UsLaw.Cfr.T39.«s501.14», "", none⟩], quote := "subject to an administrative sanction under" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s501_13 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.13», "", none⟩, rules := [{ kind := .prohibition, who := "providers, agents, and employees", what := "intentionally misrepresent Postal Service decisions, actions, or proposed actions to customers", quote := "must not intentionally misrepresent to customers" },
-        { kind := .power, who := "Postal Service", what := "suspend or revoke authorization to manufacture or distribute systems", cond := ["provider, agents, or employees fail to comply"], refs := [⟨UsLaw.Cfr.T39.«s501.6», "", none⟩], quote := "reserves the right to suspend and/or" }] }],
-    worded := [none] }
-
-noncomputable def c_s501_14 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized provider", what := "permanently hold title to all Postage Evidencing Systems manufactured or distributed", exc := ["purchased by Postal Service", "distributed outside United States"], quote := "must permanently hold title to all" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized provider", what := "maintain facilities and records of systems throughout their entire life cycle", quote := "must maintain sufficient facilities for and" },
-        { kind := .duty, who := "authorized provider", what := "make records available for inspection by Postal Service officials", when := "at any time during business hours", quote := "must be available for inspection by" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c", some 2⟩, rules := [{ kind := .duty, who := "authorized provider", what := "submit plans for specified subjects for prior written approval", refs := [⟨UsLaw.Cfr.T39.«s501.14», "c/1", some 3⟩, ⟨UsLaw.Cfr.T39.«s501.14», "c/2", some 4⟩, ⟨UsLaw.Cfr.T39.«s501.14», "c/3", some 5⟩, ⟨UsLaw.Cfr.T39.«s501.14», "c/4", some 6⟩, ⟨UsLaw.Cfr.T39.«s501.14», "c/5", some 7⟩, ⟨UsLaw.Cfr.T39.«s501.14», "c/6", some 8⟩, ⟨UsLaw.Cfr.T39.«s501.14», "c/7", some 9⟩, ⟨UsLaw.Cfr.T39.«s501.14», "c/8", some 10⟩], quote := "plans for the following subjects must" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c/2", some 4⟩, rules := [{ kind := .duty, who := "authorized provider", what := "ship postage meters by Postal Service Registered Mail service", exc := ["given written permission to use another carrier"], quote := "must ship all postage meters by" },
-        { kind := .duty, who := "authorized provider", what := "demonstrate alternative carrier employs security equivalent to Registered Mail", cond := ["using another carrier"], quote := "must demonstrate that the alternative delivery" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c/3", some 5⟩, rules := [{ kind := .duty, who := "authorized provider", what := "perform postage meter examinations or inspections based on approved schedule", quote := "required to perform postage meter examinations" },
-        { kind := .power, who := "Postal Service", what := "require provider to disable meter resetting capability", cond := ["failure to complete inspection by due date"], quote := "may result in the Postal Service" },
-        { kind := .duty, who := "Postal Service", what := "notify customer of removal and revocation, and notify provider to remove", cond := ["necessary"], quote := "shall notify the customer that the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c/5", some 7⟩, rules := [{ kind := .duty, who := "authorized provider", what := "conduct access to internal components, software, or security parameters in approved facility", quote := "must be conducted within an approved" },
-        { kind := .duty, who := "authorized provider", what := "keep secure equipment that can open or access internal components", quote := "must keep secure any equipment or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c/6", some 8⟩, rules := [{ kind := .duty, who := "authorized provider", what := "maintain handling procedures for faulty meters", quote := "must maintain handling procedures for faulty" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c/7", some 9⟩, rules := [{ kind := .duty, who := "authorized provider", what := "report loss, theft, or recovery of postage meter to Postal Service", when := "within 10 calendar days of determination", quote := "report to the Postal Service the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "c/8", some 10⟩, rules := [{ kind := .duty, who := "authorized provider", what := "destroy postage meter rendered completely inoperable and destroy associated components", when := "required", quote := "postage meter must be rendered completely" },
-        { kind := .duty, who := "manufacturers or distributors of meters", what := "submit proposed destruction method, schedule, time, and place for approval", when := "prior to any meter destruction", quote := "must submit the proposed destruction method;" },
-        { kind := .duty, who := "authorized provider", what := "record, retain, and provide electronic list of serial numbers to be destroyed", quote := "must record and retain the serial" },
-        { kind := .duty, who := "authorized provider", what := "give advance notice of destruction to allow scheduled observation", quote := "must give sufficient advance notice of" },
-        { kind := .duty, who := "designated representative", what := "verify destruction is performed in accordance with approved method", quote := "shall verify that the destruction is" },
-        { kind := .duty, who := "authorized provider", what := "submit certification of destruction including serial numbers", cond := ["Postal Service elects not to observe"], when := "within 5 calendar days of destruction", quote := "must submit a certification of destruction," },
-        { kind := .effect, who := "meter destruction requirements", what := "apply to all postage meters, systems, and postal security devices", quote := "requirements for meter destruction apply to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "d", some 11⟩, rules := [{ kind := .duty, who := "authorized provider", what := "advise Commercial Payment in advance and obtain written authorization for third-party arrangement", cond := ["provider uses third party for system functions"], refs := [⟨UsLaw.Cfr.T39.«s501.14», "d/1", some 12⟩, ⟨UsLaw.Cfr.T39.«s501.14», "d/2", some 13⟩, ⟨UsLaw.Cfr.T39.«s501.14», "d/3", some 14⟩, ⟨UsLaw.Cfr.T39.«s501.14», "d/4", some 15⟩, ⟨UsLaw.Cfr.T39.«s501.14», "d/5", some 16⟩], quote := "Commercial Payment must be advised in" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "d/1", some 12⟩, rules := [{ kind := .effect, who := "third-party authorization", what := "applies only to functions stated in written authorization", quote := "applies only to the functions stated" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "d/2", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "compromise Postage Evidencing System components or interfacing security-related systems", quote := "No third-party relationship shall compromise" },
-        { kind := .effect, who := "third-party functions", what := "subject to same scrutiny as equivalent functions of provider", quote := "subject to the same scrutiny as" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "d/3", some 14⟩, rules := [{ kind := .duty, who := "authorized third party", what := "keep adequate facilities and records in accordance with paragraph (b)", refs := [⟨UsLaw.Cfr.T39.«s501.14», "b", some 1⟩], quote := "Any authorized third party must" },
-        { kind := .effect, who := "third-party facilities and records", what := "subject to inspection by Postal Service representatives", quote := "are subject to inspection by Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "d/4", some 15⟩, rules := [{ kind := .duty, who := "authorized provider", what := "ensure third party maintains adequate facilities, records, and security procedures", refs := [⟨UsLaw.Cfr.T39.«s501.14», "b", some 1⟩], quote := "must ensure that any party acting" },
-        { kind := .effect, who := "third-party deficiencies", what := "can place at risk provider approval if not timely corrected", quote := "can place at risk a provider's" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.14», "d/5", some 16⟩, rules := [{ kind := .power, who := "Postal Service", what := "review relationship aspects and require provider to take corrective action", cond := ["relationship poses threat to system security"], quote := "reserves the right to review all" },
-        { kind := .effect, who := "third-party relationship", what := "does not relieve provider of responsibility and must be stated in memorialization", quote := "provider is not relieved of any" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s501_15 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "a", some 0⟩, rules := [{ kind := .definition, who := "Computerized Meter Resetting System", what := "system permitting customers to reset postage meters", quote := "Computerized Meter Resetting System (CMRS) permits" },
-        { kind := .definition, who := "resetting companies", what := "authorized providers who operate CMRS services", quote := "Authorized providers, who operate CMRS services," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "b", some 1⟩, rules := [{ kind := .duty, who := "customer", what := "have funds on deposit before resetting system", exc := ["provider provides funds advance"], refs := [⟨UsLaw.Cfr.T39.«s501.15», "c", some 2⟩], quote := "required to have funds available on deposit" },
-        { kind := .permission, who := "provider", what := "opt to provide a funds advance", refs := [⟨UsLaw.Cfr.T39.«s501.15», "c", some 2⟩], quote := "may opt to provide a funds advance" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "c", some 2⟩, rules := [{ kind := .duty, who := "RC", what := "maintain deposit equal to one day's average advance", cond := ["RC chooses to offer advancement of funds"], amt := "1 day's average funds advanced", quote := "maintain a deposit with the Postal Service" },
-        { kind := .prohibition, who := "RC", what := "advance funds exceeding amount on deposit on given day", quote := "shall not exceed the amount the provider" },
-        { kind := .exemption, who := "Postal Service", what := "nonliability for customer non-reimbursement of RC payment", quote := "Postal Service shall not be liable for" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "d", some 3⟩, rules := [{ kind := .permission, who := "CMRS customer", what := "make deposits by check, EFT, or ACH transfer", quote := "permitted to make deposits in one of" },
-        { kind := .duty, who := "CMRS customer", what := "remit deposits to Postal Service designated bank account", quote := "must be remitted to the Postal Service's" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "e", some 4⟩, rules := [{ kind := .duty, who := "RC", what := "require customer to provide specified reset data", quote := "RC must require each CMRS customer that" },
-        { kind := .duty, who := "RC", what := "verify sufficient funds in CMRS account before proceeding", exc := ["RC opts to provide funds advance"], quote := "RC must verify that there are sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "f", some 5⟩, rules := [{ kind := .duty, who := "RC", what := "publicize specified payment options in order of preference", refs := [⟨UsLaw.Cfr.T39.«s501.15», "f/1", some 6⟩, ⟨UsLaw.Cfr.T39.«s501.15», "f/2", some 7⟩, ⟨UsLaw.Cfr.T39.«s501.15», "f/3", some 8⟩], quote := "RC publicize to all CMRS customers" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "f/1", some 6⟩, rules := [{ kind := .other, who := "RC", what := "list ACH debits/credits first", refs := [⟨UsLaw.Cfr.T39.«s501.15», "f", some 5⟩], quote := "Automated clearinghouse (ACH) debits/credits." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "f/2", some 7⟩, rules := [{ kind := .other, who := "RC", what := "list electronic funds transfers second", refs := [⟨UsLaw.Cfr.T39.«s501.15», "f", some 5⟩], quote := "Electronic funds transfers (wire transfers)." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "f/3", some 8⟩, rules := [{ kind := .other, who := "RC", what := "list checks third", refs := [⟨UsLaw.Cfr.T39.«s501.15», "f", some 5⟩], quote := "Checks." }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "g", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "g/1", some 10⟩, rules := [{ kind := .duty, who := "RC", what := "reimburse Postal Service upon request for returned payments", quote := "reimburse the Postal Service upon request for" },
-        { kind := .duty, who := "RC", what := "immediately lock CMRS account upon learning of returned payment", quote := "immediately lock the customer's CMRS account" },
-        { kind := .power, who := "Postal Service", what := "request reimbursement from RC for assessed fee penalty fine", quote := "Postal Service may request reimbursement for such" },
-        { kind := .duty, who := "RC", what := "remit returned payment and reimbursement within 10 banking days", when := "within 10 banking days of invoice mailing", amt := "returned payment plus reimbursement", quote := "remit the amount of the returned payment" },
-        { kind := .duty, who := "Postal Service", what := "create monthly invoices for returns and penalties or fines", when := "monthly", quote := "Invoices will be created monthly for returns" },
-        { kind := .permission, who := "RC", what := "decide whether to charge customer for reimbursement costs", quote := "RC has discretion to decide whether to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "g/2", some 11⟩, rules := [{ kind := .duty, who := "RC", what := "comply with most recent edition of NACHA rules", quote := "comply with the most recent edition of" },
-        { kind := .penalty, who := "RC", what := "revocation of access to Postal Service ACH programs", cond := ["failure to comply with NACHA rules"], quote := "result in revocation of access to applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "g/3", some 12⟩, rules := [{ kind := .duty, who := "RC", what := "obtain and store agreement with each ACH debit customer", quote := "obtain and store an agreement with each" },
-        { kind := .duty, who := "customer agreement", what := "authorize RC debit of designated account for postage", quote := "customer agreement must authorize the RC to" },
-        { kind := .duty, who := "agreement", what := "include specified minimum data elements", quote := "agreement must have at least the following" },
-        { kind := .duty, who := "RC", what := "store agreement for at least two years after termination", amt := "2 years", quote := "stored for at least two years after" },
-        { kind := .duty, who := "RC", what := "provide agreement electronically to USPS within 3 business days", when := "within 3 business days of request", quote := "provided electronically to the Postal Service within" },
-        { kind := .duty, who := "Postal Service", what := "provide specific written guidance separately if requested", cond := ["requested"], quote := "Postal Service will provide specific written guidance" },
-        { kind := .penalty, who := "RC", what := "revocation of access to Postal Service ACH programs", cond := ["failure to comply with agreement requirements"], quote := "result in revocation of access to applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "h", some 13⟩, rules := [{ kind := .duty, who := "Postal Service", what := "refund remaining account balance upon qualifying written request", cond := ["request meets approved minimum and timeframe"], quote := "Postal Service will issue a refund in" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "i", some 14⟩, rules := [{ kind := .duty, who := "RC", what := "submit to periodic examination and provide SOC 1 Report", when := "annually", quote := "provide a System and Organization Control (SOC)" },
-        { kind := .duty, who := "RC", what := "submit to periodic examination and provide SOC 2 Report", when := "annually", quote := "submit to a periodic examination and provide" },
-        { kind := .duty, who := "independent audit firm", what := "conduct SOC examinations under AICPA SSAE No. 18", quote := "conducted in accordance with the Statements on" },
-        { kind := .duty, who := "RC", what := "bear expenses associated with SOC examinations", quote := "Expenses associated with such examination shall be" },
-        { kind := .power, who := "RC", what := "submit request for control objective changes by December 31", when := "by December 31 of each year", quote := "submit any request for changes to control" },
-        { kind := .duty, who := "Postal Service", what := "provide common control objectives by January 31 each year", when := "by January 31 each year", quote := "provide common control objectives to be covered" },
-        { kind := .duty, who := "service auditor", what := "provide RC and USPS opinion on internal controls", quote := "service auditor shall provide the RC and" },
-        { kind := .duty, who := "RC", what := "conduct annual SOC examinations for 12 months ended June 30", when := "annually for 12 months ended June 30", quote := "conducted on no less than an annual" },
-        { kind := .duty, who := "RC", what := "provide SOC 1 and SOC 2 reports to USPS", when := "by August 15 of each year", quote := "reports are to be provided to the" },
-        { kind := .duty, who := "RC", what := "communicate and remediate internal control weaknesses promptly", quote := "prompt communication and remediation of such weaknesses" },
-        { kind := .right, who := "Postal Service", what := "review working papers and discuss with service auditor", quote := "right to review working papers and engage" },
-        { kind := .duty, who := "RC", what := "complete and report all remediation efforts by September 30", when := "prior to September 30", quote := "remediation efforts (if applicable) are completed" },
-        { kind := .duty, who := "RC", what := "evaluate internal control environment disclosing Q4 changes", when := "for July 1 to September 30", quote := "responsible for evaluating its internal control environment" },
-        { kind := .duty, who := "RC", what := "document and submit control evaluation by October 15 annually", when := "by October 15 of each year", quote := "documented and submitted to the Postal Service" },
-        { kind := .duty, who := "RC", what := "bear all costs related to RC and auditor examinations", quote := "responsible for all costs related to the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "j", some 15⟩, rules := [{ kind := .duty, who := "RC", what := "make facilities and records available for inspection at reasonable times", quote := "make its facilities that handle the operation" },
-        { kind := .power, who := "Postal Service", what := "continue funding inspections at its discretion", cond := ["costs not associated with particular security issue"], quote := "discretion, the Postal Service may continue to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.15», "k", some 16⟩, rules := [{ kind := .duty, who := "RC", what := "incorporate specified deposit acknowledgment into meter rental agreements", quote := "required to incorporate the following language into" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s501_16 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "a", some 0⟩, rules := [{ kind := .permission, who := "PC Postage customer", what := "make payments for postage via ACH transfer or credit card", quote := "permitted to make payments for postage" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "b", some 1⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "make payments to Postal Service on customer's behalf", quote := "provider must make payments on behalf" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "c", some 2⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "publicize listed payment options to all PC Postage customers", quote := "provider publicize to all PC Postage" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "c/1", some 3⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "publicize ACH debits and credits payment option to customers", quote := "publicize to all PC Postage customers" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "c/2", some 4⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "publicize credit cards payment option to customers", quote := "publicize to all PC Postage customers" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "d", some 5⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "reimburse Postal Service promptly, follow NACHA rules, maintain agreements", quote := "The provider must reimburse the Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "d/1", some 6⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "reimburse Postal Service upon request for returned payments", quote := "reimburse the Postal Service upon request" },
-        { kind := .duty, who := "PC Postage provider", what := "lock customer account immediately upon becoming aware of returned payment", quote := "immediately lock the customer account to" },
-        { kind := .power, who := "Postal Service", what := "request reimbursement for assessed fee, penalty, or fine", cond := ["fee, penalty or fine assessed for returned payment"], quote := "Postal Service may request reimbursement for" },
-        { kind := .duty, who := "PC Postage provider", what := "remit returned payment plus requested reimbursement within 10 banking days", quote := "remit the amount of the returned" },
-        { kind := .permission, who := "PC Postage provider", what := "charge customer for reimbursement costs paid to Postal Service", quote := "discretion to decide whether to charge" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "d/2", some 7⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "comply with most recent edition of NACHA rules", quote := "comply with the most recent edition" },
-        { kind := .penalty, who := "PC Postage provider", what := "revocation of access to applicable Postal Service ACH programs", cond := ["provider fails to comply with NACHA rules"], quote := "result in revocation of access to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "d/3", some 8⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "obtain and store agreement with each ACH debit customer", quote := "obtain and store an agreement with" },
-        { kind := .duty, who := "PC Postage provider", what := "store ACH agreement for at least two years after termination", quote := "stored for at least two years" },
-        { kind := .duty, who := "PC Postage provider", what := "provide ACH agreement electronically within three business days of request", quote := "provided electronically to the Postal Service" },
-        { kind := .penalty, who := "PC Postage provider", what := "revocation of access to applicable Postal Service ACH programs", cond := ["provider fails to comply"], quote := "revocation of access to applicable Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "d/4", some 9⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "be fully responsible for own credit card compliance", exc := ["otherwise established in written agreement"], quote := "fully responsible for its own credit" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "e", some 10⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "issue refund to customer for unused postage in PES", quote := "provider issues a refund to a" },
-        { kind := .duty, who := "Postal Service", what := "reimburse provider for individual refunds after verification", quote := "provider will be reimbursed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "f", some 11⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "submit to periodic examination and provide SOC 1 Type II Report", quote := "submit to a periodic examination and" },
-        { kind := .duty, who := "PC Postage provider", what := "submit to periodic examination and provide SOC 2 Type II Report", quote := "provide a SOC 2 Type II" },
-        { kind := .duty, who := "PC Postage provider", what := "incur expenses associated with SSAE 18 examinations", quote := "Expenses associated with such examination shall" },
-        { kind := .duty, who := "PC Postage provider", what := "provide control objectives 30 days prior to examination initiation", quote := "provided to the Postal Service 30" },
-        { kind := .duty, who := "Postal Service", what := "provide common control objectives by January 31 each year", quote := "Postal Service will provide common control" },
-        { kind := .duty, who := "PC Postage provider", what := "provide SOC 1 and SOC 2 reports by August 15", quote := "reports are to be provided to" },
-        { kind := .duty, who := "PC Postage provider", what := "complete and report all remediation efforts by September 30", quote := "remediation efforts (if applicable) are completed" },
-        { kind := .duty, who := "PC Postage provider", what := "submit internal controls evaluation by October 15 each year", quote := "documented and submitted to the Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "g", some 12⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "make facilities and records available for inspection at reasonable times", quote := "available for inspection by representatives of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "h", some 13⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "incorporate specified deposit requirement acknowledgment language into customer agreements", cond := ["customer maintains funds on deposit for postage"], quote := "incorporate the following language into its" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "h/i/1", some 15⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "support business practices assuring Postal Service revenue and accurate payments", quote := "support business practices to assure Postal" },
-        { kind := .definition, who := "PC Postage provider", what := "providers of PC Postage products, Click-N-Ship, and direct-remitting resellers", refs := [⟨UsLaw.Cfr.T39.«s501.1», "", none⟩], quote := "PC Postage provider shall mean" },
-        { kind := .definition, who := "reseller", what := "entity authorized to resell postage obtained through PC Postage provider", quote := "reseller is an entity that obtains" },
-        { kind := .definition, who := "customer", what := "person or entity that deposits mail piece into mail system", quote := "customer is the person or entity" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "i", some 17⟩, rules := [{ kind := .definition, who := "postage adjustment", what := "difference between postage or fee paid and actual postage due", quote := "postage adjustment is defined as the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii", some 18⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "pay, collect, or refund postage adjustment upon notice", cond := ["adjustment exceeds Postal Service threshold"], quote := "pay, attempt to collect, or refund" },
-        { kind := .duty, who := "PC Postage provider", what := "enable customers to submit postage adjustment disputes", quote := "enable customers to submit disputes concerning" },
-        { kind := .duty, who := "PC Postage provider", what := "convey Postal Service dispute decision to customer", quote := "convey the Postal Service's dispute decision" },
-        { kind := .duty, who := "PC Postage provider", what := "return postage adjustment to customer when dispute was valid", cond := ["customer had already paid postage adjustment"], quote := "return the postage adjustment to the" },
-        { kind := .duty, who := "PC Postage provider", what := "pay underpayment or seek collection within 14 business days", cond := ["underpayment exceeds threshold amount"], quote := "within 14 business days of receiving" },
-        { kind := .duty, who := "PC Postage provider", what := "process customer refunds before processing Postal Service collections", cond := ["customer has Postage Evidencing System account"], quote := "process any refunds due to the" },
-        { kind := .duty, who := "PC Postage provider", what := "remit customer funds immediately upon receiving or securing access", quote := "Immediately upon receiving or securing access" },
-        { kind := .duty, who := "Postal Service", what := "provide notice and instructions within 14 business days of overpayment", cond := ["overpayment exceeds threshold amount"], quote := "Postal Service shall within 14 business" },
-        { kind := .duty, who := "PC Postage provider", what := "adjust customer funds, refund, or credit immediately upon notice", cond := ["overpayment exceeds threshold amount"], quote := "immediately upon receiving notice of the" },
-        { kind := .duty, who := "PC Postage provider", what := "notify Postal Service immediately if unable to comply within two days", cond := ["overpayment adjustment not made within 2 days"], quote := "unable to comply with the above" },
-        { kind := .duty, who := "PC Postage provider", what := "adjust available PES funds and assist Postal Service after collection period", cond := ["underpayment not satisfied within collection period"], amt := "<= 60 calendar days", quote := "assist the Postal Service in its" },
-        { kind := .duty, who := "PC Postage provider", what := "prohibit customer from printing labels immediately upon underpayment notice", exc := ["Postal Service waives or delays prohibition", "customer prevails in dispute"], quote := "prohibit the customer from printing additional" },
-        { kind := .power, who := "Postal Service", what := "instruct provider to shut down customer's printing ability", quote := "instruct the PC Postage provider to" },
-        { kind := .duty, who := "PC Postage provider", what := "promptly comply with Postal Service shutdown instruction", quote := "promptly comply with such instruction" },
-        { kind := .exemption, who := "Postal Service", what := "Postal Service liability for damages from inability to print", quote := "In no event shall the Postal" },
-        { kind := .power, who := "Postal Service", what := "adopt and modify business rules in Federal Register", quote := "Postal Service, in its discretion, may" },
-        { kind := .duty, who := "PC Postage provider", what := "correct programming error within two calendar weeks of awareness", quote := "Correct the programming error" },
-        { kind := .duty, who := "PC Postage provider", what := "provide revenue breakdown of programming error within two weeks", quote := "Provide the Postal Service with a" },
-        { kind := .duty, who := "PC Postage provider", what := "pay Postal Service for postage deficiency caused by programming error", exc := ["error caused by Postal Service"], quote := "Pay the Postal Service for the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/A", some 19⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "correct the programming error", when := "within two calendar weeks of awareness", refs := [⟨UsLaw.Cfr.T39.«s501.16», "d", some 5⟩], quote := "Correct the programming error" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/B", some 20⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "provide detailed breakdown of revenue impact from error", when := "within two calendar weeks of awareness", refs := [⟨UsLaw.Cfr.T39.«s501.16», "d", some 5⟩], quote := "Provide the Postal Service with a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/C", some 21⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "pay Postal Service for postage deficiency caused by error", exc := ["error caused by Postal Service or specifications"], when := "within two calendar weeks of awareness", refs := [⟨UsLaw.Cfr.T39.«s501.16», "d", some 5⟩], quote := "Pay the Postal Service for the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/C/i", some 22⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "ensure all customers pay current published or negotiated prices", quote := "All customers pay (and the Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/C/ii", some 23⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "ensure all payments or log files are transmitted daily", quote := "initiated or transmitted, as applicable, to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/C/iii", some 24⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "notify customer and obtain required certifications before first transaction", quote := "" },
-        { kind := .duty, who := "PC Postage provider", what := "maintain complete and accurate record for each customer", quote := "Maintain a complete and accurate record" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/C/iv", some 25⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "ensure PES properties accurately describe Postal Service products", quote := "accurately describe such products" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/C/v", some 26⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "cover costs or damages incurred from non-compliance", quote := "Cover any costs or damages that" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.16», "ii/C/vi", some 27⟩, rules := [{ kind := .duty, who := "PC Postage provider", what := "comply with published business rules and provide interface documentation", quote := "comply with the business rules that" },
-        { kind := .effect, who := "Postal Service", what := "failure or delay in exercising rights does not waive remedies", quote := "failure or delay shall not operate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s501_17 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.17», "a", some 0⟩, rules := [{ kind := .definition, who := "Decertified Postage Evidencing System", what := "device with authority to distribute withdrawn by Postal Service", refs := [⟨UsLaw.Cfr.T39.«s501.6», "", none⟩], quote := "A Decertified Postage Evidencing System is" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.17», "b", some 1⟩, rules := [{ kind := .duty, who := "provider", what := "withdraw Decertified Postage Evidencing System by agreed date", quote := "must be withdrawn from service by" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.17», "c", some 2⟩, rules := [{ kind := .duty, who := "provider", what := "utilize approved procedures to locate and remove meter", refs := [⟨UsLaw.Cfr.T39.«s501.14», "c/7", some 9⟩], quote := "provider must utilize the approved procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.17», "d", some 3⟩, rules := [{ kind := .effect, who := "Decertified Postage Evidencing Systems", what := "not eligible for refund of unused postage", exc := ["submitted within 180 days of agreed withdrawal date"], amt := "180 days", quote := "will not be eligible for refund" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.17», "e", some 4⟩, rules := [{ kind := .effect, who := "postage indicia", what := "no longer considered valid postage", when := "180 days from agreed withdrawal date", amt := "180 days", quote := "may no longer be considered valid" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.17», "f", some 5⟩, rules := [{ kind := .effect, who := "Postage Evidencing Systems", what := "deemed Decertified Postage Evidencing Systems on June 30, 2024", cond := ["noncompliant with current IMI Performance Criteria"], when := "June 30, 2024", quote := "will be Decertified Postage Evidencing Systems" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s501_18 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized providers", what := "electronically transmit customer information in specified format", quote := "Authorized providers must electronically transmit" },
-        { kind := .effect, who := "customer", what := "receives authorization to possess or use Postage Evidencing System", when := "Postal Service receipts and accepts customer information", quote := "provides the customer with the authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "b/1", some 2⟩, rules := [{ kind := .power, who := "Postal Service", what := "refuse to issue customer authorization", cond := ["customer submitted false or fictitious information"], refs := [⟨UsLaw.Cfr.T39.«s501.18», "b", some 1⟩], quote := "Postal Service may refuse to issue" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "b/2", some 3⟩, rules := [{ kind := .power, who := "Postal Service", what := "refuse to issue customer authorization", cond := ["customer violated standard within preceding five years"], amt := "5 years", refs := [⟨UsLaw.Cfr.T39.«s501.18», "b", some 1⟩], quote := "Postal Service may refuse to issue" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "b/3", some 4⟩, rules := [{ kind := .power, who := "Postal Service", what := "refuse to issue customer authorization", cond := ["sufficient reason system to be used in violation"], refs := [⟨UsLaw.Cfr.T39.«s501.18», "b", some 1⟩], quote := "Postal Service may refuse to issue" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "c", some 5⟩, rules := [{ kind := .duty, who := "Postal Service", what := "notify provider of revocation of customer authorization", quote := "Postal Service will notify the provider" },
-        { kind := .duty, who := "provider", what := "cancel agreement and remove system from service", when := "within 10 days of revocation notice", amt := "10 days", quote := "provider must cancel any lease or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "c/1", some 6⟩, rules := [{ kind := .effect, who := "customer authorization", what := "subject to revocation", cond := ["system used for illegal scheme or enterprise"], refs := [⟨UsLaw.Cfr.T39.«s501.18», "c", some 5⟩], quote := "subject to revocation for any of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "c/2", some 7⟩, rules := [{ kind := .effect, who := "customer authorization", what := "subject to revocation", cond := ["system not used for 12 consecutive months"], amt := "12 months", refs := [⟨UsLaw.Cfr.T39.«s501.18», "c", some 5⟩], quote := "subject to revocation for any of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "c/3", some 8⟩, rules := [{ kind := .effect, who := "customer authorization", what := "subject to revocation", cond := ["sufficient control not exercised or standards not followed"], refs := [⟨UsLaw.Cfr.T39.«s501.18», "c", some 5⟩], quote := "subject to revocation for any of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "c/4", some 9⟩, rules := [{ kind := .effect, who := "customer authorization", what := "subject to revocation", cond := ["system kept or used outside authorized territory"], refs := [⟨UsLaw.Cfr.T39.«s501.18», "c", some 5⟩], quote := "subject to revocation for any of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "c/5", some 10⟩, rules := [{ kind := .effect, who := "customer authorization", what := "subject to revocation", cond := ["customer possesses Decertified Postage Evidencing System"], refs := [⟨UsLaw.Cfr.T39.«s501.18», "c", some 5⟩], quote := "subject to revocation for any of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "c/6", some 11⟩, rules := [{ kind := .effect, who := "customer authorization", what := "subject to revocation", cond := ["customer has unresolved postage discrepancies"], refs := [⟨UsLaw.Cfr.T39.«s501.18», "c", some 5⟩], quote := "subject to revocation for any of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "d", some 12⟩, rules := [{ kind := .duty, who := "provider", what := "electronically transmit updates to customer information in specified format", quote := "provider must electronically transmit any updates" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "e", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "not possess Postage Evidencing System without valid agreement", exc := ["authorized provider"], quote := "No one other than an authorized" },
-        { kind := .duty, who := "parties in possession", what := "immediately surrender Postage Evidencing System to provider or Postal Service", exc := ["authorized provider or holding valid agreement"], quote := "must immediately surrender it to the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f", some 14⟩, rules := [{ kind := .permission, who := "Postal Service", what := "use customer information consistent with Privacy Act and policies", refs := [⟨UsLaw.Cfr.T39.«s501.18», "f/1", some 15⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/2", some 16⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/3", some 17⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/4", some 18⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/5", some 19⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/6", some 20⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/7", some 21⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/8", some 22⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/9", some 23⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/10", some 24⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/11", some 25⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/12", some 26⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/13", some 27⟩, ⟨UsLaw.Cfr.T39.«s501.18», "f/14", some 28⟩], quote := "Postal Service may use customer information" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/1", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/4", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/5", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/6", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/7", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/8", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/9", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/10", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/11", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/12", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/13", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.18», "f/14", some 28⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s501_19 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.19», "", none⟩, rules := [{ kind := .duty, who := "providers submitting Postage Evidencing Systems", what := "obtain all required intellectual property licenses", quote := "Providers submitting Postage Evidencing Systems to" },
-        { kind := .duty, who := "provider", what := "indemnify Postal Service for intellectual property use", cond := ["approval granted and system usable in commerce"], quote := "provider shall indemnify the Postal Service" }] }],
-    worded := [none] }
-
-noncomputable def c_s501_2 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "a", some 0⟩, rules := [{ kind := .purpose, who := "Postal Service", what := "considers PES and infrastructure essential to exercise 39 U.S.C. 404 powers", refs := [⟨UsLaw.Usc.T39.«s404», "a/2", some 2⟩, ⟨UsLaw.Usc.T39.«s404», "a/4", some 4⟩], quote := "Postal Service considers Postage Evidencing" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "person or entity", what := "not manufacture or distribute PES without prior written approval", refs := [⟨UsLaw.Cfr.T39.«s501.2», "b", some 1⟩], quote := "Manufacturing and/or distributing any Postage" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "person or entity", what := "not repair, refurbish, remanufacture, modify, or destroy PES accounting components", refs := [⟨UsLaw.Cfr.T39.«s501.2», "b", some 1⟩], quote := "Repairing, refurbishing, remanufacturing, modifying," }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "person or entity", what := "not own or operate infrastructure maintaining U.S. postage operating data", refs := [⟨UsLaw.Cfr.T39.«s501.2», "b", some 1⟩], quote := "Owning or operating an infrastructure" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "person or entity", what := "not own or operate infrastructure maintaining customer registration operating data", refs := [⟨UsLaw.Cfr.T39.«s501.2», "b", some 1⟩], quote := "Owning or operating an infrastructure" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit request in writing to Office of Commercial Payment", refs := [⟨UsLaw.Cfr.T39.«s501.2», "f", some 17⟩], quote := "Any person or entity seeking" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "c/2", some 8⟩, rules := [{ kind := .effect, who := "applicant", what := "governed by Applicant Guide and IMIPC while seeking approval", quote := "An applicant is subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "undergo three primary phases laid out in Applicant Guide", quote := "An applicant applying for approval" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "c/4", some 10⟩, rules := [{ kind := .effect, who := "applicant", what := "governed by Postal Requirements, IMIPC, and Guide during PES Evaluation", cond := ["applicant reaches PES Evaluation phase"], quote := "To the extent that an" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "c/5", some 11⟩, rules := [{ kind := .power, who := "Postal Service", what := "approve applicant in its sole discretion based on evaluated factors", refs := [⟨UsLaw.Usc.T39.«s410», "c/2", some 17⟩], quote := "Postal Service, in its sole" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "c/6", some 12⟩, rules := [{ kind := .effect, who := "applicant", what := "not considered PES Provider until final written approval issued", quote := "No applicant is considered a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "d", some 13⟩, rules := [{ kind := .duty, who := "PES Provider", what := "adhere to Postal Requirements", cond := ["approved to be a PES Provider"], quote := "such PES Provider must adhere" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "e", some 14⟩, rules := [{ kind := .duty, who := "PES Provider", what := "submit facilities supporting PES to unannounced Postal Service inspection", quote := "will be subject to unannounced" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "e/1", some 15⟩, rules := [{ kind := .duty, who := "Postal Service", what := "minimize inspection team size and use official government airfare rates", when := "conducting inspection outside continental United States", refs := [⟨UsLaw.Cfr.T39.«s501.2», "e", some 14⟩], quote := "Postal Service team conducting such" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "e/2", some 16⟩, rules := [{ kind := .power, who := "Postal Service", what := "suspend facility activity approval if foreign impediments prevent evaluations", when := "impediments prevent foreign facility evaluations", refs := [⟨UsLaw.Cfr.T39.«s501.2», "e", some 14⟩], quote := "approval of the activities conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.2», "f", some 17⟩, rules := [{ kind := .procedure, who := "submitter", what := "submit required or invited submissions to Office of Commercial Payment", quote := "All submissions to the Postal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s501_20 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.20», "a", some 0⟩, rules := [{ kind := .definition, who := "Decertified indicia", what := "indicia withdrawn by Postal Service or voluntarily by provider", quote := "Decertified indicia (evidence of pre-paid postage)" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.20», "b", some 1⟩, rules := [{ kind := .duty, who := "Postage Evidencing Systems", what := "withdrawn from service", cond := ["do not produce Intelligent Mail Indicia"], when := "effective December 31, 2024", quote := "must be withdrawn from service" },
-        { kind := .effect, who := "non-IMI indicia", what := "decertified and not used as valid postage evidence", quote := "will be decertified and may not" },
-        { kind := .effect, who := "decertified indicia", what := "not recognized as valid postage for use or refunds", when := "after June 30, 2025", quote := "may not be recognized as valid" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s501_3 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.3», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "satisfy Postal Service of integrity and financial responsibility", refs := [⟨UsLaw.Cfr.T39.«s501.3», "", none⟩], quote := "Satisfy the Postal Service of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.3», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain approval of at least one compliant PES", refs := [⟨UsLaw.Cfr.T39.«s501.3», "", none⟩], quote := "Obtain Postal Service approval under" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.3», "c", some 2⟩, rules := [{ kind := .duty, who := "provider", what := "protect customer information, report unauthorized disclosure immediately, and indemnify Postal Service", refs := [⟨UsLaw.Cfr.T39.«s501.3», "", none⟩], quote := "Protect customer information by not" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.3», "d", some 3⟩, rules := [{ kind := .duty, who := "provider", what := "maintain adequate facilities for control, distribution, maintenance, and destruction", refs := [⟨UsLaw.Cfr.T39.«s501.3», "", none⟩], quote := "Have, or establish, and keep" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s501_4 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.4», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized entity", what := "promptly notify Postal Service of expected change in ownership or control", refs := [⟨UsLaw.Cfr.T39.«s501.2», "", none⟩], quote := "promptly notify the Postal Service" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.4», "b", some 1⟩, rules := [{ kind := .duty, who := "authorized entity", what := "promptly notify Postal Service of expected change in financial status", refs := [⟨UsLaw.Cfr.T39.«s501.2», "", none⟩], quote := "promptly notify the Postal Service when" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s501_5 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.5», "", none⟩, rules := [{ kind := .effect, who := "Postal Service", what := "bears burden of proof by preponderance of evidence standard", refs := [⟨UsLaw.Cfr.T39.«s501.6», "", none⟩, ⟨UsLaw.Cfr.T39.«s501.12», "", none⟩], quote := "burden of proof is on" }] }],
-    worded := [none] }
-
-noncomputable def c_s501_6 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "a", some 0⟩, rules := [{ kind := .power, who := "Postal Service", what := "suspend or revoke PES authorization for unlawful schemes, violations, or risk", quote := "Postal Service may suspend and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Postal Service", what := "base suspension or revocation on violation circumstances, history, and procedures", refs := [⟨UsLaw.Cfr.T39.«s501.6», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩], quote := "decision to suspend or revoke" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "Commercial Payment", what := "issue written notice of proposed suspension citing specific conditions or deficiencies", refs := [⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩], quote := "Commercial Payment, acting on behalf" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "Commercial Payment", what := "issue written notice of suspension setting facts, reasons, and effective date", cond := ["willful violation or failure to correct deficiencies"], refs := [⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩, ⟨UsLaw.Cfr.T39.«s501.6», "d", some 11⟩], quote := "Commercial Payment shall issue a" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c/3", some 5⟩, rules := [{ kind := .effect, who := "Commercial Payment", what := "suspension remains in effect for ninety calendar days unless revoked", amt := "90 calendar days", refs := [⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩], quote := "suspension shall remain in effect" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c/4", some 6⟩, rules := [{ kind := .effect, who := "Postal Service", what := "suspension remains in effect up to 90 days after defense", cond := ["Postal Service deems suspension warranted after defense"], amt := "90 days", refs := [⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩, ⟨UsLaw.Cfr.T39.«s501.6», "c/5/iii", some 10⟩, ⟨UsLaw.Cfr.T39.«s501.6», "d", some 11⟩], quote := "suspension shall remain in effect" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c/5", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c/5/i", some 8⟩, rules := [{ kind := .power, who := "Postal Service", what := "extend suspension for investigation or problem correction", when := "at end of ninety day suspension", refs := [⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩], quote := "Extend the suspension in order" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c/5/ii", some 9⟩, rules := [{ kind := .power, who := "Postal Service", what := "revoke authorization to manufacture or distribute PES in part or whole", when := "at end of ninety day suspension", refs := [⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩], quote := "Make a determination to revoke" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "c/5/iii", some 10⟩, rules := [{ kind := .power, who := "Postal Service", what := "withdraw suspension based on implementation of satisfactory solution", when := "at end of ninety day suspension", refs := [⟨UsLaw.Cfr.T39.«s501.6», "c", some 2⟩], quote := "Withdraw the suspension based on" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "d", some 11⟩, rules := [{ kind := .right, who := "provider", what := "present written defense within thirty calendar days of receiving notice", amt := "30 calendar days", quote := "provider may present the Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "e", some 12⟩, rules := [{ kind := .procedure, who := "Commercial Payment", what := "advise provider of decision and appeal rights within thirty calendar days", amt := "30 calendar days", quote := "Commercial Payment shall advise the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.6», "f", some 13⟩, rules := [{ kind := .effect, who := "person or entity", what := "order or final decision does not preclude other statutory remedies", quote := "does not preclude any other" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s501_7 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "a", some 0⟩, rules := [{ kind := .duty, who := "provider", what := "submit PES meeting Intelligent Mail Indicia Performance Criteria requirements", refs := [⟨UsLaw.Cfr.T39.«s501.2», "f", some 17⟩], quote := "must meet the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "b", some 1⟩, rules := [{ kind := .duty, who := "provider", what := "affix cautionary message to all meters", refs := [⟨UsLaw.Cfr.T39.«s501.7», "b/1", some 2⟩], quote := "provider must affix to all" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "b/1", some 2⟩, rules := [{ kind := .duty, who := "provider", what := "format and place cautionary message in conspicuous location", amt := "3.25 inches min width, 1.75 inches min height", refs := [⟨UsLaw.Cfr.T39.«s501.7», "b", some 1⟩], quote := "cautionary message must be placed" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "b/2", some 3⟩, rules := [{ kind := .power, who := "Postal Service", what := "determine formatting exceptions and approve deviations in writing", refs := [⟨UsLaw.Cfr.T39.«s501.7», "b", some 1⟩, ⟨UsLaw.Cfr.T39.«s501.7», "b/1", some 2⟩], quote := "Any deviation from standardized meter" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "c/1", some 5⟩, rules := [{ kind := .duty, who := "provider", what := "ensure printed matter is consistent with Postal Service neutrality intent", refs := [⟨UsLaw.Cfr.T39.«s501.7», "c", some 4⟩], quote := "Consistent with the Postal Service's" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "c/2", some 6⟩, rules := [{ kind := .duty, who := "provider", what := "ensure printed matter is not obscene, deceptive, defamatory, or unlawful", refs := [⟨UsLaw.Cfr.T39.«s501.7», "c", some 4⟩], quote := "Is not obscene, deceptive, or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "c/3", some 7⟩, rules := [{ kind := .duty, who := "provider", what := "ensure printed matter does not emulate valid postage or indicia", refs := [⟨UsLaw.Cfr.T39.«s501.7», "c", some 4⟩], quote := "Does not emulate any form" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "c/4", some 8⟩, rules := [{ kind := .duty, who := "provider", what := "ensure printed matter does not harm Postal Service public image", refs := [⟨UsLaw.Cfr.T39.«s501.7», "c", some 4⟩], quote := "Does not harm the public" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "d/1", some 10⟩, rules := [{ kind := .duty, who := "provider", what := "ensure customer agrees customer bears full liability for reproducing matter", refs := [⟨UsLaw.Cfr.T39.«s501.7», "d", some 9⟩], quote := "customer bears full responsibility and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "d/2", some 11⟩, rules := [{ kind := .duty, who := "provider", what := "ensure customer warrants legal authority to reproduce and use matter", refs := [⟨UsLaw.Cfr.T39.«s501.7», "d", some 9⟩], quote := "customer in fact has the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.7», "d/3", some 12⟩, rules := [{ kind := .duty, who := "provider", what := "ensure customer acknowledges matter is not endorsed by Postal Service", refs := [⟨UsLaw.Cfr.T39.«s501.7», "d", some 9⟩], quote := "customer understands that images or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s501_8 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.8», "a", some 0⟩, rules := [{ kind := .duty, who := "provider", what := "submit PES for Postal Service evaluation and bear testing expenses", refs := [⟨UsLaw.Cfr.T39.«s501.2», "f", some 17⟩], quote := "each Postage Evidencing System must" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.8», "b", some 1⟩, rules := [{ kind := .prohibition, who := "provider", what := "not make changes affecting basic features or safeguards without authorization", refs := [⟨UsLaw.Cfr.T39.«s501.11», "", none⟩], quote := "no change affecting its basic" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s501_9 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s501.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s501.9», "a", some 0⟩, rules := [{ kind := .definition, who := "demonstration or test postage evidencing system", what := "system producing image replicating postage indicium without payment received", quote := "demonstration or test postage evidencing" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.9», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "demonstration or test Postage Evidencing System", what := "print only specimen or test indicia clearly indicating invalidity", refs := [⟨UsLaw.Cfr.T39.«s501.9», "a", some 0⟩], quote := "may print only specimen or" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "provider", what := "record and track demonstration or test PES on inventory records", refs := [⟨UsLaw.Cfr.T39.«s501.9», "a", some 0⟩], quote := "must be recorded as such" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.9», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "provider", what := "not leave demonstration or test PES in customer possession", refs := [⟨UsLaw.Cfr.T39.«s501.9», "a", some 0⟩], quote := "may not be left in" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s501.9», "b", some 4⟩, rules := [{ kind := .duty, who := "provider", what := "collect and destroy all demonstration or test printed indicia daily", when := "daily", quote := "must be collected and destroyed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s551_1 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s551.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s551.1», "", none⟩, rules := [{ kind := .establishment, who := "Semipostal Stamp Program", what := "established under Semipostal Authorization Act", quote := "Semipostal Stamp Program is established under" },
-        { kind := .duty, who := "Office of Stamp Services", what := "administer the Semipostal Stamp Program", quote := "primary responsibility for administering the Semipostal" },
-        { kind := .duty, who := "Office of Accounting, Finance, Controller", what := "manage financial aspects of Semipostal Stamp Program", quote := "primary responsibility for the financial aspects" }] }],
-    worded := [none] }
-
-noncomputable def c_s551_2 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s551.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s551.2», "", none⟩, rules := [{ kind := .definition, who := "Semipostal stamps", what := "stamps sold above postage value contributing differential to causes", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "Semipostal stamps are stamps that are" },
-        { kind := .power, who := "Office of Stamp Services", what := "determine print quantities of semipostal stamps", quote := "office of Stamp Services determines the" },
-        { kind := .right, who := "postal patrons", what := "voluntary use of semipostal stamps", quote := "use of semipostal stamps shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s551_3 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s551.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "", none⟩, rules := [{ kind := .power, who := "Postal Service", what := "select causes and recipient executive agencies", quote := "discretionary authority to select causes and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "Office of Stamp Services", what := "accept and consider semipostal proposals on rolling basis", when := "beginning May 20, 2016", amt := "7 years", quote := "Proposals may be submitted and will" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "b", some 1⟩, rules := [{ kind := .duty, who := "Office of Stamp Services", what := "review each proposal under § 551.4", refs := [⟨UsLaw.Cfr.T39.«s551.4», "", none⟩], quote := "which will review each proposal under" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "c", some 2⟩, rules := [{ kind := .duty, who := "Office of Stamp Services", what := "forward conforming proposals to Citizens' Stamp Advisory Committee", refs := [⟨UsLaw.Cfr.T39.«s551.4», "", none⟩], quote := "forward those proposals that satisfy the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "d", some 3⟩, rules := [{ kind := .power, who := "Citizens' Stamp Advisory Committee", what := "make recommendations on causes and eligible agencies", quote := "may make recommendations on causes and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "e", some 4⟩, rules := [{ kind := .effect, who := "Citizens' Stamp Advisory Committee meetings", what := "closed to the public", quote := "Meetings of the Citizens' Stamp Advisory" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "f", some 5⟩, rules := [{ kind := .power, who := "Postmaster General", what := "decide semipostal stamp issuance taking into account factors", quote := "decision of the postmaster general shall" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "g", some 6⟩, rules := [{ kind := .duty, who := "Office of Stamp Services", what := "notify each recipient executive agency in writing", quote := "Office of Stamp Services will notify" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "h", some 7⟩, rules := [{ kind := .power, who := "Citizens' Stamp Advisory Committee", what := "recommend semipostal stamp design to Postmaster General", quote := "may recommend to the postmaster general" },
-        { kind := .power, who := "Postmaster General", what := "make final decision on semipostal stamp design", quote := "postmaster general will make a final" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.3», "h/i", some 8⟩, rules := [{ kind := .effect, who := "Postmaster General decision", what := "final and not subject to challenge or review", quote := "final and not subject to challenge" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s551_4 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s551.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "interested persons", what := "submit proposal by U.S. Mail or email", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩, ⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "Interested persons must timely submit the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "interested persons", what := "sign proposal and provide designated contact information", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "proposal must be signed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/3", some 3⟩, rules := [{ kind := .duty, who := "interested persons", what := "describe cause and purposes for fund use", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "proposal must describe the cause and" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/4", some 4⟩, rules := [{ kind := .duty, who := "interested persons", what := "demonstrate cause has broad appeal and furthers welfare", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "proposal must demonstrate that the cause" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/5", some 5⟩, rules := [{ kind := .duty, who := "interested persons", what := "include agency letter on letterhead with required representations", refs := [⟨UsLaw.Usc.T5.«s105», "", none⟩, ⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩, ⟨UsLaw.Cfr.T39.«s551.4», "a/5/i", some 6⟩, ⟨UsLaw.Cfr.T39.«s551.4», "a/5/ii", some 7⟩, ⟨UsLaw.Cfr.T39.«s551.4», "a/5/iii", some 8⟩], quote := "proposal must include a letter from" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/5/i", some 6⟩, rules := [{ kind := .duty, who := "executive agency", what := "represent it is an executive agency under 5 USC 105", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a/5", some 5⟩, ⟨UsLaw.Usc.T5.«s105», "", none⟩], quote := "It is an executive agency as" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/5/ii", some 7⟩, rules := [{ kind := .duty, who := "executive agency", what := "represent willingness and ability to implement proposal", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a/5", some 5⟩], quote := "It is willing and able to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/5/iii", some 8⟩, rules := [{ kind := .duty, who := "executive agency", what := "represent willingness and ability to meet Semipostal Authorization Act", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a/5", some 5⟩], quote := "It is willing and able to" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/6/i", some 10⟩, rules := [{ kind := .permission, who := "interested persons", what := "designate one or two recipient executive agencies in proposal", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "A proposal may designate one or" },
-        { kind := .duty, who := "interested persons", what := "specify percentage shares of differential revenue", cond := ["more than one executive agency proposed"], refs := [⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "proposal must specify the percentage shares" },
-        { kind := .effect, who := "differential revenue", what := "split evenly between agencies", cond := ["percentage shares not specified"], refs := [⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "presumed that the proposal intends that" },
-        { kind := .power, who := "Postmaster General", what := "select two agencies or another proposal", cond := ["more than two agencies proposed and no joint agreement"], amt := "20 days", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "postmaster general shall either decide which" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "a/6/ii", some 11⟩, rules := [{ kind := .power, who := "Postmaster General", what := "evenly divide funds among up to two agencies", cond := ["multiple proposals submitted for same cause"], amt := "2 agencies", refs := [⟨UsLaw.Cfr.T39.«s551.4», "a", some 0⟩], quote := "funds may be evenly divided among" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "b", some 12⟩, rules := [{ kind := .effect, who := "proposals", what := "property of Postal Service and not returned", quote := "Proposals become the property of the" },
-        { kind := .right, who := "interested persons", what := "no entitlement to remuneration, compensation, or payment", quote := "not entitled to any remuneration, compensation" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "c", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "c/1", some 14⟩, rules := [{ kind := .prohibition, who := "Postal Service employees", what := "not submit semipostal stamp proposals", refs := [⟨UsLaw.Cfr.T39.«s551.4», "c", some 13⟩], quote := "Employees of the United States Postal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "c/2", some 15⟩, rules := [{ kind := .prohibition, who := "Postal Service contractors", what := "not submit proposals if potentially benefiting financially", refs := [⟨UsLaw.Cfr.T39.«s551.4», "c", some 13⟩], quote := "Any contractor of the Postal Service" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "c/3", some 16⟩, rules := [{ kind := .prohibition, who := "CSAC members and contractors", what := "not submit semipostal stamp proposals", refs := [⟨UsLaw.Cfr.T39.«s551.4», "c", some 13⟩], quote := "Members of the Citizens' Stamp Advisory" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "d", some 17⟩, rules := [{ kind := .effect, who := "proposals requesting prohibited support", what := "not given consideration for evaluation", quote := "Consideration for evaluation will not be" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.4», "e", some 18⟩, rules := [{ kind := .prohibition, who := "interested persons", what := "not submit artwork and stamp designs with proposals", quote := "Artwork and stamp designs may not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s551_5 : Coverage :=
-  { sec := UsLaw.Cfr.T39.«s551.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T39.«s551.5», "a", some 0⟩, rules := [{ kind := .power, who := "Postal Service", what := "issue semipostal stamps for 10-year period", amt := "10 years", refs := [⟨UsLaw.Usc.T39.«s416», "", none⟩], quote := "authorized to issue semipostal stamps for" },
-        { kind := .power, who := "Office of Stamp Services", what := "determine commencement date of 10-year period", quote := "Office of Stamp Services will determine" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.5», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.5», "d", some 2⟩, rules := [{ kind := .power, who := "Postal Service", what := "withdraw semipostal stamp or reduce sales period", refs := [⟨UsLaw.Cfr.T39.«s551.5», "d/1", some 3⟩, ⟨UsLaw.Cfr.T39.«s551.5», "d/2", some 4⟩, ⟨UsLaw.Cfr.T39.«s551.5», "d/3", some 5⟩], quote := "Postal Service may withdraw the semipostal" }] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.5», "d/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.5», "d/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T39.«s551.5», "d/3", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def all : List Coverage := [c_s265_13, c_s265_14, c_s265_2, c_s265_3, c_s265_4, c_s265_5, c_s265_6, c_s265_7, c_s265_8, c_s265_9, c_s266_1, c_s266_2, c_s266_3, c_s266_4, c_s266_5, c_s266_6, c_s266_7, c_s266_8, c_s266_9, c_s267_1, c_s267_2, c_s267_3, c_s267_4, c_s267_5, c_s268_1, c_s268_2, c_s273_1, c_s273_10, c_s273_2, c_s273_3, c_s273_4, c_s273_5, c_s273_6, c_s273_7, c_s273_8, c_s273_9, c_s281_1, c_s281_2, c_s281_3, c_s281_4, c_s3_1, c_s3_10, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s310_1, c_s310_2, c_s310_3, c_s310_4, c_s310_5, c_s310_6, c_s310_7, c_s320_1, c_s320_2, c_s320_3, c_s320_4, c_s320_5, c_s320_6, c_s320_7, c_s320_8, c_s320_9, c_s4_1, c_s4_2, c_s4_3, c_s4_4, c_s4_5, c_s4_6, c_s447_11, c_s447_12, c_s447_21, c_s447_31, c_s447_32, c_s447_41, c_s447_42, c_s447_43, c_s447_51, c_s447_52, c_s447_61, c_s491_1, c_s491_2, c_s491_3, c_s491_4, c_s491_5, c_s491_6, c_s491_7, c_s491_8, c_s491_9, c_s492_1, c_s5_1, c_s5_2, c_s501_1, c_s501_10, c_s501_11, c_s501_12, c_s501_13, c_s501_14, c_s501_15, c_s501_16, c_s501_17, c_s501_18, c_s501_19, c_s501_2, c_s501_20, c_s501_3, c_s501_4, c_s501_5, c_s501_6, c_s501_7, c_s501_8, c_s501_9, c_s551_1, c_s551_2, c_s551_3, c_s551_4, c_s551_5]
+noncomputable def all : List Coverage := [c_s264_2, c_s264_3, c_s264_4, c_s265_1, c_s265_11, c_s265_12, c_s265_13, c_s265_14, c_s265_2, c_s265_3, c_s265_4, c_s265_5, c_s265_6, c_s265_7, c_s265_8, c_s265_9, c_s266_1, c_s266_2, c_s266_3, c_s266_4, c_s266_5, c_s266_6, c_s266_7, c_s266_8, c_s266_9, c_s267_1, c_s267_2, c_s267_3, c_s267_4, c_s267_5, c_s268_1, c_s268_2, c_s273_1, c_s273_10, c_s273_2, c_s273_3, c_s273_4, c_s273_5, c_s273_6, c_s273_7, c_s273_8, c_s273_9, c_s281_1, c_s281_2, c_s281_3, c_s281_4, c_s3_1, c_s3_10, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s3000_101, c_s3000_102, c_s3000_103, c_s3000_110, c_s3000_111, c_s3000_112, c_s3000_113, c_s3000_114, c_s3000_115, c_s3000_116, c_s3000_117, c_s3001_105, c_s3001_110, c_s3001_115, c_s3001_150, c_s3005_101, c_s3005_102, c_s3005_103, c_s3005_104, c_s3005_105, c_s3005_106, c_s3005_107, c_s3006_100, c_s3006_101, c_s3006_102, c_s3006_103, c_s3006_104, c_s3006_105, c_s3006_106, c_s3006_200, c_s3006_201, c_s3006_202, c_s3006_203, c_s3006_204, c_s3006_205, c_s3006_206, c_s3006_300, c_s3006_301, c_s3006_302, c_s3006_303, c_s3006_304, c_s3007_100, c_s3010_100, c_s3010_101, c_s3010_102, c_s3010_103, c_s3010_104, c_s3010_105, c_s3010_106, c_s3010_107, c_s3010_108, c_s3010_109, c_s3010_120, c_s3010_121, c_s3010_122, c_s3010_123, c_s3010_124, c_s3010_125, c_s3010_126, c_s3010_127, c_s3010_140, c_s3010_141, c_s3010_142, c_s3010_143]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s265_13, c_s265_14, c_s265_2, c_s265_3, c_s265_4, c_s265_5, c_s265_6, c_s265_7, c_s265_8, c_s265_9, c_s266_1, c_s266_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s266_3, c_s266_4, c_s266_5, c_s266_6, c_s266_7, c_s266_8, c_s266_9, c_s267_1, c_s267_2, c_s267_3, c_s267_4, c_s267_5, c_s268_1, c_s268_2, c_s273_1, c_s273_10, c_s273_2, c_s273_3, c_s273_4, c_s273_5, c_s273_6, c_s273_7, c_s273_8, c_s273_9, c_s281_1, c_s281_2, c_s281_3, c_s281_4, c_s3_1, c_s3_10, c_s3_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s310_1, c_s310_2, c_s310_3, c_s310_4, c_s310_5, c_s310_6, c_s310_7, c_s320_1, c_s320_2, c_s320_3, c_s320_4, c_s320_5, c_s320_6, c_s320_7, c_s320_8, c_s320_9, c_s4_1, c_s4_2, c_s4_3, c_s4_4, c_s4_5, c_s4_6, c_s447_11, c_s447_12, c_s447_21, c_s447_31, c_s447_32, c_s447_41, c_s447_42, c_s447_43, c_s447_51, c_s447_52, c_s447_61, c_s491_1, c_s491_2, c_s491_3, c_s491_4, c_s491_5, c_s491_6, c_s491_7, c_s491_8, c_s491_9, c_s492_1, c_s5_1, c_s5_2, c_s501_1, c_s501_10, c_s501_11, c_s501_12, c_s501_13, c_s501_14, c_s501_15].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s501_16, c_s501_17, c_s501_18, c_s501_19, c_s501_2, c_s501_20, c_s501_3, c_s501_4, c_s501_5, c_s501_6, c_s501_7, c_s501_8, c_s501_9, c_s551_1, c_s551_2, c_s551_3, c_s551_4, c_s551_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s264_2, c_s264_3, c_s264_4, c_s265_1, c_s265_11, c_s265_12, c_s265_13, c_s265_14, c_s265_2, c_s265_3, c_s265_4, c_s265_5, c_s265_6, c_s265_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s265_8, c_s265_9, c_s266_1, c_s266_2, c_s266_3, c_s266_4, c_s266_5, c_s266_6, c_s266_7, c_s266_8, c_s266_9, c_s267_1, c_s267_2, c_s267_3, c_s267_4, c_s267_5, c_s268_1, c_s268_2, c_s273_1, c_s273_10, c_s273_2, c_s273_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s273_4, c_s273_5, c_s273_6, c_s273_7, c_s273_8, c_s273_9, c_s281_1, c_s281_2, c_s281_3, c_s281_4, c_s3_1, c_s3_10, c_s3_2, c_s3_3, c_s3_4, c_s3_5, c_s3_6, c_s3_7, c_s3_8, c_s3_9, c_s3000_101, c_s3000_102, c_s3000_103, c_s3000_110, c_s3000_111, c_s3000_112, c_s3000_113, c_s3000_114, c_s3000_115, c_s3000_116, c_s3000_117, c_s3001_105, c_s3001_110, c_s3001_115, c_s3001_150, c_s3005_101, c_s3005_102, c_s3005_103, c_s3005_104, c_s3005_105, c_s3005_106, c_s3005_107, c_s3006_100, c_s3006_101, c_s3006_102, c_s3006_103, c_s3006_104, c_s3006_105, c_s3006_106, c_s3006_200, c_s3006_201, c_s3006_202, c_s3006_203, c_s3006_204].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s3006_205, c_s3006_206, c_s3006_300, c_s3006_301, c_s3006_302, c_s3006_303, c_s3006_304, c_s3007_100, c_s3010_100, c_s3010_101, c_s3010_102, c_s3010_103, c_s3010_104, c_s3010_105, c_s3010_106, c_s3010_107, c_s3010_108, c_s3010_109, c_s3010_120, c_s3010_121, c_s3010_122, c_s3010_123, c_s3010_124, c_s3010_125, c_s3010_126, c_s3010_127, c_s3010_140, c_s3010_141, c_s3010_142, c_s3010_143].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T39.N1

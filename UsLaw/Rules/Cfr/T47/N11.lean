@@ -1,2052 +1,2141 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T33.S0
-import UsLaw.Cfr.T33.S1
 import UsLaw.Cfr.T47.S0
 import UsLaw.Cfr.T47.S1
 import UsLaw.Cfr.T47.S10
+import UsLaw.Cfr.T47.S11
 import UsLaw.Cfr.T47.S12
 import UsLaw.Cfr.T47.S13
+import UsLaw.Cfr.T47.S2
 import UsLaw.Cfr.T47.S3
-import UsLaw.Cfr.T47.S4
-import UsLaw.Usc.T46.S2
+import UsLaw.Cfr.T47.S5
+import UsLaw.Usc.T16.S11
+import UsLaw.Usc.T17.S0
+import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T47.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T47.S1
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T47.N11
 open UsLaw
 
-noncomputable def c_s79_1 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.1»,
+noncomputable def c_s76_53 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.53»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "captioning vendor", what := "entity responsible for providing captioning services to a video programmer", quote := "Any entity that is responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "closed captioning", what := "visual display of audio portion of video programming pursuant to technical specifications", quote := "visual display of the audio portion" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "live programming", what := "video programming shown on television substantially simultaneously with its performance", quote := "shown on television substantially simultaneously" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "near-live programming", what := "video programming performed and recorded less than 24 hours prior to airing", quote := "performed and recorded less than 24 hours" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/5", some 5⟩, rules := [{ kind := .definition, who := "new programming", what := "video programming first published or exhibited on or after January 1, 1998", quote := "first published or exhibited on or after" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/5/i", some 6⟩, rules := [{ kind := .definition, who := "new programming", what := "analog video programming first published or exhibited on or after January 1, 1998", quote := "Analog video programming that is first published" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/5/ii", some 7⟩, rules := [{ kind := .definition, who := "new programming", what := "digital video programming first published or exhibited on or after July 1, 2002", quote := "Digital video programming that is first published" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/6", some 8⟩, rules := [{ kind := .definition, who := "nonbroadcast network", what := "networks whose programming is delivered via multichannel video programming distributors", quote := "Networks whose programming is delivered via multichannel" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/7", some 9⟩, rules := [{ kind := .definition, who := "non-exempt programming", what := "video programming not exempt under paragraph (d)", refs := [⟨UsLaw.Cfr.T47.«s79.1», "ii", some 22⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/1", some 23⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/2", some 24⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/3", some 25⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/4", some 26⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/5", some 27⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/6", some 28⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/7", some 29⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/8", some 30⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/9", some 31⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/10", some 32⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/11", some 33⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/12", some 34⟩, ⟨UsLaw.Cfr.T47.«s79.1», "ii/13", some 35⟩], quote := "Video programming that is not exempt" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/8", some 10⟩, rules := [{ kind := .definition, who := "prerecorded programming", what := "video programming that is not live or near-live", refs := [⟨UsLaw.Cfr.T47.«s79.1», "a/3", some 3⟩, ⟨UsLaw.Cfr.T47.«s79.1», "a/4", some 4⟩], quote := "Video programming that is not “live”" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/9/i", some 12⟩, rules := [{ kind := .definition, who := "pre-rule programming", what := "analog video programming first published or exhibited before January 1, 1998", quote := "Analog video programming that was first published" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/9/ii", some 13⟩, rules := [{ kind := .definition, who := "pre-rule programming", what := "digital video programming first published or exhibited before July 1, 2002", quote := "Digital video programming that was first published" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/10", some 14⟩, rules := [{ kind := .definition, who := "video programmer", what := "entity providing video programming intended for distribution to residential households", quote := "Any entity that provides video programming" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/11", some 15⟩, rules := [{ kind := .definition, who := "video programming", what := "programming provided by or comparable to broadcast station distributed for residential use", quote := "Programming provided by, or generally considered comparable" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/12", some 16⟩, rules := [{ kind := .definition, who := "video programming distributor", what := "broadcast station, multichannel video programming distributor, or direct-to-home residential distributor", refs := [⟨UsLaw.Cfr.T47.«s79.1», "ii/13", some 35⟩], quote := "Any television broadcast station licensed by the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/13", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/13/i", some 18⟩, rules := [{ kind := .definition, who := "video programming owner", what := "person or entity licensing video programming for residential household distribution", quote := "Licenses video programming to a video programming" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/13/ii", some 19⟩, rules := [{ kind := .definition, who := "video programming owner", what := "distributor or provider possessing right to license linear video programming", quote := "Acts as the video programming distributor" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "a/14", some 20⟩, rules := [{ kind := .definition, who := "video programming provider", what := "video programming distributor or other entity providing video programming to residential households", quote := "Any video programming distributor and any other" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "b", some 21⟩, rules := [{ kind := .duty, who := "video programming distributors", what := "ensure 100% of new nonexempt English and Spanish programming is closed captioned", quote := "Video programming distributors must ensure that 100%" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii", some 22⟩, rules := [{ kind := .duty, who := "video programmers", what := "provide closed captioning for 100% of new nonexempt English and Spanish programming", quote := "Video programmers must provide closed captioning for 100%" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/1", some 23⟩, rules := [{ kind := .exemption, who := "video programming", what := "exempt from closed captioning where captioning would breach pre-Feb 8 1996 contract", quote := "Video programming that is subject to a contract" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/2", some 24⟩, rules := [{ kind := .exemption, who := "video programming or provider", what := "exempt from closed captioning if Commission determines requirement is economically burdensome", refs := [⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F", some 41⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/3", some 25⟩, rules := [{ kind := .exemption, who := "programming", what := "exempt if audio is in language other than English or Spanish", exc := ["scripted programming captioneable using electronic news room"], quote := "All programming for which the audio is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/4", some 26⟩, rules := [{ kind := .exemption, who := "video programming", what := "exempt if soundtrack content is displayed visually through text or graphics", quote := "for which the content of the soundtrack" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/5", some 27⟩, rules := [{ kind := .exemption, who := "programming", what := "exempt if distributed to residential households between 2 a.m. and 6 a.m.", quote := "distributed to residential households between 2 a.m." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/6", some 28⟩, rules := [{ kind := .exemption, who := "interstitial and promotional material", what := "exempt if ten minutes or less in duration", quote := "Interstitial material, promotional announcements, and public" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/7", some 29⟩, rules := [{ kind := .exemption, who := "EBS programming", what := "exempt when transmitted by Educational Broadband Service licensee under part 27", quote := "Video programming transmitted by an Educational Broadband Service" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/8", some 30⟩, rules := [{ kind := .exemption, who := "locally produced non-news programming", what := "exempt if distributor-produced, non-news, local interest, no repeat value, and ENT unavailable", quote := "locally produced by the video programming distributor" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/9", some 31⟩, rules := [{ kind := .exemption, who := "network programming", what := "exempt for first four years of network operation", quote := "Programming on a video programming network for the first" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/10", some 32⟩, rules := [{ kind := .exemption, who := "musical programming", what := "exempt if consisting primarily of non-vocal music", quote := "Programming that consists primarily of non-vocal music" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/11", some 33⟩, rules := [{ kind := .exemption, who := "video programming provider", what := "not required to expend money exceeding 2 percent of channel gross revenues", amt := "2 percent", quote := "exceed 2 percent of the gross revenues" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/12", some 34⟩, rules := [{ kind := .exemption, who := "video programming provider", what := "not required to expend money on channel producing annual revenues under $3,000,000", amt := "$3000000", refs := [⟨UsLaw.Cfr.T47.«s79.1», "ii", some 22⟩], quote := "annual gross revenues of less than $3,000,000" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13", some 35⟩, rules := [{ kind := .effect, who := "instructional programming", what := "exempt if locally produced by public television stations for schools", quote := "Instructional programming that is locally produced by public" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/A", some 36⟩, rules := [{ kind := .procedure, who := "broadcast station", what := "script in-studio produced news, sports, weather, and entertainment programming", quote := "In-studio produced news, sports, weather, and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/B", some 37⟩, rules := [{ kind := .procedure, who := "broadcast station", what := "script weather information for weather interstitials", quote := "weather information explaining the visual information on the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/C", some 38⟩, rules := [{ kind := .procedure, who := "broadcast station", what := "script pre-produced programming to extent technically feasible", quote := "Pre-produced programming will be scripted" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/D", some 39⟩, rules := [{ kind := .procedure, who := "broadcast station", what := "supplement unscripted live interviews or breaking news with crawls or textual information", quote := "supplement them with crawls, textual information, or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/E", some 40⟩, rules := [{ kind := .duty, who := "broadcast station", what := "provide training to all news staff on scripting for improving ENT", quote := "provide training to all news staff on scripting" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F", some 41⟩, rules := [{ kind := .duty, who := "broadcast station", what := "appoint ENT Coordinator accountable for compliance", quote := "appoint an “ENT Coordinator” accountable for compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/i", some 42⟩, rules := [{ kind := .other, who := "Commission", what := "consider nature and cost of closed captions in economically burdensome determinations", quote := "nature and cost of the closed captions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/ii", some 43⟩, rules := [{ kind := .other, who := "Commission", what := "consider impact on provider or program owner operation", quote := "impact on the operation of the provider" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/iii", some 44⟩, rules := [{ kind := .other, who := "Commission", what := "consider financial resources of provider or program owner", quote := "financial resources of the provider or program owner" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/iv", some 45⟩, rules := [{ kind := .other, who := "Commission", what := "consider type of operations of provider or program owner", quote := "type of operations of the provider or program" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/v", some 46⟩, rules := [{ kind := .right, who := "complainant", what := "file complaint with Commission within 60 days after response deadline", when := "within 60 days", refs := [⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F", some 41⟩], quote := "complainant may file the complaint with the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/v/i", some 47⟩, rules := [{ kind := .other, who := "video programmer", what := "treat production completed close to air time as commercially reasonable exception", quote := "production is completed too close to initial air" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/v/ii", some 48⟩, rules := [{ kind := .other, who := "video programmer", what := "treat late delivered program as commercially reasonable exception", quote := "program is delivered late" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/v/iii", some 49⟩, rules := [{ kind := .other, who := "video programmer", what := "treat technical problems with caption file as commercially reasonable exception", quote := "technical problems with the caption file" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/v/iv", some 50⟩, rules := [{ kind := .other, who := "video programmer", what := "treat last minute network feed changes as commercially reasonable exception", quote := "Last minute changes must be made to later" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/v/v", some 51⟩, rules := [{ kind := .other, who := "video programmer", what := "treat proprietary or confidentiality considerations as commercially reasonable exception", quote := "proprietary or confidentiality considerations, or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/v/vi", some 52⟩, rules := [{ kind := .other, who := "video programmer", what := "treat live-heavy channels using real-time captioning across all content as reasonable", quote := "channels with a high proportion of live or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/vi", some 53⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "consider synchronicity as lag between program origination point audio and caption receipt", quote := "measurement of lag between the spoken word supplied" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/vii", some 54⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "ensure placement of captions avoids obscuring on-screen information and graphics", quote := "avoid obscuring on-screen information and graphics" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/viii", some 55⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "ensure proper screening, training, supervision, and evaluation of captioners", quote := "Ensure proper screening, training, supervision, and evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/ix", some 56⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "ensure infrastructure provides continuous technical and other support", quote := "infrastructure that provides technical and other support" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/x", some 57⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "ensure captioners are qualified for assigned program type and difficulty", quote := "Ensure that captioners are qualified for the type" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/xi", some 58⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "utilize system verifying captioner preparedness and position prior to assignment", quote := "verifies captioners are prepared and in position" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/xii", some 59⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "ensure functional technical systems and failover systems to prevent interruptions", quote := "technical systems are functional and allow for fastest" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/xiii", some 60⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "regularly review discrepancy reports to correct and avoid issues", quote := "Regularly review discrepancy reports in order to correct" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/xiv", some 61⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "respond in timely manner to concerns raised by programmers or viewers", quote := "Respond in a timely manner to concerns raised" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/xv", some 62⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "alert video programmers immediately if technical issue requires their attention", quote := "Alert video programmers immediately if a technical issue" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/xvi", some 63⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "inform video programmers of appropriate use of real-time captioning", quote := "Inform video programmers of appropriate use of real-time" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/xvii", some 64⟩, rules := [{ kind := .procedure, who := "real-time captioning vendor", what := "understand roles and responsibilities of other stakeholders in closed-captioning process", quote := "understand the roles and responsibilities of other stakeholders" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.1», "ii/13/F/l", some 65⟩, rules := [{ kind := .duty, who := "video programmer", what := "submit annual compliance certification to Commission on or before July 1", when := "on or before July 1 annually", quote := "each video programmer shall submit a certification" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
-
-noncomputable def c_s79_100 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.100», "a", some 0⟩, rules := [{ kind := .procedure, who := "FCC", what := "approve incorporation by reference and make material available for inspection", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.100», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.100», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Global Engineering Documents", what := "EIA-708-B incorporated by reference for section 79.102", refs := [⟨UsLaw.Cfr.T47.«s79.102», "", none⟩], quote := "EIA-708-B: “Digital Television (DTV)" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.100», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.100», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.100», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Society of Motion Picture & Television Engineers", what := "SMPTE ST 2052-1:2010 incorporated by reference for sections 79.4 and 79.103", refs := [⟨UsLaw.Cfr.T47.«s79.4», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.103», "", none⟩], quote := "SMPTE ST 2052-1:2010: “Timed Text" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.100», "c/2", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s79_102 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "a/1", some 1⟩, rules := [{ kind := .duty, who := "covered digital television receivers and tuners", what := "comply with the provisions of this section", when := "Effective July 1, 2002", quote := "shall comply with the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "a/2", some 2⟩, rules := [{ kind := .duty, who := "covered DTV converter boxes", what := "pass available analog caption information to attached receiver", when := "Effective July 1, 2002", quote := "shall pass available analog caption information" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "a/3", some 3⟩, rules := [{ kind := .duty, who := "covered digital television receivers and tuners", what := "comply with this section if technically feasible", exc := ["achievable pursuant to § 79.103(b)(3) for screens under 13 inches"], when := "Effective January 1, 2014", quote := "shall comply with the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "b", some 4⟩, rules := [{ kind := .duty, who := "digital television receivers and tuners", what := "be capable of decoding EIA-708-B closed captioning information", refs := [⟨UsLaw.Cfr.T47.«s79.100», "", none⟩], quote := "must be capable of decoding closed" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "c/1", some 6⟩, rules := [{ kind := .duty, who := "decoders", what := "decode and process data for six standard services", quote := "Decoders must be capable of decoding" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "c/2", some 7⟩, rules := [{ kind := .duty, who := "decoders relying on PSIP data", what := "decode Caption Service Directory data and specified block headers", cond := ["characters for corresponding language are supported"], quote := "must be capable of decoding and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/1", some 9⟩, rules := [{ kind := .duty, who := "decoders", what := "support Code Space C0, G0, C1, and G1", quote := "Decoders must support Code Space C0," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/2", some 10⟩, rules := [{ kind := .duty, who := "decoders", what := "support specified characters within code space G2", refs := [⟨UsLaw.Cfr.T47.«s79.102», "d/2/i", some 11⟩, ⟨UsLaw.Cfr.T47.«s79.102», "d/2/ii", some 12⟩, ⟨UsLaw.Cfr.T47.«s79.102», "d/2/iii", some 13⟩, ⟨UsLaw.Cfr.T47.«s79.102», "d/2/iv", some 14⟩, ⟨UsLaw.Cfr.T47.«s79.102», "d/2/v", some 15⟩], quote := "The following characters within code space" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/2/ii", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/2/iii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/2/iv", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/2/v", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/3", some 16⟩, rules := [{ kind := .duty, who := "decoders", what := "make Table 2 substitutions for unsupported G2 characters", quote := "The substitutions in Table 2 are" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "d/4", some 17⟩, rules := [{ kind := .permission, who := "decoders", what := "support code spaces C2, C3, and G3", quote := "Support for code spaces C2, C3," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "e", some 18⟩, rules := [{ kind := .other, who := "decoders and caption providers", what := "coordinate resolutions, limits, and characters per row apply", quote := "Table 3 specifies the screen coordinate" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "e/1", some 19⟩, rules := [{ kind := .duty, who := "decoders", what := "cover safe-title area with minimum grid sizes", quote := "These minimum grid sizes are to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "e/2", some 20⟩, rules := [{ kind := .duty, who := "caption providers and decoders", what := "use maximum coordinates or divide by 5 for minimum", quote := "Caption providers are to use the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "e/3", some 21⟩, rules := [{ kind := .permission, who := "decoders", what := "disregard 16:9 or over-32-character captions on 4:3 instruments", quote := "the caption may be completely disregarded" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "e/4", some 22⟩, rules := [{ kind := .effect, who := "decoders", what := "completely disregard windows larger than safe title area", quote := "then this window will be completely" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/1", some 24⟩, rules := [{ kind := .duty, who := "caption providers and decoders", what := "limit displayed rows and maintain 8-row storage", quote := "Decoders need to display no more" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/2", some 25⟩, rules := [{ kind := .exemption, who := "decoders", what := "display overlapped window if overlapping another window", quote := "the overlapped window need not be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/3", some 26⟩, rules := [{ kind := .duty, who := "decoders", what := "assume all windows have rows and columns locked", quote := "decoders will assume that all windows" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/4", some 27⟩, rules := [{ kind := .duty, who := "decoders", what := "implement word-wrapping as specified if word-wrapping supported", refs := [⟨UsLaw.Cfr.T47.«s79.102», "f/4/i", some 28⟩, ⟨UsLaw.Cfr.T47.«s79.102», "f/4/ii", some 29⟩, ⟨UsLaw.Cfr.T47.«s79.102», "f/4/iii", some 30⟩, ⟨UsLaw.Cfr.T47.«s79.102», "f/4/iv", some 31⟩, ⟨UsLaw.Cfr.T47.«s79.102», "f/4/v", some 32⟩], quote := "If decoders support word-wrapping, it" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/4/i", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/4/ii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/4/iii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/4/iv", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "f/4/v", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "g/1", some 34⟩, rules := [{ kind := .duty, who := "decoders", what := "treat fully justified captions as left justified if full unsupported", quote := "fully justified captions should be treated" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "g/1/i", some 35⟩, rules := [{ kind := .permission, who := "decoders", what := "display text when received or delay until row completion", quote := "decoders may display any portion of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "g/1/ii", some 36⟩, rules := [{ kind := .effect, who := "decoders", what := "clear row or window on receipt of specified characters", quote := "will cause the row to be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "g/2", some 37⟩, rules := [{ kind := .duty, who := "decoders", what := "support LEFT_TO_RIGHT printing at a minimum", quote := "decoders must support LEFT_TO_RIGHT printing." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "g/3", some 38⟩, rules := [{ kind := .duty, who := "decoders", what := "support BOTTOM_TO_TOP scrolling at a minimum", quote := "decoders must support BOTTOM_TO_TOP scrolling." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "g/4", some 39⟩, rules := [{ kind := .duty, who := "decoders", what := "support NTSC recommended practices for scroll rate", quote := "decoders must support the same recommended" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "g/5", some 40⟩, rules := [{ kind := .duty, who := "decoders", what := "support NTSC recommended practices for smooth scrolling", quote := "decoders must support the same recommended" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "g/6", some 41⟩, rules := [{ kind := .duty, who := "decoders", what := "implement snap window display effect at a minimum", quote := "decoders must implement the “snap” window" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "h", some 42⟩, rules := [{ kind := .duty, who := "decoders", what := "implement borderless solid black and borderless transparent windows", quote := "decoders must implement borderless windows with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "i", some 43⟩, rules := [{ kind := .duty, who := "decoders", what := "implement Predefined Window Attribute and Pen Attribute Style 1", quote := "decoders should implement Predefined Window Attribute" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "j/1", some 45⟩, rules := [{ kind := .duty, who := "decoders", what := "support standard, large, small pen sizes and user choices", quote := "Decoders must support the standard, large," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "j/2", some 46⟩, rules := [{ kind := .duty, who := "decoders", what := "implement LARGE pen size within 1/32 safe-title width", quote := "The LARGE pen size should be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1", some 48⟩, rules := [{ kind := .duty, who := "decoders", what := "support eight specified font styles numbered 0 through 7", refs := [⟨UsLaw.Cfr.T47.«s79.102», "k/1/i", some 49⟩, ⟨UsLaw.Cfr.T47.«s79.102», "k/1/ii", some 50⟩, ⟨UsLaw.Cfr.T47.«s79.102», "k/1/iii", some 51⟩, ⟨UsLaw.Cfr.T47.«s79.102», "k/1/iv", some 52⟩, ⟨UsLaw.Cfr.T47.«s79.102», "k/1/v", some 53⟩, ⟨UsLaw.Cfr.T47.«s79.102», "k/1/vi", some 54⟩, ⟨UsLaw.Cfr.T47.«s79.102», "k/1/vii", some 55⟩, ⟨UsLaw.Cfr.T47.«s79.102», "k/1/viii", some 56⟩], quote := "Decoders must support the eight fonts" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1/i", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1/ii", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1/iii", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1/iv", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1/v", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1/vi", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1/vii", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/1/viii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "k/2", some 57⟩, rules := [{ kind := .duty, who := "decoders", what := "allow consumer choice among eight fonts and display selected", quote := "Decoders must include the ability for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "l", some 58⟩, rules := [{ kind := .exemption, who := "decoders", what := "need not implement character offsetting pen attributes", quote := "need not implement the character offsetting" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "m", some 59⟩, rules := [{ kind := .duty, who := "decoders", what := "implement normal, italic, and underline pen styles", amt := "at least 3 pen styles", quote := "must implement normal, italic, and underline" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "n/1", some 61⟩, rules := [{ kind := .duty, who := "decoders", what := "implement transparent, translucent, solid and flashing attributes", amt := "at least 4 attributes", quote := "must implement transparent, translucent, solid and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "n/2", some 62⟩, rules := [{ kind := .duty, who := "decoders", what := "implement eight specified character foreground colors", amt := "at least 8 colors", quote := "must implement the following character foreground" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "n/3", some 63⟩, rules := [{ kind := .permission, who := "caption providers", what := "specify the color/opacity", quote := "Caption providers may specify the color/opacity" },
-        { kind := .duty, who := "decoders", what := "include ability for consumers to choose options", quote := "must include the ability for consumers" },
-        { kind := .duty, who := "decoder", what := "display color/opacity chosen by provider", exc := ["viewer chooses otherwise"], quote := "must display the color/opacity chosen by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "o/1", some 65⟩, rules := [{ kind := .duty, who := "decoders", what := "implement eight specified background colors", amt := "8 colors", quote := "must implement the following background colors" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "o/2", some 66⟩, rules := [{ kind := .duty, who := "decoders", what := "implement transparent, translucent, solid, flashing attributes", quote := "must implement transparent, translucent, solid and" },
-        { kind := .permission, who := "caption providers", what := "specify the color/opacity", quote := "Caption providers may specify the color/opacity" },
-        { kind := .duty, who := "decoders", what := "include ability for consumers to choose options", quote := "must include the ability for consumers" },
-        { kind := .duty, who := "decoder", what := "display color/opacity chosen by provider", exc := ["viewer chooses otherwise"], quote := "must display the color/opacity chosen by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "p", some 67⟩, rules := [{ kind := .duty, who := "decoders", what := "implement separate edge color and type control", quote := "must implement separate edge color and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/1", some 69⟩, rules := [{ kind := .duty, who := "decoders", what := "support the 8 colors listed in Table 6", amt := "at least 8 colors", quote := "must support the 8 colors listed" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/2/i", some 71⟩, rules := [{ kind := .duty, who := "decoder", what := "map received RGB value to listed value", cond := ["decoder supports Minimum Color List", "received value not in list"], refs := [⟨UsLaw.Cfr.T47.«s79.102», "q/2/i/A", some 72⟩, ⟨UsLaw.Cfr.T47.«s79.102», "q/2/i/B", some 73⟩, ⟨UsLaw.Cfr.T47.«s79.102», "q/2/i/C", some 74⟩], quote := "will map the received value to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/2/i/A", some 72⟩, rules := [{ kind := .effect, who := "1 values", what := "changed to 0", quote := "All one (1) values are to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/2/i/B", some 73⟩, rules := [{ kind := .effect, who := "2 values", what := "remain unchanged", quote := "All two (2) values are to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/2/i/C", some 74⟩, rules := [{ kind := .effect, who := "3 values", what := "changed to 2", quote := "All three (3) values are to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/2/ii", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/3", some 76⟩, rules := [{ kind := .other, who := "Table 7", what := "alternative minimum color list table supporting 22 colors", amt := "22 colors", quote := "Table 7 is an alternative minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/3/i", some 77⟩, rules := [{ kind := .duty, who := "decoder", what := "map received RGB value to listed value", cond := ["decoder supports Alternative Minimum Color List", "received value not in list"], refs := [⟨UsLaw.Cfr.T47.«s79.102», "q/3/i/A", some 78⟩, ⟨UsLaw.Cfr.T47.«s79.102», "q/3/i/B", some 79⟩], quote := "will map the received value to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/3/i/A", some 78⟩, rules := [{ kind := .effect, who := "RGB value", what := "map 1 to 0, keep 2, map 3 to 2", cond := ["all elements non-zero and different"], quote := "1 value will be changed to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/3/i/B", some 79⟩, rules := [{ kind := .effect, who := "RGB value", what := "map elements per specified rules", cond := ["elements non-zero with two common elements"], quote := "uncommon element is changed to the common" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "q/3/ii", some 80⟩, rules := [{ kind := .duty, who := "decoders", what := "support full 64 possible RGB combinations", exc := ["decoder supports Table 6 or Table 7"], amt := "64 combinations", refs := [⟨UsLaw.Cfr.T47.«s79.102», "q/1", some 69⟩, ⟨UsLaw.Cfr.T47.«s79.102», "q/3", some 76⟩], quote := "must support the full 64 possible" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "r", some 81⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "r/1", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "r/2", some 83⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "r/2/i", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "r/2/ii", some 85⟩, rules := [{ kind := .exemption, who := "manufacturers", what := "need not implement all pen attributes", quote := "manufacturers need not implement all pen" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "s", some 86⟩, rules := [{ kind := .duty, who := "Service Input Buffers", what := "be at least 128 bytes in size", amt := "at least 128 bytes", quote := "Service Input Buffers must be at" },
-        { kind := .duty, who := "caption providers", what := "keep lower limit in mind when following commands", refs := [⟨UsLaw.Cfr.T47.«s79.102», "s", some 86⟩], quote := "Caption providers must keep this lower" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.102», "t", some 87⟩, rules := [{ kind := .duty, who := "decoders", what := "include option to display provider intended default", quote := "must include an option that permits" },
-        { kind := .duty, who := "decoders", what := "include option allowing viewer chosen settings to remain", quote := "must also include an option that" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 45, some 46, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 61, some 62, some 63, some 65, some 66, some 67, some 69, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87] }
-
-noncomputable def c_s79_103 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "a", some 0⟩, rules := [{ kind := .duty, who := "covered digital apparatus", what := "be equipped with built-in closed caption decoder circuitry or capability", cond := ["technically feasible"], when := "effective January 1, 2014", quote := "must be equipped with built-in closed caption decoder" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "b", some 1⟩, rules := [{ kind := .exemption, who := "display-only monitors", what := "not required to comply with provisions of this section", quote := "not required to comply with the provisions" },
-        { kind := .exemption, who := "professional or commercial equipment", what := "not required to comply with provisions of this section", quote := "not required to comply with the provisions of this section" },
-        { kind := .permission, who := "manufacturers of apparatus under 13 inches", what := "petition Commission for full or partial exemption", refs := [⟨UsLaw.Cfr.T47.«s1.41», "", none⟩], quote := "may petition the Commission for a full" },
-        { kind := .power, who := "Commission", what := "grant exemption or dismiss complaint if requirements not achievable", quote := "which the Commission may grant upon" },
-        { kind := .right, who := "manufacturers of apparatus under 13 inches", what := "assert apparatus is exempt in response to complaint", quote := "may assert that such apparatus is fully" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii", some 2⟩, rules := [{ kind := .procedure, who := "petitioner or respondent", what := "support petition or response with evidence showing not achievable", quote := "must support a petition for exemption" },
-        { kind := .definition, who := "achievable", what := "with reasonable effort or expense", quote := "“achievable” means with reasonable effort or expense" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/A", some 3⟩, rules := [{ kind := .effect, who := "Commission", what := "consider nature and cost of needed steps", scope := "determining whether requirements are not achievable", quote := "The nature and cost of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/B", some 4⟩, rules := [{ kind := .effect, who := "Commission", what := "consider technical and economic impact on operation", scope := "determining whether requirements are not achievable", quote := "The technical and economic impact on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/C", some 5⟩, rules := [{ kind := .effect, who := "Commission", what := "consider type of operations of manufacturer or provider", scope := "determining whether requirements are not achievable", quote := "The type of operations of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D", some 6⟩, rules := [{ kind := .permission, who := "manufacturers of apparatus", what := "petition Commission for full or partial waiver", quote := "may petition the Commission for a full" },
-        { kind := .power, who := "Commission", what := "grant full or partial waiver of captioning requirements", quote := "which the Commission may grant, upon" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/i", some 7⟩, rules := [{ kind := .effect, who := "apparatus", what := "qualifies for full or partial waiver consideration", cond := ["primarily designed for activities other than video"], quote := "apparatus is primarily designed for activities" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/ii", some 8⟩, rules := [{ kind := .effect, who := "apparatus", what := "qualifies for full or partial waiver consideration", cond := ["essential utility derived from other purposes"], quote := "essential utility is derived from other" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c", some 9⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "implement specified captioning functionality", quote := "shall implement the following captioning functionality" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/1", some 10⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "implement caption display windows and pop-on, roll-up, paint-on modes", quote := "shall implement captioning such that the caption" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/2", some 11⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "display 64 colors and allow user override with 8 colors", quote := "shall implement captioning such that characters may" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/3", some 12⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "allow users to select opaque or semi-transparent opacity", quote := "shall implement captioning such that users are" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/4", some 13⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "allow users to vary text size from 50% to 200%", quote := "shall implement captioning such that users are provided" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/5", some 14⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "provide eight fonts and allow user assignment of defaults", refs := [⟨UsLaw.Cfr.T47.«s79.102», "k", some 47⟩], quote := "shall implement captioning such that fonts are" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/6", some 15⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "provide 64 background colors, 8-color override, and opacities", quote := "shall implement captioning such that the caption background" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/7", some 16⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "display and allow user selection of character edge attributes", quote := "shall implement captioning such that character edge" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/8", some 17⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "provide 64 window colors, 8-color override, and opacities", quote := "shall implement captioning such that the caption window" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/9", some 18⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "allow selection of additional language tracks and easy reader", quote := "must implement the ability to select between" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/10", some 19⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "provide preview of settings and retain settings as default", quote := "must provide the ability for the user" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/c/11", some 20⟩, rules := [{ kind := .effect, who := "apparatus implementing SMPTE ST 2052-1:2010", what := "deemed in compliance with paragraph (c)", refs := [⟨UsLaw.Cfr.T47.«s79.100», "", none⟩], quote := "shall be deemed in compliance with paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/d", some 21⟩, rules := [{ kind := .duty, who := "covered apparatus video outputs", what := "convey information necessary to render display of closed captions", quote := "All video outputs of covered apparatus shall" },
-        { kind := .duty, who := "manufacturers and MVPDs", what := "ensure consumers can readily access closed captioning display settings", cond := ["technically feasible", "achievable if screen under 13 inches"], exc := ["third-party, pre-installed applications"], quote := "must ensure that consumers are able to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/d/1", some 22⟩, rules := [{ kind := .procedure, who := "Commission", what := "require compliance with proximity, discoverability, previewability, consistency factors", quote := "the Commission will require compliance with the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/d/2", some 23⟩, rules := [{ kind := .duty, who := "devices using next generation operating systems", what := "comply with paragraph (e)", when := "deployed after August 17, 2026", quote := "Compliance with this paragraph (e) is required" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.103», "ii/D/d/3", some 24⟩, rules := [{ kind := .exemption, who := "apparatus manufactured before August 17, 2026", what := "no restrictions on importing, shipping, or sale under paragraph (e)", quote := "This paragraph (e) places no restrictions on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s79_104 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.104», "a", some 0⟩, rules := [{ kind := .duty, who := "recording apparatus", what := "comply with provisions of this section", cond := ["achievable as defined in § 79.103(b)(3)"], when := "effective January 1, 2014", quote := "must comply with the provisions of this" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.104», "b", some 1⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "enable rendering or pass through of activatable closed captions", quote := "must enable the rendering or the pass" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.104», "c", some 2⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "comply with interconnection mechanism requirements", quote := "must comply with the interconnection mechanism requirements" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s79_105 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "a", some 0⟩, rules := [{ kind := .duty, who := "covered video apparatus", what := "decode and make available secondary audio stream", cond := ["technically feasible", "achievable if screen under 13 inches"], when := "effective May 26, 2015", quote := "must have the capability to decode and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "apparatus", what := "facilitate transmission and delivery of audio description", refs := [⟨UsLaw.Cfr.T47.«s79.3», "", none⟩], quote := "The transmission and delivery of audio" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "a/2", some 2⟩, rules := [{ kind := .purpose, who := "apparatus", what := "facilitate accessible emergency information", refs := [⟨UsLaw.Cfr.T47.«s79.2», "", none⟩], quote := "Emergency information (as that term is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "b", some 3⟩, rules := [{ kind := .exemption, who := "display-only monitors", what := "not required to comply with provisions of this section", quote := "not required to comply with the provisions" },
-        { kind := .exemption, who := "professional or commercial equipment", what := "not required to comply with provisions of this section", quote := "not required to comply with the provisions of this section" },
-        { kind := .permission, who := "manufacturers of apparatus under 13 inches", what := "petition Commission for full or partial exemption", refs := [⟨UsLaw.Cfr.T47.«s1.41», "", none⟩], quote := "may petition the Commission for a full" },
-        { kind := .power, who := "Commission", what := "grant exemption or dismiss complaint if requirements not achievable", quote := "which the Commission may grant upon" },
-        { kind := .right, who := "manufacturers of apparatus under 13 inches", what := "assert apparatus is exempt in response to complaint", quote := "may assert that such apparatus is fully" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii", some 4⟩, rules := [{ kind := .procedure, who := "petitioner or respondent", what := "support petition or response with evidence showing not achievable", quote := "must support a petition for exemption or" },
-        { kind := .definition, who := "achievable", what := "with reasonable effort or expense", quote := "“achievable” means with reasonable effort or expense" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii/A", some 5⟩, rules := [{ kind := .effect, who := "Commission", what := "consider nature and cost of needed steps", scope := "determining whether requirements are not achievable", quote := "The nature and cost of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii/B", some 6⟩, rules := [{ kind := .effect, who := "Commission", what := "consider technical and economic impact on operation", scope := "determining whether requirements are not achievable", quote := "The technical and economic impact on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii/C", some 7⟩, rules := [{ kind := .effect, who := "Commission", what := "consider type of operations of manufacturer or provider", scope := "determining whether requirements are not achievable", quote := "The type of operations of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii/D", some 8⟩, rules := [{ kind := .permission, who := "manufacturers of apparatus", what := "petition Commission for full or partial waiver", quote := "may petition the Commission for a full" },
-        { kind := .power, who := "Commission", what := "grant full or partial waiver of section requirements", quote := "which the Commission may grant upon a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii/D/i", some 9⟩, rules := [{ kind := .effect, who := "apparatus", what := "qualifies for waiver consideration", cond := ["primarily designed for activities other than video"], quote := "apparatus is primarily designed for activities" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii/D/ii", some 10⟩, rules := [{ kind := .effect, who := "apparatus", what := "qualifies for waiver consideration", cond := ["essential utility derived from other purposes"], quote := "essential utility is derived from other" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii/D/c", some 11⟩, rules := [{ kind := .duty, who := "covered apparatus", what := "use interconnection mechanisms that make available secondary audio stream", quote := "shall use interconnection mechanisms that make available" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.105», "ii/D/d", some 12⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "provide simple mechanism for activating audible emergency secondary audio", when := "beginning December 20, 2016", quote := "must provide a simple and easy to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s79_106 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.106», "a", some 0⟩, rules := [{ kind := .duty, who := "recording apparatus", what := "comply with provisions of this section", cond := ["achievable as defined in § 79.105(b)(3)"], when := "effective May 26, 2015", quote := "must comply with the provisions of this" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.106», "b", some 1⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "enable presentation or pass through of secondary audio stream", refs := [⟨UsLaw.Cfr.T47.«s79.2», "", none⟩], quote := "must enable the presentation or the pass" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.106», "c", some 2⟩, rules := [{ kind := .duty, who := "apparatus subject to section", what := "comply with interconnection mechanism requirements", quote := "must comply with the interconnection mechanism requirements" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s79_107 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer of digital apparatus", what := "ensure apparatus built-in functions are accessible to blind or visually impaired", cond := ["achievable as defined in § 79.107(c)(2)"], exc := ["apparatus are navigation devices under § 76.1200"], refs := [⟨UsLaw.Cfr.T47.«s79.107», "a/4", some 7⟩, ⟨UsLaw.Cfr.T47.«s79.107», "c/2", some 28⟩, ⟨UsLaw.Cfr.T47.«s76.1200», "", none⟩], quote := "must ensure that digital apparatus be designed" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "accompany functions with audio output for on-screen menus or indicators", cond := ["on-screen text menus or visual indicators used"], refs := [⟨UsLaw.Cfr.T47.«s79.107», "a/4", some 7⟩], quote := "must ensure that those functions are accompanied" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "provide at least one mode not requiring user vision", exc := ["functions accessed through on-screen menus or visual indicators"], refs := [⟨UsLaw.Cfr.T47.«s79.107», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4", some 7⟩], quote := "provide at least one mode that does not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "provide mode for visual acuity 20/70-20/200 without audio", exc := ["functions accessed through on-screen menus or visual indicators"], refs := [⟨UsLaw.Cfr.T47.«s79.107», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4", some 7⟩], quote := "provide at least one mode that permits" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "provide at least one mode not requiring color perception", exc := ["functions accessed through on-screen menus or visual indicators"], refs := [⟨UsLaw.Cfr.T47.«s79.107», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4", some 7⟩], quote := "provide at least one mode that does not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4", some 7⟩, rules := [{ kind := .definition, who := "appropriate built-in apparatus functions", what := "functions used for receiving, playing back, or displaying video programming", refs := [⟨UsLaw.Cfr.T47.«s79.107», "a/4/i", some 8⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/ii", some 9⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/iii", some 10⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/iv", some 11⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/v", some 12⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/vi", some 13⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/vii", some 14⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/viii", some 15⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/ix", some 16⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/x", some 17⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/4/xi", some 18⟩], quote := "Appropriate built-in apparatus functions are those functions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/vi", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/vii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/viii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/ix", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/x", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/4/xi", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "a/5", some 19⟩, rules := [{ kind := .definition, who := "usable", what := "disabled individuals have access to full functionality info and documentation", quote := "term “usable” shall mean that individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "b", some 20⟩, rules := [{ kind := .procedure, who := "digital apparatus manufacturers", what := "comply with section requirements", when := "by December 20, 2016; by December 20, 2021 for listed apparatus", refs := [⟨UsLaw.Cfr.T47.«s79.107», "b/1", some 21⟩, ⟨UsLaw.Cfr.T47.«s79.107», "b/2", some 22⟩, ⟨UsLaw.Cfr.T47.«s79.107», "b/3", some 23⟩], quote := "Compliance with the requirements of this section" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "b/1", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "b/2", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "b/3", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "c/1", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "c/1/i", some 26⟩, rules := [{ kind := .permission, who := "manufacturers of digital apparatus", what := "file petition seeking determination compliance is not achievable", refs := [⟨UsLaw.Cfr.T47.«s1.41», "", none⟩], quote := "May file a petition seeking a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "c/1/ii", some 27⟩, rules := [{ kind := .permission, who := "manufacturers of digital apparatus", what := "raise defense that compliance was not achievable", quote := "May raise as a defense to a complaint" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "c/2", some 28⟩, rules := [{ kind := .duty, who := "petitioner or respondent", what := "support petition or defense with sufficient evidence compliance not achievable", refs := [⟨UsLaw.Cfr.T47.«s79.107», "c/1/i", some 26⟩, ⟨UsLaw.Cfr.T47.«s79.107», "c/1/ii", some 27⟩, ⟨UsLaw.Usc.T47.«s617», "g", some 20⟩], quote := "must support a petition filed pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "c/2/i", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "c/2/ii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "c/2/iii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "c/2/iv", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/1", some 34⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "ensure access to provided customer information and documentation", cond := ["achievable"], refs := [⟨UsLaw.Cfr.T47.«s79.107», "d/1/i", some 35⟩, ⟨UsLaw.Cfr.T47.«s79.107», "d/1/ii", some 36⟩, ⟨UsLaw.Cfr.T47.«s79.107», "d/1/iii", some 37⟩], quote := "shall ensure access to information and documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/1/i", some 35⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "provide accessibility and compatibility feature description upon request without charge", cond := ["achievable"], quote := "Providing a description of the accessibility" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/1/ii", some 36⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "provide end-user product documentation in alternate formats upon request without charge", cond := ["achievable"], quote := "Providing end-user product documentation in alternate formats" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/1/iii", some 37⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "ensure usable customer and technical support in call/service centers without charge", cond := ["achievable"], quote := "Ensuring usable customer support and technical support" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/2", some 38⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "include contact method for obtaining required information in product information", refs := [⟨UsLaw.Cfr.T47.«s79.107», "d/1", some 34⟩], quote := "shall include in general product information the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/3", some 39⟩, rules := [{ kind := .duty, who := "manufacturers of digital apparatus", what := "consider specified accessibility topics in training programs", refs := [⟨UsLaw.Cfr.T47.«s79.107», "d/3/i", some 40⟩, ⟨UsLaw.Cfr.T47.«s79.107», "d/3/ii", some 41⟩, ⟨UsLaw.Cfr.T47.«s79.107», "d/3/iii", some 42⟩, ⟨UsLaw.Cfr.T47.«s79.107», "d/3/iv", some 43⟩, ⟨UsLaw.Cfr.T47.«s79.107», "d/3/v", some 44⟩], quote := "shall consider the following topics" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/3/i", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/3/ii", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/3/iii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/3/iv", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "d/3/v", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.107», "e", some 45⟩, rules := [{ kind := .duty, who := "digital apparatus manufacturers", what := "provide accessible website notices and contact info regarding accessible apparatus", quote := "must notify consumers that digital apparatus with" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45] }
-
-noncomputable def c_s79_108 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.108»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/1", some 1⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "ensure on-screen text menus and guides are audibly accessible in real-time", cond := ["achievable as defined in c/2"], refs := [⟨UsLaw.Cfr.T47.«s79.108», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s79.108», "c/2", some 33⟩, ⟨UsLaw.Cfr.T47.«s76.1200», "", none⟩], quote := "must ensure that the on-screen text" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2", some 2⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "make specified menu and guide functions audibly accessible", cond := ["accessed through on-screen text menus", "achievable as defined in c/2"], refs := [⟨UsLaw.Cfr.T47.«s79.108», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2/vi", some 8⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2/vii", some 9⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2/viii", some 10⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2/ix", some 11⟩, ⟨UsLaw.Cfr.T47.«s79.108», "c/2", some 33⟩], quote := "must be made audibly accessible by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "Channel/Program Selection", what := "function allowing user to select channels and programs", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "Display Channel/Program Information", what := "function allowing user to display channel or program information", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/iii", some 5⟩, rules := [{ kind := .definition, who := "Configuration—Setup", what := "function allowing user to access and change configuration or setup options", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/iv", some 6⟩, rules := [{ kind := .definition, who := "Configuration—CC Control", what := "function allowing user to enable or disable display of closed captioning", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/v", some 7⟩, rules := [{ kind := .definition, who := "Configuration—CC Options", what := "function allowing user to modify display of closed caption data", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/vi", some 8⟩, rules := [{ kind := .definition, who := "Configuration—audio description control", what := "function allowing user to enable or disable output of audio description", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/vii", some 9⟩, rules := [{ kind := .definition, who := "Display Configuration Info", what := "function allowing user to display current configuration of user preferences", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/viii", some 10⟩, rules := [{ kind := .definition, who := "Playback Functions", what := "function allowing user to control playback functions", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/2/ix", some 11⟩, rules := [{ kind := .definition, who := "Input Selection", what := "function allowing user to select preferred input source", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/3", some 12⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "ensure power, volume, and mute functions are accessible", refs := [⟨UsLaw.Cfr.T47.«s79.108», "a/3/i", some 13⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/3/ii", some 14⟩, ⟨UsLaw.Cfr.T47.«s79.107», "a/3", some 3⟩], quote := "must ensure that the following functions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/3/i", some 13⟩, rules := [{ kind := .definition, who := "Power On/Off", what := "function allowing user to turn device on or off", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/3/ii", some 14⟩, rules := [{ kind := .definition, who := "Volume Adjust and Mute", what := "function allowing user to adjust volume and mute or un-mute", quote := "Function that allows the user to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/4", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/4/i", some 16⟩, rules := [{ kind := .effect, who := "software manufacturer", what := "requirements of section apply to software manufacturer for software features", refs := [⟨UsLaw.Cfr.T47.«s79.108», "", none⟩], quote := "requirements set forth in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/4/ii", some 17⟩, rules := [{ kind := .effect, who := "hardware manufacturer", what := "requirements of section apply to hardware manufacturer for hardware features", refs := [⟨UsLaw.Cfr.T47.«s79.108», "", none⟩], quote := "requirements set forth in this section" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/5", some 18⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "permit accessible device requests via general means and without greater burden", quote := "must permit a requesting blind or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/6", some 19⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "provide accessible navigation device within reasonable comparable time", quote := "must provide an accessible navigation device" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/7", some 20⟩, rules := [{ kind := .permission, who := "navigation device manufacturers and MVPDs", what := "comply with accessibility requirements through separate equipment, software, or solution", refs := [⟨UsLaw.Cfr.T47.«s79.108», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s79.108», "a/3", some 12⟩], quote := "may comply with the requirements of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/7/i", some 21⟩, rules := [{ kind := .duty, who := "entity using separate solution", what := "ensure separate solution achieves accessibility for all required functions", refs := [⟨UsLaw.Cfr.T47.«s79.108», "", none⟩], quote := "Ensure that any software, peripheral device," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/7/ii", some 22⟩, rules := [{ kind := .duty, who := "entity using separate solution", what := "provide solution in manner not more burdensome than general device provision", quote := "Provide any software, peripheral device, equipment," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/7/iii", some 23⟩, rules := [{ kind := .duty, who := "entity using separate solution", what := "provide solution at no additional charge", quote := "Provide any software, peripheral device, equipment," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/7/iv", some 24⟩, rules := [{ kind := .duty, who := "entity using separate solution", what := "provide solution within comparable reasonable time", quote := "Provide any software, peripheral device, equipment," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "a/8", some 25⟩, rules := [{ kind := .effect, who := "navigation device manufacturers and MVPDs", what := "compliance responsibility limited to devices provided to requesting blind or visually-impaired individuals", refs := [⟨UsLaw.Cfr.T47.«s79.108», "", none⟩], quote := "shall only be responsible for compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "b", some 26⟩, rules := [{ kind := .procedure, who := "covered entities", what := "comply with requirements of section", when := "no later than December 20, 2016; or December 20, 2018 for specified MVPDs", refs := [⟨UsLaw.Cfr.T47.«s79.108», "b/1", some 27⟩, ⟨UsLaw.Cfr.T47.«s79.108», "b/2", some 28⟩], quote := "Compliance with the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "b/1", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "b/2", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "c/1", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "c/1/i", some 31⟩, rules := [{ kind := .permission, who := "MVPDs and manufacturers", what := "file petition under § 1.41 seeking determination compliance is not achievable", refs := [⟨UsLaw.Cfr.T47.«s1.41», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.108», "", none⟩], quote := "May file a petition seeking a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "c/1/ii", some 32⟩, rules := [{ kind := .permission, who := "MVPDs and manufacturers", what := "raise defense in enforcement action that compliance was not achievable", refs := [⟨UsLaw.Cfr.T47.«s79.108», "", none⟩], quote := "May raise as a defense to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "c/2", some 33⟩, rules := [{ kind := .duty, who := "petitioner or respondent", what := "support petition or defense with sufficient evidence compliance is not achievable", refs := [⟨UsLaw.Cfr.T47.«s79.108», "c/1", some 30⟩, ⟨UsLaw.Cfr.T47.«s79.108», "c/2/i", some 34⟩, ⟨UsLaw.Cfr.T47.«s79.108», "c/2/ii", some 35⟩, ⟨UsLaw.Cfr.T47.«s79.108», "c/2/iii", some 36⟩, ⟨UsLaw.Cfr.T47.«s79.108», "c/2/iv", some 37⟩, ⟨UsLaw.Usc.T47.«s617», "g", some 20⟩], quote := "must support a petition filed pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "c/2/i", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "c/2/ii", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "c/2/iii", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "c/2/iv", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "d/1", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "d/1/i", some 40⟩, rules := [{ kind := .duty, who := "covered MVPDs", what := "inform consumers clearly about accessible device availability during inquiries", quote := "must clearly and conspicuously inform consumers" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "d/1/ii", some 41⟩, rules := [{ kind := .duty, who := "covered MVPDs", what := "provide prominent notice on accessible official website about accessible devices", refs := [⟨UsLaw.Cfr.T47.«s79.108», "", none⟩], quote := "must provide notice on their official" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "d/2", some 42⟩, rules := [{ kind := .duty, who := "navigation device manufacturers", what := "provide prominent notice on accessible official website about accessible devices", refs := [⟨UsLaw.Cfr.T47.«s79.108», "", none⟩], quote := "must provide notice on its official" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "e", some 43⟩, rules := [{ kind := .permission, who := "covered entities", what := "require verification of eligibility only when providing sophisticated equipment below public price", refs := [⟨UsLaw.Usc.T47.«s338», "i/4/A", some 60⟩], quote := "may only require consumer verification of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/1", some 45⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "ensure access to customer information and documentation, if achievable", cond := ["achievable"], refs := [⟨UsLaw.Cfr.T47.«s79.108», "f/1/i", some 46⟩, ⟨UsLaw.Cfr.T47.«s79.108», "f/1/ii", some 47⟩, ⟨UsLaw.Cfr.T47.«s79.108», "f/1/iii", some 48⟩], quote := "shall ensure access to information and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/1/i", some 46⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "provide accessibility and compatibility feature descriptions upon request at no charge", quote := "Providing a description of the accessibility" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/1/ii", some 47⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "provide end-user product documentation in alternate formats upon request without charge", quote := "Providing end-user product documentation in alternate" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/1/iii", some 48⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "ensure usable customer support and technical support at no additional charge", quote := "Ensuring usable customer support and technical" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/2", some 49⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "include contact method for obtaining documentation in general product information", refs := [⟨UsLaw.Cfr.T47.«s79.108», "f/1", some 45⟩], quote := "shall include in general product information" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/3", some 50⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "consider specified accessibility topics in training programs", refs := [⟨UsLaw.Cfr.T47.«s79.108», "f/3/i", some 51⟩, ⟨UsLaw.Cfr.T47.«s79.108», "f/3/ii", some 52⟩, ⟨UsLaw.Cfr.T47.«s79.108», "f/3/iii", some 53⟩, ⟨UsLaw.Cfr.T47.«s79.108», "f/3/iv", some 54⟩, ⟨UsLaw.Cfr.T47.«s79.108», "f/3/v", some 55⟩], quote := "shall consider the following topics" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/3/i", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/3/ii", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/3/iii", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/3/iv", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/3/v", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.108», "f/4", some 56⟩, rules := [{ kind := .effect, who := "consumer request under Section 205", what := "request for accessible device constitutes request for accessibility descriptions and documentation", quote := "this also constitutes a request for" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41, some 42, some 43, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
-
-noncomputable def c_s79_109 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "digital apparatus manufacturers", what := "ensure closed captioning can be activated by mechanism comparable to button", refs := [⟨UsLaw.Cfr.T47.«s76.1200», "", none⟩], quote := "must ensure that closed captioning can" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "digital apparatus manufacturers", what := "ensure audio description can be activated by mechanism comparable to button", refs := [⟨UsLaw.Cfr.T47.«s76.1200», "", none⟩], quote := "must ensure that audio description can" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.109», "b", some 3⟩, rules := [{ kind := .duty, who := "navigation device manufacturers and MVPDs", what := "ensure built-in closed captioning is activatable via mechanism comparable to button", refs := [⟨UsLaw.Cfr.T47.«s76.1200», "", none⟩], quote := "must ensure that closed captioning can" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.109», "c", some 4⟩, rules := [{ kind := .procedure, who := "covered entities", what := "comply with requirements of this section", when := "no later than December 20, 2016; or December 20, 2018 for small MVPDs", refs := [⟨UsLaw.Cfr.T47.«s79.109», "", none⟩], quote := "Compliance with the requirements of this" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s79_110 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a", some 0⟩, rules := [{ kind := .procedure, who := "complainant", what := "file complaints concerning violations of § 79.107, § 79.108, or § 79.109 per section", refs := [⟨UsLaw.Cfr.T47.«s79.107», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.108», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.109», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/3", some 11⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/4", some 12⟩], quote := "Complaints concerning an alleged violation of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "complainant", what := "file complaint with Commission or covered entity within 60 days", when := "within 60 days after problem", refs := [⟨UsLaw.Cfr.T47.«s79.107», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.108», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.109», "", none⟩], quote := "Complaints must be filed with the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2", some 2⟩, rules := [{ kind := .other, who := "complaint", what := "include specified complainant, entity, apparatus, and factual information", refs := [⟨UsLaw.Cfr.T47.«s79.110», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/2/vi", some 8⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/2/vii", some 9⟩, ⟨UsLaw.Cfr.T47.«s79.110», "a/2/viii", some 10⟩], quote := "A complaint should include the following" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2/vii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/2/viii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/3", some 11⟩, rules := [{ kind := .duty, who := "covered entity", what := "respond in writing to Commission and complainant within 30 days", when := "within 30 days after receipt", quote := "must respond in writing to the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/4", some 12⟩, rules := [{ kind := .duty, who := "covered entity", what := "respond in writing to complainant within 30 days of receipt", when := "within 30 days after receipt", refs := [⟨UsLaw.Cfr.T47.«s79.110», "a/2", some 2⟩], quote := "must respond in writing to the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/5", some 13⟩, rules := [{ kind := .duty, who := "covered entity", what := "file records and documentation proving compliance or explaining and remediating noncompliance", quote := "must file with the Commission sufficient" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/6", some 14⟩, rules := [{ kind := .duty, who := "party receiving Commission request", what := "provide requested additional information in specified manner and time", quote := "must provide the requested information in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "a/7", some 15⟩, rules := [{ kind := .power, who := "Commission", what := "employ sanctions and remedies under Communications Act of 1934 for violations", refs := [⟨UsLaw.Cfr.T47.«s79.107», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.108», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.109», "", none⟩], quote := "may employ the full range of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.110», "b", some 16⟩, rules := [{ kind := .duty, who := "covered entity", what := "make available and update accessibility complaint contact info within 10 days", when := "within 10 business days of change", quote := "must make contact information available for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s79_2 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "definitions in §§ 79.1 and 79.3 apply", refs := [⟨UsLaw.Cfr.T47.«s79.1», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.3», "", none⟩], quote := "definitions in §§ 79.1 and 79.3" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Emergency information", what := "information about current emergency intended to protect life, health, safety, property", quote := "Information, about a current emergency" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b/1", some 4⟩, rules := [{ kind := .duty, who := "Video programming distributors", what := "make audio emergency information accessible using closed captioning or visual presentation", refs := [⟨UsLaw.Cfr.T47.«s79.1», "", none⟩, ⟨UsLaw.Cfr.T47.«s79.2», "a", some 0⟩], quote := "must make emergency information, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "Video programming distributors and video programming providers", what := "make visual emergency information during newscast accessible to blind or visually impaired", refs := [⟨UsLaw.Cfr.T47.«s79.2», "a", some 0⟩], quote := "must be made accessible to individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "Video programming distributors and video programming providers", what := "accompany visual emergency info outside newscasts with aural tone and secondary audio", refs := [⟨UsLaw.Cfr.T47.«s79.2», "b/6", some 11⟩], quote := "must be accompanied with an aural tone" },
-        { kind := .duty, who := "Video programming distributors and video programming providers", what := "precede aurally provided emergency information by aural tone and convey twice in full", quote := "must be preceded by an aural tone" },
-        { kind := .duty, who := "Video programming distributors and video programming providers", what := "make TTS emergency information intelligible and use correct pronunciation", quote := "must be intelligible and must use" },
-        { kind := .duty, who := "video programming distributor or provider creating content", what := "provide aural representation on secondary audio stream accompanied by aural tone", quote := "responsible for providing an aural representation" },
-        { kind := .duty, who := "Video programming distributors", what := "ensure aural representation of emergency information gets passed through to consumers", quote := "responsible for ensuring that the aural representation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b/3", some 8⟩, rules := [{ kind := .effect, who := "this rule", what := "applies to emergency information primarily intended for distribution to emergency area", quote := "applies to emergency information primarily intended" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b/4", some 9⟩, rules := [{ kind := .duty, who := "Video programming distributors", what := "ensure emergency information and closed captioning do not block each other", quote := "must ensure that emergency information does" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b/5", some 10⟩, rules := [{ kind := .duty, who := "Video programming distributors and video programming providers", what := "ensure aural emergency info supersedes all other secondary audio programming", refs := [⟨UsLaw.Cfr.T47.«s79.2», "b/2/ii", some 7⟩], quote := "must ensure that aural emergency information" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "b/6", some 11⟩, rules := [{ kind := .duty, who := "multichannel video programming distributors", what := "ensure applications or plug-ins pass through aural emergency information on secondary audio", when := "beginning July 10, 2017", quote := "must ensure that any application or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.2», "c", some 12⟩, rules := [{ kind := .permission, who := "person", what := "may transmit complaint alleging violation to Consumer and Governmental Affairs Bureau", quote := "may be transmitted to the Consumer" },
-        { kind := .procedure, who := "Commission", what := "notify video programming distributor or provider of complaint", quote := "will notify the video programming distributor" },
-        { kind := .duty, who := "distributor or provider", what := "reply to complaint within 30 days", quote := "distributor or the provider will reply" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s79_3 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Designated Market Areas (DMAs)", what := "unique county-based geographic areas designated by The Nielsen Company", quote := "Unique, county-based geographic areas designated" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Video programming provider", what := "any video programming distributor or entity providing programming to residential households", quote := "Any video programming distributor and any" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Audio description/video description", what := "insertion of narrated descriptions of key visual elements into natural dialogue pauses", quote := "The insertion of audio narrated descriptions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Video programming", what := "programming comparable to television broadcast station, excluding consumer-generated media", quote := "Programming provided by, or generally considered" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Video programming distributor", what := "FCC-licensed television broadcast station, MVPD, or residential video programming distributor", quote := "Any television broadcast station licensed by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Prime time", what := "8 to 11 p.m. Monday-Saturday and 7 to 11 p.m. Sunday local time", quote := "The period from 8 to 11" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Live or near-live programming", what := "programming performed simultaneously or recorded at most 24 hours prior to transmission", quote := "Programming performed either simultaneously with, or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Children's Programming", what := "television programming directed at children 16 years of age and under", quote := "Television programming directed at children 16" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "b/1", some 10⟩, rules := [{ kind := .duty, who := "Commercial television broadcast stations", what := "provide specified quarterly hours of audio description per programming stream", refs := [⟨UsLaw.Cfr.T47.«s79.3», "a/1", some 1⟩], quote := "must provide 50 hours of audio" },
-        { kind := .duty, who := "unaffiliated station becoming affiliated", what := "begin compliance within three months after affiliation agreement is finalized", quote := "must begin compliance with these requirements" },
-        { kind := .effect, who := "this paragraph", what := "extends to specified next 10 largest DMAs each January 1 through 2035", refs := [⟨UsLaw.Cfr.T47.«s79.3», "a/1", some 1⟩], quote := "requirements of this paragraph (b)(1) shall" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "b/3", some 12⟩, rules := [{ kind := .duty, who := "Television broadcast stations affiliated with network", what := "pass through audio description when provided by network and station technically capable", exc := ["using technology for conflicting programming purpose"], quote := "must pass through audio description when" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "b/4", some 13⟩, rules := [{ kind := .duty, who := "MVPD systems serving at least 50,000 subscribers", what := "provide quarterly audio description hours on top five national nonbroadcast networks", refs := [⟨UsLaw.Cfr.T47.«s79.3», "a/6", some 6⟩, ⟨UsLaw.Cfr.T47.«s79.3», "a/7", some 7⟩, ⟨UsLaw.Cfr.T47.«s79.3», "a/8", some 8⟩], quote := "must provide 50 hours of audio" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "b/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "b/5/i", some 15⟩, rules := [{ kind := .duty, who := "MVPD systems of any size", what := "pass through broadcast station audio description when provided and technically capable", exc := ["using technology for conflicting programming purpose"], quote := "Must pass through audio description on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "b/5/ii", some 16⟩, rules := [{ kind := .duty, who := "MVPD systems of any size", what := "pass through nonbroadcast network audio description when provided and technically capable", exc := ["using technology for conflicting programming purpose"], quote := "Must pass through audio description on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "c/1", some 18⟩, rules := [{ kind := .procedure, who := "Commission", what := "calculate compliance on per channel and per stream calendar quarter basis", quote := "will calculate compliance on a per" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "c/2", some 19⟩, rules := [{ kind := .permission, who := "broadcaster or MVPD", what := "may count aired program with audio description at most twice per channel", quote := "may count each program it airs" },
-        { kind := .permission, who := "broadcaster or MVPD", what := "may count second airing in same or one subsequent quarter", quote := "may count the second airing in" },
-        { kind := .duty, who := "broadcaster", what := "count only programs on primary stream, or secondary stream carrying top network", quote := "may only count programs aired on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "c/3", some 20⟩, rules := [{ kind := .duty, who := "commercial television broadcast station", what := "include audio description with all subsequent airings of that program", exc := ["using technology for conflicting programming purpose"], refs := [⟨UsLaw.Cfr.T47.«s79.3», "b/1", some 10⟩], quote := "required to include audio description with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "c/4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "c/4/i", some 22⟩, rules := [{ kind := .duty, who := "MVPD", what := "include audio description with all subsequent airings on that broadcast station", exc := ["using technology for conflicting programming purpose"], refs := [⟨UsLaw.Cfr.T47.«s79.3», "b/4", some 13⟩], quote := "required to include audio description with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "c/4/ii", some 23⟩, rules := [{ kind := .duty, who := "MVPD", what := "include audio description with all subsequent airings on that nonbroadcast network", exc := ["using technology for conflicting programming purpose"], refs := [⟨UsLaw.Cfr.T47.«s79.3», "b/4", some 13⟩], quote := "required to include audio description with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "c/5", some 24⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider showings that lack of audio description was de minimis and reasonable", quote := "will consider showings that any lack" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/1", some 26⟩, rules := [{ kind := .permission, who := "video programming provider", what := "may petition Commission for exemption based on economic burden", quote := "may petition the Commission for a" },
-        { kind := .power, who := "Commission", what := "may grant economic burden exemption", quote := "which the Commission may grant upon" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/2", some 27⟩, rules := [{ kind := .duty, who := "petitioner", what := "support exemption petition with sufficient evidence of economic burden", quote := "must support a petition for exemption" },
-        { kind := .definition, who := "economically burdensome", what := "imposing significant difficulty or expense", quote := "imposing significant difficulty or expense" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/2/i", some 28⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider nature and cost of audio description", refs := [⟨UsLaw.Cfr.T47.«s79.3», "d/2", some 27⟩], quote := "The nature and cost of providing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/2/ii", some 29⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider impact on video programming provider operation", refs := [⟨UsLaw.Cfr.T47.«s79.3», "d/2", some 27⟩], quote := "The impact on the operation of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/2/iii", some 30⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider financial resources of video programming provider", refs := [⟨UsLaw.Cfr.T47.«s79.3», "d/2", some 27⟩], quote := "The financial resources of the video" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/2/iv", some 31⟩, rules := [{ kind := .procedure, who := "Commission", what := "consider type of operations of video programming provider", refs := [⟨UsLaw.Cfr.T47.«s79.3», "d/2", some 27⟩], quote := "The type of operations of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/3", some 32⟩, rules := [{ kind := .duty, who := "petitioner", what := "describe relevant factors and available substitutes for audio description", refs := [⟨UsLaw.Cfr.T47.«s79.3», "d/2", some 27⟩], quote := "must describe any other factors it" },
-        { kind := .procedure, who := "Commission", what := "evaluate economic burden with regard to individual outlet", quote := "will evaluate economic burden with regard" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/4", some 33⟩, rules := [{ kind := .duty, who := "petitioner", what := "file original and two copies of petition and pleadings per § 0.401(a)", refs := [⟨UsLaw.Cfr.T47.«s0.401», "a", some 0⟩], quote := "must file an original and two" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/5", some 34⟩, rules := [{ kind := .procedure, who := "Commission", what := "place petition on public notice", quote := "will place the petition on public" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/6", some 35⟩, rules := [{ kind := .permission, who := "interested person", what := "may file comments or oppositions within 30 days of public notice", quote := "may file comments or oppositions to" },
-        { kind := .permission, who := "petitioner", what := "may reply within 20 days of close of comment period", quote := "may reply to any comments or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/7", some 36⟩, rules := [{ kind := .duty, who := "Persons filing comments or oppositions", what := "serve petitioner with copies and include certification of service", quote := "must serve the petitioner with copies" },
-        { kind := .duty, who := "Parties filing replies", what := "serve commenting or opposing party with copies and include certification", quote := "must serve the commenting or opposing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/8", some 37⟩, rules := [{ kind := .power, who := "Commission", what := "lengthen or shorten comment periods and waive or establish procedural requirements", quote := "may lengthen or shorten any comment" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/9", some 38⟩, rules := [{ kind := .duty, who := "Persons filing petitions and responsive pleadings", what := "include detailed full showing supported by affidavit of facts or considerations", quote := "must include a detailed, full showing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/10", some 39⟩, rules := [{ kind := .power, who := "Commission", what := "deny or approve, in whole or in part, economic burden exemption petition", quote := "may deny or approve, in whole" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "d/11", some 40⟩, rules := [{ kind := .effect, who := "video programming subject to request", what := "considered exempt from audio description requirements during pendency of determination", quote := "will consider the video programming subject" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/1", some 42⟩, rules := [{ kind := .permission, who := "complainant", what := "may file audio description complaint with Consumer and Governmental Affairs Bureau", refs := [⟨UsLaw.Cfr.T47.«s0.401», "a", some 0⟩], quote := "may file a complaint concerning an" },
-        { kind := .duty, who := "complainant", what := "include specified names, addresses, statement of facts, relief, format, and certification", refs := [⟨UsLaw.Cfr.T47.«s79.3», "e/1/i", some 43⟩, ⟨UsLaw.Cfr.T47.«s79.3», "e/1/ii", some 44⟩, ⟨UsLaw.Cfr.T47.«s79.3», "e/1/iii", some 45⟩, ⟨UsLaw.Cfr.T47.«s79.3», "e/1/iv", some 46⟩, ⟨UsLaw.Cfr.T47.«s79.3», "e/1/v", some 47⟩, ⟨UsLaw.Cfr.T47.«s79.3», "e/1/vi", some 48⟩], quote := "A complaint must include" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/1/i", some 43⟩, rules := [{ kind := .duty, who := "complainant", what := "include complainant name and address in complaint", refs := [⟨UsLaw.Cfr.T47.«s79.3», "e/1", some 42⟩], quote := "The name and address of the complainant" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/1/ii", some 44⟩, rules := [{ kind := .duty, who := "complainant", what := "include target station or MVPD info in complaint", refs := [⟨UsLaw.Cfr.T47.«s79.3», "e/1", some 42⟩], quote := "The name and address of the broadcast" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/1/iii", some 45⟩, rules := [{ kind := .duty, who := "complainant", what := "include statement of facts showing rule violation in complaint", refs := [⟨UsLaw.Cfr.T47.«s79.3», "e/1", some 42⟩], quote := "A statement of facts sufficient to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/1/iv", some 46⟩, rules := [{ kind := .duty, who := "complainant", what := "include specific relief or satisfaction sought in complaint", refs := [⟨UsLaw.Cfr.T47.«s79.3», "e/1", some 42⟩], quote := "The specific relief or satisfaction sought" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/1/v", some 47⟩, rules := [{ kind := .duty, who := "complainant", what := "include preferred format or response method in complaint", refs := [⟨UsLaw.Cfr.T47.«s79.3», "e/1", some 42⟩], quote := "The complainant's preferred format or method" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/1/vi", some 48⟩, rules := [{ kind := .duty, who := "complainant", what := "include good faith dispute resolution certification in complaint", refs := [⟨UsLaw.Cfr.T47.«s79.3», "e/1", some 42⟩], quote := "A certification that the complainant attempted" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/2", some 49⟩, rules := [{ kind := .procedure, who := "Commission", what := "promptly forward compliant complaints to video programming distributor involved", quote := "will promptly forward complaints satisfying the" },
-        { kind := .duty, who := "video programming distributor", what := "respond to complaint within specified time, generally 30 days, including certification", quote := "must respond to the complaint within" },
-        { kind := .power, who := "Commission", what := "authorize staff to shorten or lengthen response time in particular cases", quote := "may authorize Commission staff either to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/3", some 50⟩, rules := [{ kind := .procedure, who := "Commission", what := "review information and request additional information from parties when needed", quote := "will review all relevant information provided" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/3/i", some 51⟩, rules := [{ kind := .permission, who := "Commission", what := "may rely on certifications from programming suppliers to demonstrate compliance", quote := "may rely on certifications from programming" },
-        { kind := .exemption, who := "video programming distributor", what := "not responsible where program source falsely certifies compliance without distributor's knowledge", quote := "will not hold the video programming" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "e/3/ii", some 52⟩, rules := [{ kind := .penalty, who := "Commission", what := "may impose penalties on video programming distributor for violating audio description requirements", quote := "may impose penalties, including a requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.3», "f", some 53⟩, rules := [{ kind := .prohibition, who := "person", what := "private right of action to enforce audio description requirements is prohibited", quote := "Nothing in this section shall be" },
-        { kind := .power, who := "Commission", what := "has exclusive jurisdiction over complaints under this section", quote := "shall have exclusive jurisdiction with respect" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53] }
-
-noncomputable def c_s79_4 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s79.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Video programming", what := "programming comparable to broadcast television programming, excluding consumer-generated media", quote := "Programming provided by, or generally considered" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Full-length video programming", what := "television video programming distributed almost entirely via Internet protocol", quote := "Video programming that appears on television" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Video programming distributor or video programming provider", what := "entity making video programming available to end users via Internet protocol", quote := "Any person or entity that makes" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/4/i", some 5⟩, rules := [{ kind := .definition, who := "Video programming owner", what := "entity licensing video programming for IP distribution to end users", quote := "Licenses the video programming to a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/4/ii", some 6⟩, rules := [{ kind := .definition, who := "Video programming owner", what := "entity distributing and holding right to license IP video programming", quote := "Acts as the video programming distributor" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/5", some 7⟩, rules := [{ kind := .definition, who := "Internet protocol", what := "includes Transmission Control Protocol and successor IP protocols or technologies", quote := "Includes Transmission Control Protocol and a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/6", some 8⟩, rules := [{ kind := .definition, who := "Closed captioning", what := "visual display of audio portion under technical specifications in part", quote := "The visual display of the audio" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/7", some 9⟩, rules := [{ kind := .definition, who := "Live programming", what := "video programming shown on television substantially simultaneously with performance", quote := "Video programming that is shown on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/8", some 10⟩, rules := [{ kind := .definition, who := "Near-live programming", what := "video programming recorded less than 24 hours before first airing", quote := "Video programming that is performed and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/9", some 11⟩, rules := [{ kind := .definition, who := "Prerecorded programming", what := "video programming that is not live or near-live", refs := [⟨UsLaw.Cfr.T47.«s79.4», "a/7", some 9⟩, ⟨UsLaw.Cfr.T47.«s79.4», "a/8", some 10⟩], quote := "Video programming that is not “live”" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/10", some 12⟩, rules := [{ kind := .definition, who := "Edited for Internet distribution", what := "video programming television version substantially edited prior to Internet distribution", quote := "Video programming for which the television" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/11", some 13⟩, rules := [{ kind := .definition, who := "Consumer-generated media", what := "content created and made available by consumers to online services", quote := "Content created and made available by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/12", some 14⟩, rules := [{ kind := .definition, who := "Video clips", what := "excerpts of full-length video programming", refs := [⟨UsLaw.Cfr.T47.«s79.4», "a/2", some 2⟩], quote := "Excerpts of full-length video programming." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/13", some 15⟩, rules := [{ kind := .definition, who := "Outtakes", what := "content not used in television-edited video programming", quote := "Content that is not used in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "a/14", some 16⟩, rules := [{ kind := .definition, who := "Nonexempt programming", what := "video programming not exempted under paragraph (d)", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii/B/ii", some 37⟩], quote := "Video programming that is not exempted" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/1", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/1/i", some 19⟩, rules := [{ kind := .duty, who := "video programming distributor or provider", what := "provide closed captions for nonexempt prerecorded unedited full-length programming", cond := ["published or exhibited on television with captions", "on or after September 30, 2012"], exc := ["subject to paragraph (b)(1)(iv)"], refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/1/iv", some 22⟩], quote := "September 30, 2012, for all" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/1/ii", some 20⟩, rules := [{ kind := .duty, who := "video programming distributor or provider", what := "provide closed captions for nonexempt live and near-live programming", cond := ["published or exhibited on television with captions", "on or after March 30, 2013"], exc := ["subject to paragraph (b)(1)(iv)"], refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/1/iv", some 22⟩], quote := "March 30, 2013, for all" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/1/iii", some 21⟩, rules := [{ kind := .duty, who := "video programming distributor or provider", what := "provide closed captions for nonexempt prerecorded edited full-length programming", cond := ["published or exhibited on television with captions", "on or after September 30, 2013"], exc := ["subject to paragraph (b)(1)(iv)"], refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/1/iv", some 22⟩], quote := "September 30, 2013, for all" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/1/iv", some 22⟩, rules := [{ kind := .duty, who := "video programming distributor or provider", what := "caption library programming within specified days after shown on television", refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/1", some 18⟩], quote := "All programming that is already in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/2", some 23⟩, rules := [{ kind := .duty, who := "video programming distributor or provider", what := "provide closed captions for nonexempt video clips posted on site/application", exc := ["clip added to library before television broadcast"], refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/2/i", some 24⟩], quote := "All nonexempt video clips delivered using" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/2/i", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/2/i/A", some 25⟩, rules := [{ kind := .effect, who := "video programming distributor or provider", what := "deadline applies for single excerpt clips with same TV audio/video", when := "January 1, 2016", refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/2", some 23⟩], quote := "January 1, 2016, where the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/2/i/B", some 26⟩, rules := [{ kind := .effect, who := "video programming distributor or provider", what := "deadline applies for single file containing multiple clips", when := "January 1, 2017", refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/2", some 23⟩], quote := "January 1, 2017, where a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/2/i/C", some 27⟩, rules := [{ kind := .effect, who := "video programming distributor or provider", what := "deadline applies for video clips of live and near-live programming", when := "July 1, 2017", refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/2", some 23⟩], quote := "July 1, 2017, for video" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "b/2/ii", some 28⟩, rules := [{ kind := .duty, who := "video programming distributor or provider", what := "provide captions within 12 hours for live, 8 for near-live", refs := [⟨UsLaw.Cfr.T47.«s79.4», "b/2", some 23⟩], quote := "Closed captions must be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "c", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "c/i", some 30⟩, rules := [{ kind := .duty, who := "video programming owner", what := "send files with captions of at least television quality", refs := [⟨UsLaw.Cfr.T47.«s79.100», "", none⟩], quote := "Send program files to video programming" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "c/ii", some 31⟩, rules := [{ kind := .duty, who := "video programming owner", what := "agree with distributors/providers upon mechanism to inform about caption requirements", refs := [⟨UsLaw.Cfr.T47.«s79.4», "c", some 29⟩], quote := "With each video programming distributor and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "i", some 32⟩, rules := [{ kind := .duty, who := "video programming distributor or provider", what := "enable rendering or pass through of required captions at received quality", quote := "Enable the rendering or pass through" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii", some 33⟩, rules := [{ kind := .duty, who := "video programming distributor or provider", what := "agree upon notification mechanism and make good faith effort to identify", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii/A", some 34⟩, ⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩], quote := "With each video programming owner from" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii/A", some 34⟩, rules := [{ kind := .effect, who := "video programming distributor or provider", what := "allows good faith reliance on owner certification that captioning not required", cond := ["certification includes clear explanation why captioning unneeded"], refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii", some 33⟩, ⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩], quote := "The certification includes a clear and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩, rules := [{ kind := .effect, who := "video programming distributor or provider", what := "allows reliance on owner certification if able to produce to Commission", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii", some 33⟩, ⟨UsLaw.Cfr.T47.«s79.4», "ii/A", some 34⟩], quote := "The video programming distributor or provider" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii/B/i", some 36⟩, rules := [{ kind := .procedure, who := "petitioner", what := "Commission considers nature and cost of closed captions", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩], quote := "The nature and cost of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii/B/ii", some 37⟩, rules := [{ kind := .procedure, who := "petitioner", what := "Commission considers operational impact on video programming provider or owner", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩], quote := "The impact on the operation of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii/B/iii", some 38⟩, rules := [{ kind := .procedure, who := "petitioner", what := "Commission considers financial resources of video programming provider or owner", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩], quote := "The financial resources of the video" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii/B/iv", some 39⟩, rules := [{ kind := .procedure, who := "petitioner", what := "Commission considers type of operations of provider or owner", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩], quote := "The type of operations of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii/B/v", some 40⟩, rules := [{ kind := .procedure, who := "complainant", what := "complaint should include specific relief or satisfaction sought", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩], quote := "The specific relief or satisfaction sought" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s79.4», "ii/B/vi", some 41⟩, rules := [{ kind := .procedure, who := "complainant", what := "complaint should include preferred response format or method", refs := [⟨UsLaw.Cfr.T47.«s79.4», "ii/B", some 35⟩], quote := "The complainant's preferred format or method" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s80_100 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.100», "", none⟩, rules := [{ kind := .duty, who := "stations employing telegraphy", what := "use Morse code specified in Telegraph Regulations", quote := "must be the Morse code specified" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s76.53», "", none⟩, rules := [{ kind := .procedure, who := "person identifying market boundaries", what := "use listed reference points or community main post office geographic coordinates", refs := [⟨UsLaw.Cfr.T47.«s76.5», "", none⟩], quote := "reference points shall be used to identify" }] }],
     worded := [none] }
 
-noncomputable def c_s80_101 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.101», "", none⟩, rules := [{ kind := .effect, who := "telephony stations", what := "section applies to all stations using telephony", exc := ["otherwise specified"], quote := "applicable to all stations using" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.101», "a", some 0⟩, rules := [{ kind := .prohibition, who := "station licensees", what := "must not cause harmful interference", quote := "must not cause harmful interference" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.101», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "operator", what := "must not interfere with transmissions in progress", quote := "must not interfere with transmissions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.101», "a/2", some 2⟩, rules := [{ kind := .duty, who := "testing station", what := "announce call sign followed by word test", quote := "must be announced on the radio-channel" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.101», "a/3", some 3⟩, rules := [{ kind := .duty, who := "operator", what := "suspend test for 30 seconds upon wait response", cond := ["any station responds wait"], amt := "30 seconds", quote := "test must be suspended for" },
-        { kind := .duty, who := "operator", what := "repeat call sign and word test and listen", cond := ["suspended for 30 seconds"], quote := "then repeat the call sign" },
-        { kind := .duty, who := "operator", what := "use non-conflicting counts and end with call sign", cond := ["continuing the test"], quote := "must use counts or phrases" },
-        { kind := .prohibition, who := "testing station", what := "must not emit test signals exceeding ten seconds", amt := "10 seconds", quote := "must not exceed ten seconds" },
-        { kind := .prohibition, who := "testing station", what := "must not repeat test until one minute elapses", amt := "1 minute", quote := "must not be repeated until" },
-        { kind := .duty, who := "testing station", what := "maintain minimum five minutes between tests", amt := "5 minutes", scope := "2182 kHz or 156.800 MHz", quote := "must be a minimum of five minutes" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.101», "b", some 4⟩, rules := [{ kind := .duty, who := "testing station", what := "confine transmitter testing to single frequency working channels", quote := "must be confined to single frequency" },
-        { kind := .permission, who := "testing station", what := "use 2182 kHz and 156.800 MHz for signal reports", cond := ["signal reports are necessary"], scope := "2182 kHz or 156.800 MHz", quote := "may be used to contact ship" },
-        { kind := .permission, who := "vessels with MF/HF radios", what := "conduct short tests on 4125 kHz", scope := "4125 kHz", quote := "Short tests on 4125 kHz are permitted" },
-        { kind := .permission, who := "testing station", what := "contact US Coast Guard stations for tests", cond := ["authorized personnel or check requested", "test identified as FCC or technical"], scope := "2182 kHz or 156.800 MHz", quote := "may be contacted on 2182 kHz" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.101», "c", some 5⟩, rules := [{ kind := .prohibition, who := "survival craft transmitter", what := "must not test within actuating range of alarm receivers", quote := "must not be made within actuating range" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s80_102 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "", none⟩, rules := [{ kind := .effect, who := "telephony stations", what := "section applies to stations using telephony under part 80", quote := "applies to all stations using telephony" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "a", some 0⟩, rules := [{ kind := .duty, who := "stations", what := "give call sign in English", exc := ["paragraphs d or e apply"], refs := [⟨UsLaw.Cfr.T47.«s80.102», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s80.102», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.102», "d", some 5⟩, ⟨UsLaw.Cfr.T47.«s80.102», "e", some 6⟩], quote := "stations must give the call sign" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "a/1", some 1⟩, rules := [{ kind := .duty, who := "stations", what := "identify at beginning and end of each communication", quote := "beginning and end of each communication" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "a/2", some 2⟩, rules := [{ kind := .duty, who := "stations", what := "identify at 15 minute intervals during sustained transmission", when := "transmission sustained over 15 minutes", amt := "15 minutes", quote := "At 15 minute intervals when" },
-        { kind := .permission, who := "stations", what := "defer identification until completion of communications", cond := ["exchanging public correspondence with ship or aircraft"], quote := "identification may be deferred until" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "b", some 3⟩, rules := [{ kind := .permission, who := "private coast stations at drawbridges", what := "identify by name of bridge in lieu of call sign", scope := "156.650 MHz", quote := "may identify by use of the name" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "c", some 4⟩, rules := [{ kind := .permission, who := "ship stations", what := "identify by ship name on VHF bridge-to-bridge channels", quote := "may be identified by the name" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "d", some 5⟩, rules := [{ kind := .permission, who := "ship stations", what := "identify by ship name or as directed", cond := ["operating in VTS or agency waterway"], quote := "may be identified by the name" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "e", some 6⟩, rules := [{ kind := .exemption, who := "INMARSAT voice traffic stations", what := "need not identify periodically during communication", quote := "not necessary for these stations to identify" },
-        { kind := .duty, who := "DSC terrestrial radiotelephone parties", what := "identify by name, call sign or MMSI every 15 minutes", amt := "15 minutes", quote := "must identify themselves by ship name" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.102», "f", some 7⟩, rules := [{ kind := .exemption, who := "geographic VHF public coast stations", what := "exempt from station identification under section", quote := "are not required to provide station identification" },
-        { kind := .permission, who := "site-based VHF public coast stations", what := "identify by approximate location or served area", cond := ["only station or no conflict"], quote := "may identify by means of the approximate" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s80_103 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.103», "a", some 0⟩, rules := [{ kind := .procedure, who := "DSC equipment users", what := "follow operating procedures in ITU-R M.541-9 and subpart W", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "are as contained in ITU-R M.541-9" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.103», "b", some 1⟩, rules := [{ kind := .duty, who := "coast and ship stations", what := "use assigned MMSI when using DSC techniques", quote := "must use maritime mobile service identities" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.103», "c", some 2⟩, rules := [{ kind := .duty, who := "designated coast stations", what := "acknowledge DSC distress and safety calls per ITU-R M.541-9", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "acknowledgment must be in accordance with" },
-        { kind := .duty, who := "nondesignated coast stations", what := "follow ship station guidance in ITU-R M.541-9", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "must follow the guidance provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.103», "d", some 3⟩, rules := [{ kind := .permission, who := "single entity", what := "conduct group calls to commonly controlled vessels", quote := "Group calls to vessels under the common" },
-        { kind := .procedure, who := "single entity", what := "form group call identity by leading zero and trailing deletion", quote := "group call identity may be created" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s80_104 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.104», "", none⟩, rules := [{ kind := .effect, who := "maritime radar transmitters", what := "section applies to transmitters except radar beacon stations", exc := ["radar beacon stations"], quote := "applies to all maritime radar transmitters" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.104», "a", some 0⟩, rules := [{ kind := .prohibition, who := "radar transmitters", what := "must not transmit station identification", quote := "must not transmit station identification" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.104», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s80_105 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.105», "", none⟩, rules := [{ kind := .duty, who := "coast and marine-utility stations", what := "acknowledge and receive all directed calls", quote := "must acknowledge and receive all calls" },
-        { kind := .permission, who := "coast and marine-utility stations", what := "transmit safety communication to any ship or aircraft", quote := "permitted to transmit safety communication" },
-        { kind := .permission, who := "VHF and AMTS public coast stations", what := "provide fixed or hybrid services co-primary with mobile", scope := "156-162 MHz, 216-220 MHz", quote := "may provide fixed or hybrid services" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_106 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.106»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.106», "a", some 0⟩, rules := [{ kind := .duty, who := "public coast stations", what := "exchange radio communications with any ship or aircraft at sea", quote := "must exchange radio communications with any" },
-        { kind := .duty, who := "ship and aircraft stations at sea", what := "exchange radio communications with other vessels or public coast stations", quote := "must exchange radio communications with any other" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.106», "b", some 1⟩, rules := [{ kind := .duty, who := "public coast stations", what := "acknowledge and receive directed communications from mobile stations", quote := "must acknowledge and receive all communications" },
-        { kind := .duty, who := "public coast stations", what := "transmit delivered communications directed to in-range mobile stations per tariffs", quote := "transmit all communications delivered to it" },
-        { kind := .prohibition, who := "public coast stations", what := "discrimination in service is prohibited", quote := "Discrimination in service is prohibited." }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_107 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.107»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.107», "", none⟩, rules := [{ kind := .permission, who := "private coast and marine-utility stations", what := "transmit messages for ship business, operations, and aircraft safety", quote := "authorized to transmit messages necessary" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_109 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.109», "", none⟩, rules := [{ kind := .permission, who := "public coast stations", what := "transmit group calls and mariner benefit info to plural mobile stations", quote := "may be transmitted by a public" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_111 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "", none⟩, rules := [{ kind := .effect, who := "coast telephony stations", what := "section applies to coast stations using telephony under part 80", quote := "applies to all coast stations using" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "a/1", some 1⟩, rules := [{ kind := .duty, who := "coast stations", what := "call particular stations intended", exc := ["transmitting general distress, urgency, or safety call"], quote := "must call the particular station(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "a/2", some 2⟩, rules := [{ kind := .duty, who := "coast stations", what := "call ship stations by voice", exc := ["known alternative contact means exist"], quote := "must call ship stations by voice" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "a/3", some 3⟩, rules := [{ kind := .permission, who := "coast stations", what := "be authorized emission for selective calling on working frequencies", quote := "may be authorized emission for selective" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "coast stations", what := "must not call particular station over one minute per instance", amt := "1 minute", quote := "must not continue for more than" },
-        { kind := .prohibition, who := "coast stations", what := "must not recall non-replying station for two minutes", amt := "2 minutes", quote := "must not again be called for" },
-        { kind := .duty, who := "coast stations", what := "cease calling for fifteen minutes after three unanswered attempts", amt := "15 minutes", quote := "calling must cease for fifteen minutes" },
-        { kind := .permission, who := "coast stations", what := "repeat call after three minutes if no harmful interference", amt := "3 minutes", quote := "call may be repeated after three" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "coast stations", what := "must not contact ship calling another coast station until call fails", quote := "must not attempt to communicate with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "a/6", some 6⟩, rules := [{ kind := .duty, who := "coast stations", what := "initiate calls on available common working frequency", cond := ["working frequency exists and ship maintains simultaneous watch"], quote := "Calls to establish communication must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "b", some 7⟩, rules := [{ kind := .duty, who := "coast stations", what := "minimize transmissions and limit exchanges to one minute", amt := "1 minute", scope := "2182 kHz or 156.800 MHz", quote := "exchange of communications must not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "c", some 8⟩, rules := [{ kind := .duty, who := "coast stations", what := "change to authorized working channel after call and reply", scope := "2182 kHz or 156.800 MHz", quote := "coast stations must change to an" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.111», "d", some 9⟩, rules := [{ kind := .permission, who := "coast stations", what := "transmit busy signal while receiving transmission from ship station", refs := [⟨UsLaw.Cfr.T47.«s80.74», "", none⟩], quote := "may transmit a “busy” signal whenever" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s80_114 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.114», "a", some 0⟩, rules := [{ kind := .duty, who := "master", what := "maintain ultimate control and enforce compliance with Radio Regulations", quote := "must at all times be under" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.114», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_115 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.115», "a", some 0⟩, rules := [{ kind := .permission, who := "ship station licensee", what := "operate associated ship units under ship station authorization", quote := "Associated ship units may be operated" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.115», "a/1", some 1⟩, rules := [{ kind := .duty, who := "associated ship units", what := "operate only on safety, calling, or appropriate VHF frequencies", scope := "156.800 MHz, 156.525 MHz, VHF", quote := "must only be operated on the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.115», "a/2", some 2⟩, rules := [{ kind := .duty, who := "associated ship units", what := "communicate only with associated ship station or units", exc := ["safety purposes"], quote := "must only be used to communicate" },
-        { kind := .duty, who := "associated ship units", what := "restrict shore use to adjacent waterway for ship needs", quote := "may be used from shore only" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.115», "a/3", some 3⟩, rules := [{ kind := .duty, who := "associated ship units", what := "equip to transmit on designated calling and intership frequencies", scope := "156.800 MHz or 156.525 MHz", quote := "must be equipped to transmit on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.115», "a/4", some 4⟩, rules := [{ kind := .duty, who := "associated ship units", what := "call on designated frequencies unless intership prearranged", scope := "156.800 MHz or 156.525 MHz", quote := "Calling must occur on the frequency" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.115», "a/5", some 5⟩, rules := [{ kind := .duty, who := "associated ship units", what := "limit transmitter power to one watt", amt := "1 W", quote := "Power is limited to one watt." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.115», "a/6", some 6⟩, rules := [{ kind := .duty, who := "associated ship units", what := "identify by associated ship call sign and unit designator", quote := "must be identified by the call" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.115», "b", some 7⟩, rules := [{ kind := .permission, who := "State or local government vehicles towing rescue vessels", what := "operate on maritime mobile frequencies as associated ship units", amt := "25 W", refs := [⟨UsLaw.Cfr.T47.«s80.115», "a", some 0⟩], quote := "are authorized to operate on maritime" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s80_116 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "a/1", some 1⟩, rules := [{ kind := .permission, who := "ship stations", what := "use 2182 kHz for calling and replying to coast stations", scope := "2182 kHz", quote := "frequency 2182 kHz for calling" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "a/2", some 2⟩, rules := [{ kind := .permission, who := "ship and marine utility stations", what := "use 156.800 MHz for calling and replying to shore stations", scope := "156.800 MHz", quote := "frequency 156.800 MHz for calling" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "b/1", some 4⟩, rules := [{ kind := .duty, who := "ship stations", what := "establish contact on 2182 kHz before using intership working frequencies", exc := ["safety expedited", "or simultaneous watch maintained"], scope := "2003, 2142, 2638, 2738, 2830 kHz", quote := "must first establish communications with other" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "b/2", some 5⟩, rules := [{ kind := .duty, who := "ship and marine utility stations", what := "use 156.800 MHz for call and reply before working frequencies", exc := ["safety expedited", "or simultaneous watch maintained"], scope := "156.800 MHz", quote := "frequency 156.800 MHz must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "c", some 6⟩, rules := [{ kind := .duty, who := "ship stations", what := "change to authorized working frequency after call and reply", scope := "2182 kHz or 156.800 MHz", quote := "stations on board ship must change" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "d", some 7⟩, rules := [{ kind := .prohibition, who := "ship stations", what := "must not call particular station over 30 seconds per instance", exc := ["emergency involving safety"], amt := "30 seconds", quote := "must not continue for more than" },
-        { kind := .prohibition, who := "ship stations", what := "must not recall non-replying station within 2 minutes", exc := ["emergency involving safety"], amt := "2 minutes", quote := "must not again be called until" },
-        { kind := .duty, who := "ship stations", what := "cease calling for 15 minutes after three unanswered attempts", exc := ["emergency involving safety", "or 3-minute pause non-interference"], amt := "15 minutes", quote := "calling must cease and must not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "e", some 8⟩, rules := [{ kind := .prohibition, who := "ship and private coast stations", what := "must not exceed 3 minutes per exchange on specified frequencies", amt := "3 minutes", scope := "2003, 2142, 2638, 2738, 2830 kHz", quote := "must not exceed 3 minutes after" },
-        { kind := .prohibition, who := "ship and private coast stations", what := "must not reuse specified frequencies between same stations for 10 minutes", amt := "10 minutes", scope := "2003, 2142, 2638, 2738, 2830 kHz", quote := "must not again use 2003, 2142" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "f", some 9⟩, rules := [{ kind := .duty, who := "stations", what := "minimize transmissions on 2182 kHz and 156.800 MHz", scope := "2182 kHz and 156.800 MHz", quote := "transmissions on 2182 kHz and 156.800" },
-        { kind := .prohibition, who := "stations", what := "must not transmit on 156.800 MHz for over 1 minute", amt := "1 minute", scope := "156.800 MHz", quote := "transmissions on 156.800 MHz must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.116», "g", some 10⟩, rules := [{ kind := .duty, who := "stations", what := "limit commercial communications to minimum practicable transmission time", scope := "156-162 MHz", quote := "exchange of commercial communication must be" },
-        { kind := .duty, who := "ship stations", what := "comply with shore station instructions during non-distress communications", quote := "must comply with instructions given by" }] }],
-    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s80_121 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public coast stations", what := "transmit preamble in prescribed format when circuit is operable", exc := ["direct connection employed"], refs := [⟨UsLaw.Cfr.T47.«s80.121», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.121», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T47.«s80.121», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T47.«s80.121», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T47.«s80.121», "a/1/v", some 6⟩, ⟨UsLaw.Cfr.T47.«s80.121», "a/1/vi", some 7⟩, ⟨UsLaw.Cfr.T47.«s80.121», "a/1/vii", some 8⟩, ⟨UsLaw.Cfr.T47.«s80.121», "a/5", some 12⟩], quote := "message preamble must be transmitted in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/1/iv", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/1/v", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/1/vi", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/1/vii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/2", some 9⟩, rules := [{ kind := .duty, who := "public coast stations", what := "transmit address, text, and signature as received", exc := ["direct connection employed"], refs := [⟨UsLaw.Cfr.T47.«s80.121», "a/5", some 12⟩], quote := "address, text and signature must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/3", some 10⟩, rules := [{ kind := .duty, who := "public coast stations", what := "routinely repeat service indications and mixed groups after COL signal", exc := ["direct connection employed"], refs := [⟨UsLaw.Cfr.T47.«s80.121», "a/5", some 12⟩], quote := "coast station must, following the signal" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/4", some 11⟩, rules := [{ kind := .duty, who := "public coast stations", what := "give routine repetition at end of each page over 50 words", exc := ["direct connection employed"], amt := "50 words", refs := [⟨UsLaw.Cfr.T47.«s80.121», "a/5", some 12⟩], quote := "routine repetition must be given at" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/6", some 13⟩, rules := [{ kind := .duty, who := "public coast stations", what := "format NB-DP calls to ships using selective numbers", quote := "coast station must use the ship" },
-        { kind := .duty, who := "public coast stations", what := "cease calling for fifteen minutes after three unanswered attempts", amt := "15 minutes", quote := "calling must cease and must not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "a/7", some 14⟩, rules := [{ kind := .permission, who := "public coast stations", what := "use class A1A emission on mark frequency for identification", cond := ["radio station license reflects authority", "no harmful interference caused"], scope := "4000 kHz to 27500 kHz", quote := "may use class A1A emission on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "b/1", some 16⟩, rules := [{ kind := .duty, who := "public coast stations using telegraphy", what := "maintain continuous watch for ship calls during working hours", quote := "must maintain a continuous watch during" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "b/2", some 17⟩, rules := [{ kind := .duty, who := "public coast stations using telegraphy", what := "employ receivers meeting frequency, time, stability, sensitivity, distortion specifications", amt := "5 seconds, 50 Hz, 2 uV, 5 percent", quote := "must employ receivers which are capable" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.121», "c", some 18⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18] }
-
-noncomputable def c_s80_122 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.122», "", none⟩, rules := [{ kind := .definition, who := "Facsimile operations", what := "form of telegraphy for transmission and receipt of fixed images", quote := "Facsimile operations are a form of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.122», "a", some 0⟩, rules := [{ kind := .effect, who := "public coast stations", what := "eligible to use facsimile and data techniques with ship stations", quote := "eligible to use facsimile and data" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.122», "b/1", some 2⟩, rules := [{ kind := .effect, who := "2000-27500 kHz shared frequencies", what := "assignable to public coast stations for facsimile with ship stations", scope := "2000-27500 kHz", quote := "assignable to public coast stations for" },
-        { kind := .effect, who := "156-162 MHz and 216-220 MHz public coast frequencies", what := "available for facsimile and data communications", scope := "156-162 MHz, 216-220 MHz", quote := "also available for facsimile and data" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.122», "b/2", some 3⟩, rules := [{ kind := .effect, who := "facsimile and data equipment", what := "subject to applicable provisions of subpart E", quote := "subject to the applicable provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.122», "b/3", some 4⟩, rules := [{ kind := .duty, who := "stations using voice on facsimile frequencies", what := "limit voice use to setup and confirmation of receipt", scope := "2000-27500 kHz", quote := "voice on frequencies authorized for facsimile" }] }],
-    worded := [none, some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s80_123 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.123», "", none⟩, rules := [{ kind := .permission, who := "marine VHF and AMTS public coast stations", what := "provide service to stations on land per specified conditions", refs := [⟨UsLaw.Cfr.T47.«s80.123», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s80.123», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s80.123», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.123», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s80.123», "e", some 4⟩, ⟨UsLaw.Cfr.T47.«s80.123», "f", some 5⟩, ⟨UsLaw.Cfr.T47.«s80.123», "g", some 6⟩], quote := "may provide service to stations on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.123», "a", some 0⟩, rules := [{ kind := .duty, who := "public coast station licensees", what := "provide letter authorizing operation to each associated land station", quote := "must provide each associated land station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.123», "b", some 1⟩, rules := [{ kind := .duty, who := "public coast stations serving land stations", what := "afford priority to marine-originating communications", quote := "must afford priority to marine-originating communications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.123», "c", some 2⟩, rules := [{ kind := .duty, who := "land stations", what := "identify by coast station call sign plus unit identifier", quote := "Land station identification shall consist of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.123», "d", some 3⟩, rules := [{ kind := .duty, who := "land stations", what := "use equipment certified under part 22, 80, or 90", quote := "must be certified for use under" },
-        { kind := .duty, who := "land stations", what := "operate only on public correspondence channels authorized for coast station", quote := "must operate only on the public" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.123», "e", some 4⟩, rules := [{ kind := .duty, who := "land stations", what := "comply with ship station power limits and 6.1m antenna height", amt := "6.1 meters", refs := [⟨UsLaw.Cfr.T47.«s80.215», "", none⟩], quote := "Transmitter power shall be in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.123», "f", some 5⟩, rules := [{ kind := .duty, who := "land stations", what := "communicate only with public coast stations and stay within range", quote := "may only communicate with public coast" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.123», "g", some 6⟩, rules := [{ kind := .duty, who := "land stations", what := "cease operation immediately upon FCC notice of harmful interference", quote := "must cease operation immediately upon written" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s80_13 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.13», "a", some 0⟩, rules := [{ kind := .duty, who := "stations in maritime service", what := "be licensed by FCC individually or by fleet", exc := ["station is licensed by rule"], refs := [⟨UsLaw.Cfr.T47.«s80.13», "c", some 2⟩], quote := "stations in the maritime service must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.13», "b", some 1⟩, rules := [{ kind := .effect, who := "ship station license", what := "grant operation of all maritime transmitting equipment on vessel", quote := "One ship station license will be granted" },
-        { kind := .prohibition, who := "FCC", what := "authorize radiotelegraph and narrow-band directing-printing equipment", exc := ["specifically requested by applicant"], quote := "will not be authorized, however, unless" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.13», "c", some 2⟩, rules := [{ kind := .effect, who := "qualifying ship station", what := "is licensed by rule and needs no individual license", exc := ["carriage required", "foreign ports", "international communications"], quote := "A ship station is licensed by rule" },
-        { kind := .power, who := "ship station licensed by rule", what := "transmit via 156-162 MHz marine radio, AIS, EPIRB, radar", amt := "156-162 MHz band", quote := "authorized to transmit radio signals using" },
-        { kind := .duty, who := "ship station", what := "obtain ship station license authorization for all other transmissions", cond := ["transmission not authorized under licensed by rule"], quote := "All other transmissions must be authorized" },
-        { kind := .duty, who := "ship station licensed by rule", what := "operate in accordance with applicable requirements, procedures, technical specifications", quote := "must be operated in accordance with" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_131 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.131»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.131», "", none⟩, rules := [{ kind := .purpose, who := "Radioprinter operations", what := "provide relatively low cost system of record communications", quote := "Radioprinter operations provide a relatively low" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.131», "a", some 0⟩, rules := [{ kind := .effect, who := "radioprinter authorization for private coast station", what := "may be issued to owner or operator of ship under 1600 gross tons", amt := "1600 gross tons", quote := "authorization for a private coast station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.131», "b", some 1⟩, rules := [{ kind := .effect, who := "private coast radioprinter communications", what := "authorized only for business and operational needs of vessels", quote := "Only those communications which concern the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.131», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.131», "c/2", some 4⟩, rules := [{ kind := .effect, who := "listed bands frequencies", what := "available on shared use basis only, not exclusive", quote := "available on a shared use basis" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.131», "d/1", some 6⟩, rules := [{ kind := .duty, who := "private coast stations", what := "propose frequencies and provide names of ships with application", quote := "must propose frequencies and provide the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.131», "d/2", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 6, some 7] }
-
-noncomputable def c_s80_133 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.133», "", none⟩, rules := [{ kind := .effect, who := "facsimile techniques", what := "may be implemented in accordance with section paragraphs", refs := [⟨UsLaw.Cfr.T47.«s80.133», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s80.133», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s80.133», "c", some 2⟩], quote := "may be implemented in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.133», "a", some 0⟩, rules := [{ kind := .effect, who := "private coast stations in Alaska", what := "eligible to use facsimile with associated ships and private coast stations", scope := "Alaska", refs := [⟨UsLaw.Cfr.T47.«s80.505», "b", some 4⟩], quote := "Private coast stations in Alaska are" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.133», "b", some 1⟩, rules := [{ kind := .effect, who := "156.425 MHz", what := "assigned by rule to Alaska private coast stations for facsimile", scope := "Alaska, 156.425 MHz", quote := "156.425 MHz is assigned by rule" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.133», "c", some 2⟩, rules := [{ kind := .effect, who := "facsimile equipment", what := "subject to applicable provisions of subpart E", quote := "subject to the applicable provisions of" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s80_141 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.141», "a", some 0⟩, rules := [{ kind := .permission, who := "ship stations and marine utility stations on board ships", what := "communicate with any station in maritime mobile service", quote := "authorized to communicate with any station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.141», "b/1", some 2⟩, rules := [{ kind := .duty, who := "each ship station", what := "receive and acknowledge communications addressed to ship or person", quote := "must receive and acknowledge all communications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.141», "b/2", some 3⟩, rules := [{ kind := .duty, who := "every ship", what := "transmit direct danger info to vicinity ships and land authorities", exc := ["such action already taken by another station"], quote := "must transmit related information to ships" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.141», "b/3", some 4⟩, rules := [{ kind := .permission, who := "a ship station", what := "accept communications for retransmission to maritime mobile station", quote := "may accept communications for retransmission" },
-        { kind := .duty, who := "ship station", what := "retransmit received accepted message as soon as possible", when := "received and acknowledged for retransmission", quote := "must retransmit the message as soon as possible" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.141», "c", some 5⟩, rules := [{ kind := .duty, who := "each Title III Part II ship station", what := "provide public correspondence service for voyages over 24 hours", quote := "must provide a public correspondence service" },
-        { kind := .duty, who := "compulsory radiotelephone ships", what := "provide public correspondence service for at least four hours daily", amt := ">= 4 hours daily", quote := "must provide this service for at least" },
-        { kind := .duty, who := "compulsory radiotelephone ships", what := "prominently post hours at principal station operating location", quote := "hours must be prominently posted" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.141», "d", some 6⟩, rules := [{ kind := .duty, who := "operators of specified VHF transmitters", what := "equip transmitter with automatic deactivating timer and indicator device", refs := [⟨UsLaw.Cfr.T47.«s80.203», "c", some 11⟩], quote := "must be equipped with an automatic timing device" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s80_142 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.142»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NB-DP ship stations", what := "call US public coast stations on designated NB-DP frequencies", quote := "must call United States public coast stations" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "a/2", some 2⟩, rules := [{ kind := .duty, who := "the ship station", what := "make initial NB-DP call on coast station working frequencies", cond := ["coast station known to watch working frequencies"], quote := "must make its initial NB-DP call" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "a/3", some 3⟩, rules := [{ kind := .duty, who := "calling station", what := "employ specified format for calls to coast or ship station", quote := "must employ the following format" },
-        { kind := .duty, who := "calling station", what := "cease calling for fifteen minutes", cond := ["coast station does not reply after three calls"], amt := "15 minutes", quote := "calling must cease for fifteen minutes" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "b", some 4⟩, rules := [{ kind := .duty, who := "operators of NB-DP equipment", what := "operate NB-DP equipment in accordance with ITU-R M.492-6", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "must be in accordance with the operating procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "each ship station using 405-525 kHz telegraphy", what := "transmit on at least two working frequencies and receive necessary frequencies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "c/1/ii", some 8⟩, rules := [{ kind := .duty, who := "compulsory radiotelegraph installation ships", what := "provide a fourth 405-525 kHz frequency authorized for direction finding", cond := ["radiotelegraph installation is compulsory"], quote := "fourth frequency within this band which is authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "c/2", some 9⟩, rules := [{ kind := .duty, who := "each ship station using 90-160 kHz telegraphy", what := "transmit and receive A1A on 143 kHz and two working frequencies", scope := "band 90-160 kHz except 140-146 kHz", quote := "must be capable of transmitting and receiving Class A1A" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "c/3", some 10⟩, rules := [{ kind := .duty, who := "each ship station using 4000-27500 kHz telegraphy", what := "transmit and receive A1A or J2A on calling and working frequencies", scope := "bands between 4000-27500 kHz", quote := "must be capable of transmitting and receiving Class A1A or J2A" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.142», "c/4", some 11⟩, rules := [{ kind := .duty, who := "Region 2 ship stations using 2065-2107 kHz telegraphy", what := "transmit and receive A1A or J2A on working and calling frequencies", scope := "Region 2, band 2065-2107 kHz", quote := "must be capable of transmitting and receiving Class A1A or J2A" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s80_143 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.143»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.143», "a", some 0⟩, rules := [{ kind := .duty, who := "non-compulsory ship radiotelephone stations in 1605-3500 kHz", what := "receive and transmit J3E emission on 2182 kHz", exc := ["compulsory vessels"], scope := "band 1605-3500 kHz", quote := "must be able to receive and transmit J3E" },
-        { kind := .permission, who := "ship stations", what := "receive and transmit H3E emission with foreign stations", quote := "additionally authorized to receive and transmit H3E" },
-        { kind := .duty, who := "ship radiotelephone stations in 1605-3500 kHz", what := "receive and transmit J3E on two other frequencies in band", cond := ["used for other than safety communications"], exc := ["operating exclusively on Mississippi River system and HF"], scope := "band 1605-3500 kHz", quote := "must be capable also of receiving and transmitting" },
-        { kind := .duty, who := "Mississippi River and HF exclusive ship stations", what := "equip with 2182 kHz and one other 1605-3500 kHz frequency", scope := "band 1605-3500 kHz", quote := "need be equipped with 2182 kHz" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.143», "b", some 1⟩, rules := [{ kind := .duty, who := "ships requiring VHF", what := "equip VHF transceiver capable of transmitting and receiving specified frequencies", exc := ["paragraph (c) applies"], refs := [⟨UsLaw.Cfr.T47.«s80.143», "c", some 6⟩, ⟨UsLaw.Cfr.T47.«s80.143», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.143», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s80.143», "b/3", some 4⟩, ⟨UsLaw.Cfr.T47.«s80.143», "b/4", some 5⟩], quote := "must be able to transmit and receive" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.143», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.143», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.143», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.143», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.143», "c", some 6⟩, rules := [{ kind := .permission, who := "ship with no ordinary VHF requirement", what := "use handheld VHF solely for bridge-to-bridge navigational communications", quote := "handheld VHF equipment may be used solely" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s80_147 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.147»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.147», "", none⟩, rules := [{ kind := .duty, who := "ship stations", what := "maintain watch on 2182 kHz as prescribed by section 80.304", refs := [⟨UsLaw.Cfr.T47.«s80.304», "", none⟩], quote := "Ship stations must maintain a watch on 2182 kHz" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_148 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.148»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.148», "", none⟩, rules := [{ kind := .duty, who := "each compulsory vessel underway", what := "maintain watch for radiotelephone distress calls on 156.800 MHz", exc := ["exchanging communications", "paragraph (a) or (b) applies"], refs := [⟨UsLaw.Cfr.T47.«s80.148», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s80.148», "b", some 1⟩], quote := "must maintain a watch for radiotelephone distress" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.148», "a", some 0⟩, rules := [{ kind := .exemption, who := "ship station", what := "maintain watch on 156.800 MHz", cond := ["operating only with handheld equipment under section 80.143(c)"], refs := [⟨UsLaw.Cfr.T47.«s80.143», "c", some 6⟩, ⟨UsLaw.Cfr.T47.«s80.148», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.148», "b", some 1⟩, rules := [{ kind := .exemption, who := "Bridge-to-Bridge Act vessel in VTS", what := "maintain watch on 156.800 MHz", cond := ["watching bridge-to-bridge and assigned VTS frequencies"], refs := [⟨UsLaw.Cfr.T47.«s80.148», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s80_15 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "a", some 0⟩, rules := [{ kind := .prohibition, who := "FCC", what := "grant station license to foreign government or representative", quote := "cannot be granted to or held by" },
-        { kind := .prohibition, who := "foreign government or representative", what := "hold station license", quote := "cannot be granted to or held by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "alien or representative", what := "be granted or hold public coast or Alaska-public fixed license", refs := [⟨UsLaw.Cfr.T47.«s80.15», "b", some 1⟩], quote := "cannot be granted to or held by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "corporation organized under foreign laws", what := "be granted or hold public coast or Alaska-public fixed license", refs := [⟨UsLaw.Cfr.T47.«s80.15», "b", some 1⟩], quote := "cannot be granted to or held by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "b/4", some 5⟩, rules := [{ kind := .prohibition, who := "corporation over 1/5 foreign owned", what := "be granted or hold public coast or Alaska-public fixed license", amt := "> 1/5 capital stock", refs := [⟨UsLaw.Cfr.T47.«s80.15», "b", some 1⟩], quote := "cannot be granted to or held by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "b/5", some 6⟩, rules := [{ kind := .prohibition, who := "corporation controlled by over 1/4 foreign-owned entity", what := "be granted or hold public coast or Alaska-public fixed license", cond := ["FCC finds public interest served by refusal/revocation"], amt := "> 1/4 capital stock", refs := [⟨UsLaw.Cfr.T47.«s80.15», "b", some 1⟩], quote := "cannot be granted to or held by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "c", some 7⟩, rules := [{ kind := .effect, who := "private coast and marine utility stations", what := "supplemental eligibility requirements contained in § 80.501(a)", refs := [⟨UsLaw.Cfr.T47.«s80.501», "a", some 0⟩], quote := "supplemental eligibility requirements for private coast" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "d/1", some 9⟩, rules := [{ kind := .permission, who := "FCC", what := "grant ship station license to vessel owner or operator", refs := [⟨UsLaw.Cfr.T47.«s80.15», "d", some 8⟩], quote := "may only be granted to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "d/2", some 10⟩, rules := [{ kind := .permission, who := "FCC", what := "grant ship station license to owner or operator's subsidiary communications corporation", refs := [⟨UsLaw.Cfr.T47.«s80.15», "d", some 8⟩], quote := "may only be granted to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "d/3", some 11⟩, rules := [{ kind := .permission, who := "FCC", what := "grant ship station license to State or local government subdivision", refs := [⟨UsLaw.Cfr.T47.«s80.15», "d", some 8⟩], quote := "may only be granted to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.15», "e", some 12⟩, rules := [{ kind := .permission, who := "ship", what := "use 406.0-406.1 MHz EPIRB", cond := ["USCG requires EPIRB", "equipped with VHF ship radio"], amt := "406.0-406.1 MHz", quote := "may be used by any ship" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s80_151 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b", some 1⟩, rules := [{ kind := .power, who := "the Commission", what := "issue specified commercial operator licenses", refs := [⟨UsLaw.Cfr.T47.«s80.151», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.151», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s80.151», "b/3", some 4⟩, ⟨UsLaw.Cfr.T47.«s80.151», "b/4", some 5⟩, ⟨UsLaw.Cfr.T47.«s80.151», "b/5", some 6⟩, ⟨UsLaw.Cfr.T47.«s80.151», "b/6", some 7⟩, ⟨UsLaw.Cfr.T47.«s80.151», "b/7", some 8⟩, ⟨UsLaw.Cfr.T47.«s80.151», "b/8", some 9⟩, ⟨UsLaw.Cfr.T47.«s80.151», "b/12", some 11⟩], quote := "licenses are issued by the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/7", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/8", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/9", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "b/12", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "c", some 12⟩, rules := [{ kind := .power, who := "the Commission", what := "affix specified license endorsements to provide special authorizations or restrictions", refs := [⟨UsLaw.Cfr.T47.«s80.151», "c/1", some 13⟩, ⟨UsLaw.Cfr.T47.«s80.151», "c/2", some 14⟩, ⟨UsLaw.Cfr.T47.«s80.151», "c/3", some 15⟩], quote := "endorsements are affixed by the Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "c/1", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "c/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.151», "c/3", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s80_153 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.153»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.153», "a", some 0⟩, rules := [{ kind := .duty, who := "coast station operator", what := "be on duty at control point of station during transmitter operation", exc := ["as provided in section 80.179"], refs := [⟨UsLaw.Cfr.T47.«s80.179», "", none⟩], quote := "must be performed by a person who is" },
-        { kind := .effect, who := "the operator", what := "responsible for the proper operation of the station", quote := "operator is responsible for the proper operation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.153», "b", some 1⟩, rules := [{ kind := .permission, who := "operator of associated coast station", what := "operate operational fixed station associated with coast station", quote := "may be operated by the operator" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_155 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.155», "", none⟩, rules := [{ kind := .duty, who := "operator of ship station transmitters", what := "hold commercial radio operator license or permit of required class", exc := ["as provided in sections 80.177 and 80.179"], refs := [⟨UsLaw.Cfr.T47.«s80.177», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.179», "", none⟩], quote := "must be performed by a person holding" },
-        { kind := .effect, who := "the operator", what := "responsible for the proper operation of the station", quote := "operator is responsible for the proper operation" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_156 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.156»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.156», "", none⟩, rules := [{ kind := .permission, who := "licensed operator on board required ship", what := "permit unlicensed person to modulate transmitting apparatus", cond := ["authorized by station licensee or master"], exc := ["Morse code radiotelegraphy"], quote := "may, if authorized by the station licensee" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_157 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.157»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.157», "", none⟩, rules := [{ kind := .definition, who := "radio officer", what := "person holding specified radiotelegraph certificate or license operating ship station", quote := "radio officer means a person holding" },
-        { kind := .duty, who := "radio officer", what := "be licensed by US Coast Guard when operating ship radiotelegraph station", quote := "required to be licensed as a radio officer" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_159 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.159»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "a", some 0⟩, rules := [{ kind := .duty, who := "each telegraphy passenger ship under Title III Part II", what := "carry two radio officers holding radiotelegraph certificate or license", quote := "must carry two radio officers holding" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "b", some 1⟩, rules := [{ kind := .duty, who := "each cargo ship with radiotelegraph auto alarm under Part II", what := "carry radio officer with six months service on US ships", quote := "must carry a radio officer holding a" },
-        { kind := .duty, who := "each cargo ship with radiotelegraph without auto alarm", what := "carry second radio officer holding radiotelegraph certificate or license", quote := "second radio officer who holds a First" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "c/1", some 3⟩, rules := [{ kind := .duty, who := "cargo ship with radiotelephone station not exceeding 1500W PEP", what := "carry radio operator holding marine radio operator permit or higher", amt := "<= 1500 watts PEP", quote := "operator must hold a marine radio operator permit" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "c/2", some 4⟩, rules := [{ kind := .duty, who := "cargo ship with radiotelephone station exceeding 1500W PEP", what := "carry radio operator holding general radiotelephone license or higher", amt := "> 1500 watts PEP", quote := "operator must hold a general radiotelephone radio" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "d", some 5⟩, rules := [{ kind := .duty, who := "passenger ship with GMDSS installation", what := "carry at least two persons holding appropriate GMDSS Radio Operator License", exc := ["exclusively within 20 nautical miles of shore"], refs := [⟨UsLaw.Cfr.T47.«s13.7», "", none⟩], quote := "shall carry at least two persons holding" },
-        { kind := .duty, who := "passenger ship with GMDSS exclusively within 20 nm of shore", what := "carry two persons holding GMDSS or Restricted GMDSS license", scope := "within 20 nm of shore", refs := [⟨UsLaw.Cfr.T47.«s13.7», "", none⟩], quote := "at least two persons holding either a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "e/1", some 7⟩, rules := [{ kind := .duty, who := "ship carrying over six passengers with radiotelephone <= 250W/1500W", what := "carry radio operator holding marine radio operator permit or higher", amt := "<= 250W carrier, <= 1500W PEP", quote := "radio operator must hold a marine radio" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.159», "e/2", some 8⟩, rules := [{ kind := .duty, who := "ship carrying over six passengers with radiotelephone > 250W/1500W", what := "carry radio operator holding general radiotelephone operator license or higher", amt := "> 250W carrier, > 1500W PEP", quote := "radio operator must hold a general radiotelephone" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s80_161 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.161», "", none⟩, rules := [{ kind := .duty, who := "each ship subject to subpart T", what := "have crewmember holding marine radio operator permit or higher", quote := "must have on board an officer or" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_163 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.163»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.163», "", none⟩, rules := [{ kind := .duty, who := "each ship subject to Bridge-to-Bridge Act", what := "have on board operator holding restricted radiotelephone operator permit or higher", quote := "must have on board a radio operator" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_165 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.165», "", none⟩, rules := [{ kind := .duty, who := "voluntary ship station operator", what := "hold minimum operator license specified for station type and power", quote := "Minimum Operator License Ship Morse telegraph T" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_167 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.167»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.167», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.167», "a", some 0⟩, rules := [{ kind := .prohibition, who := "operator of maritime radio equipment other than specified licensees", what := "make equipment adjustments affecting transmitter operation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.167», "b", some 1⟩, rules := [{ kind := .prohibition, who := "operator of maritime radio equipment other than specified licensees", what := "operate transmitter requiring complex controls or lacking internal frequency stability", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s80_169 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.169»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.169», "a", some 0⟩, rules := [{ kind := .duty, who := "person adjusting radiotelephone transmitter", what := "hold or be supervised by holder of specified radiotelegraph or GROL", quote := "must be performed by or under the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.169», "b", some 1⟩, rules := [{ kind := .duty, who := "person adjusting Morse code radiotelegraph transmitter", what := "hold First Class, Second Class, or Radiotelegraph Operator License", quote := "Only persons holding a First Class Radiotelegraph" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.169», "c", some 2⟩, rules := [{ kind := .duty, who := "person performing adjustments on radar equipment", what := "hold operator certificate containing a ship radar endorsement", quote := "Only persons holding an operator certificate containing" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_17 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "a/1", some 1⟩, rules := [{ kind := .effect, who := "public coast stations", what := "is Maritime Mobile Service station license class", refs := [⟨UsLaw.Cfr.T47.«s80.17», "a", some 0⟩], quote := "licensed according to class of station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "a/2", some 2⟩, rules := [{ kind := .effect, who := "private coast stations", what := "is Maritime Mobile Service station license class", refs := [⟨UsLaw.Cfr.T47.«s80.17», "a", some 0⟩], quote := "licensed according to class of station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "a/3", some 3⟩, rules := [{ kind := .effect, who := "maritime support stations", what := "is Maritime Mobile Service station license class", refs := [⟨UsLaw.Cfr.T47.«s80.17», "a", some 0⟩], quote := "licensed according to class of station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "a/4", some 4⟩, rules := [{ kind := .effect, who := "ship stations", what := "is Maritime Mobile Service station license class", refs := [⟨UsLaw.Cfr.T47.«s80.17», "a", some 0⟩], quote := "licensed according to class of station" },
-        { kind := .permission, who := "FCC", what := "include authority to operate other station classes aboard ship", quote := "license may include authority to operate" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "a/5", some 5⟩, rules := [{ kind := .effect, who := "marine utility stations", what := "is Maritime Mobile Service station license class", refs := [⟨UsLaw.Cfr.T47.«s80.17», "a", some 0⟩], quote := "licensed according to class of station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "b/1", some 7⟩, rules := [{ kind := .effect, who := "shore radiolocation stations", what := "is land station class in Maritime Radiodetermination Service", refs := [⟨UsLaw.Cfr.T47.«s80.17», "b", some 6⟩], quote := "licensed according to class of station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "b/2", some 8⟩, rules := [{ kind := .effect, who := "shore radionavigation stations", what := "is land station class in Maritime Radiodetermination Service", refs := [⟨UsLaw.Cfr.T47.«s80.17», "b", some 6⟩], quote := "licensed according to class of station" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "c/1", some 10⟩, rules := [{ kind := .effect, who := "operational fixed stations", what := "is fixed station class associated with maritime services", refs := [⟨UsLaw.Cfr.T47.«s80.17», "c", some 9⟩], quote := "Fixed stations in the Fixed Service" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "c/2", some 11⟩, rules := [{ kind := .effect, who := "Alaska-public fixed stations", what := "is fixed station class associated with maritime services", refs := [⟨UsLaw.Cfr.T47.«s80.17», "c", some 9⟩], quote := "Fixed stations in the Fixed Service" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.17», "c/3", some 12⟩, rules := [{ kind := .effect, who := "Alaska-private fixed stations", what := "is fixed station class associated with maritime services", refs := [⟨UsLaw.Cfr.T47.«s80.17», "c", some 9⟩], quote := "Fixed stations in the Fixed Service" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s80_175 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.175»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.175», "", none⟩, rules := [{ kind := .duty, who := "operator license holder", what := "maintain operator licenses readily available for inspection", quote := "All operator licenses required by this subpart" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_177 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.177»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "operator of shore radar, radiolocation, maritime support, or radionavigation", what := "obtain radio operator authorization", quote := "No radio operator authorization is required to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "operator of survival craft station or EPIRB", what := "obtain radio operator authorization", quote := "No radio operator authorization is required to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "operator of ship radar station meeting fixed tuning and external control conditions", what := "obtain radio operator authorization", cond := ["frequency fixed-tuned and operated exclusively by external controls"], refs := [⟨UsLaw.Cfr.T47.«s80.177», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T47.«s80.177», "a/3/ii", some 5⟩], quote := "No radio operator authorization is required to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "a/3/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "a/3/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "a/4", some 6⟩, rules := [{ kind := .exemption, who := "operator of an on board station", what := "obtain radio operator authorization", quote := "No radio operator authorization is required to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "a/5", some 7⟩, rules := [{ kind := .exemption, who := "operator of voluntary ship VHF station on domestic voyage", what := "obtain radio operator authorization", quote := "No radio operator authorization is required to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "b", some 8⟩, rules := [{ kind := .exemption, who := "person installing ship VHF transmitter", what := "obtain radio operator license", cond := ["supervised by licensee and front-panel only modified"], quote := "No radio operator license is required to install" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "c", some 9⟩, rules := [{ kind := .exemption, who := "operator of coast telephone or marine utility stations", what := "obtain operator license", quote := "No operator license is required to operate" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.177», "d", some 10⟩, rules := [{ kind := .exemption, who := "person installing radar station on voluntary ship", what := "obtain radio operator license", cond := ["manual provided, supervised by licensee, front-panel only modified"], quote := "No radio operator license is required to install" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s80_179 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.179»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "a", some 0⟩, rules := [{ kind := .permission, who := "person responsible for EPIRB", what := "operate EPIRB unattended when emergency precludes attendance", quote := "EPIRB operations when emergency conditions preclude" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "b", some 1⟩, rules := [{ kind := .permission, who := "station operator", what := "automatically use transmitter during NB-DP operations under section 80.219", refs := [⟨UsLaw.Cfr.T47.«s80.219», "", none⟩], quote := "Automatic use of a transmitter during narrow-band" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "c", some 2⟩, rules := [{ kind := .permission, who := "station operator", what := "automatically use transmitter during selective calling operations under section 80.225", refs := [⟨UsLaw.Cfr.T47.«s80.225», "", none⟩], quote := "Automatic use of a transmitter during selective" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "d", some 3⟩, rules := [{ kind := .permission, who := "station operator", what := "automatically use transmitter as AMTS or automated public coast station", quote := "Automatic use of a transmitter when operating" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/1", some 5⟩, rules := [{ kind := .duty, who := "operator of automated VHF transmitter for moored vessel safety", what := "use DSC in accordance with ITU-R M.493-13 and M.541-9", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "equipment must be using DSC in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2", some 6⟩, rules := [{ kind := .duty, who := "operator of automated VHF transmitter for moored vessel safety", what := "ensure sensors activate transmitter only under listed emergency conditions", refs := [⟨UsLaw.Cfr.T47.«s80.179», "e/2/i", some 7⟩, ⟨UsLaw.Cfr.T47.«s80.179», "e/2/ii", some 8⟩, ⟨UsLaw.Cfr.T47.«s80.179», "e/2/iii", some 9⟩, ⟨UsLaw.Cfr.T47.«s80.179», "e/2/iv", some 10⟩, ⟨UsLaw.Cfr.T47.«s80.179», "e/2/v", some 11⟩, ⟨UsLaw.Cfr.T47.«s80.179», "e/2/vi", some 12⟩, ⟨UsLaw.Cfr.T47.«s80.179», "e/2/vii", some 13⟩, ⟨UsLaw.Cfr.T47.«s80.179», "e/2/viii", some 14⟩], quote := "Sensors must automatically activate the transmitter" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2/iv", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2/v", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2/vi", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2/vii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/2/viii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/3", some 15⟩, rules := [{ kind := .duty, who := "operator of automated VHF transmitter for moored vessel safety", what := "use ROUTINE DSC category", quote := "“ROUTINE” DSC category must be used" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/4", some 16⟩, rules := [{ kind := .duty, who := "operator of automated VHF transmitter for moored vessel safety", what := "selectively address communications to an individual station", quote := "Communications must be selectively addressed to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/5", some 17⟩, rules := [{ kind := .duty, who := "operator of automated VHF transmitter for moored vessel safety", what := "limit transmitter output power to maximum one watt", amt := "<= 1 watt", quote := "output power must not exceed one watt" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/6", some 18⟩, rules := [{ kind := .duty, who := "operator of automated VHF transmitter for moored vessel safety", what := "employ fixed format in conformity with Recommendation 493", quote := "call must employ a fixed format" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/7", some 19⟩, rules := [{ kind := .duty, who := "operator of automated VHF transmitter for moored vessel safety", what := "transmit only on channel 70 with automatic inhibit during calls", scope := "channel 70", quote := "transmissions are permitted only on channel 70" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.179», "e/8", some 20⟩, rules := [{ kind := .duty, who := "operator of automated VHF transmitter for moored vessel safety", what := "observe specified repetition intervals and maximum repetitions", amt := "<= 3 repetitions", quote := "call sequence for any one alarm must" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s80_203 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "a", some 0⟩, rules := [{ kind := .duty, who := "transmitter in maritime services", what := "be certified by Commission for part 80", exc := ["/us/cfr/t47/s80.203/g", "/us/cfr/t47/s80.203/h", "/us/cfr/t47/s80.203/i"], when := "authorized after September 30, 1986", refs := [⟨UsLaw.Cfr.T47.«s80.203», "g", some 15⟩, ⟨UsLaw.Cfr.T47.«s80.203», "h", some 16⟩, ⟨UsLaw.Cfr.T47.«s80.203», "i", some 17⟩], quote := "must be certified by the Commission" },
-        { kind := .effect, who := "transmitter model", what := "considered acceptable for use in maritime stations", when := "authorized before October 1, 1986", quote := "will be considered acceptable for use" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b", some 1⟩, rules := [{ kind := .duty, who := "maritime station transmitter controls", what := "provide selection of only authorized maritime channels", when := "in 156-162 MHz band", quote := "must provide for selection of only" },
-        { kind := .prohibition, who := "maritime station transmitter", what := "be capable of being programmed by external controls", quote := "must not be capable of being" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide programming procedures and devices only to qualified services", refs := [⟨UsLaw.Cfr.T47.«s80.169», "a", some 0⟩], quote := "must only be made available to" },
-        { kind := .prohibition, who := "manufacturer", what := "make programming procedures and devices available to consumers", quote := "must not be made available with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/2", some 3⟩, rules := [{ kind := .duty, who := "preprogrammed channels", what := "be limited to part 80 and Appendix 18", quote := "must be limited to those channels" },
-        { kind := .duty, who := "Appendix 18 duplex channels", what := "be used only in specified duplex mode", quote := "must be used only in the" },
-        { kind := .prohibition, who := "person", what := "conduct nonconforming simplex operations on Appendix 18 duplex channels", quote := "Simplex operations on Appendix 18 duplex" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/3", some 4⟩, rules := [{ kind := .duty, who := "person programming authorized channels", what := "hold designated operator license and use authorized procedures", exc := ["/us/cfr/t47/s80.203/b/4"], refs := [⟨UsLaw.Cfr.T47.«s80.203», "b/4", some 9⟩], quote := "must be performed only by a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/3/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/3/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/3/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/3/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/4", some 9⟩, rules := [{ kind := .permission, who := "any person", what := "program authorized channels via computerized remote control", cond := ["designed to preclude programming unauthorized channels"], refs := [⟨UsLaw.Cfr.T47.«s80.203», "b/3", some 4⟩], quote := "authorized channels may be programmed via" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "b/5", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "c", some 11⟩, rules := [{ kind := .duty, who := "VHF ship station transmitter", what := "be equipped with automatic timing device deactivating after 5 minutes", exc := ["VHF hand-held portable unless used per § 80.141"], refs := [⟨UsLaw.Cfr.T47.«s80.141», "", none⟩], quote := "must be equipped with an automatic" },
-        { kind := .duty, who := "VHF ship station transmitter", what := "have device indicating timer deactivated transmitter", quote := "must have a device that indicates" },
-        { kind := .effect, who := "VHF ship station transmitter", what := "authorized for use indefinitely at same station", when := "initially installed before August 1, 1994", quote := "authorized for use indefinitely at the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "d", some 12⟩, rules := [{ kind := .duty, who := "certification applicant", what := "submit working unit with application", exc := ["radar equipment"], quote := "must also submit with their application" },
-        { kind := .duty, who := "radar equipment manufacturer", what := "include installation and operation manual with application", when := "intended for voluntary installation without FCC license", quote := "must include with their equipment authorization" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "f", some 14⟩, rules := [{ kind := .permission, who := "transmitter licensee", what := "use SSB suppressed carrier transmitter for facsimile transmissions", cond := ["retains certification and complies with standards"], quote := "may be used for facsimile transmissions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "g", some 15⟩, rules := [{ kind := .duty, who := "ship earth station transmitter manufacturer", what := "comply with Supplier Declaration of Conformity and INMARSAT approval", quote := "are subject to Supplier's Declaration of" },
-        { kind := .duty, who := "ship earth station manufacturer", what := "disclose station parameters and test procedures upon FCC request", quote := "must be disclosed by the manufacturer" },
-        { kind := .permission, who := "ship earth station manufacturer", what := "witness tests and disclose proprietary design at discretion", quote := "will be at the discretion of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "h", some 16⟩, rules := [{ kind := .duty, who := "406.0-406.1 MHz radiobeacon applicant", what := "comply with § 80.1061 certification procedures", refs := [⟨UsLaw.Cfr.T47.«s80.1061», "", none⟩], quote := "must also comply with the certification" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "i", some 17⟩, rules := [{ kind := .exemption, who := "US Government furnished transmitter", what := "exempt from certification to fulfill Government contract", quote := "Certification is not required for U.S." },
-        { kind := .duty, who := "US Government furnished transmitter", what := "comply with all technical requirements in part 80", quote := "must comply with all technical requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "j", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "k", some 19⟩, rules := [{ kind := .duty, who := "applicant or licensee", what := "follow paragraph (a) certification procedure for individual transmitter", refs := [⟨UsLaw.Cfr.T47.«s80.203», "a", some 0⟩], quote := "must also follow the certification procedure" },
-        { kind := .duty, who := "station licensee", what := "limit operation to individually identified units on authorization", quote := "must be limited to the specific" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "l", some 20⟩, rules := [{ kind := .permission, who := "ship station transmitter", what := "be certified for emissions not shown in § 80.205", refs := [⟨UsLaw.Cfr.T47.«s80.205», "", none⟩], quote := "may be certified for emissions not" },
-        { kind := .prohibition, who := "person", what := "use non-80.205 emissions in US or with US coast stations", refs := [⟨UsLaw.Cfr.T47.«s80.205», "", none⟩], quote := "are not authorized for use in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m", some 21⟩, rules := [{ kind := .permission, who := "ship station transmitter", what := "send synthesized voice transmissions for distress and safety", cond := ["complies with (m)(1)-(6)", "listed in § 80.369"], refs := [⟨UsLaw.Cfr.T47.«s80.369», "", none⟩], quote := "may employ external or internal devices" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m/1", some 22⟩, rules := [{ kind := .duty, who := "synthesized voice distress transmission", what := "comply with part 80 technical characteristics", quote := "must comply with this part" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m/2", some 23⟩, rules := [{ kind := .duty, who := "transmitter and internal synthesized voice device", what := "be certified as integral unit", quote := "must be certified as an integral" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m/3", some 24⟩, rules := [{ kind := .duty, who := "synthesized voice distress transmission", what := "begin with designated words and include distress details", quote := "must begin with the words" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m/3/i", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m/3/ii", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m/4", some 27⟩, rules := [{ kind := .duty, who := "synthesized voice transmission", what := "be initiated manually by protected off-switch", quote := "must be initiated manually by an" },
-        { kind := .prohibition, who := "synthesized voice transmission", what := "exceed 45 seconds including repeats", quote := "must not exceed 45 seconds from" },
-        { kind := .duty, who := "transceiver", what := "return to receive mode and inhibit distress call 30 seconds", quote := "must return to the receive mode" },
-        { kind := .effect, who := "placing switch to off position", what := "stop distress transmission and permit standard voice use", quote := "must stop the distress transmission and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m/5", some 28⟩, rules := [{ kind := .duty, who := "transceiver", what := "cease synthesized transmission upon microphone use for voice", quote := "must cause the synthesized voice distress" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "m/6", some 29⟩, rules := [{ kind := .prohibition, who := "ship station", what := "include device transmitting tone on distress frequency without authorization", quote := "No ship station shall include any" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "n", some 30⟩, rules := [{ kind := .duty, who := "marine radio transmitter applicant", what := "provide DSC capability in accordance with § 80.225", exc := ["AMTS or hand-held portable transmitters"], refs := [⟨UsLaw.Cfr.T47.«s80.225», "", none⟩], quote := "must have a DSC capability in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "o", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.203», "p", some 32⟩, rules := [{ kind := .prohibition, who := "Commission", what := "accept non-AIS VHF radio certification applications with channels 75/76", when := "on or after July 14, 2017", quote := "no longer accepts applications for certification" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s80_205 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.205», "a", some 0⟩, rules := [{ kind := .definition, who := "emission designator", what := "necessary bandwidth, or greater of occupied or necessary in ship earth", quote := "An emission designator shows the necessary" },
-        { kind := .effect, who := "station", what := "authorized bandwidth specified per class of emission table", quote := "following table gives the class of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.205», "b", some 1⟩, rules := [{ kind := .duty, who := "land station with F3E or G3E", what := "limit authorized frequency deviation to 5 kHz", scope := "72-73 MHz, 75.4-76.0 MHz, 156-162 MHz", quote := "maximum authorized frequency deviation for F3E" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.205», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.205», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s80_207 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "a", some 0⟩, rules := [{ kind := .effect, who := "radiotelephone and radiotelegraph authorization", what := "includes DSC and selective calling techniques per § 80.225", refs := [⟨UsLaw.Cfr.T47.«s80.225», "", none⟩], quote := "includes the use of digital selective" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "b", some 1⟩, rules := [{ kind := .duty, who := "modulated carrier radiotelegraphy", what := "key and modulate carrier by audio frequency", quote := "carrier must be keyed and modulated" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/1", some 3⟩, rules := [{ kind := .duty, who := "full carrier transmitter", what := "emit carrier between 3 and 6 dB below PEP", quote := "at a power level between 3" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/2", some 4⟩, rules := [{ kind := .duty, who := "suppressed carrier transmitter", what := "emit carrier at least 40 dB below PEP", quote := "at least 40 dB below peak" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3/i/A", some 7⟩, rules := [{ kind := .duty, who := "coast station transmitter in 1600-4000 kHz", what := "emit reduced carrier 18±2 dB below PEP", quote := "For coast station transmitters 18±2 dB" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3/i/B", some 8⟩, rules := [{ kind := .duty, who := "ship station transmitter installed pre-1982 in 1600-4000 kHz", what := "emit reduced carrier 16±2 dB below PEP", quote := "For ship station transmitters installed before" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3/i/C", some 9⟩, rules := [{ kind := .duty, who := "ship station transmitter installed post-1982 in 1600-4000 kHz", what := "emit reduced carrier 18±2 dB below PEP", quote := "For ship station transmitters installed after" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3/ii/A", some 11⟩, rules := [{ kind := .duty, who := "coast station transmitter in 4000-27500 kHz", what := "emit reduced carrier 18±2 dB below PEP", quote := "For coast station transmitters 18±2 dB" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3/ii/B", some 12⟩, rules := [{ kind := .duty, who := "ship station transmitter installed pre-1978 in 4000-27500 kHz", what := "emit reduced carrier 16±2 dB below PEP", quote := "For ship station transmitters installed before" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "c/3/ii/C", some 13⟩, rules := [{ kind := .duty, who := "ship station transmitter installed post-1978 in 4000-27500 kHz", what := "emit reduced carrier 18±2 dB below PEP", quote := "For ship station transmitters installed after" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.207», "d", some 14⟩, rules := [{ kind := .effect, who := "maritime station", what := "emit only authorized classes of emission per table", quote := "authorized classes of emission are as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s80_209 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.209», "a", some 0⟩, rules := [{ kind := .duty, who := "maritime services transmitter", what := "maintain frequency within tolerance table limits", quote := "frequency tolerance requirements applicable to transmitters" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.209», "b", some 1⟩, rules := [{ kind := .duty, who := "land and ship radar station", what := "keep maximum emission within authorized bandwidth and 1.5/T MHz away", when := "operating above 2.4 GHz", quote := "must be within the authorized bandwidth" },
-        { kind := .duty, who := "land and ship radar station in 14.00-14.05 GHz", what := "limit center frequency variation to 10 MHz from 14.025 GHz", amt := "10 MHz", quote := "center frequency must not vary more" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.209», "c", some 2⟩, rules := [{ kind := .effect, who := "maritime radiodetermination station", what := "authorized frequency tolerance specified on license", when := "not specified in part 80", quote := "authorized frequency tolerance will be specified" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_21 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.21», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "include supplementary information as indicated in this section", quote := "Applications must contain supplementary information" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.21», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "include chart showing computed service area contour", cond := ["applying for new public coast station on 156-162 MHz"], quote := "must include as supplementary information" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.21», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with Canada/U.S.A. Channeling Agreement in § 80.57", cond := ["locating within coordination boundaries of Arrangement A"], refs := [⟨UsLaw.Cfr.T47.«s80.57», "", none⟩], quote := "must comply with the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.21», "c", some 2⟩, rules := [{ kind := .prohibition, who := "applicant", what := "document or register new foreign vessel station with foreign authority", quote := "must not be documented or otherwise" },
-        { kind := .duty, who := "applicant", what := "provide verification upon request by Commission", quote := "An applicant must provide verification" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s80_211 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by specified dB", cond := ["transmitters installed before February 1, 1992"], amt := "25 dB", quote := "at least 25 dB for transmitters" },
-        { kind := .duty, who := "licensee", what := "attenuate mean power by specified dB", cond := ["transmitters installed on or after February 1, 1992"], amt := "28 dB", quote := "at least 28 dB for transmitters" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "a/2", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by at least 35 dB", amt := "35 dB", quote := "At least 35 dB; and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "a/3", some 3⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by specified formula", amt := "43 plus 10log10(mean power in watts) dB", quote := "At least 43 plus 10log10" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "b/1", some 5⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by at least 25 dB", amt := "25 dB", scope := "1626.5-1646.5 MHz", quote := "At least 25 dB;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "b/2", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by at least 35 dB", amt := "35 dB", scope := "1626.5-1646.5 MHz", quote := "At least 35 dB; and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "b/3", some 7⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by specified formula", amt := "43 plus 10log10(mean power in watts) dB", scope := "1626.5-1646.5 MHz", quote := "At least 43 plus 10log10" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "c/1", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate peak power linearly from 125 to 90 dB", amt := "125 dB to 90 dB", scope := "1525.0 MHz to 1612.5 MHz", quote := "125 dB at 1525.0 MHz, increasing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "c/2", some 10⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate peak power linearly from 90 to 60 dB", amt := "90 dB to 60 dB", scope := "1612.5 MHz to 1624.0 MHz", quote := "90 dB at 1612.5 MHz increasing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "c/3", some 11⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate peak power by 90 dB", exc := ["frequencies near carrier governed by paragraphs (b)(1)-(3)"], amt := "90 dB", scope := "1624.0 MHz to 1650.0 MHz", refs := [⟨UsLaw.Cfr.T47.«s80.211», "b/1", some 5⟩, ⟨UsLaw.Cfr.T47.«s80.211», "b/2", some 6⟩, ⟨UsLaw.Cfr.T47.«s80.211», "b/3", some 7⟩], quote := "90 dB from 1624.0 MHz to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "c/4", some 12⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate peak power linearly from 60 to 90 dB", amt := "60 dB to 90 dB", scope := "1650.0 MHz to 1662.5 MHz", quote := "60 dB at 1650.0 MHz decreasing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "c/5", some 13⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate peak power linearly from 90 to 125 dB", amt := "90 dB to 125 dB", scope := "1662.5 MHz to 1752.5 MHz", quote := "90 dB at 1662.5 MHz decreasing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "c/6", some 14⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate peak power by 125 dB outside range", exc := ["harmonics complying with paragraph (b)(3)"], amt := "125 dB", refs := [⟨UsLaw.Cfr.T47.«s80.211», "b/3", some 7⟩], quote := "125 dB outside above range, except" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "d/1", some 16⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by at least 25 dB", amt := "25 dB", quote := "at least 25 dB;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "d/2", some 17⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by at least 30 dB", amt := "30 dB", quote := "at least 30 dB." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "e/1", some 19⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate EPIRB mean power by at least 25 dB", amt := "25 dB", scope := "121.500 MHz, 243.000 MHz, 406.0-406.1 MHz", quote := "At least 25 dB;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "e/2", some 20⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate EPIRB mean power by at least 30 dB", amt := "30 dB", scope := "121.500 MHz, 243.000 MHz, 406.0-406.1 MHz", quote := "at least 30 dB." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "f", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "f/1", some 22⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by at least 25 dB", amt := "25 dB", quote := "At least 25 dB;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "f/2", some 23⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by at least 35 dB", amt := "35 dB", quote := "At least 35 dB; and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.211», "f/3", some 24⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate mean power by specified formula", amt := "43 plus 10log10(mean power in watts) dB", quote := "At least 43 plus 10log10" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s80_213 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.213»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "a/1", some 1⟩, rules := [{ kind := .duty, who := "transmitter", what := "maintain peak modulation between 75 and 100 percent", cond := ["double sideband emission is used"], amt := "75 to 100 percent", quote := "peak modulation must be maintained between" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "a/2", some 2⟩, rules := [{ kind := .duty, who := "transmitter", what := "maintain peak modulation between 75 and 100 percent", cond := ["phase or frequency modulation in 156-162 MHz"], amt := "75 to 100 percent", scope := "156-162 MHz", quote := "peak modulation must be maintained between" },
-        { kind := .definition, who := "100 percent peak modulation", what := "frequency deviation of ±5 kHz", amt := "±5 kHz", scope := "156-162 MHz", quote := "frequency deviation of ±5 kHz is defined" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "a/3", some 3⟩, rules := [{ kind := .duty, who := "transmitter", what := "transmit upper sideband in single sideband operation", cond := ["single sideband operation"], quote := "upper sideband must be transmitted." },
-        { kind := .duty, who := "single sideband transmitter", what := "automatically limit peak envelope power and meet requirements", refs := [⟨UsLaw.Cfr.T47.«s80.207», "c", some 2⟩], quote := "automatically limit the peak envelope power" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "b", some 4⟩, rules := [{ kind := .duty, who := "radiotelephone transmitter", what := "have modulation limiter preventing modulation over 100 percent", exc := ["survival craft, uncredentialed, or <=3 W output"], amt := "100 percent", quote := "must have a modulation limiter to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "c", some 5⟩, rules := [{ kind := .duty, who := "coast station transmitter", what := "be equipped with audio low-pass filter between limiter and RF", scope := "72.0-73.0 MHz and 75.4-76.0 MHz", quote := "must be equipped with an audio" },
-        { kind := .duty, who := "audio low-pass filter", what := "attenuate by at least 40log10(f/3) dB greater than 1 kHz", cond := ["frequencies between 3 kHz and 15 kHz"], scope := "72.0-73.0 MHz and 75.4-76.0 MHz", quote := "attenuation greater than at 1 kHz" },
-        { kind := .duty, who := "audio low-pass filter", what := "attenuate by at least 28 dB greater than 1 kHz", cond := ["frequencies above 15 kHz"], amt := "28 dB", scope := "72.0-73.0 MHz and 75.4-76.0 MHz", quote := "attenuation must be at least 28" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "d", some 6⟩, rules := [{ kind := .duty, who := "ship and coast station transmitter", what := "operate properly with frequency deviation not exceeding ±5 kHz", amt := "±5 kHz", scope := "156-162 MHz and 216-220 MHz", refs := [⟨UsLaw.Cfr.T47.«s80.207», "", none⟩], quote := "capable of proper operation with a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "e", some 7⟩, rules := [{ kind := .duty, who := "coast station transmitter", what := "be equipped with audio low-pass filter between limiter and RF", scope := "156-162 MHz", quote := "must be equipped with an audio" },
-        { kind := .duty, who := "audio low-pass filter", what := "attenuate by at least 60log10(f/3) dB greater than 1 kHz", cond := ["frequencies between 3 kHz and 20 kHz"], scope := "156-162 MHz", quote := "attenuation greater than at 1 kHz" },
-        { kind := .duty, who := "audio low-pass filter", what := "attenuate by at least 50 dB greater than 1 kHz", cond := ["frequencies above 20 kHz"], amt := "50 dB", scope := "156-162 MHz", quote := "attenuation must be at least 50" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "f", some 8⟩, rules := [{ kind := .duty, who := "radiodetermination ship station", what := "employ duty cycle with max 60s transmit and 4x quiescence", amt := "60 seconds", scope := "154.585, 159.480, 160.725, 160.785, 454.000, 459.000 MHz", quote := "maximum transmission period of 60 seconds" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "g", some 9⟩, rules := [{ kind := .permission, who := "radar station", what := "use any modulation type consistent with bandwidth requirements", scope := "above 2.4 GHz", refs := [⟨UsLaw.Cfr.T47.«s80.209», "b", some 1⟩], quote := "may use any type of modulation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "h", some 10⟩, rules := [{ kind := .duty, who := "radar transponder coast station", what := "operate variable frequency mode with max 100m error", amt := "100 meters", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "respond on their operating frequencies with" },
-        { kind := .duty, who := "radar transponder coast station", what := "encode response with Morse character starting with dash", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "response must be encoded with a" },
-        { kind := .definition, who := "duration of a Morse dot", what := "equal to width of space and 1/3 dash", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "duration of a Morse dot is" },
-        { kind := .duty, who := "radar transponder coast station", what := "limit response code duration to not exceed 50 microseconds", amt := "50 microseconds", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "duration of the response code must" },
-        { kind := .duty, who := "radar transponder coast station", what := "have adjustable sensitivity to ignore signals below -10 dBm", amt := "-10 dBm", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "sensitivity of the stations must be" },
-        { kind := .duty, who := "radar transponder coast station", what := "use specified antenna polarization", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "Antenna polarization must be horizontal when" },
-        { kind := .duty, who := "racon licensee", what := "include circuitry reducing interference triggered by sidelobes", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "Racons using frequency agile transmitting techniques" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "h/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "h/i/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "i", some 13⟩, rules := [{ kind := .duty, who := "non-selectable transponder", what := "respond on all frequencies with max 100m range error", amt := "100 meters", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "maximum range error equivalent to 100" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.213», "ii", some 14⟩, rules := [{ kind := .duty, who := "non-selectable transponder", what := "use Morse encoding of PS", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "use a Morse encoding of “PS”" },
-        { kind := .definition, who := "width of a Morse dot", what := "equal to width of space and 1/3 dash", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "width of a Morse dot is" },
-        { kind := .duty, who := "non-selectable transponder", what := "not transmit on any frequency over 10s per 120s", cond := ["swept frequency techniques employed"], amt := "10 seconds per 120 seconds", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "not transmit on any frequency for" },
-        { kind := .duty, who := "non-selectable transponder", what := "execute range offset during pause on fixed frequency", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "Any range offset of their response" },
-        { kind := .duty, who := "non-selectable transponder", what := "limit response code duration to not exceed 50 microseconds", amt := "50 microseconds", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "duration of the response code must" },
-        { kind := .duty, who := "non-selectable transponder", what := "have adjustable sensitivity to ignore signals below -10 dBm", amt := "-10 dBm", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "sensitivity of the stations must be" },
-        { kind := .duty, who := "non-selectable transponder", what := "use horizontal or horizontal/vertical antenna polarization", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "Antenna polarization must be horizontal when" },
-        { kind := .duty, who := "non-selectable transponder", what := "include circuitry reducing interference triggered by antenna sidelobes", scope := "2900-3100 MHz or 9300-9500 MHz", quote := "Transponders using frequency agile techniques must" },
-        { kind := .duty, who := "selectable transponder", what := "be authorized under part 5 until standards are developed", quote := "Selectable transponders must be authorized under" },
-        { kind := .duty, who := "search and rescue transponder", what := "cause series of at least 20 dots on radar", amt := "20 dots", quote := "series of at least 20 equally" },
-        { kind := .effect, who := "EPIRB", what := "modulation requirements governed by subpart V", quote := "modulation requirements for EPIRB's are contained" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s80_215 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "a", some 0⟩, rules := [{ kind := .effect, who := "transmitter power", what := "transmitter power on authorization is maximum licensee authorized power", quote := "maximum power the licensee is authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "a/1", some 1⟩, rules := [{ kind := .definition, who := "power", what := "peak envelope power for single sideband emission", quote := "For single sideband emission: Peak evelope" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "a/2", some 2⟩, rules := [{ kind := .definition, who := "power", what := "carrier power for G3E emission", quote := "For G3E emission: Carrier power;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "a/3", some 3⟩, rules := [{ kind := .definition, who := "power", what := "mean power for PON and F3N emission", quote := "For PON and F3N emission: Mean" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "a/4", some 4⟩, rules := [{ kind := .definition, who := "power", what := "equivalent isotropic radiated power in 1626.5-1646.5 MHz band", scope := "1626.5-1646.5 MHz", quote := "equivalent isotropic radiated power." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "a/5", some 5⟩, rules := [{ kind := .definition, who := "power", what := "carrier power multiplied by 1.67 for all other emissions", quote := "carrier power multiplied by 1.67." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "b/1/i", some 8⟩, rules := [{ kind := .prohibition, who := "public coast radiotelegraphy station", what := "exceed listed maximum power limits below 27500 kHz", exc := ["in Alaska"], scope := "below 27500 kHz", quote := "maximum power must not exceed the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "b/1/ii", some 9⟩, rules := [{ kind := .prohibition, who := "public coast radiotelephony station", what := "exceed listed maximum power limits below 27500 kHz", exc := ["in Alaska"], scope := "below 27500 kHz", quote := "maximum power must not exceed the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "b/2", some 10⟩, rules := [{ kind := .prohibition, who := "private coast station", what := "exceed 1kW power below 27500 kHz", exc := ["in Alaska"], amt := "1 kW", scope := "below 27500 kHz", quote := "Private coast stations, except in Alaska:" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "b/3", some 11⟩, rules := [{ kind := .prohibition, who := "Alaska coast station", what := "exceed listed maximum power limits below 27500 kHz", scope := "Alaska, below 27500 kHz", quote := "Coast stations in Alaska, public and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "c/1", some 13⟩, rules := [{ kind := .prohibition, who := "coast station", what := "exceed 50W power in 156-162 MHz", amt := "50 W", scope := "156-162 MHz", quote := "Coast stations: 156-162 MHz-50W" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "c/2", some 14⟩, rules := [{ kind := .prohibition, who := "marine utility station", what := "exceed 10W power in 156-162 MHz", amt := "10 W", scope := "156-162 MHz", quote := "Marine utility stations: 156-162 MHz—10W" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "d/1", some 16⟩, rules := [{ kind := .prohibition, who := "ship station", what := "exceed 2kW radiotelegraphy power below 27500 kHz", amt := "2 kW", scope := "below 27500 kHz", quote := "Radiotelegraphy: All ships—2kW" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "d/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "d/2/i", some 18⟩, rules := [{ kind := .prohibition, who := "ship station", what := "exceed 150W radiotelephony power on Great Lakes/Inland", amt := "150 W", scope := "Great Lakes and Inland Waters", quote := "All ships—Great Lakes and Inland" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "d/2/ii", some 19⟩, rules := [{ kind := .prohibition, who := "ship station", what := "exceed listed open waters radiotelephony power", amt := "150 W to 400 W", scope := "Open waters, 2000-4000 kHz", quote := "All ships—Open waters; 2000-4000 kHz—150W" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "d/2/iii", some 20⟩, rules := [{ kind := .prohibition, who := "ship station", what := "exceed 1.5kW open waters radiotelephony power", amt := "1.5 kW", scope := "Open waters, 4000-27500 kHz", quote := "All ships—Open waters; 4000-27500 kHz—1.5kW" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "d/3", some 21⟩, rules := [{ kind := .prohibition, who := "ship station", what := "exceed listed DSC maximum power", amt := "400 W to 1.5 kW", scope := "below 27500 kHz", quote := "Digital selective calling: All ships" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "e", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "e/1", some 23⟩, rules := [{ kind := .prohibition, who := "ship station", what := "exceed 25W power in 156-162 MHz", amt := "25 W", scope := "156-162 MHz", quote := "Ship stations 156-162 MHz—25W" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "e/2", some 24⟩, rules := [{ kind := .prohibition, who := "ship station", what := "exceed 25W power in 216-220 MHz", amt := "25 W", scope := "216-220 MHz", quote := "Ship stations 216-220 MHz—25W" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "e/3", some 25⟩, rules := [{ kind := .prohibition, who := "on board station", what := "exceed 4W power in 456-468 MHz", amt := "4 W", scope := "456-468 MHz", quote := "On board stations 456-468 MHz—4W" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "e/4", some 26⟩, rules := [{ kind := .other, who := "ship earth station", what := "power subject to footnotes", scope := "1626.5-1646.5 MHz", quote := "Ship earth stations 1626.5-1646.5 MHz" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "e/5", some 27⟩, rules := [{ kind := .prohibition, who := "ship radar station", what := "exceed 200 mW power with F3N emission", amt := "200 mW", quote := "Ship radar stations with F3N emission—200" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "e/6", some 28⟩, rules := [{ kind := .other, who := "EPIRB", what := "power subject to footnotes", scope := "121.500 and 243.00 MHz", quote := "EPIRB—121.500 and 243.00 MHz" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "e/7", some 29⟩, rules := [{ kind := .other, who := "EPIRB", what := "power subject to footnotes", scope := "156.750 and 156.800 MHz", quote := "EPIRB—156.750 and 156.800 MHz" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "f", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "f/1", some 31⟩, rules := [{ kind := .prohibition, who := "maritime support fixed station", what := "exceed 150W for R3E/J3C or 50W for F3E", amt := "50 W to 150 W", quote := "Maritime support (receiver test): R3E and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "f/2", some 32⟩, rules := [{ kind := .other, who := "operational fixed station", what := "power subject to footnotes", scope := "72-76 MHz and above 162 MHz", quote := "Operational fixed: 72-76 MHz and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "f/3", some 33⟩, rules := [{ kind := .prohibition, who := "Alaska private fixed station", what := "exceed listed maximum power values", amt := "150 W to 650 W", scope := "Alaska", quote := "Alaska—Private fixed: 12 10-200 kHz—650W" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "f/4", some 34⟩, rules := [{ kind := .prohibition, who := "Alaska public fixed station", what := "exceed 1kW power", amt := "1 kW", scope := "Alaska, 405-12000 kHz", quote := "Alaska—Public fixed: 405-525 kHz—1kW" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "g", some 35⟩, rules := [{ kind := .duty, who := "ship station radiotelephone transmitter", what := "operate with carrier power between 8 and 25 watts", exc := ["portable transmitters"], amt := "8 to 25 W", scope := "156-162 MHz", quote := "carrier power of ship station radiotelephone" },
-        { kind := .procedure, who := "tester", what := "measure primary voltage between 12.2 and 13.7 volts DC", cond := ["12V lead acid storage batteries used"], amt := "12.2 to 13.7 V DC", scope := "156-162 MHz", quote := "measured with a primary voltage between" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "g/1", some 36⟩, rules := [{ kind := .duty, who := "transmitter and remote control unit", what := "be capable of reducing carrier power to 1W or less", amt := "1 W", scope := "156-162 MHz", quote := "capable of reducing the carrier power" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "g/2", some 37⟩, rules := [{ kind := .duty, who := "transmitter", what := "automatically reduce power to <=1W on 156.375/156.650 MHz with override", exc := ["hand-held portable transmitters"], amt := "1 W", refs := [⟨UsLaw.Cfr.T47.«s80.215», "g/4", some 39⟩], quote := "automatically reduce the carrier power to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "g/3", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "g/4", some 39⟩, rules := [{ kind := .exemption, who := "hand-held portable transmitter", what := "automatic carrier power reduction under (g)(2)", refs := [⟨UsLaw.Cfr.T47.«s80.215», "g/2", some 37⟩], quote := "not required to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "g/5", some 40⟩, rules := [{ kind := .exemption, who := "dedicated duplex Great Lakes transmitter", what := "reduction of carrier power to one watt", scope := "Great Lakes", quote := "not required to reduce their carrier" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h", some 41⟩, rules := [{ kind := .permission, who := "AMTS coast station", what := "radiate power subject to non-interference condition with TV", quote := "Coast stations in an AMTS may" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/1", some 42⟩, rules := [{ kind := .prohibition, who := "AMTS coast station", what := "exceed 1000 watts ERP", cond := ["specified distance from TV stations and antenna <=61m"], amt := "1000 W", quote := "ERP of coast stations having an" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/2", some 43⟩, rules := [{ kind := .duty, who := "AMTS coast station", what := "submit plan to limit interference to TV reception", cond := ["within specified distance or antenna height >61m"], exc := ["predicted contour encompassed by existing composite"], refs := [⟨UsLaw.Cfr.T47.«s80.215», "h/2/i", some 44⟩, ⟨UsLaw.Cfr.T47.«s80.215», "h/2/ii", some 45⟩], quote := "must submit a plan to limit" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/2/i", some 44⟩, rules := [{ kind := .duty, who := "AMTS coast station", what := "describe interference contour and method used", quote := "description of the interference contour with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/2/ii", some 45⟩, rules := [{ kind := .duty, who := "AMTS coast station", what := "state number of residences within TV Grade B contour", quote := "statement concerning the number of residences" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/3", some 46⟩, rules := [{ kind := .power, who := "FCC", what := "authorize coast station if contour <100 residences or showings met", amt := "100 residences", refs := [⟨UsLaw.Cfr.T47.«s80.215», "h/2", some 43⟩, ⟨UsLaw.Cfr.T47.«s80.215», "h/3/i", some 47⟩, ⟨UsLaw.Cfr.T47.«s80.215», "h/3/ii", some 48⟩, ⟨UsLaw.Cfr.T47.«s80.215», "h/3/iii", some 49⟩], quote := "coast station (or stations affecting the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/3/i", some 47⟩, rules := [{ kind := .duty, who := "applicant", what := "show proposed site is only suitable location", quote := "proposed site is the only suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/3/ii", some 48⟩, rules := [{ kind := .duty, who := "applicant", what := "develop plan to control Grade B TV interference", quote := "plan to control any interference caused" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/3/iii", some 49⟩, rules := [{ kind := .duty, who := "applicant", what := "agree to adjust affected TV receivers to eliminate interference", quote := "Agrees to make such adjustments in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/4", some 50⟩, rules := [{ kind := .duty, who := "applicant", what := "eliminate Grade B TV interference within 90 days", amt := "90 days", quote := "must eliminate any interference caused by" },
-        { kind := .duty, who := "coast station", what := "discontinue operation if interference not removed in 90 days", when := "within 90 days of notification", quote := "operation of the coast station must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/5", some 51⟩, rules := [{ kind := .prohibition, who := "transmitter power", what := "exceed 50 watts at station antenna input terminals", amt := "50 W", quote := "station antenna, must be 50" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "h/5/i", some 52⟩, rules := [{ kind := .prohibition, who := "ship station", what := "exceed 25W transmitter output and 18W ERP", amt := "18 W to 25 W", quote := "transmitter output not exceeding 25 watts" },
-        { kind := .permission, who := "ship station", what := "increase transmitter output to 50 watts upon radio command", amt := "50 W", quote := "permitted to be increased to 50" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "j", some 53⟩, rules := [{ kind := .exemption, who := "ship installation", what := "limitation of 18 watts ERP in plan areas", cond := ["output >25W under conditions of paragraph (h)(5)(i)"], amt := "18 W", refs := [⟨UsLaw.Cfr.T47.«s80.215», "h/5/i", some 52⟩], quote := "exempted from the limitation of 18" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "k", some 54⟩, rules := [{ kind := .prohibition, who := "ship earth station", what := "exceed +40 dBW e.i.r.p. in main beam 4kHz band", exc := ["FCC authorizes up to +55 dBW on need"], amt := "40 to 55 dBW", scope := "1626.5-1646.5 MHz", quote := "maximum e.i.r.p by a ship" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "l", some 55⟩, rules := [{ kind := .duty, who := "applicant", what := "specify transmitter power in station authorization", scope := "72-76 MHz and above 162.025 MHz", refs := [⟨UsLaw.Cfr.T47.«s80.381», "", none⟩], quote := "transmitter power must be specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "m", some 56⟩, rules := [{ kind := .prohibition, who := "radiodetermination transmitter", what := "exceed 25 watts mean output power of unmodulated carrier", amt := "25 W", scope := "154.585, 159.480, 160.725, 160.785, 454.000, 459.000 MHz", quote := "mean output power of the unmodulated" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "n", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "n/1", some 58⟩, rules := [{ kind := .prohibition, who := "radar station", what := "exceed 200 milliwatts mean output power with F3N emission", amt := "200 mW", scope := "above 2400 MHz", quote := "mean output power must not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "n/2", some 59⟩, rules := [{ kind := .duty, who := "search and rescue station", what := "emit at least 400 milliwatts peak e.i.r.p.", amt := "400 mW", scope := "above 2400 MHz", quote := "output power must be at least" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.215», "n/3", some 60⟩, rules := [{ kind := .prohibition, who := "transponder station", what := "exceed 20 watts peak e.i.r.p.", amt := "20 W", scope := "above 2400 MHz", quote := "output power must not exceed 20" },
-        { kind := .duty, who := "non-selectable transponder coast station licensee", what := "notify USCG District Commander in writing of power increase above 5W", amt := "5 W", scope := "2920-3100 MHz and 9320-9500 MHz", quote := "notify in writing the USCG District" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60] }
-
-noncomputable def c_s80_217 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.217»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.217», "a", some 0⟩, rules := [{ kind := .prohibition, who := "voluntarily equipped ship station receiver", what := "cause harmful interference to required receiver", quote := "must not cause harmful interference to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.217», "b", some 1⟩, rules := [{ kind := .prohibition, who := "required receiver", what := "exceed listed electromagnetic field or power delivered to antenna", amt := "0.1 to 3.0 uV/m or 400 to 400,000 uW", quote := "must not exceed the following value" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_219 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.219»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.219», "", none⟩, rules := [{ kind := .duty, who := "ship and coast station NB-DP equipment", what := "be capable of operating per ITU-R M.476-5 or M.625-3", cond := ["installed before October 1, 1990"], scope := "4000-27500 kHz", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "must be capable of operation in" },
-        { kind := .permission, who := "equipment installed before October 1, 1990", what := "be used indefinitely", when := "installed before October 1, 1990", scope := "4000-27500 kHz", quote := "may be used indefinitely." },
-        { kind := .duty, who := "ship and coast station NB-DP equipment", what := "be capable of operating per ITU-R M.625-3", cond := ["installed on or after October 1, 1990"], scope := "4000-27500 kHz", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "must be capable of operation in" },
-        { kind := .permission, who := "NB-DP and data transmission equipment", what := "utilize any modulation", cond := ["emissions within limits and ITU-R M.625-3 capable"], refs := [⟨UsLaw.Cfr.T47.«s80.211», "f", some 21⟩, ⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "permitted to utilize any modulation, so" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_221 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "a", some 0⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "be capable of being disabled for immediate distress call", quote := "capable of being disabled to permit" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "b/1", some 2⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "maintain frequency tolerance of each tone within ±1.5 percent", amt := "±1.5 percent", quote := "frequency tolerance of each tone must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "b/2", some 3⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "maintain duration tolerance of each tone within ±50 milliseconds", amt := "±50 ms", quote := "duration tolerance of each tone must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "automatic alarm signal generating device", what := "exceed 50 milliseconds interval between successive tones", amt := "50 ms", quote := "interval between successive tones must not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "b/4", some 5⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "keep amplitude ratio of tones flat within 1.6 dB", amt := "1.6 dB", quote := "amplitude ratio of the tones must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/1", some 7⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "maintain tone frequency tolerance within ±1.5 percent", cond := ["installed on or after January 1, 1983"], amt := "±1.5 percent", quote := "frequency tolerance of each tone must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/2", some 8⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "maintain tone duration tolerance within ±10 milliseconds", cond := ["installed on or after January 1, 1983"], amt := "±10 ms", quote := "duration tolerance of each tone must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/3", some 9⟩, rules := [{ kind := .prohibition, who := "automatic alarm signal generating device", what := "exceed 4 milliseconds interval between successive tones", cond := ["installed on or after January 1, 1983"], amt := "4 ms", quote := "interval between successive tones must not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/4", some 10⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "keep tone amplitude ratio flat within 1.6 dB", cond := ["installed on or after January 1, 1983"], amt := "1.6 dB", quote := "amplitude ratio of the tones must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/5", some 11⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "provide sufficient output to modulate transmitter to required levels", cond := ["installed on or after January 1, 1983"], amt := "70 percent, 3 dB", quote := "output of the device must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/6", some 12⟩, rules := [{ kind := .prohibition, who := "automatic alarm signal generating device", what := "interfere with safe navigation of ship via light", cond := ["installed on or after January 1, 1983"], quote := "Light from the device must not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/7", some 13⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "generate alarm signal for 30 to 60 seconds", cond := ["installed on or after January 1, 1983"], exc := ["manually interrupted"], amt := "30 to 60 seconds", quote := "automatically generate the radiotelephone alarm signal" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/8", some 14⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "be immediately ready to repeat alarm signal", cond := ["installed on or after January 1, 1983"], quote := "immediately ready to repeat the signal;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "c/9", some 15⟩, rules := [{ kind := .duty, who := "transmitter", what := "automatically switch stand-by to transmit and return", cond := ["installed on or after January 1, 1983"], quote := "automatically switched from the stand-by condition" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.221», "d", some 16⟩, rules := [{ kind := .duty, who := "automatic alarm signal generating device", what := "be certificated by the Commission", quote := "must be certificated by the Commission." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s80_223 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.223»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.223», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.223», "a/1", some 1⟩, rules := [{ kind := .duty, who := "survival craft station", what := "be able to operate with A3E/H3E/J2B/J3E emissions", cond := ["capable of transmitting on 2182 kHz"], scope := "2182 kHz", quote := "able to operate with A3E or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.223», "a/2", some 2⟩, rules := [{ kind := .duty, who := "survival craft station", what := "be able to operate with A3E or A3N emission", cond := ["capable of transmitting on 121.500 MHz"], scope := "121.500 MHz", quote := "able to operate with A3E or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.223», "b", some 3⟩, rules := [{ kind := .duty, who := "survival craft station", what := "be able to receive transmitter's frequencies and emission types", quote := "able to receive the frequency and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.223», "c", some 4⟩, rules := [{ kind := .duty, who := "survival craft EPIRB", what := "comply with technical/performance requirements in subpart V", quote := "comply with the specific technical and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s80_225 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "", none⟩, rules := [{ kind := .purpose, who := "the Commission", what := "specify requirements for voluntary DSC and selective calling equipment", quote := "This section specifies the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "meet specified standards for DSC equipment approval", when := "prior to March 25, 2009", refs := [⟨UsLaw.Cfr.T47.«s80.225», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.225», "a/1/ii", some 3⟩], quote := "DSC equipment must meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "applicant", what := "meet RTCM Paper 56-95/SC101-STD and ITU-R M.493-13", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "RTCM Paper 56-95/SC101-STD and ITU-R M.493-13" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "applicant", what := "meet ITU-R M.493-13 and IEC 62238 for Class D", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "ITU-R M.493-13 and, in the case" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a/2", some 4⟩, rules := [{ kind := .prohibition, who := "the Commission", what := "accept new non-portable DSC applications failing specified standards", when := "beginning March 25, 2009", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "the Commission will not accept new applications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a/3", some 5⟩, rules := [{ kind := .prohibition, who := "the Commission", what := "accept handheld DSC applications failing specified standards", when := "beginning March 25, 2012", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "the Commission will not accept new applications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a/4", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "manufacture, import, sell, or install noncomplying non-portable DSC equipment", when := "beginning March 25, 2011", refs := [⟨UsLaw.Cfr.T47.«s80.225», "a/2", some 4⟩], quote := "The manufacture, importation, sale or installation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a/5", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "manufacture, import, or sell noncomplying handheld portable DSC equipment", when := "beginning March 25, 2015", refs := [⟨UsLaw.Cfr.T47.«s80.225», "a/3", some 5⟩], quote := "The manufacture, importation, or sale of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "a/6", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use conforming approved DSC equipment indefinitely", quote := "Approved DSC equipment that has been manufactured" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "b", some 9⟩, rules := [{ kind := .duty, who := "manufacturers of Class C DSC equipment", what := "affix discernible permanent plate or label visible from operating controls", scope := "United States vessels", quote := "Manufacturers of Class C DSC equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "c/1", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use AMTS selective calling equipment in 216-220 MHz", refs := [⟨UsLaw.Cfr.T47.«s80.225», "c", some 10⟩], quote := "Equipment used in conjunction with the Automated" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "c/2", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use NB-DP selective calling equipment complying with standards", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.225», "c", some 10⟩], quote := "Equipment used to perform a selective calling" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "c/3", some 13⟩, rules := [{ kind := .permission, who := "person", what := "use brief radiotelegraphy and signalling devices", cond := ["conditions met"], refs := [⟨UsLaw.Cfr.T47.«s80.225», "c/3/i", some 14⟩, ⟨UsLaw.Cfr.T47.«s80.225», "c/3/ii", some 15⟩, ⟨UsLaw.Cfr.T47.«s80.225», "c/3/iii", some 16⟩, ⟨UsLaw.Cfr.T47.«s80.225», "c/3/iv", some 17⟩, ⟨UsLaw.Cfr.T47.«s80.207», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s80.225», "c", some 10⟩], quote := "Equipment functioning under the provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "c/3/i", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "use signalling techniques on general DSC or distress frequencies", refs := [⟨UsLaw.Cfr.T47.«s80.359», "", none⟩], quote := "These signalling techniques are not used" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "c/3/ii", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "exceed authorized radiotelephone emission bandwidth", quote := "authorized radiotelephone emission bandwidth is not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "c/3/iii", some 16⟩, rules := [{ kind := .duty, who := "person", what := "make documentation of selective calling protocols available to general public", quote := "Documentation of selective calling protocols must" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.225», "c/3/iv", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "cause harmful interference to International Radio Regulations stations", quote := "Harmful interference is not caused to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s80_25 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.25», "a", some 0⟩, rules := [{ kind := .effect, who := "ship station license", what := "term is normally ten years", amt := "10 years", quote := "normally be issued for a term" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.25», "b", some 1⟩, rules := [{ kind := .effect, who := "non-ship station maritime license", what := "term is normally ten years", amt := "10 years", quote := "normally be issued for a term" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_37 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.37»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.37», "", none⟩, rules := [{ kind := .permission, who := "Commission", what := "issue one station license for multiple marine utility stations", cond := ["conditions of (a) and (b) met"], refs := [⟨UsLaw.Cfr.T47.«s80.37», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s80.37», "b", some 1⟩], quote := "One station license may be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.37», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.37», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s80_39 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.39», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.39», "a", some 0⟩, rules := [{ kind := .effect, who := "station location", what := "classified as permanent and must appear on application", cond := ["station transmits from a single location"], quote := "station location is permanent and the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.39», "b", some 1⟩, rules := [{ kind := .effect, who := "station location", what := "classified as temporary unspecified and area must appear on application", cond := ["station transmits from unspecified locations within area"], quote := "station location is temporary unspecified" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s80_41 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.41», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.41», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "provide address or location of control point keeping records", scope := "coast or fixed stations permanent locations", quote := "Applicants must provide the address" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.41», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "request modification when records control point address changes", scope := "coast or fixed stations permanent locations", quote := "the licensee must request a modification" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.41», "c", some 2⟩, rules := [{ kind := .permission, who := "licensee", what := "install and use non-record control and dispatch points without authorization", scope := "coast or fixed stations permanent locations", quote := "may be installed and used without" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s80_43 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.43», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "use Commission-authorized transmitters listed in § 80.203", exc := ["on Maritime Security Fleet vessels under 46 USC 53108(c)"], refs := [⟨UsLaw.Cfr.T47.«s80.203», "", none⟩, ⟨UsLaw.Usc.T46.«s53108», "c", some 2⟩], quote := "must be authorized for a particular" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_47 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.47»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.47», "", none⟩, rules := [{ kind := .permission, who := "station licensee", what := "use station for emergency communications during normal facility disruption", quote := "A station may be used for" },
-        { kind := .power, who := "Commission", what := "order discontinuance of emergency communication service", quote := "Commission may order the discontinuance" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_49 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.49»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.49», "a/1", some 1⟩, rules := [{ kind := .duty, who := "VHF public coast geographic licensee", what := "notify Commission of substantial service within five and ten years", when := "within 5 and 10 years", refs := [⟨UsLaw.Cfr.T47.«s1.946», "", none⟩], quote := "must notify the Commission of substantial" },
-        { kind := .definition, who := "substantial service", what := "service that is sound, favorable, and above mediocre service", quote := "“Substantial” service is defined as" },
-        { kind := .duty, who := "site-based VHF public coast licensee", what := "notify Commission of station or frequencies placed in operation", when := "within 12 months from grant", refs := [⟨UsLaw.Cfr.T47.«s1.946», "", none⟩], quote := "licensee must notify the Commission in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.49», "a/2", some 2⟩, rules := [{ kind := .effect, who := "LF, MF, HF public coast authorization", what := "becomes invalid and must be returned for cancellation", cond := ["not placed in operation within 12 months"], amt := "12 months", quote := "authorization becomes invalid and must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.49», "a/3", some 3⟩, rules := [{ kind := .duty, who := "AMTS coast geographic licensee", what := "make showing of substantial service within ten years of grant", when := "within 10 years", quote := "must make a showing of substantial" },
-        { kind := .definition, who := "substantial service", what := "service that is sound, favorable, and above mediocre service", quote := "“Substantial” service is defined as" },
-        { kind := .effect, who := "site-based AMTS coast authorization", what := "becomes invalid and must be returned for cancellation", cond := ["not placed in operation within two years"], amt := "2 years", quote := "authorization becomes invalid and must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.49», "b", some 4⟩, rules := [{ kind := .duty, who := "public fixed station licensee", what := "notify Commission of operation within twelve months from grant", when := "within 12 months", refs := [⟨UsLaw.Cfr.T47.«s1.946», "", none⟩], quote := "licensee must notify the Commission in" }] }],
-    worded := [some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s80_5 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.5», "", none⟩, rules := [{ kind := .definition, who := "Alaska-public fixed station", what := "fixed public correspondence station in Alaska licensed for radio communication", quote := "Alaska—public fixed station. A fixed station" },
-        { kind := .definition, who := "Alaska-private fixed station", what := "fixed station in Alaska licensed for radio communication within Alaska", quote := "Alaska—private fixed station. A fixed station" },
-        { kind := .permission, who := "Alaska-private fixed stations", what := "communicate with Alaska-public fixed stations on paired channels", quote := "also eligible to communicate with Alaska-public" },
-        { kind := .definition, who := "Associated ship unit", what := "portable VHF transmitter for use in vicinity of associated ship", quote := "Associated ship unit. A portable VHF" },
-        { kind := .definition, who := "Automated maritime telecommunications system (AMTS)", what := "automatic maritime communications system", quote := "Automated maritime telecommunications system (AMTS). An" },
-        { kind := .definition, who := "Automated mutual-assistance vessel rescue system (AMVER)", what := "international Coast Guard system aiding SAR efforts development and coordination", quote := "Automated mutual-assistance vessel rescue system (AMVER)." },
-        { kind := .duty, who := "Coast Guard", what := "make AMVER data available to recognized SAR agencies or vessels", quote := "Data is made available to recognized" },
-        { kind := .definition, who := "Automatic Identification Systems (AIS)", what := "maritime navigation safety communications system standardized by ITU and IMO", quote := "Automatic Identification Systems (AIS). A maritime" },
-        { kind := .definition, who := "Bridge-to-bridge station", what := "radio station on bridge or main control station used for navigational communications", quote := "Bridge-to-bridge station. A radio station" },
-        { kind := .definition, who := "Cargo ship safety radio certificate", what := "certificate issued after passing inspection of required radiotelegraph, radiotelephone, GMDSS", quote := "Cargo ship safety radio certificate. A certificate" },
-        { kind := .definition, who := "Cargo ship safety radiotelegraphy certificate", what := "certificate issued after passing inspection of radiotelegraph installation", quote := "Cargo ship safety radiotelegraphy certificate. A certificate" },
-        { kind := .definition, who := "Cargo ship safety radiotelephony certificate", what := "certificate issued after passing inspection of radiotelephone installation", quote := "Cargo ship safety radiotelephony certificate. A certificate" },
-        { kind := .definition, who := "passenger ship", what := "ship carrying or certified to carry over twelve passengers", quote := "passenger ship if it carries or" },
-        { kind := .definition, who := "cargo ship", what := "any ship not a passenger ship", quote := "A cargo ship is any ship" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.5», "2", some 0⟩, rules := [{ kind := .definition, who := "commercial transport vessel", what := "ship used primarily in commerce for transport or ship-servicing", quote := "commercial transport vessel is any ship" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.5», "3", some 1⟩, rules := [{ kind := .definition, who := "passenger carrying vessel", what := "ship transporting more than six passengers for hire", quote := "passenger carrying vessel, when used in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.5», "4", some 2⟩, rules := [{ kind := .definition, who := "Power-driven vessel", what := "any ship propelled by machinery", quote := "Power-driven vessel. Any ship propelled" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.5», "5", some 3⟩, rules := [{ kind := .definition, who := "Towing vessel", what := "commercial ship towing another ship astern, alongside, or pushing ahead", quote := "Towing vessel. Any commercial ship engaged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.5», "6", some 4⟩, rules := [{ kind := .definition, who := "Compulsory ship", what := "ship required to be equipped with radiotelecommunication equipment", quote := "Compulsory ship. Any ship which" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.5», "7", some 5⟩, rules := [{ kind := .definition, who := "Voluntary ship", what := "ship not required by treaty or statute to have radiotelecommunication equipment", quote := "Voluntary ship. Any ship which is" },
-        { kind := .definition, who := "Coast station", what := "land station in the maritime mobile service", quote := "Coast station. A land station in" },
-        { kind := .definition, who := "Commercial communications", what := "communications between coast/ship or ship/ship relating directly to commercial transport purposes", quote := "Commercial communications. Communications between coast stations" },
-        { kind := .definition, who := "Day", what := "transmission period between one hour after sunrise and before sunset", cond := ["applied to specific frequency or transmitter power"], quote := "transmission on the frequency assignment or" },
-        { kind := .definition, who := "Day", what := "calendar day from midnight to midnight local time", cond := ["in reference to watch requirements or testing"], quote := "calendar day, from midnight to midnight," },
-        { kind := .definition, who := "Digital selective calling (DSC)", what := "ITU-R synchronous system used to contact stations automatically by radio", refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "Digital selective calling (DSC). A synchronous" },
-        { kind := .definition, who := "Direction finder (radio compass)", what := "apparatus capable of receiving signals and taking bearings on them", quote := "Direction finder (radio compass). Apparatus" },
-        { kind := .definition, who := "Distress signal", what := "digital selective call or message indicating grave danger and requesting assistance", quote := "Distress signal. The distress signal is" },
-        { kind := .definition, who := "distress signal", what := "enunciation of the word Mayday pronounced m'aider", scope := "radiotelephony", quote := "international distress signal consists of the" },
-        { kind := .effect, who := "GMDSS distress alerts", what := "result in audible alarm and visual indication of grave danger", scope := "GMDSS", quote := "distress alerts result in an audible" },
-        { kind := .definition, who := "Distress traffic", what := "messages relating to immediate assistance required by person or vehicle in distress", quote := "Distress traffic. Distress traffic consists of" },
-        { kind := .definition, who := "Emergency position indicating radiobeacon (EPIRB) station", what := "station in maritime mobile service whose emissions facilitate SAR operations", quote := "Emergency position indicating radiobeacon (EPIRB) station." },
-        { kind := .definition, who := "Environmental communications", what := "broadcasts of information about environmental conditions in which vessels operate", quote := "Environmental communications. Broadcasts of information about" },
-        { kind := .definition, who := "Fleet radio station license", what := "Commission authorization for two or more ships having common owner/operator", quote := "Fleet radio station license. An authorization" },
-        { kind := .definition, who := "Global maritime distress and safety system (GMDSS)", what := "IMO worldwide coordinated maritime distress system for rapid transfer of distress messages", quote := "Global maritime distress and safety system (GMDSS)." },
-        { kind := .definition, who := "Great Lakes", what := "specified lakes, connecting and tributary waters, and parts of St. Lawrence", quote := "Great Lakes. This term means all" },
-        { kind := .definition, who := "Harbor or port", what := "any place to which ships may resort for shelter, loading, supplies", quote := "Harbor or port. Any place to" },
-        { kind := .definition, who := "Inland waters", what := "waters landward of inland boundary lines and internal waters under US sovereignty", refs := [⟨UsLaw.Cfr.T33.«s80.01», "", none⟩], quote := "Inland waters. This term, as used" },
-        { kind := .definition, who := "INMARSAT", what := "INMARSAT Ltd., a private commercial company licensed in the United Kingdom", quote := "INMARSAT. INMARSAT Ltd. is a" },
-        { kind := .definition, who := "Marine utility station", what := "station in maritime mobile service with handheld units under single authorization", quote := "Marine utility station. A station in" },
-        { kind := .definition, who := "Maritime control communications", what := "communications relating to control of boating activities or assistance to ships", quote := "Maritime control communications. Communications between private" },
-        { kind := .definition, who := "Maritime mobile repeater station", what := "land station for automatic retransmission extending range of ship/coast stations", quote := "Maritime mobile repeater station. A land" },
-        { kind := .definition, who := "Maritime mobile-satellite service", what := "mobile-satellite service in which mobile earth stations are located aboard ships", quote := "Maritime mobile-satellite service. A mobile-satellite" },
-        { kind := .definition, who := "Maritime mobile service", what := "mobile service between coast and ship stations or between ship stations", quote := "Maritime mobile service. A mobile service" },
-        { kind := .definition, who := "Maritime mobile service identities (MMSI)", what := "international nine-digit system uniquely identifying stations in maritime mobile service", quote := "Maritime mobile service identities (MMSI). An" },
-        { kind := .definition, who := "Maritime radiodetermination service", what := "maritime service determining position, velocity, or characteristics by radio wave propagation", quote := "Maritime radiodetermination service. A maritime" },
-        { kind := .definition, who := "Maritime support station", what := "land station used to train personnel, demonstrate, test, and maintain equipment", quote := "Maritime support station. A station on" },
-        { kind := .definition, who := "Navigable waters", what := "waters shoreward of territorial sea baseline and internal waters under 33 CFR 2.36", refs := [⟨UsLaw.Cfr.T33.«s2.36», "", none⟩], quote := "Navigable waters. This term, as" },
-        { kind := .definition, who := "Navigational communications", what := "safety communications pertaining to maneuvering of vessels or directing movements", quote := "Navigational communications. Safety communications pertaining" },
-        { kind := .definition, who := "Noncommercial communications", what := "communications between coast/ship or ship/ship other than commercial transport ships", quote := "Noncommercial communications. Communication between coast" },
-        { kind := .definition, who := "Non-selectable transponder", what := "transponder whose coded response is displayed on any conventional radar", quote := "Non-selectable transponder. A transponder whose" },
-        { kind := .definition, who := "On-board communication station", what := "low-powered mobile station in maritime mobile service for internal ship communications", quote := "On-board communication station. A low-powered" },
-        { kind := .definition, who := "On-board repeater", what := "radio station automatically retransmitting signals between on-board communication stations", quote := "On-board repeater. A radio station" },
-        { kind := .definition, who := "Open sea", what := "water area seaward of ordinary low-water mark or seaward of inland waters", quote := "Open sea. The water area" },
-        { kind := .definition, who := "Operational fixed station", what := "fixed private non-public-correspondence station providing own radiocommunication facilities", quote := "Operational fixed station. A fixed station," },
-        { kind := .definition, who := "Passenger ship safety certificate", what := "certificate issued by Coast Guard Commandant after Safety Convention passenger ship inspection", quote := "Passenger ship safety certificate. A certificate" },
-        { kind := .definition, who := "Pilot", what := "Federal pilot under 46 U.S.C. 764, state pilot under 211, or registered under 216", quote := "Pilot. Pilot means a Federal" },
-        { kind := .definition, who := "Port operations communications", what := "communications in/near ports relating to operational handling, movement, and safety of ships", quote := "Port operations communications. Communications in" },
-        { kind := .definition, who := "Portable ship station", what := "ship station including single transmitter intended for use on two or more ships", quote := "Portable ship station. A ship station" },
-        { kind := .definition, who := "Private coast station", what := "coast station not open to public correspondence serving operational needs of ships", quote := "Private coast station. A coast" },
-        { kind := .definition, who := "Public coast station", what := "coast station offering radiocommunication common carrier services to ship radio stations", quote := "Public coast station. A coast" },
-        { kind := .definition, who := "Public correspondence", what := "any telecommunication offices/stations must accept for transmission because disposed to public", quote := "Public correspondence. Any telecommunication which" },
-        { kind := .definition, who := "Radar beacon (RACON)", what := "receiver-transmitter returning distinctive signal displaying range, bearing, and ID on radar", quote := "Radar beacon (RACON). A receiver-transmitter" },
-        { kind := .definition, who := "Radioprinter operations", what := "direct printing radiotelegraphy communications between private coast and associated ships under 1600 tons", quote := "Radioprinter operations. Communications by means" },
-        { kind := .definition, who := "Safety communication", what := "transmission/reception of distress, alarm, urgency, or safety signals affecting life/property safety", quote := "Safety communication. The transmission or" },
-        { kind := .definition, who := "safety signal", what := "international signal indicating upcoming message concerning navigational safety or meteorological warnings", quote := "Safety signal. (1) The safety signal" },
-        { kind := .definition, who := "safety signal", what := "three repetitions of the group TTT sent before call", scope := "radiotelegraphy", quote := "international safety signals consists of three" },
-        { kind := .definition, who := "safety signal", what := "three oral repetitions of Security pronounced Securite sent before call", scope := "radiotelephony", quote := "international safety signal consists of three" },
-        { kind := .effect, who := "GMDSS safety calls", what := "result in audible alarm and visual indication of upcoming safety message", scope := "GMDSS", quote := "safety calls result in an audible" },
-        { kind := .definition, who := "Selectable transponder", what := "transponder whose coded response may be inhibited or displayed on radar on demand", quote := "Selectable tfransponder. A transponder whose" },
-        { kind := .definition, who := "Selective calling", what := "calling in which coded signals operate automatic attention device at station sought", quote := "Selective calling. A means of calling" },
-        { kind := .definition, who := "Ship earth station", what := "mobile earth station in maritime mobile-satellite service located on board ship", quote := "Ship earth station. A mobile earth" },
-        { kind := .definition, who := "Ship or vessel", what := "watercraft or artificial contrivance, except aircraft, capable of transportation on water", quote := "Ship or vessel. Ship or vessel" },
-        { kind := .definition, who := "Ship radio station license", what := "authorization issued by Commission to operate radio station onboard vessel", quote := "Ship radio station license. An authorization" },
-        { kind := .definition, who := "Ship station", what := "mobile station in maritime mobile service on non-permanently moored vessel", quote := "Ship station. A mobile station in" },
-        { kind := .definition, who := "Station", what := "transmitters or transmitters/receivers and accessory equipment necessary at one location for radiocommunications", quote := "Station. One or more transmitters or" },
-        { kind := .definition, who := "Survival craft station", what := "mobile station solely for survival purposes on lifeboat, liferaft, or survival equipment", quote := "Survival craft station. A mobile station" },
-        { kind := .definition, who := "Underway", what := "vessel not at anchor, made fast to shore, or aground", quote := "Underway. A vessel is underway when" },
-        { kind := .definition, who := "urgency signal", what := "signal indicating calling station has very urgent message concerning vessel/person safety", quote := "Urgency signal. (1) The urgency" },
-        { kind := .definition, who := "urgency signal", what := "three repetitions of group XXX sent before call", scope := "radiotelegraphy", quote := "international urgency signal consists of three" },
-        { kind := .definition, who := "urgency signal", what := "three oral repetitions of PAN PAN pronounced PANNE sent before call", scope := "radiotelephony", quote := "international urgency signal consists of three" },
-        { kind := .effect, who := "GMDSS urgency calls", what := "result in audible alarm and visual indication of very urgent safety message", scope := "GMDSS", quote := "urgency calls result in an audible" },
-        { kind := .definition, who := "Vessel traffic service (VTS)", what := "Coast Guard traffic control service in designated water areas", quote := "Vessel traffic service (VTS). A" },
-        { kind := .definition, who := "Watch", what := "act of listening on a designated frequency", quote := "Watch. The act of listening on" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s80_51 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.51», "", none⟩, rules := [{ kind := .duty, who := "ship earth station licensee", what := "display the Commission license", quote := "must display the Commission license" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_53 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.53», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "grant license for portable ship station aboard different US vessels", quote := "Commission may grant a license permitting" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_54 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.54», "", none⟩, rules := [{ kind := .effect, who := "AMTS licensee", what := "receives blanket authority for coast stations and mobile units", quote := "AMTS licensees will be issued blanket" },
-        { kind := .duty, who := "AMTS applicant", what := "specify maximum mobile units in operation during license period", quote := "AMTS applicants will specify the maximum" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_55 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.55», "a", some 0⟩, rules := [{ kind := .permission, who := "applicant", what := "apply for multiple vessel radiotelephone stations on same application", quote := "applicant may apply for licenses for" },
-        { kind := .power, who := "Commission", what := "issue fleet station license for all stations aboard fleet vessels", quote := "fleet station license may be issued" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.55», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.55», "b/1", some 2⟩, rules := [{ kind := .duty, who := "fleet licensee", what := "keep current list of vessel names and registration numbers", quote := "licensee must keep a current list" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.55», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "fleet vessel", what := "engage in voyages to any foreign country", quote := "vessels do not engage in voyages" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.55», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "fleet vessel", what := "be subject to Communications Act or Safety Convention radio requirements", quote := "vessels are not subject to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s80_57 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "assign VHF frequencies 156-162 MHz in accordance with section", amt := "156-162 MHz", scope := "specified Washington, Great Lakes, east coast areas", quote := "must be made in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Inland Waters Public Correspondence Sector", what := "geographical area allotted one primary and one supplementary channel", quote := "A distinct geographical area in which" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Coastal Waters Public Correspondence Sector", what := "distinct geographical area allotted one primary and one supplementary channel", quote := "A distinct geographical area in which" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Inland waters", what := "defined waters of western Washington and British Columbia", quote := "Inland waters of western Washington and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Coastal waters", what := "Pacific Coast waters of Washington and Vancouver within Coordination Zone", quote := "Waters along the Pacific Coast of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/5", some 6⟩, rules := [{ kind := .definition, who := "Inland Waters Primary Channel", what := "channel intended to cover greater portion of inland sector", quote := "A channel intended to cover the" },
-        { kind := .prohibition, who := "Inland Waters Primary Channel licensee", what := "provide coverage or harmful interference beyond adjacent sector", quote := "must not provide coverage beyond the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/6", some 7⟩, rules := [{ kind := .definition, who := "Inland waters of western Washington and British Columbia", what := "waters bounded by specified coordinates", quote := "Inland waters of western Washington and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/7", some 8⟩, rules := [{ kind := .definition, who := "Inland Waters Local Channel", what := "channel designed to provide local coverage of bays, inlets, ports", quote := "A channel designed to provide local" },
-        { kind := .prohibition, who := "Inland Waters Local Channel licensee", what := "cause harmful interference to primary or supplementary channels", quote := "must not cause harmful interference to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/8", some 9⟩, rules := [{ kind := .definition, who := "Coastal Waters Primary Channel", what := "same as inland primary channel except for technical characteristics", refs := [⟨UsLaw.Cfr.T47.«s80.57», "b/5", some 6⟩], quote := "Same as (5) except for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/9", some 10⟩, rules := [{ kind := .definition, who := "Coastal Waters Supplementary Channel", what := "same as (6) except for technical characteristics", refs := [⟨UsLaw.Cfr.T47.«s80.57», "b/6", some 7⟩], quote := "Same as (6) except for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "b/10", some 11⟩, rules := [{ kind := .definition, who := "Coastal Waters Local Channel", what := "same as inland local channel except for technical characteristics", refs := [⟨UsLaw.Cfr.T47.«s80.57», "b/7", some 8⟩], quote := "Same as (7) except for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "c/1", some 13⟩, rules := [{ kind := .prohibition, who := "Inland Waters Primary and Supplementary station licensee", what := "exceed 60 watts ERP or 152 meters AMSL antenna", exc := ["exceptions noted in paragraph (d)(5)"], amt := "60 W; 152 m", refs := [⟨UsLaw.Cfr.T47.«s80.57», "d/5", some 24⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "c/2", some 14⟩, rules := [{ kind := .prohibition, who := "Inland Waters Local station licensee", what := "exceed 8W ERP at 15m or 2W ERP at 30m AMSL", amt := "8 W; 15 m; 2 W; 30 m", quote := "ERP must not exceed 8 watts" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "c/3", some 15⟩, rules := [{ kind := .prohibition, who := "Coastal Waters Primary and Supplementary station licensee", what := "exceed 125 watts ERP", amt := "125 W", quote := "ERP must not exceed 125 watts" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "c/4", some 16⟩, rules := [{ kind := .prohibition, who := "Coastal Waters Local station licensee", what := "exceed 10 watts ERP or 76 meters AMSL antenna", amt := "10 W; 76 m", quote := "ERP must not exceed 10 watts" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "c/5", some 17⟩, rules := [{ kind := .procedure, who := "Commission", what := "determine harmful interference using ITU Radio Regulations definition and procedures", quote := "Harmful interference will be determined and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "c/6", some 18⟩, rules := [{ kind := .permission, who := "applicant", what := "file informal application for special temporary authority for field survey", refs := [⟨UsLaw.Cfr.T47.«s1.41», "", none⟩, ⟨UsLaw.Cfr.T47.«s1.931», "", none⟩], quote := "informal application may be filed for" },
-        { kind := .duty, who := "applicant", what := "notify Seattle FCC District Office in advance of scheduled tests", quote := "Seattle FCC District Office must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "d/1", some 20⟩, rules := [{ kind := .effect, who := "Canada/U.S. channeling arrangement", what := "applies to Washington and British Columbia waters within Arrangement A", quote := "provisions of the Canada/U.S. channeling" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "d/2", some 21⟩, rules := [{ kind := .effect, who := "West Coast channeling arrangement", what := "applies to specified VHF public correspondence channels 24-28, 84-87", quote := "channeling arrangement applies to the following" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "d/3", some 22⟩, rules := [{ kind := .permission, who := "either country", what := "establish public correspondence stations under arrangement provisions", quote := "Public correspondence stations may be established" },
-        { kind := .duty, who := "either country", what := "exchange information prior to new station or technical change", quote := "there must be an exchange of" },
-        { kind := .effect, who := "local channel", what := "not protected from interference caused by compliant primary or supplementary", quote := "Local channels are not protected from" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "d/4", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain preliminary local Canadian/U.S. coordination for at-variance applications", quote := "coordination is required for all applications" },
-        { kind := .prohibition, who := "station at variance", what := "cause interference to existing or future conforming stations", quote := "must not cause interference to existing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "d/5", some 24⟩, rules := [{ kind := .effect, who := "West Coast channeling arrangement", what := "assigns specific primary and supplementary channels by sector", quote := "agreed channeling arrangements for the west" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "e", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "e/1", some 26⟩, rules := [{ kind := .effect, who := "Great Lakes and St. Lawrence arrangement", what := "applies within Arrangement A coordination boundaries above 30 MHz", quote := "arrangement apply to the waters of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "e/2", some 27⟩, rules := [{ kind := .effect, who := "Great Lakes channeling arrangement", what := "applies to specified channels 24-28, 84-88", quote := "arrangement applies to the following public" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "e/3", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "e/3/i", some 29⟩, rules := [{ kind := .effect, who := "Canada", what := "assigned Great Lakes channels 24, 85, 27, 88", quote := "Canadian channels: 24, 85, 27" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "e/3/ii", some 30⟩, rules := [{ kind := .effect, who := "United States", what := "assigned Great Lakes channels 84, 25, 86, 87, 28", quote := "U.S.A. channels: 84, 25, 86" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "e/3/iii", some 31⟩, rules := [{ kind := .effect, who := "Canada and United States", what := "share Great Lakes channel 26", quote := "Shared channels: 26" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "f", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "f/1", some 33⟩, rules := [{ kind := .effect, who := "East Coast arrangement", what := "applies within Arrangement A coordination boundaries above 30 MHz", quote := "arrangement apply to the Canadian and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "f/2", some 34⟩, rules := [{ kind := .effect, who := "East Coast channeling arrangement", what := "applies to specified channels 24-28, 84-88", quote := "arrangement applies to the following public" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "f/3", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "f/3/i", some 36⟩, rules := [{ kind := .effect, who := "Canada", what := "assigned East Coast channels 24, 85, 27, 88", quote := "Canadian channels: 24, 85, 27" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "f/3/ii", some 37⟩, rules := [{ kind := .effect, who := "United States", what := "assigned East Coast channels 84, 25, 86, 87, 28", quote := "U.S.A. channels: 84, 25, 86" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.57», "f/3/iii", some 38⟩, rules := [{ kind := .effect, who := "Canada and United States", what := "share East Coast channel 26", quote := "Shared channel: 26" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s80_59 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "a/1", some 1⟩, rules := [{ kind := .duty, who := "technician", what := "hold required class of FCC license to conduct vessel inspection", quote := "Minimum class of FCC license required" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "a/2", some 2⟩, rules := [{ kind := .duty, who := "inspecting technician", what := "enter certification of passed inspection into ship's log", quote := "certification that the ship has passed" },
-        { kind := .prohibition, who := "inspecting technician", what := "be vessel owner, operator, master, employee, or affiliate", quote := "must not be the vessel's owner" },
-        { kind := .duty, who := "vessel owner, operator, or master", what := "certify in station log that inspection was satisfactory", quote := "must certify in the station log" },
-        { kind := .duty, who := "inspecting technician", what := "conduct bridge-to-bridge inspection if inspecting under paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T47.«s80.59», "a/1", some 1⟩], quote := "must be conducted by the same" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "a/3", some 3⟩, rules := [{ kind := .duty, who := "inspecting technician", what := "send completed FCC Form 806 to Coast Guard OIC", scope := "passenger vessels on international voyage", quote := "must send a completed FCC Form" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "a/4", some 4⟩, rules := [{ kind := .duty, who := "inspecting technician", what := "enter failure reason in log and notify owner, operator, master", cond := ["ship fails to pass inspection"], quote := "must make a log entry detailing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "a/5", some 5⟩, rules := [{ kind := .purpose, who := "Commission", what := "investigate fraudulent inspections or rules violations related to ship inspections", quote := "Commission will vigorously investigate reports of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "b", some 6⟩, rules := [{ kind := .duty, who := "technician", what := "hold specified license to inspect and certify vessel under subpart T", quote := "must be made by a technician" },
-        { kind := .duty, who := "inspecting technician", what := "enter required certification into ship log", refs := [⟨UsLaw.Cfr.T47.«s80.953», "", none⟩], quote := "certification required by § 80.953 must" },
-        { kind := .prohibition, who := "inspecting technician", what := "be vessel owner, operator, master, or employee", scope := "subpart T inspections", quote := "must not be the vessel's owner" },
-        { kind := .duty, who := "vessel owner, operator, or master", what := "certify that inspection was satisfactory", scope := "subpart T inspections", quote := "must certify that the inspection was" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "applicant", what := "file exemption or modification request on Form 605 with specified information", quote := "must be filed as a waiver" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/i", some 9⟩, rules := [{ kind := .procedure, who := "applicant", what := "include ship name in waiver request", quote := "Name of ship;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/ii", some 10⟩, rules := [{ kind := .procedure, who := "applicant", what := "include ship call sign in waiver request", quote := "Call sign of ship;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/iii", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "include official number of ship in waiver request", quote := "Official number of ship;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/iv", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "include gross tonnage of ship in waiver request", quote := "Gross tonnage of ship;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/v", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/v/A", some 14⟩, rules := [{ kind := .procedure, who := "applicant", what := "specify radiotelephone requirements from which exemption requested", quote := "Radiotelephone (VHF/MF);" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/v/B", some 15⟩, rules := [{ kind := .procedure, who := "applicant", what := "specify radiotelegraph requirements from which exemption requested", quote := "Radiotelegraph; and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/v/C", some 16⟩, rules := [{ kind := .procedure, who := "applicant", what := "specify radio direction finding requirements from which exemption requested", quote := "Radio direction finding apparatus;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/vi", some 17⟩, rules := [{ kind := .procedure, who := "applicant", what := "include file number of previously granted exemption", quote := "File number of any previously granted" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/vii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/vii/A", some 19⟩, rules := [{ kind := .procedure, who := "applicant", what := "include maximum distance from nearest land in nautical miles", quote := "Maximum distance from nearest land in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/vii/B", some 20⟩, rules := [{ kind := .procedure, who := "applicant", what := "include maximum distance between consecutive ports in nautical miles", quote := "Maximum distance between two consecutive ports" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/vii/C", some 21⟩, rules := [{ kind := .procedure, who := "applicant", what := "include ports of call and whether travel includes foreign port", quote := "Names of all ports of call" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/viii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/viii/A", some 23⟩, rules := [{ kind := .procedure, who := "applicant", what := "state vessel size as reason for exemption", quote := "Size of vessel;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/viii/B", some 24⟩, rules := [{ kind := .procedure, who := "applicant", what := "state radio equipment variety as reason for exemption", quote := "Variety of radio equipment on board;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/viii/C", some 25⟩, rules := [{ kind := .procedure, who := "applicant", what := "state limited routes as reason for exemption", quote := "Limited routes; and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/viii/D", some 26⟩, rules := [{ kind := .procedure, who := "applicant", what := "state voyage conditions as reason for exemption", quote := "Conditions of voyages;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/ix", some 27⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide USCG Certificate copy and passenger/cargo certification details", quote := "copy of the U.S. Coast Guard" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/A", some 29⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail VHF radio installation on board and GMDSS approval", quote := "VHF Radio Installation (indicate if GMDSS" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/B", some 30⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail single side-band radio, band, and GMDSS approval", quote := "Single Side-Band (SSB) (indicate the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/C", some 31⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail category 1 406 MHz EPIRB", quote := "Category 1, 406 MHz EPIRB" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/D", some 32⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail NAVTEX receiver", quote := "NAVTEX Receiver (GMDSS approved);" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/E", some 33⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail survival craft VHF", quote := "Survival Craft VHF (GMDSS approved);" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/F", some 34⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail 9 GHz radar transponder", quote := "9 GHz Radar Transponder (GMDSS approved);" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/G", some 35⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail ship earth station", quote := "Ship Earth Station;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/H", some 36⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail 2182 radiotelephone auto alarm", quote := "2182 Radiotelephone Auto Alarm" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/I", some 37⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail reserve power supply capability", quote := "Reserve Power Supply (capability); and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/1/x/J", some 38⟩, rules := [{ kind := .procedure, who := "applicant", what := "detail any other radio equipment", quote := "Any other equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "c/2", some 39⟩, rules := [{ kind := .procedure, who := "applicant", what := "file feeable exemption applications electronically via ULS", quote := "Feeable applications for exemption must be" },
-        { kind := .procedure, who := "applicant", what := "file emergency requests with FCC Office of the Secretary", refs := [⟨UsLaw.Cfr.T47.«s0.401», "a", some 0⟩], quote := "Emergency requests must be filed with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "d/1", some 41⟩, rules := [{ kind := .power, who := "Commission", what := "grant waiver of annual inspection for up to 90 days", amt := "90 days", refs := [⟨UsLaw.Usc.T47.«s360», "b", some 1⟩], quote := "grant a waiver of the annual" },
-        { kind := .procedure, who := "ship owner, operator, or agent", what := "submit informal application to WTB at least three days before arrival", when := "at least 3 days before arrival", quote := "application must be submitted by the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "d/1/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "d/1/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "d/1/iii", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "d/1/iv", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "d/1/v", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "d/1/vi", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.59», "d/2", some 48⟩, rules := [{ kind := .exemption, who := "qualifying vessel on voyage outside US over 12 months", what := "exempt from Communications Act annual inspection", amt := "12 months", refs := [⟨UsLaw.Usc.T47.«s360», "b", some 1⟩], quote := "Vessels that are navigated on voyages" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48] }
-
-noncomputable def c_s80_60 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.60», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.60», "a/1", some 1⟩, rules := [{ kind := .permission, who := "VHF Public Coast area licensees", what := "partition service area or disaggregate spectrum", refs := [⟨UsLaw.Cfr.T47.«s80.371», "c/1/ii", some 7⟩], quote := "may partition their geographic service area" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.60», "a/2", some 2⟩, rules := [{ kind := .permission, who := "AMTS geographic area licensees", what := "partition service area or disaggregate spectrum", refs := [⟨UsLaw.Cfr.T47.«s80.385», "a/3", some 3⟩], quote := "may partition their geographic service area" },
-        { kind := .permission, who := "site-based AMTS public coast station licensees", what := "partition license or disaggregate spectrum", cond := ["predicted contour does not extend beyond partitioner"], quote := "may partition their license or disaggregate" },
-        { kind := .procedure, who := "AMTS public coast station licensees", what := "calculate predicted 38 dBu contours using § 73.699", refs := [⟨UsLaw.Cfr.T47.«s73.699», "", none⟩], quote := "contours shall be calculated using the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.60», "a/3", some 3⟩, rules := [{ kind := .permission, who := "nationwide or multi-region LF, MF, and HF licensees", what := "partition spectrum pursuant to procedures", exc := ["licensed to multiple licensees by March 13, 2002"], refs := [⟨UsLaw.Cfr.T47.«s80.361», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s80.363», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.371», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s80.374», "", none⟩], quote := "may partition their spectrum pursuant to" },
-        { kind := .duty, who := "nationwide or multi-region LF, MF, and HF licensees", what := "coordinate with government users for partitioning", cond := ["licensing is subject to government coordination"], quote := "Coordination with government users is required" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.60», "b", some 4⟩, rules := [{ kind := .duty, who := "applicants for partial assignment by partitioning", what := "include description of partitioned service area", quote := "all requests for authorization for partial" },
-        { kind := .procedure, who := "applicants for partial assignment by partitioning", what := "specify geographic coordinates in NAD83 datum", exc := ["FCC-recognized area or county lines utilized"], quote := "coordinates must be specified in degrees" },
-        { kind := .procedure, who := "applicants for partial assignment by disaggregation", what := "disaggregate VHF spectrum only by frequency pairs", quote := "spectrum may only be disaggregated according" },
-        { kind := .permission, who := "applicants for partial assignment by disaggregation", what := "disaggregate AMTS spectrum in any amount", quote := "AMTS spectrum may be disaggregated in" },
-        { kind := .power, who := "the Commission", what := "consider requests proposing combined partitioning and disaggregation", quote := "Commission will consider requests for partial" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.60», "c", some 5⟩, rules := [{ kind := .effect, who := "partitioned license area or disaggregated spectrum", what := "license term is remainder of original term", refs := [⟨UsLaw.Cfr.T47.«s80.25», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.60», "d", some 6⟩, rules := [{ kind := .duty, who := "parties acquiring partitioned or disaggregated authorization", what := "construct and commence service within original deadline", refs := [⟨UsLaw.Cfr.T47.«s80.49», "", none⟩], quote := "required to construct and commence “service" },
-        { kind := .penalty, who := "parties acquiring partitioned or disaggregated authorization", what := "automatic termination of facility authorization", cond := ["failure to meet individual construction deadline"], quote := "result in the automatic termination of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s80_61 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.61», "", none⟩, rules := [{ kind := .duty, who := "all stations and record custodians", what := "make stations and records available for inspection", quote := "must be made available for inspection" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_63 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.63», "a", some 0⟩, rules := [{ kind := .prohibition, who := "each radio transmitter licensee", what := "operate transmitter power exceeding that necessary for service", quote := "must not be more than that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.63», "b", some 1⟩, rules := [{ kind := .duty, who := "each radio transmitter licensee", what := "include instruments to determine transmitter power", cond := ["manufacturer rated carrier power exceeds 100W"], exc := ["using single or independent sideband emissions"], quote := "must contain the instruments necessary to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_67 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.67», "a", some 0⟩, rules := [{ kind := .duty, who := "coast stations transmitting in 156-162 MHz band", what := "transmit and receive on 156.800 MHz and working frequency", scope := "156-162 MHz band", quote := "must be able to transmit and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.67», "b", some 1⟩, rules := [{ kind := .duty, who := "coast stations operating telephony in 1605-3500 kHz band", what := "transmit and receive J3E on 2182 kHz and working frequency", scope := "1605-3500 kHz band", quote := "must be able to transmit and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s80_68 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.68», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.68», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.68», "a/1", some 1⟩, rules := [{ kind := .duty, who := "public coast stations assigned below 150 kHz", what := "transmit A1A emission on working frequency", scope := "100-150 kHz band", quote := "Transmit A1A emission on at least" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.68», "a/2", some 2⟩, rules := [{ kind := .duty, who := "public coast stations assigned below 150 kHz", what := "receive A1A emission on all authorized telegraphy channels", scope := "100-150 kHz band", quote := "Receive A1A emission on all radio" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.68», "b", some 3⟩, rules := [{ kind := .duty, who := "public coast stations assigned within 405-525 kHz", what := "transmit and receive on 500 kHz and working frequency", scope := "405-525 kHz band", quote := "must transmit and receive on 500" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.68», "c", some 4⟩, rules := [{ kind := .duty, who := "public coast stations assigned above 4000 kHz", what := "equip to receive assigned and ship radiotelegraphy frequencies", scope := "above 4000 kHz", quote := "must be equipped to receive on" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s80_69 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.69», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.69», "a", some 0⟩, rules := [{ kind := .duty, who := "public coast stations authorized in 1605-3500 kHz", what := "install equipment meeting § 80.67(b) at each transmitting location", refs := [⟨UsLaw.Cfr.T47.«s80.67», "b", some 1⟩], quote := "equipment meeting the requirements of § 80.67(b)" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.69», "b", some 1⟩, rules := [{ kind := .prohibition, who := "public coast stations using telephony", what := "exceed 50 watts carrier power on 2182 kHz", exc := ["during distress, urgency and safety traffic"], quote := "must not exceed 50 watts carrier" },
-        { kind := .permission, who := "public coast stations using telephony", what := "operate at maximum power on 2182 kHz", when := "during distress, urgency and safety traffic", quote := "operation at maximum power is permitted" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s80_7 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "a", some 0⟩, rules := [{ kind := .effect, who := "material", what := "material is incorporated by reference into part 80", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "material is incorporated by reference" },
-        { kind := .duty, who := "FCC", what := "publish document in Federal Register", cond := ["enforcing edition other than specified in section"], refs := [⟨UsLaw.Cfr.T47.«s80.7», "", none⟩], quote := "the FCC must publish a document" },
-        { kind := .permission, who := "person", what := "obtain material from sources in section", refs := [⟨UsLaw.Cfr.T47.«s80.7», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s80.7», "c", some 30⟩, ⟨UsLaw.Cfr.T47.«s80.7», "d", some 44⟩, ⟨UsLaw.Cfr.T47.«s80.7», "e", some 65⟩, ⟨UsLaw.Cfr.T47.«s80.7», "f", some 68⟩], quote := "material may be obtained from the sources" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/1", some 2⟩, rules := [{ kind := .effect, who := "IMO Resolution A.525(13)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.905», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.905 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/2", some 3⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.148(77)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.905», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.905 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/3", some 4⟩, rules := [{ kind := .effect, who := "IMO Resolution A.662(16)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/4", some 5⟩, rules := [{ kind := .effect, who := "IMO Resolution A.664(16)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/5", some 6⟩, rules := [{ kind := .effect, who := "IMO Resolution A.694(17)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.273», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.273 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/6", some 7⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.149(77)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.273», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.273 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/7", some 8⟩, rules := [{ kind := .effect, who := "IMO Resolution A.700(17)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/8", some 9⟩, rules := [{ kind := .effect, who := "IMO Resolution A.801(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1091», "", none⟩], quote := "IBR approved for § 80.1091" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/9", some 10⟩, rules := [{ kind := .effect, who := "IMO Resolution A.802(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/10", some 11⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.247(83)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/11", some 12⟩, rules := [{ kind := .effect, who := "IMO Resolution A.803(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/12", some 13⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.68(68)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/13", some 14⟩, rules := [{ kind := .effect, who := "IMO Resolution A.804(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/14", some 15⟩, rules := [{ kind := .effect, who := "IMO Resolution A.806(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/15", some 16⟩, rules := [{ kind := .effect, who := "IMO Resolution A.807(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/16", some 17⟩, rules := [{ kind := .effect, who := "IMO Resolution A.808(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/17", some 18⟩, rules := [{ kind := .effect, who := "IMO Resolution A.809(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/18", some 19⟩, rules := [{ kind := .effect, who := "IMO Resolution A.810(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/19", some 20⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.56(66)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/20", some 21⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.120(74)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/21", some 22⟩, rules := [{ kind := .effect, who := "IMO Resolution A.811(19)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1083», "", none⟩], quote := "IBR approved for § 80.1083" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/22", some 23⟩, rules := [{ kind := .effect, who := "IMO Resolution A.1001(25)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1091», "", none⟩], quote := "IBR approved for § 80.1091" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/23", some 24⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.74(69)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/24", some 25⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.80(70)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/25", some 26⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.191(79)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.273», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.273 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/26", some 27⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.192(79)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.273», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.273 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/27", some 28⟩, rules := [{ kind := .effect, who := "IMO Circular MSC/Circ.1040", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1085», "", none⟩], quote := "IBR approved for § 80.1085" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "b/28", some 29⟩, rules := [{ kind := .effect, who := "IMO Resolution MSC.246(83)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.233», "a", some 0⟩], quote := "IBR approved for § 80.233(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/1", some 31⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.476-5", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.219», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.225», "", none⟩], quote := "IBR approved for §§ 80.219 and 80.225" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/2", some 32⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.492-6", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.142», "", none⟩], quote := "IBR approved for § 80.142" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/3", some 33⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.493-13", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.5», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.179», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.225», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1113», "", none⟩], quote := "IBR approved for §§ 80.5" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/4", some 34⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.540-2", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.905», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1135», "", none⟩], quote := "IBR approved for §§ 80.905" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/5", some 35⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.541-9", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.5», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.103», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.179», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.225», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.359», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1113», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1117», "", none⟩], quote := "IBR approved for §§ 80.5" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/6", some 36⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.625-3", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.219», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.225», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1125», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1127», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1131», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1133», "", none⟩], quote := "IBR approved for §§ 80.219" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/7", some 37⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.628-4", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1129», "", none⟩], quote := "IBR approved for §§ 80.1101 and 80.1129" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/8", some 38⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.633-3", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/9", some 39⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.824-3", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.605», "", none⟩], quote := "IBR approved for § 80.605" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/10", some 40⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.1177-3", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.273», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.273 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/11", some 41⟩, rules := [{ kind := .effect, who := "ITU-R Recommendation M.1371-3", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/12", some 42⟩, rules := [{ kind := .effect, who := "ITU-T Recommendation E.161", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "c/13", some 43⟩, rules := [{ kind := .effect, who := "ITU-T Recommendation E.164.1", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/1", some 45⟩, rules := [{ kind := .effect, who := "IEC 60092-101:1994 + A1:1995", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/2", some 46⟩, rules := [{ kind := .effect, who := "IEC 60533:1999(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/3", some 47⟩, rules := [{ kind := .effect, who := "IEC 60945:2002", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.273», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.273 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/4", some 48⟩, rules := [{ kind := .effect, who := "IEC 61097-1:2007(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/5", some 49⟩, rules := [{ kind := .effect, who := "IEC 61097-3:1994", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/6", some 50⟩, rules := [{ kind := .effect, who := "IEC 61097-4", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/7", some 51⟩, rules := [{ kind := .effect, who := "IEC 61097-6:2005(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/8", some 52⟩, rules := [{ kind := .effect, who := "IEC 61097-7:1996", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/9", some 53⟩, rules := [{ kind := .effect, who := "IEC 61097-8:1998(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/10", some 54⟩, rules := [{ kind := .effect, who := "IEC 61097-9:1997(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/11", some 55⟩, rules := [{ kind := .effect, who := "IEC 61097-10:1999(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/12", some 56⟩, rules := [{ kind := .effect, who := "IEC 61097-12:1996(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/13", some 57⟩, rules := [{ kind := .effect, who := "IEC 61097-13:2003(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/14", some 58⟩, rules := [{ kind := .effect, who := "IEC 61097-14", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.233», "a", some 0⟩], quote := "IBR approved for § 80.233(a)" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/15", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/16", some 60⟩, rules := [{ kind := .effect, who := "IEC 61162-1:2007(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/17", some 61⟩, rules := [{ kind := .effect, who := "IEC 61993-2:2001(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/18", some 62⟩, rules := [{ kind := .effect, who := "IEC 62238:2003(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.225», "", none⟩], quote := "IBR approved for § 80.225" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/19", some 63⟩, rules := [{ kind := .effect, who := "IEC 62287-1:2006(E)", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.231», "", none⟩], quote := "IBR approved for § 80.231" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "d/20", some 64⟩, rules := [{ kind := .effect, who := "IEC 62388", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.273», "", none⟩, ⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for §§ 80.273 and 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "e", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "e/1", some 66⟩, rules := [{ kind := .effect, who := "ISO Standard 3791", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1101», "", none⟩], quote := "IBR approved for § 80.1101" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "e/2", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "f", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "f/1", some 69⟩, rules := [{ kind := .effect, who := "RTCM Paper 56-95/SC101-STD", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.225», "", none⟩], quote := "IBR approved for § 80.225" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "f/2", some 70⟩, rules := [{ kind := .effect, who := "RTCM Standard 11000.3", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.1061», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s80.1061», "c", some 2⟩], quote := "IBR approved for § 80.1061(a) and (c)" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "f/3", some 71⟩, rules := [{ kind := .effect, who := "RTCM Standard 11020.1", what := "standard is incorporated by reference", refs := [⟨UsLaw.Cfr.T47.«s80.277», "", none⟩], quote := "IBR approved for § 80.277" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.7», "f/4", some 72⟩, rules := [{ kind := .effect, who := "RTCM Standard 12301.1", what := "standard is incorporated by reference", quote := "IBR approved for § 80.364(a)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72] }
-
-noncomputable def c_s80_70 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.70», "a", some 0⟩, rules := [{ kind := .duty, who := "coast stations transmitting above 150 MHz", what := "minimize interference by reducing power, height, or directional antennas", scope := "same channel above 150 MHz", quote := "must minimize interference by reducing radiated" },
-        { kind := .duty, who := "coast stations separated by under 241 kilometers", what := "consider time-sharing arrangement", scope := "same channel above 150 MHz", quote := "must also consider a time-sharing arrangement" },
-        { kind := .power, who := "the Commission", what := "order station changes", cond := ["agreement cannot be reached between licensees"], quote := "Commission may order station changes if" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.70», "b", some 1⟩, rules := [{ kind := .duty, who := "coast stations within interference range of Canada or Mexico", what := "minimize interference to foreign stations and notify Commission of changes", scope := "above 150 MHz", quote := "must minimize interference to the involved" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.70», "c", some 2⟩, rules := [{ kind := .permission, who := "VHF public coast or AMTS licensee", what := "transfer or assign channels or channel blocks", refs := [⟨UsLaw.Cfr.T47.«s80.371», "c/1", some 5⟩, ⟨UsLaw.Cfr.T47.«s80.385», "a/2", some 2⟩], quote := "may transfer or assign its channel(s)" },
-        { kind := .effect, who := "transfer or assignment to geographic area licensee", what := "deemed in public interest subject to rebuttal", quote := "will be deemed to be in" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_71 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "a", some 0⟩, rules := [{ kind := .duty, who := "stations on land using telegraphy or telephony", what := "provide changeover between transmission and reception within two seconds", quote := "capable of changeover from transmission to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "b/1", some 2⟩, rules := [{ kind := .duty, who := "stations on land", what := "commence operation within one minute after need occurs", when := "during hours of service", quote := "Commencing operation within one minute after" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "b/2", some 3⟩, rules := [{ kind := .duty, who := "stations on land", what := "discontinue emission within five seconds after no longer desired", when := "during hours of service", quote := "Discontinuing all emission within five seconds" },
-        { kind := .duty, who := "unattended automated multistation system", what := "discontinue emission within 3 seconds of disconnect or 20 of carrier", quote := "must be discontinued within three seconds" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "c", some 4⟩, rules := [{ kind := .duty, who := "stations on land using multichannel telegraphy", what := "change channels within same sub-band below 525 kHz within five seconds", exc := ["equipment intended solely for emergencies"], quote := "capable of changing from one telegraphy" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "d/1", some 6⟩, rules := [{ kind := .duty, who := "coast stations using multichannel radiotelephony", what := "change telephony channels within five seconds", scope := "1605-3500 kHz band", quote := "Five seconds within the frequency band" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.71», "d/2", some 7⟩, rules := [{ kind := .duty, who := "coast and marine utility stations using multichannel radiotelephony", what := "change telephony channels within three seconds", scope := "156-162 MHz band", quote := "Three seconds within the band 156-162" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s80_72 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.72», "", none⟩, rules := [{ kind := .duty, who := "coast and shore marine-utility stations using telephony", what := "vertically polarize all emissions", scope := "30-200 MHz band", quote := "must be vertically polarized" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_74 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.74»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.74», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.74», "a", some 0⟩, rules := [{ kind := .duty, who := "public coast stations using telephony busy signal", what := "transmit single audio frequency between 100 and 1100 Hz", cond := ["frequency will not trigger auto alarms or selective-ringing"], amt := "100 to 1100 Hz", refs := [⟨UsLaw.Cfr.T47.«s80.111», "d", some 9⟩], quote := "Not less than 100 nor" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.74», "b", some 1⟩, rules := [{ kind := .duty, who := "public coast stations using telephony busy signal", what := "interrupt audio frequency 60 times per minute plus or minus 10%", amt := "60/min ±10%", refs := [⟨UsLaw.Cfr.T47.«s80.111», "d", some 9⟩], quote := "60 times per minute ±10%." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.74», "c", some 2⟩, rules := [{ kind := .duty, who := "public coast stations using telephony busy signal", what := "maintain interruption duration of 0.5 second plus or minus 10%", amt := "0.5 sec ±10%", refs := [⟨UsLaw.Cfr.T47.«s80.111», "d", some 9⟩], quote := "0.5 second ±10%." }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s80_76 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.76», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.76», "a", some 0⟩, rules := [{ kind := .duty, who := "coast and fixed stations", what := "provide visual indication of antenna current or transmitter actuation", exc := ["marine utility stations"], quote := "visual indication of antenna current; or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.76», "b", some 1⟩, rules := [{ kind := .duty, who := "coast and fixed stations", what := "aurally monitor dispatch points and disconnect or terminate transmitter", quote := "Capability to aurally monitor all transmissions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.76», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s80_79 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.79»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.79», "", none⟩, rules := [{ kind := .power, who := "visiting foreign Governments or administrations", what := "require production of ship station license for examination", quote := "may require the license of the" },
-        { kind := .power, who := "visiting foreign Governments or administrations", what := "inspect radio installations", cond := ["license delayed or irregularities observed"], quote := "may inspect the radio installations to" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_80 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.80», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.80», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ship station control points", what := "provide capability to start and discontinue station operation", quote := "Starting and discontinuing operation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.80», "a/2", some 2⟩, rules := [{ kind := .duty, who := "ship station control points", what := "provide capability to change frequencies within same sub-band", quote := "Changing frequencies within the same sub-band" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.80», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.80», "a/4", some 4⟩, rules := [{ kind := .duty, who := "ship station control points in 156-162 MHz", what := "provide capability to reduce power to one watt or less", amt := "<= 1 watt", scope := "156-162 MHz band", refs := [⟨UsLaw.Cfr.T47.«s80.215», "e", some 22⟩], quote := "reducing power output to one watt" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.80», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.80», "g/1", some 7⟩, rules := [{ kind := .duty, who := "ship telegraphy transmitters constructed since Jan 1, 1952", what := "reduce output power to 150 watts or less", cond := ["power exceeds 250 watts in 405-525 kHz"], amt := "<= 150 watts", quote := "must be capable of reducing the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.80», "g/2", some 8⟩, rules := [{ kind := .exemption, who := "ship telegraphy transmitters", what := "obligation to reduce power under paragraph (g)(1)", cond := ["station has backup transmitter meeting specified conditions"], refs := [⟨UsLaw.Cfr.T47.«s80.80», "g/1", some 7⟩], quote := "does not apply when there is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s80_81 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.81», "", none⟩, rules := [{ kind := .duty, who := "ship stations and shipboard marine utility stations", what := "vertically polarize all telephony emissions", scope := "30-200 MHz band", quote := "must be vertically polarized" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_86 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.86», "", none⟩, rules := [{ kind := .effect, who := "stations subject to part 80", what := "governed by Radio Regulations and applicable international agreements", quote := "are governed by the Radio Regulations" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_87 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.87»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.87», "", none⟩, rules := [{ kind := .effect, who := "each radio channel", what := "available on shared basis only and not for exclusive use", quote := "available for use on a shared" },
-        { kind := .duty, who := "station licensees", what := "cooperate in use of frequency assignments to minimize interference", quote := "Station licensees must cooperate in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_88 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.88»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.88», "", none⟩, rules := [{ kind := .duty, who := "station licensees, ship masters, operators, and knowledgeable persons", what := "observe secrecy requirements of Communications Act and Radio Regulations", quote := "must observe the secrecy requirements of" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_89 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.89»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "a", some 0⟩, rules := [{ kind := .prohibition, who := "stations", what := "engage in superfluous radiocommunication", quote := "Engage in superfluous radiocommunication." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "b", some 1⟩, rules := [{ kind := .prohibition, who := "stations", what := "use telephony on 243 MHz", scope := "243 MHz", quote := "Use telephony on 243 MHz." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "c", some 2⟩, rules := [{ kind := .prohibition, who := "stations", what := "use selective calling on 2182 kHz or 156.800 MHz", scope := "2182 kHz or 156.800 MHz", quote := "Use selective calling on 2182" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "d", some 3⟩, rules := [{ kind := .prohibition, who := "stations using telephony", what := "transmit signals or communications not addressed to particular station", exc := ["distress, alarm, urgency, safety signals, or test transmissions"], quote := "transmit signals or communications not addressed" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "e", some 4⟩, rules := [{ kind := .prohibition, who := "stations on board vessels located on land", what := "transmit unless authorized under public coast station license", exc := ["distress aground, drydock repair, or government SAR operations"], quote := "Transmit while on board vessels located" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.89», "f", some 8⟩, rules := [{ kind := .prohibition, who := "stations", what := "transmit on unauthorized frequencies or frequency bands", quote := "Transmit on frequencies or frequency bands" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s80_90 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.90», "", none⟩, rules := [{ kind := .duty, who := "stations", what := "suspend transmission immediately upon transmitter malfunction until corrected", exc := ["transmission concerning immediate safety of life or property"], quote := "Transmission must be suspended immediately upon" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_91 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.91»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.91», "a", some 0⟩, rules := [{ kind := .duty, who := "maritime mobile and maritime mobile-satellite stations", what := "offer four priority levels: distress, urgency, safety, other", quote := "shall be capable of offering four" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.91», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.91», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.91», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.91», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.91», "b", some 5⟩, rules := [{ kind := .duty, who := "fully automated systems", what := "give category 1 priority", when := "impracticable to offer all four priority levels", quote := "category 1 shall receive priority until" }] }],
+noncomputable def c_s76_54 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "a", some 0⟩, rules := [{ kind := .definition, who := "significantly viewed signals", what := "signals listed in Appendix B or on FCC Significantly Viewed List", quote := "are those that are listed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "b", some 1⟩, rules := [{ kind := .procedure, who := "party demonstrating viewing", what := "demonstrate significant viewing by audience survey meeting specified criteria", refs := [⟨UsLaw.Cfr.T47.«s76.54», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.54», "d", some 3⟩], quote := "may be demonstrated by an independent" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "c", some 2⟩, rules := [{ kind := .duty, who := "party conducting survey", what := "serve notice on specified broadcast licensees and franchise entities", when := "at least 30 days prior to survey", refs := [⟨UsLaw.Cfr.T47.«s76.54», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s73.622», "e", some 4⟩], quote := "Notice of a survey to be made" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "d", some 3⟩, rules := [{ kind := .procedure, who := "party demonstrating viewing", what := "demonstrate county-wide significant viewing by 3 consecutive four-week surveys", refs := [⟨UsLaw.Cfr.T47.«s76.54», "a", some 0⟩], quote := "may be demonstrated as significantly viewed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "e", some 4⟩, rules := [{ kind := .duty, who := "satellite carrier", what := "provide written notice to stations assigned to intended subscriber's market", when := "at least 60 days before retransmission", refs := [⟨UsLaw.Cfr.T47.«s76.55», "e", some 24⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/5/i", some 53⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/2/ii", some 41⟩], quote := "must provide written notice to all" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "f", some 5⟩, rules := [{ kind := .duty, who := "satellite carrier", what := "list retransmitted stations and communities on website", refs := [⟨UsLaw.Cfr.T47.«s76.55», "e", some 24⟩], quote := "must list all such stations and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g", some 6⟩, rules := [{ kind := .permission, who := "satellite carrier", what := "retransmit significantly viewed network station to subscriber", cond := ["g/1 and g/2 satisfied", "or g/3 or g/4 applies"], refs := [⟨UsLaw.Cfr.T47.«s76.54», "g/1", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2", some 10⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/3", some 18⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/4", some 19⟩], quote := "A satellite carrier may retransmit a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/1/i", some 8⟩, rules := [{ kind := .duty, who := "satellite carrier", what := "ensure subscriber receives local-into-local service", refs := [⟨UsLaw.Cfr.T47.«s76.66», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g", some 6⟩], quote := "Such subscriber receives local-into-local service" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/1/ii", some 9⟩, rules := [{ kind := .duty, who := "satellite carrier", what := "comply with § 76.65 for stations in the local market", refs := [⟨UsLaw.Cfr.T47.«s76.65», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g", some 6⟩], quote := "Such satellite carrier is in compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/2", some 10⟩, rules := [{ kind := .prohibition, who := "satellite carrier", what := "retransmit significantly viewed station in HD without local affiliate HD carriage", cond := ["local station HD format is available"], refs := [⟨UsLaw.Cfr.T47.«s76.54», "g/2/i", some 11⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2/ii", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii", some 13⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iv", some 17⟩], quote := "only if such carrier also retransmits" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/2/i", some 11⟩, rules := [{ kind := .effect, who := "satellite carrier", what := "HD carriage restriction does not apply to SD format retransmissions", refs := [⟨UsLaw.Cfr.T47.«s76.54», "g/2", some 10⟩], quote := "does not restrict a satellite carrier" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/2/ii", some 12⟩, rules := [{ kind := .definition, who := "HD format", what := "picture quality resolution of 720p, 1080i, or higher", scope := "g/2", refs := [⟨UsLaw.Cfr.T47.«s76.54», "g/2", some 10⟩], quote := "the term “HD format” refers to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii", some 13⟩, rules := [{ kind := .definition, who := "available", what := "local station elects carriage, delivers good HD signal, and complies with rules", scope := "g/2", refs := [⟨UsLaw.Cfr.T47.«s76.54», "g/2", some 10⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii/A", some 14⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii/B", some 15⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii/C", some 16⟩], quote := "will be considered “available” to the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii/C", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iv", some 17⟩, rules := [{ kind := .effect, who := "local station HD signal", what := "deemed available if carrier fails to negotiate retransmission consent in good faith", refs := [⟨UsLaw.Cfr.T47.«s76.54», "g/2", some 10⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2/iii", some 13⟩, ⟨UsLaw.Cfr.T47.«s76.65», "", none⟩], quote := "will be deemed “available” for purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/3", some 18⟩, rules := [{ kind := .exemption, who := "satellite carrier", what := "exempt from g/1 and g/2 if no local network affiliate exists", refs := [⟨UsLaw.Cfr.T47.«s76.54», "g/1", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2", some 10⟩], quote := "limitations in paragraphs (g)(1) and (g)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "g/4", some 19⟩, rules := [{ kind := .exemption, who := "satellite carrier", what := "exempt from g/1 and g/2 to extent local affiliate granted waiver", refs := [⟨UsLaw.Cfr.T47.«s76.54», "g/1", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.54», "g/2", some 10⟩, ⟨UsLaw.Usc.T47.«s340», "b/4", some 7⟩], quote := "will not apply if, and to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "h", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "i", some 21⟩, rules := [{ kind := .definition, who := "television network and network station", what := "definitions provided in 47 U.S.C. 339(d)", scope := "g", refs := [⟨UsLaw.Cfr.T47.«s76.54», "g", some 6⟩, ⟨UsLaw.Usc.T47.«s339», "d", some 65⟩], quote := "are as defined in 47 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "j", some 22⟩, rules := [{ kind := .effect, who := "television broadcast station signal", what := "deemed significantly viewed if qualified pursuant to 47 U.S.C. 341(a)", refs := [⟨UsLaw.Usc.T47.«s341», "a", some 0⟩], quote := "will be deemed to be significantly" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.54», "k", some 23⟩, rules := [{ kind := .prohibition, who := "satellite carrier", what := "retransmit signal as significantly viewed into DMAs identified in 47 U.S.C. 341(b)", refs := [⟨UsLaw.Usc.T47.«s341», "b", some 10⟩], quote := "may not retransmit as significantly viewed" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s76_55 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "a", some 0⟩, rules := [{ kind := .definition, who := "qualified NCE television station", what := "broadcast station licensed as NCE or municipal educational station, including translators", refs := [⟨UsLaw.Cfr.T47.«s76.55», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.55», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.55», "a/2", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.55», "a/3/i", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.55», "a/3/ii", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.55», "a/3/iii", some 8⟩], quote := "A qualified NCE television station is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "a/3/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "a/3/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "a/3/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "b/1", some 10⟩, rules := [{ kind := .definition, who := "qualified local NCE television station", what := "qualified NCE station licensed within 80.45 km of cable system principal headend", refs := [⟨UsLaw.Cfr.T47.«s76.55», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.53», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.5», "pp", some 72⟩], quote := "is within 80.45 km (50" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "b/2", some 11⟩, rules := [{ kind := .definition, who := "qualified local NCE television station", what := "qualified NCE station whose Grade B contour encompasses the principal headend", refs := [⟨UsLaw.Cfr.T47.«s76.55», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.5», "pp", some 72⟩], quote := "Whose Grade B service contour encompasses" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "b/3", some 12⟩, rules := [{ kind := .exemption, who := "cable operator", what := "not required to add qualified local NCE signal considered distant copyright signal", exc := ["station agrees to indemnify operator for copyright liability"], refs := [⟨UsLaw.Cfr.T47.«s76.56», "a/5", some 10⟩], quote := "a cable operator shall not be" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "c", some 13⟩, rules := [{ kind := .definition, who := "local commercial television station", what := "full power commercial broadcast station within same television market as cable system", refs := [⟨UsLaw.Cfr.T47.«s76.55», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.55», "c/1", some 14⟩, ⟨UsLaw.Cfr.T47.«s76.55», "c/2", some 15⟩, ⟨UsLaw.Cfr.T47.«s76.55», "c/3", some 16⟩, ⟨UsLaw.Cfr.T47.«s76.55», "e", some 24⟩], quote := "A local commercial television station is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "c/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "c/2", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "d", some 17⟩, rules := [{ kind := .definition, who := "qualified low power station", what := "low power station meeting operational, programming, interference, distance, and population requirements", refs := [⟨UsLaw.Cfr.T47.«s76.55», "d/1", some 18⟩, ⟨UsLaw.Cfr.T47.«s76.55», "d/2", some 19⟩, ⟨UsLaw.Cfr.T47.«s76.55», "d/3", some 20⟩, ⟨UsLaw.Cfr.T47.«s76.55», "d/4", some 21⟩, ⟨UsLaw.Cfr.T47.«s76.55», "d/5", some 22⟩, ⟨UsLaw.Cfr.T47.«s76.55», "d/6", some 23⟩], quote := "A qualified low power station is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "d/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "d/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "d/3", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "d/4", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "d/5", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "d/6", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "e/1", some 25⟩, rules := [{ kind := .definition, who := "commercial broadcast television station's market", what := "Area of Dominant Influence as published in 1991-1992 Guide", when := "until January 1, 2000", refs := [⟨UsLaw.Cfr.T47.«s76.59», "", none⟩], quote := "Until January 1, 2000, a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "e/2", some 26⟩, rules := [{ kind := .definition, who := "commercial broadcast station's market", what := "Designated Market Area determined by Nielsen Media Research", refs := [⟨UsLaw.Cfr.T47.«s76.59», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.55», "e/2/i", some 27⟩, ⟨UsLaw.Cfr.T47.«s76.55», "e/2/ii", some 28⟩], quote := "shall be defined as its Designated" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "e/2/i", some 27⟩, rules := [{ kind := .effect, who := "applicable DMA list", what := "DMA assignments in Nielsen October report two years prior to triennial election", refs := [⟨UsLaw.Cfr.T47.«s76.64», "f", some 17⟩, ⟨UsLaw.Cfr.T47.«s76.55», "e/2", some 26⟩], quote := "The applicable DMA list for the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "e/2/ii", some 28⟩, rules := [{ kind := .effect, who := "applicable DMA list", what := "DMA assignments in 2000-2001 list and so forth for triennial election", refs := [⟨UsLaw.Cfr.T47.«s76.64», "f", some 17⟩, ⟨UsLaw.Cfr.T47.«s76.55», "e/2", some 26⟩], quote := "The applicable DMA list for the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "e/3", some 29⟩, rules := [{ kind := .effect, who := "county of community of license", what := "considered within the commercial broadcast station's market", refs := [⟨UsLaw.Cfr.T47.«s76.55», "e/2", some 26⟩], quote := "the county in which a station's" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "e/4", some 30⟩, rules := [{ kind := .definition, who := "cable system's television market(s)", what := "ADI markets served until January 1, 2000, and DMA markets thereafter", quote := "A cable system's television market(s) shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "e/5", some 31⟩, rules := [{ kind := .permission, who := "cable operator", what := "treat system as in new DMA market or both old and new markets", cond := ["no carriage complaint or market modification filed"], when := "after 1999-2000 shift from ADI to DMA", quote := "cable operators in communities that shift" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "e/6", some 32⟩, rules := [{ kind := .permission, who := "affected party", what := "respond to mandatory carriage complaint by filing market modification request", refs := [⟨UsLaw.Cfr.T47.«s76.59», "", none⟩], quote := "any affected party may respond to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.55», "f", some 33⟩, rules := [{ kind := .definition, who := "commercial television network", what := "entity offering regular programming 15+ hours weekly to 25+ affiliates in 10+ states", quote := "a commercial television network is an" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s76_56 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry signal of one qualified local NCE station", amt := "12 or fewer channels", refs := [⟨UsLaw.Cfr.T47.«s76.5», "oo", some 71⟩, ⟨UsLaw.Cfr.T47.«s76.56», "a/1", some 1⟩], quote := "shall be required to carry the signal" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry 1 to 3 qualified local NCE stations", amt := "13 to 36 channels", refs := [⟨UsLaw.Cfr.T47.«s76.5», "oo", some 71⟩, ⟨UsLaw.Cfr.T47.«s76.56», "a/1", some 1⟩], quote := "carry at least one qualified local NCE" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry all requesting qualified local NCE stations", exc := ["programming substantially duplicates another carried station"], amt := "> 36 channels; at least 3", refs := [⟨UsLaw.Cfr.T47.«s76.56», "a/1", some 1⟩], quote := "carry the signals of all qualified local" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "cable operator", what := "import one qualified NCE television station", cond := ["operates beyond presence of qualified local NCE stations"], amt := "12 or fewer channels", quote := "cable operator shall import one qualified NCE" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "cable operator", what := "import at least one qualified NCE television station", cond := ["operates beyond presence of qualified local NCE stations"], amt := "between 13 and 36 channels", quote := "cable operator shall import at least one" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/3", some 8⟩, rules := [{ kind := .exemption, who := "cable system", what := "need not remove subscriber programming to satisfy requirements", cond := ["provided as of March 29 1990"], exc := ["first available channel must be used"], amt := "12 or fewer channels", quote := "shall not be required to remove" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/4", some 9⟩, rules := [{ kind := .exemption, who := "cable system", what := "need not carry multiple affiliated NCE stations", cond := ["programming substantially duplicates carried affiliate"], amt := "13 to 36 channels", refs := [⟨UsLaw.Cfr.T47.«s76.56», "a/1", some 1⟩], quote := "not be required to carry more than" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "a/5", some 10⟩, rules := [{ kind := .duty, who := "all cable operators", what := "continue carriage of carried qualified local NCE stations", cond := ["carried as of March 29 1990"], exc := ["waived by written consent of operator and station"], refs := [⟨UsLaw.Cfr.T47.«s76.56», "a/1", some 1⟩], quote := "continue to provide carriage to all qualified" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/1", some 12⟩, rules := [{ kind := .duty, who := "cable system", what := "carry signals of at least 3 qualified commercial stations", exc := ["serves <= 300 subscribers without deleting 1992 station"], amt := "12 or fewer channels", refs := [⟨UsLaw.Cfr.T47.«s76.5», "oo", some 71⟩], quote := "carry the signals of at least three" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/2", some 13⟩, rules := [{ kind := .duty, who := "cable system", what := "carry local commercial stations up to one-third channels", amt := "> 12 channels; <= 1/3 channels", refs := [⟨UsLaw.Cfr.T47.«s76.5», "oo", some 71⟩], quote := "carry local commercial television stations up to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/3", some 14⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry one or two qualified low power stations", cond := ["insufficient commercial stations exist to fill quota"], amt := "<= 35 channels: 1; > 35: 2", refs := [⟨UsLaw.Cfr.T47.«s76.56», "b/1", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.56», "b/2", some 13⟩, ⟨UsLaw.Cfr.T47.«s76.5», "oo", some 71⟩], quote := "shall, if such stations exist, carry" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/4", some 15⟩, rules := [{ kind := .permission, who := "cable operator", what := "select which local commercial stations shall be carried", cond := ["stations exceed maximum required carriage"], refs := [⟨UsLaw.Cfr.T47.«s76.56», "b/1", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.56», "b/2", some 13⟩], quote := "shall have discretion in selecting which such" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/4/i", some 16⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "carry low power station in lieu of commercial station", quote := "Under no circumstances shall a cable operator" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/4/ii", some 17⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry closest network affiliate to principal headend", cond := ["electing to carry affiliate of broadcast network"], refs := [⟨UsLaw.Cfr.T47.«s76.55», "f", some 33⟩, ⟨UsLaw.Cfr.T47.«s76.53», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.5», "pp", some 72⟩], quote := "shall carry the affiliate of such broadcast" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/5", some 18⟩, rules := [{ kind := .exemption, who := "cable operator", what := "need not carry duplicating or multiple network stations", refs := [⟨UsLaw.Cfr.T47.«s76.55», "f", some 33⟩, ⟨UsLaw.Cfr.T47.«s76.53», "", none⟩], quote := "not required to carry the signal of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/6", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "b/7", some 20⟩, rules := [{ kind := .duty, who := "cable system", what := "continue carrying station until retransmission consent effective date", cond := ["station subsequently elects retransmission consent"], refs := [⟨UsLaw.Cfr.T47.«s76.64», "", none⟩], quote := "continue to be carried by the cable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "c", some 21⟩, rules := [{ kind := .permission, who := "cable operator", what := "place additional stations on unused PEG channels", cond := ["approved by franchising authority"], quote := "may do so, subject to approval" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "d/1", some 23⟩, rules := [{ kind := .duty, who := "cable system", what := "provide carried local commercial stations to every subscriber", quote := "shall be provided to every subscriber of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "d/2", some 24⟩, rules := [{ kind := .duty, who := "cable operator", what := "provide carried qualified NCE stations on lowest tier", quote := "available to every subscriber as part of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "e", some 25⟩, rules := [{ kind := .permission, who := "cable operator", what := "carry additional broadcast signals and ancillary transmissions", refs := [⟨UsLaw.Cfr.T47.«s76.64», "", none⟩], quote := "shall be at the discretion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "f", some 26⟩, rules := [{ kind := .permission, who := "cable operator", what := "count primary video, program-related, and alternate-format signals", refs := [⟨UsLaw.Cfr.T47.«s76.56», "b", some 11⟩], quote := "cable operator may count the primary video" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "g", some 27⟩, rules := [{ kind := .right, who := "broadcast television station", what := "have carriage rights at shared location", cond := ["voluntarily relinquished spectrum", "held rights Nov 30 2010"], refs := [⟨UsLaw.Cfr.T47.«s73.3700», "", none⟩, ⟨UsLaw.Usc.T47.«s338», "", none⟩, ⟨UsLaw.Usc.T47.«s534», "", none⟩, ⟨UsLaw.Usc.T47.«s535», "", none⟩], quote := "shall have, at its shared location, the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "h/1", some 29⟩, rules := [{ kind := .right, who := "broadcast television station", what := "assert mandatory carriage rights only for ATSC 1.0", cond := ["choosing to deploy Next Gen TV service"], refs := [⟨UsLaw.Cfr.T47.«s73.682», "f", some 51⟩], quote := "assert mandatory carriage rights under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "h/2", some 30⟩, rules := [{ kind := .right, who := "Next Gen TV station", what := "assert mandatory carriage rights for moved 1.0 simulcast", cond := ["qualified and exercised rights", "continues qualifying at host"], refs := [⟨UsLaw.Cfr.T47.«s76.56», "h/2/i", some 31⟩, ⟨UsLaw.Cfr.T47.«s76.56», "h/2/ii", some 32⟩], quote := "assert mandatory carriage rights under this section" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "h/2/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.56», "h/2/ii", some 32⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s76_57 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.57», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry commercial or low power station on elected channel", refs := [⟨UsLaw.Cfr.T47.«s76.57», "", none⟩], quote := "cable operator shall carry such signal on" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.57», "b", some 1⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry qualified NCE station on elected channel", refs := [⟨UsLaw.Cfr.T47.«s76.57», "", none⟩], quote := "cable operator shall carry such signal on" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.57», "c", some 2⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry identification and tuning information for digital signals", quote := "shall carry the information necessary to identify" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.57», "d", some 3⟩, rules := [{ kind := .permission, who := "cable operator", what := "carry must-carry signal on mutually agreed channel", quote := "may be carried on such other channel" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.57», "e", some 4⟩, rules := [{ kind := .duty, who := "broadcast station", what := "notify cable system of channel position choice", refs := [⟨UsLaw.Cfr.T47.«s76.64», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.57», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.57», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.57», "d", some 3⟩], quote := "such station shall notify the cable system" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.57», "f", some 5⟩, rules := [{ kind := .duty, who := "cable operator", what := "carry non-electing deemed must-carry station on designated channel", refs := [⟨UsLaw.Cfr.T47.«s76.64», "f/3", some 20⟩], quote := "cable operator shall carry such a television" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s80_92 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.92»,
+noncomputable def c_s76_59 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.59»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.92», "a", some 0⟩, rules := [{ kind := .duty, who := "station operators", what := "monitor frequency before transmitting to ensure not in use", exc := ["transmission of signals of distress"], quote := "must determine that the frequency is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.92», "b", some 1⟩, rules := [{ kind := .duty, who := "interfering stations", what := "cease transmitting upon request of party to existing communication", refs := [⟨UsLaw.Cfr.T47.«s80.91», "", none⟩], quote := "must cease transmitting at the request" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.92», "c", some 2⟩, rules := [{ kind := .prohibition, who := "ship and aircraft stations", what := "interfere with public coast stations", exc := ["in cases of distress"], quote := "must not interfere with public coast" },
-        { kind := .duty, who := "ship or aircraft stations causing interference", what := "stop transmitting or change frequency upon request of coast station", quote := "must stop transmitting or change frequency" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "a", some 0⟩, rules := [{ kind := .power, who := "FCC", what := "modify television market of commercial station", refs := [⟨UsLaw.Cfr.T47.«s76.55», "e", some 24⟩, ⟨UsLaw.Cfr.T47.«s76.66», "e", some 60⟩], quote := "The Commission, following a written request from" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "b", some 1⟩, rules := [{ kind := .procedure, who := "petitioner", what := "submit television market modification request with specified evidence", refs := [⟨UsLaw.Cfr.T47.«s76.7», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.59», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.59», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.59», "b/3", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.59», "b/4", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.59», "b/5", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.59», "b/6", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.59», "b/7", some 8⟩], quote := "shall be submitted in accordance with § 76.7" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "c", some 9⟩, rules := [{ kind := .duty, who := "FCC", what := "dismiss market modification petition lacking required evidence", quote := "shall be dismissed without prejudice and may" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "d", some 10⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "delete commercial station signal during market modification proceeding", quote := "shall not delete from carriage the signal" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "e", some 11⟩, rules := [{ kind := .exemption, who := "satellite carrier", what := "market determination creates no carriage obligations if infeasible", quote := "shall not create additional carriage obligations for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.59», "f", some 12⟩, rules := [{ kind := .effect, who := "market modification", what := "does not affect household distant signal eligibility", refs := [⟨UsLaw.Usc.T47.«s339», "", none⟩], quote := "shall have any effect on the eligibility" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s80_93 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.93»,
+noncomputable def c_s76_6 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.93», "a", some 0⟩, rules := [{ kind := .prohibition, who := "stations with non-continuous service", what := "suspend operation before concluding required distress communications", quote := "must not suspend operation before having" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.93», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "public coast stations with non-continuous service", what := "suspend operation before concluding communications with mobile stations in range", quote := "must not suspend operation before having" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.93», "b/2", some 3⟩, rules := [{ kind := .duty, who := "public coast stations authorized in 3000-23,000 kHz", what := "maintain continuous hours of service", exc := ["otherwise authorized by Commission upon showing of need"], scope := "3000-23,000 kHz band", quote := "must maintain continuous hours of service." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.93», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "compulsory ship stations with non-continuous service", what := "suspend operation before concluding traffic with coast and mobile stations", quote := "may not suspend operation before concluding" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.93», "c/2", some 6⟩, rules := [{ kind := .duty, who := "GMDSS ships underway", what := "turn on radios and watch proper channels", quote := "radios shall be turned on and" },
-        { kind := .duty, who := "GMDSS ships with duplicate DSC or INMARSAT installations", what := "keep only one of each turned on and watching", quote := "only one of each must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.93», "d", some 7⟩, rules := [{ kind := .duty, who := "ships voluntarily fitting GMDSS subsystems underway", what := "turn on radios and watch proper channels", quote := "radios shall be turned on and" },
-        { kind := .duty, who := "voluntary GMDSS ships with duplicate installations", what := "keep only one of each turned on and watching", quote := "only one of each must be" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.93», "e", some 8⟩, rules := [{ kind := .power, who := "licensees of other stations", what := "determine hours of service", quote := "are determined by the station licensee." }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "a/1", some 1⟩, rules := [{ kind := .duty, who := "party filing pleading", what := "plead clear, concise, explicit, full, and specific matters", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "a/2", some 2⟩, rules := [{ kind := .duty, who := "party filing pleading", what := "plead facts sufficient to warrant relief requested", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "a/3", some 3⟩, rules := [{ kind := .duty, who := "party filing pleading", what := "support facts by relevant documentation or affidavit", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "a/4", some 4⟩, rules := [{ kind := .duty, who := "party or attorney", what := "sign original pleading, state address, phone, date, and written verification", quote := "" },
+        { kind := .power, who := "Commission", what := "impose appropriate sanctions upon motion or own initiative for signature violations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "a/5", some 5⟩, rules := [{ kind := .duty, who := "party submitting legal arguments", what := "support arguments with authority, distinguish opposing authorities, and provide copies", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "a/6", some 6⟩, rules := [{ kind := .duty, who := "parties in pending complaint proceeding", what := "maintain accuracy and completeness of furnished information and authorities", when := "before decision rendered on merits", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "b", some 7⟩, rules := [{ kind := .procedure, who := "party filing pleading", what := "file original and two copies in accordance with § 0.401", exc := ["otherwise directed by regulation or Commission", "fee-required petitions filed under § 0.401(b)"], amt := "2 copies", refs := [⟨UsLaw.Cfr.T47.«s0.401», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s0.401», "b", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.6», "c", some 8⟩, rules := [{ kind := .prohibition, who := "any party", what := "file a frivolous pleading with the Commission", quote := "" },
+        { kind := .penalty, who := "party filing frivolous pleading", what := "subject to appropriate sanctions for abuse of process", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s80_94 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.94»,
+noncomputable def c_s76_60 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.60»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.94», "", none⟩, rules := [{ kind := .duty, who := "ship stations communicating with coast or Government stations", what := "comply with instructions regarding transmission order, time, frequency, suspension, and traffic", exc := ["in the event of distress"], quote := "must comply with the instruction given" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_95 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.95», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.95», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "public coast stations", what := "charge for service unless tariffs on file with Commission", exc := ["commercial mobile radio service providers under § 20.15(c)"], refs := [⟨UsLaw.Cfr.T47.«s20.15», "c", some 5⟩], quote := "charges must not be made for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.95», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "stations other than public coast or Alaska-public fixed", what := "charge for service", exc := ["cooperatively shared stations covered by § 80.503"], refs := [⟨UsLaw.Cfr.T47.«s20.15», "c", some 5⟩, ⟨UsLaw.Cfr.T47.«s80.503», "", none⟩], quote := "Any station other than a public" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.95», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "all stations", what := "charge for service of distress calls and related traffic", refs := [⟨UsLaw.Cfr.T47.«s20.15», "c", some 5⟩], quote := "Distress calls and related traffic; and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.95», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "all stations", what := "charge for service of navigation hazard warnings with SAFETY signal", refs := [⟨UsLaw.Cfr.T47.«s20.15», "c", some 5⟩], quote := "Navigation hazard warnings preceded by the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.95», "b", some 5⟩, rules := [{ kind := .duty, who := "ship station licensees", what := "pay all charges accruing for handling or forwarding messages", quote := "responsible for the payment of all" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.95», "c", some 6⟩, rules := [{ kind := .duty, who := "public coast stations seeking ITU listing", what := "recognize international Accounting Authority Identification Codes for billing and settlements", refs := [⟨UsLaw.Cfr.T47.«s80.95», "c", some 6⟩], quote := "must recognize international Accounting Authority Identification" },
-        { kind := .penalty, who := "public coast stations not recognizing international AAICs", what := "removal from ITU List of Coast Stations", quote := "will be removed from the ITU" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s80_96 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.96»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.96», "", none⟩, rules := [{ kind := .permission, who := "stations", what := "engage in maintenance test transmissions", quote := "authorized to engage in test transmissions" },
-        { kind := .duty, who := "stations conducting test transmissions", what := "conform to appropriate test operating procedures", quote := "Test transmissions must conform to appropriate" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_97 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.97»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.97», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.97», "a", some 0⟩, rules := [{ kind := .duty, who := "ships and coast stations in 405-525 kHz", what := "cease transmissions in 485-515 kHz during 500 kHz silence periods", exc := ["transmitting distress or urgency signals"], scope := "485-515 kHz", quote := "all transmissions must cease within the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.97», "b", some 1⟩, rules := [{ kind := .duty, who := "stations transmitting telegraphy", what := "use service abbreviations Q code in Appendix 14", scope := "405-525 kHz", quote := "must use the service abbreviations (“Q”" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.97», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.97», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "calling stations", what := "transmit call signs, DE, reply frequency, and K", scope := "405-525 kHz", quote := "The call consists of:" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.97», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "calling stations", what := "repeat call until after three minutes", cond := ["call transmitted twice at interval under one minute"], scope := "405-525 kHz", quote := "must not be repeated until after" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.97», "d", some 5⟩, rules := [{ kind := .procedure, who := "replying stations", what := "reply with calling call sign, DE, and called sign once", scope := "405-525 kHz", quote := "The reply to calls consists of:" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s80_98 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.98»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.98», "", none⟩, rules := [{ kind := .permission, who := "stations authorized to use telegraphy", what := "conduct tests on any assigned frequency", quote := "may conduct tests on any assigned" },
-        { kind := .prohibition, who := "stations conducting telegraphy tests", what := "cause harmful interference", quote := "Emissions must not cause harmful interference." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.98», "a", some 0⟩, rules := [{ kind := .duty, who := "telegraphy test operators", what := "avoid interfering with transmissions in progress", quote := "operator must not interfere with transmissions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.98», "b", some 1⟩, rules := [{ kind := .duty, who := "telegraphy test operators", what := "transmit IE on test frequency as warning before test emissions", quote := "operator must transmit “IE” (two dots," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.98», "c", some 2⟩, rules := [{ kind := .duty, who := "telegraphy test operators", what := "suspend testing if any station transmits AS", quote := "testing must be suspended." },
-        { kind := .permission, who := "telegraphy test operators", what := "proceed with test after resuming IE and hearing no response", quote := "the test may proceed." }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.98», "d", some 3⟩, rules := [{ kind := .procedure, who := "telegraphy test operators", what := "transmit VVV series under 10 seconds followed by call sign", quote := "Test signals composed of a series" },
-        { kind := .prohibition, who := "telegraphy test operators", what := "repeat test transmission until at least one minute has elapsed", quote := "must not be repeated until a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s80_99 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.99»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.99», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.99», "a", some 0⟩, rules := [{ kind := .duty, who := "stations transmitting radiotelegraph emissions in 405-525 kHz", what := "identify by call sign at 20 minute intervals", scope := "405-525 kHz", quote := "must be identified by its call" },
-        { kind := .permission, who := "ship stations exchanging public correspondence", what := "defer call sign identification until completion of communication", scope := "405-525 kHz", quote := "identification may be deferred until completion" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.99», "b", some 1⟩, rules := [{ kind := .exemption, who := "survival craft stations", what := "radiotelegraph identification requirements", cond := ["transmitting distress automatically or operating on 121.500 MHz for radiobeacon"], quote := "do not apply to survival craft" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.99», "c", some 2⟩, rules := [{ kind := .exemption, who := "emergency position indicating radiobeacon stations", what := "radiotelegraph station identification", quote := "stations do not require identification." }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s76.60», "", none⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "accept or request payment for must-carry carriage", refs := [⟨UsLaw.Cfr.T47.«s76.60», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.60», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.60», "c", some 2⟩], quote := "prohibited from accepting or requesting monetary" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.60», "a", some 0⟩, rules := [{ kind := .permission, who := "cable operator", what := "require station to bear signal delivery costs", quote := "Any such station may be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.60», "b", some 1⟩, rules := [{ kind := .permission, who := "cable operator", what := "accept copyright indemnification payments from distant stations", refs := [⟨UsLaw.Usc.T17.«s111», "", none⟩], quote := "cable operator may accept payments from stations" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.60», "c", some 2⟩, rules := [{ kind := .permission, who := "cable operator", what := "accept retransmission consent payments for must-carry stations", quote := "cable operator may accept payments from stations" }] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s80_1001 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1001»,
+noncomputable def c_s76_601 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.601»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1001», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1001», "a", some 0⟩, rules := [{ kind := .duty, who := "every power-driven vessel 20 meters or over", what := "comply with Bridge-to-Bridge Act and regulations while navigating", scope := "navigable waters of the United States", refs := [⟨UsLaw.Cfr.T47.«s80.1001», "", none⟩], quote := "Every power-driven vessel of 20 meters" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1001», "b", some 1⟩, rules := [{ kind := .duty, who := "every passenger vessel of 100 gross tons upward", what := "comply with Bridge-to-Bridge Act and regulations while navigating", scope := "navigable waters of the United States", refs := [⟨UsLaw.Cfr.T47.«s80.1001», "", none⟩], quote := "Every vessel of 100 gross tons" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1001», "c", some 2⟩, rules := [{ kind := .duty, who := "every towing vessel 7.8 meters or over", what := "comply with Bridge-to-Bridge Act and regulations while navigating", scope := "navigable waters of the United States", refs := [⟨UsLaw.Cfr.T47.«s80.1001», "", none⟩], quote := "Every towing vessel of 7.8 meters" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1001», "d", some 3⟩, rules := [{ kind := .duty, who := "dredges and floating plants near channels", what := "comply with Bridge-to-Bridge Act and regulations", exc := ["unmanned floating plant under control of dredge"], scope := "navigable waters of the United States", refs := [⟨UsLaw.Cfr.T47.«s80.1001», "", none⟩], quote := "Every dredge and floating plant engaged" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T47.«s76.601», "a", some 0⟩, rules := [{ kind := .duty, who := "operator of cable television system", what := "insure system complies fully with subpart provisions", quote := "shall be responsible for insuring" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.601», "b", some 1⟩, rules := [{ kind := .duty, who := "operator of cable television system", what := "conduct performance tests of analog channels at least twice calendar year", when := "intervals not to exceed seven months", refs := [⟨UsLaw.Cfr.T47.«s76.605», "", none⟩], quote := "shall conduct performance tests of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.601», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "cable television system operator", what := "take measurements at specified number and distribution of test points", quote := "proof-of-performance tests conducted pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.601», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "cable television system operator", what := "test each NTSC channel for specified standards, representative subset for others", refs := [⟨UsLaw.Cfr.T47.«s76.605», "b/3", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.605», "b/4", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.605», "b/5", some 9⟩, ⟨UsLaw.Cfr.T47.«s76.605», "b", some 1⟩], quote := "Proof-of-performance tests to determine the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.601», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "operator of cable television system", what := "conduct semi-annual visual signal level tests during specified 24-hour periods", refs := [⟨UsLaw.Cfr.T47.«s76.605», "b/4", some 5⟩], quote := "shall conduct semi-annual proof-of-performance" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.601», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "operator of cable television system", what := "conduct triennial proof-of-performance tests for compliance with technical standards", refs := [⟨UsLaw.Cfr.T47.«s76.605», "b/11", some 22⟩], quote := "shall conduct triennial proof-of-performance" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.601», "c", some 6⟩, rules := [{ kind := .effect, who := "cable television system", what := "completing performance tests does not relieve obligation to meet technical standards", quote := "does not relieve the system" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.601», "d", some 7⟩, rules := [{ kind := .exemption, who := "cable television system with fewer than 1,000 subscribers", what := "exempt from paragraphs (b) and (c)", exc := ["system uses non-broadcast frequencies"], amt := "1,000 subscribers, 5 years", refs := [⟨UsLaw.Cfr.T47.«s76.601», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.601», "c", some 6⟩, ⟨UsLaw.Cfr.T47.«s73.603», "", none⟩, ⟨UsLaw.Cfr.T47.«s73.210», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.614», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.1706», "", none⟩], quote := "shall not apply to any" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s80_1003 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1003»,
+noncomputable def c_s76_602 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.602»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1003», "", none⟩, rules := [{ kind := .duty, who := "vessels subject to Bridge-to-Bridge Act", what := "have continuously associated radiotelephone installation meeting standards", quote := "Vessels subject to the Bridge-to-Bridge Act" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "a", some 0⟩, rules := [{ kind := .effect, who := "material", what := "incorporated by reference with approval of Director of Federal Register", refs := [⟨UsLaw.Cfr.T47.«s76.602», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.602», "c", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.602», "d", some 7⟩], quote := "Certain material is incorporated by" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ATSC A/65B", what := "incorporated by reference for § 76.640", refs := [⟨UsLaw.Cfr.T47.«s76.640», "", none⟩], quote := "IBR approved for § 76.640." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "b/2", some 3⟩, rules := [{ kind := .effect, who := "ATSC A/85:2013", what := "incorporated by reference for § 76.607", refs := [⟨UsLaw.Cfr.T47.«s76.607», "", none⟩], quote := "IBR approved for § 76.607." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "c/1", some 5⟩, rules := [{ kind := .effect, who := "CTA-542-D", what := "incorporated by reference for § 76.605", refs := [⟨UsLaw.Cfr.T47.«s76.605», "", none⟩], quote := "IBR approved for § 76.605." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "c/2", some 6⟩, rules := [{ kind := .effect, who := "CEA-931-A", what := "incorporated by reference for § 76.640", refs := [⟨UsLaw.Cfr.T47.«s76.640», "", none⟩], quote := "IBR approved for § 76.640." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "d/1", some 8⟩, rules := [{ kind := .effect, who := "ANSI/SCTE 26 2001", what := "incorporated by reference for § 76.640", refs := [⟨UsLaw.Cfr.T47.«s76.640», "", none⟩], quote := "IBR approved for § 76.640." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "d/2", some 9⟩, rules := [{ kind := .effect, who := "SCTE 28 2003", what := "incorporated by reference for § 76.640", refs := [⟨UsLaw.Cfr.T47.«s76.640», "", none⟩], quote := "IBR approved for § 76.640." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "d/3", some 10⟩, rules := [{ kind := .effect, who := "ANSI/SCTE 40 2016", what := "incorporated by reference for §§ 76.605 and 76.640", refs := [⟨UsLaw.Cfr.T47.«s76.605», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.640», "", none⟩], quote := "IBR approved for §§ 76.605," }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "d/4", some 11⟩, rules := [{ kind := .effect, who := "SCTE 41 2003", what := "incorporated by reference for § 76.640", refs := [⟨UsLaw.Cfr.T47.«s76.640», "", none⟩], quote := "IBR approved for § 76.640." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "d/5", some 12⟩, rules := [{ kind := .effect, who := "ANSI/SCTE 54 2003", what := "incorporated by reference for § 76.640", refs := [⟨UsLaw.Cfr.T47.«s76.640», "", none⟩], quote := "IBR approved for § 76.640." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "d/6", some 13⟩, rules := [{ kind := .effect, who := "ANSI/SCTE 65 2002", what := "incorporated by reference for § 76.640", refs := [⟨UsLaw.Cfr.T47.«s76.640», "", none⟩], quote := "IBR approved for § 76.640." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "e", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "e/1", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.602», "e/2", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s80_1005 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1005»,
+noncomputable def c_s76_605 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.605»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1005», "", none⟩, rules := [{ kind := .duty, who := "each vessel subject to Bridge-to-Bridge Act", what := "carry valid endorsed certificate or certify in station log", refs := [⟨UsLaw.Cfr.T47.«s80.409», "f", some 46⟩], quote := "Each vessel must carry a certificate" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "a", some 0⟩, rules := [{ kind := .duty, who := "cable system using QAM", what := "adhere to ANSI/SCTE 40 2016", quote := "shall adhere to ANSI/SCTE 40 2016" },
+        { kind := .duty, who := "cable system using other tech", what := "respond to consumer complaints under paragraph (d)", refs := [⟨UsLaw.Cfr.T47.«s76.605», "d", some 27⟩], quote := "must respond to consumer complaints under" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/1", some 2⟩, rules := [{ kind := .duty, who := "cable television system", what := "deliver channels receivable by TV broadcast receivers", quote := "shall be capable of being received" },
+        { kind := .duty, who := "cable television system", what := "transmit signals according to CTA-542-D channel plan", quote := "shall transmit signals to subscriber premises" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/2", some 3⟩, rules := [{ kind := .duty, who := "cable television system", what := "maintain aural center frequency 4.5 MHz ±5 kHz above visual carrier", quote := "must be 4.5 MHz ±5 kHz" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/3", some 4⟩, rules := [{ kind := .duty, who := "cable television system", what := "maintain visual signal level at or above specified minimums", quote := "shall not be less than 1 millivolt" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/4", some 5⟩, rules := [{ kind := .duty, who := "cable television system", what := "limit six-month visual signal level variation to 8 dB", quote := "shall not vary more than 8 decibels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/4/i", some 6⟩, rules := [{ kind := .duty, who := "cable television system", what := "maintain visual signal level within 3 dB within 6 MHz separation", quote := "3 decibels (dB) of the visual" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/4/ii", some 7⟩, rules := [{ kind := .duty, who := "cable television system", what := "maintain visual signal level within specified dB across other channels", quote := "10 dB of the visual signal level" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/4/iii", some 8⟩, rules := [{ kind := .duty, who := "cable television system", what := "maintain visual signal level below overload degradation threshold", quote := "maximum level such that signal degradation" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/5", some 9⟩, rules := [{ kind := .duty, who := "cable television system", what := "maintain rms aural voltage within specified dB below visual level", quote := "shall be maintained between 10 and 17" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/6", some 10⟩, rules := [{ kind := .duty, who := "cable television system", what := "maintain amplitude characteristic within ±2 dB range", quote := "shall be within a range of ±2 decibels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/7", some 11⟩, rules := [{ kind := .duty, who := "cable television system", what := "maintain RF visual signal level to system noise at 43 dB minimum", cond := ["meets b/7/i, b/7/ii, or b/7/iii"], refs := [⟨UsLaw.Cfr.T47.«s76.605», "b/7/i", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.605», "b/7/ii", some 13⟩, ⟨UsLaw.Cfr.T47.«s76.605», "b/7/iii", some 14⟩], quote := "shall not be less than 43 decibels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/7/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/7/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/7/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/8", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/8/i", some 16⟩, rules := [{ kind := .duty, who := "noncoherent channel cable television system", what := "maintain visual signal to coherent disturbances at 51 dB minimum", quote := "shall not be less than 51 decibels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/8/ii", some 17⟩, rules := [{ kind := .duty, who := "coherent channel cable television system", what := "maintain visual signal to coherent disturbances at 47 dB minimum", quote := "shall not be less than 47 decibels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/9", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/9/i", some 19⟩, rules := [{ kind := .duty, who := "cable operator", what := "provide terminal isolation of at least 18 dB", quote := "Shall not be less than 18 decibels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/9/ii", some 20⟩, rules := [{ kind := .duty, who := "cable television system", what := "provide terminal isolation sufficient to prevent visible picture impairments", quote := "Shall be sufficient to prevent reflections caused" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/10", some 21⟩, rules := [{ kind := .duty, who := "cable television system", what := "limit low frequency visual variation to 3 percent", quote := "shall not exceed 3 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/11", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/11/i", some 23⟩, rules := [{ kind := .duty, who := "cable television system", what := "keep chrominance-luminance delay inequality within 170 nanoseconds", quote := "shall be within 170 nanoseconds" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/11/ii", some 24⟩, rules := [{ kind := .duty, who := "cable television system", what := "limit color subcarrier differential gain to ±20%", quote := "shall not exceed ±20%" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "b/11/iii", some 25⟩, rules := [{ kind := .duty, who := "cable television system", what := "limit color subcarrier differential phase to ±10 degrees", quote := "shall not exceed ±10 degrees" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "c", some 26⟩, rules := [{ kind := .duty, who := "cable television system", what := "measure and limit signal leakage according to § 76.609(h) and table", refs := [⟨UsLaw.Cfr.T47.«s76.609», "h", some 11⟩], quote := "shall be measured in accordance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.605», "d", some 27⟩, rules := [{ kind := .permission, who := "nonstandard cable television system", what := "operate without Commission approval", cond := ["adhering to rules and responding to authorities"], refs := [⟨UsLaw.Cfr.T47.«s76.1713», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.605», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.605», "b", some 1⟩], quote := "are permitted to operate without Commission approval" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
-noncomputable def c_s80_1007 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1007»,
+noncomputable def c_s76_606 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.606»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1007», "", none⟩, rules := [{ kind := .duty, who := "bridge-to-bridge transmitter users", what := "restrict use to master, designee, and navigational communications", quote := "Use of the bridge-to-bridge transmitter" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1009 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1009», "", none⟩, rules := [{ kind := .duty, who := "the vessel", what := "locate principal position on bridge and enable full control", quote := "The principal operating position of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1011 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1011»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1011», "a", some 0⟩, rules := [{ kind := .duty, who := "the bridge-to-bridge transmitter", what := "transmit G3E on Channel 13, 22A, and specified Channel 67", refs := [⟨UsLaw.Cfr.T47.«s80.1011», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s80.1011», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.1011», "a/3", some 3⟩], quote := "bridge-to-bridge transmitter must be capable of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1011», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1011», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1011», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1011», "b", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s80_1013 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1013»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1013», "", none⟩, rules := [{ kind := .duty, who := "the bridge-to-bridge receiver", what := "receive G3E on Channel 13, 22A, and specified Channel 67", refs := [⟨UsLaw.Cfr.T47.«s80.1011», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s80.1011», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s80.1011», "a/3", some 3⟩], quote := "bridge-to-bridge receiver must be capable of" }] }],
-    worded := [none] }
-
-noncomputable def c_s80_1015 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1015»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1015», "a", some 0⟩, rules := [{ kind := .duty, who := "the vessel", what := "have available power supply within specified voltage deviation limits", amt := "10 percent to 15 percent", quote := "power supply sufficient to simultaneously energize" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1015», "b", some 1⟩, rules := [{ kind := .duty, who := "the vessel", what := "install battery power supply high above bilge with headroom", amt := "26 cm (10 in.)", quote := "When the power supply for a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1015», "c", some 2⟩, rules := [{ kind := .duty, who := "the vessel", what := "provide charging means and continuous charging current indicator", quote := "Means must be provided for adequately" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s80_1017 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1017»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1017», "a", some 0⟩, rules := [{ kind := .duty, who := "the vessel", what := "provide nondirectional vertically polarized antenna for nonportable installations", quote := "An antenna must be provided for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1017», "b", some 1⟩, rules := [{ kind := .duty, who := "the vessel", what := "provide connector and external antenna for permanent portable equipment", refs := [⟨UsLaw.Cfr.T47.«s80.1017», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s80.71», "", none⟩], quote := "In cases where portable bridge-to-bridge" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s76.606», "a", some 0⟩, rules := [{ kind := .prohibition, who := "cable television system operator", what := "remove or alter line 21 closed captioning data", quote := "shall not take any action to remove" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.606», "b", some 1⟩, rules := [{ kind := .duty, who := "cable television system operator", what := "deliver intact line 21 closed captioning data to subscriber terminals", refs := [⟨UsLaw.Cfr.T47.«s79.101», "", none⟩], quote := "shall deliver intact closed captioning data" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s80_1019 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s80.1019»,
+noncomputable def c_s76_607 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.607»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s80.1019», "", none⟩, rules := [{ kind := .duty, who := "each nonportable bridge-to-bridge transmitter", what := "be equipped with visual transmitter power/activation indicator", quote := "Each nonportable bridge-to-bridge transmitter must be" }] }],
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/1", some 1⟩, rules := [{ kind := .duty, who := "MVPD", what := "comply with ATSC A/85 RP for commercial advertisements", when := "on or after December 13, 2012", refs := [⟨UsLaw.Usc.T47.«s522», "", none⟩], quote := "must comply with ATSC A/85 RP" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/2", some 2⟩, rules := [{ kind := .effect, who := "MVPD", what := "deemed in compliance for locally inserted commercials", cond := ["meets a/2/i through a/2/iv"], refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/2/iv", some 6⟩], quote := "shall be deemed in compliance with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "MVPD", what := "install, maintain, and utilize proper loudness measurement equipment", quote := "Install, maintain and utilize equipment to properly" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "MVPD", what := "provide regular equipment maintenance and testing records", quote := "Provide records showing the consistent and ongoing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "MVPD", what := "certify absence or prompt correction of known violations", quote := "Certify that it either has no actual knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/2/iv", some 6⟩, rules := [{ kind := .duty, who := "MVPD", what := "certify own transmission equipment is not at fault", quote := "Certify that its own transmission equipment is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3", some 7⟩, rules := [{ kind := .duty, who := "MVPD", what := "certify own transmission equipment not at fault for complaints", quote := "must certify that its own transmission equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/i", some 8⟩, rules := [{ kind := .permission, who := "MVPD", what := "demonstrate compliance by relying on programmer's certification", cond := ["conditions in A through C met"], refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/3/i/A", some 9⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/i/B", some 10⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/i/C", some 11⟩], quote := "may demonstrate compliance with the ATSC A/85" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/i/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/i/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/i/C", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/ii/A", some 13⟩, rules := [{ kind := .duty, who := "MVPD with ≥10,000,000 subscribers", what := "perform annual and inquiry-response spot checks of non-certified programming", refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/A", some 17⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/B", some 18⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/C", some 19⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/D", some 25⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/E", some 28⟩], quote := "must perform annual spot checks, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/ii/B", some 14⟩, rules := [{ kind := .duty, who := "MVPD with 400,001 to 9,999,999 subscribers", what := "perform annual spot checks on 50% non-certified programming and inquiry checks", refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/A", some 17⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/B", some 18⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/C", some 19⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/D", some 25⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/E", some 28⟩], quote := "must perform annual spot checks, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iii", some 15⟩, rules := [{ kind := .exemption, who := "MVPD with <400,000 subscribers", what := "exempt from annual spot checks", quote := "need not perform annual spot checks" },
+        { kind := .duty, who := "MVPD with <400,000 subscribers", what := "perform spot check in response to enforcement inquiry", refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/A", some 17⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/B", some 18⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/D", some 25⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/E", some 28⟩], quote := "must perform a spot check, as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv", some 16⟩, rules := [{ kind := .definition, who := "“spot check”", what := "monitoring 24 uninterrupted hours of programming with compliant audio meter", quote := "“spot check” of embedded commercials requires" },
+        { kind := .prohibition, who := "MVPD", what := "inform network or programmer of spot check prior to performing", quote := "must not inform the network or programmer" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/A", some 17⟩, rules := [{ kind := .procedure, who := "MVPD", what := "conduct spot-checking after signal passes through processing equipment", quote := "Spot-checking must be conducted after the signal" },
+        { kind := .duty, who := "MVPD", what := "determine source of noncompliance if problem is found", quote := "must determine the source of the noncompliance" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/B", some 18⟩, rules := [{ kind := .duty, who := "MVPD", what := "demonstrate appropriate maintenance records for audio loudness meter", quote := "must demonstrate appropriate maintenance records for the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/C", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/C/1", some 20⟩, rules := [{ kind := .duty, who := "MVPD", what := "demonstrate appropriate spot checks had been ongoing at enforcement inquiry", quote := "must demonstrate, at the time of any" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/C/2", some 21⟩, rules := [{ kind := .permission, who := "MVPD", what := "conduct annual spot check as series over 7 days", cond := ["no single 24 hour period represents programmers"], quote := "could consist of a series of loudness" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/C/3", some 22⟩, rules := [{ kind := .exemption, who := "MVPD", what := "exempt from further annual spot checks for existing programming", cond := ["two consecutive years without noncompliance"], quote := "no further annual spot checks are required" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/C/4", some 23⟩, rules := [{ kind := .duty, who := "MVPD", what := "spot check newly-added non-certified channels annually", exc := ["two consecutive years without noncompliance"], quote := "must be spot-checked annually using the approach" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/C/5", some 24⟩, rules := [{ kind := .duty, who := "MVPD", what := "resume annual spot checks if noncompliance found on non-certified channel", exc := ["two subsequent consecutive years without noncompliance"], quote := "must once again perform annual spot checks" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/D", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/D/1", some 26⟩, rules := [{ kind := .duty, who := "MVPD", what := "perform 24-hour spot check within 30 days of notice", amt := "30 days", quote := "must perform the 24-hour spot check" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/D/2", some 27⟩, rules := [{ kind := .duty, who := "MVPD", what := "notify Commission in response if spot check reveals actual compliance", quote := "must notify the Commission in its response" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/E", some 28⟩, rules := [{ kind := .duty, who := "MVPD", what := "notify Commission and programmer within 7 days of noncompliant spot check", amt := "7 days", quote := "must notify the Commission and the network" },
+        { kind := .duty, who := "MVPD", what := "direct programmer's attention to relevant complaints", quote := "direct the programmer's attention to any relevant" },
+        { kind := .duty, who := "MVPD", what := "perform follow-up spot check within 30 days of notice", amt := "30 days", quote := "must perform a follow-up spot check" },
+        { kind := .duty, who := "MVPD", what := "notify Commission and programmer of follow-up spot check results", quote := "must notify the Commission and the network" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/E/1", some 29⟩, rules := [{ kind := .effect, who := "MVPD", what := "remains in safe harbor for channel or programming", cond := ["follow-up spot check shows compliance"], quote := "remains in the safe harbor for that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/E/2", some 30⟩, rules := [{ kind := .effect, who := "MVPD", what := "excluded from safe harbor until subsequent spot check shows compliance", cond := ["follow-up spot check shows noncompliance"], quote := "will not be in the safe harbor" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/4", some 31⟩, rules := [{ kind := .effect, who := "MVPD", what := "deemed in compliance for commercial advertisements using real-time processor", cond := ["meets a/4/i through a/4/iii"], refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/4/i", some 32⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/4/ii", some 33⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/4/iii", some 34⟩], quote := "will be deemed in compliance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/4/i", some 32⟩, rules := [{ kind := .duty, who := "MVPD", what := "provide ongoing use and maintenance records for real-time processor", quote := "Provides records showing the consistent and ongoing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/4/ii", some 33⟩, rules := [{ kind := .duty, who := "MVPD", what := "certify absence or prompt correction of known violations", quote := "Certifies that it either has no actual knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/4/iii", some 34⟩, rules := [{ kind := .duty, who := "MVPD", what := "certify own transmission equipment is not at fault", quote := "Certifies that its own transmission equipment is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/5", some 35⟩, rules := [{ kind := .permission, who := "MVPD", what := "demonstrate compliance by relying on third-party local inserter certification", cond := ["meets a/5/i through a/5/iii"], refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/5/i", some 36⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/5/ii", some 37⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/5/iii", some 38⟩], quote := "may demonstrate compliance with the ATSC A/85" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/5/i", some 36⟩, rules := [{ kind := .duty, who := "MVPD", what := "have no reason to believe third-party certification is false", quote := "has no reason to believe that the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/5/ii", some 37⟩, rules := [{ kind := .duty, who := "MVPD", what := "certify own transmission equipment is not at fault", quote := "certifies that its own transmission equipment is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/5/iii", some 38⟩, rules := [{ kind := .duty, who := "MVPD", what := "perform inquiry spot check regarding third-party inserted commercials", refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/A", some 17⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/B", some 18⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/D", some 25⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3/iv/E", some 28⟩], quote := "performs a spot check, as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "a/6", some 39⟩, rules := [{ kind := .permission, who := "MVPD", what := "demonstrate compliance by actual compliance and equipment fault certification", refs := [⟨UsLaw.Cfr.T47.«s76.607», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/3", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/4", some 31⟩, ⟨UsLaw.Cfr.T47.«s76.607», "a/5", some 35⟩], quote := "may demonstrate compliance with paragraph (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.607», "b", some 40⟩, rules := [] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s76_609 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.609»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operator", what := "conduct performance tests under normal operating conditions", refs := [⟨UsLaw.Cfr.T47.«s76.601», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.605», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "b", some 1⟩, rules := [{ kind := .permission, who := "cable operator", what := "disconnect antenna and substitute matching resistance termination", when := "\"necessary to remove the television signal\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "require additional tests or specify different test procedures", when := "\"necessary to ensure satisfactory service\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "d/1", some 4⟩, rules := [{ kind := .permission, who := "cable operator", what := "determine frequency response using signal generator and selective voltmeter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "d/2", some 5⟩, rules := [{ kind := .permission, who := "cable operator", what := "determine frequency response using multiburst generator or test signals", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "e", some 6⟩, rules := [{ kind := .procedure, who := "cable operator", what := "measure system noise using selective voltmeter or NCTA practices", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "f", some 7⟩, rules := [{ kind := .procedure, who := "cable operator", what := "measure discrete frequency interfering signals within cable channel", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "g", some 8⟩, rules := [{ kind := .permission, who := "cable operator", what := "omit terminal isolation measurements", cond := ["g/1", "g/2"], refs := [⟨UsLaw.Cfr.T47.«s76.609», "g/1", some 9⟩, ⟨UsLaw.Cfr.T47.«s76.609», "g/2", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "g/1", some 9⟩, rules := [{ kind := .other, who := "manufacturer specifications", what := "cover representative sample of at least 500 taps", amt := "500 taps", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "g/2", some 10⟩, rules := [{ kind := .duty, who := "cable operator", what := "attach isolation specifications or measurements to proof-of-performance record", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "h", some 11⟩, rules := [{ kind := .duty, who := "cable operator", what := "measure signal leakage field strength per standard engineering procedures", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "h/1", some 12⟩, rules := [{ kind := .duty, who := "cable operator", what := "employ calibrated field strength meter with horizontal dipole antenna", when := "\"frequencies above 25 MHz\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "h/2", some 13⟩, rules := [{ kind := .duty, who := "cable operator", what := "express field strength as rms value of synchronizing peak", when := "\"frequencies above 25 MHz\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "h/3", some 14⟩, rules := [{ kind := .duty, who := "cable operator", what := "position resonant dipole antenna 3 meters from components and ground", when := "\"frequencies above 25 MHz\"", amt := "3 meters", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "h/4", some 15⟩, rules := [{ kind := .duty, who := "cable operator", what := "rotate horizontal dipole about vertical axis and use maximum reading", when := "\"frequencies above 25 MHz\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "h/5", some 16⟩, rules := [{ kind := .duty, who := "cable operator", what := "take measurements where other conductors are 3 or more meters away", when := "\"frequencies above 25 MHz\"", amt := "3 meters", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "i", some 17⟩, rules := [{ kind := .permission, who := "cable operator", what := "measure performance immediately prior to cable trap or filter", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.609», "j", some 18⟩, rules := [{ kind := .duty, who := "cable operator", what := "measure differential gain phase and chroma delay per NCTA practices", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s76_61 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.61»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/1", some 1⟩, rules := [{ kind := .duty, who := "station", what := "notify cable operator in writing of alleged failure", refs := [⟨UsLaw.Cfr.T47.«s76.56», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.57», "", none⟩], quote := "such station shall notify the operator, in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/2", some 2⟩, rules := [{ kind := .duty, who := "cable operator", what := "respond in writing to station notification within 30 days", when := "within 30 days of receipt", quote := "cable operator shall, within 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/3", some 3⟩, rules := [{ kind := .right, who := "station", what := "file carriage complaint with Commission", refs := [⟨UsLaw.Cfr.T47.«s76.7», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.61», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.61», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.61», "a/3/iii", some 6⟩], quote := "may file a complaint with the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/4", some 7⟩, rules := [{ kind := .duty, who := "FCC", what := "order carriage or repositioning, or dismiss complaint", when := "within 45 days or specified period", quote := "the Commission shall order that, within 45" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/5", some 8⟩, rules := [{ kind := .duty, who := "FCC", what := "reject commercial carriage complaint filed after 60 days", amt := "60 days", refs := [⟨UsLaw.Cfr.T47.«s76.61», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.61», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.61», "a/5/i", some 9⟩, ⟨UsLaw.Cfr.T47.«s76.61», "a/5/ii", some 10⟩], quote := "No must-carry complaint filed pursuant to paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/5/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "a/5/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "b/1", some 12⟩, rules := [{ kind := .right, who := "qualified local NCE television station", what := "file carriage or positioning complaint with Commission", refs := [⟨UsLaw.Cfr.T47.«s76.56», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.57», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.7», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.61», "b/1/i", some 13⟩, ⟨UsLaw.Cfr.T47.«s76.61», "b/1/ii", some 14⟩], quote := "station may file a complaint with the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "b/1/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "b/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "b/2", some 15⟩, rules := [{ kind := .duty, who := "FCC", what := "order carriage or repositioning, or dismiss NCE complaint", when := "within 45 days or specified period", quote := "Commission shall order that, within 45 days" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.61», "b/3", some 16⟩, rules := [{ kind := .permission, who := "complainant", what := "file NCE complaint at any time violation believed", quote := "such complaints may be filed at any" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s76_610 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.610», "", none⟩, rules := [{ kind := .effect, who := "MVPD transmitting carriers in specified bands at specified power", what := "subject to specified cable signal leakage and operation rules", exc := ["noncable MVPD serves under 1000 subscribers and units"], refs := [⟨UsLaw.Cfr.T47.«s76.605», "d", some 27⟩, ⟨UsLaw.Cfr.T47.«s76.611», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.612», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.613», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.614», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.616», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.617», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.1803», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.1804», "", none⟩], quote := "" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s79_1, c_s79_100, c_s79_102, c_s79_103, c_s79_104, c_s79_105, c_s79_106, c_s79_107, c_s79_108, c_s79_109, c_s79_110, c_s79_2, c_s79_3, c_s79_4, c_s80_100, c_s80_101, c_s80_102, c_s80_103, c_s80_104, c_s80_105, c_s80_106, c_s80_107, c_s80_109, c_s80_111, c_s80_114, c_s80_115, c_s80_116, c_s80_121, c_s80_122, c_s80_123, c_s80_13, c_s80_131, c_s80_133, c_s80_141, c_s80_142, c_s80_143, c_s80_147, c_s80_148, c_s80_15, c_s80_151, c_s80_153, c_s80_155, c_s80_156, c_s80_157, c_s80_159, c_s80_161, c_s80_163, c_s80_165, c_s80_167, c_s80_169, c_s80_17, c_s80_175, c_s80_177, c_s80_179, c_s80_203, c_s80_205, c_s80_207, c_s80_209, c_s80_21, c_s80_211, c_s80_213, c_s80_215, c_s80_217, c_s80_219, c_s80_221, c_s80_223, c_s80_225, c_s80_25, c_s80_37, c_s80_39, c_s80_41, c_s80_43, c_s80_47, c_s80_49, c_s80_5, c_s80_51, c_s80_53, c_s80_54, c_s80_55, c_s80_57, c_s80_59, c_s80_60, c_s80_61, c_s80_63, c_s80_67, c_s80_68, c_s80_69, c_s80_7, c_s80_70, c_s80_71, c_s80_72, c_s80_74, c_s80_76, c_s80_79, c_s80_80, c_s80_81, c_s80_86, c_s80_87, c_s80_88, c_s80_89, c_s80_90, c_s80_91, c_s80_92, c_s80_93, c_s80_94, c_s80_95, c_s80_96, c_s80_97, c_s80_98, c_s80_99, c_s80_1001, c_s80_1003, c_s80_1005, c_s80_1007, c_s80_1009, c_s80_1011, c_s80_1013, c_s80_1015, c_s80_1017, c_s80_1019]
+noncomputable def c_s76_611 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.611»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "a", some 0⟩, rules := [{ kind := .prohibition, who := "cable television system", what := "commence or provide service in 108-137 or 225-400 MHz bands", exc := ["system complies with basic signal leakage performance criteria"], refs := [⟨UsLaw.Cfr.T47.«s76.611», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.611», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "cable operator", what := "demonstrate cumulative signal leakage index 10 log I-infinity at most 64", amt := "64", refs := [⟨UsLaw.Cfr.T47.«s76.609», "h", some 11⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "cable operator", what := "demonstrate airspace field strength does not exceed 10 microvolts per meter", amt := "10 µV/m", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "b", some 3⟩, rules := [{ kind := .duty, who := "cable operator", what := "use unmodulated test signal meeting band and power level requirements", refs := [⟨UsLaw.Cfr.T47.«s76.611», "b/1", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.611», "b/2", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "b/1", some 4⟩, rules := [{ kind := .other, who := "test signal", what := "be within 108-137 MHz band or correlatable frequency", scope := "108-137 MHz", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "b/2/i", some 6⟩, rules := [{ kind := .other, who := "average power level", what := "equal peak envelope power of strongest analog cable signal", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "b/2/ii", some 7⟩, rules := [{ kind := .other, who := "average power level", what := "equal 1.2 dB above strongest digital cable signal power", amt := "1.2 dB", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "c", some 8⟩, rules := [{ kind := .duty, who := "cable operator", what := "ensure modulated test signal and detector yield equivalent RMS result", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "d", some 9⟩, rules := [{ kind := .duty, who := "cable operator", what := "perform airspace measurements described in paragraph (a)(2)", cond := ["75 percent strand sample not feasibly obtained"], refs := [⟨UsLaw.Cfr.T47.«s76.611», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.611», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "e", some 10⟩, rules := [{ kind := .duty, who := "cable operator", what := "show basic signal leakage compliance prior to serving new section", refs := [⟨UsLaw.Cfr.T47.«s76.611», "e/1", some 11⟩, ⟨UsLaw.Cfr.T47.«s76.611», "e/2", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "e/1", some 11⟩, rules := [{ kind := .procedure, who := "cable operator", what := "show basic signal leakage compliance for entire plant", refs := [⟨UsLaw.Cfr.T47.«s76.611», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.611», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "e/2", some 12⟩, rules := [{ kind := .procedure, who := "cable operator", what := "show no individual leak in new section exceeds specified threshold", amt := "20 µV/m, 17.4 µV/m", refs := [⟨UsLaw.Cfr.T47.«s76.609», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.611», "f", some 13⟩, rules := [{ kind := .permission, who := "cable operator", what := "operate on offset frequency in 108-137 MHz band for compliance demonstration", scope := "108-137 MHz", refs := [⟨UsLaw.Cfr.T47.«s76.612», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s76_612 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.612»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.612», "", none⟩, rules := [{ kind := .duty, who := "cable television system", what := "comply with frequency separation standards for analog NTSC channels", scope := "108-137 MHz, 225-400 MHz", refs := [⟨UsLaw.Cfr.T47.«s76.612», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.612», "b", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.612», "a", some 0⟩, rules := [{ kind := .duty, who := "cable television system", what := "operate carrier signals at offsets from aeronautical frequencies", cond := ["average power is at least 100 microwatts"], scope := "118-137, 225-328.6, 335.4-400 MHz", refs := [⟨UsLaw.Cfr.T47.«s76.612», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.612», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.612», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cable carrier", what := "offset by 12.5 kHz with tolerance of plus or minus 5 kHz", amt := "12.5 kHz", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.612», "a/2", some 2⟩, rules := [{ kind := .effect, who := "fundamental visual carrier comb frequency", what := "derive from 6.0003 MHz with tolerance of plus-minus 1 Hz", amt := "6.0003 MHz", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.612», "b", some 3⟩, rules := [{ kind := .duty, who := "cable television system", what := "offset carrier frequencies by 25 kHz with tolerance of 5 kHz", cond := ["average power is at least 100 microwatts"], scope := "108-118, 328.6-335.4 MHz", refs := [⟨UsLaw.Cfr.T47.«s76.612», "b/1", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.612», "b/2", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.612», "b/1", some 4⟩, rules := [{ kind := .definition, who := "aeronautical radionavigation frequencies in 108-118 MHz", what := "frequencies divided by 0.025 MHz that yield an even integer", scope := "108-118 MHz", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.612», "b/2", some 5⟩, rules := [{ kind := .effect, who := "radionavigation glide path channels", what := "designated by section 87.501 of the FCC rules", scope := "328.6-335.4 MHz", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s76_613 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.613»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.613», "a", some 0⟩, rules := [{ kind := .definition, who := "harmful interference", what := "emission endangering radionavigation or safety services or degrading authorized radiocommunications", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.613», "b", some 1⟩, rules := [{ kind := .duty, who := "MVPD", what := "promptly eliminate harmful interference caused by it", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.613», "c", some 2⟩, rules := [{ kind := .duty, who := "offending MVPD", what := "immediately suspend operation upon notification by Regional Director", when := "\"interference involves safety of life or property\"", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.613», "d", some 3⟩, rules := [{ kind := .power, who := "Regional Director", what := "require MVPD to submit report on interference and remedial measures", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s76_614 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.614»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.614», "", none⟩, rules := [{ kind := .duty, who := "cable television operator", what := "regularly monitor plant every three months and repair leakage sources", amt := "20 uV/m", scope := "108-137, 225-400 MHz", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_616 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.616»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.616», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "transmit signals with peak power at least 10 microwatts near emergencies", amt := "10 microwatts", scope := "near 121.5, 156.8, 243.0 MHz", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.616», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "transmit signals above specified power levels from 405.925 to 406.176 MHz", amt := "10 microwatts", scope := "405.925-406.176 MHz", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s76_617 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.617»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.617», "", none⟩, rules := [{ kind := .duty, who := "cable system operator", what := "detect and eliminate external leakage causing interference or exceeding standards", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_62 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.62»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.62», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operators", what := "carry entirety of television station program schedule", exc := ["programming prohibited under § 76.67 or subpart F", "pursuant to valid retransmission consent agreement"], refs := [⟨UsLaw.Cfr.T47.«s76.64», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.62», "b", some 1⟩, rules := [{ kind := .duty, who := "cable operators", what := "carry digital and analog signals without material degradation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.62», "c", some 2⟩, rules := [{ kind := .duty, who := "cable operators", what := "provide equal signal processing quality to local commercial stations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.62», "d", some 3⟩, rules := [{ kind := .duty, who := "cable operators", what := "provide equivalent bandwidth and capacity to local NCE stations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.62», "e", some 4⟩, rules := [{ kind := .duty, who := "cable operators", what := "carry primary video, audio, line 21, and program-related material", refs := [⟨UsLaw.Cfr.T47.«s76.56», "", none⟩], quote := "" },
+        { kind := .permission, who := "cable operators", what := "delete signal enhancements and employ them at headend", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.62», "f", some 5⟩, rules := [{ kind := .duty, who := "cable operators", what := "carry primary video, audio, line 21, and NCE program-related material", refs := [⟨UsLaw.Cfr.T47.«s76.56», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.62», "g", some 6⟩, rules := [{ kind := .exemption, who := "cable operators", what := "carriage of ancillary transmissions or non-program related video", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.62», "h", some 7⟩, rules := [{ kind := .effect, who := "digital signal carriage", what := "carriage in additional formats does not constitute material degradation", cond := ["carried under § 76.62(b) and (c) or (d)"], refs := [⟨UsLaw.Cfr.T47.«s76.62», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.62», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.62», "d", some 3⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s76_630 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Cable system operators", what := "scramble or encrypt signals delivered on basic service tier", exc := ["/us/cfr/t47/s76.630/a/1 applies"], quote := "shall not scramble or otherwise encrypt" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a/1/i", some 2⟩, rules := [{ kind := .other, who := "cable system", what := "carry no encrypted signals using the NTSC system", refs := [⟨UsLaw.Cfr.T47.«s76.630», "a/1", some 1⟩], quote := "No encrypted signals are carried" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "cable system operator", what := "offer free decrypting equipment on up to two TVs for two years", refs := [⟨UsLaw.Cfr.T47.«s76.630», "a/1", some 1⟩], quote := "offers to its existing subscribers" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "cable system operator", what := "offer free decrypting equipment on one TV for one year", refs := [⟨UsLaw.Cfr.T47.«s76.630», "a/1", some 1⟩], quote := "offers to its existing subscribers who" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "cable system operator", what := "offer free decrypting equipment on up to two TVs for five years", refs := [⟨UsLaw.Cfr.T47.«s76.630», "a/1", some 1⟩], quote := "offers to its existing subscribers who receive Medicaid" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "cable system operator", what := "notify subscribers of offers at least 30 days prior to encryption", when := "at least 30 days prior to encryption", refs := [⟨UsLaw.Cfr.T47.«s76.630», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.630», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.630», "a/1/iv", some 5⟩], quote := "notifies its existing subscribers of the availability" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "cable system operator", what := "notify subscribers 30 to 60 days before free device period ends", when := "30 to 60 days before end", refs := [⟨UsLaw.Cfr.T47.«s76.630», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.630», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.630», "a/1/iv", some 5⟩], quote := "notifies its subscribers who have received equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "a/2", some 8⟩, rules := [{ kind := .procedure, who := "cable operators", what := "demonstrate theft or strong need and mail notice within 30 days", when := "within 30 days of filing", quote := "Requests for waivers of this prohibition" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.630», "b", some 9⟩, rules := [{ kind := .duty, who := "Cable system operators", what := "permit remote operation of customer premises equipment with commercial units", quote := "shall permit the remote operation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s76_64 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.64»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "a", some 0⟩, rules := [{ kind := .prohibition, who := "multichannel video programming distributor", what := "retransmit commercial broadcast signal without express authority", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T47.«s76.64», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "cable system", what := "retransmission consent requirement", cond := ["carried pursuant to must-carry rules under § 76.56"], refs := [⟨UsLaw.Cfr.T47.«s76.56», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "multichannel video programming distributor", what := "retransmission consent requirement for superstation signal", cond := ["originating station superstation on May 1, 1991", "distributed outside local market"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "b/3/i", some 5⟩, rules := [{ kind := .exemption, who := "satellite carrier", what := "retransmission consent requirement for non-network station", cond := ["signal retransmitted by satellite carrier on May 1, 1991"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "b/3/ii", some 6⟩, rules := [{ kind := .exemption, who := "satellite carrier", what := "retransmission consent requirement for network station", cond := ["receiving household is unserved household"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "c/1", some 8⟩, rules := [{ kind := .definition, who := "satellite carrier", what := "entity using licensed satellite facilities for point-to-multipoint distribution", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "c/2", some 9⟩, rules := [{ kind := .definition, who := "superstation", what := "non-network broadcast station secondarily transmitted by satellite carrier", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "c/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "c/3/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "c/3/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "c/4", some 13⟩, rules := [{ kind := .definition, who := "primary network station", what := "network station broadcasting basic programming of national network", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "c/5", some 14⟩, rules := [{ kind := .definition, who := "network station and secondary transmission", what := "meanings given in 17 U.S.C. 111(f)", refs := [⟨UsLaw.Usc.T17.«s111», "f", some 75⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "d", some 15⟩, rules := [{ kind := .definition, who := "multichannel video program distributor", what := "entity making multiple channels of video programming available for purchase", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "e", some 16⟩, rules := [{ kind := .exemption, who := "multichannel video program distributor", what := "retransmission consent requirements for master antenna or over-the-air signals", cond := ["reception available without charge", "antenna owned or controlled by subscriber or owner"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "f", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "f/1", some 18⟩, rules := [{ kind := .duty, who := "commercial television stations", what := "make initial election by June 17, 1993", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "f/2", some 19⟩, rules := [{ kind := .duty, who := "commercial television stations", what := "make subsequent elections at three year intervals", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "f/3", some 20⟩, rules := [{ kind := .effect, who := "commercial television stations", what := "deemed to have elected must-carry status for three years", cond := ["fail to make election by specified deadline"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "f/4", some 21⟩, rules := [{ kind := .procedure, who := "new television stations and digital-only stations", what := "initial election timing and effective date", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "f/5", some 22⟩, rules := [{ kind := .procedure, who := "television broadcast stations", what := "elect must-carry within 30 days of market definition change", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "g", some 23⟩, rules := [{ kind := .duty, who := "television broadcast stations", what := "make same election for overlapping cable systems", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/1", some 25⟩, rules := [{ kind := .duty, who := "television broadcast station", what := "place election statement and change notices in public file", when := "on or before carriage election deadline", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/2", some 26⟩, rules := [{ kind := .duty, who := "cable operator", what := "provide election email and phone number and respond to broadcaster questions", when := "no later than July 31, 2020", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3", some 27⟩, rules := [{ kind := .procedure, who := "television broadcast station", what := "send notice when changing election to cable operator and FCC", refs := [⟨UsLaw.Cfr.T47.«s76.64», "h/3/i", some 28⟩, ⟨UsLaw.Cfr.T47.«s76.64», "h/3/ii", some 29⟩, ⟨UsLaw.Cfr.T47.«s76.64», "h/3/iii", some 30⟩, ⟨UsLaw.Cfr.T47.«s76.64», "h/3/iv", some 31⟩, ⟨UsLaw.Cfr.T47.«s76.64», "h/3/v", some 32⟩, ⟨UsLaw.Cfr.T47.«s76.64», "h/3/vi", some 33⟩, ⟨UsLaw.Cfr.T47.«s76.64», "h/3/vii", some 34⟩, ⟨UsLaw.Cfr.T47.«s76.64», "h/3/viii", some 35⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3/i", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3/ii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3/iii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3/iv", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3/v", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3/vi", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3/vii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/3/viii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/4", some 36⟩, rules := [{ kind := .duty, who := "cable operators", what := "acknowledge receipt of station election notice via email promptly", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "h/5", some 37⟩, rules := [{ kind := .duty, who := "qualified low power television stations and NCE translators", what := "respond promptly to MVPD messages and calls", when := "beginning no later than July 31, 2020", refs := [⟨UsLaw.Cfr.T47.«s76.55», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "i", some 38⟩, rules := [{ kind := .duty, who := "cable operator", what := "obtain express authority prior to retransmission without must-carry rights", refs := [⟨UsLaw.Cfr.T47.«s76.56», "e", some 25⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "j", some 39⟩, rules := [{ kind := .duty, who := "broadcast station and MVPD", what := "execute written retransmission consent agreement specifying extent of consent", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "k", some 40⟩, rules := [{ kind := .duty, who := "cable system commencing new operation", what := "notify local broadcast stations 60 days prior to service", quote := "" },
+        { kind := .duty, who := "commercial broadcast stations", what := "notify new cable system of election within 30 days", refs := [⟨UsLaw.Cfr.T47.«s76.64», "f/2", some 19⟩], quote := "" },
+        { kind := .duty, who := "new cable system", what := "notify station of inadequate signal quality or copyright liability", quote := "" },
+        { kind := .effect, who := "commercial broadcast station", what := "deemed must-carry station if failing to respond to notice", refs := [⟨UsLaw.Cfr.T47.«s76.57», "e", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "l", some 41⟩, rules := [{ kind := .prohibition, who := "television broadcast station", what := "enter exclusive retransmission consent agreements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.64», "m", some 42⟩, rules := [{ kind := .duty, who := "multichannel video programming distributor", what := "obtain retransmission consent for all-band FM stations within 92 km", quote := "" },
+        { kind := .right, who := "FM radio broadcast stations", what := "assert retransmission consent rights by providing 30 days notice", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s76_640 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.640»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "a", some 0⟩, rules := [{ kind := .definition, who := "digital cable systems", what := "cable system with channels utilizing QAM modulation for transporting programs", quote := "digital cable systems shall be defined" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "digital cable systems", what := "comply with ANSI/SCTE 40 2016 technical standard", cond := ["activated channel capacity 750 MHz or greater"], refs := [⟨UsLaw.Cfr.T47.«s76.602», "", none⟩], quote := "comply with the following technical standards" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "digital cable systems", what := "comply with ANSI/SCTE 65 2002 providing referenced Source Name Subtable", cond := ["activated channel capacity 750 MHz or greater"], refs := [⟨UsLaw.Cfr.T47.«s76.602», "", none⟩], quote := "ANSI/SCTE 65 2002 (formerly DVS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "digital cable systems", what := "comply with ANSI/SCTE 54 2003", cond := ["activated channel capacity 750 MHz or greater"], refs := [⟨UsLaw.Cfr.T47.«s76.602», "", none⟩], quote := "ANSI/SCTE 54 2003 (formerly DVS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv/A", some 7⟩, rules := [{ kind := .duty, who := "transport stream", what := "describe at minimum services carried within stream carrying PSIP data", refs := [⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv", some 6⟩], quote := "data shall, at minimum, describe services" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv/B", some 8⟩, rules := [{ kind := .duty, who := "transport stream", what := "carry PSIP data describing twelve-hour time period for each service", refs := [⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv", some 6⟩], quote := "PSIP data describing a twelve-hour time" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv/C", some 9⟩, rules := [{ kind := .duty, who := "transport stream", what := "conform format of event information data to ATSC A/65B", refs := [⟨UsLaw.Cfr.T47.«s76.602», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv", some 6⟩], quote := "format of event information data format" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv/D", some 10⟩, rules := [{ kind := .duty, who := "transport stream", what := "identify each channel by channel number and textual channel name", refs := [⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv", some 6⟩], quote := "Each channel shall be identified by" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv/E", some 11⟩, rules := [{ kind := .permission, who := "cable system", what := "limit total bandwidth for PSIP data to specified kbps limits", amt := "80 kbps for 27 Mbits multiplex; 115 kbps for 38.8 Mbits multiplex", refs := [⟨UsLaw.Cfr.T47.«s76.640», "b/1/iv", some 6⟩], quote := "total bandwidth for PSIP data may" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/v", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/v/A", some 13⟩, rules := [{ kind := .duty, who := "service information tables", what := "describe services carried within transport stream carrying PSIP data", cond := ["transmitted out-of-band for scrambled services"], refs := [⟨UsLaw.Cfr.T47.«s76.640», "b/1/v", some 12⟩], quote := "data shall, at minimum, describe services" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/v/B", some 14⟩, rules := [{ kind := .duty, who := "cable operator", what := "provide virtual channel table via extended channel interface conforming to ANSI/SCTE 65", cond := ["transmitted out-of-band for scrambled services"], refs := [⟨UsLaw.Cfr.T47.«s76.602», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.640», "b/1/v", some 12⟩], quote := "virtual channel table shall be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/v/C", some 15⟩, rules := [{ kind := .duty, who := "service information tables", what := "conform event information data when present to ANSI/SCTE 65 2002", cond := ["transmitted out-of-band for scrambled services"], refs := [⟨UsLaw.Cfr.T47.«s76.602», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.640», "b/1/v", some 12⟩], quote := "Event information data when present shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/v/D", some 16⟩, rules := [{ kind := .duty, who := "service information tables", what := "identify each channel by one- or two-part number and textual name", cond := ["transmitted out-of-band for scrambled services"], refs := [⟨UsLaw.Cfr.T47.«s76.640», "b/1/v", some 12⟩], quote := "Each channel shall be identified by" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/1/v/E", some 17⟩, rules := [{ kind := .duty, who := "cable operator", what := "match out-of-band channel number with in-band PSIP data for unscrambled services", cond := ["transmitted out-of-band for scrambled services"], refs := [⟨UsLaw.Cfr.T47.«s76.640», "b/1/v", some 12⟩], quote := "channel number identified with out-of-band signaling" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/2/i", some 19⟩, rules := [{ kind := .duty, who := "digital cable systems", what := "comply with SCTE 28 2003 Host-POD Interface Standard", refs := [⟨UsLaw.Cfr.T47.«s76.602», "", none⟩], quote := "SCTE 28 2003 (formerly DVS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/2/ii", some 20⟩, rules := [{ kind := .duty, who := "digital cable systems", what := "comply with SCTE 41 2003 POD Copy Protection System", refs := [⟨UsLaw.Cfr.T47.«s76.602», "", none⟩], quote := "SCTE 41 2003 (formerly DVS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/3", some 21⟩, rules := [{ kind := .duty, who := "Cable operators", what := "ensure adequate supply of compliant PODs for all digital cable systems", refs := [⟨UsLaw.Cfr.T47.«s76.640», "b/2", some 18⟩], quote := "shall ensure, as to all digital" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/4", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/4/i", some 23⟩, rules := [{ kind := .duty, who := "Cable operators", what := "replace leased HD set-top box lacking functional IEEE 1394 upon request", when := "effective April 1, 2004", quote := "replace any leased high definition set-top" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/4/ii", some 24⟩, rules := [{ kind := .duty, who := "Cable operators", what := "include DVI or HDMI and high definition recording connection on set-top boxes", exc := ["unidirectional set-top boxes without recording functionality"], when := "effective July 1, 2011", quote := "Effective July 1, 2011, include" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/4/ii/A", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/4/ii/B", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.640», "b/4/iii", some 27⟩, rules := [{ kind := .duty, who := "Cable operators", what := "ensure provided HD set-top boxes comply with open home networking standard", exc := ["unidirectional set-top boxes without recording functionality"], when := "effective December 1, 2012", quote := "comply with an open industry standard" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s76_65 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.65»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "a", some 0⟩, rules := [{ kind := .duty, who := "television broadcast stations and MVPDs", what := "negotiate retransmission consent agreements in good faith", refs := [⟨UsLaw.Usc.T47.«s325», "b/3/C", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "television broadcast station", what := "different terms based on marketplace considerations not bad faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "multichannel video programming distributor", what := "different terms based on marketplace considerations not bad faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/i", some 5⟩, rules := [{ kind := .effect, who := "Negotiating Entity", what := "refusal to negotiate retransmission consent violates good faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/ii", some 6⟩, rules := [{ kind := .effect, who := "Negotiating Entity", what := "refusal to designate authorized representative violates good faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/iii", some 7⟩, rules := [{ kind := .effect, who := "Negotiating Entity", what := "unreasonable meeting refusal or delay violates good faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/iv", some 8⟩, rules := [{ kind := .effect, who := "Negotiating Entity", what := "refusal to put forth more than single unilateral proposal violates good faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/v", some 9⟩, rules := [{ kind := .effect, who := "Negotiating Entity", what := "failure to respond to proposal with reasons violates good faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/vi", some 10⟩, rules := [{ kind := .effect, who := "Negotiating Entity", what := "agreeing to restriction against negotiating with others violates good faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/vii", some 11⟩, rules := [{ kind := .effect, who := "Negotiating Entity", what := "refusal to execute written agreement violates good faith", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/viii", some 12⟩, rules := [{ kind := .effect, who := "television broadcast stations", what := "joint negotiation in same market violates good faith unless commonly controlled", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/1/ix", some 13⟩, rules := [{ kind := .effect, who := "television broadcast station", what := "imposing limitations on MVPD carrying significantly viewed or authorized signals", refs := [⟨UsLaw.Cfr.T47.«s76.54», "", none⟩, ⟨UsLaw.Usc.T47.«s338», "", none⟩, ⟨UsLaw.Usc.T47.«s339», "", none⟩, ⟨UsLaw.Usc.T47.«s340», "", none⟩, ⟨UsLaw.Usc.T47.«s534», "", none⟩], quote := "" },
+        { kind := .permission, who := "multichannel video programming distributor", what := "satisfy good faith duty by designating qualified MVPD buying group", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/ii", some 16⟩, rules := [{ kind := .effect, who := "qualified MVPD buying group", what := "disclosing negotiation terms to non-participating member violates good faith", quote := "" },
+        { kind := .duty, who := "large station group", what := "negotiate retransmission consent in good faith with qualified buying group", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A", some 18⟩, rules := [{ kind := .definition, who := "Qualified MVPD buying group", what := "entity negotiating for qualifying MVPDs with standardized terms and liability", refs := [⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A/1", some 19⟩, ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A/2", some 22⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A/1/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A/1/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A/2/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/A/2/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/B", some 25⟩, rules := [{ kind := .definition, who := "Large station group", what := "commonly controlled broadcast stations with national audience reach exceeding 20%", refs := [⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/B/1", some 26⟩, ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/B/2", some 27⟩, ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/B/3", some 28⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/B/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/B/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/2/iii/B/3", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/3/i", some 30⟩, rules := [{ kind := .definition, who := "Local market", what := "meaning given in 17 U.S.C. 122(j)", refs := [⟨UsLaw.Usc.T17.«s122», "j", some 51⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "b/3/ii", some 31⟩, rules := [{ kind := .definition, who := "Multichannel video programming distributor", what := "meaning given in 47 U.S.C. 522", refs := [⟨UsLaw.Usc.T47.«s522», "", none⟩], quote := "" },
+        { kind := .procedure, who := "Negotiating Entity", what := "demonstrate breach of good faith under totality of circumstances", refs := [⟨UsLaw.Cfr.T47.«s76.65», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "c", some 33⟩, rules := [{ kind := .right, who := "aggrieved TV station or MVPD", what := "file complaint at Commission regarding good faith or exclusivity violations", refs := [⟨UsLaw.Cfr.T47.«s76.7», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.64», "l", some 41⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "d", some 34⟩, rules := [{ kind := .effect, who := "complainant", what := "bears burden of proof in good faith complaint proceeding", quote := "" },
+        { kind := .procedure, who := "complainant", what := "file complaint within one year of violating event", refs := [⟨UsLaw.Cfr.T47.«s76.65», "e/1", some 36⟩, ⟨UsLaw.Cfr.T47.«s76.65», "e/2", some 37⟩, ⟨UsLaw.Cfr.T47.«s76.65», "e/3", some 38⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "e/1", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "e/2", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.65», "e/3", some 38⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 33, some 34, some 36, some 37, some 38] }
+
+noncomputable def c_s76_66 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.66»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "a", some 0⟩, rules := [{ kind := .definition, who := "satellite carrier", what := "entity licensed by FCC point-to-multipoint television signals", quote := "" },
+        { kind := .definition, who := "secondary transmission", what := "further transmitting of primary transmission simultaneously with primary transmission", quote := "" },
+        { kind := .definition, who := "subscriber", what := "person receiving secondary transmission service from satellite carrier", quote := "" },
+        { kind := .definition, who := "television broadcast station", what := "over-the-air commercial or noncommercial television broadcast station", quote := "" },
+        { kind := .definition, who := "television network", what := "entity offering interconnected program 15+ hours weekly to 25+ stations", quote := "" },
+        { kind := .definition, who := "local-into-local television service", what := "retransmitting local television signal into local market for reception", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "b/1", some 8⟩, rules := [{ kind := .duty, who := "satellite carrier", what := "carry upon request signals of all local market stations", refs := [⟨UsLaw.Usc.T17.«s122», "", none⟩, ⟨UsLaw.Usc.T47.«s325», "b", some 1⟩], quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "carry digital-only stations upon request in local-into-local markets", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "b/2", some 9⟩, rules := [{ kind := .duty, who := "satellite carrier with >5,000,000 subscribers", what := "carry upon request analog and digital signals in Alaska Hawaii", refs := [⟨UsLaw.Cfr.T47.«s76.66», "b/2", some 9⟩], quote := "" },
+        { kind := .exemption, who := "satellite carrier", what := "carry signal originating as analog after commencing digital carriage", when := "after June 8, 2007", quote := "" },
+        { kind := .effect, who := "carriage of digital signals", what := "includes entire free over-the-air multicast and high-definition signal", scope := "Alaska or Hawaii", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "c", some 10⟩, rules := [{ kind := .permission, who := "commercial television broadcast station", what := "elect either retransmission consent or mandatory carriage", refs := [⟨UsLaw.Usc.T47.«s325», "", none⟩, ⟨UsLaw.Usc.T47.«s338», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "c/1", some 11⟩, rules := [{ kind := .effect, who := "first election cycle", what := "four-year period commencing January 1, 2002 ending December 31, 2005", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "c/2", some 12⟩, rules := [{ kind := .effect, who := "second and subsequent election cycles", what := "three-year periods commencing January 1 following prior cycle", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "c/3", some 13⟩, rules := [{ kind := .duty, who := "commercial television station", what := "notify satellite carrier of election for first cycle", when := "by July 1, 2001", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "c/4", some 14⟩, rules := [{ kind := .duty, who := "local commercial television broadcast station", what := "make retransmission consent-mandatory carriage election", exc := ["under (c)(6), (d)(2), or (d)(3)"], when := "by October 1st preceding new cycle", refs := [⟨UsLaw.Cfr.T47.«s76.66», "c/6", some 16⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/ii", some 20⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/A", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "c/5", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "c/6", some 16⟩, rules := [{ kind := .duty, who := "commercial television station in Alaska or Hawaii", what := "make carriage election by specified deadlines for analog and digital", quote := "" },
+        { kind := .duty, who := "commercial television station in Alaska or Hawaii", what := "follow triennial election cycle for cycles commencing after 2008", when := "after December 31, 2008", refs := [⟨UsLaw.Cfr.T47.«s76.66», "c/2", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.66», "c/4", some 14⟩], quote := "" },
+        { kind := .duty, who := "noncommercial television station in Alaska or Hawaii", what := "request carriage by specified deadlines for analog and digital", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d", some 17⟩, rules := [{ kind := .effect, who := "mandatory carriage election", what := "treated as request for carriage under paragraph (d)", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d/1/ii", some 20⟩, rules := [{ kind := .duty, who := "satellite carrier", what := "provide up-to-date email and phone for carriage election submissions", when := "no later than July 31, 2020", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "maintain continuing accuracy and respond to broadcaster questions reasonably quickly", quote := "" },
+        { kind := .duty, who := "station", what := "send election notice to carrier email and copy FCC", cond := ["changing election with respect to served markets"], quote := "" },
+        { kind := .procedure, who := "television station", what := "include specified call sign, DMA, and contact details in notice", refs := [⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/A", some 23⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/B", some 24⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/C", some 25⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/D", some 26⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/E", some 27⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/F", some 28⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/G", some 29⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/A", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/C", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/D", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/E", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/F", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/G", some 29⟩, rules := [{ kind := .duty, who := "satellite carrier", what := "acknowledge receipt of station election notice via email reasonably quickly", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "notify television stations in writing which it carries or rejects", when := "within 30 days of receiving request", refs := [⟨UsLaw.Cfr.T47.«s76.66», "d/1/ii", some 20⟩], quote := "" },
+        { kind := .exemption, who := "satellite carrier", what := "carry television station failing to assert carriage rights by deadlines", quote := "" },
+        { kind := .duty, who := "new satellite carrier", what := "give 60 days advance notice to local television stations", when := "at least 60 days before carriage", refs := [⟨UsLaw.Usc.T47.«s325», "b", some 1⟩], quote := "" },
+        { kind := .procedure, who := "satellite carrier", what := "deliver required carriage notices electronically via station public-file email", when := "after July 31, 2020", refs := [⟨UsLaw.Cfr.T47.«s73.3526», "", none⟩, ⟨UsLaw.Cfr.T47.«s73.3527», "", none⟩], quote := "" },
+        { kind := .duty, who := "satellite carrier with >5,000,000 subscribers", what := "notify Alaska and Hawaii stations regarding digital carriage requirements", when := "not later than March 1, 2007", refs := [⟨UsLaw.Usc.T47.«s338», "a/4", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.66», "b/2", some 9⟩], quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "commence carriage within 90 days or upon commencing local service", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "notify local stations in writing within 30 days of election", when := "within 30 days of receiving election", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "notify market stations of intent to launch HD carry-all", when := "at least 60 days before carriage", quote := "" },
+        { kind := .definition, who := "new television station", what := "station providing over-the-air service in market for first time", when := "on or after July 1, 2001", quote := "" },
+        { kind := .duty, who := "new television station", what := "send written election request to carrier email and copy FCC", when := "between -60 days and +30 days", refs := [⟨UsLaw.Cfr.T47.«s76.66», "d/1/ii", some 20⟩], quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "commence carriage within 90 days of request or over-the-air service", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "notify new station in writing of carriage intent or refusal", when := "within 30 days of receiving election", quote := "" },
+        { kind := .duty, who := "television broadcast station", what := "send election requests on or before relevant deadline", refs := [⟨UsLaw.Cfr.T47.«s76.66», "d", some 17⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/ii", some 20⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/G", some 29⟩], quote := "" },
+        { kind := .duty, who := "satellite carrier carrying significantly viewed signals", what := "provide advance notifications to stations regarding network affiliates carried", exc := ["retransmitting such signals when notifications due"], refs := [⟨UsLaw.Cfr.T47.«s76.54», "", none⟩], quote := "" },
+        { kind := .permission, who := "television broadcast station", what := "elect carriage or retransmission consent county-by-county for significantly viewed signals", refs := [⟨UsLaw.Cfr.T47.«s76.54», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/G", some 29⟩], quote := "" },
+        { kind := .duty, who := "television broadcast station", what := "conduct unified negotiation for local market portion electing retransmission consent", refs := [⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/G", some 29⟩], quote := "" },
+        { kind := .permission, who := "television broadcast station", what := "choose retransmission consent or carriage for uncovered portion of cycle", refs := [⟨UsLaw.Cfr.T47.«s76.66», "d/1/iv/G", some 29⟩], quote := "" },
+        { kind := .permission, who := "television broadcast station", what := "elect retransmission consent or mandatory carriage after market modification", when := "within 30 days of effective date", refs := [⟨UsLaw.Cfr.T47.«s76.59», "", none⟩], quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "commence carriage within 90 days of receiving market modification election", quote := "" },
+        { kind := .definition, who := "local market", what := "designated market area in which a station is located", refs := [⟨UsLaw.Cfr.T47.«s76.59», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "e/1/i", some 62⟩, rules := [{ kind := .effect, who := "commercial station local market", what := "includes all commercial stations licensed within same designated market area", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "e/1/ii", some 63⟩, rules := [{ kind := .effect, who := "noncommercial station local market", what := "includes any station licensed to community within same designated market", quote := "" },
+        { kind := .definition, who := "designated market area", what := "market area determined by Nielsen Media Research or successor publication", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "use designated October Nielsen reports for triennial election cycles", quote := "" },
+        { kind := .effect, who := "local market", what := "includes all counties to which stations assigned to market licensed", quote := "" },
+        { kind := .definition, who := "local receive facility", what := "reception point designated in local market for station signal delivery", quote := "" },
+        { kind := .permission, who := "satellite carrier", what := "establish another receive facility acceptable to half of carriage stations", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "notify local stations of receive facility location 120 days prior", when := "at least 120 days prior", quote := "" },
+        { kind := .permission, who := "satellite carrier", what := "relocate local receive facility at cycle commencement or bearing costs", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "provide 60 days notice to local stations when relocating facility", when := "60 days before relocation", quote := "" },
+        { kind := .duty, who := "television station asserting carriage", what := "bear costs of delivering good quality signal to receive facility", quote := "" },
+        { kind := .effect, who := "good quality signal level", what := "−45dBm for UHF or −49dBm for VHF at input terminals", quote := "" },
+        { kind := .exemption, who := "satellite carrier", what := "carry station not agreeing to bear good quality signal costs", quote := "" },
+        { kind := .exemption, who := "satellite carrier", what := "carry station substantially duplicating another local station or network affiliate", exc := ["licensed to communities in different States"], quote := "" },
+        { kind := .permission, who := "satellite carrier", what := "select which duplicating signal or network affiliate in market to carry", quote := "" },
+        { kind := .permission, who := "satellite carrier", what := "select which network affiliate in a market it shall carry", quote := "" },
+        { kind := .permission, who := "satellite carrier", what := "drop local station meeting substantial duplication criteria", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "add local station to channel line-up when duplication ceases", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "notify subscribers and affected station when adding or deleting signal", quote := "" },
+        { kind := .effect, who := "commercial substantial duplication", what := "simultaneous broadcast of identical programming for over 50 percent weekly", quote := "" },
+        { kind := .effect, who := "noncommercial substantial duplication", what := "over 50 percent prime time and non-prime time duplicate programming", refs := [⟨UsLaw.Cfr.T47.«s76.5», "n", some 20⟩], quote := "" },
+        { kind := .prohibition, who := "satellite carrier", what := "provide local station signals on non-contiguous channels to subscribers", quote := "" },
+        { kind := .effect, who := "channel positioning provisions", what := "apply to local television stations carried under retransmission consent", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "offer mandatory carriage stations at rates comparable to retransmission stations", quote := "" },
+        { kind := .prohibition, who := "satellite carrier", what := "require additional subscriber equipment or fee for subset of local signals", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "present mandatory stations identically to retransmission consent stations on guides", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "carry primary video, audio, line 21 captioning, and feasible related material", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "carry disability, educational, or language program material for noncommercial stations", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "carry secondary audio programming for carried television stations", quote := "" },
+        { kind := .permission, who := "satellite carrier", what := "delete signal enhancements from broadcast signal and employ at facility", quote := "" },
+        { kind := .permission, who := "satellite carrier", what := "carry ancillary service transmission on vertical blanking interval or aural baseband", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "provide mandatory carriage stations same signal processing quality as consent stations", quote := "" },
+        { kind := .permission, who := "satellite carrier", what := "use reasonable digital compression techniques in carriage of local stations", quote := "" },
+        { kind := .duty, who := "satellite carrier", what := "carry local stations' HD signals according to specified schedule percentages", when := "through February 17, 2013", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "k/2/iii", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "k/2/iv", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "l/1", some 101⟩, rules := [{ kind := .prohibition, who := "satellite carrier", what := "accept or request valuable consideration for mandatory carriage or channel positioning", exc := ["station required to bear delivery costs"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "l/2", some 102⟩, rules := [{ kind := .permission, who := "satellite carrier", what := "accept payments from station pursuant to retransmission consent agreement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "m/1", some 104⟩, rules := [{ kind := .duty, who := "local television broadcast station", what := "notify carrier in writing of alleged failure under section", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "m/2", some 105⟩, rules := [{ kind := .duty, who := "satellite carrier", what := "respond in writing within 30 days and comply or state defense", when := "within 30 days after notification", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "m/3", some 106⟩, rules := [{ kind := .right, who := "local television broadcast station", what := "file complaint with Commission disputing carrier compliance response", refs := [⟨UsLaw.Cfr.T47.«s76.7», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "m/4", some 107⟩, rules := [{ kind := .right, who := "satellite carrier", what := "present data and arguments defending against complaint", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "m/5", some 108⟩, rules := [{ kind := .power, who := "Commission", what := "determine compliance and order remedial action or dismiss complaint", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.66», "m/6", some 109⟩, rules := [{ kind := .prohibition, who := "Commission", what := "accept carriage complaint filed later than 60 days after denial", when := "later than 60 days after denial", quote := "" },
+        { kind := .right, who := "broadcast television station sharing channel", what := "retain statutory carriage rights possessed at shared location", refs := [⟨UsLaw.Usc.T47.«s338», "", none⟩, ⟨UsLaw.Usc.T47.«s534», "", none⟩, ⟨UsLaw.Usc.T47.«s535», "", none⟩, ⟨UsLaw.Cfr.T47.«s73.3700», "", none⟩], quote := "" },
+        { kind := .right, who := "Next Gen TV broadcast station", what := "assert mandatory carriage rights only for ATSC 1.0 signal", refs := [⟨UsLaw.Cfr.T47.«s73.682», "f", some 51⟩], quote := "" },
+        { kind := .prohibition, who := "Next Gen TV broadcast station", what := "assert mandatory carriage rights with respect to ATSC 3.0 signal", quote := "" },
+        { kind := .right, who := "Next Gen TV host-sharing station", what := "assert mandatory carriage rights for 1.0 simulcast signal", cond := ["qualified and exercising at original location", "continues qualifying and delivering good signal"], quote := "" }] }],
+    worded := [some 0, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 20, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 62, some 63, some 98, some 99, some 101, some 102, some 104, some 105, some 106, some 107, some 108, some 109] }
+
+noncomputable def c_s76_7 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "grant special relief or initiate proceedings on petition", quote := "the Commission may waive any provision" },
+        { kind := .permission, who := "petitioner", what := "submit petitions informally by letter", quote := "Petitions may be submitted informally by letter." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "complainant", what := "conform complaints to relevant rule section", quote := "Complaints shall conform to the relevant" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "a/3", some 3⟩, rules := [{ kind := .duty, who := "petitioner or complainant", what := "accompany petition or complaint with certificate of service", quote := "Petitions and Complaints shall be accompanied" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "petitioner or complainant", what := "state relief requested and all pertinent facts", quote := "The petition or complaint shall state" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "petitioner or complainant", what := "set forth steps taken to resolve problem", exc := ["only relief sought is clarification or interpretation"], quote := "shall set forth all steps taken" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "a/4/iii", some 7⟩, rules := [{ kind := .right, who := "filing party", what := "dismiss petition or complaint without prejudice", when := "prior to adoption date of final action", quote := "dismissed without prejudice as a matter of right" },
+        { kind := .effect, who := "request for return of initiating document", what := "regarded as request for dismissal", quote := "regarded as a request for dismissal." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "a/5", some 8⟩, rules := [{ kind := .effect, who := "failure to prosecute or respond", what := "cause for dismissal", quote := "will be cause for dismissal." },
+        { kind := .effect, who := "dismissal for failure to prosecute", what := "without prejudice", when := "prior to adoption date of final action", quote := "dismissal will be without prejudice if" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "b", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "b/1", some 10⟩, rules := [{ kind := .permission, who := "interested persons", what := "submit comments or oppositions", exc := ["otherwise directed by Commission"], when := "within 20 days after public notice", amt := "20 days", quote := "may submit comments or oppositions within" },
+        { kind := .duty, who := "respondent to petition", what := "serve comments or oppositions and support by affidavit", quote := "Comments or oppositions shall be served" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "b/2/i", some 12⟩, rules := [{ kind := .duty, who := "respondent to complaint", what := "file answer in accordance with rules", exc := ["otherwise directed by Commission"], quote := "shall file an answer in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "b/2/ii", some 13⟩, rules := [{ kind := .duty, who := "respondent to complaint", what := "file answer within 20 days of service", exc := ["another period in relevant rule section"], amt := "20 days", quote := "answer shall be filed within 20 days" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "b/2/iii", some 14⟩, rules := [{ kind := .duty, who := "respondent to complaint", what := "advise nature of defenses and respond specifically", quote := "answer shall advise the parties and" },
+        { kind := .power, who := "Commission", what := "deem respondent in default and enter order", cond := ["failing to file and serve answer"], quote := "may be deemed in default" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "b/2/iv", some 15⟩, rules := [{ kind := .duty, who := "defendant", what := "admit or deny averments or state lack of knowledge", quote := "answer shall admit or deny the averments" },
+        { kind := .effect, who := "statement of lack of knowledge", what := "has effect of a denial", quote := "this has the effect of a denial." },
+        { kind := .permission, who := "defendant", what := "make specific denials or generally deny averments", quote := "defendant may make its denials as specific" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "b/2/v", some 16⟩, rules := [{ kind := .effect, who := "averments not denied in answer", what := "deemed admitted", quote := "deemed to be admitted when not denied" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "c", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "c/1", some 18⟩, rules := [{ kind := .permission, who := "petitioner or complainant", what := "file reply to responsive pleading supported by affidavit", quote := "petitioner or complainant may file a reply" },
+        { kind := .prohibition, who := "replying party", what := "contain new matters in reply", exc := ["expressly permitted by Commission"], quote := "shall not contain new matters." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "c/2", some 19⟩, rules := [{ kind := .effect, who := "failure to reply", what := "not deemed admission of allegations except affirmative defenses", quote := "Failure to reply will not be deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "c/3", some 20⟩, rules := [{ kind := .duty, who := "replying party", what := "file replies within ten days after submission", exc := ["otherwise directed by Commission or rule"], amt := "10 days", quote := "must be filed within ten (10) days" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "d", some 21⟩, rules := [{ kind := .prohibition, who := "party", what := "file additional motions or pleadings", exc := ["provided in section or extraordinary circumstances"], quote := "additional motions or pleadings by any party" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "e/1", some 23⟩, rules := [{ kind := .power, who := "Commission", what := "specify other procedures including oral argument or hearing", quote := "Commission may specify other procedures," },
+        { kind := .duty, who := "Commission", what := "determine whether temporary relief should be afforded", cond := ["evidentiary hearing is required"], quote := "Commission will determine, on the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "e/2", some 24⟩, rules := [{ kind := .power, who := "Commission", what := "require parties to submit additional information", quote := "Commission may require the parties to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "e/3", some 25⟩, rules := [{ kind := .power, who := "Commission", what := "require parties to file briefs", quote := "Commission may, in its discretion, require" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "e/3/i", some 26⟩, rules := [{ kind := .duty, who := "party filing brief", what := "include findings, conclusions, citations, and authority", quote := "These briefs shall contain the findings" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "e/3/ii", some 27⟩, rules := [{ kind := .duty, who := "complainant and defendant", what := "file briefs concurrently as designated by staff", amt := "50 pages", quote := "briefs submitted shall be filed concurrently" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "e/3/iii", some 28⟩, rules := [{ kind := .permission, who := "party", what := "submit reply briefs within twenty days", amt := "20 days, 30 pages", quote := "Reply briefs may be submitted by either" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "f/1", some 30⟩, rules := [{ kind := .power, who := "Commission staff", what := "order discovery limited to specified issues", quote := "Commission staff may in its discretion order" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "f/2", some 31⟩, rules := [{ kind := .power, who := "Commission staff", what := "direct parties to submit discovery proposals", quote := "staff may in its discretion direct" },
+        { kind := .power, who := "Commission staff", what := "hold status conference or direct scope of discovery", refs := [⟨UsLaw.Cfr.T47.«s76.8», "", none⟩], quote := "staff may hold a status conference" },
+        { kind := .permission, who := "Commission staff", what := "advise parties proceeding will be referred to ALJ", cond := ["extensive discovery or depositions warranted"], refs := [⟨UsLaw.Cfr.T47.«s76.7», "g/1", some 33⟩], quote := "staff may advise the parties that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "g/1", some 33⟩, rules := [{ kind := .power, who := "Commission staff", what := "designate proceeding or discrete issues for ALJ hearing", quote := "staff may, in its discretion, designate" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "g/2", some 34⟩, rules := [{ kind := .duty, who := "Commission staff", what := "notify parties of intent to designate for hearing", quote := "staff shall notify, either orally or" },
+        { kind := .right, who := "parties", what := "period of ten days to elect ADR or hearing", amt := "10 days", quote := "parties shall be given a period" },
+        { kind := .duty, who := "parties", what := "submit election in writing to Commission", quote := "election shall be submitted in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "g/3", some 35⟩, rules := [{ kind := .effect, who := "Media Bureau Chief", what := "not deemed party to designated proceeding", exc := ["directed by Commission or upon Chief motion"], refs := [⟨UsLaw.Cfr.T47.«s76.7», "g/1", some 33⟩], quote := "Media Bureau Chief shall not be deemed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "h", some 36⟩, rules := [{ kind := .power, who := "Commission", what := "require outside-48-state unit to comply with subparts", refs := [⟨UsLaw.Cfr.T47.«s76.7», "h", some 36⟩], quote := "Commission may determine that a system" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.7», "h/i", some 37⟩, rules := [{ kind := .power, who := "Commission", what := "determine public interest, issue ruling, order, or forfeiture", quote := "Commission, after consideration of the pleadings," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 33, some 34, some 35, some 36, some 37] }
+
+noncomputable def c_s76_70 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.70»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.70», "a", some 0⟩, rules := [{ kind := .exemption, who := "cable systems", what := "exempt from provisions of § 76.66", cond := ["no Grade B contour covers community", "signals not significantly viewed in county"], refs := [⟨UsLaw.Cfr.T47.«s76.66», "", none⟩], quote := "the cable system shall be exempt" },
+        { kind := .permission, who := "cable systems", what := "demonstrate qualifying broadcast signals not actually viewable", refs := [⟨UsLaw.Cfr.T47.«s73.686», "", none⟩], quote := "Cable systems may be eligible for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.70», "b", some 1⟩, rules := [{ kind := .duty, who := "cable systems", what := "comply fully with provisions of § 76.66", cond := ["new or upgraded station provides Grade B", "or signal newly determined significantly viewed"], when := "at that time", refs := [⟨UsLaw.Cfr.T47.«s76.66», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.70», "a", some 0⟩], quote := "the cable system at that time" },
+        { kind := .permission, who := "cable systems", what := "demonstrate qualifying broadcast signals not actually viewable", refs := [⟨UsLaw.Cfr.T47.«s73.686», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.70», "a", some 0⟩], quote := "Cable systems may retain their exemption" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s76_701 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.701», "a", some 0⟩, rules := [{ kind := .permission, who := "cable operator", what := "prohibit programming describing sexual or excretory activities or organs patently offensively", refs := [⟨UsLaw.Usc.T47.«s532», "b/2", some 8⟩, ⟨UsLaw.Usc.T47.«s532», "h", some 30⟩], quote := "may adopt and enforce prospectively" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.701», "b", some 1⟩, rules := [{ kind := .permission, who := "cable operator", what := "refuse to transmit leased access programming believed to contain obscenity or indecency", quote := "may refuse to transmit any leased" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s76_702 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.702», "", none⟩, rules := [{ kind := .permission, who := "cable operator", what := "refuse to transmit public access programming reasonably believed to contain obscenity", quote := "may refuse to transmit any public" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_71 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.71», "a", some 0⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply to entities primarily managing or operating cable systems", quote := "The provisions of this subpart shall" },
+        { kind := .definition, who := "multichannel video programming distributor", what := "entity making multiple channels available for purchase", quote := "a multichannel video programming distributor is" },
+        { kind := .definition, who := "control over video programming", what := "selecting channels or programs and determining presentation", quote := "an entity has control over the" },
+        { kind := .exemption, who := "owners or originators", what := "exempt from regulations in this subpart", cond := ["distribute six or fewer commonly-owned channels"], quote := "the regulations in this subpart are" },
+        { kind := .definition, who := "commonly-owned", what := "same entity holds majority stock or general partner", quote := "programming services are “commonly-owned” if" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.71», "b", some 1⟩, rules := [{ kind := .effect, who := "subpart provisions", what := "apply to cable entities as employment units", quote := "The provisions of this subpart shall" },
+        { kind := .permission, who := "cable entity", what := "be considered a separate employment unit", exc := ["two or more under common ownership"], quote := "Each cable entity may be considered" },
+        { kind := .effect, who := "cable entities", what := "constitute a single employment unit", cond := ["under common ownership and interrelated in management"], quote := "they shall constitute a single employment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.71», "c", some 2⟩, rules := [{ kind := .duty, who := "multiple cable operator", what := "treat each qualifying headquarters office as separate unit", refs := [⟨UsLaw.Cfr.T47.«s76.71», "b", some 1⟩], quote := "A multiple cable operator shall treat" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s76_73 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.73», "a", some 0⟩, rules := [{ kind := .duty, who := "cable entity", what := "afford equal opportunity in employment to qualified persons", quote := "Equal opportunity in employment shall be" },
+        { kind := .prohibition, who := "cable entity", what := "discriminate in employment based on protected characteristics", quote := "no person shall be discriminated against" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.73», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.73», "b/1", some 2⟩, rules := [{ kind := .duty, who := "employment unit", what := "define managerial responsibility and establish performance review", quote := "Define the responsibility of each level" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.73», "b/2", some 3⟩, rules := [{ kind := .duty, who := "employment unit", what := "inform employees and employee organizations and enlist cooperation", quote := "Inform its employees and recognized employee" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.73», "b/3", some 4⟩, rules := [{ kind := .duty, who := "employment unit", what := "communicate EEO policy and needs without discrimination", quote := "Communicate its equal employment opportunity policy" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.73», "b/4", some 5⟩, rules := [{ kind := .duty, who := "employment unit", what := "conduct continuing program excluding prejudice or discrimination", quote := "Conduct a continuing program to exclude" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.73», "b/5", some 6⟩, rules := [{ kind := .duty, who := "employment unit", what := "review job structure and adopt measures ensuring equality", quote := "Conduct a continuing review of job" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s76_75 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "a", some 0⟩, rules := [{ kind := .duty, who := "employment unit", what := "disseminate EEO program to applicants, employees, partners", quote := "Disseminate its equal employment opportunity program" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "a/1", some 1⟩, rules := [{ kind := .permission, who := "employment unit", what := "meet dissemination requirement by posting notices", quote := "Posting notices in the employment unit's" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "a/2", some 2⟩, rules := [{ kind := .permission, who := "employment unit", what := "meet dissemination requirement by bold application notice", quote := "Placing a notice in bold type" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/1", some 4⟩, rules := [{ kind := .duty, who := "employment unit", what := "recruit for every full-time job vacancy", exc := ["job filled by internal promotion"], quote := "Recruit for every full-time job vacancy" },
+        { kind := .other, who := "multichannel video programming distributor", what := "not required to grant preferential treatment", quote := "Nothing in this section shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "employment unit", what := "use recruitment sources sufficient to widely disseminate", quote := "An employment unit shall use recruitment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/1/ii", some 6⟩, rules := [{ kind := .duty, who := "multichannel video programming distributor employment unit", what := "provide vacancy notification to requesting job-distribution organization", quote := "shall provide notification of each full-time" },
+        { kind := .right, who := "requesting organization", what := "receive notice of vacancies", cond := ["organization provides contact details and categories"], quote := "To be entitled to notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2", some 7⟩, rules := [{ kind := .duty, who := "employment unit", what := "engage in required number of outreach initiatives", when := "during each twelve-month period", amt := "at least 2 initiatives, or 1", quote := "Engage in at least two" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/i", some 8⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through participating in job fairs", amt := "at least 2 job fairs", quote := "Participation in at least two job" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/ii", some 9⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through hosting a job fair", amt := "at least 1 job fair", quote := "Hosting of at least one job" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/iii", some 10⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through co-sponsoring job fair", amt := "at least 1 job fair", quote := "Co-sponsoring at least one job fair" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/iv", some 11⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through participating in sponsored events", amt := "at least 2 events", quote := "Participation in at least two events sponsored" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/v", some 12⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through establishing internship program", quote := "Establishment of an internship program designed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/vi", some 13⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through participating in outreach job programs", quote := "Participation in job banks, Internet programs" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/vii", some 14⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through scholarship program", quote := "Participation in a scholarship program designed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/viii", some 15⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through employee training programs", quote := "Establishment of training programs designed to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/ix", some 16⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through establishing mentoring program", quote := "Establishment of a mentoring program for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/x", some 17⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through educational institution events", amt := "at least 2 events", quote := "Participation in at least two events or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/xi", some 18⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through public educational event", amt := "at least 1 event", quote := "Sponsorship of at least one event" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/xii", some 19⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through listing upper-level openings", quote := "Listing of each upper-level category opening" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/xiii", some 20⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through assisting unaffiliated counseling websites", quote := "Provision of assistance to unaffiliated non-profit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/xiv", some 21⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through providing training to management", quote := "Provision of training to management level" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/xv", some 22⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through training unaffiliated non-profit personnel", quote := "Provision of training to personnel of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "b/2/xvi", some 23⟩, rules := [{ kind := .permission, who := "employment unit", what := "satisfy initiative through participating in other outreach activities", quote := "Participation in other activities reasonably calculated" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "c", some 24⟩, rules := [{ kind := .duty, who := "employment unit", what := "retain records documenting paragraph (b) compliance", when := "for a period of seven years", refs := [⟨UsLaw.Cfr.T47.«s76.75», "b/1", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.75», "b/2", some 7⟩], quote := "Retain records sufficient to document that" },
+        { kind := .duty, who := "employment unit", what := "submit records to Commission", cond := ["specifically requested"], quote := "Such records need not be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "c/1", some 25⟩, rules := [{ kind := .duty, who := "cable employment unit", what := "maintain listings of full-time vacancies filled", quote := "Listings of all full-time job vacancies" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "c/2", some 26⟩, rules := [{ kind := .duty, who := "cable employment unit", what := "maintain recruitment sources utilized for each vacancy", refs := [⟨UsLaw.Cfr.T47.«s76.75», "b/1/ii", some 6⟩], quote := "the recruitment sources utilized to fill" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "c/3", some 27⟩, rules := [{ kind := .duty, who := "cable employment unit", what := "maintain dated copies of job announcements", quote := "Dated copies of all advertisements, bulletins" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "c/4", some 28⟩, rules := [{ kind := .duty, who := "cable employment unit", what := "maintain documentation demonstrating performance of initiatives", refs := [⟨UsLaw.Cfr.T47.«s76.75», "b/2", some 7⟩], quote := "Documentation necessary to demonstrate performance of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "c/5", some 29⟩, rules := [{ kind := .duty, who := "cable employment unit", what := "maintain interviewee totals and referral sources per vacancy", quote := "The total number of interviewees for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "c/6", some 30⟩, rules := [{ kind := .duty, who := "cable employment unit", what := "maintain fill dates and referring recruitment sources", quote := "The date each vacancy was filled" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "d", some 31⟩, rules := [{ kind := .duty, who := "employment unit", what := "offer promotions of minorities and women nondiscriminatorily", quote := "Undertake to offer promotions of minorities" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "d/1", some 32⟩, rules := [{ kind := .permission, who := "employment unit", what := "instruct decisionmakers regarding placement and promotion", quote := "Instructing those who make decisions on" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "d/2", some 33⟩, rules := [{ kind := .permission, who := "employment unit", what := "provide equal opportunity and assistance for higher positions", quote := "Giving minority groups and female employees" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "d/3", some 34⟩, rules := [{ kind := .permission, who := "employment unit", what := "provide overtime work on non-discriminatory basis", quote := "Providing opportunity to perform overtime work" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "e", some 35⟩, rules := [{ kind := .duty, who := "employment unit", what := "encourage minority and female entrepreneurs to conduct business", quote := "Encourage minority and female entrepreneurs to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "e/1", some 36⟩, rules := [{ kind := .permission, who := "employment unit", what := "recruit wide pool of qualified entrepreneurs", quote := "Recruiting as wide as possible a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "f", some 37⟩, rules := [{ kind := .duty, who := "multichannel video programming distributor", what := "analyze recruitment program ongoingly and address problems", quote := "A multichannel video programming distributor shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "g", some 38⟩, rules := [{ kind := .duty, who := "employment unit", what := "analyze nondiscrimination efforts ongoingly and explain difficulties", quote := "Analyze on an ongoing basis its" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "g/1", some 39⟩, rules := [{ kind := .permission, who := "employment unit", what := "cooperate with unions on programs and nondiscrimination clause", quote := "Where union agreements exist, cooperating with" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "g/2", some 40⟩, rules := [{ kind := .permission, who := "employment unit", what := "review seniority practices to ensure nondiscrimination", quote := "Reviewing seniority practices to ensure that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "g/3", some 41⟩, rules := [{ kind := .permission, who := "employment unit", what := "examine pay and fringe benefits and eliminate inequities", quote := "Examining rates of pay and fringe" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "g/4", some 42⟩, rules := [{ kind := .permission, who := "employment unit", what := "evaluate recruitment program for broad outreach", quote := "Evaluating the recruitment program to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "g/5", some 43⟩, rules := [{ kind := .permission, who := "employment unit", what := "utilize recruitment media containing no preference indications", quote := "Utilizing media for recruitment purposes in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "g/6", some 44⟩, rules := [{ kind := .permission, who := "employment unit", what := "avoid discriminatory selection techniques or tests", quote := "Avoiding the use of selection techniques" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "h", some 45⟩, rules := [{ kind := .definition, who := "full-time employee", what := "permanent employee regularly scheduled 30+ hours per week", amt := "30 hours per week or more", quote := "A full-time employee is a permanent" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "i", some 46⟩, rules := [{ kind := .exemption, who := "multichannel video programming distributor employment units", what := "exempt from specified EEO outreach requirements", cond := ["fewer than six full-time employees"], refs := [⟨UsLaw.Cfr.T47.«s76.75», "b/1/ii", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.75», "b/2", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.75», "c", some 24⟩, ⟨UsLaw.Cfr.T47.«s76.75», "f", some 37⟩], quote := "shall not apply to multichannel video" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.75», "j", some 47⟩, rules := [{ kind := .definition, who := "smaller market", what := "OMB metropolitan areas under 250,000 and nonmetropolitan areas", amt := "fewer than 250,000 persons", quote := "a smaller market includes metropolitan areas" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47] }
+
+noncomputable def c_s76_77 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.77»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.77», "a", some 0⟩, rules := [{ kind := .duty, who := "employment unit", what := "file EEO recruitment compliance report on FCC Form 396-C", cond := ["six or more full-time employees"], when := "on or before September 30 annually", quote := "Information concerning a unit's compliance with" },
+        { kind := .procedure, who := "multichannel video programming distributor", what := "report recruitment activity starting from acquisition date", cond := ["unit acquired during twelve-month period"], quote := "the recruitment activity in the report" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.77», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "determine subpart compliance from EEO annual report", quote := "The Commission will use the recruitment" },
+        { kind := .right, who := "compliant units", what := "receive a Certificate of Compliance", quote := "Units found to be in compliance" },
+        { kind := .duty, who := "Commission", what := "notify noncompliant units of non-certification", quote := "Units found not to be in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.77», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "investigate each unit", when := "at least once every five years", quote := "The Commission will investigate each unit" },
+        { kind := .duty, who := "employment units", what := "submit supplemental investigation information with annual report", when := "in the years they are investigated", refs := [⟨UsLaw.Cfr.T47.«s76.77», "a", some 0⟩], quote := "Employment units are required to submit" },
+        { kind := .procedure, who := "employment unit", what := "cover period starting from operator acquisition date", cond := ["entity acquires unit during investigation period"], quote := "the information submitted by the unit" },
+        { kind := .duty, who := "employment units", what := "include preceding year EEO public file report copy", quote := "The supplemental investigation information shall include" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.77», "d", some 3⟩, rules := [{ kind := .duty, who := "employment units", what := "maintain recruitment activity records in accordance with § 76.75", refs := [⟨UsLaw.Cfr.T47.«s76.75», "", none⟩], quote := "Employment units subject to this subpart" },
+        { kind := .duty, who := "employment units", what := "maintain records sufficient to verify reports and responses", refs := [⟨UsLaw.Cfr.T47.«s76.1702», "", none⟩], quote := "Units shall ensure that they maintain" },
+        { kind := .power, who := "Commission", what := "conduct inquiries of employment units", cond := ["at random or evidence of violation"], quote := "the Commission may conduct inquiries of" },
+        { kind := .duty, who := "employment units", what := "make records available to Commission for review", when := "upon request", quote := "employment units shall make records available" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.77», "e", some 4⟩, rules := [{ kind := .right, who := "public", what := "file complaints based on reports, investigation, or file", quote := "The public may file complaints based" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.77», "f", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "issue sanctions and remedies for EEO violations", quote := "The Commission may issue appropriate sanctions" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s76_79 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.79»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.79», "", none⟩, rules := [{ kind := .right, who := "public", what := "inspect reports, complaints, exhibits, correspondence at Commission offices", exc := ["specifically exempted from requirement"], scope := "offices of Commission in Washington, DC", quote := "are open for public inspection at" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_8 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commission staff", what := "direct appearance at conference for issue simplification", quote := "staff may in its discretion direct the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "a/2", some 2⟩, rules := [{ kind := .power, who := "Commission staff", what := "direct appearance at conference for pleading amendments", quote := "direct the attorneys and/or the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "a/3", some 3⟩, rules := [{ kind := .power, who := "Commission staff", what := "direct appearance at conference for admissions or stipulations", quote := "direct the attorneys and/or the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "a/4", some 4⟩, rules := [{ kind := .power, who := "Commission staff", what := "direct appearance at conference for settlement", quote := "direct the attorneys and/or the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "a/5", some 5⟩, rules := [{ kind := .power, who := "Commission staff", what := "direct appearance at conference for discovery matters", quote := "direct the attorneys and/or the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "a/6", some 6⟩, rules := [{ kind := .power, who := "Commission staff", what := "direct appearance at conference for briefing schedule", quote := "direct the attorneys and/or the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "a/7", some 7⟩, rules := [{ kind := .power, who := "Commission staff", what := "direct appearance at conference for other aid matters", quote := "direct the attorneys and/or the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "b", some 8⟩, rules := [{ kind := .right, who := "party", what := "request status conference after initiating document filed", quote := "Any party may request that a conference" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "c", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "schedule conferences in person or by telephone", quote := "Conferences will be scheduled by the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "d", some 10⟩, rules := [{ kind := .effect, who := "failure to appear after advance notice", what := "deemed waiver not precluding conference with attendees", quote := "will be deemed a waiver and will" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.8», "e", some 11⟩, rules := [{ kind := .power, who := "Commission staff", what := "issue oral rulings during status conference", quote := "Commission staff may issue oral rulings" },
+        { kind := .duty, who := "Commission staff", what := "promptly memorialize and serve oral rulings in writing", quote := "rulings will be promptly memorialized in" },
+        { kind := .duty, who := "party", what := "take affirmative action within ten days of memorialization", exc := ["otherwise directed by staff"], amt := "10 days", quote := "action will be required within ten (10)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s76_800 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.800», "a", some 0⟩, rules := [{ kind := .definition, who := "MDU", what := "multiple dwelling unit building", quote := "multiple dwelling unit building (e.g., an" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.800», "b", some 1⟩, rules := [{ kind := .definition, who := "MDU owner", what := "entity owning or controlling common areas of multiple dwelling unit building", quote := "entity that owns or controls the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.800», "c", some 2⟩, rules := [{ kind := .definition, who := "MVPD", what := "multichannel video programming distributor defined in 47 U.S.C. 522(13)", refs := [⟨UsLaw.Usc.T47.«s522», "13", some 14⟩], quote := "multichannel video programming distributor, as that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.800», "d", some 3⟩, rules := [{ kind := .definition, who := "Home run wiring", what := "wiring from demarcation point to individual subscriber wiring point", quote := "wiring from the demarcation point to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s76_801 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.801», "", none⟩, rules := [{ kind := .effect, who := "rules of this subpart", what := "govern disposition of cable home wiring after voluntary cable termination", refs := [⟨UsLaw.Cfr.T47.«s76.617», "", none⟩], quote := "set forth rules and regulations for" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_802 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.802»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "remove home wiring without offering purchase to subscriber upon voluntary termination", exc := ["subscriber declines purchase"], quote := "shall not remove the cable home" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "remove multiple-unit home wiring unless subscriber declines and no purchase notice received", quote := "shall not be entitled to remove" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "a/3", some 3⟩, rules := [{ kind := .effect, who := "cost of the cable home wiring", what := "replacement cost per foot times length plus replacement cost of splitters", quote := "cost of the cable home wiring" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "b/1", some 5⟩, rules := [{ kind := .duty, who := "cable operator", what := "inform subscriber that operator owns home wiring", cond := ["operator owns and intends to remove wiring"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "cable operator owns the home wiring" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "b/2", some 6⟩, rules := [{ kind := .duty, who := "cable operator", what := "inform subscriber that operator intends to remove home wiring", cond := ["operator owns and intends to remove wiring"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "cable operator intends to remove the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "b/3", some 7⟩, rules := [{ kind := .duty, who := "cable operator", what := "inform subscriber of right to purchase home wiring", cond := ["operator owns and intends to remove wiring"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "subscriber has the right to purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "b/4", some 8⟩, rules := [{ kind := .duty, who := "cable operator", what := "inform subscriber of per-foot replacement cost and total charge", cond := ["operator owns and intends to remove wiring"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "per-foot replacement cost and total charge" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "c", some 9⟩, rules := [{ kind := .procedure, who := "cable operator", what := "apply telephone termination procedures when subscriber voluntarily terminates in person", refs := [⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "procedures set forth in paragraph (b)" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "d", some 10⟩, rules := [{ kind := .duty, who := "operator", what := "make reasonable efforts to contact subscriber and follow paragraph (b) procedures", cond := ["subscriber requests termination of cable service in writing"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "responsibility—if it wishes to remove" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "e", some 11⟩, rules := [{ kind := .effect, who := "cable operator", what := "deemed to relinquish ownership interests in home wiring", cond := ["operator fails to adhere to paragraph (b) procedures"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "deemed to have relinquished immediately any" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "f", some 12⟩, rules := [{ kind := .effect, who := "constructive ownership over home wiring", what := "transfer immediately to subscriber upon agreement to purchase", cond := ["subscriber agrees to purchase wiring"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "constructive ownership over the home wiring" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "g", some 13⟩, rules := [{ kind := .effect, who := "seven day period", what := "not begin running until subscriber declines to purchase wiring", cond := ["subscriber asks for more time to decide"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.802», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.802», "b", some 4⟩], quote := "seven (7) day period described" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "h", some 14⟩, rules := [{ kind := .duty, who := "alternative video programming service provider", what := "ensure incumbent's wiring is properly capped off", cond := ["connecting before incumbent terminated service and capped off line"], refs := [⟨UsLaw.Cfr.T47.«s76.610», "", none⟩], quote := "responsible for ensuring that the incumbent's" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "i", some 15⟩, rules := [{ kind := .duty, who := "cable operator", what := "properly cap off own line in accordance with signal leakage requirements", cond := ["subscriber terminates service without using home wiring for alternative service"], refs := [⟨UsLaw.Cfr.T47.«s76.610», "", none⟩], quote := "shall properly cap off its own" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "j", some 16⟩, rules := [{ kind := .prohibition, who := "Cable operators", what := "use demarcation ownership to interfere with subscriber using wiring for alternative service", refs := [⟨UsLaw.Cfr.T47.«s76.610», "", none⟩], quote := "prohibited from using any ownership interests" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "k", some 17⟩, rules := [{ kind := .definition, who := "normal operating conditions", what := "meaning set forth at 47 CFR 76.309(c)(4)(ii)", refs := [⟨UsLaw.Cfr.T47.«s76.309», "c/4/ii", some 28⟩], quote := "shall have the same meaning as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.802», "l", some 18⟩, rules := [{ kind := .effect, who := "provisions of § 76.802", what := "apply to all MVPDs in same manner as cable operators", quote := "shall apply to all MVPDs in" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s76_804 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.804»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "a/1", some 1⟩, rules := [{ kind := .permission, who := "MDU owner", what := "give MVPD 90 days written notice terminating entire building access", cond := ["MVPD lacks enforceable right to remain"], quote := "MDU owner may give the MVPD" },
+        { kind := .duty, who := "MVPD", what := "notify MDU owner in writing of election for home run wiring", when := "within 30 days of notice", quote := "MVPD will then have 30 days" },
+        { kind := .duty, who := "incumbent provider", what := "notify MDU owner of intended service termination date at election", cond := ["electing to remove or abandon", "intending to terminate early"], quote := "incumbent provider shall notify the MDU" },
+        { kind := .duty, who := "incumbent provider", what := "remove wiring and restore building", cond := ["electing removal"], when := "within 30 days of period or termination", quote := "must do so within 30 days" },
+        { kind := .definition, who := "home run wiring", what := "includes passive devices, including splitters, for purposes of abandonment", quote := "passive devices, including splitters, shall be" },
+        { kind := .permission, who := "incumbent provider", what := "remove amplifiers or active devices if equivalent replacement easily reattached", cond := ["provider elected abandonment"], quote := "may remove its amplifiers or other" },
+        { kind := .duty, who := "incumbent provider", what := "comply with notice requirements and rules regarding home run wiring removal", cond := ["removing active elements"], quote := "shall comply with the notice requirements" },
+        { kind := .permission, who := "MDU owner", what := "permit authorized alternative provider to negotiate to purchase wiring", cond := ["MDU owner declines purchase"], quote := "MDU owner may permit an alternative" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "incumbent provider and MDU owner or alternative provider", what := "negotiate price within 30 days from date of election", cond := ["incumbent elects to sell"], refs := [⟨UsLaw.Cfr.T47.«s76.804», "a/1", some 1⟩], quote := "shall have 30 days from the" },
+        { kind := .duty, who := "incumbent provider", what := "elect to abandon, remove and restore, or submit to arbitration", cond := ["unable to agree on price"], quote := "incumbent must elect: to abandon without" },
+        { kind := .duty, who := "incumbent provider", what := "notify MDU owner if and when terminating service early", cond := ["choosing to abandon or remove"], quote := "must notify the MDU owner at" },
+        { kind := .effect, who := "wiring abandonment", what := "becomes effective at end of 90-day period or service termination", cond := ["incumbent elects to abandon at this point"], quote := "abandonment shall become effective at the" },
+        { kind := .duty, who := "incumbent provider", what := "remove wiring and restore building", cond := ["electing removal at this point"], when := "within 30 days of period or termination", quote := "must do so within 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "parties", what := "agree on independent expert or designate experts within seven days", cond := ["incumbent elects binding arbitration"], quote := "parties shall have seven days to" },
+        { kind := .duty, who := "independent expert", what := "assess reasonable price for home run wiring", when := "by end of 90-day notice period", quote := "will be required to assess a" },
+        { kind := .exemption, who := "incumbent provider", what := "home run wiring disposition procedures do not apply", cond := ["MDU owner or alternative provider refuses arbitration"], quote := "incumbent shall have no further obligations" },
+        { kind := .effect, who := "incumbent provider", what := "deemed to have elected to abandon home run wiring", cond := ["failing to comply with established deadlines"], when := "at end of 90-day notice period", quote := "deemed to have elected to abandon" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "a/4", some 4⟩, rules := [{ kind := .right, who := "MDU owner", what := "exercise rights of individual subscribers under § 76.802", scope := "disposition of cable home wiring", refs := [⟨UsLaw.Cfr.T47.«s76.802», "", none⟩], quote := "MDU owner shall be permitted to" },
+        { kind := .duty, who := "incumbent provider", what := "offer to sell unit home wiring and provide per-foot cost", cond := ["MDU owner gives notice under subsection"], when := "within 30 days of initial notice", quote := "incumbent provider shall, in accordance with" },
+        { kind := .permission, who := "MDU owner", what := "allow alternative provider to purchase home wiring under § 76.802", cond := ["MDU owner declines purchase"], refs := [⟨UsLaw.Cfr.T47.«s76.802», "", none⟩], quote := "MDU owner may allow the alternative" },
+        { kind := .duty, who := "MDU owner or alternative provider", what := "notify incumbent MVPD provider of election to purchase", cond := ["electing to purchase home wiring"], when := "not later than 30 days before termination", quote := "must so notify the incumbent MVPD" },
+        { kind := .duty, who := "incumbent provider", what := "remove cable home wiring or make no attempt to remove or restrict", cond := ["purchasers fail to elect purchase"], when := "within 30 days of actual termination", quote := "incumbent provider must then remove the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "a/5", some 5⟩, rules := [{ kind := .duty, who := "parties", what := "cooperate to avoid disruption in service to subscribers", quote := "parties shall cooperate to avoid disruption" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "b/1", some 7⟩, rules := [{ kind := .permission, who := "MDU owner", what := "permit multiple MVPDs to compete for unit home run wires", cond := ["MVPD lacks enforceable right to maintain dedicated wire"], quote := "MDU owner may permit multiple MVPDs" },
+        { kind := .duty, who := "MDU owner", what := "provide at least 60 days written notice to incumbent MVPD", when := "before invoking unit-by-unit procedure", quote := "MDU owner must provide at least" },
+        { kind := .duty, who := "incumbent MVPD", what := "provide single written election to remove, abandon, or sell", when := "within 30 days of notice", quote := "incumbent MVPD will then have 30" },
+        { kind := .permission, who := "MDU owner", what := "permit alternative provider to purchase home run wiring", cond := ["MDU owner refuses to purchase"], quote := "MDU owner may permit the alternative" },
+        { kind := .duty, who := "alternative provider", what := "make similar election for unit wires switching back to incumbent", cond := ["permitted to purchase wiring"], when := "within 30-day period", quote := "required to make a similar election" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "b/2", some 8⟩, rules := [{ kind := .procedure, who := "incumbent provider and MDU owner or alternative provider", what := "negotiate price within 30 days from date of election", cond := ["incumbent elects to sell"], refs := [⟨UsLaw.Cfr.T47.«s76.804», "b/1", some 7⟩], quote := "shall have 30 days from the" },
+        { kind := .permission, who := "parties", what := "arrange for up-front lump sum payment", when := "during 30-day negotiation period", quote := "parties may arrange for an up-front" },
+        { kind := .duty, who := "incumbent provider", what := "elect to abandon, remove and restore, or submit to arbitration", cond := ["unable to agree on price"], quote := "incumbent must elect: to abandon without" },
+        { kind := .procedure, who := "parties", what := "agree on independent expert or designate experts within seven days", cond := ["incumbent elects binding arbitration"], quote := "parties shall have seven days to" },
+        { kind := .duty, who := "independent expert", what := "assess reasonable price for home run wiring", when := "within 14 days of appointment", quote := "will be required to assess a" },
+        { kind := .procedure, who := "parties", what := "follow paragraph (b)(3) procedures subject to arbitrated price", cond := ["subscribers switch before expert issues price determination"], refs := [⟨UsLaw.Cfr.T47.«s76.804», "b/3", some 9⟩], quote := "procedures set forth in paragraph (b)(3)" },
+        { kind := .exemption, who := "incumbent provider", what := "home run wiring disposition procedures do not apply", cond := ["MDU owner or alternative provider refuses arbitration"], quote := "incumbent shall have no further obligations" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "b/3", some 9⟩, rules := [{ kind := .duty, who := "MVPD", what := "remove home run wiring and restore building", cond := ["provider elected removal"], when := "within seven days", refs := [⟨UsLaw.Cfr.T47.«s76.804», "b/1", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.804», "b/2", some 8⟩], quote := "will have seven days to remove" },
+        { kind := .effect, who := "seven-day removal period", what := "begins on date of actual service termination", cond := ["termination requested more than seven days ahead"], quote := "seven-day removal period shall begin on" },
+        { kind := .effect, who := "wiring abandonment or sale", what := "becomes effective upon actual termination or requested date", cond := ["provider elected abandonment or sale"], refs := [⟨UsLaw.Cfr.T47.«s76.804», "b/1", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.804», "b/2", some 8⟩], quote := "abandonment or sale will become effective" },
+        { kind := .definition, who := "home run wiring", what := "includes passive devices, including splitters, for purposes of abandonment", quote := "passive devices, including splitters, shall be" },
+        { kind := .permission, who := "incumbent provider", what := "remove amplifiers or active devices if equivalent replacement easily reattached", quote := "incumbent provider may remove its amplifiers" },
+        { kind := .duty, who := "incumbent provider", what := "comply with notice requirements and rules regarding home run wiring removal", cond := ["removing active elements"], quote := "shall comply with the notice requirements" },
+        { kind := .duty, who := "incumbent provider", what := "inform requesting party of date service will be terminated", cond := ["intending to terminate before seven-day period ends"], quote := "incumbent shall inform the party requesting" },
+        { kind := .duty, who := "incumbent provider", what := "make home run wiring accessible to alternative provider", when := "within 24 hours prior to actual termination", quote := "shall make the home run wiring" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "b/4", some 10⟩, rules := [{ kind := .effect, who := "home run wiring", what := "considered abandoned upon incumbent's failure to comply with deadlines", quote := "home run wiring shall be considered" },
+        { kind := .prohibition, who := "incumbent provider", what := "prevent alternative provider from using abandoned home run wiring", cond := ["incumbent failed to comply with deadlines"], quote := "incumbent may not prevent the alternative" },
+        { kind := .permission, who := "alternative provider or MDU owner", what := "act as subscriber's agent in providing service change notice", quote := "alternative provider or the MDU owner" },
+        { kind := .exemption, who := "incumbent provider", what := "election to sell, remove, or abandon home run wiring does not apply", cond := ["termination notice lacks alternative provider use notice"], exc := ["notice later received"], quote := "incumbent provider will not be required" },
+        { kind := .effect, who := "/us/cfr/t47/s76.802", what := "applies when subscriber terminates without notice of alternative service use", refs := [⟨UsLaw.Cfr.T47.«s76.802», "", none⟩], quote := "Section 76.802 of the Commission's" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "b/5", some 11⟩, rules := [{ kind := .duty, who := "parties", what := "cooperate to avoid disruption in service to subscribers", quote := "parties shall cooperate to avoid disruption" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "b/6", some 12⟩, rules := [{ kind := .effect, who := "/us/cfr/t47/s76.802", what := "continues to apply to subscriber side of cable demarcation point", refs := [⟨UsLaw.Cfr.T47.«s76.802», "", none⟩], quote := "Section 76.802 of the Commission's" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "c", some 13⟩, rules := [{ kind := .effect, who := "a and b", what := "apply unless incumbent obtains court ruling or injunction enjoining displacement", when := "within 45 days following initial notice", refs := [⟨UsLaw.Cfr.T47.«s76.804», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.804», "b", some 6⟩], quote := "shall apply unless and until the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "d", some 14⟩, rules := [{ kind := .duty, who := "MVPD", what := "include contract provision setting home run wiring disposition upon termination", scope := "service contracts with MDU owners", quote := "MVPDs shall include a provision in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "e", some 15⟩, rules := [{ kind := .prohibition, who := "incumbent provider", what := "use property ownership interest to interfere with alternative MVPD wiring use", quote := "Incumbents are prohibited from using any" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.804», "f", some 16⟩, rules := [{ kind := .effect, who := "§", what := "applies to all MVPDs", refs := [⟨UsLaw.Cfr.T47.«s76.804», "", none⟩], quote := "Section 76.804 shall apply to" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s76_805 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.805»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.805», "a", some 0⟩, rules := [{ kind := .permission, who := "MVPD", what := "install home run wires within existing MDU molding", cond := ["space sufficient without interference", "MDU owner affirmatively consents"], exc := ["incumbent has exclusive contractual right"], quote := "MVPD shall be permitted to install" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.805», "b", some 1⟩, rules := [{ kind := .permission, who := "MDU owner", what := "remove molding, return it, and install larger molding and wiring", cond := ["space insufficient", "MDU owner affirmatively consents"], exc := ["incumbent has contractual right against alteration"], quote := "MDU owner (with or without the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.805», "c", some 2⟩, rules := [{ kind := .duty, who := "alternative provider", what := "pay installation costs associated with paragraph (a) or (b)", refs := [⟨UsLaw.Cfr.T47.«s76.805», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.805», "b", some 1⟩], quote := "alternative provider shall be required to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s76_806 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.806»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.806», "a", some 0⟩, rules := [{ kind := .permission, who := "customer", what := "install or connect cable home wiring, splitters, or equipment", exc := ["causes electronic or physical harm"], when := "prior to termination of service", quote := "customer may: install or provide for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.806», "b", some 1⟩, rules := [{ kind := .power, who := "cable operator", what := "require home wiring meet reasonable technical specifications", quote := "Cable operators may require that home" },
+        { kind := .permission, who := "cable operator", what := "discontinue service to subscriber until degradation or interference resolved", cond := ["customer wiring degrades signals or causes harm"], quote := "cable operator may discontinue service to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.806», "c", some 2⟩, rules := [{ kind := .prohibition, who := "customer", what := "physically cut, substantially alter, improperly terminate, or destroy operator wiring", quote := "Customers shall not physically cut, substantially" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.806», "d", some 3⟩, rules := [{ kind := .effect, who := "§", what := "applies to all MVPDs", refs := [⟨UsLaw.Cfr.T47.«s76.806», "", none⟩], quote := "Section 76.806 shall apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s76_9 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "a", some 0⟩, rules := [{ kind := .permission, who := "filing party", what := "designate materials as proprietary", cond := ["good faith belief of FOIA exemption"], refs := [⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "may be designated as proprietary by that" },
+        { kind := .duty, who := "party asserting confidentiality", what := "mark each page claimed proprietary", quote := "shall so indicate by clearly marking each" },
+        { kind := .duty, who := "party claiming confidentiality", what := "prove FOIA nondisclosure standards by preponderance", cond := ["proprietary designation is challenged"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "party claiming confidentiality will have the burden" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "b", some 1⟩, rules := [{ kind := .duty, who := "submitting party", what := "submit proprietary information in confidence pursuant to 0.459", refs := [⟨UsLaw.Cfr.T47.«s0.459», "", none⟩], quote := "shall be submitted to the Commission in" },
+        { kind := .duty, who := "submitting party", what := "file and serve edited public version within five days", amt := "5 days", quote := "edited version removing all proprietary data shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "c/i", some 3⟩, rules := [{ kind := .permission, who := "disclosing party", what := "disclose proprietary materials to counsel of record and support", exc := ["restricted under paragraph d"], scope := "in proceeding", refs := [⟨UsLaw.Cfr.T47.«s76.9», "d", some 8⟩], quote := "Counsel of record representing the parties" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "c/ii", some 4⟩, rules := [{ kind := .permission, who := "disclosing party", what := "disclose proprietary materials to named involved officers or employees", exc := ["restricted under paragraph d"], scope := "in proceeding", refs := [⟨UsLaw.Cfr.T47.«s76.9», "d", some 8⟩], quote := "Officers or employees of the parties in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "c/iii", some 5⟩, rules := [{ kind := .permission, who := "disclosing party", what := "disclose proprietary materials to retained consultants or experts", exc := ["restricted under paragraph d"], scope := "in proceeding", refs := [⟨UsLaw.Cfr.T47.«s76.9», "d", some 8⟩], quote := "Consultants or expert witnesses retained by the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "c/iv", some 6⟩, rules := [{ kind := .permission, who := "disclosing party", what := "disclose proprietary materials to Commission and staff", exc := ["restricted under paragraph d"], scope := "in proceeding", refs := [⟨UsLaw.Cfr.T47.«s76.9», "d", some 8⟩], quote := "The Commission and its staff" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "c/v", some 7⟩, rules := [{ kind := .permission, who := "disclosing party", what := "disclose proprietary materials to court reporters and stenographers", exc := ["restricted under paragraph d"], scope := "in proceeding", refs := [⟨UsLaw.Cfr.T47.«s76.9», "d", some 8⟩], quote := "Court reporters and stenographers in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "d", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "entertain request to further restrict proprietary access", quote := "Commission will entertain, subject to a proper" },
+        { kind := .right, who := "other parties", what := "opportunity to respond to restriction requests", quote := "other parties will have an opportunity to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "e", some 9⟩, rules := [{ kind := .prohibition, who := "designated persons", what := "disclose proprietary information to unauthorized persons or use elsewhere", refs := [⟨UsLaw.Cfr.T47.«s76.9», "c/i", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.9», "c/ii", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.9», "c/iii", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.9», "c/iv", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.9», "c/v", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.9», "d", some 8⟩], quote := "shall not disclose information designated as proprietary" },
+        { kind := .duty, who := "individual given access", what := "sign notarized statement or certify under penalty of perjury", quote := "Each individual who is provided access to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "f", some 10⟩, rules := [{ kind := .prohibition, who := "any person", what := "copy proprietary materials except for designated persons", refs := [⟨UsLaw.Cfr.T47.«s76.9», "c/i", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.9», "c/ii", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.9», "c/iii", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.9», "c/iv", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.9», "c/v", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.9», "d", some 8⟩], quote := "No copies of materials marked proprietary may" },
+        { kind := .duty, who := "party", what := "maintain log of proprietary copies and recipients", quote := "Each party shall maintain a log recording" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.9», "g", some 11⟩, rules := [{ kind := .duty, who := "recipient", what := "provide originals, reproductions, and log to producing party", when := "upon termination of complaint proceeding", quote := "all originals and reproductions of any proprietary" },
+        { kind := .duty, who := "party possessing notes", what := "destroy notes derived from opposing or third-party proprietary materials", when := "upon final termination of proceeding", quote := "work product derived in whole or in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s76_901 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "a", some 0⟩, rules := [{ kind := .definition, who := "basic service tier", what := "includes domestic TV broadcast signals, PEG programming, and added signals", quote := "basic service tier shall, at a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "b/1", some 2⟩, rules := [{ kind := .effect, who := "video programming", what := "excluded from cable programming service", cond := ["carried on basic service tier"], refs := [⟨UsLaw.Cfr.T47.«s76.901», "a", some 0⟩], quote := "Video programming carried on the basic" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "b/2", some 3⟩, rules := [{ kind := .effect, who := "video programming", what := "excluded from cable programming service", cond := ["offered on pay-per-channel or pay-per-program basis"], quote := "Video programming offered on a pay-per-channel" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "b/3/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "b/3/ii", some 6⟩, rules := [{ kind := .effect, who := "combination of multiple channels", what := "excluded from cable programming service", cond := ["commonly-identified", "not bundled with regulated tier"], refs := [⟨UsLaw.Cfr.T47.«s76.901», "b/3/i", some 5⟩], quote := "combination of multiple channels of pay-per-channel" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "c", some 7⟩, rules := [{ kind := .definition, who := "small system", what := "cable television system that serves 15,000 or fewer subscribers", amt := "15,000 subscribers", quote := "small system is a cable television" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "d", some 8⟩, rules := [{ kind := .definition, who := "small cable company", what := "cable television operator serving 400,000 or fewer subscribers", amt := "400,000 subscribers", quote := "small cable company is a cable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "e", some 9⟩, rules := [{ kind := .definition, who := "small cable operator", what := "operator serving fewer than 1% US subscribers without qualifying affiliate", amt := "$250,000,000", quote := "small cable operator is an operator" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "e/1", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "determine and give public notice of 1 percent threshold subscriber count", quote := "Commission periodically will determine and give" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "e/2", some 11⟩, rules := [{ kind := .other, who := "Commission", what := "references discussion of passive interests in Report and Order FCC 99-57", quote := "For a discussion of passive interests" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.901», "e/3", some 12⟩, rules := [{ kind := .effect, who := "equity interests", what := "unaffiliated entities' equity interests not aggregated for 20 percent threshold", amt := "20 percent", quote := "equity interests of the unaffiliated entities" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s76_905 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "a", some 0⟩, rules := [{ kind := .permission, who := "regulatory authority", what := "regulate cable system rates", exc := ["cable system subject to effective competition"], quote := "Only the rates of cable systems" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "b/1", some 2⟩, rules := [{ kind := .effect, who := "cable system", what := "deemed subject to effective competition", cond := ["fewer than 30 percent subscribe"], quote := "Fewer than 30 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "cable system", what := "deemed subject to effective competition", cond := ["franchise area served by two unaffiliated distributors"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/2/ii", some 5⟩], quote := "Served by at least two unaffiliated" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "cable system", what := "deemed subject to effective competition", cond := ["subscribers other than largest exceed 15 percent"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/2/i", some 4⟩], quote := "the number of households subscribing to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "b/3", some 6⟩, rules := [{ kind := .effect, who := "cable system", what := "deemed subject to effective competition", cond := ["franchising authority distributor offers programming to 50%"], quote := "A multichannel video programming distributor, operated" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩, rules := [{ kind := .effect, who := "cable system", what := "deemed subject to effective competition", cond := ["LEC offers comparable programming directly to subscribers"], quote := "A local exchange carrier or its" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "c", some 8⟩, rules := [{ kind := .definition, who := "household", what := "separately billed customer, excluding solely seasonal dwellings", refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/3", some 6⟩], quote := "each separately billed or billable customer" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "d", some 9⟩, rules := [{ kind := .definition, who := "multichannel video program distributor", what := "entity making multiple channels available for purchase", quote := "A multichannel video program distributor, for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "e", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "e/1", some 11⟩, rules := [{ kind := .effect, who := "service of multichannel video programming distributor", what := "deemed offered", cond := ["physically able to deliver with minimal investment"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "e/2", some 12⟩], quote := "When the multichannel video programming distributor" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "e/2", some 12⟩, rules := [{ kind := .effect, who := "service of multichannel video programming distributor", what := "deemed offered", cond := ["no impediments exist and potential subscribers aware"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "e/1", some 11⟩], quote := "When no regulatory, technical or other" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "f", some 13⟩, rules := [{ kind := .effect, who := "subscriber count under paragraph (b)(2)(ii)", what := "aggregate subscribers of all distributors offering service", refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/2/ii", some 5⟩], quote := "the number of subscribers of all" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "g", some 14⟩, rules := [{ kind := .definition, who := "comparable programming", what := "offering at least 12 channels including nonbroadcast", quote := "competing multichannel video programming distributor must" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "h", some 15⟩, rules := [{ kind := .definition, who := "affiliated", what := "either entity has attributable interest in other", refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "entities are affiliated if either entity" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "h/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "h/i/1", some 17⟩, rules := [{ kind := .effect, who := "10% partnership or voting equity interest", what := "cognizable attributable interest", refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩], quote := "A 10% partnership or voting equity" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "h/i/2", some 18⟩, rules := [{ kind := .effect, who := "limited partner interest of 10% or more", what := "attributed to partner", exc := ["partner not materially involved and entity certifies"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.905», "h/i/3", some 19⟩, ⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "a limited partnership interest of 10%" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "h/i/3", some 19⟩, rules := [{ kind := .effect, who := "equity or debt interest holder", what := "interest attributed", cond := ["equity and debt aggregate exceeds 33%"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.905», "h/i/2", some 18⟩], quote := "aggregate, exceed 33 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.905», "h/i/4", some 20⟩, rules := [{ kind := .effect, who := "individual or entity", what := "discrete ownership interests aggregated for cognizable investment", refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩], quote := "Discrete ownership interests held by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s76_906 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.906»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.906», "", none⟩, rules := [{ kind := .effect, who := "cable systems", what := "presumed subject to competition under 76.905(b)(2)", refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/3", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩], quote := "cable systems are presumed: (a) To" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_907 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.907»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.907», "a", some 0⟩, rules := [{ kind := .permission, who := "cable operator or interested party", what := "file petition for effective competition determination", refs := [⟨UsLaw.Cfr.T47.«s76.7», "", none⟩], quote := "file a petition for a determination" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.907», "b", some 1⟩, rules := [{ kind := .duty, who := "cable operator", what := "bear burden of demonstrating effective competition", cond := ["seeking effective competition under (b)(1), (3), (4)"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/3", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.906», "", none⟩], quote := "bears the burden of demonstrating the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.907», "c", some 2⟩, rules := [{ kind := .permission, who := "cable operators", what := "request subscriber reach and number from competitor", cond := ["evidence establishing effective competition not available"], quote := "request from a competitor information regarding" },
+        { kind := .duty, who := "competitor", what := "respond to cable operator request within 15 days", quote := "competitor must respond to such request" },
+        { kind := .power, who := "Commission", what := "issue order directing production of relevant information", cond := ["petition filed under § 76.905(b)(4)"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩], quote := "Commission may issue an order directing" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s76_910 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "a", some 0⟩, rules := [{ kind := .duty, who := "franchising authority", what := "be certified by Commission to regulate rates", quote := "must be certified by the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "b/1", some 2⟩, rules := [{ kind := .duty, who := "franchising authority", what := "certify adoption and administration of basic tier regulations", refs := [⟨UsLaw.Cfr.T47.«s76.910», "b", some 1⟩], quote := "franchising authority will adopt and administer" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "b/2", some 3⟩, rules := [{ kind := .duty, who := "franchising authority", what := "certify legal authority and personnel to administer regulations", refs := [⟨UsLaw.Cfr.T47.«s76.910», "b", some 1⟩], quote := "legal authority to adopt, and the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "b/3", some 4⟩, rules := [{ kind := .duty, who := "franchising authority", what := "certify reasonable opportunity for views of interested parties", refs := [⟨UsLaw.Cfr.T47.«s76.910», "b", some 1⟩], quote := "reasonable opportunity for consideration of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "b/4", some 5⟩, rules := [{ kind := .duty, who := "franchising authority", what := "submit evidence rebutting presumption of effective competition", refs := [⟨UsLaw.Cfr.T47.«s76.910», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/3", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.905», "b/4", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.906», "", none⟩], quote := "must submit specific evidence demonstrating its" },
+        { kind := .permission, who := "franchising authorities", what := "request reach and subscriber information from distributor", cond := ["evidence establishing lack of competition unavailable"], quote := "franchising authorities may request from a" },
+        { kind := .duty, who := "multichannel video programming distributor", what := "respond to franchising authority request within 15 days", quote := "distributor must respond to such request" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "c", some 6⟩, rules := [{ kind := .duty, who := "franchising authority", what := "file written certification using FCC Form 328", refs := [⟨UsLaw.Cfr.T47.«s76.910», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.910», "c/1", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.910», "c/2", some 8⟩], quote := "completing and filing FCC Form 328" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "d", some 9⟩, rules := [{ kind := .duty, who := "franchising authority", what := "serve copy of certification on cable operator", when := "before or on day filed with Commission", refs := [⟨UsLaw.Cfr.T47.«s76.910», "c", some 6⟩], quote := "must be served on the cable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "e", some 10⟩, rules := [{ kind := .effect, who := "certification", what := "becomes effective 30 days after date filed", exc := ["Commission notifies otherwise"], refs := [⟨UsLaw.Cfr.T47.«s76.910», "e/1", some 11⟩, ⟨UsLaw.Cfr.T47.«s76.910», "e/2", some 14⟩], quote := "certification will become effective 30 days" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "e/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "e/1/i", some 12⟩, rules := [{ kind := .prohibition, who := "franchising authority", what := "regulate cable system rates", exc := ["adopts regulations consistent with Commission regulations"], when := "within 120 days of certification", refs := [⟨UsLaw.Cfr.T47.«s76.910», "e", some 10⟩], quote := "may not regulate the rates of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "e/1/ii", some 13⟩, rules := [{ kind := .prohibition, who := "franchising authority", what := "regulate cable system rates", exc := ["provides reasonable opportunity for interested parties' views"], when := "within 120 days of certification", refs := [⟨UsLaw.Cfr.T47.«s76.910», "e", some 10⟩], quote := "Providing a reasonable opportunity for consideration" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "e/2", some 14⟩, rules := [{ kind := .prohibition, who := "franchising authority", what := "regulate cable system rates", exc := ["notifies cable operator of certification and regulations"], refs := [⟨UsLaw.Cfr.T47.«s76.910», "e", some 10⟩, ⟨UsLaw.Cfr.T47.«s76.910», "e/1", some 11⟩], quote := "Notifies the cable operator that the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.910», "f", some 15⟩, rules := [{ kind := .duty, who := "Commission", what := "notify franchising authority of revisions necessary for approval", cond := ["Commission denies certification"], quote := "Commission will notify the franchising authority" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s76_911 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.911»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.911», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.911», "a/1", some 1⟩, rules := [{ kind := .permission, who := "cable operator or interested party", what := "challenge certification by petition for reconsideration", refs := [⟨UsLaw.Cfr.T47.«s76.911», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s1.106», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.905», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.907», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.907», "c", some 2⟩], quote := "filing a petition for reconsideration pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.911», "a/2", some 2⟩, rules := [{ kind := .permission, who := "cable operator or interested party", what := "challenge certification by petition for reconsideration", refs := [⟨UsLaw.Cfr.T47.«s76.911», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s1.106», "", none⟩, ⟨UsLaw.Usc.T47.«s543», "a/3", some 5⟩], quote := "franchising authority does not meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.911», "b", some 3⟩, rules := [{ kind := .effect, who := "rate regulation imposition", what := "automatically stayed pending reconsideration proceeding", cond := ["petition filed under paragraph (a)(1)"], refs := [⟨UsLaw.Cfr.T47.«s76.911», "a/1", some 1⟩], quote := "automatically stay the imposition of rate" },
+        { kind := .permission, who := "petitioner under paragraph (a)(2)", what := "request stay of rate regulation", refs := [⟨UsLaw.Cfr.T47.«s76.911», "a/2", some 2⟩], quote := "petitioner filing pursuant to paragraph (a)(2)" },
+        { kind := .duty, who := "cable operator", what := "refund rates above permitted charges", cond := ["stay granted and petition denied"], refs := [⟨UsLaw.Cfr.T47.«s76.942», "", none⟩], quote := "cable operator may be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.911», "c", some 4⟩, rules := [{ kind := .prohibition, who := "petitioner", what := "file petition alleging effective competition on frivolous grounds", quote := "frivolous grounds is prohibited, and may" },
+        { kind := .penalty, who := "petitioner", what := "forfeiture", cond := ["filing petition on frivolous grounds"], quote := "may be subject to forfeitures" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.911», "d", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "notify authority of revisions and provide amendment opportunity", cond := ["Commission upholds challenge under (a)(2)"], refs := [⟨UsLaw.Cfr.T47.«s76.911», "a/2", some 2⟩], quote := "Commission will notify the franchising authority" },
+        { kind := .effect, who := "Commission", what := "assumes jurisdiction over basic cable rates pending approval", cond := ["challenge upheld under (a)(2)"], refs := [⟨UsLaw.Cfr.T47.«s76.911», "a/2", some 2⟩], quote := "Commission will assume jurisdiction over basic" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s76_912 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.912»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.912», "a", some 0⟩, rules := [{ kind := .permission, who := "franchising authorities", what := "apply for joint certification and engage in regulation", quote := "apply for joint certification and may" },
+        { kind := .permission, who := "jointly certified franchising authorities", what := "make independent rate decisions", quote := "jointly certified to regulate their cable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.912», "b", some 1⟩, rules := [{ kind := .permission, who := "franchising authorities", what := "apply jointly regardless of commonality of system", quote := "apply for joint certification regardless of" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s76_913 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.913»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.913», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "regulate cable rates upon denial or revocation | until: franchising authority obtains certification or recertification", cond := ["cable system not subject to effective competition"], refs := [⟨UsLaw.Cfr.T47.«s76.905», "", none⟩], quote := "Commission will regulate rates for cable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.913», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.913», "b/1", some 2⟩, rules := [{ kind := .permission, who := "franchising authority", what := "petition Commission to regulate rates", cond := ["authority lacks resources to administer rate regulation"], quote := "petition the Commission to regulate the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.913», "b/2", some 3⟩, rules := [{ kind := .permission, who := "franchising authority", what := "petition Commission to regulate rates", cond := ["authority lacks legal authority and submits statement"], quote := "lacks the legal authority to regulate" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.913», "c", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "regulate basic service rates | until: franchising authority qualifies under § 76.916", refs := [⟨UsLaw.Cfr.T47.«s76.916», "", none⟩], quote := "Commission will regulate basic service rates" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s76_914 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.914»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.914», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.914», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "revoke franchising authority certification", cond := ["laws materially conflict after opportunity to cure"], refs := [⟨UsLaw.Cfr.T47.«s76.914», "a", some 0⟩], quote := "franchising authority's certification shall be revoked" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.914», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "revoke franchising authority certification", cond := ["authority fails conditions after opportunity to cure"], refs := [⟨UsLaw.Cfr.T47.«s76.914», "a", some 0⟩, ⟨UsLaw.Usc.T47.«s543», "a/3", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.910», "b", some 1⟩], quote := "fails to fulfill one of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.914», "b", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "assume jurisdiction over basic rates until recertification", when := "in all cases of revocation", quote := "Commission will assume jurisdiction over basic" },
+        { kind := .duty, who := "Commission", what := "notify franchising authority regarding corrective action", when := "in all cases of revocation", quote := "Commission will also notify the franchising" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.914», "c", some 4⟩, rules := [{ kind := .permission, who := "cable operator", what := "file petition for special relief seeking revocation", refs := [⟨UsLaw.Cfr.T47.«s76.7», "", none⟩], quote := "petition for special relief pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.914», "d", some 5⟩, rules := [{ kind := .permission, who := "franchising authority", what := "continue regulating basic rates while petition pending", exc := ["stay granted"], quote := "franchising authority may continue to regulate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s76_916 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.916»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.916», "a", some 0⟩, rules := [{ kind := .duty, who := "franchising authority", what := "file Petition for Recertification with earlier decision", cond := ["seeking jurisdiction after denial or revocation"], quote := "must file a “Petition for Recertification”" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.916», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.916», "b/1", some 2⟩, rules := [{ kind := .duty, who := "petition for recertification", what := "meet requirements of 47 U.S.C. 543(a)(3)", refs := [⟨UsLaw.Cfr.T47.«s76.916», "b", some 1⟩, ⟨UsLaw.Usc.T47.«s543», "a/3", some 5⟩], quote := "Meet the requirements set forth in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.916», "b/2", some 3⟩, rules := [{ kind := .duty, who := "petition for recertification", what := "state cable system not subject to competition", refs := [⟨UsLaw.Cfr.T47.«s76.916», "b", some 1⟩], quote := "State that the cable system is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.916», "b/3", some 4⟩, rules := [{ kind := .duty, who := "petition for recertification", what := "show earlier denial or revocation reasons no longer pertain", refs := [⟨UsLaw.Cfr.T47.«s76.916», "b", some 1⟩], quote := "Contain a clear showing, supported by" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.916», "c", some 5⟩, rules := [{ kind := .duty, who := "franchising authority", what := "serve petition on operator and interested parties", refs := [⟨UsLaw.Cfr.T47.«s76.916», "a", some 0⟩], quote := "petition must be served on the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.916», "d", some 6⟩, rules := [{ kind := .permission, who := "party", what := "file opposition within 15 days of petition filing", quote := "Oppositions may be filed within 15" },
+        { kind := .duty, who := "opposing party", what := "serve opposition on petitioner", quote := "must be served on the petitioner" },
+        { kind := .permission, who := "petitioner", what := "file reply within 7 days of opposition filing", quote := "Replies may be filed within seven" },
+        { kind := .duty, who := "replying party", what := "serve reply on opposing parties", quote := "must be served on the opposing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s76_917 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.917»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.917», "", none⟩, rules := [{ kind := .permission, who := "certified franchising authority", what := "notify Commission it no longer intends to regulate", quote := "notify the Commission that it no" },
+        { kind := .duty, who := "franchising authority", what := "include determinations of subscriber interest and lack of consideration", quote := "notification shall include the franchising authority's" },
+        { kind := .duty, who := "franchising authority", what := "serve withdrawal notification on cable operator", quote := "notification shall be served on the" },
+        { kind := .power, who := "Commission", what := "review determinations and request factual findings underlying withdrawal", quote := "Commission retains the right to review" },
+        { kind := .effect, who := "withdrawal of certification", what := "becomes effective upon notification to Commission", quote := "withdrawal becomes effective upon notification to" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_92 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.92»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "a", some 0⟩, rules := [{ kind := .prohibition, who := "cable community unit", what := "carry duplicated network program broadcast by other signal", cond := ["receiving notification", "within geographic zone"], exc := ["otherwise provided below"], refs := [⟨UsLaw.Cfr.T47.«s76.94», "", none⟩], quote := "shall not carry that program as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "b/1", some 2⟩, rules := [{ kind := .effect, who := "television broadcast stations", what := "hold first nonduplication priority", cond := ["community unit located within specified zone"], quote := "First, all television broadcast stations within" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "b/2", some 3⟩, rules := [{ kind := .effect, who := "smaller market television broadcast stations", what := "hold second nonduplication priority", cond := ["community unit located within secondary zone"], quote := "Second, all smaller market television broadcast" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "c", some 4⟩, rules := [{ kind := .effect, who := "qualifying noncommercial educational stations", what := "treated as major market commercial broadcast stations", cond := ["licensed to community within major market"], refs := [⟨UsLaw.Cfr.T47.«s76.51», "", none⟩], quote := "shall be treated in the same" },
+        { kind := .effect, who := "qualifying noncommercial educational stations", what := "treated as smaller market television broadcast stations", cond := ["not licensed to community within major market"], quote := "shall be treated in the same manner as a smaller" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "d", some 5⟩, rules := [{ kind := .duty, who := "community unit", what := "delete duplicating network programming of qualifying station", cond := ["requested by translator station licensee or permittee"], amt := "more than 88.5 km (55 miles)", refs := [⟨UsLaw.Cfr.T47.«s76.53», "", none⟩], quote := "shall, upon request of such translator" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "e", some 6⟩, rules := [{ kind := .exemption, who := "community unit", what := "delete duplicating network programming of major market station", cond := ["in secondary zone", "reference point within 88.5 km"], amt := "within 88.5 km (55 miles)", refs := [⟨UsLaw.Cfr.T47.«s76.53», "", none⟩], quote := "is not required to delete the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "f", some 7⟩, rules := [{ kind := .exemption, who := "community unit", what := "delete duplicating network programming of significantly viewed station", refs := [⟨UsLaw.Cfr.T47.«s76.54», "", none⟩], quote := "is not required to delete the duplicating network programming of any television broadcast station which is significantly" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.92», "g", some 8⟩, rules := [{ kind := .exemption, who := "community unit", what := "delete duplicating network programming of mandatory NCE station", refs := [⟨UsLaw.Cfr.T47.«s76.56», "", none⟩], quote := "is not required to delete the duplicating network programming of any qualified NCE" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s76_920 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.920»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.920», "", none⟩, rules := [{ kind := .duty, who := "subscriber of cable system", what := "subscribe to basic tier to purchase other programming", quote := "Every subscriber of a cable system" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_921 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.921»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.921», "a", some 0⟩, rules := [{ kind := .prohibition, who := "cable system operator", what := "require subscription to non-basic tier for per-program programming", exc := ["operator subject to effective competition"], quote := "No cable system operator, other than" },
+        { kind := .permission, who := "cable operator", what := "require subscription to programming tiers as access condition", quote := "cable operator may, however, require" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.921», "b", some 1⟩, rules := [{ kind := .prohibition, who := "cable operator not subject to effective competition", what := "discriminate between basic tier and other subscribers on rates", quote := "may not discriminate between subscribers to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.921», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.921», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "cable system lacking capacity", what := "paragraph (a) does not apply", cond := ["controls access through central addressable equipment"], when := "prior to October 5, 2002", scope := "systems not subject to effective competition", refs := [⟨UsLaw.Cfr.T47.«s76.921», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.921», "c", some 2⟩], quote := "provisions of paragraph (a) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.921», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "cable system lacking capacity", what := "paragraph (a) does not apply", cond := ["controls access through traps without service degradation"], when := "prior to October 5, 2002", scope := "systems not subject to effective competition", refs := [⟨UsLaw.Cfr.T47.«s76.921», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.921», "c", some 2⟩], quote := "Through the installation, noninstallation, or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.921», "d", some 5⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "retier channels to frustrate compliance with section", scope := "systems not subject to effective competition", refs := [⟨UsLaw.Cfr.T47.«s76.921», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.921», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.921», "c", some 2⟩], quote := "any retiering of channels or services" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s76_922 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.922»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "a", some 0⟩, rules := [{ kind := .power, who := "Commission and state and local authorities", what := "regulate basic service tier rates for residential subscribers", refs := [⟨UsLaw.Usc.T47.«s543», "", none⟩], quote := "" },
+        { kind := .definition, who := "residential subscribers", what := "subscribers residing in an occupied housing unit", scope := "/us/cfr/t47/s76.922", quote := "" },
+        { kind := .effect, who := "basic service tier rates", what := "deemed compliant", cond := ["demonstrated not to exceed permitted charge plus franchise fees"], quote := "" },
+        { kind := .prohibition, who := "cable operator", what := "include equipment or installation charges in monthly programming charges", quote := "" },
+        { kind := .duty, who := "cable operator", what := "calculate equipment and installation charges separately", refs := [⟨UsLaw.Cfr.T47.«s76.923», "", none⟩], quote := "" },
+        { kind := .effect, who := "equipment and installation rates", what := "deemed compliant", cond := ["demonstrated not to exceed maximum permitted rates"], refs := [⟨UsLaw.Cfr.T47.«s76.923», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "b", some 1⟩, rules := [{ kind := .effect, who := "initial maximum permitted rate", what := "equals actual rate 60 days before LFA certification filing", quote := "" },
+        { kind := .permission, who := "cable operator", what := "establish initial basic service tier rate by notice to LFA", quote := "" },
+        { kind := .exemption, who := "initial basic service tier rate", what := "not subject to review by local franchising authority", quote := "" },
+        { kind := .effect, who := "subsequent permitted charges", what := "equals maximum permitted rate calculated using FCC Form 1240", quote := "" },
+        { kind := .procedure, who := "local franchising authority", what := "review pre-August 13, 2025 rates under rules then in effect", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c", some 4⟩, rules := [{ kind := .prohibition, who := "operators using annual rate adjustment method", what := "adjust rates more than annually", exc := ["under c/iii/B", "under /us/cfr/t47/s76.923/o"], refs := [⟨UsLaw.Cfr.T47.«s76.923», "o", some 27⟩], quote := "" },
+        { kind := .duty, who := "operator", what := "file Form 1240 and Form 1205 on same date", quote := "" },
+        { kind := .permission, who := "operator", what := "choose annual filing date", quote := "" },
+        { kind := .duty, who := "operator", what := "notify franchising authority of proposed filing date prior to filing", quote := "" },
+        { kind := .power, who := "franchising authorities or designees", what := "reject annual filing date for good cause", quote := "" },
+        { kind := .power, who := "franchising authority", what := "set filing date up to 60 days later", cond := ["good cause found", "no agreement reached"], amt := "up to 60 days", quote := "" },
+        { kind := .permission, who := "operator", what := "change filing date from year to year", exc := ["twelve months have not passed"], quote := "" },
+        { kind := .permission, who := "operator using annual rate adjustment method", what := "adjust rates for projected inflation, external costs, channel changes", refs := [⟨UsLaw.Cfr.T47.«s76.933», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c/2/i", some 7⟩, rules := [{ kind := .permission, who := "cable operator", what := "adjust residual component annually to project 12 months inflation", quote := "" },
+        { kind := .duty, who := "cable operator", what := "base annual inflation adjustment on most recent quarter GNPPI", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c/2/ii/A", some 9⟩, rules := [{ kind := .permission, who := "cable operator", what := "adjust permitted charges annually for actual and projected external costs", quote := "" },
+        { kind := .duty, who := "operator", what := "demonstrate external cost projections are reasonably certain and quantifiable", quote := "" },
+        { kind := .effect, who := "external cost projections", what := "presumed reasonably certain and reasonably quantifiable", cond := ["involving specified fees, taxes, or programming costs"], quote := "" },
+        { kind := .permission, who := "operator", what := "project increases in franchise related costs if certain and quantifiable", quote := "" },
+        { kind := .permission, who := "operator", what := "pass through increases in franchise fees pursuant to § 76.933", refs := [⟨UsLaw.Cfr.T47.«s76.933», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c/2/ii/B", some 10⟩, rules := [{ kind := .duty, who := "cable system", what := "adjust rates every twelve months to reflect net external cost decreases", when := "every twelve months", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c/2/ii/C", some 11⟩, rules := [{ kind := .duty, who := "cable operator", what := "fully account for all other changes and projected changes", cond := ["rate increase reflects external costs"], quote := "" },
+        { kind := .duty, who := "cable operator", what := "base rate adjustments on external cost changes since previous Form 1240", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c/2/iii/A", some 13⟩, rules := [{ kind := .permission, who := "cable operator", what := "adjust permitted charges annually for actual and projected channel changes", quote := "" },
+        { kind := .duty, who := "operator", what := "demonstrate projected channel changes are reasonably certain and quantifiable", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c/2/iii/B", some 14⟩, rules := [{ kind := .permission, who := "operator", what := "adjust rates at any time for added required channels", refs := [⟨UsLaw.Cfr.T47.«s76.933», "c/5", some 7⟩], quote := "" },
+        { kind := .permission, who := "operator", what := "accrue additional channel costs plus interest", quote := "" },
+        { kind := .duty, who := "operator", what := "true up projected costs and adjust rates for actual changes", quote := "" },
+        { kind := .duty, who := "operator", what := "decrease rates for overestimation of projected cost changes", quote := "" },
+        { kind := .permission, who := "operator", what := "increase rates to adjust for underestimation of projected cost changes", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c/3/i", some 16⟩, rules := [{ kind := .permission, who := "operator", what := "increase future rates to recover accrued costs plus 11.25% interest", cond := ["operator underestimated costs"], amt := "11.25% interest", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "c/3/ii", some 17⟩, rules := [{ kind := .effect, who := "interest on accrued costs", what := "ceases to accrue on date entitled to make annual adjustment", cond := ["operator elects not to recover on that date"], quote := "" },
+        { kind := .right, who := "operator", what := "recover accrued costs between incurrence date and rate implementation date", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/1/i", some 20⟩, rules := [{ kind := .effect, who := "state and local taxes", what := "classified as external costs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/1/ii", some 21⟩, rules := [{ kind := .effect, who := "franchise fees", what := "classified as external costs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/1/iii", some 22⟩, rules := [{ kind := .effect, who := "franchise compliance costs", what := "classified as external costs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/1/iv", some 23⟩, rules := [{ kind := .effect, who := "retransmission consent and copyright fees", what := "classified as external costs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/1/v", some 24⟩, rules := [{ kind := .effect, who := "other programming costs", what := "classified as external costs", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/1/vi", some 25⟩, rules := [{ kind := .effect, who := "Commission regulatory fees under 47 U.S.C. 159", what := "classified as external costs", refs := [⟨UsLaw.Usc.T47.«s159», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/1/vii", some 26⟩, rules := [{ kind := .effect, who := "digital broadcast headend equipment costs", what := "classified as external costs", quote := "" },
+        { kind := .duty, who := "cable operator", what := "adjust permitted charge for programming/retransmission fees only for offered channels", quote := "" },
+        { kind := .procedure, who := "cable operator", what := "adjust external costs in true-up based on actual changes only", quote := "" },
+        { kind := .effect, who := "starting date for external cost adjustments", what := "implementation date of initial maximum permitted rate", cond := ["newly regulated systems"], quote := "" },
+        { kind := .prohibition, who := "cable operator", what := "adjust permitted charges for changes in franchise fees", quote := "" },
+        { kind := .duty, who := "cable operator", what := "calculate franchise fees separately as part of maximum monthly charge", quote := "" },
+        { kind := .permission, who := "cable operator", what := "adjust permitted charges for affiliated programming meeting prevailing/market prices", refs := [⟨UsLaw.Cfr.T47.«s76.901», "", none⟩], quote := "" },
+        { kind := .definition, who := "affiliated entities", what := "entities where either or third party has attributable interest", scope := "/us/cfr/t47/s76.922", quote := "" },
+        { kind := .definition, who := "attributable interest", what := "criteria in notes 1 through 5 to § 76.501, subject to exceptions", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/5/ii/A", some 33⟩, rules := [{ kind := .exemption, who := "attributable interest determination", what := "note 2(f) partner and LLC insulation provisions do not apply", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "d/5/ii/B", some 34⟩, rules := [{ kind := .effect, who := "five percent interest rule", what := "includes all voting or nonvoting stock or equity of 5% or more", amt := "5%", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "" },
+        { kind := .duty, who := "cable operator", what := "adjust programming cost increases for revenues received from programmer", quote := "" },
+        { kind := .permission, who := "operator", what := "add 7.5% mark-up for increases in programming costs", amt := "7.5%", quote := "" },
+        { kind := .duty, who := "operator", what := "reduce rates for decreased programming costs and remove 7.5% mark-up", amt := "7.5%", quote := "" },
+        { kind := .duty, who := "cable system", what := "adjust residual component annually for channel count decreases", quote := "" },
+        { kind := .duty, who := "cable systems", what := "use Form 1240 and include off-form calculations for channel changes", quote := "" },
+        { kind := .duty, who := "operator", what := "reflect net external cost reduction in rates when dropping channel", quote := "" },
+        { kind := .duty, who := "operator", what := "subtract 7.5% programming markup from external costs when dropping channel", amt := "7.5%", quote := "" },
+        { kind := .duty, who := "operator", what := "reduce basic service tier price by residual associated with removed channels", quote := "" },
+        { kind := .effect, who := "per channel residual", what := "(permitted charge minus external costs) / total basic channels", quote := "" },
+        { kind := .effect, who := "moved channel", what := "treated as a new channel", cond := ["channel moved from another tier to basic"], quote := "" },
+        { kind := .permission, who := "operator", what := "substitute new channel for existing channel on basic service tier", quote := "" },
+        { kind := .effect, who := "substituted channel", what := "carries same residual as original channel", quote := "" },
+        { kind := .duty, who := "operator", what := "reflect programming cost reduction and allow increase with 7.5% markup", amt := "7.5%", quote := "" },
+        { kind := .procedure, who := "cable operator", what := "determine basic service tier permitted charges in accordance with Commission forms", quote := "" },
+        { kind := .duty, who := "cable operator", what := "include off-form calculations as attachments with established forms", quote := "" },
+        { kind := .permission, who := "cable operator", what := "adjust basic service tier charges by amount specified by Commission or LFA", cond := ["conditions in (1)-(3) met"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "g/1", some 46⟩, rules := [{ kind := .power, who := "cable operator", what := "adjust basic service tier charges by specified amount", cond := ["cable operations revenues cannot attract capital or maintain credit", "cable operator has prudent and efficient management", "adjusted charges will not cause excessive total charges"], refs := [⟨UsLaw.Cfr.T47.«s76.922», "g/2", some 47⟩, ⟨UsLaw.Cfr.T47.«s76.922», "g/3", some 48⟩], quote := "adjust charges by an amount specified by the Commission or the franchising authority" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "g/2", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.922», "g/3", some 48⟩, rules := [] }],
+    worded := [some 0, some 1, some 4, some 7, some 9, some 10, some 11, some 13, some 14, some 16, some 17, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 33, some 34, some 46, some 47, some 48] }
+
+noncomputable def c_s76_923 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.923»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "a/1", some 1⟩, rules := [{ kind := .definition, who := "equipment regulated under this section", what := "equipment provided and maintained by operator for basic service tier", exc := ["additionally used for other programming tiers"], refs := [⟨UsLaw.Cfr.T47.«s76.923», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.923», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.923», "a/1/iii", some 4⟩], quote := "consists of all equipment in a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "equipment regulated under this section", what := "converter boxes", refs := [⟨UsLaw.Cfr.T47.«s76.923», "a/1", some 1⟩], quote := "(i) Converter boxes;" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "equipment regulated under this section", what := "remote control units", refs := [⟨UsLaw.Cfr.T47.«s76.923», "a/1", some 1⟩], quote := "(ii) Remote control units; and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "equipment regulated under this section", what := "inside wiring", refs := [⟨UsLaw.Cfr.T47.«s76.923», "a/1", some 1⟩], quote := "(iii) Inside wiring." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "a/2", some 5⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "charge subscriber amounts exceeding charges based on actual costs", quote := "shall not exceed charges based" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "b", some 6⟩, rules := [{ kind := .duty, who := "cable operator", what := "unbundle equipment and installation rates from basic service and each other", quote := "shall establish rates for remote control" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "c", some 7⟩, rules := [{ kind := .duty, who := "cable operator", what := "establish Equipment Basket including costs and reasonable profit, excluding overhead", refs := [⟨UsLaw.Cfr.T47.«s76.924», "", none⟩], quote := "shall establish an Equipment Basket, which" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "c/1", some 8⟩, rules := [{ kind := .permission, who := "cable operator", what := "aggregate customer equipment costs into broad categories by equipment type", refs := [⟨UsLaw.Cfr.T47.«s76.923», "c/2", some 9⟩], quote := "may be aggregated, on a franchise," }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "aggregate equipment costs of basic-only subscribers with non-basic-only subscribers", refs := [⟨UsLaw.Cfr.T47.«s76.923», "c/1", some 8⟩], quote := "may not be aggregated with the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "c/3", some 10⟩, rules := [{ kind := .permission, who := "cable operator", what := "aggregate installation costs on franchise, system, regional, or company level", refs := [⟨UsLaw.Cfr.T47.«s76.923», "c/1", some 8⟩], quote := "may be aggregated, on a franchise," }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "d", some 11⟩, rules := [{ kind := .duty, who := "cable operator", what := "establish equipment and installation charges using Hourly Service Charge methodology", quote := "shall establish charges for equipment and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "e", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "e/1", some 13⟩, rules := [{ kind := .permission, who := "cable operator", what := "set installation charges as HSC multiplied by actual installation time", refs := [⟨UsLaw.Cfr.T47.«s76.923», "d", some 11⟩], quote := "The HSC multiplied by the actual" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "e/2", some 14⟩, rules := [{ kind := .permission, who := "cable operator", what := "set installation charges as HSC multiplied by average installation time", refs := [⟨UsLaw.Cfr.T47.«s76.923», "d", some 11⟩], quote := "The HSC multiplied by the average" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "f", some 15⟩, rules := [{ kind := .effect, who := "monthly lease rate for remote", what := "(UCE + (HSC * HR)) / 12", refs := [⟨UsLaw.Cfr.T47.«s76.923», "d", some 11⟩], quote := "Monthly charges for rental of a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "g", some 16⟩, rules := [{ kind := .effect, who := "monthly rental for converter boxes and other equipment", what := "calculated in same manner as for remote control units", refs := [⟨UsLaw.Cfr.T47.«s76.923», "f", some 15⟩], quote := "calculated in the same manner as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "h", some 17⟩, rules := [{ kind := .duty, who := "cable operator", what := "recover additional connection costs under installation and equipment cost categories", refs := [⟨UsLaw.Cfr.T47.«s76.923», "e", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.923», "f", some 15⟩, ⟨UsLaw.Cfr.T47.«s76.923», "g", some 16⟩], quote := "shall be recovered as charges associated" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "i", some 18⟩, rules := [{ kind := .permission, who := "cable operator", what := "sell customer premises equipment and service contracts to subscriber", refs := [⟨UsLaw.Cfr.T47.«s76.923», "d", some 11⟩], quote := "may sell customer premises equipment to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "j", some 19⟩, rules := [{ kind := .permission, who := "cable operator", what := "offer equipment or installation promotional charges below determined levels", exc := ["unreasonably discriminatory"], refs := [⟨UsLaw.Cfr.T47.«s76.923», "e", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.923», "f", some 15⟩, ⟨UsLaw.Cfr.T47.«s76.923», "g", some 16⟩], quote := "may offer equipment or installation at" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "k", some 20⟩, rules := [{ kind := .permission, who := "cable operator", what := "include properly allocated portion of franchise fees in equipment charges", quote := "may include a properly allocated portion" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "l", some 21⟩, rules := [{ kind := .permission, who := "cable operator", what := "average equipment costs of small systems company-wide", refs := [⟨UsLaw.Cfr.T47.«s76.923», "b", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.901», "c", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.924», "d", some 5⟩], quote := "may average the equipment costs of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "m", some 22⟩, rules := [{ kind := .duty, who := "cable operator", what := "set charges to recover Equipment Basket costs and maintain documentation", refs := [⟨UsLaw.Cfr.T47.«s76.923», "c", some 7⟩], quote := "shall set charges for equipment and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "n", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "n/1", some 24⟩, rules := [{ kind := .duty, who := "cable operator", what := "file FCC Form 1205 when setting initial regulated equipment rates", quote := "When the operator sets its initial" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "n/2", some 25⟩, rules := [{ kind := .duty, who := "cable operator", what := "file FCC Form 1205 annually with Form 1240 or anniversary date", quote := "On the same date it files" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "n/3", some 26⟩, rules := [{ kind := .duty, who := "cable operator", what := "file FCC Form 1205 60 days before adjusting rates for new equipment", when := "60 days before rate adjustment", quote := "60 days before it seeks to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.923», "o", some 27⟩, rules := [{ kind := .procedure, who := "cable operator", what := "complete Schedule C and relevant worksheet step for new equipment", refs := [⟨UsLaw.Cfr.T47.«s76.923», "d", some 11⟩], quote := "an operator shall only complete Schedule" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s76_924 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.924»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "a", some 0⟩, rules := [{ kind := .effect, who := "requirements of this section", what := "applicable to cable operators with basic service tier regulated", refs := [⟨UsLaw.Cfr.T47.«s76.923», "", none⟩], quote := "are applicable to cable operators for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "b/1", some 2⟩, rules := [{ kind := .duty, who := "cable operator", what := "maintain accounts in accordance with generally accepted accounting principles", cond := ["electing cost-of-service regulation or seeking external-cost adjustments"], quote := "in accordance with generally accepted accounting" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "b/2", some 3⟩, rules := [{ kind := .duty, who := "cable operator", what := "maintain accounts enabling identification of appropriate investments, revenues, and expenses", cond := ["electing cost-of-service regulation or seeking external-cost adjustments"], quote := "in a manner that will enable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "c", some 4⟩, rules := [{ kind := .duty, who := "cable operator", what := "identify investments, expenses, and revenues consistent with initial regulation date", quote := "shall identify investments, expenses and revenues" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "d", some 5⟩, rules := [{ kind := .duty, who := "cable operator", what := "report all investments, expenses, and revenues to listed summary accounts", cond := ["making cost of service showings"], quote := "shall report all investments, expenses, and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "e/1", some 7⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate summary account amounts among Equipment Basket and service categories", cond := ["making cost of service showings"], refs := [⟨UsLaw.Cfr.T47.«s76.924», "d", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.923», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.924», "e/1/i", some 8⟩, ⟨UsLaw.Cfr.T47.«s76.924», "e/1/ii", some 9⟩, ⟨UsLaw.Cfr.T47.«s76.924», "e/1/iii", some 10⟩], quote := "shall be allocated among the Equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "e/1/i", some 8⟩, rules := [{ kind := .definition, who := "basic service cost category", what := "cost of providing basic service under § 76.901(a)", refs := [⟨UsLaw.Cfr.T47.«s76.901», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.922», "", none⟩], quote := "shall include the cost of providing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "e/1/ii", some 9⟩, rules := [{ kind := .definition, who := "cable programming services cost category", what := "cost of providing cable programming services under § 76.901(b)", refs := [⟨UsLaw.Cfr.T47.«s76.901», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.922», "", none⟩], quote := "shall include the cost of providing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "e/1/iii", some 10⟩, rules := [{ kind := .definition, who := "all other services cost category", what := "costs of providing all services not included in basic or CPS", refs := [⟨UsLaw.Cfr.T47.«s76.924», "e/1/i", some 8⟩, ⟨UsLaw.Cfr.T47.«s76.924», "e/1/ii", some 9⟩], quote := "shall include the costs of providing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "e/2", some 11⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate external costs among equipment basket and service cost categories", cond := ["seeking adjustment due to external costs"], refs := [⟨UsLaw.Cfr.T47.«s76.923», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.924», "e/2/i", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.924», "e/2/ii", some 13⟩, ⟨UsLaw.Cfr.T47.«s76.924», "e/2/iii", some 14⟩], quote := "shall allocate such costs among the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "e/2/i", some 12⟩, rules := [{ kind := .effect, who := "basic service category", what := "defined by paragraph (e)(1)(i) of this section", refs := [⟨UsLaw.Cfr.T47.«s76.924», "e/1/i", some 8⟩], quote := "(i) The basic service category as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "e/2/ii", some 13⟩, rules := [{ kind := .effect, who := "cable programming services category", what := "defined by paragraph (e)(1)(ii) of this section", refs := [⟨UsLaw.Cfr.T47.«s76.924», "e/1/ii", some 9⟩], quote := "(ii) The cable programming services category" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "e/2/iii", some 14⟩, rules := [{ kind := .effect, who := "all other services cost category", what := "defined by paragraph (e)(1)(iii) of this section", refs := [⟨UsLaw.Cfr.T47.«s76.924», "e/1/iii", some 10⟩], quote := "(iii) The all other services cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/1", some 16⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate amounts among categories at level identified pursuant to § 76.924(c)", refs := [⟨UsLaw.Cfr.T47.«s76.924», "c", some 4⟩], quote := "Allocations of investments, expenses and revenues" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/2", some 17⟩, rules := [{ kind := .duty, who := "cable operator", what := "assign programming and retransmission fees directly to offered service category", quote := "Costs of programming and retransmission consent" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/3", some 18⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate franchise fees consistently with local authority assessment methodology", quote := "Costs of franchise fees shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/4", some 19⟩, rules := [{ kind := .duty, who := "cable operator", what := "directly assign basic tier PEG channel costs to basic tier", quote := "carried on the basic tier shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/5", some 20⟩, rules := [{ kind := .duty, who := "cable operator", what := "directly assign FCC regulatory fees under 47 U.S.C. 159 to basic tier", refs := [⟨UsLaw.Usc.T47.«s159», "", none⟩], quote := "Commission cable television system regulatory fees" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/6", some 21⟩, rules := [{ kind := .duty, who := "cable operator", what := "directly assign exclusive support costs to supported category or equipment basket", quote := "All other costs that are incurred" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/7/i", some 23⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate unassigned common costs based on direct analysis where possible", quote := "common costs for which no allocator" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/7/ii", some 24⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate unassigned common costs based on indirect cost-causative linkage", cond := ["direct analysis not possible"], quote := "Where allocation based on direct analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "f/7/iii", some 25⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate common costs by ratio of directly assigned costs to total", cond := ["direct and indirect measures unavailable"], quote := "Where neither direct nor indirect measures" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "g", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "g/1", some 27⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate higher-level recoverable costs downward based on subscriber ratios", quote := "Recoverable costs that have been identified" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "g/2", some 28⟩, rules := [{ kind := .duty, who := "cable operator", what := "repeat downward allocation at every level until franchise level", refs := [⟨UsLaw.Cfr.T47.«s76.924», "g/1", some 27⟩], quote := "shall repeat the procedure specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h", some 29⟩, rules := [{ kind := .duty, who := "cable operator", what := "allocate part-time divided channel reasonably between delivered services", quote := "a reasonable and documented allocation of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h/i/1", some 31⟩, rules := [{ kind := .effect, who := "regulated activity charges for affiliate assets", what := "prevailing company price, or lower of cost or fair market value", refs := [⟨UsLaw.Cfr.T47.«s76.924», "h/i/5", some 35⟩], quote := "Charges for assets purchased by or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h/i/2", some 32⟩, rules := [{ kind := .effect, who := "proceeds from assets sold or transferred to affiliates", what := "prevailing company price, or higher of cost or fair market value", refs := [⟨UsLaw.Cfr.T47.«s76.924», "h/i/5", some 35⟩], quote := "The proceeds from assets sold or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h/i/3", some 33⟩, rules := [{ kind := .effect, who := "regulated activity charges for affiliate services", what := "prevailing company price, or at cost", refs := [⟨UsLaw.Cfr.T47.«s76.924», "h/i/5", some 35⟩], quote := "Charges for services provided to the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h/i/4", some 34⟩, rules := [{ kind := .effect, who := "proceeds from services sold or transferred to affiliates", what := "prevailing company price, or at cost", refs := [⟨UsLaw.Cfr.T47.«s76.924», "h/i/5", some 35⟩], quote := "The proceeds from services sold or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h/i/5", some 35⟩, rules := [{ kind := .effect, who := "costs under paragraphs (i)(1) through (i)(4)", what := "determined under § 76.922 and paragraphs (b) and (d)", refs := [⟨UsLaw.Cfr.T47.«s76.924», "h/i/1", some 31⟩, ⟨UsLaw.Cfr.T47.«s76.924», "h/i/2", some 32⟩, ⟨UsLaw.Cfr.T47.«s76.924», "h/i/3", some 33⟩, ⟨UsLaw.Cfr.T47.«s76.924», "h/i/4", some 34⟩, ⟨UsLaw.Cfr.T47.«s76.922», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.924», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.924», "d", some 5⟩], quote := "costs shall be determined in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h/i/6", some 36⟩, rules := [{ kind := .definition, who := "affiliated entities", what := "entities having attributable interest in each other or common third-party interest", refs := [⟨UsLaw.Cfr.T47.«s76.924», "h/i/7", some 37⟩], quote := "entities are affiliated if either entity" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "h/i/7", some 37⟩, rules := [{ kind := .definition, who := "attributable interest", what := "defined by criteria in Notes 1-5 to § 76.501 as modified", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.924», "i", some 38⟩, ⟨UsLaw.Cfr.T47.«s76.924», "i", some 38⟩], quote := "Attributable interest shall be defined by" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.924», "i", some 38⟩, rules := [{ kind := .exemption, who := "cable operator", what := "Note 2(f) limited partner and LLC/LLP/RLLP insulation provisions do not apply", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "The limited partner and LLC/LLP/RLLP insulation" },
+        { kind := .effect, who := "five percent interest", what := "Note 2(a) includes voting/nonvoting stock or limited partnership equity >= 5%", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "regarding five (5) percent interests" },
+        { kind := .duty, who := "cable operator", what := "exclude unrelated expenses and revenues from regulated rate cost categories", refs := [⟨UsLaw.Cfr.T47.«s76.924», "f", some 15⟩], quote := "Cable operators shall exclude from cost" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s76_925 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.925»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "a/1", some 1⟩, rules := [{ kind := .effect, who := "franchise requirement costs", what := "include required cost increases for PEG access channels", refs := [⟨UsLaw.Cfr.T47.«s76.925», "a", some 0⟩], quote := "Costs of providing PEG access" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "a/2", some 2⟩, rules := [{ kind := .effect, who := "franchise requirement costs", what := "include required cost increases for PEG programming", refs := [⟨UsLaw.Cfr.T47.«s76.925», "a", some 0⟩], quote := "Costs of PEG access programming" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "a/3", some 3⟩, rules := [{ kind := .effect, who := "franchise requirement costs", what := "include required technical and customer standard costs exceeding federal", refs := [⟨UsLaw.Cfr.T47.«s76.925», "a", some 0⟩], quote := "Costs of technical and customer service" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "a/4", some 4⟩, rules := [{ kind := .effect, who := "franchise requirement costs", what := "include required institutional network and transmission costs", refs := [⟨UsLaw.Cfr.T47.«s76.925», "a", some 0⟩], quote := "Costs of institutional networks and the provision" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "a/5", some 5⟩, rules := [{ kind := .effect, who := "franchise requirement costs", what := "include pole removal and undergrounding costs", exc := ["operator is already upgrading the system"], refs := [⟨UsLaw.Cfr.T47.«s76.925», "a", some 0⟩], quote := "costs of removing cable from utility" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "b", some 6⟩, rules := [{ kind := .effect, who := "costs to support PEG channels", what := "consist of sum of specified channel, direct, and overhead costs", refs := [⟨UsLaw.Cfr.T47.«s76.925», "b/1", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.925», "b/2", some 8⟩, ⟨UsLaw.Cfr.T47.«s76.925», "b/3", some 9⟩], quote := "shall consist of the sum of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "b/1", some 7⟩, rules := [{ kind := .effect, who := "costs to support PEG channels", what := "include all per channel costs for PEG channels", refs := [⟨UsLaw.Cfr.T47.«s76.925», "b", some 6⟩], quote := "All per channel costs for the number" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "b/2", some 8⟩, rules := [{ kind := .effect, who := "costs to support PEG channels", what := "include direct costs of meeting PEG franchise requirements", refs := [⟨UsLaw.Cfr.T47.«s76.925», "b", some 6⟩], quote := "Any direct costs of meeting such" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "b/3", some 9⟩, rules := [{ kind := .effect, who := "costs to support PEG channels", what := "include reasonable allocation of general and administrative overhead", refs := [⟨UsLaw.Cfr.T47.«s76.925», "b", some 6⟩], quote := "A reasonable allocation of general and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.925», "c", some 10⟩, rules := [{ kind := .effect, who := "non-PEG franchise requirement costs", what := "consist of direct and indirect costs including administrative overhead", quote := "shall consist of the direct and indirect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s76_93 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.93»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.93», "", none⟩, rules := [{ kind := .right, who := "television broadcast station licensees", what := "exercise non-duplication rights under network-affiliate agreement", refs := [⟨UsLaw.Cfr.T47.«s76.92», "", none⟩], quote := "Television broadcast station licensees shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_930 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.930»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.930», "", none⟩, rules := [{ kind := .duty, who := "cable operator", what := "file rate justifications within 30 days of notice", when := "within 30 days of notice", refs := [⟨UsLaw.Cfr.T47.«s76.937», "d", some 3⟩], quote := "shall file its rate justifications for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_933 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.933»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "a", some 0⟩, rules := [{ kind := .permission, who := "cable operator", what := "continue existing equipment rates in effect pending review", refs := [⟨UsLaw.Cfr.T47.«s76.942», "", none⟩], quote := "may continue the existing rates in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "b", some 1⟩, rules := [{ kind := .duty, who := "cable operator", what := "submit proposed basic tier and equipment rate changes 90 days prior", when := "no later than 90 days prior", quote := "shall do so no later than 90" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "franchising authority", what := "review rate filing within 90 days subject to tolling", refs := [⟨UsLaw.Cfr.T47.«s76.933», "c/1", some 3⟩], quote := "will have 90 days from the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "c/2", some 4⟩, rules := [{ kind := .permission, who := "cable operator", what := "file rate filing amendment prior to end of review period", when := "prior to end of 90 day period", quote := "may file an amendment to its rate" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "c/3", some 5⟩, rules := [{ kind := .effect, who := "proposed rate", what := "take effect if no franchising authority action within 90 days", when := "at end of 90 day period", quote := "existing rates may continue in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "c/4", some 6⟩, rules := [{ kind := .permission, who := "cable operator", what := "give customers notice of proposed rate changes when filing", when := "at time operator files rate justifications", quote := "may give customers notice of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "c/5", some 7⟩, rules := [{ kind := .procedure, who := "franchising authority", what := "review required basic tier channel addition rate adjustment within 60 days", when := "within 60 days of filing", refs := [⟨UsLaw.Cfr.T47.«s76.933», "c/1", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.933», "c/2", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.933», "c/3", some 5⟩], quote := "has 60 days to review the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "c/6", some 8⟩, rules := [{ kind := .permission, who := "cable operator", what := "increase basic rates to reflect franchise or regulatory fees", refs := [⟨UsLaw.Usc.T47.«s159», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.944», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.945», "", none⟩], quote := "may increase its rates for basic service" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.933», "d", some 9⟩, rules := [{ kind := .procedure, who := "franchising authority", what := "review equipment rate filing on FCC Form 1205 within 60 days", when := "within 60 days", refs := [⟨UsLaw.Cfr.T47.«s76.923», "o", some 27⟩, ⟨UsLaw.Cfr.T47.«s76.933», "c/1", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.933», "c/2", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.933», "c/3", some 5⟩], quote := "has 60 days to review the" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s76_934 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.934»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.934», "a", some 0⟩, rules := [{ kind := .procedure, who := "small system or company", what := "determine size as of relief documentation filing date", quote := "size of a system or company shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.934», "b", some 1⟩, rules := [{ kind := .permission, who := "franchising authority", what := "permit small system to certify rate compliance", refs := [⟨UsLaw.Cfr.T47.«s76.910», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.901», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.922», "", none⟩], quote := "may permit a small system as defined" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.934», "c", some 2⟩, rules := [{ kind := .duty, who := "small system", what := "respond to notice of regulation within prescribed periods", refs := [⟨UsLaw.Cfr.T47.«s76.901», "c", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.930», "", none⟩], quote := "must respond within the time periods prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.934», "d", some 3⟩, rules := [{ kind := .permission, who := "small system", what := "obtain extension of time to establish compliance upon severe hardship", quote := "may obtain an extension of time to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.934», "e", some 4⟩, rules := [{ kind := .exemption, who := "small system owned by small cable company", what := "rate regulation", cond := ["meets definitions in § 76.901"], refs := [⟨UsLaw.Cfr.T47.«s76.901», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.930», "", none⟩], quote := "are not subject to rate regulation as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.934», "f", some 5⟩, rules := [{ kind := .other, who := "FCC", what := "cross-reference rules governing small cable operators", refs := [⟨UsLaw.Cfr.T47.«s76.990», "", none⟩], quote := "For rules governing small cable operators, see" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s76_935 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.935»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.935», "", none⟩, rules := [{ kind := .duty, who := "franchising authority", what := "provide reasonable opportunity for consideration of interested parties' views", refs := [⟨UsLaw.Cfr.T47.«s76.933», "", none⟩], quote := "must have procedural laws or regulations applicable" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_936 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.936»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.936», "a", some 0⟩, rules := [{ kind := .duty, who := "franchising authority", what := "issue written decision when disapproving rates or approving over objection", quote := "must issue a written decision in a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.936», "b", some 1⟩, rules := [{ kind := .duty, who := "franchising authority", what := "give public notice of required written ratemaking decision", refs := [⟨UsLaw.Cfr.T47.«s76.936», "a", some 0⟩], quote := "Public notice must be given of any" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s76_937 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.937»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.937», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operator", what := "prove basic service and equipment rates comply with law", refs := [⟨UsLaw.Usc.T47.«s543», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.922», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.923», "", none⟩], quote := "has the burden of proving that its" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.937», "b", some 1⟩, rules := [{ kind := .duty, who := "cable operator", what := "submit appropriate FCC form for rates within permitted levels", refs := [⟨UsLaw.Cfr.T47.«s76.922», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.923», "", none⟩], quote := "must submit the appropriate FCC form" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.937», "c", some 2⟩, rules := [{ kind := .power, who := "franchising authority or FCC", what := "default cable operator and enter unreasonableness order without demonstration", refs := [⟨UsLaw.Cfr.T47.«s76.940», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.941», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.942», "", none⟩], quote := "may find a cable operator that does" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.937», "d", some 3⟩, rules := [{ kind := .power, who := "franchising authority or FCC", what := "order operator filing incomplete form to provide supplemental information", refs := [⟨UsLaw.Cfr.T47.«s76.937», "c", some 2⟩], quote := "may order a cable operator that has" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s76_938 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.938»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.938», "", none⟩, rules := [{ kind := .power, who := "franchising authority", what := "require production of proprietary information for rate determinations", quote := "may require the production of proprietary" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_939 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.939»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.939», "", none⟩, rules := [{ kind := .duty, who := "cable operator", what := "comply with information requests, orders, and decisions", refs := [⟨UsLaw.Cfr.T47.«s1.17», "", none⟩], quote := "shall comply with franchising authorities' and the" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_94 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.94»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "a", some 0⟩, rules := [{ kind := .procedure, who := "television stations", what := "notify cable operators of sought non-duplication", refs := [⟨UsLaw.Cfr.T47.«s76.92», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "television stations shall notify each cable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "television stations", what := "include requesting party and broadcast station info", exc := ["b"], refs := [⟨UsLaw.Cfr.T47.«s76.94», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "The name and address of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "television stations", what := "include program or series name in notice", exc := ["b"], refs := [⟨UsLaw.Cfr.T47.«s76.94», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "The name of the program or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "television stations", what := "include protection start and end dates", exc := ["b"], refs := [⟨UsLaw.Cfr.T47.«s76.94», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "The dates on which protection is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩, rules := [{ kind := .duty, who := "broadcasters", what := "notify cable systems within 60 days of contract", when := "within 60 calendar days of signing", refs := [⟨UsLaw.Cfr.T47.«s76.94», "a", some 0⟩], quote := "Broadcasters entering into contracts providing for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "broadcasters", what := "include network name in modified notice", refs := [⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "The name of the network (or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "broadcasters", what := "include broadcast time periods in modified notice", refs := [⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "The time periods by time of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "b/3", some 7⟩, rules := [{ kind := .procedure, who := "broadcasters", what := "include duration and extent in modified notice", refs := [⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "The duration and extent (e.g., simultaneous," }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "c", some 8⟩, rules := [{ kind := .right, who := "broadcaster", what := "receive non-duplication protection", exc := ["d"], refs := [⟨UsLaw.Cfr.T47.«s76.94», "c/1", some 9⟩, ⟨UsLaw.Cfr.T47.«s76.94», "c/2", some 10⟩, ⟨UsLaw.Cfr.T47.«s76.94», "d", some 11⟩], quote := "a broadcaster shall be entitled to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "c/1", some 9⟩, rules := [{ kind := .effect, who := "broadcaster", what := "protection begins on date specified in notice", cond := ["later than c/2"], refs := [⟨UsLaw.Cfr.T47.«s76.94», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.94», "c", some 8⟩, ⟨UsLaw.Cfr.T47.«s76.94», "c/2", some 10⟩], quote := "The date specified in its notice" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "c/2", some 10⟩, rules := [{ kind := .effect, who := "broadcaster", what := "protection begins first day of week 60 days post-notice", cond := ["later than c/1"], refs := [⟨UsLaw.Cfr.T47.«s76.94», "c", some 8⟩, ⟨UsLaw.Cfr.T47.«s76.94», "c/1", some 9⟩], quote := "The first day of the calendar" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "d", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "d/1", some 12⟩, rules := [{ kind := .duty, who := "broadcaster", what := "inform cable operator of reductions or time shifts", when := "as soon as possible", refs := [⟨UsLaw.Cfr.T47.«s76.94», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "the broadcaster shall, as soon as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "d/2", some 13⟩, rules := [{ kind := .duty, who := "broadcaster", what := "notify cable operators of expanded protection", when := "at least 60 calendar days prior", refs := [⟨UsLaw.Cfr.T47.«s76.94», "b", some 4⟩], quote := "notify each cable system operator that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "e", some 14⟩, rules := [{ kind := .permission, who := "cable television system operator", what := "rely on specified information sources", refs := [⟨UsLaw.Cfr.T47.«s76.94», "e/1", some 15⟩, ⟨UsLaw.Cfr.T47.«s76.94», "e/2", some 16⟩, ⟨UsLaw.Cfr.T47.«s76.94», "e/3", some 19⟩], quote := "a cable television system operator may" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "e/1", some 15⟩, rules := [{ kind := .permission, who := "cable television system operator", what := "rely on newspapers or magazines of general circulation", refs := [⟨UsLaw.Cfr.T47.«s76.94», "e", some 14⟩], quote := "Newspapers or magazines of general circulation." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "e/2", some 16⟩, rules := [{ kind := .permission, who := "cable television system operator", what := "rely on television station whose programs face deletion", refs := [⟨UsLaw.Cfr.T47.«s76.94», "e", some 14⟩, ⟨UsLaw.Cfr.T47.«s76.94», "e/2/i", some 17⟩, ⟨UsLaw.Cfr.T47.«s76.94», "e/2/ii", some 18⟩], quote := "A television station whose programs may" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "e/2/i", some 17⟩, rules := [{ kind := .duty, who := "television station", what := "answer program schedule request within 10 business days", cond := ["later than e/2/ii"], when := "within ten business days following receipt", refs := [⟨UsLaw.Cfr.T47.«s76.94», "e/2", some 16⟩, ⟨UsLaw.Cfr.T47.«s76.94», "e/2/ii", some 18⟩], quote := "Within ten business days following the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "e/2/ii", some 18⟩, rules := [{ kind := .duty, who := "television station", what := "answer request 60 days before program broadcast", cond := ["later than e/2/i"], when := "sixty days before the program", refs := [⟨UsLaw.Cfr.T47.«s76.94», "e/2", some 16⟩, ⟨UsLaw.Cfr.T47.«s76.94», "e/2/i", some 17⟩], quote := "Sixty days before the program or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "e/3", some 19⟩, rules := [{ kind := .permission, who := "cable television system operator", what := "rely on broadcaster requesting exclusivity", refs := [⟨UsLaw.Cfr.T47.«s76.94», "e", some 14⟩], quote := "The broadcaster requesting exclusivity." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.94», "f", some 20⟩, rules := [{ kind := .duty, who := "broadcaster", what := "provide signed exclusivity contract portions upon request", refs := [⟨UsLaw.Cfr.T47.«s76.92», "", none⟩], quote := "A broadcaster exercising exclusivity pursuant to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s76_940 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.940»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.940», "", none⟩, rules := [{ kind := .power, who := "franchising authority", what := "order reduction in basic service tier or equipment rates", refs := [⟨UsLaw.Cfr.T47.«s76.922», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.923», "", none⟩], quote := "may order a cable operator to implement" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_941 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.941»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.941», "", none⟩, rules := [{ kind := .power, who := "franchising authority", what := "prescribe reasonable basic service tier or equipment rate", quote := "may prescribe a reasonable rate for the" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_942 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.942»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "a", some 0⟩, rules := [{ kind := .power, who := "franchising authority or FCC", what := "order refund to subscribers of excessive rates", refs := [⟨UsLaw.Cfr.T47.«s76.945», "", none⟩], quote := "may order a cable operator to refund" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "franchising authority or FCC", what := "compute refund period from implementation until reduction or subsequent justification", refs := [⟨UsLaw.Cfr.T47.«s76.942», "b", some 1⟩], quote := "From the date the operator implements" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "franchising authority or FCC", what := "determine refund period for forms filed before August 13, 2025", when := "filed before August 13, 2025", refs := [⟨UsLaw.Cfr.T47.«s76.942», "b", some 1⟩], quote := "shall be determined by the rules in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "franchising authority or FCC", what := "calculate refund liability under rules in effect during review period", refs := [⟨UsLaw.Cfr.T47.«s76.942», "b", some 1⟩], quote := "Refund liability shall be calculated on the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "c/1", some 6⟩, rules := [{ kind := .permission, who := "cable operator", what := "implement refund by direct payment or bill credit to overcharged subscribers", refs := [⟨UsLaw.Cfr.T47.«s76.942», "c", some 5⟩], quote := "By returning overcharges to those subscribers" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "c/2", some 7⟩, rules := [{ kind := .permission, who := "cable operator", what := "implement refund by prospective percentage rate reduction", refs := [⟨UsLaw.Cfr.T47.«s76.942», "c", some 5⟩], quote := "By means of a prospective percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "d", some 8⟩, rules := [{ kind := .effect, who := "refund", what := "include interest computed at IRS tax rates", quote := "Refunds shall include interest computed at applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.942», "e", some 9⟩, rules := [{ kind := .duty, who := "franchising authority", what := "return overcharged franchise fees with interest to cable operator", amt := "presumptively 11.25% interest", refs := [⟨UsLaw.Cfr.T47.«s76.942», "a", some 0⟩], quote := "must return to the cable operator an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s76_943 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.943»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.943», "a", some 0⟩, rules := [{ kind := .power, who := "franchising authority", what := "impose fines or monetary forfeitures on noncompliant cable operator", quote := "may impose fines or monetary forfeitures on" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.943», "b", some 1⟩, rules := [{ kind := .power, who := "FCC", what := "impose forfeiture under 47 U.S.C. 503(b) for willful noncompliance", refs := [⟨UsLaw.Cfr.T47.«s76.939», "", none⟩, ⟨UsLaw.Usc.T47.«s503», "b", some 1⟩], quote := "may, in addition to other remedies, impose" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.943», "c", some 2⟩, rules := [{ kind := .exemption, who := "cable operator", what := "forfeiture solely because basic rate or equipment rate is unreasonable", quote := "shall not be subject to forfeiture because" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s76_944 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.944»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.944», "a", some 0⟩, rules := [{ kind := .right, who := "participant", what := "appeal ratemaking decision to FCC as sole forum for Cable Act issues", refs := [⟨UsLaw.Cfr.T47.«s76.922», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.923», "", none⟩], quote := "shall be the sole forum for appeals" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.944», "b", some 1⟩, rules := [{ kind := .procedure, who := "participant", what := "file appeal within 30 days of release of decision", when := "within 30 days of decision release", refs := [⟨UsLaw.Cfr.T47.«s1.4», "b", some 1⟩], quote := "may file an appeal of the franchising" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.944», "c", some 2⟩, rules := [{ kind := .permission, who := "cable operator", what := "include unupheld appeal amounts in next annual true up", refs := [⟨UsLaw.Cfr.T47.«s76.922», "c", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.922», "c/3", some 15⟩], quote := "may include in its next true up" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s76_945 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.945»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.945», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operator", what := "file basic service tier rate schedule with FCC within 30 days", when := "within 30 days of notice", quote := "require the cable operator to file its" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.945», "b", some 1⟩, rules := [{ kind := .duty, who := "cable operator", what := "use official FCC form or software copy for rate filings", refs := [⟨UsLaw.Cfr.T47.«s76.937», "c", some 2⟩], quote := "must use the official FCC form, a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.945», "c", some 2⟩, rules := [{ kind := .procedure, who := "cable operator", what := "file proposed rate increases 90 days prior to effective date", when := "90 days prior to effective date", refs := [⟨UsLaw.Cfr.T47.«s76.6», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.7», "", none⟩], quote := "must be made 90 days prior" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s76_946 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.946»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.946», "", none⟩, rules := [{ kind := .duty, who := "cable operator", what := "include all costs and fees when advertising rates", quote := "shall be required to advertise rates that" }] }],
+    worded := [none] }
+
+noncomputable def c_s76_95 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.95»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.95», "a", some 0⟩, rules := [{ kind := .exemption, who := "cable system", what := "exempt from network non-duplication provisions", cond := ["serving fewer than 1,000 subscribers"], refs := [⟨UsLaw.Cfr.T47.«s76.92», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.93», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.94», "", none⟩], quote := "The provisions of §§ 76.92 through" },
+        { kind := .duty, who := "operator of cable system", what := "file notice with Commission and serve stations", when := "within 60 days following 1,000 subscribers", refs := [⟨UsLaw.Cfr.T47.«s76.92», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.93», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.94», "", none⟩], quote := "the operator of each such system" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.95», "b", some 1⟩, rules := [{ kind := .exemption, who := "cable community unit", what := "need not extend protection for one hour", when := "one hour following live sports broadcast", quote := "Network non-duplication protection need not be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s76_952 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.952»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.952», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.952», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operator", what := "provide franchising authority contact information on monthly subscriber bills", exc := ["franchising authority requests omission in writing"], refs := [⟨UsLaw.Cfr.T47.«s76.952», "", none⟩], quote := "must provide the following information to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.952», "b", some 1⟩, rules := [{ kind := .duty, who := "cable operator", what := "provide FCC community unit identifier on monthly subscriber bills", refs := [⟨UsLaw.Cfr.T47.«s76.952», "", none⟩], quote := "The FCC community unit identifier for the" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s76_962 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.962»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.962», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operator", what := "implement Commission-mandated remedial requirements within 60 days of order", when := "within 60 days of order release", quote := "must implement remedial requirements, including prospective" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.962», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.962», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "cable operator", what := "file compliance certification within 90 days of order release", when := "within 90 days of order release", refs := [⟨UsLaw.Cfr.T47.«s76.962», "b", some 1⟩], quote := "Be filed with the Commission within 90" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.962», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "cable operator", what := "reference applicable Commission order in compliance certification", refs := [⟨UsLaw.Cfr.T47.«s76.962», "b", some 1⟩], quote := "Reference the applicable Commission order" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.962», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "cable operator", what := "state full compliance with order provisions in certification", refs := [⟨UsLaw.Cfr.T47.«s76.962», "b", some 1⟩], quote := "State that the cable operator has" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.962», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "cable operator", what := "include description of implementation measures in compliance certification", refs := [⟨UsLaw.Cfr.T47.«s76.962», "b", some 1⟩], quote := "Include a description of the precise" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.962», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "cable operator", what := "have compliance certification signed by authorized representative", refs := [⟨UsLaw.Cfr.T47.«s76.962», "b", some 1⟩], quote := "Be signed by an authorized representative" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s76_970 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.970»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operators", what := "designate channel capacity for commercial use by unaffiliated persons", refs := [⟨UsLaw.Usc.T47.«s532», "", none⟩], quote := "Cable operators shall designate channel capacity" },
+        { kind := .effect, who := "channels required for use by Federal law", what := "include only channels carried pursuant to 47 U.S.C. 534 and 535", refs := [⟨UsLaw.Usc.T47.«s532», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T47.«s532», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T47.«s534», "", none⟩, ⟨UsLaw.Usc.T47.«s535», "", none⟩], quote := "only those channels that must be carried" },
+        { kind := .effect, who := "channels unusable due to Federal technical and safety regulations", what := "excluded when calculating set-aside requirement", cond := ["cable system has 100 or fewer channels"], quote := "channels that cannot be used due" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "b", some 1⟩, rules := [{ kind := .definition, who := "affiliate", what := "entity having attributable interest in other or sharing attributable interest holder", quote := "In determining whether an entity is an" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "c", some 2⟩, rules := [{ kind := .definition, who := "attributable interest", what := "criteria set forth in Notes 1-5 to § 76.501", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.970», "c/1", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.970», "c/2", some 4⟩], quote := "Attributable interest shall be defined by" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "limited partner and LLC/LLP/RLLP insulation provisions", what := "do not apply to commercial leased access attributable interest", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "The limited partner and LLC/LLP/RLLP insulation" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "c/2", some 4⟩, rules := [{ kind := .effect, who := "five percent interests provisions", what := "include all voting or nonvoting stock or limited partnership equity interests", amt := ">= 5%", refs := [⟨UsLaw.Cfr.T47.«s76.501», "", none⟩], quote := "include all voting or nonvoting stock" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "d", some 5⟩, rules := [{ kind := .effect, who := "maximum commercial leased access rate", what := "average implicit fee for full-time channel placement on that tier", quote := "The maximum commercial leased access rate" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "e", some 6⟩, rules := [{ kind := .procedure, who := "cable operator", what := "calculate average implicit fee per specified formula", refs := [⟨UsLaw.Cfr.T47.«s76.970», "d", some 5⟩], quote := "calculated by first calculating the total" },
+        { kind := .effect, who := "license fees for affiliated channels", what := "reflect prevailing company prices offered to third parties", quote := "license fees for affiliated channels used" },
+        { kind := .effect, who := "license fee for affiliated programming", what := "priced at programmer cost or fair market value whichever lower", cond := ["prevailing company price does not exist"], quote := "priced at the programmer's cost or" },
+        { kind := .effect, who := "average implicit fee", what := "calculated annually based on contracts in effect in previous calendar year", quote := "calculated annually based on contracts in" },
+        { kind := .prohibition, who := "implicit fee for contracted service", what := "not include fees for services other than channel capacity", quote := "implicit fee for a contracted service" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "f", some 7⟩, rules := [{ kind := .effect, who := "maximum commercial leased access rate", what := "highest implicit fee on aggregate basis for full-time a la carte", quote := "The maximum commercial leased access rate" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "g", some 8⟩, rules := [{ kind := .procedure, who := "cable operator", what := "calculate highest implicit fee on aggregate basis per specified formula", quote := "calculated by first determining the total" },
+        { kind := .effect, who := "license fees for affiliated a la carte channels", what := "reflect prevailing company prices offered to third parties", quote := "license fees for affiliated channels used" },
+        { kind := .effect, who := "license fee for affiliated a la carte programming", what := "priced at programmer cost or fair market value whichever lower", cond := ["prevailing company price does not exist"], quote := "priced at the programmer's cost or" },
+        { kind := .effect, who := "highest implicit fee", what := "based on contracts in effect in previous calendar year", quote := "highest implicit fee shall be based" },
+        { kind := .prohibition, who := "implicit fee for contracted service", what := "not include fees for services other than channel capacity", quote := "implicit fee for a contracted service" },
+        { kind := .duty, who := "cable operator", what := "pass through subscriber revenue for a la carte leased service to programmer", quote := "Any subscriber revenue received by a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/1", some 10⟩, rules := [{ kind := .duty, who := "cable system operators", what := "provide prospective leased access programmers specified information", cond := ["programmer remitted required application fee"], when := "within 30 calendar days of bona fide request", amt := "<= $100", refs := [⟨UsLaw.Cfr.T47.«s76.970», "h/1/i", some 11⟩, ⟨UsLaw.Cfr.T47.«s76.970», "h/1/ii", some 12⟩, ⟨UsLaw.Cfr.T47.«s76.970», "h/1/iii", some 13⟩, ⟨UsLaw.Cfr.T47.«s76.970», "h/1/iv", some 14⟩], quote := "Cable system operators shall provide prospective" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/1/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/1/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/1/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/2", some 15⟩, rules := [{ kind := .duty, who := "operators of systems subject to small system relief", what := "provide required information to prospective leased access programmer", when := "within 45 calendar days of bona fide request", refs := [⟨UsLaw.Cfr.T47.«s76.970», "h/1", some 10⟩, ⟨UsLaw.Cfr.T47.«s76.970», "h/2/i", some 16⟩, ⟨UsLaw.Cfr.T47.«s76.970», "h/2/ii", some 17⟩], quote := "Operators of systems subject to small" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/2/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/2/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/3", some 18⟩, rules := [{ kind := .definition, who := "bona fide requests", what := "requests from potential leased access programmers providing specified information", refs := [⟨UsLaw.Cfr.T47.«s76.970», "h/3/i", some 19⟩, ⟨UsLaw.Cfr.T47.«s76.970», "h/3/ii", some 20⟩, ⟨UsLaw.Cfr.T47.«s76.970», "h/3/iii", some 21⟩], quote := "Bona fide requests, as used in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/3/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/3/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/3/iii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/4", some 22⟩, rules := [{ kind := .duty, who := "requesters for leased access", what := "make all requests in writing and specify date sent", quote := "All requests for leased access must" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/5", some 23⟩, rules := [{ kind := .duty, who := "operators", what := "maintain sufficient supporting documentation for Commission inspection", quote := "Operators shall maintain, for Commission inspection" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/6", some 24⟩, rules := [{ kind := .duty, who := "cable system operators", what := "disclose contact information for leased access information requests", quote := "Cable system operators shall disclose on" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.970», "h/6/i", some 25⟩, rules := [{ kind := .permission, who := "cable operators", what := "negotiate rates below maximum rates permitted", refs := [⟨UsLaw.Cfr.T47.«s76.970», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s76.970», "d", some 5⟩, ⟨UsLaw.Cfr.T47.«s76.970», "e", some 6⟩, ⟨UsLaw.Cfr.T47.«s76.970», "f", some 7⟩, ⟨UsLaw.Cfr.T47.«s76.970», "g", some 8⟩], quote := "Cable operators are permitted to negotiate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s76_971 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.971»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "a/1", some 1⟩, rules := [{ kind := .duty, who := "cable operators", what := "place requesting leased access programmers on tier with >50% penetration", exc := ["technical or other compelling reasons exist"], amt := "> 50%", quote := "Cable operators shall place leased access" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "a/2", some 2⟩, rules := [{ kind := .permission, who := "cable operators", what := "make reasonable selections when placing leased access channels at locations", quote := "Cable operators shall be permitted to" },
+        { kind := .power, who := "Commission", what := "evaluate channel placement disputes case-by-case and consider unreasonableness", quote := "The Commission will evaluate disputes involving" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "a/3", some 3⟩, rules := [{ kind := .duty, who := "cable operators", what := "accommodate all non-obscene and non-indecent leased access requests expeditiously", cond := ["system has sufficient available leased access capacity"], quote := "cable operators shall be required to" },
+        { kind := .permission, who := "cable operators", what := "select among leased access programmers using objective content-neutral criteria", cond := ["system has insufficient available leased access capacity"], quote := "cable operators shall be permitted to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "b", some 4⟩, rules := [{ kind := .prohibition, who := "cable operators", what := "apply production standards higher than applied to PEG access channels", quote := "Cable operators may not apply programming" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "c", some 5⟩, rules := [{ kind := .duty, who := "cable operators", what := "provide unaffiliated leased access users minimal necessary technical support", quote := "Cable operators are required to provide" },
+        { kind := .prohibition, who := "cable operators", what := "unreasonably refuse cooperation to prevent leased access channel capacity", quote := "may not unreasonably refuse to cooperate" },
+        { kind := .duty, who := "leased access users", what := "reimburse operators reasonable cost of excess technical support actually provided", quote := "Leased access users must reimburse operators" },
+        { kind := .permission, who := "cable operator", what := "charge leased access programmers for technical equipment provided free to PEG", cond := ["franchise agreement requires, doesn't preclude, and equipment unused"], quote := "A cable operator may charge leased" },
+        { kind := .right, who := "cable operators", what := "require programmer pay purchase price or lease equipment at reasonable rate", cond := ["required to purchase technical equipment"], quote := "shall have the option of either" },
+        { kind := .right, who := "leased access programmers", what := "have all ownership rights in equipment paid in full", cond := ["required to pay full purchase price"], quote := "shall have all rights of ownership" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "d", some 6⟩, rules := [{ kind := .permission, who := "cable operators", what := "require reasonable security deposits or assurances from non-prepaying users", quote := "Cable operators may require reasonable security" },
+        { kind := .permission, who := "cable operators", what := "impose reasonable insurance requirements on leased access programmers", quote := "Cable operators may impose reasonable insurance" },
+        { kind := .duty, who := "cable operators", what := "bear burden of proof in establishing reasonableness", quote := "Cable operators shall bear the burden" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "e", some 7⟩, rules := [{ kind := .prohibition, who := "cable operators", what := "set commercial leased access terms and conditions based on content", exc := ["e/1", "e/2"], refs := [⟨UsLaw.Cfr.T47.«s76.971», "e/1", some 8⟩, ⟨UsLaw.Cfr.T47.«s76.971», "e/2", some 9⟩], quote := "Cable operators may not set terms" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "e/1", some 8⟩, rules := [{ kind := .exemption, who := "cable operators", what := "set content-based terms to establish reasonable price for commercial use", quote := "To the limited extent necessary to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "e/2", some 9⟩, rules := [{ kind := .exemption, who := "cable operators", what := "set content-based terms to comply with 47 U.S.C. 532(h), (j) and § 76.701", refs := [⟨UsLaw.Usc.T47.«s532», "h", some 30⟩, ⟨UsLaw.Usc.T47.«s532», "j", some 36⟩, ⟨UsLaw.Cfr.T47.«s76.701», "", none⟩], quote := "To comply with 47 U.S.C." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "f/1", some 11⟩, rules := [{ kind := .duty, who := "cable operator", what := "provide billing and collection services for commercial leased access programmers", exc := ["operator demonstrates equivalent third party billing and collection"], quote := "A cable operator shall provide billing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "f/2", some 12⟩, rules := [{ kind := .duty, who := "operator", what := "make available data to enable third party billing and collection", cond := ["operator makes showing under paragraph (f)(1)"], refs := [⟨UsLaw.Cfr.T47.«s76.971», "f/1", some 11⟩], quote := "it must, to the extent technically" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "g", some 13⟩, rules := [{ kind := .prohibition, who := "cable operators", what := "unreasonably limit length of leased access contracts", quote := "Cable operators shall not unreasonably limit" },
+        { kind := .duty, who := "cable operators", what := "ensure contract termination provisions are commercially reasonable with reasonable basis", quote := "termination provisions of leased access contracts" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.971», "h", some 14⟩, rules := [{ kind := .prohibition, who := "cable operators", what := "prohibit resale of leased access capacity to unaffiliated persons", quote := "Cable operators may not prohibit the" },
+        { kind := .permission, who := "cable operators", what := "provide sublessees subject to initial non-price terms and maximum rate", quote := "but may provide in their leased" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s76_975 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.975»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "a", some 0⟩, rules := [{ kind := .right, who := "any person aggrieved", what := "bring action in federal district court to compel commercial channel capacity", refs := [⟨UsLaw.Usc.T47.«s521», "", none⟩], quote := "Any person aggrieved by the failure" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "b/1", some 2⟩, rules := [{ kind := .right, who := "any person aggrieved", what := "file petition for relief with the Commission", refs := [⟨UsLaw.Cfr.T47.«s76.970», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.971», "", none⟩], quote := "may file a petition for relief" },
+        { kind := .duty, who := "persons alleging unreasonable leased access rate", what := "receive determination of maximum permitted rate from independent accountant", when := "prior to filing petition with Commission", quote := "Persons alleging that a cable operator's" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "parties to rate dispute", what := "agree on mutually acceptable accountant within five business days", when := "within 5 business days of review request", quote := "Parties to a dispute over leased" },
+        { kind := .duty, who := "parties failing to agree", what := "each select independent accountant on sixth business day", when := "on the sixth business day", quote := "Parties that fail to agree on" },
+        { kind := .duty, who := "two selected accountants", what := "select third independent accountant to perform the review", when := "within 5 business days of selection", quote := "The two accountants selected shall have" },
+        { kind := .procedure, who := "operators of systems subject to small system relief", what := "select independent accountant within 14 business days", when := "within 14 business days", refs := [⟨UsLaw.Cfr.T47.«s76.975», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T47.«s76.975», "b/2/ii", some 5⟩], quote := "Operators of systems subject to small" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "b/2/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "b/2/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "b/3", some 6⟩, rules := [{ kind := .duty, who := "final accountant", what := "complete certified report stating maximum permitted rate without proprietary information", when := "within 60 days of selection", quote := "The final accountant's report must be" },
+        { kind := .duty, who := "cable operator", what := "file final accountant's report in cable system's local public file", quote := "The report shall be filed in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "b/4", some 7⟩, rules := [{ kind := .duty, who := "cable operator", what := "pay full cost of review", cond := ["accountant report finds rate exceeds maximum by non-de minimis amount"], quote := "cable operator shall be required to" },
+        { kind := .duty, who := "each party", what := "split final accountant review cost and pay own expenses", exc := ["rate exceeds maximum permitted rate by more than de minimis"], quote := "each party shall be required to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "b/5", some 8⟩, rules := [{ kind := .permission, who := "parties", what := "use alternative dispute resolution processes to settle unresolved disputes", quote := "Parties may use alternative dispute resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "c", some 9⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition containing concise statement of facts, certified service, accountant report", refs := [⟨UsLaw.Cfr.T47.«s76.975», "b/3", some 6⟩], quote := "A petition must contain a concise" },
+        { kind := .effect, who := "final accountant's report", what := "presumed correct subject to rebuttable presumption before Commission", quote := "there will be a rebuttable presumption" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "d", some 10⟩, rules := [{ kind := .procedure, who := "petitioner", what := "file petition within 60 days of alleged violation", cond := ["petition not based on unreasonable leased access rates"], when := "within 60 days of violation", quote := "Where a petition is not based" },
+        { kind := .procedure, who := "petitioner", what := "file petition within 60 days of report or ADR termination", cond := ["petition based on unreasonable leased access rates"], when := "within 60 days", quote := "Where a petition is based on" },
+        { kind := .duty, who := "aggrieved parties", what := "certify petition filed within 60 days of ADR termination", cond := ["filing later than 60 days after accountant report"], quote := "Aggrieved parties must certify that their" },
+        { kind := .right, who := "cable operators", what := "rebut ADR termination certifications", quote := "Cable operators may rebut such certifications." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "e", some 11⟩, rules := [{ kind := .procedure, who := "respondent", what := "file answer within 30 days from service of petition", when := "within 30 days from service", quote := "respondent will have 30 days" },
+        { kind := .duty, who := "respondent", what := "show rate not higher than maximum permitted supported by officer affidavit", cond := ["leased access rate is disputed"], quote := "the answer must show that the" },
+        { kind := .power, who := "Commission staff", what := "require additional information or specify other procedures", cond := ["staff finds prima facie violation after answer"], quote := "the staff may require a respondent" },
+        { kind := .procedure, who := "petitioner", what := "file replies to answers within 15 days after submission", when := "within 15 days after answer", quote := "Replies to answers must be filed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "f", some 12⟩, rules := [{ kind := .power, who := "Commission", what := "grant relief requested, order refunds, injunctive measures, forfeitures, or rulings", refs := [⟨UsLaw.Usc.T47.«s503», "", none⟩], quote := "The Commission, after consideration of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "g", some 13⟩, rules := [{ kind := .duty, who := "petitioner", what := "show violation, unreasonableness, or bad faith by clear and convincing evidence", refs := [⟨UsLaw.Usc.T47.«s532», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.970», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.971», "", none⟩], quote := "petitioner must show by clear and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "h", some 14⟩, rules := [{ kind := .duty, who := "party seeking to lease channel capacity", what := "comply with operator rates, terms, and conditions during dispute pendency", quote := "During the pendency of a dispute" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.975», "h/i", some 15⟩, rules := [{ kind := .effect, who := "§ 76.7", what := "applies to petitions for relief under this section", exc := ["otherwise provided in this section"], refs := [⟨UsLaw.Cfr.T47.«s76.7», "", none⟩], quote := "Section 76.7 applies to petitions" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s76_977 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.977»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.977», "a", some 0⟩, rules := [{ kind := .permission, who := "cable operator", what := "use designated commercial channel capacity for qualified minority or educational programming", refs := [⟨UsLaw.Usc.T47.«s532», "", none⟩], quote := "may use any such channel capacity" },
+        { kind := .prohibition, who := "cable operator", what := "exceed 33% of designated capacity or place outside >50% penetration tier", amt := "<= 33%", refs := [⟨UsLaw.Usc.T47.«s532», "", none⟩], quote := "may not exceed 33 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.977», "b", some 1⟩, rules := [{ kind := .definition, who := "qualified minority programming source", what := "source devoting substantially all programming to minority viewpoints/groups, >50% minority-owned", amt := "> 50%", refs := [⟨UsLaw.Cfr.T47.«s76.977», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s76.977», "e", some 4⟩], quote := "For purposes of this section, a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.977», "c", some 2⟩, rules := [{ kind := .definition, who := "qualified educational programming source", what := "source devoting substantially all programming to educational/instructional with documented >$15M expenditure", amt := "> $15,000,000", refs := [⟨UsLaw.Cfr.T47.«s76.977», "d", some 3⟩], quote := "For purposes of this section, a" },
+        { kind := .definition, who := "annual expenditure on programming", what := "annual costs to produce or acquire televised programs excluding marketing and administration", quote := "The annual expenditure on programming means" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.977», "d", some 3⟩, rules := [{ kind := .definition, who := "substantially all", what := "90% or more of programming offered devoted to minority or educational", amt := ">= 90%", refs := [⟨UsLaw.Cfr.T47.«s76.977», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.977», "c", some 2⟩], quote := "substantially all means that 90% or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.977», "e", some 4⟩, rules := [{ kind := .definition, who := "minority", what := "Blacks, Hispanics, American Indians, Alaska Natives, Asians and Pacific Islanders", refs := [⟨UsLaw.Usc.T47.«s309», "i/3/C/ii", some 39⟩], quote := "For purposes of paragraph (b) of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s76_980 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.980»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.980», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "governs charges for subscriber-initiated changes resulting in only basic tier", quote := "This section shall govern charges for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.980», "b", some 1⟩, rules := [{ kind := .effect, who := "charge for computer-coded service tier changes", what := "nominal amount not exceeding actual costs", refs := [⟨UsLaw.Cfr.T47.«s76.980», "c", some 2⟩], quote := "The charge for customer changes in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.980», "c", some 2⟩, rules := [{ kind := .effect, who := "charge for non-simple tier or equipment changes", what := "based on actual cost using Hourly Service Charge formulas", refs := [⟨UsLaw.Cfr.T47.«s76.923», "", none⟩], quote := "The charge for customers changes in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.980», "d", some 3⟩, rules := [{ kind := .permission, who := "cable operator", what := "establish higher computer-coded change charge subject to franchising authority approval", cond := ["subscriber changes tiers >2 times in 12 months"], amt := "> 2", quote := "A cable operator may establish a" },
+        { kind := .exemption, who := "higher change charge", what := "does not apply to changes ordered in response to price/line-up change", quote := "except for such changes ordered in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.980», "e", some 4⟩, rules := [{ kind := .duty, who := "cable operators", what := "notify subscribers of potential customer service change charges", refs := [⟨UsLaw.Cfr.T47.«s76.1604», "", none⟩], quote := "Cable operators must also notify subscribers" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.980», "f", some 5⟩, rules := [{ kind := .right, who := "customer", what := "obtain changes in service tiers at no additional charge", when := "for 30 days after retiering/rate notice", quote := "For 30 days after notice of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s76_981 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.981»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.981», "a", some 0⟩, rules := [{ kind := .prohibition, who := "cable operator", what := "charge subscriber for service or equipment not affirmatively requested by name", quote := "A cable operator shall not charge" },
+        { kind := .effect, who := "subscriber non-refusal of proposal", what := "does not constitute affirmative request for service or equipment", quote := "failure to refuse a cable operator's" },
+        { kind := .permission, who := "subscriber", what := "make affirmative request for service or equipment orally or in writing", quote := "affirmative request for service or equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.981», "b", some 1⟩, rules := [{ kind := .exemption, who := "rate adjustments and lineup changes", what := "permitted under paragraph (a) unless constituting fundamental change", refs := [⟨UsLaw.Cfr.T47.«s76.981», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.922», "", none⟩], quote := "requirements of paragraph (a) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.981», "c", some 2⟩, rules := [{ kind := .prohibition, who := "State and local governments", what := "enforce consumer protection laws conflicting with negative option billing rules", refs := [⟨UsLaw.Cfr.T47.«s76.981», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s76.981», "b", some 1⟩, ⟨UsLaw.Usc.T47.«s543», "", none⟩], quote := "State and local governments may not" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s76_983 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.983»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.983», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Federal agency, state, or local franchising authority", what := "prohibit cable operator offering reasonable discounts to seniors or disadvantaged", refs := [⟨UsLaw.Cfr.T47.«s76.983», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s76.983», "a/2", some 2⟩], quote := "No Federal agency, state, or local" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.983», "a/1", some 1⟩, rules := [{ kind := .duty, who := "cable operator", what := "offer discounts equally to all franchise area qualifying category subscribers", quote := "Such discounts must be offered equally" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.983», "a/2", some 2⟩, rules := [{ kind := .definition, who := "members of economically disadvantaged groups", what := "individuals who receive federal, state or local welfare assistance", quote := "members of economically disadvantaged groups are" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.983», "b", some 3⟩, rules := [{ kind := .effect, who := "this section", what := "does not preclude requiring and regulating hearing-impaired cable reception", quote := "Nothing herein shall preclude any Federal" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s76_984 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.984»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.984», "a", some 0⟩, rules := [{ kind := .duty, who := "cable operators", what := "charge basic service and equipment rates under uniform structure", quote := "rate structure that is uniform throughout" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.984», "b", some 1⟩, rules := [{ kind := .permission, who := "cable operators", what := "establish reasonable service and customer categories with separate terms", scope := "within franchise area", quote := "establishment by cable operators of reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.984», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.984», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "cable operator", what := "section 76.984 does not apply", cond := ["services in area subject to effective competition"], refs := [⟨UsLaw.Cfr.T47.«s76.984», "", none⟩], quote := "This section does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.984», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "video programming", what := "section 76.984 does not apply", cond := ["offered per channel or per program"], refs := [⟨UsLaw.Cfr.T47.«s76.984», "", none⟩], quote := "Any video programming offered on a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.984», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "bulk discounts to multiple dwelling units", what := "section 76.984 does not apply", refs := [⟨UsLaw.Cfr.T47.«s76.984», "", none⟩], quote := "Bulk discounts to multiple dwelling units" },
+        { kind := .prohibition, who := "cable operator", what := "not charge predatory prices to multiple dwelling unit", exc := ["system subject to effective competition"], quote := "may not charge predatory prices to" },
+        { kind := .duty, who := "cable system", what := "show discounted price is not predatory", cond := ["prima facie showing that price is predatory"], quote := "cable system shall have the burden" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.984», "c/4", some 6⟩, rules := [{ kind := .procedure, who := "complainant", what := "predatory pricing discovery requests addressed under section 76.7(f)", refs := [⟨UsLaw.Cfr.T47.«s76.7», "f", some 29⟩], quote := "Requests for discovery for predatory pricing" },
+        { kind := .procedure, who := "submitting parties", what := "follow procedures in 0.459 and 76.9 for confidential material", refs := [⟨UsLaw.Cfr.T47.«s0.457», "", none⟩, ⟨UsLaw.Cfr.T47.«s0.459», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.9», "", none⟩, ⟨UsLaw.Usc.T5.«s552», "b", some 118⟩], quote := "should follow the procedures in § 0.459" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s76_985 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.985»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.985», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.985», "a/1", some 1⟩, rules := [{ kind := .permission, who := "cable operators", what := "identify franchise fee and franchising authority as separate item", quote := "may identify as a separate line" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.985», "a/2", some 2⟩, rules := [{ kind := .permission, who := "cable operators", what := "identify channel support costs as separate line item", quote := "assessed to satisfy any requirements imposed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.985», "a/3", some 3⟩, rules := [{ kind := .permission, who := "cable operators", what := "identify directly imposed governmental fee as separate line item", cond := ["directly imposed by governmental body on transaction"], quote := "directly imposed by a governmental body" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.985», "b", some 4⟩, rules := [{ kind := .duty, who := "cable operators", what := "include itemized fees and costs in total charge", refs := [⟨UsLaw.Cfr.T47.«s76.985», "", none⟩], quote := "should include all fees and costs" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.985», "c", some 5⟩, rules := [{ kind := .power, who := "local franchising authorities", what := "adopt regulations consistent with section 76.985", refs := [⟨UsLaw.Cfr.T47.«s76.985», "", none⟩], quote := "may adopt regulations consistent with this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s76_990 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s76.990»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s76.990», "a", some 0⟩, rules := [{ kind := .exemption, who := "small cable operator", what := "rate regulation on basic service tier", cond := ["tier sole regulated tier as of 1994-12-31", "operator serves 50000 or fewer subscribers"], when := "as of December 31, 1994", amt := "50,000 subscribers", quote := "exempt from rate regulation on its" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.990», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "small cable operator", what := "certify in writing to franchise authority meeting small operator criteria", quote := "certify in writing to its franchise" },
+        { kind := .duty, who := "small cable operator", what := "identify affiliates, subscriber base, and aggregate gross revenues", cond := ["requested by local franchising authority"], quote := "operator shall identify in writing all" },
+        { kind := .duty, who := "local franchising authority", what := "determine deregulation qualification and notify operator in writing", when := "within 90 days of certification", quote := "local franchising authority shall determine whether" },
+        { kind := .effect, who := "90-day determination period", what := "tolled during operator response to proper information request", quote := "90-day period shall be tolled" },
+        { kind := .right, who := "small cable operator", what := "appeal burdensome local franchise authority information request to Commission", refs := [⟨UsLaw.Cfr.T47.«s76.990», "", none⟩], quote := "operator may appeal to the Commission" },
+        { kind := .duty, who := "local franchising authority", what := "state grounds for non-qualification decision in notice", cond := ["authority finds operator does not qualify"], quote := "notice shall state the grounds for" },
+        { kind := .right, who := "small cable operator", what := "appeal disqualification decision to Commission", when := "within 30 days of notice", quote := "appeal the local franchising authority's decision" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.990», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "local franchising authority", what := "not prohibit rate increase or order refunds", cond := ["operator certified basic service tier eligibility"], exc := ["certification rejected in final unappealable order"], quote := "shall not prohibit the operator from" },
+        { kind := .penalty, who := "small cable operator", what := "pay refunds for excess revenues plus interest", cond := ["operator later found not deregulated"], quote := "liable for refunds for revenues gained" },
+        { kind := .effect, who := "refund liability limits", what := "not applicable during period of invalid claimed deregulation", quote := "limits on refund liability will not" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s76.990», "c", some 4⟩, rules := [{ kind := .effect, who := "small cable operator", what := "becomes subject to regulation upon becoming ineligible", quote := "operator will become subject to regulation" },
+        { kind := .duty, who := "cable operator", what := "give franchising authority notice of status change", quote := "operator must give its franchising authority" },
+        { kind := .duty, who := "cable system", what := "file rate justifications consistent with section 76.930", refs := [⟨UsLaw.Cfr.T47.«s76.930», "", none⟩, ⟨UsLaw.Cfr.T47.«s76.934», "", none⟩], quote := "system shall file its rate justifications" }] }],
+    worded := [some 0, some 2, some 3, some 4] }
+
+noncomputable def c_s78_1 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.1», "", none⟩, rules := [{ kind := .purpose, who := "CARS rules", what := "provide for licensing and operation of fixed or mobile CARS", quote := "provide for the licensing and operation" },
+        { kind := .permission, who := "CARS stations", what := "transmit TV and related audio signals to TV translator/LPTV stations", quote := "CARS stations may be used to" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_101 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.101», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "limit average power and EIRP to specified maximums", amt := "35 dBW to 55 dBW; -3 dBW to 20 W", quote := "In no event shall the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.101», "b", some 1⟩, rules := [{ kind := .duty, who := "LDS station", what := "use vestigial sideband AM transmission meeting ratios", amt := "2 dB; 7 dB", quote := "LDS stations shall use for the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.101», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "maintain EIRP within station authorization limits", quote := "EIRP of transmitters that use Automatic" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s78_103 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "a", some 0⟩, rules := [{ kind := .permission, who := "CARS station", what := "employ authorized emission suitable for visual/aural signals", quote := "CARS station may be authorized to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "station", what := "attenuate emission at least 25 decibels", cond := ["using FM or AM", "offset between 0 and 50 percent"], amt := "25 dB", quote := "At least 25 decibels below" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "station", what := "attenuate emission at least 35 decibels", cond := ["using FM or AM", "offset between 50 and 150 percent"], amt := "35 dB", quote := "At least 35 decibels below" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "station", what := "attenuate emission at least 43 + 10 log10(P)", cond := ["using FM or AM", "offset over 150 percent"], quote := "At least 43 + 10 log" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "b/2", some 6⟩, rules := [{ kind := .duty, who := "CARS station", what := "attenuate emission at least 50 dB below peak", cond := ["using vestigial sideband AM transmission"], amt := "50 dB", quote := "At least 50 decibels below" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c/1/i", some 9⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate emission at least 25 dB", cond := ["17.7-19.7 GHz band", "FM", "offset 50% to 100%"], amt := "25 dB", quote := "At least 25 dB;" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c/1/ii", some 10⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate emission at least 35 dB", cond := ["17.7-19.7 GHz band", "FM", "offset 100% to 250%"], amt := "35 dB", quote := "At least 35 dB;" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c/1/iii", some 11⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate emission at least 43+10log10(P) or 80 dB", cond := ["17.7-19.7 GHz band", "FM", "offset > 250%"], amt := "80 dB", quote := "At least 43 + 10 log" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c/2/i", some 13⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate emission by A = 11 + 0.4(P-50) + 10log10(B)", cond := ["17.7-19.7 GHz", "digital", "offset 50% to 250%"], amt := "11 dB to 56 dB", quote := "As specified by the following equation" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c/2/ii", some 14⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate emission at least 43 + 10 log10(P)", cond := ["17.7-19.7 GHz", "digital", "offset > 250%"], amt := "80 dB", quote := "At least 43 = 10 log10" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "c/3", some 15⟩, rules := [{ kind := .duty, who := "licensee", what := "attenuate emission at least 50 dB below peak", cond := ["17.7-19.7 GHz", "VSB AM", "offset > 50%"], amt := "50 dB", quote := "at least 50 dB below peak" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "d", some 16⟩, rules := [{ kind := .power, who := "Commission", what := "require greater attenuation outside authorized channel", cond := ["interference to other stations is caused"], refs := [⟨UsLaw.Cfr.T47.«s78.103», "b", some 1⟩], quote := "Commission may require greater attenuation" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.103», "e", some 17⟩, rules := [{ kind := .power, who := "Commission", what := "issue license for less than maximum bandwidth", amt := "8 MHz to 80 MHz", quote := "Commission reserves the right to issue" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s78_104 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.104», "a", some 0⟩, rules := [{ kind := .effect, who := "authorized bandwidth", what := "is greater of occupied or necessary bandwidth", exc := ["Commission authorizes otherwise under paragraph (b)"], refs := [⟨UsLaw.Cfr.T47.«s78.104», "b", some 1⟩], quote := "authorized bandwidth permitted to be used" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.104», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "approve bandwidth based on lesser of bandwidths", cond := ["persuasive showing made under (b)(1)"], refs := [⟨UsLaw.Cfr.T47.«s78.104», "b/1", some 2⟩], quote := "Commission may approve requests to base" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.104», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "make persuasive showing of equipment frequency stability", refs := [⟨UsLaw.Cfr.T47.«s78.103», "b/1", some 2⟩], quote := "frequency stability of the transmitting equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.104», "c", some 3⟩, rules := [{ kind := .effect, who := "emission designator", what := "is specified in terms of necessary bandwidth", refs := [⟨UsLaw.Cfr.T47.«s2.201», "a", some 0⟩], quote := "emission designator shall be specified in" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s78_105 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "station", what := "employ Category B antenna or Category A antenna", quote := "Stations must employ an antenna that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/1/ii", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "authorize greater beamwidth or multiple antennas", quote := "greater beamwidth or multiple antennas may" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/1/iii/A", some 5⟩, rules := [{ kind := .duty, who := "licensee", what := "comply with beamwidth requirement or minimum gain", quote := "With either the maximum beamwidth to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/1/iii/B", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "comply with minimum radiation suppression requirement", quote := "With the minimum radiation suppression to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/2", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "authorize periscope antenna systems upon certification", quote := "New periscope antenna systems will be" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/3", some 8⟩, rules := [{ kind := .right, who := "licensee", what := "choose receiving antennas at licensee discretion", quote := "choice of receiving antennas is left" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "a/4", some 9⟩, rules := [{ kind := .exemption, who := "pickup stations", what := "performance standards of paragraph (a)", refs := [⟨UsLaw.Cfr.T47.«s78.105», "a", some 0⟩], quote := "Pickup stations are not subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "b/1", some 11⟩, rules := [{ kind := .duty, who := "TV auxiliary broadcast station", what := "employ Category A antenna in congested area", refs := [⟨UsLaw.Cfr.T47.«s78.105», "b/2", some 12⟩], quote := "showing by an applicant of a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "b/2", some 12⟩, rules := [{ kind := .duty, who := "TV auxiliary broadcast station", what := "employ Category A antenna if remedying interference", refs := [⟨UsLaw.Cfr.T47.«s78.105», "b/1", some 11⟩], quote := "That use of a category A" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "c", some 13⟩, rules := [{ kind := .power, who := "FCC", what := "approve requests for periscope antenna systems", cond := ["persuasive showing of no frequency conflicts"], refs := [⟨UsLaw.Cfr.T47.«s78.105», "a", some 0⟩], quote := "FCC may approve requests for use" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "d", some 14⟩, rules := [{ kind := .power, who := "Commission", what := "approve nonconforming antenna systems", cond := ["persuasive showing made under (d)(1)-(2)"], refs := [⟨UsLaw.Cfr.T47.«s78.105», "d/1", some 15⟩, ⟨UsLaw.Cfr.T47.«s78.105», "d/2", some 16⟩, ⟨UsLaw.Cfr.T47.«s78.105», "a", some 0⟩], quote := "Commission may approve antenna systems not" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "d/1", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "show why complying antenna cannot be installed", refs := [⟨UsLaw.Cfr.T47.«s78.105», "a", some 0⟩], quote := "Indicates in detail why an antenna" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.105», "d/2", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement indicating frequency coordination was accomplished", refs := [⟨UsLaw.Cfr.T47.«s78.18», "a", some 0⟩], quote := "statement indicating that frequency coordination as" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s78_106 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.106», "", none⟩, rules := [{ kind := .duty, who := "applicants and licensees", what := "comply with § 101.145 to minimize interference", refs := [⟨UsLaw.Cfr.T47.«s101.145», "", none⟩], quote := "Applicants and licensees must comply with" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_107 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.107», "a", some 0⟩, rules := [{ kind := .prohibition, who := "FCC", what := "accept applications for non-fixed CARS", exc := ["equipment certified under part 2 subpart J"], quote := "will not be accepted unless" },
+        { kind := .duty, who := "applicant", what := "authorize fixed station equipment under Supplier's Declaration", quote := "equipment must be authorized under" },
+        { kind := .duty, who := "applicant", what := "authorize 31.0-31.3 GHz transmitters under Supplier's Declaration", quote := "Transmitters designed for use in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.107», "a/1", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "ensure transmitters comply with subpart technical standards", quote := "All transmitters first licensed or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.107», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.107», "a/2/i", some 3⟩, rules := [{ kind := .exemption, who := "CARS pickup transmitter <=250 mW in 12.7-13.2 GHz", what := "need certification or Supplier's Declaration", amt := "<= 250 mW", refs := [⟨UsLaw.Cfr.T47.«s78.107», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s78.107», "a/1", some 1⟩], quote := "Neither certification nor Supplier's Declaration" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.107», "a/2/ii", some 4⟩, rules := [{ kind := .exemption, who := "developmental authorization transmitter", what := "need certification or Supplier's Declaration", refs := [⟨UsLaw.Cfr.T47.«s78.107», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s78.107», "a/1", some 1⟩], quote := "Those used under a developmental" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.107», "b", some 5⟩, rules := [{ kind := .permission, who := "licensee", what := "continue using transmitting equipment filed pre-October 1, 1981", when := "filed prior to October 1, 1981", refs := [⟨UsLaw.Cfr.T47.«s78.107», "a", some 0⟩], quote := "may continue to be used" },
+        { kind := .power, who := "FCC", what := "require licensee to eliminate harmful interference", cond := ["equipment causes harmful interference"], quote := "Commission may, at its discretion" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.107», "c", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "install CARS station by or under qualified engineer", quote := "installation of a CARS station" },
+        { kind := .duty, who := "licensee", what := "conduct radiation tests under person with required skill", cond := ["tests require signal radiation"], quote := "Any tests or adjustments requiring" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.107», "d", some 7⟩, rules := [{ kind := .permission, who := "unskilled person", what := "make simple repairs replacing plug-in components", quote := "Simple repairs such as the" },
+        { kind := .duty, who := "licensee", what := "make attached-component repairs only by skilled person", quote := "Repairs requiring replacement of attached" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s78_108 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.108», "a", some 0⟩, rules := [{ kind := .duty, who := "licensee", what := "meet table minimum path length or reduce EIRP", refs := [⟨UsLaw.Cfr.T47.«s78.108», "b", some 1⟩], quote := "must equal or exceed the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.108», "b", some 1⟩, rules := [{ kind := .prohibition, who := "licensee", what := "exceed equation-derived EIRP for short paths", refs := [⟨UsLaw.Cfr.T47.«s74.636», "", none⟩], quote := "EIRP shall not exceed the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.108», "c", some 2⟩, rules := [{ kind := .power, who := "FCC", what := "grant exception to minimum path length requirements", cond := ["applicant submits appropriate technical showing"], quote := "may be granted an exception" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s78_109 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "a", some 0⟩, rules := [{ kind := .effect, who := "station modification or amendment", what := "classified as major or minor", quote := "classified as major or minor" },
+        { kind := .duty, who := "applicant", what := "submit formal application for major modification", cond := ["modification is major"], quote := "major modification requires a formal" },
+        { kind := .effect, who := "major amendment", what := "treated as a new application", cond := ["amendment is major"], quote := "treated as a new application" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/1", some 2⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "any increase in bandwidth", quote := "Any increase in bandwidth" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/2", some 3⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "transmitting antenna system change, except CARS pickup", quote := "Any change in the transmitting" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/3", some 4⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "any change in type of modulation", quote := "Any change in the type" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/4", some 5⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "transmitter location change, except CARS pickup moves", quote := "Any change in the location" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/5", some 6⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "change in frequency assignment, including polarization", quote := "Any change in frequency assignment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/6", some 7⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "any increase in authorized operating power", quote := "Any increase in authorized operating" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/7", some 8⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "substantial change in ownership or control", quote := "Any substantial change in ownership" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/8", some 9⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "addition or change in frequency, excluding removal", quote := "Any addition or change in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/9", some 10⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "modification requiring environmental assessment", refs := [⟨UsLaw.Cfr.T47.«s1.1301», "", none⟩, ⟨UsLaw.Cfr.T47.«s1.1307», "a/4", some 4⟩, ⟨UsLaw.Usc.T16.«s470», "", none⟩], quote := "Any modification or amendment requiring" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/10", some 11⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "any request requiring frequency coordination", quote := "Any request requiring frequency coordination" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "b/11", some 12⟩, rules := [{ kind := .definition, who := "major modification or amendment", what := "modification requiring notice to FAA under part 17", quote := "Any modification or amendment requiring" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "c", some 13⟩, rules := [{ kind := .permission, who := "licensee", what := "make minor changes at discretion", refs := [⟨UsLaw.Cfr.T47.«s78.109», "d", some 14⟩], quote := "Minor changes may be made" },
+        { kind := .duty, who := "licensee", what := "notify FCC within 30 days of change", when := "within 30 days of change", quote := "provided proper notice is given" },
+        { kind := .duty, who := "licensee", what := "reflect minor changes in next renewal application", when := "next license renewal application", quote := "changes are appropriately reflected in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "d/1", some 15⟩, rules := [{ kind := .definition, who := "minor change", what := "name change without change in ownership/control", quote := "Any name change not involving" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "d/2", some 16⟩, rules := [{ kind := .definition, who := "minor change", what := "change to administrative information", quote := "Any change to administrative information" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "d/3", some 17⟩, rules := [{ kind := .definition, who := "minor change", what := "ownership change not affecting identity or control", quote := "Any change in ownership that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "d/4", some 18⟩, rules := [{ kind := .definition, who := "minor change", what := "lowering power", quote := "Lowering power" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "d/5", some 19⟩, rules := [{ kind := .definition, who := "minor change", what := "removing one or more channels", quote := "Removing one or more channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.109», "d/6", some 20⟩, rules := [{ kind := .definition, who := "minor change", what := "deleting a path", quote := "Deleting a path" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s78_11 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "a", some 0⟩, rules := [{ kind := .power, who := "CARS stations", what := "relay specified broadcast signals and cablecasting for cable systems", quote := "CARS stations are authorized to relay" },
+        { kind := .power, who := "LDS stations", what := "relay broadcast signals, cablecasting, and other Commission-authorized communications", quote := "LDS stations are authorized to relay" },
+        { kind := .permission, who := "CARS licensees", what := "interconnect facilities and retransmit signals of other CARS or auxiliaries", quote := "CARS licensees may interconnect their facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "b", some 1⟩, rules := [{ kind := .permission, who := "CARS station", what := "multiplex FM transmitter for additional communication channels", quote := "transmitter of a CARS station using" },
+        { kind := .effect, who := "CARS station", what := "authorized only where principal use is television broadcast or cablecasting", exc := ["LDS stations"], quote := "CARS station will be authorized only" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "c", some 2⟩, rules := [{ kind := .permission, who := "FCC", what := "issue CARS station licenses to specified eligible system owners or cooperatives", quote := "CARS station licenses may be issued" },
+        { kind := .right, who := "Television translator licensees", what := "be members of eligible cooperative enterprises", quote := "Television translator licensees may be members" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "d/1", some 4⟩, rules := [{ kind := .duty, who := "CARS systems", what := "supply program material to eligible systems", cond := ["licensee owns or operates the supplied systems"], refs := [⟨UsLaw.Cfr.T47.«s78.11», "d", some 3⟩], quote := "Where the licensee of the CARS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "d/2", some 5⟩, rules := [{ kind := .duty, who := "CARS systems", what := "supply program material to eligible systems", cond := ["supplied nonprofit or cost-sharing under written contract"], refs := [⟨UsLaw.Cfr.T47.«s78.11», "d", some 3⟩], quote := "Where the licensee of the CARS station or system supplies" },
+        { kind := .permission, who := "cable network-entities", what := "fully charge for their services", quote := "cable network-entities may fully charge" },
+        { kind := .duty, who := "CARS licensee", what := "maintain and hold available cost-sharing records for Commission inspection", quote := "Records showing the cost of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "e", some 6⟩, rules := [{ kind := .power, who := "CARS pickup station license", what := "authorize transmission of program material from event scenes", quote := "license of a CARS pickup station" },
+        { kind := .permission, who := "CARS pickup stations", what := "provide temporary CARS studio-to-headend links, transmitter links, or circuits", quote := "CARS pickup stations may be used" },
+        { kind := .duty, who := "CARS pickup station licensee", what := "obtain prior Commission authority", cond := ["antenna height increases over 6.1 meters for over 2 days"], quote := "prior Commission authority shall be obtained" },
+        { kind := .duty, who := "CARS pickup station licensee", what := "notify Commission and Regional Directors at least 1 day prior", cond := ["equipment operated outside licensed area over 1 day"], quote := "Regional Director for the area in" },
+        { kind := .duty, who := "CARS pickup station licensee", what := "notify Commission and Regional Directors within 1 day of decision", cond := ["decision to operate outside area occurs after beginning"], quote := "notice shall be given to the" },
+        { kind := .duty, who := "CARS pickup station licensee", what := "notify Commission and Regional Directors when equipment returns to area", quote := "Regional Directors shall be notified when" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "f", some 7⟩, rules := [{ kind := .permission, who := "cable network-entity", what := "use CARS stations to transmit own program materials", quote := "cable network-entity may use CARS stations" },
+        { kind := .prohibition, who := "cable network-entities", what := "use bands 2025-2110 MHz, 6425-6526 MHz, and 6875-7125 MHz", exc := ["for CARS pick-up stations"], quote := "bands 2025-2110 MHz, 6425-6526 MHz and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.11», "g", some 8⟩, rules := [{ kind := .exemption, who := "licensee licensed under § 101.705", what := "paragraph (d) and § 78.13", exc := ["facilities added or systems served after February 1, 1966"], refs := [⟨UsLaw.Cfr.T47.«s78.11», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s78.13», "", none⟩, ⟨UsLaw.Cfr.T47.«s101.705», "", none⟩], quote := "provisions of paragraph (d) of this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s78_111 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.111»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.111», "", none⟩, rules := [{ kind := .duty, who := "CARS station", what := "maintain carrier frequency within table percentages", quote := "maintain the carrier frequency of" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_113 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.113»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.113», "a", some 0⟩, rules := [{ kind := .duty, who := "CARS licensee", what := "determine carrier frequency maintained within prescribed tolerance", refs := [⟨UsLaw.Cfr.T47.«s78.111», "", none⟩], quote := "employ a suitable procedure to" },
+        { kind := .duty, who := "CARS licensee", what := "enter frequency determination results in station records", when := "installation, modification, or annually", refs := [⟨UsLaw.Cfr.T47.«s78.69», "", none⟩], quote := "results thereof entered in the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.113», "b", some 1⟩, rules := [{ kind := .permission, who := "CARS licensee", what := "choose apparatus to measure operating frequency", quote := "choice of apparatus to measure" },
+        { kind := .effect, who := "apparatus failure", what := "not an acceptable excuse for frequency violation", quote := "not be deemed an acceptable" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s78_115 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.115», "a", some 0⟩, rules := [{ kind := .prohibition, who := "CARS licensee", what := "exceed 100 percent negative modulation peaks", cond := ["amplitude modulation is employed"], amt := "100 percent", quote := "negative modulation peaks shall not" }] }],
+    worded := [some 0] }
+
+noncomputable def c_s78_13 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.13», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.13», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "CARS station license eligibility as cable system owner or operator", refs := [⟨UsLaw.Cfr.T47.«s78.13», "", none⟩], quote := "To the owner or one who" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.13», "b", some 1⟩, rules := [{ kind := .right, who := "applicant", what := "CARS station license eligibility as wholly owned cooperative enterprise", refs := [⟨UsLaw.Cfr.T47.«s78.13», "", none⟩], quote := "To a cooperative enterprise wholly owned" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.13», "c", some 2⟩, rules := [{ kind := .right, who := "applicant", what := "CARS station license eligibility as qualified cable network-entity", refs := [⟨UsLaw.Cfr.T47.«s78.13», "", none⟩], quote := "A cable network-entity upon showing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.13», "d", some 3⟩, rules := [{ kind := .right, who := "applicant", what := "CARS station license eligibility as BRS/EBS licensee, conditional licensee, or lessee", refs := [⟨UsLaw.Cfr.T47.«s78.13», "", none⟩, ⟨UsLaw.Cfr.T47.«s27.5», "i/2/i", some 23⟩], quote := "Licensees and conditional licensees of channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.13», "e", some 4⟩, rules := [{ kind := .right, who := "applicant", what := "CARS station license eligibility as private cable operator or multichannel distributor", refs := [⟨UsLaw.Cfr.T47.«s78.13», "", none⟩], quote := "To private cable operators and other" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s78_15 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.15», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.15», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "submit Cable Television Relay Service authorization applications on FCC Form 327", quote := "Applications for authorization in the Cable" },
+        { kind := .duty, who := "applicant", what := "file fee-requiring applications in accordance with § 0.401(b)", refs := [⟨UsLaw.Cfr.T47.«s0.401», "b", some 13⟩], quote := "must be filed in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.15», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include statement investigating cable over microwave in SHL or LDS application", quote := "An application for a CARS studio" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.15», "c", some 2⟩, rules := [{ kind := .duty, who := "CARS applicants", what := "follow environmental assessment procedures in subpart I of part 1", exc := ["categorically excluded under § 1.1306"], refs := [⟨UsLaw.Cfr.T47.«s1.1301», "", none⟩, ⟨UsLaw.Cfr.T47.«s1.1319», "", none⟩, ⟨UsLaw.Cfr.T47.«s1.1306», "", none⟩], quote := "CARS applicants must follow the procedures" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s78_16 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.16», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "personally sign applications, amendments, and statements by designated representative", quote := "Applications, amendments thereto, and related statements" },
+        { kind := .duty, who := "government entity applicant", what := "have filings signed by competent duly elected or appointed officials", quote := "filed on behalf of government entities" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.16», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant's attorney", what := "sign filings in case of physical disability or absence", quote := "may be signed by the applicant's" },
+        { kind := .duty, who := "applicant's attorney", what := "separately set forth reasons why applicant did not sign", when := "attorney signs filing", quote := "attorney shall in that event separately" },
+        { kind := .duty, who := "applicant's attorney", what := "separately set forth reasons for belief", cond := ["matter stated on basis of belief only"], quote := "separately set forth his reasons for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.16», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "sign only the original of applications, amendments, or statements", quote := "Only the original of applications, amendments," },
+        { kind := .permission, who := "applicant", what := "conform copies of applications, amendments, or related statements", quote := "copies may be conformed." }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.16», "d", some 3⟩, rules := [{ kind := .exemption, who := "applicant", what := "need not submit applications, amendments, and statements under oath", quote := "need not be submitted under oath." },
+        { kind := .penalty, who := "applicant", what := "fine, imprisonment, and license revocation for willful false statements", refs := [⟨UsLaw.Usc.T18.«s1001», "", none⟩, ⟨UsLaw.Usc.T47.«s312», "a/1", some 1⟩], quote := "punishable by fine and imprisonment, United" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s78_17 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.17», "", none⟩, rules := [{ kind := .right, who := "applicant", what := "amend application as matter of right prior to final action", quote := "Any application may be amended as" },
+        { kind := .duty, who := "applicant", what := "serve amendment on petitioner if petition to deny was filed", cond := ["petition to deny has been filed"], quote := "amendment shall be served on the" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_18 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a", some 0⟩, rules := [{ kind := .effect, who := "Cable Television Relay Service", what := "assigned frequency band 12.70 to 13.20 GHz", quote := "Cable Television Relay Service is assigned" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/1", some 1⟩, rules := [{ kind := .permission, who := "CARS stations using FM transmission", what := "be assigned specified Group A or B channels", refs := [⟨UsLaw.Cfr.T47.«s78.18», "l", some 33⟩], quote := "channels may be assigned to CARS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/2", some 2⟩, rules := [{ kind := .permission, who := "CARS stations using specified AM or FM", what := "be assigned specified Group C, D, E, F channels", refs := [⟨UsLaw.Cfr.T47.«s78.18», "l", some 33⟩], quote := "channels may be assigned to CARS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/3", some 3⟩, rules := [{ kind := .permission, who := "CARS stations using specified AM and FM", what := "be assigned specified Group K channels", refs := [⟨UsLaw.Cfr.T47.«s78.18», "l", some 33⟩], quote := "channels may be assigned to CARS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Cable Television Relay Service", what := "assigned 17,700-18,300 MHz and 19,300-19,700 MHz bands", refs := [⟨UsLaw.Cfr.T47.«s101.95», "", none⟩], quote := "also assigned frequencies in the 17,700-18,300" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/4/i", some 5⟩, rules := [{ kind := .effect, who := "CARS stations", what := "assigned 2 MHz maximum authorized bandwidth channel", quote := "2 MHz maximum authorized bandwidth channel" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/4/iii", some 7⟩, rules := [{ kind := .effect, who := "CARS stations", what := "assigned 10 MHz maximum authorized bandwidth channels", amt := "10 MHz", quote := "10 MHz maximum authorized bandwidth channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/4/iv", some 8⟩, rules := [{ kind := .effect, who := "CARS stations", what := "assigned 20 MHz maximum authorized bandwidth channels", amt := "20 MHz", quote := "20 MHz maximum authorized bandwidth channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/4/v", some 9⟩, rules := [{ kind := .effect, who := "CARS stations", what := "assigned 40 MHz maximum authorized bandwidth channels", amt := "40 MHz", quote := "40 MHz maximum authorized bandwidth channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/4/vi", some 10⟩, rules := [{ kind := .effect, who := "CARS stations", what := "assigned 80 MHz maximum authorized bandwidth channels", amt := "80 MHz", quote := "80 MHz maximum authorized bandwidth channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/5", some 11⟩, rules := [{ kind := .prohibition, who := "CARS mobile stations", what := "not deliver video to public or multi-channel distribution", scope := "6425 to 6525 MHz band", quote := "Use of this spectrum for direct delivery" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/5/i", some 12⟩, rules := [{ kind := .effect, who := "CARS mobile stations", what := "assigned 1 MHz maximum authorized bandwidth channels", amt := "1 MHz", quote := "1 MHz maximum authorized bandwidth channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/5/ii", some 13⟩, rules := [{ kind := .effect, who := "CARS mobile stations", what := "assigned 8 MHz maximum authorized bandwidth channels", amt := "8 MHz", quote := "8 MHz maximum authorized bandwidth channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/5/iii", some 14⟩, rules := [{ kind := .effect, who := "CARS mobile stations", what := "assigned 25 MHz maximum authorized bandwidth channels", amt := "25 MHz", quote := "25 MHz maximum authorized bandwidth channels" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/6/i", some 16⟩, rules := [{ kind := .prohibition, who := "CARS mobile stations", what := "not deliver video to public or multi-channel distribution", scope := "1990-2110 MHz band", refs := [⟨UsLaw.Cfr.T47.«s74.604», "", none⟩, ⟨UsLaw.Cfr.T47.«s101.803», "b", some 1⟩], quote := "Use of this spectrum for direct delivery" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/6/ii", some 17⟩, rules := [{ kind := .effect, who := "relocated CARS licensee", what := "operate on 2025-2110 MHz channeling plan", when := "relocated under § 78.40", refs := [⟨UsLaw.Cfr.T47.«s74.604», "", none⟩, ⟨UsLaw.Cfr.T47.«s78.40», "", none⟩], quote := "operations will be in the band 2025-2110" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "a/7", some 18⟩, rules := [{ kind := .prohibition, who := "CARS mobile stations", what := "not deliver video to public or multi-channel distribution", scope := "6875-7125 MHz band", refs := [⟨UsLaw.Cfr.T47.«s74.604», "", none⟩, ⟨UsLaw.Cfr.T47.«s101.803», "b", some 1⟩], quote := "Use of this spectrum for direct delivery" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "b", some 19⟩, rules := [{ kind := .permission, who := "Television Auxiliary Broadcast Service stations", what := "be assigned channels in 12.70-13.20 GHz band", cond := ["no harmful interference to authorized fixed CARS"], quote := "may be assigned channels in the band" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "c", some 20⟩, rules := [{ kind := .duty, who := "applicant for CARS station", what := "specify requested channels by designations under paragraph (a)", refs := [⟨UsLaw.Cfr.T47.«s78.18», "a", some 0⟩], quote := "shall be specific with regard to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "d", some 21⟩, rules := [{ kind := .purpose, who := "CARS Fixed station applicants", what := "encouraged to use alternate A and B channels", amt := "25 MHz", quote := "applicants are encouraged to use alternate" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "e", some 22⟩, rules := [{ kind := .effect, who := "CARS stations using vestigial sideband AM", what := "normally assigned Groups C, D, E, F channels", refs := [⟨UsLaw.Cfr.T47.«s78.18», "a/4/ii", some 6⟩], quote := "normally will be assigned a station" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "f", some 23⟩, rules := [{ kind := .effect, who := "CARS station using vestigial sideband AM", what := "visual carrier frequency 1.25 MHz above lower edge", refs := [⟨UsLaw.Cfr.T47.«s78.18», "a/4/ii", some 6⟩], quote := "assigned visual carrier frequency for each channel" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "g", some 24⟩, rules := [{ kind := .effect, who := "CARS stations using double sideband AM", what := "normally assigned Group K channels", amt := "12.5 MHz", quote := "Group K channels normally will be assigned" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "h", some 25⟩, rules := [{ kind := .effect, who := "CARS station using double sideband AM", what := "assigned carrier frequency 6.25 MHz above lower boundary", amt := "6.25 MHz", quote := "assigned carrier frequency for each channel listed" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "i", some 26⟩, rules := [{ kind := .duty, who := "all stations", what := "employ no more than 12.5 MHz authorized bandwidth", exc := ["CARS pickup station", "path exceeds 16.1 km", "authorized before July 26, 1973", "good cause shown"], amt := "12.5 MHz", refs := [⟨UsLaw.Cfr.T47.«s78.18», "i/1", some 27⟩, ⟨UsLaw.Cfr.T47.«s78.18», "i/2", some 28⟩, ⟨UsLaw.Cfr.T47.«s78.18», "i/3", some 29⟩, ⟨UsLaw.Cfr.T47.«s78.18», "i/4", some 30⟩], quote := "shall employ no more than a 12.5" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "i/1", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "i/2", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "i/3", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "i/4", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "j", some 31⟩, rules := [{ kind := .effect, who := "conflicting station applications", what := "priority based on filing date of completed application", quote := "priority will be based on the filing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "k", some 32⟩, rules := [{ kind := .duty, who := "applicants for Group K channels", what := "apply for adjacent channels minimizing Group A overlap", exc := ["adequate showing justifies different arrangement"], quote := "Applicants for Group K channels shall apply" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "l", some 33⟩, rules := [{ kind := .effect, who := "13.15-13.20 GHz band", what := "reserved for TV pickup and CARS pickup within 50km", refs := [⟨UsLaw.Cfr.T47.«s76.51», "", none⟩], quote := "band 13.15-13.20 GHz is reserved for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.18», "m", some 34⟩, rules := [{ kind := .power, who := "Commission", what := "authorize CARS station use of 13.20-13.25 GHz", cond := ["applicant exhausted available 12.70-13.20 GHz spectrum"], scope := "13.20 to 13.25 GHz band", quote := "CARS stations may be authorized for use" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s78_19 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "a", some 0⟩, rules := [{ kind := .duty, who := "CARS station applicants", what := "endeavor to select frequency least likely to cause interference", quote := "shall endeavor to select an assignable frequency" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "b", some 1⟩, rules := [{ kind := .duty, who := "CARS station applicants", what := "use all known techniques to prevent interference", quote := "shall take full advantage of all known techniques" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "c/1", some 3⟩, rules := [{ kind := .duty, who := "CARS applicant", what := "notify Director NRAO in writing and note date in application", cond := ["constructing or modifying station within specified area"], exc := ["CARS pickup station"], refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/1", some 3⟩], quote := "simultaneously notify the Director, National Radio Astronomy" },
+        { kind := .procedure, who := "FCC", what := "allow 20 days for comments or objections", when := "after receipt of application", refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/1", some 3⟩], quote := "will allow a period of 20 days" },
+        { kind := .power, who := "FCC", what := "consider problem and take appropriate action", cond := ["timely objection received from NRAO"], refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/1", some 3⟩], quote := "will consider all aspects of the problem" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "c/2", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "notify Arecibo Observatory Interference Office of proposal", cond := ["new or modified station on specified Puerto Rico islands"], refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/2", some 4⟩], quote := "shall notify the Interference Office, Arecibo Observatory" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "c/2/i", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "notify Arecibo Observatory with specified technical parameters", when := "prior to or simultaneously with FCC filing", refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/2/i", some 5⟩], quote := "notification to the Interference Office, Arecibo Observatory" },
+        { kind := .duty, who := "applicant", what := "indicate in application date notification was made to Observatory", refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/2/i", some 5⟩], quote := "shall indicate in its application to the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "c/2/ii", some 6⟩, rules := [{ kind := .procedure, who := "FCC", what := "allow Arecibo Observatory 20 days for comments", when := "after receipt of applications", refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/2/ii", some 6⟩], quote := "will allow the Arecibo Observatory a period" },
+        { kind := .duty, who := "applicant", what := "make reasonable efforts to resolve interference problem", refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/2/ii", some 6⟩], quote := "will be required to make reasonable efforts" },
+        { kind := .power, who := "FCC", what := "grant application", cond := ["applicant made reasonable efforts to protect Observatory"], refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/2/ii", some 6⟩], quote := "its application may be granted" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "c/2/iii", some 7⟩, rules := [{ kind := .exemption, who := "operations transmitting on frequencies above 15 GHz", what := "exempt from paragraph c/2 requirements", refs := [⟨UsLaw.Cfr.T47.«s78.19», "c/2", some 4⟩], quote := "do not apply to operations that transmit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "d/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "d/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "d/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "d/1/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "d/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "d/3", some 15⟩, rules := [{ kind := .procedure, who := "FCC", what := "not screen applications for advance consultation", refs := [⟨UsLaw.Cfr.T47.«s78.19», "d", some 8⟩], quote := "will not screen applications to determine whether" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/1", some 17⟩, rules := [{ kind := .power, who := "FCC", what := "examine applications or add monitoring station protection clause", refs := [⟨UsLaw.Cfr.T47.«s78.19», "e/1", some 17⟩], quote := "may be examined to determine extent of possible" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/3/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/3/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/3/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/3/iv", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/4", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "e/5", some 25⟩, rules := [{ kind := .procedure, who := "FCC", what := "not screen applications for advance consultation", refs := [⟨UsLaw.Cfr.T47.«s78.19», "e", some 16⟩], quote := "will not screen applications to determine whether" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/1", some 27⟩, rules := [{ kind := .prohibition, who := "FCC", what := "accept application to operate in 17.7-19.7 GHz band", cond := ["proposed station within 50 km of Denver or DC"], refs := [⟨UsLaw.Cfr.T47.«s78.19», "f/1", some 27⟩], quote := "No application seeking authority to operate in the 17.7-19.7" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2", some 28⟩, rules := [{ kind := .duty, who := "FCC", what := "coordinate application with Federal Government before issuing authorization", cond := ["application for specified bands in designated areas"], refs := [⟨UsLaw.Cfr.T47.«s78.19», "f/2/i", some 29⟩, ⟨UsLaw.Cfr.T47.«s78.19», "f/2/ii", some 33⟩, ⟨UsLaw.Cfr.T47.«s78.19», "f/2/iii", some 36⟩, ⟨UsLaw.Cfr.T47.«s78.19», "f/2/iv", some 39⟩], quote := "must be coordinated with the Federal Government" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/i", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/i/A", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/i/B", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/i/C", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/ii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/ii/A", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/ii/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/iii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/iii/A", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/iii/B", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.19», "f/2/iv", some 39⟩, rules := [] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s78_20 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.20», "a", some 0⟩, rules := [{ kind := .procedure, who := "Media Bureau", what := "date, examine, accept complete applications, and assign file number", refs := [⟨UsLaw.Cfr.T47.«s78.20», "a", some 0⟩], quote := "accepted for filing and are given a file" },
+        { kind := .duty, who := "applicant", what := "supply missing information", cond := ["application has minor defects as to completeness"], refs := [⟨UsLaw.Cfr.T47.«s78.20», "a", some 0⟩], quote := "applicant will be required to supply the missing" },
+        { kind := .procedure, who := "Media Bureau", what := "return application to applicant", cond := ["application not substantially complete"], refs := [⟨UsLaw.Cfr.T47.«s78.20», "a", some 0⟩], quote := "not substantially complete will be returned to the applicant" },
+        { kind := .duty, who := "applicant", what := "file application in accordance with § 0.401(b)", cond := ["application requires fees under part 1 subpart G"], refs := [⟨UsLaw.Cfr.T47.«s0.401», "b", some 13⟩], quote := "must be filed in accordance with § 0.401(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.20», "b", some 1⟩, rules := [{ kind := .procedure, who := "FCC", what := "consider defective and dismiss applications not in accordance with rules", exc := ["accompanied by appropriate request for waiver"], refs := [⟨UsLaw.Cfr.T47.«s78.20», "b", some 1⟩], quote := "will be considered defective and will not be accepted" },
+        { kind := .duty, who := "applicant", what := "show nature of waiver and set forth supporting reasons", cond := ["filing request for waiver"], refs := [⟨UsLaw.Cfr.T47.«s78.20», "b", some 1⟩], quote := "Requests for waiver shall show the nature" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.20», "c", some 2⟩, rules := [{ kind := .duty, who := "FCC", what := "give public notice of accepted applications and major amendments", refs := [⟨UsLaw.Cfr.T47.«s78.20», "c", some 2⟩], quote := "Commission will give public notice of all applications" },
+        { kind := .prohibition, who := "FCC", what := "act on application", when := "less than 30 days from public notice date", refs := [⟨UsLaw.Cfr.T47.«s78.20», "c", some 2⟩], quote := "No application shall be acted on less than thirty (30) days" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s78_21 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.21», "a", some 0⟩, rules := [{ kind := .right, who := "applicant", what := "have application dismissed without prejudice as matter of right", when := "prior to adoption date of final action", refs := [⟨UsLaw.Cfr.T47.«s78.21», "a", some 0⟩], quote := "dismissed without prejudice as a matter of right" },
+        { kind := .effect, who := "applicant request for return of application", what := "regarded as request for dismissal", refs := [⟨UsLaw.Cfr.T47.«s78.21», "a", some 0⟩], quote := "regarded as a request for dismissal" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.21», "b", some 1⟩, rules := [{ kind := .effect, who := "failure to prosecute or respond to correspondence", what := "cause for dismissal without prejudice prior to final action adoption", refs := [⟨UsLaw.Cfr.T47.«s78.21», "b", some 1⟩], quote := "will be cause for dismissal" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s78_22 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.22», "a", some 0⟩, rules := [{ kind := .right, who := "party in interest", what := "file petition to deny application", when := "no later than 30 days after public notice", refs := [⟨UsLaw.Cfr.T47.«s78.22», "a", some 0⟩], quote := "may file a petition to deny any application" },
+        { kind := .duty, who := "petitioner", what := "support factual allegations by affidavit of personal knowledge", refs := [⟨UsLaw.Cfr.T47.«s78.22», "a", some 0⟩], quote := "supported by affidavit of a person or persons" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.22», "b", some 1⟩, rules := [{ kind := .permission, who := "applicant", what := "file opposition to petition to deny", refs := [⟨UsLaw.Cfr.T47.«s1.45», "", none⟩], quote := "applicant may file an opposition to any petition" },
+        { kind := .permission, who := "petitioner", what := "file reply to opposition", refs := [⟨UsLaw.Cfr.T47.«s1.45», "", none⟩], quote := "petitioner may file a reply to such opposition" },
+        { kind := .duty, who := "applicant or petitioner", what := "support factual allegations or denials by affidavit", refs := [⟨UsLaw.Cfr.T47.«s78.22», "b", some 1⟩], quote := "supported by affidavit of a person or persons" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.22», "c", some 2⟩, rules := [{ kind := .right, who := "any person", what := "file informal objections before Commission action", refs := [⟨UsLaw.Cfr.T47.«s78.22», "c", some 2⟩], quote := "any person may file informal objections to the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s78_23 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.23», "a", some 0⟩, rules := [{ kind := .permission, who := "CARS licensee", what := "conduct equipment tests without further authority during construction", refs := [⟨UsLaw.Cfr.T47.«s78.23», "a", some 0⟩], quote := "may, without further authority from the Commission, conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.23», "b", some 1⟩, rules := [{ kind := .power, who := "FCC", what := "cancel, suspend, or change date for equipment tests", refs := [⟨UsLaw.Cfr.T47.«s78.23», "b", some 1⟩], quote := "may notify the licensee to conduct no tests" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.23», "c", some 2⟩, rules := [{ kind := .duty, who := "licensee", what := "conduct authorized equipment tests only as necessary part of construction", refs := [⟨UsLaw.Cfr.T47.«s78.23», "c", some 2⟩], quote := "shall be conducted only as a necessary part" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s78_27 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.27», "a", some 0⟩, rules := [{ kind := .duty, who := "FCC", what := "condition authorizations on compliance with Part 76, 21, or 74", quote := "shall contain the condition that cable television systems" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.27», "b", some 1⟩, rules := [{ kind := .duty, who := "CARS stations", what := "commence operation within one year of license grant", refs := [⟨UsLaw.Cfr.T47.«s78.27», "b", some 1⟩], quote := "required to commence operation within one year" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.27», "b/1", some 2⟩, rules := [{ kind := .duty, who := "CARS licensee", what := "notify Commission in writing when station commences operation", when := "on or before last day of one-year period", refs := [⟨UsLaw.Cfr.T47.«s78.27», "b/1", some 2⟩], quote := "shall notify the Commission in writing when the" },
+        { kind := .penalty, who := "CARS station license", what := "automatic forfeiture", cond := ["notification not submitted within one year"], refs := [⟨UsLaw.Cfr.T47.«s78.27», "b/1", some 2⟩], quote := "station license shall be automatically forfeited" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.27», "b/2", some 3⟩, rules := [{ kind := .duty, who := "CARS licensee", what := "request extension of time 30 days before year expires", cond := ["needing additional time to construct and commence operation"], refs := [⟨UsLaw.Cfr.T47.«s78.27», "b/2", some 3⟩], quote := "shall request an extension of time 30 days" },
+        { kind := .power, who := "FCC", what := "grant exception to 30-day advance filing requirement", cond := ["unanticipated delays occur"], refs := [⟨UsLaw.Cfr.T47.«s78.27», "b/2", some 3⟩], quote := "Exceptions to the 30-day advance filing requirement" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s78_29 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.29», "", none⟩, rules := [{ kind := .procedure, who := "FCC", what := "issue CARS licenses for period not exceeding 5 years", amt := "5 years", refs := [⟨UsLaw.Cfr.T47.«s78.29», "", none⟩], quote := "will be issued for a period not to" },
+        { kind := .effect, who := "license granted subsequent to last renewal date", what := "issued only for unexpired period of current license term", refs := [⟨UsLaw.Cfr.T47.«s78.29», "", none⟩], quote := "issued only for the unexpired period of the" },
+        { kind := .power, who := "FCC", what := "vary renewal date or grant licenses for shorter period", cond := ["public interest, convenience, and necessity served"], refs := [⟨UsLaw.Cfr.T47.«s78.29», "", none⟩], quote := "license renewal date applicable to CARS stations may" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_3 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.3», "", none⟩, rules := [{ kind := .other, who := "Commission rules", what := "CARS pertinent provisions included in listed parts of CFR chapter", quote := "Other pertinent provisions of the Commission's" }] }],
+    worded := [none] }
+
+noncomputable def c_s78_30 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s78.30»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s78.30», "a", some 0⟩, rules := [{ kind := .penalty, who := "CARS license", what := "automatic forfeiture in whole or in part", cond := ["voluntary facility removal renders station non-operational for 30+ days"], refs := [⟨UsLaw.Cfr.T47.«s78.30», "a", some 0⟩], quote := "will be automatically forfeited in whole or in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s78.30», "b", some 1⟩, rules := [{ kind := .duty, who := "licensee", what := "cancel license", cond := ["station discontinues operation permanently"], refs := [⟨UsLaw.Cfr.T47.«s78.30», "b", some 1⟩], quote := "licensee must cancel the license" },
+        { kind := .definition, who := "permanently discontinued", what := "not operating for one year or more", refs := [⟨UsLaw.Cfr.T47.«s78.30», "b", some 1⟩], quote := "considered to have been permanently discontinued" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def all : List Coverage := [c_s76_53, c_s76_54, c_s76_55, c_s76_56, c_s76_57, c_s76_59, c_s76_6, c_s76_60, c_s76_601, c_s76_602, c_s76_605, c_s76_606, c_s76_607, c_s76_609, c_s76_61, c_s76_610, c_s76_611, c_s76_612, c_s76_613, c_s76_614, c_s76_616, c_s76_617, c_s76_62, c_s76_630, c_s76_64, c_s76_640, c_s76_65, c_s76_66, c_s76_7, c_s76_70, c_s76_701, c_s76_702, c_s76_71, c_s76_73, c_s76_75, c_s76_77, c_s76_79, c_s76_8, c_s76_800, c_s76_801, c_s76_802, c_s76_804, c_s76_805, c_s76_806, c_s76_9, c_s76_901, c_s76_905, c_s76_906, c_s76_907, c_s76_910, c_s76_911, c_s76_912, c_s76_913, c_s76_914, c_s76_916, c_s76_917, c_s76_92, c_s76_920, c_s76_921, c_s76_922, c_s76_923, c_s76_924, c_s76_925, c_s76_93, c_s76_930, c_s76_933, c_s76_934, c_s76_935, c_s76_936, c_s76_937, c_s76_938, c_s76_939, c_s76_94, c_s76_940, c_s76_941, c_s76_942, c_s76_943, c_s76_944, c_s76_945, c_s76_946, c_s76_95, c_s76_952, c_s76_962, c_s76_970, c_s76_971, c_s76_975, c_s76_977, c_s76_980, c_s76_981, c_s76_983, c_s76_984, c_s76_985, c_s76_990, c_s78_1, c_s78_101, c_s78_103, c_s78_104, c_s78_105, c_s78_106, c_s78_107, c_s78_108, c_s78_109, c_s78_11, c_s78_111, c_s78_113, c_s78_115, c_s78_13, c_s78_15, c_s78_16, c_s78_17, c_s78_18, c_s78_19, c_s78_20, c_s78_21, c_s78_22, c_s78_23, c_s78_27, c_s78_29, c_s78_3, c_s78_30]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s79_1, c_s79_100, c_s79_102, c_s79_103, c_s79_104, c_s79_105, c_s79_106, c_s79_107, c_s79_108, c_s79_109, c_s79_110].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s79_2, c_s79_3, c_s79_4, c_s80_100, c_s80_101, c_s80_102, c_s80_103, c_s80_104, c_s80_105, c_s80_106, c_s80_107, c_s80_109, c_s80_111, c_s80_114, c_s80_115, c_s80_116, c_s80_121, c_s80_122, c_s80_123, c_s80_13, c_s80_131, c_s80_133, c_s80_141, c_s80_142, c_s80_143, c_s80_147, c_s80_148, c_s80_15, c_s80_151, c_s80_153, c_s80_155, c_s80_156, c_s80_157, c_s80_159, c_s80_161, c_s80_163, c_s80_165, c_s80_167, c_s80_169, c_s80_17, c_s80_175, c_s80_177].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s80_179, c_s80_203, c_s80_205, c_s80_207, c_s80_209, c_s80_21, c_s80_211, c_s80_213, c_s80_215, c_s80_217, c_s80_219, c_s80_221, c_s80_223, c_s80_225, c_s80_25, c_s80_37, c_s80_39, c_s80_41, c_s80_43, c_s80_47, c_s80_49, c_s80_5, c_s80_51, c_s80_53, c_s80_54, c_s80_55, c_s80_57, c_s80_59].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s80_60, c_s80_61, c_s80_63, c_s80_67, c_s80_68, c_s80_69, c_s80_7, c_s80_70, c_s80_71, c_s80_72, c_s80_74, c_s80_76, c_s80_79, c_s80_80, c_s80_81, c_s80_86, c_s80_87, c_s80_88, c_s80_89, c_s80_90, c_s80_91, c_s80_92, c_s80_93, c_s80_94, c_s80_95, c_s80_96, c_s80_97, c_s80_98, c_s80_99, c_s80_1001, c_s80_1003, c_s80_1005, c_s80_1007, c_s80_1009, c_s80_1011, c_s80_1013, c_s80_1015, c_s80_1017, c_s80_1019].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s76_53, c_s76_54, c_s76_55, c_s76_56, c_s76_57, c_s76_59, c_s76_6, c_s76_60, c_s76_601, c_s76_602, c_s76_605, c_s76_606, c_s76_607, c_s76_609, c_s76_61, c_s76_610, c_s76_611, c_s76_612, c_s76_613, c_s76_614, c_s76_616, c_s76_617, c_s76_62, c_s76_630, c_s76_64].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s76_640, c_s76_65, c_s76_66, c_s76_7, c_s76_70, c_s76_701, c_s76_702, c_s76_71, c_s76_73, c_s76_75, c_s76_77, c_s76_79, c_s76_8, c_s76_800, c_s76_801, c_s76_802, c_s76_804, c_s76_805, c_s76_806, c_s76_9, c_s76_901, c_s76_905, c_s76_906].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s76_907, c_s76_910, c_s76_911, c_s76_912, c_s76_913, c_s76_914, c_s76_916, c_s76_917, c_s76_92, c_s76_920, c_s76_921, c_s76_922, c_s76_923, c_s76_924, c_s76_925, c_s76_93, c_s76_930, c_s76_933, c_s76_934, c_s76_935, c_s76_936, c_s76_937, c_s76_938, c_s76_939, c_s76_94, c_s76_940, c_s76_941, c_s76_942, c_s76_943, c_s76_944, c_s76_945, c_s76_946, c_s76_95, c_s76_952, c_s76_962, c_s76_970, c_s76_971, c_s76_975, c_s76_977, c_s76_980].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s76_981, c_s76_983, c_s76_984, c_s76_985, c_s76_990, c_s78_1, c_s78_101, c_s78_103, c_s78_104, c_s78_105, c_s78_106, c_s78_107, c_s78_108, c_s78_109, c_s78_11, c_s78_111, c_s78_113, c_s78_115, c_s78_13, c_s78_15, c_s78_16, c_s78_17, c_s78_18, c_s78_19, c_s78_20, c_s78_21, c_s78_22, c_s78_23, c_s78_27, c_s78_29, c_s78_3, c_s78_30].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T47.N11

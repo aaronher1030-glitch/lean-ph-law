@@ -1,390 +1,14 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T37.S0
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
 import UsLaw.Usc.T5.S3
-import UsLaw.Usc.T50.S0
+import UsLaw.Usc.T50.S4
 
 namespace UsLaw.Rules.Usc.T5.N4
 open UsLaw
-
-noncomputable def c_s5405 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5405»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5405», "", none⟩, rules := [{ kind := .duty, who := "Office", what := "issue regulations necessary for administration of chapter and Fund", refs := [⟨UsLaw.Usc.T5.«s5405», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s5405», "2", some 1⟩, ⟨UsLaw.Usc.T5.«s5405», "3", some 2⟩, ⟨UsLaw.Usc.T5.«s5405», "4", some 3⟩, ⟨UsLaw.Usc.T5.«s5405», "5", some 4⟩, ⟨UsLaw.Usc.T5.«s5405», "6", some 5⟩], quote := "Office shall issue such regulations" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5405», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5405», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5405», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5405», "4", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5405», "5", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5405», "6", some 5⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s5406 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5406»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate adherence to merit principles in plan", refs := [⟨UsLaw.Usc.T5.«s2301», "", none⟩], quote := "adherence to merit principles set" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate fair, credible, transparent appraisal system in plan", quote := "fair, credible, and transparent employee" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate link between pay, appraisal system, and strategic plan", quote := "link between the pay-for-performance system" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1/D", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate means ensuring employee involvement in system design", quote := "means for ensuring employee involvement" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1/E", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate adequate training and retraining in plan", quote := "adequate training and retraining for" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1/F", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate ongoing performance feedback process and review timetables", quote := "process for ensuring ongoing performance" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1/G", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate effective safeguards ensuring fair and equitable management", quote := "effective safeguards to ensure that" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/1/H", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "incorporate means ensuring adequate agency resource allocation", quote := "means for ensuring that adequate" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/2", some 10⟩, rules := [{ kind := .right, who := "agency", what := "receive allocation of funding from Office upon plan approval", quote := "receive an allocation of funding" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/3", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "make payments to individual employees under approved plan", quote := "make payments to individual employees" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "a/4", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "provide specified information to Office regarding payments and funds", quote := "provide such information to the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "b", some 13⟩, rules := [{ kind := .duty, who := "Office", what := "review and approve agency plan before agency is eligible", quote := "Office, in consultation with the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5406», "c", some 14⟩, rules := [{ kind := .duty, who := "Chief Human Capital Officers Council", what := "evaluate performance management systems in annual report to Congress", quote := "Chief Human Capital Officers Council" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s5407 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5407»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5407», "", none⟩, rules := [{ kind := .effect, who := "payment under this section", what := "treated as basic pay for specified retirement, insurance, designated purposes", quote := "part of the employee’s basic" }] }],
-    worded := [none] }
-
-noncomputable def c_s5408 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5408»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5408», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize $500,000,000 for fiscal year 2004 and sums necessary subsequently", when := "fiscal year 2004", amt := "$500,000,000", quote := "authorized to be appropriated $500,000,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s5501 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5501»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5501», "", none⟩, rules := [{ kind := .duty, who := "United States", what := "cover lapsed salaries and unused appropriations into Treasury", quote := "shall be covered into the" },
-        { kind := .penalty, who := "individual", what := "be removed from service for violating section", quote := "shall be removed from the" }] }],
-    worded := [none] }
-
-noncomputable def c_s5502 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5502»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5502», "a", some 0⟩, rules := [{ kind := .prohibition, who := "United States", what := "pay unauthorized civil or uniformed officer unless office later sanctioned", exc := ["office is later sanctioned by law"], quote := "Payment for services may not" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5502», "b", some 1⟩, rules := [{ kind := .prohibition, who := "United States", what := "use public money for individual employed by retired official", exc := ["otherwise provided by statute"], quote := "public money and appropriations may" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5503 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5503»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5503», "a", some 0⟩, rules := [{ kind := .prohibition, who := "United States", what := "pay recess appointee to vacancy existing during Senate session until confirmed", exc := ["a/1", "a/2", "a/3"], quote := "Payment for services may not" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5503», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "recess appointee", what := "subsection (a) prohibition does not apply", cond := ["vacancy arose within 30 days before session end"], when := "within 30 days before session end", quote := "vacancy arose within 30 days" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5503», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "recess appointee", what := "subsection (a) prohibition does not apply", cond := ["non-recess nomination pending before Senate at session end"], when := "at end of session", quote := "nomination for the office, other" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5503», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "recess appointee", what := "subsection (a) prohibition does not apply", cond := ["nomination rejected within 30 days and different individual appointed"], when := "within 30 days before session end", quote := "nomination for the office was" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5503», "b", some 4⟩, rules := [{ kind := .duty, who := "President", what := "submit nomination to Senate within 40 days after session begins", when := "not later than 40 days", refs := [⟨UsLaw.Usc.T5.«s5503», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s5503», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s5503», "a/3", some 3⟩], quote := "shall be submitted to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s5504 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5504»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "a", some 0⟩, rules := [{ kind := .effect, who := "pay period", what := "covers two administrative workweeks", quote := "pay period for an employee" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "b", some 1⟩, rules := [{ kind := .effect, who := "conversion rate", what := "rate computed to nearest cent counting one-half over whole", quote := "Rates are computed to the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "b/1", some 2⟩, rules := [{ kind := .effect, who := "hourly rate", what := "equals annual rate divided by 2,087", quote := "divide the annual rate by" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "b/2", some 3⟩, rules := [{ kind := .effect, who := "daily rate", what := "equals hourly rate multiplied by daily required hours", quote := "multiply the hourly rate by" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "b/3", some 4⟩, rules := [{ kind := .effect, who := "weekly or biweekly rate", what := "equals hourly rate multiplied by 40 or 80", quote := "multiply the hourly rate by" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c/1/A", some 7⟩, rules := [{ kind := .definition, who := "employee", what := "employee in or under an Executive agency", quote := "employee in or under an" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c/1/B", some 8⟩, rules := [{ kind := .definition, who := "employee", what := "employee under Architect of Capitol, Botanic Garden, Library of Congress", quote := "employee in or under the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c/1/C", some 9⟩, rules := [{ kind := .definition, who := "employee", what := "individual employed by District of Columbia government", quote := "individual employed by the government" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c/2/A", some 11⟩, rules := [{ kind := .definition, who := "employee", what := "excludes Panama Canal Commission employee on Isthmus of Panama", quote := "employee on the Isthmus of" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c/2/B", some 12⟩, rules := [{ kind := .definition, who := "employee", what := "excludes individual excluded under cited ref except specific clauses", quote := "excluded from the definition of" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "c/3", some 13⟩, rules := [{ kind := .effect, who := "excluded individual", what := "deemed employee for section if agency elects under regulations", refs := [⟨UsLaw.Usc.T5.«s5504», "d/2", some 16⟩], quote := "shall be deemed to be" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "d/1", some 15⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "prescribe regulations for administration of section with Presidential approval", quote := "Office of Personnel Management may" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5504», "d/2", some 16⟩, rules := [{ kind := .duty, who := "Office of Personnel Management", what := "provide guidelines by regulation for agency head exemptions", refs := [⟨UsLaw.Usc.T5.«s5504», "c/3", some 13⟩], quote := "Office of Personnel Management shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16] }
-
-noncomputable def c_s5505 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5505»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5505», "", none⟩, rules := [{ kind := .effect, who := "pay period", what := "covers one calendar month for monthly or annual pay", quote := "pay period for an individual" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5505», "1", some 0⟩, rules := [{ kind := .effect, who := "month pay", what := "equals one-twelfth of year pay", quote := "month’s pay is one-twelfth" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5505», "2", some 1⟩, rules := [{ kind := .effect, who := "day pay", what := "equals one-thirtieth of month pay", quote := "day’s pay is one-thirtieth" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5505», "3", some 2⟩, rules := [{ kind := .effect, who := "31st day", what := "ignored in computing pay except for unauthorized absence", quote := "31st day of a calendar" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5505», "4", some 3⟩, rules := [{ kind := .effect, who := "pay deduction", what := "one day pay deducted per elapsed day before entering service", quote := "one day’s pay is deducted" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s5506 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5506»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5506», "", none⟩, rules := [{ kind := .effect, who := "extra pay", what := "computed based on standard or daylight saving time locally observed", quote := "extra pay is computed on" }] }],
-    worded := [none] }
-
-noncomputable def c_s5507 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5507»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5507», "", none⟩, rules := [{ kind := .prohibition, who := "United States", what := "pay officer required to file affidavit until filed", quote := "may not be paid until" }] }],
-    worded := [none] }
-
-noncomputable def c_s5508 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5508»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5508», "", none⟩, rules := [{ kind := .effect, who := "officer entitled to leave", what := "not entitled to pay solely because of officer status", quote := "not entitled to the pay" }] }],
-    worded := [none] }
-
-noncomputable def c_s5509 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5509»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5509», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize sums necessary to carry out title", quote := "authorized to be appropriated sums" }] }],
-    worded := [none] }
-
-noncomputable def c_s5511 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5511»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5511», "a", some 0⟩, rules := [{ kind := .prohibition, who := "United States", what := "withhold or confiscate earned pay of employee removed for cause", exc := ["b"], quote := "may not be withheld or" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5511», "b", some 1⟩, rules := [{ kind := .duty, who := "United States", what := "apply accruing pay of indebted removed employee to United States debt", quote := "pay accruing to the employee" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5512 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5512»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5512», "a", some 0⟩, rules := [{ kind := .duty, who := "United States", what := "withhold pay of individual in arrears until fully paid", quote := "pay of an individual in" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5512», "b", some 1⟩, rules := [{ kind := .duty, who := "employing agency", what := "report balance due immediately to Attorney General on request", quote := "shall report immediately to the" },
-        { kind := .duty, who := "Attorney General", what := "order suit commenced against individual within 60 days of report", when := "within 60 days", quote := "within 60 days, shall order" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5513 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5513»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5513», "", none⟩, rules := [{ kind := .duty, who := "Executive agency", what := "withhold payee's pay in whole or part until full reimbursement", quote := "pay of the payee shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s5514 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5514»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/1", some 1⟩, rules := [{ kind := .permission, who := "head of agency", what := "collect debt in installments by pay deduction up to 15%", amt := "<= 15 percent", quote := "amount of indebtedness may be" },
-        { kind := .duty, who := "Federal agencies", what := "participate at least annually in computer match of delinquent debt records", when := "at least annually", quote := "participate in a computer match" },
-        { kind := .duty, who := "Secretary of the Treasury", what := "establish and maintain interagency consortium for centralized salary offset matching", quote := "Secretary of the Treasury shall" },
-        { kind := .power, who := "agencies performing matching", what := "charge fee covering full cost of centralized matching services", quote := "authorized to charge a fee" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/2", some 2⟩, rules := [{ kind := .duty, who := "head of agency", what := "provide individual 30-day notice and hearing opportunity before collection", exc := ["a/3"], refs := [⟨UsLaw.Usc.T5.«s5514», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T5.«s5514», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T5.«s5514», "a/2/C", some 5⟩, ⟨UsLaw.Usc.T5.«s5514», "a/2/D", some 6⟩], quote := "head of the agency holding" },
-        { kind := .effect, who := "petition for hearing", what := "stays commencement of collection proceedings if timely filed", when := "on or before fifteenth day", quote := "timely filing of a petition" },
-        { kind := .duty, who := "hearing official", what := "issue final decision at earliest practicable date within sixty days", when := "not later than sixty days", quote := "hearing official shall issue a" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "head of agency", what := "provide 30 days written notice of debt and rights", when := "minimum of thirty days", quote := "minimum of thirty days written" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/2/B", some 4⟩, rules := [{ kind := .right, who := "indebted individual", what := "inspect and copy Government records relating to debt", quote := "opportunity to inspect and copy" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/2/C", some 5⟩, rules := [{ kind := .right, who := "indebted individual", what := "opportunity to enter written repayment agreement with agency", quote := "opportunity to enter into a" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/2/D", some 6⟩, rules := [{ kind := .right, who := "indebted individual", what := "hearing on debt existence, debt amount, or repayment schedule", quote := "opportunity for a hearing on" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/3", some 7⟩, rules := [{ kind := .exemption, who := "head of agency", what := "paragraph (2) requirements inapplicable to routine intra-agency adjustments", cond := ["adjustment <= $50 or within four pay periods"], amt := "<= $50", refs := [⟨UsLaw.Usc.T5.«s5514», "a/2", some 2⟩], quote := "Paragraph (2) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/4", some 8⟩, rules := [{ kind := .procedure, who := "agency", what := "collect amount under standards under title 31 or other statutory authority", refs := [⟨UsLaw.Usc.T31.«s3711», "", none⟩, ⟨UsLaw.Usc.T31.«s3716», "", none⟩, ⟨UsLaw.Usc.T31.«s3717», "", none⟩, ⟨UsLaw.Usc.T31.«s3718», "", none⟩], quote := "shall be in accordance with" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/5", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/5/A", some 10⟩, rules := [{ kind := .definition, who := "disposable pay", what := "individual pay remaining after legally required withholdings", quote := "disposable pay” means that part" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "a/5/B", some 11⟩, rules := [{ kind := .definition, who := "agency", what := "includes executive, legislative, judicial entities, Postal Service, and government corporations", quote := "agency” includes executive departments and" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "b/1", some 13⟩, rules := [{ kind := .duty, who := "head of each agency", what := "prescribe regulations subject to Presidential approval", quote := "head of each agency shall" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "b/2", some 14⟩, rules := [{ kind := .effect, who := "subsection (a)(2) regulation", what := "not considered Government-wide rule or regulation", refs := [⟨UsLaw.Usc.T5.«s5514», "a/2", some 2⟩], quote := "no regulation prescribed to carry" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "c", some 15⟩, rules := [{ kind := .effect, who := "this section", what := "does not modify forfeiture statutes or amend specified military provisions", refs := [⟨UsLaw.Usc.T37.«s1007», "b", some 1⟩, ⟨UsLaw.Usc.T37.«s1007», "c", some 2⟩], quote := "does not modify existing statutes" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "d", some 16⟩, rules := [{ kind := .effect, who := "tax levy", what := "Internal Revenue Code levy takes precedence over section deductions", quote := "levy pursuant to the Internal" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5514», "e", some 17⟩, rules := [{ kind := .effect, who := "nonappropriated fund instrumentality employee", what := "deemed employee covered by this section", quote := "deemed an employee covered by" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s5515 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5515»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5515», "", none⟩, rules := [{ kind := .duty, who := "United States or District of Columbia", what := "credit jury or witness amounts against employee pay", quote := "credited against pay payable to" }] }],
-    worded := [none] }
-
-noncomputable def c_s5516 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5516»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5516», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "enter into DC tax withholding agreement within 120 days", when := "within 120 days of", quote := "Secretary of the Treasury, under" },
-        { kind := .duty, who := "head of each agency", what := "comply with DC withholding statute for DC resident employees", quote := "head of each agency of" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5516», "b", some 1⟩, rules := [{ kind := .effect, who := "this section", what := "does not consent to discriminatory requirements, penalties, or liabilities", quote := "does not give the consent" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s5517 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5517»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5517», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "enter into state withholding agreement within 120 days", cond := ["State statute satisfies (1) and (2)"], when := "within 120 days of", refs := [⟨UsLaw.Usc.T5.«s5517», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s5517», "a/2", some 2⟩], quote := "Secretary of the Treasury, under" },
-        { kind := .duty, who := "head of each agency", what := "comply with State withholding statute for employees in State", quote := "head of each agency of" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5517», "a/1", some 1⟩, rules := [{ kind := .effect, who := "condition", what := "state statute provides for tax withholding by employers generally", quote := "provides for the collection of" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5517», "a/2", some 2⟩, rules := [{ kind := .effect, who := "condition", what := "state statute imposes duty or grants authority to withhold resident pay", quote := "imposes the duty or grants" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5517», "b", some 3⟩, rules := [{ kind := .effect, who := "this section", what := "does not consent to discriminatory requirements, penalties, or liabilities", quote := "does not give the consent" },
-        { kind := .prohibition, who := "agency of the United States", what := "accept pay from State for withholding State income taxes", quote := "agency of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5517», "c", some 4⟩, rules := [{ kind := .definition, who := "State", what := "State, territory, possession, or commonwealth of United States", quote := "State” means a State, territory" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5517», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5517», "d/1", some 6⟩, rules := [{ kind := .definition, who := "service as a member of the Armed Forces", what := "includes National Guard participation in exercises or performance of duty", refs := [⟨UsLaw.Usc.T5.«s5517», "d", some 5⟩, ⟨UsLaw.Usc.T5.«s5516», "", none⟩, ⟨UsLaw.Usc.T5.«s5520», "", none⟩], quote := "participation in exercises or the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5517», "d/2", some 7⟩, rules := [{ kind := .definition, who := "service as a member of the Armed Forces", what := "includes Ready Reserve drills, training periods, or active training duty", refs := [⟨UsLaw.Usc.T5.«s5517», "d", some 5⟩, ⟨UsLaw.Usc.T5.«s5516», "", none⟩, ⟨UsLaw.Usc.T5.«s5520», "", none⟩], quote := "participation in scheduled drills or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s5518 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5518»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5518», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Defense", what := "enter into agreement with State within 120 days", cond := ["1", "2"], when := "within 120 days of request", refs := [⟨UsLaw.Usc.T5.«s5518», "1", some 0⟩, ⟨UsLaw.Usc.T5.«s5518», "2", some 1⟩], quote := "the Secretary of Defense, under regulations prescribed" },
-        { kind := .duty, who := "disbursing officials", what := "withhold and pay employee contributions to State retirement system", quote := "disbursing officials paying these individuals shall withhold" },
-        { kind := .definition, who := "State", what := "a State, territory, possession, or Commonwealth of Puerto Rico", scope := "/us/usc/t5/s5518", quote := "“State” means a State or territory" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5518», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5518», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s5519 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5519»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5519», "", none⟩, rules := [{ kind := .effect, who := "pay payable to employee", what := "credited with amount received for military service during military leave", refs := [⟨UsLaw.Usc.T5.«s6323», "b", some 4⟩], quote := "shall be credited against the pay payable" }] }],
-    worded := [none] }
-
-noncomputable def c_s5520 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5520»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary of the Treasury", what := "enter into agreement with city or county within 120 days", cond := ["a/1", "a/2"], when := "within 120 days of request", refs := [⟨UsLaw.Usc.T5.«s5520», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s5520», "a/2", some 2⟩], quote := "the Secretary of the Treasury, under regulations" },
-        { kind := .prohibition, who := "Secretary of the Treasury", what := "apply agreement to pay for Armed Forces service", exc := ["described in linked reference"], quote := "The agreement may not apply to pay" },
-        { kind := .prohibition, who := "Secretary of the Treasury", what := "permit withholding for nonresident employee not employed in State", exc := ["employee consents to the withholding"], quote := "agreement may not permit withholding of a" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "b", some 3⟩, rules := [{ kind := .effect, who := "United States consent", what := "not given to discriminatory or penalty-imposing ordinance", quote := "This section does not give the consent" },
-        { kind := .prohibition, who := "agency of the United States", what := "accept pay from city or county for withholding services", quote := "agency of the United States may not accept" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/1", some 5⟩, rules := [{ kind := .definition, who := "city", what := "general local government municipality or town meeting population criteria", amt := "500 or more persons regularly employed", scope := "/us/usc/t5/s5520", refs := [⟨UsLaw.Usc.T5.«s5520», "c/1/A", some 6⟩, ⟨UsLaw.Usc.T5.«s5520», "c/1/B", some 7⟩], quote := "“city” means any unit of general local" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/1/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/1/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/1/B/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/1/B/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/1/B/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/2", some 11⟩, rules := [{ kind := .definition, who := "county", what := "general local government classified as county meeting employment threshold", amt := "500 or more persons regularly employed", scope := "/us/usc/t5/s5520", quote := "“county” means any unit of local general" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/3", some 12⟩, rules := [{ kind := .definition, who := "ordinance", what := "ordinance, order, or resolution adopted under State law having force", scope := "/us/usc/t5/s5520", quote := "“ordinance” means an ordinance, order, resolution" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/4", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/4/A", some 14⟩, rules := [{ kind := .definition, who := "agency", what := "an Executive agency", scope := "/us/usc/t5/s5520", quote := "an Executive agency;" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/4/B", some 15⟩, rules := [{ kind := .definition, who := "agency", what := "the judicial branch", scope := "/us/usc/t5/s5520", quote := "the judicial branch; and" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520», "c/4/C", some 16⟩, rules := [{ kind := .definition, who := "agency", what := "the United States Postal Service", scope := "/us/usc/t5/s5520", quote := "the United States Postal Service." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s5520a : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5520a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/1", some 1⟩, rules := [{ kind := .definition, who := "agency", what := "each agency of Federal Government including listed entities", scope := "/us/usc/t5/s5520a", refs := [⟨UsLaw.Usc.T5.«s5520a», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T5.«s5520a», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T5.«s5520a», "a/1/C", some 4⟩, ⟨UsLaw.Usc.T5.«s5520a», "a/1/D", some 5⟩], quote := "“agency” means each agency of the Federal" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/2", some 6⟩, rules := [{ kind := .definition, who := "employee", what := "employee of an agency including a Member of Congress", scope := "/us/usc/t5/s5520a", refs := [⟨UsLaw.Usc.T5.«s2106», "", none⟩], quote := "“employee” means an employee of an agency" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/3", some 7⟩, rules := [{ kind := .definition, who := "legal process", what := "writ or order in nature of garnishment satisfying criteria", scope := "/us/usc/t5/s5520a", refs := [⟨UsLaw.Usc.T5.«s5520a», "a/3/A", some 8⟩, ⟨UsLaw.Usc.T5.«s5520a», "a/3/B", some 9⟩], quote := "“legal process” means any writ, order, summons" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/3/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/3/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/4", some 10⟩, rules := [{ kind := .definition, who := "pay", what := "basic pay, premium pay, severance, back pay, and other compensation", exc := ["awards for making suggestions"], scope := "/us/usc/t5/s5520a", refs := [⟨UsLaw.Usc.T5.«s5520a», "a/4/A", some 11⟩, ⟨UsLaw.Usc.T5.«s5520a», "a/4/B", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/4/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "a/4/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "b", some 13⟩, rules := [{ kind := .effect, who := "pay from agency to employee", what := "subject to legal process as if agency were private person", quote := "pay from an agency to an employee is" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "c/1", some 15⟩, rules := [{ kind := .procedure, who := "server of legal process", what := "accomplish service by registered or certified mail or personal service", refs := [⟨UsLaw.Usc.T5.«s5520a», "c/1/A", some 16⟩, ⟨UsLaw.Usc.T5.«s5520a», "c/1/B", some 17⟩], quote := "Service of legal process to which an agency" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "c/1/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "c/1/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "c/2", some 18⟩, rules := [{ kind := .duty, who := "server of legal process", what := "accompany legal process with prompt employee identification information", quote := "Such legal process shall be accompanied by sufficient" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "d", some 19⟩, rules := [{ kind := .duty, who := "designated person served", what := "respond within 30 days or longer State law period", when := "within 30 days after effective service", quote := "such person shall respond thereto within thirty days" },
-        { kind := .duty, who := "designated person served", what := "send written notice and copy of process to affected employee", when := "not later than 15 days after service", quote := "shall, as soon as possible but not later" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "e", some 20⟩, rules := [{ kind := .exemption, who := "employee responding to interrogatories", what := "exempt from disciplinary action, civil or criminal liability for disclosures", quote := "No employee whose duties include responding to interrogatories" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "f", some 21⟩, rules := [{ kind := .exemption, who := "agency affected by process", what := "exempt from varying normal pay and disbursement cycles", quote := "Agencies affected by legal process under this section" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "g", some 22⟩, rules := [{ kind := .exemption, who := "United States, agency, disbursing officer", what := "exempt from liability for payment under facially regular process", cond := ["payment made in accordance with section and regulations"], quote := "Neither the United States, an agency, nor" },
-        { kind := .duty, who := "agency", what := "exclude amounts excludable under section 462(g) of Social Security Act", quote := "there shall be excluded those amounts which would" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "h/1", some 24⟩, rules := [{ kind := .effect, who := "multiple legal processes", what := "satisfied in priority based on time of service", refs := [⟨UsLaw.Usc.T5.«s5520a», "h/2", some 25⟩], quote := "satisfy such processes in priority based on the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "h/2", some 25⟩, rules := [{ kind := .effect, who := "legal process for child support or alimony", what := "has priority over legal process under this section", quote := "shall have priority over any legal process to" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "i", some 26⟩, rules := [{ kind := .effect, who := "section provisions", what := "do not modify or supersede child support or alimony provisions", quote := "The provisions of this section shall not modify" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "j/1", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "j/1/A", some 29⟩, rules := [{ kind := .power, who := "President or designee", what := "promulgate regulations for executive agencies", quote := "by the President or his designee for each" },
-        { kind := .power, who := "President or Postmaster General", what := "promulgate regulations for United States Postal Service", quote := "President or, at his discretion, the Postmaster" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "j/1/B", some 30⟩, rules := [{ kind := .power, who := "President pro tempore and Speaker jointly", what := "promulgate regulations for legislative branch", quote := "jointly by the President pro tempore of the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "j/1/C", some 31⟩, rules := [{ kind := .power, who := "Chief Justice or designee", what := "promulgate regulations for judicial branch", quote := "by the Chief Justice of the United States" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "j/2", some 32⟩, rules := [{ kind := .effect, who := "garnishment regulations", what := "provide for adding administrative costs to garnishment and retaining collections", quote := "Such regulations shall provide that an agency’s" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "k/1", some 34⟩, rules := [{ kind := .duty, who := "Secretaries of Executive departments concerned", what := "promulgate regulations for members of uniformed services", when := "within 180 days after enactment", quote := "Secretaries of the Executive departments concerned shall promulgate" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "k/2", some 35⟩, rules := [{ kind := .effect, who := "uniformed service regulations", what := "include involuntary allotment and consideration for military absence", refs := [⟨UsLaw.Usc.T5.«s5520a», "k/2/A", some 36⟩, ⟨UsLaw.Usc.T5.«s5520a», "k/2/B", some 37⟩], quote := "Such regulations shall include provisions for—" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "k/2/A", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "k/2/B", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5520a», "k/3", some 38⟩, rules := [{ kind := .duty, who := "Secretaries of Executive departments concerned", what := "promulgate uniform regulations for uniformed services", quote := "promulgate regulations under this subsection that are, as" },
-        { kind := .duty, who := "Secretary of Defense", what := "consult Secretary of Homeland Security regarding Coast Guard regulations", when := "Coast Guard operating as service in Navy", quote := "Secretary of Defense shall consult with the Secretary" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38] }
-
-noncomputable def c_s5521 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5521»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "1", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "an Executive agency, judicial branch, Library, GPO, or DC government", scope := "/us/usc/t5/s5521..s5527", refs := [⟨UsLaw.Usc.T5.«s5521», "1/A", some 1⟩, ⟨UsLaw.Usc.T5.«s5521», "1/B", some 2⟩, ⟨UsLaw.Usc.T5.«s5521», "1/C", some 3⟩, ⟨UsLaw.Usc.T5.«s5521», "1/D", some 4⟩, ⟨UsLaw.Usc.T5.«s5521», "1/E", some 5⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "1/C", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "1/D", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "1/E", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "2", some 6⟩, rules := [{ kind := .definition, who := "employee", what := "individual employed in or under an agency", scope := "/us/usc/t5/s5521..s5527", quote := "“employee” means an individual employed in or" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "3/A", some 8⟩, rules := [{ kind := .definition, who := "head of each agency", what := "Director of the Administrative Office of United States Courts", scope := "judicial branch", quote := "the Director of the Administrative Office of the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "3/B", some 9⟩, rules := [{ kind := .definition, who := "head of each agency", what := "Mayor of the District of Columbia", scope := "government of District of Columbia", quote := "the Mayor of the District of Columbia with" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5521», "4", some 10⟩, rules := [{ kind := .definition, who := "United States", what := "the several States and the District of Columbia", scope := "/us/usc/t5/s5521..s5527", quote := "“United States”, when used in a geographical" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s5522 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5522»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5522», "a", some 0⟩, rules := [{ kind := .permission, who := "head of each agency", what := "provide advance payment of pay, allowances, and differentials", cond := ["departure officially authorized or ordered under paragraph (1) or (2)"], amt := "not more than 30 days", refs := [⟨UsLaw.Usc.T5.«s5522», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s5522», "a/2", some 2⟩], quote := "The head of each agency may provide" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5522», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5522», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5522», "b", some 3⟩, rules := [{ kind := .effect, who := "advance payment", what := "payable at authorized rates not exceeding pre-departure rates", quote := "advance payment of pay, allowances, and differentials" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5522», "c", some 4⟩, rules := [{ kind := .effect, who := "advance of funds", what := "recoverable from employee or estate by setoff or other method", refs := [⟨UsLaw.Usc.T5.«s5522», "c/1", some 5⟩, ⟨UsLaw.Usc.T5.«s5522», "c/2", some 6⟩], quote := "An advance of funds under subsection (a)" },
-        { kind := .power, who := "head of agency concerned", what := "waive in whole or part right of recovery", cond := ["recovery against equity, good conscience, or public interest"], quote := "head of the agency concerned may waive" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5522», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5522», "c/2", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s5523 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5523»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5523», "a", some 0⟩, rules := [{ kind := .permission, who := "head of each agency", what := "provide payment of monetary amounts and termination thereof", amt := "not more than 60 days", refs := [⟨UsLaw.Usc.T5.«s5523», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s5523», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s5522», "a", some 0⟩], quote := "head of each agency may provide for" },
-        { kind := .power, who := "President", what := "extend 60-day period for Executive agencies", cond := ["extension in interest of United States"], amt := "not more than 120 additional days", scope := "Executive agencies", quote := "President, with respect to the Executive agencies" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5523», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5523», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5523», "b", some 3⟩, rules := [{ kind := .effect, who := "payments", what := "payable at authorized rates not exceeding pre-departure rates", quote := "each payment under this section is at" },
-        { kind := .permission, who := "President", what := "grant additional allowance payments to offset direct added departure expenses", scope := "Executive agencies", quote := "employee in an Executive agency may be" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5523», "c", some 4⟩, rules := [{ kind := .effect, who := "period of payment", what := "deemed period of active service without break in service", quote := "deemed, for all purposes with respect to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s5524 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5524»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5524», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524», "1", some 0⟩, rules := [{ kind := .duty, who := "head of each agency", what := "provide for review of employee evacuation payment accounts", refs := [⟨UsLaw.Usc.T5.«s5522», "", none⟩, ⟨UsLaw.Usc.T5.«s5523», "", none⟩], quote := "the review of the account of each" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524», "2", some 1⟩, rules := [{ kind := .duty, who := "head of each agency", what := "provide for adjustment of evacuation payment amounts", refs := [⟨UsLaw.Usc.T5.«s5524», "2/A", some 2⟩, ⟨UsLaw.Usc.T5.«s5524», "2/B", some 3⟩], quote := "the adjustment of the amounts of the" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524», "2/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524», "2/B", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s5524a : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5524a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "a/1", some 1⟩, rules := [{ kind := .permission, who := "head of each agency", what := "provide advance payment of basic pay to new appointee", amt := "not more than 2 pay periods", quote := "head of each agency may provide for the advance payment of basic pay, covering not more than 2" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "a/2", some 2⟩, rules := [{ kind := .permission, who := "head of each agency", what := "provide advance pay to employee assigned outside commuting area", amt := "not more than 4 pay periods", refs := [⟨UsLaw.Usc.T5.«s5524a», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T5.«s5524a», "a/2/B", some 4⟩], quote := "head of each agency may provide for the advance payment of basic pay, covering not more than 4" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "b/1", some 6⟩, rules := [{ kind := .effect, who := "advance payment of basic pay", what := "made at initial rate payable upon commencing service", refs := [⟨UsLaw.Usc.T5.«s5524a», "b/2", some 7⟩], quote := "advance payment of basic pay shall be" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "b/2/A", some 8⟩, rules := [{ kind := .duty, who := "head of each agency", what := "provide for review of employee advance payment accounts", quote := "the review of the account of each" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "b/2/B", some 9⟩, rules := [{ kind := .duty, who := "head of each agency", what := "provide for adjustment of advance payment amounts", quote := "the adjustment of the amount of any" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "c", some 10⟩, rules := [{ kind := .effect, who := "advance payment", what := "recoverable from employee or estate by setoff or other method", refs := [⟨UsLaw.Usc.T5.«s5524a», "c/1", some 11⟩, ⟨UsLaw.Usc.T5.«s5524a», "c/2", some 12⟩], quote := "advance payment under this section is recoverable" },
-        { kind := .power, who := "head of agency concerned", what := "waive in whole or part right of recovery", cond := ["recovery against equity, good conscience, or public interest"], quote := "head of the agency concerned may waive" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "c/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T5.«s5524a», "c/2", some 12⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s5525 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5525»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5525», "", none⟩, rules := [{ kind := .permission, who := "head of each agency", what := "establish procedures for pay allotments and assignments", quote := "head of each agency may establish procedures" },
-        { kind := .definition, who := "agency", what := "includes Office of the Architect of the Capitol", scope := "/us/usc/t5/s5525", quote := "term “agency” includes the Office of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s5526 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5526»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5526», "", none⟩, rules := [{ kind := .effect, who := "funds available to agency", what := "available on reimbursable basis for employees of another agency", scope := "/us/usc/t5/s5521..s5527", quote := "Funds available to an agency for payment" }] }],
-    worded := [none] }
-
-noncomputable def c_s5527 : Coverage :=
-  { sec := UsLaw.Usc.T5.«s5527»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T5.«s5527», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "coordinate policies and procedures of Executive agencies", quote := "President shall coordinate the policies and procedures" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5527», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "issue regulations for Executive agencies", refs := [⟨UsLaw.Usc.T5.«s5527», "c", some 2⟩], quote := "President, with respect to the Executive agencies" },
-        { kind := .duty, who := "head of agency concerned", what := "issue regulations for appropriate agency outside executive branch", quote := "head of the agency concerned, with respect" },
-        { kind := .duty, who := "District of Columbia Council", what := "issue regulations for government of District of Columbia", quote := "District of Columbia Council, with respect to" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5527», "c", some 2⟩, rules := [{ kind := .power, who := "head of each Executive agency", what := "issue regulations consistent with presidential regulations", refs := [⟨UsLaw.Usc.T5.«s5527», "b", some 1⟩], quote := "head of each Executive agency may prescribe" }] }],
-    worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s5531 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5531»,
@@ -488,6 +112,32 @@ noncomputable def c_s5538 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5538», "f/2", some 18⟩, rules := [{ kind := .definition, who := "employing agency", what := "agency with respect to which employee has chapter 43 rights", refs := [⟨UsLaw.Usc.T5.«s2302», "a/2/C/ii", some 21⟩], quote := "“employing agency”, as used with respect" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5538», "f/3", some 19⟩, rules := [{ kind := .definition, who := "basic pay", what := "includes any amount payable under section 5304", refs := [⟨UsLaw.Usc.T5.«s5304», "", none⟩], quote := "“basic pay” includes any amount payable" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s554 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s554»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s554», "a", some 0⟩, rules := [{ kind := .effect, who := "adjudication", what := "applies to adjudication required by statute on record", exc := ["judicial trial de novo", "employee selection or tenure", "inspections, tests, or elections", "military or foreign affairs", "agent for court", "worker representatives certification"], refs := [⟨UsLaw.Usc.T5.«s554», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s554», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s554», "a/3", some 3⟩, ⟨UsLaw.Usc.T5.«s554», "a/4", some 4⟩, ⟨UsLaw.Usc.T5.«s554», "a/5", some 5⟩, ⟨UsLaw.Usc.T5.«s554», "a/6", some 6⟩], quote := "in every case of adjudication required" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "adjudication", what := "section does not apply to subsequent de novo trial", quote := "a matter subject to a subsequent" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "adjudication", what := "section does not apply to employee selection or tenure", exc := ["administrative law judge"], quote := "the selection or tenure of an" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "adjudication", what := "section does not apply to decisions on inspections, tests, elections", quote := "proceedings in which decisions rest solely" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "adjudication", what := "section does not apply to military or foreign affairs", quote := "the conduct of military or foreign" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "a/5", some 5⟩, rules := [{ kind := .exemption, who := "adjudication", what := "section does not apply when agency acts for court", quote := "cases in which an agency is" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "a/6", some 6⟩, rules := [{ kind := .exemption, who := "adjudication", what := "section does not apply to certification of worker representatives", quote := "the certification of worker representatives." }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "b", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "timely inform persons entitled to notice", refs := [⟨UsLaw.Usc.T5.«s554», "b/1", some 8⟩, ⟨UsLaw.Usc.T5.«s554», "b/2", some 9⟩, ⟨UsLaw.Usc.T5.«s554», "b/3", some 10⟩], quote := "Persons entitled to notice of an" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "b/1", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "inform persons of time, place, and nature of hearing", quote := "the time, place, and nature" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "b/2", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "inform persons of legal authority and jurisdiction", quote := "the legal authority and jurisdiction under" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "b/3", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "inform persons of matters of fact and law asserted", quote := "the matters of fact and law" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "c", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "give interested parties opportunity for submission or hearing", refs := [⟨UsLaw.Usc.T5.«s554», "c/1", some 12⟩, ⟨UsLaw.Usc.T5.«s554», "c/2", some 13⟩], quote := "give all interested parties opportunity for" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "c/1", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "give opportunity for submission and consideration", quote := "the submission and consideration of facts" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "c/2", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "give opportunity for hearing and decision under sections 556, 557", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩], quote := "hearing and decision on notice and" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "d", some 14⟩, rules := [{ kind := .prohibition, who := "presiding employee and investigative employee", what := "employee may not consult ex parte or be supervised by prosecutor", exc := ["initial licenses", "rates, facilities, practices", "agency members"], refs := [⟨UsLaw.Usc.T5.«s554», "d/1", some 15⟩, ⟨UsLaw.Usc.T5.«s554», "d/2", some 16⟩, ⟨UsLaw.Usc.T5.«s554», "d/A", some 17⟩, ⟨UsLaw.Usc.T5.«s554», "d/B", some 18⟩, ⟨UsLaw.Usc.T5.«s554», "d/C", some 19⟩], quote := "The employee who presides at the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "d/1", some 15⟩, rules := [{ kind := .prohibition, who := "presiding employee", what := "not consult person on fact in issue", exc := ["notice and opportunity for all parties"], quote := "consult a person or party on" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "d/2", some 16⟩, rules := [{ kind := .prohibition, who := "presiding employee", what := "not be subject to supervision of investigative or prosecuting employee", quote := "be responsible to or subject to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "d/A", some 17⟩, rules := [{ kind := .exemption, who := "adjudication", what := "subsection does not apply to initial licenses", quote := "in determining applications for initial licenses" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "d/B", some 18⟩, rules := [{ kind := .exemption, who := "adjudication", what := "subsection does not apply to rates, facilities, or practices", quote := "to proceedings involving the validity or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "d/C", some 19⟩, rules := [{ kind := .exemption, who := "agency members", what := "subsection does not apply to agency or member", quote := "to the agency or a member" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s554», "e", some 20⟩, rules := [{ kind := .power, who := "agency", what := "issue declaratory order to terminate controversy or remove uncertainty", quote := "may issue a declaratory order to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
 noncomputable def c_s5541 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5541»,
@@ -646,7 +296,7 @@ noncomputable def c_s5545 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T5.«s5545», "a", some 0⟩, rules := [{ kind := .definition, who := "nightwork", what := "regularly scheduled work between 6:00 p.m. and 6:00 a.m.", exc := ["/us/usc/t5/s5545/b"], refs := [⟨UsLaw.Usc.T5.«s5545», "b", some 3⟩], quote := "nightwork is regularly scheduled work between" },
         { kind := .right, who := "employee", what := "pay for nightwork at basic pay plus 10 percent", exc := ["/us/usc/t5/s5545/c"], amt := "10 percent of basic rate", refs := [⟨UsLaw.Usc.T5.«s5545», "c", some 4⟩], quote := "an employee is entitled to pay" },
-        { kind := .effect, who := "this subsection and subsection (b)", what := "do not modify referenced statute or additional nightwork statutes", refs := [⟨UsLaw.Usc.T5.«s5545», "b", some 3⟩], quote := "do not modify [ref], or other statute" }] },
+        { kind := .effect, who := "this subsection and subsection (b)", what := "do not modify referenced statute or additional nightwork statutes", refs := [⟨UsLaw.Usc.T5.«s5545», "b", some 3⟩], quote := "do not modify section 5141 of title 31, or other statute" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5545», "a/1", some 1⟩, rules := [{ kind := .effect, who := "nightwork", what := "includes periods of paid absence during hours due to holidays", refs := [⟨UsLaw.Usc.T5.«s5545», "a", some 0⟩], quote := "periods of absence with pay during these" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5545», "a/2", some 2⟩, rules := [{ kind := .effect, who := "nightwork", what := "includes paid leave if pay period total is under 8 hours", refs := [⟨UsLaw.Usc.T5.«s5545», "a", some 0⟩], quote := "periods of leave with pay during these" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5545», "b", some 3⟩, rules := [{ kind := .power, who := "head of an agency", what := "designate alternate beginning and end of nightwork", scope := "at a post outside the United States", refs := [⟨UsLaw.Usc.T5.«s5545», "a", some 0⟩], quote := "may designate a time after 6:00 p.m." }] },
@@ -862,6 +512,16 @@ noncomputable def c_s5549 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5549», "5", some 4⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
+noncomputable def c_s555 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s555»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s555», "a", some 0⟩, rules := [{ kind := .effect, who := "subchapter", what := "section applies except as otherwise provided by subchapter", quote := "This section applies, according to the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s555», "b", some 1⟩, rules := [{ kind := .right, who := "person, party, interested person", what := "appear, be represented by counsel, have matter concluded reasonably", quote := "A person compelled to appear in" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s555», "c", some 2⟩, rules := [{ kind := .prohibition, who := "agency", what := "not issue investigative act or demand except as authorized", quote := "Process, requirement of a report, inspection" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s555», "d", some 3⟩, rules := [{ kind := .duty, who := "agency and court", what := "issue subpena to party on request and court sustain lawfully", quote := "Agency subpenas authorized by law shall" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s555», "e", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "give prompt notice and statement of grounds of denial", exc := ["affirming prior denial", "denial is self-explanatory"], quote := "Prompt notice shall be given of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
 noncomputable def c_s5550 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5550»,
     items := [
@@ -1015,6 +675,30 @@ noncomputable def c_s5553 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Usc.T5.«s5553», "", none⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "prescribe regulations necessary for administration of subchapter", quote := "may prescribe regulations necessary for the" }] }],
     worded := [none] }
+
+noncomputable def c_s556 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s556»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s556», "a", some 0⟩, rules := [{ kind := .effect, who := "hearing", what := "section applies to hearings under section 553 or 554", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩, ⟨UsLaw.Usc.T5.«s554», "", none⟩], quote := "to hearings required by section 553" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "b", some 1⟩, rules := [{ kind := .duty, who := "presiding employee and agency", what := "preside, conduct impartially, and agency determine disqualification affidavit", refs := [⟨UsLaw.Usc.T5.«s556», "b/1", some 2⟩, ⟨UsLaw.Usc.T5.«s556», "b/2", some 3⟩, ⟨UsLaw.Usc.T5.«s556», "b/3", some 4⟩], quote := "There shall preside at the taking" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "b/1", some 2⟩, rules := [{ kind := .permission, who := "agency", what := "agency may preside at taking of evidence", quote := "the agency;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "b/2", some 3⟩, rules := [{ kind := .permission, who := "agency member", what := "member of body comprising agency may preside", quote := "one or more members of the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "b/3", some 4⟩, rules := [{ kind := .permission, who := "administrative law judge", what := "administrative law judge may preside", quote := "one or more administrative law judges" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c", some 5⟩, rules := [{ kind := .power, who := "presiding employee", what := "exercise presiding powers subject to published agency rules", refs := [⟨UsLaw.Usc.T5.«s556», "c/1", some 6⟩, ⟨UsLaw.Usc.T5.«s556», "c/2", some 7⟩, ⟨UsLaw.Usc.T5.«s556», "c/3", some 8⟩, ⟨UsLaw.Usc.T5.«s556», "c/4", some 9⟩, ⟨UsLaw.Usc.T5.«s556», "c/5", some 10⟩, ⟨UsLaw.Usc.T5.«s556», "c/6", some 11⟩, ⟨UsLaw.Usc.T5.«s556», "c/7", some 12⟩, ⟨UsLaw.Usc.T5.«s556», "c/8", some 13⟩, ⟨UsLaw.Usc.T5.«s556», "c/9", some 14⟩, ⟨UsLaw.Usc.T5.«s556», "c/10", some 15⟩, ⟨UsLaw.Usc.T5.«s556», "c/11", some 16⟩], quote := "employees presiding at hearings may—" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/1", some 6⟩, rules := [{ kind := .power, who := "presiding employee", what := "administer oaths and affirmations", quote := "administer oaths and affirmations;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/2", some 7⟩, rules := [{ kind := .power, who := "presiding employee", what := "issue subpenas authorized by law", quote := "issue subpenas authorized by law;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/3", some 8⟩, rules := [{ kind := .power, who := "presiding employee", what := "rule on offers of proof and receive relevant evidence", quote := "rule on offers of proof and" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/4", some 9⟩, rules := [{ kind := .power, who := "presiding employee", what := "take depositions or have depositions taken", cond := ["ends of justice served"], quote := "take depositions or have depositions taken" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/5", some 10⟩, rules := [{ kind := .power, who := "presiding employee", what := "regulate course of hearing", quote := "regulate the course of the hearing" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/6", some 11⟩, rules := [{ kind := .power, who := "presiding employee", what := "hold conferences for settlement or simplification of issues", quote := "hold conferences for the settlement or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/7", some 12⟩, rules := [{ kind := .power, who := "presiding employee", what := "inform parties of alternative dispute resolution and encourage use", quote := "inform the parties as to the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/8", some 13⟩, rules := [{ kind := .power, who := "presiding employee", what := "require attendance of authorized representative at conference", refs := [⟨UsLaw.Usc.T5.«s556», "c/6", some 11⟩], quote := "require the attendance at any conference" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/9", some 14⟩, rules := [{ kind := .power, who := "presiding employee", what := "dispose of procedural requests or similar matters", quote := "dispose of procedural requests or similar" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/10", some 15⟩, rules := [{ kind := .power, who := "presiding employee", what := "make or recommend decisions", quote := "make or recommend decisions in accordance" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "c/11", some 16⟩, rules := [{ kind := .power, who := "presiding employee", what := "take other action authorized by agency rule", quote := "take other action authorized by agency" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "d", some 17⟩, rules := [{ kind := .effect, who := "proponent, agency, party", what := "burden on proponent; reliable evidence required; party presentation rights", exc := ["otherwise provided by statute"], quote := "proponent of a rule or order" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s556», "e", some 18⟩, rules := [{ kind := .effect, who := "transcript and papers", what := "constitutes exclusive record for decision and available to parties", quote := "constitutes the exclusive record for decision" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s5561 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5561»,
@@ -1219,6 +903,31 @@ noncomputable def c_s5569 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5569», "k", some 69⟩, rules := [{ kind := .effect, who := "benefit or payment", what := "paid out of relevant agency salaries and expenses funds", quote := "paid out of funds available for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 36, some 37, some 38, some 39, some 40, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69] }
 
+noncomputable def c_s557 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s557»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s557», "a", some 0⟩, rules := [{ kind := .effect, who := "hearing", what := "section applies when hearing required under section 556", quote := "when a hearing is required to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "b", some 1⟩, rules := [{ kind := .procedure, who := "agency and presiding employee", what := "initial decision by presiding employee and agency review procedure", refs := [⟨UsLaw.Usc.T5.«s557», "b/1", some 2⟩, ⟨UsLaw.Usc.T5.«s557», "b/2", some 3⟩], quote := "When the agency did not preside" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "b/1", some 2⟩, rules := [{ kind := .permission, who := "agency", what := "issue tentative decision or have employee recommend decision", scope := "rule making; initial licenses", quote := "instead thereof the agency may issue" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "b/2", some 3⟩, rules := [{ kind := .permission, who := "agency", what := "omit procedure upon finding timely execution imperatively requires", scope := "rule making; initial licenses", quote := "this procedure may be omitted in" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "c", some 4⟩, rules := [{ kind := .right, who := "party", what := "submit proposed findings, exceptions, supporting reasons; decisions require statement", refs := [⟨UsLaw.Usc.T5.«s557», "c/1", some 5⟩, ⟨UsLaw.Usc.T5.«s557», "c/2", some 6⟩, ⟨UsLaw.Usc.T5.«s557», "c/3", some 7⟩, ⟨UsLaw.Usc.T5.«s557», "c/A", some 8⟩, ⟨UsLaw.Usc.T5.«s557», "c/B", some 9⟩], quote := "parties are entitled to a reasonable" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "c/1", some 5⟩, rules := [{ kind := .right, who := "party", what := "submit proposed findings and conclusions", quote := "proposed findings and conclusions; or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "c/2", some 6⟩, rules := [{ kind := .right, who := "party", what := "submit exceptions to decisions", quote := "exceptions to the decisions or recommended" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "c/3", some 7⟩, rules := [{ kind := .right, who := "party", what := "submit supporting reasons for exceptions or findings", quote := "supporting reasons for the exceptions or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "c/A", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "include in decision findings, conclusions, reasons, and basis", quote := "findings and conclusions, and the reasons" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "c/B", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "include appropriate rule, order, sanction, relief, or denial", quote := "the appropriate rule, order, sanction" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1", some 11⟩, rules := [{ kind := .prohibition, who := "interested person and agency employee", what := "ex parte communication relevant to merits prohibited", exc := ["disposition of ex parte matters authorized"], refs := [⟨UsLaw.Usc.T5.«s557», "d/1/A", some 12⟩, ⟨UsLaw.Usc.T5.«s557», "d/1/B", some 13⟩, ⟨UsLaw.Usc.T5.«s557», "d/1/C", some 14⟩, ⟨UsLaw.Usc.T5.«s557», "d/1/D", some 18⟩, ⟨UsLaw.Usc.T5.«s557», "d/1/E", some 19⟩], quote := "except to the extent required for" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1/A", some 12⟩, rules := [{ kind := .prohibition, who := "interested person outside agency", what := "not make or cause ex parte communication", refs := [⟨UsLaw.Usc.T5.«s557», "d/1", some 11⟩], quote := "no interested person outside the agency" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1/B", some 13⟩, rules := [{ kind := .prohibition, who := "agency member or employee", what := "not make or cause ex parte communication", refs := [⟨UsLaw.Usc.T5.«s557», "d/1", some 11⟩], quote := "no member of the body comprising" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1/C", some 14⟩, rules := [{ kind := .duty, who := "agency member or employee", what := "place ex parte communication on public record", refs := [⟨UsLaw.Usc.T5.«s557», "d/1/C/i", some 15⟩, ⟨UsLaw.Usc.T5.«s557», "d/1/C/ii", some 16⟩, ⟨UsLaw.Usc.T5.«s557», "d/1/C/iii", some 17⟩], quote := "place on the public record of" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1/C/i", some 15⟩, rules := [{ kind := .duty, who := "agency member or employee", what := "place written ex parte communications on public record", quote := "all such written communications;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1/C/ii", some 16⟩, rules := [{ kind := .duty, who := "agency member or employee", what := "place memoranda of oral ex parte communications on record", quote := "memoranda stating the substance of all" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1/C/iii", some 17⟩, rules := [{ kind := .duty, who := "agency member or employee", what := "place written and oral responses on public record", refs := [⟨UsLaw.Usc.T5.«s557», "d/1/C/i", some 15⟩, ⟨UsLaw.Usc.T5.«s557», "d/1/C/ii", some 16⟩], quote := "all written responses, and memoranda stating" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1/D", some 18⟩, rules := [{ kind := .power, who := "presiding employee", what := "require party violating ex parte prohibition to show cause", quote := "require the party to show cause" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/1/E", some 19⟩, rules := [{ kind := .effect, who := "ex parte prohibitions", what := "apply from designated time or notice of hearing", quote := "prohibitions of this subsection shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s557», "d/2", some 20⟩, rules := [{ kind := .effect, who := "Congress", what := "subsection does not authorize withholding information from Congress", quote := "authority to withhold information from Congress." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
 noncomputable def c_s5570 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5570»,
     items := [
@@ -1237,6 +946,16 @@ noncomputable def c_s5570 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5570», "f", some 11⟩, rules := [{ kind := .effect, who := "section", what := "applies to disability or death from injury after January 21, 1981", quote := "applies with respect to any disability" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5570», "g", some 12⟩, rules := [{ kind := .effect, who := "benefit or payment", what := "paid out of relevant agency salaries and expenses funds", quote := "paid out of funds available for" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s558 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s558»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s558», "a", some 0⟩, rules := [{ kind := .effect, who := "power or authority", what := "section applies to exercise of power or authority", quote := "applies, according to the provisions thereof" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s558», "b", some 1⟩, rules := [{ kind := .prohibition, who := "agency", what := "not impose sanction or issue rule except within delegated jurisdiction", quote := "A sanction may not be imposed" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s558», "c", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "complete licensing proceedings reasonably, give notice and compliance opportunity", exc := ["willfulness", "public health, interest, safety"], refs := [⟨UsLaw.Usc.T5.«s558», "c/1", some 3⟩, ⟨UsLaw.Usc.T5.«s558», "c/2", some 4⟩, ⟨UsLaw.Usc.T5.«s556», "", none⟩, ⟨UsLaw.Usc.T5.«s557», "", none⟩], quote := "When application is made for a" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s558», "c/1", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "provide written notice of facts or conduct", quote := "notice by the agency in writing" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s558», "c/2", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "provide opportunity to demonstrate or achieve compliance", quote := "opportunity to demonstrate or achieve compliance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
 noncomputable def c_s5581 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5581»,
@@ -1312,6 +1031,12 @@ noncomputable def c_s5584 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5584», "g/6", some 22⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T5.«s5584», "g/7", some 23⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s559 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s559»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s559», "", none⟩, rules := [{ kind := .effect, who := "United States", what := "section provisions do not limit statutes; equal procedure; rulemaking power", exc := ["expressly superseded"], refs := [⟨UsLaw.Usc.T5.«s1305», "", none⟩, ⟨UsLaw.Usc.T5.«s3105», "", none⟩, ⟨UsLaw.Usc.T5.«s3344», "", none⟩, ⟨UsLaw.Usc.T5.«s4301», "2/E", some 11⟩, ⟨UsLaw.Usc.T5.«s5372», "", none⟩, ⟨UsLaw.Usc.T5.«s7521», "", none⟩], quote := "do not limit or repeal additional" }] }],
+    worded := [none] }
 
 noncomputable def c_s5595 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5595»,
@@ -1454,6 +1179,128 @@ noncomputable def c_s5597 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5597», "i/2", some 36⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure at most 1,000 workforce restructuring separations get pay", when := "fiscal year 2001", amt := "max 1,000 employees", quote := "not more than 1,000 employees" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5597», "i/3", some 37⟩, rules := [{ kind := .prohibition, who := "defense agency", what := "offering restructuring separation pay after fiscal year 2003", when := "after fiscal year 2003", quote := "not be offered as a result" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 28, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37] }
+
+noncomputable def c_s561 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s561»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s561», "", none⟩, rules := [{ kind := .purpose, who := "United States", what := "establish framework to encourage negotiated rulemaking", quote := "The purpose of this subchapter is" }] }],
+    worded := [none] }
+
+noncomputable def c_s562 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s562»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s562», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "1", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "same meaning as in cited section", quote := "“agency” has the same meaning as" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "2", some 1⟩, rules := [{ kind := .definition, who := "consensus", what := "unanimous concurrence among interests represented on committee", exc := ["committee agrees to general concurrence", "committee agrees upon another definition"], refs := [⟨UsLaw.Usc.T5.«s562», "2/A", some 2⟩, ⟨UsLaw.Usc.T5.«s562», "2/B", some 3⟩], quote := "“consensus” means unanimous concurrence among" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "2/A", some 2⟩, rules := [{ kind := .permission, who := "negotiated rulemaking committee", what := "agree to define consensus as general concurrence", quote := "agrees to define such term to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "2/B", some 3⟩, rules := [{ kind := .permission, who := "negotiated rulemaking committee", what := "agree upon another specified definition of consensus", quote := "agrees upon another specified definition;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "3", some 4⟩, rules := [{ kind := .definition, who := "convener", what := "person who impartially assists agency in feasibility determination", quote := "“convener” means a person who impartially" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "4", some 5⟩, rules := [{ kind := .definition, who := "facilitator", what := "person who impartially aids negotiations among committee members", quote := "“facilitator” means a person who impartially" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "5", some 6⟩, rules := [{ kind := .definition, who := "interest", what := "multiple parties with similar viewpoint or likely affected similarly", quote := "“interest” means, with respect to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "6", some 7⟩, rules := [{ kind := .definition, who := "negotiated rulemaking", what := "rulemaking through use of negotiated rulemaking committee", quote := "“negotiated rulemaking” means rulemaking through" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "7", some 8⟩, rules := [{ kind := .definition, who := "negotiated rulemaking committee", what := "advisory committee established under subchapter and chapter 10", quote := "“negotiated rulemaking committee” or “committee” means" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "8", some 9⟩, rules := [{ kind := .definition, who := "party", what := "same meaning as in cited section", quote := "“party” has the same meaning as" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "9", some 10⟩, rules := [{ kind := .definition, who := "person", what := "same meaning as in cited section", quote := "“person” has the same meaning as" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "10", some 11⟩, rules := [{ kind := .definition, who := "rule", what := "same meaning as in cited section", quote := "“rule” has the same meaning as" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s562», "11", some 12⟩, rules := [{ kind := .definition, who := "rulemaking", what := "rule making as defined in cited section", quote := "“rulemaking” means “rule making” as" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s563 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s563»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "establish negotiated rulemaking committee if in public interest", refs := [⟨UsLaw.Usc.T5.«s563», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s563», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s563», "a/3", some 3⟩, ⟨UsLaw.Usc.T5.«s563», "a/4", some 6⟩, ⟨UsLaw.Usc.T5.«s563», "a/5", some 7⟩, ⟨UsLaw.Usc.T5.«s563», "a/6", some 8⟩, ⟨UsLaw.Usc.T5.«s563», "a/7", some 9⟩], quote := "An agency may establish a negotiated" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/1", some 1⟩, rules := [{ kind := .duty, who := "head of the agency", what := "consider whether there is need for rule", quote := "there is a need for a" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/2", some 2⟩, rules := [{ kind := .duty, who := "head of the agency", what := "consider whether limited identifiable interests will be affected", quote := "there are a limited number of" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/3", some 3⟩, rules := [{ kind := .duty, who := "head of the agency", what := "consider likelihood of balanced committee representation", refs := [⟨UsLaw.Usc.T5.«s563», "a/3/A", some 4⟩, ⟨UsLaw.Usc.T5.«s563», "a/3/B", some 5⟩], quote := "reasonable likelihood that a committee can" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/3/A", some 4⟩, rules := [{ kind := .effect, who := "head of the agency", what := "consider adequacy of interest representation", refs := [⟨UsLaw.Usc.T5.«s563», "a/2", some 2⟩], quote := "can adequately represent the interests identified" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/3/B", some 5⟩, rules := [{ kind := .effect, who := "head of the agency", what := "consider willingness to negotiate in good faith", quote := "are willing to negotiate in good" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/4", some 6⟩, rules := [{ kind := .duty, who := "head of the agency", what := "consider likelihood of consensus within fixed time", quote := "reasonable likelihood that a committee will" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/5", some 7⟩, rules := [{ kind := .duty, who := "head of the agency", what := "consider whether procedure will avoid unreasonable delay", quote := "procedure will not unreasonably delay the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/6", some 8⟩, rules := [{ kind := .duty, who := "head of the agency", what := "consider adequacy and commitment of agency resources", quote := "agency has adequate resources and is" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "a/7", some 9⟩, rules := [{ kind := .duty, who := "head of the agency", what := "consider whether agency will use consensus as basis", quote := "will use the consensus of the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "b/1", some 11⟩, rules := [{ kind := .power, who := "agency", what := "use services of convener to assist agency", refs := [⟨UsLaw.Usc.T5.«s563», "b/1/A", some 12⟩, ⟨UsLaw.Usc.T5.«s563», "b/1/B", some 13⟩], quote := "An agency may use the services" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "b/1/A", some 12⟩, rules := [{ kind := .power, who := "convener", what := "identify persons significantly affected by proposed rule", quote := "identifying persons who will be significantly" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "b/1/B", some 13⟩, rules := [{ kind := .power, who := "convener", what := "conduct discussions and ascertain feasibility of committee", quote := "conducting discussions with such persons to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s563», "b/2", some 14⟩, rules := [{ kind := .duty, who := "convener", what := "report findings, ascertain names, make report public upon request", quote := "The convener shall report findings and" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s564 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s564»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "publish notice of intent to establish negotiated rulemaking committee", cond := ["agency decides to establish committee"], quote := "the agency shall publish in the Federal" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "include announcement of intent to establish committee in notice", refs := [⟨UsLaw.Usc.T5.«s564», "a", some 0⟩], quote := "an announcement that the agency intends" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "include subject, scope, and issues to be considered in notice", refs := [⟨UsLaw.Usc.T5.«s564», "a", some 0⟩], quote := "a description of the subject and scope" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a/3", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "include list of significantly affected interests in notice", refs := [⟨UsLaw.Usc.T5.«s564», "a", some 0⟩], quote := "a list of the interests which are" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a/4", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "include proposed representatives of interests and agency in notice", refs := [⟨UsLaw.Usc.T5.«s564», "a", some 0⟩], quote := "a list of the persons proposed to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a/5", some 5⟩, rules := [{ kind := .duty, who := "agency", what := "include proposed agenda, schedule, and target publication date in notice", refs := [⟨UsLaw.Usc.T5.«s564», "a", some 0⟩], quote := "a proposed agenda and schedule for completing" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a/6", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "include description of administrative and technical support in notice", refs := [⟨UsLaw.Usc.T5.«s564», "a", some 0⟩], quote := "a description of administrative support for the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a/7", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "include solicitation for comments on committee and membership in notice", refs := [⟨UsLaw.Usc.T5.«s564», "a", some 0⟩], quote := "a solicitation for comments on the proposal" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "a/8", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "include explanation of application and nomination process in notice", refs := [⟨UsLaw.Usc.T5.«s564», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s564», "b", some 9⟩], quote := "an explanation of how a person may" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "b", some 9⟩, rules := [{ kind := .permission, who := "significantly affected person", what := "apply or nominate another for membership on negotiated rulemaking committee", cond := ["person believes interests not adequately represented"], refs := [⟨UsLaw.Usc.T5.«s564», "a/4", some 4⟩], quote := "may apply for, or nominate another person" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "b/1", some 10⟩, rules := [{ kind := .duty, who := "applicant or nominee", what := "include name and description of represented interests in application", refs := [⟨UsLaw.Usc.T5.«s564», "b", some 9⟩], quote := "the name of the applicant or nominee" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "b/2", some 11⟩, rules := [{ kind := .duty, who := "applicant or nominee", what := "include evidence of authorization to represent related parties in application", refs := [⟨UsLaw.Usc.T5.«s564», "b", some 9⟩], quote := "evidence that the applicant or nominee is" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "b/3", some 12⟩, rules := [{ kind := .duty, who := "applicant or nominee", what := "include written commitment to actively participate in good faith", refs := [⟨UsLaw.Usc.T5.«s564», "b", some 9⟩], quote := "a written commitment that the applicant or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "b/4", some 13⟩, rules := [{ kind := .duty, who := "applicant or nominee", what := "include reasons why proposed representatives do not adequately represent interests", refs := [⟨UsLaw.Usc.T5.«s564», "b", some 9⟩, ⟨UsLaw.Usc.T5.«s564», "a/4", some 4⟩], quote := "the reasons that the persons specified in" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s564», "c", some 14⟩, rules := [{ kind := .duty, who := "agency", what := "provide at least 30 calendar days for comments and applications", amt := ">= 30 calendar days", quote := "shall provide for a period of at" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s565 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s565»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s565», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s565», "a/1", some 1⟩, rules := [{ kind := .power, who := "agency", what := "establish a negotiated rulemaking committee", cond := ["committee adequately represents interests", "feasible and appropriate in rulemaking"], refs := [⟨UsLaw.Usc.T5.«s564», "", none⟩], quote := "the agency may establish a negotiated rulemaking" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s565», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "publish notice and send copy to applicants if committee not established", cond := ["agency decides not to establish committee"], quote := "shall promptly publish notice of such decision" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s565», "b", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "limit committee membership to 25 members and include agency representative", exc := ["agency head determines greater number necessary"], amt := "<= 25 members", quote := "shall limit membership on a negotiated rulemaking" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s565», "c", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "provide appropriate administrative support and technical assistance to committee", quote := "shall provide appropriate administrative support to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s566 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s566»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s566», "a", some 0⟩, rules := [{ kind := .duty, who := "negotiated rulemaking committee", what := "consider proposed matter and attempt to reach consensus on proposed rule", quote := "shall consider the matter proposed by the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "b", some 1⟩, rules := [{ kind := .right, who := "agency representative", what := "participate with same rights and responsibilities and fully represent agency", quote := "shall participate in the deliberations and activities" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "c", some 2⟩, rules := [{ kind := .power, who := "agency", what := "nominate Federal or non-Federal person as facilitator subject to consensus approval", quote := "may nominate either a person from the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "d/1", some 4⟩, rules := [{ kind := .duty, who := "facilitator", what := "chair meetings of the committee in an impartial manner", quote := "chair the meetings of the committee in" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "d/2", some 5⟩, rules := [{ kind := .duty, who := "facilitator", what := "impartially assist committee members in discussions and negotiations", quote := "impartially assist the members of the committee" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "d/3", some 6⟩, rules := [{ kind := .duty, who := "facilitator", what := "manage keeping of minutes and records under chapter 10", refs := [⟨UsLaw.Usc.T5.«s1009», "b", some 4⟩, ⟨UsLaw.Usc.T5.«s1009», "c", some 5⟩], quote := "manage the keeping of minutes and records" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "e", some 7⟩, rules := [{ kind := .power, who := "negotiated rulemaking committee", what := "adopt procedures for operation of the committee", quote := "may adopt procedures for the operation of" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "f", some 8⟩, rules := [{ kind := .duty, who := "negotiated rulemaking committee", what := "transmit report containing proposed rule to agency", cond := ["committee reaches consensus on proposed rule"], when := "conclusion of negotiations", quote := "the committee shall transmit to the agency" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s566», "g", some 9⟩, rules := [{ kind := .duty, who := "negotiated rulemaking committee", what := "submit records required under chapter 10 to agency", refs := [⟨UsLaw.Usc.T5.«s566», "f", some 8⟩, ⟨UsLaw.Usc.T5.«s1009», "b", some 4⟩, ⟨UsLaw.Usc.T5.«s1009», "c", some 5⟩], quote := "shall submit to the agency the records" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s567 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s567»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s567», "", none⟩, rules := [{ kind := .effect, who := "negotiated rulemaking committee", what := "terminates upon promulgation of final rule", exc := ["charter, agency after consulting committee, or committee specifies earlier date"], quote := "A negotiated rulemaking committee shall terminate upon" }] }],
+    worded := [none] }
+
+noncomputable def c_s568 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s568»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s568», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s568», "a/1", some 1⟩, rules := [{ kind := .power, who := "agency", what := "employ, contract for, or use Government employee as convener or facilitator", quote := "may employ or enter into contracts for" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s568», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "determine if candidate has conflicting interest precluding impartial independent service", refs := [⟨UsLaw.Usc.T5.«s568», "a/1", some 1⟩], quote := "An agency shall determine whether a person" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s568», "b", some 3⟩, rules := [{ kind := .power, who := "agency", what := "use services and facilities of other entities and accept voluntary services", quote := "may use the services and facilities of" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s568», "c", some 4⟩, rules := [{ kind := .duty, who := "committee member", what := "be responsible for own participation expenses", exc := ["agency pays expenses under subsection"], refs := [⟨UsLaw.Usc.T5.«s568», "c/1", some 5⟩, ⟨UsLaw.Usc.T5.«s568», "c/2", some 6⟩], quote := "shall be responsible for their own expenses" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s568», "c/1", some 5⟩, rules := [{ kind := .effect, who := "committee member", what := "must certify lack of adequate financial resources for expense payment", refs := [⟨UsLaw.Usc.T5.«s568», "c", some 4⟩], quote := "such member certifies a lack of adequate" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s568», "c/2", some 6⟩, rules := [{ kind := .effect, who := "agency", what := "must determine member participation necessary to assure adequate representation", refs := [⟨UsLaw.Usc.T5.«s568», "c", some 4⟩], quote := "the agency determines that such member’s" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s568», "d", some 7⟩, rules := [{ kind := .effect, who := "member", what := "receipt of funds does not conclusively determine Federal employee status", refs := [⟨UsLaw.Usc.T5.«s568», "", none⟩, ⟨UsLaw.Usc.T5.«s569», "", none⟩, ⟨UsLaw.Usc.T18.«s202», "", none⟩, ⟨UsLaw.Usc.T18.«s209», "", none⟩], quote := "shall not conclusively determine for purposes of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s569 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s569»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s569», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "designate agency or interagency committee to encourage negotiated rulemaking", quote := "The President shall designate an agency or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s569», "b", some 1⟩, rules := [{ kind := .power, who := "agency", what := "accept and use gifts, devises, and bequests of property", cond := ["acceptance and use do not create conflict of interest"], quote := "may accept, hold, administer, and utilize" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s570 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s570»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s570», "", none⟩, rules := [{ kind := .exemption, who := "agency action", what := "exempt from judicial review regarding establishing, assisting, or terminating committee", quote := "shall not be subject to judicial review" }] }],
+    worded := [none] }
 
 noncomputable def c_s5701 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5701»,
@@ -1617,6 +1464,36 @@ noncomputable def c_s5709 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5709», "", none⟩, rules := [{ kind := .permission, who := "agency", what := "furnish subsistence without charge to patient evacuated by military aircraft", quote := "may be furnished subsistence without charge" }] }],
     worded := [none] }
 
+noncomputable def c_s570a : Coverage :=
+  { sec := UsLaw.Usc.T5.«s570a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s570a», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes necessary sums to carry out negotiated rulemaking subchapter", quote := "authorized to be appropriated such sums as" }] }],
+    worded := [none] }
+
+noncomputable def c_s571 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s571»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s571», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "1", some 0⟩, rules := [{ kind := .definition, who := "agency", what := "has same meaning as in section 551(1)", refs := [⟨UsLaw.Usc.T5.«s551», "1", some 0⟩], quote := "“agency” has the same meaning as" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "2", some 1⟩, rules := [{ kind := .definition, who := "administrative program", what := "includes Federal function protecting public interest and determining private rights", quote := "“administrative program” includes a Federal function which" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "3", some 2⟩, rules := [{ kind := .definition, who := "alternative means of dispute resolution", what := "any procedure used to resolve issues in controversy", quote := "“alternative means of dispute resolution” means any" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "4", some 3⟩, rules := [{ kind := .definition, who := "award", what := "any decision by an arbitrator resolving issues in controversy", quote := "“award” means any decision by an" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "5", some 4⟩, rules := [{ kind := .definition, who := "dispute resolution communication", what := "communication prepared for dispute resolution proceeding, excluding agreements or awards", quote := "“dispute resolution communication” means any oral" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "6", some 5⟩, rules := [{ kind := .definition, who := "dispute resolution proceeding", what := "process using alternative means of dispute resolution with neutral and parties", quote := "“dispute resolution proceeding” means any process" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "7", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "7/A", some 7⟩, rules := [{ kind := .definition, who := "in confidence", what := "provided with expressed intent of source that it not be disclosed", quote := "with the expressed intent of the source" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "7/B", some 8⟩, rules := [{ kind := .definition, who := "in confidence", what := "provided under circumstances creating reasonable expectation of nondisclosure", quote := "under circumstances that would create the reasonable" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "8/A", some 10⟩, rules := [{ kind := .definition, who := "issue in controversy", what := "material issue with disagreement between agency and substantially affected persons", quote := "between an agency and persons who would" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "8/B", some 11⟩, rules := [{ kind := .definition, who := "issue in controversy", what := "material issue with disagreement between substantially affected persons", quote := "between persons who would be substantially affected" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "9", some 12⟩, rules := [{ kind := .definition, who := "neutral", what := "individual who functions specifically to aid parties in resolving controversy", quote := "“neutral” means an individual who, with" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "10", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "10/A", some 14⟩, rules := [{ kind := .definition, who := "party", what := "for proceeding with named parties, same as section 551(3)", refs := [⟨UsLaw.Usc.T5.«s551», "3", some 10⟩], quote := "for a proceeding with named parties, the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "10/B", some 15⟩, rules := [{ kind := .definition, who := "party", what := "for unnamed parties proceeding, significantly affected person who participates", quote := "for a proceeding without named parties, a" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "11", some 16⟩, rules := [{ kind := .definition, who := "person", what := "has same meaning as in section 551(2)", refs := [⟨UsLaw.Usc.T5.«s551», "2", some 9⟩], quote := "“person” has the same meaning as" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s571», "12", some 17⟩, rules := [{ kind := .definition, who := "roster", what := "list of persons qualified to provide services as neutrals", quote := "“roster” means a list of persons" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
 noncomputable def c_s5710 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5710»,
     items := [
@@ -1674,6 +1551,20 @@ noncomputable def c_s5711 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5711», "f/5/C", some 41⟩, rules := [{ kind := .permission, who := "Patent and Trademark Office", what := "include maximum occasional visits to duty station before travel payment", cond := ["employee voluntarily relocates from pre-existing duty station"], quote := "the operating procedures of the program may" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5711», "g", some 42⟩, rules := [{ kind := .effect, who := "subsection (b) test program authority", what := "expired on December 31, 2020", when := "after December 31, 2020", refs := [⟨UsLaw.Usc.T5.«s5711», "b", some 3⟩], quote := "The authority to conduct test programs under" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s572 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s572»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s572», "a", some 0⟩, rules := [{ kind := .power, who := "agency", what := "use dispute resolution proceeding for issue in controversy", cond := ["parties agree to such proceeding"], quote := "An agency may use a dispute resolution" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s572», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "consider not using dispute resolution proceeding", cond := ["any factor in paragraphs (1) through (6) applies"], refs := [⟨UsLaw.Usc.T5.«s572», "b/1", some 2⟩, ⟨UsLaw.Usc.T5.«s572», "b/2", some 3⟩, ⟨UsLaw.Usc.T5.«s572», "b/3", some 4⟩, ⟨UsLaw.Usc.T5.«s572», "b/4", some 5⟩, ⟨UsLaw.Usc.T5.«s572», "b/5", some 6⟩, ⟨UsLaw.Usc.T5.«s572», "b/6", some 7⟩], quote := "An agency shall consider not using a" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s572», "b/1", some 2⟩, rules := [{ kind := .effect, who := "agency", what := "precedential value required and proceeding not likely accepted as authoritative precedent", refs := [⟨UsLaw.Usc.T5.«s572», "b", some 1⟩], quote := "a definitive or authoritative resolution of the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s572», "b/2", some 3⟩, rules := [{ kind := .effect, who := "agency", what := "significant policy questions involved and proceeding unlikely to develop recommended policy", refs := [⟨UsLaw.Usc.T5.«s572», "b", some 1⟩], quote := "the matter involves or may bear upon" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s572», "b/3", some 4⟩, rules := [{ kind := .effect, who := "agency", what := "maintaining established policies important and proceeding unlikely to reach consistent results", refs := [⟨UsLaw.Usc.T5.«s572», "b", some 1⟩], quote := "maintaining established policies is of special importance" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s572», "b/4", some 5⟩, rules := [{ kind := .effect, who := "agency", what := "matter significantly affects persons or organizations who are not parties", refs := [⟨UsLaw.Usc.T5.«s572», "b", some 1⟩], quote := "the matter significantly affects persons or organizations" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s572», "b/5", some 6⟩, rules := [{ kind := .effect, who := "agency", what := "full public record important and proceeding cannot provide such record", refs := [⟨UsLaw.Usc.T5.«s572», "b", some 1⟩], quote := "a full public record of the proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s572», "b/6", some 7⟩, rules := [{ kind := .effect, who := "agency", what := "continuing jurisdiction required and proceeding would interfere with altering disposition", refs := [⟨UsLaw.Usc.T5.«s572», "b", some 1⟩], quote := "the agency must maintain continuing jurisdiction over" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s572», "c", some 8⟩, rules := [{ kind := .effect, who := "alternative means of dispute resolution", what := "voluntary procedures supplementing rather than limiting available techniques", quote := "Alternative means of dispute resolution authorized under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
 noncomputable def c_s5721 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5721»,
@@ -1890,6 +1781,18 @@ noncomputable def c_s5729 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5729», "c", some 6⟩, rules := [{ kind := .exemption, who := "appropriations for Foreign Service of the United States", what := "section does not apply", quote := "This section does not apply to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
+noncomputable def c_s573 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s573»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s573», "a", some 0⟩, rules := [{ kind := .prohibition, who := "neutral", what := "must have no conflict of interest", exc := ["interest fully disclosed in writing and all parties agree"], quote := "shall have no official, financial, or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s573», "b", some 1⟩, rules := [{ kind := .effect, who := "neutral", what := "serving as conciliator, facilitator, or mediator serves at parties' will", quote := "serves at the will of the parties" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s573», "c", some 2⟩, rules := [{ kind := .duty, who := "President", what := "designate agency or committee to encourage dispute resolution use", quote := "The President shall designate an agency or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s573», "c/1", some 3⟩, rules := [{ kind := .duty, who := "designated agency or committee", what := "encourage and facilitate agency use of alternative dispute resolution", refs := [⟨UsLaw.Usc.T5.«s573», "c", some 2⟩], quote := "encourage and facilitate agency use of alternative" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s573», "c/2", some 4⟩, rules := [{ kind := .duty, who := "designated agency or committee", what := "develop procedures permitting agencies to obtain neutrals on expedited basis", refs := [⟨UsLaw.Usc.T5.«s573», "c", some 2⟩], quote := "develop procedures that permit agencies to obtain" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s573», "d", some 5⟩, rules := [{ kind := .power, who := "agency", what := "use employees of other agencies as neutrals under interagency agreement", quote := "may use the services of one or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s573», "e", some 6⟩, rules := [{ kind := .power, who := "agency", what := "enter into contract with any person for neutral services or training", quote := "Any agency may enter into a contract" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
 noncomputable def c_s5730 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5730»,
     items := [
@@ -1953,7 +1856,7 @@ noncomputable def c_s5737 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5737», "a/5", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "pay subsistence expenses for temporary quarters", cond := ["assignment period is 6 to 30 months"], quote := "Subsistence expenses of the employee and the" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5737», "a/6", some 6⟩, rules := [{ kind := .permission, who := "agency", what := "pay amount for miscellaneous expenses", cond := ["assignment period is 6 to 30 months"], refs := [⟨UsLaw.Usc.T5.«s5724a», "f", some 31⟩], quote := "used by the employee for miscellaneous expenses" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5737», "a/7", some 7⟩, rules := [{ kind := .permission, who := "agency", what := "pay expenses of transporting privately owned motor vehicles", cond := ["assignment period is 6 to 30 months"], quote := "expenses of transporting a privately owned motor" }] },
-      { loc := ⟨UsLaw.Usc.T5.«s5737», "a/8", some 8⟩, rules := [{ kind := .permission, who := "agency", what := "pay tax allowance for reimbursements or services under section", cond := ["assignment period is 6 to 30 months"], quote := "allowance as authorized under [ref] for Federal" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5737», "a/8", some 8⟩, rules := [{ kind := .permission, who := "agency", what := "pay tax allowance for reimbursements or services under section", cond := ["assignment period is 6 to 30 months"], quote := "allowance as authorized under section 5724b of this title for Federal" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5737», "a/9", some 9⟩, rules := [{ kind := .permission, who := "agency", what := "pay nontemporary storage expenses of household goods", cond := ["assignment period is 6 to 30 months"], quote := "Expenses of nontemporary storage of household goods" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5737», "a/10", some 10⟩, rules := [{ kind := .permission, who := "agency", what := "pay expenses of property management services", cond := ["assignment period is 6 to 30 months"], quote := "Expenses of property management services" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5737», "b", some 11⟩, rules := [{ kind := .prohibition, who := "agency", what := "not pay expenses incurred after temporary assignment termination", quote := "An agency shall not make payment under" }] }],
@@ -2001,6 +1904,39 @@ noncomputable def c_s5739 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5739», "e/2/C", some 13⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "exercise more than 1 extension for any test program", quote := "Administrator may exercise more than 1 extension" }] }],
     worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 11, some 12, some 13] }
 
+noncomputable def c_s574 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s574»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s574», "a", some 0⟩, rules := [{ kind := .prohibition, who := "neutral", what := "disclose dispute resolution communication or confidential communication", exc := ["exceptions in paragraphs (1) through (4) or subsections (d), (e) apply"], refs := [⟨UsLaw.Usc.T5.«s574», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s574», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s574», "a/3", some 3⟩, ⟨UsLaw.Usc.T5.«s574», "a/4", some 4⟩, ⟨UsLaw.Usc.T5.«s574», "d", some 20⟩, ⟨UsLaw.Usc.T5.«s574», "e", some 23⟩], quote := "shall not voluntarily disclose or through discovery" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "neutral", what := "disclosure permitted if all parties, neutral, and nonparty participant consent in writing", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩], quote := "all parties to the dispute resolution proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "neutral", what := "disclosure permitted if dispute resolution communication already made public", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩], quote := "the dispute resolution communication has already been" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "neutral", what := "disclosure permitted if statute requires disclosure and no other person available", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩], quote := "the dispute resolution communication is required by" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "neutral", what := "disclosure permitted if court finds necessary to prevent injustice, violation, or harm", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s574», "a/4/A", some 5⟩, ⟨UsLaw.Usc.T5.«s574», "a/4/B", some 6⟩, ⟨UsLaw.Usc.T5.«s574», "a/4/C", some 7⟩], quote := "a court determines that such testimony or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "a/4/A", some 5⟩, rules := [{ kind := .effect, who := "court", what := "disclosure necessary to prevent a manifest injustice", refs := [⟨UsLaw.Usc.T5.«s574», "a/4", some 4⟩], quote := "prevent a manifest injustice;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "a/4/B", some 6⟩, rules := [{ kind := .effect, who := "court", what := "disclosure necessary to help establish a violation of law", refs := [⟨UsLaw.Usc.T5.«s574», "a/4", some 4⟩], quote := "help establish a violation of law;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "a/4/C", some 7⟩, rules := [{ kind := .effect, who := "court", what := "disclosure necessary to prevent harm to public health or safety", refs := [⟨UsLaw.Usc.T5.«s574», "a/4", some 4⟩], quote := "prevent harm to the public health or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b", some 8⟩, rules := [{ kind := .prohibition, who := "party", what := "disclose dispute resolution communication", exc := ["exceptions in paragraphs (1) through (7) apply"], refs := [⟨UsLaw.Usc.T5.«s574», "b/1", some 9⟩, ⟨UsLaw.Usc.T5.«s574», "b/2", some 10⟩, ⟨UsLaw.Usc.T5.«s574», "b/3", some 11⟩, ⟨UsLaw.Usc.T5.«s574», "b/4", some 12⟩, ⟨UsLaw.Usc.T5.«s574», "b/5", some 13⟩, ⟨UsLaw.Usc.T5.«s574», "b/6", some 17⟩, ⟨UsLaw.Usc.T5.«s574», "b/7", some 18⟩], quote := "shall not voluntarily disclose or through discovery" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/1", some 9⟩, rules := [{ kind := .exemption, who := "party", what := "disclosure permitted if communication prepared by party seeking disclosure", refs := [⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "the communication was prepared by the party" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/2", some 10⟩, rules := [{ kind := .exemption, who := "party", what := "disclosure permitted if all parties consent in writing", refs := [⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "all parties to the dispute resolution proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/3", some 11⟩, rules := [{ kind := .exemption, who := "party", what := "disclosure permitted if communication already made public", refs := [⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "the dispute resolution communication has already been" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/4", some 12⟩, rules := [{ kind := .exemption, who := "party", what := "disclosure permitted if statute requires communication made public", refs := [⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "the dispute resolution communication is required by" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/5", some 13⟩, rules := [{ kind := .exemption, who := "party", what := "disclosure permitted if court finds necessary to prevent injustice, violation, or harm", refs := [⟨UsLaw.Usc.T5.«s574», "b", some 8⟩, ⟨UsLaw.Usc.T5.«s574», "b/5/A", some 14⟩, ⟨UsLaw.Usc.T5.«s574», "b/5/B", some 15⟩, ⟨UsLaw.Usc.T5.«s574», "b/5/C", some 16⟩], quote := "a court determines that such testimony or" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/5/A", some 14⟩, rules := [{ kind := .effect, who := "court", what := "disclosure necessary to prevent a manifest injustice", refs := [⟨UsLaw.Usc.T5.«s574», "b/5", some 13⟩], quote := "prevent a manifest injustice;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/5/B", some 15⟩, rules := [{ kind := .effect, who := "court", what := "disclosure necessary to help establish a violation of law", refs := [⟨UsLaw.Usc.T5.«s574», "b/5", some 13⟩], quote := "help establish a violation of law;" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/5/C", some 16⟩, rules := [{ kind := .effect, who := "court", what := "disclosure necessary to prevent harm to public health and safety", refs := [⟨UsLaw.Usc.T5.«s574», "b/5", some 13⟩], quote := "prevent harm to the public health and" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/6", some 17⟩, rules := [{ kind := .exemption, who := "party", what := "disclosure permitted if relevant to existence, meaning, or enforcement of agreement/award", refs := [⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "the dispute resolution communication is relevant to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "b/7", some 18⟩, rules := [{ kind := .exemption, who := "party", what := "disclosure permitted if communication was provided or available to all parties", exc := ["generated by the neutral"], refs := [⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "except for dispute resolution communications generated by" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "c", some 19⟩, rules := [{ kind := .effect, who := "dispute resolution communication", what := "inadmissible in proceeding if disclosed in violation of subsection (a) or (b)", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "shall not be admissible in any proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "d/1", some 21⟩, rules := [{ kind := .power, who := "parties", what := "agree to alternative confidential procedures for disclosures by neutral", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩], quote := "The parties may agree to alternative confidential" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "d/2", some 22⟩, rules := [{ kind := .prohibition, who := "alternative confidential procedure", what := "may not provide for less disclosure than otherwise provided under section", refs := [⟨UsLaw.Usc.T5.«s574», "j", some 28⟩], quote := "may not provide for less disclosure than" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "e", some 23⟩, rules := [{ kind := .duty, who := "neutral", what := "make reasonable efforts to notify parties and nonparty participants of demand", quote := "the neutral shall make reasonable efforts to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "f", some 24⟩, rules := [{ kind := .effect, who := "evidence", what := "presentation in proceeding does not prevent discovery or admissibility if otherwise discoverable", quote := "Nothing in this section shall prevent the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "g", some 25⟩, rules := [{ kind := .effect, who := "information and data", what := "subsections (a) and (b) do not affect documentation of agreement/order", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "Subsections (a) and (b) shall have" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "h", some 26⟩, rules := [{ kind := .effect, who := "information", what := "subsections (a) and (b) do not prevent research/education gathering if unidentifiable", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "Subsections (a) and (b) shall not prevent the gathering" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "i", some 27⟩, rules := [{ kind := .effect, who := "dispute resolution communication", what := "subsections (a) and (b) do not prevent use in neutral-party dispute", refs := [⟨UsLaw.Usc.T5.«s574», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s574», "b", some 8⟩], quote := "Subsections (a) and (b) shall not prevent use of" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s574», "j", some 28⟩, rules := [{ kind := .exemption, who := "dispute resolution communication", what := "exempt from FOIA disclosure under section 552(b)(3)", refs := [⟨UsLaw.Usc.T5.«s552», "b/3", some 122⟩], quote := "shall also be exempt from disclosure under" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
 noncomputable def c_s5741 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5741»,
     items := [
@@ -2032,6 +1968,20 @@ noncomputable def c_s5742 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5742», "d", some 20⟩, rules := [{ kind := .prohibition, who := "head of the agency", what := "not deny benefits because deceased was temporarily absent from duty", quote := "benefits of this section may not be" }] },
       { loc := ⟨UsLaw.Usc.T5.«s5742», "e", some 21⟩, rules := [{ kind := .effect, who := "employee", what := "includes employee reassigned away from home under mobility agreement", quote := "Employees covered by this section include an" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s575 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s575»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s575», "a/1", some 1⟩, rules := [{ kind := .permission, who := "parties", what := "use arbitration whenever all parties consent", quote := "Arbitration may be used as an alternative" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s575», "a/1/A", some 2⟩, rules := [{ kind := .permission, who := "party", what := "agree to submit only certain issues in controversy to arbitration", refs := [⟨UsLaw.Usc.T5.«s575», "a/1", some 1⟩], quote := "submit only certain issues in controversy to" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s575», "a/1/B", some 3⟩, rules := [{ kind := .permission, who := "party", what := "agree to arbitration on condition award is within outcome range", refs := [⟨UsLaw.Usc.T5.«s575», "a/1", some 1⟩], quote := "arbitration on the condition that the award" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s575», "a/2", some 4⟩, rules := [{ kind := .duty, who := "parties", what := "set forth arbitration agreement in writing and specify maximum award", quote := "The arbitration agreement that sets forth the" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s575», "a/3", some 5⟩, rules := [{ kind := .prohibition, who := "agency", what := "require consent to arbitration as condition of contract or benefit", quote := "An agency may not require any person" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s575», "b", some 6⟩, rules := [{ kind := .prohibition, who := "officer or employee of agency", what := "offer to use arbitration", exc := ["authorized to settle or specifically authorized by agency"], refs := [⟨UsLaw.Usc.T5.«s575», "b/1", some 7⟩, ⟨UsLaw.Usc.T5.«s575», "b/2", some 8⟩], quote := "shall not offer to use arbitration for" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s575», "b/1", some 7⟩, rules := [{ kind := .exemption, who := "officer or employee of agency", what := "offer permitted if person would otherwise have authority to settle", refs := [⟨UsLaw.Usc.T5.«s575», "b", some 6⟩], quote := "would otherwise have authority to enter into" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s575», "b/2", some 8⟩, rules := [{ kind := .exemption, who := "officer or employee of agency", what := "offer permitted if specifically authorized by agency to consent", refs := [⟨UsLaw.Usc.T5.«s575», "b", some 6⟩], quote := "is otherwise specifically authorized by the agency" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s575», "c", some 9⟩, rules := [{ kind := .duty, who := "agency head", what := "issue guidance on binding arbitration use and settlement authority", when := "prior to using binding arbitration", refs := [⟨UsLaw.Usc.T5.«s572», "b", some 1⟩], quote := "shall issue guidance on the appropriate use" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
 noncomputable def c_s5751 : Coverage :=
   { sec := UsLaw.Usc.T5.«s5751»,
@@ -2085,12 +2035,165 @@ noncomputable def c_s5753 : Coverage :=
       { loc := ⟨UsLaw.Usc.T5.«s5753», "g", some 39⟩, rules := [{ kind := .power, who := "Office of Personnel Management", what := "prescribe regulations to carry out section including bonus repayment", quote := "Office may prescribe regulations to carry out" }] }],
     worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 16, some 17, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
 
-noncomputable def all : List Coverage := [c_s5405, c_s5406, c_s5407, c_s5408, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s5507, c_s5508, c_s5509, c_s5511, c_s5512, c_s5513, c_s5514, c_s5515, c_s5516, c_s5517, c_s5518, c_s5519, c_s5520, c_s5520a, c_s5521, c_s5522, c_s5523, c_s5524, c_s5524a, c_s5525, c_s5526, c_s5527, c_s5531, c_s5533, c_s5534, c_s5534a, c_s5535, c_s5536, c_s5537, c_s5538, c_s5541, c_s5542, c_s5543, c_s5544, c_s5545, c_s5545a, c_s5545b, c_s5545c, c_s5546, c_s5546a, c_s5547, c_s5548, c_s5549, c_s5550, c_s5550a, c_s5550b, c_s5551, c_s5552, c_s5553, c_s5561, c_s5562, c_s5563, c_s5564, c_s5565, c_s5566, c_s5567, c_s5568, c_s5569, c_s5570, c_s5581, c_s5582, c_s5583, c_s5584, c_s5595, c_s5596, c_s5597, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5706, c_s5706a, c_s5706b, c_s5706c, c_s5707, c_s5707a, c_s5708, c_s5709, c_s5710, c_s5711, c_s5721, c_s5722, c_s5723, c_s5724, c_s5724a, c_s5724b, c_s5724c, c_s5724d, c_s5725, c_s5726, c_s5727, c_s5728, c_s5729, c_s5730, c_s5731, c_s5732, c_s5733, c_s5734, c_s5735, c_s5736, c_s5737, c_s5737a, c_s5738, c_s5739, c_s5741, c_s5742, c_s5751, c_s5752, c_s5753]
+noncomputable def c_s5754 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s5754»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "a/1/A", some 2⟩, rules := [{ kind := .permission, who := "agency head", what := "apply section to General Schedule employees", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "a/1/B", some 3⟩, rules := [{ kind := .permission, who := "agency head", what := "apply section to OPM-approved employee categories", quote := "employees in a category approved by the Office" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "a/2/A", some 5⟩, rules := [{ kind := .prohibition, who := "agency head", what := "pay retention bonus to presidential appointees with Senate consent", exc := ["Foreign Service members other than chiefs of mission"], refs := [⟨UsLaw.Usc.T5.«s5754», "a/2", some 4⟩], quote := "bonus may not be paid under this section" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "a/2/B", some 6⟩, rules := [{ kind := .prohibition, who := "agency head", what := "pay retention bonus to SES noncareer appointee", refs := [⟨UsLaw.Usc.T5.«s5754», "a/2", some 4⟩, ⟨UsLaw.Usc.T5.«s3132», "a", some 0⟩], quote := "bonus may not be paid under this section" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "a/2/C", some 7⟩, rules := [{ kind := .prohibition, who := "agency head", what := "pay retention bonus to confidential or policymaking excepted service employee", refs := [⟨UsLaw.Usc.T5.«s5754», "a/2", some 4⟩], quote := "bonus may not be paid under this section" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "a/3", some 8⟩, rules := [{ kind := .definition, who := "\"employee\"", what := "employee under section 2105 including subsection (c) employee", refs := [⟨UsLaw.Usc.T5.«s2105», "", none⟩], quote := "term “employee” has the meaning given" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩, rules := [{ kind := .power, who := "OPM", what := "authorize agency head to pay retention bonus to employee", refs := [⟨UsLaw.Usc.T5.«s5754», "b/1", some 10⟩, ⟨UsLaw.Usc.T5.«s5754», "b/2", some 11⟩], quote := "may authorize the head of an agency" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "b/1", some 10⟩, rules := [{ kind := .other, who := "employee", what := "qualification or special need makes retention essential", refs := [⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩], quote := "unusually high or unique qualifications of the employee" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "b/2/A", some 12⟩, rules := [{ kind := .other, who := "agency", what := "determine employee likely to leave Federal service", refs := [⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩], quote := "agency determines that, in the absence" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "b/2/B", some 13⟩, rules := [{ kind := .other, who := "agency", what := "determine employee likely to leave for different Federal position", refs := [⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩], quote := "for a different position in the Federal service" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "c", some 14⟩, rules := [{ kind := .power, who := "OPM", what := "authorize group retention bonuses in categories and areas", cond := ["high risk significant portion would leave"], refs := [⟨UsLaw.Usc.T5.«s5754», "b/1", some 10⟩], quote := "authorize the head of an agency to pay" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/1", some 16⟩, rules := [{ kind := .duty, who := "employee", what := "enter written service agreement to receive retention bonus", exc := ["d/3/A"], quote := "Payment of a retention bonus is contingent" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/2/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/2/A/i", some 19⟩, rules := [{ kind := .duty, who := "agency", what := "include length of required service period in agreement", refs := [⟨UsLaw.Usc.T5.«s5754», "d/2/A", some 18⟩], quote := "length of the required service period" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/2/A/ii", some 20⟩, rules := [{ kind := .duty, who := "agency", what := "include amount of bonus in agreement", refs := [⟨UsLaw.Usc.T5.«s5754», "d/2/A", some 18⟩], quote := "amount of the bonus" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/2/A/iii", some 21⟩, rules := [{ kind := .duty, who := "agency", what := "include method of payment in agreement", refs := [⟨UsLaw.Usc.T5.«s5754», "d/2/A", some 18⟩], quote := "method of payment" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/2/A/iv", some 22⟩, rules := [{ kind := .duty, who := "agency", what := "include other terms and conditions in agreement", refs := [⟨UsLaw.Usc.T5.«s5754», "d/2/A", some 18⟩], quote := "other terms and conditions under which" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/2/B", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/2/B/i", some 24⟩, rules := [{ kind := .duty, who := "agency", what := "include early termination conditions in agreement", refs := [⟨UsLaw.Usc.T5.«s5754», "d/2/B", some 23⟩], quote := "conditions under which the agreement may be terminated" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/2/B/ii", some 25⟩, rules := [{ kind := .duty, who := "agency", what := "include effect of termination in agreement", refs := [⟨UsLaw.Usc.T5.«s5754», "d/2/B", some 23⟩], quote := "effect of the termination" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/3/A", some 27⟩, rules := [{ kind := .exemption, who := "agency", what := "forgo written service agreement for biweekly nondeferred payments", refs := [⟨UsLaw.Usc.T5.«s5754», "d/1", some 16⟩], quote := "written service agreement is not required" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/3/B", some 28⟩, rules := [{ kind := .duty, who := "agency", what := "provide written notice to employee to terminate biweekly payments", quote := "agency shall provide written notice to the employee" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "d/4", some 29⟩, rules := [{ kind := .prohibition, who := "agency", what := "base retention bonus on service under section 5753 bonus", refs := [⟨UsLaw.Usc.T5.«s5753», "", none⟩], quote := "may not be based on any period" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "e/1", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "e/1/A", some 32⟩, rules := [{ kind := .effect, who := "retention bonus", what := "capped at 25 percent of basic pay under subsection (b)", exc := ["f"], amt := "25% basic pay", refs := [⟨UsLaw.Usc.T5.«s5754», "b", some 9⟩, ⟨UsLaw.Usc.T5.«s5754», "e/1", some 31⟩, ⟨UsLaw.Usc.T5.«s5754», "f", some 40⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "e/1/B", some 33⟩, rules := [{ kind := .effect, who := "retention bonus", what := "capped at 10 percent of basic pay under subsection (c)", exc := ["f"], amt := "10% basic pay", refs := [⟨UsLaw.Usc.T5.«s5754», "c", some 14⟩, ⟨UsLaw.Usc.T5.«s5754», "e/1", some 31⟩, ⟨UsLaw.Usc.T5.«s5754», "f", some 40⟩], quote := "10 percent of an employee’s basic pay" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "e/2/A", some 35⟩, rules := [{ kind := .permission, who := "agency", what := "pay bonus in installments or lump sum after service", quote := "may be paid to an employee in installments" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "e/2/B", some 36⟩, rules := [{ kind := .effect, who := "installment payment", what := "basic pay in period times percentage up to established rate", quote := "derived by multiplying the amount of basic pay" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "e/2/C", some 37⟩, rules := [{ kind := .duty, who := "agency", what := "pay accrued unpaid bonus in final installment", cond := ["installment percentage is less than bonus percentage rate"], quote := "accrued but unpaid portion of the bonus is payable" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "e/2/D", some 38⟩, rules := [{ kind := .definition, who := "bonus percentage rate established for an employee", what := "rate established under paragraph (1) or subsection (f)", refs := [⟨UsLaw.Usc.T5.«s5754», "e/1", some 31⟩, ⟨UsLaw.Usc.T5.«s5754», "f", some 40⟩], quote := "bonus percentage rate established for an employee means" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "e/3", some 39⟩, rules := [{ kind := .effect, who := "retention bonus", what := "not part of basic pay of employee for any purpose", quote := "not part of the basic pay of an employee" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "f", some 40⟩, rules := [{ kind := .power, who := "OPM", what := "waive limit and permit retention bonuses up to 50 percent", cond := ["critical agency need"], amt := "50% basic pay", refs := [⟨UsLaw.Usc.T5.«s5754», "e/1", some 31⟩], quote := "may waive the limit established under subsection (e)(1)" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "g", some 41⟩, rules := [{ kind := .duty, who := "OPM", what := "require agency plan before paying retention bonuses", quote := "require that, before paying any bonuses under this section" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5754», "h", some 42⟩, rules := [{ kind := .power, who := "OPM", what := "prescribe regulations to carry out section", quote := "may prescribe regulations to carry out this section" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42] }
+
+noncomputable def c_s5755 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s5755»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "a/1", some 1⟩, rules := [{ kind := .power, who := "OPM", what := "authorize supervisory differential for General Schedule supervisor", refs := [⟨UsLaw.Usc.T5.«s5755», "c/1", some 8⟩, ⟨UsLaw.Usc.T5.«s5755», "c/2", some 9⟩], quote := "may authorize the head of an agency" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "a/2", some 2⟩, rules := [{ kind := .permission, who := "agency", what := "consider non-basic pay items when comparing pay", refs := [⟨UsLaw.Usc.T5.«s5304», "", none⟩], quote := "may be taken into consideration, as provided" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "b/1", some 4⟩, rules := [{ kind := .effect, who := "supervisory differential", what := "may not cause pay to exceed highest subordinate by over 3%", amt := "3%", refs := [⟨UsLaw.Usc.T5.«s5304», "", none⟩], quote := "may not cause the supervisory employee’s pay to exceed" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "b/2", some 5⟩, rules := [{ kind := .effect, who := "supervisory differential", what := "not basic pay and reduction or elimination unappealable", refs := [⟨UsLaw.Usc.T5.«s2302», "d", some 91⟩], quote := "may not be considered to be part of the basic pay" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "b/3", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "pay supervisory differential at same time and manner as basic pay", quote := "shall be paid in the same manner" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "c/1", some 8⟩, rules := [{ kind := .definition, who := "“agency” and “employee”", what := "meanings given them by section 5102", refs := [⟨UsLaw.Usc.T5.«s5102», "", none⟩], quote := "terms “agency” and “employee” have the meanings" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "c/2", some 9⟩, rules := [{ kind := .definition, who := "“an employee under the General Schedule”", what := "employee holding position under subchapter III of chapter 53", quote := "considered to be a reference to any employee" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5755», "d", some 10⟩, rules := [{ kind := .power, who := "OPM", what := "prescribe regulations for administration of section", quote := "shall prescribe such regulations as it considers necessary" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s5756 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s5756»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s5756», "a", some 0⟩, rules := [{ kind := .permission, who := "agency", what := "pay marketing incentive to employee transferred in Government interest", refs := [⟨UsLaw.Usc.T5.«s5756», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s5756», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s5756», "a/3", some 3⟩, ⟨UsLaw.Usc.T5.«s5756», "b", some 4⟩], quote := "agency may pay to an employee who transfers" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5756», "a/1", some 1⟩, rules := [{ kind := .other, who := "employee residence", what := "entered into relocation services program under contract", refs := [⟨UsLaw.Usc.T5.«s5756», "a", some 0⟩], quote := "residence is entered into a relocation services program" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5756», "a/2", some 2⟩, rules := [{ kind := .other, who := "employee", what := "finds buyer who completes purchase through program", refs := [⟨UsLaw.Usc.T5.«s5756», "a", some 0⟩], quote := "employee finds a buyer who completes the purchase" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5756», "a/3", some 3⟩, rules := [{ kind := .other, who := "employee residence", what := "sale results in reduced cost to Government", refs := [⟨UsLaw.Usc.T5.«s5756», "a", some 0⟩], quote := "sale of the residence results in a reduced cost" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5756», "b/1", some 5⟩, rules := [{ kind := .power, who := "Administrator of General Services", what := "prescribe regulations to carry out section", quote := "Administrator of General Services shall prescribe regulations" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5756», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Administrator of General Services", what := "establish limitation on maximum amount payable for residence", refs := [⟨UsLaw.Usc.T5.«s5756», "b/1", some 5⟩], quote := "shall include a limitation on the maximum amount payable" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
+
+noncomputable def c_s5757 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s5757»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "a", some 0⟩, rules := [{ kind := .permission, who := "Executive agency head", what := "pay extended assignment incentive to eligible employee", refs := [⟨UsLaw.Usc.T5.«s5757», "a/1", some 1⟩, ⟨UsLaw.Usc.T5.«s5757», "a/2", some 2⟩, ⟨UsLaw.Usc.T5.«s5757», "a/3", some 7⟩], quote := "head of an Executive agency may pay" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "a/1", some 1⟩, rules := [{ kind := .permission, who := "agency", what := "pay expenses for employees to obtain professional credentials", refs := [⟨UsLaw.Usc.T5.«s5757», "a", some 0⟩], quote := "" },
+        { kind := .other, who := "employee", what := "completed 2 years continuous service in specified territories", amt := "2 years", refs := [⟨UsLaw.Usc.T5.«s5757», "a", some 0⟩], quote := "completed at least 2 years of continuous service" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "a/2", some 2⟩, rules := [{ kind := .permission, who := "agency", what := "pay for examinations to obtain professional credentials", refs := [⟨UsLaw.Usc.T5.«s5757», "a", some 0⟩], quote := "" },
+        { kind := .other, who := "agency", what := "determine replacing employee would be difficult", refs := [⟨UsLaw.Usc.T5.«s5757», "a", some 0⟩], quote := "replacing the employee with another employee possessing" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "b", some 3⟩, rules := [{ kind := .prohibition, who := "agency", what := "pay credential expenses for confidential or policy excepted position", refs := [⟨UsLaw.Usc.T5.«s5757», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "a/3", some 7⟩, rules := [{ kind := .other, who := "agency", what := "determine incentive encourages additional employment up to 5 years", amt := "5 years", refs := [⟨UsLaw.Usc.T5.«s5757», "a", some 0⟩], quote := "total amount of service performed in a particular territory" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "b/1", some 9⟩, rules := [{ kind := .effect, who := "extended assignment incentive payments", what := "capped at 25 percent of annual basic pay times years", amt := "25% annual basic pay * years", refs := [⟨UsLaw.Usc.T5.«s5757», "b", some 3⟩], quote := "25 percent of the annual rate of basic pay" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "b/2", some 10⟩, rules := [{ kind := .effect, who := "extended assignment incentive payments", what := "capped at $15,000 per year in service period", amt := "$15,000/yr", refs := [⟨UsLaw.Usc.T5.«s5757», "b", some 3⟩], quote := "$15,000 per year in the service period" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "c/1", some 12⟩, rules := [{ kind := .duty, who := "employee", what := "enter written agreement to receive extended assignment incentive", quote := "contingent upon the employee entering into a written agreement" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "c/2", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "specify payment method in agreement", refs := [⟨UsLaw.Usc.T5.«s5757», "c/1", some 12⟩], quote := "agreement shall set forth the method of payment" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "c/3", some 14⟩, rules := [{ kind := .duty, who := "employee", what := "repay excess incentive upon early cancellation", exc := ["involuntarily reassigned outside or separated without cause"], refs := [⟨UsLaw.Usc.T5.«s5757», "c/1", some 12⟩], quote := "employee shall repay that excess amount, at a minimum" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "d", some 15⟩, rules := [{ kind := .prohibition, who := "agency", what := "implement extended assignment incentive during bonus service agreement", refs := [⟨UsLaw.Usc.T5.«s5753», "", none⟩, ⟨UsLaw.Usc.T5.«s5754», "", none⟩], quote := "may not put an extended assignment incentive into effect" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "e", some 16⟩, rules := [{ kind := .effect, who := "extended assignment incentive payments", what := "not considered part of basic pay", quote := "may not be considered part of the basic pay" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5757», "f", some 17⟩, rules := [{ kind := .power, who := "OPM", what := "prescribe regulations for administration of section", quote := "may prescribe regulations for the administration of this section" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 7, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s5759 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s5759»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "a", some 0⟩, rules := [{ kind := .power, who := "FBI Director", what := "pay bonus to FBI employee on case-by-case basis", refs := [⟨UsLaw.Usc.T5.«s5759», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T5.«s5759», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T5.«s5759», "a/2", some 6⟩], quote := "may pay, on a case-by-case basis, a bonus" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "a/1/A", some 2⟩, rules := [{ kind := .other, who := "FBI employee", what := "unique qualifications or special need makes retention essential", refs := [⟨UsLaw.Usc.T5.«s5759», "a", some 0⟩], quote := "unusually high or unique qualifications of the employee" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "a/1/B", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "a/1/B/i", some 4⟩, rules := [{ kind := .other, who := "FBI Director", what := "determine employee likely to leave Federal service", refs := [⟨UsLaw.Usc.T5.«s5759», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "a/1/B/ii", some 5⟩, rules := [{ kind := .other, who := "FBI Director", what := "determine employee likely to leave for different Federal position", refs := [⟨UsLaw.Usc.T5.«s5759», "a", some 0⟩], quote := "for a different position in the Federal service" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "a/2", some 6⟩, rules := [{ kind := .other, who := "FBI employee", what := "transferred under mobility agreement to critical skills shortage area", refs := [⟨UsLaw.Usc.T5.«s5759», "a", some 0⟩], quote := "subject to a mobility agreement and is transferred" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "b/1", some 8⟩, rules := [{ kind := .duty, who := "FBI", what := "include required service period in written service agreement", refs := [⟨UsLaw.Usc.T5.«s5759», "b", some 7⟩], quote := "period of service the individual shall be required" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "b/2", some 9⟩, rules := [{ kind := .duty, who := "FBI", what := "include termination conditions and repayment terms in agreement", refs := [⟨UsLaw.Usc.T5.«s5759», "b", some 7⟩], quote := "conditions under which the agreement may be terminated" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "c", some 10⟩, rules := [{ kind := .effect, who := "bonus", what := "capped at 50 percent of annual basic pay rate", amt := "50% annual basic pay", quote := "may not exceed 50 percent of the employee’s annual rate" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5759», "d", some 11⟩, rules := [{ kind := .effect, who := "bonus", what := "not part of basic pay of employee for any purpose", quote := "not part of the basic pay of an employee" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s576 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s576»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s576», "", none⟩, rules := [{ kind := .effect, who := "court", what := "enforce arbitration agreement and prohibit dismissal based on US involvement", quote := "agreement to arbitrate a matter to which" }] }],
+    worded := [none] }
+
+noncomputable def c_s5760 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s5760»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "a/1", some 1⟩, rules := [{ kind := .permission, who := "agency head", what := "provide repatriation travel and transportation for up to 3 family members", amt := "3 family members", refs := [⟨UsLaw.Usc.T5.«s5760», "b", some 6⟩, ⟨UsLaw.Usc.T5.«s5760», "d", some 10⟩], quote := "travel and transportation described in subsection (d) may be provided" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "a/2", some 2⟩, rules := [{ kind := .power, who := "agency head", what := "provide travel and transportation to attendant for family member", refs := [⟨UsLaw.Usc.T5.«s5760», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T5.«s5760», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T5.«s5760», "b", some 6⟩, ⟨UsLaw.Usc.T5.«s5760», "d", some 10⟩], quote := "provide travel and transportation described in subsection (d) to an attendant" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "a/2/A", some 3⟩, rules := [{ kind := .other, who := "family member", what := "unable to travel unattended", refs := [⟨UsLaw.Usc.T5.«s5760», "a/2", some 2⟩], quote := "unable to travel unattended because of age" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "a/2/B", some 4⟩, rules := [{ kind := .other, who := "agency head", what := "determine no eligible family member able to serve as attendant", refs := [⟨UsLaw.Usc.T5.«s5760», "a/2", some 2⟩], quote := "no other family member who is eligible" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "a/3", some 5⟩, rules := [{ kind := .permission, who := "agency head", what := "provide travel to up to 2 employee-selected relatives", cond := ["no family member able to travel"], amt := "2 persons", refs := [⟨UsLaw.Usc.T5.«s5760», "b", some 6⟩, ⟨UsLaw.Usc.T5.«s5760», "d", some 10⟩], quote := "travel and transportation described in subsection (d) may be provided to not more than 2" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "b/1", some 7⟩, rules := [{ kind := .other, who := "employee", what := "held captive as determined by agency head", refs := [⟨UsLaw.Usc.T5.«s5760», "b", some 6⟩], quote := "was held captive, as determined by the head" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "b/2", some 8⟩, rules := [{ kind := .other, who := "employee", what := "repatriated to site inside or outside United States", refs := [⟨UsLaw.Usc.T5.«s5760», "b", some 6⟩], quote := "repatriated to a site inside or outside the United States" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "c", some 9⟩, rules := [{ kind := .definition, who := "“family member”", what := "meaning given term in referenced provision", quote := "term “family member” has the meaning given" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "d/1", some 11⟩, rules := [{ kind := .effect, who := "transportation", what := "round-trip between home and repatriation site location", refs := [⟨UsLaw.Usc.T5.«s5760», "a", some 0⟩], quote := "round-trip transportation between the home of the family member" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "d/2", some 12⟩, rules := [{ kind := .power, who := "agency head", what := "provide per diem allowance or reimbursement for actual expenses", refs := [⟨UsLaw.Usc.T5.«s5760», "a", some 0⟩], quote := "provide a per diem allowance or reimbursement" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "d/3", some 13⟩, rules := [{ kind := .effect, who := "transportation", what := "may be provided by authorized means", refs := [⟨UsLaw.Usc.T5.«s5760», "a", some 0⟩], quote := "may be provided by any of the means" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "d/4", some 14⟩, rules := [{ kind := .permission, who := "agency head", what := "pay allowance in advance", refs := [⟨UsLaw.Usc.T5.«s5760», "d", some 10⟩], quote := "allowance under this subsection may be paid in advance" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s5760», "d/5", some 15⟩, rules := [{ kind := .effect, who := "reimbursement", what := "capped at cost of government-procured round-trip air travel", refs := [⟨UsLaw.Usc.T5.«s5760», "d", some 10⟩], quote := "may not exceed the cost of government-procured" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s5761 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s5761»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s5761», "", none⟩, rules := [{ kind := .power, who := "FBI Director", what := "pay cash award up to 10 percent of basic pay", amt := "10% basic pay", quote := "pay a cash award of up to 10 percent" }] }],
+    worded := [none] }
+
+noncomputable def c_s577 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s577»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s577», "a", some 0⟩, rules := [{ kind := .right, who := "party", what := "participate in selecting arbitrator in arbitration proceeding", quote := "parties to an arbitration proceeding shall be" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s577», "b", some 1⟩, rules := [{ kind := .duty, who := "arbitrator", what := "be a neutral meeting statutory criteria", quote := "arbitrator shall be a neutral who meets" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s578 : Coverage :=
+  { sec := UsLaw.Usc.T5.«s578»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T5.«s578», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T5.«s578», "1", some 0⟩, rules := [{ kind := .power, who := "arbitrator", what := "regulate course of and conduct arbitral hearings", quote := "regulate the course of and conduct" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s578», "2", some 1⟩, rules := [{ kind := .power, who := "arbitrator", what := "administer oaths and affirmations", quote := "administer oaths and affirmations" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s578», "3", some 2⟩, rules := [{ kind := .power, who := "arbitrator", what := "compel witness attendance and evidence production if agency authorized", quote := "compel the attendance of witnesses and production" }] },
+      { loc := ⟨UsLaw.Usc.T5.«s578», "4", some 3⟩, rules := [{ kind := .power, who := "arbitrator", what := "make awards", quote := "make awards" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def all : List Coverage := [c_s5531, c_s5533, c_s5534, c_s5534a, c_s5535, c_s5536, c_s5537, c_s5538, c_s554, c_s5541, c_s5542, c_s5543, c_s5544, c_s5545, c_s5545a, c_s5545b, c_s5545c, c_s5546, c_s5546a, c_s5547, c_s5548, c_s5549, c_s555, c_s5550, c_s5550a, c_s5550b, c_s5551, c_s5552, c_s5553, c_s556, c_s5561, c_s5562, c_s5563, c_s5564, c_s5565, c_s5566, c_s5567, c_s5568, c_s5569, c_s557, c_s5570, c_s558, c_s5581, c_s5582, c_s5583, c_s5584, c_s559, c_s5595, c_s5596, c_s5597, c_s561, c_s562, c_s563, c_s564, c_s565, c_s566, c_s567, c_s568, c_s569, c_s570, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5706, c_s5706a, c_s5706b, c_s5706c, c_s5707, c_s5707a, c_s5708, c_s5709, c_s570a, c_s571, c_s5710, c_s5711, c_s572, c_s5721, c_s5722, c_s5723, c_s5724, c_s5724a, c_s5724b, c_s5724c, c_s5724d, c_s5725, c_s5726, c_s5727, c_s5728, c_s5729, c_s573, c_s5730, c_s5731, c_s5732, c_s5733, c_s5734, c_s5735, c_s5736, c_s5737, c_s5737a, c_s5738, c_s5739, c_s574, c_s5741, c_s5742, c_s575, c_s5751, c_s5752, c_s5753, c_s5754, c_s5755, c_s5756, c_s5757, c_s5759, c_s576, c_s5760, c_s5761, c_s577, c_s578]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s5405, c_s5406, c_s5407, c_s5408, c_s5501, c_s5502, c_s5503, c_s5504, c_s5505, c_s5506, c_s5507, c_s5508, c_s5509, c_s5511, c_s5512, c_s5513, c_s5514, c_s5515, c_s5516, c_s5517, c_s5518, c_s5519, c_s5520, c_s5520a, c_s5521, c_s5522, c_s5523, c_s5524, c_s5524a, c_s5525, c_s5526, c_s5527, c_s5531, c_s5533, c_s5534, c_s5534a, c_s5535, c_s5536, c_s5537, c_s5538, c_s5541, c_s5542].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s5543, c_s5544, c_s5545, c_s5545a, c_s5545b, c_s5545c, c_s5546, c_s5546a, c_s5547, c_s5548, c_s5549, c_s5550, c_s5550a].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s5550b, c_s5551, c_s5552, c_s5553, c_s5561, c_s5562, c_s5563, c_s5564, c_s5565, c_s5566, c_s5567, c_s5568, c_s5569, c_s5570, c_s5581, c_s5582, c_s5583, c_s5584, c_s5595, c_s5596].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s5597, c_s5701, c_s5702, c_s5703, c_s5704, c_s5705, c_s5706, c_s5706a, c_s5706b, c_s5706c, c_s5707, c_s5707a, c_s5708, c_s5709, c_s5710, c_s5711, c_s5721, c_s5722, c_s5723, c_s5724, c_s5724a, c_s5724b, c_s5724c, c_s5724d, c_s5725, c_s5726, c_s5727].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok4 : [c_s5728, c_s5729, c_s5730, c_s5731, c_s5732, c_s5733, c_s5734, c_s5735, c_s5736, c_s5737, c_s5737a, c_s5738, c_s5739, c_s5741, c_s5742, c_s5751, c_s5752, c_s5753].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5531, c_s5533, c_s5534, c_s5534a, c_s5535, c_s5536, c_s5537, c_s5538, c_s554, c_s5541, c_s5542, c_s5543, c_s5544, c_s5545, c_s5545a, c_s5545b, c_s5545c].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s5546, c_s5546a, c_s5547, c_s5548, c_s5549, c_s555, c_s5550, c_s5550a, c_s5550b, c_s5551, c_s5552, c_s5553, c_s556, c_s5561, c_s5562, c_s5563, c_s5564, c_s5565, c_s5566, c_s5567, c_s5568, c_s5569].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s557, c_s5570, c_s558, c_s5581, c_s5582, c_s5583, c_s5584, c_s559, c_s5595, c_s5596, c_s5597, c_s561, c_s562, c_s563, c_s564, c_s565, c_s566, c_s567, c_s568, c_s569, c_s570, c_s5701, c_s5702].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s5703, c_s5704, c_s5705, c_s5706, c_s5706a, c_s5706b, c_s5706c, c_s5707, c_s5707a, c_s5708, c_s5709, c_s570a, c_s571, c_s5710, c_s5711, c_s572, c_s5721, c_s5722, c_s5723, c_s5724, c_s5724a, c_s5724b, c_s5724c, c_s5724d, c_s5725, c_s5726, c_s5727, c_s5728, c_s5729, c_s573, c_s5730, c_s5731, c_s5732, c_s5733, c_s5734, c_s5735].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s5736, c_s5737, c_s5737a, c_s5738, c_s5739, c_s574, c_s5741, c_s5742, c_s575, c_s5751, c_s5752, c_s5753, c_s5754, c_s5755, c_s5756, c_s5757, c_s5759, c_s576, c_s5760, c_s5761, c_s577, c_s578].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T5.N4

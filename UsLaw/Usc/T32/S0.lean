@@ -1,4 +1,5 @@
 import UsLaw.Kernel.Basic
+import UsLaw.Kernel.Index
 
 namespace UsLaw.Usc.T32
 open UsLaw
@@ -33,7 +34,10 @@ noncomputable def «s314» : Sec := ⟨"/us/usc/t32/s314", .inForce, [("a", .inF
 noncomputable def «s315» : Sec := ⟨"/us/usc/t32/s315", .inForce, [("a", .inForce), ("b", .inForce)]⟩
 noncomputable def «s316» : Sec := ⟨"/us/usc/t32/s316", .inForce, []⟩
 noncomputable def «s317» : Sec := ⟨"/us/usc/t32/s317", .inForce, []⟩
-noncomputable def «s318...321» : Sec := ⟨"/us/usc/t32/s318...321", .repealed, []⟩
+noncomputable def «s318» : Sec := ⟨"/us/usc/t32/s318", .repealed, []⟩
+noncomputable def «s319» : Sec := ⟨"/us/usc/t32/s319", .repealed, []⟩
+noncomputable def «s320» : Sec := ⟨"/us/usc/t32/s320", .repealed, []⟩
+noncomputable def «s321» : Sec := ⟨"/us/usc/t32/s321", .repealed, []⟩
 noncomputable def «s322» : Sec := ⟨"/us/usc/t32/s322", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("c", .inForce)]⟩
 noncomputable def «s323» : Sec := ⟨"/us/usc/t32/s323", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("c", .inForce), ("d", .inForce), ("d/1", .inForce), ("d/2", .inForce)]⟩
 noncomputable def «s324» : Sec := ⟨"/us/usc/t32/s324", .inForce, [("a", .inForce), ("a/1", .inForce), ("a/2", .inForce), ("b", .inForce), ("c", .inForce)]⟩
@@ -43,7 +47,10 @@ noncomputable def «s327» : Sec := ⟨"/us/usc/t32/s327", .inForce, [("a", .inF
 noncomputable def «s328» : Sec := ⟨"/us/usc/t32/s328", .inForce, [("a", .inForce), ("b", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("c/4", .inForce)]⟩
 noncomputable def «s328a» : Sec := ⟨"/us/usc/t32/s328a", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("b/3/A", .inForce), ("b/3/B", .inForce), ("c", .inForce), ("c/1", .inForce), ("c/2", .inForce), ("c/3", .inForce), ("c/3/A", .inForce), ("c/3/B", .inForce), ("c/4", .inForce), ("c/4/A", .inForce), ("c/4/B", .inForce), ("d", .inForce), ("e", .inForce), ("e/1", .inForce), ("e/2", .inForce)]⟩
 noncomputable def «s329» : Sec := ⟨"/us/usc/t32/s329", .inForce, []⟩
-noncomputable def «s330...333» : Sec := ⟨"/us/usc/t32/s330...333", .repealed, []⟩
+noncomputable def «s330» : Sec := ⟨"/us/usc/t32/s330", .repealed, []⟩
+noncomputable def «s331» : Sec := ⟨"/us/usc/t32/s331", .repealed, []⟩
+noncomputable def «s332» : Sec := ⟨"/us/usc/t32/s332", .repealed, []⟩
+noncomputable def «s333» : Sec := ⟨"/us/usc/t32/s333", .repealed, []⟩
 noncomputable def «s334» : Sec := ⟨"/us/usc/t32/s334", .repealed, []⟩
 noncomputable def «s335» : Sec := ⟨"/us/usc/t32/s335", .repealed, []⟩
 noncomputable def «s501» : Sec := ⟨"/us/usc/t32/s501", .inForce, [("a", .inForce), ("b", .inForce)]⟩
@@ -81,13 +88,13 @@ noncomputable def «s905» : Sec := ⟨"/us/usc/t32/s905", .inForce, [("1", .inF
 noncomputable def «s906» : Sec := ⟨"/us/usc/t32/s906", .inForce, [("1", .inForce), ("2", .inForce), ("3", .inForce)]⟩
 noncomputable def «s907» : Sec := ⟨"/us/usc/t32/s907", .inForce, []⟩
 noncomputable def «s908» : Sec := ⟨"/us/usc/t32/s908", .inForce, [("a", .inForce), ("b", .inForce), ("b/1", .inForce), ("b/2", .inForce), ("b/3", .inForce), ("b/4", .inForce), ("b/5", .inForce)]⟩
-noncomputable def «s318» : Sec := ⟨"/us/usc/t32/s318", .repealed, []⟩
-noncomputable def «s319» : Sec := ⟨"/us/usc/t32/s319", .repealed, []⟩
-noncomputable def «s320» : Sec := ⟨"/us/usc/t32/s320", .repealed, []⟩
-noncomputable def «s321» : Sec := ⟨"/us/usc/t32/s321", .repealed, []⟩
-noncomputable def «s330» : Sec := ⟨"/us/usc/t32/s330", .repealed, []⟩
-noncomputable def «s331» : Sec := ⟨"/us/usc/t32/s331", .repealed, []⟩
-noncomputable def «s332» : Sec := ⟨"/us/usc/t32/s332", .repealed, []⟩
-noncomputable def «s333» : Sec := ⟨"/us/usc/t32/s333", .repealed, []⟩
+
+namespace S0
+/-- The sections of this file, in the order of the title's index. -/
+noncomputable def secs : List Sec := [«s101», «s102», «s103», «s104», «s105», «s106», «s107», «s108», «s109», «s110», «s111», «s112», «s113», «s114», «s115», «s301», «s302», «s303», «s304», «s305», «s307», «s308», «s309», «s310», «s312», «s313», «s314», «s315», «s316», «s317», «s318», «s319», «s320», «s321», «s322», «s323», «s324», «s325», «s326», «s327», «s328», «s328a», «s329», «s330», «s331», «s332», «s333», «s334», «s335», «s501», «s502», «s503», «s504», «s505», «s506», «s507», «s508», «s509», «s510», «s701», «s702», «s703», «s704», «s705», «s706», «s707», «s708», «s709», «s710», «s711», «s712», «s713», «s714», «s715», «s716», «s717», «s901», «s902», «s903», «s904», «s905», «s906», «s907», «s908»]
+/-- This file's part of the title's index: checked against `secs` when the file is built. -/
+noncomputable def index : IndexPart := ⟨false, "/us/usc/t32/s", "", "", secs,
+  [⟨"101", ["101"]⟩, ⟨"102", ["102"]⟩, ⟨"103", ["103"]⟩, ⟨"104", ["104"]⟩, ⟨"105", ["105"]⟩, ⟨"106", ["106"]⟩, ⟨"107", ["107"]⟩, ⟨"108", ["108"]⟩, ⟨"109", ["109"]⟩, ⟨"110", ["110"]⟩, ⟨"111", ["111"]⟩, ⟨"112", ["112"]⟩, ⟨"113", ["113"]⟩, ⟨"114", ["114"]⟩, ⟨"115", ["115"]⟩, ⟨"301", ["301"]⟩, ⟨"302", ["302"]⟩, ⟨"303", ["303"]⟩, ⟨"304", ["304"]⟩, ⟨"305", ["305"]⟩, ⟨"307", ["307"]⟩, ⟨"308", ["308"]⟩, ⟨"309", ["309"]⟩, ⟨"310", ["310"]⟩, ⟨"312", ["312"]⟩, ⟨"313", ["313"]⟩, ⟨"314", ["314"]⟩, ⟨"315", ["315"]⟩, ⟨"316", ["316"]⟩, ⟨"317", ["317"]⟩, ⟨"318", ["318"]⟩, ⟨"319", ["319"]⟩, ⟨"320", ["320"]⟩, ⟨"321", ["321"]⟩, ⟨"322", ["322"]⟩, ⟨"323", ["323"]⟩, ⟨"324", ["324"]⟩, ⟨"325", ["325"]⟩, ⟨"326", ["326"]⟩, ⟨"327", ["327"]⟩, ⟨"328", ["328", "328a"]⟩, ⟨"329", ["329"]⟩, ⟨"330", ["330"]⟩, ⟨"331", ["331"]⟩, ⟨"332", ["332"]⟩, ⟨"333", ["333"]⟩, ⟨"334", ["334"]⟩, ⟨"335", ["335"]⟩, ⟨"501", ["501"]⟩, ⟨"502", ["502"]⟩, ⟨"503", ["503"]⟩, ⟨"504", ["504"]⟩, ⟨"505", ["505"]⟩, ⟨"506", ["506"]⟩, ⟨"507", ["507"]⟩, ⟨"508", ["508"]⟩, ⟨"509", ["509"]⟩, ⟨"510", ["510"]⟩, ⟨"701", ["701"]⟩, ⟨"702", ["702"]⟩, ⟨"703", ["703"]⟩, ⟨"704", ["704"]⟩, ⟨"705", ["705"]⟩, ⟨"706", ["706"]⟩, ⟨"707", ["707"]⟩, ⟨"708", ["708"]⟩, ⟨"709", ["709"]⟩, ⟨"710", ["710"]⟩, ⟨"711", ["711"]⟩, ⟨"712", ["712"]⟩, ⟨"713", ["713"]⟩, ⟨"714", ["714"]⟩, ⟨"715", ["715"]⟩, ⟨"716", ["716"]⟩, ⟨"717", ["717"]⟩, ⟨"901", ["901"]⟩, ⟨"902", ["902"]⟩, ⟨"903", ["903"]⟩, ⟨"904", ["904"]⟩, ⟨"905", ["905"]⟩, ⟨"906", ["906"]⟩, ⟨"907", ["907"]⟩, ⟨"908", ["908"]⟩], by decide +kernel⟩
+end S0
 
 end UsLaw.Usc.T32

@@ -1,13 +1,317 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T47.S0
+import UsLaw.Cfr.T47.S10
+import UsLaw.Cfr.T47.S14
+import UsLaw.Cfr.T47.S4
 import UsLaw.Cfr.T47.S6
 import UsLaw.Cfr.T47.S7
-import UsLaw.Cfr.T47.S8
 import UsLaw.Cfr.T47.S9
 import UsLaw.Usc.T47.S0
 
 namespace UsLaw.Rules.Cfr.T47.N32
 open UsLaw
+
+noncomputable def c_s32_6611 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6611»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6611», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6611», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 6611", what := "includes costs of administrative activities related to marketing products and services", quote := "Costs incurred in performing administrative activities" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6611», "b", some 1⟩, rules := [{ kind := .effect, who := "Account 6611", what := "includes costs incurred in selling products and services", quote := "Costs incurred in selling products and" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s32_6613 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6613»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6613», "", none⟩, rules := [{ kind := .effect, who := "Account 6613", what := "includes costs of promotional strategies, excluding nonproduct-related advertising", quote := "This account shall include costs incurred" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_6620 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6620»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6620», "", none⟩, rules := [{ kind := .duty, who := "companies", what := "use Account 6620 for expenses detailed in Accounts 6621 through 6623", quote := "Companies shall use this account for" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_6621 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6621»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6621», "", none⟩, rules := [{ kind := .effect, who := "Account 6621", what := "includes costs incurred in helping customers place and complete calls", quote := "This account shall include costs incurred" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_6622 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6622»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6622», "", none⟩, rules := [{ kind := .effect, who := "Account 6622", what := "includes costs of customer number and classified listings", quote := "This account shall include costs incurred" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_6623 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6623»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 6623", what := "includes costs incurred in establishing and servicing customer accounts", quote := "This account shall include costs incurred" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "b", some 6⟩, rules := [{ kind := .effect, who := "Account 6623", what := "includes carrier payments for billing and collection and requires subsidiary records", quote := "This account shall also include amounts" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s32_6720 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6720»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record general and administrative service costs in Account 6720", quote := "This account shall include costs" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record policy formulation and executive management costs in Account 6720", quote := "Formulating corporate policy and in providing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record long-term planning and corporate development costs in Account 6720", quote := "Developing and evaluating long-term courses" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record accounting and financial service costs in Account 6720", quote := "Providing accounting and financial services" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/1", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record legislative review costs in Account 6720", refs := [⟨UsLaw.Cfr.T47.«s32.7300», "", none⟩], quote := "Reviewing existing or pending legislation" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/2", some 5⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record regulatory filing and radio license costs in Account 6720", quote := "Preparing and presenting information for" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/3", some 6⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record corporate image advertising and public relations in Account 6720", quote := "Performing public relations and non-product-related" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/4", some 7⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record non-sales inter-utility relations administration in Account 6720", refs := [⟨UsLaw.Cfr.T47.«s32.6611», "", none⟩], quote := "Administering relations, including negotiating contracts" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/5", some 8⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record investor relations administration costs in Account 6720", quote := "Administering investor relations" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/1", some 10⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record EEO and affirmative action program costs in Account 6720", quote := "Equal Employment Opportunity and Affirmative" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/2", some 11⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record employee data forecasting and planning in Account 6720", quote := "Employee data for forecasting, planning" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/3", some 12⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record general employment service costs in Account 6720", quote := "General employment services" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/4", some 13⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record occupational medical service costs in Account 6720", quote := "Occupational medical services" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/5", some 14⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record job analysis and salary program costs in Account 6720", quote := "Job analysis and salary programs" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/6", some 15⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record labor relations activity costs in Account 6720", quote := "Labor relations activities" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/7", some 16⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record personnel development and staffing costs in Account 6720", quote := "Personnel development and staffing services" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/8", some 17⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record personnel policy development costs in Account 6720", quote := "Personnel policy development" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/9", some 18⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record employee communications costs in Account 6720", quote := "Employee communications" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/10", some 19⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record benefit administration costs in Account 6720", quote := "Benefit administration" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/11", some 20⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record employee activity program costs in Account 6720", quote := "Employee activity programs" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/12", some 21⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record employee safety program costs in Account 6720", quote := "Employee safety programs" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/13", some 22⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record nontechnical training course costs in Account 6720", quote := "Nontechnical training course development and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "f", some 23⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record general computer application and database costs in Account 6720", quote := "Planning and maintaining application systems" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "g", some 24⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record legal service and litigation costs in Account 6720", quote := "Providing legal services: This includes" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "h", some 25⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record material and supply procurement costs in Account 6720", quote := "Procuring material and supplies, including" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "i", some 26⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record research and product development investigation in Account 6720", exc := ["routine alterations to existing operations"], quote := "Making planned search or critical" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "j", some 27⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record uncharged general administrative activities in Account 6720", exc := ["directly charged to user", "office services supported elsewhere"], refs := [⟨UsLaw.Cfr.T47.«s32.6720», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "e", some 9⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "f", some 23⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "g", some 24⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "h", some 25⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "i", some 26⟩], quote := "Performing general administrative activities not" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s32_6790 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6790»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6790», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 6790 concurrently with credits to Account 1170", refs := [⟨UsLaw.Cfr.T47.«s32.1170», "", none⟩], quote := "This account shall be charged" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_6999 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.6999»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6999», "a", some 0⟩, rules := [{ kind := .purpose, who := "other income accounts", what := "reflect operating and nonoperating income, taxes, and extraordinary items", quote := "Structure of the other income" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.6999», "b", some 1⟩, rules := [{ kind := .effect, who := "other income accounts", what := "list accounts 7100 through 7990", refs := [⟨UsLaw.Cfr.T47.«s32.7100», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7200», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7300», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7400», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7500», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7600», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7910», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7990», "", none⟩], quote := "Other income accounts listing" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s32_7100 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record incidental operating transaction results in Account 7100", quote := "This account shall be used" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record profits from custom work in Account 7100", quote := "Profits realized from custom work" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record return on investment for nonregulated use in Account 7100", quote := "Return on investment for the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record foreign currency exchange gains and losses in Account 7100", quote := "All gains and losses resulting" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record land or artwork disposition gains or losses in Account 7100", quote := "Gains or losses resulting from" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record irregular operational results not provided elsewhere in Account 7100", quote := "Charges or credits, as appropriate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s32_7199 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7199»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7199», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record central operations taxes in Operating Tax accounts", refs := [⟨UsLaw.Cfr.T47.«s32.7200», "", none⟩], quote := "The Operating Tax accounts shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_7200 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7200», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "use Account 7200 for operating taxes detailed in 7210–7250", refs := [⟨UsLaw.Cfr.T47.«s32.7210», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7220», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7230», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7240», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7250», "", none⟩], quote := "Companies shall use this account" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_7210 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7210», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7210 and credit Account 4320 with deferred ITCs", refs := [⟨UsLaw.Cfr.T47.«s32.4320», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7210», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "credit Account 7210 and charge Account 4320 ratably with amortized ITCs", refs := [⟨UsLaw.Cfr.T47.«s32.4320», "", none⟩], quote := "This account shall be credited" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s32_7220 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7220», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7220 and credit Account 4070 for Federal income taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4070», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7220», "b", some 1⟩, rules := [{ kind := .procedure, who := "telecommunications company", what := "accrue Federal income taxes monthly on an estimated basis", when := "each month", quote := "Taxes should be accrued each" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7220», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record and amortize normalized non-ITC tax credits as directed", quote := "Tax credits, other than investment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7220», "d", some 3⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "make entries to Account 7220 to reflect interperiod tax allocations", quote := "No entries shall be made" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s32_7230 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7230», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7230 and credit Account 4070 for state/local taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4070», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7230», "b", some 1⟩, rules := [{ kind := .procedure, who := "telecommunications company", what := "accrue state and local income taxes monthly on estimated basis", when := "each month", quote := "Taxes should be accrued each" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7230», "c", some 2⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "make entries to Account 7230 to reflect interperiod tax allocations", quote := "No entries shall be made" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s32_7240 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7240 and credit Account 4080 for non-income operating taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4080», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include special assessments in operating expense or investment accounts", quote := "Special assessments for street and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "credit prompt tax payment discounts to the chargeable tax account", quote := "Discounts allowed for prompt payment" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include interest on unpaid tax assessments in Account 7500", refs := [⟨UsLaw.Cfr.T47.«s32.7500», "", none⟩], quote := "Interest on tax assessments which" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge taxes paid under tax-free covenants to Account 7300", refs := [⟨UsLaw.Cfr.T47.«s32.7300», "", none⟩], quote := "Taxes paid by the company" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "f", some 5⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "account for sales and use taxes as part of item cost", quote := "Sales and use taxes shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "g", some 6⟩, rules := [{ kind := .duty, who := "owner and lessee", what := "credit Account 5200 and charge plant expense for lessee-borne taxes", refs := [⟨UsLaw.Cfr.T47.«s32.5200», "", none⟩], quote := "Taxes on rented telecommunications plant" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s32_7250 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7250», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record deferred income tax expense against Account 4100 or 4340", refs := [⟨UsLaw.Cfr.T47.«s32.22», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4100», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4340», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7250», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "maintain subsidiary categories for property/nonproperty and jurisdiction deferrals", quote := "Subsidiary record categories shall be" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s32_7300 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record non-operational transaction results in Account 7300", quote := "This account shall be used" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record stock dividend income in Account 7300", quote := "Dividends on investments in common" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record equity method dividends in Account 1410 as carrying reduction", refs := [⟨UsLaw.Cfr.T47.«s32.1410», "", none⟩], quote := "Dividends received and receivable from" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record securities and bank interest in Account 7300", quote := "Interest on securities, including notes" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "monthly extinguish purchase price difference from par value", when := "each month", quote := "For each month the applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record construction funds allowance charged under § 32.2000(c)(2)(x)", refs := [⟨UsLaw.Cfr.T47.«s32.2000», "c/2/x", some 25⟩], quote := "Amounts charged to the telecommunications" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "f/1", some 6⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record land or artwork disposition gains or losses in Account 7300", quote := "The disposition of land or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "f/2", some 7⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record plant disposition with traffic gains/losses in Account 7300", quote := "The disposition of plant with" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "f/3", some 8⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record unused nonoperating telecommunications plant disposition gains/losses", quote := "The disposition of nonoperating telecommunications" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/1", some 10⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record coupon-to-registered bond exchange fees in Account 7300", quote := "Fees collected in connection with" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/2", some 11⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record temporary cash or equity sales gains/losses in Account 7300", quote := "Gains or losses realized on" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/3", some 12⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record net unrealized marketable equity security losses in Account 7300", quote := "Net unrealized losses on investments" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/4", some 13⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record equity impairment write-downs in Account 7300", quote := "Write-downs or write-offs of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/5", some 14⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record nonoperating foreign currency gains/losses in Account 7300", quote := "Gains or losses of nonoperating" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/6", some 15⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record sinking fund debt extinguishment gains/losses in Account 7300", quote := "Gains or losses from the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/7", some 16⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record goodwill amortization in Account 7300", quote := "Amortization of goodwill" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/8", some 17⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record equity-method affiliated company earnings/losses in Account 7300", quote := "Company's share of the earnings" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/9", some 18⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record net balance of nonoperating plant revenues/expenses in Account 7300", refs := [⟨UsLaw.Cfr.T47.«s32.2006», "", none⟩], quote := "The net balance of the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/1", some 20⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record lobbying expenditures in Account 7300", exc := ["regulatory or governmental appearances on operations"], quote := "Lobbying includes expenditures for the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/2", some 21⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record charitable, social, or community welfare contributions in Account 7300", quote := "Contributions for charitable, social or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/3", some 22⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record club membership fees and dues in Account 7300", quote := "Membership fees and dues in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/4", some 23⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record statutory and antitrust penalties, fines, and settlements in Account 7300", quote := "Penalties and fines paid on" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/5", some 24⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record abandoned construction projects in Account 7300", quote := "Abandoned construction projects" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/5/i", some 25⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "include material bill cash discounts in Account 7300", quote := "Cash discounts on bills for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s32_7400 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record nonoperating taxes in Account 7400", quote := "This account shall include taxes" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7400 and credit Account 4330 with deferred nonoperating ITCs", refs := [⟨UsLaw.Cfr.T47.«s32.4330», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "credit Account 7400 and charge Account 4330 with amortized nonoperating ITCs", refs := [⟨UsLaw.Cfr.T47.«s32.4330», "", none⟩], quote := "This account shall be credited" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7400 and credit Account 4070 for nonoperating income taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4070», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "d", some 3⟩, rules := [{ kind := .procedure, who := "telecommunications company", what := "accrue taxes monthly on estimated basis and adjust with current data", when := "each month", quote := "Taxes shall be accrued each" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "reduce Account 7400 provision by full flow-through ITC realized", cond := ["adopting flow-through method"], quote := "Companies that adopt the flow-through" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "f", some 5⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "make entries to Account 7400 reflecting interperiod tax allocation", quote := "No entries shall be made" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "g", some 6⟩, rules := [{ kind := .procedure, who := "telecommunications company", what := "accrue Federal and state taxes monthly on estimated basis", when := "each month", quote := "Taxes (both Federal and state)" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "h", some 7⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7400 and credit Account 4080 for other nonoperating taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4080», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "i", some 8⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record deferred nonoperating tax expenses against Account 4110 or 4350", refs := [⟨UsLaw.Cfr.T47.«s32.22», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4110», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4350», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "j", some 9⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "maintain subsidiary record categories for property/nonproperty and jurisdiction deferrals", quote := "Subsidiary record categories shall be" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s32_7500 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include funded debt interest accruals in Account 7500 and report classes separately", refs := [⟨UsLaw.Cfr.T47.«s32.4200», "", none⟩], quote := "This account shall include the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "b", some 1⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "include interest on company-held funded debt in interest accounts", quote := "These accounts shall not include" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge face-amount interest to Account 1280 and clear to Account 7500", refs := [⟨UsLaw.Cfr.T47.«s32.1280», "", none⟩], quote := "Interest expressly provided for and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record monthly amortization of Account 4200 balances in Account 7500", when := "each month", refs := [⟨UsLaw.Cfr.T47.«s32.4200», "", none⟩], quote := "This account shall also include" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include finance and capitalized lease interest portions in Account 7500", quote := "This account shall include the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "f", some 5⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include monthly amortization of Account 1410 balances in Account 7500", when := "each month", refs := [⟨UsLaw.Cfr.T47.«s32.1410», "", none⟩], quote := "This account shall include the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "g", some 6⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include short-term note discount, premium, and unprovided interest in Account 7500", quote := "This account shall include all" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/1", some 8⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on affiliated company advances to Account 7500", quote := "Advances from affiliated companies;" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/2", some 9⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on nonaffiliated advances and liabilities to Account 7500", quote := "Advances from nonaffiliated companies and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/3", some 10⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on past-due public improvement assessments to Account 7500", quote := "Assessments for public improvements past" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/4", some 11⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on matured unpaid bond coupons to Account 7500", quote := "Bond coupons, matured and unpaid;" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/5", some 12⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on claims and judgments to Account 7500", quote := "Claims and judgments;" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/6", some 13⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on customer deposits to Account 7500", quote := "Customers' deposits;" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/7", some 14⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on unextended mature funded debt to Account 7500", quote := "Funded debt mature, with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/8", some 15⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on demand or short-term notes to Account 7500", quote := "Notes payable on demand or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/9", some 16⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on open accounts to Account 7500", quote := "Open accounts;" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/10", some 17⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on past-due tax assessments to Account 7500", quote := "Tax assessments, past due; and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/11", some 18⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge discount, premium, and issuance expense of short-term notes to Account 7500", quote := "Discount, premium, and issuance expense" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s32_7600 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7600», "a", some 0⟩, rules := [{ kind := .purpose, who := "Account 7600", what := "segregate extraordinary event effects and related income tax effects", quote := "This account is intended to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7600», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "credit or charge Account 7600 with extraordinary gains and losses", quote := "This account shall be credited" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7600», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record current income tax effects against Account 4070 in Account 7600", refs := [⟨UsLaw.Cfr.T47.«s32.4070», "", none⟩], quote := "This account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7600», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record deferred income tax effects against Account 4350 or 4110", refs := [⟨UsLaw.Cfr.T47.«s32.22», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4110», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4350», "", none⟩], quote := "This account shall also be" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s32_7899 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7899»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7899», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include jurisdictional differences and nonregulated income in Accounts 7910 and 7990", refs := [⟨UsLaw.Cfr.T47.«s32.7910», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7990», "", none⟩], quote := "Jurisdictional differences and nonregulated income" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_7910 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7910», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record revenue and expense impacts of jurisdictional ratemaking practices", refs := [⟨UsLaw.Cfr.T47.«s32.13», "e", some 8⟩], quote := "This account shall include the impact on revenues" },
+        { kind := .duty, who := "telecommunications company", what := "record entries net of applicable income taxes", refs := [⟨UsLaw.Cfr.T47.«s32.13», "e", some 8⟩], quote := "All entries recorded in this account shall be recorded net" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_7990 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.7990»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7990», "a", some 0⟩, rules := [{ kind := .duty, who := "qualifying company", what := "use account 32.7990 for qualifying nonregulated activities", quote := "This account shall be used by those companies" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.7990», "b", some 1⟩, rules := [{ kind := .duty, who := "qualifying company", what := "record nonregulated revenues and expenses on separate books", quote := "All revenue and expenses (including taxes) incurred" },
+        { kind := .duty, who := "qualifying company", what := "record net revenues and expenses with contra entry", refs := [⟨UsLaw.Cfr.T47.«s32.1406», "", none⟩], quote := "Only the net of the total revenues" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s32_9000 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.9000»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.9000», "", none⟩, rules := [{ kind := .definition, who := "accelerated depreciation", what := "depreciation method or period differing from Commission prescribed method", scope := "/us/cfr/t47/pt32", quote := "Accelerated depreciation means a depreciation method or period" },
+        { kind := .definition, who := "account", what := "specific element used to record similar financial transactions", scope := "/us/cfr/t47/pt32", quote := "Account means a specific element of a chart" },
+        { kind := .definition, who := "accounting system", what := "total set of interrelated principles and mechanisms necessary to operate", scope := "/us/cfr/t47/pt32", quote := "Accounting system means the total set of interrelated" },
+        { kind := .definition, who := "affiliated companies", what := "companies controlling, controlled by, or under common control with accounting company", scope := "/us/cfr/t47/pt32", quote := "Affiliated companies means companies that directly or indirectly" },
+        { kind := .definition, who := "amortization", what := "systematic recoveries of asset costs through ratable expense charges", scope := "/us/cfr/t47/pt32", quote := "Amortization means the systematic recoveries, through ratable" },
+        { kind := .definition, who := "associated equipment", what := "equipment functioning with specific or multiple types of plant", scope := "/us/cfr/t47/pt32", quote := "Associated equipment means that equipment which functions with" },
+        { kind := .duty, who := "accounting company", what := "classify associated equipment to account for predominantly used equipment type", scope := "/us/cfr/t47/pt32", quote := "Associated equipment shall be classified to the account" },
+        { kind := .definition, who := "basic service area", what := "minimum specified calling area for which tariff is prescribed", scope := "/us/cfr/t47/pt32", quote := "Basic service area means the minimum specified calling" },
+        { kind := .definition, who := "book cost", what := "amount recorded without deduction of related allowances", scope := "/us/cfr/t47/pt32", quote := "Book cost means the amount at which property" },
+        { kind := .definition, who := "common carrier", what := "person engaged for hire in interstate or foreign communication", exc := ["person engaged in radio broadcasting"], scope := "/us/cfr/t47/pt32", quote := "Common carrier or carrier means any person engaged" },
+        { kind := .definition, who := "company", what := "accounting entity subject to the Communications Act of 1934", scope := "/us/cfr/t47/pt32", quote := "Company or the company, when not otherwise indicated" },
+        { kind := .definition, who := "control", what := "possession of power to direct management and policies of company", scope := "/us/cfr/t47/pt32", quote := "Control (including the terms “controlling,” “controlled by,”" },
+        { kind := .definition, who := "cost", what := "money paid or value exchanged for property or services", exc := ["telecommunications plants, franchises, and patent rights"], scope := "/us/cfr/t47/pt32", quote := "Cost, except as applied to telecommunications plants," },
+        { kind := .definition, who := "cost of removal", what := "cost of disposing plant and recovering salvage, including transport", scope := "/us/cfr/t47/pt32", quote := "Cost of removal means the cost of demolishing," },
+        { kind := .definition, who := "depreciation", what := "unrestored loss incurred from consumption or prospective retirement of plant", scope := "/us/cfr/t47/pt32", quote := "Depreciation means the loss not restored by current" },
+        { kind := .definition, who := "entity", what := "legal enterprise common carrier engaged in interstate communications", scope := "/us/cfr/t47/pt32", quote := "Entity means a legal enterprise (common carrier) engaged" },
+        { kind := .definition, who := "group plan", what := "plan accruing depreciation across all property in depreciable account", scope := "/us/cfr/t47/pt32", quote := "Group plan, as applied to depreciation accounting, means" },
+        { kind := .definition, who := "indexed revenue threshold", what := "$100 million adjusted for inflation using GDP-CPI from 1992", scope := "/us/cfr/t47/pt32", quote := "Indexed revenue threshold for a given year means" },
+        { kind := .effect, who := "indexed revenue threshold", what := "threshold equals $100 million times ratio of annual to base GDP-CPI", amt := "$100000000", scope := "/us/cfr/t47/pt32", quote := "The indexed revenue threshold for a given year" },
+        { kind := .definition, who := "intangible property", what := "assets having value solely because of conferred ownership rights", scope := "/us/cfr/t47/pt32", quote := "Intangible property means assets that have no physical existence" },
+        { kind := .definition, who := "intrasystems", what := "assets consisting of common equipment, associated CPE, and wiring", scope := "/us/cfr/t47/pt32", refs := [⟨UsLaw.Cfr.T47.«s32.9000», "1", some 0⟩, ⟨UsLaw.Cfr.T47.«s32.9000», "2", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.9000», "3", some 2⟩], quote := "Intrasystems means assets consisting of:" },
+        { kind := .definition, who := "mid-sized incumbent local exchange carrier", what := "carrier with regulated revenues between indexed threshold and $7 billion", amt := "$7000000000", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "minor items", what := "plant element whose removal does not initiate retirement accounting", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "original cost", what := "actual money cost or value exchanged at purchase time", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "plant retired", what := "plant removed, sold, abandoned, destroyed, or withdrawn from service", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "retirement units", what := "items whose removal causes initiation of retirement accounting entries", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "salvage value", what := "amount received for retired property or chargeable to materials account", scope := "/us/cfr/t47/pt32", refs := [⟨UsLaw.Cfr.T47.«s32.1220», "", none⟩], quote := "" },
+        { kind := .definition, who := "straight-line method", what := "plan charging cost through equal annual charges during service life", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "subsidiary record", what := "detailed information required by Commission to support account entries", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "subsidiary record categories", what := "required segregations of certain regulated costs, expenses and revenues", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "subsystems, parallel mechanisms", what := "processes or procedures augmenting chart of accounts use", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "telecommunications", what := "transmission, emission, or reception of signs, signals, images or sounds", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "time of installation", what := "date telecommunications plant is placed in service", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "time of retirement", what := "date telecommunications plant is retired from service", scope := "/us/cfr/t47/pt32", quote := "" },
+        { kind := .definition, who := "tangible property", what := "assets characterized by physical existence", scope := "/us/cfr/t47/pt32", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.9000», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.9000», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.9000», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
 
 noncomputable def c_s36_1 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s36.1»,
@@ -136,16 +440,16 @@ noncomputable def c_s36_125 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s36.125», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Dial equipment minutes of use", what := "minutes of holding time of originating and terminating switching equipment", quote := "minutes of holding time of the" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s36.125», "a/4", some 4⟩, rules := [{ kind := .definition, who := "interstate allocation factor", what := "percentage of local switching investment apportioned to interstate jurisdiction", quote := "percentage of local switching investment apportioned" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s36.125», "a/5", some 5⟩, rules := [{ kind := .definition, who := "interstate DEM factor", what := "ratio of interstate DEM to total DEM", quote := "ratio of the interstate DEM to" },
-        { kind := .definition, who := "weighted interstate DEM factor", what := "product of weighting factor and interstate DEM factor", refs := [⟨UsLaw.Cfr.T47.«s36.125», "f", some 8⟩], quote := "product of multiplying a weighting factor," },
+        { kind := .definition, who := "weighted interstate DEM factor", what := "product of weighting factor and interstate DEM factor", refs := [⟨UsLaw.Cfr.T47.«s36.125», "f", some 10⟩], quote := "product of multiplying a weighting factor," },
         { kind := .definition, who := "state DEM factor", what := "ratio of state DEM to total DEM", quote := "ratio of the state DEM to" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s36.125», "b", some 6⟩, rules := [{ kind := .effect, who := "Category 3 investment", what := "apportioned to interstate and state jurisdictions on basis of DEM factors", cond := ["study area has 50,000+ access lines"], when := "beginning January 1, 1993", quote := "apportioned to the interstate jurisdiction on" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s36.125», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "f", some 8⟩, rules := [{ kind := .effect, who := "Category 3 investment", what := "apportioned to interstate and state jurisdictions by specified formula", cond := ["study area has < 50,000 access lines"], when := "beginning January 1, 1998", refs := [⟨UsLaw.Cfr.T47.«s36.125», "a/5", some 5⟩], quote := "apportioned to the interstate jurisdiction by" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "g", some 9⟩, rules := [{ kind := .definition, who := "access line", what := "line that excludes WATS, special access, or private lines", refs := [⟨UsLaw.Cfr.T47.«s36.125», "", none⟩], quote := "line that does not include WATS" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "h", some 10⟩, rules := [{ kind := .duty, who := "study areas subject to price cap regulation", what := "assign Account 2210 balance based on 2000 calendar period assignments", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s61.41», "", none⟩], quote := "shall assign the average balance of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "i", some 11⟩, rules := [{ kind := .duty, who := "all study areas", what := "apportion Category 3 costs using 2000 period relative DEM", when := "July 1, 2001, through December 31, 2030", quote := "shall apportion costs in Category 3," }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "j", some 12⟩, rules := [{ kind := .duty, who := "study area", what := "apply adjusted weighted interstate DEM factor to derive new support factor", refs := [⟨UsLaw.Cfr.T47.«s36.125», "f", some 8⟩], quote := "that lowered weighted interstate DEM factor" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "f", some 10⟩, rules := [{ kind := .effect, who := "Category 3 investment", what := "apportioned to interstate and state jurisdictions by specified formula", cond := ["study area has < 50,000 access lines"], when := "beginning January 1, 1998", refs := [⟨UsLaw.Cfr.T47.«s36.125», "a/5", some 5⟩], quote := "apportioned to the interstate jurisdiction by" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "g", some 11⟩, rules := [{ kind := .definition, who := "access line", what := "line that excludes WATS, special access, or private lines", refs := [⟨UsLaw.Cfr.T47.«s36.125», "", none⟩], quote := "line that does not include WATS" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "h", some 12⟩, rules := [{ kind := .duty, who := "study areas subject to price cap regulation", what := "assign Account 2210 balance based on 2000 calendar period assignments", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s61.41», "", none⟩], quote := "shall assign the average balance of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "i", some 13⟩, rules := [{ kind := .duty, who := "all study areas", what := "apportion Category 3 costs using 2000 period relative DEM", when := "July 1, 2001, through December 31, 2030", quote := "shall apportion costs in Category 3," }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.125», "j", some 14⟩, rules := [{ kind := .duty, who := "study area", what := "apply adjusted weighted interstate DEM factor to derive new support factor", refs := [⟨UsLaw.Cfr.T47.«s36.125», "f", some 10⟩], quote := "that lowered weighted interstate DEM factor" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 11, some 12, some 13, some 14] }
 
 noncomputable def c_s36_126 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s36.126»,
@@ -255,8 +559,8 @@ noncomputable def c_s36_154 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s36.154», "b", some 1⟩, rules := [{ kind := .duty, who := "study area", what := "directly assign costs assigned to subcategories 1.1 and 1.2", refs := [⟨UsLaw.Cfr.T47.«s36.154», "a", some 0⟩], quote := "costs assigned to subcategories 1.1 and" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s36.154», "c", some 2⟩, rules := [{ kind := .effect, who := "subcategory 1.3 costs", what := "25 percent allocated to interstate jurisdiction", when := "effective January 1, 1986", amt := "25%", refs := [⟨UsLaw.Cfr.T47.«s36.154», "a", some 0⟩], quote := "25 percent of the costs assigned" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s36.154», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.154», "g", some 4⟩, rules := [{ kind := .duty, who := "all study areas", what := "apportion Subcategory 1.3 under (c) and update 1.1/1.2 annually", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s36.154», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s36.154», "c", some 2⟩], quote := "all study areas shall apportion Subcategory" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T47.«s36.154», "g", some 6⟩, rules := [{ kind := .duty, who := "all study areas", what := "apportion Subcategory 1.3 under (c) and update 1.1/1.2 annually", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s36.154», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s36.154», "c", some 2⟩], quote := "all study areas shall apportion Subcategory" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
 
 noncomputable def c_s36_155 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s36.155»,
@@ -357,52 +661,6 @@ noncomputable def c_s36_2 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s36.2», "e", some 16⟩, rules := [{ kind := .duty, who := "telecommunications companies", what := "directly assign separated billed plant or service costs to appropriate jurisdiction", scope := "/us/cfr/t47/pt36", quote := "Costs associated with services or plant billed to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
 
-noncomputable def c_s36_3 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s36.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "a", some 0⟩, rules := [{ kind := .duty, who := "local exchange carriers subject to part 36", what := "apportion costs using allocation factors from twelve-month period ending December 31, 2000", when := "July 1, 2001, through December 31, 2030", quote := "all local exchange carriers subject to part" },
-        { kind := .duty, who := "local exchange carriers subject to part 36", what := "update direct assignment of private line service costs annually", quote := "Direct assignment of private line service" },
-        { kind := .duty, who := "local exchange carriers subject to part 36", what := "update other direct assignment of investment, expenses, revenues, taxes annually", quote := "Other direct assignment of investment, expenses," },
-        { kind := .duty, who := "local exchange carriers investing in new plant categories", what := "apportion investment under separations procedures in effect December 31, 2000", cond := ["no separations allocation factors for calendar year 2000"], when := "July 1, 2001, through December 31, 2030", quote := "Local exchange carriers that invest in telecommunications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩, rules := [{ kind := .duty, who := "local exchange carriers under price cap regulation", what := "assign part 32 costs based on 2000 percentage relationships", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s61.41», "", none⟩], quote := "local exchange carriers subject to price cap" },
-        { kind := .duty, who := "local exchange carriers under price cap regulation", what := "utilize percentage relationship among categories", cond := ["part 32 account is categorized into multiple categories"], quote := "If a part 32 account for" },
-        { kind := .duty, who := "local exchange carriers investing in new plant types", what := "assign investment to categories under 2000 procedures", cond := ["had no category investment in calendar year 2000"], when := "July 1, 2001, through December 31, 2030", quote := "Local exchange carriers that invest in types" },
-        { kind := .permission, who := "local exchange carriers not under price cap", what := "elect to be subject to paragraph (b)", when := "prior to July 1, 2001", refs := [⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "may elect to be subject to the" },
-        { kind := .procedure, who := "local exchange carrier under § 69.3(e) electing (b)", what := "withdraw election by notifying Commission by May 1, 2019", refs := [⟨UsLaw.Cfr.T47.«s69.3», "e", some 4⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "Any local exchange carrier that is subject" },
-        { kind := .procedure, who := "local exchange carrier in Association tariff electing (b)", what := "withdraw election by notifying Association by March 1, 2019", refs := [⟨UsLaw.Cfr.T47.«s69.601», "", none⟩, ⟨UsLaw.Cfr.T47.«s69.610», "", none⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "Any local exchange carrier that participates in" },
-        { kind := .prohibition, who := "electing local exchange carriers", what := "withdraw from paragraph (b) regulation for duration of freeze", exc := ["withdrawn pursuant to specified exceptions"], refs := [⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "shall not be eligible to withdraw from" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "c", some 2⟩, rules := [{ kind := .duty, who := "local exchange carrier transferring exchanges", what := "continue to utilize frozen factors and category relationships", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s36.3», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "any local exchange carrier that sells or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "d", some 3⟩, rules := [{ kind := .duty, who := "local exchange carrier acquiring exchanges", what := "calculate composite factors and category relationships based on weighted average", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s36.3», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "any local exchange carrier that buys or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "acquiring carrier", what := "sum access lines and multiply factors by line proportions", refs := [⟨UsLaw.Cfr.T47.«s36.3», "d", some 3⟩], quote := "acquiring carrier shall first sum its existing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "acquiring carrier subject to category relationship freeze", what := "remove non-existent categories, increase remainder proportionately, combine with acquiring carrier", refs := [⟨UsLaw.Cfr.T47.«s36.3», "d/1", some 4⟩], quote := "acquiring carrier should remove all categories of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "e", some 6⟩, rules := [{ kind := .duty, who := "study area converting to cost company status", what := "categorize plant and expenses under December 31, 2000 procedures", when := "first twelve months subsequent to conversion", refs := [⟨UsLaw.Cfr.T47.«s69.605», "c", some 2⟩], quote := "shall, for the first twelve months subsequent" },
-        { kind := .duty, who := "converted cost company study area", what := "utilize allocation factors and categorization from first twelve months", when := "July 1, 2001 through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s36.3», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "such companies shall utilize the separations allocation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s36_4 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s36.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s36.4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "Wireline Competition Bureau", what := "issue public notice seeking comment on streamlined study area waiver", cond := ["petition is complete and appropriate for streamlined treatment"], quote := "Wireline Competition Bureau will issue a public" },
-        { kind := .permission, who := "petitioner for study area waiver", what := "alter study area boundaries on 60th day after reply comments", exc := ["otherwise notified by Wireline Competition Bureau"], quote := "petitioner is permitted to alter its study" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "comment filers", what := "file comments within 30 days and reply comments within 45", exc := ["public notice specifies a different pleading cycle"], quote := "Comments on petitions for waiver may be" },
-        { kind := .duty, who := "comment filers", what := "file comments electronically and satisfy specified filing requirements", quote := "All comments on petitions for waiver shall" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s36.4», "c", some 2⟩, rules := [{ kind := .duty, who := "local exchange carriers seeking boundary change", what := "file study area petition consistent with streamlining procedures", refs := [⟨UsLaw.Cfr.T47.«s36.4», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s36.4», "b", some 1⟩], quote := "Local exchange carriers seeking a change in" },
-        { kind := .permission, who := "Wireline Competition Bureau or Office of Economics and Analytics", what := "accept study area boundary corrections without a waiver", quote := "are permitted to accept study area boundary" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_p36_app_Appendix_to_Part_36 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«p36/app-Appendix-to-Part-36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«p36/app-Appendix-to-Part-36», "", none⟩, rules := [{ kind := .definition, who := "various telecommunications terms", what := "meanings set forth for understanding separations procedures", quote := "descriptions of terms in this glossary" }] }],
-    worded := [none] }
-
-noncomputable def c_p52_app_Appendix_to_Part_52 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«p52/app-Appendix-to-Part-52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«p52/app-Appendix-to-Part-52», "", none⟩, rules := [{ kind := .duty, who := "carriers in relevant MSAs", what := "complete implementation of long-term database methods during specified phases", when := "October 1, 1997 through December 31, 1998", quote := "Implementation must be completed by the carriers" }] }],
-    worded := [none] }
-
 noncomputable def c_s36_201 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s36.201»,
     items := [
@@ -493,6 +751,28 @@ noncomputable def c_s36_225 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T47.«s36.225», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 7910 amounts", what := "directly assigned to appropriate jurisdiction", quote := "Amounts in this account are directly assigned" }] }],
     worded := [some 0] }
+
+noncomputable def c_s36_3 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s36.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "a", some 0⟩, rules := [{ kind := .duty, who := "local exchange carriers subject to part 36", what := "apportion costs using allocation factors from twelve-month period ending December 31, 2000", when := "July 1, 2001, through December 31, 2030", quote := "all local exchange carriers subject to part" },
+        { kind := .duty, who := "local exchange carriers subject to part 36", what := "update direct assignment of private line service costs annually", quote := "Direct assignment of private line service" },
+        { kind := .duty, who := "local exchange carriers subject to part 36", what := "update other direct assignment of investment, expenses, revenues, taxes annually", quote := "Other direct assignment of investment, expenses," },
+        { kind := .duty, who := "local exchange carriers investing in new plant categories", what := "apportion investment under separations procedures in effect December 31, 2000", cond := ["no separations allocation factors for calendar year 2000"], when := "July 1, 2001, through December 31, 2030", quote := "Local exchange carriers that invest in telecommunications" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩, rules := [{ kind := .duty, who := "local exchange carriers under price cap regulation", what := "assign part 32 costs based on 2000 percentage relationships", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s61.41», "", none⟩], quote := "local exchange carriers subject to price cap" },
+        { kind := .duty, who := "local exchange carriers under price cap regulation", what := "utilize percentage relationship among categories", cond := ["part 32 account is categorized into multiple categories"], quote := "If a part 32 account for" },
+        { kind := .duty, who := "local exchange carriers investing in new plant types", what := "assign investment to categories under 2000 procedures", cond := ["had no category investment in calendar year 2000"], when := "July 1, 2001, through December 31, 2030", quote := "Local exchange carriers that invest in types" },
+        { kind := .permission, who := "local exchange carriers not under price cap", what := "elect to be subject to paragraph (b)", when := "prior to July 1, 2001", refs := [⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "may elect to be subject to the" },
+        { kind := .procedure, who := "local exchange carrier under § 69.3(e) electing (b)", what := "withdraw election by notifying Commission by May 1, 2019", refs := [⟨UsLaw.Cfr.T47.«s69.3», "e", some 4⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "Any local exchange carrier that is subject" },
+        { kind := .procedure, who := "local exchange carrier in Association tariff electing (b)", what := "withdraw election by notifying Association by March 1, 2019", refs := [⟨UsLaw.Cfr.T47.«s69.601», "", none⟩, ⟨UsLaw.Cfr.T47.«s69.610», "", none⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "Any local exchange carrier that participates in" },
+        { kind := .prohibition, who := "electing local exchange carriers", what := "withdraw from paragraph (b) regulation for duration of freeze", exc := ["withdrawn pursuant to specified exceptions"], refs := [⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "shall not be eligible to withdraw from" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "c", some 2⟩, rules := [{ kind := .duty, who := "local exchange carrier transferring exchanges", what := "continue to utilize frozen factors and category relationships", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s36.3», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "any local exchange carrier that sells or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "d", some 3⟩, rules := [{ kind := .duty, who := "local exchange carrier acquiring exchanges", what := "calculate composite factors and category relationships based on weighted average", when := "July 1, 2001, through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s36.3», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "any local exchange carrier that buys or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "acquiring carrier", what := "sum access lines and multiply factors by line proportions", refs := [⟨UsLaw.Cfr.T47.«s36.3», "d", some 3⟩], quote := "acquiring carrier shall first sum its existing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "acquiring carrier subject to category relationship freeze", what := "remove non-existent categories, increase remainder proportionately, combine with acquiring carrier", refs := [⟨UsLaw.Cfr.T47.«s36.3», "d/1", some 4⟩], quote := "acquiring carrier should remove all categories of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.3», "e", some 6⟩, rules := [{ kind := .duty, who := "study area converting to cost company status", what := "categorize plant and expenses under December 31, 2000 procedures", when := "first twelve months subsequent to conversion", refs := [⟨UsLaw.Cfr.T47.«s69.605», "c", some 2⟩], quote := "shall, for the first twelve months subsequent" },
+        { kind := .duty, who := "converted cost company study area", what := "utilize allocation factors and categorization from first twelve months", when := "July 1, 2001 through December 31, 2030", refs := [⟨UsLaw.Cfr.T47.«s36.3», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s36.3», "b", some 1⟩], quote := "such companies shall utilize the separations allocation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s36_301 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s36.301»,
@@ -769,6 +1049,18 @@ noncomputable def c_s36_392 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s36.392», "c", some 4⟩, rules := [{ kind := .effect, who := "Account 6720 expenses", what := "apportioned among operations based on combined Big Three Expenses", quote := "apportioned among the operations on the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
+noncomputable def c_s36_4 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s36.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s36.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "Wireline Competition Bureau", what := "issue public notice seeking comment on streamlined study area waiver", cond := ["petition is complete and appropriate for streamlined treatment"], quote := "Wireline Competition Bureau will issue a public" },
+        { kind := .permission, who := "petitioner for study area waiver", what := "alter study area boundaries on 60th day after reply comments", exc := ["otherwise notified by Wireline Competition Bureau"], quote := "petitioner is permitted to alter its study" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.4», "b", some 1⟩, rules := [{ kind := .procedure, who := "comment filers", what := "file comments within 30 days and reply comments within 45", exc := ["public notice specifies a different pleading cycle"], quote := "Comments on petitions for waiver may be" },
+        { kind := .duty, who := "comment filers", what := "file comments electronically and satisfy specified filing requirements", quote := "All comments on petitions for waiver shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s36.4», "c", some 2⟩, rules := [{ kind := .duty, who := "local exchange carriers seeking boundary change", what := "file study area petition consistent with streamlining procedures", refs := [⟨UsLaw.Cfr.T47.«s36.4», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s36.4», "b", some 1⟩], quote := "Local exchange carriers seeking a change in" },
+        { kind := .permission, who := "Wireline Competition Bureau or Office of Economics and Analytics", what := "accept study area boundary corrections without a waiver", quote := "are permitted to accept study area boundary" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
 noncomputable def c_s36_411 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s36.411»,
     items := [
@@ -844,6 +1136,192 @@ noncomputable def c_s36_507 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s36.507», "a", some 0⟩, rules := [{ kind := .procedure, who := "telephone companies", what := "separate Account 4370 based upon analysis of specific items", quote := "separated based upon an analysis of" }] }],
     worded := [some 0] }
 
+noncomputable def c_s4_1 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FCC", what := "setting forth requirements for reporting disruptions and communications reliability and security", quote := "setting forth requirements pertinent to the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.1», "b", some 1⟩, rules := [{ kind := .other, who := "submarine cable providers licensed under 47 USC 34-39", what := "Section 4.15 definitions, criteria, and reporting requirements apply", refs := [⟨UsLaw.Cfr.T47.«s4.15», "", none⟩, ⟨UsLaw.Usc.T47.«s34», "", none⟩], quote := "applicable to submarine cable providers who" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s4_11 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.11», "", none⟩, rules := [{ kind := .procedure, who := "authorized person", what := "submit required outage reports electronically to Commission", quote := "Notification and Initial and Final Communications Outage" }] }],
+    worded := [none] }
+
+noncomputable def c_s4_15 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "a/1", some 1⟩, rules := [{ kind := .definition, who := "outage", what := "failure or significant degradation of cable service", refs := [⟨UsLaw.Cfr.T47.«s4.15», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.15», "a/1/ii", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "outage", what := "SLTE outage lasts 30 minutes or more", refs := [⟨UsLaw.Cfr.T47.«s4.15», "a/1", some 1⟩], quote := "occurs for 30 minutes or more" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "outage", what := "fiber pair outage lasts four hours or more", refs := [⟨UsLaw.Cfr.T47.«s4.15», "a/1", some 1⟩], quote := "occurs for four hours or more" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "a/2", some 4⟩, rules := [{ kind := .exemption, who := "outage", what := "outage from announced planned maintenance is not reportable", exc := ["maintenance exceeds shortest announced duration"], refs := [⟨UsLaw.Cfr.T47.«s4.15», "a/1", some 1⟩], quote := "An “outage” does not require reporting" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/1", some 6⟩, rules := [{ kind := .duty, who := "licensee", what := "provide Notification, Interim Report, and Final Outage Report", cond := ["outage requires reporting under this section"], refs := [⟨UsLaw.Cfr.T47.«s4.15», "b/2", some 9⟩], quote := "shall provide the Commission with a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/1/i", some 7⟩, rules := [{ kind := .permission, who := "multiple licensees of jointly owned submarine cable", what := "designate Responsible Licensee to file outage reports", quote := "may designate a Responsible Licensee that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "licensees designating Responsible Licensee", what := "jointly notify Division Chief in writing with details", quote := "must jointly notify the Chief of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/2", some 9⟩, rules := [{ kind := .duty, who := "person submitting reports", what := "be authorized by licensee to submit reports", quote := "shall be submitted by a person" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/2/i", some 10⟩, rules := [{ kind := .duty, who := "person submitting Final Outage Report", what := "be authorized to legally bind provider and attest", quote := "shall also be authorized by the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/2/ii", some 11⟩, rules := [{ kind := .duty, who := "licensee", what := "submit Notification with required information", when := "within 240 minutes of reportability determination", refs := [⟨UsLaw.Cfr.T47.«s4.15», "a/2", some 4⟩], quote := "Notifications shall be due within 240" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/2/iii", some 12⟩, rules := [{ kind := .duty, who := "licensee", what := "submit Interim Report with required information", when := "within 24 hours of receiving Plan", quote := "Interim Report is due within 24" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/2/iv", some 13⟩, rules := [{ kind := .duty, who := "licensee", what := "submit Final Outage Report with required details", when := "seven days after repair is completed", refs := [⟨UsLaw.Cfr.T47.«s4.15», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s4.15», "b/2/i", some 10⟩], quote := "Final Outage Report is due seven" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "b/2/v", some 14⟩, rules := [{ kind := .duty, who := "licensee", what := "submit reports electronically via Commission Web-based templates", exc := ["technical impediments during Notification stage"], quote := "are to be submitted electronically to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.15», "c", some 15⟩, rules := [{ kind := .effect, who := "reports filed under this part", what := "presumed confidential and accessible only via section 0.461", refs := [⟨UsLaw.Cfr.T47.«s0.461», "", none⟩], quote := "will be presumed to be confidential" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s4_17 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "facilities-based mobile wireless provider", what := "provide reasonable roaming under disaster arrangements when feasible", cond := ["ESF-2, DIRS, or MDRI activated", "requesting provider inoperable", "roaming feasible"], refs := [⟨UsLaw.Cfr.T47.«s4.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/3", some 3⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/3/i/A", some 5⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/3/i/B", some 6⟩], quote := "Provide for reasonable roaming under disaster" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/3/i/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/3/i/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/3/ii", some 7⟩, rules := [{ kind := .duty, who := "facilities-based mobile wireless provider", what := "establish mutual aid arrangements with other providers", cond := ["ESF-2, DIRS, or MDRI activated"], refs := [⟨UsLaw.Cfr.T47.«s4.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/3", some 3⟩], quote := "Establish mutual aid arrangements with other" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/3/iii", some 8⟩, rules := [{ kind := .duty, who := "facilities-based mobile wireless provider", what := "take reasonable measures to enhance municipal preparedness", cond := ["ESF-2, DIRS, or MDRI activated"], refs := [⟨UsLaw.Cfr.T47.«s4.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/3", some 3⟩], quote := "Take reasonable measures to enhance municipal" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/3/iv", some 9⟩, rules := [{ kind := .duty, who := "facilities-based mobile wireless provider", what := "take reasonable measures to increase consumer readiness", cond := ["ESF-2, DIRS, or MDRI activated"], refs := [⟨UsLaw.Cfr.T47.«s4.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/3", some 3⟩], quote := "Take reasonable measures to increase consumer" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "a/3/v", some 10⟩, rules := [{ kind := .duty, who := "facilities-based mobile wireless provider", what := "take reasonable measures to improve public awareness", cond := ["ESF-2, DIRS, or MDRI activated"], refs := [⟨UsLaw.Cfr.T47.«s4.17», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/2", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.17», "a/3", some 3⟩], quote := "Take reasonable measures to improve public" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "b", some 11⟩, rules := [{ kind := .duty, who := "provider subject to paragraph (a)", what := "perform annual bilateral testing of roaming capabilities", refs := [⟨UsLaw.Cfr.T47.«s4.17», "a", some 0⟩], quote := "required to perform annual testing of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "c", some 12⟩, rules := [{ kind := .duty, who := "provider subject to paragraph (a)", what := "submit MDRI implementation report within 60 days", when := "within 60 days of Public Notice", refs := [⟨UsLaw.Cfr.T47.«s4.17», "a", some 0⟩], quote := "required to submit reports to the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "d", some 13⟩, rules := [{ kind := .duty, who := "provider subject to paragraph (a)", what := "retain RuDs for one year and supply copies", refs := [⟨UsLaw.Cfr.T47.«s4.17», "a", some 0⟩], quote := "required retain RuDs for a period" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.17», "e", some 14⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s4_18 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.18», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.18», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.18», "a/1", some 1⟩, rules := [{ kind := .duty, who := "facilities-based covered provider", what := "provide daily infrastructure status reports in DIRS", cond := ["Commission activates DIRS in service area"], refs := [⟨UsLaw.Cfr.T47.«s4.18», "a", some 0⟩], quote := "Provide daily reports on their infrastructure" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.18», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.18», "b", some 3⟩, rules := [{ kind := .exemption, who := "facilities-based covered provider reporting in DIRS", what := "exempt from NORS reporting for area outages", cond := ["first daily DIRS report due before NORS"], refs := [⟨UsLaw.Cfr.T47.«s4.18», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s4.9», "", none⟩], quote := "not required to make submissions in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s4_2 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.2», "", none⟩, rules := [{ kind := .effect, who := "reports filed under part 4", what := "presumed confidential under 47 CFR 0.457(d)(1)", refs := [⟨UsLaw.Cfr.T47.«s0.457», "d/1", some 15⟩], quote := "presumed to be confidential under § 0.457(d)(1)" },
+        { kind := .duty, who := "FCC", what := "provide notice of inspection requests under 47 CFR 0.461(d)(3)", exc := ["Chief grants direct access without notice under exception"], refs := [⟨UsLaw.Cfr.T47.«s0.461», "d/3", some 15⟩], quote := "Notice of any requests for inspection" },
+        { kind := .power, who := "Chief of Public Safety and Homeland Security Bureau", what := "grant governmental agencies direct access to jurisdiction-affecting outage reports", cond := ["agency certified need to know and safeguards"], quote := "grant, without providing such notice, an" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.2», "a", some 0⟩, rules := [{ kind := .duty, who := "Requesting Agencies granted direct access", what := "immediately report unauthorized use or improper disclosure to providers and Commission", quote := "report immediately to any affected service" },
+        { kind := .duty, who := "Requesting Agencies granted direct access", what := "manage user accounts, coordinate incident management, and answer Commission questions", quote := "manage their agency's access to outage" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.2», "b", some 1⟩, rules := [{ kind := .permission, who := "Agencies granted direct access", what := "share filings outside agency on need-to-know basis for imminent/ongoing public safety event", quote := "share copies of the filings, and" },
+        { kind := .duty, who := "sharing agency", what := "condition recipient receipt on certification of confidentiality and secure destruction", quote := "condition the recipients' receipt of confidential" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.2», "c", some 2⟩, rules := [{ kind := .prohibition, who := "agencies granted direct access", what := "share filings with non-employees or contractors", exc := ["permitted under paragraph (b) or expressly authorized in writing"], refs := [⟨UsLaw.Cfr.T47.«s4.2», "b", some 1⟩], quote := "may not share filings, or any" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.2», "d", some 3⟩, rules := [{ kind := .permission, who := "Agencies granted direct access", what := "disseminate aggregated and anonymized information to public", cond := ["aggregated from at least four providers and anonymized"], amt := "4 service providers", quote := "disseminate aggregated and anonymized information to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.2», "e", some 4⟩, rules := [{ kind := .penalty, who := "Agency failing to comply", what := "termination of direct access to reports for Commission-determined time period", quote := "termination of direct access to reports" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s4_3 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Cable communications providers", what := "cable service providers providing circuit-switched telephony and supporting entities", quote := "Cable communications providers are cable service" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Communications provider", what := "entity providing two-way communications, paging, or SS7 for a fee", quote := "Communications provider is an entity" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "c", some 2⟩, rules := [{ kind := .definition, who := "IXC or LEC tandem facilities", what := "tandem switches and interoffice facilities for interexchange or local exchange", quote := "IXC or LEC tandem facilities refer to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "d", some 3⟩, rules := [{ kind := .definition, who := "Satellite communications providers", what := "providers using space stations for communications and supporting entities and operators", quote := "Satellite communications providers use space" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Signaling System 7", what := "signaling system and packet networks used to control telecommunications networks", quote := "Signaling System 7 (SS7) is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Wireless service providers", what := "CMRS communications and paging providers and their supporting network entities", refs := [⟨UsLaw.Cfr.T47.«s20.3», "", none⟩], quote := "Wireless service providers include Commercial" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "g", some 6⟩, rules := [{ kind := .definition, who := "Wireline communications providers", what := "terrestrial direct connectivity communications providers and their supporting network entities", quote := "Wireline communications providers offer terrestrial" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Interconnected Voice over Internet Protocol providers", what := "providers of interconnected VoIP service and their supporting network entities", refs := [⟨UsLaw.Cfr.T47.«s9.3», "", none⟩], quote := "Interconnected Voice over Internet Protocol" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "i", some 8⟩, rules := [{ kind := .exemption, who := "equipment manufacturers or vendors", what := "exempt from part 4", cond := ["not maintaining or providing communications networks or services"], quote := "Excluded from the requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.3», "j", some 9⟩, rules := [{ kind := .definition, who := "Covered 988 service providers", what := "providers granting 988 Lifeline receiving, processing, or forwarding capabilities", exc := ["constituting participating crisis center", "originating 988 calls delivered by other"], quote := "Covered 988 service providers are providers" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s4_5 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "a", some 0⟩, rules := [{ kind := .definition, who := "Outage", what := "significant degradation in channel establishment/maintenance from provider network failure/degradation", quote := "Outage is defined as a" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "b", some 1⟩, rules := [{ kind := .definition, who := "Special offices and facilities", what := "entities enrolled in TSP Program at priority Levels 1 and 2", quote := "Special offices and facilities are" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "c/1", some 3⟩, rules := [{ kind := .definition, who := "critical communications outage affecting an airport", what := "outage disrupting 50 percent or more of FAA communications links", quote := "Disrupts 50 percent or more" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "c/2", some 4⟩, rules := [{ kind := .definition, who := "critical communications outage affecting an airport", what := "outage causing an ARTCC or airport to lose radar", quote := "Has caused an Air Route" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "c/3", some 5⟩, rules := [{ kind := .definition, who := "critical communications outage affecting an airport", what := "outage causing loss of primary and backup facilities at ARTCC/airport", quote := "Causes a loss of both" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "c/4", some 6⟩, rules := [{ kind := .definition, who := "critical communications outage affecting an airport", what := "outage affecting ARTCC or airport deemed important by FAA inquiry", quote := "Affects an ARTCC or airport" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "c/5", some 7⟩, rules := [{ kind := .definition, who := "critical communications outage affecting an airport", what := "outage affecting ARTCC or airport receiving media attention known to personnel", quote := "Has affected any ARTCC or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "e/1", some 10⟩, rules := [{ kind := .definition, who := "outage potentially affecting a 911 special facility", what := "loss of communications to PSAPs under specified conditions", quote := "There is a loss of communications" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "e/2", some 11⟩, rules := [{ kind := .definition, who := "outage potentially affecting a 911 special facility", what := "loss of 911 call processing in selective routers for 30+ minutes", quote := "There is a loss of 911" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "e/3", some 12⟩, rules := [{ kind := .definition, who := "outage potentially affecting a 911 special facility", what := "switches/clusters isolated from 911 for 30+ minutes affecting 900,000+ user-minutes", quote := "One or more end-office or" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "e/4", some 13⟩, rules := [{ kind := .definition, who := "outage potentially affecting a 911 special facility", what := "loss of ANI/ALI or location equipment failure meeting threshold criteria", quote := "There is a loss of ANI/ALI" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.5», "f", some 14⟩, rules := [{ kind := .definition, who := "outage potentially affecting a 988 special facility", what := "loss of 988 Lifeline call capabilities affecting 900,000+ user-minutes for 30+ minutes", quote := "An outage that potentially affects a 988" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s4_7 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.7», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrative numbers", what := "telephone numbers used by communications providers for internal administrative/operational functions", quote := "Administrative numbers are defined as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.7», "b", some 1⟩, rules := [{ kind := .definition, who := "Assigned numbers", what := "telephone numbers working in PSTN under agreement for specific end users", quote := "Assigned numbers are defined as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.7», "c", some 2⟩, rules := [{ kind := .definition, who := "Assigned telephone number minutes", what := "outage duration minutes multiplied by affected assigned and administrative numbers", refs := [⟨UsLaw.Cfr.T47.«s4.7», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s4.7», "b", some 1⟩], quote := "Assigned telephone number minutes are" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.7», "d", some 3⟩, rules := [{ kind := .definition, who := "Optical Carrier 3 minutes", what := "outage duration minutes multiplied by affected previously operating OC3 circuits", quote := "Optical Carrier 3 (OC3) minutes" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.7», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.7», "e/1", some 5⟩, rules := [{ kind := .effect, who := "user minutes", what := "assigned telephone number minutes", cond := ["telephony or per-user-number paging networks"], refs := [⟨UsLaw.Cfr.T47.«s4.7», "c", some 2⟩], quote := "Assigned telephone number minutes (as" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.7», "e/2", some 6⟩, rules := [{ kind := .effect, who := "user minutes", what := "outage duration minutes multiplied by potentially affected end users", exc := ["covered under paragraph (e)(1)"], refs := [⟨UsLaw.Cfr.T47.«s4.7», "e/1", some 5⟩], quote := "The mathematical result of multiplying" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.7», "f", some 7⟩, rules := [{ kind := .definition, who := "Working telephone numbers", what := "sum of all telephone numbers that can originate or terminate telecommunications", quote := "Working telephone numbers are defined" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s4_9 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s4.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "cable communications providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovering outage", refs := [⟨UsLaw.Cfr.T47.«s4.9», "a", some 0⟩], quote := "All cable communications providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "cable communications providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovering outage", refs := [⟨UsLaw.Cfr.T47.«s4.9», "a", some 0⟩], quote := "All cable communications providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "a/3", some 3⟩, rules := [{ kind := .duty, who := "cable communications providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovering outage", refs := [⟨UsLaw.Cfr.T47.«s4.9», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s4.5», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s4.5», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s4.5», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.5», "d", some 8⟩], quote := "All cable communications providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "a/4", some 4⟩, rules := [{ kind := .duty, who := "cable communications providers", what := "submit Notification to Commission and notify facility", when := "within 120 minutes of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h", some 40⟩, ⟨UsLaw.Cfr.T47.«s4.9», "i", some 56⟩, ⟨UsLaw.Cfr.T47.«s4.5», "e", some 9⟩, ⟨UsLaw.Cfr.T47.«s4.5», "f", some 14⟩, ⟨UsLaw.Cfr.T47.«s4.11», "", none⟩], quote := "notify the affected facility in the manner" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "b", some 5⟩, rules := [{ kind := .duty, who := "IXC or LEC tandem providers", what := "determine criteria via real-time blocked calls and report", cond := ["technically possible"], amt := ">= 90000 calls; >= 667 OC3-minutes", refs := [⟨UsLaw.Cfr.T47.«s4.7», "d", some 3⟩], quote := "providers must, if technically possible, use" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/1", some 7⟩, rules := [{ kind := .duty, who := "satellite operators", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", quote := "All satellite operators shall submit electronically" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/2/i", some 9⟩, rules := [{ kind := .duty, who := "satellite communications providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "c/2", some 8⟩], quote := "All satellite communications providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/2/ii", some 10⟩, rules := [{ kind := .duty, who := "satellite communications providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", amt := ">= 900000 user-minutes", refs := [⟨UsLaw.Cfr.T47.«s4.9», "c/2", some 8⟩, ⟨UsLaw.Cfr.T47.«s4.7», "d", some 3⟩], quote := "All satellite communications providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/2/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/2/iv", some 12⟩, rules := [{ kind := .duty, who := "satellite communications providers", what := "submit Notification to Commission and notify facility", when := "within 120 minutes of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "c/2", some 8⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h", some 40⟩, ⟨UsLaw.Cfr.T47.«s4.9», "i", some 56⟩, ⟨UsLaw.Cfr.T47.«s4.5», "e", some 9⟩, ⟨UsLaw.Cfr.T47.«s4.5», "f", some 14⟩], quote := "the affected facility shall be notified" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/3", some 13⟩, rules := [{ kind := .duty, who := "satellite operator or provider", what := "submit Initial and Final Communications Outage Reports", when := "initial <= 72h, final <= 30d", quote := "submit electronically an Initial Communications Outage" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/4", some 14⟩, rules := [{ kind := .duty, who := "satellite operator or provider", what := "comply with requirements of section 4.11", refs := [⟨UsLaw.Cfr.T47.«s4.11», "", none⟩], quote := "shall comply with all of the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "c/5", some 15⟩, rules := [{ kind := .exemption, who := "private or non-covered satellite facilities", what := "reporting requirements do not apply", quote := "Excluded from these outage-reporting requirements are" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "d", some 16⟩, rules := [{ kind := .duty, who := "Signaling System 7 providers", what := "submit Notification, Initial Report, and Final Report", when := "Notification <= 120m, Initial <= 72h, Final <= 30d", refs := [⟨UsLaw.Cfr.T47.«s4.11», "", none⟩], quote := "Signaling System 7 (SS7) providers shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/1", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/1/i", some 19⟩, rules := [{ kind := .duty, who := "wireless service providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "e/1", some 18⟩], quote := "All wireless service providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/1/ii", some 20⟩, rules := [{ kind := .duty, who := "wireless service providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", amt := ">= 900000 user minutes", refs := [⟨UsLaw.Cfr.T47.«s4.9», "e/1", some 18⟩], quote := "All wireless service providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/1/iii", some 21⟩, rules := [{ kind := .duty, who := "wireless service providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", amt := ">= 667 OC3 minutes", refs := [⟨UsLaw.Cfr.T47.«s4.9», "e/1", some 18⟩, ⟨UsLaw.Cfr.T47.«s4.7», "", none⟩], quote := "All wireless service providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/1/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/1/v", some 23⟩, rules := [{ kind := .duty, who := "wireless service providers", what := "submit Notification to Commission and notify facility", when := "within 120 minutes of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "e/1", some 18⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h", some 40⟩, ⟨UsLaw.Cfr.T47.«s4.9», "i", some 56⟩, ⟨UsLaw.Cfr.T47.«s4.5», "e", some 9⟩, ⟨UsLaw.Cfr.T47.«s4.5», "f", some 14⟩], quote := "notify the affected facility in the manner" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/2", some 24⟩, rules := [{ kind := .procedure, who := "wireless provider", what := "calculate users potentially affected by switch failure", quote := "multiply the number of macro cell sites" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/3", some 25⟩, rules := [{ kind := .duty, who := "paging service only providers", what := "submit notification for switch failure outage", when := "within 120 minutes", amt := ">= 900000 user-minutes", quote := "a notification must be submitted if the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/4", some 26⟩, rules := [{ kind := .duty, who := "wireless service provider", what := "submit Initial and Final Communications Outage Reports", when := "initial <= 72h, final <= 30d", quote := "submit electronically an Initial Communications Outage" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "e/5", some 27⟩, rules := [{ kind := .duty, who := "wireless service provider", what := "comply with requirements of section 4.11", refs := [⟨UsLaw.Cfr.T47.«s4.11», "", none⟩], quote := "comply with the requirements of § 4.11" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "f", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "f/1", some 29⟩, rules := [{ kind := .duty, who := "wireline communications providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", amt := ">= 900000 user minutes", refs := [⟨UsLaw.Cfr.T47.«s4.9», "f", some 28⟩], quote := "All wireline communications providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "f/2", some 30⟩, rules := [{ kind := .duty, who := "wireline communications providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", amt := ">= 667 OC3 minutes", refs := [⟨UsLaw.Cfr.T47.«s4.9», "f", some 28⟩], quote := "All wireline communications providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "f/3", some 31⟩, rules := [{ kind := .duty, who := "wireline communications providers", what := "submit Notification electronically to Commission", when := "within 120 minutes of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "f", some 28⟩, ⟨UsLaw.Cfr.T47.«s4.5», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s4.5», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s4.5», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.5», "d", some 8⟩], quote := "All wireline communications providers shall submit" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "f/4", some 32⟩, rules := [{ kind := .duty, who := "wireline communications providers", what := "submit Notification to Commission and notify facility", when := "within 120 minutes of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "f", some 28⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h", some 40⟩, ⟨UsLaw.Cfr.T47.«s4.9», "i", some 56⟩, ⟨UsLaw.Cfr.T47.«s4.5», "e", some 9⟩, ⟨UsLaw.Cfr.T47.«s4.5», "f", some 14⟩, ⟨UsLaw.Cfr.T47.«s4.11», "", none⟩], quote := "notify the affected facility in the manner" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "g/1", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "g/1/i", some 35⟩, rules := [{ kind := .duty, who := "interconnected VoIP service providers", what := "submit Notification to Commission and notify facility", when := "within 240 minutes of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "g/1", some 34⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h", some 40⟩, ⟨UsLaw.Cfr.T47.«s4.9», "i", some 56⟩, ⟨UsLaw.Cfr.T47.«s4.5», "e", some 9⟩, ⟨UsLaw.Cfr.T47.«s4.5», "f", some 14⟩], quote := "Within 240 minutes of discovering that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "g/1/ii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "g/1/ii/A", some 37⟩, rules := [{ kind := .duty, who := "interconnected VoIP service providers", what := "submit Notification electronically to Commission", when := "within 24 hours of discovery", amt := ">= 900000 user minutes", refs := [⟨UsLaw.Cfr.T47.«s4.9», "g/1", some 34⟩, ⟨UsLaw.Cfr.T47.«s4.9», "g/1/ii", some 36⟩], quote := "Within 24 hours of discovering that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "g/1/ii/B", some 38⟩, rules := [{ kind := .duty, who := "interconnected VoIP service providers", what := "submit Notification electronically to Commission", when := "within 24 hours of discovery", refs := [⟨UsLaw.Cfr.T47.«s4.9», "g/1", some 34⟩, ⟨UsLaw.Cfr.T47.«s4.9», "g/1/ii", some 36⟩, ⟨UsLaw.Cfr.T47.«s4.5», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s4.5», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s4.5», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s4.5», "d", some 8⟩], quote := "Within 24 hours of discovering that" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "g/2", some 39⟩, rules := [{ kind := .duty, who := "interconnected VoIP service providers", what := "submit Final Communications Outage Report to Commission", when := "not later than 30 days after discovery", refs := [⟨UsLaw.Cfr.T47.«s4.11», "", none⟩], quote := "submit electronically a Final Communications Outage Report" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h", some 40⟩, rules := [{ kind := .duty, who := "covered service providers", what := "notify designated contact official at 911 special facility", refs := [⟨UsLaw.Cfr.T47.«s9.19», "a/4", some 7⟩, ⟨UsLaw.Cfr.T47.«s4.5», "e", some 9⟩], quote := "shall notify any official at a 911" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/1", some 41⟩, rules := [{ kind := .duty, who := "covered service providers", what := "exercise diligence to maintain and confirm 911 contacts", when := "on an annual basis", quote := "shall exercise special diligence to identify" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2", some 42⟩, rules := [{ kind := .duty, who := "covered service providers", what := "convey all available material information in 911 notification", refs := [⟨UsLaw.Cfr.T47.«s4.9», "h/2/i", some 43⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/ii", some 44⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/iii", some 45⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/iv", some 46⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/v", some 47⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/vi", some 48⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/vii", some 49⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/viii", some 50⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/ix", some 51⟩, ⟨UsLaw.Cfr.T47.«s4.9», "h/2/x", some 52⟩], quote := "911 outage notifications must convey all" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/i", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/ii", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/iii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/iv", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/v", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/vi", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/vii", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/viii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/ix", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/2/x", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/3", some 53⟩, rules := [{ kind := .procedure, who := "covered service providers", what := "transmit 911 outage notification by telephone and electronic writing", exc := ["another method mutually agreed upon"], quote := "must be transmitted by telephone and in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/4", some 54⟩, rules := [{ kind := .duty, who := "covered service providers", what := "provide initial 911 outage notification to special facility", when := "as soon as possible, <= 30 minutes", refs := [⟨UsLaw.Cfr.T47.«s4.5», "e", some 9⟩], quote := "provide a 911 outage notification to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "h/5", some 55⟩, rules := [{ kind := .duty, who := "covered service providers", what := "send follow-up outage notifications to 911 special facility", when := "first <= 2 hours after initial contact", quote := "send the first follow-up notification to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "i", some 56⟩, rules := [{ kind := .duty, who := "covered service providers", what := "notify designated contact official at 988 special facility", refs := [⟨UsLaw.Cfr.T47.«s4.5», "f", some 14⟩, ⟨UsLaw.Cfr.T47.«s4.9», "i/2/i", some 59⟩, ⟨UsLaw.Cfr.T47.«s4.9», "i/2/ii", some 60⟩], quote := "All cable, satellite, wireless, wireline, interconnected" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "i/2/i", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s4.9», "i/2/ii", some 60⟩, rules := [{ kind := .duty, who := "covered 988 service providers", what := "transmit 988 outage notifications with material info on timeline", when := "initial <= 30m, follow-up <= 2h", refs := [⟨UsLaw.Cfr.T47.«s4.5», "f", some 14⟩], quote := "Covered 988 service providers' outage notifications" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 59, some 60] }
+
 noncomputable def c_s42_01 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s42.01»,
     items := [
@@ -884,459 +1362,10 @@ noncomputable def c_s42_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s42.3», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "protect records from fires, hazards, and unnecessary deterioration exposure", scope := "part 42", quote := "protect records subject to the regulations" }] }],
     worded := [none] }
 
-noncomputable def c_s42_6 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s42.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s42.6», "", none⟩, rules := [{ kind := .duty, who := "carrier offering or billing toll service", what := "retain toll telephone billing records for 18 months", amt := "18 months", quote := "retain for a period of 18" }] }],
-    worded := [none] }
-
-noncomputable def c_s43_01 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s43.01»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s43.01», "a", some 0⟩, rules := [{ kind := .other, who := "FCC", what := "part 43 implements Communications Act sections 211 and 219", quote := "The sections in this part include" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.01», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier becoming subject to part 43", what := "file required data set forth in part 43", exc := ["paragraph (c) applies"], when := "within 30 days of becoming subject", refs := [⟨UsLaw.Cfr.T47.«s43.01», "c", some 2⟩], quote := "shall, within thirty (30) days" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.01», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier subject to §§ 43.21 and 43.43", what := "collect data and file pursuant to § 43.21(e)", when := "in calendar year following publication", refs := [⟨UsLaw.Cfr.T47.«s43.21», "", none⟩, ⟨UsLaw.Cfr.T47.«s43.43», "", none⟩, ⟨UsLaw.Cfr.T47.«s43.21», "e", some 1⟩], quote := "shall begin collecting data pursuant" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s43_21 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s43.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s43.21», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.21», "e", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.21», "e/1", some 2⟩, rules := [{ kind := .duty, who := "incumbent local exchange carrier", what := "file part 32 revenues, expenses and investment", exc := ["mid-sized ILEC under § 32.9000"], when := "no later than April 1 each year", refs := [⟨UsLaw.Cfr.T47.«s32.9000», "", none⟩], quote := "shall file, no later than April 1" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.21», "e/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.21», "f", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s43_43 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s43.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "a", some 0⟩, rules := [{ kind := .duty, who := "dominant communication common carrier", what := "file report furnishing depreciation data before changing rates", cond := ["expenses equal or exceed indexed threshold"], refs := [⟨UsLaw.Cfr.T47.«s32.9000», "", none⟩], quote := "file with the Commission a report" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "b/1", some 2⟩, rules := [{ kind := .duty, who := "dominant communication common carrier", what := "include plant class schedules with current and proposed rates", refs := [⟨UsLaw.Cfr.T47.«s43.43», "a", some 0⟩], quote := "Each such report shall contain" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "b/2", some 3⟩, rules := [{ kind := .duty, who := "dominant communication common carrier", what := "include book cost, accruals, and difference schedules", refs := [⟨UsLaw.Cfr.T47.«s43.43», "a", some 0⟩], quote := "An additional schedule showing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "b/3", some 4⟩, rules := [{ kind := .duty, who := "dominant communication common carrier", what := "include statement of reasons for proposed rate changes", exc := ["exempt under paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T47.«s43.43», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s43.43», "c/2", some 9⟩], quote := "statement giving the reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "b/4", some 5⟩, rules := [{ kind := .duty, who := "dominant communication common carrier", what := "include statement of service-life and salvage methods", exc := ["exempt under paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T47.«s43.43», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s43.43», "c/2", some 9⟩], quote := "statement describing the method" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "b/5", some 6⟩, rules := [{ kind := .duty, who := "dominant communication common carrier", what := "include proposed effective date of revised rates", refs := [⟨UsLaw.Cfr.T47.«s43.43», "a", some 0⟩], quote := "date as of which the revised" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "c", some 7⟩, rules := [{ kind := .duty, who := "dominant communication common carrier", what := "supplement report with copies of underlying studies", cond := ["change is 20 percent or 1 percent aggregate"], exc := ["exempt under (c)(1), (c)(2), or (c)(3)"], refs := [⟨UsLaw.Cfr.T47.«s43.43», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s43.43», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s43.43», "c/1", some 8⟩, ⟨UsLaw.Cfr.T47.«s43.43», "c/2", some 9⟩, ⟨UsLaw.Cfr.T47.«s43.43», "c/3", some 10⟩], quote := "carrier shall supplement the data" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "c/1", some 8⟩, rules := [{ kind := .exemption, who := "price cap local exchange carrier", what := "exempt from submitting supplemental information for specific account", cond := ["current and proposed rates within factor ranges"], refs := [⟨UsLaw.Cfr.T47.«s43.43», "c", some 7⟩, ⟨UsLaw.Cfr.T47.«s61.41», "", none⟩], quote := "is not required to submit" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "c/2", some 9⟩, rules := [{ kind := .exemption, who := "price cap local exchange carrier", what := "exempt from (b)(3), (b)(4), and (c) introductory text", cond := ["basic factors within ranges for all accounts"], refs := [⟨UsLaw.Cfr.T47.«s43.43», "b/3", some 4⟩, ⟨UsLaw.Cfr.T47.«s43.43», "b/4", some 5⟩, ⟨UsLaw.Cfr.T47.«s43.43», "c", some 7⟩], quote := "are exempt from paragraphs (b)(3)" },
-        { kind := .duty, who := "price cap local exchange carrier", what := "comply with (b)(1), (b)(2), (b)(5) and provide summaries", cond := ["basic factors within ranges for all accounts"], refs := [⟨UsLaw.Cfr.T47.«s43.43», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s43.43», "b/2", some 3⟩, ⟨UsLaw.Cfr.T47.«s43.43», "b/5", some 6⟩], quote := "They shall instead comply with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "c/3", some 10⟩, rules := [{ kind := .exemption, who := "price cap interexchange carrier", what := "exempt from submitting supplemental information", refs := [⟨UsLaw.Cfr.T47.«s43.43», "c", some 7⟩, ⟨UsLaw.Cfr.T47.«s61.41», "", none⟩], quote := "are exempted from submitting the supplemental" },
-        { kind := .duty, who := "price cap interexchange carrier", what := "submit generation data, factor summary, and supporting narrative", refs := [⟨UsLaw.Cfr.T47.«s43.43», "c", some 7⟩], quote := "They shall instead submit: Generation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "d", some 11⟩, rules := [{ kind := .procedure, who := "reporting carrier", what := "file report in duplicate signed by responsible official", quote := "filed in duplicate and the original" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "e", some 12⟩, rules := [{ kind := .procedure, who := "reporting carrier", what := "file proposed changes at least 90 days prior", exc := ["otherwise directed or approved by Commission"], quote := "filed at least ninety (90) days" },
-        { kind := .permission, who := "reporting carrier", what := "make rates retroactive to beginning of filing year", quote := "rates may be made retroactive" },
-        { kind := .prohibition, who := "carrier with prescribed rates", what := "change rates unless prescribed by the Commission", exc := ["basic factors within ranges for all accounts"], quote := "make any changes in such rates" },
-        { kind := .exemption, who := "carrier with basic factors in range", what := "exempt from depreciation rate prescription by Commission", quote := "are exempt from depreciation rate prescription" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.43», "f", some 13⟩, rules := [{ kind := .effect, who := "rate change under paragraph (e)", what := "not construed as approved without specific Commission notice", refs := [⟨UsLaw.Cfr.T47.«s43.43», "e", some 12⟩], quote := "shall not be construed as having" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s43_51 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s43.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "carrier described in paragraph (b)", what := "file agreement regarding exchange of services within 30 days", when := "within 30 days of execution", refs := [⟨UsLaw.Cfr.T47.«s43.51», "b", some 5⟩], quote := "must file with the Commission, within" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "carrier described in paragraph (b)", what := "file agreement regarding traffic interchange, routing, or rates", exc := ["excepted under paragraph (c)"], when := "within 30 days of execution", refs := [⟨UsLaw.Cfr.T47.«s43.51», "b", some 5⟩, ⟨UsLaw.Cfr.T47.«s43.51», "c", some 8⟩], quote := "interchange or routing of traffic" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "a/2", some 4⟩, rules := [{ kind := .duty, who := "party to non-written agreement", what := "file certified statement covering all details", refs := [⟨UsLaw.Cfr.T47.«s43.51», "a/1", some 1⟩], quote := "certified statement covering all details thereof" },
-        { kind := .permission, who := "party to agreement", what := "file certified statement referencing filed document", refs := [⟨UsLaw.Cfr.T47.«s43.51», "a/1", some 1⟩], quote := "file a certified statement referencing" },
-        { kind := .power, who := "FCC", what := "require non-subject carrier to submit referenced documents", quote := "Commission may, at any time" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "b/1", some 6⟩, rules := [{ kind := .duty, who := "non-classified domestic carrier", what := "comply with requirements of paragraph (a)", refs := [⟨UsLaw.Cfr.T47.«s43.51», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s61.3», "", none⟩], quote := "must comply with the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "b/2", some 7⟩, rules := [{ kind := .duty, who := "dominant foreign communications carrier", what := "comply with requirements of paragraph (a)", exc := ["dominant due only to foreign affiliation"], refs := [⟨UsLaw.Cfr.T47.«s43.51», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s63.10», "", none⟩], quote := "must comply with the requirements of paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "c", some 8⟩, rules := [{ kind := .prohibition, who := "subject telephone carrier", what := "file with Commission connecting carrier agreements", scope := "domestic contracts", refs := [⟨UsLaw.Cfr.T47.«s43.51», "a/1/ii", some 3⟩], quote := "such documents shall not be filed" },
-        { kind := .duty, who := "subject telephone carrier", what := "maintain copies of connecting carrier contracts at central location", refs := [⟨UsLaw.Cfr.T47.«s43.51», "a/1/ii", some 3⟩], quote := "each subject telephone carrier shall maintain" },
-        { kind := .duty, who := "subject telephone carrier", what := "promptly forward individual contracts to Commission upon request", refs := [⟨UsLaw.Cfr.T47.«s43.51», "a/1/ii", some 3⟩], quote := "promptly forward individual contracts to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.51», "d", some 9⟩, rules := [{ kind := .power, who := "FCC", what := "require foreign-communicating US carrier to file agreements", exc := ["provider of commercial mobile radio services"], quote := "subject to the Commission's authority to" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s43_82 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s43.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s43.82», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.82», "a/1", some 1⟩, rules := [{ kind := .duty, who := "cable landing licensee and common carrier", what := "file report showing capacity on submarine cables", when := "not later than March 31 annually", quote := "Each cable landing licensee and common" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.82», "a/2", some 2⟩, rules := [{ kind := .definition, who := "United States", what := "defined in section 3 of Communications Act", refs := [⟨UsLaw.Usc.T47.«s153», "", none⟩], quote := "United States is defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.82», "b", some 3⟩, rules := [{ kind := .duty, who := "filer of circuit capacity report", what := "file Registration Form containing filer information with report", quote := "Registration Form, containing information" },
-        { kind := .duty, who := "FCC", what := "include confidential treatment certification check box on Registration Form", refs := [⟨UsLaw.Cfr.T47.«s0.459», "a/4", some 4⟩], quote := "Registration Form shall include a certification" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.82», "c", some 4⟩, rules := [{ kind := .power, who := "Chief of Office of International Affairs", what := "prepare instructions and reporting requirements in Filing Manual", quote := "Authority is delegated to the Chief" },
-        { kind := .duty, who := "filer", what := "file information electronically conforming to Filing Manual", refs := [⟨UsLaw.Cfr.T47.«s43.82», "c", some 4⟩], quote := "filed electronically in conformance with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.82», "d", some 5⟩, rules := [{ kind := .penalty, who := "non-compliant filer", what := "subject to enforcement action including forfeiture or license cancellation", quote := "constitute grounds for enforcement action" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s43.82», "e", some 6⟩, rules := [{ kind := .power, who := "FCC", what := "disclose circuit capacity reports to specified Federal agencies", refs := [⟨UsLaw.Cfr.T47.«s0.442», "", none⟩, ⟨UsLaw.Cfr.T47.«s0.457», "", none⟩, ⟨UsLaw.Cfr.T47.«s0.459», "", none⟩], quote := "Commission may disclose to the Committee" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s51_1 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "FCC", what := "rules issued pursuant to Communications Act of 1934", quote := "rules are issued pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.1», "b", some 1⟩, rules := [{ kind := .purpose, who := "FCC", what := "implement sections 251 and 252 of Communications Act", refs := [⟨UsLaw.Usc.T47.«s251», "", none⟩, ⟨UsLaw.Usc.T47.«s252», "", none⟩], quote := "purpose of these rules is to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s51_100 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.100», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.100», "a/1", some 1⟩, rules := [{ kind := .duty, who := "telecommunications carrier", what := "interconnect directly or indirectly with facilities of other telecommunications carriers", refs := [⟨UsLaw.Cfr.T47.«s51.100», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.100», "a/2", some 2⟩, rules := [{ kind := .duty, who := "telecommunications carrier", what := "not install network features failing to comply with rules or standards", refs := [⟨UsLaw.Cfr.T47.«s51.100», "a", some 0⟩], quote := "To not install network features, functions" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.100», "b", some 3⟩, rules := [{ kind := .permission, who := "telecommunications carrier", what := "offer information services through interconnected arrangement", cond := ["carrier offers telecommunications services through same arrangement"], quote := "may offer information services through" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s51_201 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.201», "", none⟩, rules := [{ kind := .other, who := "rules governing resale", what := "set forth in subpart G of this part", quote := "set forth in subpart G of this part" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_203 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.203», "", none⟩, rules := [{ kind := .other, who := "rules governing number portability", what := "set forth in part 52, subpart C of this chapter", quote := "set forth in part 52, subpart C" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_205 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.205», "", none⟩, rules := [{ kind := .duty, who := "local exchange carrier", what := "provide local dialing parity to competing telephone exchange service providers", quote := "shall provide local dialing parity to competing" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_207 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.207», "", none⟩, rules := [{ kind := .duty, who := "LEC", what := "permit customers within local calling area to dial same number of digits", quote := "shall permit telephone exchange service customers within" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_217 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.217»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "a/1", some 1⟩, rules := [{ kind := .definition, who := "competing provider", what := "provider seeking nondiscriminatory access from LEC in its service area", quote := "A “competing provider” is a provider" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "a/2", some 2⟩, rules := [{ kind := .definition, who := "nondiscriminatory access", what := "access at least equal to access the providing LEC receives", quote := "“Nondiscriminatory access” refers to access" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "nondiscriminatory access", what := "includes nondiscrimination among carriers in rates, terms, and conditions", quote := "Nondiscrimination between and among carriers" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "nondiscriminatory access", what := "includes ability to obtain access at least equal in quality", quote := "The ability of the competing provider" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "a/3", some 5⟩, rules := [{ kind := .definition, who := "providing local exchange carrier", what := "LEC required to permit nondiscriminatory access to competing provider", quote := "A “providing local exchange carrier” is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "b", some 6⟩, rules := [{ kind := .duty, who := "local exchange carrier", what := "permit competing providers nondiscriminatory access with no unreasonable dialing delays", quote := "shall permit competing providers of telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "c/1", some 8⟩, rules := [{ kind := .duty, who := "local exchange carrier", what := "permit competing providers access to numbers identical to LEC's own", quote := "A LEC shall permit competing providers" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "c/2", some 9⟩, rules := [{ kind := .duty, who := "local exchange carrier", what := "permit customers to connect to chosen provider's operator services", quote := "A LEC must permit telephone service" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "c/3", some 10⟩, rules := [{ kind := .duty, who := "local exchange carrier", what := "provide access to directory assistance databases and accept competitor listings", refs := [⟨UsLaw.Cfr.T47.«s51.217», "ii", some 11⟩, ⟨UsLaw.Cfr.T47.«s51.217», "ii/B", some 15⟩], quote := "A LEC shall permit competing providers" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "ii", some 11⟩, rules := [{ kind := .duty, who := "local exchange carrier", what := "share directory listings in specified format, including accessible tape or electronic", refs := [⟨UsLaw.Cfr.T47.«s51.217», "ii/A", some 12⟩], quote := "A LEC that compiles directory listings" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "ii/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "ii/A/1", some 13⟩, rules := [{ kind := .duty, who := "local exchange carrier", what := "inform competing provider requested format cannot be accommodated within 30 days", when := "within thirty days of request", quote := "inform the competing provider that the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "ii/A/2", some 14⟩, rules := [{ kind := .duty, who := "local exchange carrier", what := "provide requested directory assistance or listings in chosen available format", quote := "Provide the requested directory assistance or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "ii/B", some 15⟩, rules := [{ kind := .prohibition, who := "local exchange carrier", what := "do not provide access to unlisted numbers or restricted information", exc := ["customer name and address"], refs := [⟨UsLaw.Cfr.T47.«s51.217», "c/3", some 10⟩, ⟨UsLaw.Cfr.T47.«s51.217», "ii", some 11⟩], quote := "A LEC shall not provide access" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "ii/B/i", some 16⟩, rules := [{ kind := .procedure, who := "providing local exchange carrier", what := "bear burden of demonstrating it is permitting nondiscriminatory access", quote := "That it is permitting nondiscriminatory access" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.217», "ii/B/ii", some 17⟩, rules := [{ kind := .procedure, who := "providing local exchange carrier", what := "bear burden of demonstrating access disparity not within its control", quote := "That any disparity in access is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s51_219 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.219»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.219», "", none⟩, rules := [{ kind := .other, who := "rules governing access to rights of way", what := "set forth in part 1, subpart J of this chapter", quote := "The rules governing access to rights" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_221 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.221», "", none⟩, rules := [{ kind := .other, who := "rules governing reciprocal compensation", what := "set forth in subpart H of this part", quote := "The rules governing reciprocal compensation are" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_223 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.223»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.223», "a", some 0⟩, rules := [{ kind := .prohibition, who := "state", what := "not impose section 251(c) obligations on non-incumbent LEC", exc := ["Commission issues order declaring LEC treated as incumbent"], refs := [⟨UsLaw.Usc.T47.«s251», "c", some 9⟩, ⟨UsLaw.Usc.T47.«s251», "h/1", some 49⟩], quote := "A state may not impose the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.223», "b", some 1⟩, rules := [{ kind := .permission, who := "state commission or interested party", what := "request Commission declare LEC or class treated as incumbent LEC", refs := [⟨UsLaw.Usc.T47.«s251», "h/2", some 54⟩], quote := "may request that the Commission issue" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s51_230 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.230», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.230», "a/1", some 1⟩, rules := [{ kind := .effect, who := "advanced services loop technology", what := "presumed acceptable for deployment", cond := ["complies with existing industry standards"], quote := "An advanced services loop technology is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.230», "a/2", some 2⟩, rules := [{ kind := .effect, who := "advanced services loop technology", what := "presumed acceptable for deployment", cond := ["approved by industry standards body, Commission, or state commission"], quote := "Is approved by an industry standards" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.230», "a/3", some 3⟩, rules := [{ kind := .effect, who := "advanced services loop technology", what := "presumed acceptable for deployment", cond := ["successfully deployed by any carrier without significantly degrading services"], quote := "Has been successfully deployed by any" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.230», "b", some 4⟩, rules := [{ kind := .prohibition, who := "incumbent LEC", what := "not deny carrier's request to deploy presumed acceptable technology", exc := ["demonstrates deployment significantly degrades performance of other services"], quote := "An incumbent LEC may not deny" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.230», "c", some 5⟩, rules := [{ kind := .procedure, who := "requesting carrier", what := "demonstrate deployment meets presumption threshold and will not degrade services", refs := [⟨UsLaw.Cfr.T47.«s51.230», "a/3", some 3⟩], quote := "the burden is on the requesting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s51_231 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.231»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.231», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.231», "a/1", some 1⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide spectrum management procedures and policies used to determine deployable services", quote := "spectrum management procedures and policies that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.231», "a/2", some 2⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide information on rejection of advanced services provision with specific reasons", quote := "Information with respect to the rejection" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.231», "a/3", some 3⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide information on loops using advanced services technology and types deployed", quote := "Information with respect to the number" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.231», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.231», "b/1", some 5⟩, rules := [{ kind := .duty, who := "requesting carrier", what := "provide Spectrum Class information for technology fitting generic PSD mask", quote := "it also must provide Spectrum Class" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.231», "b/2", some 6⟩, rules := [{ kind := .duty, who := "requesting carrier", what := "provide information on signal speed and power when using calculation-based approach", quote := "must provide the incumbent LEC with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.231», "c", some 7⟩, rules := [{ kind := .duty, who := "requesting carrier", what := "provide paragraph (b) information when notifying of proposed technology changes", refs := [⟨UsLaw.Cfr.T47.«s51.231», "b", some 4⟩], quote := "The requesting carrier also must provide" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s51_232 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.232»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.232», "a", some 0⟩, rules := [{ kind := .prohibition, who := "incumbent LEC", what := "not designate, segregate, or reserve loops or binder groups", exc := ["loops on which a known disturber is deployed"], quote := "the incumbent LEC shall be prohibited" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.232», "b", some 1⟩, rules := [{ kind := .procedure, who := "any party", what := "file petition for declaratory ruling seeking known disturber designation", refs := [⟨UsLaw.Cfr.T47.«s1.2», "", none⟩], quote := "Any party seeking designation of a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s51_233 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.233»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.233», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier claiming degradation", what := "notify deploying carrier and allow reasonable opportunity to correct degradation", quote := "that carrier must notify the deploying" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.233», "b", some 1⟩, rules := [{ kind := .procedure, who := "degraded carrier", what := "establish before state commission that particular deployment causes degradation", cond := ["degradation remains unresolved after reasonable opportunity"], refs := [⟨UsLaw.Cfr.T47.«s51.233», "a", some 0⟩], quote := "must establish before the relevant state" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.233», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier claiming network harm", what := "support claims of network harm with specific and verifiable information", quote := "Any claims of network harm presented" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.233», "d", some 3⟩, rules := [{ kind := .duty, who := "carrier deploying degrading technology", what := "discontinue technology deployment and migrate customers to non-degrading technologies", cond := ["carrier demonstrates deployed technology significantly degrades services"], quote := "the carrier deploying the technology shall" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.233», "e", some 4⟩, rules := [{ kind := .effect, who := "degraded service", what := "shall not prevail against newly deployed technology", cond := ["degraded service is known disturber and new technology is presumed acceptable"], refs := [⟨UsLaw.Cfr.T47.«s51.230», "", none⟩], quote := "the degraded service shall not prevail" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s51_3 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.3», "", none⟩, rules := [{ kind := .power, who := "state commission", what := "approve negotiated interconnection agreement non-compliant with this part", refs := [⟨UsLaw.Usc.T47.«s252», "e/2/A", some 38⟩], quote := "state commission shall have authority to" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_301 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "a", some 0⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "negotiate in good faith terms and conditions of section 251(b)/(c) agreements", refs := [⟨UsLaw.Usc.T47.«s251», "b", some 3⟩, ⟨UsLaw.Usc.T47.«s251», "c", some 9⟩], quote := "An incumbent LEC shall negotiate in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "b", some 1⟩, rules := [{ kind := .duty, who := "requesting telecommunications carrier", what := "negotiate in good faith terms and conditions of section 251(b)/(c) agreements", refs := [⟨UsLaw.Cfr.T47.«s51.301», "a", some 0⟩], quote := "A requesting telecommunications carrier shall" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/1", some 3⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["demanding NDA precluding providing information to Commission, state, or arbitrator"], refs := [⟨UsLaw.Usc.T47.«s252», "b/2/B", some 10⟩], quote := "Demanding that another party sign a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/2", some 4⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["demanding carrier attest agreement complies with Act, regulations, or law"], quote := "Demanding that a requesting telecommunications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/3", some 5⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["refusing future amendment provision for changes in Commission or state rules"], quote := "Refusing to include in an arbitrated" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/4", some 6⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["conditioning negotiation on requesting carrier first obtaining state certifications"], quote := "Conditioning negotiation on a requesting telecommunications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/5", some 7⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["intentionally misleading or coercing party into agreement"], quote := "Intentionally misleading or coercing another party" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/6", some 8⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["intentionally obstructing or delaying negotiations or dispute resolutions"], quote := "Intentionally obstructing or delaying negotiations or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/7", some 9⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["refusing throughout negotiations to designate representative with binding authority"], quote := "Refusing throughout the negotiation process to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/8", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/8/i", some 11⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["incumbent LEC refuses to furnish required network information"], quote := "Refusal by an incumbent LEC to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.301», "c/8/ii", some 12⟩, rules := [{ kind := .effect, who := "action or practice", what := "violates duty to negotiate in good faith", cond := ["incumbent LEC refuses to furnish relevant cost data"], quote := "Refusal by an incumbent LEC to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s51_305 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/1", some 1⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide interconnection for transmitting and routing exchange or exchange access traffic", quote := "An incumbent LEC shall provide, for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/2", some 2⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide interconnection at any technically feasible point within its network", refs := [⟨UsLaw.Cfr.T47.«s51.305», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T47.«s51.305», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T47.«s51.305», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T47.«s51.305», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T47.«s51.305», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T47.«s51.305», "a/2/vi", some 8⟩], quote := "At any technically feasible point within" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/2/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/2/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/3", some 9⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide interconnection equal in quality to that provided to itself or others", quote := "That is at a level of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "a/4", some 10⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide interconnection on just, reasonable, and nondiscriminatory terms and conditions", refs := [⟨UsLaw.Usc.T47.«s251», "", none⟩, ⟨UsLaw.Usc.T47.«s252», "", none⟩], quote := "On terms and conditions that are" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "b", some 11⟩, rules := [{ kind := .exemption, who := "carrier requesting interconnection solely for interexchange traffic", what := "not entitled to receive section 251(c)(2) interconnection", refs := [⟨UsLaw.Usc.T47.«s251», "c/2", some 11⟩], quote := "is not entitled to receive interconnection" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "c", some 12⟩, rules := [{ kind := .effect, who := "previous successful interconnection", what := "constitutes substantial evidence that interconnection is technically feasible at that point", quote := "constitutes substantial evidence that interconnection is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "d", some 13⟩, rules := [{ kind := .effect, who := "previous successful interconnection at quality level", what := "constitutes substantial evidence that interconnection is technically feasible at that level", quote := "constitutes substantial evidence that interconnection is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "e", some 14⟩, rules := [{ kind := .procedure, who := "incumbent LEC denying interconnection", what := "prove to state commission that interconnection is not technically feasible", quote := "An incumbent LEC that denies a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "f", some 15⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide two-way trunking upon request", cond := ["technically feasible"], quote := "an incumbent LEC shall provide two-way" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.305», "g", some 16⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide requesting carrier technical information sufficient to achieve interconnection", quote := "An incumbent LEC shall provide to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s51_307 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.307», "a", some 0⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide nondiscriminatory unbundled access to network elements at technically feasible points", refs := [⟨UsLaw.Usc.T47.«s251», "", none⟩, ⟨UsLaw.Usc.T47.«s252», "", none⟩], quote := "An incumbent LEC shall provide, to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.307», "b", some 1⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide connection to unbundled network element independent of section 251(c)(2) interconnection", refs := [⟨UsLaw.Usc.T47.«s251», "c/2", some 11⟩, ⟨UsLaw.Usc.T47.«s251», "c/3", some 16⟩], quote := "The duty to provide access to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.307», "c", some 2⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide access allowing carrier to offer any telecommunications service feasible", quote := "An incumbent LEC shall provide a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.307», "d", some 3⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide separate access to requested network element facility or functionality", quote := "An incumbent LEC shall provide a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.307», "e", some 4⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide technical information sufficient to allow requesting carrier to achieve access", quote := "An incumbent LEC shall provide to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s51_309 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.309»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "a", some 0⟩, rules := [{ kind := .prohibition, who := "incumbent LEC", what := "not impose limitations, restrictions, or requirements on unbundled network elements", exc := ["provided in § 51.318"], refs := [⟨UsLaw.Cfr.T47.«s51.318», "", none⟩], quote := "an incumbent LEC shall not impose" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "b", some 1⟩, rules := [{ kind := .prohibition, who := "requesting telecommunications carrier", what := "not access unbundled network element exclusively for mobile wireless or interexchange", quote := "A requesting telecommunications carrier may not" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "c", some 2⟩, rules := [{ kind := .right, who := "telecommunications carrier", what := "entitled to exclusive use of purchased unbundled network facility or capability", quote := "entitled to exclusive use of that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "d", some 3⟩, rules := [{ kind := .permission, who := "requesting telecommunications carrier", what := "provide any telecommunications services over unbundled network element", cond := ["accessed and used consistent with paragraph (b)"], refs := [⟨UsLaw.Cfr.T47.«s51.309», "b", some 1⟩], quote := "may provide any telecommunications services over" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "e", some 4⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "permit carrier to commingle unbundled network elements with wholesale services", exc := ["provided in § 51.318"], refs := [⟨UsLaw.Cfr.T47.«s51.318», "", none⟩], quote := "an incumbent LEC shall permit a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "f", some 5⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "perform functions necessary to commingle unbundled network elements with wholesale facilities/services", when := "upon request", quote := "an incumbent LEC shall perform the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "g", some 6⟩, rules := [{ kind := .prohibition, who := "incumbent LEC", what := "not deny unbundled element access due to connection to wholesale service", refs := [⟨UsLaw.Cfr.T47.«s51.309», "g/1", some 7⟩, ⟨UsLaw.Cfr.T47.«s51.309», "g/2", some 8⟩], quote := "An incumbent LEC shall not deny" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "g/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.309», "g/2", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s51_311 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.311», "a", some 0⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide same quality of unbundled network element and access to all carriers", quote := "shall be the same for all" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.311», "b", some 1⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide unbundled network element and access at least equal to itself", exc := ["incumbent LEC proves to state commission that it is not technically feasible"], quote := "shall be at least equal in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.311», "c", some 2⟩, rules := [{ kind := .effect, who := "previous successful unbundled element access", what := "constitutes substantial evidence that access is technically feasible at that point", quote := "is substantial evidence that access is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.311», "d", some 3⟩, rules := [{ kind := .effect, who := "previous successful provision of access", what := "constitutes substantial evidence that access is technically feasible at that level", quote := "is substantial evidence that access is" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s51_315 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.315», "a", some 0⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide unbundled network elements allowing requesting carriers to combine them", quote := "provide unbundled network elements in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.315», "b", some 1⟩, rules := [{ kind := .prohibition, who := "incumbent LEC", what := "separate requested network elements currently combined", exc := ["upon request"], quote := "shall not separate requested network" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.315», "c", some 2⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "perform functions to combine unbundled network elements", cond := ["combination is technically feasible", "combination does not undermine other carriers' access"], when := "upon request", refs := [⟨UsLaw.Cfr.T47.«s51.315», "c/1", some 3⟩, ⟨UsLaw.Cfr.T47.«s51.315», "c/2", some 4⟩], quote := "perform the functions necessary to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.315», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.315», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.315», "d", some 5⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "perform functions to combine unbundled elements with requesting carrier's elements", cond := ["in a technically feasible manner"], when := "upon request", quote := "combine unbundled network elements with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.315», "e", some 6⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "prove to state commission that requested combination is not technically feasible", cond := ["LEC denies request under paragraph (c)(1) or (d)"], refs := [⟨UsLaw.Cfr.T47.«s51.315», "c/1", some 3⟩, ⟨UsLaw.Cfr.T47.«s51.315», "d", some 5⟩], quote := "must prove to the state" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.315», "f", some 7⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "demonstrate to state commission that requested combination undermines carrier access", cond := ["LEC denies request under paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T47.«s51.315», "c/2", some 4⟩], quote := "must demonstrate to the state" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s51_316 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.316»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.316», "a", some 0⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "convert wholesale service or group to equivalent unbundled network element", when := "upon request", quote := "shall convert a wholesale service" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.316», "b", some 1⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "perform conversion without adversely affecting perceived service quality", quote := "without adversely affecting the service" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.316», "c", some 2⟩, rules := [{ kind := .prohibition, who := "incumbent LEC", what := "impose untariffed termination charges, disconnect fees, or reconnect fees", exc := ["agreed to by the parties"], quote := "shall not impose any untariffed" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s51_317 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.317», "a", some 0⟩, rules := [{ kind := .effect, who := "network element", what := "considered proprietary if LEC invested resources to develop protected proprietary info", quote := "considered to be proprietary if" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.317», "a/1", some 1⟩, rules := [{ kind := .definition, who := "necessary", what := "lack of access precludes carrier from providing services, considering alternatives", quote := "A network element is “necessary”" },
-        { kind := .power, who := "Commission", what := "require unbundling of proprietary network element", cond := ["access is necessary"], quote := "may require the unbundling of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.317», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.317», "a/2/i", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "require unbundling of proprietary network element", cond := ["access not necessary", "only minor modification implemented for proprietary treatment"], quote := "may require unbundling if it" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.317», "a/2/ii", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "require unbundling of proprietary network element", cond := ["access not necessary", "proprietary info does not differentiate LEC services"], quote := "may require unbundling if it" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.317», "a/2/iii", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "require unbundling of proprietary network element", cond := ["access not necessary", "lack of access jeopardizes Act's goals"], quote := "may require unbundling if it" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.317», "b", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "determine whether non-proprietary element should be available by analyzing impairment", quote := "The Commission shall determine whether" },
-        { kind := .definition, who := "impaired", what := "lack of access poses entry barriers making market entry uneconomic", quote := "ability to provide service is “impaired”" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s51_318 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.318»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "a", some 0⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide access to unbundled network elements without regard to circuit type", exc := ["provided in paragraph (b)"], refs := [⟨UsLaw.Cfr.T47.«s51.318», "b", some 1⟩], quote := "provide access to unbundled network" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b", some 1⟩, rules := [{ kind := .exemption, who := "incumbent LEC", what := "provide access to specified loops and transport facilities in combination", exc := ["requesting carrier certifies all conditions met"], refs := [⟨UsLaw.Cfr.T47.«s51.318», "b/1", some 2⟩, ⟨UsLaw.Cfr.T47.«s51.318», "b/2", some 3⟩], quote := "need not provide access to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/1", some 2⟩, rules := [{ kind := .effect, who := "requesting telecommunications carrier", what := "certified or compliant with regulatory requirements for local voice service", quote := "received state certification to provide" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/2/i", some 4⟩, rules := [{ kind := .effect, who := "circuit", what := "assigned a local number prior to provision of service", quote := "assigned a local number prior" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/2/ii", some 5⟩, rules := [{ kind := .effect, who := "DS1-equivalent circuit on DS3 EEL", what := "have its own local number assignment, at least 28 numbers", quote := "must have its own local" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/2/iii", some 6⟩, rules := [{ kind := .effect, who := "circuit", what := "have 911 or E911 capability prior to service provision", quote := "will have 911 or E911" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/2/iv", some 7⟩, rules := [{ kind := .effect, who := "circuit", what := "terminate in collocation arrangement meeting paragraph (c) requirements", refs := [⟨UsLaw.Cfr.T47.«s51.318», "c", some 11⟩], quote := "terminate in a collocation arrangement" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/2/v", some 8⟩, rules := [{ kind := .effect, who := "circuit", what := "served by interconnection trunk meeting paragraph (d) requirements", refs := [⟨UsLaw.Cfr.T47.«s51.318», "d", some 14⟩], quote := "served by an interconnection trunk" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/2/vi", some 9⟩, rules := [{ kind := .effect, who := "requesting telecommunications carrier", what := "have at least one active DS1 trunk per 24 links", refs := [⟨UsLaw.Cfr.T47.«s51.318», "d", some 14⟩], quote := "have at least one active" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "b/2/vii", some 10⟩, rules := [{ kind := .effect, who := "circuit", what := "served by switch capable of switching local voice traffic", quote := "served by a switch capable" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "c/1", some 12⟩, rules := [{ kind := .effect, who := "collocation arrangement", what := "meets requirements if established under 251(c)(6) at LEC premises in LATA", when := "incumbent LEC is not the collocator", quote := "meets the requirements of this paragraph" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "c/2", some 13⟩, rules := [{ kind := .effect, who := "collocation arrangement", what := "meets requirements if located at third-party premises within same LATA", when := "incumbent LEC is the collocator", quote := "Located at a third party's" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.318», "d", some 14⟩, rules := [{ kind := .effect, who := "interconnection trunk", what := "meets requirements if requesting carrier will transmit calling party's number", quote := "meets the requirements of this paragraph" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s51_319 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.319»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a", some 0⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide requesting carrier nondiscriminatory access to local loop", refs := [⟨UsLaw.Cfr.T47.«s51.319», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s51.319», "a/2", some 15⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii", some 16⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B", some 18⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/1", some 19⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2", some 20⟩], quote := "An incumbent LEC shall provide a requesting telecommunications" },
-        { kind := .definition, who := "local loop network element", what := "transmission facility between distribution frame and demarcation point", quote := "local loop network element is defined as a transmission" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1", some 1⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide nondiscriminatory unbundled access to copper loop", scope := "census blocks defined as rural or urban cluster", refs := [⟨UsLaw.Cfr.T47.«s51.319», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T47.«s51.319», "a/1/ii", some 5⟩, ⟨UsLaw.Cfr.T47.«s51.319», "a/1/iii/A", some 10⟩, ⟨UsLaw.Cfr.T47.«s51.319», "a/1/iv", some 12⟩], quote := "provide a requesting telecommunications carrier with nondiscriminatory access" },
-        { kind := .definition, who := "copper loop", what := "stand-alone local loop comprised entirely of copper wire or cable", quote := "A copper loop is a stand-alone local loop" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide carrier ability to engage in line splitting arrangements", quote := "An incumbent LEC shall provide a requesting telecommunications" },
-        { kind := .definition, who := "line splitting", what := "competitive LEC voice on low frequency and another DSL high", quote := "Line splitting is the process in which one competitive" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/i/A", some 3⟩, rules := [{ kind := .effect, who := "incumbent LEC line splitting duty", what := "applies whether voice provider provides switching or obtains LEC switching", refs := [⟨UsLaw.Cfr.T47.«s51.319», "a/1/i", some 2⟩], quote := "applies regardless of whether the carrier providing voice" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/i/B", some 4⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "make network modifications and provide nondiscriminatory access to OSS", quote := "An incumbent LEC must make all necessary network" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/ii", some 5⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "condition copper loop or subloop upon carrier request", refs := [⟨UsLaw.Cfr.T47.«s51.319», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/1", some 21⟩], quote := "The incumbent LEC shall condition a copper loop" },
-        { kind := .right, who := "requesting telecommunications carrier", what := "refuse in whole or part to have line conditioned", cond := ["incumbent LEC seeks compensation for line conditioning"], refs := [⟨UsLaw.Cfr.T47.«s51.319», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2", some 20⟩], quote := "carrier has the option of refusing, in whole" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/ii/A", some 6⟩, rules := [{ kind := .definition, who := "line conditioning", what := "removal from copper loop or subloop of capability-diminishing devices", quote := "Line conditioning is defined as the removal from" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/ii/B", some 7⟩, rules := [{ kind := .duty, who := "incumbent LECs", what := "recover line conditioning costs under forward-looking pricing rules", refs := [⟨UsLaw.Cfr.T47.«s51.507», "e", some 4⟩], quote := "Incumbent LECs shall recover the costs of line" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/ii/C", some 8⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "test and report troubles for conditioned copper lines", exc := ["technically infeasible"], quote := "the incumbent LEC shall test and report troubles" },
-        { kind := .prohibition, who := "incumbent LEC", what := "restrict copper line testing to voice transmission only", quote := "may not restrict its testing to voice transmission" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/iii/A", some 10⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide physical loop test access points on nondiscriminatory basis", refs := [⟨UsLaw.Cfr.T47.«s51.319», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/1", some 21⟩], quote := "An incumbent LEC shall provide, on a nondiscriminatory" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/iii/B", some 11⟩, rules := [{ kind := .permission, who := "incumbent LEC", what := "request state commission approval to utilize alternative physical access methodology", quote := "An incumbent LEC seeking to utilize an alternative" },
-        { kind := .duty, who := "incumbent LEC", what := "show proposed alternative method is reasonable and nondiscriminatory", cond := ["seeking alternative physical access methodology approval"], quote := "must show that the proposed alternative method is" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/iv", some 12⟩, rules := [{ kind := .permission, who := "incumbent LEC", what := "maintain control over loop and splitter equipment and functions", cond := ["carrier accesses high frequency portion via line splitting"], quote := "the incumbent LEC may maintain control over the" },
-        { kind := .duty, who := "incumbent LEC", what := "provide carrier loop and splitter functionality compatible with deployable technology", cond := ["carrier accesses high frequency portion via line splitting", "transmission technology presumed deployable"], refs := [⟨UsLaw.Cfr.T47.«s51.230», "", none⟩, ⟨UsLaw.Cfr.T47.«s51.319», "a/1/i", some 2⟩], quote := "shall provide to the requesting telecommunications carrier loop" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/v", some 13⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide access to analog voice loops, hybrid TDM, or 64kbps", cond := ["loop provided before February 8, 2021"], when := "until February 8, 2024", quote := "continue to provide a requesting telecommunications carrier with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/1/vi", some 14⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide nondiscriminatory access to defined copper loops", cond := ["LEC began providing loop no later than February 8, 2023"], when := "until February 10, 2025", amt := "48 months", refs := [⟨UsLaw.Cfr.T47.«s51.319», "a/1", some 1⟩], quote := "continue to provide a requesting telecommunications carrier with" },
-        { kind := .permission, who := "incumbent LECs", what := "raise rates for copper loops by up to 25 percent", when := "months 37 to 48 of transition period", amt := "max 25%", quote := "Incumbent LECs may raise the rates charged for" },
-        { kind := .permission, who := "incumbent LECs", what := "charge market-based rates for copper loops", when := "after month 48", quote := "may charge market-based rates after month 48" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "a/2", some 15⟩, rules := [{ kind := .definition, who := "hybrid loop", what := "local loop composed of both fiber optic cable and copper", quote := "A hybrid loop is a local loop composed of" },
-        { kind := .exemption, who := "incumbent LEC", what := "provide unbundled access to packet switched hybrid loop features", quote := "is not required to provide unbundled access to" },
-        { kind := .definition, who := "packet switching capability", what := "routing or forwarding of data units based on address information", quote := "Packet switching capability is the routing or forwarding" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii", some 16⟩, rules := [{ kind := .definition, who := "fiber-to-the-home loop", what := "local loop consisting entirely of fiber optic cable", quote := "A fiber-to-the-home loop is a local loop consisting" },
-        { kind := .definition, who := "fiber-to-the-curb loop", what := "local loop of fiber optic cable connecting copper within 500 feet", quote := "A fiber-to-the-curb loop is a local loop consisting" },
-        { kind := .exemption, who := "incumbent LEC", what := "provide unbundled access to FTTH or FTTC loop new builds", cond := ["deployed to premises previously not served by loop facility"], quote := "not required to provide nondiscriminatory access to a fiber-to-the-home" },
-        { kind := .exemption, who := "incumbent LEC", what := "provide unbundled access to FTTH or FTTC loop overbuilds", cond := ["deployed parallel to or replacing existing copper loop facility"], exc := ["existing copper loop maintained and accessed"], refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/A", some 17⟩], quote := "not required to provide nondiscriminatory access to a fiber-to-the-home" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/A", some 17⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "maintain existing copper loop and provide nondiscriminatory unbundled access", exc := ["incumbent LEC retires copper loops pursuant to rules"], refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B", some 18⟩], quote := "The incumbent LEC must maintain the existing copper" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B", some 18⟩, rules := [{ kind := .exemption, who := "incumbent LEC", what := "incur expenses to keep copper capable before receiving access request", refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/A", some 17⟩], quote := "need not incur any expenses to ensure that" },
-        { kind := .duty, who := "incumbent LEC", what := "restore copper loop to serviceable condition upon request", refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/A", some 17⟩], quote := "shall restore the copper loop to serviceable condition" },
-        { kind := .duty, who := "incumbent LEC", what := "comply with network disclosure and state requirements before retiring copper", refs := [⟨UsLaw.Cfr.T47.«s51.325», "", none⟩], quote := "Prior to retiring any copper loop or copper" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/1", some 19⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide nondiscriminatory unbundled access to DS1 loop", cond := ["building in noncompetitive price-cap county"], amt := "max 10 loops per building", refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2", some 20⟩], quote := "provide a requesting telecommunications carrier with nondiscriminatory access" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2", some 20⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide nondiscriminatory unbundled access to DS1 loop", cond := ["building in noncompetitive rate-of-return study area"], amt := "max 10 loops per building", refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2", some 20⟩], quote := "provide a requesting telecommunications carrier with nondiscriminatory access" },
-        { kind := .definition, who := "DS1 loop", what := "digital local loop with total digital signal speed 1.544 Mbps", quote := "A DS1 loop is a digital local loop" },
-        { kind := .right, who := "requesting telecommunications carrier", what := "obtain maximum of ten unbundled DS1 loops per single building", amt := "max 10 loops", quote := "may obtain a maximum of ten unbundled DS1" },
-        { kind := .duty, who := "incumbent LEC", what := "continue providing nondiscriminatory access to DS1 loops", cond := ["LEC began providing loop no later than February 8, 2023"], when := "until August 8, 2024", amt := "42 months", quote := "continue to provide a requesting telecommunications carrier with" },
-        { kind := .duty, who := "incumbent LEC", what := "provide nondiscriminatory unbundled access to DS3 loop", cond := ["building in noncompetitive county or study area"], amt := "max 1 loop per building", refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2", some 20⟩], quote := "provide a requesting telecommunications carrier with nondiscriminatory access" },
-        { kind := .definition, who := "DS3 loop", what := "digital local loop with total digital signal speed 44.736 Mbps", quote := "A DS3 loop is a digital local loop" },
-        { kind := .right, who := "requesting telecommunications carrier", what := "obtain maximum of single unbundled DS3 loop per building", amt := "max 1 loop", quote := "may obtain a maximum of a single unbundled" },
-        { kind := .duty, who := "incumbent LEC", what := "continue providing nondiscriminatory access to DS3 loops", cond := ["loop provided before February 8, 2021"], when := "until February 8, 2024", amt := "36 months", quote := "continue to provide a requesting telecommunications carrier with" },
-        { kind := .exemption, who := "incumbent LEC", what := "provide requesting telecommunications carriers access to dark fiber loops", quote := "is not required to provide requesting telecommunications carriers" },
-        { kind := .definition, who := "dark fiber", what := "unactivated fiber within existing fiber optic cable", quote := "Dark fiber is fiber within an existing fiber" },
-        { kind := .duty, who := "incumbent LEC", what := "make routine network modifications to unbundled constructed loop facilities", quote := "An incumbent LEC shall make all routine network" },
-        { kind := .definition, who := "routine network modification", what := "activity incumbent LEC regularly undertakes for its own customers", quote := "A routine network modification is an activity that" },
-        { kind := .prohibition, who := "incumbent LEC", what := "engineer transmission capabilities or adopt practices disrupting or degrading loop access", refs := [⟨UsLaw.Cfr.T47.«s51.319», "a", some 0⟩], quote := "An incumbent LEC shall not engineer the transmission" },
-        { kind := .duty, who := "incumbent LEC", what := "provide nondiscriminatory access to subloops on unbundled basis", cond := ["underlying loop is available"], refs := [⟨UsLaw.Cfr.T47.«s51.319», "a", some 0⟩], quote := "provide a requesting telecommunications carrier with nondiscriminatory access" },
-        { kind := .duty, who := "incumbent LEC", what := "provide access to multiunit premises wiring and NIDs", cond := ["provided before February 8, 2021"], when := "until February 8, 2024", amt := "36 months", quote := "continue to provide a requesting telecommunications carrier with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/1", some 21⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide requesting carrier nondiscriminatory unbundled access to copper subloop", quote := "An incumbent LEC shall provide a requesting telecommunications" },
-        { kind := .definition, who := "copper subloop", what := "portion of copper or hybrid loop acting as transmission facility", quote := "A copper subloop is a portion of a" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/1/i", some 22⟩, rules := [{ kind := .definition, who := "point of technically feasible access", what := "outside plant point accessible without removing splice case", quote := "A point of technically feasible access is any" },
-        { kind := .duty, who := "incumbent LEC", what := "provide access to copper subloop at splice near remote terminal", cond := ["site-specific request made"], refs := [⟨UsLaw.Cfr.T47.«s51.501», "", none⟩], quote := "An incumbent LEC shall, upon a site-specific" },
-        { kind := .right, who := "incumbent LEC", what := "receive compensation for providing copper subloop access", refs := [⟨UsLaw.Cfr.T47.«s51.501», "", none⟩], quote := "incumbent LEC shall be compensated for providing this" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/1/ii", some 23⟩, rules := [{ kind := .effect, who := "copper subloop access", what := "subject to Commission collocation rules", refs := [⟨UsLaw.Cfr.T47.«s51.321», "", none⟩, ⟨UsLaw.Cfr.T47.«s51.323», "", none⟩], quote := "Access to the copper subloop is subject to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/2", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3", some 25⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "demonstrate lack of space or technical infeasibility in state proceeding", cond := ["parties fail to reach agreement on copper subloop unbundling"], quote := "incumbent LEC shall have the burden of demonstrating" },
-        { kind := .duty, who := "incumbent LEC", what := "demonstrate technical infeasibility or insufficient space at designated point", cond := ["one state commission determined technical feasibility at designated point"], quote := "shall have the burden of demonstrating to the" },
-        { kind := .duty, who := "incumbent LEC", what := "provide nondiscriminatory access to dedicated transport on unbundled basis", refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3", some 25⟩], quote := "provide a requesting telecommunications carrier with nondiscriminatory access" },
-        { kind := .definition, who := "route", what := "transmission path between incumbent LEC wire centers or switches", quote := "A “route” is a transmission path between" },
-        { kind := .definition, who := "dedicated transport", what := "incumbent LEC interoffice transmission facilities dedicated to customer or carrier", quote := "dedicated transport includes incumbent LEC transmission facilities" },
-        { kind := .exemption, who := "incumbent LEC", what := "provide unbundled access to dedicated transport not connecting LEC wire centers", quote := "not obligated to provide a requesting carrier with" },
-        { kind := .duty, who := "incumbent LEC", what := "unbundle DS1 transport between wire center pair", exc := ["both wire centers defining route are Tier 1"], refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/i", some 26⟩], quote := "Incumbent LECs shall unbundle DS1 transport between" },
-        { kind := .right, who := "requesting telecommunications carrier", what := "obtain maximum ten unbundled DS1 dedicated transport circuits per route", amt := "max 10 circuits", quote := "may obtain a maximum of ten unbundled DS1" },
-        { kind := .duty, who := "incumbent LEC", what := "unbundle DS3 transport between wire center pair", exc := ["both wire centers are Tier 1 or Tier 2"], refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/i", some 26⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/ii", some 27⟩], quote := "Incumbent LECs shall unbundle DS3 transport between" },
-        { kind := .right, who := "requesting telecommunications carrier", what := "obtain maximum 12 unbundled DS3 dedicated transport circuits per route", amt := "max 12 circuits", quote := "may obtain a maximum of 12 unbundled" },
-        { kind := .duty, who := "incumbent LEC", what := "unbundle dark fiber transport between incumbent LEC wire centers", exc := ["both wire centers are Tier 1, Tier 2, or listed Tier 3"], refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/i", some 26⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/ii", some 27⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/iii", some 28⟩], quote := "Incumbent LECs shall unbundle dark fiber transport" },
-        { kind := .duty, who := "incumbent LEC", what := "continue providing nondiscriminatory access to dark fiber transport", cond := ["provided before February 8, 2021"], when := "until February 8, 2029", amt := "8 years", quote := "continue to provide a requesting telecommunications carrier with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/i", some 26⟩, rules := [{ kind := .definition, who := "Tier 1 wire centers", what := "wire centers with 4 fiber collocators, 38,000 lines, or tandem switches", amt := "min 4 collocators; min 38,000 lines", quote := "Tier 1 wire centers are those incumbent LEC" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/ii", some 27⟩, rules := [{ kind := .definition, who := "Tier 2 wire centers", what := "non-Tier 1 wire centers with 3 fiber collocators or 24,000 lines", amt := "min 3 collocators; min 24,000 lines", quote := "Tier 2 wire centers are those incumbent" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/iii", some 28⟩, rules := [{ kind := .definition, who := "Tier 3 wire centers", what := "incumbent LEC wire centers not meeting Tier 1 or 2 criteria", refs := [⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/i", some 26⟩, ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/3/ii", some 27⟩], quote := "Tier 3 wire centers are those incumbent" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/4/i", some 30⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "make routine network modifications to unbundled constructed transport facilities", quote := "An incumbent LEC shall make all routine network" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/4/ii", some 31⟩, rules := [{ kind := .definition, who := "routine network modification", what := "activity incumbent LEC regularly undertakes for dedicated transport customers", quote := "A routine network modification is an activity that" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.319», "ii/B/2/4/d", some 32⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide requesting carrier nondiscriminatory unbundled access to 911/E911 databases", quote := "provide a requesting telecommunications carrier with nondiscriminatory access" },
-        { kind := .duty, who := "incumbent LEC", what := "provide unbundled access to operations support systems", cond := ["OSS used to manage UNEs, interconnection, or LNP"], quote := "provide a requesting telecommunications carrier with nondiscriminatory access" },
-        { kind := .definition, who := "operations support system functions", what := "pre-ordering, ordering, provisioning, maintenance/repair, and billing functions", quote := "Operations support system functions consist of pre-ordering" },
-        { kind := .duty, who := "incumbent LEC", what := "provide requesting carrier nondiscriminatory access to detailed loop information", quote := "provide the requesting telecommunications carrier with nondiscriminatory access" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32] }
-
-noncomputable def c_s51_320 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.320», "", none⟩, rules := [{ kind := .procedure, who := "any party", what := "file petition with Commission and serve on state commission", cond := ["state commission fails to act"], refs := [⟨UsLaw.Cfr.T47.«s51.319», "", none⟩], quote := "file with the Commission and serve" },
-        { kind := .duty, who := "Commission", what := "rule on petition", when := "within 90 days of public notice", quote := "Commission will rule on the petition" },
-        { kind := .duty, who := "Commission", what := "assume responsibility and make findings within nine months", cond := ["it agrees state commission failed to act"], quote := "assume responsibility for the proceeding, and within" }] }],
-    worded := [none] }
-
-noncomputable def c_s51_321 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s51.321»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "a", some 0⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide any technically feasible method of interconnection or access", exc := ["provided in paragraph (e)"], refs := [⟨UsLaw.Cfr.T47.«s51.321», "e", some 6⟩], quote := "incumbent LEC shall provide, on terms" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "b/1", some 2⟩, rules := [{ kind := .definition, who := "technically feasible methods", what := "physical collocation and virtual collocation at incumbent LEC premises", quote := "Physical collocation and virtual collocation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "b/2", some 3⟩, rules := [{ kind := .definition, who := "technically feasible methods", what := "meet point interconnection arrangements", quote := "Meet point interconnection arrangements" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "c", some 4⟩, rules := [{ kind := .effect, who := "previously successful method", what := "is substantial evidence of technical feasibility", quote := "substantial evidence that such method is" },
-        { kind := .right, who := "requesting telecommunications carrier", what := "presumption that collocation arrangement is technically feasible", cond := ["any LEC deployed arrangement in incumbent premises"], quote := "entitled to a presumption that such arrangement" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "d", some 5⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "prove requested method is not technically feasible", cond := ["denying request for method of interconnection"], quote := "must prove to the state commission" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "e", some 6⟩, rules := [{ kind := .exemption, who := "incumbent LEC", what := "physical collocation requirement", cond := ["demonstrated not practical technically or space limitations"], refs := [⟨UsLaw.Cfr.T47.«s51.321», "a", some 0⟩], quote := "not be required to provide for physical" },
-        { kind := .duty, who := "incumbent LEC", what := "provide virtual collocation", exc := ["proves virtual collocation not technically feasible"], quote := "shall be required to provide virtual collocation" },
-        { kind := .duty, who := "incumbent LEC", what := "provide other technically feasible interconnection and access methods", cond := ["virtual collocation is not technically feasible"], quote := "shall provide other methods of interconnection" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "f", some 7⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "submit detailed floor plans or diagrams to state commission", cond := ["claims physical collocation not practical from space"], quote := "submit to the state commission, subject to" },
-        { kind := .duty, who := "incumbent LEC", what := "allow requesting carrier to tour entire premises without charge", when := "within ten days of space denial", quote := "allow the requesting carrier to tour" },
-        { kind := .duty, who := "incumbent LEC", what := "allow requesting carrier reasonable access to collocation space during construction", quote := "allow a requesting telecommunications carrier reasonable access" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "g", some 8⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "provide expanded interconnection service pursuant to interstate tariff", cond := ["Class A company", "not NECA tariff participant"], refs := [⟨UsLaw.Cfr.T47.«s32.11», "", none⟩, ⟨UsLaw.Cfr.T47.«s64.1401», "", none⟩, ⟨UsLaw.Cfr.T47.«s64.1402», "", none⟩, ⟨UsLaw.Cfr.T47.«s69.121», "", none⟩], quote := "shall continue to provide expanded interconnection service" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "h", some 9⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "submit space availability report to requesting carrier", when := "within ten days of request", quote := "must submit to the requesting carrier within" },
-        { kind := .duty, who := "incumbent LEC", what := "maintain and update public document of full premises on website", when := "update within ten days of running out", quote := "must maintain a publicly available document" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s51.321», "h/i", some 10⟩, rules := [{ kind := .duty, who := "incumbent LEC", what := "remove obsolete unused equipment to increase space for collocation", cond := ["upon request"], quote := "remove obsolete unused equipment from their premises" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def all : List Coverage := [c_s36_1, c_s36_101, c_s36_102, c_s36_111, c_s36_112, c_s36_121, c_s36_122, c_s36_123, c_s36_124, c_s36_125, c_s36_126, c_s36_141, c_s36_142, c_s36_151, c_s36_152, c_s36_153, c_s36_154, c_s36_155, c_s36_156, c_s36_157, c_s36_161, c_s36_162, c_s36_171, c_s36_172, c_s36_181, c_s36_182, c_s36_191, c_s36_2, c_s36_3, c_s36_4, c_p36_app_Appendix_to_Part_36, c_p52_app_Appendix_to_Part_52, c_s36_201, c_s36_202, c_s36_211, c_s36_212, c_s36_213, c_s36_214, c_s36_215, c_s36_216, c_s36_221, c_s36_222, c_s36_223, c_s36_224, c_s36_225, c_s36_301, c_s36_302, c_s36_310, c_s36_311, c_s36_321, c_s36_331, c_s36_341, c_s36_351, c_s36_352, c_s36_353, c_s36_354, c_s36_361, c_s36_371, c_s36_372, c_s36_373, c_s36_374, c_s36_375, c_s36_376, c_s36_377, c_s36_378, c_s36_379, c_s36_380, c_s36_381, c_s36_382, c_s36_391, c_s36_392, c_s36_411, c_s36_412, c_s36_421, c_s36_501, c_s36_502, c_s36_503, c_s36_504, c_s36_505, c_s36_506, c_s36_507, c_s42_01, c_s42_1, c_s42_10, c_s42_11, c_s42_2, c_s42_3, c_s42_6, c_s43_01, c_s43_21, c_s43_43, c_s43_51, c_s43_82, c_s51_1, c_s51_100, c_s51_201, c_s51_203, c_s51_205, c_s51_207, c_s51_217, c_s51_219, c_s51_221, c_s51_223, c_s51_230, c_s51_231, c_s51_232, c_s51_233, c_s51_3, c_s51_301, c_s51_305, c_s51_307, c_s51_309, c_s51_311, c_s51_315, c_s51_316, c_s51_317, c_s51_318, c_s51_319, c_s51_320, c_s51_321]
+noncomputable def all : List Coverage := [c_s32_6611, c_s32_6613, c_s32_6620, c_s32_6621, c_s32_6622, c_s32_6623, c_s32_6720, c_s32_6790, c_s32_6999, c_s32_7100, c_s32_7199, c_s32_7200, c_s32_7210, c_s32_7220, c_s32_7230, c_s32_7240, c_s32_7250, c_s32_7300, c_s32_7400, c_s32_7500, c_s32_7600, c_s32_7899, c_s32_7910, c_s32_7990, c_s32_9000, c_s36_1, c_s36_101, c_s36_102, c_s36_111, c_s36_112, c_s36_121, c_s36_122, c_s36_123, c_s36_124, c_s36_125, c_s36_126, c_s36_141, c_s36_142, c_s36_151, c_s36_152, c_s36_153, c_s36_154, c_s36_155, c_s36_156, c_s36_157, c_s36_161, c_s36_162, c_s36_171, c_s36_172, c_s36_181, c_s36_182, c_s36_191, c_s36_2, c_s36_201, c_s36_202, c_s36_211, c_s36_212, c_s36_213, c_s36_214, c_s36_215, c_s36_216, c_s36_221, c_s36_222, c_s36_223, c_s36_224, c_s36_225, c_s36_3, c_s36_301, c_s36_302, c_s36_310, c_s36_311, c_s36_321, c_s36_331, c_s36_341, c_s36_351, c_s36_352, c_s36_353, c_s36_354, c_s36_361, c_s36_371, c_s36_372, c_s36_373, c_s36_374, c_s36_375, c_s36_376, c_s36_377, c_s36_378, c_s36_379, c_s36_380, c_s36_381, c_s36_382, c_s36_391, c_s36_392, c_s36_4, c_s36_411, c_s36_412, c_s36_421, c_s36_501, c_s36_502, c_s36_503, c_s36_504, c_s36_505, c_s36_506, c_s36_507, c_s4_1, c_s4_11, c_s4_15, c_s4_17, c_s4_18, c_s4_2, c_s4_3, c_s4_5, c_s4_7, c_s4_9, c_s42_01, c_s42_1, c_s42_10, c_s42_11, c_s42_2, c_s42_3]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s36_1, c_s36_101, c_s36_102, c_s36_111, c_s36_112, c_s36_121, c_s36_122, c_s36_123, c_s36_124, c_s36_125, c_s36_126, c_s36_141, c_s36_142, c_s36_151, c_s36_152, c_s36_153, c_s36_154, c_s36_155, c_s36_156, c_s36_157, c_s36_161, c_s36_162, c_s36_171, c_s36_172, c_s36_181, c_s36_182, c_s36_191, c_s36_2, c_s36_3, c_s36_4, c_p36_app_Appendix_to_Part_36, c_p52_app_Appendix_to_Part_52, c_s36_201, c_s36_202, c_s36_211, c_s36_212, c_s36_213, c_s36_214, c_s36_215, c_s36_216, c_s36_221, c_s36_222, c_s36_223, c_s36_224, c_s36_225, c_s36_301, c_s36_302, c_s36_310, c_s36_311, c_s36_321, c_s36_331, c_s36_341, c_s36_351, c_s36_352, c_s36_353, c_s36_354, c_s36_361, c_s36_371, c_s36_372, c_s36_373, c_s36_374, c_s36_375, c_s36_376, c_s36_377].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s36_378, c_s36_379, c_s36_380, c_s36_381, c_s36_382, c_s36_391, c_s36_392, c_s36_411, c_s36_412, c_s36_421, c_s36_501, c_s36_502, c_s36_503, c_s36_504, c_s36_505, c_s36_506, c_s36_507, c_s42_01, c_s42_1, c_s42_10, c_s42_11, c_s42_2, c_s42_3, c_s42_6, c_s43_01, c_s43_21, c_s43_43, c_s43_51, c_s43_82, c_s51_1, c_s51_100, c_s51_201, c_s51_203, c_s51_205, c_s51_207, c_s51_217, c_s51_219, c_s51_221, c_s51_223, c_s51_230, c_s51_231, c_s51_232, c_s51_233, c_s51_3, c_s51_301, c_s51_305, c_s51_307, c_s51_309, c_s51_311, c_s51_315, c_s51_316, c_s51_317, c_s51_318, c_s51_319, c_s51_320, c_s51_321].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s32_6611, c_s32_6613, c_s32_6620, c_s32_6621, c_s32_6622, c_s32_6623, c_s32_6720, c_s32_6790, c_s32_6999, c_s32_7100, c_s32_7199, c_s32_7200, c_s32_7210, c_s32_7220, c_s32_7230, c_s32_7240, c_s32_7250, c_s32_7300, c_s32_7400, c_s32_7500, c_s32_7600, c_s32_7899, c_s32_7910, c_s32_7990, c_s32_9000, c_s36_1, c_s36_101, c_s36_102, c_s36_111, c_s36_112, c_s36_121, c_s36_122, c_s36_123, c_s36_124, c_s36_125, c_s36_126, c_s36_141, c_s36_142, c_s36_151, c_s36_152, c_s36_153, c_s36_154].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s36_155, c_s36_156, c_s36_157, c_s36_161, c_s36_162, c_s36_171, c_s36_172, c_s36_181, c_s36_182, c_s36_191, c_s36_2, c_s36_201, c_s36_202, c_s36_211, c_s36_212, c_s36_213, c_s36_214, c_s36_215, c_s36_216, c_s36_221, c_s36_222, c_s36_223, c_s36_224, c_s36_225, c_s36_3, c_s36_301, c_s36_302, c_s36_310, c_s36_311, c_s36_321, c_s36_331, c_s36_341, c_s36_351, c_s36_352, c_s36_353, c_s36_354, c_s36_361, c_s36_371, c_s36_372, c_s36_373, c_s36_374, c_s36_375, c_s36_376, c_s36_377, c_s36_378, c_s36_379, c_s36_380, c_s36_381, c_s36_382, c_s36_391, c_s36_392, c_s36_4, c_s36_411, c_s36_412, c_s36_421, c_s36_501, c_s36_502, c_s36_503, c_s36_504, c_s36_505, c_s36_506, c_s36_507, c_s4_1, c_s4_11, c_s4_15, c_s4_17, c_s4_18, c_s4_2, c_s4_3, c_s4_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s4_7, c_s4_9, c_s42_01, c_s42_1, c_s42_10, c_s42_11, c_s42_2, c_s42_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T47.N32

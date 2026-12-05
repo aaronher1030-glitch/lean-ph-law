@@ -1,8 +1,8 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T21.S1
+import UsLaw.Usc.T21.S2
 import UsLaw.Usc.T22.S0
 import UsLaw.Usc.T22.S1
-import UsLaw.Usc.T22.S11
+import UsLaw.Usc.T22.S10
 import UsLaw.Usc.T22.S2
 import UsLaw.Usc.T22.S3
 import UsLaw.Usc.T22.S4
@@ -10,6 +10,7 @@ import UsLaw.Usc.T22.S5
 import UsLaw.Usc.T22.S6
 import UsLaw.Usc.T22.S7
 import UsLaw.Usc.T22.S8
+import UsLaw.Usc.T22.S9
 
 namespace UsLaw.Faults.Usc.Expired.F10
 open UsLaw

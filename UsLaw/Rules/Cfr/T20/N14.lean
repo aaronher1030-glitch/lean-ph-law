@@ -1,1606 +1,1015 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T20.S12
 import UsLaw.Cfr.T20.S13
 import UsLaw.Cfr.T20.S14
-import UsLaw.Cfr.T22.S1
-import UsLaw.Cfr.T29.S1
-import UsLaw.Cfr.T29.S15
-import UsLaw.Cfr.T29.S6
-import UsLaw.Cfr.T8.S0
+import UsLaw.Cfr.T20.S15
+import UsLaw.Cfr.T29.S13
+import UsLaw.Cfr.T29.S17
+import UsLaw.Cfr.T29.S18
+import UsLaw.Cfr.T29.S3
+import UsLaw.Cfr.T29.S5
+import UsLaw.Cfr.T41.S10
+import UsLaw.Cfr.T49.S25
 import UsLaw.Cfr.T8.S1
 import UsLaw.Cfr.T8.S2
-import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T29.S0
+import UsLaw.Usc.T12.S0
+import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T29.S1
 import UsLaw.Usc.T29.S2
-import UsLaw.Usc.T33.S2
+import UsLaw.Usc.T38.S1
 import UsLaw.Usc.T42.S0
-import UsLaw.Usc.T42.S6
+import UsLaw.Usc.T42.S12
+import UsLaw.Usc.T42.S15
+import UsLaw.Usc.T42.S4
 import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Cfr.T20.N14
 open UsLaw
 
-noncomputable def c_s655_453 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.453»,
+noncomputable def c_s652_208 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.208»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.453», "", none⟩, rules := [{ kind := .duty, who := "CO", what := "send Final Determination notice to employer upon denial", cond := ["TLC is denied"], refs := [⟨UsLaw.Cfr.T20.«s655.420», "c", some 4⟩], quote := "the CO will send the Final" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.453», "a", some 0⟩, rules := [{ kind := .duty, who := "CO", what := "state certification denial reasons citing regulatory standards in notice", quote := "State the reason(s) certification is denied," }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.453», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "offer opportunity to request administrative review under § 655.461", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "Offer the employer an opportunity to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.453», "c", some 2⟩, rules := [{ kind := .duty, who := "CO", what := "state denial final and no further appeal if review unrequested", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "State that if the employer does" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s652.208», "", none⟩, rules := [{ kind := .permission, who := "ES staff", what := "deliver career services through self-service, facilitated self-help, or staff-assisted service", refs := [⟨UsLaw.Cfr.T20.«s652.207», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s652.208», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s652.208», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s652.208», "c", some 2⟩], quote := "Career services may be delivered through" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.208», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.208», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.208», "c", some 2⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s655_454 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.454»,
+noncomputable def c_s652_209 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.209»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.454», "", none⟩, rules := [{ kind := .power, who := "CO", what := "issue partial certification reducing period or CW-1 workers", refs := [⟨UsLaw.Cfr.T20.«s655.452», "", none⟩], quote := "CO may issue a partial certification" },
-        { kind := .effect, who := "certified CW-1 workers", what := "reduced by one per available qualified U.S. worker", quote := "reduced by one for each U.S. worker" },
-        { kind := .duty, who := "CO", what := "send Final Determination notice approving partial certification", refs := [⟨UsLaw.Cfr.T20.«s655.452», "", none⟩], quote := "CO will send the Final Determination notice" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.454», "a", some 0⟩, rules := [{ kind := .duty, who := "Final Determination notice", what := "state reasons period or workers reduced citing regulatory standards", quote := "State the reason(s) the period" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.454», "b", some 1⟩, rules := [{ kind := .duty, who := "Final Determination notice", what := "offer employer opportunity to request administrative review", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "Offer the employer an opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.454», "c", some 2⟩, rules := [{ kind := .duty, who := "Final Determination notice", what := "state unreviewed partial certification is final without further appeal", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "State that if the employer does not" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T20.«s652.209», "a", some 0⟩, rules := [{ kind := .duty, who := "State Workforce Agency", what := "provide appropriate reemployment services to referred UI claimants", quote := "SWA, as part of the one-stop" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.209», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.209», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State Workforce Agency", what := "coordinate labor exchange services with UI eligibility services", quote := "Coordination of labor exchange services with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.209», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State Workforce Agency", what := "administer work test, assess eligibility, and register claimants", quote := "Administration of the work test, conducting" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.209», "b/3", some 4⟩, rules := [{ kind := .duty, who := "State Workforce Agency", what := "refer UI claimants and provide application assistance for training programs", quote := "Referring UI claimants to, and providing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s655_455 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.455»,
+noncomputable def c_s652_210 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.210»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.455», "a", some 0⟩, rules := [{ kind := .effect, who := "TLC", what := "valid only for approved employment period expiring after last day", quote := "valid only for the period of employment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.455», "b", some 1⟩, rules := [{ kind := .effect, who := "TLC", what := "valid only for specified CW-1 positions places services and employers", quote := "valid only for the number of CW-1" },
-        { kind := .prohibition, who := "person", what := "transfer TLC to another employer", exc := ["transferee is successor in interest"], quote := "TLC may not be transferred from one" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T20.«s652.210», "a", some 0⟩, rules := [{ kind := .effect, who := "State UI law or rules", what := "establish work registration and search requirements for claimants", quote := "State UI law or rules establish" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.210», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.210», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ES staff", what := "assure UI claimants receive full range of necessary services", refs := [⟨UsLaw.Cfr.T20.«s652.206», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.210», "b/2", some 3⟩, rules := [{ kind := .duty, who := "ES staff", what := "assure UI claimants receive necessary guidance and counseling", quote := "receive the necessary guidance and counseling" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.210», "b/3", some 4⟩, rules := [{ kind := .duty, who := "ES staff", what := "provide UI program staff with information on claimant availability", quote := "ES staff will provide UI program" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s655_456 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.456»,
+noncomputable def c_s652_211 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.211»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "a", some 0⟩, rules := [{ kind := .duty, who := "CW-1 employers", what := "retain documents and records establishing compliance", refs := [⟨UsLaw.Cfr.T20.«s655.456», "c", some 2⟩], quote := "required to retain the documents and records" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "retain records and documents for 3 years from specified dates", amt := "3 years", refs := [⟨UsLaw.Cfr.T20.«s655.462», "", none⟩], quote := "retain records and documents for 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c", some 2⟩, rules := [{ kind := .duty, who := "employers", what := "retain specified records and provide them during audit or investigation", refs := [⟨UsLaw.Cfr.T20.«s655.456», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.456», "c/2", some 8⟩, ⟨UsLaw.Cfr.T20.«s655.456», "c/3", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.456», "c/4", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.456», "c/5", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.456», "c/6", some 12⟩, ⟨UsLaw.Cfr.T20.«s655.456», "c/7", some 13⟩, ⟨UsLaw.Cfr.T20.«s655.456», "c/8", some 14⟩], quote := "must retain the following documents and records" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "employers", what := "retain proof of placing job offer with CNMI DOL", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩], quote := "Placement of the job offer with" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "employers", what := "retain proof of contact with former U.S. employees", refs := [⟨UsLaw.Cfr.T20.«s655.443», "", none⟩], quote := "Contact with former U.S. employees" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "employers", what := "retain proof of posting notice of job opportunity to employees", refs := [⟨UsLaw.Cfr.T20.«s655.444», "", none⟩], quote := "Posting notice of the job opportunity" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "employers", what := "retain proof of additional employer-conducted recruitment required by CO", refs := [⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "All additional employer-conducted recruitment required" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/2", some 8⟩, rules := [{ kind := .duty, who := "employers", what := "retain documentation supporting recruitment report", refs := [⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.446», "", none⟩], quote := "Documentation supporting the information submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/3", some 9⟩, rules := [{ kind := .duty, who := "employers", what := "retain records of earnings hours location and specified information", refs := [⟨UsLaw.Cfr.T20.«s655.423», "i", some 19⟩], quote := "Records of each worker's earnings" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/4", some 10⟩, rules := [{ kind := .duty, who := "employers", what := "retain records of transportation and subsistence reimbursements", cond := ["applicable"], quote := "records of reimbursement of transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/5", some 11⟩, rules := [{ kind := .duty, who := "employers", what := "retain copies of third-party contracts prohibiting worker payments", quote := "Copies of written contracts with third parties" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/6", some 12⟩, rules := [{ kind := .duty, who := "employers", what := "retain evidence of contact with U.S. worker applicants", quote := "Evidence of the employer's contact" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/7", some 13⟩, rules := [{ kind := .duty, who := "employers", what := "retain written notice provided to OFLC of worker separation", quote := "Written notice provided to and informing OFLC" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "c/8", some 14⟩, rules := [{ kind := .duty, who := "employers", what := "retain copy of CW-1 application and appendices signed by employer", quote := "A copy of the CW-1 Application" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.456», "d", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "make retained documents and records available for copying transcribing inspecting", quote := "make available to the Department, DHS" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s655_46 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.46»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.46», "a", some 0⟩, rules := [{ kind := .power, who := "CO", what := "instruct employer to conduct additional reasonable recruitment", cond := ["likelihood qualified U.S. workers available"], quote := "The employer may be instructed by" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.46», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "describe precise number and nature of additional recruitment", quote := "The CO will describe the precise" },
-        { kind := .duty, who := "CO", what := "consider cost and likelihood of identifying qualified workers", quote := "the CO will consider the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.46», "c", some 2⟩, rules := [{ kind := .duty, who := "CO", what := "specify documentation required to prove additional recruitment", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩], quote := "The CO will specify the documentation" },
-        { kind := .duty, who := "employer", what := "maintain documentation of additional recruitment", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩], quote := "Documentation must be maintained as required" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s655_460 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.460»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.460», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "apply for extensions of period of employment", refs := [⟨UsLaw.Cfr.T20.«s655.420», "g", some 10⟩], quote := "employer may apply for extensions" },
-        { kind := .prohibition, who := "CO", what := "grant extension exceeding maximum applicable duration permitted", refs := [⟨UsLaw.Cfr.T20.«s655.420», "g", some 10⟩], quote := "CO will not grant an extension" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.460», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "notify employer of decision on extension in writing", quote := "CO will notify the employer" },
-        { kind := .right, who := "employer", what := "appeal denial of extension request", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "employer may appeal a denial" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.460», "c", some 2⟩, rules := [{ kind := .duty, who := "CW-1 employer", what := "maintain assurances and obligations under TLC during extension", quote := "assurances and obligations under the TLC" },
-        { kind := .duty, who := "employer", what := "immediately provide copy of approved extension to workers", quote := "immediately provide to its CW-1 workers" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s655_461 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.461»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "request administrative review before BALCA to exhaust administrative remedies", refs := [⟨UsLaw.Cfr.T20.«s655.461», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.461», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.461», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.461», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.461», "a/5", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.461», "a/6", some 6⟩], quote := "must request an administrative review" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "employer", what := "deliver review request within 10 business days from determination", when := "within 10 business days from determination", quote := "received by BALCA, and the CO" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "a/2", some 2⟩, rules := [{ kind := .duty, who := "review request", what := "clearly identify particular determination for which review is sought", quote := "clearly identify the particular determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "a/3", some 3⟩, rules := [{ kind := .duty, who := "review request", what := "include copy of CO determination", quote := "include a copy of the CO's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "a/4", some 4⟩, rules := [{ kind := .duty, who := "review request", what := "set forth particular grounds and specific factual issues", quote := "set forth the particular grounds" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "a/5", some 5⟩, rules := [{ kind := .permission, who := "review request", what := "contain legal argument rebutting CO determination including briefing", quote := "May contain any legal argument" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "review request", what := "contain evidence not actually before CO at determination", quote := "May contain only such evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "b", some 7⟩, rules := [{ kind := .duty, who := "CO", what := "send Appeal File by next-day delivery to listed recipients", quote := "CO will send a copy of the Appeal File" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "c", some 8⟩, rules := [{ kind := .duty, who := "Chief ALJ", what := "immediately assign single member or three-member BALCA panel", quote := "Chief ALJ will immediately, upon receipt" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "d", some 9⟩, rules := [{ kind := .procedure, who := "employer", what := "submit brief on appeal as part of request for review", cond := ["employer wishes to submit brief"], quote := "must do so as part of its request" },
-        { kind := .permission, who := "counsel for CO", what := "submit brief within 7 business days of Appeal File receipt", when := "within 7 business days of receipt", quote := "counsel for the CO may submit a brief" },
-        { kind := .duty, who := "ALJ", what := "uphold CO decision unless arbitrary capricious abuse of discretion or unlawful", quote := "ALJ must uphold the CO's decision" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "e", some 10⟩, rules := [{ kind := .power, who := "BALCA", what := "affirm reverse modify or remand CO determination", exc := ["Secretary assumed jurisdiction"], refs := [⟨UsLaw.Cfr.T29.«s18.95», "", none⟩], quote := "BALCA will, except in cases over" },
-        { kind := .prohibition, who := "BALCA", what := "consider evidence not before CO at determination time", quote := "BALCA may not consider evidence not" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.461», "f", some 11⟩, rules := [{ kind := .duty, who := "BALCA", what := "issue decision stating reasons within specified timeline via expedited delivery", when := "within 7 or 10 business days", quote := "decision of BALCA must specify the reasons" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s655_462 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.462»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.462», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "withdraw CW-1 application after submission to NPC", refs := [⟨UsLaw.Cfr.T20.«s655.450», "", none⟩], quote := "employer may withdraw a CW-1 Application" },
-        { kind := .duty, who := "employer", what := "comply with employment terms and work contracts for recruited workers", quote := "employer is still obligated to comply" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.462», "b", some 1⟩, rules := [{ kind := .procedure, who := "employer", what := "submit written withdrawal request to NPC identifying application and reasons", quote := "employer must submit a request in writing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s655_463 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.463»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.463», "", none⟩, rules := [{ kind := .duty, who := "Department", what := "maintain public electronic file with employer TLC application information", quote := "Department will maintain an electronic file" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s652.211», "", none⟩, rules := [{ kind := .duty, who := "State", what := "include ES in Unified or Combined State Plans under WIOA", refs := [⟨UsLaw.Cfr.T20.«s676.105», "", none⟩], quote := "ES is a core program identified" }] }],
     worded := [none] }
 
-noncomputable def c_s655_47 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.47»,
+noncomputable def c_s652_216 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.216»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.47», "", none⟩, rules := [{ kind := .prohibition, who := "SWAs", what := "refer individuals unless apprised of terms, qualified, and available", quote := "SWAs may only refer for employment" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s652.216», "a", some 0⟩, rules := [{ kind := .permission, who := "State Workforce Agency", what := "agree that ES staff receive guidance from one-stop operator", refs := [⟨UsLaw.Cfr.T20.«s678.500», "", none⟩], quote := "SWA, as a one-stop partner," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.216», "b", some 1⟩, rules := [{ kind := .duty, who := "one-stop operator", what := "give guidance consistent with Wagner-Peyser Act, MOU, and agreements", quote := "guidance given to ES staff must" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s655_470 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.470»,
+noncomputable def c_s652_3 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "", none⟩, rules := [{ kind := .power, who := "CO", what := "conduct audits of certified CW-1 applications", quote := "CO may conduct audits of certified" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "a", some 0⟩, rules := [{ kind := .power, who := "CO", what := "choose certified applications selected for audit in sole discretion", quote := "CO has the sole discretion to choose" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "issue audit letter to employer and representative", refs := [⟨UsLaw.Cfr.T20.«s655.470», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.470», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.470», "b/3", some 4⟩], quote := "CO will issue an audit letter" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "b/1", some 2⟩, rules := [{ kind := .duty, who := "audit letter", what := "specify documentation employer must submit", quote := "Specify the documentation that must be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "b/2", some 3⟩, rules := [{ kind := .duty, who := "audit letter", what := "specify deadline no more than 30 calendar days to send documentation", amt := "30 calendar days", quote := "Specify a date, no more than" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "audit letter", what := "advise noncompliance may require assisted recruitment for up to 2 years", amt := "up to 2 years", refs := [⟨UsLaw.Cfr.T20.«s655.471», "", none⟩], quote := "Advise that failure to comply fully" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "audit letter", what := "advise noncompliance may result in revocation or debarment", quote := "In a revocation of the certification" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "c", some 7⟩, rules := [{ kind := .power, who := "CO", what := "request supplemental information or documentation from employer during audit", quote := "CO may request supplemental information" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.470», "d", some 8⟩, rules := [{ kind := .power, who := "CO", what := "provide audit findings and underlying documentation to DHS or enforcement agencies", quote := "CO may decide to provide the audit findings" },
-        { kind := .power, who := "CO", what := "refer discrimination or failure-to-hire findings to DOJ Civil Rights Division", quote := "CO may refer any findings that" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T20.«s652.3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.3», "a", some 0⟩, rules := [{ kind := .duty, who := "State", what := "assist job seekers in finding employment including electronic tools", quote := "Assist job seekers in finding employment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.3», "b", some 1⟩, rules := [{ kind := .duty, who := "State", what := "assist employers in filling jobs", quote := "Assist employers in filling jobs" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.3», "c", some 2⟩, rules := [{ kind := .duty, who := "State", what := "facilitate match between job seekers and employers", quote := "Facilitate the match between job" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.3», "d", some 3⟩, rules := [{ kind := .duty, who := "State", what := "participate in system clearing labor among States under sec 15", quote := "Participate in a system for clearing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.3», "e", some 4⟩, rules := [{ kind := .duty, who := "State", what := "meet work test requirements of State unemployment compensation system", quote := "Meet the work test requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.3», "f", some 5⟩, rules := [{ kind := .duty, who := "State", what := "provide labor exchange services under cited provisions", refs := [⟨UsLaw.Cfr.T20.«s678.430», "a", some 0⟩], quote := "Provide labor exchange services as identified" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s655_471 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.471»,
+noncomputable def c_s652_300 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.300»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "a", some 0⟩, rules := [{ kind := .power, who := "CO", what := "require employer to engage in assisted recruitment for future applications", cond := ["violation occurred not warranting debarment"], quote := "CO may require the employer to engage" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "notify employer in writing of assisted recruitment requirements up to 2 years", amt := "up to 2 years", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "CO will notify the employer" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/1", some 3⟩, rules := [{ kind := .power, who := "CO", what := "require employer to submit draft advertisement for approval at filing", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Requiring the employer to submit a draft" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/2", some 4⟩, rules := [{ kind := .power, who := "CO", what := "designate recruitment sources and direct employer placement of advertisements", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Designating the sources where the employer" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/3", some 5⟩, rules := [{ kind := .power, who := "CO", what := "extend length of placement of advertisements", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Extending the length of the placement" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/4", some 6⟩, rules := [{ kind := .power, who := "CO", what := "require employer to notify CO in writing when advertisements placed", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Requiring the employer to notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/5", some 7⟩, rules := [{ kind := .power, who := "CO", what := "require employer to perform additional assisted recruitment", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Requiring an employer to perform any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/6", some 8⟩, rules := [{ kind := .power, who := "CO", what := "require employer to provide proof of publication of advertisements", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Requiring the employer to provide proof of the publication" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/7", some 9⟩, rules := [{ kind := .power, who := "CO", what := "require proof of all U.S. workers who applied", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Requiring the employer to provide proof of all U.S. workers" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/8", some 10⟩, rules := [{ kind := .power, who := "CO", what := "require proof of contact with all referrals and former U.S. workers", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Requiring the employer to submit any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "c/9", some 11⟩, rules := [{ kind := .power, who := "CO", what := "require additional documentation verifying assisted recruitment was conducted", refs := [⟨UsLaw.Cfr.T20.«s655.442», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.443», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.444», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.445», "", none⟩], quote := "Requiring the employer to provide any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.471», "d", some 12⟩, rules := [{ kind := .effect, who := "certification", what := "denied if employer materially fails to comply with assisted recruitment", refs := [⟨UsLaw.Cfr.T20.«s655.473», "", none⟩], quote := "certification will be denied" },
-        { kind := .penalty, who := "employer and agent", what := "debarment for material failure to comply with assisted recruitment", refs := [⟨UsLaw.Cfr.T20.«s655.473», "", none⟩], quote := "employer and its attorney or agent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s655_472 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.472»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "a", some 0⟩, rules := [{ kind := .power, who := "OFLC Administrator", what := "revoke approved TLC on specified grounds", refs := [⟨UsLaw.Cfr.T20.«s655.472», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.472», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.472», "a/3", some 3⟩], quote := "OFLC Administrator may revoke a TLC" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "a/1", some 1⟩, rules := [{ kind := .effect, who := "OFLC Administrator revocation basis", what := "issuance unjustified due to fraud or material misrepresentation", quote := "issuance of the TLC was not" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "a/2", some 2⟩, rules := [{ kind := .effect, who := "OFLC Administrator revocation basis", what := "substantial failure to comply with TLC terms or conditions", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "substantially failed to comply with any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "a/3", some 3⟩, rules := [{ kind := .effect, who := "OFLC Administrator revocation basis", what := "impeding audit process or Federal Government Official", refs := [⟨UsLaw.Cfr.T20.«s655.470», "", none⟩], quote := "employer impeded the audit process" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "b", some 4⟩, rules := [{ kind := .duty, who := "OFLC Administrator", what := "issue Notice of Revocation stating grounds and appeal rights", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "OFLC Administrator will issue a Notice" },
-        { kind := .effect, who := "Notice of Revocation", what := "final agency action effective immediately if unappealed within 10 days", amt := "10 business days", quote := "notice will become the final agency" },
-        { kind := .duty, who := "OFLC Administrator", what := "decide on rebuttal within 10 business days and inform employer", when := "within 10 business days", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "OFLC Administrator will inform the employer" },
-        { kind := .right, who := "employer", what := "appeal revocation notice or final rebuttal determination to BALCA", refs := [⟨UsLaw.Cfr.T20.«s655.461», "", none⟩], quote := "employer may appeal a Notice of" },
-        { kind := .effect, who := "revocation", what := "stayed pending outcome upon timely rebuttal or review request", quote := "review will stay the revocation pending" },
-        { kind := .duty, who := "OFLC Administrator", what := "promptly provide copies of final revocation decisions to DHS and DOS", quote := "OFLC Administrator will provide copies" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "c", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "pay inbound and outbound transport expenses upon TLC revocation", refs := [⟨UsLaw.Cfr.T20.«s655.472», "c/1", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.472», "c/2", some 7⟩], quote := "employer is responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "c/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "c/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "c/3", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "pay workers amount due under three-fourths guarantee upon revocation", quote := "Payment to the workers of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.472», "c/4", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "provide other wages benefits and working conditions due under subpart", quote := "Any other wages, benefits, and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s655_473 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.473»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "a", some 0⟩, rules := [{ kind := .power, who := "OFLC Administrator", what := "debar employer, agent, attorney, or successor", cond := ["substantially violated material term or condition"], refs := [⟨UsLaw.Cfr.T20.«s655.473», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "OFLC Administrator may debar an employer" },
-        { kind := .duty, who := "OFLC Administrator", what := "provide copies of final debarment decisions promptly", refs := [⟨UsLaw.Cfr.T20.«s655.473», "c", some 2⟩], quote := "OFLC Administrator will provide copies of final" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "b", some 1⟩, rules := [{ kind := .effect, who := "debarred person or successor", what := "disqualified from filing labor certification applications", refs := [⟨UsLaw.Cfr.T20.«s655.473», "c", some 2⟩], quote := "will be disqualified from filing any labor" },
-        { kind := .duty, who := "Department", what := "deny filed application without review", quote := "it will be denied without review" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Department", what := "debar person for more than 5 years", amt := "5 years", quote := "No employer, agent, or attorney may be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/i", some 5⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "failure to pay or provide wages, benefits, conditions", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Failure to pay or provide the required" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/ii", some 6⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "failure to offer employment to qualified US workers", exc := ["lawful, job-related reasons"], refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Failure, except for lawful, job-related reasons" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/iii", some 7⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "failure to comply with US worker recruitment obligations", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Failure to comply with the employer's obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/iv", some 8⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "improper layoff or displacement of protected workers", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Improper layoff or displacement of U.S. workers" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/v", some 9⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "failure to comply with NOD or assisted recruitment", refs := [⟨UsLaw.Cfr.T20.«s655.431», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.471», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Failure to comply with the NOD process" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/vi", some 10⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "impeding audit process or official performing functions", refs := [⟨UsLaw.Cfr.T20.«s655.470», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Impeding the audit process, as set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/vii", some 11⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "employing CW-1 worker outside Commonwealth or contract terms", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Employing a CW-1 worker outside of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/viii", some 12⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "violation of 20 CFR 655.423(n) or (o)", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "A violation of the requirements of § 655.423(n)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/ix", some 13⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "violation of provisions in 20 CFR 655.423(q)", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "A violation of any of the provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/1/x", some 14⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "act showing flagrant disregard for law", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Any other act showing such flagrant disregard" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/2", some 15⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "fraud involving PWD or temporary employment certification application", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "Fraud involving the Application for Prevailing Wage" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "d/3", some 16⟩, rules := [{ kind := .definition, who := "violation of a material term or condition", what := "material misrepresentation of fact during application processing", refs := [⟨UsLaw.Cfr.T20.«s655.473», "d", some 3⟩], quote := "A material misrepresentation of fact during the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "e", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "e/1", some 18⟩, rules := [{ kind := .permission, who := "OFLC Administrator", what := "consider previous history of violations under CW-1 program", refs := [⟨UsLaw.Cfr.T20.«s655.473», "e", some 17⟩], quote := "Previous history of violation(s) under the CW-1" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "e/2", some 19⟩, rules := [{ kind := .permission, who := "OFLC Administrator", what := "consider number of workers affected by violations", refs := [⟨UsLaw.Cfr.T20.«s655.473», "e", some 17⟩], quote := "The number of CW-1 workers, workers" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "e/3", some 20⟩, rules := [{ kind := .permission, who := "OFLC Administrator", what := "consider gravity of violations", refs := [⟨UsLaw.Cfr.T20.«s655.473», "e", some 17⟩], quote := "The gravity of the violation(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "e/4", some 21⟩, rules := [{ kind := .permission, who := "OFLC Administrator", what := "consider financial gain, potential financial loss, or worker injury", refs := [⟨UsLaw.Cfr.T20.«s655.473», "e", some 17⟩], quote := "The extent to which the violator achieved" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "f", some 22⟩, rules := [{ kind := .procedure, who := "OFLC Administrator", what := "issue Notice of Debarment stating reasons and rights", cond := ["determination to debar is made"], quote := "OFLC Administrator will issue the party a" },
-        { kind := .effect, who := "Notice of Debarment", what := "becomes final agency action and takes effect", cond := ["no rebuttal evidence or review requested timely"], when := "within 30 calendar days of notice date", quote := "notice is the final agency action and" },
-        { kind := .effect, who := "debarment", what := "stayed pending appeal outcome", cond := ["timely filing of rebuttal evidence or review"], refs := [⟨UsLaw.Cfr.T20.«s655.473», "ii", some 23⟩], quote := "timely filing of rebuttal evidence or a" },
-        { kind := .permission, who := "party", what := "submit rebuttal evidence within 30 calendar days", when := "within 30 calendar days of notice", quote := "party who received the Notice of Debarment" },
-        { kind := .duty, who := "OFLC Administrator", what := "issue Final Determination within 30 calendar days", when := "within 30 calendar days of rebuttal", quote := "OFLC Administrator will issue a Final Determination" },
-        { kind := .duty, who := "OFLC Administrator", what := "issue Final Determination and inform party of review", cond := ["party must be debarred"], quote := "OFLC Administrator determines that the party must" },
-        { kind := .duty, who := "party", what := "request review within 30 calendar days", when := "within 30 calendar days after Final Determination", quote := "party must request review within 30 calendar" },
-        { kind := .effect, who := "Final Determination", what := "becomes final agency order and takes effect", exc := ["party requests review within 30 calendar days"], quote := "Final Determination will be the final agency" },
-        { kind := .duty, who := "recipient", what := "request review within 30 calendar days", when := "within 30 calendar days of notice or determination", quote := "recipient of a Notice of Debarment or" },
-        { kind := .effect, who := "debarment", what := "takes effect", cond := ["no timely request for review is filed"], quote := "If no timely request for review is" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.473», "ii", some 23⟩, rules := [{ kind := .duty, who := "OFLC Administrator", what := "send certified copy of ETA case file promptly", when := "upon receipt of request for review", quote := "OFLC Administrator will promptly send a certified" },
-        { kind := .duty, who := "Chief ALJ", what := "assign ALJ immediately to conduct review", quote := "Chief ALJ will immediately assign an ALJ" },
-        { kind := .duty, who := "parties", what := "limit submissions to legal argument and record evidence", quote := "Statements, briefs, and other submissions of the" },
-        { kind := .duty, who := "ALJ", what := "afford parties 30 days for position statement", amt := "30 days", quote := "ALJ must afford all parties 30 days" },
-        { kind := .duty, who := "ALJ", what := "review debarment determination on record and submissions", quote := "ALJ must review the debarment determination on" },
-        { kind := .duty, who := "ALJ", what := "affirm, reverse, or modify determination", quote := "ALJ's final decision must affirm, reverse," },
-        { kind := .duty, who := "ALJ", what := "provide decision to parties by expedited mail", quote := "ALJ's decision will be provided to the" },
-        { kind := .effect, who := "ALJ decision", what := "becomes final agency action", exc := ["party seeks review with ARB within 30 days"], quote := "ALJ's decision is the final agency action" },
-        { kind := .permission, who := "party", what := "petition ARB to review decision within 30 days", when := "within 30 calendar days of decision", quote := "Any party wishing review of the decision" },
-        { kind := .duty, who := "party", what := "serve petition copies on all parties and ALJ", quote := "Copies of the petition must be served" },
-        { kind := .duty, who := "ARB", what := "decide whether to accept petition within 30 days", when := "within 30 calendar days of receipt", quote := "ARB will decide whether to accept the" },
-        { kind := .effect, who := "ALJ decision", what := "becomes final agency action", cond := ["ARB declines or fails to issue timely notice"], when := "within 30 calendar days after receipt", quote := "decision of the ALJ is the final" },
-        { kind := .effect, who := "ALJ decision", what := "stayed unless and until ARB issues affirmance order", cond := ["petition for review is accepted"], quote := "decision of the ALJ will be stayed" },
-        { kind := .duty, who := "ARB", what := "serve notice of acceptance decision on parties", quote := "ARB must serve notice of its decision" },
-        { kind := .duty, who := "Office of Administrative Law Judges", what := "forward copy of appeal record to ARB promptly", when := "upon receipt of notice to accept", quote := "Office of Administrative Law Judges will promptly" },
-        { kind := .duty, who := "ARB", what := "notify each party of issues, form, and time", cond := ["ARB determined to review decision"], quote := "ARB will notify each party of the" },
-        { kind := .duty, who := "ARB", what := "issue and serve decision within 90 calendar days", when := "within 90 calendar days from notice", quote := "ARB's decision must be issued within 90" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s655_48 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.48»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "prepare, sign, and date recruitment report", refs := [⟨UsLaw.Cfr.T20.«s655.19», "e", some 6⟩], quote := "The employer must prepare, sign, and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "report name of each recruitment activity or source", quote := "The name of each recruitment activity" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "report applicant contact info and application dispositions", quote := "The name and contact information of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "report confirmation of former U.S. employee contact", cond := ["applicable"], quote := "Confirmation that former U.S. employees were" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "a/4", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "report confirmation of union contact or workplace posting", quote := "Confirmation that the bargaining representative was" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "a/5", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "report confirmation of community organization contact", cond := ["applicable"], quote := "Confirmation that the community-based organization" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "a/6", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "report confirmation of CO-directed additional recruitment", cond := ["applicable"], quote := "confirmation that additional recruitment was conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "a/7", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "report lawful job-related reasons for non-hired applicants", cond := ["applicable"], quote := "the lawful job-related reason(s) for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.48», "b", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "update, sign, and date recruitment report throughout period", refs := [⟨UsLaw.Cfr.T20.«s655.40», "c", some 2⟩], quote := "The employer must continue to update" },
-        { kind := .duty, who := "employer", what := "make updated recruitment report available on request or audit", quote := "but must be made available in" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "oversee development, maintenance, and improvement of workforce information system", refs := [⟨UsLaw.Cfr.T20.«s651.10», "", none⟩], quote := "Secretary of Labor must oversee the" },
+        { kind := .duty, who := "Secretary", what := "consult with Workforce Information Advisory Council and consider recommendations", quote := "Secretary will consult with the Workforce" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "assign internal responsibilities for system elements", quote := "Assign responsibilities within the Department of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "seek cooperation of Federal agency heads to ensure non-duplication", quote := "Actively seek the cooperation of heads" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "solicit, receive, and evaluate Workforce Information Advisory Council recommendations", quote := "Solicit, receive, and evaluate the recommendations" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Secretary", what := "eliminate gaps and duplication in statistical undertakings", quote := "Eliminate gaps and duplication in statistical" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and maintain system elements collaboratively through BLS and ETA", refs := [⟨UsLaw.Cfr.T20.«s651.10», "", none⟩], quote := "develop and maintain the elements of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish system procedures ensuring timely data and reduced paperwork", quote := "Establish procedures for the system to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.300», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "prepare 2-year plan for workforce and labor market information system", quote := "Prepare a 2-year plan for the" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s655_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.5»,
+noncomputable def c_s652_301 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.301»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Immigration and Nationality Act, 8 U.S.C. 1101 et seq.", quote := "Act means the Immigration and Nationality" },
-        { kind := .definition, who := "Administrative Law Judge (ALJ)", what := "person in Department's OALJ appointed under 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "Administrative Law Judge (ALJ) means" },
-        { kind := .definition, who := "Administrator, OFLC", what := "primary official of OFLC, ETA, or designee", quote := "Administrator, Office of Foreign Labor Certification (OFLC)" },
-        { kind := .definition, who := "Administrator, WHD", what := "primary official of WHD, or designee", quote := "Administrator, Wage and Hour Division (WHD)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "1", some 0⟩, rules := [{ kind := .definition, who := "Agent", what := "authorized entity or person meeting specified criteria", refs := [⟨UsLaw.Cfr.T20.«s655.5», "1/i", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.5», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.5», "1/iii", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "1/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "2", some 4⟩, rules := [{ kind := .prohibition, who := "restricted agent", what := "represent an employer under this part", refs := [⟨UsLaw.Cfr.T8.«s1003.101», "", none⟩, ⟨UsLaw.Cfr.T8.«s292.3», "", none⟩], quote := "No agent who is under suspension" },
-        { kind := .definition, who := "Agricultural labor or services", what := "duties and occupations defined in subpart B", quote := "Agricultural labor or services means those" },
-        { kind := .definition, who := "Applicant", what := "U.S. worker applying for temporary employment job opportunity", quote := "Applicant means a U.S. worker who" },
-        { kind := .definition, who := "Application for Temporary Employment Certification", what := "ETA Form 9142B, appendices, wage determination, and recruitment report", refs := [⟨UsLaw.Cfr.T20.«s655.10», "", none⟩], quote := "Application for Temporary Employment Certification means" },
-        { kind := .definition, who := "Area of intended employment", what := "geographic area within normal commuting distance of worksite", quote := "Area of intended employment means the geographic" },
-        { kind := .effect, who := "location in MSA", what := "deemed within normal commuting distance of place of employment", cond := ["place of employment is within MSA"], quote := "any place within the MSA is deemed" },
-        { kind := .definition, who := "Area of substantial unemployment", what := "contiguous area of 10,000+ with 6.5%+ average unemployment", quote := "Area of substantial unemployment means a contiguous" },
-        { kind := .definition, who := "Attorney", what := "member in good standing of highest court bar", quote := "Attorney means any person who is" },
-        { kind := .prohibition, who := "restricted attorney", what := "represent employer under this subpart", refs := [⟨UsLaw.Cfr.T8.«s1003.101», "", none⟩, ⟨UsLaw.Cfr.T8.«s292.3», "", none⟩], quote := "No attorney who is under suspension" },
-        { kind := .definition, who := "BALCA or Board", what := "permanent Board established by part 656", quote := "Board of Alien Labor Certification Appeals (BALCA" },
-        { kind := .definition, who := "Certifying Officer (CO)", what := "OFLC official designated to make determinations on applications", quote := "Certifying Officer (CO) means an OFLC" },
-        { kind := .definition, who := "Chief Administrative Law Judge (Chief ALJ)", what := "chief official of Department's OALJ or designee", quote := "Chief Administrative Law Judge (Chief ALJ) means" },
-        { kind := .definition, who := "Corresponding employment", what := "non-H-2B workers performing substantially same work", exc := ["incumbent 35-hour employee", "employee under qualified CBA or contract"], refs := [⟨UsLaw.Cfr.T20.«s655.5», "2/i", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.5», "2/ii", some 6⟩], quote := "Corresponding employment means: (1) The employment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "2/ii", some 6⟩, rules := [{ kind := .procedure, who := "worker", what := "perform work during period of job order", scope := "corresponding employment", quote := "To qualify as corresponding employment, the work" },
-        { kind := .definition, who := "Date of need", what := "first date employer requires services of H-2B workers", quote := "Date of need means the first date" },
-        { kind := .definition, who := "Department of Homeland Security (DHS)", what := "Federal Department having jurisdiction over immigration-related functions", quote := "Department of Homeland Security (DHS) means" },
-        { kind := .definition, who := "Employee", what := "person engaged to perform work under general common law", quote := "Employee means a person who is engaged" },
-        { kind := .definition, who := "Employer", what := "person having place of business, employment relationship, and FEIN", refs := [⟨UsLaw.Cfr.T20.«s655.5», "3", some 7⟩], quote := "Employer means a person (including any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3", some 7⟩, rules := [{ kind := .definition, who := "Employer-client", what := "employer agreement with job contractor without direct contractor supervision", quote := "Employer-client means an employer that has" },
-        { kind := .definition, who := "Employment and Training Administration (ETA)", what := "agency within DOL delegated authority for temporary certification", quote := "Employment and Training Administration (ETA) means" },
-        { kind := .definition, who := "Federal holiday", what := "legal public holiday defined at 5 U.S.C. 6103", refs := [⟨UsLaw.Usc.T5.«s6103», "", none⟩], quote := "Federal holiday means a legal public holiday" },
-        { kind := .definition, who := "Full-time", what := "35 or more hours of work per week", quote := "Full-time means 35 or more hours" },
-        { kind := .definition, who := "H-2B Petition", what := "DHS Form I-129 with H Supplement and documentation", quote := "H-2B Petition means the DHS Form" },
-        { kind := .definition, who := "H-2B Registration", what := "ETA Form 9155 submitted to register intent", quote := "H-2B Registration means the OMB-approved ETA" },
-        { kind := .definition, who := "H-2B worker", what := "temporary foreign worker authorized under 8 U.S.C. 1101(a)(15)(H)(ii)(b)", quote := "H-2B worker means any temporary foreign" },
-        { kind := .definition, who := "Job contractor", what := "employer contracting services on temporary basis without direct supervision", quote := "Job contractor means a person, association, firm" },
-        { kind := .definition, who := "Job offer", what := "offer by employer to workers describing terms and conditions", quote := "Job offer means the offer made by" },
-        { kind := .definition, who := "Job opportunity", what := "openings for full-time employment within area of intended employment", quote := "Job opportunity means one or more openings" },
-        { kind := .definition, who := "Job order", what := "document containing employment terms posted among SWAs", quote := "Job order means the document containing" },
-        { kind := .definition, who := "Joint employment", what := "two or more employers jointly employing a worker", quote := "Joint employment means that where two or" },
-        { kind := .definition, who := "Layoff", what := "involuntary separation of U.S. employees without cause", quote := "Layoff means any involuntary separation of" },
-        { kind := .definition, who := "Metropolitan Statistical Area (MSA)", what := "geographic entity defined by OMB for federal statistics", quote := "Metropolitan Statistical Area (MSA) means a" },
-        { kind := .definition, who := "National Prevailing Wage Center (NPWC)", what := "office within OFLC issuing prevailing wage determinations", quote := "National Prevailing Wage Center (NPWC) means" },
-        { kind := .definition, who := "NPWC Director", what := "OFLC official delegated authority over NPWC operations", quote := "NPWC Director means the OFLC official" },
-        { kind := .definition, who := "National Processing Center (NPC)", what := "office within OFLC adjudicating temporary labor certification applications", quote := "National Processing Center (NPC) means the" },
-        { kind := .definition, who := "NPC Director", what := "OFLC official delegated authority over Chicago NPC operations", quote := "NPC Director means the OFLC official" },
-        { kind := .definition, who := "Non-agricultural labor and services", what := "labor or services not defined in subpart B", quote := "Non-agricultural labor and services means any" },
-        { kind := .definition, who := "Occupational employment statistics (OES) survey", what := "BLS program providing annual wage estimates", quote := "Occupational employment statistics (OES) survey means" },
-        { kind := .definition, who := "Offered wage", what := "wage offered by employer in H-2B job order", quote := "Offered wage means the wage offered" },
-        { kind := .duty, who := "employer", what := "offer wage equaling or exceeding highest prevailing or minimum wage", quote := "The offered wage must equal or exceed" },
-        { kind := .definition, who := "Office of Foreign Labor Certification (OFLC)", what := "organizational component of ETA providing leadership and regulations", quote := "Office of Foreign Labor Certification (OFLC) means" },
-        { kind := .definition, who := "Prevailing wage determination (PWD)", what := "prevailing wage for position described in § 655.10", refs := [⟨UsLaw.Cfr.T20.«s655.10», "", none⟩], quote := "Prevailing wage determination (PWD) means the" },
-        { kind := .definition, who := "Professional athlete", what := "individual employed as athlete by qualifying team", quote := "Professional athlete means an individual who is" },
-        { kind := .definition, who := "Seafood", what := "fresh or saltwater finfish, crustaceans, and aquatic animal life", quote := "Seafood is defined as fresh or saltwater" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Labor or designee", quote := "Secretary means the Secretary of Labor" },
-        { kind := .definition, who := "Secretary of Homeland Security", what := "chief official of DHS or designee", quote := "Secretary of Homeland Security means the chief" },
-        { kind := .definition, who := "Secretary of State", what := "chief official of Department of State or designee", quote := "Secretary of State means the chief official" },
-        { kind := .definition, who := "State Workforce Agency (SWA)", what := "State agency receiving Wagner-Peyser Act funds for labor exchange", refs := [⟨UsLaw.Usc.T29.«s49», "", none⟩], quote := "State Workforce Agency (SWA) means a" },
-        { kind := .definition, who := "Strike", what := "concerted stoppage of work or slowdown from labor dispute", quote := "Strike means a concerted stoppage of work" },
-        { kind := .definition, who := "Successor in interest", what := "successor held liable for violating employer's duties", quote := "Successor in interest means: (1) Where" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/i", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/ii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/iv", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/v", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/vi", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/vii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/viii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.5», "3/ix", some 16⟩, rules := [{ kind := .definition, who := "United States (U.S.)", what := "continental US, Alaska, Hawaii, PR, Guam, VI, and CNMI", quote := "United States (U.S.) means the continental" },
-        { kind := .definition, who := "U.S. Citizenship and Immigration Services (USCIS)", what := "Federal agency within DHS determining H-2B petitions", quote := "U.S. Citizenship and Immigration Services (USCIS)" },
-        { kind := .definition, who := "United States worker (U.S. worker)", what := "citizen, national, lawful permanent resident, refugee, or authorized worker", refs := [⟨UsLaw.Usc.T8.«s1157», "", none⟩, ⟨UsLaw.Usc.T8.«s1158», "", none⟩, ⟨UsLaw.Usc.T8.«s1324a», "h/3", some 120⟩], quote := "United States worker (U.S. worker) means" },
-        { kind := .definition, who := "Wage and Hour Division (WHD)", what := "agency within DOL with delegated investigatory and enforcement authority", refs := [⟨UsLaw.Usc.T8.«s1184», "c", some 6⟩], quote := "Wage and Hour Division (WHD) means" },
-        { kind := .definition, who := "Wages", what := "all forms of cash remuneration for personal services", quote := "Wages mean all forms of cash remuneration" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s655_50 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.50», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator, OFLC", what := "the Department's National CO", quote := "Administrator, OFLC is the Department's National CO" },
-        { kind := .power, who := "Administrator, OFLC and the CO(s)", what := "certify or deny Applications for Temporary Employment Certification", quote := "authority to certify or deny Applications" },
-        { kind := .duty, who := "Director of the NPC", what := "refer designated applications to Administrator, OFLC", cond := ["Administrator directs handling by OFLC's National Office"], quote := "Director of the NPC will refer" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.50», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "determine to certify or deny Application", quote := "CO will make a determination either" },
-        { kind := .duty, who := "CO", what := "certify application", cond := ["employer has met all subpart requirements"], refs := [⟨UsLaw.Cfr.T20.«s655.51», "", none⟩], quote := "certify the application only if the employer" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s655_500 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "nonimmigrant alien crewmembers", what := "perform longshore work at US ports", exc := ["one of five specific instances applies"], refs := [⟨UsLaw.Cfr.T20.«s655.500», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.500», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.500», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.500», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.500», "a/1/v", some 6⟩], quote := "Section 258 of the Immigration and Nationality" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "a/1/i", some 2⟩, rules := [{ kind := .exemption, who := "nonimmigrant alien crewmembers", what := "perform longshore work under reciprocity exception", refs := [⟨UsLaw.Cfr.T20.«s655.500», "a/1", some 1⟩], quote := "vessel's country of registration does not prohibit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "a/1/ii", some 3⟩, rules := [{ kind := .exemption, who := "nonimmigrant alien crewmembers", what := "perform longshore work under collective bargaining agreement exception", refs := [⟨UsLaw.Cfr.T20.«s655.500», "a/1", some 1⟩], quote := "collective bargaining agreement(s), each covering at least" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "a/1/iii", some 4⟩, rules := [{ kind := .exemption, who := "nonimmigrant alien crewmembers", what := "perform longshore work under prevailing practice exception", refs := [⟨UsLaw.Cfr.T20.«s655.500», "a/1", some 1⟩], quote := "attestation with accompanying documentation has been filed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "a/1/iv", some 5⟩, rules := [{ kind := .exemption, who := "nonimmigrant alien crewmembers", what := "perform longshore work under Alaska exception", refs := [⟨UsLaw.Cfr.T20.«s655.500», "a/1", some 1⟩], quote := "longshore work is to be performed at" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "a/1/v", some 6⟩, rules := [{ kind := .exemption, who := "nonimmigrant alien crewmembers", what := "perform longshore work under automated vessel exception", refs := [⟨UsLaw.Cfr.T20.«s655.500», "a/1", some 1⟩], quote := "automated self-unloading conveyor belt or vacuum-actuated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "a/2", some 7⟩, rules := [{ kind := .definition, who := "longshore work", what := "excludes loading or unloading hazardous cargo", quote := "term “longshore work” does not include" },
-        { kind := .power, who := "Department of Homeland Security", what := "determine whether employer may use alien crewmembers", quote := "Department of Homeland Security (DHS) through the" },
-        { kind := .duty, who := "Department of Labor", what := "accept filing of attestations", cond := ["employer must file attestation"], refs := [⟨UsLaw.Cfr.T20.«s655.500», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.500», "a/1/v", some 6⟩], quote := "Department of Labor shall be responsible for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/1", some 9⟩, rules := [{ kind := .procedure, who := "employer", what := "file attestation with Department of Labor", cond := ["prevailing practice exception or automated vessel exception"], refs := [⟨UsLaw.Cfr.T20.«s655.500», "b/1/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/1/ii", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/1/iii", some 12⟩], quote := "procedure involves filing an attestation with the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/1/i", some 10⟩, rules := [{ kind := .procedure, who := "employer", what := "attest alien crewmember longshore work is prevailing practice", refs := [⟨UsLaw.Cfr.T20.«s655.500», "b/1", some 9⟩], quote := "use of alien crewmembers for a particular" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/1/ii", some 11⟩, rules := [{ kind := .procedure, who := "employer", what := "attest use is not during strike or lockout", refs := [⟨UsLaw.Cfr.T20.«s655.500», "b/1", some 9⟩], quote := "use of alien crewmembers is not during" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/1/iii", some 12⟩, rules := [{ kind := .procedure, who := "employer", what := "attest notice provided to bargaining representative or workers", refs := [⟨UsLaw.Cfr.T20.«s655.500», "b/1", some 9⟩], quote := "Notice of the attestation has been provided" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/2", some 13⟩, rules := [{ kind := .exemption, who := "employer", what := "attestation not required for automated vessel systems", exc := ["rebuttable presumption overcome by preponderance of evidence"], refs := [⟨UsLaw.Usc.T8.«s1288», "c", some 8⟩], quote := "no attestation is required in cases where" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3", some 14⟩, rules := [{ kind := .procedure, who := "employer", what := "file attestation with Department of Labor", cond := ["Alaska exception or automated vessel in Alaska"], refs := [⟨UsLaw.Usc.T8.«s1288», "d", some 36⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/3/i", some 15⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/3/ii", some 18⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iii", some 19⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv", some 20⟩], quote := "procedure involves filing an attestation with the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/i", some 15⟩, rules := [{ kind := .procedure, who := "employer", what := "attest will make bona fide request for workers", refs := [⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv/B", some 22⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv/C", some 23⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/3/i/A", some 16⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/3/i/B", some 17⟩], quote := "employer will make a bona fide request" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/i/A", some 16⟩, rules := [{ kind := .permission, who := "employer", what := "request longshore workers from only one contract stevedoring company", cond := ["two or more companies signed joint CBA"], refs := [⟨UsLaw.Usc.T33.«s932», "", none⟩, ⟨UsLaw.Usc.T29.«s141», "", none⟩], quote := "employer may request longshore workers from only" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/i/B", some 17⟩, rules := [{ kind := .prohibition, who := "employer", what := "request workers from private dock operator except at dock", cond := ["operator meets statutory compensation requirements"], refs := [⟨UsLaw.Usc.T33.«s932», "", none⟩], quote := "request for longshore workers to an operator" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/ii", some 18⟩, rules := [{ kind := .procedure, who := "employer", what := "attest will employ all qualified available US workers", refs := [⟨UsLaw.Cfr.T20.«s655.500», "b/3/i", some 15⟩], quote := "employer will employ all United States longshore" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iii", some 19⟩, rules := [{ kind := .procedure, who := "employer", what := "attest use not intended to influence representative election", quote := "not intended or designed to influence and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv/A", some 21⟩, rules := [{ kind := .procedure, who := "employer", what := "attest notice provided to exclusive bargaining labor organizations", refs := [⟨UsLaw.Usc.T29.«s141», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv", some 20⟩], quote := "Labor organizations which have been recognized as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv/B", some 22⟩, rules := [{ kind := .procedure, who := "employer", what := "attest notice provided to contract stevedoring companies", refs := [⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv", some 20⟩], quote := "Contract stevedoring companies which employ or intend" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv/C", some 23⟩, rules := [{ kind := .procedure, who := "employer", what := "attest notice provided to private dock operators", refs := [⟨UsLaw.Cfr.T20.«s655.500», "b/3/iv", some 20⟩], quote := "Operators of private docks at which the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.500», "c", some 24⟩, rules := [{ kind := .effect, who := "subparts F and G", what := "apply to longshore employers and exceptions", refs := [⟨UsLaw.Cfr.T20.«s655.500», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.500», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.500», "a/1/v", some 6⟩], quote := "Subparts F and G of this part" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s655_501 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.501», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "context for longshore alien crewmember attestation process", quote := "This section provides a context for the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.501», "a", some 0⟩, rules := [{ kind := .duty, who := "ETA", what := "set up and operate attestation process", quote := "" },
-        { kind := .duty, who := "Wage and Hour Division", what := "investigate and resolve attestation complaints", quote := "Wage and Hour Division shall be responsible" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.501», "b/1", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "submit Form ETA 9033 to ETA address", refs := [⟨UsLaw.Cfr.T20.«s655.510», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.510», "b", some 1⟩], quote := "submit an attestation on Form ETA 9033" },
-        { kind := .duty, who := "ETA", what := "return cover form and provide notice to DHS", cond := ["ETA accepts attestation for filing"], refs := [⟨UsLaw.Cfr.T20.«s655.510», "", none⟩], quote := "ETA shall return the cover form of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.501», "b/2", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "submit Form ETA 9033-A to Seattle regional office", refs := [⟨UsLaw.Cfr.T20.«s655.533», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.532», "", none⟩], quote := "submit, as a first step, an attestation" },
-        { kind := .duty, who := "ETA", what := "return cover form and provide notice to DHS", refs := [⟨UsLaw.Cfr.T20.«s655.501», "b/2", some 3⟩], quote := "ETA shall return the cover form of the accepted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.501», "c", some 4⟩, rules := [{ kind := .permission, who := "person", what := "file complaints concerning attestations with Wage and Hour Division", quote := "Complaints concerning misrepresentation in the attestation, failure" },
-        { kind := .duty, who := "Wage and Hour Division", what := "investigate and assess sanctions after hearing opportunity", cond := ["reasonable cause exists"], quote := "Division shall then investigate, and, where appropriate" },
-        { kind := .right, who := "interested parties", what := "obtain ALJ hearing and seek Secretary review", quote := "interested parties may obtain an administrative law" },
-        { kind := .permission, who := "complainant", what := "request cease and desist order from Administrator", quote := "complainant may request that the Wage and" },
-        { kind := .duty, who := "Wage and Hour Division", what := "notify employer, provide response opportunity, and rule", cond := ["cease and desist request received"], quote := "Division shall notify the employer, provide an" },
-        { kind := .duty, who := "Wage and Hour Division", what := "grant cease and desist request", cond := ["preponderance of evidence supports complainant"], quote := "which shall be granted if the preponderance" }] }],
-    worded := [none, some 0, some 2, some 3, some 4] }
-
-noncomputable def c_s655_502 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.502», "", none⟩, rules := [{ kind := .definition, who := "Accepted for filing", what := "properly completed attestation received and filed by ETA", refs := [⟨UsLaw.Cfr.T20.«s655.537», "", none⟩], quote := "" },
-        { kind := .definition, who := "Act and INA", what := "Immigration and Nationality Act, as amended, 8 U.S.C. 1101 et seq.", refs := [⟨UsLaw.Usc.T8.«s1101», "", none⟩], quote := "" },
-        { kind := .definition, who := "Activity", what := "any activity relating to loading, unloading cargo, equipment operation, or mooring", quote := "" },
-        { kind := .definition, who := "Administrative law judge", what := "official appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "" },
-        { kind := .definition, who := "Administrator", what := "Administrator of Wage and Hour Division or authorized representative designee", quote := "" },
-        { kind := .definition, who := "Administrator, Office of Foreign Labor Certification (OFLC Administrator)", what := "primary official of OFLC or designee", quote := "" },
-        { kind := .definition, who := "Attestation", what := "documents submitted by employer attesting to prevailing practice or Alaska exception", refs := [⟨UsLaw.Cfr.T20.«s655.510», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.537», "", none⟩], quote := "" },
-        { kind := .definition, who := "Attesting employer", what := "employer who has filed an attestation", quote := "" },
-        { kind := .definition, who := "Attorney General", what := "chief official of U.S. Department of Justice or designee", quote := "" },
-        { kind := .definition, who := "Automated vessel", what := "vessel equipped with automated self-unloading conveyor belt or vacuum-actuated system", quote := "" },
-        { kind := .definition, who := "Certifying Officer (CO)", what := "DOL official or designee making labor certification grant determinations", quote := "" },
-        { kind := .definition, who := "Chief Administrative Law Judge", what := "chief official of Office of Administrative Law Judges or designee", quote := "" },
-        { kind := .definition, who := "Contract stevedoring company", what := "Alaska-licensed stevedoring company meeting 33 U.S.C. 932 requirements", refs := [⟨UsLaw.Usc.T33.«s932», "", none⟩], quote := "" },
-        { kind := .definition, who := "Crewmember", what := "nonimmigrant alien admitted to perform services under 8 U.S.C. 1101(a)(15)(D)(i)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/15/D/i", some 35⟩], quote := "" },
-        { kind := .definition, who := "Date of filing", what := "date an attestation is accepted for filing by ETA", quote := "" },
-        { kind := .definition, who := "Department and DOL", what := "United States Department of Labor", quote := "" },
-        { kind := .power, who := "DHS through USCIS", what := "determine if employer of alien crewmembers may use them for longshore work", quote := "" },
-        { kind := .definition, who := "Division", what := "Wage and Hour Division of Employment Standards Administration, DOL", quote := "" },
-        { kind := .definition, who := "Employer", what := "entity permitting or proposing alien crewmembers to perform longshore work", refs := [⟨UsLaw.Cfr.T20.«s655.530», "", none⟩], quote := "" },
-        { kind := .definition, who := "Employment and Training Administration (ETA)", what := "DOL agency which includes Office of Foreign Labor Certification", quote := "" },
-        { kind := .definition, who := "Employment Standards Administration (ESA)", what := "DOL agency which includes Wage and Hour Division", quote := "" },
-        { kind := .definition, who := "Lockout", what := "labor dispute work stoppage where employer withholds work for concessions", quote := "" },
-        { kind := .definition, who := "Longshore work", what := "activity relating to cargo loading, unloading, cargo equipment, or mooring lines", refs := [⟨UsLaw.Usc.T8.«s1288», "b/2", some 3⟩], quote := "" },
-        { kind := .definition, who := "Longshore worker", what := "U.S. worker who performs longshore work", quote := "" },
-        { kind := .definition, who := "Office of Foreign Labor Certification (OFLC)", what := "ETA component providing leadership and guidance for alien worker admissions", quote := "" },
-        { kind := .definition, who := "Port", what := "geographic water area containing maritime facilities commonly thought of as port", quote := "" },
-        { kind := .definition, who := "Qualified and available in sufficient numbers", what := "full complement of qualified longshore workers needed under Alaska industry standards", scope := "State of Alaska", quote := "" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Labor or Secretary's designee", quote := "" },
-        { kind := .definition, who := "Strike", what := "labor dispute stoppage of work or concerted interruption of operations", quote := "" },
-        { kind := .definition, who := "Unanticipated emergency", what := "unexpected unavoidable situation requiring immediate loading or unloading from vessel", quote := "" },
-        { kind := .definition, who := "United States", what := "defined at 8 U.S.C. 1101(a)(38)", refs := [⟨UsLaw.Usc.T8.«s1101», "a/38", some 180⟩], quote := "" },
-        { kind := .definition, who := "United States (U.S.) worker", what := "citizen, national, permanent resident, or worker legally permitted indefinitely", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s652.301», "", none⟩, rules := [{ kind := .definition, who := "wage records", what := "records containing wage information defined in § 603.2(k)", refs := [⟨UsLaw.Cfr.T20.«s603.2», "k", some 28⟩], quote := "records that contain “wage information” as" },
+        { kind := .definition, who := "State wage records", what := "wage records produced or maintained by a State", quote := "“State wage records” refers to wage" }] }],
     worded := [none] }
 
-noncomputable def c_s655_51 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.51»,
+noncomputable def c_s652_302 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.302»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.51», "a", some 0⟩, rules := [{ kind := .effect, who := "criteria for certification", what := "include valid H-2B Registration and requirement compliance", quote := "criteria for certification include whether the employer" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.51», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "count as available U.S. worker rejected without lawful job-related reason", quote := "CO will count as available any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.51», "c", some 2⟩, rules := [{ kind := .prohibition, who := "CO", what := "grant certification to employer failing to comply with sanctions", quote := "certification will not be granted to an" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s652.302», "a", some 0⟩, rules := [{ kind := .other, who := "Secretary of Labor", what := "develop workforce and labor market information using State wage records", refs := [⟨UsLaw.Cfr.T20.«s651.10», "", none⟩], quote := "are developed using State wage records" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.302», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.302», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "develop standardized definitions for wage record data elements", refs := [⟨UsLaw.Cfr.T20.«s652.300», "", none⟩, ⟨UsLaw.Cfr.T20.«s652.301», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.302», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "develop improved processes and systems for wage records", refs := [⟨UsLaw.Cfr.T20.«s652.300», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.302», "c", some 4⟩, rules := [{ kind := .permission, who := "Secretary of Labor", what := "consult with other stakeholders like employers", quote := "Secretary also may consult with other" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s652_303 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s652.303», "", none⟩, rules := [{ kind := .effect, who := "information collected in wage records", what := "subject to confidentiality regulations at part 603", refs := [⟨UsLaw.Cfr.T20.«s652.302», "", none⟩], quote := "subject to the confidentiality regulations at" }] }],
+    worded := [none] }
+
+noncomputable def c_s652_4 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s652.4», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide planning estimates in accordance with sec 6(b)(5)", quote := "provide planning estimates in accordance with" },
+        { kind := .duty, who := "State", what := "make public sub-State resource distributions within 30 days of estimates", when := "within 30 days of receipt", quote := "make public the sub-State resource distributions" },
+        { kind := .duty, who := "State", what := "describe process, schedule, and review procedures for sub-State distributions", quote := "describe the process and schedule under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Governor and Secretary", what := "sign grant agreement assuring compliance with Wagner-Peyser Act", quote := "Governor and the Secretary must sign" },
+        { kind := .effect, who := "State allotments", what := "obligated through a notification of obligation", quote := "State allotments will be obligated through" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s652_5 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s652.5», "", none⟩, rules := [{ kind := .duty, who := "State", what := "expend allotted funds consistent with approved plan and § 652.211", refs := [⟨UsLaw.Cfr.T20.«s676.100», "", none⟩, ⟨UsLaw.Cfr.T20.«s652.211», "", none⟩], quote := "expended consistent with an approved plan" },
+        { kind := .duty, who := "State", what := "provide minimum labor exchange elements listed at § 652.3", refs := [⟨UsLaw.Cfr.T20.«s652.3», "", none⟩], quote := "provide the minimum labor exchange elements" }] }],
+    worded := [none] }
+
+noncomputable def c_s652_8 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "a", some 0⟩, rules := [{ kind := .exemption, who := "funds appropriated under Wagner-Peyser Act", what := "Employment Security Manual does not apply", quote := "Employment Security Manual is not applicable" },
+        { kind := .effect, who := "grants under this part", what := "governed by 2 CFR parts 200 and 2900", exc := ["paragraph (f) of this section"], refs := [⟨UsLaw.Cfr.T20.«s652.8», "f", some 21⟩], quote := "administrative requirements and cost principles applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "State", what := "ensure financial system provides fiscal control and accounting procedures", quote := "ensure that a financial system provides" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "b/2", some 3⟩, rules := [{ kind := .duty, who := "State", what := "provide uniform, accessible, and verifiable records and reports", quote := "provide Federally-required records and reports that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "c/1", some 5⟩, rules := [{ kind := .duty, who := "State", what := "make reports pursuant to instructions and format issued by Secretary", quote := "Each State must make reports pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "c/2", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "monitor and investigate pursuant to sec 10 of Wagner-Peyser Act", quote := "authorized to monitor and investigate pursuant" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/1", some 8⟩, rules := [{ kind := .effect, who := "Department and State", what := "not guarantor of accuracy of employer or applicant information", quote := "Neither the Department nor the State" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/2", some 9⟩, rules := [{ kind := .power, who := "State", what := "exercise prior approval authority delegated to State", quote := "Prior approval authority—as described in various" },
+        { kind := .power, who := "Secretary", what := "require title transfer on nonexpendable ADPE and other areas", quote := "Secretary reserves the right to require" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/3", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "specify application for financial assistance and modifications under this part", quote := "Application for financial assistance and modification" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/4", some 11⟩, rules := [{ kind := .effect, who := "cost of promotional and informational activities", what := "allowable when consistent with Wagner-Peyser Act", quote := "Cost of promotional and informational activities" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/5/i", some 13⟩, rules := [{ kind := .duty, who := "State", what := "retain work application basic documents for minimum 3 years", amt := "3 years", quote := "Work application: 3 years." }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/5/ii", some 14⟩, rules := [{ kind := .duty, who := "State", what := "retain job order basic documents for minimum 3 years", amt := "3 years", quote := "Job order: 3 years." }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/6", some 15⟩, rules := [{ kind := .effect, who := "payments reducing Reed Act charges", what := "allowable costs if conditions met", cond := ["d/6/i", "d/6/ii"], refs := [⟨UsLaw.Usc.T42.«s1103», "c", some 16⟩, ⟨UsLaw.Cfr.T20.«s652.8», "d/6/i", some 16⟩, ⟨UsLaw.Cfr.T20.«s652.8», "d/6/ii", some 17⟩], quote := "allowable costs, provided that:" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/6/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "d/6/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "e/1", some 19⟩, rules := [{ kind := .duty, who := "State", what := "assure proper disclosure of information under sec 3(b)", quote := "assure the proper disclosure of information" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "e/2", some 20⟩, rules := [{ kind := .duty, who := "State", what := "provide specified information to authorized officials for administration of laws", quote := "also must be provided to officers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "f/1", some 22⟩, rules := [{ kind := .duty, who := "State", what := "follow audit requirements at § 683.210", refs := [⟨UsLaw.Cfr.T20.«s683.210», "", none⟩], quote := "follow the audit requirements found at" },
+        { kind := .duty, who := "State", what := "audit sec 7(b) funds annually", quote := "funds expended pursuant to sec. 7(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "f/2", some 23⟩, rules := [{ kind := .power, who := "Comptroller General and Inspector General", what := "conduct audits, evaluations, or investigations under Wagner-Peyser Act", quote := "have the authority to conduct audits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "f/3", some 24⟩, rules := [{ kind := .duty, who := "auditor", what := "submit audit to Secretary for resolution under cited provisions", refs := [⟨UsLaw.Cfr.T20.«s683.420», "", none⟩, ⟨UsLaw.Cfr.T20.«s652.8», "f/1", some 22⟩, ⟨UsLaw.Cfr.T20.«s652.8», "f/2", some 23⟩], quote := "must be submitted to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "g/1", some 26⟩, rules := [{ kind := .power, who := "Secretary", what := "impose appropriate sanctions and corrective actions for violations", refs := [⟨UsLaw.Cfr.T20.«s652.8», "g/1/i", some 27⟩, ⟨UsLaw.Cfr.T20.«s652.8», "g/1/ii", some 28⟩, ⟨UsLaw.Cfr.T20.«s652.8», "g/1/iii", some 29⟩, ⟨UsLaw.Cfr.T20.«s652.8», "g/1/iv", some 30⟩], quote := "may impose appropriate sanctions and corrective" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "g/1/i", some 27⟩, rules := [{ kind := .power, who := "Secretary", what := "require repayment of debts from non-Federal funds", quote := "Requiring repayment, for debts owed the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "g/1/ii", some 28⟩, rules := [{ kind := .power, who := "Secretary", what := "offset debts from misexpenditures against State entitlements", exc := ["debts arise from gross negligence or misuse"], quote := "Offsetting debts arising from the misexpenditure" },
+        { kind := .effect, who := "debt", what := "fully satisfied when Secretary reduces allotments by misexpenditure", quote := "debt must be fully satisfied;" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "g/1/iii", some 29⟩, rules := [{ kind := .power, who := "Secretary", what := "determine excess Federal cash, establish debt, and charge interest", quote := "Determining the amount of Federal cash" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "g/1/iv", some 30⟩, rules := [{ kind := .power, who := "Secretary", what := "impose other appropriate sanctions unless specifically prohibited", quote := "Imposing other appropriate sanctions or corrective" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "g/2", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "utilize determination procedures in § 683.420 through § 683.440", refs := [⟨UsLaw.Cfr.T20.«s652.8», "f/3", some 24⟩, ⟨UsLaw.Cfr.T20.«s683.420», "", none⟩], quote := "Secretary must utilize the initial and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "h", some 32⟩, rules := [{ kind := .procedure, who := "interested person", what := "determine non-audit non-discrimination violations under part 658 subpart H", quote := "determined and processed in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "i", some 33⟩, rules := [{ kind := .duty, who := "any person", what := "report fraud, criminal activity, or abuse immediately to Secretary", quote := "report such information directly and immediately" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "j", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "j/1", some 35⟩, rules := [{ kind := .duty, who := "State", what := "assure no individual is excluded or discriminated against", quote := "Assure that no individual be excluded" },
+        { kind := .procedure, who := "complainant", what := "file discrimination complaints under applicable Department regulations", quote := "All complaints alleging discrimination must be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "j/2", some 36⟩, rules := [{ kind := .duty, who := "State", what := "assure discriminatory job orders are not accepted", exc := ["stated requirement is a BFOQ"], refs := [⟨UsLaw.Usc.T42.«s2000e–2», "e", some 9⟩], quote := "Assure that discriminatory job orders will" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "j/3", some 37⟩, rules := [{ kind := .duty, who := "State", what := "assure ES offices comply with 41 CFR 60-300.84", refs := [⟨UsLaw.Cfr.T41.«s60-300.84», "", none⟩], quote := "Assure that ES offices are in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "j/4", some 38⟩, rules := [{ kind := .duty, who := "State", what := "assure employment testing programs comply with cited regulations", refs := [⟨UsLaw.Cfr.T29.«s1627.3», "b/1/iv", some 12⟩], quote := "Assure that employment testing programs will" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.8», "j/5", some 39⟩, rules := [{ kind := .effect, who := "nondiscrimination requirements", what := "governed by applicable Department of Labor nondiscrimination regulations", quote := "Nondiscrimination and equal opportunity requirements and" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+
+noncomputable def c_s652_9 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s652.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "a", some 0⟩, rules := [{ kind := .prohibition, who := "State agency", what := "make job referrals aiding in filling vacancy due to labor dispute", quote := "State agencies may not make a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "b", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "provide written notice of labor dispute to referred applicants", quote := "Written notification must be provided to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "c/1", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "verify labor dispute existence and determine significance to vacancy", when := "job order received from employer in dispute", quote := "Verify the existence of the labor" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "c/2", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "notify potentially affected staff concerning labor dispute", when := "job order received from employer in dispute", quote := "Notify all potentially affected staff concerning" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "d", some 5⟩, rules := [{ kind := .duty, who := "State agency", what := "resume referral services after dispute termination verified", quote := "State agencies must resume full referral" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "e", some 6⟩, rules := [{ kind := .duty, who := "State agency", what := "notify regional office in writing of specified significant labor disputes", cond := ["e/1", "e/2"], refs := [⟨UsLaw.Cfr.T20.«s652.9», "e/1", some 7⟩, ⟨UsLaw.Cfr.T20.«s652.9», "e/2", some 8⟩], quote := "notify the regional office in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "e/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s652.9», "e/2", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s653_100 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s653.100», "a", some 0⟩, rules := [{ kind := .purpose, who := "MSFWs", what := "receive services qualitatively equivalent and quantitatively proportionate", quote := "MSFWs must receive services on a basis" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.100», "b", some 1⟩, rules := [{ kind := .purpose, who := "SWAs", what := "establish system monitoring compliance with MSFW ES regulations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.100», "c", some 2⟩, rules := [{ kind := .establishment, who := "special services", what := "established to ensure MSFWs receive full career services", quote := "Established under this subpart are special" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s655_510 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.510»,
+noncomputable def c_s653_101 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "submit an attestation", cond := ["seeking to employ alien crewmembers for longshore", "no port CBA covers 30 percent workers"], exc := ["longshore work performed in Alaska"], refs := [⟨UsLaw.Cfr.T20.«s655.530», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.541», "", none⟩], quote := "" },
-        { kind := .duty, who := "employer", what := "complete and sign Form ETA 9033", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "submit attestations to designated Department of Labor offices", quote := "" },
-        { kind := .duty, who := "DOL", what := "receive and date-stamp attestations at least 14 days prior", quote := "" },
-        { kind := .duty, who := "ETA", what := "accept for filing or return attestation within 14 days", refs := [⟨UsLaw.Cfr.T20.«s655.510», "ii/d/3", some 19⟩], quote := "" },
-        { kind := .duty, who := "employer", what := "have an agent or representative with US address", quote := "" },
-        { kind := .permission, who := "ETA", what := "accept attestations received after deadline for unanticipated emergency", refs := [⟨UsLaw.Cfr.T20.«s655.502», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "ETA", what := "accept attestation received later than first performance date", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed original Form ETA 9033 and two copies", quote := "" },
-        { kind := .duty, who := "employer", what := "submit two sets of compliance facts and evidence", quote := "" },
-        { kind := .duty, who := "employer", what := "maintain documentation at US agent office for 3 years", quote := "" },
-        { kind := .duty, who := "employer", what := "submit documents in English or with certified translation", quote := "" },
-        { kind := .permission, who := "employer", what := "file attestation only when no port CBA covers 30%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "prove no CBA covers 30 percent in investigation", quote := "" },
-        { kind := .permission, who := "employer", what := "file attestation for listed or qualifying port", refs := [⟨UsLaw.Cfr.T20.«s655.502», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/i", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "attest performance permitted under port prevailing practice", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/ii", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "attest longshore activity is not during strike or lockout", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/iii", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "attest notice provided to bargaining representative or longshore workers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "indicate claimed longshore activity on attestation form", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/A", some 9⟩, rules := [{ kind := .effect, who := "prevailing practice", what := "established when over fifty percent docking vessels used alien crewmembers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/B", some 10⟩, rules := [{ kind := .effect, who := "prevailing practice", what := "established when alien crewmembers exceeded fifty percent of workers", quote := "" },
-        { kind := .permission, who := "employer", what := "include activities on all vessels to establish prevailing practice", exc := ["employer from country on non-reciprocity list"], refs := [⟨UsLaw.Cfr.T22.«s89.1», "", none⟩], quote := "" },
-        { kind := .permission, who := "employer", what := "file attestation at least 12 months after country listing", cond := ["employer from country on non-reciprocity list"], refs := [⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C", some 11⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C", some 11⟩, rules := [{ kind := .permission, who := "employer", what := "file attestation earlier than 12 months under restrictions", cond := ["employer from country on non-reciprocity list"], refs := [⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/1", some 12⟩, ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/2", some 13⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/1", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "prove prevailing practice without considering own country vessels", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/2", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "prove prevailing practice existed for specified historical period", refs := [⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/2/i", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/2/ii", some 15⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/2/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/2/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/C/2/iii", some 16⟩, rules := [{ kind := .definition, who := "Workers in the port engaged in the activity", what := "person who performed activity in any calendar day", quote := "" },
-        { kind := .prohibition, who := "ETA", what := "include vessels exempt for safety or environmental protection", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/1/D", some 17⟩, rules := [{ kind := .prohibition, who := "ETA", what := "include automated vessels in counting docking vessels", refs := [⟨UsLaw.Cfr.T20.«s655.520», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/2", some 18⟩, rules := [{ kind := .duty, who := "employer", what := "submit prevailing practice documentation with Form ETA 9033", quote := "" },
-        { kind := .duty, who := "employer", what := "attest no strike, lockout, or representation election intent", quote := "" },
-        { kind := .duty, who := "employer", what := "notify bargaining representative no later than DOL receipt", quote := "" },
-        { kind := .duty, who := "employer", what := "provide written notice to port authority and post notices", cond := ["no bargaining representative at local port"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.510», "ii/d/3", some 19⟩, rules := [{ kind := .duty, who := "employer", what := "provide statement of notice recipient, posting, and copy", quote := "" },
-        { kind := .power, who := "Certifying Officer", what := "accept attestation for filing or return it", quote := "" },
-        { kind := .duty, who := "ETA", what := "accept properly filled attestation with documentation", exc := ["attestation falls within paragraph (g)(2) categories"], quote := "" },
-        { kind := .prohibition, who := "ETA", what := "consider pre-determination information contesting an attestation", quote := "" },
-        { kind := .duty, who := "ETA", what := "notify DHS and return accepted copy to employer", quote := "" },
-        { kind := .prohibition, who := "ETA", what := "accept unacceptable attestation and must return it", quote := "" },
-        { kind := .permission, who := "employer", what := "resubmit unacceptable attestation with proper documentation", cond := ["unacceptable under paragraphs (g)(2)(i) through (iv)"], quote := "" },
-        { kind := .effect, who := "attestation", what := "effective when accepted and valid for 12 months", quote := "" },
-        { kind := .duty, who := "Administrator", what := "notify DHS of violation and notice to ETA", quote := "" },
-        { kind := .duty, who := "ETA", what := "notify DHS, return attestation, and notify employer", cond := ["ETA suspends or invalidates accepted attestation"], quote := "" },
-        { kind := .permission, who := "employer", what := "withdraw accepted attestation before 12-month period terminates", exc := ["Administrator found reasonable cause to investigate"], quote := "" },
-        { kind := .effect, who := "withdrawal", what := "does not affect employer liability for prior noncompliance", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s655_52 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.52», "", none⟩, rules := [{ kind := .duty, who := "CO", what := "send approved Application and Final Determination letter", cond := ["temporary labor certification is granted"], refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩], quote := "CO will send the approved Application" },
-        { kind := .duty, who := "employer", what := "sign certified Application as directed by CO", cond := ["Application is electronically filed"], quote := "employer must sign the certified Application" },
-        { kind := .duty, who := "employer", what := "retain signed copy of Application and original signed Appendix B", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩], quote := "employer must retain a signed copy" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s653.101», "", none⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure ES staff offer MSFWs full range of services", quote := "SWAs must ensure that ES staff" }] }],
     worded := [none] }
 
-noncomputable def c_s655_520 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.520»,
+noncomputable def c_s653_102 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "", none⟩, rules := [{ kind := .exemption, who := "employer", what := "exempt from attestation for automated conveyor or vacuum systems", cond := ["activity consists of using that equipment"], quote := "an attestation is not required" },
-        { kind := .effect, who := "alien crewmembers", what := "presumed prevailing practice to operate automated systems", quote := "rebuttable presumption that the use" },
-        { kind := .duty, who := "interested party", what := "show alien crewmembers not prevailing practice to overcome presumption", quote := "In order to overcome such presumption" },
-        { kind := .duty, who := "employer", what := "file attestation under § 655.510 or Alaska exception", cond := ["automated equipment is not used", "alien crewmembers prevailing practice"], refs := [⟨UsLaw.Cfr.T20.«s655.510», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.530», "", none⟩], quote := "" },
-        { kind := .duty, who := "employer", what := "file attestation if Administrator makes specified findings or issues order", cond := ["automated equipment used"], quote := "attestation is required only if the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "comply with § 655.510 except (d) and comply with (b)", cond := ["automated equipment used outside Alaska", "attestation required"], scope := "outside Alaska", refs := [⟨UsLaw.Cfr.T20.«s655.510», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.520», "b", some 1⟩], quote := "" },
-        { kind := .duty, who := "employer", what := "comply with §§ 655.530 through 655.541", cond := ["automated equipment used in Alaska", "attestation required"], scope := "Alaska", refs := [⟨UsLaw.Cfr.T20.«s655.530», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b", some 1⟩, rules := [{ kind := .effect, who := "first attestation element", what := "requires prevailing practice of over 50 percent alien crewmembers", amt := "over 50 percent", refs := [⟨UsLaw.Cfr.T20.«s655.520», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/i/A", some 4⟩, rules := [{ kind := .effect, who := "prevailing practice", what := "established if over 50 percent automated vessels used alien crewmembers", amt := "over 50 percent", quote := "Over fifty percent of the automated vessels" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/i/B", some 5⟩, rules := [{ kind := .effect, who := "prevailing practice", what := "established if alien crewmembers were over 50 percent of workers", amt := "over 50 percent", quote := "Alien crewmembers made up over fifty percent" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii", some 6⟩, rules := [{ kind := .prohibition, who := "crewmembers", what := "perform longshore work in U.S. waters", cond := ["vessel from country on non-reciprocity list"], exc := ["exception other than reciprocity exception applies"], refs := [⟨UsLaw.Cfr.T22.«s89.1», "", none⟩], quote := "are not permitted to perform longshore work" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii/A", some 7⟩, rules := [{ kind := .permission, who := "employer", what := "include alien crewmember activities on all vessels", cond := ["employer country not on non-reciprocity list"], quote := "An employer from any country, other than" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii/B", some 8⟩, rules := [{ kind := .permission, who := "employer", what := "file attestation for prevailing practice exception", cond := ["employer country on list", "at least 12 months passed"], exc := ["b/1/ii/C applies"], when := "at least 12 months after listing", refs := [⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii/C", some 9⟩], quote := "provided that the attestation is filed at least" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii/C/1", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "show prevailing practice for preceding 12-month period excluding country vessels", cond := ["filing earlier than 12 months from listing"], refs := [⟨UsLaw.Cfr.T20.«s655.520», "b/1/i", some 3⟩], quote := "The employer shall submit facts and evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii/C/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii/C/2/i", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "show prevailing practice for 12 months prior to May 28 1991", cond := ["country not previously on list"], when := "prior to May 28, 1991", quote := "continuous 12-month period prior to May 28, 1991" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/1/ii/C/2/ii", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "show prevailing practice for last continuous 12 months listed", cond := ["country removed and restored to list"], quote := "last continuous 12-month period during which" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.520», "b/2", some 14⟩, rules := [{ kind := .permission, who := "employer", what := "consult port authority bargaining reps or other knowledgeable entities", quote := "the employer may consult with the port" },
-        { kind := .duty, who := "employer", what := "submit documentation with Form ETA 9033 and maintain underlying records", quote := "Such documentation shall accompany the Form ETA" }] }],
-    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s655_53 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.53», "", none⟩, rules := [{ kind := .duty, who := "CO", what := "send Final Determination letter to employer", cond := ["temporary labor certification is denied"], refs := [⟨UsLaw.Cfr.T20.«s655.53», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.53», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.53», "c", some 2⟩], quote := "CO will send the Final Determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.53», "a", some 0⟩, rules := [{ kind := .duty, who := "Final Determination letter", what := "state reasons certification is denied citing regulatory standards", quote := "State the reason(s) certification is denied" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.53», "b", some 1⟩, rules := [{ kind := .duty, who := "Final Determination letter", what := "offer opportunity to request administrative review", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "Offer the employer an opportunity to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.53», "c", some 2⟩, rules := [{ kind := .duty, who := "Final Determination letter", what := "state denial is final without administrative review request", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "denial is final and the Department" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s655_530 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.530»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.530», "", none⟩, rules := [{ kind := .exemption, who := "longshore work in Alaska", what := "exempt from § 655.510", scope := "Alaska", refs := [⟨UsLaw.Cfr.T20.«s655.510», "", none⟩], quote := "Section § 655.510 of this part shall not apply" },
-        { kind := .effect, who := "longshore work by alien crewmembers in Alaska", what := "governed by §§ 655.530 through 655.541", scope := "Alaska", refs := [⟨UsLaw.Cfr.T20.«s655.531», "", none⟩], quote := "shall instead be governed by §§ 655.530 through" },
-        { kind := .duty, who := "employer", what := "file attestation under Alaska exception rather than § 655.510", cond := ["automated system used", "attestation required by Administrator"], scope := "Alaska", refs := [⟨UsLaw.Cfr.T20.«s655.520», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.510», "", none⟩], quote := "required attestation shall be filed pursuant to" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s653.102», "", none⟩, rules := [{ kind := .duty, who := "SWAs", what := "make job order information conspicuous and available to MSFWs", quote := "All SWAs must make job order" }] }],
     worded := [none] }
 
-noncomputable def c_s655_531 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.531»,
+noncomputable def c_s653_103 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.531», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "submit attestation on Form ETA 9033-A", scope := "Alaska", quote := "an employer shall submit an attestation on" },
-        { kind := .definition, who := "employer", what := "includes any agent or representative designated by the employer", scope := "§§ 655.530 through 655.541", refs := [⟨UsLaw.Cfr.T20.«s655.502», "", none⟩], quote := "“employer” includes any agent or representative" },
-        { kind := .permission, who := "employer", what := "file a single attestation for multiple locations in Alaska", scope := "Alaska", quote := "An employer may file a single attestation" }] }],
-    worded := [none] }
-
-noncomputable def c_s655_532 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.532»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.532», "a", some 0⟩, rules := [{ kind := .procedure, who := "employer", what := "submit attestations to ETA regional office in Seattle", scope := "Alaska", quote := "Attestations shall be submitted, by U.S. mail" },
-        { kind := .duty, who := "employer", what := "ensure ETA receives attestation at least 30 days before work", exc := ["b applies"], when := "at least 30 calendar days prior", refs := [⟨UsLaw.Cfr.T20.«s655.532», "b", some 1⟩], quote := "attestations shall be received and date-stamped by" },
-        { kind := .duty, who := "ETA", what := "accept for filing or return attestation within 14 days", when := "within 14 calendar days of receipt", refs := [⟨UsLaw.Cfr.T20.«s655.538», "", none⟩], quote := "The attestation shall be accepted for filing" },
-        { kind := .effect, who := "attestation", what := "subject to subsequent invalidation if accepted solely without review", refs := [⟨UsLaw.Cfr.T20.«s655.540», "", none⟩], quote := "subject to subsequent invalidation pursuant to § 655.540" },
-        { kind := .duty, who := "employer", what := "maintain agent or representative with United States address", quote := "An employer filing an attestation shall have" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.532», "b", some 1⟩, rules := [{ kind := .power, who := "ETA", what := "accept late attestations where employer could not reasonably anticipate need", refs := [⟨UsLaw.Cfr.T20.«s655.538», "", none⟩], quote := "ETA may accept for filing attestations received" },
-        { kind := .duty, who := "employer", what := "submit documentation to support claim of unanticipated need", cond := ["employer states need could not reasonably be anticipated"], quote := "it shall submit documentation to ETA" },
-        { kind := .prohibition, who := "ETA", what := "accept attestation received less than 24 hours prior to activity", when := "less than 24 hours prior", quote := "ETA in no case shall accept an" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s655_533 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.533»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed Form ETA 9033-A with two copies to ETA", refs := [⟨UsLaw.Cfr.T20.«s655.537», "", none⟩], quote := "completed and dated original Form ETA 9033-A" },
-        { kind := .duty, who := "employer", what := "maintain original signature attestation at US address", cond := ["submitted by facsimile transmission"], quote := "attestation containing the original signature shall be" },
-        { kind := .duty, who := "employer", what := "submit two sets of facts and evidence showing fourth element", refs := [⟨UsLaw.Cfr.T20.«s655.537», "", none⟩], quote := "employer shall submit two sets of facts" },
-        { kind := .duty, who := "employer", what := "maintain documentation meeting burden of proof for at least 3 years", when := "at least 3 years from filing", quote := "employer shall maintain in its records at" },
-        { kind := .duty, who := "employer", what := "submit English language documents or certified English translation", quote := "document shall either be in the English language" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/1", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "attest to making bona fide request for US longshore workers", refs := [⟨UsLaw.Cfr.T20.«s655.537», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.537», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.533», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.533», "b/1/ii", some 4⟩], quote := "employer will make a bona fide request" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/1/i", some 3⟩, rules := [{ kind := .permission, who := "employer", what := "request longshore workers from only one contract stevedoring company", cond := ["two or more companies signed joint agreement with exclusive rep"], quote := "employer may request longshore workers from only" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "request longshore workers from private dock operator only for that dock", cond := ["operator meets section 32 LHWCA requirements"], refs := [⟨UsLaw.Usc.T33.«s932», "", none⟩], quote := "request for longshore workers to an operator" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/2", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "attest to employing all available qualified needed US longshore workers", refs := [⟨UsLaw.Cfr.T20.«s655.534», "a/1", some 1⟩], quote := "employer will employ all United States longshore" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/3", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "attest that use of alien crewmembers does not influence election", scope := "Alaska", quote := "use of alien crewmembers for such activity" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/4/i", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "attest that notice was provided to exclusive bargaining representatives", quote := "Notice of the attestation has been provided" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/4/ii", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "attest that notice was provided to contract stevedoring companies", quote := "Contract stevedoring companies which employ or intend" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.533», "b/4/iii", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "attest that notice was provided to operators of private docks", quote := "Operators of private docks at which the employer" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s655_534 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.534»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a", some 0⟩, rules := [{ kind := .effect, who := "first attestation element", what := "satisfied by signing Form ETA 9033-A with specified attestations", refs := [⟨UsLaw.Cfr.T20.«s655.537», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.537», "a/1/iii", some 4⟩], quote := "first attestation element shall be satisfied when" },
-        { kind := .exemption, who := "employer", what := "exempt from requesting dispatch directly from labor organizations", refs := [⟨UsLaw.Cfr.T20.«s655.537», "a/1/i", some 2⟩], quote := "employer need not request dispatch of United" },
-        { kind := .duty, who := "employer", what := "direct dispatch requests to contract stevedoring companies and dock operators", quote := "requests for dispatch of United States longshore" },
-        { kind := .exemption, who := "employer", what := "exempt from requesting dispatch from noncompliant or unlicensed entities", refs := [⟨UsLaw.Usc.T33.«s932», "", none⟩], quote := "employer is not required to request dispatch" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a/1", some 1⟩, rules := [{ kind := .permission, who := "employer", what := "request workers from only one contract stevedoring company under joint agreement", quote := "employer may request longshore workers from only" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "request workers from private dock operator only for that dock", quote := "request for longshore workers to an operator" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "employer", what := "exempt from requesting workers from party giving written refusal notice", quote := "employer shall not be required to request" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a/4", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "recommence obligations to party 60 days after notice of availability", when := "60 days after receipt of notice", refs := [⟨UsLaw.Cfr.T20.«s655.534», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.535», "", none⟩], quote := "obligations to that party under §§ 655.534" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a/5/i", some 6⟩, rules := [{ kind := .effect, who := "refusal notice", what := "expires on date specified in notice", refs := [⟨UsLaw.Cfr.T20.«s655.534», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.535», "", none⟩], quote := "terms of such notice specify an expiration" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a/5/ii", some 7⟩, rules := [{ kind := .effect, who := "refusal notice", what := "expires when retracted under paragraph (a)(4)", refs := [⟨UsLaw.Cfr.T20.«s655.534», "a/4", some 4⟩], quote := "When retracted pursuant to paragraph (a)(4)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "a/5/iii", some 8⟩, rules := [{ kind := .effect, who := "refusal notice", what := "expires upon expiration of attestation validity", quote := "Upon the expiration of the validity of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.534», "b", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "develop and maintain documentation substantiating bona fide request requirement", refs := [⟨UsLaw.Cfr.T20.«s655.534», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.534», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.533», "", none⟩], quote := "employer shall develop and maintain documentation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s655_535 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.535»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a", some 0⟩, rules := [{ kind := .effect, who := "Form ETA 9033-A", what := "satisfies second attestation element when employer signs attesting employment", quote := "second attestation element shall be satisfied" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "employer filing an attestation", what := "not required to hire less than full work unit", quote := "In no case shall an employer" },
-        { kind := .exemption, who := "employer filing an attestation", what := "not required to provide overnight accommodations for longshore workers", quote := "nor be required to provide overnight" },
-        { kind := .definition, who := "full work unit", what := "full complement of longshore workers needed to perform longshore activity", refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/1", some 1⟩], quote := "“full work unit” means the full" },
-        { kind := .effect, who := "collective bargaining agreement provisions", what := "deemed in conformance with Alaska industry standards", cond := ["covers makeup of full work unit"], refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/1", some 1⟩], quote := "provisions of such agreement(s) shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "employer", what := "not required to provide transportation to vessel", exc := ["surface transportation available", "transportation safely accomplished", "travel limits satisfied"], refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.535», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/A", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/B", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/C", some 8⟩], quote := "In no case shall an employer" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "surface transportation", what := "tugboat or other appropriately insured vessel operated by licensed personnel", refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/2", some 2⟩], quote := "“surface transportation” means a tugboat" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/A", some 6⟩, rules := [{ kind := .effect, who := "travel time", what := "must not exceed one-half hour each way", refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/2", some 2⟩], quote := "Travel time to the vessel does" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/B", some 7⟩, rules := [{ kind := .effect, who := "travel distance", what := "must not exceed 5 miles from embarkation point", refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/2", some 2⟩], quote := "Travel distance to the vessel from" },
-        { kind := .definition, who := "point of embarkation", what := "dock or landing safely boarding workers for transport", refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/B", some 7⟩], quote := "“point of embarkation” means a dock" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/C", some 8⟩, rules := [{ kind := .effect, who := "travel limits", what := "travel time maximum 45 minutes, distance maximum 7.5 miles", exc := ["responding party agrees to lesser limits"], scope := "Wide Bay, Alaska, and Klawock/Craig, Alaska", refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/2", some 2⟩], quote := "In the cases of Wide Bay" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/3", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "employ capable longshore worker beyond time and distance limits", cond := ["worker gets to and from vessel", "other employment criteria met"], refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/A", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/B", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/C", some 8⟩], quote := "employer is still obligated to employ" },
-        { kind := .exemption, who := "employer", what := "not required to provide transportation or reimburse costs", cond := ["worker gets to and from vessel"], refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/3", some 9⟩], quote := "employer shall not be required to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "a/4", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "provide return transportation to point of embarkation", cond := ["required to provide transportation to vessel"], refs := [⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/A", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/B", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.535», "a/2/iii/C", some 8⟩], quote := "employer also shall be required to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.535», "b", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "develop and maintain documentation substantiating paragraph (a) requirement", refs := [⟨UsLaw.Cfr.T20.«s655.535», "a", some 0⟩], quote := "employer shall develop and maintain documentation" },
-        { kind := .duty, who := "employer", what := "retain written record of transportation provision, time, and distance", when := "longshore workers dispatched under § 655.534", refs := [⟨UsLaw.Cfr.T20.«s655.534», "", none⟩], quote := "employer shall retain a written record" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s655_536 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.536»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.536», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "attest crewmember use not intended to influence bargaining representative election", quote := "employer shall attest that use of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.536», "b", some 1⟩, rules := [{ kind := .exemption, who := "employer", what := "need not develop or maintain documentation substantiating non-influence statement", refs := [⟨UsLaw.Cfr.T20.«s655.536», "a", some 0⟩], quote := "employer need not develop nor maintain" },
-        { kind := .effect, who := "employer", what := "bears burden of proof in investigation regarding election influence", refs := [⟨UsLaw.Cfr.T20.«s655.536», "a", some 0⟩], quote := "employer has the burden of proof" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s655_537 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.537»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.537», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "attest notice of filing has been provided to specified entities", when := "at time of filing attestation", refs := [⟨UsLaw.Cfr.T20.«s655.537», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.537», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.537», "a/1/iii", some 4⟩], quote := "employer shall attest that at the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.537», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.537», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.537», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.537», "a/2", some 5⟩, rules := [{ kind := .procedure, who := "notices provided under paragraph (a)(1)", what := "include ETA 9033-A copy, public examination info, and required statement", refs := [⟨UsLaw.Cfr.T20.«s655.537», "a/1", some 1⟩], quote := "notices provided under paragraph (a)(1) of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.537», "b", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "request Certificate of Compliance copy from notified entities", refs := [⟨UsLaw.Cfr.T20.«s655.537», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.537», "a/1/iii", some 4⟩], quote := "employer shall request a copy of" },
-        { kind := .effect, who := "employer dispatch request obligation", what := "commences upon receipt of Certificate of Compliance copy", refs := [⟨UsLaw.Cfr.T20.«s655.534», "", none⟩], quote := "obligation to make a bona fide" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.537», "c", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "develop and maintain documentation proving validity of attested statement", refs := [⟨UsLaw.Cfr.T20.«s655.537», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.537», "b", some 6⟩], quote := "employer shall develop and maintain documentation" },
-        { kind := .duty, who := "employer", what := "submit notice copy to ETA along with Form ETA 9033-A", refs := [⟨UsLaw.Cfr.T20.«s655.537», "a/1", some 1⟩], quote := "shall be submitted to ETA along" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s655_538 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.538»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "", none⟩, rules := [{ kind := .power, who := "Certifying Officer", what := "determine whether to accept attestation for filing or return", quote := "determination shall be made by the" },
-        { kind := .power, who := "Certifying Officer", what := "request additional explanation or documentation from employer", quote := "Certifying Officer may request additional" },
-        { kind := .duty, who := "ETA", what := "accept properly filled attestation with documentation for filing", exc := ["attestation falls within paragraph (b) categories"], refs := [⟨UsLaw.Cfr.T20.«s655.537», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b", some 3⟩], quote := "shall be accepted for filing by" },
-        { kind := .procedure, who := "ETA", what := "forward attestation and documentation for timely public examination", when := "upon acceptance by ETA", quote := "shall be forwarded to and be" },
-        { kind := .prohibition, who := "ETA", what := "must not consider information contesting attestation received prior to determination", quote := "ETA shall not consider information contesting" },
-        { kind := .duty, who := "ETA", what := "refer contesting information to ESA to process as complaint", cond := ["attestation is accepted for filing"], quote := "shall be referred to ESA to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ETA", what := "accept attestation, notify DHS, and return accepted copy", cond := ["properly filled with documentation", "not under paragraph (b)"], refs := [⟨UsLaw.Cfr.T20.«s655.537», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b", some 3⟩], quote := "ETA shall accept the attestation for" },
-        { kind := .duty, who := "employer", what := "make bona fide request and employ qualified US longshore workers", when := "before using alien crewmembers", refs := [⟨UsLaw.Cfr.T20.«s655.534», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.535», "", none⟩], quote := "employer shall make a bona fide" },
-        { kind := .duty, who := "employer", what := "comply with DHS regulations for alien crewmember use", cond := ["dispatch request for US longshore workers unsuccessful"], quote := "any use of alien crewmembers to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "a/2", some 2⟩, rules := [{ kind := .other, who := "DOL", what := "is not guarantor of accuracy, truthfulness, or adequacy of attestation", quote := "DOL is not the guarantor of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "b", some 3⟩, rules := [{ kind := .prohibition, who := "ETA", what := "must not accept attestation and must return it", cond := ["any condition in (b)(1) through (b)(7) exists"], refs := [⟨UsLaw.Cfr.T20.«s655.538», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/4", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/5", some 8⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/6", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/7", some 10⟩], quote := "ETA shall not accept an attestation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "employer", what := "exempt from 30-day receipt requirement", cond := ["unanticipated need claimed and ETA finds claim valid"], quote := "unless the employer is claiming that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "b/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "b/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "b/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "b/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.538», "c", some 11⟩, rules := [{ kind := .duty, who := "ETA", what := "return attestation form and documentation and notify of reasons", cond := ["attestation not accepted for filing"], refs := [⟨UsLaw.Cfr.T20.«s655.538», "b", some 3⟩], quote := "ETA shall return to the employer" },
-        { kind := .permission, who := "employer", what := "resubmit corrected attestation with proper documentation", when := "rejected under paragraph (b)(1), (2), (3), or (4)", refs := [⟨UsLaw.Cfr.T20.«s655.538», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/2", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/3", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/4", some 7⟩], quote := "employer may resubmit the corrected attestation" },
-        { kind := .effect, who := "Secretary of Labor", what := "rejection action constitutes final agency decision", when := "rejected under paragraph (b)(5), (6), or (7)", refs := [⟨UsLaw.Cfr.T20.«s655.538», "b/5", some 8⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/6", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.538», "b/7", some 10⟩], quote := "such action shall be the final" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s655_539 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.539»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.539», "", none⟩, rules := [{ kind := .effect, who := "attestation", what := "filed and effective when accepted and signed by Certifying Officer", quote := "attestation is filed and effective as" },
-        { kind := .effect, who := "attestation", what := "valid for 12 months from acceptance unless suspended/invalidated", refs := [⟨UsLaw.Cfr.T20.«s655.540», "", none⟩], quote := "Such attestation is valid for the" },
-        { kind := .effect, who := "filed attestation", what := "expires at end of 12-month period of validity", quote := "filed attestation expires at the end" }] }],
-    worded := [none] }
-
-noncomputable def c_s655_54 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.54», "", none⟩, rules := [{ kind := .permission, who := "CO", what := "issue partial certification reducing period or worker number", quote := "CO may issue a partial certification" },
-        { kind := .effect, who := "number of workers certified", what := "reduced by one per qualified available U.S. worker", quote := "number of workers certified will be reduced" },
-        { kind := .duty, who := "CO", what := "amend and return Application with Final Determination letter", cond := ["partial labor certification is issued"], refs := [⟨UsLaw.Cfr.T20.«s655.54», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.54», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.54», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.54», "d", some 3⟩], quote := "CO will amend the Application for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.54», "a", some 0⟩, rules := [{ kind := .duty, who := "Final Determination letter", what := "state reasons for period or worker reduction", quote := "State the reason(s) why either the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.54», "b", some 1⟩, rules := [{ kind := .duty, who := "Final Determination letter", what := "address availability of U.S. workers in occupation", cond := ["applicable"], quote := "address the availability of U.S. workers" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.54», "c", some 2⟩, rules := [{ kind := .duty, who := "Final Determination letter", what := "offer opportunity to request administrative review", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "Offer the employer an opportunity to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.54», "d", some 3⟩, rules := [{ kind := .duty, who := "Final Determination letter", what := "state partial certification is final without review request", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "partial certification is final and the Department" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s655_540 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.540»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.540», "", none⟩, rules := [{ kind := .effect, who := "attestation", what := "may be suspended or invalidated from enforcement action or error", refs := [⟨UsLaw.Cfr.T20.«s655.538», "b", some 3⟩], quote := "Suspension or invalidation of an attestation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.540», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify DHS of violation and notice to ETA", when := "upon determination of violation under subpart G", refs := [⟨UsLaw.Cfr.T20.«s655.665», "b", some 5⟩], quote := "Administrator shall, pursuant to § 655.665(b)," }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.540», "b", some 1⟩, rules := [{ kind := .duty, who := "ETA", what := "notify DHS and return attestation copy to employer", cond := ["ETA suspends or invalidates accepted attestation under § 655.538(b)"], refs := [⟨UsLaw.Cfr.T20.«s655.538», "b", some 3⟩], quote := "ETA shall notify the DHS of" },
-        { kind := .duty, who := "ETA", what := "notify employer in writing of reasons for suspension/invalidation", cond := ["attestation suspended or invalidated under § 655.538(b)"], refs := [⟨UsLaw.Cfr.T20.«s655.538», "b", some 3⟩], quote := "ETA shall notify the employer, in" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s655_541 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.541»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.541», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "withdraw accepted attestation before 12-month validity terminates", exc := ["Administrator found reasonable cause to commence investigation"], quote := "employer who has submitted an attestation" },
-        { kind := .procedure, who := "employer", what := "submit written withdrawal request to Certifying Officer", quote := "Requests for withdrawals shall be in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.541», "b", some 1⟩, rules := [{ kind := .effect, who := "employer liability", what := "unaffected by withdrawal for prior failures or misrepresentations", refs := [⟨UsLaw.Cfr.T20.«s655.541», "a", some 0⟩], quote := "Withdrawal of an attestation shall not" },
-        { kind := .prohibition, who := "Administrator", what := "must not find reasonable cause to investigate unperformed longshore activities", exc := ["reasonable cause of misrepresentation or lack of notice"], quote := "Administrator shall not find reasonable cause" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s655_55 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.55», "a", some 0⟩, rules := [{ kind := .effect, who := "temporary labor certification", what := "valid only for period approved on Application", quote := "valid only for the period as" },
-        { kind := .effect, who := "temporary labor certification", what := "expires on last day of authorized employment", quote := "certification expires on the last day" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.55», "b", some 1⟩, rules := [{ kind := .effect, who := "temporary labor certification", what := "valid only for specified positions, area, classification, employer", quote := "valid only for the number of" },
-        { kind := .prohibition, who := "employer", what := "transfer temporary labor certification to another employer", exc := ["transferee is successor in interest to employer"], quote := "may not be transferred from one" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s655_550 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.550»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.550», "a", some 0⟩, rules := [{ kind := .duty, who := "ETA", what := "make employer attestation list and accompanying documents publicly available", scope := "Washington, DC", quote := "ETA shall make available for public" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.550», "b", some 1⟩, rules := [{ kind := .duty, who := "ETA", what := "periodically publish list of submitting, filing, and rejected employers", scope := "Federal Register", quote := "ETA periodically shall publish a list" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s655_56 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "a", some 0⟩, rules := [{ kind := .duty, who := "employer filing Application", what := "retain documents and records proving compliance", refs := [⟨UsLaw.Cfr.T20.«s655.56», "c", some 2⟩], quote := "required to retain the documents and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "retain records for 3 years from certification, adjudication, or withdrawal", refs := [⟨UsLaw.Cfr.T20.«s655.62», "", none⟩], quote := "retain records and documents for 3" },
-        { kind := .duty, who := "employer", what := "retain Registration records in connection with all supported Applications", quote := "records and documents required to be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c", some 2⟩, rules := [{ kind := .duty, who := "employer filing Registration and Application", what := "retain specified documents and provide during audit or investigation", refs := [⟨UsLaw.Cfr.T20.«s655.56», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/3", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/4", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/5", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/6", some 12⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/7", some 13⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/8", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/9", some 15⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/10", some 16⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/11", some 17⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/12", some 18⟩, ⟨UsLaw.Cfr.T20.«s655.56», "c/13", some 19⟩], quote := "retain the following documents and records" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/1", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "retain documents substantiating temporary need", quote := "Documents and records not previously submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "retain proof of job order placement", refs := [⟨UsLaw.Cfr.T20.«s655.16», "", none⟩], quote := "Job order placement as specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "retain proof of contact with former U.S. workers", refs := [⟨UsLaw.Cfr.T20.«s655.43», "", none⟩], quote := "Contact with former U.S. workers as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/2/iii", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "retain proof of bargaining representative contact or job posting", refs := [⟨UsLaw.Cfr.T20.«s655.45», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.45», "b", some 1⟩], quote := "Contact with bargaining representative(s), or a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/2/iv", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "retain proof of additional employer-conducted recruitment efforts", refs := [⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Additional employer-conducted recruitment efforts as" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/3", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "retain substantiation of recruitment report information", refs := [⟨UsLaw.Cfr.T20.«s655.48», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.43», "", none⟩], quote := "Substantiation of the information submitted in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/4", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "retain final recruitment report and supporting resumes and contact", refs := [⟨UsLaw.Cfr.T20.«s655.48», "", none⟩], quote := "final recruitment report and any supporting" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/5", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "retain worker earnings, hours, work locations, and other records", refs := [⟨UsLaw.Cfr.T20.«s655.20», "i", some 23⟩], quote := "Records of each worker's earnings, hours" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/6", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "retain transportation and subsistence cost reimbursement records", cond := ["appropriate"], quote := "records of reimbursement of transportation and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/7", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "retain evidence of contact with applicant U.S. workers", quote := "Evidence of contact with U.S. workers" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/8", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "retain evidence of contact with former U.S. workers", quote := "Evidence of contact with any former" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/9", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "retain written contracts with agents and recruited worker lists", refs := [⟨UsLaw.Cfr.T20.«s655.8», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.9», "", none⟩], quote := "written contracts with agents or recruiters" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/10", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "retain written notice to OFLC of worker separation", quote := "Written notice provided to and informing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/11", some 17⟩, rules := [{ kind := .duty, who := "employer", what := "retain Registration, job order, Application copy, and original Appendix B", quote := "H-2B Registration, job order and a" },
-        { kind := .duty, who := "employer", what := "sign and retain printed copy of adjudicated Application", cond := ["Application and Registration electronically filed"], quote := "printed copy of each adjudicated Application" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/12", some 18⟩, rules := [{ kind := .duty, who := "employer", what := "retain H-2B Petition and all accompanying documents", quote := "H-2B Petition, including all accompanying" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "c/13", some 19⟩, rules := [{ kind := .duty, who := "employer", what := "retain agreements, contracts, or payroll records substantiating corresponding employment exclusions", refs := [⟨UsLaw.Cfr.T20.«s655.5», "", none⟩], quote := "collective bargaining agreement(s), individual employment contract(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.56», "d", some 20⟩, rules := [{ kind := .duty, who := "employer", what := "make required records available to Administrator within 72 hours", when := "within 72 hours of request", quote := "make available to the Administrator, WHD" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s655_57 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.57», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "request new temporary labor certification determination", cond := ["qualified U.S. workers became unavailable before date of need"], when := "on or after 21 calendar days before need", refs := [⟨UsLaw.Cfr.T20.«s655.57», "b", some 1⟩], quote := "employer may request a new temporary" },
-        { kind := .duty, who := "CO", what := "ascertain whether replacement qualified U.S. workers are available", when := "before making new determination", quote := "CO will promptly ascertain (which may" },
-        { kind := .duty, who := "CO", what := "make determination on request within 72 hours of complete request", when := "within 72 hours of complete request", refs := [⟨UsLaw.Cfr.T20.«s655.57», "b", some 1⟩], quote := "CO will expeditiously, but in no" },
-        { kind := .right, who := "employer", what := "appeal denial of determination under § 655.61", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "employer may appeal a denial of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.57», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "make request to CO with accompanying signed statement", quote := "request for a new determination must" },
-        { kind := .duty, who := "employer", what := "include in statement unavailable workers' names, contact info, and reasons", exc := ["employer already provided notification under § 655.20(y)"], quote := "employer's signed statement must include the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.57», "c", some 2⟩, rules := [{ kind := .duty, who := "CO", what := "grant employer's request for new determination", cond := ["workers unavailable and CO cannot identify sufficient replacements"], quote := "CO will grant the employer's request" },
-        { kind := .permission, who := "employer", what := "submit subsequent requests for new determinations based on subsequent facts", quote := "does not preclude an employer from" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s655_6 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.6», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "establish need for non-agricultural services or labor is temporary", quote := "An employer seeking certification under this" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.6», "b", some 1⟩, rules := [{ kind := .effect, who := "employer need", what := "considered temporary if justified as specified need type", quote := "The employer's need is considered temporary" },
-        { kind := .duty, who := "CO", what := "deny H-2B Registration or Application", cond := ["employer need lasts more than 9 months"], exc := ["employer's need based on one-time occurrence"], quote := "the CO will deny a request" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.6», "c", some 2⟩, rules := [{ kind := .permission, who := "job contractor", what := "seek certification", cond := ["demonstrates own temporary need through documentation"], quote := "A job contractor will only be" },
-        { kind := .permission, who := "job contractor", what := "file applications", cond := ["based on seasonal need or one-time occurrence"], quote := "A job contractor will only be permitted to file" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.6», "d", some 3⟩, rules := [{ kind := .purpose, who := "Secretary of Homeland Security", what := "retain authority to make final determination of temporary need", quote := "Nothing in this paragraph (d) is" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s653.103», "a", some 0⟩, rules := [{ kind := .duty, who := "ES office", what := "determine whether participants and reportable individuals are MSFWs", refs := [⟨UsLaw.Cfr.T20.«s651.10», "", none⟩], quote := "Each ES office must determine whether" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.103», "b", some 1⟩, rules := [{ kind := .duty, who := "SWAs", what := "comply with language access and assistance requirements", refs := [⟨UsLaw.Cfr.T29.«s38.4», "hh", some 177⟩, ⟨UsLaw.Cfr.T29.«s38.9», "", none⟩], quote := "SWAs must comply with the language" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.103», "c", some 2⟩, rules := [{ kind := .duty, who := "one-stop centers", what := "provide MSFWs list of available career and supportive services", quote := "One-stop centers must provide MSFWs a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.103», "d", some 3⟩, rules := [{ kind := .duty, who := "one-stop centers", what := "refer or register MSFWs for services", cond := ["MSFW is interested in obtaining services"], quote := "One-stop centers must refer and/or register" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s655_60 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.60»,
+noncomputable def c_s653_107 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.107»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.60», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "apply for extensions of period of employment", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "employer may apply for extensions of" },
-        { kind := .duty, who := "employer", what := "support extension request in writing showing need and unforeseeability", quote := "must be supported in writing, with" },
-        { kind := .duty, who := "CO", what := "notify employer of decision in writing", quote := "CO will notify the employer of" },
-        { kind := .prohibition, who := "CO", what := "grant extension exceeding 9 months or 3 years", exc := ["extraordinary circumstances"], amt := "9 months, 3 years", quote := "CO will not grant an extension" },
-        { kind := .permission, who := "employer", what := "appeal denial of extension request under § 655.61", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "employer may appeal a denial of" },
-        { kind := .effect, who := "H-2B employer's assurances and obligations", what := "continue to apply during extended employment period", quote := "assurances and obligations under the temporary" },
-        { kind := .duty, who := "employer", what := "immediately provide to workers copy of approved extension", quote := "employer must immediately provide to its" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/1", some 1⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure outreach staff conduct outreach on an ongoing basis", refs := [⟨UsLaw.Cfr.T20.«s653.107», "b", some 13⟩], quote := "Each SWA must ensure outreach staff" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure outreach staff communicate full range of services", quote := "Communicate the full range of workforce" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure outreach staff conduct thorough outreach with follow-up", refs := [⟨UsLaw.Cfr.T20.«s653.107», "b/5", some 28⟩], quote := "Conduct thorough outreach efforts with extensive" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/3/i", some 6⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure hiring officials emphasize candidates speaking MSFW language", refs := [⟨UsLaw.Cfr.T20.«s653.107», "a/3/i/A", some 7⟩, ⟨UsLaw.Cfr.T20.«s653.107», "a/3/i/B", some 8⟩], quote := "Seek and put a strong emphasis" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/3/i/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/3/i/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/3/ii", some 9⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure hiring officials inform MSFW organizations of job openings", quote := "Inform farmworker organizations and other organizations" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/4", some 10⟩, rules := [{ kind := .duty, who := "SWA", what := "ensure adequate outreach staff to contact majority of MSFWs", refs := [⟨UsLaw.Cfr.T20.«s653.107», "b", some 13⟩, ⟨UsLaw.Cfr.T20.«s653.107», "d", some 36⟩], quote := "Each SWA must ensure that there" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/5", some 11⟩, rules := [{ kind := .duty, who := "SWA", what := "publicize availability of ES services", quote := "SWA must publicize the availability of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "a/6", some 12⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure outreach staff are provided with State identification materials", quote := "SWAs must ensure each outreach staff" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b", some 13⟩, rules := [{ kind := .duty, who := "outreach staff", what := "locate and contact MSFWs not reached by normal intake", refs := [⟨UsLaw.Cfr.T20.«s653.107», "b/1", some 14⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/2", some 19⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/3", some 20⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/4", some 21⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/5", some 28⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/6", some 29⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/7", some 30⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/8", some 31⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/9", some 32⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/10", some 33⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/11", some 34⟩], quote := "Outreach staff must locate and contact" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/1", some 14⟩, rules := [{ kind := .duty, who := "outreach staff", what := "explain available services, complaint system, organizations, and rights", refs := [⟨UsLaw.Cfr.T20.«s653.107», "b/1/i", some 15⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/1/ii", some 16⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/1/iii", some 17⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/1/iv", some 18⟩], quote := "Outreach staff must explain to MSFWs" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/1/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/1/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/1/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/1/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/2", some 19⟩, rules := [{ kind := .prohibition, who := "outreach staff", what := "enter work or living areas without permission", exc := ["otherwise authorized to enter by law"], quote := "Outreach staff must not enter work" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/3", some 20⟩, rules := [{ kind := .duty, who := "outreach staff", what := "urge MSFWs to go to local one-stop center", quote := "outreach staff must urge the MSFWs" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/4", some 21⟩, rules := [{ kind := .duty, who := "outreach staff", what := "offer to provide on-site services", cond := ["MSFW cannot or does not visit center"], refs := [⟨UsLaw.Cfr.T20.«s653.107», "b/4/i", some 22⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/4/ii", some 23⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/4/iii", some 24⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/4/iv", some 25⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/4/v", some 26⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/4/vi", some 27⟩], quote := "outreach staff must offer to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/4/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/4/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/4/iii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/4/iv", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/4/v", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/4/vi", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/5", some 28⟩, rules := [{ kind := .duty, who := "outreach staff", what := "make follow-up contacts as necessary and appropriate", refs := [⟨UsLaw.Cfr.T20.«s653.107», "b/1", some 14⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/2", some 19⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/3", some 20⟩, ⟨UsLaw.Cfr.T20.«s653.107», "b/4", some 21⟩], quote := "Outreach staff must make follow-up contacts" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/6", some 29⟩, rules := [{ kind := .duty, who := "outreach staff", what := "document and refer apparent violations to ES Office Manager", refs := [⟨UsLaw.Cfr.T20.«s658.419», "", none⟩], quote := "outreach staff member must document and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/7", some 30⟩, rules := [{ kind := .duty, who := "outreach staff", what := "receive training on ES services, protections, and complaint system", quote := "Outreach staff must be trained in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/8", some 31⟩, rules := [{ kind := .duty, who := "outreach staff", what := "maintain complete records of contacts and services", refs := [⟨UsLaw.Cfr.T20.«s653.107», "b/2", some 19⟩], quote := "Outreach staff must maintain complete records" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/9", some 32⟩, rules := [{ kind := .prohibition, who := "outreach staff", what := "engage in political, unionization, or anti-unionization activities", when := "during the performance of their duties", quote := "Outreach staff must not engage in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/10", some 33⟩, rules := [{ kind := .duty, who := "outreach staff", what := "carry and display State identification upon request", quote := "Outreach staff must be provided with," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "b/11", some 34⟩, rules := [{ kind := .duty, who := "outreach staff", what := "conduct especially vigorous outreach in significant MSFW centers", scope := "significant MSFW one-stop centers", refs := [⟨UsLaw.Cfr.T20.«s653.107», "d", some 36⟩], quote := "Outreach staff in significant MSFW one-stop" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "c", some 35⟩, rules := [{ kind := .duty, who := "ES Office Manager", what := "file monthly summary report of outreach efforts with SMA", refs := [⟨UsLaw.Cfr.T20.«s653.107», "b/8", some 31⟩], quote := "Each ES Office Manager must file" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/1", some 37⟩, rules := [{ kind := .duty, who := "SWA", what := "develop an AOP every 4 years", quote := "Each SWA must develop an AOP" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/2", some 38⟩, rules := [{ kind := .duty, who := "SWA", what := "include required assessments, tools, activities, and descriptions in AOP", refs := [⟨UsLaw.Cfr.T20.«s653.107», "d/2/i", some 39⟩, ⟨UsLaw.Cfr.T20.«s653.107», "d/2/ii", some 40⟩, ⟨UsLaw.Cfr.T20.«s653.107», "d/2/iii", some 41⟩, ⟨UsLaw.Cfr.T20.«s653.107», "d/2/iv", some 42⟩, ⟨UsLaw.Cfr.T20.«s653.107», "d/2/v", some 43⟩, ⟨UsLaw.Cfr.T20.«s653.111», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/2/i", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/2/ii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/2/iii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/2/iv", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/2/v", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/3", some 44⟩, rules := [{ kind := .duty, who := "SWA", what := "solicit suggestions and provide proposed AOP for review", when := "at least 45 calendar days before submitting", refs := [⟨UsLaw.Cfr.T20.«s653.107», "d/3/i", some 45⟩, ⟨UsLaw.Cfr.T20.«s653.107», "d/3/ii", some 46⟩, ⟨UsLaw.Cfr.T20.«s653.107», "d/3/iii", some 47⟩], quote := "In developing the AOP, the SWA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/3/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/3/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/3/iii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/4", some 48⟩, rules := [{ kind := .procedure, who := "SWA", what := "submit AOP according to paragraph (d)(1) and guidance", refs := [⟨UsLaw.Cfr.T20.«s653.107», "d/1", some 37⟩], quote := "AOP must be submitted in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.107», "d/5", some 49⟩, rules := [{ kind := .duty, who := "Annual Summaries", what := "update Department on SWA progress toward AOP objectives", refs := [⟨UsLaw.Cfr.T20.«s653.108», "u", some 52⟩], quote := "Annual Summaries required at § 653.108(u)" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
 
-noncomputable def c_s655_600 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.600»,
+noncomputable def c_s653_108 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.108»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "perform Secretary's investigative and enforcement functions", refs := [⟨UsLaw.Usc.T8.«s1288», "", none⟩], quote := "The Administrator shall perform all" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "conduct appropriate investigations pursuant to complaint", quote := "The Administrator, pursuant to a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "c", some 2⟩, rules := [{ kind := .duty, who := "investigated employer", what := "make records, information, persons, and places available to Administrator", quote := "An employer being investigated shall" },
-        { kind := .prohibition, who := "employer", what := "not interfere with DOL official performing investigation, inspection, enforcement", refs := [⟨UsLaw.Usc.T8.«s1288», "", none⟩], quote := "No employer subject to the" },
-        { kind := .effect, who := "interference with official", what := "violates attestation and subparts F and G", refs := [⟨UsLaw.Usc.T18.«s111», "", none⟩, ⟨UsLaw.Usc.T18.«s1114», "", none⟩], quote := "Any such interference shall be" },
-        { kind := .power, who := "Administrator", what := "take further appropriate actions for interference", quote := "the Administrator may take such" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "d/1", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "cooperate in administrative and enforcement proceedings at all times", quote := "An employer subject to subparts" },
-        { kind := .prohibition, who := "employer", what := "not retaliate or discriminate against any person", cond := ["d/1/i", "d/1/ii", "d/1/iii", "d/1/iv"], quote := "No employer shall intimidate, threaten," }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "d/1/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "d/1/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "d/1/iii", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "d/1/iv", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "d/2", some 9⟩, rules := [{ kind := .effect, who := "intimidation or restraint", what := "violates attestation and subparts F and G", refs := [⟨UsLaw.Cfr.T20.«s655.600», "d/1", some 4⟩], quote := "the conduct shall be a" },
-        { kind := .power, who := "Administrator", what := "take further appropriate actions for intimidation or restraint", refs := [⟨UsLaw.Cfr.T20.«s655.600», "d/1", some 4⟩], quote := "the Administrator may take such" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.600», "e", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "protect confidentiality of confidential informants to extent possible", quote := "The Administrator shall, to the" },
-        { kind := .exemption, who := "complainant or complainant's info", what := "not afforded confidentiality", quote := "However, confidentiality will not be" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "a", some 0⟩, rules := [{ kind := .duty, who := "State Administrators", what := "ensure SWAs monitor compliance with ES regulations regarding MSFWs", quote := "ensure their SWAs monitor their" },
+        { kind := .duty, who := "State Administrator", what := "bear overall responsibility for SWA self-monitoring", quote := "has overall responsibility for SWA" },
+        { kind := .prohibition, who := "State Administrator and ES staff", what := "not retaliate against staff for self-monitoring or raising concerns", quote := "must not retaliate against staff" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "b", some 1⟩, rules := [{ kind := .duty, who := "State Administrator", what := "appoint an SMA who must be SWA official", quote := "must appoint an SMA" },
+        { kind := .duty, who := "State Administrator", what := "inform farmworker organizations of opening and encourage applications", quote := "must inform farmworker organizations" },
+        { kind := .duty, who := "SWAs", what := "seek and emphasize hiring candidates with specified backgrounds", refs := [⟨UsLaw.Cfr.T20.«s653.108», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s653.108», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s653.108», "b/3", some 4⟩], quote := "must seek and put a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "c/1", some 6⟩, rules := [{ kind := .definition, who := "SMA", what := "senior-level ES staff employee", quote := "Is a senior-level ES staff" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "c/2", some 7⟩, rules := [{ kind := .duty, who := "SMA", what := "report directly to State Administrator or designated non-oversight official", quote := "Reports directly to the State" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "c/3", some 8⟩, rules := [{ kind := .definition, who := "SMA", what := "individual with knowledge, skills, and abilities for this subpart", quote := "Has the knowledge, skills, and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "d", some 9⟩, rules := [{ kind := .duty, who := "SMA", what := "have sufficient authority, staff, resources, and access", quote := "must have sufficient authority, staff" },
+        { kind := .prohibition, who := "Staff assigned to the SMA", what := "not perform work conflicting with SMA duties", quote := "must not perform work that conflicts" },
+        { kind := .duty, who := "SWAs", what := "determine SMA assigned staff positions by peak MSFWs and need", quote := "assigned to the SMA must be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "e", some 10⟩, rules := [{ kind := .duty, who := "SMA", what := "devote full-time staffing to SMA functions", quote := "must devote full-time staffing" },
+        { kind := .prohibition, who := "State", what := "not dedicate less than full-time staffing for SMA", exc := ["Regional Administrator provides written approval"], quote := "may dedicate less than full-time" },
+        { kind := .duty, who := "State", what := "demonstrate SMA functions can be effectively performed part-time", cond := ["State proposes less than full-time dedication"], quote := "must demonstrate to the Regional" },
+        { kind := .prohibition, who := "SMA", what := "not perform work conflicting with SMA duties", quote := "must not perform work that conflicts" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "f", some 11⟩, rules := [{ kind := .duty, who := "SMAs and their staff", what := "attend training sessions offered by RMA, NMA, and specified agencies", quote := "must attend training session(s) offered" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "g", some 12⟩, rules := [{ kind := .duty, who := "SMA", what := "provide requested relevant documentation to RMA or NMA", quote := "must provide any relevant documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/1", some 14⟩, rules := [{ kind := .duty, who := "SMA", what := "conduct ongoing review of ES regulations delivery to MSFWs", refs := [⟨UsLaw.Cfr.T20.«s653.108», "h/1/i", some 15⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/1/ii", some 16⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/1/iii", some 17⟩], quote := "Conduct an ongoing review of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/1/i", some 15⟩, rules := [{ kind := .duty, who := "SMA", what := "monitor compliance with § 653.111", refs := [⟨UsLaw.Cfr.T20.«s653.111», "", none⟩], quote := "Monitoring compliance with § 653.111" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/1/ii", some 16⟩, rules := [{ kind := .duty, who := "SMA", what := "monitor ES services equality and proportionality to MSFWs", quote := "Monitoring the ES services that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/1/iii", some 17⟩, rules := [{ kind := .duty, who := "SMA", what := "review appropriateness of informal resolution of complaints and violations", quote := "Reviewing the appropriateness of informal" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/2", some 18⟩, rules := [{ kind := .duty, who := "SMA", what := "advise SWA and ES offices of problems and specify corrections", quote := "advise the SWA and ES offices" },
+        { kind := .duty, who := "ES Office Manager or staff", what := "develop corrective action plan under paragraph (h)(3)(v)", cond := ["SMA finds corrective actions necessary"], refs := [⟨UsLaw.Cfr.T20.«s653.108», "h/3/v", some 29⟩], quote := "must develop a corrective action plan" },
+        { kind := .duty, who := "SMA", what := "advise SWA on means to improve delivery of services", quote := "must advise the SWA on means" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3", some 19⟩, rules := [{ kind := .duty, who := "SMA", what := "participate in on-site reviews of one-stop centers regularly", refs := [⟨UsLaw.Cfr.T20.«s653.108», "h/3/i", some 20⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/ii", some 26⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/iii", some 27⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/iv", some 28⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/v", some 29⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/vi", some 30⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/vii", some 31⟩], quote := "Participate in on-site reviews of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i", some 20⟩, rules := [{ kind := .duty, who := "SMA or review staff", what := "study performance data, previous reviews, corrective plans, and complaints", refs := [⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/A", some 21⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/B", some 22⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/C", some 23⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/D", some 24⟩, ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/E", some 25⟩], quote := "SMA or review staff must study" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/B", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/C", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/D", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/i/E", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/ii", some 26⟩, rules := [{ kind := .duty, who := "SMA", what := "ensure ETA onsite review format is used as guideline", quote := "ensure that the onsite review format" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/iii", some 27⟩, rules := [{ kind := .duty, who := "SMA", what := "hold wrap-up sessions with ES Office Manager and staff", when := "upon completion of onsite monitoring review", quote := "must hold one or more wrap-up" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/iv", some 28⟩, rules := [{ kind := .duty, who := "SMA", what := "analyze data and send written report to State Administrator and officials", when := "after each review", quote := "must conduct an in-depth analysis" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/v", some 29⟩, rules := [{ kind := .duty, who := "SMA", what := "include necessary corrective actions in report if noncompliance found", quote := "report must include the necessary corrective" },
+        { kind := .duty, who := "ES Office Manager or staff", what := "develop and propose written corrective action plan", quote := "must develop and propose a written" },
+        { kind := .duty, who := "SWA officials and SMA", what := "approve or revise the proposed corrective action plan", quote := "must be approved or revised by" },
+        { kind := .duty, who := "Corrective action plan", what := "require correction within 30 business days or state reasons for extension", amt := "30 business days", quote := "must include the actions required to" },
+        { kind := .duty, who := "SWAs", what := "assure and document ES office compliance within designated plan period", quote := "responsible for assuring and documenting that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/vi", some 30⟩, rules := [{ kind := .duty, who := "SWAs", what := "submit onsite review reports and corrective action plans to ETA", quote := "must submit to the appropriate ETA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/3/vii", some 31⟩, rules := [{ kind := .permission, who := "SMA", what := "delegate review under paragraph (h)(3) to SMA staff", refs := [⟨UsLaw.Cfr.T20.«s653.108», "h/3", some 19⟩], quote := "may delegate the review described in" },
+        { kind := .duty, who := "SMA", what := "approve written report of delegated review and remain responsible", cond := ["review is delegated"], quote := "responsible for and must approve the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/4", some 32⟩, rules := [{ kind := .duty, who := "SMA", what := "ensure significant one-stop centers reviewed yearly and problem offices reviewed", quote := "Ensure all significant MSFW one-stop" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/5", some 33⟩, rules := [{ kind := .duty, who := "SMA", what := "review and approve SWA's AOP", quote := "Review and approve the SWA's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/6", some 34⟩, rules := [{ kind := .duty, who := "SMA", what := "review outreach staff daily logs and activity reports regularly", quote := "review outreach staff's daily logs" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "h/7", some 35⟩, rules := [{ kind := .duty, who := "SMA", what := "submit annual summaries to State Administrator, RA, and NMA", quote := "Write and submit annual summaries to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "i", some 36⟩, rules := [{ kind := .duty, who := "SMA", what := "participate in Federal reviews under part 658, subpart G as requested", quote := "must participate in Federal reviews conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "j", some 37⟩, rules := [{ kind := .duty, who := "SMA", what := "monitor Complaint System and review informal complaint resolutions", refs := [⟨UsLaw.Cfr.T20.«s658.400», "", none⟩], quote := "must monitor the performance of the" },
+        { kind := .duty, who := "SMA", what := "ensure ES Office Manager transmits Complaint System logs to SWA", quote := "ensure that the ES Office Manager" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "k", some 38⟩, rules := [{ kind := .duty, who := "SMA", what := "serve as advocate to improve services for MSFWs", quote := "must serve as an advocate to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "l", some 39⟩, rules := [{ kind := .duty, who := "SMA", what := "establish ongoing liaison with NFJP grantees and farmworker-serving organizations", refs := [⟨UsLaw.Usc.T29.«s3222», "", none⟩], quote := "must establish an ongoing liaison with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "m", some 40⟩, rules := [{ kind := .duty, who := "SMA", what := "establish ongoing liaison with State-level E.O. Officer", quote := "must establish an ongoing liaison with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "n", some 41⟩, rules := [{ kind := .duty, who := "SMA", what := "meet at least quarterly with liaised organizations and communicate freely", refs := [⟨UsLaw.Cfr.T20.«s653.108», "l", some 39⟩, ⟨UsLaw.Cfr.T20.«s653.108», "m", some 40⟩], quote := "must meet (either in person or" },
+        { kind := .duty, who := "SMA", what := "establish MOUs with NFJP grantees", refs := [⟨UsLaw.Cfr.T20.«s653.108», "l", some 39⟩], quote := "must also establish Memorandums of" },
+        { kind := .permission, who := "SMA", what := "establish MOUs with other farmworker-serving organizations", refs := [⟨UsLaw.Cfr.T20.«s653.108», "l", some 39⟩], quote := "may establish MOUs with other" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "o", some 42⟩, rules := [{ kind := .duty, who := "SMA", what := "conduct frequent field visits, discuss services, and keep records", quote := "must conduct frequent field visits to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "p", some 43⟩, rules := [{ kind := .duty, who := "SMA", what := "participate in regional farm labor public meetings and task forces", quote := "must participate in the appropriate regional" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "q", some 44⟩, rules := [{ kind := .duty, who := "SMA", what := "ensure significant center outreach reviewed yearly, including field visits", quote := "ensure that outreach efforts in all" },
+        { kind := .duty, who := "SMA", what := "review outreach findings with ES Office Managers", quote := "must review findings from these reviews" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "r", some 45⟩, rules := [{ kind := .duty, who := "SMA", what := "review MSFW-related data reported by ES offices at least quarterly", refs := [⟨UsLaw.Cfr.T20.«s653.108», "r/1", some 46⟩, ⟨UsLaw.Cfr.T20.«s653.108», "r/2", some 47⟩], quote := "must review on at least a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "r/1", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "r/2", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "s", some 48⟩, rules := [{ kind := .right, who := "SMA", what := "have full access to statistical information and interview ES staff", quote := "must have full access to all" },
+        { kind := .duty, who := "SMA", what := "consult and provide technical assistance to ensure accurate reporting", when := "after each review", quote := "must consult, as necessary, with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "t", some 49⟩, rules := [{ kind := .duty, who := "SMA", what := "review and comment on proposed State ES directives regarding MSFWs", refs := [⟨UsLaw.Cfr.T20.«s653.108», "t/1", some 50⟩, ⟨UsLaw.Cfr.T20.«s653.108», "t/2", some 51⟩], quote := "must review and comment on proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "t/1", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "t/2", some 51⟩, rules := [{ kind := .duty, who := "SMA", what := "explain and make directives available at cost and receive suggestions", quote := "must explain and make available at" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u", some 52⟩, rules := [{ kind := .duty, who := "SMA", what := "prepare Annual Summary on ES services to MSFWs", refs := [⟨UsLaw.Cfr.T20.«s653.108», "u/1", some 53⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/2", some 54⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/3", some 55⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/4", some 58⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/5", some 62⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/6", some 63⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/7", some 64⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/8", some 65⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/9", some 66⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/10", some 67⟩, ⟨UsLaw.Cfr.T20.«s653.108», "u/11", some 68⟩], quote := "must prepare for the State Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/1", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/2", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/3", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/3/i", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/3/ii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/4", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/4/i", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/4/ii", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/4/iii", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/5", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/6", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/7", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/8", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/9", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/10", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.108», "u/11", some 68⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68] }
 
-noncomputable def c_s655_605 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.605»,
+noncomputable def c_s653_109 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.109»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "determine through investigation if basis exists for findings", refs := [⟨UsLaw.Cfr.T20.«s655.605», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.605», "a/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.605», "a/3", some 9⟩], quote := "The Administrator, through an investigation," }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/2/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/2/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/2/ii/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/2/ii/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "a/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "b", some 10⟩, rules := [{ kind := .permission, who := "aggrieved person or organization", what := "file complaint of violation of subpart F or G", quote := "Any aggrieved person or organization" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "b/1", some 11⟩, rules := [{ kind := .procedure, who := "complainant", what := "submit written complaint or have oral complaint reduced to writing", quote := "No particular form of complaint" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "b/2", some 12⟩, rules := [{ kind := .procedure, who := "complaint", what := "set forth sufficient facts to determine cause or preponderance", refs := [⟨UsLaw.Cfr.T20.«s655.605», "b/2/i", some 13⟩, ⟨UsLaw.Cfr.T20.«s655.605», "b/2/ii", some 14⟩], quote := "The complaint shall set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "b/2/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "b/2/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "b/3", some 15⟩, rules := [{ kind := .procedure, who := "complainant", what := "submit complaint to any local Wage and Hour Division office", quote := "The complaint may be submitted" },
-        { kind := .duty, who := "receiving office or person", what := "refer complaint to office administering area of alleged violation", quote := "The office or person receiving" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "c", some 16⟩, rules := [{ kind := .duty, who := "Administrator", what := "determine whether complaint warrants investigation", quote := "The Administrator shall determine whether" },
-        { kind := .duty, who := "Administrator", what := "notify complainant if complaint fails to present reasonable cause", cond := ["complaint fails reasonable cause"], quote := "the Administrator shall so notify" },
-        { kind := .right, who := "complainant", what := "submit new complaint with additional information", cond := ["complaint fails reasonable cause"], quote := "who may submit a new" },
-        { kind := .prohibition, who := "person", what := "not obtain hearing for determination not to investigate", refs := [⟨UsLaw.Cfr.T20.«s655.625», "", none⟩], quote := "There shall be no hearing" },
-        { kind := .duty, who := "Administrator", what := "conduct investigation and issue determination within 180 days", when := "within 180 days of receipt", quote := "the investigation shall be conducted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "d", some 17⟩, rules := [{ kind := .permission, who := "Administrator", what := "consider and include previous investigation materials in file", quote := "the Administrator may consider and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "e", some 18⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider employer burden to provide facts in attestation investigation", quote := "the Administrator shall take into" },
-        { kind := .prohibition, who := "Administrator", what := "not impose burden of proof on employer regarding exception", quote := "the Administrator shall not impose" },
-        { kind := .duty, who := "Administrator", what := "consider all evidence from interested parties regarding exception eligibility", quote := "but shall consider all evidence" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "f", some 19⟩, rules := [{ kind := .duty, who := "Administrator", what := "accept published previous determination as conclusive proof of non-prevailing practice", refs := [⟨UsLaw.Cfr.T20.«s655.670», "", none⟩], quote := "the Administrator shall accept as" },
-        { kind := .duty, who := "Administrator", what := "give appropriate weight to published determination of prevailing practice", refs := [⟨UsLaw.Cfr.T20.«s655.670», "", none⟩], quote := "The Administrator shall give appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.605», "g", some 20⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue written determination whether basis exists for findings", when := "within period in (c)", refs := [⟨UsLaw.Cfr.T20.«s655.605», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.605», "c", some 16⟩, ⟨UsLaw.Cfr.T20.«s655.625», "d", some 3⟩], quote := "the Administrator shall, within the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "a", some 0⟩, rules := [{ kind := .duty, who := "SWAs", what := "collect career service indicator data under WIOA sec. 134(c)(2)(A)(xii)", refs := [⟨UsLaw.Usc.T29.«s3174», "c/2/A/xii", some 94⟩], quote := "Collect career service indicator data for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b", some 1⟩, rules := [{ kind := .duty, who := "SWAs", what := "collect specified MSFW service, outcome, demographic, and clearance data", refs := [⟨UsLaw.Cfr.T20.«s653.109», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/3", some 4⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/4", some 5⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/5", some 6⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/6", some 7⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/7", some 8⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/8", some 9⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/9", some 10⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/10", some 11⟩, ⟨UsLaw.Cfr.T20.«s653.109», "b/11", some 12⟩], quote := "Collect data, in accordance with applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "c", some 13⟩, rules := [{ kind := .duty, who := "SWAs", what := "provide training to ES staff on accurate data reporting", quote := "Provide necessary training to ES staff" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "d", some 14⟩, rules := [{ kind := .duty, who := "SWAs", what := "collect and submit MSFW data required by State Plan", quote := "Collect and submit data on MSFWs" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "e", some 15⟩, rules := [{ kind := .duty, who := "SWAs", what := "periodically verify data, ensure validity, and submit for verification", quote := "Periodically verify data required to be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "f", some 16⟩, rules := [{ kind := .duty, who := "SWAs", what := "submit additional reports to the Department as directed", quote := "Submit additional reports to the Department" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "g", some 17⟩, rules := [{ kind := .duty, who := "SWAs", what := "meet equity indicators covering specified ES controllable services", quote := "Meet equity indicators that address ES" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "h", some 18⟩, rules := [{ kind := .duty, who := "SWAs", what := "meet minimum levels of service in significant MSFW States", scope := "significant MSFW States", refs := [⟨UsLaw.Cfr.T20.«s653.109», "h/1", some 19⟩, ⟨UsLaw.Cfr.T20.«s653.109», "h/2", some 20⟩], quote := "Meet minimum levels of service in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "h/1", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.109», "h/2", some 20⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s655_61 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.61»,
+noncomputable def c_s653_110 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "request administrative review before BALCA of CO determination", cond := ["review is authorized in subpart"], refs := [⟨UsLaw.Cfr.T20.«s655.61», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.61», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.61», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.61», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.61», "a/5", some 5⟩], quote := "employers may request an administrative review" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "send request to BALCA and CO within 10 business days", when := "within 10 business days from determination", quote := "Must be sent to the BALCA" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "clearly identify particular determination for which review is sought", quote := "Must clearly identify the particular determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "set forth particular grounds for review request", quote := "Must set forth the particular grounds" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "a/4", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "include copy of CO's determination in review request", quote := "Must include a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "employer", what := "include review materials other than legal argument and prior evidence", quote := "May contain only legal argument and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "b", some 6⟩, rules := [{ kind := .duty, who := "CO", what := "assemble and submit Appeal File within 7 business days", when := "within 7 business days of request", quote := "CO will, within 7 business days" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "c", some 7⟩, rules := [{ kind := .permission, who := "counsel for the CO", what := "submit brief within 7 business days of Appeal File receipt", when := "within 7 business days of receipt", quote := "counsel for the CO may submit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "d", some 8⟩, rules := [{ kind := .power, who := "Chief ALJ", what := "designate single member or three member BALCA panel", quote := "Chief ALJ may designate a single" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "e", some 9⟩, rules := [{ kind := .duty, who := "BALCA", what := "review determination only on Appeal File, request, and briefs", refs := [⟨UsLaw.Cfr.T20.«s655.61», "e/1", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.61», "e/2", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.61», "e/3", some 12⟩], quote := "BALCA must review the CO's determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "e/1", some 10⟩, rules := [{ kind := .power, who := "BALCA", what := "affirm CO's determination", quote := "Affirm the CO's determination; or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "e/2", some 11⟩, rules := [{ kind := .power, who := "BALCA", what := "reverse or modify CO's determination", quote := "Reverse or modify the CO's determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "e/3", some 12⟩, rules := [{ kind := .power, who := "BALCA", what := "remand to CO for further action", quote := "Remand to the CO for further" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.61», "f", some 13⟩, rules := [{ kind := .duty, who := "BALCA", what := "notify parties of decision within specified time", when := "within 7 days of brief or 10 days of file", quote := "BALCA should notify the employer, the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T20.«s653.110», "a", some 0⟩, rules := [{ kind := .duty, who := "SWAs", what := "disclose collected data to public within 10 business days upon request", amt := "10 business days", refs := [⟨UsLaw.Cfr.T20.«s653.109», "", none⟩], quote := "must disclose to the public, on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.110», "b", some 1⟩, rules := [{ kind := .duty, who := "ETA", what := "forward data request held by SWA to SWA for response", quote := "ETA must forward the request to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.110», "c", some 2⟩, rules := [{ kind := .duty, who := "SWAs", what := "respond in writing giving delay reason and expected date", cond := ["data cannot be supplied within 10 days"], amt := "10 business days", quote := "SWA must respond to the requestor" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.110», "d", some 3⟩, rules := [{ kind := .permission, who := "SWAs", what := "withhold opinion memoranda and invasion of privacy documents with written reasons", quote := "may be withheld from public disclosure" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s655_610 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.610»,
+noncomputable def c_s653_111 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.111»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "a", some 0⟩, rules := [{ kind := .effect, who := "prevailing practice", what := "presumed to use alien crewmembers for automated vessels", quote := "The Act establishes a rebuttable" },
-        { kind := .exemption, who := "employer claiming exception", what := "does not bear burden of establishing eligibility", quote := "An employer claiming the automated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "determine whether preponderance shows non-eligibility upon complaint", refs := [⟨UsLaw.Cfr.T20.«s655.610», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.610», "b/2", some 3⟩], quote := "the Administrator shall determine whether" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "c", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "determine whether condition existed in preceding 12-month period", when := "12-month period preceding complaint", refs := [⟨UsLaw.Cfr.T20.«s655.610», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.610», "c/1", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.610», "c/2", some 8⟩], quote := "the Administrator shall determine whether," }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "c/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "c/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "d", some 9⟩, rules := [{ kind := .duty, who := "complaining interested party", what := "provide evidence to Administrator", refs := [⟨UsLaw.Cfr.T20.«s655.610», "d/1", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.610», "d/2", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.610», "d/3", some 12⟩], quote := "An interested party, complaining that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "d/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.610», "d/3", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s655_615 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.615»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a", some 0⟩, rules := [{ kind := .right, who := "complainant", what := "request cease and desist order against employer", cond := ["reasonable cause to investigate attestation"], quote := "the complainant may request that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "complainant", what := "file duplicate cease and desist request with same office", quote := "The request for a cease" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "complainant", what := "satisfy prescribed contents and format for cease and desist request", refs := [⟨UsLaw.Cfr.T20.«s655.615», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/2/iii", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/2/iv", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/2/v", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/2/vi", some 8⟩], quote := "any such request shall:" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/2/iv", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/2/v", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/2/vi", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/3", some 9⟩, rules := [{ kind := .duty, who := "Administrator", what := "promptly notify employer of cease and desist request", refs := [⟨UsLaw.Cfr.T20.«s655.615», "a/3/i", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/3/ii", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/3/iii", some 12⟩], quote := "the Administrator shall promptly notify" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/3/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/3/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/3/iii", some 12⟩, rules := [{ kind := .duty, who := "Administrator", what := "make other investigation evidence available to complaining party", quote := "Any such evidence from other" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4", some 13⟩, rules := [{ kind := .procedure, who := "employer", what := "satisfy requirements for response to cease and desist request", when := "within 14 days of notice", refs := [⟨UsLaw.Cfr.T20.«s655.615», "a/4/i", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/4/ii", some 15⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/4/iii", some 16⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/4/iv", some 17⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/4/v", some 18⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/4/vi", some 19⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/4/vii", some 20⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/4/viii", some 21⟩, ⟨UsLaw.Cfr.T20.«s655.615», "a/4/ix", some 22⟩], quote := "any such response shall:" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/i", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/ii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/iii", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/iv", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/v", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/vi", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/vii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/viii", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/4/ix", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/5", some 23⟩, rules := [{ kind := .duty, who := "Administrator", what := "provide opportunity for informal meeting if employer requests", when := "within 14 calendar days", refs := [⟨UsLaw.Cfr.T20.«s655.615», "a/4/vii", some 20⟩], quote := "the Administrator shall provide the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/6", some 24⟩, rules := [{ kind := .duty, who := "Administrator", what := "promptly issue written determination denying request or issuing order", quote := "the Administrator shall promptly issue" },
-        { kind := .duty, who := "Administrator", what := "order employer to cease activities", cond := ["preponderance supports complaining party"], refs := [⟨UsLaw.Cfr.T20.«s655.625», "", none⟩], quote := "the Administrator shall order that" },
-        { kind := .duty, who := "ETA", what := "suspend attestation and refuse subsequent attestation while order in effect", cond := ["cease and desist order in effect"], quote := "ETA shall suspend the subject" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "a/7", some 25⟩, rules := [{ kind := .duty, who := "Administrator", what := "serve cease and desist order on employer", quote := "The Administrator's cease and desist" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b", some 26⟩, rules := [{ kind := .right, who := "complaining party", what := "request cease and desist order against non-attesting employer", cond := ["reasonable cause regarding exception"], quote := "a complaining party may request" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/1", some 27⟩, rules := [{ kind := .procedure, who := "complaining party", what := "file duplicate request with same office", quote := "The request for a cease" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/2", some 28⟩, rules := [{ kind := .procedure, who := "complaining party", what := "satisfy prescribed contents for exception cease and desist request", refs := [⟨UsLaw.Cfr.T20.«s655.615», "b/2/i", some 29⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/2/ii", some 30⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/2/iii", some 31⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/2/iv", some 32⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/2/v", some 33⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/2/vi", some 34⟩], quote := "any such request shall:" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/2/i", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/2/ii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/2/iii", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/2/iv", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/2/v", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/2/vi", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/3", some 35⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify employer of cease and desist request", refs := [⟨UsLaw.Cfr.T20.«s655.615», "b/3/i", some 36⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/3/ii", some 37⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/3/iii", some 38⟩], quote := "the Administrator shall notify the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/3/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/3/ii", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/3/iii", some 38⟩, rules := [{ kind := .duty, who := "Administrator", what := "make other investigation evidence available to complaining party", quote := "Any such evidence from other" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4", some 39⟩, rules := [{ kind := .procedure, who := "employer", what := "satisfy requirements for response regarding automated vessel exception", when := "within 14 days of notice", refs := [⟨UsLaw.Cfr.T20.«s655.615», "b/4/i", some 40⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/4/ii", some 41⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/4/iii", some 42⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/4/iv", some 43⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/4/v", some 44⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/4/vi", some 45⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/4/vii", some 46⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/4/viii", some 47⟩, ⟨UsLaw.Cfr.T20.«s655.615», "b/4/ix", some 48⟩], quote := "any such response shall:" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/i", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/ii", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/iii", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/iv", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/v", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/vi", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/vii", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/viii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/4/ix", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/5", some 49⟩, rules := [{ kind := .duty, who := "Administrator", what := "provide opportunity for informal meeting if employer requests", when := "within 14 calendar days", refs := [⟨UsLaw.Cfr.T20.«s655.615», "b/4/vii", some 46⟩], quote := "the Administrator shall provide the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/6", some 50⟩, rules := [{ kind := .duty, who := "Administrator", what := "promptly issue written determination denying request or issuing order", quote := "the Administrator shall promptly issue" },
-        { kind := .duty, who := "Administrator", what := "order employer cease using alien crewmembers for longshore activities", cond := ["preponderance supports complaining party"], refs := [⟨UsLaw.Cfr.T20.«s655.520», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.625», "", none⟩], quote := "the Administrator shall order that" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.615», "b/7", some 51⟩, rules := [{ kind := .duty, who := "Administrator", what := "serve cease and desist order on employer or representative", quote := "The Administrator's cease and desist" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
-
-noncomputable def c_s655_62 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.62», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "withdraw Application after acceptance and before adjudication", quote := "Employers may withdraw an Application for" },
-        { kind := .duty, who := "employer", what := "request withdrawal in writing", quote := "employer must request such withdrawal in" }] }],
-    worded := [none] }
-
-noncomputable def c_s655_620 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.620»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator", what := "assess civil penalty and impose appropriate remedies", amt := "max $11,823 per alien crewmember", quote := "Administrator may assess a civil money" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider employer previous history of violations", refs := [⟨UsLaw.Cfr.T20.«s655.620», "b", some 1⟩], quote := "Previous history of violation, or violations" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider number of workers affected", refs := [⟨UsLaw.Cfr.T20.«s655.620», "b", some 1⟩], quote := "The number of workers affected" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider gravity of violation or violations", refs := [⟨UsLaw.Cfr.T20.«s655.620», "b", some 1⟩], quote := "The gravity of the violation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "b/4", some 5⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider good faith compliance efforts", refs := [⟨UsLaw.Cfr.T20.«s655.620», "b", some 1⟩, ⟨UsLaw.Usc.T8.«s1288», "c", some 8⟩], quote := "Efforts made by the violator" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "b/5", some 6⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider violator explanation of violation or violations", refs := [⟨UsLaw.Cfr.T20.«s655.620», "b", some 1⟩], quote := "The violator's explanation of the violation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "b/6", some 7⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider violator commitment to future compliance", refs := [⟨UsLaw.Cfr.T20.«s655.620», "b", some 1⟩], quote := "The violator's commitment to future compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "b/7", some 8⟩, rules := [{ kind := .procedure, who := "Administrator", what := "consider violator financial gain or potential losses", refs := [⟨UsLaw.Cfr.T20.«s655.620», "b", some 1⟩], quote := "The extent to which the violator achieved" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.620», "c", some 9⟩, rules := [{ kind := .effect, who := "civil money penalty and remedies", what := "become immediately due for payment or performance", when := "upon assessment or final decision", quote := "are immediately due for payment" },
-        { kind := .duty, who := "employer", what := "remit civil penalty by certified check or money order", quote := "The employer shall remit the amount" },
-        { kind := .procedure, who := "employer", what := "deliver or mail remittance to area office", quote := "remittance shall be delivered or mailed" },
-        { kind := .procedure, who := "employer", what := "follow Administrator procedures to perform other remedy", quote := "shall follow procedures established by the Administrator" },
-        { kind := .duty, who := "ETA", what := "reject future attestation submitted by employer", cond := ["employer fails to pay or perform"], quote := "shall result in the rejection by ETA" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s655_625 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.625»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "serve determination by personal service or certified mail", refs := [⟨UsLaw.Cfr.T20.«s655.605», "", none⟩], quote := "shall be served on the complainant" },
-        { kind := .power, who := "Administrator", what := "serve determination by regular mail", cond := ["certified mail is not accepted"], quote := "may exercise discretion to serve the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish Federal Register notice of prevailing practice determination", when := "simultaneously with issuance of determination", refs := [⟨UsLaw.Cfr.T20.«s655.630», "", none⟩], quote := "publish in the Federal Register a notice" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "c", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "file copy of complaint and determination with Chief ALJ", quote := "shall file with the Chief Administrative" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "d/1", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth determination, reasons, and remedies in written notice", refs := [⟨UsLaw.Cfr.T20.«s655.605», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.625», "d", some 3⟩], quote := "Set forth the determination of the Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "d/2", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform interested parties they may request a hearing", refs := [⟨UsLaw.Cfr.T20.«s655.625», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.630», "", none⟩], quote := "Inform the interested parties that they may" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "d/3", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform parties determination becomes final after 15 calendar days", refs := [⟨UsLaw.Cfr.T20.«s655.625», "d", some 3⟩], quote := "Inform the interested parties that in the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "d/4", some 7⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth hearing request procedure and relevant addresses", refs := [⟨UsLaw.Cfr.T20.«s655.625», "d", some 3⟩], quote := "Set forth the procedure for requesting" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.625», "d/5", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform parties of required DHS and ETA notifications", refs := [⟨UsLaw.Cfr.T20.«s655.625», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.665», "", none⟩], quote := "Inform the parties that, pursuant to § 655.665" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s655_63 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.63», "", none⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "maintain publicly accessible electronic file of temporary labor certification applications", quote := "Department of Labor will maintain an" }] }],
-    worded := [none] }
-
-noncomputable def c_s655_630 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.630»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "a", some 0⟩, rules := [{ kind := .duty, who := "interested party", what := "make written hearing request to Chief ALJ", refs := [⟨UsLaw.Cfr.T20.«s655.605», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.625», "", none⟩], quote := "shall make such request in writing to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "b/1", some 2⟩, rules := [{ kind := .right, who := "complainant or interested party", what := "request hearing upon finding of no violation or eligibility", quote := "may request a hearing where the Administrator" },
-        { kind := .power, who := "Administrator", what := "intervene as party or appear as amicus curiae", quote := "may intervene as a party or appear" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "b/2", some 3⟩, rules := [{ kind := .right, who := "employer or interested party", what := "request hearing upon finding of violation or ineligibility", quote := "may request a hearing where the Administrator determines" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "c/1", some 5⟩, rules := [{ kind := .duty, who := "requesting party", what := "date hearing request", refs := [⟨UsLaw.Cfr.T20.«s655.630», "c", some 4⟩], quote := "Be dated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "c/2", some 6⟩, rules := [{ kind := .duty, who := "requesting party", what := "typewrite or write hearing request legibly", refs := [⟨UsLaw.Cfr.T20.«s655.630», "c", some 4⟩], quote := "Be typewritten or legibly written" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "c/3", some 7⟩, rules := [{ kind := .duty, who := "requesting party", what := "specify issues giving rise to request", refs := [⟨UsLaw.Cfr.T20.«s655.630», "c", some 4⟩], quote := "Specify the issue or issues stated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "c/4", some 8⟩, rules := [{ kind := .duty, who := "requesting party", what := "state specific reasons determination is believed in error", refs := [⟨UsLaw.Cfr.T20.«s655.630», "c", some 4⟩], quote := "State the specific reason or reasons why" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "c/5", some 9⟩, rules := [{ kind := .duty, who := "requesting party", what := "sign hearing request or have authorized representative sign", refs := [⟨UsLaw.Cfr.T20.«s655.630», "c", some 4⟩], quote := "Be signed by the party making the request" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "c/6", some 10⟩, rules := [{ kind := .duty, who := "requesting party", what := "include address for further communications", refs := [⟨UsLaw.Cfr.T20.«s655.630», "c", some 4⟩], quote := "Include the address at which such party" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "d", some 11⟩, rules := [{ kind := .procedure, who := "requesting party", what := "ensure Chief ALJ receives hearing request", when := "within 15 calendar days of determination", quote := "must be received by the Chief Administrative" },
-        { kind := .permission, who := "interested party", what := "participate in proceedings with consent of ALJ", cond := ["party failed to meet 15-day deadline"], refs := [⟨UsLaw.Cfr.T29.«s18.10», "b", some 1⟩, ⟨UsLaw.Cfr.T29.«s18.12», "", none⟩], quote := "may thereafter participate in the proceedings only" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "e", some 12⟩, rules := [{ kind := .permission, who := "requesting party", what := "file request in person, by fax, mail, or courier", quote := "The request may be filed in person" },
-        { kind := .duty, who := "requesting party", what := "file signed original request within ten days", cond := ["request filed by facsimile transmission"], quote := "signed by the requestor or authorized representative," }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.630», "f", some 13⟩, rules := [{ kind := .duty, who := "requestor", what := "send copies of request to official, Solicitor, and parties", quote := "Copies of the request for a hearing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s655_635 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.635»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.635», "a", some 0⟩, rules := [{ kind := .effect, who := "29 CFR part 18 rules", what := "apply to administrative proceedings under this subpart", exc := ["specifically provided otherwise or in conflict"], quote := "established by the Secretary at 29 CFR" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.635», "b", some 1⟩, rules := [{ kind := .power, who := "administrative law judge", what := "receive any oral or documentary evidence", refs := [⟨UsLaw.Usc.T5.«s556», "", none⟩], quote := "any oral or documentary evidence may be" },
-        { kind := .exemption, who := "administrative proceedings", what := "exempt from Federal Rules of Evidence and part 18 subpart B", quote := "subpart B of the Rules of Practice" },
-        { kind := .power, who := "administrative law judge", what := "exclude immaterial, irrelevant, or unduly repetitive evidence", quote := "may exclude evidence which is immaterial, irrelevant" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s655_640 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.640»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.640», "a", some 0⟩, rules := [{ kind := .permission, who := "party", what := "serve any pleading or document by regular mail", quote := "a party may serve any pleading or" },
-        { kind := .effect, who := "service on a party", what := "complete upon mailing to last known address or representative", quote := "Service on a party is complete upon" },
-        { kind := .prohibition, who := "party", what := "receive additional time for filing or response for mail service", quote := "No additional time for filing or response" },
-        { kind := .power, who := "administrative law judge", what := "direct service by method other than regular mail", quote := "may direct the parties to serve pleadings" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.640», "b", some 1⟩, rules := [{ kind := .duty, who := "party", what := "serve two copies of pleadings on Administrator's attorneys", refs := [⟨UsLaw.Cfr.T20.«s655.640», "b", some 1⟩], quote := "Two (2) copies of all pleadings" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.640», "c", some 2⟩, rules := [{ kind := .procedure, who := "party", what := "compute time starting day after action including next business day", quote := "Time will be computed beginning with the" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s653.111», "a", some 0⟩, rules := [{ kind := .duty, who := "SWA", what := "staff significant MSFW one-stop centers per § 653.107(a)(3) criteria", refs := [⟨UsLaw.Cfr.T20.«s653.107», "a/3", some 5⟩], quote := "must staff significant MSFW one-stop" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.111», "b", some 1⟩, rules := [{ kind := .duty, who := "SMA, RMA, or NMA", what := "monitor SWA compliance with staffing obligations under paragraph (a)", refs := [⟨UsLaw.Cfr.T20.«s653.111», "a", some 0⟩], quote := "must monitor the extent to which" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.111», "c", some 2⟩, rules := [{ kind := .effect, who := "SWAs", what := "remain subject to Federal laws prohibiting discrimination and protecting EEO", quote := "remain subject to all applicable Federal" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s655_645 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.645»,
+noncomputable def c_s653_500 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.500»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.645», "a", some 0⟩, rules := [{ kind := .duty, who := "Chief Administrative Law Judge", what := "promptly appoint administrative law judge to hear case", when := "upon receipt of timely hearing request", refs := [⟨UsLaw.Cfr.T20.«s655.630», "", none⟩], quote := "Chief Administrative Law Judge shall promptly appoint" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.645», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "notify interested parties of hearing date, time, and place", when := "within 7 calendar days after assignment", quote := "administrative law judge shall notify all interested" },
-        { kind := .right, who := "parties", what := "receive at least 14 calendar days' notice of hearing", quote := "All parties shall be given at least" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.645», "c", some 2⟩, rules := [{ kind := .procedure, who := "administrative law judge", what := "hold hearing within 60 calendar days of determination", quote := "date of the hearing shall be not" },
-        { kind := .prohibition, who := "administrative law judge", what := "grant postponement or extension beyond 60 days", exc := ["compelling reasons", "all parties consent"], quote := "no requests for postponement shall be granted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.645», "d", some 3⟩, rules := [{ kind := .power, who := "administrative law judge", what := "prescribe schedule for prehearing briefs or statements", refs := [⟨UsLaw.Cfr.T20.«s655.640», "", none⟩], quote := "administrative law judge may prescribe a schedule" },
-        { kind := .prohibition, who := "party", what := "file posthearing brief", exc := ["requested by administrative law judge"], refs := [⟨UsLaw.Cfr.T20.«s655.640», "", none⟩], quote := "Posthearing briefs will not be permitted except" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.645», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.645», "e/1", some 5⟩, rules := [{ kind := .duty, who := "attesting employer", what := "bear burden of producing facts and evidence on attestation", refs := [⟨UsLaw.Cfr.T20.«s655.645», "e", some 4⟩], quote := "attesting employer shall have the burden" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.645», "e/2", some 6⟩, rules := [{ kind := .duty, who := "asserting party", what := "bear burden of proof on automated vessel exception inapplicability", refs := [⟨UsLaw.Cfr.T20.«s655.645», "e", some 4⟩], quote := "burden of proof as to the applicability" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.645», "f", some 7⟩, rules := [{ kind := .effect, who := "ALJ proceeding", what := "does not constitute appeal of cease and desist ruling", refs := [⟨UsLaw.Cfr.T20.«s655.615», "", none⟩], quote := "proceeding shall not be an appeal or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s655_65 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.65», "a", some 0⟩, rules := [{ kind := .duty, who := "employer filing FY 2024 USCIS petition under temporary increase", what := "maintain specified records for 3 years from certification", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩, ⟨UsLaw.Cfr.T29.«s503.17», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.65», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.65», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.65», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.65», "a/4", some 4⟩], quote := "must maintain for a period of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.65», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "maintain copy of attestation filed under 8 CFR 214.2", refs := [⟨UsLaw.Cfr.T8.«s214.2», "", none⟩], quote := "copy of the attestation filed pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.65», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "maintain evidence of irreparable harm and detailed written statement", quote := "Evidence establishing, at the time of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.65», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "maintain documentary evidence of workers' prior H-2B status or nationality", exc := ["H-2B worker is qualifying national under 20,000 cap"], quote := "Documentary evidence establishing that each of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.65», "a/4", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "maintain proof of recruitment efforts and recruitment report", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T20.«s655.48», "a/1", some 1⟩], quote := "proof of recruitment efforts set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.65», "b", some 5⟩, rules := [{ kind := .permission, who := "DOL and/or DHS", what := "inspect paragraph (a)(1) through (4) documents upon request", refs := [⟨UsLaw.Cfr.T20.«s655.65», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.65», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.65», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.65», "a/4", some 4⟩], quote := "DOL and/or DHS may inspect" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.65», "c", some 6⟩, rules := [{ kind := .effect, who := "§ 655.65", what := "expires on October 1, 2027", when := "October 1, 2027", quote := "This section expires on October 1" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s655_650 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.650»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.650», "a", some 0⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "issue decision", when := "within 90 days after transcript receipt", refs := [⟨UsLaw.Cfr.T20.«s655.655», "", none⟩], quote := "administrative law judge shall issue a decision" },
-        { kind := .right, who := "party", what := "petition for Secretary's review", refs := [⟨UsLaw.Cfr.T20.«s655.655», "", none⟩], quote := "petition for Secretary's review thereof shall be" },
-        { kind := .effect, who := "ALJ decision", what := "becomes inoperative upon filing petition for review", exc := ["Secretary affirms or 30 days pass"], quote := "decision of the administrative law judge shall" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.650», "b", some 1⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "include findings, conclusions, reasons, and order in decision", quote := "decision of the administrative law judge shall" },
-        { kind := .power, who := "administrative law judge", what := "affirm, deny, reverse, or modify Administrator's determination", quote := "order which may affirm, deny, reverse" },
-        { kind := .prohibition, who := "administrative law judge", what := "determine legality of regulation or constitutionality of statute", quote := "administrative law judge shall not render determinations" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.650», "c", some 2⟩, rules := [{ kind := .duty, who := "administrative law judge", what := "serve decision on all parties", quote := "decision shall be served on all parties" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s655_655 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.655»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "a", some 0⟩, rules := [{ kind := .right, who := "Administrator or interested party", what := "petition Secretary to review ALJ decision and order", when := "within 30 days of decision", quote := "shall petition the Secretary to review the" },
-        { kind := .duty, who := "petitioning party", what := "serve copies of petition on parties and ALJ", quote := "Copies of the petition shall be served" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "b/1", some 2⟩, rules := [{ kind := .duty, who := "petitioning party", what := "date petition", refs := [⟨UsLaw.Cfr.T20.«s655.655», "b", some 1⟩], quote := "Be dated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "b/2", some 3⟩, rules := [{ kind := .duty, who := "petitioning party", what := "typewrite or write petition legibly", refs := [⟨UsLaw.Cfr.T20.«s655.655», "b", some 1⟩], quote := "Be typewritten or legibly written" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "b/3", some 4⟩, rules := [{ kind := .duty, who := "petitioning party", what := "specify issues giving rise to petition", refs := [⟨UsLaw.Cfr.T20.«s655.655», "b", some 1⟩], quote := "Specify the issue or issues stated in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "b/4", some 5⟩, rules := [{ kind := .duty, who := "petitioning party", what := "state specific reasons decision and order are in error", refs := [⟨UsLaw.Cfr.T20.«s655.655», "b", some 1⟩], quote := "State the specific reason or reasons why" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "b/5", some 6⟩, rules := [{ kind := .duty, who := "petitioning party", what := "sign petition or have authorized representative sign", refs := [⟨UsLaw.Cfr.T20.«s655.655», "b", some 1⟩], quote := "Be signed by the party filing the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "b/6", some 7⟩, rules := [{ kind := .duty, who := "petitioning party", what := "include address for further communications", refs := [⟨UsLaw.Cfr.T20.«s655.655», "b", some 1⟩], quote := "Include the address at which such party" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "b/7", some 8⟩, rules := [{ kind := .duty, who := "petitioning party", what := "attach copies of ALJ decision and relevant documents", refs := [⟨UsLaw.Cfr.T20.«s655.655», "b", some 1⟩], quote := "Attach copies of the administrative law judge's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "c", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "serve notice of determination to review within 30 days", when := "within 30 days after petition receipt", quote := "notice of the Secretary's determination shall" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "d", some 10⟩, rules := [{ kind := .duty, who := "Office of Administrative Law Judges", what := "forward complete hearing record to Secretary", when := "within 15 calendar days of notice", quote := "shall within fifteen calendar days forward the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "e/1", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "specify issues to be reviewed in notice", refs := [⟨UsLaw.Cfr.T20.«s655.655», "e", some 11⟩], quote := "The issue or issues to be reviewed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "e/2", some 13⟩, rules := [{ kind := .power, who := "Secretary", what := "specify form for party submissions in notice", refs := [⟨UsLaw.Cfr.T20.«s655.655», "e", some 11⟩], quote := "The form in which submissions shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "e/3", some 14⟩, rules := [{ kind := .power, who := "Secretary", what := "specify time for party submissions in notice", refs := [⟨UsLaw.Cfr.T20.«s655.655», "e", some 11⟩], quote := "The time within which such submissions shall" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "f", some 15⟩, rules := [{ kind := .duty, who := "party", what := "file original and two copies with Secretary", when := "on or before due date", quote := "All documents submitted to the Secretary shall" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "g", some 16⟩, rules := [{ kind := .duty, who := "party", what := "serve copies of filed documents on all parties", refs := [⟨UsLaw.Cfr.T20.«s655.640», "b", some 1⟩], quote := "Copies of all documents filed with the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "h", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "issue final decision within 180 days of notice", quote := "Secretary's final decision shall be issued within" },
-        { kind := .duty, who := "Secretary", what := "serve decision upon all parties and ALJ", quote := "Secretary's decision shall be served upon all" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.655», "h/i", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "transmit record to Chief ALJ for custody", when := "upon issuance of decision", refs := [⟨UsLaw.Cfr.T20.«s655.660», "", none⟩], quote := "Secretary shall transmit the entire record to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s655_660 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.660»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.660», "", none⟩, rules := [{ kind := .duty, who := "Chief Administrative Law Judge", what := "maintain and file official record of administrative hearings", quote := "official record of every completed administrative hearing" },
-        { kind := .duty, who := "Chief Administrative Law Judge", what := "certify and transmit official record to district court clerk", when := "upon receipt of complaint seeking review", quote := "Chief Administrative Law Judge shall certify the" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s653.500», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "set requirements for temporary intrastate and interstate clearance orders", quote := "includes the requirements for the acceptance" },
+        { kind := .exemption, who := "Clearance orders", what := "not subject to subpart if seeking farmworkers year-round", quote := "are not subject to the requirements" }] }],
     worded := [none] }
 
-noncomputable def c_s655_665 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.665»,
+noncomputable def c_s653_501 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.501»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "promptly notify DHS and ETA of cease-and-desist order", refs := [⟨UsLaw.Cfr.T20.«s655.615», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.630», "", none⟩], quote := "Administrator shall promptly notify the DHS and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "DHS", what := "bar attesting employer vessels from longshore alien crewmembers", refs := [⟨UsLaw.Cfr.T20.«s655.665», "a/1", some 1⟩], quote := "Shall not permit the vessels owned or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "DHS", what := "require attestation before automated vessel exception longshore activity", refs := [⟨UsLaw.Cfr.T20.«s655.665», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.520», "", none⟩], quote := "require that such employer not use alien" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "a/2", some 4⟩, rules := [{ kind := .duty, who := "ETA", what := "suspend employer attestation for specified activity and location", refs := [⟨UsLaw.Cfr.T20.«s655.665», "a", some 0⟩], quote := "ETA, upon receipt of the Administrator's notice" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "b", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify DHS and ETA of final determination or ineligibility", when := "upon earliest specified triggering event", refs := [⟨UsLaw.Cfr.T20.«s655.665», "b/1", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.665», "b/2", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.665», "b/3", some 8⟩, ⟨UsLaw.Cfr.T20.«s655.665», "b/4", some 9⟩], quote := "Administrator shall notify the DHS and ETA" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "b/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "b/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "b/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "b/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "c/1", some 11⟩, rules := [{ kind := .duty, who := "DHS", what := "prohibit attesting employer vessels from entering US ports", when := "upon notification under paragraph (b)", amt := "up to one year", refs := [⟨UsLaw.Cfr.T20.«s655.665», "b", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.665», "c", some 10⟩], quote := "Shall not permit the vessels owned or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "c/2", some 12⟩, rules := [{ kind := .duty, who := "DHS", what := "require attestation for employer ineligible for automated exception", refs := [⟨UsLaw.Cfr.T20.«s655.665», "b", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.665», "c", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.520», "", none⟩], quote := "require that such employer not use alien crewmembers(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "c/3", some 13⟩, rules := [{ kind := .duty, who := "DHS", what := "permit no employer to use alien crewmembers", cond := ["prevailing practice does not permit alien crewmembers"], refs := [⟨UsLaw.Cfr.T20.«s655.665», "b", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.665», "c", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.670», "", none⟩], quote := "thereafter permit no employer to use alien" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "d/1", some 15⟩, rules := [{ kind := .duty, who := "ETA", what := "suspend attestation and reject filings for up to 12 months", amt := "12 months or shorter", refs := [⟨UsLaw.Cfr.T20.«s655.665», "b", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.665», "d", some 14⟩], quote := "suspend the employer's attestation, either in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.665», "d/2", some 16⟩, rules := [{ kind := .duty, who := "ETA", what := "accept no attestations and invalidate current attestations", cond := ["prevailing practice does not permit alien crewmembers"], refs := [⟨UsLaw.Cfr.T20.«s655.665», "b", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.665», "d", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.670», "", none⟩], quote := "thereafter accept no attestation under the prevailing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "a", some 0⟩, rules := [{ kind := .prohibition, who := "ES staff", what := "not place farmwork order into clearance", exc := ["local workers unavailable", "or shortage anticipated"], quote := "No ES staff may place" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ES office and employer", what := "unsatisfied local worker condition satisfied", cond := ["unable to obtain sufficient workers"], refs := [⟨UsLaw.Cfr.T20.«s653.501», "a", some 0⟩], quote := "The ES office and employer have attempted" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "a/2", some 2⟩, rules := [{ kind := .effect, who := "ES office", what := "unsatisfied local worker condition satisfied", cond := ["ES office anticipates worker shortage"], refs := [⟨UsLaw.Cfr.T20.«s653.501», "a", some 0⟩], quote := "The ES office anticipates a shortage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "b/1", some 4⟩, rules := [{ kind := .duty, who := "ES office", what := "ensure agricultural clearance form is complete", when := "placing clearance orders seeking workers", refs := [⟨UsLaw.Cfr.T20.«s653.501», "a", some 0⟩], quote := "Each ES office must ensure the agricultural" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "b/2", some 5⟩, rules := [{ kind := .duty, who := "ES office", what := "post clearance orders per ETA guidance", quote := "All clearance orders must be posted" },
+        { kind := .duty, who := "ES office", what := "suppress employer information", cond := ["order incorporates offices beyond commuting area"], quote := "the ES office must suppress the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "b/3", some 6⟩, rules := [{ kind := .duty, who := "ES staff", what := "determine housing is available and standard or conditional", refs := [⟨UsLaw.Cfr.T20.«s653.502», "", none⟩], quote := "ES staff must determine, through a" },
+        { kind := .duty, who := "sheepherder or goatherder employer", what := "ensure mobile range housing meets Departmental guidelines", scope := "mobile range housing", quote := "mobile range housing for sheepherders and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "b/4", some 7⟩, rules := [{ kind := .duty, who := "ES staff", what := "consult OFLC, WHD debarment and OWI discontinuation lists", when := "prior to placing job order", quote := "ES staff must consult the Department's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "b/4/i", some 8⟩, rules := [{ kind := .duty, who := "SWA", what := "initiate discontinuation of services", cond := ["employer is currently debarred"], quote := "the SWA must initiate discontinuation of services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "b/4/ii", some 9⟩, rules := [{ kind := .prohibition, who := "SWA", what := "not approve clearance order for placement", cond := ["employer currently discontinued under § 658.503"], refs := [⟨UsLaw.Cfr.T20.«s658.503», "", none⟩], quote := "the SWA must not approve the" },
+        { kind := .permission, who := "employers", what := "submit written requests to OWI Administrator", quote := "Employers may submit written requests to the" },
+        { kind := .duty, who := "SWA", what := "approve clearance order", cond := ["OWI Administrator indicates employer not on list", "other requirements have been met"], quote := "then the SWA must approve the clearance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "b/4/iii", some 10⟩, rules := [{ kind := .definition, who := "employer", what := "has meaning given in § 658.500(b)", refs := [⟨UsLaw.Cfr.T20.«s658.500», "b", some 1⟩], quote := "“employer” has the meaning given in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/i", some 13⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders include required ES disclaimer language", quote := "Include the following language: “In view of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/ii", some 14⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders omit unlawful discriminatory specifications", refs := [⟨UsLaw.Cfr.T29.«s38.4», "", none⟩], quote := "Do not contain an unlawful discriminatory" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iii", some 15⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders are signed by employer", quote := "Are signed by the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/A", some 17⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders state the crop", quote := "The crop" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/B", some 18⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders state nature of work", quote := "The nature of the work" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/C", some 19⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders state period and hours", quote := "The anticipated period and hours of employment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/D", some 20⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders state dates, days, hours", quote := "The anticipated starting and ending date of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/E", some 21⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders state wage rates and estimates", quote := "The hourly wage rate, if applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/F", some 22⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders state wage deductions", quote := "Any deductions to be made from wages" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/G", some 23⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders specify non-monetary benefits", quote := "A specification of any non-monetary benefits" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/H", some 24⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders state guaranteed work and abatement", exc := ["provided in paragraph (c)(3)(i)"], refs := [⟨UsLaw.Cfr.T20.«s653.501», "c/3/i", some 30⟩], quote := "Any hours, days, or weeks for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/I", some 25⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure clearance orders state bonus or incentive payments", quote := "Any bonus or work incentive payments or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/2", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/2/i", some 27⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure offered wages and working conditions meet prevailing", refs := [⟨UsLaw.Cfr.T20.«s655.103», "b", some 1⟩], quote := "" },
+        { kind := .duty, who := "employer", what := "provide calculation method and materials to ES staff", cond := ["wages offered as piece or base plus bonus"], quote := "the employer must make the method of" },
+        { kind := .duty, who := "ES staff", what := "check employer calculation of estimated hourly rate", cond := ["wages offered as piece or base plus bonus"], quote := "who must check if the employer's calculation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/2/ii", some 28⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer agreed to provide worker transportation", quote := "The employer has agreed to provide or" },
+        { kind := .prohibition, who := "employer", what := "not delay transportation past return school date", scope := "worker with children 18 or younger", quote := "Under no circumstances may the payment or" },
+        { kind := .prohibition, who := "employer", what := "not condition transportation on post-order work", quote := "or be conditioned on the farmworker performing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3/i", some 30⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer assures work hours for 14 days", exc := ["employer amended date at least 10 days prior"], refs := [⟨UsLaw.Cfr.T20.«s653.501», "c/1/iv/D", some 20⟩, ⟨UsLaw.Cfr.T20.«s653.501», "c/3/iv", some 33⟩], quote := "The employer will provide to workers placed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3/ii", some 31⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer assures extension does not relieve wages", quote := "No extension of employment beyond the period" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3/iii", some 32⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer assures working conditions comply with law", quote := "The working conditions comply with applicable Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3/iv", some 33⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer assures notification and remedies for delays", refs := [⟨UsLaw.Cfr.T20.«s653.501», "c/5", some 39⟩, ⟨UsLaw.Cfr.T29.«s38.9», "", none⟩], quote := "The employer will notify the order-holding office" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3/v", some 34⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer assures valid FLC or FLCE credentials", cond := ["acting as FLC or FLCE"], quote := "The employer, if acting as a farm" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3/vi", some 35⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer assures sufficient compliant no-cost housing", scope := "workers unable to return home same day", quote := "The availability of no cost or public" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3/vii", some 36⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer assures outreach staff reasonable access", refs := [⟨UsLaw.Cfr.T20.«s653.107», "", none⟩], quote := "Outreach staff must have reasonable access to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/3/viii", some 37⟩, rules := [{ kind := .duty, who := "SWAs", what := "ensure employer signs material terms assurance statement", quote := "The job order contains all the material" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/4", some 38⟩, rules := [{ kind := .power, who := "SWA", what := "initiate discontinuation of services", cond := ["employer clearance order contains material misrepresentation"], quote := "the SWA may initiate the Discontinuation of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "c/5", some 39⟩, rules := [{ kind := .duty, who := "employer", what := "provide housing and delay pay up to 14 days", cond := ["date changes without 10 business days notice"], refs := [⟨UsLaw.Cfr.T20.«s653.501», "c/3/iv", some 33⟩], quote := "the employer must provide housing to all" },
+        { kind := .duty, who := "order-holding office", what := "process apparent violation", cond := ["employer fails to comply with delay requirements"], refs := [⟨UsLaw.Cfr.T20.«s658.419», "", none⟩], quote := "the order-holding office must process the" },
+        { kind := .power, who := "order-holding office", what := "refer payment violation to Wage and Hour Division", refs := [⟨UsLaw.Cfr.T20.«s653.501», "c/5", some 39⟩], quote := "may refer an apparent violation of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/1", some 41⟩, rules := [{ kind := .duty, who := "order-holding ES office", what := "transmit electronic copy of order to SWA", quote := "The order-holding ES office must transmit an" },
+        { kind := .duty, who := "SWA", what := "distribute electronic copies of order and attachments", quote := "The SWA must distribute additional electronic copies" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/1/i", some 42⟩, rules := [{ kind := .duty, who := "SWA", what := "send clearance order copy to recruitment SWAs", quote := "At least one copy of the clearance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/1/ii", some 43⟩, rules := [{ kind := .duty, who := "SWA", what := "send clearance order copy to applicant-holding ETA office", quote := "At least one copy of the clearance order must be sent to each applicant-holding" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/1/iii", some 44⟩, rules := [{ kind := .duty, who := "SWA", what := "send clearance order copy to order-holding ETA office", quote := "At least one copy of the clearance order must be sent to the order-holding" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/1/iv", some 45⟩, rules := [{ kind := .duty, who := "SWA", what := "send clearance order copy to coordinated enforcement committees", quote := "At least one copy of the clearance order must be sent to the Regional" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/2", some 46⟩, rules := [{ kind := .permission, who := "ES office", what := "place order for specific contractor or worker", cond := ["order meets ES nondiscrimination criteria"], quote := "The ES office may place an intrastate" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/3", some 47⟩, rules := [{ kind := .duty, who := "ETA regional office", what := "review and approve noncriteria order within 10 days", exc := ["order attached to foreign temporary worker application"], when := "within 10 business days of receipt", quote := "the ETA regional office must review and" },
+        { kind := .duty, who := "Regional Administrator", what := "approve areas of supply for noncriteria order", exc := ["order attached to foreign temporary worker application"], quote := "the Regional Administrator or their designee must" },
+        { kind := .duty, who := "Regional Administrator", what := "provide written denial stating reasons", cond := ["clearance order is denied"], quote := "Any denial by the Regional Administrator or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/4", some 48⟩, rules := [{ kind := .duty, who := "applicant holding office", what := "notify workers to verify date of need", when := "between 9 and 5 business days prior", refs := [⟨UsLaw.Cfr.T20.«s653.501», "c/3/i", some 30⟩], quote := "The applicant holding office must notify all" },
+        { kind := .duty, who := "SWA", what := "make record of worker verification notification", quote := "The SWA must make a record of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/5", some 49⟩, rules := [{ kind := .duty, who := "ES office", what := "assist referred worker in contacting order-holding office", cond := ["worker contacts non-order-holding ES office"], quote := "that ES office must assist the referred" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/6", some 50⟩, rules := [{ kind := .duty, who := "ES staff", what := "assist farmworkers to understand terms and provide checklists", quote := "ES staff must assist all farmworkers to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/7", some 51⟩, rules := [{ kind := .duty, who := "SWA", what := "contact applicant holding office immediately", cond := ["order holding office learns of early maturity"], quote := "the SWA must contact immediately the applicant" },
+        { kind := .duty, who := "applicant holding office", what := "inform crews and families immediately and adjust arrangements", when := "contacted regarding changed circumstances", quote := "which must inform immediately crews and families" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/8", some 52⟩, rules := [{ kind := .duty, who := "SWAs", what := "document notifications and contacts regarding date delay", when := "there is a delay in date of need", quote := "When there is a delay in the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/9", some 53⟩, rules := [{ kind := .duty, who := "SWAs involved", what := "make every effort to place workers in alternate jobs", cond := ["conditions eliminate scheduled job opportunities"], quote := "the SWAs involved must make every effort" },
+        { kind := .duty, who := "ES staff", what := "keep records of actions under this section", quote := "ES staff must keep records of actions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/10", some 54⟩, rules := [{ kind := .duty, who := "applicant-holding offices", what := "provide referred workers checklist summarizing specifications", quote := "Applicant-holding offices must provide workers referred" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/11", some 55⟩, rules := [{ kind := .duty, who := "applicant-holding office", what := "give referred worker copy of rights list", quote := "The applicant-holding office must give each" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.501», "d/12", some 56⟩, rules := [{ kind := .duty, who := "labor supply SWA", what := "actively recruit workers for referral", cond := ["labor supply SWA accepts clearance order"], quote := "the SWA must actively recruit workers for" },
+        { kind := .duty, who := "rejecting labor supply SWA", what := "document and submit reasons to Regional Administrator", cond := ["potential labor supply SWA rejects order"], quote := "the reasons for rejection must be documented" },
+        { kind := .duty, who := "Regional Administrator", what := "inform order-holding Regional Administrator of rejection", cond := ["Regional Administrator agrees with rejection reasons"], quote := "will inform the Regional Administrator with jurisdiction" },
+        { kind := .duty, who := "receiving Regional Administrator", what := "inform National Monitor Advocate of disagreement", cond := ["receiving Regional Administrator does not concur"], quote := "that Regional Administrator will inform the National" },
+        { kind := .power, who := "National Monitor Advocate", what := "make final determination on order acceptance or rejection", refs := [⟨UsLaw.Cfr.T20.«s653.501», "d/12", some 56⟩], quote := "will make a final determination on the" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56] }
 
-noncomputable def c_s655_67 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.67»,
+noncomputable def c_s653_502 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.502»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.67», "a", some 0⟩, rules := [{ kind := .duty, who := "employer filing FY 2023 USCIS petition under temporary increase", what := "maintain specified records for 3 years from certification", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩, ⟨UsLaw.Cfr.T29.«s503.17», "", none⟩, ⟨UsLaw.Cfr.T8.«s214.2», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.48», "a/1", some 1⟩], quote := "must maintain for a period of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.67», "b", some 1⟩, rules := [{ kind := .permission, who := "DOL or DHS", what := "inspect specified documents upon request", quote := "DOL or DHS may inspect the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.67», "c", some 2⟩, rules := [{ kind := .effect, who := "§ 655.67", what := "expires on October 1, 2026", when := "October 1, 2026", quote := "This section expires on October 1" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T20.«s653.502», "a", some 0⟩, rules := [{ kind := .permission, who := "noncriteria employer", what := "file written request for conditional clearance access", cond := ["housing assured compliant at least 20 days prior"], exc := ["order filed pursuant to H-2A application"], quote := "an employer whose housing does not meet" },
+        { kind := .duty, who := "criteria employer", what := "file conditional access request with Certifying Officer", cond := ["clearance order filed pursuant to H-2A application"], quote := "the request must be filed with the" },
+        { kind := .duty, who := "employer", what := "include assurance housing compliant 20 days prior", scope := "conditional access requests", quote := "The employer's request pursuant to paragraph (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.502», "b", some 4⟩, rules := [{ kind := .duty, who := "ES office", what := "send conditional access request to SWA", when := "upon receipt of request under paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T20.«s653.502», "a", some 0⟩], quote := "the ES office must send the request" },
+        { kind := .duty, who := "SWA", what := "forward conditional access request to Regional Administrator", when := "upon receipt from ES office", quote := "which, in turn, must forward it" },
+        { kind := .power, who := "Regional Administrator", what := "grant or deny conditional access request", when := "upon receipt of forwarded request", quote := "the Regional Administrator must review the matter" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.502», "c", some 7⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "issue written conditional access authorization", cond := ["request is granted"], quote := "The authorization for conditional access to the" },
+        { kind := .duty, who := "Regional Administrator", what := "send authorization to employer, SWA, and ES office", quote := "The Regional Administrator must send the authorization" },
+        { kind := .duty, who := "employer", what := "submit copies of authorization with clearance orders", quote := "The employer must submit and the ES" },
+        { kind := .duty, who := "ES office", what := "attach copies of authorization to clearance orders", quote := "and the ES office must attach copies" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.502», "d", some 8⟩, rules := [{ kind := .duty, who := "Regional Administrator", what := "provide written denial notice stating reasons", cond := ["conditional access request is denied"], quote := "they must provide written notice to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.502», "e", some 9⟩, rules := [{ kind := .duty, who := "ES office", what := "assure housing inspection by promised compliance date", scope := "employer granted conditional access", quote := "The ES office serving the area containing" },
+        { kind := .permission, who := "employer", what := "request earlier preliminary inspection", scope := "employer granted conditional access", quote := "An employer however, may request an earlier" },
+        { kind := .duty, who := "ES office", what := "afford employer 5 calendar days to achieve compliance", cond := ["housing not compliant on authorization date"], quote := "the ES office must afford the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.502», "e/1", some 10⟩, rules := [{ kind := .duty, who := "ES office", what := "immediately notify RA or designated NPC", cond := ["housing noncompliant after 5 calendar days"], quote := "Notify the RA or the NPC designated" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.502», "e/2", some 11⟩, rules := [{ kind := .duty, who := "ES office", what := "remove clearance orders with SWA approval", cond := ["housing noncompliant after 5 calendar days"], quote := "With the approval of an appropriate SWA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.502», "e/3", some 12⟩, rules := [{ kind := .duty, who := "ES office", what := "locate, notify workers and find alternative employment", cond := ["housing noncompliant after 5 calendar days", "workers recruited"], quote := "If workers have been recruited against these" }] }],
+    worded := [some 0, some 4, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s655_670 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.670»,
+noncomputable def c_s653_503 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.503»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.670», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish notice in Federal Register of determination of prevailing practice investigation", refs := [⟨UsLaw.Cfr.T20.«s655.625», "b", some 1⟩], quote := "the Administrator shall publish in the Federal Register" },
-        { kind := .effect, who := "Administrator's determination", what := "is conclusive determination for Act and subparts F and G", cond := ["prevailing practice does not permit alien crewmembers", "no timely request for hearing filed"], refs := [⟨UsLaw.Cfr.T20.«s655.630», "", none⟩], quote := "determination shall be the conclusive determination" },
-        { kind := .duty, who := "DHS and ETA", what := "take actions specified in § 655.665", cond := ["prevailing practice does not permit alien crewmembers", "no timely hearing request", "upon notice from Administrator"], refs := [⟨UsLaw.Cfr.T20.«s655.665», "", none⟩], quote := "DHS and ETA shall, upon notice" },
-        { kind := .duty, who := "Administrator", what := "give determination appropriate weight in subsequent investigation", cond := ["determined prevailing practice permits alien crewmembers"], exc := ["determination reversed under § 655.630 or § 655.655"], refs := [⟨UsLaw.Cfr.T20.«s655.630», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.655», "", none⟩], quote := "Administrator shall, in any subsequent investigation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.670», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish Federal Register notice of ALJ's decision on prevailing practice", when := "upon issuance of ALJ decision", refs := [⟨UsLaw.Cfr.T20.«s655.630», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.670», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.670», "b/2", some 3⟩], quote := "Administrator shall, upon the issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.670», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.670», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.670», "c", some 4⟩, rules := [{ kind := .effect, who := "administrative law judge's decision", what := "is conclusive determination for Act and subparts F and G", cond := ["ALJ determines prevailing practice does not permit alien crewmembers"], exc := ["reversed by Secretary on discretionary review"], refs := [⟨UsLaw.Cfr.T20.«s655.655», "", none⟩], quote := "decision shall be the conclusive determination" },
-        { kind := .duty, who := "DHS and ETA", what := "take actions specified in § 655.665", when := "upon notice from Administrator", refs := [⟨UsLaw.Cfr.T20.«s655.665», "", none⟩], quote := "DHS and ETA shall upon notice" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.670», "d", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish notice of Secretary's decision in Federal Register and notify DHS and ETA", cond := ["Secretary reverses ALJ on matter published under (a) and (b)"], refs := [⟨UsLaw.Cfr.T20.«s655.655», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.670», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.670», "b", some 1⟩], quote := "Administrator shall publish in the Federal Register" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.670», "d/1", some 6⟩, rules := [{ kind := .effect, who := "Secretary's decision", what := "is conclusive determination for Act and subparts F and G", cond := ["Secretary reverses ALJ and determines practice does not permit crewmembers"], quote := "decision shall be the conclusive determination" },
-        { kind := .duty, who := "DHS and ETA", what := "take actions specified in § 655.665", when := "upon notice from Administrator", refs := [⟨UsLaw.Cfr.T20.«s655.665», "", none⟩], quote := "DHS and ETA shall take the actions" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.670», "d/2", some 7⟩, rules := [{ kind := .effect, who := "administrative law judge's decision", what := "ceases to have conclusive effect specified in paragraph (b)", cond := ["Secretary reverses ALJ and determines alien crewmembers permitted"], refs := [⟨UsLaw.Cfr.T20.«s655.670», "b", some 1⟩], quote := "decision shall no longer have the conclusive effect" },
-        { kind := .duty, who := "DHS and ETA", what := "cease actions specified in § 655.665", when := "upon notice from Administrator", refs := [⟨UsLaw.Cfr.T20.«s655.665», "", none⟩], quote := "DHS and ETA shall cease the actions" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s655_675 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.675»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.675», "", none⟩, rules := [{ kind := .exemption, who := "proceeding under subpart G", what := "is not subject to Equal Access to Justice Act", refs := [⟨UsLaw.Usc.T5.«s504», "", none⟩], quote := "is not subject to the Equal Access" },
-        { kind := .prohibition, who := "administrative law judge", what := "award attorney fees or litigation expenses under Equal Access to Justice Act", scope := "proceeding under subpart G", quote := "shall have no authority to award" }] }],
-    worded := [none] }
-
-noncomputable def c_s655_68 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.68», "a", some 0⟩, rules := [{ kind := .duty, who := "employer filing FY 2025 USCIS petition under temporary increase", what := "maintain specified records for 3 years from certification", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩, ⟨UsLaw.Cfr.T29.«s503.17», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.68», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.68», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.68», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.68», "a/4", some 4⟩], quote := "must maintain for a period of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.68», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "maintain copy of attestation filed under 8 CFR 214.2", refs := [⟨UsLaw.Cfr.T8.«s214.2», "", none⟩], quote := "copy of the attestation filed pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.68», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "maintain evidence of irreparable harm and detailed written statement", quote := "Evidence establishing, at the time of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.68», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "maintain documentary evidence of workers' prior H-2B status or nationality", exc := ["worker is qualifying national counted towards 20,000 cap"], quote := "Documentary evidence establishing that each of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.68», "a/4", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "maintain proof of recruitment efforts and recruitment report", cond := ["applicable"], refs := [⟨UsLaw.Cfr.T20.«s655.48», "a/1", some 1⟩], quote := "proof of recruitment efforts set forth" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.68», "b", some 5⟩, rules := [{ kind := .permission, who := "DOL and/or DHS", what := "inspect paragraph (a)(1) through (4) documents upon request", refs := [⟨UsLaw.Cfr.T20.«s655.68», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.68», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.68», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.68», "a/4", some 4⟩], quote := "DOL and/or DHS may inspect" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.68», "c", some 6⟩, rules := [{ kind := .effect, who := "§ 655.68", what := "expires on October 1, 2028", when := "October 1, 2028", quote := "This section expires on October 1" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s655_69 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.69», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.69», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "maintain copy of attestation filed under 8 CFR 214.2", when := "for 3 years from certification date", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩, ⟨UsLaw.Cfr.T29.«s503.17», "", none⟩, ⟨UsLaw.Cfr.T8.«s214.2», "", none⟩], quote := "must maintain for a period of three" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.69», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "maintain evidence establishing irreparable harm and detailed written statement", when := "for 3 years from certification date", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩, ⟨UsLaw.Cfr.T29.«s503.17», "", none⟩], quote := "must maintain for a period of three" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.69», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "maintain documentary evidence of workers' prior H-2B status", exc := ["worker counted towards 18,490 cap"], when := "for 3 years from certification date", refs := [⟨UsLaw.Cfr.T20.«s655.56», "", none⟩, ⟨UsLaw.Cfr.T29.«s503.17», "", none⟩], quote := "Documentary evidence establishing that each of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.69», "b", some 4⟩, rules := [{ kind := .permission, who := "DOL or DHS", what := "inspect retained documents upon request", quote := "DOL or DHS may inspect these documents" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.69», "c", some 5⟩, rules := [{ kind := .effect, who := "section", what := "expire on October 1, 2029", when := "on October 1, 2029", quote := "This section expires on October 1, 2029." }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s653.503», "a", some 0⟩, rules := [{ kind := .duty, who := "SWA", what := "notify employer in writing of unannounced field checks", cond := ["worker placed on clearance order"], quote := "SWA must notify the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.503», "b", some 1⟩, rules := [{ kind := .duty, who := "SWA", what := "conduct field checks on at least 25% of orders", cond := ["placements on 10 or more agricultural clearance orders"], when := "quarterly", amt := ">= 25%", quote := "must conduct field checks on at" },
+        { kind := .duty, who := "SWA", what := "conduct field checks on 100% of orders", cond := ["placements on 1 to 9 job orders"], when := "quarterly", amt := "100%", quote := "must conduct field checks on 100 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.503», "c", some 2⟩, rules := [{ kind := .duty, who := "ES staff", what := "visit worksite and consult employees and employer", quote := "ES staff must consult both" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.503», "d", some 3⟩, rules := [{ kind := .duty, who := "individual conducting field check", what := "document finding and attempt informal resolution where appropriate", cond := ["reason to believe conditions not as stated or law violated"], quote := "individual must document the finding" },
+        { kind := .duty, who := "SWA", what := "initiate Discontinuation of Services and refer violations in writing", cond := ["matter not resolved within 5 business days"], when := "within 5 business days", quote := "SWA must initiate the Discontinuation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.503», "e", some 4⟩, rules := [{ kind := .permission, who := "SWA officials", what := "enter arrangements for enforcement agencies to conduct field checks", quote := "SWA officials may enter into" },
+        { kind := .effect, who := "enforcement agency field check", what := "satisfies requirement for SWA field checks", cond := ["all aspects reviewed by enforcement agency"], quote := "field check must satisfy the requirement" },
+        { kind := .duty, who := "SWA", what := "supplement enforcement agency efforts with field checks on unaddressed areas", quote := "SWA must supplement enforcement agency" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s653.503», "f", some 5⟩, rules := [{ kind := .duty, who := "ES staff", what := "keep records of all field checks", quote := "ES staff must keep records" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s655_7 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.7»,
+noncomputable def c_s653_504 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s653.504»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.7», "a", some 0⟩, rules := [{ kind := .permission, who := "attorney or agent", what := "file request for H-2B Registration or Application", refs := [⟨UsLaw.Cfr.T20.«s655.5», "", none⟩], quote := "In addition to the employer applicant" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.7», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "sign H-2B Registration, Application, and all documentation submitted", quote := "Regardless of whether the employer is" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s653.504», "", none⟩, rules := [{ kind := .effect, who := "invalid portion of provision", what := "construed to give maximum effect permitted by law", exc := ["holding is of total invalidity or unenforceability"], quote := "provision will be construed so as" },
+        { kind := .effect, who := "totally invalid provision or subprovision", what := "severed from part and does not affect remainder", cond := ["holding of total invalidity or unenforceability"], quote := "will be severable from this part" }] }],
+    worded := [none] }
+
+noncomputable def c_s654_1 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.1», "", none⟩, rules := [{ kind := .purpose, who := "Secretary of Labor", what := "classify labor surplus areas under Executive Order 12073", quote := "implements the responsibilities of the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s654_10 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.10», "", none⟩, rules := [{ kind := .effect, who := "annual list of labor surplus areas", what := "extended through September 30, 1983", when := "June 1, 1982 through September 30, 1983", quote := "extended through September 30, 1983" }] }],
+    worded := [none] }
+
+noncomputable def c_s654_11 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.11», "", none⟩, rules := [{ kind := .purpose, who := "Secretary of Labor", what := "determine areas of substantial unemployment under EO 10582", quote := "implements the responsibilities of the Secretary" }] }],
+    worded := [none] }
+
+noncomputable def c_s654_12 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.12», "a", some 0⟩, rules := [{ kind := .purpose, who := "Buy American Act", what := "require heads of executive agencies to make precedent determinations", refs := [⟨UsLaw.Cfr.T20.«s654.11», "", none⟩], quote := "Under the Buy American Act, heads" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.12», "b", some 1⟩, rules := [{ kind := .permission, who := "executive agencies", what := "reject foreign bid if domestic supplier produces in substantial unemployment area", refs := [⟨UsLaw.Cfr.T20.«s654.11», "", none⟩], quote := "permits executive agencies to reject a" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s655_70 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.70»,
+noncomputable def c_s654_13 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "", none⟩, rules := [{ kind := .power, who := "CO", what := "conduct audits of adjudicated temporary employment certification applications", quote := "CO may conduct audits of adjudicated temporary" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "a", some 0⟩, rules := [{ kind := .power, who := "CO", what := "choose applications selected for audit", quote := "CO has the sole discretion to choose" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "b/1", some 2⟩, rules := [{ kind := .duty, who := "CO", what := "specify documentation required to be submitted by employer", when := "application selected for audit", quote := "Specify the documentation that must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "b/2", some 3⟩, rules := [{ kind := .duty, who := "CO", what := "specify date no more than 30 days to send documentation", when := "application selected for audit", amt := "30 days", quote := "Specify a date, no more than 30" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "CO", what := "advise that failure may result in assisted recruitment procedures", when := "application selected for audit", refs := [⟨UsLaw.Cfr.T20.«s655.71», "", none⟩], quote := "failure to fully comply with the audit" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "CO", what := "advise failure may result in revocation or debarment", when := "application selected for audit", quote := "revocation of the certification and/or debarment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "c", some 7⟩, rules := [{ kind := .power, who := "CO", what := "request supplemental information or documentation from employer", quote := "CO may request supplemental information and/or documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.70», "d", some 8⟩, rules := [{ kind := .power, who := "CO", what := "provide audit findings and documentation to enforcement agencies", refs := [⟨UsLaw.Cfr.T20.«s655.70», "", none⟩], quote := "CO may decide to provide the audit" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.13», "", none⟩, rules := [{ kind := .definition, who := "area of substantial unemployment", what := "any area classified as labor surplus area under 654.5", refs := [⟨UsLaw.Cfr.T20.«s654.5», "", none⟩], quote := "area of substantial unemployment, for purposes" }] }],
+    worded := [none] }
 
-noncomputable def c_s655_700 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.700»,
+noncomputable def c_s654_14 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "file labor condition application with Department of Labor", cond := ["seeking to employ workers under H-1B, H-1B1, or E-3"], refs := [⟨UsLaw.Cfr.T20.«s655.730», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.730», "d", some 16⟩], quote := "must file a labor condition application" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "annual ceiling on H-1B visas", what := "195000", when := "fiscal year 2001", amt := "195000", quote := "195,000 in fiscal year 2001" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "annual ceiling on H-1B visas", what := "195000", when := "fiscal year 2002", amt := "195000", quote := "195,000 in fiscal year 2002" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a/1/iii", some 4⟩, rules := [{ kind := .effect, who := "annual ceiling on H-1B visas", what := "195000", when := "fiscal year 2003", amt := "195000", quote := "195,000 in fiscal year 2003" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a/1/iv", some 5⟩, rules := [{ kind := .effect, who := "annual ceiling on H-1B visas", what := "65000", when := "each succeeding fiscal year", amt := "65000", quote := "65,000 in each succeeding fiscal year" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a/3", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "file LCA and obtain DOL certification before H-1B status provided", quote := "Requires an employer seeking to employ" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "a/4", some 8⟩, rules := [{ kind := .power, who := "Department of Labor", what := "determine LCA misrepresentation or violation and impose fines and penalties", quote := "DOL is authorized to determine" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "b/1", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "submit LCA to DOL and obtain certification in prescribed manner", refs := [⟨UsLaw.Cfr.T20.«s655.720», "", none⟩], quote := "employer shall submit to the Department" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "b/2", some 11⟩, rules := [{ kind := .permission, who := "employer", what := "submit nonimmigrant visa petition with certified LCA to DHS", when := "after obtaining DOL certification of LCA", quote := "employer may submit a nonimmigrant visa" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "b/3", some 12⟩, rules := [{ kind := .permission, who := "nonimmigrant", what := "apply for H-1B visa abroad or apply for status change", cond := ["DHS approves H-1B classification"], quote := "nonimmigrant then may apply for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "c/1", some 14⟩, rules := [{ kind := .effect, who := "subparts H and I", what := "apply to employers seeking to employ H-1B foreign workers", quote := "subpart H and subpart I of this" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "c/2", some 15⟩, rules := [{ kind := .effect, who := "subparts H and I", what := "apply to entry and employment of Mexican citizens under NAFTA", exc := ["registered nurses"], refs := [⟨UsLaw.Cfr.T20.«s655.738», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.739», "", none⟩], quote := "subpart H and subpart I of this" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "c/3", some 16⟩, rules := [{ kind := .effect, who := "subparts H and I", what := "apply to employers seeking to employ foreign workers under E-3", exc := ["as provided in paragraph (d)"], refs := [⟨UsLaw.Cfr.T20.«s655.700», "d", some 18⟩], quote := "subpart H and subpart I of this" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "c/4", some 17⟩, rules := [{ kind := .effect, who := "subparts H and I", what := "apply to employers seeking foreign workers under H-1B1", exc := ["as provided in paragraph (d)"], refs := [⟨UsLaw.Cfr.T20.«s655.700», "d", some 18⟩], quote := "subparts H and I of this part" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "d", some 18⟩, rules := [{ kind := .exemption, who := "E-3 and H-1B1 nonimmigrants", what := "excluded from specified sections and provisions applying only to H-1B", quote := "sections in this subpart and in subpart" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "d/i", some 19⟩, rules := [{ kind := .definition, who := "H-1B", what := "includes E-3 and H-1B1", quote := "term “H-1B” includes “E-3” and “H-1B1”" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "d/ii", some 20⟩, rules := [{ kind := .definition, who := "labor condition application", what := "includes labor attestation made under INA section 212(t)(1)", quote := "term “labor condition application” or “LCA” includes" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "i", some 21⟩, rules := [{ kind := .effect, who := "employer", what := "makes representations and agrees to attestations by submitting LCA", quote := "employer makes certain representations and agrees" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.700», "ii", some 22⟩, rules := [{ kind := .duty, who := "employer", what := "maintain original signed certified LCA and keep public access file", when := "within one working day after filing LCA", quote := "employer shall maintain the original signed" },
-        { kind := .duty, who := "employer", what := "develop documentation, maintain at principal place of business, and make available", quote := "employer shall develop sufficient documentation to" },
-        { kind := .effect, who := "subparts H and I", what := "apply to temporary entry and employment of Chilean professionals", exc := ["provisions excluded under paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T20.«s655.700», "d", some 18⟩], quote := "subpart H and subpart I of this" },
-        { kind := .effect, who := "subparts H and I", what := "apply to temporary entry and employment of Singaporean professionals", exc := ["provisions excluded under paragraph (d)(1)"], refs := [⟨UsLaw.Cfr.T20.«s655.700», "d", some 18⟩], quote := "subpart H and subpart I of this" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.14», "", none⟩, rules := [{ kind := .procedure, who := "complainant", what := "make complaints under subpart B pursuant to 654.9", refs := [⟨UsLaw.Cfr.T20.«s654.9», "", none⟩], quote := "shall be made pursuant to the" }] }],
+    worded := [none] }
 
-noncomputable def c_s655_705 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.705»,
+noncomputable def c_s654_3 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "a/1", some 1⟩, rules := [{ kind := .duty, who := "ETA", what := "receive and certify labor condition applications", quote := "responsible for receiving and certifying" },
-        { kind := .duty, who := "ETA", what := "compile, maintain, and make available public list of LCAs", quote := "compiling and maintaining a list" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Wage and Hour Division", what := "investigate and determine employer misrepresentation or failure to comply", quote := "investigating and determining an employer's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "b", some 3⟩, rules := [{ kind := .duty, who := "Department of State", what := "issue H-1B, H-1B1, and E-3 visas", quote := "responsible for issuing H-1B, H-1B1," },
-        { kind := .duty, who := "DHS", what := "accept Form I-129 petition with certified LCA and make determinations", quote := "accepts the employer's petition (DHS" },
-        { kind := .duty, who := "DHS", what := "notify consulate where nonimmigrant intends to apply for visa", cond := ["petition is approved"], exc := ["nonimmigrant is eligible to adjust status"], quote := "DHS will notify the U.S." },
-        { kind := .duty, who := "Department of Justice", what := "administer enforcement and disposition system for specified U.S. worker complaints", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1/E", some 407⟩, ⟨UsLaw.Usc.T8.«s1182», "n/5", some 502⟩], quote := "administers the system for the enforcement" },
-        { kind := .duty, who := "DHS", what := "disapprove petitions by employer found to have engaged in misrepresentation", refs := [⟨UsLaw.Usc.T8.«s1182», "n/2/C/i", some 422⟩, ⟨UsLaw.Usc.T8.«s1182», "n/5/E", some 510⟩], quote := "responsible for disapproving H-1B and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c/1", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed LCA on Form ETA 9035E or Form ETA 9035", scope := "/us/cfr/t20/s655.705/c", refs := [⟨UsLaw.Cfr.T20.«s655.720», "", none⟩, ⟨UsLaw.Usc.T8.«s1182», "n/1", some 396⟩], quote := "employer shall submit a completed labor" },
-        { kind := .duty, who := "ETA", what := "send notice of certification by same means used to submit LCA", cond := ["ETA certifies the LCA"], quote := "notice of the certification will be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c/2", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "maintain original signed, certified LCA in files", scope := "/us/cfr/t20/s655.705/c", quote := "shall maintain the original signed and" },
-        { kind := .duty, who := "employer", what := "make copy of LCA and supporting documentation available for public examination", when := "within one working day after filing", scope := "/us/cfr/t20/s655.705/c", quote := "shall make a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c/3", some 7⟩, rules := [{ kind := .permission, who := "employer", what := "submit copy of certified signed LCA to DHS with Form I-129", scope := "/us/cfr/t20/s655.705/c", quote := "employer then may submit a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c/4", some 8⟩, rules := [{ kind := .prohibition, who := "employer", what := "allow nonimmigrant worker to begin work", exc := ["DHS grants authorization or new petition filed"], scope := "/us/cfr/t20/s655.705/c", quote := "shall not allow the nonimmigrant worker" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.705», "c/5", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "develop sufficient documentation to meet burden of proof regarding LCA statements", scope := "/us/cfr/t20/s655.705/c", quote := "employer shall develop sufficient documentation to" },
-        { kind := .duty, who := "employer", what := "maintain documentation and make available to DOL for inspection upon request", scope := "/us/cfr/t20/s655.705/c", quote := "shall also maintain such documentation at" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.3», "", none⟩, rules := [{ kind := .purpose, who := "Executive Order 12073", what := "emphasize procurement set-asides in labor surplus areas", quote := "requires executive agencies to emphasize procurement" }] }],
+    worded := [none] }
 
-noncomputable def c_s655_71 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.71»,
+noncomputable def c_s654_4 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "a", some 0⟩, rules := [{ kind := .power, who := "CO", what := "require employer to engage in assisted recruitment", cond := ["violation occurred that does not warrant debarment"], quote := "CO may require the employer to engage" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "notify employer in writing of assisted recruitment requirements", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "CO will notify the employer (and its" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/1", some 3⟩, rules := [{ kind := .power, who := "CO", what := "require employer to submit draft advertisement for review", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Requiring the employer to submit a draft" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/2", some 4⟩, rules := [{ kind := .power, who := "CO", what := "designate sources and direct employer recruitment placement", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Designating the sources where the employer must" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/3", some 5⟩, rules := [{ kind := .power, who := "CO", what := "extend length of placement of advertisement or job order", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Extending the length of the placement of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/4", some 6⟩, rules := [{ kind := .power, who := "CO", what := "require employer to notify CO and SWA of placement", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Requiring the employer to notify the CO" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/5", some 7⟩, rules := [{ kind := .power, who := "CO", what := "require employer to perform additional directed assisted recruitment", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Requiring an employer to perform any additional" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/6", some 8⟩, rules := [{ kind := .power, who := "CO", what := "require employer to provide proof of publication of advertisements", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Requiring the employer to provide proof of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/7", some 9⟩, rules := [{ kind := .power, who := "CO", what := "require employer to provide proof of SWA referrals", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Requiring the employer to provide proof of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/8", some 10⟩, rules := [{ kind := .power, who := "CO", what := "require employer to submit proof of contact with referrals", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Requiring the employer to submit any proof" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "c/9", some 11⟩, rules := [{ kind := .power, who := "CO", what := "require employer to provide documentation verifying assisted recruitment", refs := [⟨UsLaw.Cfr.T20.«s655.41», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.46», "", none⟩], quote := "Requiring the employer to provide any additional" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.71», "d", some 12⟩, rules := [{ kind := .effect, who := "employer", what := "deny certification and potentially debar for material noncompliance", cond := ["employer materially fails to comply with requirements"], refs := [⟨UsLaw.Cfr.T20.«s655.73», "", none⟩], quote := "certification will be denied and the employer" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "a", some 0⟩, rules := [{ kind := .definition, who := "Assistant Secretary", what := "Assistant Secretary for Employment and Training", quote := "Assistant Secretary shall mean Assistant Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Civil jurisdiction", what := "cities of 25,000 or more population per Census estimates", amt := ">= 25,000", quote := "Cities of 25,000 or more" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "b/2", some 3⟩, rules := [{ kind := .definition, who := "Civil jurisdiction", what := "certain towns and townships of 25,000 or more population", amt := ">= 25,000", scope := "NJ, NY, MI, PA", quote := "Towns and townships in the States" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Civil jurisdiction", what := "all counties not containing jurisdictions defined in (b)(1) or (b)(2)", refs := [⟨UsLaw.Cfr.T20.«s654.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s654.4», "b/2", some 3⟩], quote := "All counties, except those counties" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "b/4", some 5⟩, rules := [{ kind := .definition, who := "Civil jurisdiction", what := "all other counties as balance of county", refs := [⟨UsLaw.Cfr.T20.«s654.4», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s654.4», "b/2", some 3⟩], quote := "All other counties are defined" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "b/5", some 6⟩, rules := [{ kind := .definition, who := "Civil jurisdiction", what := "county equivalents which are towns", scope := "MA, RI, CT", quote := "County equivalents which are towns" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "c", some 7⟩, rules := [{ kind := .definition, who := "Labor surplus area", what := "civil jurisdiction classified as labor surplus area under 654.5", refs := [⟨UsLaw.Cfr.T20.«s654.5», "", none⟩], quote := "Labor surplus area shall mean" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.4», "d", some 8⟩, rules := [{ kind := .definition, who := "Reference period", what := "two year period ending December 31 of prior year", quote := "Reference period shall mean the two" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s655_710 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.710»,
+noncomputable def c_s654_400 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.400»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.710», "a", some 0⟩, rules := [{ kind := .procedure, who := "complainant", what := "file LCA complaint with Administrator, Wage and Hour Division", exc := ["complaint arises under 8 U.S.C. 1182(n)(1)(G)(i)(II)"], refs := [⟨UsLaw.Cfr.T20.«s655.710», "b", some 1⟩], quote := "shall be filed with the Administrator," },
-        { kind := .duty, who := "Administrator, Wage and Hour Division", what := "investigate where appropriate and assess appropriate sanctions and penalties", quote := "Administrator shall investigate where appropriate, and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.710», "b", some 1⟩, rules := [{ kind := .procedure, who := "complainant", what := "file specified U.S. applicant failure-to-offer complaint with Department of Justice", refs := [⟨UsLaw.Usc.T8.«s1182», "n/1/G/i/II", some 416⟩], quote := "may be filed with the Department" },
-        { kind := .duty, who := "Department of Justice", what := "investigate where appropriate and take appropriate action under regulations", quote := "Department of Justice shall investigate where" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s654.400», "a", some 0⟩, rules := [{ kind := .purpose, who := "Employment and Training Administration", what := "set standards for agricultural housing and deny recruitment services", quote := "sets forth the Department's Employment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.400», "b", some 1⟩, rules := [{ kind := .duty, who := "State ES agency", what := "deny recruitment services unless employer signs assurance", refs := [⟨UsLaw.Cfr.T20.«s653.501», "", none⟩, ⟨UsLaw.Cfr.T29.«s1910.142», "", none⟩], quote := "recruitment services must be denied unless" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s655_715 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.715»,
+noncomputable def c_s654_401 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.401»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "", none⟩, rules := [{ kind := .definition, who := "Actual wage", what := "wage rate paid to similar individuals at place of employment", quote := "wage rate paid by the employer" },
-        { kind := .definition, who := "Administrative Law Judge", what := "official appointed pursuant to 5 U.S.C. 3105", refs := [⟨UsLaw.Usc.T5.«s3105», "", none⟩], quote := "official appointed pursuant to 5 U.S.C." },
-        { kind := .definition, who := "Administrator", what := "Administrator of Wage and Hour Division and authorized representatives", quote := "Administrator of the Wage and Hour" },
-        { kind := .definition, who := "Aggrieved party", what := "person or entity adversely affected by employer alleged non-compliance", quote := "person or entity whose operations" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "1", some 0⟩, rules := [{ kind := .definition, who := "Aggrieved party", what := "worker adversely affected by employer alleged non-compliance", quote := "worker whose job, wages, or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "2", some 1⟩, rules := [{ kind := .definition, who := "Aggrieved party", what := "bargaining representative for workers adversely affected by non-compliance", quote := "bargaining representative for workers whose" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "3", some 2⟩, rules := [{ kind := .definition, who := "Aggrieved party", what := "competitor adversely affected by employer alleged non-compliance", quote := "competitor adversely affected by the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4", some 3⟩, rules := [{ kind := .definition, who := "Aggrieved party", what := "government agency with program impacted by employer non-compliance", quote := "government agency which has a" },
-        { kind := .definition, who := "Area of intended employment", what := "area within normal commuting distance of employment place", quote := "area within normal commuting distance" },
-        { kind := .effect, who := "MSA or PMSA location", what := "deemed within normal commuting distance of employment place", cond := ["place of employment is within MSA or PMSA"], quote := "deemed to be within normal" },
-        { kind := .definition, who := "Attorney General", what := "chief official of DOJ or designee", quote := "chief official of the U.S." },
-        { kind := .definition, who := "Authorized agent and authorized representative", what := "employer official with legal authority to commit employer", quote := "official of the employer who" },
-        { kind := .definition, who := "Center Director", what := "Department official delegated authority for NPC operations", quote := "Department official to whom the" },
-        { kind := .definition, who := "Certification", what := "certifying officer determination LCA is not incomplete and accurate", quote := "determination by a certifying officer" },
-        { kind := .definition, who := "Certify", what := "act of making a certification", quote := "act of making a certification" },
-        { kind := .definition, who := "Certifying Officer", what := "DOL official or designee determining whether to certify LCAs", quote := "Department of Labor official, or" },
-        { kind := .definition, who := "Chief Administrative Law Judge", what := "chief official of Office of ALJs or designee", quote := "chief official of the Office" },
-        { kind := .definition, who := "Department and DOL", what := "United States Department of Labor", quote := "United States Department of Labor" },
-        { kind := .power, who := "DHS", what := "determine whether to grant employer visa petitions under INA", quote := "makes the determination under the" },
-        { kind := .definition, who := "Division", what := "Wage and Hour Division of ESA, DOL", quote := "Wage and Hour Division of" },
-        { kind := .definition, who := "Employed, employed by the employer, or employment relationship", what := "employment relationship determined under common law control test", quote := "employment relationship as determined under" },
-        { kind := .definition, who := "Employer", what := "person or entity in US employing covered nonimmigrants or US workers", quote := "person, firm, corporation, contractor," },
-        { kind := .effect, who := "LCA or petition filer", what := "deemed employer of nonimmigrant", quote := "deemed to be the employer" },
-        { kind := .definition, who := "Employment and Training Administration", what := "Department agency which includes OFLC", quote := "agency within the Department which" },
-        { kind := .definition, who := "Employment Standards Administration", what := "Department agency which includes Wage and Hour Division", quote := "agency within the Department which includes" },
-        { kind := .definition, who := "INA", what := "Immigration and Nationality Act as amended", refs := [⟨UsLaw.Usc.T8.«s1101», "", none⟩], quote := "Immigration and Nationality Act, as" },
-        { kind := .definition, who := "Independent authoritative source", what := "professional or similar entity with occupational expertise not employer-controlled", quote := "professional, business, trade, educational or" },
-        { kind := .definition, who := "Independent authoritative source survey", what := "wage survey by independent authoritative source published within 24 months", quote := "survey of wages conducted by" },
-        { kind := .definition, who := "Interested party", what := "person or entity affected by employer or investigation outcome", quote := "person or entity who or" },
-        { kind := .definition, who := "Lockout", what := "labor dispute work stoppage to gain concession from employees", quote := "labor dispute involving a work" },
-        { kind := .definition, who := "Occupation", what := "occupational or job classification of employment", quote := "occupational or job classification in" },
-        { kind := .definition, who := "Office of Foreign Labor Certification", what := "ETA organizational component providing leadership and developing foreign labor regulations", quote := "organizational component within the ETA" },
-        { kind := .definition, who := "Period of intended employment", what := "time period between starting and ending dates in LCA", quote := "time period between the starting" },
-        { kind := .definition, who := "Place of employment", what := "worksite or physical location where work actually is performed", quote := "worksite or physical location where" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4/i", some 4⟩, rules := [{ kind := .exemption, who := "developmental activity location", what := "excluded from place of employment or worksite", exc := ["employer uses nonimmigrants as regular instructors or staff"], quote := "location of the activity would" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4/ii/A", some 6⟩, rules := [{ kind := .definition, who := "non-worksite location", what := "location where job functions mandate short-time presence", cond := ["4/ii/B", "4/ii/C"], refs := [⟨UsLaw.Cfr.T20.«s655.715», "4/ii/B", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.715», "4/ii/C", some 10⟩], quote := "mandates his/her short-time presence" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4/ii/A/1", some 7⟩, rules := [{ kind := .effect, who := "short-time presence requirement", what := "met if job is peripatetic requiring frequent travel", quote := "job must be peripatetic in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4/ii/A/2", some 8⟩, rules := [{ kind := .effect, who := "short-time presence requirement", what := "met if duties require occasional short-period travel", quote := "occasionally travel for short periods" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4/ii/B", some 9⟩, rules := [{ kind := .effect, who := "short-time presence requirement", what := "met if travel presence casual, short-term, not excessive", quote := "presence at the locations to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4/ii/C", some 10⟩, rules := [{ kind := .effect, who := "non-worksite exclusion", what := "denied if nonimmigrant is performing work during strike or lockout", quote := "not at the location as" },
-        { kind := .effect, who := "worker worksite", what := "home station or regular work location", cond := ["worker performs work at non-worksite location"], quote := "worker's “place of employment” or" },
-        { kind := .duty, who := "employer", what := "reimburse nonimmigrant expenses incurred in traveling on business", quote := "required to provide reimbursement to" },
-        { kind := .definition, who := "Required wage rate", what := "higher of actual wage or prevailing wage rate", refs := [⟨UsLaw.Cfr.T20.«s655.715», "", none⟩], quote := "rate of pay which is" },
-        { kind := .definition, who := "Secretary", what := "Secretary of Labor or designee", quote := "Secretary of Labor or the" },
-        { kind := .definition, who := "Specialty occupation", what := "occupation requiring specialized knowledge and bachelor's degree or higher", refs := [⟨UsLaw.Usc.T8.«s1184», "i/1", some 192⟩, ⟨UsLaw.Usc.T8.«s1184», "i/2", some 195⟩], quote := "occupation that requires theoretical and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.715», "4/iii", some 11⟩, rules := [{ kind := .definition, who := "Specialty occupation", what := "specialty occupation under INA for H-1B1 program", refs := [⟨UsLaw.Usc.T8.«s1184», "i/3", some 200⟩], quote := "specialty occupation means an occupation" },
-        { kind := .power, who := "Department of State and USCIS", what := "determine specialty occupation and nonimmigrant qualifications for H-1B programs", quote := "Determinations of specialty occupation and" },
-        { kind := .definition, who := "Specific employment in question", what := "duties and responsibilities performed by H-1B nonimmigrant at place", quote := "set of duties and responsibilities" },
-        { kind := .definition, who := "State", what := "50 States, DC, Guam, Puerto Rico, and Virgin Islands", quote := "one of the 50 States," },
-        { kind := .definition, who := "State Workforce Agency, formerly State Employment Security Agency or SESA", what := "State agency designated to administer Wagner-Peyser employment services and unemployment", quote := "State agency which, under the" },
-        { kind := .definition, who := "Strike", what := "labor dispute with concerted stoppage, slowdown, or interruption", quote := "labor dispute wherein employees engage" },
-        { kind := .definition, who := "United States worker (“U.S. worker”)", what := "citizen, national, or lawfully admitted alien authorized to work", refs := [⟨UsLaw.Usc.T8.«s1157», "", none⟩, ⟨UsLaw.Usc.T8.«s1158», "", none⟩], quote := "employee who is either" },
-        { kind := .definition, who := "Wage rate", what := "remuneration exclusive of fringe benefits paid per time unit", quote := "remuneration (exclusive of fringe benefits)" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.401», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "continue following ETA housing standards in this subpart", cond := ["housing completed, under construction, or contracted before March/April 1980"], quote := "may continue to follow the full" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.401», "b", some 1⟩, rules := [{ kind := .effect, who := "agricultural housing complying with ETA transitional standards", what := "deemed to comply with OSHA temporary labor camp standards", refs := [⟨UsLaw.Cfr.T29.«s1910.142», "", none⟩], quote := "consider agricultural housing which complies with" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s655_72 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.72»,
+noncomputable def c_s654_402 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.402»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "a/1", some 1⟩, rules := [{ kind := .power, who := "Administrator, OFLC", what := "revoke temporary labor certification for fraud or willful misrepresentation", quote := "Administrator, OFLC may revoke a temporary labor" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "a/2", some 2⟩, rules := [{ kind := .power, who := "Administrator, OFLC", what := "revoke temporary labor certification for substantial noncompliance", quote := "Administrator, OFLC may revoke a temporary labor" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "a/3", some 3⟩, rules := [{ kind := .power, who := "Administrator, OFLC", what := "revoke temporary labor certification for failure to cooperate", refs := [⟨UsLaw.Cfr.T20.«s655.70», "", none⟩], quote := "Administrator, OFLC may revoke a temporary labor" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "a/4", some 4⟩, rules := [{ kind := .power, who := "Administrator, OFLC", what := "revoke temporary labor certification for failure to comply with sanctions", quote := "Administrator, OFLC may revoke a temporary labor" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "b", some 5⟩, rules := [{ kind := .procedure, who := "Administrator, OFLC", what := "follow notice, rebuttal, appeal, stay, and decision procedures", refs := [⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "If the Administrator, OFLC makes a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "c/1", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "reimburse actual inbound transportation and other expenses", when := "certification revoked", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "c/2", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "pay workers' outbound transportation expenses", when := "certification revoked", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "c/3", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "pay workers amount due under three-fourths guarantee", when := "certification revoked", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.72», "c/4", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "pay other wages, benefits, and conditions due to workers", when := "certification revoked", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s654.402», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "apply for structural variance from standard in subpart", quote := "An employer may apply for a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.402», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.402», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.402», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.402», "b", some 4⟩, rules := [{ kind := .duty, who := "local ES office and State office", what := "forward variance request to ETA Regional Administrator", quote := "local ES office must send the" },
+        { kind := .duty, who := "ETA Regional Administrator", what := "review matter and grant or deny variance after OSHA consultation", quote := "RA must review the matter and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.402», "c", some 5⟩, rules := [{ kind := .duty, who := "ETA Regional Administrator", what := "grant variance in writing and distribute copies", quote := "variance granted by the RA must" },
+        { kind := .duty, who := "employer and local ES office", what := "attach copies of approved variance to job orders", quote := "employer must submit and the local" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.402», "d", some 6⟩, rules := [{ kind := .duty, who := "ETA Regional Administrator", what := "provide written denial notice offering hearing opportunity", cond := ["RA denies request for variance"], refs := [⟨UsLaw.Cfr.T20.«s658.424», "", none⟩, ⟨UsLaw.Cfr.T20.«s658.425», "", none⟩], quote := "RA must provide written notice stating" },
+        { kind := .right, who := "employer", what := "request hearing before DOL Hearing Officer within 30 calendar days", when := "within 30 calendar days", quote := "employer an opportunity to request a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.402», "e", some 7⟩, rules := [{ kind := .other, who := "employer", what := "variance procedures apply only to employers choosing ETA standards", refs := [⟨UsLaw.Cfr.T20.«s654.402», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s654.402», "b", some 4⟩, ⟨UsLaw.Cfr.T20.«s654.402», "c", some 5⟩, ⟨UsLaw.Cfr.T20.«s654.402», "d", some 6⟩, ⟨UsLaw.Cfr.T20.«s654.404», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.417», "", none⟩], quote := "procedures of paragraphs (a) through (d)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s654_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.404», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "maintain well-drained housing sites located to avoid sewage nuisances", quote := "Housing sites must be well drained" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.404», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "locate housing away from odors, flies, noise, traffic, or hazards", quote := "Housing must not be subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.404», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "keep housing grounds free from debris, noxious plants, and weeds", quote := "Grounds within the housing site must" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.404», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "provide space for recreation related to size and occupancy", quote := "housing site must provide a space" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s654_405 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.405», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "provide adequate and convenient water meeting State health standards", quote := "adequate and convenient supply of water" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.405», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "provide cold water tap within 100 feet and drainage facilities", cond := ["water not provided in unit"], amt := "<= 100 feet", quote := "cold water tap must be available" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.405», "c", some 2⟩, rules := [{ kind := .prohibition, who := "employer", what := "provide common drinking cups", quote := "Common drinking cups are not permitted" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s654_406 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.406»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.406», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "provide and maintain effective excreta and liquid waste disposal", quote := "Facilities must be provided and maintained" },
+        { kind := .prohibition, who := "person", what := "discharge or accumulate raw or treated liquid waste on ground", quote := "may not be discharged or allowed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.406», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "connect excreta and liquid waste disposal facilities to public sewer", cond := ["public sewer systems are available"], quote := "all facilities for disposal of excreta" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.406», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "provide septic system, privies, or portable toilets complying with State", cond := ["public sewers are not available"], quote := "subsurface septic tank-seepage system or other" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s654_407 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "provide structurally sound, sanitary housing protecting against elements", quote := "Housing must be structurally sound, in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "provide rigid, smooth, cleanable flooring preventing water entrance", quote := "Housing must have flooring constructed of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "c/1", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "provide at least 50 sq ft floor space per occupant", cond := ["sleeping only in family units or single beds"], amt := ">= 50 sq ft", quote := "not less than 50 square" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "c/2", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "provide at least 40 sq ft floor space per occupant", cond := ["sleeping in dormitory using double bunk beds"], amt := ">= 40 sq ft", quote := "not less than 40 square" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "c/3", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "provide at least 60 sq ft floor space per occupant", cond := ["combined cooking, eating, and sleeping"], amt := ">= 60 sq ft", quote := "not less than 60 square" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "d", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "provide room or partitioned sleeping area for husband and wife", cond := ["family housing with children over 6 years"], quote := "must have a room or partitioned" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "e", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "provide separate sleeping accommodations for each sex or family", quote := "Separate sleeping accommodations must be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "f", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "provide separate clothing hanging and storage arrangements", quote := "Adequate and separate arrangements for hanging" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "g", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "provide living units with 7 ft ceiling over half floor", amt := ">= 7 feet, >= 50%", quote := "minimum ceiling height of 7 feet" },
+        { kind := .prohibition, who := "employer", what := "count floor space with ceiling height under 5 feet toward minimums", amt := "< 5 feet", quote := "No floor space may be counted" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.407», "h", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "provide window or skylight meeting minimum area and opening requirements", exc := ["comparably adequate ventilation supplied mechanically"], amt := ">= 10%, >= 45%", quote := "Each habitable room (not including partitioned" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s655_720 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.720»,
+noncomputable def c_s654_408 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.408»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.720», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "file all LCAs through electronic submission procedure", exc := ["physical disability or lack of Internet access prevents"], refs := [⟨UsLaw.Cfr.T20.«s655.720», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.720», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.720», "d", some 7⟩], quote := "Employers must file all LCAs" },
-        { kind := .procedure, who := "DOL", what := "send certification notice by same means used for submission", quote := "notice of the certification will" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.720», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "file electronic Form ETA 9035E through Department website", quote := "Employers must file the electronic" },
-        { kind := .duty, who := "employer", what := "follow electronic submission instructions posted on website", quote := "employer must follow instructions for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.720», "c/1", some 3⟩, rules := [{ kind := .permission, who := "employer", what := "submit written request to file LCAs by mail", cond := ["employer has physical disability or lacks Internet access"], refs := [⟨UsLaw.Cfr.T20.«s655.720», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.720», "c/3", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.720», "c/4", some 6⟩], quote := "may submit a written request" },
-        { kind := .duty, who := "ETA", what := "identify mailing address for written requests in Federal Register", quote := "ETA shall identify the address" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.720», "c/2", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "establish need to file by mail in written request", quote := "written request must establish the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.720», "c/3", some 5⟩, rules := [{ kind := .power, who := "ETA", what := "require employer to submit supporting documentation", quote := "ETA will review the submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.720», "c/4", some 6⟩, rules := [{ kind := .power, who := "ETA", what := "approve or deny employer requests to submit by mail", quote := "ETA may approve or deny" },
-        { kind := .effect, who := "mail filing approval", what := "valid for 1 year from approval date", quote := "Approvals shall be valid for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.720», "d", some 7⟩, rules := [{ kind := .permission, who := "employer", what := "submit Form ETA 9035 by U.S. Mail", cond := ["employer has valid approval under paragraph (c)"], refs := [⟨UsLaw.Cfr.T20.«s655.720», "c", some 2⟩], quote := "employer may use Form ETA" },
-        { kind := .duty, who := "ETA", what := "publish mail submission address in Federal Register and website", quote := "ETA shall publish a Notice" },
-        { kind := .duty, who := "employer", what := "provide original signature on Form ETA 9035 submitted by mail", quote := "form must bear the original" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.720», "e", some 8⟩, rules := [{ kind := .effect, who := "ETA National Office", what := "responsible for policy questions and issues regarding LCAs", quote := "ETA National Office is responsible" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.408», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "protect outside openings with screening of at least 16 mesh", amt := ">= 16 mesh", quote := "All outside openings must be protected" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.408», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "provide tight-fitting, self-closing screen doors in good repair", quote := "All screen doors must be tight" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s655_73 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.73»,
+noncomputable def c_s654_409 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.409»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "", none⟩, rules := [{ kind := .power, who := "Administrator, OFLC", what := "debar employer from receiving future labor certifications", cond := ["employer committed specified violations"], amt := "1 to 5 years", refs := [⟨UsLaw.Cfr.T20.«s655.73», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.73», "2", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.73», "3", some 2⟩], quote := "Administrator, OFLC may not issue future" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "1", some 0⟩, rules := [{ kind := .definition, who := "debarment violation", what := "willful misrepresentation in registration, prevailing wage, certification, or petition", quote := "Willful misrepresentation of a material fact in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "2", some 1⟩, rules := [{ kind := .definition, who := "debarment violation", what := "substantial failure to meet terms and conditions of applications", quote := "Substantial failure to meet any of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "3", some 2⟩, rules := [{ kind := .power, who := "Administrator, OFLC", what := "debar agent or attorney committing or participating in violations", refs := [⟨UsLaw.Cfr.T20.«s655.73», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.73», "2", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.73», "3", some 2⟩], quote := "Administrator, OFLC may not issue future" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "4", some 3⟩, rules := [{ kind := .procedure, who := "Administrator, OFLC", what := "consider financial gain, loss, or injury factors", quote := "extent to which the violator achieved a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "5", some 4⟩, rules := [{ kind := .procedure, who := "Administrator, OFLC", what := "follow debarment notice, rebuttal, hearing, and ARB review", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "6", some 5⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "failure to comply with Notice of Deficiency process", quote := "Failure to comply with the Notice of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "7", some 6⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "failure to comply with assisted recruitment process", quote := "Failure to comply with the assisted recruitment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "8", some 7⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "impeding investigation under 29 CFR part 503 or audit", quote := "Impeding an investigation of an employer under" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "9", some 8⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "employing H-2B worker outside area, activity, or validity period", quote := "Employing an H-2B worker outside the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "10", some 9⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "violation of 20 CFR 655.20(o) or (p)", quote := "violation of the requirements of § 655.20(o)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "11", some 10⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "violation of provisions listed in 20 CFR 655.20(r)", quote := "violation of any of the provisions listed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "12", some 11⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "act showing flagrant disregard for law", quote := "Any other act showing such flagrant disregard" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "13", some 12⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "fraud involving registration, prevailing wage determination, certification, or petition", quote := "Fraud involving the H-2B Registration, Application" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "14", some 13⟩, rules := [{ kind := .definition, who := "debarrable violation", what := "material misrepresentation during registration or application process", quote := "material misrepresentation of fact during the registration" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.73», "14/i", some 14⟩, rules := [{ kind := .penalty, who := "debarred party", what := "disqualified from filing labor certification applications with DOL", when := "upon debarment under subpart or 29 CFR 503.24", refs := [⟨UsLaw.Cfr.T29.«s503.24», "", none⟩], quote := "debarred party will be disqualified from filing" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.409», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "provide operable heating equipment capable of maintaining 68 °F", cond := ["normal occupancy temperature falls below 68 °F"], amt := ">= 68 °F", quote := "properly installed, operable heating equipment capable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.409», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "install and vent fuel heaters safely with fireproof floor protection", quote := "installed and vented in such a" },
+        { kind := .prohibition, who := "employer", what := "provide portable heaters other than electric heaters", quote := "No portable heaters other than those" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.409», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "provide fireproof walls/ceilings within 18 inches and vented collars", amt := "<= 18 inches", quote := "wall or ceiling within 18 inches" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.409», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "equip automatic heating systems with cutoff controls", quote := "controls must be of the type" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s655_730 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.730»,
+noncomputable def c_s654_410 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.410»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "", none⟩, rules := [{ kind := .definition, who := "H-1B", what := "H-1B, H-1B1, and E-3 nonimmigrants", exc := ["exceptions are specifically noted"], quote := "meant to apply to all three" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "submit an LCA to the Department", cond := ["intends to employ an H-1B nonimmigrant"], refs := [⟨UsLaw.Cfr.T20.«s655.715», "", none⟩], quote := "shall submit an LCA to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "submit LCA to ETA no earlier than six months before employment", refs := [⟨UsLaw.Cfr.T20.«s655.720», "", none⟩], quote := "no earlier than six months before" },
-        { kind := .duty, who := "employer", what := "ensure ETA receives a complete and accurate LCA", quote := "ensure ETA receives a complete and" },
-        { kind := .prohibition, who := "ETA", what := "certify incomplete or obviously inaccurate LCAs", quote := "will not be certified by ETA" },
-        { kind := .procedure, who := "ETA", what := "process LCAs sequentially and usually determine within seven working days", quote := "process all LCAs sequentially and will" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/1", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "submit to ETA one completed and dated LCA", refs := [⟨UsLaw.Cfr.T20.«s655.720», "", none⟩], quote := "must submit to ETA one completed" },
-        { kind := .permission, who := "employers", what := "use Form ETA 9035 to file by U.S. Mail", cond := ["approved under § 655.720", "during approval's validity period"], refs := [⟨UsLaw.Cfr.T20.«s655.720», "", none⟩], quote := "may be used by employers with" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/2", some 4⟩, rules := [{ kind := .effect, who := "employer", what := "attests statements are true and promises compliance with attestations", refs := [⟨UsLaw.Cfr.T20.«s655.731», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.732», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.733», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.734», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.736», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.737», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.738», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.739», "", none⟩], quote := "attests the statements in the LCA" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/3", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "maintain and make available for public examination submitted and certified LCA", refs := [⟨UsLaw.Cfr.T20.«s655.760», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.760», "a/1", some 1⟩], quote := "maintain in its files and make" },
-        { kind := .duty, who := "employer", what := "print and sign form immediately upon certification by ETA", cond := ["Form ETA 9035E submitted electronically"], quote := "printing out and signing the form" },
-        { kind := .duty, who := "employer", what := "submit paper form bearing original signature to ETA", cond := ["Form ETA 9035 submitted by U.S. Mail"], refs := [⟨UsLaw.Cfr.T20.«s655.720», "a", some 0⟩], quote := "must bear the original signature of" },
-        { kind := .duty, who := "employer", what := "submit copy of signed certified LCA to USCIS", cond := ["for H-1B visas only"], quote := "must submit a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/4", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "identify occupational classification and required items in each LCA", refs := [⟨UsLaw.Cfr.T20.«s655.730», "c/4/i", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.730», "c/4/ii", some 8⟩, ⟨UsLaw.Cfr.T20.«s655.730», "c/4/iii", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.730», "c/4/iv", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.730», "c/4/v", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.730», "c/4/vi", some 12⟩, ⟨UsLaw.Cfr.T20.«s655.730», "c/4/vii", some 13⟩], quote := "Each LCA shall identify the occupational" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/4/i", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "state occupation by DOT code and employer job title", quote := "by Dictionary of Occupational Titles (DOT)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/4/ii", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "state number of nonimmigrants sought", quote := "The number of nonimmigrants sought" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/4/iii", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "state gross wage rate to be paid to each nonimmigrant", quote := "gross wage rate to be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/4/iv", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "state starting and ending dates of nonimmigrants' employment", quote := "starting and ending dates of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/4/v", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "state place or places of intended employment", quote := "place(s) of intended employment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/4/vi", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "state prevailing wage, specific source, and required SWA disclosures", quote := "prevailing wage for the occupation in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/4/vii", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "state H-1B-dependency or willful-violator status and exempt nonimmigrant use", scope := "H-1B nonimmigrants only", quote := "employer's status as to whether or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/5", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "file separate LCA for each occupation", quote := "file a separate LCA for each" },
-        { kind := .permission, who := "employer", what := "cover more than one intended position within occupation in LCA", quote := "may cover more than one intended" },
-        { kind := .duty, who := "employer", what := "identify all intended places of employment on LCA", quote := "All intended places of employment shall" },
-        { kind := .permission, who := "employer", what := "file additional LCAs to identify additional places of employment", quote := "may file one or more additional" },
-        { kind := .duty, who := "employer", what := "file separate LCAs for H-1B, H-1B1, and E-3 nonimmigrants", quote := "Separate LCAs must be filed for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "c/6", some 15⟩, rules := [{ kind := .permission, who := "employer", what := "cover full-time or part-time positions on LCA", quote := "may be either full-time or" },
-        { kind := .prohibition, who := "employer", what := "combine full-time and part-time positions on single LCA", quote := "full-time and part-time positions can" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "include referenced labor condition statements in LCA", refs := [⟨UsLaw.Cfr.T20.«s655.731», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.732», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.733», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.734», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.736», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.737», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.738», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.739», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.730», "d/1", some 17⟩, ⟨UsLaw.Cfr.T20.«s655.730», "d/2", some 20⟩, ⟨UsLaw.Cfr.T20.«s655.730», "d/3", some 21⟩, ⟨UsLaw.Cfr.T20.«s655.730», "d/4", some 22⟩, ⟨UsLaw.Cfr.T20.«s655.730», "d/5", some 27⟩, ⟨UsLaw.Cfr.T20.«s655.730», "d/6", some 28⟩], quote := "An employer's LCA shall contain" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/1", some 17⟩, rules := [{ kind := .duty, who := "employer", what := "offer required wage to H-1B nonimmigrants during authorized employment", refs := [⟨UsLaw.Cfr.T20.«s655.730», "d/1/i", some 18⟩, ⟨UsLaw.Cfr.T20.«s655.730», "d/1/ii", some 19⟩], quote := "offering and will offer during the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/1/i", some 18⟩, rules := [{ kind := .other, who := "employer", what := "pay no less than actual wage paid to similarly experienced employees", quote := "actual wage paid to the employer's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/1/ii", some 19⟩, rules := [{ kind := .other, who := "employer", what := "pay no less than prevailing wage level in area of employment", quote := "prevailing wage level for the occupational" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/2", some 20⟩, rules := [{ kind := .duty, who := "employer", what := "provide working conditions that will not adversely affect similarly employed workers", quote := "provide working conditions for such nonimmigrants" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/3", some 21⟩, rules := [{ kind := .other, who := "employer", what := "state there is no strike or lockout in occupational classification", quote := "not a strike or lockout in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/4", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/4/i/A", some 24⟩, rules := [{ kind := .duty, who := "employer", what := "provide notice of LCA filing to employees' bargaining representative", refs := [⟨UsLaw.Cfr.T20.«s655.734», "a/1/i", some 2⟩], quote := "bargaining representative of the employer's employees" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/4/i/B", some 25⟩, rules := [{ kind := .duty, who := "employer", what := "provide electronic notice or post notice of LCA filing", cond := ["no bargaining representative"], refs := [⟨UsLaw.Cfr.T20.«s655.734», "a/1/ii", some 3⟩], quote := "affected workers by providing electronic notice" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/4/ii", some 26⟩, rules := [{ kind := .duty, who := "employer", what := "provide copy of LCA to each H-1B nonimmigrant reporting to work", refs := [⟨UsLaw.Cfr.T20.«s655.734», "a/2", some 9⟩], quote := "providing a copy of the LCA" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/5", some 27⟩, rules := [{ kind := .duty, who := "employer", what := "state H-1B-dependency, willful-violator status, and exempt use on LCA", scope := "H-1B nonimmigrants only", refs := [⟨UsLaw.Cfr.T20.«s655.736», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.737», "", none⟩], quote := "determined its status concerning H-1B-dependency" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "d/6", some 28⟩, rules := [{ kind := .duty, who := "employer", what := "provide required information about occupation", refs := [⟨UsLaw.Cfr.T20.«s655.730», "c", some 2⟩], quote := "provided the information about the occupation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/1", some 30⟩, rules := [{ kind := .exemption, who := "new employing entity", what := "file new LCAs and H-1B petitions for transferred nonimmigrants", cond := ["list and public access file document maintained"], refs := [⟨UsLaw.Cfr.T20.«s655.760», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.730», "e/1/i", some 31⟩, ⟨UsLaw.Cfr.T20.«s655.730», "e/1/ii", some 32⟩, ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iii", some 33⟩, ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iv", some 34⟩], quote := "not required to file new LCAs" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/1/i", some 31⟩, rules := [{ kind := .duty, who := "new employing entity", what := "maintain each affected LCA number and certification date in document", quote := "Each affected LCA number and its" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/1/ii", some 32⟩, rules := [{ kind := .duty, who := "new employing entity", what := "maintain description of actual wage system in document", quote := "description of the new employing entity's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iii", some 33⟩, rules := [{ kind := .duty, who := "new employing entity", what := "maintain FEIN of new employing entity in document", quote := "Federal Employer Identification Number (FEIN) of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iv", some 34⟩, rules := [{ kind := .duty, who := "new employing entity", what := "maintain sworn statement acknowledging assumption of predecessor LCA obligations", refs := [⟨UsLaw.Cfr.T20.«s655.730», "e/1/iv/A", some 35⟩, ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iv/B", some 36⟩, ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iv/C", some 37⟩], quote := "sworn statement by an authorized representative" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iv/A", some 35⟩, rules := [{ kind := .duty, who := "new employing entity", what := "explicitly agree to abide by DOL H-1B regulations", quote := "Abide by the DOL's H-1B" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iv/B", some 36⟩, rules := [{ kind := .duty, who := "new employing entity", what := "explicitly agree to maintain statement copy in public access file", refs := [⟨UsLaw.Cfr.T20.«s655.760», "", none⟩], quote := "Maintain a copy of the statement" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/1/iv/C", some 37⟩, rules := [{ kind := .duty, who := "new employing entity", what := "explicitly agree to make document available upon request", quote := "Make the document available to any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/2", some 38⟩, rules := [{ kind := .duty, who := "new employing entity", what := "file new LCAs and petitions for new hires or status extensions", quote := "must file new LCA(s) and H-1B" },
-        { kind := .prohibition, who := "new employing entity", what := "use predecessor's LCAs for new hires or status extensions", quote := "may not utilize the predecessor entity's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.730», "e/3", some 39⟩, rules := [{ kind := .effect, who := "employer", what := "change in H-1B-dependency status does not affect current employee obligations", quote := "has no effect on the employer's" },
-        { kind := .duty, who := "new employing entity", what := "comply with §§ 655.736 and 655.737 if seeking hires or extensions", refs := [⟨UsLaw.Cfr.T20.«s655.736», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.737», "", none⟩], quote := "shall comply with § 655.736 concerning" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.410», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "provide electric service to housing sites", quote := "All housing sites must be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.410», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "provide light fixtures in rooms/common areas and convenience outlet", amt := ">= 1 outlet", quote := "Each habitable room and all common" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.410», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "provide adequate lighting for yard and common pathways", quote := "Adequate lighting must be provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.410», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "install and maintain wiring and lighting safely", quote := "All wiring and lighting fixtures must" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s655_731 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.731»,
+noncomputable def c_s654_411 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.411»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "state on Form ETA 9035 payment of required wage rate", quote := "shall state on Form ETA 9035" },
-        { kind := .definition, who := "H-1B", what := "includes E-3 and H-1B1 as well", quote := "“H-1B” includes “E-3 and H-1B1”" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a", some 0⟩, rules := [{ kind := .effect, who := "employer", what := "satisfies first LCA requirement by signing wage attestation", quote := "The first LCA requirement shall be satisfied" },
-        { kind := .duty, who := "employer", what := "offer benefits on same basis as U.S. workers", quote := "The wage requirement includes the employer's obligation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/1", some 1⟩, rules := [{ kind := .definition, who := "actual wage", what := "wage rate paid to individuals with similar qualifications", quote := "The actual wage is the wage rate" },
-        { kind := .permission, who := "employer", what := "consider experience, qualifications, education, and business factors", quote := "the following factors may be considered" },
-        { kind := .definition, who := "legitimate business factors", what := "factors reasonably concluded necessary conforming to standards", quote := "“Legitimate business factors,” for purposes of this section" },
-        { kind := .duty, who := "employer", what := "provide pay system adjustments to similarly employed H-1B nonimmigrants", exc := ["prevailing wage higher than actual wage"], quote := "such adjustments shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "determine prevailing wage as of time of filing application", quote := "must be determined as of the time" },
-        { kind := .duty, who := "employer", what := "base prevailing wage on best information available", quote := "The employer shall base the prevailing wage" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "prevailing wage", what := "wage rate in negotiated arms-length collective bargaining agreement", quote := "A collective bargaining agreement which was negotiated" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "prevailing wage", what := "arithmetic mean of wages of workers similarly employed", exc := ["provided as median by regulation"], refs := [⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/A", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/B/2", some 44⟩, ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/C/2", some 49⟩], quote := "the prevailing wage shall be the arithmetic mean" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/A", some 5⟩, rules := [{ kind := .duty, who := "NPC", what := "receive and process prevailing wage determination requests", when := "on or after January 1, 2010", quote := "the NPC shall receive and process" },
-        { kind := .duty, who := "Chicago NPC", what := "specify validity period between 90 days and 1 year", quote := "The Chicago NPC shall specify the validity period" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/A/1", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "file LCA within PWD validity period", cond := ["employer utilizes NPC PWD"], quote := "shall file the labor condition application within" },
-        { kind := .duty, who := "employer", what := "follow appeal procedures at 20 CFR 656.41", cond := ["desiring review of NPC PWD"], refs := [⟨UsLaw.Cfr.T20.«s656.41», "", none⟩], quote := "shall follow the appeal procedures" },
-        { kind := .effect, who := "employer", what := "deemed to have accepted PWD upon filing LCA", quote := "the employer is deemed to have accepted" },
-        { kind := .prohibition, who := "Department and NPC", what := "divulge employer wage data collected under confidentiality promise", quote := "shall not divulge any employer wage data" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/A/2", some 7⟩, rules := [{ kind := .permission, who := "employer", what := "rely on other legitimate sources of wage info", cond := ["unable to wait for NPC prevailing wage"], refs := [⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/B", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/C", some 10⟩], quote := "the employer may rely on other legitimate sources" },
-        { kind := .exemption, who := "employer", what := "no wage violation found", cond := ["employer compensates difference within 30 days of receipt"], when := "within 30 days of receipt of PWD", quote := "no wage violation will be found" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/A/3", some 8⟩, rules := [{ kind := .effect, who := "Department", what := "deem NPC PWD correct as to wage amount", quote := "the Department will deem that PWD as correct" },
-        { kind := .duty, who := "employer", what := "maintain copy of NPC PWD", quote := "the employer must maintain a copy" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/B", some 9⟩, rules := [{ kind := .permission, who := "employer", what := "use independent authoritative wage source", refs := [⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/B", some 42⟩], quote := "The employer may use an independent authoritative" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/ii/C", some 10⟩, rules := [{ kind := .permission, who := "employer", what := "rely on other legitimate sources of wage data", refs := [⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/C", some 47⟩], quote := "The employer may rely on other legitimate sources" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/iii", some 11⟩, rules := [{ kind := .definition, who := "similarly employed", what := "having substantially comparable jobs in occupational classification", quote := "“similarly employed” means “having substantially comparable jobs" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/iii/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/iii/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/iv", some 14⟩, rules := [{ kind := .prohibition, who := "employer", what := "pay wage lower than required under applicable law", quote := "shall not permit an employer to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/v", some 15⟩, rules := [{ kind := .effect, who := "wage range", what := "meets prevailing wage requirement if bottom is prevailing wage", quote := "a range is considered to meet the prevailing wage" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/vi", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "enter prevailing wage on LCA in form paid", quote := "The employer shall enter the prevailing wage" },
-        { kind := .duty, who := "employer", what := "express prevailing wage as hourly wage for part-time", cond := ["H-1B nonimmigrant employed part-time"], quote := "must be expressed as an hourly wage" },
-        { kind := .permission, who := "employer", what := "convert hourly determination to salary by multiplying by 2080", quote := "may convert this determination to a yearly salary" },
-        { kind := .permission, who := "employer", what := "convert yearly determination to hourly by dividing by 2080", quote := "may convert this determination to an hourly rate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/vii", some 17⟩, rules := [{ kind := .effect, who := "prevailing wage level", what := "only take into account employees at eligible institutions", scope := "higher education or nonprofit research entities", refs := [⟨UsLaw.Cfr.T20.«s656.40», "e", some 10⟩], quote := "the prevailing wage level shall only take into account" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/2/viii", some 18⟩, rules := [{ kind := .permission, who := "employer", what := "file more than one LCA for same classification", quote := "An employer may file more than one LCA" },
-        { kind := .duty, who := "employer", what := "pay H-1B nonimmigrant according to actual wage system", quote := "Every H-1B nonimmigrant is to be paid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "a/3", some 19⟩, rules := [{ kind := .duty, who := "H-1B employer", what := "pay at least higher of prevailing or actual wage", quote := "must pay the H-1B nonimmigrant at least" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1", some 21⟩, rules := [{ kind := .duty, who := "employer", what := "develop and maintain documentation proving validity of wage statement", refs := [⟨UsLaw.Cfr.T20.«s655.731», "a", some 0⟩], quote := "The employer shall develop and maintain documentation" },
-        { kind := .duty, who := "employer", what := "make wage documentation available to DOL upon request", quote := "shall be made available to DOL upon request" },
-        { kind := .duty, who := "employer", what := "make documentation available for public examination", refs := [⟨UsLaw.Cfr.T20.«s655.760», "", none⟩], quote := "Documentation shall also be made available for public" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/iii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/iv", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/v", some 26⟩, rules := [{ kind := .duty, who := "employer", what := "include daily and weekly hours in payroll records", cond := ["paid non-salary or part-time H-1B nonimmigrant"], quote := "Hours worked each day and each week" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/v/A", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/v/B", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/vi", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/vii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/viii", some 31⟩, rules := [{ kind := .duty, who := "employer", what := "include documentation of offer and eligibility of benefits", refs := [⟨UsLaw.Cfr.T20.«s655.731», "c/3", some 60⟩], quote := "Documentation of offer of benefits and eligibility" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/viii/A", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/viii/B", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/viii/C", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/1/viii/D", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/2", some 36⟩, rules := [{ kind := .duty, who := "employer", what := "retain documentation specifying basis used to establish actual wage", refs := [⟨UsLaw.Cfr.T20.«s655.731», "b/1", some 21⟩], quote := "the employer shall retain documentation specifying the basis" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3", some 37⟩, rules := [{ kind := .duty, who := "employer", what := "retain prevailing wage determination documentation at place of business", refs := [⟨UsLaw.Cfr.T20.«s655.760», "c", some 12⟩, ⟨UsLaw.Cfr.T20.«s655.731», "b/1", some 21⟩], quote := "The employer also shall retain documentation regarding" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/i", some 38⟩, rules := [{ kind := .duty, who := "employer", what := "include wage determination copy in records", cond := ["Davis-Bacon or Service Contract Act determination used"], quote := "the documentation shall include a copy of the determination" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/ii", some 39⟩, rules := [{ kind := .duty, who := "employer", what := "include excerpt from union contract showing wage rates", cond := ["union contract wage rate used"], quote := "the documentation shall include an excerpt from" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/A", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/B", some 42⟩, rules := [{ kind := .definition, who := "prevailing wage survey published by independent authoritative source", what := "survey published in medium within preceding 24 months", quote := "shall mean a survey of wages published" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/B/1", some 43⟩, rules := [{ kind := .effect, who := "prevailing wage survey", what := "reflects weighted average wage paid to similarly employed", quote := "Reflect the weighted average wage paid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/B/2", some 44⟩, rules := [{ kind := .effect, who := "prevailing wage survey", what := "reflects median wage where survey provides no weighted average", quote := "Reflect the median wage of workers similarly employed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/B/3", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/B/4", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/C", some 47⟩, rules := [{ kind := .effect, who := "prevailing wage from another legitimate source", what := "wage meeting criteria of recency, accuracy, and reasonableness", quote := "a prevailing wage provided by another legitimate source" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/C/1", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/C/2", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/C/3", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "b/3/iii/C/4", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/1", some 53⟩, rules := [{ kind := .duty, who := "employer", what := "pay required wage cash in hand free and clear", exc := ["authorized deductions reduce cash wage"], refs := [⟨UsLaw.Cfr.T20.«s655.731», "c/3", some 60⟩], quote := "The required wage must be paid to the employee" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/2", some 54⟩, rules := [{ kind := .definition, who := "Cash wages paid", what := "payments meeting criteria in paragraphs (c)(2)(i) through (iv)", refs := [⟨UsLaw.Cfr.T20.«s655.731», "c/2/i", some 55⟩, ⟨UsLaw.Cfr.T20.«s655.731», "c/2/ii", some 56⟩, ⟨UsLaw.Cfr.T20.«s655.731», "c/2/iii", some 57⟩, ⟨UsLaw.Cfr.T20.«s655.731», "c/2/iv", some 58⟩], quote := "“Cash wages paid,” for purposes of satisfying" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/2/i", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/2/ii", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/2/iii", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/2/iv", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/2/v", some 59⟩, rules := [{ kind := .permission, who := "employer", what := "credit assured future bonuses toward required wage obligation", refs := [⟨UsLaw.Cfr.T20.«s655.731», "c/2/i", some 55⟩, ⟨UsLaw.Cfr.T20.«s655.731», "c/2/ii", some 56⟩, ⟨UsLaw.Cfr.T20.«s655.731», "c/2/iii", some 57⟩, ⟨UsLaw.Cfr.T20.«s655.731», "c/2/iv", some 58⟩], quote := "Future bonuses and similar compensation (i.e., unpaid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3", some 60⟩, rules := [{ kind := .duty, who := "employer", what := "offer benefits to H-1B nonimmigrants on same basis", quote := "shall be offered to the H-1B nonimmigrant(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/i", some 61⟩, rules := [{ kind := .prohibition, who := "employer", what := "provide more strict benefit requirements for H-1B nonimmigrants", quote := "may not provide more strict eligibility or participation" },
-        { kind := .permission, who := "employer", what := "offer greater or additional benefits to H-1B nonimmigrants", quote := "An employer may offer greater or additional benefits" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/ii", some 62⟩, rules := [{ kind := .exemption, who := "employer", what := "benefits received need not be identical to U.S. workers", cond := ["nonimmigrant voluntarily chooses different benefits or multinational practice"], refs := [⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/B", some 65⟩, ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/C", some 66⟩], quote := "The benefits received by the H-1B nonimmigrant(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/A", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/B", some 65⟩, rules := [{ kind := .permission, who := "employer", what := "maintain H-1B nonimmigrant on home country benefits", cond := ["in U.S. for no more than 90 days", "reciprocal treatment"], quote := "the employer during that period may maintain" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/C", some 66⟩, rules := [{ kind := .permission, who := "employer", what := "maintain H-1B nonimmigrant on home country benefits", cond := ["in U.S. over 90 days", "all criteria satisfied"], quote := "the employer may maintain the H-1B nonimmigrant" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/C/1", some 67⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/C/2", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/C/3", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/C/4", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/C/5", some 71⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iii/C/6", some 72⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/3/iv", some 73⟩, rules := [{ kind := .permission, who := "employer", what := "credit benefits toward wage obligation if paragraph (c)(2) satisfied", refs := [⟨UsLaw.Cfr.T20.«s655.731», "c/2", some 54⟩], quote := "Benefits provided as compensation for services may be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/4", some 74⟩, rules := [{ kind := .duty, who := "employer", what := "pay salaried employees in prorated installments at least monthly", quote := "wages will be due in prorated installments" },
-        { kind := .permission, who := "educational institution employer", what := "pay annual salary in disbursements over fewer than 12 months", quote := "An employer that is a school or other" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/5", some 75⟩, rules := [{ kind := .duty, who := "employer", what := "pay hourly-wage employees at end of period at least monthly", refs := [⟨UsLaw.Cfr.T20.«s655.731», "c/7", some 79⟩], quote := "the required wages will be due for all" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/6", some 76⟩, rules := [{ kind := .duty, who := "employer", what := "pay required wage beginning on date worker enters employment", refs := [⟨UsLaw.Cfr.T20.«s655.731», "c/7", some 79⟩], quote := "an H-1B nonimmigrant shall receive the required pay" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/6/i", some 77⟩, rules := [{ kind := .definition, who := "enter into employment", what := "making self available or coming under employer control", quote := "considered to “enter into employment” when" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/6/ii", some 78⟩, rules := [{ kind := .duty, who := "employer", what := "pay required wage beginning within specified 30 or 60 days", cond := ["worker has not yet entered into employment"], quote := "the employer that has had an LCA certified" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "c/7", some 79⟩, rules := [{ kind := .duty, who := "employer", what := "pay salaried pro-rata amount or hourly full-time week", cond := ["nonimmigrant in nonproductive status due to employer decision"], exc := ["nonproductive status under paragraph (c)(7)(ii)"], refs := [⟨UsLaw.Cfr.T20.«s655.731», "ii", some 80⟩], quote := "the employer is required to pay the salaried" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii", some 80⟩, rules := [{ kind := .exemption, who := "employer", what := "not obligated to pay required wage during nonproductive period", cond := ["nonproductive status due to voluntary request or incapacity"], quote := "the employer shall not be obligated to pay" },
-        { kind := .exemption, who := "employer", what := "payment need not be made", cond := ["bona fide termination of employment relationship"], quote := "Payment need not be made if there has" },
-        { kind := .duty, who := "employer", what := "base required wage obligation on occupation on LCA", cond := ["employee works in different occupation"], quote := "the employer's required wage obligation is based" },
-        { kind := .definition, who := "Authorized deductions", what := "deduction complying with paragraph (c)(9)(i), (ii), or (iii)", refs := [⟨UsLaw.Cfr.T20.«s655.731», "ii/i", some 81⟩, ⟨UsLaw.Cfr.T20.«s655.731», "ii/ii", some 82⟩, ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii", some 83⟩], quote := "“Authorized deductions,” for purposes of the employer's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/i", some 81⟩, rules := [{ kind := .effect, who := "authorized deduction", what := "deduction required by law", quote := "Deduction which is required by law" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/ii", some 82⟩, rules := [{ kind := .effect, who := "authorized deduction", what := "customary deduction or deduction authorized by collective bargaining agreement", exc := ["deduction recoups employer business expense"], quote := "Deduction which is authorized by a collective bargaining" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii", some 83⟩, rules := [{ kind := .effect, who := "authorized deduction", what := "deduction meeting written authorization and employee-benefit requirements", refs := [⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/A", some 84⟩, ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/B", some 85⟩, ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/C", some 86⟩, ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/D", some 87⟩, ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/E", some 88⟩], quote := "Deduction which meets the following requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/A", some 84⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/B", some 85⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/C", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/D", some 87⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/iii/E", some 88⟩, rules := [{ kind := .prohibition, who := "employer", what := "require employee pay penalty for early cessation of employment", quote := "The employer is not permitted to require" },
-        { kind := .permission, who := "employer", what := "receive bona fide liquidated damages for early cessation", refs := [⟨UsLaw.Cfr.T20.«s655.731», "ii/iii", some 83⟩], quote := "The employer is permitted to receive bona fide" },
-        { kind := .prohibition, who := "employer", what := "receive or deduct filing fee rebate from H-1B nonimmigrant", refs := [⟨UsLaw.Usc.T8.«s1184», "c", some 6⟩], quote := "The employer may not receive, and the H-1B" },
-        { kind := .effect, who := "unauthorized deduction", what := "considered non-payment of wages resulting in back wage assessment", quote := "Any unauthorized deduction taken from wages is considered" },
-        { kind := .effect, who := "business expense imposed on employee", what := "considered unauthorized deduction from wages", quote := "the Department will consider the amount to be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/d/1", some 90⟩, rules := [{ kind := .power, who := "Administrator", what := "determine documentation compliance and seek ETA prevailing wage determination", refs := [⟨UsLaw.Cfr.T20.«s655.731», "b/3", some 37⟩], quote := "the Administrator shall determine whether the employer" },
-        { kind := .procedure, who := "Administrator", what := "suspend 30-day investigatory period during ETA determination and challenge", refs := [⟨UsLaw.Cfr.T20.«s655.731», "ii/d/2", some 91⟩], quote := "The 30-day investigatory period shall be suspended" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/d/2", some 91⟩, rules := [{ kind := .procedure, who := "employer", what := "challenge ETA prevailing wage within 30 days under § 656.41", when := "within 30 days of receipt", refs := [⟨UsLaw.Cfr.T20.«s656.41», "", none⟩], quote := "the employer shall challenge the ETA prevailing wage" },
-        { kind := .procedure, who := "employer", what := "request BALCA review within 30 days of Center Director decision", when := "within 30 days of receipt", quote := "the employer shall make a request for review" },
-        { kind := .prohibition, who := "ETA and NPC", what := "divulge employer wage data collected under confidentiality promise", quote := "neither ETA nor the NPC shall divulge any employer" },
-        { kind := .procedure, who := "Administrator", what := "suspend 30-day investigative period until employer obtains final ruling", cond := ["employer timely challenges OFLC PWD"], quote := "the 30-day investigative period shall be suspended" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.731», "ii/d/3", some 92⟩, rules := [{ kind := .power, who := "OFLC", what := "consult with NPC to ascertain prevailing wage", quote := "OFLC may consult with the NPC" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 90, some 91, some 92] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "construct, locate, and maintain toilets to prevent nuisance or hazard", quote := "Toilets must be constructed, located, and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "provide toilets at ratio of at least 1 per 15 occupants", amt := ">= 1 per 15", quote := "ratio of not less than one" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "c", some 2⟩, rules := [{ kind := .permission, who := "employer", what := "substitute urinals for men's toilet seats up to one-third", amt := "<= 1/3", quote := "Urinals, constructed of nonabsorbent materials" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "provide separate, marked toilet facilities for men and women", exc := ["individual family units"], quote := "separate toilet accommodations for men and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "e", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "furnish adequate toilet tissue with holders in common facilities", quote := "adequate and accessible supply of toilet" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "f", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "maintain well-lighted, ventilated, clean, sanitary common toilets", quote := "Common use toilets and privies must" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "g", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "locate toilet facilities within 200 feet of living units", amt := "<= 200 feet", quote := "located within 200 feet of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "h", some 7⟩, rules := [{ kind := .prohibition, who := "employer", what := "locate privies closer than 50 feet from living or food units", amt := "< 50 feet", quote := "Privies may not be located closer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.411», "h/i", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "provide fly-tight privy structures with adequate pit capacity", quote := "Privy structures and pits must be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s655_8 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.8»,
+noncomputable def c_s654_412 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.412»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.8», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.8», "a", some 0⟩, rules := [{ kind := .duty, who := "agent", what := "provide copy of agreement demonstrating representation authority", when := "filing Application on employer's behalf", refs := [⟨UsLaw.Cfr.T20.«s655.8», "", none⟩], quote := "A copy of the agent agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.8», "b", some 1⟩, rules := [{ kind := .duty, who := "agent", what := "provide copy of MSPA Farm Labor Contractor Certificate", cond := ["required under MSPA to have certificate"], when := "filing Application on employer's behalf", refs := [⟨UsLaw.Usc.T29.«s1801», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.8», "", none⟩], quote := "A copy of the Migrant and" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T20.«s654.412», "a", some 0⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide clean bathing and hand washing facilities within 200 feet", quote := "Bathing and hand washing facilities, supplied" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.412», "b", some 1⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide shower facilities meeting specified capacity, spacing, and construction standards", quote := "There must be a minimum of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.412», "c", some 2⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide lavatories in ratio of 1 per 15 persons", amt := "1 per 15 persons", quote := "Lavatories or equivalent units must be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.412», "d", some 3⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide laundry facilities meeting specified ratios of trays or washers", quote := "Laundry facilities, supplied with hot and" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s655_9 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s655.9»,
+noncomputable def c_s654_413 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.413»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s655.9», "a", some 0⟩, rules := [{ kind := .duty, who := "employer, attorney, or agent", what := "provide copy of agreements with foreign worker recruiters", quote := "The employer, and its attorney or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.9», "b", some 1⟩, rules := [{ kind := .duty, who := "employer, attorney, or agent", what := "provide identity and location of recruitment persons and entities", refs := [⟨UsLaw.Cfr.T20.«s655.9», "a", some 0⟩], quote := "The employer, and its attorney or agent, as applicable, must also" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.9», "c", some 2⟩, rules := [{ kind := .duty, who := "Department of Labor", what := "maintain publicly available list of agents, recruiters, and locations", refs := [⟨UsLaw.Cfr.T20.«s655.9», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.9», "b", some 1⟩], quote := "The Department of Labor will maintain" }] }],
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "a/1", some 1⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide cookstove or hot plate with minimum two burners", cond := ["workers permitted or required to cook in unit"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "a", some 0⟩], quote := "A cookstove or hot plate with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "a/2", some 2⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide adequate food storage shelves and food preparation counter", cond := ["workers permitted or required to cook in unit"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "a", some 0⟩], quote := "Adequate food storage shelves and a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "a/3", some 3⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide mechanical refrigeration of food at maximum 45 °F", cond := ["workers permitted or required to cook in unit"], amt := "45 °F", refs := [⟨UsLaw.Cfr.T20.«s654.413», "a", some 0⟩], quote := "Provisions for mechanical refrigeration of food" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "a/4", some 4⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide commensurate table and chairs or equivalent seating", cond := ["workers permitted or required to cook in unit"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "a", some 0⟩], quote := "A table and chairs or equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "a/5", some 5⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide adequate lighting and ventilation", cond := ["workers permitted or required to cook in unit"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "a", some 0⟩], quote := "Adequate lighting and ventilation." }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "b/1", some 7⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide stoves or hot plates at specified ratios", cond := ["cooking in common facility"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "b", some 6⟩], quote := "Stoves or hot plates, with a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "b/2", some 8⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide adequate food storage shelves and food preparation counter", cond := ["cooking in common facility"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "b", some 6⟩], quote := "Adequate food storage shelves and a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "b/3", some 9⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide mechanical refrigeration for food at maximum 45 °F", cond := ["cooking in common facility"], amt := "45 °F", refs := [⟨UsLaw.Cfr.T20.«s654.413», "b", some 6⟩], quote := "Mechanical refrigeration for food at a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "b/4", some 10⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide tables and chairs or equivalent adequate seating", cond := ["cooking in common facility"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "b", some 6⟩], quote := "Tables and chairs or equivalent seating" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "b/5", some 11⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide adequate sinks with pressurized hot and cold water", cond := ["cooking in common facility"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "b", some 6⟩], quote := "Adequate sinks with hot and cold" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "b/6", some 12⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide adequate lighting and ventilation", cond := ["cooking in common facility"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "b", some 6⟩], quote := "Adequate lighting and ventilation; and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "b/7", some 13⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide floors of nonabsorbent easily cleaned materials", cond := ["cooking in common facility"], refs := [⟨UsLaw.Cfr.T20.«s654.413», "b", some 6⟩], quote := "Floors must be of nonabsorbent, easily" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "c", some 14⟩, rules := [{ kind := .duty, who := "housing provider", what := "proportion kitchen and mess hall and comply with State codes", cond := ["central mess facilities are provided"], quote := "When central mess facilities are provided," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.413», "d", some 15⟩, rules := [{ kind := .duty, who := "housing provider", what := "use nonabsorbent easily cleaned and fire-resistant wall surfaces near cooking", quote := "Wall surface adjacent to all food" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s654_414 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.414»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.414», "a", some 0⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide durable fly-tight clean 20-gallon containers adjacent to unit", amt := "20 gallons", quote := "Durable, fly-tight, clean containers in good" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.414», "b", some 1⟩, rules := [{ kind := .duty, who := "housing provider", what := "arrange refuse collection at least twice weekly under applicable law", quote := "Provisions must be made for collection" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s654_415 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.415»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.415», "", none⟩, rules := [{ kind := .duty, who := "housing provider", what := "keep housing and facilities free of insects, rodents, and vermin", quote := "Housing and facilities must be free" }] }],
+    worded := [none] }
+
+noncomputable def c_s654_416 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.416»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.416», "a", some 0⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide comfortable beds, cots, or bunks with clean mattresses", quote := "Sleeping facilities must be provided for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.416», "b", some 1⟩, rules := [{ kind := .duty, who := "housing operator", what := "provide clean and sanitary bedding", cond := ["bedding is provided by housing operator"], quote := "Any bedding provided by the housing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.416», "c", some 2⟩, rules := [{ kind := .prohibition, who := "housing provider", what := "must not provide triple deck bunks", quote := "Triple deck bunks may not be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.416», "d", some 3⟩, rules := [{ kind := .duty, who := "housing provider", what := "maintain specified clear vertical space for double deck bunks", amt := "27 inches; 36 inches", quote := "The clear space above the top" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.416», "e", some 4⟩, rules := [{ kind := .permission, who := "housing provider", what := "provide beds for double occupancy", scope := "family accommodations only", quote := "Beds used for double occupancy may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s654_417 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.417»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "a", some 0⟩, rules := [{ kind := .duty, who := "housing provider", what := "construct and maintain sleeping and eating buildings under safety laws", quote := "All buildings in which people sleep" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "b", some 1⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide two escape means for small one-story housing units", quote := "In family housing and housing units" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "c", some 2⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide two remotely separated escape doors", cond := ["sleeping quarters for 10 or more, dining, or assembly"], quote := "All sleeping quarters intended for use" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "d", some 3⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide stairway and ladder or second stairway on second story", quote := "Sleeping quarters and common assembly rooms" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "e", some 4⟩, rules := [{ kind := .duty, who := "housing provider", what := "comply with multiple-story building codes above second story", quote := "Sleeping and common assembly rooms located" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "f", some 5⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide specified fire extinguisher within 100 feet of housing", amt := "100 feet", quote := "Fire extinguishing equipment must be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "g", some 6⟩, rules := [{ kind := .duty, who := "housing provider", what := "provide accessible first aid facilities equivalent to Red Cross kit", amt := "1 per 50 persons", quote := "First aid facilities must be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "h", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "must not store flammable liquids in living rooms", exc := ["needed for current household use"], quote := "No flammable or volatile liquids or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.417», "h/i", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "must not store agricultural pesticides or toxic chemicals in housing", quote := "Agricultural pesticides and toxic chemicals may" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s654_5 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "classify civil jurisdiction as labor surplus area", cond := ["unemployment rate meets 120% national average or 10%"], exc := ["average unemployment rate is less than 6.0%"], amt := ">= 120%, >= 10%, >= 6.0%", refs := [⟨UsLaw.Cfr.T20.«s654.4», "d", some 8⟩], quote := "Assistant Secretary shall classify a civil" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.5», "b", some 1⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "classify area as labor surplus area upon SWA petition", cond := ["area meets or is expected to meet tests due to exceptional circumstances"], refs := [⟨UsLaw.Cfr.T20.«s654.5», "a", some 0⟩], quote := "may classify a civil jurisdiction" },
+        { kind := .definition, who := "exceptional circumstances", what := "catastrophic events expected to have long-term impact", quote := "" },
+        { kind := .definition, who := "Metropolitan Statistical Area and Primary Metropolitan Statistical Area", what := "areas officially defined and designated as such by OMB", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s654_6 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.6», "a", some 0⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "terminate labor surplus area classification", cond := ["criteria under 654.5(a) no longer met"], when := "after any year", refs := [⟨UsLaw.Cfr.T20.«s654.5», "a", some 0⟩], quote := "Assistant Secretary shall terminate the classification" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.6», "b", some 1⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "terminate exceptional circumstances classification", cond := ["criteria under 654.5(b) no longer met"], when := "after any year", refs := [⟨UsLaw.Cfr.T20.«s654.5», "b", some 1⟩], quote := "Assistant Secretary shall terminate the classification" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s654_7 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.7», "", none⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "publish annually list of labor surplus areas and descriptions", when := "annually", quote := "Assistant Secretary shall publish annually" },
+        { kind := .permission, who := "Assistant Secretary", what := "publish labor surplus area lists in Federal Register", quote := "periodically may cause these lists" }] }],
+    worded := [none] }
+
+noncomputable def c_s654_8 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.8», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.8», "a", some 0⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "provide labor market data to assist industrial expansion", refs := [⟨UsLaw.Cfr.T20.«s654.8», "", none⟩], quote := "Provide relevant labor market data" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.8», "b", some 1⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "identify upon request skills and numbers of unemployed persons", refs := [⟨UsLaw.Cfr.T20.«s654.8», "", none⟩], quote := "Identify upon request the skills" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.8», "c", some 2⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "identify occupational composition and skill requirements of industries", refs := [⟨UsLaw.Cfr.T20.«s654.8», "", none⟩], quote := "Identify the occupational composition and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.8», "d", some 3⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "identify unemployed individuals for training and refer to opportunities", refs := [⟨UsLaw.Cfr.T20.«s654.8», "", none⟩], quote := "Identify unemployed individuals in need" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s654.8», "e", some 4⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "receive job openings and refer qualified unemployed workers", refs := [⟨UsLaw.Cfr.T20.«s654.8», "", none⟩, ⟨UsLaw.Usc.T38.«s2012», "", none⟩], quote := "Receive job openings on a voluntary" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s654_9 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s654.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s654.9», "", none⟩, rules := [{ kind := .procedure, who := "complainant", what := "mail complaint alleging violation of labor surplus area regulations", quote := "Complaints alleging that the Department" },
+        { kind := .duty, who := "Assistant Secretary", what := "make determination and respond to complainant after investigation", quote := "Assistant Secretary shall make a determination" },
+        { kind := .permission, who := "Assistant Secretary", what := "offer complainant hearing before DOL Administrative Law Judge", cond := ["complaint not resolved following investigation"], quote := "Assistant Secretary, at his discretion," },
+        { kind := .right, who := "complainant", what := "receive hearing before Administrative Law Judge upon timely request", cond := ["requested within 20 working days of receipt"], when := "within 20 working days", quote := "provided that the complainant requests" }] }],
+    worded := [none] }
+
+noncomputable def c_s655_0 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.0»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.0», "a", some 0⟩, rules := [{ kind := .purpose, who := "Secretary", what := "adopt procedures to determine availability of US workers and adverse effects", scope := "subparts A, B, and C", quote := "Subparts A, B, and C" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.0», "b", some 4⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "set forth attestation process for H-1A nonimmigrant registered nurses", scope := "subparts D and E", quote := "Subparts D and E of this" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.0», "c", some 5⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "set forth attestation process for D-visa alien longshore crewmembers", scope := "subparts F and G", quote := "Subparts F and G of this" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.0», "d", some 6⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "set forth LCA process and enforcement for H-1B, H-1B1, and E-3", scope := "subparts H and I", quote := "Subparts H and I of this" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.0», "e", some 7⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "set forth attestation process for F-visa off-campus student employment", scope := "subparts J and K", quote := "Subparts J and K of this" }] }],
+    worded := [some 0, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s655_00 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.00»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.00», "", none⟩, rules := [{ kind := .effect, who := "OFLC Administrator", what := "ordinarily makes temporary labor certification determinations", scope := "subparts A, B, and C", quote := "temporary labor certification determinations under subparts" }] }],
+    worded := [none] }
+
+noncomputable def c_s655_1 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1», "", none⟩, rules := [{ kind := .effect, who := "Secretary of Labor", what := "issues temporary labor certifications required for H-2B petitions", refs := [⟨UsLaw.Usc.T8.«s1184», "c/1", some 7⟩, ⟨UsLaw.Cfr.T8.«s214.2», "h/6/iii/D", some 730⟩, ⟨UsLaw.Cfr.T8.«s214.2», "h/6/iv", some 732⟩], quote := "Section 214(c)(1) of the Immigration" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "temporary labor certification", what := "determination that sufficient qualified US workers are unavailable", refs := [⟨UsLaw.Cfr.T20.«s655.1», "a", some 0⟩], quote := "There are not sufficient U.S. workers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "temporary labor certification", what := "determination that H-2B employment will not adversely affect US workers", refs := [⟨UsLaw.Cfr.T20.«s655.1», "a", some 0⟩], quote := "The employment of the H-2B" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1», "b", some 3⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "govern H-2B labor certification process, obligations, and compliance", quote := "This subpart sets forth the procedures" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s655_10 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "advertise position at or above prevailing or minimum wage", quote := "advertise the position to all potential workers" },
+        { kind := .duty, who := "employer", what := "offer and pay required wage to H-2B and corresponding workers", quote := "offer and pay this wage (or higher)" },
+        { kind := .effect, who := "PWD", what := "does not permit paying wage below highest legally required", quote := "does not permit an employer to pay" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "b/1", some 2⟩, rules := [{ kind := .effect, who := "CBA wage rate", what := "deemed prevailing wage for labor certification purposes", cond := ["covered by arms length CBA"], exc := ["paragraph i applies"], refs := [⟨UsLaw.Cfr.T20.«s655.10», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.10», "i", some 29⟩], quote := "considered the “prevailing wage” for labor" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "b/2", some 3⟩, rules := [{ kind := .effect, who := "prevailing wage", what := "is arithmetic mean of OES wages for area", exc := ["covered by CBA", "acceptable survey provided under f"], refs := [⟨UsLaw.Cfr.T20.«s655.10», "b/2", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f", some 9⟩], quote := "arithmetic mean of the wages of workers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "c/1", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "request and receive PWD before filing job order", refs := [⟨UsLaw.Cfr.T20.«s655.10», "c/1", some 5⟩], quote := "request and receive a PWD from the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "c/2", some 6⟩, rules := [{ kind := .duty, who := "PWD", what := "must be valid when job order is posted", refs := [⟨UsLaw.Cfr.T20.«s655.10», "c/2", some 6⟩], quote := "must be valid on the date the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "d", some 7⟩, rules := [{ kind := .effect, who := "prevailing wage", what := "is highest applicable wage among worksites", cond := ["multiple worksites in area with different rates"], refs := [⟨UsLaw.Cfr.T20.«s655.10», "d", some 7⟩], quote := "highest applicable wage among all the worksites" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "e", some 8⟩, rules := [{ kind := .duty, who := "NPWC", what := "provide PWD, indicate source, and return endorsed Form 9141", refs := [⟨UsLaw.Cfr.T20.«s655.10», "e", some 8⟩], quote := "provide the PWD, indicate the source" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/1", some 10⟩, rules := [{ kind := .power, who := "NPWC", what := "consider employer survey meeting category criteria", cond := ["no CBA and no sports league rules"], refs := [⟨UsLaw.Cfr.T20.«s655.10», "f/1", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/1/i", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/1/ii", some 12⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/1/iii/A", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/1/iii/B", some 15⟩], quote := "consider a survey provided by the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/1/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/1/iii/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/1/iii/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/2", some 16⟩, rules := [{ kind := .duty, who := "employer survey", what := "provide arithmetic mean or median of area wages", refs := [⟨UsLaw.Cfr.T20.«s655.10», "f/2", some 16⟩], quote := "provide the arithmetic mean of the wages" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/3", some 17⟩, rules := [{ kind := .permission, who := "employer survey", what := "expand geographic area beyond area if contiguous and necessary", refs := [⟨UsLaw.Cfr.T20.«s655.10», "f/3", some 17⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/4/ii", some 20⟩], quote := "may be expanded beyond the area of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/4", some 18⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed Form ETA-9165 with required attestations", cond := ["submitting survey under f/1"], refs := [⟨UsLaw.Cfr.T20.«s655.10», "f/4", some 18⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/1", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/4/i", some 19⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/4/ii", some 20⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/4/iii", some 21⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/4/iv", some 22⟩, ⟨UsLaw.Cfr.T20.«s655.10», "f/4/v", some 23⟩], quote := "must submit, concurrently with the ETA Form" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/4/i", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/4/ii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/4/iii", some 21⟩, rules := [{ kind := .effect, who := "H-2B employer or agent", what := "is not bona fide third party for survey administration", refs := [⟨UsLaw.Cfr.T20.«s655.10», "f/4/iii", some 21⟩], quote := "are not bona fide third parties under" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/4/iv", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/4/v", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "f/5", some 24⟩, rules := [{ kind := .duty, who := "employer survey", what := "be current edition based on data within 24 months", amt := "24 months", refs := [⟨UsLaw.Cfr.T20.«s655.10», "f/5", some 24⟩], quote := "based on wages paid not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "g/1", some 26⟩, rules := [{ kind := .duty, who := "NPWC", what := "inform employer in writing of reasons survey was unaccepted", cond := ["finding survey not acceptable"], refs := [⟨UsLaw.Cfr.T20.«s655.10», "g/1", some 26⟩], quote := "inform the employer in writing of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "g/2", some 27⟩, rules := [{ kind := .right, who := "employer", what := "request review under § 655.13", cond := ["notified survey is not acceptable"], refs := [⟨UsLaw.Cfr.T20.«s655.10», "g/2", some 27⟩, ⟨UsLaw.Cfr.T20.«s655.13», "", none⟩], quote := "may request review under § 655.13" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "h", some 28⟩, rules := [{ kind := .duty, who := "NPWC", what := "specify prevailing wage validity period between 90 and 365 days", amt := "90 to 365 days", refs := [⟨UsLaw.Cfr.T20.«s655.10», "h", some 28⟩], quote := "specify the validity period of the prevailing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "i", some 29⟩, rules := [{ kind := .effect, who := "prevailing wage", what := "is wage in professional sports league rules or regulations", cond := ["professional athlete job opportunity covered by rules"], refs := [⟨UsLaw.Cfr.T20.«s655.10», "i", some 29⟩], quote := "wage set forth in those rules or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "j", some 30⟩, rules := [{ kind := .duty, who := "employer", what := "retain PWD for 3 years and submit on request", amt := "3 years", refs := [⟨UsLaw.Cfr.T20.«s655.10», "j", some 30⟩, ⟨UsLaw.Cfr.T20.«s655.31», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.70», "", none⟩], quote := "retain the PWD for 3 years" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.10», "k", some 31⟩, rules := [{ kind := .effect, who := "§ 655.10 requirements", what := "apply to H-2B job opportunity requests on Guam", scope := "Guam", refs := [⟨UsLaw.Cfr.T20.«s655.10», "k", some 31⟩], quote := "apply to any request filed for an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s655_100 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.100», "a/1", some 1⟩, rules := [{ kind := .definition, who := "temporary agricultural labor certification", what := "Secretary determination under 8 U.S.C. 1188(a) on U.S. worker availability and wages", refs := [⟨UsLaw.Usc.T8.«s1188», "a", some 0⟩], quote := "temporary agricultural labor certification issued under this" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.100», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.100», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.100», "a/2", some 4⟩, rules := [{ kind := .purpose, who := "subpart", what := "describe process for DOL to make determinations and certify to DHS", quote := "subpart describes the process by which the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.100», "b", some 5⟩, rules := [{ kind := .purpose, who := "subpart", what := "govern labor certification process for H-2A foreign workers", quote := "subpart sets forth the procedures governing the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s655_101 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.101», "a", some 0⟩, rules := [{ kind := .power, who := "OFLC Administrator", what := "issue temporary employment certifications and carry out responsibilities", refs := [⟨UsLaw.Usc.T8.«s1188», "", none⟩], quote := "Determinations on an Application for Temporary Employment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.101», "b", some 1⟩, rules := [{ kind := .power, who := "WHD", what := "conduct investigatory and enforcement functions under H-2A program", refs := [⟨UsLaw.Usc.T8.«s1188», "", none⟩], quote := "delegated authority to the Wage and Hour" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.101», "c", some 2⟩, rules := [{ kind := .power, who := "OFLC and WHD", what := "impose debarment remedy concurrently pursuant to § 655.182 and 29 CFR 501.20", refs := [⟨UsLaw.Cfr.T20.«s655.182», "", none⟩, ⟨UsLaw.Cfr.T29.«s501.20», "", none⟩], quote := "OFLC and WHD have concurrent authority" }] }],
     worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s655_102 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.102», "a", some 0⟩, rules := [{ kind := .duty, who := "NPC", what := "process applications submitted prior to November 14, 2022 under old rules", cond := ["submitted prior to November 14, 2022"], when := "submitted prior to November 14, 2022", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.102», "b", some 1⟩, rules := [{ kind := .duty, who := "NPC", what := "process applications submitted on or after Nov 14, 2022 under old rules", cond := ["date of need no later than February 12, 2023"], when := "submitted on or after November 14, 2022", quote := "NPC shall process an Application for Temporary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.102», "c", some 2⟩, rules := [{ kind := .duty, who := "NPC", what := "process applications in accordance with all job order and filing requirements", cond := ["date of need later than February 12, 2023"], when := "submitted on or after November 14, 2022", quote := "NPC shall process an Application for Temporary" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s655_103 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "a", some 0⟩, rules := [{ kind := .procedure, who := "employer", what := "demonstrate labor shortage and no adverse wage effect", quote := "employer must first demonstrate to the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "b", some 1⟩, rules := [{ kind := .definition, who := "Act", what := "Immigration and Nationality Act, as amended", quote := "Immigration and Nationality Act, as amended" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "b/i", some 2⟩, rules := [{ kind := .definition, who := "Agent", what := "authorized representative for temporary agricultural labor certification purposes", quote := "authorized to act on behalf of the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "b/ii", some 3⟩, rules := [{ kind := .definition, who := "Agent", what := "entity not itself an employer or joint employer", quote := "not itself an employer, or a joint employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "b/iii", some 4⟩, rules := [{ kind := .definition, who := "Agent", what := "entity not suspended, debarred, expelled, or disbarred from practice", quote := "not under suspension, debarment, expulsion, or disbarment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i", some 5⟩, rules := [{ kind := .definition, who := "Employer", what := "entity having employment relationship over covered worker", quote := "Has an employment relationship (such as the ability" },
+        { kind := .definition, who := "Employer", what := "entity filing application other than as agent or on whose behalf filed", quote := "Files an Application for Temporary Employment Certification" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/i", some 6⟩, rules := [{ kind := .definition, who := "Prevailing practice", what := "practice engaged in by 50 percent or more of area employers", quote := "Fifty percent or more of employers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii", some 7⟩, rules := [{ kind := .definition, who := "Prevailing practice", what := "practice where qualifying employers employ 50 percent of U.S. workers", quote := "employs 50 percent or more of U.S. workers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/A", some 8⟩, rules := [{ kind := .other, who := "successor in interest", what := "continuity of the same business operations considered", quote := "Substantial continuity of the same business operations" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/B", some 9⟩, rules := [{ kind := .other, who := "successor in interest", what := "use of the same facilities considered", quote := "Use of the same facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/C", some 10⟩, rules := [{ kind := .other, who := "successor in interest", what := "continuity of the work force considered", quote := "Continuity of the work force" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/D", some 11⟩, rules := [{ kind := .other, who := "successor in interest", what := "similarity of jobs and working conditions considered", quote := "Similarity of jobs and working conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/E", some 12⟩, rules := [{ kind := .other, who := "successor in interest", what := "similarity of supervisory personnel considered", quote := "Similarity of supervisory personnel" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/F", some 13⟩, rules := [{ kind := .other, who := "successor in interest", what := "former management or owner interest in new enterprise considered", quote := "former management or owner retains a direct or indirect interest" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/G", some 14⟩, rules := [{ kind := .other, who := "successor in interest", what := "similarity in machinery, equipment, and production methods considered", quote := "Similarity in machinery, equipment, and production methods" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/H", some 15⟩, rules := [{ kind := .other, who := "successor in interest", what := "similarity of products and services considered", quote := "Similarity of products and services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/ii/I", some 16⟩, rules := [{ kind := .other, who := "successor in interest", what := "ability of the predecessor to provide relief considered", quote := "ability of the predecessor to provide relief" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/iii", some 18⟩, rules := [{ kind := .definition, who := "U.S. worker", what := "individual who is not an unauthorized alien", refs := [⟨UsLaw.Usc.T8.«s1324a», "h/3", some 120⟩], quote := "not an unauthorized alien, as defined in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/c", some 19⟩, rules := [{ kind := .definition, who := "agricultural labor or services", what := "statutory definitions, apple pressing for cider, or logging", refs := [⟨UsLaw.Usc.T26.«s3121», "g", some 155⟩, ⟨UsLaw.Usc.T29.«s203», "f", some 30⟩], quote := "defined and applied in sec. 3121(g)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/A", some 22⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "service on farm cultivating soil or raising agricultural commodities", quote := "in connection with cultivating the soil" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/B", some 23⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "service on farm managing, operating, or clearing debris", quote := "connection with the operation, management, conservation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/C", some 24⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "service in production or harvesting of agricultural commodity or water operations", refs := [⟨UsLaw.Usc.T12.«s1141j», "", none⟩], quote := "commodity defined as an agricultural commodity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/D", some 25⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "service handling commodity if operator produced more than half", quote := "operator produced more than one-half of the commodity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/E", some 26⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "service for group of operators if they produced all commodity", quote := "operators produced all of the commodity with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/F", some 27⟩, rules := [{ kind := .exemption, who := "commercial canning or freezing", what := "handling rules inapplicable after terminal market delivery", refs := [⟨UsLaw.Cfr.T20.«s655.103», "i/D", some 25⟩, ⟨UsLaw.Cfr.T20.«s655.103», "i/E", some 26⟩], quote := "shall not be deemed to be applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/G", some 28⟩, rules := [{ kind := .definition, who := "agricultural labor", what := "service on profit farm not in trade or domestic service", quote := "not in the course of the employer's trade" },
+        { kind := .definition, who := "agriculture", what := "farming in all branches and incidental practices", refs := [⟨UsLaw.Usc.T29.«s203», "f", some 30⟩], quote := "farming in all its branches and among" },
+        { kind := .definition, who := "Apple pressing for cider", what := "pressing of apples for cider on a farm", refs := [⟨UsLaw.Usc.T26.«s3121», "g", some 155⟩, ⟨UsLaw.Usc.T29.«s203», "f", some 30⟩], quote := "pressing of apples for cider on a farm" },
+        { kind := .definition, who := "Logging employment", what := "operations associated with felling and moving trees and logs", quote := "operations associated with felling and moving trees" },
+        { kind := .definition, who := "agricultural labor or services", what := "animal shearing, commercial beekeeping, and custom combining", refs := [⟨UsLaw.Cfr.T20.«s655.300», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.304», "", none⟩], quote := "includes animal shearing, commercial beekeeping, and custom" },
+        { kind := .definition, who := "seasonal nature", what := "employment tied to time of year requiring elevated labor levels", quote := "tied to a certain time of year" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/G/1", some 29⟩, rules := [{ kind := .other, who := "single employer", what := "common management factor considered", quote := "Common management" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/G/2", some 30⟩, rules := [{ kind := .other, who := "single employer", what := "interrelation between operations factor considered", quote := "Interrelation between operations" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/G/3", some 31⟩, rules := [{ kind := .other, who := "single employer", what := "centralized control of labor relations factor considered", quote := "Centralized control of labor relations" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.103», "i/G/4", some 32⟩, rules := [{ kind := .other, who := "single employer", what := "degree of common ownership or financial control considered", quote := "Degree of common ownership/financial control" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s655_104 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "a", some 0⟩, rules := [{ kind := .effect, who := "successor in interest", what := "liable for duties and obligations of predecessor", cond := ["employer, agent, or attorney violated subpart"], refs := [⟨UsLaw.Usc.T8.«s1188», "", none⟩], quote := "successor in interest to that employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/1", some 2⟩, rules := [{ kind := .other, who := "successor in interest", what := "continuity of operations considered in determination", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "Substantial continuity of the same" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/2", some 3⟩, rules := [{ kind := .other, who := "successor in interest", what := "use of same facilities considered in determination", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "Use of the same facilities" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/3", some 4⟩, rules := [{ kind := .other, who := "successor in interest", what := "workforce continuity considered in determination", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "Continuity of the work force" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/4", some 5⟩, rules := [{ kind := .other, who := "successor in interest", what := "similarity of jobs considered in determination", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "Similarity of jobs and working" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/5", some 6⟩, rules := [{ kind := .other, who := "successor in interest", what := "similarity of supervisory personnel considered in determination", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "Similarity of supervisory personnel" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/6", some 7⟩, rules := [{ kind := .other, who := "successor in interest", what := "former management interest considered in determination", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "former management or owner retains" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/7", some 8⟩, rules := [{ kind := .other, who := "successor in interest", what := "similarity in machinery and methods considered in determination", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "Similarity in machinery, equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/8", some 9⟩, rules := [{ kind := .other, who := "successor in interest", what := "similarity of products considered in determination", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "Similarity of products and services" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/9", some 10⟩, rules := [{ kind := .other, who := "successor in interest", what := "predecessor ability to provide relief considered", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "ability of the predecessor to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "b/10", some 11⟩, rules := [{ kind := .other, who := "successor in interest", what := "personal involvement in violation considered for debarment", refs := [⟨UsLaw.Cfr.T20.«s655.104», "b", some 1⟩], quote := "For purposes of debarment, the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.104», "c", some 12⟩, rules := [{ kind := .effect, who := "successor in interest", what := "debarred if employer, agent, or attorney debarred", refs := [⟨UsLaw.Cfr.T20.«s655.182», "", none⟩, ⟨UsLaw.Cfr.T29.«s501.20», "", none⟩], quote := "any successor in interest to the" },
+        { kind := .prohibition, who := "successor in interest", what := "file application for H-2A workers", refs := [⟨UsLaw.Cfr.T20.«s655.182», "c/2", some 6⟩], quote := "No application for H-2A workers" },
+        { kind := .duty, who := "CO", what := "issue NOD or deny H-2A application", cond := ["application filed by debarred successor in interest"], refs := [⟨UsLaw.Cfr.T20.«s655.141», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.164», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.182», "c/2", some 6⟩], quote := "the CO will issue a Notice" },
+        { kind := .power, who := "OFLC Administrator", what := "revoke certification issued to successor in interest", refs := [⟨UsLaw.Cfr.T20.«s655.181», "a", some 0⟩], quote := "OFLC Administrator may revoke the" },
+        { kind := .right, who := "employer, agent, or attorney", what := "appeal status as successor in interest", refs := [⟨UsLaw.Cfr.T20.«s655.171», "", none⟩], quote := "may appeal its status as a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s655_11 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "establish temporary need by filing H-2B Registration with Chicago NPC", refs := [⟨UsLaw.Cfr.T20.«s655.11», "", none⟩], quote := "establish their need for services or labor" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "file H-2B Registration accompanied by required documentation", refs := [⟨UsLaw.Cfr.T20.«s655.11», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.11», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.11», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.11», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.11», "a/4", some 4⟩], quote := "file an H-2B Registration" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "b", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "provide original signature on H-2B Registration", refs := [⟨UsLaw.Cfr.T20.«s655.11», "b", some 5⟩], quote := "bear the original signature of the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "c", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "ensure completed registration request received 120 to 150 days prior", exc := ["emergency filing under § 655.17"], amt := "120 to 150 calendar days", refs := [⟨UsLaw.Cfr.T20.«s655.11», "c", some 6⟩, ⟨UsLaw.Cfr.T20.«s655.17», "", none⟩], quote := "received by no less than 120" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "d/1", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "establish temporary need for non-agricultural services or labor", refs := [⟨UsLaw.Cfr.T20.«s655.11», "d/1", some 8⟩], quote := "establish that its need for non-agricultural" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "d/2", some 9⟩, rules := [{ kind := .procedure, who := "CO", what := "assess employer need under DHS definitions and § 655.6", refs := [⟨UsLaw.Cfr.T20.«s655.11», "d/2", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.6», "", none⟩], quote := "assessed in accordance with the definitions provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "e", some 10⟩, rules := [{ kind := .duty, who := "CO", what := "review H-2B Registration and determine based on specified factors", refs := [⟨UsLaw.Cfr.T20.«s655.11», "e", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.11», "e/1", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.11», "e/2", some 12⟩, ⟨UsLaw.Cfr.T20.«s655.11», "e/3", some 13⟩, ⟨UsLaw.Cfr.T20.«s655.11», "e/4", some 14⟩], quote := "review the H-2B Registration and its" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "e/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "e/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "e/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "e/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "f", some 15⟩, rules := [{ kind := .duty, who := "CO", what := "mail notice or request to employer using next-day delivery", refs := [⟨UsLaw.Cfr.T20.«s655.11», "f", some 15⟩], quote := "mailed to the address provided on the" },
+        { kind := .duty, who := "employer", what := "send response using next-day delivery by due date", refs := [⟨UsLaw.Cfr.T20.«s655.11», "f", some 15⟩], quote := "response to the notice or request must" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "g", some 16⟩, rules := [{ kind := .duty, who := "CO", what := "issue RFI within 7 business days", cond := ["H-2B Registration cannot be approved"], amt := "7 business days", refs := [⟨UsLaw.Cfr.T20.«s655.11», "g", some 16⟩, ⟨UsLaw.Cfr.T20.«s655.11», "g/1", some 17⟩, ⟨UsLaw.Cfr.T20.«s655.11», "g/2", some 18⟩, ⟨UsLaw.Cfr.T20.«s655.11», "g/3", some 19⟩, ⟨UsLaw.Cfr.T20.«s655.11», "g/4", some 20⟩], quote := "issue an RFI. The RFI will" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "g/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "g/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "g/3", some 19⟩, rules := [{ kind := .power, who := "CO", what := "issue one or more additional RFIs before Notice of Decision", refs := [⟨UsLaw.Cfr.T20.«s655.11», "g/3", some 19⟩], quote := "may, at his or her discretion, issue" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "g/4", some 20⟩, rules := [{ kind := .effect, who := "failure to comply with RFI", what := "results in denial of H-2B Registration", refs := [⟨UsLaw.Cfr.T20.«s655.11», "g/4", some 20⟩], quote := "result in a denial of the H-2B" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "h", some 21⟩, rules := [{ kind := .duty, who := "CO", what := "notify employer in writing of final registration decision", refs := [⟨UsLaw.Cfr.T20.«s655.11», "h", some 21⟩], quote := "notify the employer in writing of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "h/1", some 22⟩, rules := [{ kind := .duty, who := "CO", what := "send Notice of Decision upon approval", cond := ["H-2B Registration is approved"], refs := [⟨UsLaw.Cfr.T20.«s655.11», "h/1", some 22⟩], quote := "send a Notice of Decision to the" },
+        { kind := .power, who := "CO", what := "approve H-2B Registration for up to 3 consecutive years", amt := "up to 3 consecutive years", refs := [⟨UsLaw.Cfr.T20.«s655.11», "h/1", some 22⟩], quote := "approve the H-2B Registration for a period" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "h/2", some 23⟩, rules := [{ kind := .duty, who := "CO", what := "send Notice of Decision stating reasons and review rights", cond := ["H-2B Registration is denied"], refs := [⟨UsLaw.Cfr.T20.«s655.11», "h/2", some 23⟩, ⟨UsLaw.Cfr.T20.«s655.11», "h/2/i", some 24⟩, ⟨UsLaw.Cfr.T20.«s655.11», "h/2/ii", some 25⟩, ⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "send a Notice of Decision to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "h/2/i", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "h/2/ii", some 25⟩, rules := [{ kind := .effect, who := "registration denial", what := "becomes final unless review requested within 10 business days", amt := "10 business days", refs := [⟨UsLaw.Cfr.T20.«s655.11», "h/2/ii", some 25⟩, ⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "denial is final" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "i", some 26⟩, rules := [{ kind := .duty, who := "employer", what := "retain compliance documents and records for 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T20.«s655.11», "i", some 26⟩], quote := "retain any documents and records not otherwise" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.11», "j", some 27⟩, rules := [{ kind := .duty, who := "OFLC", what := "announce transition period in Federal Register", refs := [⟨UsLaw.Cfr.T20.«s655.11», "j", some 27⟩], quote := "announce in the Federal Register a separate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 
 noncomputable def c_s655_1100 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1100»,
@@ -1693,25 +1102,25 @@ noncomputable def c_s655_1110 : Coverage :=
         { kind := .duty, who := "ETA", what := "determine hospital eligibility as facility on first Attestation filed", quote := "" },
         { kind := .effect, who := "ETA eligibility determination", what := "subject to hearing before BALCA upon request of interested party", quote := "" },
         { kind := .effect, who := "second or subsequent Attestation", what := "eligibility as facility controlled by determination on first Attestation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "b", some 1⟩, rules := [{ kind := .duty, who := "filer", what := "submit Attestations by mail or carrier to ETA Chicago NPC", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "b", some 4⟩, rules := [{ kind := .duty, who := "filer", what := "submit Attestations by mail or carrier to ETA Chicago NPC", quote := "" },
         { kind := .duty, who := "ETA", what := "review and accept for filing or reject attestations", when := "within 30 calendar days of receipt", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c", some 2⟩, rules := [{ kind := .procedure, who := "filer", what := "submit Form ETA 9081 and required supporting documentation", refs := [⟨UsLaw.Cfr.T20.«s655.1110», "c/i", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.1110», "c/ii", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.1110», "c/iii", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.1110», "c/iv", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c/i", some 3⟩, rules := [{ kind := .duty, who := "facility", what := "submit completed original Form ETA 9081 signed by CEO plus copy", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c/ii", some 4⟩, rules := [{ kind := .duty, who := "hospital", what := "submit Form HCFA 2552 pages for 1994 cost reporting period", cond := ["Attestation is first filed by hospital"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c/iii", some 5⟩, rules := [{ kind := .duty, who := "facility", what := "submit duplicate explanation of proposed steps and comparable significance", cond := ["attests to steps other than on Form"], refs := [⟨UsLaw.Cfr.T20.«s655.1114», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c/iv", some 6⟩, rules := [{ kind := .duty, who := "facility", what := "submit duplicate explanation why taking more than one step is unreasonable", cond := ["attests taking more than one step unreasonable"], quote := "" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c", some 7⟩, rules := [{ kind := .procedure, who := "filer", what := "submit Form ETA 9081 and required supporting documentation", refs := [⟨UsLaw.Cfr.T20.«s655.1110», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T20.«s655.1110», "c/1/ii", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.1110», "c/1/iii", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.1110», "c/1/iv", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c/1/i", some 9⟩, rules := [{ kind := .duty, who := "facility", what := "submit completed original Form ETA 9081 signed by CEO plus copy", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c/1/ii", some 10⟩, rules := [{ kind := .duty, who := "hospital", what := "submit Form HCFA 2552 pages for 1994 cost reporting period", cond := ["Attestation is first filed by hospital"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c/1/iii", some 11⟩, rules := [{ kind := .duty, who := "facility", what := "submit duplicate explanation of proposed steps and comparable significance", cond := ["attests to steps other than on Form"], refs := [⟨UsLaw.Cfr.T20.«s655.1114», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "c/1/iv", some 12⟩, rules := [{ kind := .duty, who := "facility", what := "submit duplicate explanation why taking more than one step is unreasonable", cond := ["attests taking more than one step unreasonable"], refs := [⟨UsLaw.Cfr.T20.«s655.1114», "c", some 15⟩], quote := "" },
         { kind := .duty, who := "filer", what := "pay filing fee of $250 per Attestation to DOL", amt := "$250", quote := "" },
         { kind := .duty, who := "facility", what := "send copies of H-1C petition and approval notice to ETA OFLC Administrator", when := "after ETA approves supporting attestation", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/1", some 8⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest that it qualifies as a facility", refs := [⟨UsLaw.Cfr.T20.«s655.1111», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/2", some 9⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest employment will not adversely affect wages or working conditions", refs := [⟨UsLaw.Cfr.T20.«s655.1112», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/3", some 10⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest facility will pay H-1C nurse facility wage rate", refs := [⟨UsLaw.Cfr.T20.«s655.1113», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/4", some 11⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest facility has taken and takes timely and significant steps", refs := [⟨UsLaw.Cfr.T20.«s655.1114», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/5", some 12⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest no strike or lockout, no election influence, no 90-day layoff", refs := [⟨UsLaw.Cfr.T20.«s655.1115», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/6", some 13⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest facility will notify workers and give copy to every nurse", refs := [⟨UsLaw.Cfr.T20.«s655.1116», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/7", some 14⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest no more than 33 percent of nurses will be H-1C", refs := [⟨UsLaw.Cfr.T20.«s655.1117», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/8", some 15⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest facility will not authorize off-control worksite or transfer nurse", refs := [⟨UsLaw.Cfr.T20.«s655.1118», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/1", some 16⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest that it qualifies as a facility", refs := [⟨UsLaw.Cfr.T20.«s655.1111», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/2", some 17⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest employment will not adversely affect wages or working conditions", refs := [⟨UsLaw.Cfr.T20.«s655.1112», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/3", some 18⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest facility will pay H-1C nurse facility wage rate", refs := [⟨UsLaw.Cfr.T20.«s655.1113», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/4", some 19⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest facility has taken and takes timely and significant steps", refs := [⟨UsLaw.Cfr.T20.«s655.1114», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/5", some 20⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest no strike or lockout, no election influence, no 90-day layoff", refs := [⟨UsLaw.Cfr.T20.«s655.1115», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/6", some 21⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest facility will notify workers and give copy to every nurse", refs := [⟨UsLaw.Cfr.T20.«s655.1116», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/7", some 22⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest no more than 33 percent of nurses will be H-1C", refs := [⟨UsLaw.Cfr.T20.«s655.1117», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1110», "d/8", some 23⟩, rules := [{ kind := .duty, who := "prospective employer of H-1C nurses", what := "attest facility will not authorize off-control worksite or transfer nurse", refs := [⟨UsLaw.Cfr.T20.«s655.1118», "", none⟩], quote := "" }] }],
+    worded := [some 0, some 4, some 7, some 9, some 10, some 11, some 12, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
 
 noncomputable def c_s655_1111 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1111»,
@@ -1758,44 +1167,44 @@ noncomputable def c_s655_1113 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1113», "b", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "pay higher of facility or prevailing wage", refs := [⟨UsLaw.Cfr.T20.«s655.1112», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.1113», "", none⟩], quote := "must pay the higher of the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1113», "c", some 2⟩, rules := [{ kind := .duty, who := "facility", what := "pay full weekly salary or hours", cond := ["nurse is in nonproductive status", "facility caused nonproductive status"], exc := ["nonproductive status meets paragraph (c)(2) conditions", "employment relationship was terminated"], refs := [⟨UsLaw.Cfr.T20.«s655.1113», "c", some 2⟩], quote := "required to pay the salaried H-1C" },
         { kind := .exemption, who := "facility", what := "pay required wage rate during nonproductive period", cond := ["nonproductive status meets non-work conditions", "period not covered by benefit plan"], refs := [⟨UsLaw.Cfr.T20.«s655.1113», "c", some 2⟩], quote := "not obligated to pay the required" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1113», "d", some 3⟩, rules := [{ kind := .duty, who := "facility", what := "maintain documentation substantiating compliance", quote := "must maintain documentation substantiating compliance" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1113», "d", some 5⟩, rules := [{ kind := .duty, who := "facility", what := "maintain documentation substantiating compliance", quote := "must maintain documentation substantiating compliance" },
         { kind := .duty, who := "public access file", what := "contain facility pay schedule or compensation factors", cond := ["either document exists"], quote := "shall contain the facility pay schedule" },
         { kind := .prohibition, who := "facility", what := "fill or hold positions with aliens", cond := ["position not covered by documentation"], quote := "shall not be filled or held" },
         { kind := .duty, who := "facility", what := "maintain FLSA payroll records and disclose them", quote := "must maintain the payroll records" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+    worded := [some 0, some 1, some 2, some 5] }
 
 noncomputable def c_s655_1114 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1114»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "a", some 0⟩, rules := [{ kind := .duty, who := "facility", what := "attest to timely and significant recruitment steps", quote := "requires that the facility attest that" },
         { kind := .duty, who := "facility", what := "take at least two recruitment steps", exc := ["facility demonstrates second step is unreasonable"], quote := "must take at least two such" },
-        { kind := .duty, who := "facility", what := "submit description and explanation of alternative steps", cond := ["taking steps other than described steps"], quote := "must submit with its Attestation a" },
-        { kind := .duty, who := "facility", what := "submit explanation why second step is unreasonable", cond := ["claiming second step is unreasonable"], quote := "must submit an explanation of why" }] },
+        { kind := .duty, who := "facility", what := "submit description and explanation of alternative steps", cond := ["taking steps other than described steps"], refs := [⟨UsLaw.Cfr.T20.«s655.1110», "c/1/iii", some 11⟩], quote := "must submit with its Attestation a" },
+        { kind := .duty, who := "facility", what := "submit explanation why second step is unreasonable", cond := ["claiming second step is unreasonable"], refs := [⟨UsLaw.Cfr.T20.«s655.1110», "c/1/iv", some 12⟩], quote := "must submit an explanation of why" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "designate chosen recruitment step on Form ETA 9081", quote := "shall designate such step on Form" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/1", some 2⟩, rules := [{ kind := .effect, who := "training program", what := "qualifies as statutory recruitment step", cond := ["meets accreditation and cost criteria", "meets participant count threshold"], quote := "shall cover the total costs of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii", some 3⟩, rules := [{ kind := .effect, who := "career development program", what := "qualifies as statutory recruitment step", cond := ["meets degree accreditation and cost criteria", "meets participant count threshold"], quote := "must cover the total costs of" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "career development program", what := "qualifies as statutory recruitment step", cond := ["meets degree accreditation and cost criteria", "meets participant count threshold"], quote := "must cover the total costs of" },
         { kind := .effect, who := "higher nurse wage rate", what := "qualifies as statutory recruitment step", cond := ["wages exceed prevailing wage by five percent"], amt := ">= 5%", quote := "shall be at least 5 percent" },
         { kind := .effect, who := "meaningful salary advancement", what := "qualifies as statutory recruitment step", quote := "Providing reasonable opportunities for meaningful salary" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/A", some 4⟩, rules := [{ kind := .duty, who := "facility", what := "make professional development opportunities available to all nurses", cond := ["salary advancement based on professional development"], quote := "must be available to all the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B", some 5⟩, rules := [{ kind := .effect, who := "length of service advancement", what := "qualifies as salary advancement step", cond := ["clinical ladders provide required annual salary increases"], amt := ">= 3%", quote := "provide, annually, salary increases of 3" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/i", some 6⟩, rules := [{ kind := .effect, who := "monetary incentives", what := "qualifies as timely and significant recruitment step", quote := "provides monetary incentives to nurses, through" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/ii", some 7⟩, rules := [{ kind := .effect, who := "special perquisites", what := "qualifies as timely and significant recruitment step", cond := ["perquisites induce employment and retention"], quote := "provides nurses with special perquisites for" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/iii", some 8⟩, rules := [{ kind := .effect, who := "work schedule options", what := "qualifies as timely and significant recruitment step", cond := ["options induce employment and retention", "H-1C nurses work full-time"], quote := "provides nurses with non-mandatory work" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/iv", some 9⟩, rules := [{ kind := .effect, who := "other training options", what := "qualifies as timely and significant recruitment step", quote := "provides training opportunities to U.S. workers" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/v", some 10⟩, rules := [{ kind := .effect, who := "alternative step", what := "qualifies as timely and significant recruitment step", cond := ["of comparable timeliness and significance", "approved by ETA"], quote := "must be of a timeliness and" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/1/iv/A", some 7⟩, rules := [{ kind := .duty, who := "facility", what := "make professional development opportunities available to all nurses", cond := ["salary advancement based on professional development"], quote := "must be available to all the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/1/iv/B", some 8⟩, rules := [{ kind := .effect, who := "length of service advancement", what := "qualifies as salary advancement step", cond := ["clinical ladders provide required annual salary increases"], amt := ">= 3%", quote := "provide, annually, salary increases of 3" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/2/i", some 10⟩, rules := [{ kind := .effect, who := "monetary incentives", what := "qualifies as timely and significant recruitment step", quote := "provides monetary incentives to nurses, through" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/2/ii", some 11⟩, rules := [{ kind := .effect, who := "special perquisites", what := "qualifies as timely and significant recruitment step", cond := ["perquisites induce employment and retention"], quote := "provides nurses with special perquisites for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/2/iii", some 12⟩, rules := [{ kind := .effect, who := "work schedule options", what := "qualifies as timely and significant recruitment step", cond := ["options induce employment and retention", "H-1C nurses work full-time"], quote := "provides nurses with non-mandatory work" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/2/iv", some 13⟩, rules := [{ kind := .effect, who := "other training options", what := "qualifies as timely and significant recruitment step", quote := "provides training opportunities to U.S. workers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "b/2/v", some 14⟩, rules := [{ kind := .effect, who := "alternative step", what := "qualifies as timely and significant recruitment step", cond := ["of comparable timeliness and significance", "approved by ETA"], quote := "must be of a timeliness and" },
         { kind := .duty, who := "facility", what := "submit explanation and documentation of alternative step", cond := ["alternate step designated on ETA 9081"], quote := "must include an explanation and appropriate" },
         { kind := .power, who := "ETA", what := "determine whether alternate steps qualify", quote := "ETA will review the explanation and" },
         { kind := .right, who := "interested party", what := "seek BALCA review of ETA determination", quote := "subject to review by the BALCA" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/c", some 11⟩, rules := [{ kind := .duty, who := "facility", what := "make every effort to take two steps", quote := "shall make every effort to take" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/c/1", some 12⟩, rules := [{ kind := .duty, who := "facility", what := "submit explanation and documentation regarding other steps", cond := ["designated second step unreasonable on form"], refs := [⟨UsLaw.Cfr.T20.«s655.1114», "b", some 1⟩], quote := "shall include an explanation and appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/c/2", some 13⟩, rules := [{ kind := .power, who := "ETA", what := "determine whether second step is unreasonable", quote := "ETA will review the explanation and" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "c", some 15⟩, rules := [{ kind := .duty, who := "facility", what := "make every effort to take two steps", quote := "shall make every effort to take" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "c/1", some 16⟩, rules := [{ kind := .duty, who := "facility", what := "submit explanation and documentation regarding other steps", cond := ["designated second step unreasonable on form"], refs := [⟨UsLaw.Cfr.T20.«s655.1114», "b", some 1⟩], quote := "shall include an explanation and appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "c/2", some 17⟩, rules := [{ kind := .power, who := "ETA", what := "determine whether second step is unreasonable", quote := "ETA will review the explanation and" },
         { kind := .right, who := "interested party", what := "seek BALCA review of unreasonableness determination", quote := "subject to review by the BALCA" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/d", some 14⟩, rules := [{ kind := .permission, who := "facility", what := "reduce H-1C nurses instead of step criteria", amt := ">= 10%", quote := "may include in its prior year's" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1114», "d", some 18⟩, rules := [{ kind := .permission, who := "facility", what := "reduce H-1C nurses instead of step criteria", amt := ">= 10%", quote := "may include in its prior year's" },
         { kind := .exemption, who := "facility", what := "attest to timely and significant step", cond := ["prior reduction goal met", "commits to reduce another ten percent"], amt := ">= 10%", quote := "need not attest to any “timely" },
         { kind := .duty, who := "facility", what := "include step compliance description in access file", quote := "must include in the public access" },
-        { kind := .duty, who := "facility", what := "include alternate or unreasonableness documentation in file", cond := ["attested alternate step or second unreasonable"], refs := [⟨UsLaw.Cfr.T20.«s655.1114», "ii/B/c", some 11⟩], quote := "public access file must include the" },
+        { kind := .duty, who := "facility", what := "include alternate or unreasonableness documentation in file", cond := ["attested alternate step or second unreasonable"], refs := [⟨UsLaw.Cfr.T20.«s655.1114», "c", some 15⟩], quote := "public access file must include the" },
         { kind := .duty, who := "facility", what := "maintain and provide step compliance program documentation", quote := "must maintain in its non-public files" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+    worded := [some 0, some 1, some 2, some 4, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
 
 noncomputable def c_s655_1115 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1115»,
@@ -1803,7 +1212,7 @@ noncomputable def c_s655_1115 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1115», "a", some 0⟩, rules := [{ kind := .duty, who := "facility", what := "attest no strike lockout or nurse layoff", quote := "requires that the facility attest that" },
         { kind := .prohibition, who := "facility", what := "interfere with nonimmigrant right to join union", cond := ["facility filed H-1C petition"], quote := "prohibited from interfering with the right" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1115», "b", some 1⟩, rules := [{ kind := .duty, who := "facility", what := "notify ETA of nurse strike or lockout", when := "within 3 days of strike or lockout", quote := "must submit to the Administrator, Office" },
-        { kind := .duty, who := "ETA", what := "certify strike or labor dispute to USCIS", cond := ["strike covered under 8 CFR 214.2(h)(17)"], quote := "ETA must certify to USCIS, in" }] },
+        { kind := .duty, who := "ETA", what := "certify strike or labor dispute to USCIS", cond := ["strike covered under 8 CFR 214.2(h)(17)"], refs := [⟨UsLaw.Cfr.T8.«s214.2», "h/17", some 1034⟩], quote := "ETA must certify to USCIS, in" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1115», "c", some 2⟩, rules := [{ kind := .definition, who := "Lay off of a U.S. nurse", what := "employer causing nurse's loss of employment", exc := ["c/1", "c/2", "c/3", "c/4"], refs := [⟨UsLaw.Cfr.T20.«s655.1115», "c/1", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.1115», "c/2", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.1115», "c/3", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.1115», "c/4", some 6⟩], quote := "Lay off of a U.S. nurse" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1115», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "employer", what := "action not considered lay off of nurse", cond := ["nurse discharged for cause"], quote := "discharged for inadequate performance, violation of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1115», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "employer", what := "departure not considered lay off of nurse", cond := ["departure or retirement is voluntary"], quote := "departure or retirement is voluntary (to" }] },
@@ -1846,9 +1255,9 @@ noncomputable def c_s655_1130 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1130»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "a", some 0⟩, rules := [{ kind := .duty, who := "ETA", what := "accept complete attestation lacking obvious inaccuracies without review", exc := ["limited substantive review circumstances apply"], refs := [⟨UsLaw.Cfr.T20.«s655.1130», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.1130», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.1130», "a/3", some 3⟩], quote := "will be accepted for filing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "ETA", what := "conduct substantive review of whether hospital is qualifying facility", refs := [⟨UsLaw.Cfr.T20.«s655.1110», "c/ii", some 4⟩], quote := "hospital submitting the Attestation is a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "ETA", what := "conduct substantive review of other timely and significant step", quote := "taking or will take a “timely" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "ETA", what := "conduct substantive review where second significant step asserted unreasonable", quote := "taking a second “timely and significant" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "ETA", what := "conduct substantive review of whether hospital is qualifying facility", refs := [⟨UsLaw.Cfr.T20.«s655.1110», "c/1/ii", some 10⟩], quote := "hospital submitting the Attestation is a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "ETA", what := "conduct substantive review of other timely and significant step", refs := [⟨UsLaw.Cfr.T20.«s655.1114», "b/2/v", some 14⟩], quote := "taking or will take a “timely" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "ETA", what := "conduct substantive review where second significant step asserted unreasonable", refs := [⟨UsLaw.Cfr.T20.«s655.1114», "c", some 15⟩], quote := "taking a second “timely and significant" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "b", some 4⟩, rules := [{ kind := .duty, who := "certifying officer", what := "act timely or accept attestation within 30 days", when := "within 30 days of receiving", refs := [⟨UsLaw.Cfr.T20.«s655.1130», "b", some 4⟩], quote := "will act on the Attestation" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "c", some 5⟩, rules := [{ kind := .duty, who := "facility", what := "make attestation available for public examination at facility", when := "when submitting attestation to ETA", refs := [⟨UsLaw.Cfr.T20.«s655.1116», "", none⟩], quote := "attestation must be made available for" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1130», "d", some 6⟩, rules := [] },
@@ -1896,6 +1305,71 @@ noncomputable def c_s655_1150 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1150», "c", some 2⟩, rules := [{ kind := .duty, who := "ETA", what := "periodically publish notice of facility attestation actions in Federal Register", refs := [⟨UsLaw.Cfr.T20.«s655.1150», "c", some 2⟩], quote := "ETA will periodically publish a notice" }] }],
     worded := [some 0, some 1, some 2] }
 
+noncomputable def c_s655_12 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.12», "a", some 0⟩, rules := [{ kind := .right, who := "employer", what := "file Application for Temporary Employment Certification for up to 3 years", cond := ["H-2B Registration is approved"], exc := ["any change in paragraphs a/1 through a/4 applies"], amt := "up to 3 consecutive years", refs := [⟨UsLaw.Cfr.T20.«s655.12», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.12», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.12», "a/4", some 4⟩], quote := "authorized for the specified period of up" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.12», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.12», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.12», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.12», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.12», "b", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "file new H-2B Registration under § 655.11", cond := ["any change in a/1 through a/4 applies"], refs := [⟨UsLaw.Cfr.T20.«s655.12», "b", some 5⟩, ⟨UsLaw.Cfr.T20.«s655.12», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.12», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.12», "a/3", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.12», "a/4", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.11», "", none⟩], quote := "file a new H-2B Registration in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.12», "c", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "transfer H-2B Registration", exc := ["transferee is successor in interest to recipient"], refs := [⟨UsLaw.Cfr.T20.«s655.12», "c", some 6⟩], quote := "may not be transferred from one employer" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s655_120 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "offer, advertise, and pay at least AEWR", exc := ["occupations covered by 655.200 through 655.235"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "l", some 54⟩, ⟨UsLaw.Cfr.T20.«s655.200», "", none⟩], quote := "must offer, advertise in its recruitment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "offer, advertise, and pay at least prevailing wage", cond := ["OFLC Administrator approved prevailing wage survey"], exc := ["occupations covered by 655.200 through 655.235"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "c", some 27⟩, ⟨UsLaw.Cfr.T20.«s655.122», "l", some 54⟩, ⟨UsLaw.Cfr.T20.«s655.200», "", none⟩], quote := "A prevailing wage rate, whether expressed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "offer, advertise, and pay collective bargaining wage", exc := ["occupations covered by 655.200 through 655.235"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "l", some 54⟩, ⟨UsLaw.Cfr.T20.«s655.200», "", none⟩], quote := "agreed-upon collective bargaining wage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "a/1/iv", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "offer, advertise, and pay Federal minimum wage", exc := ["occupations covered by 655.200 through 655.235"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "l", some 54⟩, ⟨UsLaw.Cfr.T20.«s655.200», "", none⟩], quote := "The Federal minimum wage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "offer, advertise, and pay State minimum wage", exc := ["occupations covered by 655.200 through 655.235"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "l", some 54⟩, ⟨UsLaw.Cfr.T20.«s655.200», "", none⟩], quote := "The State minimum wage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "offer, advertise, and pay intended wage rate", exc := ["occupations covered by 655.200 through 655.235"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "l", some 54⟩, ⟨UsLaw.Cfr.T20.«s655.200», "", none⟩], quote := "Any other wage rate the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "a/2", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "list highest rate per unit of pay", cond := ["rates expressed in different units of pay"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "a/1", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.122», "l/2", some 56⟩], quote := "employer must list the highest applicable" },
+        { kind := .duty, who := "employer", what := "offer and advertise all rates in recruitment", cond := ["rates expressed in different units of pay"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "a/1", some 1⟩], quote := "must offer and advertise all of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1/i/A", some 12⟩, rules := [{ kind := .effect, who := "AEWR", what := "statewide annual average hourly gross wage from OEWS", cond := ["reported by OEWS at skill level", "field and livestock workers category"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/2", some 19⟩], quote := "that wage shall be the AEWR" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1/i/B", some 13⟩, rules := [{ kind := .effect, who := "AEWR", what := "national annual average hourly gross wage from OEWS", cond := ["statewide wage not reported", "field and livestock workers category"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/2", some 19⟩], quote := "AEWR for the occupations shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1/ii/A", some 15⟩, rules := [{ kind := .effect, who := "AEWR", what := "statewide annual average hourly gross wage from OEWS", cond := ["other occupations"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/2", some 19⟩], quote := "statewide annual average hourly gross wage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1/ii/B", some 16⟩, rules := [{ kind := .effect, who := "AEWR", what := "national annual average hourly gross wage from OEWS", cond := ["statewide wage not reported", "other occupations"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/2", some 19⟩], quote := "national annual average hourly gross wage" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1/iii", some 17⟩, rules := [{ kind := .effect, who := "AEWR methodologies", what := "apply to job orders submitted on or after October 2, 2025", when := "on or after October 2, 2025", refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/1/i", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.120», "b/1/ii", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.121», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.134», "", none⟩], quote := "shall apply to all job orders" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/1/iv", some 18⟩, rules := [{ kind := .definition, who := "State and statewide", what := "includes 50 States, DC, Guam, Puerto Rico, Virgin Islands", scope := "/us/cfr/t20/s655.120", quote := "terms State and statewide include the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/2", some 19⟩, rules := [{ kind := .duty, who := "OFLC Administrator", what := "determine AEWRs at two skill levels", refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/1/i", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.120», "b/1/ii", some 14⟩], quote := "OFLC Administrator shall determine the AEWRs" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/2/i", some 20⟩, rules := [{ kind := .effect, who := "Skill level I", what := "arithmetic mean of first one-third wage distribution", refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/2", some 19⟩], quote := "Skill level I shall be computed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/2/ii", some 21⟩, rules := [{ kind := .effect, who := "Skill level II", what := "arithmetic mean of entire wage distribution", refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/2", some 19⟩], quote := "Skill level II shall be computed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/3", some 22⟩, rules := [{ kind := .duty, who := "OFLC Administrator", what := "establish downward annual AEWR compensation adjustment", amt := "not exceed 30 percent", refs := [⟨UsLaw.Cfr.T20.«s655.120», "b/1/i", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.120», "b/1/ii", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.122», "d", some 3⟩], quote := "establish a downward annual AEWR compensation" },
+        { kind := .effect, who := "hourly AEWR based on adjustment", what := "applies only to sponsored H-2A workers", quote := "only apply to H-2A workers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/4", some 23⟩, rules := [{ kind := .duty, who := "OFLC Administrator", what := "publish Federal Register notice establishing AEWR and adjustment", when := "at least once each calendar year", quote := "publish a notice in the Federal" },
+        { kind := .effect, who := "AEWR and adjustment", what := "effective as of Federal Register publication date", quote := "effective as of the date of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/5", some 24⟩, rules := [{ kind := .duty, who := "employer", what := "pay at least updated AEWR", cond := ["updated AEWR higher than previous rates"], when := "date updated AEWR published", quote := "employer must pay at least the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/6", some 25⟩, rules := [{ kind := .duty, who := "employer", what := "continue paying rate guaranteed on job order", cond := ["updated AEWR published during contract is lower"], quote := "employer must continue to pay at" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "b/7", some 26⟩, rules := [{ kind := .effect, who := "occupational classification and AEWR", what := "determined by majority of workdays during contract", quote := "determined based on the majority (meaning" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩, rules := [{ kind := .duty, who := "OFLC Administrator", what := "issue prevailing wage for crop or agricultural activity", cond := ["c/1/i", "c/1/ii", "c/1/iii", "c/1/iv", "c/1/v", "c/1/vi", "c/1/vii", "c/1/viii", "c/1/ix"], quote := "OFLC Administrator will issue a prevailing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/i", some 29⟩, rules := [{ kind := .procedure, who := "SWA", what := "submit wage survey and Form ETA-232", refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "SWA submits to the Department a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/ii", some 30⟩, rules := [{ kind := .procedure, who := "State", what := "independently conduct survey", refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "survey was independently conducted by the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/iii", some 31⟩, rules := [{ kind := .procedure, who := "SWA", what := "cover work in single crop or agricultural activity", refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "survey covers work performed in a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/iv", some 32⟩, rules := [{ kind := .procedure, who := "surveyor", what := "contact all or randomized sample of employers", exc := ["universe is less than five"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "surveyor either made a reasonable, good" },
+        { kind := .procedure, who := "surveyor", what := "contact all employers in estimated universe", cond := ["estimated universe of employers is less than five"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "surveyor contacted all employers in the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/v", some 33⟩, rules := [{ kind := .procedure, who := "survey", what := "report average wage using primary unit of pay", refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "survey reports the average wage of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/vi", some 34⟩, rules := [{ kind := .procedure, who := "survey", what := "cover appropriate geographic area based on criteria", refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "survey covers an appropriate geographic area" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/vii", some 35⟩, rules := [{ kind := .procedure, who := "survey", what := "include wages of at least 30 U.S. workers", cond := ["estimated universe is at least 30"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "survey includes the wages of at" },
+        { kind := .procedure, who := "survey", what := "include wages of all U.S. workers", cond := ["estimated universe is less than 30"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "survey includes the wages of all" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/viii", some 36⟩, rules := [{ kind := .procedure, who := "survey", what := "include wages from at least five employers", cond := ["estimated universe is at least five"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "survey includes wages of U.S. workers" },
+        { kind := .procedure, who := "survey", what := "include wages from all employers in universe", cond := ["estimated universe is less than five"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "survey includes wages of U.S. workers employed by all" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/1/ix", some 37⟩, rules := [{ kind := .procedure, who := "survey", what := "single employer wages represent at most 25 percent", cond := ["estimated universe is at least 4"], amt := "at most 25 percent", refs := [⟨UsLaw.Cfr.T20.«s655.120», "c/1", some 28⟩], quote := "single employer represent no more than" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/2", some 38⟩, rules := [{ kind := .effect, who := "prevailing wage", what := "valid for 1 year or until replaced", amt := "1 year", quote := "remain valid for 1 year after" },
+        { kind := .duty, who := "employer", what := "continue guaranteeing expired prevailing wage rate", cond := ["guaranteed prevailing wage expires during contract"], quote := "continue to guarantee at least the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/3", some 39⟩, rules := [{ kind := .duty, who := "employer", what := "pay higher adjusted prevailing wage", cond := ["adjusted prevailing wage is higher than other rates"], when := "upon Department notice of new wage", quote := "employer must pay at least that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "c/4", some 40⟩, rules := [{ kind := .duty, who := "employer", what := "continue paying rate guaranteed on job order", cond := ["adjusted prevailing wage is lower"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "d/1", some 42⟩, rules := [{ kind := .duty, who := "CO", what := "issue Notice of Deficiency", cond := ["appropriate offered wage rate not included"], refs := [⟨UsLaw.Cfr.T20.«s655.141», "", none⟩], quote := "CO will issue a Notice of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.120», "d/2", some 43⟩, rules := [{ kind := .permission, who := "employer", what := "appeal wage rate required by CO", cond := ["application is denied"], refs := [⟨UsLaw.Cfr.T20.«s655.171», "", none⟩], quote := "employer may appeal only after the" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43] }
+
 noncomputable def c_s655_1200 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1200»,
     items := [
@@ -1924,6 +1398,41 @@ noncomputable def c_s655_1205 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1205», "d", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "issue written determination stating whether basis exists for violation finding", when := "within 180 days of receipt", quote := "shall, within 180 days of" },
         { kind := .duty, who := "Administrator", what := "provide notice of determination to interested parties and inform of hearing", refs := [⟨UsLaw.Cfr.T20.«s655.1220», "", none⟩], quote := "shall provide a notice of such" }] }],
     worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s655_121 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed job order Form ETA-790/790A to NPC", when := "prior to filing Application", refs := [⟨UsLaw.Cfr.T20.«s655.130», "", none⟩], quote := "employer must submit a completed job" },
+        { kind := .duty, who := "employer", what := "include FEIN, physical location, and contact means", quote := "employer must include in its submission" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "a/2", some 2⟩, rules := [{ kind := .permission, who := "agricultural association", what := "submit single job order as joint employer", refs := [⟨UsLaw.Cfr.T20.«s655.121», "a/1", some 1⟩], quote := "agricultural association may submit a single" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "a/3", some 3⟩, rules := [{ kind := .permission, who := "employer", what := "submit single job order for joint employers", exc := ["master application"], refs := [⟨UsLaw.Cfr.T20.«s655.121», "a/1", some 1⟩], quote := "any one of the employers may" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "a/4", some 4⟩, rules := [{ kind := .duty, who := "job order", what := "satisfy requirements of part 653 subpart F and 655.122", refs := [⟨UsLaw.Cfr.T20.«s655.122», "", none⟩], quote := "job order must satisfy the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "b", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed job order to NPC", when := "60 to 75 days before need", amt := "60 to 75 calendar days", quote := "submit a completed job order to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "c", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "submit completed job order using designated electronic method", exc := ["submitted by mail or accommodation requested"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "c/2", some 8⟩, ⟨UsLaw.Cfr.T20.«s655.130», "c/3", some 9⟩], quote := "submit a completed job order to the NPC using" },
+        { kind := .duty, who := "NPC", what := "return without review non-electronic job order", exc := ["submitted by mail or accommodation requested"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "c/2", some 8⟩, ⟨UsLaw.Cfr.T20.«s655.130», "c/3", some 9⟩], quote := "NPC will return without review any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "d", some 7⟩, rules := [{ kind := .duty, who := "job order", what := "contain scanned original or verifiable electronic signature", quote := "job order must contain an electronic" },
+        { kind := .duty, who := "Application for Temporary Employment Certification", what := "bear original signature if submitted by mail", cond := ["submitted by mail"], quote := "must bear the original signature of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "e/1", some 9⟩, rules := [{ kind := .duty, who := "NPC", what := "transmit electronic job order copy to SWA", when := "upon receipt of job order", quote := "NPC will transmit an electronic copy" },
+        { kind := .duty, who := "NPC", what := "transmit job order to one SWA having jurisdiction", cond := ["opportunity located in multiple States"], quote := "transmit the job order to any" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "e/2", some 10⟩, rules := [{ kind := .duty, who := "SWA", what := "review job order contents for compliance", quote := "SWA will review the contents of" },
+        { kind := .duty, who := "SWA", what := "notify employer in writing of deficiencies", when := "within 7 days from receipt", amt := "7 calendar days", quote := "SWA must notify the employer in" },
+        { kind := .effect, who := "SWA notification", what := "state reasons, needed modifications, and response opportunity", amt := "5 calendar days", quote := "SWA notification will state the reason(s)" },
+        { kind := .duty, who := "SWA", what := "review response and notify acceptance or denial", when := "within 3 days from receipt", amt := "3 calendar days", quote := "review the response and notify the" },
+        { kind := .duty, who := "SWA", what := "notify employer job order is deemed abandoned", cond := ["response not received within 12 days"], amt := "12 calendar days", quote := "notify the employer in writing that" },
+        { kind := .duty, who := "SWA", what := "send notices requiring response by next day delivery", quote := "must be sent using methods to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "e/3", some 11⟩, rules := [{ kind := .permission, who := "employer", what := "file emergency application", cond := ["unable to resolve deficiencies or SWA fails timeline"], refs := [⟨UsLaw.Cfr.T20.«s655.134», "", none⟩], quote := "employer may file an Application for" },
+        { kind := .duty, who := "CO", what := "process emergency application and make determination", refs := [⟨UsLaw.Cfr.T20.«s655.140», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.160», "", none⟩], quote := "CO will process the emergency Application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "f", some 12⟩, rules := [{ kind := .duty, who := "SWA", what := "place job order in intrastate clearance", when := "upon acceptance", quote := "SWA must promptly place the job" },
+        { kind := .duty, who := "originating SWA", what := "notify NPC that copy must be forwarded", cond := ["area of employment spans multiple SWAs"], quote := "originating SWA will notify the NPC" },
+        { kind := .duty, who := "NPC", what := "transmit electronic copy to other SWAs", when := "upon receipt of SWA notification", quote := "NPC will promptly transmit an electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "g", some 13⟩, rules := [{ kind := .duty, who := "SWA", what := "keep job order on active file", when := "until end of recruitment period", refs := [⟨UsLaw.Cfr.T20.«s655.135», "d", some 6⟩], quote := "SWA must keep the job order" },
+        { kind := .duty, who := "SWA", what := "refer each applying U.S. worker", quote := "must refer each U.S. worker who" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "h/1", some 15⟩, rules := [{ kind := .power, who := "CO", what := "require modifications to job order", when := "prior to final determination", refs := [⟨UsLaw.Cfr.T20.«s655.164», "", none⟩], quote := "CO may require modifications to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "h/2", some 16⟩, rules := [{ kind := .permission, who := "employer", what := "request modification of job order", when := "prior to application submission", quote := "employer may request a modification of" },
+        { kind := .prohibition, who := "employer", what := "reject referrals based on amended criteria", cond := ["referral made prior to amendment"], quote := "employer may not reject referrals against" },
+        { kind := .prohibition, who := "employer", what := "request job order modification", when := "on or after filing application", quote := "employer may not request a modification" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.121», "h/3", some 17⟩, rules := [{ kind := .duty, who := "employer", what := "provide recruited workers copy of modified order", when := "first day of employment or earliest", refs := [⟨UsLaw.Cfr.T20.«s655.122», "q", some 87⟩], quote := "employer must provide all workers recruited" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
 
 noncomputable def c_s655_1210 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1210»,
@@ -1955,6 +1464,116 @@ noncomputable def c_s655_1215 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1215», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "set forth procedure for requesting hearing and give Chief ALJ address", quote := "Set forth the procedure for requesting" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1215», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform parties of notification to DHS and ETA under § 655.1255", refs := [⟨UsLaw.Cfr.T20.«s655.1255», "", none⟩], quote := "Inform the parties that, under §" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s655_122 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.122»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "offer U.S. workers no less than offered to H-2A workers", quote := "employer's job offer must offer to" },
+        { kind := .prohibition, who := "employer", what := "impose restrictions or obligations on U.S. workers not on H-2A workers", quote := "Job offers may not impose on" },
+        { kind := .duty, who := "employer", what := "provide H-2A workers minimum benefits offered to U.S. workers", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "list only bona fide and accepted job qualifications", quote := "Each job qualification and requirement listed" },
+        { kind := .power, who := "CO or SWA", what := "require employer submit documentation substantiating job qualification appropriateness", quote := "Either the CO or the SWA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "include minimum benefit, wage, and working condition provisions in job order", refs := [⟨UsLaw.Cfr.T20.«s655.122», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.122», "o/3", some 83⟩], quote := "Every job order accompanying an Application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "provide housing at no cost to eligible workers", quote := "employer must provide housing at no" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "ensure employer-provided housing meets applicable OSHA or ETA standards", refs := [⟨UsLaw.Cfr.T29.«s1910.142», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.404», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.417», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.401», "", none⟩], quote := "Employer-provided housing must meet the" },
+        { kind := .procedure, who := "CO", what := "process requests for conditional clearance system access under section 654.403", refs := [⟨UsLaw.Cfr.T20.«s654.403», "", none⟩], quote := "Requests by employers whose housing does" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "ensure rental or public accommodations meet local, State, or OSHA standards", refs := [⟨UsLaw.Cfr.T29.«s1910.142», "", none⟩], quote := "Rental or public accommodations or other" },
+        { kind := .duty, who := "employer", what := "pay rental housing charges directly to owner or operator", quote := "Any charges for rental housing must" },
+        { kind := .duty, who := "employer employing workers under sections 655.200 through 655.235", what := "comply with housing requirements in sections 655.230 and 655.235", refs := [⟨UsLaw.Cfr.T20.«s655.200», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.235», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.230», "", none⟩], quote := "must comply with the housing requirements" },
+        { kind := .duty, who := "employer employing workers under sections 655.300 through 655.304", what := "comply with housing standards in section 655.304", refs := [⟨UsLaw.Cfr.T20.«s655.300», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.304», "", none⟩], quote := "must comply with the housing standards" },
+        { kind := .prohibition, who := "employer", what := "levy deposit charges for bedding or incidentals upon workers", quote := "Charges in the form of deposits" },
+        { kind := .permission, who := "employer", what := "require workers reimburse damage to housing not from normal wear", quote := "employers may require workers to reimburse" },
+        { kind := .duty, who := "employer", what := "pay charges for migrant public housing directly to management", cond := ["public housing secured by employer"], quote := "employer must pay any charges normally" },
+        { kind := .duty, who := "employer", what := "provide family housing to workers with families requesting it", cond := ["prevailing practice in area and occupation"], quote := "it must be provided to workers" },
+        { kind := .duty, who := "SWA or CO", what := "determine compliance of housing not later than 30 days before need", when := "not later than 30 calendar days", quote := "determination as to whether housing provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "d/6/ii", some 13⟩, rules := [{ kind := .duty, who := "SWA or delegate", what := "inspect and certify employer-provided housing sufficiency and compliance", refs := [⟨UsLaw.Cfr.T20.«s655.122», "d/1/i", some 5⟩], quote := "must inspect and provide to the" },
+        { kind := .duty, who := "employer", what := "provide CO signed attestation regarding rental or public accommodations", refs := [⟨UsLaw.Cfr.T20.«s655.122», "d/1/ii", some 6⟩], quote := "employer must provide to the CO" },
+        { kind := .permission, who := "employer", what := "substitute compliant rental or public accommodations if certified housing becomes unavailable", quote := "employer may substitute other rental or" },
+        { kind := .duty, who := "employer", what := "notify SWA in writing of change and provide compliance evidence", quote := "employer must promptly notify the SWA" },
+        { kind := .duty, who := "SWA", what := "notify employer in writing to cure deficiencies with copy to CO", cond := ["substituted housing fails to meet standards"], quote := "SWA must promptly provide written notification" },
+        { kind := .penalty, who := "employer", what := "pending application denial or labor certification revocation", cond := ["failure to provide housing complying with standards"], quote := "will result in either a denial" },
+        { kind := .duty, who := "employer", what := "provide workers' compensation insurance coverage in compliance with State law", quote := "employer must provide workers' compensation insurance" },
+        { kind := .duty, who := "employer", what := "provide comparable injury and disease insurance at no cost", cond := ["employment exempt or not covered by State law"], quote := "employer must provide, at no cost" },
+        { kind := .duty, who := "employer", what := "provide CO proof of workers' compensation insurance coverage", when := "prior to certification issuance", quote := "employer must provide the CO with" },
+        { kind := .duty, who := "employer", what := "provide workers all assigned tools, supplies, and equipment without charge", quote := "employer must provide to the worker," },
+        { kind := .duty, who := "employer", what := "provide three meals daily or furnish free cooking and kitchen facilities", quote := "employer either must provide each worker" },
+        { kind := .duty, who := "employer", what := "state charge to worker for meals in job offer", cond := ["employer provides meals"], refs := [⟨UsLaw.Cfr.T20.«s655.173», "", none⟩], quote := "job offer must state the charge," },
+        { kind := .duty, who := "employer", what := "meet FLSA section 203(m) requirements including recordkeeping", cond := ["meal charge brings wage below minimum wage"], refs := [⟨UsLaw.Usc.T29.«s206», "", none⟩, ⟨UsLaw.Usc.T29.«s203», "m", some 37⟩, ⟨UsLaw.Cfr.T29.«s516.27», "", none⟩], quote := "charge or deduction must meet the" },
+        { kind := .duty, who := "employer", what := "pay worker reasonable transportation and subsistence costs to employment", cond := ["worker completes 50 percent of contract period"], refs := [⟨UsLaw.Cfr.T20.«s655.173», "a", some 0⟩], quote := "employer must pay the worker for" },
+        { kind := .duty, who := "employer", what := "advance transportation and subsistence costs to workers in corresponding employment", cond := ["prevailing practice or extended to H-2A workers"], quote := "employer must advance the required transportation" },
+        { kind := .duty, who := "employer", what := "provide or pay return transportation and subsistence", cond := ["contract completed or terminated without cause"], refs := [⟨UsLaw.Cfr.T20.«s655.135», "d", some 6⟩], quote := "employer must provide or pay for" },
+        { kind := .duty, who := "employer", what := "provide transportation between housing and place of employment at no cost", quote := "employer must provide transportation between housing" },
+        { kind := .duty, who := "employer", what := "ensure employer-provided transportation complies with safety standards, licensure, and insurance", refs := [⟨UsLaw.Usc.T29.«s1841», "", none⟩, ⟨UsLaw.Cfr.T29.«s500.104», "", none⟩, ⟨UsLaw.Cfr.T29.«s500.105», "", none⟩, ⟨UsLaw.Cfr.T29.«s500.120», "", none⟩, ⟨UsLaw.Cfr.T29.«s500.128», "", none⟩], quote := "All employer-provided transportation must comply" },
+        { kind := .prohibition, who := "employer", what := "operate transportation required to have seat belts unless all occupants restrained", refs := [⟨UsLaw.Cfr.T49.«s571.208», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.209», "", none⟩, ⟨UsLaw.Cfr.T49.«s571.210», "", none⟩], quote := "employer must not operate, or allow" },
+        { kind := .duty, who := "employer", what := "describe transportation modes in job offer", quote := "job offer must include a description" },
+        { kind := .duty, who := "employer", what := "ensure workers' compensation covers travel or obtain vehicle and property insurance", cond := ["workers' compensation used in lieu of vehicle insurance"], quote := "employer must either ensure that the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "i", some 30⟩, rules := [{ kind := .duty, who := "employer", what := "guarantee offer of employment for at least three-fourths of workdays", quote := "employer must guarantee to offer the" },
+        { kind := .definition, who := "workday", what := "hours stated in job order excluding Sabbath and Federal holidays", quote := "workday means the number of hours" },
+        { kind := .duty, who := "employer", what := "offer work hours during specified work period to satisfy three-fourths guarantee", quote := "work hours must be offered during" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "i/1/ii", some 33⟩, rules := [{ kind := .effect, who := "three-fourths guarantee period", what := "begins first workday after arrival and continues until contract end", cond := ["worker begins working later than beginning date"], quote := "guarantee period begins with the first" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "i/1/iii", some 34⟩, rules := [{ kind := .effect, who := "guarantee calculation", what := "deduct Federal holiday hours from total contract hours before calculating 75 percent", quote := "8 hours would be deducted from" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "i/1/iv", some 35⟩, rules := [{ kind := .permission, who := "employer", what := "offer worker more than specified hours on single workday", quote := "worker may be offered more than" },
+        { kind := .duty, who := "employer", what := "pay worker what worker would have earned for guaranteed days", cond := ["employer affords worker less than guaranteed employment"], quote := "employer must pay such worker the" },
+        { kind := .effect, who := "three-fourths guarantee", what := "not met by offering partial-hour work on three-fourths of days", quote := "employer will not be considered to" },
+        { kind := .duty, who := "employer", what := "use higher of average piece rate or hourly rate for guarantee", cond := ["worker paid on piece rate basis"], quote := "employer must use the worker's average" },
+        { kind := .permission, who := "employer", what := "count missed offered hours and voluntary hours worked toward guarantee", refs := [⟨UsLaw.Cfr.T20.«s655.122», "i", some 30⟩], quote := "Any hours the worker fails to" },
+        { kind := .duty, who := "employer", what := "maintain payroll records under subpart to calculate guarantee hours", quote := "An employer seeking to calculate whether" },
+        { kind := .exemption, who := "employer", what := "three-fourths guarantee liability for H-2A worker displaced by U.S. worker", refs := [⟨UsLaw.Cfr.T20.«s655.135», "d", some 6⟩], quote := "employer is not liable for payment" },
+        { kind := .duty, who := "employer", what := "provide housing and meals each contract day until departure or termination", refs := [⟨UsLaw.Cfr.T20.«s655.122», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.122», "d/6/ii", some 13⟩], quote := "employers are obligated to provide housing" },
+        { kind := .duty, who := "employer", what := "keep accurate and adequate earnings records for each worker", refs := [⟨UsLaw.Cfr.T20.«s655.122», "i/1/iv", some 35⟩], quote := "employer must keep accurate and adequate" },
+        { kind := .duty, who := "employer", what := "keep earnings records safe and accessible at worksite or central office", refs := [⟨UsLaw.Cfr.T20.«s655.122», "i/1/iv", some 35⟩], quote := "Each employer must keep the records" },
+        { kind := .duty, who := "employer", what := "make records available to Secretary and worker or designated representatives", refs := [⟨UsLaw.Cfr.T20.«s655.122», "i/1/iv", some 35⟩], quote := "All records must be available for" },
+        { kind := .duty, who := "employer", what := "make central records available within 72 hours of notice", when := "within 72 hours following notice", refs := [⟨UsLaw.Cfr.T20.«s655.122», "i/1/iv", some 35⟩], quote := "records must be made available for" },
+        { kind := .duty, who := "employer", what := "record reasons when hours worked are less than hours offered", refs := [⟨UsLaw.Cfr.T20.«s655.122», "i", some 30⟩, ⟨UsLaw.Cfr.T20.«s655.122», "i/1/iv", some 35⟩], quote := "records must state the reason or" },
+        { kind := .duty, who := "employer", what := "retain records for not less than 3 years after certification", when := "not less than 3 years", quote := "employer must retain the records for" },
+        { kind := .duty, who := "employer", what := "furnish worker written hours and earnings statement on or before payday", quote := "employer must furnish to the worker" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "k/1", some 46⟩, rules := [{ kind := .duty, who := "employer", what := "include total earnings for pay period in earnings statement", quote := "worker's total earnings for the pay" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "k/2", some 47⟩, rules := [{ kind := .duty, who := "employer", what := "include hourly rate and/or piece rate in earnings statement", quote := "worker's hourly rate and/or piece" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "k/3", some 48⟩, rules := [{ kind := .duty, who := "employer", what := "include offered employment hours separated into guarantee and extra hours", refs := [⟨UsLaw.Cfr.T20.«s655.122», "i", some 30⟩, ⟨UsLaw.Cfr.T20.«s655.122», "i/1/iv", some 35⟩], quote := "hours of employment offered to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "k/4", some 49⟩, rules := [{ kind := .duty, who := "employer", what := "include hours actually worked in earnings statement", quote := "hours actually worked by the worker" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "k/5", some 50⟩, rules := [{ kind := .duty, who := "employer", what := "include itemization of deductions in earnings statement", quote := "itemization of all deductions made from" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "k/6", some 51⟩, rules := [{ kind := .duty, who := "employer", what := "include daily units produced in earnings statement", cond := ["piece rates are used"], quote := "units produced daily" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "k/7", some 52⟩, rules := [{ kind := .duty, who := "employer", what := "include pay period beginning and ending dates in earnings statement", quote := "Beginning and ending dates of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "k/8", some 53⟩, rules := [{ kind := .duty, who := "employer", what := "include employer name, address, and FEIN in earnings statement", quote := "employer's name, address, and FEIN" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "l", some 54⟩, rules := [{ kind := .duty, who := "employer", what := "pay worker at least highest wage rate under section 655.120(a)(1)", exc := ["occupations covered by sections 655.200 through 655.235"], refs := [⟨UsLaw.Cfr.T20.«s655.200», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.235», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.120», "a/1", some 1⟩], quote := "employer must pay the worker at" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "l/1", some 55⟩, rules := [{ kind := .duty, who := "employer", what := "calculate wages using wage rate resulting in highest wages per period", quote := "employer must calculate workers' wages using" },
+        { kind := .prohibition, who := "employer", what := "pay less than wages resulting from rate guaranteed in job order", quote := "wages actually paid cannot be lower" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "l/2", some 56⟩, rules := [{ kind := .duty, who := "employer", what := "calculate using highest unit rate and pay highest wage", cond := ["rates include both hourly and non-hourly rates"], refs := [⟨UsLaw.Cfr.T20.«s655.120», "a/1", some 1⟩], quote := "employer must calculate each worker's wages," }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "l/3", some 57⟩, rules := [{ kind := .duty, who := "employer", what := "specify minimum productivity standards in job offer capped by historical levels", quote := "such standards must be specified in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "l/4", some 58⟩, rules := [{ kind := .duty, who := "employer", what := "state overtime availability, rates, circumstances, and legal basis in job order", cond := ["applicable"], quote := "employer must state in the job" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "m", some 63⟩, rules := [{ kind := .duty, who := "employer", what := "state pay frequency in job offer at least twice monthly or prevailing", quote := "employer must state in the job" },
+        { kind := .duty, who := "employer", what := "pay wages when due", quote := "Employers must pay wages when due" },
+        { kind := .exemption, who := "employer", what := "subsequent transportation, subsistence, guarantee, and contact obligations", cond := ["worker terminated for cause or abandons", "timely notice given to NPC and DHS"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "i", some 30⟩, ⟨UsLaw.Cfr.T20.«s655.122», "i/1/iv", some 35⟩, ⟨UsLaw.Cfr.T20.«s655.153», "", none⟩], quote := "employer will not be responsible for" },
+        { kind := .definition, who := "terminated for cause", what := "termination for failure to comply with rules or perform satisfactorily", quote := "worker is terminated for cause when" },
+        { kind := .permission, who := "employer", what := "terminate worker for cause", cond := ["all listed conditions (A) through (E) satisfied"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/A", some 68⟩, ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/B", some 69⟩, ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/C", some 70⟩, ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/D", some 71⟩, ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/E", some 72⟩], quote := "terminate a worker for cause only" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/A", some 68⟩, rules := [{ kind := .other, who := "policy rule or performance expectation", what := "employee informed or reasonably should have known in understood language", quote := "employee has been informed (in a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/B", some 69⟩, rules := [{ kind := .other, who := "policy rule or performance expectation", what := "compliance is within worker control", quote := "Compliance with the policy, rule, or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/C", some 70⟩, rules := [{ kind := .other, who := "policy rule or performance expectation", what := "reasonable and applied consistently to all workers", quote := "policy, rule, or performance expectation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/D", some 71⟩, rules := [{ kind := .duty, who := "employer", what := "undertake fair and objective investigation into performance or misconduct", quote := "employer undertakes a fair and objective" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "n/2/i/E", some 72⟩, rules := [{ kind := .duty, who := "employer", what := "correct worker performance or behavior using progressive discipline", quote := "employer corrects the worker's performance or" },
+        { kind := .duty, who := "employer", what := "notify worker of infraction and allow worker defense before discipline", quote := "employer must notify the worker of" },
+        { kind := .duty, who := "employer", what := "provide adequate instruction and reasonable time to correct following discipline", exc := ["disciplinary measure is termination"], quote := "employer must provide relevant and adequate" },
+        { kind := .duty, who := "employer", what := "document discipline and provide copy to worker within 1 week", when := "within 1 week of implementation", quote := "document each infraction and corresponding disciplinary" },
+        { kind := .effect, who := "termination for cause", what := "excluded if contrary to law, safety refusal, discrimination, or interview failure", refs := [⟨UsLaw.Cfr.T20.«s655.135», "m", some 31⟩], quote := "worker is not terminated for cause" },
+        { kind := .effect, who := "burden of proof", what := "employer bears burden demonstrating termination for cause meets requirements", refs := [⟨UsLaw.Cfr.T20.«s655.122», "m", some 63⟩], quote := "employer bears the burden of" },
+        { kind := .effect, who := "abandonment of employment", what := "deemed after failure to report for 5 consecutive working days", quote := "Abandonment will be deemed to begin" },
+        { kind := .duty, who := "employer", what := "retain notifications, disciplinary records, and termination reasons for 3 years", when := "not less than 3 years", refs := [⟨UsLaw.Cfr.T20.«s655.167», "", none⟩], quote := "employer is required to maintain records" },
+        { kind := .permission, who := "employer", what := "terminate work contract due to contract impossibility caused by Act of God", quote := "employer may terminate the work contract" },
+        { kind := .power, who := "CO", what := "determine whether event constitutes contract impossibility", quote := "Whether such an event constitutes a" },
+        { kind := .duty, who := "employer", what := "fulfill elapsed three-fourths guarantee and attempt comparable employment transfer", cond := ["contract terminated for impossibility"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "i", some 30⟩], quote := "employer must fulfill a three-fourths" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "o/1", some 81⟩, rules := [{ kind := .duty, who := "employer", what := "return worker or transport worker to next certified H-2A employer", cond := ["transfer not affected after impossibility termination"], quote := "Return the worker, at the employer's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "o/2", some 82⟩, rules := [{ kind := .duty, who := "employer", what := "reimburse worker pay deductions made for inbound transportation and subsistence", cond := ["transfer not affected after impossibility termination"], quote := "Reimburse the worker the full amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.122», "o/3", some 83⟩, rules := [{ kind := .duty, who := "employer", what := "pay worker transportation and subsistence costs to place of employment", cond := ["transfer not affected after impossibility termination"], refs := [⟨UsLaw.Cfr.T20.«s655.122», "d/6/ii", some 13⟩], quote := "Pay the worker for any costs" },
+        { kind := .duty, who := "employer", what := "make all legally required deductions from worker's paycheck", quote := "employer must make all deductions from" },
+        { kind := .duty, who := "employer", what := "specify in job offer all deductions not required by law", quote := "job offer must specify all deductions" },
+        { kind := .permission, who := "employer", what := "deduct cost of inbound transportation and daily subsistence borne by employer", quote := "employer may deduct the cost of" },
+        { kind := .duty, who := "employer", what := "state in job offer reimbursement of deduction upon 50 percent completion", cond := ["employer deducts inbound travel costs"], quote := "job offer must state that the" },
+        { kind := .prohibition, who := "employer subject to FLSA", what := "make paycheck deductions violating FLSA", quote := "employer subject to the FLSA may" },
+        { kind := .effect, who := "deduction", what := "not reasonable if including employer profit or primarily for employer benefit", quote := "deduction is not reasonable if it" },
+        { kind := .effect, who := "wage requirements of section 655.120", what := "not met where unauthorized deductions or kickbacks reduce minimum wages", refs := [⟨UsLaw.Cfr.T20.«s655.120», "", none⟩], quote := "wage requirements of § 655.120" },
+        { kind := .duty, who := "employer", what := "provide copy of work contract to worker by specified deadline", refs := [⟨UsLaw.Usc.T8.«s1188», "", none⟩], quote := "employer must provide to an H-2A" },
+        { kind := .effect, who := "work contract", what := "contains terms of job order and legal obligations absent separate contract", refs := [⟨UsLaw.Usc.T8.«s1188», "", none⟩], quote := "In the absence of a separate," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 13, some 30, some 33, some 34, some 35, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 63, some 68, some 69, some 70, some 71, some 72, some 81, some 82, some 83] }
 
 noncomputable def c_s655_1220 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1220»,
@@ -2006,6 +1625,14 @@ noncomputable def c_s655_1235 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1235», "d", some 3⟩, rules := [{ kind := .power, who := "administrative law judge", what := "prescribe schedule for parties to file pre-hearing briefs", quote := "administrative law judge may prescribe a" },
         { kind := .prohibition, who := "party", what := "file posthearing brief", exc := ["requested by administrative law judge"], quote := "Posthearing briefs will not be permitted" }] }],
     worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s655_124 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.124»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.124», "a", some 0⟩, rules := [{ kind := .permission, who := "employer", what := "withdraw a job order", cond := ["no longer plans to file application"], quote := "employer may withdraw a job order" },
+        { kind := .duty, who := "employer", what := "comply with terms in job order", scope := "recruited workers", quote := "employer is still obligated to comply" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.124», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "submit written withdrawal request to NPC", refs := [⟨UsLaw.Cfr.T20.«s655.124», "b", some 1⟩], quote := "employer must submit a request in writing" }] }],
+    worded := [some 0, some 1] }
 
 noncomputable def c_s655_1240 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1240»,
@@ -2093,12 +1720,56 @@ noncomputable def c_s655_1293 : Coverage :=
         { kind := .duty, who := "Administrator, OFLC", what := "consult with employer and worker representatives before determinations", when := "prior to making determinations", quote := "Administrator, OFLC will consult with" }] }],
     worded := [some 0, some 1] }
 
+noncomputable def c_s655_13 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.13», "a", some 0⟩, rules := [{ kind := .procedure, who := "employer", what := "request review of PWD in writing within 7 business days", amt := "7 business days", refs := [⟨UsLaw.Cfr.T20.«s655.13», "a", some 0⟩], quote := "written request for such review to the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.13», "b", some 1⟩, rules := [{ kind := .duty, who := "NPWC Director", what := "review request and supplementary materials and issue Final Determination letter", refs := [⟨UsLaw.Cfr.T20.«s655.13», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s655.13», "b/1", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.13», "b/2", some 3⟩], quote := "review the employer's request and accompanying" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.13», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.13», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.13», "c", some 4⟩, rules := [{ kind := .procedure, who := "employer", what := "request BALCA review in writing within 10 business days", amt := "10 business days", refs := [⟨UsLaw.Cfr.T20.«s655.13», "c", some 4⟩], quote := "written request for review of the determination" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.13», "c/1", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "address written request for BALCA review to NPWC Director", refs := [⟨UsLaw.Cfr.T20.«s655.13», "c/1", some 5⟩], quote := "" },
+        { kind := .duty, who := "NPWC", what := "prepare appeal file and submit to BALCA", refs := [⟨UsLaw.Cfr.T20.«s655.13», "c/1", some 5⟩], quote := "prepare an appeal file and submit it" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.13», "c/2", some 6⟩, rules := [{ kind := .duty, who := "parties", what := "contain only legal arguments referencing record evidence in submissions", refs := [⟨UsLaw.Cfr.T20.«s655.13», "c/2", some 6⟩], quote := "contain only legal arguments and may refer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.13», "c/3", some 7⟩, rules := [{ kind := .duty, who := "BALCA", what := "handle appeals in accordance with § 655.61", refs := [⟨UsLaw.Cfr.T20.«s655.13», "c/3", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.61», "", none⟩], quote := "handle appeals in accordance with § 655.61" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s655_130 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.130»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "apply for certification by filing application with designated NPC", refs := [⟨UsLaw.Cfr.T20.«s655.130», "", none⟩], quote := "must apply for a certification" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "a/1", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "file completed application and required supporting documentation", exc := ["specific exemption applies"], refs := [⟨UsLaw.Cfr.T20.«s655.121», "a", some 0⟩, ⟨UsLaw.Cfr.T20.«s655.131», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.137», "", none⟩], quote := "must file a completed Application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "a/2", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "include legal name trade names FEIN location and contacts", refs := [⟨UsLaw.Cfr.T20.«s655.130», "a/2", some 2⟩], quote := "Application for Temporary Employment Certification must include" },
+        { kind := .duty, who := "employer", what := "include identity location contact information of all entity owners", refs := [⟨UsLaw.Cfr.T20.«s655.130», "a/2", some 2⟩], quote := "must include the identity, location, and contact information" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "a/3", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "include identity location contact info of operators and managers", refs := [⟨UsLaw.Cfr.T20.«s655.130», "a/3", some 3⟩], quote := "must include the identity, location, and contact information" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "a/4", some 4⟩, rules := [{ kind := .duty, who := "employer", what := "update records upon changes to required information", when := "during work contract period", refs := [⟨UsLaw.Cfr.T20.«s655.130», "a/2", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.130», "a/3", some 3⟩], quote := "employer must update its records" },
+        { kind := .duty, who := "employer", what := "keep information up to date until end of period", when := "until end of contract period", refs := [⟨UsLaw.Cfr.T20.«s655.130», "a/4", some 4⟩], quote := "must continue to keep this information up to date" },
+        { kind := .duty, who := "employer", what := "retain updated information and make available", refs := [⟨UsLaw.Cfr.T20.«s655.167», "c/9", some 14⟩, ⟨UsLaw.Cfr.T20.«s655.130», "a/4", some 4⟩], quote := "employer must retain the updated information" },
+        { kind := .power, who := "Department", what := "share received information with other Federal agency", refs := [⟨UsLaw.Cfr.T20.«s655.130», "f", some 14⟩], quote := "Department may share the information it receives" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "b", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "file completed application at least 45 days before need", when := "no less than 45 calendar days before need", refs := [⟨UsLaw.Cfr.T20.«s655.130», "b", some 5⟩], quote := "must be filed no less than 45" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "file application and documentation electronically with NPC", exc := ["submitting under paragraph (c)(2) or (c)(3)"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "employer must file the Application" },
+        { kind := .duty, who := "NPC", what := "return without review application submitted non-electronically", exc := ["submitted under paragraph (c)(2) or (c)(3)"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "NPC will return without review any application" },
+        { kind := .permission, who := "employer", what := "file application by mail", cond := ["lacks adequate access to electronic filing"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "may file the application by mail" },
+        { kind := .duty, who := "employer", what := "indicate filing by mail due to lack of access", cond := ["filing by mail"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "employer must indicate that it is filing" },
+        { kind := .duty, who := "OFLC Administrator", what := "identify mailing address by public notice and website", refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "OFLC Administrator will identify the address" },
+        { kind := .permission, who := "employer", what := "request reasonable accommodation due to disability", refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "may request a reasonable accommodation" },
+        { kind := .permission, who := "employer", what := "contact NPC for assistance regarding disability accommodation", refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "may contact the NPC in writing" },
+        { kind := .procedure, who := "employer", what := "include employer name needed accommodation and contact preference", refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "All requests for an accommodation should include" },
+        { kind := .duty, who := "NPC", what := "respond to reasonable accommodation request within 10 business days", when := "within 10 business days of receipt", refs := [⟨UsLaw.Cfr.T20.«s655.130», "c", some 6⟩], quote := "NPC will respond to the request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "d", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "provide electronic copy of original signature or verifiable electronic signature", exc := ["submitted by mail"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "d", some 10⟩], quote := "Application for Temporary Employment Certification must contain" },
+        { kind := .duty, who := "employer", what := "bear original signature of employer and agent", cond := ["submitted by mail"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "d", some 10⟩], quote := "must bear the original signature of the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "e/1", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "place all employments within single area of intended employment", exc := ["permitted by subpart"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "e/1", some 12⟩], quote := "all places of employment on an Application" },
+        { kind := .permission, who := "employer", what := "include places outside single area of intended employment", cond := ["work involves multiple places", "necessary to perform duties", "worker returns daily"], refs := [⟨UsLaw.Cfr.T20.«s655.130», "e/1", some 12⟩], quote := "Application for Temporary Employment Certification may include" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "e/2", some 13⟩, rules := [{ kind := .permission, who := "employer", what := "file only one application covering same area period occupation", refs := [⟨UsLaw.Cfr.T20.«s655.130», "e/2", some 13⟩], quote := "employer may file only one Application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.130», "f", some 14⟩, rules := [{ kind := .power, who := "OFLC", what := "forward information to WHD or other Federal agency", refs := [⟨UsLaw.Cfr.T20.«s655.130», "f", some 14⟩], quote := "may be forwarded from OFLC to WHD" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 10, some 12, some 13, some 14] }
+
 noncomputable def c_s655_1300 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1300»,
     items := [
       { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "file H-2A application with Administrator OFLC", when := "at least 45 calendar days before need", quote := "must file with the Administrator, OFLC" },
         { kind := .duty, who := "employer", what := "include attestations of compliance regarding recruitment, wages, and employment terms", quote := "application must contain attestations of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "initiate positive recruitment and cooperate with local SWA office", when := "60 to 75 days before need", quote := "employer must initiate positive recruitment of" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "initiate positive recruitment and cooperate with local SWA office", when := "60 to 75 days before need", quote := "employer must initiate positive recruitment of" },
         { kind := .duty, who := "employer", what := "obtain appropriate wage directly from ETA National Processing Center", when := "prior to commencing recruitment", quote := "Prior to commencing recruitment an employer" },
         { kind := .duty, who := "employer", what := "place job order, place print advertisements, and contact former employees", quote := "employer must then place a job order" },
         { kind := .duty, who := "SWA", what := "post job order locally, in anticipated states, and supply states", quote := "SWA will post the job order" },
@@ -2117,17 +1788,17 @@ noncomputable def c_s655_1300 : Coverage :=
         { kind := .effect, who := "persistent failure to pay fees timely", what := "substantial program violation risking denial of future certifications or debarment", quote := "persistent or prolonged failure to pay fees" },
         { kind := .right, who := "employer", what := "seek expedited review or de novo hearing before ALJ upon denial", cond := ["application denied in whole or in part"], quote := "employer may seek expedited review of the" },
         { kind := .duty, who := "employer", what := "comply with all obligations and assurances in this subpart", when := "date of need on or after January 1, 2010", quote := "must comply with all of the obligations" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/i", some 2⟩, rules := [{ kind := .procedure, who := "employer", what := "submit Form ETA-9142 and Form ETA-790 directly to NPC", cond := ["date of need prior to January 1, 2010"], when := "no less than 45 days prior to need", quote := "submit Form ETA-9142, Application for Temporary" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/ii", some 3⟩, rules := [{ kind := .procedure, who := "employer", what := "conduct pre-filing activities post-filing and submit recruitment reports to NPC", cond := ["date of need prior to January 1, 2010"], quote := "Activities required to be conducted prior to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/iii", some 4⟩, rules := [{ kind := .duty, who := "NPC", what := "provide minimum offered wage rate and issue deficiency notices within 7 days", cond := ["date of need prior to January 1, 2010"], quote := "NPC will provide the employer with the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/iv", some 5⟩, rules := [{ kind := .duty, who := "NPC", what := "transmit job order copy to SWA, request housing inspection, and instruct recruitment", cond := ["date of need prior to January 1, 2010"], quote := "NPC will transmit a copy of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c", some 6⟩, rules := [{ kind := .definition, who := "Administrative Law Judge (ALJ)", what := "person in DOL OALJ appointed under 5 USC 3105 or designated panel", quote := "Administrative Law Judge (ALJ) means a person" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "b/2/i", some 17⟩, rules := [{ kind := .procedure, who := "employer", what := "submit Form ETA-9142 and Form ETA-790 directly to NPC", cond := ["date of need prior to January 1, 2010"], when := "no less than 45 days prior to need", quote := "submit Form ETA-9142, Application for Temporary" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "b/2/ii", some 18⟩, rules := [{ kind := .procedure, who := "employer", what := "conduct pre-filing activities post-filing and submit recruitment reports to NPC", cond := ["date of need prior to January 1, 2010"], quote := "Activities required to be conducted prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "b/2/iii", some 19⟩, rules := [{ kind := .duty, who := "NPC", what := "provide minimum offered wage rate and issue deficiency notices within 7 days", cond := ["date of need prior to January 1, 2010"], quote := "NPC will provide the employer with the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "b/2/iv", some 20⟩, rules := [{ kind := .duty, who := "NPC", what := "transmit job order copy to SWA, request housing inspection, and instruct recruitment", cond := ["date of need prior to January 1, 2010"], quote := "NPC will transmit a copy of the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c", some 21⟩, rules := [{ kind := .definition, who := "Administrative Law Judge (ALJ)", what := "person in DOL OALJ appointed under 5 USC 3105 or designated panel", quote := "Administrative Law Judge (ALJ) means a person" },
         { kind := .definition, who := "Administrator, OFLC", what := "primary official of OFLC or designee", quote := "Administrator, OFLC means the primary official of" },
         { kind := .definition, who := "Adverse effect wage rate (AEWR)", what := "minimum wage rate determined by Administrator OFLC to protect US wages", quote := "Adverse effect wage rate (AEWR) means the" },
-        { kind := .definition, who := "Agent", what := "legal entity authorized for certification, not employer, and not suspended", refs := [⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/1", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/2", some 8⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/3", some 9⟩], quote := "Agent means a legal entity or person" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/1", some 7⟩, rules := [{ kind := .definition, who := "Agent", what := "authorized to act on behalf of employer for temporary certification", quote := "Is authorized to act on behalf of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/2", some 8⟩, rules := [{ kind := .definition, who := "Agent", what := "not itself an employer or joint employer for specific application", quote := "Is not itself an employer, or a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/3", some 9⟩, rules := [{ kind := .definition, who := "Agent", what := "not suspended, debarred, expelled, or disbarred from practice", quote := "Is not under suspension, debarment, expulsion" },
+        { kind := .definition, who := "Agent", what := "legal entity authorized for certification, not employer, and not suspended", refs := [⟨UsLaw.Cfr.T20.«s655.1300», "c/1", some 22⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "c/2", some 23⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "c/3", some 24⟩], quote := "Agent means a legal entity or person" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c/1", some 22⟩, rules := [{ kind := .definition, who := "Agent", what := "authorized to act on behalf of employer for temporary certification", quote := "Is authorized to act on behalf of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c/2", some 23⟩, rules := [{ kind := .definition, who := "Agent", what := "not itself an employer or joint employer for specific application", quote := "Is not itself an employer, or a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c/3", some 24⟩, rules := [{ kind := .definition, who := "Agent", what := "not suspended, debarred, expelled, or disbarred from practice", quote := "Is not under suspension, debarment, expulsion" },
         { kind := .definition, who := "Agricultural association", what := "nonprofit or cooperative farmer association acting as employer or agent", quote := "Agricultural association means any nonprofit or cooperative" },
         { kind := .definition, who := "Application for Temporary Employment Certification", what := "OMB-approved form and initial recruitment report submitted for labor certification", quote := "Application for Temporary Employment Certification means the" },
         { kind := .definition, who := "Area of intended employment", what := "geographic area within normal commuting distance of job opportunity worksite", quote := "Area of intended employment means the geographic" },
@@ -2164,12 +1835,12 @@ noncomputable def c_s655_1300 : Coverage :=
         { kind := .definition, who := "Secretary of State", what := "chief official of DOS or designee", quote := "Secretary of State means the chief official" },
         { kind := .definition, who := "State Workforce Agency (SWA)", what := "state agency administering Wagner-Peyser public labor exchange and foreign labor activities", quote := "State Workforce Agency (SWA) means the State" },
         { kind := .definition, who := "Strike", what := "concerted employee work stoppage, slowdown, or interruption of operation", quote := "Strike means a labor dispute wherein employees" },
-        { kind := .definition, who := "Successor in interest", what := "employer determined by continuity, facilities, workforce, jobs, supervisors, and violations involvement", refs := [⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/4", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/5", some 11⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/6", some 12⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/7", some 13⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/8", some 14⟩], quote := "Successor in interest means that, in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/4", some 10⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "similarity of jobs and working conditions", quote := "Similarity of jobs and working conditions;" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/5", some 11⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "similarity of supervisory personnel", quote := "Similarity of supervisory personnel;" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/6", some 12⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "similarity in machinery, equipment, and production methods", quote := "Similarity in machinery, equipment, and production" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/7", some 13⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "similarity of products and services", quote := "Similarity of products and services; and" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/c/8", some 14⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "ability of predecessor to provide relief", quote := "The ability of the predecessor to" },
+        { kind := .definition, who := "Successor in interest", what := "employer determined by continuity, facilities, workforce, jobs, supervisors, and violations involvement", refs := [⟨UsLaw.Cfr.T20.«s655.1300», "c/4", some 25⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "c/5", some 26⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "c/6", some 27⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "c/7", some 28⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "c/8", some 29⟩], quote := "Successor in interest means that, in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c/4", some 25⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "similarity of jobs and working conditions", quote := "Similarity of jobs and working conditions;" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c/5", some 26⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "similarity of supervisory personnel", quote := "Similarity of supervisory personnel;" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c/6", some 27⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "similarity in machinery, equipment, and production methods", quote := "Similarity in machinery, equipment, and production" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c/7", some 28⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "similarity of products and services", quote := "Similarity of products and services; and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "c/8", some 29⟩, rules := [{ kind := .definition, who := "Successor in interest", what := "ability of predecessor to provide relief", quote := "The ability of the predecessor to" },
         { kind := .definition, who := "Temporary agricultural labor certification", what := "Secretary's certification of insufficient US workers and no adverse wage effect", quote := "Temporary agricultural labor certification means the certification" },
         { kind := .definition, who := "United States (U.S.)", what := "continental US, Alaska, Hawaii, Puerto Rico, Guam, Virgin Islands, and CNMI", quote := "United States (U.S.), when used in" },
         { kind := .definition, who := "United States Citizenship and Immigration Services (USCIS)", what := "federal agency determining INA petitions for temporary agricultural work", quote := "United States Citizenship and Immigration Services (USCIS)" },
@@ -2177,25 +1848,25 @@ noncomputable def c_s655_1300 : Coverage :=
         { kind := .definition, who := "Wages", what := "all forms of cash remuneration for personal services", quote := "Wages means all forms of cash remuneration" },
         { kind := .definition, who := "Within [number and type] days", what := "period beginning day after notice sent and ending on postmark day", quote := "Within [number and type] days means" },
         { kind := .definition, who := "Work contract", what := "material employment terms required by regulations or attested to by employer", quote := "Work contract means all the material terms" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/1", some 16⟩, rules := [{ kind := .definition, who := "Agricultural labor or services", what := "statutory agricultural labor, agriculture, cider pressing, logging, processing, or incidental work", quote := "Agricultural labor or services, pursuant to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2", some 17⟩, rules := [{ kind := .effect, who := "agricultural labor or services", what := "includes occupation within either statutory definition regardless of other definition's exclusion", quote := "An occupation included in either of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/A", some 18⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "farm services cultivating soil or raising agricultural commodities or livestock", quote := "On a farm, in the employ of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/B", some 19⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "farm operation, maintenance, timber salvage, or debris clearing services", quote := "In the employ of the owner or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/C", some 20⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "commodity production, cotton ginning, or nonprofit irrigation waterway maintenance services", quote := "In connection with the production or harvesting" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/D/1", some 22⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "commodity handling or processing if operator produced over half the commodity", quote := "In the employ of the operator of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/D/2", some 23⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "commodity handling by farm operator group if operators produced all commodity", quote := "In the employ of a group of" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/D/3", some 24⟩, rules := [{ kind := .exemption, who := "paragraphs (d)(2)(i)(D)(1) and (2)", what := "services in commercial canning, commercial freezing, or post-terminal-market delivery", refs := [⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/D/1", some 22⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/D/2", some 23⟩], quote := "do not apply to services performed in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/D/4", some 25⟩, rules := [{ kind := .exemption, who := "agricultural labor", what := "services on for-profit farm outside employer trade or business and non-domestic", quote := "On a farm operated for profit if" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/2/E", some 26⟩, rules := [{ kind := .definition, who := "farm", what := "structures used primarily for raising agricultural or horticultural commodities and orchards", quote := "term farm includes stock, dairy, poultry" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/1", some 31⟩, rules := [{ kind := .definition, who := "Agricultural labor or services", what := "statutory agricultural labor, agriculture, cider pressing, logging, processing, or incidental work", quote := "Agricultural labor or services, pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2", some 38⟩, rules := [{ kind := .effect, who := "agricultural labor or services", what := "includes occupation within either statutory definition regardless of other definition's exclusion", quote := "An occupation included in either of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/A", some 40⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "farm services cultivating soil or raising agricultural commodities or livestock", quote := "On a farm, in the employ of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/B", some 41⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "farm operation, maintenance, timber salvage, or debris clearing services", quote := "In the employ of the owner or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/C", some 42⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "commodity production, cotton ginning, or nonprofit irrigation waterway maintenance services", quote := "In connection with the production or harvesting" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/D/1", some 44⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "commodity handling or processing if operator produced over half the commodity", quote := "In the employ of the operator of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/D/2", some 45⟩, rules := [{ kind := .definition, who := "Agricultural labor", what := "commodity handling by farm operator group if operators produced all commodity", quote := "In the employ of a group of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/D/3", some 46⟩, rules := [{ kind := .exemption, who := "paragraphs (d)(2)(i)(D)(1) and (2)", what := "services in commercial canning, commercial freezing, or post-terminal-market delivery", refs := [⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/D/1", some 44⟩, ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/D/2", some 45⟩], quote := "do not apply to services performed in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/D/4", some 47⟩, rules := [{ kind := .exemption, who := "agricultural labor", what := "services on for-profit farm outside employer trade or business and non-domestic", quote := "On a farm operated for profit if" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/2/i/E", some 48⟩, rules := [{ kind := .definition, who := "farm", what := "structures used primarily for raising agricultural or horticultural commodities and orchards", quote := "term farm includes stock, dairy, poultry" },
         { kind := .definition, who := "Agriculture", what := "farming in all branches including soil tillage, commodity production, and forestry", quote := "agriculture means farming in all its branches" },
         { kind := .definition, who := "Agricultural commodity", what := "crude gum, gum spirits of turpentine, and gum rosin", quote := "agricultural commodity includes, in addition to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/3", some 27⟩, rules := [{ kind := .definition, who := "of a temporary or seasonal nature", what := "on a seasonal or other temporary basis under 29 CFR 500.20", quote := "of a temporary or seasonal nature means" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/3/A", some 28⟩, rules := [{ kind := .definition, who := "seasonal basis", what := "labor pertaining to or exclusively performed at certain seasons or periods", quote := "Labor is performed on a seasonal basis" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/3/B", some 29⟩, rules := [{ kind := .definition, who := "other temporary basis", what := "employment for limited time or particular piece of short-duration work", quote := "worker is employed on other temporary basis" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "ii/d/3/C", some 30⟩, rules := [{ kind := .exemption, who := "on a seasonal or other temporary basis", what := "year-round foremen, year-round supervisors, or year-round resident non-field workers", quote := "On a seasonal or other temporary basis" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/3", some 51⟩, rules := [{ kind := .definition, who := "of a temporary or seasonal nature", what := "on a seasonal or other temporary basis under 29 CFR 500.20", quote := "of a temporary or seasonal nature means" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/3/ii/A", some 54⟩, rules := [{ kind := .definition, who := "seasonal basis", what := "labor pertaining to or exclusively performed at certain seasons or periods", quote := "Labor is performed on a seasonal basis" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/3/ii/B", some 55⟩, rules := [{ kind := .definition, who := "other temporary basis", what := "employment for limited time or particular piece of short-duration work", quote := "worker is employed on other temporary basis" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1300», "d/3/ii/C", some 56⟩, rules := [{ kind := .exemption, who := "on a seasonal or other temporary basis", what := "year-round foremen, year-round supervisors, or year-round resident non-field workers", quote := "On a seasonal or other temporary basis" },
         { kind := .definition, who := "Temporary", what := "job opportunity needing worker for limited time generally under 1 year", quote := "definition of “temporary” in paragraph (d)(3)" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+    worded := [some 0, some 3, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 38, some 40, some 41, some 42, some 44, some 45, some 46, some 47, some 48, some 51, some 54, some 55, some 56] }
 
 noncomputable def c_s655_1301 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1301»,
@@ -2237,7 +1908,7 @@ noncomputable def c_s655_1302 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "d/1", some 4⟩, rules := [{ kind := .duty, who := "employer filing application", what := "submit job order to SWA serving area of intended employment", quote := "Submit a job order to the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "d/2", some 5⟩, rules := [{ kind := .duty, who := "employer filing application", what := "run two print advertisements including one on Sunday", exc := ["rural exception applies"], refs := [⟨UsLaw.Cfr.T20.«s655.1302», "g", some 21⟩], quote := "Run two print advertisements (one of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "d/3", some 6⟩, rules := [{ kind := .duty, who := "employer filing application", what := "contact former U.S. employees employed within last year", refs := [⟨UsLaw.Cfr.T20.«s655.1302», "h", some 26⟩], quote := "Contact former U.S. employees who" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "d/4", some 7⟩, rules := [{ kind := .duty, who := "employer filing application", what := "recruit in designated traditional or expected labor supply States", refs := [⟨UsLaw.Cfr.T20.«s655.1302», "h/i/1", some 28⟩, ⟨UsLaw.Cfr.T20.«s655.1302», "h/i/2", some 29⟩], quote := "recruit in all States currently designated" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "d/4", some 7⟩, rules := [{ kind := .duty, who := "employer filing application", what := "recruit in designated traditional or expected labor supply States", refs := [⟨UsLaw.Cfr.T20.«s655.1302», "i/1", some 28⟩, ⟨UsLaw.Cfr.T20.«s655.1302», "i/2", some 29⟩], quote := "recruit in all States currently designated" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "e/1", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "submit job order to SWA 60 to 75 days before need", amt := "60 to 75 calendar days", quote := "must submit a job order to" },
         { kind := .permission, who := "employer", what := "submit job order to any SWA having jurisdiction over worksites", cond := ["opportunity located in multiple States"], quote := "employer may submit a job order" },
         { kind := .duty, who := "SWA", what := "prepare single job order for future master application", cond := ["association files master application"], quote := "SWA will prepare a single job" },
@@ -2249,7 +1920,7 @@ noncomputable def c_s655_1302 : Coverage :=
         { kind := .duty, who := "NPC", what := "inform employer of unacceptable job order using denial procedures", quote := "it shall so inform the employer" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "f/1", some 13⟩, rules := [{ kind := .duty, who := "SWA", what := "place accepted job order in intrastate clearance and begin recruitment", quote := "SWA must promptly place the job" },
         { kind := .duty, who := "SWA", what := "transmit copy of active job order to worksite States", refs := [⟨UsLaw.Cfr.T20.«s655.1302», "e/1", some 9⟩], quote := "will promptly transmit, on behalf of" },
-        { kind := .duty, who := "SWA", what := "transmit copy of active job orders to at least three States", amt := "3 States", refs := [⟨UsLaw.Cfr.T20.«s655.1302», "h/i/1", some 28⟩], quote := "must also transmit a copy of" }] },
+        { kind := .duty, who := "SWA", what := "transmit copy of active job orders to at least three States", amt := "3 States", refs := [⟨UsLaw.Cfr.T20.«s655.1302», "i/1", some 28⟩], quote := "must also transmit a copy of" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "f/2", some 14⟩, rules := [{ kind := .duty, who := "SWA", what := "keep job order open for interstate clearance through recruitment period", exc := ["otherwise directed by CO"], quote := "SWA must keep the job order" },
         { kind := .duty, who := "referred SWA", what := "keep job order open for same period and refer eligible workers", quote := "must keep the job order open" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "f/3/i", some 16⟩, rules := [{ kind := .effect, who := "recruitment period", what := "end on first date employer requires services of H-2A worker", quote := "recruitment period will, after the expiration" }] },
@@ -2267,10 +1938,10 @@ noncomputable def c_s655_1302 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "h", some 26⟩, rules := [{ kind := .duty, who := "employer", what := "contact former U.S. employees from previous year and solicit return", exc := ["dismissed for cause", "abandoned site", "provided non-recontact documentation"], quote := "employer must contact by mail or" },
         { kind := .duty, who := "employer", what := "maintain contact correspondence or dated logs", quote := "employer must maintain copies of correspondence" },
         { kind := .duty, who := "employer", what := "list non-returning workers in recruitment report and retain documentation", quote := "employer must list in the recruitment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "h/i/1", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine traditional or expected labor supply States and designated newspapers annually", quote := "Secretary will make a determination with" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "i/1", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine traditional or expected labor supply States and designated newspapers annually", quote := "Secretary will make a determination with" },
         { kind := .prohibition, who := "Secretary", what := "designate State as labor supply State if significant local recruitment exists", quote := "Secretary will not designate a State" },
         { kind := .duty, who := "Secretary", what := "publish annual labor supply State determination in Federal Register and online", quote := "determination as to traditional or expected" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "h/i/2", some 29⟩, rules := [{ kind := .duty, who := "employer", what := "place newspaper advertisement in designated labor supply States", refs := [⟨UsLaw.Cfr.T20.«s655.1302», "h/i/1", some 28⟩, ⟨UsLaw.Cfr.T20.«s655.1302», "g/1", some 22⟩], quote := "Each employer must engage in positive" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "i/2", some 29⟩, rules := [{ kind := .duty, who := "employer", what := "place newspaper advertisement in designated labor supply States", refs := [⟨UsLaw.Cfr.T20.«s655.1302», "i/1", some 28⟩, ⟨UsLaw.Cfr.T20.«s655.1302», "g/1", some 22⟩], quote := "Each employer must engage in positive" },
         { kind := .exemption, who := "employer", what := "positive recruitment in more than three designated States per area", amt := "3 States", quote := "will not be required to conduct" },
         { kind := .duty, who := "employer", what := "refer applicants in advertisement to nearest SWA", quote := "advertisement must refer applicants to the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1302», "j", some 30⟩, rules := [{ kind := .prohibition, who := "SWA", what := "refer individuals lacking verified identity and employment authorization", refs := [⟨UsLaw.Usc.T8.«s1324a», "b", some 19⟩], quote := "SWAs may only refer for employment" },
@@ -2310,8 +1981,8 @@ noncomputable def c_s655_1304 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "list job qualifications not substantially deviating from normal qualifications", quote := "Each job qualification listed in the job" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "include minimum provisions listed in paragraphs d through q", quote := "Every job offer accompanying an H-2A" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "provide housing at no cost to worker", exc := ["workers reasonably able to return to permanent residence"], quote := "The employer must provide housing at" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "d/i", some 4⟩, rules := [{ kind := .other, who := "employer", what := "provide housing meeting DOL OSHA or CFR standards", refs := [⟨UsLaw.Cfr.T29.«s1910.142», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.404», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.417», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.401», "", none⟩], quote := "Employer-provided housing that meets the full" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "d/ii", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "ensure rental or public accommodations meet applicable housing standards", quote := "Rental or public accommodations or other" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "d/1/i", some 5⟩, rules := [{ kind := .other, who := "employer", what := "provide housing meeting DOL OSHA or CFR standards", refs := [⟨UsLaw.Cfr.T29.«s1910.142», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.404», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.417», "", none⟩, ⟨UsLaw.Cfr.T20.«s654.401», "", none⟩], quote := "Employer-provided housing that meets the full" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "ensure rental or public accommodations meet applicable housing standards", quote := "Rental or public accommodations or other" },
         { kind := .duty, who := "employer", what := "pay charges for rental housing directly to owner", quote := "Any charges for rental housing must" },
         { kind := .duty, who := "employer", what := "document that housing complies with housing standards", quote := "The employer must document that the" },
         { kind := .duty, who := "employer", what := "meet DOL OSHA or ETA standards for range housing", quote := "Housing for workers principally engaged in" },
@@ -2319,8 +1990,8 @@ noncomputable def c_s655_1304 : Coverage :=
         { kind := .permission, who := "employer", what := "require workers reimburse damage not normal wear and tear", quote := "employers may require workers to reimburse" },
         { kind := .duty, who := "employer", what := "pay public housing charges directly to housing management", cond := ["public housing secured by employer"], quote := "the employer must pay any charges" },
         { kind := .duty, who := "employer", what := "provide family housing to workers with families requesting it", cond := ["prevailing practice to provide family housing"], quote := "family housing must be provided to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "i", some 6⟩, rules := [{ kind := .duty, who := "employer", what := "make required attestation at time of filing application", when := "at time of filing", refs := [⟨UsLaw.Cfr.T20.«s654.403», "", none⟩], quote := "An employer must make the required" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "request SWA housing inspection no less than 60 days", when := "no less than 60 days before", quote := "The employer must make a request" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "d/6/i", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "make required attestation at time of filing application", when := "at time of filing", refs := [⟨UsLaw.Cfr.T20.«s654.403», "", none⟩], quote := "An employer must make the required" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "d/6/ii", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "request SWA housing inspection no less than 60 days", when := "no less than 60 days before", quote := "The employer must make a request" },
         { kind := .duty, who := "SWA", what := "determine housing meets criteria prior to certification deadline", refs := [⟨UsLaw.Usc.T8.«s1188», "c/3/A", some 18⟩], quote := "The SWA must make its determination" },
         { kind := .prohibition, who := "SWA", what := "adopt rules unreasonably preventing timely housing inspections", quote := "SWAs must not adopt rules or" },
         { kind := .right, who := "employer", what := "obtain certification without delay for SWA failure to inspect", cond := ["employer made timely request and met criteria"], quote := "certification will not be withheld on" },
@@ -2340,7 +2011,7 @@ noncomputable def c_s655_1304 : Coverage :=
         { kind := .duty, who := "employer", what := "advance required transportation and subsistence costs to US workers", cond := ["prevailing practice or extended to H-2A workers"], quote := "the employer must advance the required" },
         { kind := .duty, who := "employer", what := "provide or pay return transportation and daily subsistence", cond := ["worker completes contract without subsequent H-2A employment"], quote := "the employer must provide or pay" },
         { kind := .duty, who := "employer", what := "provide compliant transportation between living quarters and worksite", refs := [⟨UsLaw.Usc.T29.«s1841», "", none⟩], quote := "The employer must provide transportation between" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/i", some 8⟩, rules := [{ kind := .duty, who := "employer", what := "guarantee employment for at least three-fourths of workdays", quote := "The employer must guarantee to offer" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "i", some 23⟩, rules := [{ kind := .duty, who := "employer", what := "guarantee employment for at least three-fourths of workdays", quote := "The employer must guarantee to offer" },
         { kind := .definition, who := "workday", what := "number of hours in job order excluding Sabbath and holidays", quote := "a workday means the number of" },
         { kind := .duty, who := "employer", what := "pay shortfall amount worker would have earned", cond := ["employer affords less employment than guaranteed"], quote := "the employer must pay such worker" },
         { kind := .duty, who := "employer", what := "calculate piece rate guarantee using higher of average earnings or AEWR", cond := ["worker paid on piece rate basis"], quote := "the employer must use the worker's" },
@@ -2355,30 +2026,30 @@ noncomputable def c_s655_1304 : Coverage :=
         { kind := .duty, who := "employer", what := "record reasons when hours worked are less than offered", quote := "the records must state the reason" },
         { kind := .duty, who := "employer", what := "retain earnings records for not less than 3 years", when := "for not less than 3 years", quote := "The employer must retain the records" },
         { kind := .duty, who := "employer", what := "furnish written hours and earnings statement on each payday", quote := "The employer must furnish to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/i/1", some 9⟩, rules := [{ kind := .duty, who := "employer", what := "include total earnings for pay period in earnings statement", quote := "The worker's total earnings for the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/i/2", some 10⟩, rules := [{ kind := .duty, who := "employer", what := "include hourly rate and piece rate in earnings statement", quote := "The worker's hourly rate and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/i/3", some 11⟩, rules := [{ kind := .duty, who := "employer", what := "include offered hours broken out by guarantee in statement", quote := "The hours of employment offered to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/i/4", some 12⟩, rules := [{ kind := .duty, who := "employer", what := "include hours actually worked in earnings statement", quote := "The hours actually worked by the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/i/5", some 13⟩, rules := [{ kind := .duty, who := "employer", what := "include itemization of all deductions in earnings statement", quote := "An itemization of all deductions made" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/i/6", some 14⟩, rules := [{ kind := .duty, who := "employer", what := "include units produced daily if piece rates used", cond := ["piece rates are used"], quote := "If piece rates are used, the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/l/1", some 16⟩, rules := [{ kind := .duty, who := "employer", what := "pay highest of AEWR, prevailing rate, or minimum wage", cond := ["worker paid by hour"], quote := "the employer must pay the worker" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "k/1", some 35⟩, rules := [{ kind := .duty, who := "employer", what := "include total earnings for pay period in earnings statement", quote := "The worker's total earnings for the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "k/2", some 36⟩, rules := [{ kind := .duty, who := "employer", what := "include hourly rate and piece rate in earnings statement", quote := "The worker's hourly rate and/or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "k/3", some 37⟩, rules := [{ kind := .duty, who := "employer", what := "include offered hours broken out by guarantee in statement", quote := "The hours of employment offered to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "k/4", some 38⟩, rules := [{ kind := .duty, who := "employer", what := "include hours actually worked in earnings statement", quote := "The hours actually worked by the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "k/5", some 39⟩, rules := [{ kind := .duty, who := "employer", what := "include itemization of all deductions in earnings statement", quote := "An itemization of all deductions made" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "k/6", some 40⟩, rules := [{ kind := .duty, who := "employer", what := "include units produced daily if piece rates used", cond := ["piece rates are used"], quote := "If piece rates are used, the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "l/1", some 42⟩, rules := [{ kind := .duty, who := "employer", what := "pay highest of AEWR, prevailing rate, or minimum wage", cond := ["worker paid by hour"], quote := "the employer must pay the worker" },
         { kind := .duty, who := "employer", what := "supplement piece rate pay up to appropriate hourly rate", cond := ["piece rate earnings fall below hourly wage"], quote := "the worker's pay must be supplemented" },
         { kind := .duty, who := "employer", what := "set piece rate no less than prevailing piece rate", quote := "The piece rate must be no" },
         { kind := .duty, who := "employer", what := "specify normal minimum productivity standards in job offer", cond := ["employer requires minimum productivity standards"], quote := "such standards must be specified in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/m", some 18⟩, rules := [{ kind := .duty, who := "employer", what := "state frequency of pay at least twice monthly", quote := "The employer must state in the" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "m", some 47⟩, rules := [{ kind := .duty, who := "employer", what := "state frequency of pay at least twice monthly", quote := "The employer must state in the" },
         { kind := .exemption, who := "employer", what := "subsequent transportation, subsistence, and three-fourths guarantee", cond := ["worker abandons employment or terminated for cause", "timely notice sent"], when := "not later than 2 working days", quote := "the employer will not be responsible" },
         { kind := .definition, who := "abandonment or abscondment", what := "failing to report for 5 consecutive working days unexcused", quote := "An abandonment or abscondment shall be" },
         { kind := .permission, who := "employer", what := "terminate work contract due to contract impossibility", cond := ["services no longer required due to Act of God"], quote := "the employer may terminate the work" },
         { kind := .power, who := "CO", what := "determine whether event constitutes contract impossibility", quote := "Whether such an event constitutes a" },
         { kind := .duty, who := "employer", what := "fulfill elapsed three-fourths guarantee upon contract impossibility", quote := "the employer must fulfill a three-fourths" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/m/1", some 19⟩, rules := [{ kind := .duty, who := "employer", what := "return worker to departure point or next H-2A employer", quote := "Return the worker, at the employer's" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/m/2", some 20⟩, rules := [{ kind := .duty, who := "employer", what := "reimburse full deductions made for incoming travel expenses", quote := "Reimburse the worker the full amount" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "ii/m/3", some 21⟩, rules := [{ kind := .duty, who := "employer", what := "pay worker for transportation and daily subsistence costs", quote := "Pay the worker for any costs" },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "o/1", some 50⟩, rules := [{ kind := .duty, who := "employer", what := "return worker to departure point or next H-2A employer", quote := "Return the worker, at the employer's" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "o/2", some 51⟩, rules := [{ kind := .duty, who := "employer", what := "reimburse full deductions made for incoming travel expenses", quote := "Reimburse the worker the full amount" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1304», "o/3", some 52⟩, rules := [{ kind := .duty, who := "employer", what := "pay worker for transportation and daily subsistence costs", quote := "Pay the worker for any costs" },
         { kind := .duty, who := "employer", what := "make all deductions from paycheck required by law", quote := "The employer must make all deductions" },
         { kind := .duty, who := "employer", what := "specify in job offer all voluntary reasonable deductions", quote := "The job offer must specify all" },
         { kind := .prohibition, who := "employer", what := "make deductions that violate FLSA", quote := "may not make deductions that would" },
         { kind := .duty, who := "employer", what := "provide worker copy of work contract containing required provisions", when := "no later than on day work commences", quote := "The employer must provide to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 18, some 19, some 20, some 21] }
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 12, some 13, some 23, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 47, some 50, some 51, some 52] }
 
 noncomputable def c_s655_1305 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s655.1305»,
@@ -2409,7 +2080,7 @@ noncomputable def c_s655_1305 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1305», "m", some 22⟩, rules := [{ kind := .duty, who := "employer", what := "pay temporary labor certification processing fees timely", quote := "All fees associated with processing" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1305», "n", some 23⟩, rules := [{ kind := .duty, who := "employer", what := "inform H-2A workers of requirement to depart", exc := ["worker sponsored by subsequent employer"], quote := "inform H-2A workers of the" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1305», "o", some 24⟩, rules := [{ kind := .prohibition, who := "employer and its agents", what := "seek or receive recruitment-related payments from employee", quote := "not sought or received payment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s655.1305», "p", some 25⟩, rules := [{ kind := .duty, who := "employer", what := "contractually forbid foreign labor contractors receiving employee payments", quote := "contractually forbidden any foreign labor contractor" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1305», "p", some 25⟩, rules := [{ kind := .duty, who := "employer", what := "contractually forbid foreign labor contractors receiving employee payments", refs := [⟨UsLaw.Cfr.T8.«s214.2», "h/5/xi/A", some 676⟩], quote := "contractually forbidden any foreign labor contractor" }] },
       { loc := ⟨UsLaw.Cfr.T20.«s655.1305», "q", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "be fixed-site employer, agent, H-2ALC, or association", quote := "applicant is either a fixed-site employer" }] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
 
@@ -2439,11 +2110,128 @@ noncomputable def c_s655_1306 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T20.«s655.1306», "b/6/ii", some 20⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def all : List Coverage := [c_s655_453, c_s655_454, c_s655_455, c_s655_456, c_s655_46, c_s655_460, c_s655_461, c_s655_462, c_s655_463, c_s655_47, c_s655_470, c_s655_471, c_s655_472, c_s655_473, c_s655_48, c_s655_5, c_s655_50, c_s655_500, c_s655_501, c_s655_502, c_s655_51, c_s655_510, c_s655_52, c_s655_520, c_s655_53, c_s655_530, c_s655_531, c_s655_532, c_s655_533, c_s655_534, c_s655_535, c_s655_536, c_s655_537, c_s655_538, c_s655_539, c_s655_54, c_s655_540, c_s655_541, c_s655_55, c_s655_550, c_s655_56, c_s655_57, c_s655_6, c_s655_60, c_s655_600, c_s655_605, c_s655_61, c_s655_610, c_s655_615, c_s655_62, c_s655_620, c_s655_625, c_s655_63, c_s655_630, c_s655_635, c_s655_640, c_s655_645, c_s655_65, c_s655_650, c_s655_655, c_s655_660, c_s655_665, c_s655_67, c_s655_670, c_s655_675, c_s655_68, c_s655_69, c_s655_7, c_s655_70, c_s655_700, c_s655_705, c_s655_71, c_s655_710, c_s655_715, c_s655_72, c_s655_720, c_s655_73, c_s655_730, c_s655_731, c_s655_8, c_s655_9, c_s655_1100, c_s655_1101, c_s655_1102, c_s655_1110, c_s655_1111, c_s655_1112, c_s655_1113, c_s655_1114, c_s655_1115, c_s655_1116, c_s655_1117, c_s655_1118, c_s655_1130, c_s655_1132, c_s655_1135, c_s655_1150, c_s655_1200, c_s655_1205, c_s655_1210, c_s655_1215, c_s655_1220, c_s655_1225, c_s655_1230, c_s655_1235, c_s655_1240, c_s655_1245, c_s655_1250, c_s655_1255, c_s655_1260, c_s655_1290, c_s655_1292, c_s655_1293, c_s655_1300, c_s655_1301, c_s655_1302, c_s655_1303, c_s655_1304, c_s655_1305, c_s655_1306]
+noncomputable def c_s655_1307 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.1307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "a/1", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "review application and determine certification, denial, or deficiency", refs := [⟨UsLaw.Cfr.T20.«s655.102», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.103», "", none⟩], quote := "CO will promptly review the application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "a/2", some 2⟩, rules := [{ kind := .duty, who := "CO or OFLC", what := "send notice requiring applicant response by next-day delivery", quote := "sent by means normally assuring next-day" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "b/1", some 4⟩, rules := [{ kind := .duty, who := "CO", what := "promptly notify employer of application deficiencies", when := "within 7 calendar days of receipt", refs := [⟨UsLaw.Cfr.T20.«s655.1307», "a/1", some 1⟩], quote := "CO will promptly notify the employer" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "b/2/i", some 6⟩, rules := [{ kind := .duty, who := "CO", what := "state reasons and regulatory standards for deficiency notice", quote := "State the reason(s) why the application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "b/2/ii", some 7⟩, rules := [{ kind := .duty, who := "CO", what := "offer opportunity to submit modified application within deadline", amt := "5 business days", quote := "Offer the employer an opportunity to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "b/2/iii", some 8⟩, rules := [{ kind := .duty, who := "CO", what := "state certification determination timing in deficiency notice", exc := ["paragraph (b)(2)(iv) applies"], amt := "30 calendar days before need", refs := [⟨UsLaw.Cfr.T20.«s655.1307», "b/2/iv", some 9⟩], quote := "determination on whether to grant or" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "b/2/iv", some 9⟩, rules := [{ kind := .duty, who := "CO", what := "offer opportunity to correct recruitment on expedited schedule", when := "recruitment obligations not complied with", refs := [⟨UsLaw.Cfr.T20.«s655.102», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.103», "", none⟩], quote := "offer the employer an opportunity to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "b/2/v", some 10⟩, rules := [{ kind := .duty, who := "CO", what := "offer opportunity to request expedited review or hearing", amt := "5 business days", quote := "Offer the employer an opportunity to request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "b/2/vi", some 11⟩, rules := [{ kind := .duty, who := "CO", what := "state failure to comply or appeal results denial", refs := [⟨UsLaw.Cfr.T20.«s655.1307», "b/2/ii", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.1307», "b/2/iv", some 9⟩], quote := "State that if the employer does" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "c/1", some 13⟩, rules := [{ kind := .effect, who := "CO Final Determination statutory deadline", what := "postponed by 1 day per day beyond deadline", refs := [⟨UsLaw.Cfr.T20.«s655.1307», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.1307», "b/2/ii", some 7⟩], quote := "postponed by 1 day for each" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "c/2", some 14⟩, rules := [{ kind := .prohibition, who := "CO", what := "deny modified application solely for untimely filing", cond := ["CO approves modified application"], quote := "CO will not deny the application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "c/3", some 15⟩, rules := [{ kind := .duty, who := "CO", what := "deny modified application if not approved", quote := "CO will deny the application in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "d/1", some 17⟩, rules := [{ kind := .permission, who := "applicant", what := "amend application to increase workers up to threshold", amt := "20 percent (50 percent under 10)", quote := "amended at any time before the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "d/2", some 18⟩, rules := [{ kind := .permission, who := "applicant", what := "amend application for minor employment period changes", cond := ["written request approved in advance"], quote := "amended to make minor changes in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "d/3", some 19⟩, rules := [{ kind := .power, who := "CO", what := "approve other amendments justified by business reason", quote := "Other amendments to the application, including" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1307», "e", some 20⟩, rules := [{ kind := .procedure, who := "employer and ALJ", what := "follow review procedures upon timely appeal request", refs := [⟨UsLaw.Cfr.T20.«s655.1307», "b/1", some 4⟩, ⟨UsLaw.Cfr.T20.«s655.1307», "d/1", some 17⟩], quote := "procedures set forth in § 655.115" }] }],
+    worded := [some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s655_1308 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.1308»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "offer wage rate that is highest of specified rates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "request and obtain wage rate determination from NPC", exc := ["specifically exempted by these regulations"], when := "before commencing recruitment", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "c", some 2⟩, rules := [{ kind := .procedure, who := "employer", what := "begin recruitment within validity period of wage determination", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "offer and advertise wage at least required rate", refs := [⟨UsLaw.Cfr.T20.«s655.1308», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "e", some 4⟩, rules := [{ kind := .effect, who := "AEWR", what := "base on published OES survey wage data", amt := "$7.25", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "f", some 5⟩, rules := [{ kind := .duty, who := "NPC", what := "enter determination on form, indicate source, return form", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "g/1", some 7⟩, rules := [{ kind := .definition, who := "Level I wage rates", what := "assigned to job offers for beginning level employees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "g/2", some 8⟩, rules := [{ kind := .definition, who := "Level II wage rates", what := "assigned to job offers for employees with good understanding", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "g/3", some 9⟩, rules := [{ kind := .definition, who := "Level III wage rates", what := "assigned to job offers for employees with sound understanding", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "g/4", some 10⟩, rules := [{ kind := .definition, who := "Level IV wage rates", what := "assigned to job offers for experienced planning employees", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1308», "h", some 11⟩, rules := [{ kind := .duty, who := "employer filing Application", what := "maintain and retain wage determination documentation 3 years", when := "from date of certification", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s655_1309 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.1309»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "a", some 0⟩, rules := [{ kind := .power, who := "Administrator, OFLC, and NPC COs", what := "certify or deny temporary employment certification applications", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "b", some 1⟩, rules := [{ kind := .duty, who := "CO", what := "make determination granting or denying Application", when := "no later than 30 calendar days before", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "c", some 2⟩, rules := [{ kind := .duty, who := "CO", what := "notify employer in writing of determination", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "d", some 3⟩, rules := [{ kind := .duty, who := "CO", what := "send certified application and Final Determination letter", cond := ["temporary labor certification is granted"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "e/1", some 5⟩, rules := [{ kind := .duty, who := "CO", what := "state reasons certification is denied in letter", cond := ["temporary labor certification is denied"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "e/2", some 6⟩, rules := [{ kind := .duty, who := "CO", what := "address availability of US workers and conditions", cond := ["temporary labor certification is denied", "applicable"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "e/3", some 7⟩, rules := [{ kind := .duty, who := "CO", what := "offer opportunity to request expedited review or hearing", cond := ["temporary labor certification is denied"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "e/4", some 8⟩, rules := [{ kind := .duty, who := "CO", what := "state denial is final without timely review request", cond := ["temporary labor certification is denied"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "f", some 9⟩, rules := [{ kind := .power, who := "CO", what := "issue partial certification reducing period or worker number", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "f/1", some 10⟩, rules := [{ kind := .duty, who := "CO", what := "state reasons period or number was reduced", cond := ["partial labor certification is issued"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "f/2", some 11⟩, rules := [{ kind := .duty, who := "CO", what := "address availability of US workers", cond := ["partial labor certification is issued", "applicable"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "f/3", some 12⟩, rules := [{ kind := .duty, who := "CO", what := "offer opportunity to request expedited review or hearing", cond := ["partial labor certification is issued"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "f/4", some 13⟩, rules := [{ kind := .duty, who := "CO", what := "state decision is final without timely review request", cond := ["partial labor certification is issued"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "g", some 14⟩, rules := [{ kind := .procedure, who := "employer and DOL", what := "follow appeal procedures at § 655.115", cond := ["employer timely requests review or hearing"], refs := [⟨UsLaw.Cfr.T20.«s655.1309», "e/3", some 7⟩, ⟨UsLaw.Cfr.T20.«s655.1309», "f/3", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "h", some 15⟩, rules := [{ kind := .duty, who := "employer", what := "pay non-refundable fee upon issuance of certification", exc := ["joint employer associations"], refs := [⟨UsLaw.Cfr.T20.«s655.1309», "d", some 3⟩, ⟨UsLaw.Cfr.T20.«s655.1309», "f", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "h/1", some 16⟩, rules := [{ kind := .effect, who := "application fee", what := "$100 plus $10 per certified worker up to $1,000", amt := "$100, $10, $1000", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1309», "h/2", some 17⟩, rules := [{ kind := .procedure, who := "employer", what := "receive fees within 30 days after grant", when := "no more than 30 days after", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s655_131 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agricultural association", what := "identify in application whether filing as employer joint employer agent", refs := [⟨UsLaw.Cfr.T20.«s655.131», "a/1", some 1⟩], quote := "agricultural association must identify in the Application" },
+        { kind := .duty, who := "agricultural association", what := "retain and submit employer or agency status documentation", refs := [⟨UsLaw.Cfr.T20.«s655.131», "a/1", some 1⟩], quote := "agricultural association must retain documentation substantiating" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "a/2", some 2⟩, rules := [{ kind := .permission, who := "agricultural association", what := "file master application on behalf of employer-members", cond := ["filing as joint employer"], refs := [⟨UsLaw.Cfr.T20.«s655.131», "a/2", some 2⟩], quote := "agricultural association may file a master application" },
+        { kind := .permission, who := "agricultural association", what := "submit master application covering multiple areas of intended employment", cond := ["first dates of need differ by <=14 days", "places in <=2 contiguous States"], refs := [⟨UsLaw.Cfr.T20.«s655.131», "a/2", some 2⟩], quote := "agricultural association may submit a master application" },
+        { kind := .duty, who := "agricultural association", what := "identify each employer-member details in master application", refs := [⟨UsLaw.Cfr.T20.«s655.131», "a/2", some 2⟩], quote := "agricultural association must identify in the Application" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "a/3", some 3⟩, rules := [{ kind := .permission, who := "agricultural association", what := "sign application on behalf of employer-members", cond := ["filing master application as joint employer"], refs := [⟨UsLaw.Cfr.T20.«s655.131», "a/3", some 3⟩], quote := "may sign the Application for Temporary Employment" },
+        { kind := .prohibition, who := "agricultural association", what := "sign application on behalf of employer-members", cond := ["filing as agent"], refs := [⟨UsLaw.Cfr.T20.«s655.131», "a/3", some 3⟩], quote := "filing as an agent may not sign" },
+        { kind := .duty, who := "agricultural association", what := "obtain each employer-member signature prior to filing", cond := ["filing as agent"], refs := [⟨UsLaw.Cfr.T20.«s655.131», "a/3", some 3⟩], quote := "must obtain each employer-member's signature" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "a/4", some 4⟩, rules := [{ kind := .right, who := "agricultural association", what := "receive Final Determination certifying application", cond := ["application is approved"], refs := [⟨UsLaw.Cfr.T20.«s655.162», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.131», "a/4", some 4⟩], quote := "will receive a Final Determination certifying" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "b/1/i", some 7⟩, rules := [{ kind := .duty, who := "employer", what := "identify name address crops and work for each joint employer", refs := [⟨UsLaw.Cfr.T20.«s655.131», "b/1/i", some 7⟩], quote := "Application for Temporary Employment Certification must identify" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "b/1/ii", some 8⟩, rules := [{ kind := .prohibition, who := "joint employer", what := "employ H-2A workers for over 34 hours per workweek", refs := [⟨UsLaw.Cfr.T20.«s655.131», "b/1/ii", some 8⟩], quote := "No single joint employer may employ" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "b/1/iii", some 9⟩, rules := [{ kind := .duty, who := "joint employer", what := "sign and date application", refs := [⟨UsLaw.Cfr.T20.«s655.130», "d", some 10⟩, ⟨UsLaw.Cfr.T20.«s655.131», "b/1/iii", some 9⟩], quote := "must be signed and dated by each" },
+        { kind := .effect, who := "joint employer", what := "attests to conditions and assumes full responsibility for compliance", refs := [⟨UsLaw.Cfr.T20.«s655.131», "b/1/iii", some 9⟩], quote := "each joint employer named in the application attests" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.131», "b/2", some 10⟩, rules := [{ kind := .right, who := "joint employer", what := "receive Final Determination certifying application on behalf of others", cond := ["application is approved"], refs := [⟨UsLaw.Cfr.T20.«s655.162», "", none⟩, ⟨UsLaw.Cfr.T20.«s655.131», "b/2", some 10⟩], quote := "will receive, on behalf of the other joint" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s655_1310 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.1310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "a", some 0⟩, rules := [{ kind := .effect, who := "temporary labor certification", what := "valid for duration of job opportunity certified", exc := ["paragraph (d) applies"], refs := [⟨UsLaw.Cfr.T20.«s655.1310», "d", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "b", some 1⟩, rules := [{ kind := .effect, who := "temporary labor certification", what := "valid only for specified workers, area, duties, employer", exc := ["paragraphs (c) or (d) apply"], refs := [⟨UsLaw.Cfr.T20.«s655.1310», "c", some 2⟩, ⟨UsLaw.Cfr.T20.«s655.1310», "d", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "c", some 2⟩, rules := [{ kind := .right, who := "association and certified employer members", what := "transfer authorized workers among certified members", cond := ["association requested certification as joint employer"], exc := ["member debarred from H-2A participation"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "d", some 5⟩, rules := [{ kind := .duty, who := "employer", what := "apply to DHS for temporary employment certification extension", cond := ["seeking extension of 2 weeks or less"], amt := "<= 2 weeks", quote := "must apply for such extension to DHS" },
+        { kind := .effect, who := "Application for Temporary Employment Certification", what := "deemed extended as approved by DHS", cond := ["DHS grants extension"], quote := "will be deemed extended for such period" },
+        { kind := .permission, who := "employer", what := "apply to CO for period of employment extension", cond := ["extension beyond 2 weeks", "extension needed for weather or uncontrolled factors", "need supported in writing"], amt := "> 2 weeks", quote := "may apply to the CO at any" },
+        { kind := .duty, who := "CO", what := "grant or deny employment period extension and notify employer in writing", quote := "will grant or deny the request for" },
+        { kind := .right, who := "employer", what := "appeal denial of extension request", quote := "may appeal a denial for a request" },
+        { kind := .prohibition, who := "CO", what := "grant extension", cond := ["total contract period and extensions would be 12 months or more"], exc := ["extraordinary circumstances"], amt := ">= 12 months", quote := "will not grant an extension where the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "e", some 8⟩, rules := [{ kind := .permission, who := "employer", what := "request new temporary labor certification determination from CO", cond := ["certification partially granted or denied for worker availability", "workers no longer available on or after 30 days before need"], when := "on or after 30 days before need", refs := [⟨UsLaw.Cfr.T20.«s655.1310», "e/2", some 10⟩], quote := "may request a new temporary labor certification" },
+        { kind := .duty, who := "CO", what := "ascertain whether replacement US workers are available or expected within 72 hours", when := "prior to making new determination", amt := "72 hours", quote := "will promptly ascertain (which may be through" },
+        { kind := .duty, who := "CO", what := "make determination on request", when := "within 72 hours after receiving complete request", amt := "<= 72 hours", refs := [⟨UsLaw.Cfr.T20.«s655.1310», "e/2", some 10⟩], quote := "in no case later than 72 hours" },
+        { kind := .right, who := "employer", what := "appeal denial of determination", quote := "may appeal a denial of such a" },
+        { kind := .procedure, who := "employer", what := "make request directly to CO by telephone or email and confirm in writing", quote := "request for a new determination must be" },
+        { kind := .duty, who := "employer", what := "submit signed statement confirming assertion", cond := ["asserting solely that US workers have become unavailable"], quote := "must submit to the CO a signed" },
+        { kind := .duty, who := "CO", what := "deny request", cond := ["signed statement not received within 72 hours of request receipt"], amt := "72 hours", quote := "the CO will deny the request" },
+        { kind := .duty, who := "CO", what := "grant employer request for new determination", cond := ["US workers unavailable and cannot identify sufficient available US workers"], quote := "the CO will grant the employer's request" },
+        { kind := .permission, who := "employer", what := "submit subsequent requests for new determinations", cond := ["warranted based on subsequent facts"], quote := "does not preclude an employer from submitting" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "d/1", some 6⟩, rules := [{ kind := .procedure, who := "employer", what := "apply to DHS for extension of 2 weeks or less", quote := "\"must apply for such extension to DHS\"" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "d/2", some 7⟩, rules := [{ kind := .permission, who := "employer", what := "apply to CO for long-term employment extension", quote := "\"employer may apply to the CO at\"" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "e/1", some 9⟩, rules := [{ kind := .permission, who := "employer", what := "request new determination if US workers become unavailable", refs := [⟨UsLaw.Cfr.T20.«s655.1310», "e/2", some 10⟩], quote := "\"employer may request a new temporary labor\"" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "e/2", some 10⟩, rules := [{ kind := .procedure, who := "employer", what := "request directly by phone or email and confirm in writing", quote := "\"request for a new determination must be\"" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1310», "e/3", some 11⟩, rules := [{ kind := .duty, who := "CO", what := "grant employer request for new determination", cond := ["US workers unavailable and replacements cannot be identified"], quote := "\"CO will grant the employer's request\"" }] }],
+    worded := [some 0, some 1, some 2, some 5, some 8] }
+
+noncomputable def c_s655_1311 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«s655.1311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1311», "a", some 0⟩, rules := [{ kind := .prohibition, who := "foreign worker", what := "remain beyond authorized period of stay or employment separation", exc := ["DHS extension or status change"], refs := [⟨UsLaw.Cfr.T8.«s214.2», "h", some 457⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«s655.1311», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "notify worker to register land departure with DHS", cond := ["DHS establishes departure registration program"], refs := [⟨UsLaw.Cfr.T20.«s655.1311», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def all : List Coverage := [c_s652_208, c_s652_209, c_s652_210, c_s652_211, c_s652_216, c_s652_3, c_s652_300, c_s652_301, c_s652_302, c_s652_303, c_s652_4, c_s652_5, c_s652_8, c_s652_9, c_s653_100, c_s653_101, c_s653_102, c_s653_103, c_s653_107, c_s653_108, c_s653_109, c_s653_110, c_s653_111, c_s653_500, c_s653_501, c_s653_502, c_s653_503, c_s653_504, c_s654_1, c_s654_10, c_s654_11, c_s654_12, c_s654_13, c_s654_14, c_s654_3, c_s654_4, c_s654_400, c_s654_401, c_s654_402, c_s654_404, c_s654_405, c_s654_406, c_s654_407, c_s654_408, c_s654_409, c_s654_410, c_s654_411, c_s654_412, c_s654_413, c_s654_414, c_s654_415, c_s654_416, c_s654_417, c_s654_5, c_s654_6, c_s654_7, c_s654_8, c_s654_9, c_s655_0, c_s655_00, c_s655_1, c_s655_10, c_s655_100, c_s655_101, c_s655_102, c_s655_103, c_s655_104, c_s655_11, c_s655_1100, c_s655_1101, c_s655_1102, c_s655_1110, c_s655_1111, c_s655_1112, c_s655_1113, c_s655_1114, c_s655_1115, c_s655_1116, c_s655_1117, c_s655_1118, c_s655_1130, c_s655_1132, c_s655_1135, c_s655_1150, c_s655_12, c_s655_120, c_s655_1200, c_s655_1205, c_s655_121, c_s655_1210, c_s655_1215, c_s655_122, c_s655_1220, c_s655_1225, c_s655_1230, c_s655_1235, c_s655_124, c_s655_1240, c_s655_1245, c_s655_1250, c_s655_1255, c_s655_1260, c_s655_1290, c_s655_1292, c_s655_1293, c_s655_13, c_s655_130, c_s655_1300, c_s655_1301, c_s655_1302, c_s655_1303, c_s655_1304, c_s655_1305, c_s655_1306, c_s655_1307, c_s655_1308, c_s655_1309, c_s655_131, c_s655_1310, c_s655_1311]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s655_453, c_s655_454, c_s655_455, c_s655_456, c_s655_46, c_s655_460, c_s655_461, c_s655_462, c_s655_463, c_s655_47, c_s655_470, c_s655_471, c_s655_472, c_s655_473, c_s655_48, c_s655_5, c_s655_50, c_s655_500, c_s655_501, c_s655_502, c_s655_51, c_s655_510, c_s655_52, c_s655_520, c_s655_53, c_s655_530, c_s655_531, c_s655_532, c_s655_533, c_s655_534, c_s655_535, c_s655_536, c_s655_537, c_s655_538, c_s655_539, c_s655_54, c_s655_540, c_s655_541, c_s655_55, c_s655_550, c_s655_56, c_s655_57].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s655_6, c_s655_60, c_s655_600, c_s655_605, c_s655_61, c_s655_610, c_s655_615, c_s655_62, c_s655_620, c_s655_625, c_s655_63, c_s655_630, c_s655_635, c_s655_640, c_s655_645, c_s655_65, c_s655_650, c_s655_655, c_s655_660, c_s655_665, c_s655_67, c_s655_670, c_s655_675, c_s655_68, c_s655_69, c_s655_7, c_s655_70, c_s655_700, c_s655_705, c_s655_71, c_s655_710, c_s655_715].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s655_72, c_s655_720, c_s655_73, c_s655_730, c_s655_731, c_s655_8, c_s655_9, c_s655_1100, c_s655_1101, c_s655_1102, c_s655_1110, c_s655_1111, c_s655_1112, c_s655_1113, c_s655_1114, c_s655_1115, c_s655_1116, c_s655_1117, c_s655_1118, c_s655_1130, c_s655_1132, c_s655_1135].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s655_1150, c_s655_1200, c_s655_1205, c_s655_1210, c_s655_1215, c_s655_1220, c_s655_1225, c_s655_1230, c_s655_1235, c_s655_1240, c_s655_1245, c_s655_1250, c_s655_1255, c_s655_1260, c_s655_1290, c_s655_1292, c_s655_1293, c_s655_1300, c_s655_1301, c_s655_1302, c_s655_1303, c_s655_1304, c_s655_1305, c_s655_1306].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s652_208, c_s652_209, c_s652_210, c_s652_211, c_s652_216, c_s652_3, c_s652_300, c_s652_301, c_s652_302, c_s652_303, c_s652_4, c_s652_5, c_s652_8, c_s652_9, c_s653_100, c_s653_101, c_s653_102, c_s653_103, c_s653_107, c_s653_108, c_s653_109, c_s653_110, c_s653_111, c_s653_500, c_s653_501, c_s653_502].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s653_503, c_s653_504, c_s654_1, c_s654_10, c_s654_11, c_s654_12, c_s654_13, c_s654_14, c_s654_3, c_s654_4, c_s654_400, c_s654_401, c_s654_402, c_s654_404, c_s654_405, c_s654_406, c_s654_407, c_s654_408, c_s654_409, c_s654_410, c_s654_411, c_s654_412, c_s654_413, c_s654_414, c_s654_415, c_s654_416, c_s654_417, c_s654_5, c_s654_6, c_s654_7, c_s654_8, c_s654_9, c_s655_0, c_s655_00, c_s655_1, c_s655_10, c_s655_100, c_s655_101, c_s655_102, c_s655_103, c_s655_104, c_s655_11, c_s655_1100, c_s655_1101, c_s655_1102, c_s655_1110, c_s655_1111].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s655_1112, c_s655_1113, c_s655_1114, c_s655_1115, c_s655_1116, c_s655_1117, c_s655_1118, c_s655_1130, c_s655_1132, c_s655_1135, c_s655_1150, c_s655_12, c_s655_120, c_s655_1200, c_s655_1205, c_s655_121, c_s655_1210, c_s655_1215, c_s655_122, c_s655_1220, c_s655_1225, c_s655_1230, c_s655_1235, c_s655_124, c_s655_1240, c_s655_1245, c_s655_1250, c_s655_1255, c_s655_1260, c_s655_1290, c_s655_1292, c_s655_1293, c_s655_13, c_s655_130, c_s655_1300].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s655_1301, c_s655_1302, c_s655_1303, c_s655_1304, c_s655_1305, c_s655_1306, c_s655_1307, c_s655_1308, c_s655_1309, c_s655_131, c_s655_1310, c_s655_1311].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T20.N14

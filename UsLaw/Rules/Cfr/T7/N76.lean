@@ -1,1043 +1,1091 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T7.S37
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T7.S8
+import UsLaw.Cfr.T7.S39
 
 namespace UsLaw.Rules.Cfr.T7.N76
 open UsLaw
 
-noncomputable def c_s1221_109 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.109»,
+noncomputable def c_s51_1520 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1520»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.109», "", none⟩, rules := [{ kind := .prohibition, who := "Board representative", what := "receive compensation for serving", quote := "serve without compensation" },
-        { kind := .right, who := "Board representative", what := "reimbursed for reasonable travel expenses approved by Board", quote := "shall be reimbursed for reasonable travel" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.11», "", none⟩, rules := [{ kind := .definition, who := "Handle", what := "engage in receiving, acquiring, shipping, or selling sorghum into commerce", exc := ["common or contract carrier of another"], quote := "engage in the receiving or acquiring" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_110 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "a", some 0⟩, rules := [{ kind := .power, who := "Board", what := "administer Order and collect assessments", quote := "To administer the Order in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "develop and recommend bylaws and administrative rules to Secretary", quote := "To develop and recommend to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "meet at least annually, organize, and select officers and committees", quote := "To meet not less than annually" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "employ persons other than representatives, set compensation, and specify duties", quote := "To employ persons, other than the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "e", some 4⟩, rules := [{ kind := .power, who := "Board", what := "develop programs and enter into Secretary-approved contracts or agreements", refs := [⟨UsLaw.Cfr.T7.«s1221.110», "e/1", some 5⟩, ⟨UsLaw.Cfr.T7.«s1221.110», "e/2", some 6⟩, ⟨UsLaw.Cfr.T7.«s1221.110», "e/3", some 7⟩, ⟨UsLaw.Cfr.T7.«s1221.110», "e/4", some 8⟩], quote := "enter into contracts or agreements, which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "e/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "e/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "e/4", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "f", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and submit fiscal period budgets for Secretary approval", refs := [⟨UsLaw.Cfr.T7.«s1221.112», "", none⟩], quote := "prepare and submit for approval of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "g", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "maintain records, account for funds, and submit reports to Secretary", quote := "To maintain such records and books" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "h", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "cause books audited by competent auditor and submit audit report", when := "end of each fiscal period", quote := "cause its books to be audited" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "i", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "give Secretary same meeting notice as given to representatives", quote := "To give the Secretary the same" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "j", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "act as intermediary between Secretary and producer, handler, or importer", quote := "To act as intermediary between the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "k", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "furnish requested information or records to Secretary", quote := "To furnish to the Secretary any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "l", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "receive, investigate, and report Order violation complaints to Secretary", quote := "receive, investigate, and report to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "m", some 16⟩, rules := [{ kind := .power, who := "Board", what := "recommend amendments and make regulations to effectuate subpart", quote := "recommend to the Secretary such amendments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "n", some 17⟩, rules := [{ kind := .duty, who := "Board", what := "work to achieve coordinated program of promotion, research, and information", quote := "To work to achieve an effective" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "o", some 18⟩, rules := [{ kind := .duty, who := "Board", what := "provide annual report accounting for expended funds and make public", quote := "To provide not less than annually" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.110», "p", some 19⟩, rules := [{ kind := .power, who := "Board", what := "invest funds in accordance with § 1221.115", refs := [⟨UsLaw.Cfr.T7.«s1221.115», "", none⟩], quote := "To invest funds in accordance with" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1221_111 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.111», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.111», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "engage in conflict of interest or permit employees/agents to", quote := "Any action that is a conflict" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.111», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "use funds to influence legislation or governmental action or policy", exc := ["recommending amendments to this part"], quote := "Using funds collected by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.111», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Board", what := "engage in false, misleading, or disparaging advertising activities", quote := "false or misleading or disparaging to" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1221_112 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and submit budget to Secretary covering anticipated expenses", when := "prior to fiscal period and thereafter", refs := [⟨UsLaw.Cfr.T7.«s1221.112», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "a/4", some 4⟩], quote := "prepare and submit to the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "b", some 5⟩, rules := [{ kind := .duty, who := "Board", what := "provide adequate funds in budget for proposed expenditures and reserve", quote := "Each budget shall provide adequate funds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "c", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "obtain Secretary approval for budget amendment or addition increasing budget", quote := "must be approved by the Secretary" },
-        { kind := .permission, who := "Board", what := "shift funds without prior approval if budget does not increase", quote := "need not have prior approval by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "d", some 7⟩, rules := [{ kind := .power, who := "Board", what := "incur reasonable expenses approved by Secretary paid from received funds", quote := "authorized to incur such expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "e", some 8⟩, rules := [{ kind := .permission, who := "Board", what := "borrow money for administrative expenses with Secretary approval", when := "first fiscal period of operation", quote := "may borrow money for the payment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "f", some 9⟩, rules := [{ kind := .permission, who := "Board", what := "accept voluntary unencumbered contributions for program expenses under Order", quote := "may accept voluntary contributions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "g", some 10⟩, rules := [{ kind := .duty, who := "Board", what := "reimburse Secretary for expenses incurred in implementation and administration", quote := "reimburse the Secretary for all expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "h", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "determine annually allocation between 15% and 25% of assessments", amt := "15% to 25%", refs := [⟨UsLaw.Cfr.T7.«s1221.128», "", none⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "h/1", some 12⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "h/2", some 13⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "i", some 14⟩], quote := "determine annually an allocation amount no" },
-        { kind := .prohibition, who := "qualified sorghum producer organization", what := "submit generic program requests exceeding Board annual allocation amount", quote := "Qualified sorghum producer organizations shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "h/1", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "h/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "i", some 14⟩, rules := [{ kind := .prohibition, who := "Board", what := "expend over 10% of assessments and income on administration", exc := ["initial fiscal period"], amt := "10%", refs := [⟨UsLaw.Cfr.T7.«s1221.112», "i", some 14⟩], quote := "may not expend for administration, maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "j", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "allocate all other available funds to programs, plans, or projects", refs := [⟨UsLaw.Cfr.T7.«s1221.121», "", none⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "g", some 10⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "h", some 11⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "i", some 14⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "j", some 15⟩, ⟨UsLaw.Cfr.T7.«s1221.112», "k", some 16⟩], quote := "allocate all other funds available for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.112», "k", some 16⟩, rules := [{ kind := .duty, who := "Board", what := "determine annually allocation of total funds with Secretary approval", quote := "determine annually the allocation of total" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1221_113 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.113»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.113», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and submit monthly financial statements as requested by Secretary", quote := "prepare and submit financial statements to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.113», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "submit each financial statement within 30 days after time period", when := "within 30 days after period", quote := "submitted to the Secretary within 30" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.113», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "submit annual financial statement within 90 days after fiscal period", when := "within 90 days after period", quote := "submit annually to the Secretary an" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1221_114 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.114», "", none⟩, rules := [{ kind := .permission, who := "Board", what := "establish operating monetary reserve and carry over excess funds", exc := ["reserve funds exceed one fiscal period's anticipated expenses"], quote := "establish an operating monetary reserve and" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_115 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.115», "", none⟩, rules := [{ kind := .permission, who := "Board", what := "invest funds pending disbursement in authorized government or bank obligations", quote := "The Board may invest, pending disbursement" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_116 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "a", some 0⟩, rules := [{ kind := .effect, who := "Board's expenses", what := "funded from assessments, donations, and other funds", quote := "funds to cover the Board's expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "b", some 1⟩, rules := [{ kind := .duty, who := "First handlers of domestic sorghum", what := "collect assessments from producers on domestic sorghum", quote := "responsible for collecting assessments from producers" },
-        { kind := .effect, who := "domestic sorghum", what := "includes first handler's own production", quote := "includes sorghum of the first handler's" },
-        { kind := .effect, who := "pledged grain", what := "considered handled sorghum", quote := "considered handled sorghum" },
-        { kind := .prohibition, who := "first handler", what := "collect assessment on sorghum", cond := ["producer presents documentation of prior assessment"], quote := "shall not collect an assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "c/1", some 3⟩, rules := [{ kind := .effect, who := "grain sorghum", what := "assessed initially at 0.6 percent net market value", refs := [⟨UsLaw.Cfr.T7.«s1221.116», "e", some 10⟩], quote := "initially assessed at a rate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "c/2", some 4⟩, rules := [{ kind := .effect, who := "sorghum forage, hay, haylage, billets, silage", what := "assessed initially at 0.35 percent net market value", refs := [⟨UsLaw.Cfr.T7.«s1221.116», "e", some 10⟩], quote := "initially assessed at a rate of 0.35" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "d", some 5⟩, rules := [{ kind := .duty, who := "Importers of sorghum", what := "pay assessment through Customs", quote := "pay an assessment to the Board through" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "d/1", some 6⟩, rules := [{ kind := .effect, who := "imported sorghum", what := "assessed at same or equivalent domestic rates", quote := "same or equivalent to the rates" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "d/2", some 7⟩, rules := [{ kind := .effect, who := "import assessment", what := "uniformly applied to specified Harmonized Tariff numbers", quote := "uniformly applied to imported sorghum" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "d/3", some 8⟩, rules := [{ kind := .duty, who := "Importers of sorghum", what := "pay assessments when sorghum enters United States", when := "sorghum enters the United States", quote := "paid when the sorghum enters" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "d/4", some 9⟩, rules := [{ kind := .duty, who := "importer", what := "pay assessment directly to Board", cond := ["Customs does not collect assessment"], quote := "responsible for paying the assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "e", some 10⟩, rules := [{ kind := .power, who := "Board", what := "recommend assessment rate modifications to Secretary", quote := "make recommendations to modify the assessment" },
-        { kind := .effect, who := "assessment rates", what := "change limited to 0.2 percent annually, max 1 percent", amt := "max change 0.2%, cap 1%", quote := "raised or lowered no more than 0.2" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "f", some 11⟩, rules := [{ kind := .duty, who := "person collecting assessments", what := "remit amount due to Board pursuant to regulations", refs := [⟨UsLaw.Cfr.T7.«s1221.116», "b", some 1⟩], quote := "remit the amount due to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "g", some 12⟩, rules := [{ kind := .effect, who := "unpaid assessment", what := "increased 2 percent each month until paid", amt := "2 percent per month", quote := "increased 2 percent each month" },
-        { kind := .effect, who := "late assessment", what := "payable by date due had report been timely", quote := "payable by the date it would have" },
-        { kind := .procedure, who := "payment to Board", what := "timeliness determined by postmark or receipt date", quote := "based on the applicable postmark date" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "h", some 13⟩, rules := [{ kind := .effect, who := "delinquent person", what := "subject to interest at rate prescribed by Secretary", quote := "additional charge shall be imposed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "i", some 14⟩, rules := [{ kind := .penalty, who := "delinquent person", what := "subject to Federal debt collection procedures", quote := "subject to actions under Federal debt" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "j", some 15⟩, rules := [{ kind := .power, who := "Board", what := "authorize other organizations to collect assessments", cond := ["approved by Secretary"], quote := "authorize other organizations to collect assessments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "k", some 16⟩, rules := [{ kind := .procedure, who := "assessment collection", what := "begins on effective date and continues until terminated", quote := "collection of assessments pursuant to this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "l", some 17⟩, rules := [{ kind := .power, who := "Secretary", what := "receive and invest assessments if Board not in place", cond := ["Board not in place"], quote := "authority to receive assessments and invest" },
-        { kind := .power, who := "Secretary", what := "promulgate assessment rules if Board unavailable", cond := ["Board not in place or unable"], quote := "authority to promulgate rules and regulations" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.116», "m", some 18⟩, rules := [{ kind := .duty, who := "remitter", what := "remit payment by negotiable instrument to Board", refs := [⟨UsLaw.Cfr.T7.«s1221.124», "", none⟩, ⟨UsLaw.Cfr.T7.«s1221.125», "", none⟩], quote := "negotiable instrument made payable to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s1221_117 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "a", some 0⟩, rules := [{ kind := .right, who := "qualifying sorghum importer", what := "claim exemption from assessment", cond := ["imports not exceeding 1,000 bushels or 5,000 tons"], refs := [⟨UsLaw.Cfr.T7.«s1221.116», "", none⟩], quote := "claim an exemption from the assessment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "b", some 1⟩, rules := [{ kind := .duty, who := "importer desiring exemption", what := "apply to Board on provided form certifying quantities", quote := "apply to the Board, on a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "determine exemption and issue certificate if appropriate", quote := "determine whether an exemption may be" },
-        { kind := .duty, who := "exempt person", what := "retain copy of certificate of exemption", quote := "retain a copy of the certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "d", some 3⟩, rules := [{ kind := .right, who := "exempt importer", what := "receive reimbursement of Customs assessments without interest", when := "within 90 days after calendar year end", quote := "eligible for reimbursement of assessments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "e", some 4⟩, rules := [{ kind := .duty, who := "person desiring subsequent exemption", what := "reapply annually to Board on provided form", quote := "reapply to the Board, on a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "f", some 5⟩, rules := [{ kind := .power, who := "Board", what := "require disposition reports and proof of payment", quote := "require persons receiving an exemption from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "g", some 6⟩, rules := [{ kind := .exemption, who := "organic producer or importer", what := "exempt from assessments under part 1221", cond := ["conditions in paragraphs (g)(1) through (g)(4) met"], refs := [⟨UsLaw.Cfr.T7.«s1221.117», "g/1", some 7⟩, ⟨UsLaw.Cfr.T7.«s1221.117», "g/2", some 8⟩, ⟨UsLaw.Cfr.T7.«s1221.117», "g/3", some 9⟩, ⟨UsLaw.Cfr.T7.«s1221.117», "g/4", some 10⟩], quote := "exempt from the payment of assessments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "g/1", some 7⟩, rules := [{ kind := .effect, who := "organic exemption", what := "limited to certified organic or 100 percent organic", quote := "Only agricultural products certified as “organic”" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "g/2", some 8⟩, rules := [{ kind := .effect, who := "organic exemption", what := "applies to all certified products of applicant", quote := "apply to all certified “organic” or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "g/3", some 9⟩, rules := [{ kind := .duty, who := "exempt producer or importer", what := "maintain valid certificate of organic operation", quote := "maintains a valid certificate of organic" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "g/4", some 10⟩, rules := [{ kind := .duty, who := "exempt producer or importer", what := "pay assessments on non-qualifying products", quote := "obligated to pay assessments under this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "h", some 11⟩, rules := [{ kind := .procedure, who := "organic exemption applicant", what := "submit Form AMS-15 initially and annually by January 1", quote := "submit a request to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "h/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "h/i/1", some 13⟩, rules := [{ kind := .procedure, who := "exemption request", what := "include applicant contact and business information", quote := "applicant's full name, company name" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "h/i/2", some 14⟩, rules := [{ kind := .procedure, who := "exemption request", what := "include certification of valid organic certificate", quote := "Certification that the applicant maintains a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "h/i/3", some 15⟩, rules := [{ kind := .procedure, who := "exemption request", what := "include certification of producing or importing organic products", quote := "produces or imports organic products eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "h/i/4", some 16⟩, rules := [{ kind := .procedure, who := "exemption request", what := "attach copy of USDA-accredited organic certificate", quote := "attach a copy of their certificate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "h/i/5", some 17⟩, rules := [{ kind := .procedure, who := "exemption request", what := "include signed and dated truth certification", quote := "Certification, as evidenced by signature and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "h/i/6", some 18⟩, rules := [{ kind := .procedure, who := "exemption request", what := "include other information required by Board", quote := "other information as may be required" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "j", some 19⟩, rules := [{ kind := .duty, who := "Board", what := "grant exemption and issue certificate within 30 days", cond := ["applicant complies with section"], quote := "grant an assessment exemption and issue" },
-        { kind := .duty, who := "Board", what := "notify applicant of disapproval reasons within 30 days", cond := ["application is disapproved"], quote := "notify the applicant of the reason(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "k", some 20⟩, rules := [{ kind := .duty, who := "exempt producer or importer", what := "provide copy of Certificate to each first handler", quote := "provide a copy of the Certificate" },
-        { kind := .duty, who := "first handler", what := "maintain records of exempt persons and exemption numbers", quote := "maintain records showing the name and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.117», "l", some 21⟩, rules := [{ kind := .effect, who := "organic exemption", what := "applies at first reporting period following issuance", quote := "apply at the first reporting period" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1221_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.12», "", none⟩, rules := [{ kind := .definition, who := "Harvest", what := "combining, threshing sorghum for grain, or severing stalks mechanically", quote := "combining or threshing sorghum for grain" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_121 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.121», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "receive, develop, and submit programs to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1221.121», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1221.121», "a/2", some 2⟩], quote := "submit to the Secretary for approval" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.121», "a/1", some 1⟩, rules := [{ kind := .effect, who := "programs, plans, or projects", what := "provide promotion, research, and information on sorghum", quote := "appropriate programs for promotion, research, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.121», "a/2", some 2⟩, rules := [{ kind := .effect, who := "programs, plans, or projects", what := "conduct research regarding yield, use, and marketing", quote := "establishment and conduct of research with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.121», "b", some 3⟩, rules := [{ kind := .prohibition, who := "Board", what := "implement program, plan, or project", exc := ["approved by Secretary"], quote := "No program, plan, or project shall" },
-        { kind := .duty, who := "Board", what := "implement program, plan, or project once approved", quote := "Board shall take appropriate steps to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.121», "c", some 4⟩, rules := [{ kind := .duty, who := "Board", what := "periodically review and evaluate implemented programs", quote := "reviewed or evaluated periodically by the" },
-        { kind := .duty, who := "Board", what := "terminate program not contributing to effective promotion", cond := ["program does not contribute effectively"], quote := "Board shall terminate such program, plan" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.121», "d", some 5⟩, rules := [{ kind := .prohibition, who := "Board", what := "include false, misleading, or disparaging advertising", quote := "No program, plan, or project including" },
-        { kind := .duty, who := "Board", what := "treat sorghum of all origins equally", quote := "Sorghum of all origins shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1221_122 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.122»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.122», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "fund independent evaluation of Order effectiveness", when := "not less often than every five years", quote := "authorize and fund, from funds otherwise" },
-        { kind := .duty, who := "Board", what := "submit evaluation results to Secretary and public", quote := "submit to the Secretary, and make" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_123 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.123»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.123», "a", some 0⟩, rules := [{ kind := .effect, who := "developed patents, copyrights, and property", what := "owned by U.S. Government and inure to Board", refs := [⟨UsLaw.Cfr.T7.«s1221.132», "", none⟩], quote := "property of the U.S. Government" },
-        { kind := .power, who := "Board", what := "license patents and intellectual property", cond := ["approved by Secretary"], quote := "licensed subject to approval by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.123», "b", some 1⟩, rules := [{ kind := .duty, who := "Board and contributing party", what := "determine intellectual property ownership by agreement", cond := ["jointly funded"], refs := [⟨UsLaw.Cfr.T7.«s1221.123», "a", some 0⟩], quote := "ownership and related rights to such" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1221_124 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler", what := "provide periodic domestic sorghum information to Board", refs := [⟨UsLaw.Cfr.T7.«s1221.124», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "a/4", some 4⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "a/5", some 5⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "a/6", some 6⟩], quote := "required to provide to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "b", some 7⟩, rules := [{ kind := .duty, who := "importer", what := "provide periodic import information to Board", refs := [⟨UsLaw.Cfr.T7.«s1221.124», "b/1", some 8⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "b/2", some 9⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "b/3", some 10⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "b/4", some 11⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "b/5", some 12⟩, ⟨UsLaw.Cfr.T7.«s1221.124», "b/6", some 13⟩], quote := "required to provide to the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "b/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "b/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "b/5", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.124», "b/6", some 13⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1221_125 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.125»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.125», "a", some 0⟩, rules := [{ kind := .duty, who := "first handler, producer, or importer", what := "maintain records and make available for inspection", when := "for at least 2 years beyond period", quote := "maintain and make available during normal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.125», "b", some 1⟩, rules := [{ kind := .duty, who := "first handler collecting assessments", what := "give producer written evidence of assessment payment", refs := [⟨UsLaw.Cfr.T7.«s1221.125», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s1221.125», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s1221.125», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s1221.125», "b/4", some 5⟩, ⟨UsLaw.Cfr.T7.«s1221.125», "b/5", some 6⟩, ⟨UsLaw.Cfr.T7.«s1221.125», "b/6", some 7⟩], quote := "required to give the producer from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.125», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.125», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.125», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.125», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.125», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.125», "b/6", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1221_126 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.126»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.126», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "make record and report information available to Secretary", quote := "Information from records or reports required" },
-        { kind := .power, who := "Secretary", what := "authorize use of accumulated information under this part", quote := "Secretary may authorize the use, under" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_127 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.127»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.127», "", none⟩, rules := [{ kind := .prohibition, who := "persons having access", what := "disclose confidential information", exc := ["authorized judicial or administrative proceeding"], refs := [⟨UsLaw.Cfr.T7.«s1221.127», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s1221.127», "b", some 1⟩], quote := "All information obtained from books, records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.127», "a", some 0⟩, rules := [{ kind := .exemption, who := "Board", what := "issuing general statistical statements not identifying persons", quote := "issuance of general statements based upon" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.127», "b", some 1⟩, rules := [{ kind := .exemption, who := "Secretary", what := "publishing name and violations of adjudged violators", quote := "publication, by direction of the Secretary" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1520», "", none⟩, rules := [{ kind := .definition, who := "U.S. Fancy", what := "plums or prunes meeting form, cleanliness, maturity, and defect freedom", refs := [⟨UsLaw.Cfr.T7.«s51.1520», "a", some 0⟩], quote := "“U.S. Fancy” consists of plums" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1520», "a", some 0⟩, rules := [{ kind := .effect, who := "Italian type prunes", what := "well colored and at least 1 1/4 inches diameter", exc := ["otherwise specified"], amt := "1 1/4 inches", refs := [⟨UsLaw.Cfr.T7.«s51.1525», "", none⟩], quote := "Italian type prunes shall be well" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1520», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1221_128 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.128»,
+noncomputable def c_s51_1521 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1521»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "a", some 0⟩, rules := [{ kind := .right, who := "qualified organization", what := "submit funding requests to Board", refs := [⟨UsLaw.Cfr.T7.«s1221.112», "h", some 11⟩], quote := "entitled to submit requests for funding" },
-        { kind := .effect, who := "qualification", what := "limited to one sorghum producer organization per State", quote := "Only one sorghum producer organization per" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "b", some 1⟩, rules := [{ kind := .right, who := "State-legislated organization", what := "request qualification and receive first consideration", quote := "considered first for qualification by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "c", some 2⟩, rules := [{ kind := .right, who := "State sorghum producer organization", what := "request qualification", cond := ["State-legislated organization does not qualify"], quote := "any other State organization that has" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "d", some 3⟩, rules := [{ kind := .procedure, who := "organization seeking qualification", what := "submit factual report containing relevant specified information", refs := [⟨UsLaw.Cfr.T7.«s1221.128», "d/1", some 4⟩, ⟨UsLaw.Cfr.T7.«s1221.128», "d/2", some 5⟩, ⟨UsLaw.Cfr.T7.«s1221.128», "d/3", some 6⟩, ⟨UsLaw.Cfr.T7.«s1221.128», "d/4", some 7⟩, ⟨UsLaw.Cfr.T7.«s1221.128», "d/5", some 8⟩, ⟨UsLaw.Cfr.T7.«s1221.128», "d/6", some 9⟩, ⟨UsLaw.Cfr.T7.«s1221.128», "d/7", some 10⟩], quote := "based, in addition to other available" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "d/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "d/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "d/5", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "d/6", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "d/7", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.128», "e", some 11⟩, rules := [{ kind := .effect, who := "organization eligibility", what := "determined primarily by producer numbers and volume produced", quote := "primary consideration in determining the eligibility" },
-        { kind := .power, who := "Secretary", what := "qualify eligible organization with final determination", quote := "Any sorghum producer organization found eligible" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1521», "", none⟩, rules := [{ kind := .definition, who := "U.S. No. 1", what := "plums or prunes meeting form, cleanliness, maturity, and defect freedom", refs := [⟨UsLaw.Cfr.T7.«s51.1521», "a", some 0⟩], quote := "“U.S. No. 1” consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1521», "a", some 0⟩, rules := [{ kind := .effect, who := "Italian type prunes", what := "fairly well colored and at least 1 1/4 inches diameter", exc := ["otherwise specified"], amt := "1 1/4 inches", refs := [⟨UsLaw.Cfr.T7.«s51.1525», "", none⟩], quote := "Italian type prunes shall be fairly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1521», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s1221_129 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.129»,
+noncomputable def c_s51_1522 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1522»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.129», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "submit all substantive actions to Secretary for approval", quote := "All fiscal matters, programs, plans, or" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1522», "", none⟩, rules := [{ kind := .definition, who := "U.S. Combination", what := "combination of U.S. No. 1 and U.S. No. 2", cond := ["at least 75% meet U.S. No. 1"], amt := "75%", refs := [⟨UsLaw.Cfr.T7.«s51.1525», "", none⟩], quote := "“U.S. Combination” consists of a combination" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.13»,
+noncomputable def c_s51_1523 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1523»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.13», "", none⟩, rules := [{ kind := .definition, who := "Importer", what := "person importing threshold sorghum into United States in calendar year", amt := "> 1,000 bushels or 5,000 tons", quote := "person importing more than 1,000" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1523», "", none⟩, rules := [{ kind := .definition, who := "U.S. No. 2", what := "plums or prunes not badly misshapen, clean, mature, defect free", refs := [⟨UsLaw.Cfr.T7.«s51.1525», "", none⟩], quote := "“U.S. No. 2” consists of" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_130 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.130»,
+noncomputable def c_s51_1525 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1525»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct referendum on continuation, suspension, or termination", refs := [⟨UsLaw.Cfr.T7.«s1221.130», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1221.130», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s1221.116», "", none⟩], quote := "Secretary shall conduct a referendum among" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Secretary", what := "conduct referendum within 3 years after assessments begin", when := "within 3 years after assessments begin", quote := "conducted not later than 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "a/2", some 2⟩, rules := [{ kind := .effect, who := "referendum approval", what := "approved if majority voting vote for approval", quote := "approved in a referendum if a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct subsequent referendum", cond := ["requested by Board or 10% eligible"], refs := [⟨UsLaw.Cfr.T7.«s1221.130», "b/1", some 4⟩, ⟨UsLaw.Cfr.T7.«s1221.130», "b/2", some 5⟩, ⟨UsLaw.Cfr.T7.«s1221.130», "b/3", some 6⟩], quote := "Secretary shall conduct a subsequent referendum" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "Secretary", what := "conduct subsequent referendum within 7 years of assessments", when := "not later than 7 years", quote := "Not later than 7 years after" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "c", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "conduct referendum at any time", quote := "conduct a referendum at any time" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "d", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "reimburse Secretary for referendum expenses", quote := "Board shall reimburse the Secretary for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.130», "e", some 9⟩, rules := [{ kind := .power, who := "Secretary", what := "determine manner of conducting referendum", quote := "conducted in the manner determined by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1525», "", none⟩, rules := [{ kind := .procedure, who := "inspector", what := "examine 50-fruit sample or 25-fruit sample for packages under 50", amt := "50, 25", quote := "tolerances, by count, based on a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1525», "a", some 0⟩, rules := [{ kind := .effect, who := "plums or prunes other than Italian type prunes", what := "tolerances at shipping point and destination apply", refs := [⟨UsLaw.Cfr.T7.«s51.1525», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T7.«s51.1525», "a/2/ii", some 4⟩], quote := "U.S. Fancy and U.S. No." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1525», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "plums or prunes other than Italian type prunes", what := "8 percent tolerance for permanent defects en route or destination", amt := "8%", quote := "8 percent for permanent defects;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1525», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "plums or prunes other than Italian type prunes", what := "6 percent serious damage tolerance, decay max 2 percent", amt := "6%, 2%", quote := "6 percent for defects causing serious" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1525», "a/3/i", some 6⟩, rules := [{ kind := .effect, who := "Italian type prunes", what := "10 percent tolerance for failing color requirement at shipping point", amt := "10%", quote := "10 percent for prunes which fail" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1525», "a/3/ii", some 7⟩, rules := [{ kind := .effect, who := "Italian type prunes", what := "10 percent tolerance for diameter, 8 percent for other defects", amt := "10%, 8%", quote := "10 percent for prunes which fail" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1525», "a/4/i", some 10⟩, rules := [{ kind := .effect, who := "Italian type prunes", what := "12 percent permanent defects tolerance en route or destination", amt := "12%", quote := "12 percent for permanent defects including" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1525», "a/4/ii", some 11⟩, rules := [{ kind := .effect, who := "Italian type prunes", what := "6 percent serious damage, combined and U.S. No. 2 tolerances", amt := "6%", refs := [⟨UsLaw.Cfr.T7.«s51.1526», "", none⟩], quote := "6 percent for defects causing serious" }] }],
+    worded := [none, some 0, some 3, some 4, some 6, some 7, some 10, some 11] }
 
-noncomputable def c_s1221_131 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.131»,
+noncomputable def c_s51_1526 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1526»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.131», "a", some 0⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or terminate part or provision", cond := ["obstructs purposes or not favored in referendum"], quote := "Secretary shall suspend or terminate this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.131», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or terminate subpart at fiscal period end", cond := ["favored by majority voting"], quote := "terminate this subpart at the end" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.131», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.131», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or terminate assessment collection within 180 days", cond := ["subpart not approved in referendum"], when := "no later than 180 days", quote := "suspend or terminate, as the case" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.131», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Secretary", what := "suspend or terminate subpart activities as soon as practical", cond := ["subpart not approved in referendum"], quote := "As soon as practical, suspend or" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1526», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1526», "a", some 0⟩, rules := [{ kind := .effect, who := "individual packages", what := "may contain double specified tolerance, with minimum two defective or off-size", cond := ["averages for entire lot within tolerances"], amt := "2", quote := "A package may contain not more" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1526», "b", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s51_1527 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1527»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "a/1", some 1⟩, rules := [{ kind := .duty, who := "all packages", what := "be tightly packed or well filled", quote := "All packages shall be tightly packed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "a/2", some 2⟩, rules := [{ kind := .duty, who := "plums or prunes in top layer", what := "be reasonably representative of remainder", quote := "plums or prunes in the top" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Well filled", what := "plums or prunes packed within 1 inch of top", quote := "“Well filled” means that the plums" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Tightly packed", what := "fruit fits mold or cell compartments without movement", quote := "“Tightly packed” means the plums or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "b/1", some 6⟩, rules := [{ kind := .duty, who := "packager", what := "mark plum or prune size on each package", refs := [⟨UsLaw.Cfr.T7.«s51.1527», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T7.«s51.1527», "b/1/ii", some 8⟩], quote := "size of plums or prunes shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "b/1/i", some 7⟩, rules := [{ kind := .duty, who := "packager", what := "mark count or count-size on specified packages", amt := "4", quote := "count of the entire contents shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "b/1/ii", some 8⟩, rules := [{ kind := .duty, who := "packager", what := "mark number of face rows on packages", quote := "number of rows in the face" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "c/1", some 10⟩, rules := [{ kind := .permission, who := "packager", what := "have up to 5 percent vary in diameter", amt := "5 percent", quote := "Not more than 5 percent, by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "c/2", some 11⟩, rules := [{ kind := .permission, who := "packager", what := "have up to 5 percent smaller than marked", amt := "5 percent", quote := "not more than 5 percent, by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1527», "d", some 12⟩, rules := [{ kind := .permission, who := "lot", what := "have up to 10 percent non-compliant packages", amt := "10 percent", quote := "not more than 10 percent, by" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 10, some 11, some 12] }
+
+noncomputable def c_s51_1528 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1528»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1528», "", none⟩, rules := [{ kind := .definition, who := "Well formed", what := "fruit has shape characteristic of variety excluding doubles", quote := "“Well formed” means that the fruit" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1529 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1529»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1529», "", none⟩, rules := [{ kind := .definition, who := "Clean", what := "fruit practically free from dirt and foreign material", quote := "“Clean” means that the fruit is" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1530 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1530»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1530», "", none⟩, rules := [{ kind := .definition, who := "Mature", what := "fruit maturity stage insures proper completion of ripening", quote := "“Mature” means that the fruit has" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1531 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1531»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1531», "", none⟩, rules := [{ kind := .definition, who := "Sunscald", what := "sun injury causing apparent softening or flesh collapse", quote := "“Sunscald” means injury caused by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1532 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1532»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "", none⟩, rules := [{ kind := .definition, who := "Damage", what := "defect materially detracting from appearance, edible, marketing quality", refs := [⟨UsLaw.Cfr.T7.«s51.1532», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "c", some 6⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "d", some 13⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "e", some 14⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "f", some 15⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "g", some 16⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "h", some 17⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "i", some 22⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "j", some 26⟩], quote := "“Damage” means any specific defect defined" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "a", some 0⟩, rules := [{ kind := .definition, who := "damage", what := "unhealed broken skin except slight stem cavity tear", quote := "Broken skins which are unhealed except" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "b/1", some 2⟩, rules := [{ kind := .definition, who := "damage", what := "heat injury, sprayburn or sunburn blistering skin", quote := "When the skin is blistered, cracked" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "b/2", some 3⟩, rules := [{ kind := .definition, who := "damage", what := "heat injury, sprayburn or sunburn materially changing color", quote := "When the normal color of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "b/3", some 4⟩, rules := [{ kind := .definition, who := "damage", what := "heat injury, sprayburn or sunburn with multiple indentations", quote := "When there is more than one" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "b/4", some 5⟩, rules := [{ kind := .definition, who := "damage", what := "heat injury, sprayburn or sunburn indentation exceeding 3/16 inch", amt := "3/16 inch", quote := "When an indentation exceeds three-sixteenths" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "c/1", some 7⟩, rules := [{ kind := .definition, who := "damage", what := "unhealed growth crack", quote := "When not healed;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "c/2", some 8⟩, rules := [{ kind := .definition, who := "damage", what := "growth crack more than one in number", amt := "1", quote := "When more than one in number;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "c/3", some 9⟩, rules := [{ kind := .definition, who := "damage", what := "growth crack more than 1/8 inch deep", amt := "1/8 inch", quote := "When more than one-eighth inch in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "c/4", some 10⟩, rules := [{ kind := .definition, who := "damage", what := "stem cavity growth crack over 3/8 inch", amt := "3/8 inch", quote := "When more than three-eighths inch in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "c/5", some 11⟩, rules := [{ kind := .definition, who := "damage", what := "non-stem cavity growth crack over 1/4 inch", amt := "1/4 inch", quote := "When more than one-fourth inch in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "c/6", some 12⟩, rules := [{ kind := .definition, who := "damage", what := "growth crack extending outside stem cavity exceeding limits", quote := "When extending from within to outside" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "d", some 13⟩, rules := [{ kind := .definition, who := "damage", what := "split pit with unhealed crack or exceeding limits", amt := "1/4 inch", quote := "Split pit when causing any unhealed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "e", some 14⟩, rules := [{ kind := .definition, who := "damage", what := "scab or bacterial spot cracked or exceeding area", amt := "1/4 inch, 3/8 inch", quote := "Scab or bacterial spot when cracked," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "f", some 15⟩, rules := [{ kind := .definition, who := "damage", what := "drought or gum spots exceeding 1/4-inch circle", amt := "1/4 inch", quote := "Drought spots or external gum spots" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "g", some 16⟩, rules := [{ kind := .definition, who := "damage", what := "scale or scale marks exceeding 1/4-inch circle", amt := "1/4 inch", quote := "Scale or scale marks when the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "h", some 17⟩, rules := [{ kind := .definition, who := "damage", what := "scars depressed over 1/16 inch or exceeding areas", amt := "1/16 inch", refs := [⟨UsLaw.Cfr.T7.«s51.1532», "h/1", some 18⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "h/2", some 19⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "h/3", some 20⟩, ⟨UsLaw.Cfr.T7.«s51.1532», "h/4", some 21⟩], quote := "Scars, including those caused by hail," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "h/1", some 18⟩, rules := [{ kind := .definition, who := "damage", what := "dark or rough scars exceeding specified circle diameter", amt := "1/4 inch, 3/8 inch", quote := "Dark or rough scars when the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "h/2", some 19⟩, rules := [{ kind := .definition, who := "damage", what := "fairly smooth scars exceeding specified circle diameter", amt := "1/2 inch, 5/8 inch", quote := "Fairly light colored, fairly smooth scars" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "h/3", some 20⟩, rules := [{ kind := .definition, who := "damage", what := "light colored smooth scars exceeding specified areas", amt := "1/12, 3/4 inch, 7/8 inch", quote := "Light colored, smooth scars when," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "h/4", some 21⟩, rules := [{ kind := .definition, who := "damage", what := "twig scratches not healed or over 1/2 inch", amt := "1/2 inch", quote := "Twig or limb scratches which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "i", some 22⟩, rules := [{ kind := .definition, who := "damage", what := "russeting exceeding specified aggregate areas", amt := "1/4 inch, 1/2 inch, 5/8 inch, 3/4 inch, 1 inch, 1/12", quote := "Russeting which exceeds any of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1532», "j", some 26⟩, rules := [{ kind := .definition, who := "damage", what := "contrasting discoloration affecting more than 10 percent surface", amt := "10 percent", quote := "Discoloration when definitely contrasting with the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 26] }
+
+noncomputable def c_s51_1533 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1533»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1533», "", none⟩, rules := [{ kind := .definition, who := "Well colored", what := "Italian prune surface is 95 percent purple", amt := "95 percent", quote := "“Well colored,” as applied to Italian" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1534 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1534»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1534», "", none⟩, rules := [{ kind := .definition, who := "Fairly well colored", what := "Italian prune surface is at least 3/4 purple", amt := "3/4", quote := "“Fairly well colored,” as applied to" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1535 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1535»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1535», "", none⟩, rules := [{ kind := .definition, who := "Badly misshapen", what := "fruit appearance seriously affected; doubles included except Italian prunes", quote := "“Badly misshapen” means that the fruit" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1536 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1536»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "", none⟩, rules := [{ kind := .definition, who := "Serious damage", what := "defect seriously detracting from appearance, edible, marketing quality", refs := [⟨UsLaw.Cfr.T7.«s51.1536», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "c", some 7⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "d", some 13⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "e", some 14⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "f", some 15⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "g", some 16⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "h", some 17⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "i", some 20⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "j", some 21⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "k", some 22⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "l", some 23⟩], quote := "“Serious damage” means any specific defect" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "a", some 0⟩, rules := [{ kind := .definition, who := "serious damage", what := "unhealed skin break aggregating over 1/8 inch", amt := "1/8 inch", quote := "Broken skins which are unhealed when" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "b/1", some 2⟩, rules := [{ kind := .definition, who := "serious damage", what := "heat injury, sprayburn or sunburn blistering skin", quote := "When the skin is blistered, cracked" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "b/2", some 3⟩, rules := [{ kind := .definition, who := "serious damage", what := "heat injury, sprayburn or sunburn darkening flesh", quote := "When causing any dark discoloration of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "b/3", some 4⟩, rules := [{ kind := .definition, who := "serious damage", what := "heat injury, sprayburn or sunburn with over two indentations", amt := "2", quote := "When there are more than two" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "b/4", some 5⟩, rules := [{ kind := .definition, who := "serious damage", what := "heat injury indentations exceeding 3/8-inch circle area", amt := "3/8 inch", quote := "When the aggregate area of indentations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "b/5", some 6⟩, rules := [{ kind := .definition, who := "serious damage", what := "heat injury brownish discoloration over 1/4 surface", amt := "1/4", quote := "When causing noticeable brownish or darker" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "c/1", some 8⟩, rules := [{ kind := .definition, who := "serious damage", what := "unhealed growth cracks exceeding 1/8 inch", amt := "1/8 inch", quote := "When not healed and more than" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "c/2", some 9⟩, rules := [{ kind := .definition, who := "serious damage", what := "healed growth cracks exceeding 3/16 inch depth", amt := "3/16 inch", quote := "When healed and more than three-sixteenths" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "c/3", some 10⟩, rules := [{ kind := .definition, who := "serious damage", what := "stem cavity healed growth cracks over 5/8 inch", amt := "5/8 inch", quote := "When healed and aggregating more than" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "c/4", some 11⟩, rules := [{ kind := .definition, who := "serious damage", what := "healed growth cracks outside stem cavity over 1/2 inch", amt := "1/2 inch", quote := "When healed and aggregating more than" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "c/5", some 12⟩, rules := [{ kind := .definition, who := "serious damage", what := "growth cracks extending outside stem cavity exceeding limits", amt := "5/8 inch, 1/2 inch", quote := "When extending from within to outside" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "d", some 13⟩, rules := [{ kind := .definition, who := "serious damage", what := "split pit with unhealed crack or exceeding limits", amt := "3/8 inch", quote := "Split pit when causing any unhealed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "e", some 14⟩, rules := [{ kind := .definition, who := "serious damage", what := "scab or bacterial spot exceeding circle area", amt := "1/2 inch, 3/4 inch", quote := "Scab or bacterial spot, when the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "f", some 15⟩, rules := [{ kind := .definition, who := "serious damage", what := "drought or gum spots exceeding 1/2-inch circle", amt := "1/2 inch", quote := "Drought spots or external gum spots" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "g", some 16⟩, rules := [{ kind := .definition, who := "serious damage", what := "scale or scale marks exceeding 3/8-inch circle", amt := "3/8 inch", quote := "Scale or scale marks when the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "h", some 17⟩, rules := [{ kind := .definition, who := "serious damage", what := "russeting and scars depressed over 3/16 inch", amt := "3/16 inch", refs := [⟨UsLaw.Cfr.T7.«s51.1536», "h/1", some 18⟩, ⟨UsLaw.Cfr.T7.«s51.1536», "h/2", some 19⟩], quote := "Russeting and scars, including those caused" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "h/1", some 18⟩, rules := [{ kind := .definition, who := "serious damage", what := "dark or rough scars exceeding specified circle diameter", amt := "3/4 inch, 1 inch", quote := "Dark or rough scars or rough" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "h/2", some 19⟩, rules := [{ kind := .definition, who := "serious damage", what := "scars or russeting exceeding one-fourth surface area", amt := "1/4", quote := "Russeting and scars which are not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "i", some 20⟩, rules := [{ kind := .definition, who := "serious damage", what := "soft, overripe, or shriveled plums or prunes", quote := "Soft or overripe or shriveled plums" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "j", some 21⟩, rules := [{ kind := .definition, who := "serious damage", what := "plums or prunes affected by decay", quote := "Plums or prunes affected by decay;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "k", some 22⟩, rules := [{ kind := .definition, who := "serious damage", what := "plums or prunes affected by sunscald", quote := "Plums or prunes affected by sunscald." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1536», "l", some 23⟩, rules := [{ kind := .definition, who := "serious damage", what := "contrasting discoloration affecting more than 25 percent surface", amt := "25 percent", quote := "Discoloration when definitely contrasting with the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s51_1537 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1537»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1537», "", none⟩, rules := [{ kind := .definition, who := "Diameter", what := "greatest dimension measured at right angles to stem-blossom line", quote := "“Diameter” means the greatest dimension measured" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1538 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1538»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1538», "", none⟩, rules := [{ kind := .effect, who := "metric conversion table", what := "inch measurements convert to specified millimeters", quote := "Inches Millimeters(mm) 1⁄8 equals 3.2" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1541 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1541»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "", none⟩, rules := [{ kind := .definition, who := "U.S. No. 1", what := "potatoes meeting specified requirements", refs := [⟨UsLaw.Cfr.T7.«s51.1541», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s51.1541», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s51.1541», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s51.1541», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s51.1541», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s51.1541», "f", some 9⟩, ⟨UsLaw.Cfr.T7.«s51.1541», "g", some 10⟩, ⟨UsLaw.Cfr.T7.«s51.1541», "h", some 11⟩], quote := "“U.S. No. 1” consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "a", some 0⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "possesses similar varietal characteristics", exc := ["mixed or specialty pack"], quote := "Similar varietal characteristics, except when designated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "b", some 1⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "is firm", quote := "Firm;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "c", some 2⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "is fairly clean", quote := "Fairly clean; 2" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "d", some 3⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "is fairly well shaped", quote := "Fairly well shaped;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "e/1", some 5⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "is free from freezing", quote := "Freezing;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "e/2", some 6⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "is free from blackheart", quote := "Blackheart;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "e/3", some 7⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "is free from late blight, wilt, ring rot", quote := "Late blight, southern bacterial wilt and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "e/4", some 8⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "is free from soft rot and wet breakdown", quote := "Soft rot and wet breakdown." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "f", some 9⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "is free from damage by any other cause", refs := [⟨UsLaw.Cfr.T7.«s51.1564», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1565», "", none⟩], quote := "Free from damage by any other" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "g", some 10⟩, rules := [{ kind := .effect, who := "U.S. No. 1 potato", what := "diameter is not less than 1 7/8 inches", exc := ["specified otherwise with grade"], amt := "1 7/8 inches", quote := "Not less than 1 7/8" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1541», "h", some 11⟩, rules := [{ kind := .effect, who := "U.S. No. 1", what := "grade tolerances apply", refs := [⟨UsLaw.Cfr.T7.«s51.1546», "", none⟩], quote := "For tolerances see § 51.1546." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s51_1542 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1542»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1542», "", none⟩, rules := [{ kind := .definition, who := "U.S. Commercial", what := "potatoes meeting U.S. No. 1 except specified modifications", refs := [⟨UsLaw.Cfr.T7.«s51.1541», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1542», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s51.1542», "b", some 4⟩], quote := "“U.S. Commercial” consists of potatoes which" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1542», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1542», "a/1", some 1⟩, rules := [{ kind := .effect, who := "U.S. Commercial potato", what := "is free from serious damage from dirt", quote := "Dirt or other foreign matter;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1542», "a/2", some 2⟩, rules := [{ kind := .effect, who := "U.S. Commercial potato", what := "is free from serious damage from russet scab", quote := "Russet scab; and," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1542», "a/3", some 3⟩, rules := [{ kind := .effect, who := "U.S. Commercial potato", what := "is free from serious damage from rhizoctonia", quote := "Rhizoctonia." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1542», "b", some 4⟩, rules := [{ kind := .effect, who := "U.S. Commercial potato", what := "defect tolerances increased", refs := [⟨UsLaw.Cfr.T7.«s51.1546», "", none⟩], quote := "Increased tolerances for defects specified in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s51_1543 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1543»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "", none⟩, rules := [{ kind := .definition, who := "U.S. No. 2", what := "potatoes meeting specified requirements", refs := [⟨UsLaw.Cfr.T7.«s51.1543», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s51.1543», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s51.1543», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s51.1543», "d", some 7⟩, ⟨UsLaw.Cfr.T7.«s51.1543», "e", some 8⟩, ⟨UsLaw.Cfr.T7.«s51.1543», "f", some 9⟩], quote := "“U.S. No. 2” consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "a", some 0⟩, rules := [{ kind := .effect, who := "U.S. No. 2 potato", what := "possesses similar varietal characteristics", exc := ["mixed or specialty pack"], quote := "Similar varietal characteristics, except when designated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "b", some 1⟩, rules := [{ kind := .effect, who := "U.S. No. 2 potato", what := "is not seriously misshapen", quote := "Not seriously misshapen;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "c/1", some 3⟩, rules := [{ kind := .effect, who := "U.S. No. 2 potato", what := "is free from freezing", quote := "Freezing;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "c/2", some 4⟩, rules := [{ kind := .effect, who := "U.S. No. 2 potato", what := "is free from blackheart", quote := "Blackheart;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "c/3", some 5⟩, rules := [{ kind := .effect, who := "U.S. No. 2 potato", what := "is free from late blight, wilt, ring rot", quote := "Late blight, southern bacterial wilt and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "c/4", some 6⟩, rules := [{ kind := .effect, who := "U.S. No. 2 potato", what := "is free from soft rot and wet breakdown", quote := "Soft rot and wet breakdown." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "d", some 7⟩, rules := [{ kind := .effect, who := "U.S. No. 2 potato", what := "is free from serious damage by other causes", refs := [⟨UsLaw.Cfr.T7.«s51.1564», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1565», "", none⟩], quote := "Free from serious damage by any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "e", some 8⟩, rules := [{ kind := .effect, who := "U.S. No. 2 potato", what := "diameter is not less than 1 1/2 inches", exc := ["specified otherwise with grade"], amt := "1 1/2 inches", quote := "Not less than 1 1/2" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1543», "f", some 9⟩, rules := [{ kind := .effect, who := "U.S. No. 2", what := "grade tolerances apply", refs := [⟨UsLaw.Cfr.T7.«s51.1546», "", none⟩], quote := "For tolerances see § 51.1546." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s51_1545 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1545»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1545», "a", some 0⟩, rules := [{ kind := .permission, who := "packager", what := "specify potato size by diameter, weight, or table", exc := ["conflicts with basic grade size requirements"], refs := [⟨UsLaw.Cfr.T7.«s51.1545», "b", some 1⟩], quote := "minimum size, or minimum and maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1545», "b", some 1⟩, rules := [{ kind := .effect, who := "potato packager", what := "apply Table II weight ranges when designated", quote := "size is designated as shown in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s51_1546 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1546»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "", none⟩, rules := [{ kind := .effect, who := "potato lot", what := "subject to specified tolerances by weight", refs := [⟨UsLaw.Cfr.T7.«s51.1546», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii", some 6⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii/C", some 9⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/2/iv", some 14⟩], quote := "the following tolerances by weight or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a", some 0⟩, rules := [{ kind := .effect, who := "U.S. No. 1 lot", what := "allowed 8 percent defect tolerance at shipping point", amt := "8 percent", scope := "At shipping point", refs := [⟨UsLaw.Cfr.T7.«s51.1546», "a/1/i/A", some 3⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/i/C", some 5⟩], quote := "A total of 8 percent for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/i/A", some 3⟩, rules := [{ kind := .effect, who := "U.S. No. 1 lot", what := "allowed up to 5 percent external defects", amt := "5 percent", scope := "At shipping point", quote := "5 percent for external defects;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/i/B", some 4⟩, rules := [{ kind := .effect, who := "U.S. No. 1 lot", what := "allowed up to 5 percent internal defects", amt := "5 percent", scope := "At shipping point", quote := "5 percent for internal defects; and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/i/C", some 5⟩, rules := [{ kind := .effect, who := "U.S. No. 1 lot", what := "allowed up to 1 percent rot or frozen", amt := "1 percent", scope := "At shipping point", refs := [⟨UsLaw.Cfr.T7.«s51.1547», "", none⟩], quote := "Not more than a total of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii", some 6⟩, rules := [{ kind := .effect, who := "U.S. No. 1 lot", what := "allowed 10 percent defect tolerance en route", amt := "10 percent, 8 percent", scope := "En route or at destination", refs := [⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii/A", some 7⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii/B", some 8⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii/C", some 9⟩], quote := "A total of 10 percent for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii/A", some 7⟩, rules := [{ kind := .effect, who := "U.S. No. 1 lot", what := "allowed up to 7 percent external defects", amt := "7 percent, 5 percent", scope := "En route or at destination", quote := "7 percent for external defects, including" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii/B", some 8⟩, rules := [{ kind := .effect, who := "U.S. No. 1 lot", what := "allowed up to 7 percent internal defects", amt := "7 percent, 5 percent", scope := "En route or at destination", quote := "7 percent for internal defects, including" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/1/ii/C", some 9⟩, rules := [{ kind := .effect, who := "U.S. Commercial lot", what := "allowed 20 percent defect tolerance", amt := "20 percent, 2 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1547», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/2/i", some 11⟩], quote := "A total of 20 percent for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/2/i", some 11⟩, rules := [{ kind := .effect, who := "U.S. Commercial lot", what := "allowed 10 percent failing U.S. No. 2", amt := "10 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1546», "a/2/ii", some 12⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/2/iii", some 13⟩, ⟨UsLaw.Cfr.T7.«s51.1546», "a/2/iv", some 14⟩], quote := "10 percent for potatoes which fail" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/2/ii", some 12⟩, rules := [{ kind := .effect, who := "U.S. Commercial lot", what := "allowed up to 6 percent external defects", amt := "6 percent", quote := "6 percent for external defects;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/2/iii", some 13⟩, rules := [{ kind := .effect, who := "U.S. Commercial lot", what := "allowed up to 6 percent internal defects", amt := "6 percent", quote := "6 percent for internal defects; and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1546», "a/2/iv", some 14⟩, rules := [{ kind := .effect, who := "potato lot", what := "allowed specified tolerances for U.S. No. 2 and off-size", amt := "1 percent, 10 percent, 12 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1547», "", none⟩], quote := "Not more than a total of" }] }],
+    worded := [none, some 0, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s51_1547 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1547»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1547», "", none⟩, rules := [{ kind := .effect, who := "individual potato sample", what := "permitted up to double specified tolerance", exc := ["at least one defective potato allowed"], refs := [⟨UsLaw.Cfr.T7.«s51.1546», "", none⟩], quote := "Individual samples shall have not more" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1548 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1548»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1548», "", none⟩, rules := [{ kind := .procedure, who := "inspector", what := "draw individual samples of at least 20 pounds", amt := "20 pounds", quote := "Individual samples shall consist of at" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1549 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1549»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1549», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1549», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Practically no skinning", what := "up to 5 percent potatoes missing over 1/10 skin", amt := "5 percent, 1/10", quote := "“Practically no skinning” means that not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1549», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Slightly skinned", what := "up to 10 percent potatoes missing over 1/4 skin", amt := "10 percent, 1/4", quote := "“Slightly skinned” means that not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1549», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Moderately skinned", what := "up to 10 percent potatoes missing over 1/2 skin", amt := "10 percent, 1/2", quote := "“Moderately skinned” means that not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1549», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Badly skinned", what := "over 10 percent of potatoes missing over 1/2 skin", amt := "10 percent, 1/2", quote := "“Badly skinned” means that more" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1221_132 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.132»,
+noncomputable def c_s51_1550 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1550»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.132», "a", some 0⟩, rules := [{ kind := .duty, who := "the Board", what := "recommend up to five representatives to serve as trustees", when := "upon termination of this subpart", quote := "the Board shall recommend not more" },
-        { kind := .effect, who := "designated persons", what := "become trustees of all Board funds, property, and claims", when := "upon designation by Secretary", quote := "shall become trustees of all of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.132», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.132», "b/1", some 2⟩, rules := [{ kind := .duty, who := "the said trustees", what := "continue in such capacity until discharged by the Secretary", quote := "Continue in such capacity until discharged" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.132», "b/2", some 3⟩, rules := [{ kind := .duty, who := "the said trustees", what := "carry out obligations of Board under contracts or agreements", quote := "Carry out the obligations of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.132», "b/3", some 4⟩, rules := [{ kind := .duty, who := "the said trustees", what := "account for receipts and disbursements and deliver property and records", quote := "account for all receipts and disbursements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.132», "b/4", some 5⟩, rules := [{ kind := .duty, who := "the said trustees", what := "execute assignments or instruments vesting title and right in designated persons", when := "upon request of the Secretary", quote := "execute such assignments or other instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.132», "c", some 6⟩, rules := [{ kind := .effect, who := "transferee of funds, property or claims", what := "subject to obligations imposed upon Board and trustees", refs := [⟨UsLaw.Cfr.T7.«s1221.132», "b", some 1⟩], quote := "shall be subject to the same" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.132», "d", some 7⟩, rules := [{ kind := .duty, who := "the said trustees", what := "turn over residual funds to Secretary for disposal", refs := [⟨UsLaw.Cfr.T7.«s1221.128», "", none⟩], quote := "shall be turned over to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1221_133 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.133», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.133», "a", some 0⟩, rules := [{ kind := .effect, who := "termination or amendment of this part", what := "not affect or waive rights, duties, obligations, or liabilities", exc := ["otherwise expressly provided by Secretary"], quote := "Affect or waive any right, duty" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.133», "b", some 1⟩, rules := [{ kind := .effect, who := "termination or amendment of this part", what := "not release or extinguish any violation of this part", exc := ["otherwise expressly provided by Secretary"], quote := "Release or extinguish any violation of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.133», "c", some 2⟩, rules := [{ kind := .effect, who := "termination or amendment of this part", what := "not affect or impair rights or remedies regarding violations", exc := ["otherwise expressly provided by Secretary"], quote := "Affect or impair any rights or" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1221_134 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.134»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.134», "", none⟩, rules := [{ kind := .exemption, who := "representative or employee of the Board", what := "personally responsible for acts, errors, or mistakes", exc := ["acts of dishonesty or willful misconduct"], quote := "No representative or employee of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1550», "", none⟩, rules := [{ kind := .definition, who := "Similar varietal characteristics", what := "potatoes have same general shape, skin, and flesh color", quote := "Similar varietal characteristics means that the" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_135 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.135»,
+noncomputable def c_s51_1551 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1551»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.135», "", none⟩, rules := [{ kind := .effect, who := "remainder of subpart or other applications", what := "valid notwithstanding invalidity of any provision or application", cond := ["provision or applicability is declared invalid"], quote := "the validity of the remainder of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1551», "", none⟩, rules := [{ kind := .definition, who := "Firm", what := "potato is not shriveled or flabby", quote := "Firm means that the potato is" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_136 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.136»,
+noncomputable def c_s51_1552 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1552»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.136», "", none⟩, rules := [{ kind := .permission, who := "the Board or interested person", what := "propose amendments to this subpart", quote := "Amendments to this subpart may be" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1552», "", none⟩, rules := [{ kind := .definition, who := "Clean", what := "at least 90 percent practically free from dirt", amt := "90 percent", quote := "Clean means that at least 90" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_137 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.137»,
+noncomputable def c_s51_1553 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1553»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.137», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe rules and regulations necessary to carry out subpart", quote := "The Secretary may prescribe such rules" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1553», "", none⟩, rules := [{ kind := .definition, who := "Fairly clean", what := "at least 90 percent reasonably free from dirt", amt := "90 percent", quote := "Fairly clean means that at least" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_138 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.138»,
+noncomputable def c_s51_1554 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1554»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.138», "", none⟩, rules := [{ kind := .effect, who := "OMB control number", what := "assigned to part information collection requirements is 0581-0246", quote := "is OMB control number 0581-0246." }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1554», "", none⟩, rules := [{ kind := .definition, who := "Mature", what := "skins firmly set and skinning limits satisfied", amt := "5 percent, 1/10", quote := "Mature means that the skins of" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.14»,
+noncomputable def c_s51_1555 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1555»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.14», "", none⟩, rules := [{ kind := .definition, who := "Information", what := "info and programs designed to develop markets, efficiency, and conservation", quote := "information and programs that are designed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.14», "a", some 0⟩, rules := [{ kind := .definition, who := "Consumer information", what := "action providing sorghum consumption, use, nutritional, and care info", refs := [⟨UsLaw.Cfr.T7.«s1221.14», "", none⟩], quote := "any action taken to provide information" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.14», "b", some 1⟩, rules := [{ kind := .definition, who := "Industry information", what := "info and programs developing markets, strategies, efficiency, or industry image", refs := [⟨UsLaw.Cfr.T7.«s1221.14», "", none⟩], quote := "information and programs that will lead" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1221_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.15», "", none⟩, rules := [{ kind := .definition, who := "Market", what := "sell or dispose of sorghum into intrastate, interstate, or foreign commerce", quote := "sell or otherwise dispose of sorghum" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1555», "", none⟩, rules := [{ kind := .definition, who := "Fairly well matured", what := "skins fairly firmly set and skinning limits satisfied", amt := "10 percent, 1/4", quote := "Fairly well matured means that the" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.16»,
+noncomputable def c_s51_1556 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1556»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.16», "", none⟩, rules := [{ kind := .definition, who := "Net market price", what := "sales price or value per volumetric unit after premium or discount", quote := "sales price, or other value, per" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1556», "", none⟩, rules := [{ kind := .definition, who := "Well shaped", what := "potato has normal shape for the variety", quote := "Well shaped means that the potato" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.17»,
+noncomputable def c_s51_1557 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1557»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.17», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.17», "a", some 0⟩, rules := [{ kind := .definition, who := "Net market value", what := "net market price times volumetric units or minimum contract value", exc := ["b", "c"], refs := [⟨UsLaw.Cfr.T7.«s1221.17», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s1221.17», "c", some 2⟩], quote := "net market price by the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.17», "b", some 1⟩, rules := [{ kind := .definition, who := "Net market value", what := "total value paid by importer as reported on Customs form", scope := "imported sorghum", refs := [⟨UsLaw.Cfr.T7.«s1221.17», "", none⟩], quote := "total value paid by the importer" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.17», "c", some 2⟩, rules := [{ kind := .definition, who := "Net market value", what := "principal amount of Commodity Credit Corporation price support loan", scope := "sorghum pledged for CCC loan", refs := [⟨UsLaw.Cfr.T7.«s1221.17», "", none⟩], quote := "principal amount of the loan" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1221_18 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.18», "", none⟩, rules := [{ kind := .definition, who := "Order", what := "order issued by Secretary under Act section 514", quote := "order issued by the Secretary under" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1557», "", none⟩, rules := [{ kind := .definition, who := "Fairly well shaped", what := "potato not materially pointed, dumbbell-shaped, or deformed", quote := "Fairly well shaped means that the" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_19 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.19»,
+noncomputable def c_s51_1558 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1558»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.19», "", none⟩, rules := [{ kind := .definition, who := "Part and subpart", what := "Sorghum Promotion, Research, and Information Order and rules under Act", quote := "Sorghum Promotion, Research, and Information Order" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1558», "", none⟩, rules := [{ kind := .definition, who := "Seriously misshapen", what := "potato seriously pointed, dumbbell-shaped, or badly deformed", quote := "Seriously misshapen means that the potato" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.2»,
+noncomputable def c_s51_1560 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1560»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.2», "", none⟩, rules := [{ kind := .definition, who := "Board", what := "Sorghum Promotion, Research, and Information Board or approved name", refs := [⟨UsLaw.Cfr.T7.«s1221.100», "", none⟩], quote := "administrative body established pursuant to §" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1560», "", none⟩, rules := [{ kind := .definition, who := "Damage", what := "defect materially detracting or requiring over 5 percent loss", amt := "5 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1564», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1565», "", none⟩], quote := "“Damage” means any defect, or any" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.20»,
+noncomputable def c_s51_1561 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1561»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.20», "", none⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, association, cooperative, or legal entity", quote := "individual, group of individuals, partnership, corporation" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1561», "", none⟩, rules := [{ kind := .definition, who := "Serious damage", what := "defect seriously detracting or requiring over 10 percent loss", amt := "10 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1564», "", none⟩], quote := "“Serious damage” means any defect, or" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_200 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.200»,
+noncomputable def c_s51_1562 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1562»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.200», "", none⟩, rules := [{ kind := .effect, who := "terms in subpart", what := "have meaning given in subpart A of this part", exc := ["context otherwise requires"], refs := [⟨UsLaw.Cfr.T7.«s1221.1», "", none⟩], quote := "terms shall have the same meaning" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1562», "", none⟩, rules := [{ kind := .definition, who := "Freezing", what := "potato is frozen or shows evidence of freezing", quote := "Freezing means that the potato is" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_201 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.201»,
+noncomputable def c_s51_1563 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1563»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.201», "", none⟩, rules := [{ kind := .definition, who := "Administrator, AMS", what := "Administrator of Agricultural Marketing Service or delegated USDA officer or employee", quote := "Administrator, AMS, means the Administrator" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1563», "", none⟩, rules := [{ kind := .definition, who := "Soft rot or wet breakdown", what := "soft, mushy, or leaky condition of potato tissue", quote := "Soft rot or wet breakdown means any" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_202 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.202»,
+noncomputable def c_s51_1564 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1564»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.202», "", none⟩, rules := [{ kind := .definition, who := "Administrator, FSA", what := "Administrator of Farm Service Agency or delegated USDA officer or employee", quote := "Administrator, FSA, means the Administrator" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1564», "", none⟩, rules := [{ kind := .definition, who := "External defects", what := "defects detectable externally, cutting possibly required to determine injury extent", quote := "defects which can be detected externally" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_203 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.203»,
+noncomputable def c_s51_1565 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1565»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.203», "", none⟩, rules := [{ kind := .definition, who := "Eligible person", what := "person subject to assessment who produced or imported sorghum in representative period", quote := "Eligible person is defined as any" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1565», "", none⟩, rules := [{ kind := .definition, who := "Internal defects", what := "defects which cannot be detected without cutting the potato", quote := "cannot be detected without cutting the potato" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_204 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.204»,
+noncomputable def c_s51_1566 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1566»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.204», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency", what := "Farm Service Agency of USDA", quote := "Farm Service Agency, also referred to" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1566», "", none⟩, rules := [{ kind := .effect, who := "metric conversion table", what := "metric equivalents for inches in millimeters and ounces in grams", quote := "Inches Millimeters (mm)" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_205 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.205»,
+noncomputable def c_s51_1575 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1575»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.205», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency County Committee", what := "group of persons within a county elected as FSA County Committee", quote := "Farm Service Agency County Committee, also" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1575», "", none⟩, rules := [{ kind := .effect, who := "potato", what := "requirements for U.S. Grade A Small, Medium, Medium-Large, Large", refs := [⟨UsLaw.Cfr.T7.«s51.1577», "", none⟩], quote := "Potatoes of each of these grades shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1575», "a", some 0⟩, rules := [{ kind := .effect, who := "potato lot", what := "at most 5 percent defective, 1 percent soft rot", amt := "5 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1579», "", none⟩], quote := "not more than a total of 5" }] }],
+    worded := [none, some 0] }
+
+noncomputable def c_s51_1576 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1576»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1576», "", none⟩, rules := [{ kind := .effect, who := "potato", what := "meets Grade A requirements except for increased tolerance for defects", refs := [⟨UsLaw.Cfr.T7.«s51.1575», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1577», "", none⟩], quote := "requirements for U.S. Grade A Small" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1576», "a", some 0⟩, rules := [{ kind := .effect, who := "potato lot", what := "at most 20 percent defective, 5 percent serious, 1 soft rot", amt := "20 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1579», "", none⟩], quote := "not more than a total of 20" }] }],
+    worded := [none, some 0] }
+
+noncomputable def c_s51_1577 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1577»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1577», "", none⟩, rules := [{ kind := .effect, who := "potato lot", what := "must meet diameter or weight limits and specified size tolerances", quote := "meet the requirements for minimum and maximum" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_206 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.206»,
+noncomputable def c_s51_1578 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1578»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.206», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency County Executive Director", what := "person employed by FSA County Committee to execute policies and operations", quote := "Farm Service Agency County Executive Director," }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1578», "", none⟩, rules := [{ kind := .definition, who := "Off-Grade potatoes", what := "potatoes failing to meet requirements of any foregoing grades", quote := "fail to meet the requirements of any" }] }],
     worded := [none] }
 
-noncomputable def c_s1221_207 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.207»,
+noncomputable def c_s51_1579 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1579»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.207», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency State Committee", what := "group of persons within a State appointed by Secretary as committee", quote := "Farm Service Agency State Committee, also" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_208 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.208»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.208», "", none⟩, rules := [{ kind := .definition, who := "Farm Service Agency State Executive Director", what := "person appointed by Secretary responsible for FSA State Office operations", quote := "Farm Service Agency State Executive Director," }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_209 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.209»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.209», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify eligible voters of voting period and procedures", when := "not later than 30 days before referendum", quote := "not later than 30 days before" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.21», "", none⟩, rules := [{ kind := .definition, who := "Producer", what := "person producing and selling sorghum in US owning or sharing risk", quote := "person who is engaged in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_210 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.210», "", none⟩, rules := [{ kind := .definition, who := "Representative period", what := "period designated by Secretary pursuant to section 518 of Act", quote := "Representative period means the period designated" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_211 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.211», "", none⟩, rules := [{ kind := .definition, who := "voting period", what := "4-week period announced by Secretary for voting in referendum", quote := "voting period means a 4-week period" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_22 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.22»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.22», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.22», "a", some 0⟩, rules := [{ kind := .definition, who := "Production", what := "volume of grain sorghum produced in last 5 crop years excluding extremes", scope := "initial Board establishment under 1221.100", quote := "volume of grain sorghum produced during" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.22», "b", some 1⟩, rules := [{ kind := .definition, who := "Production", what := "total assessments collected by Board in last 5 crop years excluding extremes", scope := "reapportionment under 1221.100", refs := [⟨UsLaw.Cfr.T7.«s1221.100», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s1221.100», "f", some 5⟩], quote := "total assessments collected by the Board" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1221_220 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.220», "", none⟩, rules := [{ kind := .procedure, who := "USDA", what := "carry out referendum on continuance of this part", quote := "A referendum to determine whether eligible" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.220», "a", some 0⟩, rules := [{ kind := .procedure, who := "USDA", what := "conduct producer referendum at county FSA offices and importer through AMS", quote := "referendum will be conducted at county" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.220», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "determine if majority voting favor continuance of part", quote := "Secretary shall determine if at least" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1221_221 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.221», "", none⟩, rules := [{ kind := .duty, who := "Administrator, AMS", what := "supervise process of permitting persons to vote in referendum", quote := "Administrator, AMS, shall be responsible for" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_222 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.222»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.222», "a", some 0⟩, rules := [{ kind := .right, who := "eligible person", what := "cast only one vote in referendum", quote := "shall be entitled to cast only" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.222», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "register by proxy or vote on behalf of another individual", exc := ["authorized representative of eligible producer or importer entity"], quote := "Proxy registration is not authorized, except" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.222», "c", some 2⟩, rules := [{ kind := .duty, who := "individual voting for entity", what := "certify authorization to vote and submit evidence of authority upon request", quote := "shall certify that he or she" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.222», "d", some 3⟩, rules := [{ kind := .right, who := "group of individuals", what := "cast only one vote as producer or importer entity", quote := "shall be entitled to cast only" },
-        { kind := .right, who := "individual member of group", what := "vote separately if an eligible person separate from group", quote := "eligible person separate from the group" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1221_223 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.223»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.223», "a", some 0⟩, rules := [{ kind := .right, who := "eligible persons", what := "vote during 4-week period during normal business hours", quote := "opportunity to vote in the referendum" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.223», "b", some 1⟩, rules := [{ kind := .permission, who := "persons", what := "determine county FSA office locations through nearest office or website", quote := "Persons can determine the location of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.223», "c", some 2⟩, rules := [{ kind := .procedure, who := "eligible producer", what := "cast ballot in county FSA office maintaining records or serving county", quote := "Each eligible producer shall cast a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.223», "d", some 3⟩, rules := [{ kind := .procedure, who := "eligible importer", what := "cast ballot at designated AMS Marketing Programs Branch office", quote := "Each eligible importer will cast a" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1221_224 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.224»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.224», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.224», "a", some 0⟩, rules := [{ kind := .duty, who := "each county FSA office", what := "provide accessible voting place arranged for secret ballot submission", quote := "A voting place that is well" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.224», "b", some 1⟩, rules := [{ kind := .duty, who := "each county FSA office", what := "provide sealed holding container of sufficient size for ballots", quote := "A holding container of sufficient size" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1221_225 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.225», "", none⟩, rules := [{ kind := .procedure, who := "voter", what := "complete Form LS-379, provide documentation, and sign certification", quote := "Form LS-379 shall be used to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_226 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.226»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "a", some 0⟩, rules := [{ kind := .right, who := "eligible person", what := "cast ballot during voting period announced by Secretary", quote := "Each eligible person shall be provided" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "a/1", some 1⟩, rules := [{ kind := .duty, who := "eligible person", what := "complete Form LS-379, sign it, provide evidence, and certify", quote := "required to complete Form LS-379" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "a/2", some 5⟩, rules := [{ kind := .effect, who := "vote", what := "considered valid", cond := ["Form LS-379 completed, signed, and accompanied by supporting documentation"], quote := "Only a completed and signed Form" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "b", some 6⟩, rules := [{ kind := .procedure, who := "eligible producers and importers", what := "obtain and return Form LS-379 and documentation within deadlines", quote := "To vote, eligible producers may obtain" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "c", some 7⟩, rules := [{ kind := .procedure, who := "voter", what := "return Form LS-379 by mail, facsimile, or in-person within deadlines", quote := "completed and signed Form LS-379" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.226», "d", some 8⟩, rules := [{ kind := .permission, who := "person obtaining Form LS-379 in person", what := "complete and return form and supporting documentation same day", quote := "complete and return it the same" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1221_227 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.227»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "a", some 0⟩, rules := [{ kind := .procedure, who := "county FSA office or AMS office", what := "canvass Form LS-379 on 6th business day after voting", quote := "Canvassing of Form LS-379 shall take" },
-        { kind := .power, who := "FSA State committee or State Executive Director", what := "designate CED or FSA employee to canvass ballots", cond := ["limited voters or emergency situation"], quote := "may designate the County Executive Director" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "b", some 1⟩, rules := [{ kind := .procedure, who := "AMS personnel or designee", what := "perform canvassing of importer ballots", quote := "Canvassing of importer ballots will be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "c/1", some 3⟩, rules := [{ kind := .effect, who := "ballot", what := "considered valid", cond := ["person completed LS-379, signed, and provided supporting documentation"], quote := "Such ballot will be considered a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "c/2", some 4⟩, rules := [{ kind := .effect, who := "person", what := "determined ineligible", cond := ["FSA or AMS cannot determine eligibility or documentation missing"], quote := "person shall be determined to be" },
-        { kind := .duty, who := "FSA or AMS", what := "notify ineligible persons in writing", when := "no later than 8th business day after voting period", quote := "FSA or AMS shall notify ineligible" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "d", some 5⟩, rules := [{ kind := .right, who := "person declared ineligible", what := "appeal decision and provide documentation within 5 business days of notification", quote := "can appeal such decision and provide" },
-        { kind := .duty, who := "FSA or AMS", what := "make final decision on eligibility and notify person", quote := "FSA or AMS will then make" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "e", some 6⟩, rules := [{ kind := .effect, who := "ballot", what := "invalid", cond := ["failing to satisfy Form LS-379 submission or timing criteria"], quote := "An invalid ballot includes, but is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "e/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "e/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "e/3", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "e/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "e/5", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.227», "e/6", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1221_228 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.228»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.228», "a", some 0⟩, rules := [{ kind := .procedure, who := "county FSA offices or AMS office", what := "count Form LS-379 on canvass day or by 14th day", quote := "Form LS-379 shall be counted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.228», "b", some 1⟩, rules := [{ kind := .procedure, who := "county FSA offices or AMS office", what := "count valid ballots, votes for/against Order, and invalid ballots", quote := "Ballots shall be counted as follows" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.228», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.228», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.228», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.228», "b/4", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1221_229 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.229»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.229», "", none⟩, rules := [{ kind := .duty, who := "CED or designee", what := "certify and submit county report", when := "no later than 18th business day after period", quote := "certified as accurate and complete by" },
-        { kind := .duty, who := "county FSA office", what := "transmit results to FSA State office", quote := "Each county FSA office shall transmit" },
-        { kind := .duty, who := "county FSA office", what := "post report copy for 30 calendar days after release notice", quote := "copy of the report shall be" },
-        { kind := .duty, who := "county FSA office", what := "keep copy on file for at least 12 months", quote := "One copy shall be kept on" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_23 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.23», "", none⟩, rules := [{ kind := .definition, who := "Promotion", what := "action presenting favorable sorghum image to improve competitive position and sales", quote := "action taken to present a favorable" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_230 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.230», "", none⟩, rules := [{ kind := .duty, who := "each FSA State office", what := "transmit summary report to Administrator, FSA", when := "no later than 20th business day after voting period", quote := "Each FSA State office shall transmit" },
-        { kind := .duty, who := "each FSA State office", what := "file State summary for not less than 12 months", quote := "One copy of the State summary" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_231 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.231»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.231», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator, FSA", what := "submit State reports to Administrator, AMS", quote := "Administrator, FSA, shall submit to" },
-        { kind := .duty, who := "Administrator, AMS", what := "tabulate results of ballots", quote := "Administrator, AMS shall tabulate the" },
-        { kind := .duty, who := "USDA", what := "announce results by press release, Federal Register, and website", quote := "USDA will issue an official press" },
-        { kind := .right, who := "public", what := "inspect State reports and related papers during normal business hours", quote := "State reports and related papers shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.231», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "designate persons to reexamine and check State or county report", cond := ["Secretary deems necessary"], quote := "If the Secretary deems necessary, a" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1221_232 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.232»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.232», "", none⟩, rules := [{ kind := .duty, who := "FSA CED", what := "place ballots, documentation, and summaries in sealed containers", quote := "Each FSA CED will place in" },
-        { kind := .duty, who := "FSA CED", what := "retain records in secure custody for at least 12 months", quote := "custody of FSA CED for a" },
-        { kind := .duty, who := "CED or designee", what := "destroy referendum records after 12 months", exc := ["notice to contrary from Administrator, FSA"], when := "after 12 month period", quote := "CED or designee shall destroy the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_233 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.233»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.233», "", none⟩, rules := [{ kind := .power, who := "Administrator, AMS", what := "prescribe additional instructions and forms", quote := "Administrator, AMS, is authorized to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_234 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.234»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.234», "", none⟩, rules := [{ kind := .effect, who := "voter names and ballots", what := "confidential and undisclosed", exc := ["Secretary directs otherwise"], quote := "names of persons voting in the" },
-        { kind := .right, who := "public", what := "witness ballot box opening and vote counting", quote := "public may witness the opening of" },
-        { kind := .prohibition, who := "public", what := "interfere with ballot box opening or vote counting process", quote := "may not interfere with the process." }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.24», "", none⟩, rules := [{ kind := .definition, who := "Qualified sorghum producer organization", what := "Secretary-approved State sorghum commission or qualified sorghum producer organization", quote := "qualified State-legislated sorghum promotion, research," }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_25 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.25», "", none⟩, rules := [{ kind := .definition, who := "Referendum", what := "referendum conducted by Secretary for producers and importers to vote continuance", quote := "referendum conducted by the Secretary pursuant" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_26 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.26», "", none⟩, rules := [{ kind := .definition, who := "Research", what := "test, study, or analysis advancing sorghum knowledge, quality, or marketing", quote := "type of test, study, or analysis" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_27 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.27», "", none⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture of United States or delegated officer or employee", quote := "Secretary of Agriculture of the United" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_28 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.28», "", none⟩, rules := [{ kind := .definition, who := "Sorghum", what := "harvested portion of Sorghum bicolor or related species of genus Sorghum", quote := "harvested portion of Sorghum bicolor (L.)" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_29 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.29», "", none⟩, rules := [{ kind := .definition, who := "State", what := "any of the 50 States, DC, Puerto Rico, or US territory", quote := "50 States, the District of Columbia" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.3», "", none⟩, rules := [{ kind := .definition, who := "Calendar year", what := "12-month period from January 1 through December 31", quote := "12-month period from January 1 through" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_30 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.30», "", none⟩, rules := [{ kind := .definition, who := "Suspend", what := "issue APA rule temporarily preventing operation of order or part thereof", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "temporarily prevent the operation of an" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_31 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.31», "", none⟩, rules := [{ kind := .definition, who := "Terminate", what := "issue APA rule permanently cancelling operation of order or part thereof", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "cancel permanently the operation of an" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_32 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.32»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.32», "", none⟩, rules := [{ kind := .definition, who := "United States", what := "collectively the 50 States, DC, Puerto Rico, and territories and possessions", quote := "50 States, the District of Columbia" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.4», "", none⟩, rules := [{ kind := .definition, who := "Certified organization", what := "organization certified by Secretary to submit Board nominations", quote := "organization that has been certified by" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_5 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.5», "", none⟩, rules := [{ kind := .definition, who := "Conflict of interest", what := "representative or employee financial interest in contractor or service provider", quote := "representative or employee of the Board" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_6 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.6», "", none⟩, rules := [{ kind := .definition, who := "Crop year", what := "time period for reporting sorghum production indicated by harvest calendar year", quote := "time period by which the USDA" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_7 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.7», "", none⟩, rules := [{ kind := .definition, who := "Customs", what := "U.S. Customs and Border Protection of Department of Homeland Security", quote := "U.S. Customs and Border Protection of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_8 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.8», "", none⟩, rules := [{ kind := .definition, who := "Department", what := "United States Department of Agriculture or delegated officer or employee", quote := "United States Department of Agriculture or" }] }],
-    worded := [none] }
-
-noncomputable def c_s1221_9 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1221.9»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1221.9», "", none⟩, rules := [{ kind := .definition, who := "First handler", what := "first person buying or taking possession of threshold sorghum for marketing", amt := "> 1,000 bushels or 5,000 tons", quote := "first person who buys or takes" }] }],
-    worded := [none] }
-
-noncomputable def c_s1223_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.1», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Commodity Promotion, Research, and Information Act of 1996 and amendments", refs := [⟨UsLaw.Usc.T7.«s7411», "", none⟩], quote := "Act means the Commodity Promotion, Research" }] }],
-    worded := [none] }
-
-noncomputable def c_s1223_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.10», "", none⟩, rules := [{ kind := .definition, who := "Information", what := "information and programs designed to increase efficiency and develop markets", quote := "Information means information and programs" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.10», "a", some 0⟩, rules := [{ kind := .definition, who := "Consumer information", what := "action providing public information and understanding regarding pecans", refs := [⟨UsLaw.Cfr.T7.«s1223.10», "", none⟩], quote := "Consumer information, which means any action" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.10», "b", some 1⟩, rules := [{ kind := .definition, who := "Industry information", what := "information, programs, and activities benefiting the pecan industry", refs := [⟨UsLaw.Cfr.T7.«s1223.10», "", none⟩], quote := "Industry information, which means information" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s1223_100 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.100», "", none⟩, rules := [{ kind := .procedure, who := "Department", what := "conduct referenda under subpart to determine favor of Order", quote := "Referenda to determine whether eligible pecan producers and importers favor" }] }],
-    worded := [none] }
-
-noncomputable def c_s1223_101 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "a", some 0⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of Agricultural Marketing Service or delegated officers or employees", quote := "Administrator means the Administrator of the Agricultural Marketing Service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "b", some 1⟩, rules := [{ kind := .definition, who := "Eligible importer", what := "person subject to Order and paying imported pecan assessments", quote := "Eligible importer means any person who, during the representative period" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "c", some 2⟩, rules := [{ kind := .definition, who := "Eligible producer", what := "person subject to Order and paying domestic pecan assessments", quote := "Eligible producer means any person who, during the representative period" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "d", some 3⟩, rules := [{ kind := .definition, who := "Order", what := "subpart A of part 1223", quote := "Order means subpart A of this part" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "e", some 4⟩, rules := [{ kind := .definition, who := "Pecans", what := "all varieties of Carya illinoinensis grown or imported", quote := "Pecans means and includes any and all varieties" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "f", some 5⟩, rules := [{ kind := .definition, who := "Person", what := "any individual, partnership, corporation, association, cooperative, or legal entity", quote := "Person means any individual, group of individuals, partnership" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "f/1", some 6⟩, rules := [{ kind := .effect, who := "partnership", what := "includes spouses holding pecan farm co-ownership interests", quote := "husband and a wife who have title to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "f/2", some 7⟩, rules := [{ kind := .effect, who := "partnership", what := "includes joint ventures contributing land, capital, labor, management, services", quote := "So-called “joint ventures” wherein one or more parties" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "g", some 8⟩, rules := [{ kind := .definition, who := "Referendum agent or agent", what := "individuals designated by Secretary to conduct referendum", quote := "Referendum agent or agent means the individual or individuals" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "h", some 9⟩, rules := [{ kind := .definition, who := "Representative period", what := "period designated by the Secretary", quote := "Representative period means the period designated by the Secretary." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.101», "h/i", some 10⟩, rules := [{ kind := .definition, who := "United States", what := "50 states, DC, Puerto Rico, and territories and possessions", quote := "United States means collectively the 50 states" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s1223_102 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.102», "a", some 0⟩, rules := [{ kind := .right, who := "eligible producer or importer", what := "cast only one ballot in referendum", quote := "entitled to cast only one ballot in the referendum" },
-        { kind := .right, who := "producer in divided ownership", what := "cast one ballot covering only producer's ownership share", quote := "entitled to cast one ballot in the referendum covering only" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.102», "b", some 1⟩, rules := [{ kind := .prohibition, who := "voter", what := "engage in proxy voting", quote := "Proxy voting is not authorized" },
-        { kind := .permission, who := "officer, employee, administrator, executor, or trustee", what := "cast ballot on behalf of eligible entity", quote := "may cast a ballot on behalf of such person" },
-        { kind := .duty, who := "individual voting for entity", what := "certify status and authority", quote := "shall certify that such individual is an officer or employee" },
-        { kind := .duty, who := "individual voting for entity", what := "submit adequate evidence of authority", when := "upon request of referendum agent", quote := "shall submit adequate evidence of such authority." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.102», "c", some 2⟩, rules := [{ kind := .procedure, who := "voter", what := "cast ballots by mail, overnight, email, fax, or instruction", quote := "All ballots are to be cast by mail" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1579», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1579», "a/1", some 1⟩, rules := [{ kind := .effect, who := "individual container", what := "at most one-tenth of containers exceed one and one-half times tolerance", cond := ["tolerance is 10 percent or more"], quote := "not more than one-tenth of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1579», "a/2", some 2⟩, rules := [{ kind := .effect, who := "individual container", what := "at most one-tenth exceed double tolerance, soft rot capped at fourfold", cond := ["tolerance is less than 10 percent"], quote := "not more than one-tenth of the individual" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s1223_103 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.103»,
+noncomputable def c_s51_1580 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1580»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "", none⟩, rules := [{ kind := .duty, who := "referendum agent", what := "conduct referendum under supervision of Administrator", quote := "referendum agent shall conduct the referendum" },
-        { kind := .power, who := "Administrator", what := "prescribe additional instructions governing referendum procedure", quote := "Administrator may prescribe additional instructions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "a", some 0⟩, rules := [{ kind := .duty, who := "referendum agent", what := "determine period during which ballots may be cast", quote := "Determine the period during which ballots may be cast." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "b", some 1⟩, rules := [{ kind := .duty, who := "referendum agent", what := "provide ballots and related material", quote := "Provide ballots and related material to be used" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "c/1", some 3⟩, rules := [{ kind := .duty, who := "referendum agent", what := "publicize referendum dates, places, method, eligibility without advertising expense", quote := "utilizing available media or public information sources, without incurring advertising expense" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "c/2", some 4⟩, rules := [{ kind := .duty, who := "referendum agent", what := "give reasonable public notice by other advisable means", quote := "By such other means as the agent may deem advisable." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "d", some 5⟩, rules := [{ kind := .duty, who := "referendum agent", what := "mail voting instructions, ballot, and Order summary to known eligibles", quote := "Mail to eligible producers and eligible importers whose names and addresses are known" },
-        { kind := .prohibition, who := "referendum agent", what := "refuse ballot to person claiming eligibility", quote := "No person who claims to be eligible to vote shall be refused a ballot." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "e", some 6⟩, rules := [{ kind := .duty, who := "referendum agent", what := "collect, open, number, review ballots and tabulate with monitor present", when := "at end of voting period", quote := "collect, open, number, and review the ballots and tabulate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "f", some 7⟩, rules := [{ kind := .duty, who := "referendum agent", what := "prepare report on referendum", quote := "Prepare a report on the referendum." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.103», "g", some 8⟩, rules := [{ kind := .duty, who := "referendum agent", what := "announce results to public", quote := "Announce the results to the public." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1223_104 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.104», "", none⟩, rules := [{ kind := .power, who := "referendum agent", what := "appoint individuals to assist in performing functions", quote := "referendum agent may appoint any individual or individuals" },
-        { kind := .power, who := "referendum agent", what := "authorize appointed individual to perform referendum agent functions", quote := "may be authorized by the agent to perform any or all" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1580», "", none⟩, rules := [{ kind := .definition, who := "Fairly well shaped", what := "appearance not materially injured by pointed, dumbbell-shaped or ill-formed potatoes", quote := "appearance of the individual potato or the" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_105 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.105»,
+noncomputable def c_s51_1581 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1581»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.105», "", none⟩, rules := [{ kind := .duty, who := "referendum agent and subagents", what := "accept all ballots cast", quote := "referendum agent and subagents shall accept all ballots cast" },
-        { kind := .duty, who := "referendum agent or subagent", what := "endorse statement of challenge and details on challenged ballot", cond := ["agent or subagent deems ballot should be challenged"], quote := "endorse above their signature, on the ballot, a statement" },
-        { kind := .prohibition, who := "referendum agent and subagents", what := "count ballots invalid under subpart", quote := "Ballots invalid under this subpart shall not be counted." }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1581», "", none⟩, rules := [{ kind := .definition, who := "Fairly clean", what := "reasonably free from foreign matter, not materially caked or stained", quote := "reasonably free from dirt or other" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_106 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.106»,
+noncomputable def c_s51_1582 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1582»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.106», "", none⟩, rules := [{ kind := .duty, who := "referendum agent", what := "prepare and submit referendum report to Administrator", exc := ["otherwise directed"], quote := "referendum agent shall prepare and submit to the Administrator a report" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1582», "", none⟩, rules := [{ kind := .definition, who := "Soft rot or wet breakdown", what := "soft, mushy, or leaky condition of the tissue", quote := "soft, mushy, or leaky condition" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_107 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.107»,
+noncomputable def c_s51_1583 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1583»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.107», "", none⟩, rules := [{ kind := .duty, who := "Department", what := "hold confidential ballots, voter revelation reports, and voting list", quote := "shall be held confidential and shall not be disclosed" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "", none⟩, rules := [{ kind := .definition, who := "Damage", what := "injury or defect materially injuring quality, appearance, or over 5% loss", amt := "5 percent", quote := "materially injures the edible or shipping" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "a", some 0⟩, rules := [{ kind := .definition, who := "damage", what := "second growth or growth cracks materially injuring appearance", quote := "Second growth or growth cracks which have" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "b", some 1⟩, rules := [{ kind := .definition, who := "damage", what := "deep air cracks or shallow cracks materially injuring appearance", quote := "shallow air cracks which materially injure" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "c", some 2⟩, rules := [{ kind := .definition, who := "damage", what := "shriveling when potato is more than moderately shriveled", quote := "more than moderately shriveled, spongy, or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "d", some 3⟩, rules := [{ kind := .definition, who := "damage", what := "sprouts not dried and more than one-half inch long", amt := "0.5 inches", quote := "not dried and are more than" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "e", some 4⟩, rules := [{ kind := .definition, who := "damage", what := "surface scab covering more than 5 percent aggregate surface area", amt := "5 percent", quote := "covers an area of more than 5" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "f", some 5⟩, rules := [{ kind := .definition, who := "damage", what := "pitted scab injuring appearance worse than allowed surface scab or 5% loss", amt := "5 percent", quote := "affects the appearance of the potato" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "g", some 6⟩, rules := [{ kind := .definition, who := "damage", what := "rhizoctonia materially injuring container appearance or badly infecting potato", quote := "appearance of the potatoes in the container" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1583», "h", some 7⟩, rules := [{ kind := .definition, who := "damage", what := "wireworm or grass root injury exceeding specified hole length thresholds", quote := "longer than three-fourths inch, or when" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s51_1584 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1584»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1584», "", none⟩, rules := [{ kind := .definition, who := "Internal discoloration", what := "discoloration not visible externally", quote := "discoloration not visible externally" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.11»,
+noncomputable def c_s51_1585 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1585»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.11», "", none⟩, rules := [{ kind := .definition, who := "Inshell pecans", what := "nuts whose kernel is maintained inside the shell", quote := "Inshell pecans are nuts whose kernel" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1585», "", none⟩, rules := [{ kind := .definition, who := "Mature", what := "outer skin does not loosen or feather readily during handling", quote := "outer skin (epidermis) does not loosen" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.12»,
+noncomputable def c_s51_1586 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1586»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.12», "a", some 0⟩, rules := [{ kind := .definition, who := "Marketing", what := "sale or disposition of pecans in any channel of commerce", quote := "Marketing means the sale or other" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.12», "b", some 1⟩, rules := [{ kind := .definition, who := "To market", what := "sell or dispose of pecans in commerce", quote := "To market means to sell or" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1586», "", none⟩, rules := [{ kind := .definition, who := "Serious damage", what := "injury or defect seriously injuring quality, appearance, or over 10% loss", amt := "10 percent", quote := "seriously injures the edible or shipping" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1586», "a", some 0⟩, rules := [{ kind := .definition, who := "serious damage", what := "fairly smooth cuts or irregular cuts causing over 10 percent loss", amt := "10 percent", quote := "Fairly smooth cuts such as are made" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1586», "b", some 1⟩, rules := [{ kind := .definition, who := "serious damage", what := "shriveling when excessively shriveled, spongy, or flabby", quote := "excessively shriveled, spongy, or flabby" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1586», "c", some 2⟩, rules := [{ kind := .definition, who := "serious damage", what := "surface scab covering over 50 percent aggregate surface area", amt := "50 percent", quote := "covers an area of more than 50" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1586», "d", some 3⟩, rules := [{ kind := .definition, who := "serious damage", what := "pitted scab injuring appearance worse than allowed surface scab or 10% loss", amt := "10 percent", quote := "affects the appearance of the potato to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1586», "e", some 4⟩, rules := [{ kind := .definition, who := "serious damage", what := "wireworm or grass root injury exceeding specified hole length thresholds", quote := "longer than one and one-fourth inches" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s51_1587 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1587»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1587», "", none⟩, rules := [{ kind := .definition, who := "Diameter", what := "the greatest dimension at right angles to longitudinal axis", quote := "Diameter means the greatest dimension" },
+        { kind := .procedure, who := "person measuring diameter", what := "use long axis without regard to stem position", quote := "long axis shall be used without" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_16 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.16», "", none⟩, rules := [{ kind := .duty, who := "inspector", what := "postpone examination for reasonably necessary period", cond := ["unable to determine true quality or low temperature may damage"], quote := "he shall postpone examination for such period" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_17 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.17», "", none⟩, rules := [{ kind := .permission, who := "authorized inspector", what := "officially draw samples and deliver or ship for analysis and certification", quote := "Samples may be officially drawn by any" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_18 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.18», "", none⟩, rules := [{ kind := .duty, who := "inspector", what := "issue certificates on forms approved by the Administrator", quote := "Certificates shall be issued on forms approved" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1810 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "a/1", some 1⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "at most one-tenth surface aggregate affected by discoloration", amt := "10 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1828», "", none⟩], quote := "Not more than one-tenth of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "a/2", some 2⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be firm", quote := "Firm" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "a/3", some 3⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be highly colored", quote := "Highly colored" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "a/4", some 4⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be mature", quote := "Mature" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "a/5", some 5⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be well formed", quote := "Well formed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "b/1", some 7⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from caked melanose", quote := "Caked melanose" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "b/2", some 8⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from decay", quote := "Decay" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "b/3", some 9⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from unhealed skin breaks", quote := "Unhealed skin breaks" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "b/4", some 10⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from wormy fruit", quote := "Wormy fruit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/1", some 12⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by ammoniation", quote := "Ammoniation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/2", some 13⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by bruises", quote := "Bruises" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/3", some 14⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by buckskin", quote := "Buckskin" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/4", some 15⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by creasing", quote := "Creasing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/5", some 16⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by foreign material", quote := "Dirt or other foreign material" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/6", some 17⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by dryness or mushy condition", quote := "Dryness or mushy condition" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/7", some 18⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by disease", quote := "Disease" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/8", some 19⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by green spots", quote := "Green spots" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/9", some 20⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by hail", quote := "Hail" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/10", some 21⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by insects", quote := "Insects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/11", some 22⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by oil spots", quote := "Oil spots" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/12", some 23⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by scab", quote := "Scab" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/13", some 24⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by scale", quote := "Scale" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/14", some 25⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by scars", quote := "Scars" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/15", some 26⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by skin breakdown", quote := "Skin breakdown" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/16", some 27⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by sprayburn", quote := "Sprayburn" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/17", some 28⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by sunburn", quote := "Sunburn" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "c/18", some 29⟩, rules := [{ kind := .effect, who := "U.S. Fancy tangerine", what := "must be free from damage caused by other means", quote := "Other means" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1810», "d", some 30⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s51_1811 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1811»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1811», "", none⟩, rules := [{ kind := .effect, who := "U.S. No. 1 Bright tangerine", what := "meets U.S. No. 1 except discoloration allowed on at most one-fifth surface", amt := "20 percent", refs := [⟨UsLaw.Cfr.T7.«s51.1820», "", none⟩], quote := "not more than one-fifth of its surface" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1812 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1812»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tangerines", what := "discoloration affected area limited to one-third surface", scope := "U.S. No. 1", refs := [⟨UsLaw.Cfr.T7.«s51.1828», "", none⟩], quote := "Not more than one-third of the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "a/2", some 2⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be fairly well colored", scope := "U.S. No. 1", quote := "Fairly well colored" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "a/3", some 3⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be firm", scope := "U.S. No. 1", quote := "Firm" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "a/4", some 4⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be mature", scope := "U.S. No. 1", quote := "Mature" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "a/5", some 5⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be well formed", scope := "U.S. No. 1", quote := "Well formed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "b/1", some 7⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from decay", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "b/2", some 8⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from unhealed skin breaks", scope := "U.S. No. 1", quote := "Unhealed skin breaks" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "b/3", some 9⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from wormy fruit", scope := "U.S. No. 1", quote := "Wormy fruit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/1", some 11⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by ammoniation", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/2", some 12⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by bruises", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/3", some 13⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by buckskin", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/4", some 14⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by caked melanose", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/5", some 15⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by creasing", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/6", some 16⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by dirt or foreign material", scope := "U.S. No. 1", quote := "Dirt or other foreign material" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/7", some 17⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by disease", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/8", some 18⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by dryness or mushiness", scope := "U.S. No. 1", quote := "Dryness or mushy condition" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/9", some 19⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by green spots", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/10", some 20⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by hail", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/11", some 21⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by insects", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/12", some 22⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by oil spots", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/13", some 23⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by scab", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/14", some 24⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by scale", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/15", some 25⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by scars", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/16", some 26⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by skin breakdown", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/17", some 27⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by sprayburn", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/18", some 28⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by sunburn", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "c/19", some 29⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from damage by other means", scope := "U.S. No. 1", quote := "Other means" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1812», "d", some 30⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s51_1813 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1813»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1813», "", none⟩, rules := [{ kind := .effect, who := "tangerines", what := "meet U.S. No. 1 except discoloration limits", refs := [⟨UsLaw.Cfr.T7.«s51.1812», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1820», "", none⟩], quote := "requirements for this grade are the same" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1814 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1814»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1814», "", none⟩, rules := [{ kind := .effect, who := "tangerines", what := "meet U.S. No. 1 except rust mite discoloration requirement", refs := [⟨UsLaw.Cfr.T7.«s51.1812», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1820», "", none⟩], quote := "requirements for this grade are the same" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1815 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1815»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1815», "", none⟩, rules := [{ kind := .effect, who := "tangerines", what := "meet U.S. No. 1 except generalized discoloration requirement", refs := [⟨UsLaw.Cfr.T7.«s51.1812», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1820», "", none⟩], quote := "requirements for this grade are the same" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1816 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1816»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1816», "", none⟩, rules := [{ kind := .effect, who := "tangerines", what := "meet U.S. No. 2 except maximum one-fifth discoloration", refs := [⟨UsLaw.Cfr.T7.«s51.1817», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1820», "", none⟩], quote := "requirements for this grade are the same" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1817 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1817»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tangerines", what := "discoloration affected area limited to one-half surface", scope := "U.S. No. 2", refs := [⟨UsLaw.Cfr.T7.«s51.1828», "", none⟩], quote := "Not more than one-half of the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "a/2", some 2⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be fairly firm", scope := "U.S. No. 2", quote := "Fairly firm" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "a/3", some 3⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be fairly well formed", scope := "U.S. No. 2", quote := "Fairly well formed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "a/4", some 4⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be mature", scope := "U.S. No. 2", quote := "Mature" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "a/5", some 5⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be reasonably well colored", scope := "U.S. No. 2", quote := "Reasonably well colored" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "b/1", some 7⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from decay", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "b/2", some 8⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from unhealed skin breaks", scope := "U.S. No. 2", quote := "Unhealed skin breaks" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "b/3", some 9⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from wormy fruit", scope := "U.S. No. 2", quote := "Wormy fruit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/1", some 11⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by ammoniation", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/2", some 12⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by bruises", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/3", some 13⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by buckskin", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/4", some 14⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by caked melanose", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/5", some 15⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by creasing", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/6", some 16⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by dirt or foreign material", scope := "U.S. No. 2", quote := "Dirt or other foreign material" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/7", some 17⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by disease", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/8", some 18⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by dryness or mushiness", scope := "U.S. No. 2", quote := "Dryness or mushy condition" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/9", some 19⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by green spots", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/10", some 20⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by hail", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/11", some 21⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by insects", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/12", some 22⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by oil spots", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/13", some 23⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by scab", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/14", some 24⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by scale", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/15", some 25⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by scars", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/16", some 26⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by skin breakdown", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/17", some 27⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by sprayburn", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/18", some 28⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by sunburn", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "c/19", some 29⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from serious damage by other means", scope := "U.S. No. 2", quote := "Other means" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1817», "d", some 30⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s51_1818 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1818»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1818», "", none⟩, rules := [{ kind := .effect, who := "tangerines", what := "meet U.S. No. 2 except generalized discoloration requirement", refs := [⟨UsLaw.Cfr.T7.«s51.1817», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1820», "", none⟩], quote := "requirements for this grade are the same" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1819 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1819»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be mature", scope := "U.S. No. 3", quote := "Mature" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "a/2", some 2⟩, rules := [{ kind := .effect, who := "tangerines", what := "must not be flabby", scope := "U.S. No. 3", quote := "Not flabby" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "a/3", some 3⟩, rules := [{ kind := .effect, who := "tangerines", what := "must not be seriously lumpy", scope := "U.S. No. 3", quote := "Not seriously lumpy" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "b/1", some 5⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from decay", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "b/2", some 6⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from unhealed skin breaks", scope := "U.S. No. 3", quote := "Unhealed skin breaks" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "b/3", some 7⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from wormy fruit", scope := "U.S. No. 3", quote := "Wormy fruit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/1", some 9⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by ammoniation", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/2", some 10⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by bruises", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/3", some 11⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by caked melanose", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/4", some 12⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by creasing", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/5", some 13⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by dirt or foreign material", scope := "U.S. No. 3", quote := "Dirt or other foreign material" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/6", some 14⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by disease", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/7", some 15⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by dryness or mushiness", scope := "U.S. No. 3", quote := "Dryness or mushy condition" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/8", some 16⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by hail", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/9", some 17⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by insects", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/10", some 18⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by scab", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/11", some 19⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by scale", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/12", some 20⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by scars", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/13", some 21⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by skin breakdown", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/14", some 22⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by sprayburn", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/15", some 23⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by sunburn", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "c/16", some 24⟩, rules := [{ kind := .effect, who := "tangerines", what := "must be free from very serious damage by other means", scope := "U.S. No. 3", quote := "Other means" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1819», "d", some 25⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s51_1820 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1820»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "tangerine lot", what := "at shipping point, defective fruit tolerance is 10 percent with limits", amt := "<= 10 percent", quote := "Not more than 10 percent of the fruit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/1/ii", some 3⟩, rules := [{ kind := .effect, who := "tangerine lot", what := "en route or at destination, defective fruit tolerance is 12 percent", amt := "<= 12 percent", quote := "Not more than 12 percent of the fruit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/1/ii/A", some 4⟩, rules := [{ kind := .effect, who := "tangerine lot", what := "maximum 10 percent fruit having permanent defects en route or at destination", amt := "<= 10 percent", quote := "10 percent for fruit having permanent defects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/1/ii/B", some 5⟩, rules := [{ kind := .effect, who := "tangerine lot", what := "maximum 7 percent very serious damage en route or destination with limits", amt := "<= 7 percent", quote := "7 percent for defects causing very serious damage" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/2/i", some 7⟩, rules := [{ kind := .effect, who := "U.S. No. 3 tangerine lot", what := "shipping point defect tolerance is 10 percent with decay limit", amt := "<= 10 percent", quote := "fail to meet the requirements of the grade" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/2/ii", some 8⟩, rules := [{ kind := .effect, who := "U.S. No. 3 tangerine lot", what := "destination defect tolerance is 12 percent subject to specified limits", amt := "<= 12 percent", quote := "fail to meet the requirements of the grade: Provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/2/ii/A", some 9⟩, rules := [{ kind := .effect, who := "U.S. No. 3 tangerine lot", what := "maximum 10 percent permanent defects en route or destination", amt := "<= 10 percent", quote := "10 percent for fruit having permanent defects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "a/2/ii/B", some 10⟩, rules := [{ kind := .effect, who := "U.S. No. 3 tangerine lot", what := "maximum 3 percent decay or wormy fruit en route or destination", amt := "<= 3 percent", quote := "3 percent for decay or wormy fruit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1820», "b", some 11⟩, rules := [{ kind := .effect, who := "tangerine lot", what := "discoloration tolerances and sample limits apply as specified by grade", quote := "Not more than 10 percent of the fruit" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s51_1821 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1821»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1821», "", none⟩, rules := [{ kind := .effect, who := "tangerine sample", what := "individual sample tolerance limitations apply based on specified percentage and lot average", refs := [⟨UsLaw.Cfr.T7.«s51.1820», "", none⟩], quote := "Individual samples are subject to the following" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1822 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1822»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1822», "a", some 0⟩, rules := [{ kind := .duty, who := "packer", what := "pack fruits fairly uniform in size in containers by recognized methods", quote := "Fruits shall be fairly uniform in size" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1822», "b", some 1⟩, rules := [{ kind := .definition, who := "fairly uniform in size", what := "not over 10 percent tangerines vary over half inch diameter", amt := "<= 10 percent", quote := "“Fairly uniform in size” means that not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1822», "c", some 2⟩, rules := [{ kind := .effect, who := "tangerine lot", what := "not over 10 percent of samples may fail size requirements", amt := "<= 10 percent", quote := "not more than 10 percent of the samples" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s51_1823 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1823»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1823», "", none⟩, rules := [{ kind := .definition, who := "mature", what := "defined by referenced Florida Citrus Code and official rules", quote := "Mature shall have the same meaning assigned" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1824 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1824»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1824», "", none⟩, rules := [{ kind := .definition, who := "firm", what := "flesh not soft, fruit not badly puffy, skin not materially separated", quote := "Firm means that the flesh is not soft" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1825 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1825»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1825», "", none⟩, rules := [{ kind := .definition, who := "well formed", what := "fruit has characteristic tangerine shape and is not deformed", quote := "Well formed means that the fruit has" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1826 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1826»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1826», "", none⟩, rules := [{ kind := .definition, who := "damage", what := "Table I defect or defect materially detracting from appearance or quality", refs := [⟨UsLaw.Cfr.T7.«s51.1837», "", none⟩], quote := "Damage means any specific defect described" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1827 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1827»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1827», "", none⟩, rules := [{ kind := .definition, who := "highly colored", what := "ground color is deep tangerine or variety color, practically no yellow", quote := "Highly colored means that the ground color" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1828 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1828»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1828», "", none⟩, rules := [{ kind := .definition, who := "discoloration", what := "russeting of light golden brown shade or equivalent variations", quote := "Discoloration means russeting of a light shade" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1829 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1829»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1829», "", none⟩, rules := [{ kind := .definition, who := "well colored", what := "good yellow or better ground color predominates, no green, reddish blush", quote := "Well colored means that a good yellow" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1830 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1830»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1830», "", none⟩, rules := [{ kind := .definition, who := "fairly well colored", what := "green color limited to 1.25 inch diameter circle equivalent", quote := "Fairly well colored means that the surface" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1831 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1831»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1831», "", none⟩, rules := [{ kind := .definition, who := "fairly firm", what := "flesh slightly soft permitted, not bruised or puffy, skin not seriously separated", quote := "Fairly firm means that the flesh may" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1832 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1832»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1832», "", none⟩, rules := [{ kind := .definition, who := "fairly well formed", what := "fruit is not badly deformed", quote := "Fairly well formed means that the fruit" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1833 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1833»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1833», "", none⟩, rules := [{ kind := .definition, who := "serious damage", what := "Table I defect or defect seriously detracting from appearance or quality", refs := [⟨UsLaw.Cfr.T7.«s51.1837», "", none⟩], quote := "Serious damage means any specific defect described" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1834 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1834»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1834», "", none⟩, rules := [{ kind := .definition, who := "reasonably well colored", what := "yellow or reddish tangerine color predominates over green on half surface", amt := ">= 50 percent", quote := "Reasonably well colored means that a good" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1835 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1835»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1835», "", none⟩, rules := [{ kind := .definition, who := "very serious damage", what := "Table I defect or defect very seriously detracting from appearance or quality", refs := [⟨UsLaw.Cfr.T7.«s51.1837», "", none⟩], quote := "Very serious damage means any specific defect" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1836 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1836»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1836», "", none⟩, rules := [{ kind := .definition, who := "diameter", what := "greatest dimension measured at right angles from stem to blossom end", quote := "Diameter means the greatest dimension measured" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1837 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1837»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1837», "", none⟩, rules := [{ kind := .effect, who := "USDA grading standards", what := "Table I defines damage, serious damage, and very serious damage", quote := "Table I Factor Damage Serious damage" }] }],
+    worded := [none] }
+
+noncomputable def c_s51_1855 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1855»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must have similar varietal characteristics", scope := "U.S. No. 1", quote := "Similar varietal characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "a/2", some 2⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be mature", scope := "U.S. No. 1", quote := "Mature" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "a/3", some 3⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must not be overripe or soft", scope := "U.S. No. 1", quote := "Not overripe or soft" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "a/4", some 4⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be clean", scope := "U.S. No. 1", quote := "Clean" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "a/5", some 5⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be well developed", scope := "U.S. No. 1", quote := "Well developed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "a/6", some 6⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be fairly well formed", scope := "U.S. No. 1", quote := "Fairly well formed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "a/7", some 7⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be fairly smooth", scope := "U.S. No. 1", quote := "Fairly smooth" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "b/1", some 9⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be free from decay", scope := "U.S. No. 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "b/2", some 10⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be free from freezing injury", scope := "U.S. No. 1", quote := "Freezing injury" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "b/3", some 11⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be free from sunscald", scope := "U.S. No. 1", quote := "Sunscald" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "c", some 12⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must not be damaged by any other cause", scope := "U.S. No. 1", quote := "Not damaged by any other cause" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1855», "d", some 13⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s51_1856 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1856»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1856», "", none⟩, rules := [{ kind := .definition, who := "U.S. Combination", what := "combination of U.S. No. 1 and U.S. No. 2 tomatoes", cond := [">= 60 percent U.S. No. 1"], refs := [⟨UsLaw.Cfr.T7.«s51.1855», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1857», "", none⟩], quote := "“U.S. Combination” consists of a combination" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1856», "a", some 0⟩, rules := [] }],
+    worded := [none, some 0] }
+
+noncomputable def c_s51_1857 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1857»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must have similar varietal characteristics", scope := "U.S. No. 2", quote := "Similar varietal characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "a/2", some 2⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be mature", scope := "U.S. No. 2", quote := "Mature" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "a/3", some 3⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must not be overripe or soft", scope := "U.S. No. 2", quote := "Not overripe or soft" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "a/4", some 4⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be clean", scope := "U.S. No. 2", quote := "Clean" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "a/5", some 5⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be well developed", scope := "U.S. No. 2", quote := "Well developed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "a/6", some 6⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be reasonably well formed", scope := "U.S. No. 2", quote := "Reasonably well formed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "a/7", some 7⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must not be more than slightly rough", scope := "U.S. No. 2", quote := "Not more than slightly rough" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "b/1", some 9⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be free from decay", scope := "U.S. No. 2", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "b/2", some 10⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be free from freezing injury", scope := "U.S. No. 2", quote := "Freezing injury" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "b/3", some 11⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be free from sunscald", scope := "U.S. No. 2", quote := "Sunscald" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "c", some 12⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must not be seriously damaged by any other cause", scope := "U.S. No. 2", quote := "Not seriously damaged by any other cause" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1857», "d", some 13⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s51_1858 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1858»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must have similar varietal characteristics", scope := "U.S. No. 3", quote := "Similar varietal characteristics" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "a/2", some 2⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be mature", scope := "U.S. No. 3", quote := "Mature" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "a/3", some 3⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must not be overripe or soft", scope := "U.S. No. 3", quote := "Not overripe or soft" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "a/4", some 4⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be clean", scope := "U.S. No. 3", quote := "Clean" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "a/5", some 5⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be well developed", scope := "U.S. No. 3", quote := "Well developed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "a/6", some 6⟩, rules := [{ kind := .permission, who := "tomatoes", what := "may be misshapen", scope := "U.S. No. 3", quote := "May be mishapen" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "b/1", some 8⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be free from decay", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "b/2", some 9⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must be free from freezing injury", scope := "U.S. No. 3", quote := "Freezing injury" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "c/1", some 11⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must not be seriously damaged by sunscald", scope := "U.S. No. 3", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "d", some 12⟩, rules := [{ kind := .effect, who := "tomatoes", what := "must not be very seriously damaged by any other cause", scope := "U.S. No. 3", quote := "Not very seriously damaged by any other cause" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1858», "e", some 13⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s51_1859 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1859»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1859», "a", some 0⟩, rules := [{ kind := .duty, who := "tomato packer", what := "specify and mark shipping container with Table I size designation", exc := ["consumer package or master container unmarked"], quote := "size of tomatoes packed in any standard" },
+        { kind := .prohibition, who := "tomato packer", what := "mark individual container with more than one size designation", quote := "Individual containers shall not be marked" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1859», "a/1", some 1⟩, rules := [{ kind := .duty, who := "tomato handler", what := "ensure markings on at least 85 percent of containers are legible", amt := ">= 85 percent", quote := "markings on at least 85 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1859», "a/2", some 2⟩, rules := [{ kind := .effect, who := "tomato handler", what := "determine minimum and maximum diameter measurements by specified criteria", quote := "In determining compliance with the size" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1859», "b", some 3⟩, rules := [{ kind := .permission, who := "handler of cherry or pear shaped tomatoes", what := "specify size in minimum or minimum and maximum diameter", quote := "size may be specified in terms" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1859», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "cherry or pear shaped tomatoes", what := "exempt from marking requirements", quote := "Tomatoes of these types are exempt" },
+        { kind := .duty, who := "tomato handler", what := "ensure markings on at least 85 percent of containers are legible", cond := ["marked to diameter"], amt := ">= 85 percent", quote := "markings on at least 85 percent of the containers" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1859», "c", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s51_1860 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1860»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "use specified color terms in describing stage of ripeness", cond := ["mature tomatoes of red fleshed variety"], quote := "The following terms may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Green", what := "surface of tomato is completely green in color", quote := "“Green” means that the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Breakers", what := "definite break from green to color on <= 10 percent surface", amt := "<= 10 percent", quote := "“Breakers” means that there is a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Turning", what := "definite color change on > 10 percent but <= 30 percent", amt := "> 10 percent, <= 30 percent", quote := "“Turning” means that more than 10" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Pink", what := "pink or red color on > 30 percent but <= 60 percent", amt := "> 30 percent, <= 60 percent", quote := "“Pink” means that more than 30" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Light red", what := "pinkish-red or red on > 60 percent, <= 90 percent red", amt := "> 60 percent, <= 90 percent", quote := "“Light red” means that more than" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Red", what := "more than 90 percent of surface shows red color", amt := "> 90 percent", quote := "“Red” means that more than 90" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "b", some 7⟩, rules := [{ kind := .permission, who := "person", what := "designate lot as Mixed Color", cond := ["lot does not meet any color designation"], quote := "Any lot of tomatoes which does" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1860», "d", some 9⟩, rules := [{ kind := .effect, who := "USDA Visual Aid TM-L-1", what := "constitutes color standards chart containing twelve photographs", quote := "Tomato color standards U.S.D.A. Visual Aid" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s51_1861 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1861»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "", none⟩, rules := [{ kind := .effect, who := "tomatoes in any lot", what := "tolerances apply by count for each grade", quote := "the following tolerances, by count, are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "a", some 0⟩, rules := [{ kind := .effect, who := "U.S. No. 1 tomatoes", what := "tolerances for defects at shipping point and destination", quote := "U.S. No. 1—(1) For defects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "U.S. No. 1 tomatoes", what := "at most 5 percent soft or decayed en route", amt := "5 percent", quote := "Five percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "U.S. No. 1 tomatoes", what := "at most 10 percent shoulder bruised or scarred", amt := "10 percent", quote := "Ten percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "a/2/iii", some 5⟩, rules := [{ kind := .effect, who := "U.S. No. 1 tomatoes", what := "at most 10 percent otherwise defective en route", amt := "10 percent", quote := "Ten percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "b", some 6⟩, rules := [{ kind := .effect, who := "U.S. Combination tomatoes", what := "tolerances for defects at shipping point and destination", quote := "U.S. Combination—(1) For defects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "b/2/i", some 9⟩, rules := [{ kind := .effect, who := "U.S. Combination tomatoes", what := "at most 5 percent soft or decayed en route", amt := "5 percent", quote := "Five percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "b/2/ii", some 10⟩, rules := [{ kind := .effect, who := "U.S. Combination tomatoes", what := "at most 10 percent seriously damaged by bruises or scars", amt := "10 percent", quote := "Ten percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "b/2/iii", some 11⟩, rules := [{ kind := .effect, who := "U.S. Combination tomatoes", what := "at most 10 percent otherwise defective en route", amt := "10 percent", quote := "Ten percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "c", some 12⟩, rules := [{ kind := .effect, who := "U.S. No. 2 tomatoes", what := "tolerances for defects at shipping point and destination", quote := "U.S. No. 2—(1) For defects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "c/2/i", some 15⟩, rules := [{ kind := .effect, who := "U.S. No. 2 tomatoes", what := "at most 5 percent soft or decayed en route", amt := "5 percent", quote := "Five percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "c/2/ii", some 16⟩, rules := [{ kind := .effect, who := "U.S. No. 2 tomatoes", what := "at most 10 percent seriously damaged by bruises or scars", amt := "10 percent", quote := "Ten percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "c/2/iii", some 17⟩, rules := [{ kind := .effect, who := "U.S. No. 2 tomatoes", what := "at most 10 percent otherwise defective en route", amt := "10 percent", quote := "Ten percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "d", some 18⟩, rules := [{ kind := .effect, who := "U.S. No. 3 tomatoes", what := "tolerances for defects at shipping point and destination", quote := "U.S. No. 3—(1) For defects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "d/2/i", some 21⟩, rules := [{ kind := .effect, who := "U.S. No. 3 tomatoes", what := "at most 5 percent soft or decayed en route", amt := "5 percent", quote := "Five percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "d/2/ii", some 22⟩, rules := [{ kind := .effect, who := "U.S. No. 3 tomatoes", what := "at most 10 percent very seriously damaged by bruises/scars", amt := "10 percent", quote := "Ten percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "d/2/iii", some 23⟩, rules := [{ kind := .effect, who := "U.S. No. 3 tomatoes", what := "at most 10 percent otherwise defective en route", amt := "10 percent", quote := "Ten percent for tomatoes which are" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "e", some 24⟩, rules := [{ kind := .effect, who := "tomatoes in any lot", what := "at most 10 percent smaller or larger than specified", amt := "10 percent", quote := "Ten percent for tomatoes in any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1861», "f", some 25⟩, rules := [{ kind := .effect, who := "tomatoes in any lot", what := "at most 10 percent fail to meet color specified", amt := "10 percent", quote := "Ten percent for tomatoes in any" }] }],
+    worded := [none, some 0, some 3, some 4, some 5, some 6, some 9, some 10, some 11, some 12, some 15, some 16, some 17, some 18, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s51_1862 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1862»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1862», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1862», "a", some 0⟩, rules := [{ kind := .effect, who := "packages over 5 pounds", what := "packages have at most 1.5x or 2x tolerance", cond := ["entire lot averages within specified tolerances"], quote := "individual packages shall have not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1862», "b", some 1⟩, rules := [{ kind := .effect, who := "packages of 5 pounds or less", what := "individual packages have at most 4 times tolerance", cond := ["entire lot averages within specified tolerances"], quote := "individual packages shall have not more than" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s51_1863 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1863»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1863», "a", some 0⟩, rules := [{ kind := .duty, who := "packager", what := "net weight must be within marked weight plus 2 pounds", when := "marked net weight is 15 pounds or more", amt := "2 pounds", quote := "the net weight of the contents" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1863», "b", some 1⟩, rules := [{ kind := .effect, who := "packages in any lot", what := "at most 15 percent may fail standard weight requirements", amt := "15 percent", quote := "not more than 15 percent, by" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s1223_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.13»,
+noncomputable def c_s51_1864 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1864»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.13», "", none⟩, rules := [{ kind := .definition, who := "Order", what := "generic promotion, research, and information order issued under the Act", quote := "Order means an order issued by" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1864», "", none⟩, rules := [{ kind := .definition, who := "Similar varietal characteristics", what := "tomatoes alike as to firmness of flesh and shade", quote := "Similar varietal characteristics means that the" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.14»,
+noncomputable def c_s51_1865 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1865»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.14», "", none⟩, rules := [{ kind := .other, who := "This part", what := "comprised of rules, regulations, and orders under Act and Order", quote := "This part is comprised of all" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1865», "", none⟩, rules := [{ kind := .definition, who := "Mature", what := "reached stage ensuring completion of ripening process with seeds", quote := "Mature means that the tomato has" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.15»,
+noncomputable def c_s51_1866 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1866»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.15», "", none⟩, rules := [{ kind := .definition, who := "Pecans", what := "all varieties of Carya illinoinensis grown or imported into US", scope := "/us/cfr/t7/pt1223", quote := "Pecans means and includes any and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1866», "", none⟩, rules := [{ kind := .definition, who := "Soft", what := "tomato yields readily to slight pressure", quote := "Soft means that the tomato yields" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.16»,
+noncomputable def c_s51_1867 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1867»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.16», "", none⟩, rules := [{ kind := .definition, who := "Person", what := "any individual, group, partnership, corporation, association, cooperative, or legal entity", quote := "Person means any individual, group of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1867», "", none⟩, rules := [{ kind := .definition, who := "Clean", what := "tomato practically free from dirt or foreign material", quote := "Clean means that the tomato is" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.17»,
+noncomputable def c_s51_1868 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1868»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.17», "", none⟩, rules := [{ kind := .definition, who := "Producer", what := "person owning or sharing risk in US pecan production and sale", quote := "Producer is synonymous with grower and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1868», "", none⟩, rules := [{ kind := .definition, who := "Well developed", what := "tomato shows normal growth", quote := "Well developed means that the tomatoe" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_18 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.18»,
+noncomputable def c_s51_1869 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1869»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.18», "", none⟩, rules := [{ kind := .definition, who := "Programs, plans, and projects", what := "research, promotion, and information programs established pursuant to this subpart", quote := "Programs, plans, and projects mean those" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1869», "", none⟩, rules := [{ kind := .definition, who := "Fairly well formed", what := "tomato not more than moderately deformed", quote := "Fairly well formed means that the" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_19 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.19»,
+noncomputable def c_s51_1870 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1870»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.19», "", none⟩, rules := [{ kind := .definition, who := "Promotion", what := "action taken to present favorable image of pecans and stimulate sales", quote := "Promotion means any action taken to" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1870», "", none⟩, rules := [{ kind := .definition, who := "Fairly smooth", what := "tomato is not conspicuously ridged or rough", quote := "Fairly smooth means that the tomato" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.2»,
+noncomputable def c_s51_1871 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1871»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.2», "", none⟩, rules := [{ kind := .definition, who := "American Pecan Council", what := "governing body of Federal Marketing Order established under 7 CFR 986", quote := "American Pecan Council or APC means" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1871», "", none⟩, rules := [{ kind := .definition, who := "Damage", what := "defect materially detracting from appearance, edible or marketing quality", refs := [⟨UsLaw.Cfr.T7.«s51.1877», "", none⟩], quote := "Damage means any specific defect described" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.20»,
+noncomputable def c_s51_1872 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1872»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.20», "", none⟩, rules := [{ kind := .definition, who := "Research", what := "any test, study, or analysis advancing pecan image, use, or quality", quote := "Research means any type of test" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1872», "", none⟩, rules := [{ kind := .definition, who := "Reasonably well formed", what := "tomato is not decidedly deformed", quote := "Reasonably well formed means that the" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.21»,
+noncomputable def c_s51_1873 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1873»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.21», "", none⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture of the United States or authorized delegee", quote := "Secretary means the Secretary of Agriculture" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1873», "", none⟩, rules := [{ kind := .definition, who := "Slightly rough", what := "tomato is not decidedly ridged or grooved", quote := "Slightly rough means that the tomato" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_22 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.22»,
+noncomputable def c_s51_1874 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1874»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.22», "", none⟩, rules := [{ kind := .definition, who := "Shelled pecans", what := "pecans with shells removed leaving edible kernels, pieces, or meal", amt := "1 lb shelled = 2 lb inshell", quote := "Shelled pecans are pecans whose shells" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1874», "", none⟩, rules := [{ kind := .definition, who := "Serious damage", what := "defect seriously detracting from appearance, edible or marketing quality", refs := [⟨UsLaw.Cfr.T7.«s51.1877», "", none⟩], quote := "Serious damage means any specific defect" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_23 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.23»,
+noncomputable def c_s51_1875 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1875»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.23», "", none⟩, rules := [{ kind := .definition, who := "Suspend", what := "issue rule under 5 U.S.C. 553 temporarily preventing order operation", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "Suspend means to issue a rule" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1875», "", none⟩, rules := [{ kind := .definition, who := "Misshapen", what := "tomato is decidedly deformed without very serious appearance effects", quote := "Misshapen means that the tomato is" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.24»,
+noncomputable def c_s51_1876 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1876»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.24», "", none⟩, rules := [{ kind := .definition, who := "Terminate", what := "issue rule under 5 U.S.C. 553 permanently cancelling order operation", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "Terminate means to issue a rule" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1876», "", none⟩, rules := [{ kind := .definition, who := "Very serious damage", what := "defect very seriously detracting from appearance, edible, marketing quality", refs := [⟨UsLaw.Cfr.T7.«s51.1877», "", none⟩], quote := "Very serious damage means any specific" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_25 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.25»,
+noncomputable def c_s51_1877 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1877»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.25», "", none⟩, rules := [{ kind := .definition, who := "United States", what := "50 states, DC, Puerto Rico, and US territories and possessions", scope := "/us/cfr/t7/pt1223", quote := "United States means collectively the 50" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1877», "", none⟩, rules := [{ kind := .effect, who := "tomatoes", what := "defect classifications by damage level based on 2.5-inch diameter", quote := "References to Area, Aggregate Area, Length" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.3»,
+noncomputable def c_s51_19 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.3», "", none⟩, rules := [{ kind := .definition, who := "American Pecan Promotion Board", what := "administrative body established pursuant to § 1223.40", refs := [⟨UsLaw.Cfr.T7.«s1223.40», "", none⟩], quote := "American Pecan Promotion Board or the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.19», "a/1", some 1⟩, rules := [{ kind := .duty, who := "inspector", what := "issue separate certificate per lot or single certificate for multiple lots", refs := [⟨UsLaw.Cfr.T7.«s51.19», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s51.19», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T7.«s51.19», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T7.«s51.19», "a/1/iv", some 5⟩], quote := "A separate certificate shall be issued for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.19», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.19», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.19», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.19», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.19», "a/2", some 6⟩, rules := [{ kind := .duty, who := "Inspection Service", what := "prepare inspection certificate in accordance with official memoranda of inspecting inspectors", quote := "in all cases the inspection certificate shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.19», "b", some 7⟩, rules := [{ kind := .permission, who := "inspector", what := "indicate compliance or noncompliance by affixing appropriate stamp or mark", quote := "a formal certificate need not be issued" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s51_1900 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1900», "", none⟩, rules := [{ kind := .effect, who := "standards", what := "apply only to fieldgrown tomatoes not greenhouse tomatoes", quote := "These standards apply only to fieldgrown" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.4»,
+noncomputable def c_s51_1901 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1901»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.4», "", none⟩, rules := [{ kind := .definition, who := "Conflict of interest", what := "direct or indirect financial interest in person contracting with Board", quote := "Conflict of interest means a situation" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1901», "", none⟩, rules := [{ kind := .effect, who := "U.S. Grade A", what := "specifications for mature, fairly smooth, defect-free tomatoes", refs := [⟨UsLaw.Cfr.T7.«s51.1903», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1904», "", none⟩], quote := "U.S. Grade A shall consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1901», "a", some 0⟩, rules := [{ kind := .effect, who := "U.S. Grade A lot", what := "at most 5 percent off-grade including 1 percent rot", amt := "5 percent", quote := "not more than 5 percent, by" }] }],
+    worded := [none, some 0] }
+
+noncomputable def c_s51_1902 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1902», "", none⟩, rules := [{ kind := .effect, who := "U.S. Grade B", what := "specifications for mature, not badly misshapen tomatoes", refs := [⟨UsLaw.Cfr.T7.«s51.1903», "", none⟩, ⟨UsLaw.Cfr.T7.«s51.1904», "", none⟩], quote := "U.S. Grade B shall consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1902», "a", some 0⟩, rules := [{ kind := .effect, who := "U.S. Grade B lot", what := "at most 5 percent off-grade including 1 percent rot", amt := "5 percent", quote := "not more than 5 percent, by" }] }],
+    worded := [none, some 0] }
+
+noncomputable def c_s51_1903 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1903», "", none⟩, rules := [{ kind := .permission, who := "person", what := "describe tomato size using specified size terms", quote := "The following terms may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1903», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "class tomatoes in combinations of specified size terms", quote := "The tomatoes may also be classed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1903», "b", some 1⟩, rules := [{ kind := .effect, who := "tomatoes in any lot", what := "at most 10 percent may vary from specified size", amt := "10 percent", quote := "not more than 10 percent, by" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s51_1904 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1904»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1904», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1904», "a", some 0⟩, rules := [{ kind := .definition, who := "Turning", what := "surface covered with pink color between some and half", quote := "Turning, when at least some part" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1904», "b", some 1⟩, rules := [{ kind := .definition, who := "Pink", what := "surface covered with pink or red between half and three-fourths", quote := "Pink, when the tomato shows" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1904», "c", some 2⟩, rules := [{ kind := .definition, who := "Hard ripe", what := "surface covered with pink or red three-fourths or more", quote := "Hard ripe, when the tomato shows" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1904», "d", some 3⟩, rules := [{ kind := .definition, who := "Firm ripe", what := "surface covered with characteristic red color three-fourths or more", quote := "Firm ripe, when the tomato shows" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1904», "e", some 4⟩, rules := [{ kind := .effect, who := "tomatoes in any lot", what := "at most 10 percent fail specified maturity", amt := "10 percent", quote := "not more than a total of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s51_1905 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1905»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1905», "", none⟩, rules := [{ kind := .effect, who := "nonconforming tomatoes", what := "deemed Off-Grade tomatoes", quote := "Tomatoes which fail to meet the" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_40 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.40»,
+noncomputable def c_s51_1906 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1906»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.40», "a", some 0⟩, rules := [{ kind := .establishment, who := "American Pecan Promotion Board", what := "17-member board appointed by Secretary from nominations", refs := [⟨UsLaw.Cfr.T7.«s1223.40», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s1223.40», "a/2", some 5⟩], quote := "There is hereby established an American" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.40», "a/1", some 1⟩, rules := [{ kind := .effect, who := "producer members", what := "10 members: 3 Eastern, 3 Central, 4 Western Region", refs := [⟨UsLaw.Cfr.T7.«s1223.40», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T7.«s1223.40», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T7.«s1223.40», "a/1/iii", some 4⟩], quote := "Ten (10) producer members: Three (3)" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.40», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "Eastern Region", what := "specified Atlantic and Eastern Time Zone states and territories", quote := "Eastern Region shall mean the States" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.40», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "Central Region", what := "specified Central Time Zone states", quote := "Central Region shall mean the States" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.40», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "Western Region", what := "specified Mountain and Pacific Time Zone states and territories", quote := "Western Region shall mean the States" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.40», "a/2", some 5⟩, rules := [{ kind := .effect, who := "importer members", what := "seven members of the Board", quote := "Seven (7) importers." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.40», "b", some 6⟩, rules := [{ kind := .duty, who := "Board", what := "review domestic production and import distribution and recommend adjustments", when := "at least once every 5 years", quote := "At least once every five years," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.40», "c", some 7⟩, rules := [{ kind := .other, who := "industry", what := "consider population diversity and skills when making appointment recommendations", quote := "When making recommendations for appointments, the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1223_41 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "a", some 0⟩, rules := [{ kind := .procedure, who := "American Pecan Council", what := "publicize process and submit initial producer nominations to Secretary", refs := [⟨UsLaw.Cfr.T7.«s1223.40», "a/1", some 1⟩], quote := "Initial nominations for producers will be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "Board", what := "conduct producer nominations and submit two candidates per position", refs := [⟨UsLaw.Cfr.T7.«s1223.40», "a/1", some 1⟩], quote := "Nomination of producer members will be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "b/2", some 3⟩, rules := [{ kind := .procedure, who := "Board", what := "conduct importer nominations and submit two candidates per position", refs := [⟨UsLaw.Cfr.T7.«s1223.40», "a/2", some 5⟩, ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/ii", some 5⟩, ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/iii", some 6⟩, ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/iv", some 7⟩, ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/v", some 8⟩], quote := "Nomination of importer members will be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/iii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/iv", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "b/2/v", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "c", some 9⟩, rules := [{ kind := .permission, who := "Producer and importer nominees", what := "provide short background statement outlining qualifications to Board", quote := "Producer and importer nominees may provide" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "d", some 10⟩, rules := [{ kind := .duty, who := "Nominees", what := "comply with applicable provisions of this subpart", quote := "Nominees must be in compliance with" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "e", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "submit nominations to Secretary at least six months before term", when := "at least 6 months before term", quote := "The Board must submit nominations to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "f", some 12⟩, rules := [{ kind := .prohibition, who := "two members", what := "be employed by single corporation, company, partnership, or entity", quote := "No two members shall be employed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.41», "g", some 13⟩, rules := [{ kind := .power, who := "Board", what := "recommend modifications to nomination procedures for implementation through rulemaking", quote := "The Board may recommend to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1223_42 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.42»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.42», "a", some 0⟩, rules := [{ kind := .effect, who := "Board member", what := "serve three-year term with maximum of two consecutive terms", exc := ["initial Board", "term less than three years"], quote := "With the exception of the initial" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.42», "b", some 1⟩, rules := [{ kind := .effect, who := "initial Board member", what := "staggered terms of 2, 3, or 4 years, eligible for 1 successor term", quote := "For the initial board, the terms" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1223_43 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.43», "a", some 0⟩, rules := [{ kind := .effect, who := "member position", what := "automatically become vacant upon cessation of affiliation with member category", quote := "such position shall automatically become vacant." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.43», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "remove member from office if Board recommendation shows adequate cause", refs := [⟨UsLaw.Cfr.T7.«s1223.46», "", none⟩], quote := "If the Secretary finds the recommendation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.43», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "remove member upon showing of adequate cause without Board recommendation", quote := "Without recommendation of the Board, a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.43», "d", some 3⟩, rules := [{ kind := .procedure, who := "Secretary", what := "appoint successor for unexpired term unless unexpired term under six months", exc := ["unexpired terms are less than six months"], refs := [⟨UsLaw.Cfr.T7.«s1223.40», "", none⟩, ⟨UsLaw.Cfr.T7.«s1223.41», "", none⟩], quote := "Should the position of a member" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1223_44 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "a", some 0⟩, rules := [{ kind := .effect, who := "Board meeting", what := "majority of members present constitutes quorum", quote := "At a Board meeting, it will" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "b", some 1⟩, rules := [{ kind := .duty, who := "Board", what := "select chairperson and vice chairperson at start of fiscal period", when := "start of each fiscal period", quote := "At the start of each fiscal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "c", some 2⟩, rules := [{ kind := .duty, who := "Board", what := "give minimum 10 days advance notice of meetings", exc := ["emergency meeting is declared by Chairperson"], amt := "at least 10 days", quote := "All Board and committee members will" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "d", some 3⟩, rules := [{ kind := .effect, who := "Board member", what := "entitled to one vote; motion carries with majority plus one vote", quote := "Each member of the Board will" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "e", some 4⟩, rules := [{ kind := .effect, who := "committee meeting", what := "quorum requires one more than half of members present; expenses reimbursed", quote := "It will be considered a quorum" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "f", some 5⟩, rules := [{ kind := .procedure, who := "Board", what := "take action by remote vote supported by majority plus one", cond := ["Chairperson considers necessary"], quote := "In lieu of voting at a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "g", some 6⟩, rules := [{ kind := .prohibition, who := "any person", what := "voting by proxy on the Board", quote := "There shall be no voting by" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "h", some 7⟩, rules := [{ kind := .effect, who := "Chairperson", what := "voting member of the Board", quote := "The Chairperson shall be a voting" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.44», "h/i", some 8⟩, rules := [{ kind := .duty, who := "Board", what := "conduct organization and meetings in accordance with Secretary-approved bylaws", quote := "The organization of the Board and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1223_45 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.45», "", none⟩, rules := [{ kind := .duty, who := "Board", what := "reimburse members for reasonable travel expenses; members serve without compensation", quote := "The members of the Board when" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1906», "", none⟩, rules := [{ kind := .definition, who := "Similar varietal characteristics", what := "tomatoes are alike as to color", quote := "Similar varietal characteristics means that the" }] }],
     worded := [none] }
 
-noncomputable def c_s1223_46 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.46»,
+noncomputable def c_s51_1907 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1907»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "a", some 0⟩, rules := [{ kind := .duty, who := "Board", what := "administer subpart in accordance with terms and collect assessments", quote := "To administer this subpart in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "b", some 1⟩, rules := [{ kind := .power, who := "Board", what := "develop and recommend bylaws and administration rules to Secretary", quote := "To develop and recommend to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "c", some 2⟩, rules := [{ kind := .power, who := "Board", what := "meet, organize, and select officers, committees, and subcommittees", quote := "To meet, organize, and select from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "d", some 3⟩, rules := [{ kind := .power, who := "Board", what := "employ non-member persons and enter into contracts", quote := "To employ persons, other than the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "e", some 4⟩, rules := [{ kind := .power, who := "Board", what := "develop programs, projects, and contracts subject to Secretary approval", refs := [⟨UsLaw.Cfr.T7.«s1223.46», "e/1", some 5⟩, ⟨UsLaw.Cfr.T7.«s1223.46», "e/2", some 6⟩, ⟨UsLaw.Cfr.T7.«s1223.46», "e/3", some 7⟩, ⟨UsLaw.Cfr.T7.«s1223.46», "e/4", some 8⟩], quote := "To develop programs and projects, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "e/1", some 5⟩, rules := [{ kind := .duty, who := "contractor", what := "submit program, plan, or project with estimated cost budget", refs := [⟨UsLaw.Cfr.T7.«s1223.46», "e", some 4⟩], quote := "The contractor or agreeing party shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "e/2", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "keep accurate records, make periodic reports, and submit accountings", refs := [⟨UsLaw.Cfr.T7.«s1223.46», "e", some 4⟩], quote := "The contractor or agreeing party shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "e/3", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "audit records of contracting or agreeing party periodically", refs := [⟨UsLaw.Cfr.T7.«s1223.46», "e", some 4⟩], quote := "The Secretary may audit the records" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "e/4", some 8⟩, rules := [{ kind := .effect, who := "subcontractor", what := "subject to same provisions as contractor when using Board funds", refs := [⟨UsLaw.Cfr.T7.«s1223.46», "e", some 4⟩], quote := "Any subcontractor who enters into a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "f", some 9⟩, rules := [{ kind := .duty, who := "Board", what := "prepare and submit fiscal period budgets for Secretary approval", refs := [⟨UsLaw.Cfr.T7.«s1223.50», "", none⟩], quote := "To prepare and submit for approval" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "g", some 10⟩, rules := [{ kind := .power, who := "Board", what := "invest collected assessments in accordance with § 1223.50", refs := [⟨UsLaw.Cfr.T7.«s1223.50», "", none⟩], quote := "To invest assessments collected under this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "h", some 11⟩, rules := [{ kind := .duty, who := "Board", what := "maintain books and records, submit reports, and account for funds", quote := "To maintain such records and books" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "i", some 12⟩, rules := [{ kind := .duty, who := "Board", what := "cause books to be audited annually and submit audit report", when := "end of each fiscal period", quote := "To cause its books to be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "j", some 13⟩, rules := [{ kind := .duty, who := "Board", what := "give Secretary meeting notice and report meeting minutes", quote := "To give the Secretary the same" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "k", some 14⟩, rules := [{ kind := .duty, who := "Board", what := "act as intermediary between Secretary and producers, handlers, or importers", quote := "To act as intermediary between the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "l", some 15⟩, rules := [{ kind := .duty, who := "Board", what := "furnish requested information or records to the Secretary", quote := "To furnish to the Secretary any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "m", some 16⟩, rules := [{ kind := .duty, who := "Board", what := "receive, investigate, and report violation complaints to the Secretary", quote := "To receive, investigate, and report" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "n", some 17⟩, rules := [{ kind := .power, who := "Board", what := "recommend amendments to this subpart to the Secretary", quote := "To recommend to the Secretary such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.46», "o", some 18⟩, rules := [{ kind := .duty, who := "Board", what := "work to achieve coordinated program of promotion, research, and information", quote := "To work to achieve an effective," }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1907», "", none⟩, rules := [{ kind := .definition, who := "Mature", what := "stage of development ensuring proper completion of ripening", quote := "Mature means that the tomato has" }] }],
+    worded := [none] }
 
-noncomputable def c_s1223_47 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s1223.47»,
+noncomputable def c_s51_1908 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1908»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.47», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.47», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Board", what := "engage in any action that would be a conflict of interest", quote := "Any action that would be a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.47», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Board", what := "use funds to influence legislation or governmental action", exc := ["recommending amendments to this subpart"], quote := "Using funds collected by the Board" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s1223.47», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Board", what := "conduct program, plan, or project that is false, misleading, or disparaging", quote := "No program, plan, or project" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1908», "", none⟩, rules := [{ kind := .definition, who := "Well developed", what := "tomato shows normal growth", quote := "Well developed means that the tomato" }] }],
+    worded := [none] }
 
-noncomputable def all : List Coverage := [c_s1221_109, c_s1221_11, c_s1221_110, c_s1221_111, c_s1221_112, c_s1221_113, c_s1221_114, c_s1221_115, c_s1221_116, c_s1221_117, c_s1221_12, c_s1221_121, c_s1221_122, c_s1221_123, c_s1221_124, c_s1221_125, c_s1221_126, c_s1221_127, c_s1221_128, c_s1221_129, c_s1221_13, c_s1221_130, c_s1221_131, c_s1221_132, c_s1221_133, c_s1221_134, c_s1221_135, c_s1221_136, c_s1221_137, c_s1221_138, c_s1221_14, c_s1221_15, c_s1221_16, c_s1221_17, c_s1221_18, c_s1221_19, c_s1221_2, c_s1221_20, c_s1221_200, c_s1221_201, c_s1221_202, c_s1221_203, c_s1221_204, c_s1221_205, c_s1221_206, c_s1221_207, c_s1221_208, c_s1221_209, c_s1221_21, c_s1221_210, c_s1221_211, c_s1221_22, c_s1221_220, c_s1221_221, c_s1221_222, c_s1221_223, c_s1221_224, c_s1221_225, c_s1221_226, c_s1221_227, c_s1221_228, c_s1221_229, c_s1221_23, c_s1221_230, c_s1221_231, c_s1221_232, c_s1221_233, c_s1221_234, c_s1221_24, c_s1221_25, c_s1221_26, c_s1221_27, c_s1221_28, c_s1221_29, c_s1221_3, c_s1221_30, c_s1221_31, c_s1221_32, c_s1221_4, c_s1221_5, c_s1221_6, c_s1221_7, c_s1221_8, c_s1221_9, c_s1223_1, c_s1223_10, c_s1223_100, c_s1223_101, c_s1223_102, c_s1223_103, c_s1223_104, c_s1223_105, c_s1223_106, c_s1223_107, c_s1223_11, c_s1223_12, c_s1223_13, c_s1223_14, c_s1223_15, c_s1223_16, c_s1223_17, c_s1223_18, c_s1223_19, c_s1223_2, c_s1223_20, c_s1223_21, c_s1223_22, c_s1223_23, c_s1223_24, c_s1223_25, c_s1223_3, c_s1223_4, c_s1223_40, c_s1223_41, c_s1223_42, c_s1223_43, c_s1223_44, c_s1223_45, c_s1223_46, c_s1223_47]
+noncomputable def c_s51_1909 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s51.1909»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s51.1909», "", none⟩, rules := [{ kind := .definition, who := "Fairly well formed", what := "tomato is not decidedly deformed", quote := "Fairly well formed means that the" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s51_1520, c_s51_1521, c_s51_1522, c_s51_1523, c_s51_1525, c_s51_1526, c_s51_1527, c_s51_1528, c_s51_1529, c_s51_1530, c_s51_1531, c_s51_1532, c_s51_1533, c_s51_1534, c_s51_1535, c_s51_1536, c_s51_1537, c_s51_1538, c_s51_1541, c_s51_1542, c_s51_1543, c_s51_1545, c_s51_1546, c_s51_1547, c_s51_1548, c_s51_1549, c_s51_1550, c_s51_1551, c_s51_1552, c_s51_1553, c_s51_1554, c_s51_1555, c_s51_1556, c_s51_1557, c_s51_1558, c_s51_1560, c_s51_1561, c_s51_1562, c_s51_1563, c_s51_1564, c_s51_1565, c_s51_1566, c_s51_1575, c_s51_1576, c_s51_1577, c_s51_1578, c_s51_1579, c_s51_1580, c_s51_1581, c_s51_1582, c_s51_1583, c_s51_1584, c_s51_1585, c_s51_1586, c_s51_1587, c_s51_16, c_s51_17, c_s51_18, c_s51_1810, c_s51_1811, c_s51_1812, c_s51_1813, c_s51_1814, c_s51_1815, c_s51_1816, c_s51_1817, c_s51_1818, c_s51_1819, c_s51_1820, c_s51_1821, c_s51_1822, c_s51_1823, c_s51_1824, c_s51_1825, c_s51_1826, c_s51_1827, c_s51_1828, c_s51_1829, c_s51_1830, c_s51_1831, c_s51_1832, c_s51_1833, c_s51_1834, c_s51_1835, c_s51_1836, c_s51_1837, c_s51_1855, c_s51_1856, c_s51_1857, c_s51_1858, c_s51_1859, c_s51_1860, c_s51_1861, c_s51_1862, c_s51_1863, c_s51_1864, c_s51_1865, c_s51_1866, c_s51_1867, c_s51_1868, c_s51_1869, c_s51_1870, c_s51_1871, c_s51_1872, c_s51_1873, c_s51_1874, c_s51_1875, c_s51_1876, c_s51_1877, c_s51_19, c_s51_1900, c_s51_1901, c_s51_1902, c_s51_1903, c_s51_1904, c_s51_1905, c_s51_1906, c_s51_1907, c_s51_1908, c_s51_1909]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1221_109, c_s1221_11, c_s1221_110, c_s1221_111, c_s1221_112, c_s1221_113, c_s1221_114, c_s1221_115, c_s1221_116, c_s1221_117, c_s1221_12, c_s1221_121, c_s1221_122, c_s1221_123, c_s1221_124, c_s1221_125, c_s1221_126, c_s1221_127, c_s1221_128, c_s1221_129, c_s1221_13, c_s1221_130, c_s1221_131, c_s1221_132, c_s1221_133, c_s1221_134, c_s1221_135, c_s1221_136, c_s1221_137, c_s1221_138, c_s1221_14, c_s1221_15, c_s1221_16, c_s1221_17, c_s1221_18, c_s1221_19, c_s1221_2, c_s1221_20, c_s1221_200, c_s1221_201, c_s1221_202, c_s1221_203, c_s1221_204, c_s1221_205, c_s1221_206, c_s1221_207, c_s1221_208, c_s1221_209, c_s1221_21, c_s1221_210, c_s1221_211, c_s1221_22, c_s1221_220, c_s1221_221, c_s1221_222, c_s1221_223, c_s1221_224, c_s1221_225, c_s1221_226, c_s1221_227, c_s1221_228, c_s1221_229, c_s1221_23, c_s1221_230, c_s1221_231, c_s1221_232, c_s1221_233, c_s1221_234, c_s1221_24, c_s1221_25, c_s1221_26, c_s1221_27, c_s1221_28, c_s1221_29, c_s1221_3, c_s1221_30, c_s1221_31, c_s1221_32, c_s1221_4, c_s1221_5, c_s1221_6, c_s1221_7, c_s1221_8, c_s1221_9, c_s1223_1, c_s1223_10, c_s1223_100, c_s1223_101, c_s1223_102, c_s1223_103, c_s1223_104, c_s1223_105].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1223_106, c_s1223_107, c_s1223_11, c_s1223_12, c_s1223_13, c_s1223_14, c_s1223_15, c_s1223_16, c_s1223_17, c_s1223_18, c_s1223_19, c_s1223_2, c_s1223_20, c_s1223_21, c_s1223_22, c_s1223_23, c_s1223_24, c_s1223_25, c_s1223_3, c_s1223_4, c_s1223_40, c_s1223_41, c_s1223_42, c_s1223_43, c_s1223_44, c_s1223_45, c_s1223_46, c_s1223_47].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s51_1520, c_s51_1521, c_s51_1522, c_s51_1523, c_s51_1525, c_s51_1526, c_s51_1527, c_s51_1528, c_s51_1529, c_s51_1530, c_s51_1531, c_s51_1532, c_s51_1533, c_s51_1534, c_s51_1535, c_s51_1536, c_s51_1537, c_s51_1538, c_s51_1541, c_s51_1542, c_s51_1543, c_s51_1545, c_s51_1546, c_s51_1547, c_s51_1548, c_s51_1549, c_s51_1550, c_s51_1551, c_s51_1552, c_s51_1553, c_s51_1554, c_s51_1555, c_s51_1556, c_s51_1557, c_s51_1558, c_s51_1560, c_s51_1561, c_s51_1562, c_s51_1563, c_s51_1564, c_s51_1565, c_s51_1566, c_s51_1575, c_s51_1576, c_s51_1577, c_s51_1578, c_s51_1579, c_s51_1580, c_s51_1581, c_s51_1582, c_s51_1583, c_s51_1584, c_s51_1585, c_s51_1586, c_s51_1587, c_s51_16, c_s51_17, c_s51_18, c_s51_1810, c_s51_1811, c_s51_1812, c_s51_1813, c_s51_1814, c_s51_1815, c_s51_1816, c_s51_1817, c_s51_1818, c_s51_1819].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s51_1820, c_s51_1821, c_s51_1822, c_s51_1823, c_s51_1824, c_s51_1825, c_s51_1826, c_s51_1827, c_s51_1828, c_s51_1829, c_s51_1830, c_s51_1831, c_s51_1832, c_s51_1833, c_s51_1834, c_s51_1835, c_s51_1836, c_s51_1837, c_s51_1855, c_s51_1856, c_s51_1857, c_s51_1858, c_s51_1859, c_s51_1860, c_s51_1861, c_s51_1862, c_s51_1863, c_s51_1864, c_s51_1865, c_s51_1866, c_s51_1867, c_s51_1868, c_s51_1869, c_s51_1870, c_s51_1871, c_s51_1872, c_s51_1873, c_s51_1874, c_s51_1875, c_s51_1876, c_s51_1877, c_s51_19, c_s51_1900, c_s51_1901, c_s51_1902, c_s51_1903, c_s51_1904, c_s51_1905, c_s51_1906, c_s51_1907, c_s51_1908, c_s51_1909].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T7.N76

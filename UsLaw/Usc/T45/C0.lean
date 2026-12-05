@@ -1,4 +1,4 @@
-import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T42.S23
 import UsLaw.Usc.T45.S0
 
 /-! References whose subdivision the parser could not place: each is checked at its section (the section

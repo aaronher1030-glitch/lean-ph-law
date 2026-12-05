@@ -1,18 +1,20 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T4.A0
 import UsLaw.Cfr.T4.S0
 import UsLaw.Usc.T10.S7
-import UsLaw.Usc.T15.S2
+import UsLaw.Usc.T15.S6
 import UsLaw.Usc.T18.S0
-import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T20.S0
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T29.S0
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T42.S9
+import UsLaw.Usc.T42.S1
+import UsLaw.Usc.T42.S12
 import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
@@ -202,7 +204,7 @@ noncomputable def c_s21_11 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T4.«s21.11», "a", some 0⟩, rules := [{ kind := .duty, who := "protester", what := "advise GAO immediately of court proceeding and file court documents", quote := "protester must immediately advise GAO of" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s21.11», "b", some 1⟩, rules := [{ kind := .duty, who := "GAO", what := "dismiss protest where matter is subject of court litigation or decision", quote := "GAO will dismiss any case where" },
         { kind := .power, who := "GAO", what := "issue advisory opinion at request of court", quote := "GAO may, at the request of" },
-        { kind := .effect, who := "parties", what := "standard part schedules apply to court advisory opinion proceedings", exc := ["different schedule is established"], refs := [⟨UsLaw.Cfr.T4.«s21.3», "c", some 2⟩, ⟨UsLaw.Cfr.T4.«s21.7», "", none⟩, ⟨UsLaw.Cfr.T4.«s21.9», "", none⟩], quote := "times provided in this part for" }] }],
+        { kind := .effect, who := "parties", what := "standard part schedules apply to court advisory opinion proceedings", exc := ["different schedule is established"], refs := [⟨UsLaw.Cfr.T4.«s21.3», "c", some 2⟩, ⟨UsLaw.Cfr.T4.«s21.3», "i", some 8⟩, ⟨UsLaw.Cfr.T4.«s21.7», "", none⟩, ⟨UsLaw.Cfr.T4.«s21.9», "", none⟩], quote := "times provided in this part for" }] }],
     worded := [some 0, some 1] }
 
 noncomputable def c_s21_12 : Coverage :=
@@ -255,9 +257,9 @@ noncomputable def c_s21_3 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T4.«s21.3», "f", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "file request for extension of time", refs := [⟨UsLaw.Cfr.T4.«s21.3», "c", some 2⟩], quote := "The agency may file a" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s21.3», "g", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "file requested additional documents or explain nonproduction within 2 days", refs := [⟨UsLaw.Cfr.T4.«s21.3», "g", some 6⟩], quote := "The agency shall file the" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s21.3», "h", some 7⟩, rules := [{ kind := .power, who := "GAO", what := "decide whether agency must file withheld documents under protective order", quote := "GAO will decide whether the" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.3», "h/i/1", some 9⟩, rules := [{ kind := .duty, who := "protester", what := "file comments on agency report within 10 days", exc := ["GAO grants extension or shorter period"], refs := [⟨UsLaw.Cfr.T4.«s21.3», "h/i/1", some 9⟩], quote := "Comments on the agency report" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.3», "h/i/2", some 10⟩, rules := [{ kind := .duty, who := "GAO", what := "dismiss protest if protester fails to file timely comments", refs := [⟨UsLaw.Cfr.T4.«s21.3», "h/i/1", some 9⟩], quote := "The protest shall be dismissed" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.3», "h/i/3", some 11⟩, rules := [{ kind := .duty, who := "GAO", what := "dismiss unaddressed protest allegation or argument", quote := "GAO will dismiss any protest" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.3», "i/1", some 9⟩, rules := [{ kind := .duty, who := "protester", what := "file comments on agency report within 10 days", exc := ["GAO grants extension or shorter period"], refs := [⟨UsLaw.Cfr.T4.«s21.3», "i/1", some 9⟩], quote := "Comments on the agency report" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.3», "i/2", some 10⟩, rules := [{ kind := .duty, who := "GAO", what := "dismiss protest if protester fails to file timely comments", refs := [⟨UsLaw.Cfr.T4.«s21.3», "i/1", some 9⟩], quote := "The protest shall be dismissed" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.3», "i/3", some 11⟩, rules := [{ kind := .duty, who := "GAO", what := "dismiss unaddressed protest allegation or argument", quote := "GAO will dismiss any protest" }] },
       { loc := ⟨UsLaw.Cfr.T4.«s21.3», "j", some 12⟩, rules := [{ kind := .power, who := "GAO", what := "request, permit, or disregard additional statements by parties", quote := "GAO may request or permit" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
 
@@ -281,18 +283,18 @@ noncomputable def c_s21_5 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T4.«s21.5», "b", some 1⟩, rules := [{ kind := .effect, who := "SBA", what := "review challenges to size standards and NAICS codes solely", refs := [⟨UsLaw.Usc.T15.«s637», "b/6", some 195⟩], quote := "may be reviewed solely by the" },
         { kind := .effect, who := "GAO", what := "not review COC referrals or decisions generally", exc := ["bad faith", "failure to follow rules or consider info"], refs := [⟨UsLaw.Usc.T15.«s637», "b/7", some 196⟩], quote := "generally not be reviewed by GAO" },
         { kind := .effect, who := "GAO", what := "not review 8(a) placement decision", exc := ["bad faith shown", "regulations violated"], refs := [⟨UsLaw.Usc.T15.«s637», "a", some 0⟩], quote := "decision to place or not to" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "c", some 2⟩, rules := [{ kind := .effect, who := "GAO", what := "not consider protest of affirmative responsibility determination", exc := ["definitive criteria unmet", "serious failure to consider"], quote := "generally not consider a protest challenging" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "d", some 3⟩, rules := [{ kind := .effect, who := "GAO", what := "not review procurement integrity violation", cond := ["failure to report to agency within 14 days"], refs := [⟨UsLaw.Usc.T41.«s2101», "", none⟩], quote := "GAO will not review an alleged" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "e", some 4⟩, rules := [{ kind := .effect, who := "GAO", what := "dismiss protest not timely filed", refs := [⟨UsLaw.Cfr.T4.«s21.2», "", none⟩], quote := "Protests not filed either with GAO" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "f", some 5⟩, rules := [{ kind := .effect, who := "GAO", what := "dismiss protest lacking detailed or sufficient legal grounds", refs := [⟨UsLaw.Cfr.T4.«s21.1», "c/4", some 6⟩, ⟨UsLaw.Cfr.T4.«s21.1», "f", some 16⟩], quote := "Protests that lack a detailed statement" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "g", some 6⟩, rules := [{ kind := .effect, who := "GAO", what := "not review procurements by non-Federal agencies", refs := [⟨UsLaw.Usc.T40.«s102», "", none⟩, ⟨UsLaw.Usc.T31.«s3551», "", none⟩], quote := "Procurements by agencies other than Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "h", some 7⟩, rules := [{ kind := .effect, who := "GAO", what := "not consider subcontract protest", exc := ["agency requests subcontract protest decided under § 21.13"], refs := [⟨UsLaw.Cfr.T4.«s21.13», "", none⟩], quote := "GAO will not consider a protest" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "i", some 8⟩, rules := [{ kind := .effect, who := "GAO", what := "not review suspension or debarment of contractors", quote := "Challenges to the suspension or debarment" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "j", some 9⟩, rules := [{ kind := .effect, who := "GAO", what := "not consider protest that proposal should not be in competitive range", quote := "GAO will not consider protests asserting" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "k", some 10⟩, rules := [{ kind := .effect, who := "GAO", what := "not review agency tender official decision to file protest", quote := "GAO will not review the decision" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "l", some 11⟩, rules := [{ kind := .effect, who := "GAO", what := "not review task or delivery order protests except as statutorily authorized", refs := [⟨UsLaw.Usc.T10.«s3406», "f", some 17⟩, ⟨UsLaw.Usc.T41.«s4106», "f", some 18⟩], quote := "GAO does not have jurisdiction to" }] },
-      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "m", some 12⟩, rules := [{ kind := .effect, who := "GAO", what := "not review non-procurement agreement protests generally", exc := ["described in § 21.13", "improper use of non-procurement instrument"], refs := [⟨UsLaw.Cfr.T4.«s21.13», "", none⟩], quote := "generally does not review protests of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "c", some 5⟩, rules := [{ kind := .effect, who := "GAO", what := "not consider protest of affirmative responsibility determination", exc := ["definitive criteria unmet", "serious failure to consider"], quote := "generally not consider a protest challenging" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "d", some 6⟩, rules := [{ kind := .effect, who := "GAO", what := "not review procurement integrity violation", cond := ["failure to report to agency within 14 days"], refs := [⟨UsLaw.Usc.T41.«s2101», "", none⟩], quote := "GAO will not review an alleged" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "e", some 7⟩, rules := [{ kind := .effect, who := "GAO", what := "dismiss protest not timely filed", refs := [⟨UsLaw.Cfr.T4.«s21.2», "", none⟩], quote := "Protests not filed either with GAO" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "f", some 8⟩, rules := [{ kind := .effect, who := "GAO", what := "dismiss protest lacking detailed or sufficient legal grounds", refs := [⟨UsLaw.Cfr.T4.«s21.1», "c/4", some 6⟩, ⟨UsLaw.Cfr.T4.«s21.1», "f", some 16⟩], quote := "Protests that lack a detailed statement" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "g", some 9⟩, rules := [{ kind := .effect, who := "GAO", what := "not review procurements by non-Federal agencies", refs := [⟨UsLaw.Usc.T40.«s102», "", none⟩, ⟨UsLaw.Usc.T31.«s3551», "", none⟩], quote := "Procurements by agencies other than Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "h", some 10⟩, rules := [{ kind := .effect, who := "GAO", what := "not consider subcontract protest", exc := ["agency requests subcontract protest decided under § 21.13"], refs := [⟨UsLaw.Cfr.T4.«s21.13», "", none⟩], quote := "GAO will not consider a protest" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "i", some 11⟩, rules := [{ kind := .effect, who := "GAO", what := "not review suspension or debarment of contractors", quote := "Challenges to the suspension or debarment" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "j", some 12⟩, rules := [{ kind := .effect, who := "GAO", what := "not consider protest that proposal should not be in competitive range", quote := "GAO will not consider protests asserting" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "k", some 13⟩, rules := [{ kind := .effect, who := "GAO", what := "not review agency tender official decision to file protest", quote := "GAO will not review the decision" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "l", some 14⟩, rules := [{ kind := .effect, who := "GAO", what := "not review task or delivery order protests except as statutorily authorized", refs := [⟨UsLaw.Usc.T10.«s3406», "f", some 17⟩, ⟨UsLaw.Usc.T41.«s4106», "f", some 18⟩], quote := "GAO does not have jurisdiction to" }] },
+      { loc := ⟨UsLaw.Cfr.T4.«s21.5», "m", some 15⟩, rules := [{ kind := .effect, who := "GAO", what := "not review non-procurement agreement protests generally", exc := ["described in § 21.13", "improper use of non-procurement instrument"], refs := [⟨UsLaw.Cfr.T4.«s21.13», "", none⟩], quote := "generally does not review protests of" }] }],
+    worded := [none, some 0, some 1, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s21_6 : Coverage :=
   { sec := UsLaw.Cfr.T4.«s21.6»,

@@ -1,185 +1,14 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T21.S15
 import UsLaw.Usc.T38.S0
 import UsLaw.Usc.T38.S3
+import UsLaw.Usc.T38.S4
 import UsLaw.Usc.T40.S0
-import UsLaw.Usc.T40.S1
-import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T42.S3
+import UsLaw.Usc.T42.S1
+import UsLaw.Usc.T42.S20
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Usc.T38.N9
 open UsLaw
-
-noncomputable def c_s8123 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s8123»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s8123», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "procure prosthetic appliances and necessary fitting and training services", quote := "procure prosthetic appliances and necessary services required" }] }],
-    worded := [none] }
-
-noncomputable def c_s8124 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s8124»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s8124», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "grant easements and rights-of-way in Government-owned lands", quote := "grant on behalf of the United States" }] }],
-    worded := [none] }
-
-noncomputable def c_s8125 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s8125»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "procure health-care items under local contracts", exc := ["provided in subsections (b) and (c)"], refs := [⟨UsLaw.Usc.T38.«s8125», "b", some 1⟩, ⟨UsLaw.Usc.T38.«s8125», "c", some 14⟩], quote := "the Secretary may not procure health-care" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/1/A", some 3⟩, rules := [{ kind := .procedure, who := "Department", what := "procure item under local contract within prescribed limits", refs := [⟨UsLaw.Usc.T38.«s8125», "b/1", some 2⟩, ⟨UsLaw.Usc.T38.«s8125», "b/3", some 9⟩], quote := "the procurement is within the limits prescribed" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/1/B/i", some 5⟩, rules := [{ kind := .permission, who := "Department", what := "procure under local contract if item not otherwise available", refs := [⟨UsLaw.Usc.T38.«s8125», "b/1", some 2⟩], quote := "the item is not otherwise available to" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/1/B/ii", some 6⟩, rules := [{ kind := .permission, who := "Department", what := "procure under local contract if necessary for furnishing services", refs := [⟨UsLaw.Usc.T38.«s8125», "b/1", some 2⟩], quote := "necessary for the effective furnishing of health-care" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/1/B/iii", some 7⟩, rules := [{ kind := .permission, who := "Department", what := "procure under local contract if demonstrably more cost-effective", refs := [⟨UsLaw.Usc.T38.«s8125», "b/1", some 2⟩], quote := "demonstrably more cost-effective for the item" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/2", some 8⟩, rules := [{ kind := .permission, who := "Department", what := "make emergency procurement under local contract for reasonably needed quantity", refs := [⟨UsLaw.Usc.T38.«s8125», "d/3", some 18⟩], quote := "no greater quantity of such item may" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/3/A", some 10⟩, rules := [{ kind := .prohibition, who := "Department", what := "procure more than 20 percent of health-care items locally", exc := ["provided in subparagraphs (C) and (D)"], amt := "<= 20%", refs := [⟨UsLaw.Usc.T38.«s8125», "b/3/C", some 12⟩, ⟨UsLaw.Usc.T38.«s8125», "b/3/D", some 13⟩], quote := "not more than 20 percent of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/3/B", some 11⟩, rules := [{ kind := .duty, who := "Department", what := "award local contracts to regular dealers or manufacturers wholesale", quote := "awarded to regular dealers or manufacturers engaged" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/3/C", some 12⟩, rules := [{ kind := .power, who := "Secretary", what := "increase fiscal year local procurement limit to 30 percent", amt := "<= 30%", refs := [⟨UsLaw.Usc.T38.«s8125», "b/3/A", some 10⟩], quote := "increase for a fiscal year the percentage" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "b/3/D", some 13⟩, rules := [{ kind := .exemption, who := "emergency procurement", what := "excluded from local procurement percentage limits", refs := [⟨UsLaw.Usc.T38.«s8125», "b/3/A", some 10⟩], quote := "Items procured through an emergency procurement shall" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "c", some 14⟩, rules := [{ kind := .effect, who := "inconsistent provision of law", what := "inapplicable to procurement of health-care items", refs := [⟨UsLaw.Usc.T38.«s8125», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s8125», "b", some 1⟩], quote := "A provision of law that is inconsistent" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "d", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "d/1", some 16⟩, rules := [{ kind := .definition, who := "health-care item", what := "items in FSC Group 65, 66, or 73, excluding perishable", quote := "The term “health-care item” includes any" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "d/2", some 17⟩, rules := [{ kind := .definition, who := "local contract", what := "contract entered into by medical center for its use", quote := "The term “local contract” means a" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8125», "d/3", some 18⟩, rules := [{ kind := .definition, who := "emergency procurement", what := "procurement necessary to meet health or safety emergency need", quote := "The term “emergency procurement” means a" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s8126 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s8126»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer of covered drugs", what := "enter master agreement with Secretary", refs := [⟨UsLaw.Usc.T38.«s8126», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s8126», "a/3", some 3⟩, ⟨UsLaw.Usc.T38.«s8126», "a/4", some 4⟩], quote := "Each manufacturer of covered drugs shall enter" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "a/1", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "make available for procurement on FSS each covered drug", when := "beginning January 1, 1993", quote := "the manufacturer shall make available for procurement" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "enter pharmaceutical pricing agreement limiting price to 76 percent non-Federal AMP", exc := ["found by Secretary in best interests"], when := "on or after January 1, 1993", refs := [⟨UsLaw.Usc.T38.«s8126», "b", some 8⟩, ⟨UsLaw.Usc.T38.«s8126», "c", some 13⟩], quote := "the manufacturer has entered into and has" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit price charged State home to FSS price", refs := [⟨UsLaw.Usc.T38.«s8126», "a/1", some 1⟩], quote := "the price charged may not exceed the price" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "a/4/A", some 5⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not receive payment from State Medicaid plan", exc := ["manufacturer meets paragraphs (1), (2), and (3)"], refs := [⟨UsLaw.Usc.T38.«s8126», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s8126», "a/3", some 3⟩], quote := "the manufacturer may not receive payment for" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "a/4/B", some 6⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not receive payment from Federal agency described in subsection (b)", exc := ["manufacturer meets paragraphs (1), (2), and (3)"], refs := [⟨UsLaw.Usc.T38.«s8126», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s8126», "a/3", some 3⟩, ⟨UsLaw.Usc.T38.«s8126», "b", some 8⟩], quote := "the manufacturer may not receive payment for" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "a/4/C", some 7⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "not receive payment from PHS Act funded entity", exc := ["manufacturer meets paragraphs (1), (2), and (3)"], refs := [⟨UsLaw.Usc.T38.«s8126», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s8126», "a/3", some 3⟩], quote := "the manufacturer may not receive payment for" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "b", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "b/1", some 9⟩, rules := [{ kind := .definition, who := "Federal agency described in this subsection", what := "include the Department", refs := [⟨UsLaw.Usc.T38.«s8126», "b", some 8⟩], quote := "The Federal agencies described in this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "b/2", some 10⟩, rules := [{ kind := .definition, who := "Federal agency described in this subsection", what := "include the Department of Defense", refs := [⟨UsLaw.Usc.T38.«s8126», "b", some 8⟩], quote := "The Department of Defense." }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "b/3", some 11⟩, rules := [{ kind := .definition, who := "Federal agency described in this subsection", what := "include Public Health Service and Indian Health Service", refs := [⟨UsLaw.Usc.T38.«s8126», "b", some 8⟩], quote := "The Public Health Service, including the Indian" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "b/4", some 12⟩, rules := [{ kind := .definition, who := "Federal agency described in this subsection", what := "include Coast Guard", refs := [⟨UsLaw.Usc.T38.«s8126», "b", some 8⟩], quote := "The Coast Guard." }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "c", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide discount equal to excess change in non-Federal price", when := "on or after January 1, 1993", refs := [⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s8126», "c/1", some 14⟩, ⟨UsLaw.Usc.T38.«s8126», "c/2", some 15⟩], quote := "the manufacturer shall provide a discount in an" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "c/1", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "c/2", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "d", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "d/1", some 17⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit multi-year contract price increase to CPI-U increase", refs := [⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩], quote := "the contract price charged for the drug may" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "d/2", some 18⟩, rules := [{ kind := .effect, who := "reference to contract effective month", what := "deemed first month of following contract year for subsection (c)", refs := [⟨UsLaw.Usc.T38.«s8126», "c", some 13⟩], quote := "any reference in such subsection to “the month" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "e/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "e/1/A", some 21⟩, rules := [{ kind := .duty, who := "manufacturer", what := "report non-Federal AMP to Secretary within 30 days of quarter", when := "within 30 days after first day of quarter", refs := [⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩], quote := "report to the Secretary the non-Federal average" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "e/1/B", some 22⟩, rules := [{ kind := .duty, who := "manufacturer", what := "report quarterly non-Federal AMP to Secretary within 30 days", when := "within 30 days after last day of quarter", refs := [⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩], quote := "not later than 30 days after the" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "e/2", some 23⟩, rules := [{ kind := .effect, who := "section 1927(b)(3)(B) and (C) of Social Security Act", what := "apply to reported drug prices and Secretary", refs := [⟨UsLaw.Usc.T38.«s8126», "e/1", some 20⟩], quote := "The provisions of subparagraphs (B) and (C)" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "e/3", some 24⟩, rules := [{ kind := .power, who := "Secretary", what := "audit relevant records of manufacturer or wholesaler or delegate audit", refs := [⟨UsLaw.Usc.T38.«s8126», "b", some 8⟩, ⟨UsLaw.Usc.T38.«s8126», "e/1", some 20⟩], quote := "the Secretary may audit the relevant records of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "e/4", some 25⟩, rules := [{ kind := .duty, who := "Secretary", what := "keep reported information confidential", exc := ["necessary to carry out section or review by GAO/CBO"], refs := [⟨UsLaw.Usc.T38.«s8126», "e/1", some 20⟩, ⟨UsLaw.Usc.T38.«s8126», "e/3", some 24⟩], quote := "Any information contained in a report submitted to" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "f", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "f/1", some 27⟩, rules := [{ kind := .duty, who := "Secretary", what := "supply manufacturer name to HHS Secretary upon execution or termination", quote := "upon the execution or termination of any master" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "f/2", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "supply quarterly list of master agreement manufacturers to HHS", quote := "on a quarterly basis, a list of manufacturers" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "g/1", some 30⟩, rules := [{ kind := .effect, who := "reference to Social Security Act", what := "deemed reference as in effect on November 4, 1992", quote := "deemed to be a reference to the provision" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "g/2", some 31⟩, rules := [{ kind := .effect, who := "manufacturer", what := "deemed to meet subsection (a) requirements if offered pre-amendment compliance", refs := [⟨UsLaw.Usc.T38.«s8126», "a", some 0⟩], quote := "A manufacturer is deemed to meet the requirements" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/1", some 33⟩, rules := [{ kind := .definition, who := "change in non-Federal price", what := "non-Federal AMP for 3-month period minus prior year's", refs := [⟨UsLaw.Usc.T38.«s8126», "h/1/A", some 34⟩, ⟨UsLaw.Usc.T38.«s8126», "h/1/B", some 35⟩], quote := "The term “change in non-Federal price” means" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/1/A", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/1/B", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/2", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/2/A", some 37⟩, rules := [{ kind := .definition, who := "covered drug", what := "drug described in section 1927(k)(7)(A)(ii) of Social Security Act", quote := "a drug described in section 1927(k)(7)(A)(ii) of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/2/B", some 38⟩, rules := [{ kind := .definition, who := "covered drug", what := "drug described in section 1927(k)(7)(A)(iv) of Social Security Act", quote := "a drug described in section 1927(k)(7)(A)(iv) of" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/2/C", some 39⟩, rules := [{ kind := .definition, who := "covered drug", what := "biological product identified under 21 CFR 600.3", refs := [⟨UsLaw.Cfr.T21.«s600.3», "", none⟩], quote := "any biological product identified under section 600.3" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/3", some 40⟩, rules := [{ kind := .definition, who := "depot", what := "centralized commodity management system delivering drugs via warehouse or direct", refs := [⟨UsLaw.Usc.T38.«s8126», "h/3/A", some 41⟩, ⟨UsLaw.Usc.T38.«s8126», "h/3/B", some 44⟩], quote := "The term “depot” means a centralized commodity" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/3/A", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/3/A/i", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/3/A/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/3/B", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/4", some 45⟩, rules := [{ kind := .definition, who := "manufacturer", what := "entity engaged in drug production, packaging, or distribution", exc := ["wholesale distributor or licensed retail pharmacy"], refs := [⟨UsLaw.Usc.T38.«s8126», "h/4/A", some 46⟩, ⟨UsLaw.Usc.T38.«s8126», "h/4/B", some 47⟩], quote := "The term “manufacturer” means any entity which" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/4/A", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/4/B", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/5", some 48⟩, rules := [{ kind := .definition, who := "non-Federal average manufacturer price", what := "weighted average price paid by US wholesalers excluding Federal/nominal prices", refs := [⟨UsLaw.Usc.T38.«s8126», "h/5/A", some 49⟩, ⟨UsLaw.Usc.T38.«s8126», "h/5/B", some 50⟩, ⟨UsLaw.Usc.T38.«s8126», "h/6", some 51⟩], quote := "The term “non-Federal average manufacturer price” means" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/5/A", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/5/B", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/6", some 51⟩, rules := [{ kind := .definition, who := "weighted average price", what := "sum of price times units sold divided by total units", refs := [⟨UsLaw.Usc.T38.«s8126», "h/6/A", some 52⟩, ⟨UsLaw.Usc.T38.«s8126», "h/6/B", some 53⟩], quote := "The term “weighted average price” means, with" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/6/A", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "h/6/B", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "i/1", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "i/1/A", some 56⟩, rules := [{ kind := .effect, who := "price of added covered drug", what := "determined under subsection (a)(2) for initial partial contract year", refs := [⟨UsLaw.Usc.T38.«s8126», "a/2", some 2⟩, ⟨UsLaw.Usc.T38.«s8126», "d", some 16⟩], quote := "For the portion of the first contract year" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "i/1/B", some 57⟩, rules := [{ kind := .effect, who := "price of added covered drug", what := "determined under subsection (d) for subsequent contract years", refs := [⟨UsLaw.Usc.T38.«s8126», "d", some 16⟩], quote := "For any subsequent contract year, the price" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8126», "i/2", some 58⟩, rules := [{ kind := .definition, who := "contract year", what := "one-year period for which multi-year contract is in effect", refs := [⟨UsLaw.Usc.T38.«s8126», "d", some 16⟩], quote := "the term “contract year” means any one-year" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58] }
-
-noncomputable def c_s8127 : Coverage :=
-  { sec := UsLaw.Usc.T38.«s8127»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish annual participation goal for non-disabled veteran-owned small businesses", refs := [⟨UsLaw.Usc.T38.«s8127», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s8127», "a/2", some 4⟩], quote := "establish a goal for each fiscal year" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish annual participation goal for service-disabled veteran-owned small businesses", refs := [⟨UsLaw.Usc.T38.«s8127», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s8127», "a/3", some 5⟩], quote := "establish a goal for each fiscal year" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "a/2", some 4⟩, rules := [{ kind := .power, who := "Secretary", what := "determine participation goal for non-disabled veteran-owned small businesses", refs := [⟨UsLaw.Usc.T38.«s8127», "a/1/A", some 2⟩], quote := "determined by the Secretary" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "a/3", some 5⟩, rules := [{ kind := .effect, who := "participation goal under (1)(B)", what := "equal or exceed Government-wide goal under Small Business Act", amt := ">= Government-wide goal", refs := [⟨UsLaw.Usc.T38.«s8127», "a/1/B", some 3⟩], quote := "not less than the Government-wide goal" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish review mechanism for counted subcontracts", quote := "establish a review mechanism to ensure that" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "b", some 7⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use noncompetitive procedures for small business contracts under SAT", cond := ["for meeting goals", "contract under simplified acquisition threshold"], exc := ["subsection (d)(2) applies"], refs := [⟨UsLaw.Usc.T38.«s8127», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s8127», "d/2", some 14⟩], quote := "may use procedures other than competitive procedures" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "c", some 8⟩, rules := [{ kind := .permission, who := "contracting officer", what := "award sole-source contract exceeding SAT up to $5,000,000", cond := ["responsible source", "price exceeds SAT but <= $5,000,000", "fair and reasonable price offering best value"], exc := ["subsection (d)(2) applies"], amt := "<= $5,000,000", refs := [⟨UsLaw.Usc.T38.«s8127», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s8127», "c/1", some 9⟩, ⟨UsLaw.Usc.T38.«s8127», "c/2", some 10⟩, ⟨UsLaw.Usc.T38.«s8127», "c/3", some 11⟩, ⟨UsLaw.Usc.T38.«s8127», "d/2", some 14⟩], quote := "may award a contract to a small business concern" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "c/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "c/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "c/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/1", some 13⟩, rules := [{ kind := .duty, who := "contracting officer", what := "award contracts using restricted competition", cond := ["reasonable expectation two or more VOSBs submit offers", "fair and reasonable best value price"], exc := ["paragraph (2) applies", "subsection (b) or (c) applies"], refs := [⟨UsLaw.Usc.T38.«s8127», "a", some 0⟩, ⟨UsLaw.Usc.T38.«s8127», "b", some 7⟩, ⟨UsLaw.Usc.T38.«s8127», "c", some 8⟩, ⟨UsLaw.Usc.T38.«s8127», "d/2", some 14⟩], quote := "shall award contracts on the basis of competition restricted" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/A", some 15⟩, rules := [{ kind := .duty, who := "contracting officer", what := "procure covered product or service under chapter 85 of title 41", exc := ["subparagraph (B) applies"], refs := [⟨UsLaw.Usc.T38.«s8127», "d/2/B", some 16⟩], quote := "shall procure such product or service from a source" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/B/i", some 17⟩, rules := [{ kind := .exemption, who := "covered product or service", what := "exempt from subparagraph (A) if contract awarded under (1)", cond := ["awarded after December 22, 2006", "in effect day before 2020 Act"], exc := ["clause (ii) applies"], refs := [⟨UsLaw.Usc.T38.«s8127», "d/1", some 13⟩, ⟨UsLaw.Usc.T38.«s8127», "d/2/A", some 15⟩, ⟨UsLaw.Usc.T38.«s8127», "d/2/B/ii", some 20⟩], quote := "subparagraph (A) shall not apply in the case" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/B/i/I", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/B/i/II", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/B/ii", some 20⟩, rules := [{ kind := .effect, who := "exemption under clause (i)", what := "ceases upon Secretary determining no expectation of offers or best value", refs := [⟨UsLaw.Usc.T38.«s8127», "d/2/B/i", some 17⟩, ⟨UsLaw.Usc.T38.«s8127», "d/1", some 13⟩], quote := "Clause (i) shall cease to apply to a covered product" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/B/ii/I", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/B/ii/II", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/C", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/C/i", some 24⟩, rules := [{ kind := .definition, who := "covered product or service", what := "product or service included on procurement list on or before 12/22/2006", quote := "included on such procurement list on or before" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/C/i/I", some 25⟩, rules := [{ kind := .definition, who := "covered product or service", what := "product or service included on the procurement list", refs := [⟨UsLaw.Usc.T38.«s8127», "d/2/C", some 23⟩], quote := "is included on the procurement list under" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/C/i/II", some 26⟩, rules := [{ kind := .definition, who := "covered product or service", what := "product or service on procurement list on or before 2006-12-22", refs := [⟨UsLaw.Usc.T38.«s8127», "d/2/C", some 23⟩], quote := "was included on such procurement list on" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/C/ii", some 27⟩, rules := [{ kind := .definition, who := "covered product or service", what := "replacement meeting same requirement and quality and delivery standards", refs := [⟨UsLaw.Usc.T38.«s8127», "d/2/C/i", some 24⟩], quote := "replacement for a product or service described" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/C/ii/I", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/C/ii/II", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "d/2/C/ii/III", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "e", some 31⟩, rules := [{ kind := .right, who := "small business concern", what := "receive contract only if concern and owner listed in SBA database", quote := "awarded a contract under this section only if" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "g", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "g/1", some 34⟩, rules := [{ kind := .penalty, who := "business concern", what := "debarred from contracting for at least five years for willful misrepresentation", cond := ["willfully and intentionally misrepresented VOSB status"], amt := ">= 5 years", refs := [⟨UsLaw.Usc.T38.«s8127», "g/2", some 35⟩, ⟨UsLaw.Usc.T38.«s8127», "g/3", some 36⟩], quote := "debarred from contracting with the Department for a period" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "g/2", some 35⟩, rules := [{ kind := .duty, who := "Secretary", what := "commence debarment within 30 days and complete within 90 days", when := "within 30 days to commence, 90 days to complete", refs := [⟨UsLaw.Usc.T38.«s8127», "g/1", some 34⟩], quote := "commence debarment action against the business concern" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "g/3", some 36⟩, rules := [{ kind := .penalty, who := "principals", what := "debarred for at least five years upon business concern debarment", amt := ">= 5 years", refs := [⟨UsLaw.Usc.T38.«s8127», "g/1", some 34⟩], quote := "debarment of all principals in the business concern" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "h", some 37⟩, rules := [{ kind := .duty, who := "Secretary", what := "apply small business contracting preferences in specified priority order", refs := [⟨UsLaw.Usc.T38.«s8127», "h/1", some 38⟩, ⟨UsLaw.Usc.T38.«s8127», "h/2", some 39⟩, ⟨UsLaw.Usc.T38.«s8127», "h/3", some 40⟩, ⟨UsLaw.Usc.T38.«s8127», "h/4", some 43⟩], quote := "Preferences for awarding contracts to small business concerns" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "h/1", some 38⟩, rules := [{ kind := .effect, who := "contracting preferences", what := "priority 1 goes to service-disabled veteran-owned small businesses", refs := [⟨UsLaw.Usc.T38.«s8127», "b", some 7⟩, ⟨UsLaw.Usc.T38.«s8127», "c", some 8⟩, ⟨UsLaw.Usc.T38.«s8127», "d", some 12⟩], quote := "Contracts awarded pursuant to subsection (b), (c), or (d)" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "h/2", some 39⟩, rules := [{ kind := .effect, who := "contracting preferences", what := "priority 2 goes to veteran-owned small businesses not covered by (1)", refs := [⟨UsLaw.Usc.T38.«s8127», "b", some 7⟩, ⟨UsLaw.Usc.T38.«s8127», "c", some 8⟩, ⟨UsLaw.Usc.T38.«s8127», "d", some 12⟩, ⟨UsLaw.Usc.T38.«s8127», "h/1", some 38⟩], quote := "Contracts awarded pursuant to subsection (b), (c), or (d)" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "h/3", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "h/3/A", some 41⟩, rules := [{ kind := .effect, who := "contracting preferences", what := "priority 3 includes contracts awarded pursuant to section 8(a)", quote := "Contracts awarded pursuant to—" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "h/3/B", some 42⟩, rules := [{ kind := .effect, who := "contracting preferences", what := "priority 3 includes contracts awarded pursuant to section 31", quote := "section 31 of such Act" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "h/4", some 43⟩, rules := [{ kind := .effect, who := "contracting preferences", what := "priority 4 goes to any other small business contracting preference", quote := "Contracts awarded pursuant to any other small business" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "i", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "i/1", some 45⟩, rules := [{ kind := .duty, who := "Secretary", what := "require governmental entities to comply with section to maximum extent feasible", cond := ["enters contract, MOU, agreement with governmental entity"], when := "after December 31, 2008", quote := "Secretary shall include in such contract, memorandum" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "i/2", some 46⟩, rules := [{ kind := .other, who := "Small Business Act authorities", what := "not superseded or affected by subsection", refs := [⟨UsLaw.Usc.T38.«s8127», "i/1", some 45⟩], quote := "Nothing in this subsection shall be construed to supersede" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "j", some 47⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual report on small business contracting to Congress", when := "not later than December 31 each year", refs := [⟨UsLaw.Usc.T38.«s8127», "j/1", some 48⟩, ⟨UsLaw.Usc.T38.«s8127», "j/2", some 49⟩, ⟨UsLaw.Usc.T38.«s8127», "j/3", some 50⟩, ⟨UsLaw.Usc.T38.«s8127», "j/4", some 51⟩], quote := "Secretary shall submit to Congress a report on small business" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "j/1", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "j/2", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "j/3", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "j/4", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "k", some 52⟩, rules := [{ kind := .duty, who := "Secretary", what := "reimburse Administrator for veteran-owned small business certification costs", amt := "determined jointly by Secretary and Administrator", quote := "Secretary of Veterans Affairs shall reimburse the Administrator" },
-        { kind := .permission, who := "Administrator", what := "accept reimbursement for certification costs", quote := "Administrator is authorized to accept such reimbursement." },
-        { kind := .power, who := "Director of OMB", what := "resolve disagreements between Secretary and Administrator about reimbursement", quote := "Any disagreement about the amount shall be resolved" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/1/A", some 55⟩, rules := [{ kind := .duty, who := "veteran-owned small business", what := "comply with subcontracting limitations under section 46 of Small Business Act", quote := "The requirements applicable to a covered small business" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/1/B", some 56⟩, rules := [{ kind := .definition, who := "similarly situated entity", what := "includes subcontractor for veteran-owned small business under subparagraph (A)", refs := [⟨UsLaw.Usc.T38.«s8127», "l/1/A", some 55⟩], quote := "similarly situated entity” used in such section 46 includes" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/2", some 57⟩, rules := [{ kind := .permission, who := "Secretary", what := "award contract only after obtaining offeror compliance certification", refs := [⟨UsLaw.Usc.T38.«s8127», "l/1/A", some 55⟩, ⟨UsLaw.Usc.T38.«s8127», "l/2/A", some 58⟩, ⟨UsLaw.Usc.T38.«s8127», "l/2/B", some 59⟩], quote := "Secretary may award a contract under this section only after" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/2/A", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/2/B", some 59⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/A", some 61⟩, rules := [{ kind := .duty, who := "OSDBU Director and Chief Acquisition Officer", what := "jointly implement compliance monitoring process", quote := "shall jointly implement a process using the systems" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/B", some 62⟩, rules := [{ kind := .duty, who := "OSDBU Director and Chief Acquisition Officer", what := "jointly refer violations to Inspector General", quote := "shall jointly refer any violations or suspected violations" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/C", some 63⟩, rules := [{ kind := .penalty, who := "small business concern", what := "subject to debarment referral, fine, or prosecution for bad faith", cond := ["Secretary determines concern did not act in good faith"], refs := [⟨UsLaw.Usc.T38.«s8127», "l/1/A", some 55⟩, ⟨UsLaw.Usc.T38.«s8127», "l/3/C/i", some 64⟩, ⟨UsLaw.Usc.T38.«s8127», "l/3/C/ii", some 65⟩, ⟨UsLaw.Usc.T38.«s8127», "l/3/C/iii", some 66⟩], quote := "subject to any or all of the following consequences" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/C/i", some 64⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/C/ii", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/C/iii", some 66⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/D", some 67⟩, rules := [{ kind := .duty, who := "Inspector General", what := "submit annual report on referred violations to congressional committees", when := "not later than November 30 for fiscal years 2021 through 2025", refs := [⟨UsLaw.Usc.T38.«s8127», "l/3/B", some 62⟩, ⟨UsLaw.Usc.T38.«s8127», "l/3/D/i", some 68⟩, ⟨UsLaw.Usc.T38.«s8127», "l/3/D/ii", some 69⟩], quote := "Inspector General shall submit to the Committees on Veterans’ Affairs" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/D/i", some 68⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "l/3/D/ii", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "m", some 70⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "m/1", some 71⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of the Small Business Administration", quote := "Administrator” means the Administrator of the Small Business" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "m/2", some 72⟩, rules := [{ kind := .definition, who := "small business concern", what := "defined under section 3 of Small Business Act", quote := "small business concern” has the meaning given that" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "m/3", some 73⟩, rules := [{ kind := .definition, who := "small business concern owned and controlled by veterans", what := "defined under section 3(q)(3) of Small Business Act", quote := "small business concern owned and controlled by veterans” has" }] },
-      { loc := ⟨UsLaw.Usc.T38.«s8127», "m/4", some 74⟩, rules := [{ kind := .definition, who := "small business concern owned and controlled by veterans with service-connected disabilities", what := "small business concern owned and controlled by service-disabled veterans", quote := "small business concern owned and controlled by veterans with service-connected disabilities” has" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 55, some 56, some 57, some 58, some 59, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74] }
 
 noncomputable def c_s8128 : Coverage :=
   { sec := UsLaw.Usc.T38.«s8128»,
@@ -972,9 +801,91 @@ noncomputable def c_s8528 : Coverage :=
       { loc := ⟨UsLaw.Usc.T38.«s8528», "", none⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "may invest Fund money in United States obligations", cond := ["not required for current disbursements"], quote := "may be invested and reinvested by" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s8123, c_s8124, c_s8125, c_s8126, c_s8127, c_s8128, c_s8129, c_s8131, c_s8132, c_s8133, c_s8134, c_s8135, c_s8136, c_s8137, c_s8138, c_s8151, c_s8152, c_s8153, c_s8154, c_s8155, c_s8156, c_s8157, c_s8158, c_s8159, c_s8161, c_s8162, c_s8163, c_s8164, c_s8165, c_s8166, c_s8167, c_s8168, c_s8171, c_s8172, c_s8173, c_s8174, c_s8175, c_s8201, c_s8211, c_s8212, c_s8213, c_s8214, c_s8221, c_s8222, c_s8223, c_s8231, c_s8232, c_s8233, c_s8241, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8506, c_s8507, c_s8508, c_s8509, c_s8510, c_s8520, c_s8521, c_s8522, c_s8523, c_s8524, c_s8525, c_s8526, c_s8527, c_s8528]
+noncomputable def c_s901 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s901»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s901», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "prescribe regulations for law, order, and protection on Department property", refs := [⟨UsLaw.Usc.T38.«s901», "b", some 3⟩, ⟨UsLaw.Usc.T38.«s901», "e", some 8⟩], quote := "prescribe regulations to provide for the" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Department property", what := "land and buildings under Department jurisdiction not controlled by GSA Administrator", scope := "this chapter", quote := "“Department property” means land and buildings" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "b", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "include conduct rules and penalties within subsection (c) in regulations", refs := [⟨UsLaw.Usc.T38.«s901», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s901», "b/1", some 4⟩, ⟨UsLaw.Usc.T38.«s901», "b/2", some 5⟩, ⟨UsLaw.Usc.T38.«s901», "c", some 6⟩], quote := "Regulations under subsection (a) shall include" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "c", some 6⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 6 months", refs := [⟨UsLaw.Usc.T38.«s901», "b/1", some 4⟩], quote := "fined in accordance with title 18" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "d", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "post conduct rules and penalties conspicuously on covered property", refs := [⟨UsLaw.Usc.T38.«s901», "a/1", some 1⟩, ⟨UsLaw.Usc.T38.«s901», "b", some 3⟩], quote := "posted conspicuously on property to which" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "e", some 8⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with Attorney General before prescribing regulations", refs := [⟨UsLaw.Usc.T38.«s901», "a/1", some 1⟩], quote := "consult with the Attorney General before" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "f/1", some 10⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "prohibit use of covered service dog on Department or funded property", refs := [⟨UsLaw.Usc.T38.«s901», "f/2", some 11⟩], quote := "may not prohibit the use of" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s901», "f/2", some 11⟩, rules := [{ kind := .definition, who := "covered service dog", what := "service dog trained by entity accredited by appropriate accrediting body", scope := "subsection (f)", quote := "a covered service dog is a" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11] }
+
+noncomputable def c_s902 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s902»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Department police officers", what := "enforce Federal laws", scope := "on Department property", quote := "enforce Federal laws" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Department police officers", what := "enforce rules prescribed under [ref]", scope := "on Department property", refs := [⟨UsLaw.Usc.T38.«s901», "", none⟩], quote := "enforce the rules prescribed under" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/1/C", some 4⟩, rules := [{ kind := .duty, who := "Department police officers", what := "enforce State or local traffic and motor vehicle laws", cond := ["authorized by express grant of authority"], scope := "on Department property", quote := "enforce traffic and motor vehicle laws" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/1/D", some 5⟩, rules := [{ kind := .duty, who := "Department police officers", what := "carry appropriate Department-issued weapons off Department property", cond := ["in official capacity or travel status"], quote := "carry the appropriate Department-issued weapons" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/1/E", some 6⟩, rules := [{ kind := .duty, who := "Department police officers", what := "conduct investigations of offenses committed on Department property", quote := "conduct investigations, on and off" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/1/F", some 7⟩, rules := [{ kind := .duty, who := "Department police officers", what := "carry out duties when engaged under other Federal statutes", quote := "carry out, as needed and appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/2", some 8⟩, rules := [{ kind := .permission, who := "Department police officer", what := "make arrests on Department property", scope := "on Department property", refs := [⟨UsLaw.Usc.T38.«s902», "b", some 10⟩], quote := "may make arrests on Department property" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "a/3", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "require Department police officers to use body worn cameras", when := "not later than 180 days after enactment", quote := "require Department police officers to use" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "b", some 10⟩, rules := [{ kind := .power, who := "Secretary", what := "prescribe regulations with respect to Department police officers", refs := [⟨UsLaw.Usc.T38.«s902», "b/1", some 11⟩, ⟨UsLaw.Usc.T38.«s902», "b/2", some 12⟩, ⟨UsLaw.Usc.T38.«s902», "b/3", some 13⟩], quote := "prescribe regulations with respect to Department" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "b/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "c", some 14⟩, rules := [{ kind := .duty, who := "Department police officers", what := "exercise powers under guidelines approved by Secretary and AG", refs := [⟨UsLaw.Usc.T38.«s902», "", none⟩], quote := "exercised in accordance with guidelines approved" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "d", some 15⟩, rules := [{ kind := .power, who := "Secretary", what := "increase rates of basic pay under [ref]", refs := [⟨UsLaw.Usc.T38.«s7455», "", none⟩], quote := "may be increased by the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "e/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "e/1/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "e/1/A/i", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish statistics regarding arrests and tickets on facility website", quote := "publish on the internet website" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "e/1/A/ii", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish statistics regarding prosecutions and ticketing on website", quote := "prosecutions, ticketing, and other actions" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "e/1/A/iii", some 21⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish statistics regarding use of force and weapons discharge", quote := "use of force and weapons discharge" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "e/1/A/iv", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish statistics regarding complaints investigations and disciplinary actions", quote := "complaints, investigations, and disciplinary actions" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "e/1/B", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "publish facility police contact information on facility website", quote := "publish on the internet website" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "e/2", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure facility police force can provide information to individual", refs := [⟨UsLaw.Usc.T38.«s902», "e/1/B", some 23⟩], quote := "ensure that each police force" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/1/A", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/1/A/i", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "track and analyze arrests made and tickets issued", quote := "track and analyze the following information" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/1/A/ii", some 29⟩, rules := [{ kind := .duty, who := "Secretary", what := "track and analyze prosecutions, ticketing, and related actions", quote := "track and analyze the following information" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/1/A/iii", some 30⟩, rules := [{ kind := .duty, who := "Secretary", what := "track and analyze use of force and weapons discharge", quote := "track and analyze the following information" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/1/A/iv", some 31⟩, rules := [{ kind := .duty, who := "Secretary", what := "track and analyze complaints, investigations, and disciplinary actions", quote := "track and analyze the following information" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/1/B", some 32⟩, rules := [{ kind := .duty, who := "Secretary", what := "implement Department-wide data systems to carry out subparagraph (A)", refs := [⟨UsLaw.Usc.T38.«s902», "f/1/A", some 27⟩], quote := "implementing one or more Department-wide" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/2/A", some 34⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure incident is promptly reported to specified Assistant Secretary", when := "starting not later than one year after enactment", refs := [⟨UsLaw.Usc.T38.«s902», "f/2/C", some 38⟩], quote := "ensure that each incident described" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/2/B", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/2/B/i", some 36⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "review each incident described in subparagraph (C)(i)", refs := [⟨UsLaw.Usc.T38.«s902», "f/2/C/i", some 39⟩, ⟨UsLaw.Usc.T38.«s902», "f/2/A", some 34⟩], quote := "review each incident described in subparagraph" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/2/B/ii", some 37⟩, rules := [{ kind := .duty, who := "Assistant Secretary", what := "investigate each incident described in subparagraph (C)(ii)", refs := [⟨UsLaw.Usc.T38.«s902», "f/2/C/ii", some 40⟩, ⟨UsLaw.Usc.T38.«s902», "f/2/A", some 34⟩], quote := "investigate each incident described in subparagraph" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/2/C", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/2/C/i", some 39⟩, rules := [{ kind := .definition, who := "incident described in this subparagraph", what := "incident or allegation of use of force by police officer", refs := [⟨UsLaw.Usc.T38.«s902», "f/2/C", some 38⟩], quote := "incident, including an allegation, of the" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s902», "f/2/C/ii", some 40⟩, rules := [{ kind := .definition, who := "incident described in this subparagraph", what := "incident or allegation of force resulting in medical attention", refs := [⟨UsLaw.Usc.T38.«s902», "f/2/C", some 38⟩], quote := "results in any person receiving medical" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40] }
+
+noncomputable def c_s903 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s903»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s903», "a", some 0⟩, rules := [{ kind := .permission, who := "Secretary", what := "pay allowance for uniforms to required Department police officer", quote := "pay an allowance under this section" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s903», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T38.«s903», "b/1/A", some 3⟩, rules := [{ kind := .effect, who := "amount of allowance", what := "amount currently allowed as prescribed by OPM", cond := ["less than amount under subparagraph (B)"], refs := [⟨UsLaw.Usc.T38.«s903», "b/1/B", some 4⟩], quote := "amount currently allowed as prescribed by" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s903», "b/1/B", some 4⟩, rules := [{ kind := .effect, who := "amount of allowance", what := "estimated or actual costs from periodic surveys by Department", cond := ["less than amount under subparagraph (A)"], refs := [⟨UsLaw.Usc.T38.«s903», "b/1/A", some 3⟩], quote := "estimated costs or actual costs as" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s903», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "Department police officer", what := "receive uniform allowance exceeding established amount in fiscal year", refs := [⟨UsLaw.Usc.T38.«s903», "b/1", some 2⟩], quote := "no officer shall receive more for" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s903», "c", some 6⟩, rules := [{ kind := .duty, who := "Secretary", what := "pay uniform allowance at beginning of employment or upon request", refs := [⟨UsLaw.Usc.T38.«s903», "b", some 1⟩], quote := "paid at the beginning of a" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s903», "d", some 7⟩, rules := [{ kind := .duty, who := "police officer", what := "repay pro rata share of allowance if resigning within year", when := "less than one year after receiving allowance", quote := "repay to the Department a pro rata" }] },
+      { loc := ⟨UsLaw.Usc.T38.«s903», "e", some 8⟩, rules := [{ kind := .prohibition, who := "Department", what := "pay uniform allowance under this section and [ref] same year", refs := [⟨UsLaw.Usc.T5.«s5901», "", none⟩], quote := "An allowance may not be paid" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s904 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s904»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s904», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "furnish Department police officers with necessary and appropriate weapons and equipment", quote := "furnish Department police officers with such" }] }],
+    worded := [none] }
+
+noncomputable def c_s905 : Coverage :=
+  { sec := UsLaw.Usc.T38.«s905»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T38.«s905», "", none⟩, rules := [{ kind := .permission, who := "Secretary", what := "use facilities and services of law enforcement agencies", cond := ["economical, in public interest, and agency head permits"], quote := "may use the facilities and services" }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s8128, c_s8129, c_s8131, c_s8132, c_s8133, c_s8134, c_s8135, c_s8136, c_s8137, c_s8138, c_s8151, c_s8152, c_s8153, c_s8154, c_s8155, c_s8156, c_s8157, c_s8158, c_s8159, c_s8161, c_s8162, c_s8163, c_s8164, c_s8165, c_s8166, c_s8167, c_s8168, c_s8171, c_s8172, c_s8173, c_s8174, c_s8175, c_s8201, c_s8211, c_s8212, c_s8213, c_s8214, c_s8221, c_s8222, c_s8223, c_s8231, c_s8232, c_s8233, c_s8241, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8506, c_s8507, c_s8508, c_s8509, c_s8510, c_s8520, c_s8521, c_s8522, c_s8523, c_s8524, c_s8525, c_s8526, c_s8527, c_s8528, c_s901, c_s902, c_s903, c_s904, c_s905]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s8123, c_s8124, c_s8125, c_s8126, c_s8127, c_s8128, c_s8129, c_s8131, c_s8132, c_s8133, c_s8134, c_s8135, c_s8136, c_s8137, c_s8138, c_s8151, c_s8152, c_s8153, c_s8154, c_s8155, c_s8156, c_s8157, c_s8158, c_s8159, c_s8161].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s8162, c_s8163, c_s8164, c_s8165, c_s8166, c_s8167, c_s8168, c_s8171, c_s8172, c_s8173, c_s8174, c_s8175, c_s8201, c_s8211, c_s8212, c_s8213, c_s8214, c_s8221, c_s8222, c_s8223, c_s8231, c_s8232, c_s8233, c_s8241, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8506, c_s8507, c_s8508, c_s8509, c_s8510, c_s8520, c_s8521, c_s8522, c_s8523, c_s8524, c_s8525, c_s8526, c_s8527, c_s8528].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s8128, c_s8129, c_s8131, c_s8132, c_s8133, c_s8134, c_s8135, c_s8136, c_s8137, c_s8138, c_s8151, c_s8152, c_s8153, c_s8154, c_s8155, c_s8156, c_s8157, c_s8158, c_s8159, c_s8161, c_s8162, c_s8163, c_s8164, c_s8165, c_s8166, c_s8167, c_s8168, c_s8171, c_s8172, c_s8173, c_s8174, c_s8175].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s8201, c_s8211, c_s8212, c_s8213, c_s8214, c_s8221, c_s8222, c_s8223, c_s8231, c_s8232, c_s8233, c_s8241, c_s8301, c_s8302, c_s8303, c_s8304, c_s8305, c_s8501, c_s8502, c_s8503, c_s8504, c_s8505, c_s8506, c_s8507, c_s8508, c_s8509, c_s8510, c_s8520, c_s8521, c_s8522, c_s8523, c_s8524, c_s8525, c_s8526, c_s8527, c_s8528, c_s901, c_s902, c_s903, c_s904, c_s905].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T38.N9

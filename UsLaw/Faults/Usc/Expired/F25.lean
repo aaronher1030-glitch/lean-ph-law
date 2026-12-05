@@ -6,7 +6,6 @@ import UsLaw.Usc.T48.S2
 import UsLaw.Usc.T49.S0
 import UsLaw.Usc.T49.S1
 import UsLaw.Usc.T49.S2
-import UsLaw.Usc.T49.S3
 
 namespace UsLaw.Faults.Usc.Expired.F25
 open UsLaw

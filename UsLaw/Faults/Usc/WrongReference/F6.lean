@@ -6,13 +6,11 @@ import UsLaw.Usc.T38.S2
 import UsLaw.Usc.T38.S3
 import UsLaw.Usc.T39.S0
 import UsLaw.Usc.T40.S0
-import UsLaw.Usc.T40.S1
-import UsLaw.Usc.T42.S20
-import UsLaw.Usc.T42.S21
-import UsLaw.Usc.T42.S22
-import UsLaw.Usc.T42.S23
-import UsLaw.Usc.T42.S5
-import UsLaw.Usc.T42.S6
+import UsLaw.Usc.T42.S0
+import UsLaw.Usc.T42.S1
+import UsLaw.Usc.T42.S2
+import UsLaw.Usc.T42.S3
+import UsLaw.Usc.T42.S4
 
 namespace UsLaw.Faults.Usc.WrongReference.F6
 open UsLaw

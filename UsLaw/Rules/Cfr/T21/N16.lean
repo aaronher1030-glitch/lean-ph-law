@@ -1,1853 +1,1626 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T21.S1
-import UsLaw.Cfr.T21.S11
+import UsLaw.Cfr.T21.S12
 import UsLaw.Cfr.T21.S14
 import UsLaw.Cfr.T21.S15
-import UsLaw.Cfr.T21.S2
-import UsLaw.Cfr.T21.S6
-import UsLaw.Cfr.T9.S4
-import UsLaw.Usc.T21.S0
 
 namespace UsLaw.Rules.Cfr.T21.N16
 open UsLaw
 
-noncomputable def c_s558_300 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.300»,
+noncomputable def c_s522_1452 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1452»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.300», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 2.72 grams ivermectin per pound", amt := "2.72 g/lb", quote := "containing 2.72 grams ivermectin per pound" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.300», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 000010", what := "sponsor for ivermectin", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Sponsor. See No. 000010" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.300», "c", some 2⟩, rules := [{ kind := .other, who := "ivermectin", what := "related tolerances are in § 556.344", refs := [⟨UsLaw.Cfr.T21.«s556.344», "", none⟩], quote := "Related tolerances. See § 556.344" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.300», "d", some 3⟩, rules := [{ kind := .other, who := "ivermectin", what := "special considerations are in § 500.25", refs := [⟨UsLaw.Cfr.T21.«s500.25», "", none⟩], quote := "Special considerations. See § 500.25" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.300», "e", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use ivermectin in swine feed as specified", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Conditions of use in swine" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s558_305 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.305»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated articles", what := "contain 50 grams laidlomycin propionate potassium per pound", amt := "50 g/lb", quote := "containing 50 grams laidlomycin propionate potassium" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "sponsor for laidlomycin propionate potassium", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Sponsor. See No. 054771" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "c", some 2⟩, rules := [{ kind := .other, who := "laidlomycin propionate potassium", what := "related tolerances are in § 556.346", refs := [⟨UsLaw.Cfr.T21.«s556.346», "", none⟩], quote := "Tolerances. See § 556.346" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "d/1", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure Type B liquid feeds meet pH, dry matter, and labeling", amt := "pH 6.0-8.0; 62-75% dry matter", quote := "must have a pH of 6.0 to 8.0" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "user", what := "recirculate liquid feed in recirculating tank systems as specified", quote := "Recirculate immediately prior to use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "user", what := "agitate liquid feed in agitation tank systems as specified", quote := "Agitate immediately prior to use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "d/2", some 7⟩, rules := [{ kind := .effect, who := "Type B liquid and Type C feeds", what := "expire 21 days and 7 days after manufacture, respectively", when := "21 days or 7 days post-manufacture", quote := "expiration date of the Type B liquid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "d/3", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified warning statements on labeling", quote := "Labeling for all Type B medicated feeds" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "d/3/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "d/3/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "d/3/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "e", some 12⟩, rules := [{ kind := .permission, who := "user", what := "use laidlomycin propionate potassium in beef steers and heifers feed", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Conditions of use. It is used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.305», "f", some 13⟩, rules := [{ kind := .permission, who := "user", what := "use laidlomycin propionate potassium with chlortetracycline as in § 558.128", refs := [⟨UsLaw.Cfr.T21.«s558.128», "", none⟩], quote := "combination with chlortetracycline as in § 558.128" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s558_311 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains specified lasalocid sodium activity per pound", quote := "Each pound of Type A medicated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "identified as No. 054771 in cross-referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "c", some 2⟩, rules := [{ kind := .other, who := "related tolerance", what := "cross-references § 556.347", refs := [⟨UsLaw.Cfr.T21.«s556.347», "", none⟩], quote := "See § 556.347 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/1", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "manufacture Type C feeds from specified liquid feeds", refs := [⟨UsLaw.Cfr.T21.«s558.311», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T21.«s558.311», "d/1/ii", some 6⟩], quote := "Type C cattle and sheep feeds may" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "user", what := "recirculate liquid feed in recirculating tank systems", when := "immediately prior to use and daily", quote := "Recirculate immediately prior to use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "user", what := "agitate liquid feed in agitation-type tank systems", when := "immediately prior to use and daily", quote := "Agitate immediately prior to use for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/2", some 7⟩, rules := [{ kind := .exemption, who := "physically stable lasalocid liquid feed", what := "exempt from mixing direction requirements", cond := ["pH 4.0 to 8.0", "viscosity maintained at 300 centipoises"], refs := [⟨UsLaw.Cfr.T21.«s558.311», "d/1", some 4⟩], quote := "will not be subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/3", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "secure approval of positionally stable liquid feed", cond := ["unable to meet paragraph (d)(1) or (d)(2)"], refs := [⟨UsLaw.Cfr.T21.«s558.311», "d/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s558.311», "d/2", some 7⟩, ⟨UsLaw.Cfr.T21.«s558.311», "d/3/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s558.311», "d/3/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s558.311», "d/3/iii", some 11⟩], quote := "the manufacturer may secure approval of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/3/i", some 9⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "file application or establish master file", refs := [⟨UsLaw.Cfr.T21.«s558.311», "d/3", some 8⟩], quote := "Either filing a new animal drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/3/ii", some 10⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "authorize agency to reference master file data", refs := [⟨UsLaw.Cfr.T21.«s558.311», "d/3", some 8⟩], quote := "Authorizing the agency to reference and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/3/iii", some 11⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "request sponsor to file supplement and manufacture", refs := [⟨UsLaw.Cfr.T21.«s558.311», "d/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s558.311», "d/3", some 8⟩], quote := "Requesting the sponsor of an approved" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/4", some 12⟩, rules := [{ kind := .power, who := "FDA", what := "waive pH restriction for stable liquid feed", refs := [⟨UsLaw.Cfr.T21.«s558.311», "d/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s558.311», "d/2", some 7⟩], quote := "the pH restriction described in paragraphs" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/5/i", some 14⟩, rules := [{ kind := .duty, who := "labeler", what := "bear specified warning statement on liquid Type B", scope := "liquid Type B feed", quote := "Mix thoroughly with grain and/or roughage" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/5/ii", some 15⟩, rules := [{ kind := .duty, who := "labeler", what := "bear specified warning statement on Type A/B", scope := "Type A articles or Type B feeds", quote := "Feeding undiluted or mixing errors may" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/5/iii", some 16⟩, rules := [{ kind := .duty, who := "labeler", what := "bear specified veal warning statement on cattle feeds", scope := "Type A, Type B, or Type C feeds", quote := "A withdrawal period has not been" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/6", some 17⟩, rules := [{ kind := .prohibition, who := "user", what := "use fermentation residue Type A article in other feeds", scope := "Type A articles with dried fermentation residue", quote := "are for use in cattle and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "d/7", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "obtain approved NADA or supplemental NADA", refs := [⟨UsLaw.Cfr.T21.«s510.455», "", none⟩], quote := "must be the subject of an" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/1", some 20⟩, rules := [{ kind := .permission, who := "user", what := "feed lasalocid combinations to chickens as specified", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "The conditions of use for chickens" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/2", some 21⟩, rules := [{ kind := .permission, who := "user", what := "feed lasalocid combinations to turkeys as specified", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "The conditions of use for turkeys" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/3", some 22⟩, rules := [{ kind := .permission, who := "user", what := "feed lasalocid to cattle as specified", quote := "The conditions of use for cattle" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/4", some 23⟩, rules := [{ kind := .permission, who := "user", what := "feed lasalocid to minor species as specified", quote := "The conditions of use for minor" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/5", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/5/i", some 25⟩, rules := [{ kind := .effect, who := "free-choice mineral Type C feed", what := "conforms to specified formulation", refs := [⟨UsLaw.Cfr.T21.«s573.920», "", none⟩], quote := "Formulation modifications require FDA approval prior" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/5/ii", some 26⟩, rules := [{ kind := .effect, who := "free-choice mineral Type C feed", what := "contains 1,440 grams lasalocid per ton", amt := "1440 g/ton", quote := "1,440 grams per ton." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/5/iii", some 27⟩, rules := [{ kind := .purpose, who := "free-choice mineral Type C feed", what := "used for increased rate of weight gain", scope := "pasture cattle", quote := "Pasture cattle (slaughter, stocker, feeder cattle," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/5/iv", some 28⟩, rules := [{ kind := .duty, who := "user", what := "feed continuously on free-choice basis", amt := "60 to 300 mg/head/day", scope := "pasture cattle", quote := "feed continuously on a free-choice basis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/5/v", some 29⟩, rules := [{ kind := .other, who := "sponsor", what := "identified as No. 054771 in cross-referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/6", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/6/i", some 31⟩, rules := [{ kind := .effect, who := "ruminant free-choice liquid Type C feed", what := "conforms to specified formulation", refs := [⟨UsLaw.Cfr.T21.«s573.920», "", none⟩], quote := "To provide 150 gm lasalocid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/6/ii", some 32⟩, rules := [{ kind := .effect, who := "ruminant free-choice liquid Type C feed", what := "contains 150 grams lasalocid per ton", amt := "150 g/ton", quote := "150 grams per ton." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/6/iii", some 33⟩, rules := [{ kind := .purpose, who := "ruminant free-choice liquid Type C feed", what := "used for increased rate of weight gain", scope := "pasture cattle", quote := "Pasture cattle (slaughter, stocker, feeder cattle," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/6/iv", some 34⟩, rules := [{ kind := .duty, who := "user", what := "feed continuously on free-choice basis", amt := "60 to 300 mg/head/day", scope := "pasture cattle", quote := "Feed continuously on a free-choice basis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/6/v", some 35⟩, rules := [{ kind := .other, who := "sponsor", what := "identified as No. 054771 in cross-referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/7", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/7/i", some 37⟩, rules := [{ kind := .effect, who := "free-choice loose mineral Type C feed", what := "conforms to specified formulation", refs := [⟨UsLaw.Cfr.T21.«s573.920», "", none⟩], quote := "To provide 1,088 g lasalocid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/7/ii", some 38⟩, rules := [{ kind := .effect, who := "free-choice loose mineral Type C feed", what := "contains 1,088 grams lasalocid per ton", amt := "1088 g/ton", quote := "1,088 grams per ton." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/7/iii", some 39⟩, rules := [{ kind := .purpose, who := "free-choice loose mineral Type C feed", what := "used for increased rate of weight gain", scope := "pasture cattle", quote := "Pasture cattle (slaughter, stocker, feeder cattle," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/7/iv", some 40⟩, rules := [{ kind := .duty, who := "user", what := "feed continuously on a free-choice basis", amt := "60 to 300 mg/head/day", scope := "pasture cattle", quote := "Feed continuously on a free-choice basis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/7/v", some 41⟩, rules := [{ kind := .other, who := "sponsor", what := "identified as No. 054771 in cross-referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/8", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/8/i", some 43⟩, rules := [{ kind := .permission, who := "user", what := "use lasalocid in combination with chlortetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.128», "", none⟩], quote := "Chlortetracycline as in § 558.128." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/8/ii", some 44⟩, rules := [{ kind := .permission, who := "user", what := "use lasalocid with chlortetracycline and sulfamethazine", refs := [⟨UsLaw.Cfr.T21.«s558.140», "", none⟩], quote := "Chlortetracycline and sulfamethazine as in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/8/iii", some 45⟩, rules := [{ kind := .permission, who := "user", what := "use lasalocid in combination with lincomycin", refs := [⟨UsLaw.Cfr.T21.«s558.325», "", none⟩], quote := "Lincomycin as in § 558.325." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/8/iv", some 46⟩, rules := [{ kind := .permission, who := "user", what := "use lasalocid in combination with melengestrol", refs := [⟨UsLaw.Cfr.T21.«s558.342», "", none⟩], quote := "Melengestrol as in § 558.342." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/8/v", some 47⟩, rules := [{ kind := .permission, who := "user", what := "use lasalocid in combination with oxytetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.450», "", none⟩], quote := "Oxytetracycline as in § 558.450." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/8/vi", some 48⟩, rules := [{ kind := .permission, who := "user", what := "use lasalocid with tylosin or tylosin and melengestrol", refs := [⟨UsLaw.Cfr.T21.«s558.625», "", none⟩], quote := "Tylosin alone or in combination with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.311», "e/8/vii", some 49⟩, rules := [{ kind := .permission, who := "user", what := "use lasalocid in combination with virginiamycin", refs := [⟨UsLaw.Cfr.T21.«s558.635», "", none⟩], quote := "Virginiamycin as in § 558.635." }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
-
-noncomputable def c_s558_325 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.325»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "a", some 0⟩, rules := [{ kind := .effect, who := "lincomycin Type A medicated articles", what := "contain 20 or 50 grams lincomycin per pound", quote := "Type A medicated articles containing 20 or 50" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "is No. 066104 in 21 CFR 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 066104 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "c", some 2⟩, rules := [{ kind := .effect, who := "related tolerances", what := "are specified in 21 CFR 556.360", refs := [⟨UsLaw.Cfr.T21.«s556.360», "", none⟩], quote := "See § 556.360 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "d/1", some 4⟩, rules := [{ kind := .duty, who := "user", what := "use lincomycin VFD feed only by or on veterinary order", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this veterinary feed directive" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "VFD issuer", what := "issue lincomycin VFD expiring after 6 months or refill it", quote := "must not exceed 6 months from the date" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "d/3/i", some 7⟩, rules := [{ kind := .duty, who := "labeling", what := "bear warning against allowing non-target animals access to lincomycin feed", scope := "Type A articles and Type B and C feeds", quote := "“Do not allow rabbits, hamsters, guinea pigs," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "d/3/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "d/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "d/4/i", some 10⟩, rules := [{ kind := .duty, who := "swine medicated feed labeling", what := "bear statement regarding potential diarrhea, anal swelling, reddening, or irritability", scope := "medicated feeds for swine", quote := "“Occasionally, swine fed lincomycin may within the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "d/4/ii", some 11⟩, rules := [{ kind := .duty, who := "swine medicated feed labeling", what := "bear statement that effects on swine reproductive performance are undetermined", scope := "medicated feeds for swine", quote := "“The effects of lincomycin on swine reproductive" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.325», "e", some 12⟩, rules := [{ kind := .permission, who := "user", what := "feed lincomycin to chickens and swine under specified conditions", quote := "Conditions of use—(1) Chickens—" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s558_330 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.330»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "a", some 0⟩, rules := [{ kind := .effect, who := "lubabegron Type A medicated article", what := "contains 4.54 or 22.7 grams lubabegron fumarate per pound", quote := "Each pound of Type A medicated article contains" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "is No. 058198 in 21 CFR 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "c", some 2⟩, rules := [{ kind := .effect, who := "related tolerances", what := "are specified in 21 CFR 556.370", refs := [⟨UsLaw.Cfr.T21.«s556.370», "", none⟩], quote := "See § 556.370 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "d/1", some 4⟩, rules := [{ kind := .duty, who := "labeling", what := "state lubabegron is not approved for breeding animals", quote := "Lubabegron has not been approved for use in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "d/2", some 5⟩, rules := [{ kind := .duty, who := "labeling", what := "state not to allow equines access to feed containing lubabegron", quote := "Do not allow horses or other equines access" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "d/3", some 6⟩, rules := [{ kind := .duty, who := "labeling", what := "state decrease in dry matter intake may occur in some animals", quote := "A decrease in dry matter intake may be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "e/1", some 8⟩, rules := [{ kind := .permission, who := "user", what := "use lubabegron in cattle feed under specified table conditions", refs := [⟨UsLaw.Cfr.T21.«s558.330», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s558.342», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d", some 5⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "It is used in cattle feed as follows:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "e/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "e/2/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.330», "e/2/ii", some 11⟩, rules := [{ kind := .permission, who := "user", what := "use lubabegron in combination with tylosin pursuant to § 558.625", refs := [⟨UsLaw.Cfr.T21.«s558.625», "", none⟩], quote := "Tylosin as in § 558.625." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s558_340 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.340», "a", some 0⟩, rules := [{ kind := .effect, who := "maduramicin Type A medicated articles", what := "contain 4.54 grams maduramicin per pound", quote := "Type A medicated articles containing 4.54 grams" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.340», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "is No. 054771 in 21 CFR 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.340», "c", some 2⟩, rules := [{ kind := .effect, who := "tolerances", what := "are specified in 21 CFR 556.375", refs := [⟨UsLaw.Cfr.T21.«s556.375», "", none⟩], quote := "See § 556.375 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.340», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "feed maduramicin to broiler chickens under specified table conditions", amt := "4.54 to 5.45 g/ton", quote := "Conditions of use in chickens—" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s558_342 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.342»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "a/1", some 1⟩, rules := [{ kind := .effect, who := "melengestrol acetate", what := "dry Type A medicated articles contain 100 or 200 mg per pound", quote := "Dry Type A medicated articles" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "a/2", some 2⟩, rules := [{ kind := .effect, who := "melengestrol acetate", what := "liquid Type A medicated article contains 500 mg per pound", quote := "Liquid Type A medicated article" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "b/1", some 4⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "approved for products described in paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T21.«s558.342», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 for use of products" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "b/2", some 5⟩, rules := [{ kind := .effect, who := "sponsors Nos. 016592, 051311, 054771, 058198", what := "approved for product described in paragraph (a)(2)", refs := [⟨UsLaw.Cfr.T21.«s558.342», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 016592, 051311, 054771, and 058198" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "c", some 6⟩, rules := [{ kind := .effect, who := "melengestrol acetate", what := "related tolerances are in § 556.380", refs := [⟨UsLaw.Cfr.T21.«s556.380», "", none⟩], quote := "See § 556.380 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "d/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "d/1/i", some 9⟩, rules := [{ kind := .duty, who := "manufacturer or user", what := "recirculate liquid feed in recirculating tank systems daily and prior to use", cond := ["liquid feeds stored in recirculating tank systems"], refs := [⟨UsLaw.Cfr.T21.«s558.342», "d/1", some 8⟩], quote := "Recirculate immediately prior to use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "d/1/ii", some 10⟩, rules := [{ kind := .duty, who := "manufacturer or user", what := "agitate liquid feed in agitation tank systems daily and prior to use", cond := ["stored in mechanical, air, or other agitation systems"], refs := [⟨UsLaw.Cfr.T21.«s558.342», "d/1", some 8⟩], quote := "Agitate immediately prior to use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "d/2", some 11⟩, rules := [{ kind := .exemption, who := "physically stable melengestrol acetate feed", what := "exempt from mixing direction requirements in paragraph (d)(1)", cond := ["pH is 4.0 to 8.0", "viscosity maintained at 300 centipoises"], refs := [⟨UsLaw.Cfr.T21.«s558.342», "d/1", some 8⟩], quote := "will not be subject to the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "d/3", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label feeds containing melengestrol acetate and lasalocid per § 558.311(d)", refs := [⟨UsLaw.Cfr.T21.«s558.311», "d", some 3⟩], quote := "must be labeled in accordance with § 558.311(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "d/4", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label feeds containing melengestrol acetate and monensin per § 558.355(d)", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d", some 5⟩], quote := "must be labeled in accordance with § 558.355(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "d/5", some 14⟩, rules := [{ kind := .duty, who := "manufacturer", what := "manufacture feeds containing melengestrol acetate and tylosin per § 558.625(d)", refs := [⟨UsLaw.Cfr.T21.«s558.625», "d", some 7⟩], quote := "must be manufactured in accordance with § 558.625(d)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "d/6", some 15⟩, rules := [{ kind := .prohibition, who := "person", what := "must not mix liquid melengestrol acetate with oxytetracycline in common supplement", quote := "Liquid melengestrol acetate may not be mixed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "e", some 16⟩, rules := [{ kind := .permission, who := "cattle feeder", what := "administer melengestrol acetate to cattle as specified", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.311», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d", some 5⟩], quote := "Administer 0.5 to 2.0 pounds" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "e/i", some 17⟩, rules := [{ kind := .permission, who := "cattle feeder", what := "use melengestrol in combination with oxytetracycline as in § 558.450", refs := [⟨UsLaw.Cfr.T21.«s558.450», "", none⟩], quote := "Oxytetracycline as in § 558.450" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "e/ii", some 18⟩, rules := [{ kind := .permission, who := "cattle feeder", what := "use melengestrol in combination with ractopamine as in § 558.500", refs := [⟨UsLaw.Cfr.T21.«s558.500», "", none⟩], quote := "Ractopamine as in § 558.500" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "e/iii", some 19⟩, rules := [{ kind := .permission, who := "cattle feeder", what := "use melengestrol in combination with tylosin as in § 558.625", refs := [⟨UsLaw.Cfr.T21.«s558.625», "", none⟩], quote := "Tylosin as in § 558.625" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.342», "e/iv", some 20⟩, rules := [{ kind := .permission, who := "cattle feeder", what := "use melengestrol in combination with zilpaterol as in § 558.665", refs := [⟨UsLaw.Cfr.T21.«s558.665», "", none⟩], quote := "Zilpaterol as in § 558.665" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
-
-noncomputable def c_s558_348 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.348»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.348», "a", some 0⟩, rules := [{ kind := .effect, who := "mibolerone product", what := "each 6.5 ounce can contains 30 or 60 µg mibolerone", amt := "30 or 60 µg", quote := "Each 6.5 ounce can contains" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.348», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "sponsor approved for mibolerone under § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.348», "c", some 2⟩, rules := [{ kind := .duty, who := "dog owner or handler", what := "administer specified dose daily for not more than 12 months orally", scope := "adult female dogs", quote := "Administer daily at least 30 days" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1452», "a", some 0⟩, rules := [{ kind := .effect, who := "nalorphine solution", what := "contains 5 milligrams of nalorphine hydrochloride per milliliter", amt := "5 mg/mL", quote := "Each milliliter of solution contains 5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1452», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor number in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000010 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1452», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 milligram per 5 pounds intravenously, intramuscularly, or subcutaneously", amt := "1 mg/5 lb", scope := "dogs", quote := "One milligram per 5 pounds; intravenously," },
+        { kind := .permission, who := "user", what := "use for narcotic depression in dogs resulting from overdosage or sensitivity", scope := "dogs", quote := "Respiratory and circulatory depression in dogs" },
+        { kind := .prohibition, who := "user", what := "do not use for depression due to any other cause", scope := "dogs", quote := "Not for depression due to any" },
+        { kind := .prohibition, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", scope := "dogs", quote := "Federal law restricts this drug to" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s558_355 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.355»,
+noncomputable def c_s522_1465 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1465»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated articles", what := "contain 45, 60, 90.7, 110, or 113.4 grams monensin USP per pound", quote := "Type A medicated articles containing 45," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "b/1", some 2⟩, rules := [{ kind := .effect, who := "sponsor No. 058198", what := "approved for monensin uses in paragraph (e)", refs := [⟨UsLaw.Cfr.T21.«s558.355», "e", some 49⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 058198 for use as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "b/2", some 3⟩, rules := [{ kind := .effect, who := "sponsor No. 016592", what := "approved for specified 90.7 g/lb Type A monensin uses", refs := [⟨UsLaw.Cfr.T21.«s558.355», "e/2", some 51⟩, ⟨UsLaw.Cfr.T21.«s558.355», "e/3", some 52⟩, ⟨UsLaw.Cfr.T21.«s558.355», "e/5", some 56⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 016592 for use of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "c", some 4⟩, rules := [{ kind := .other, who := "person", what := "see monensin tolerances in referenced section", refs := [⟨UsLaw.Cfr.T21.«s556.420», "", none⟩], quote := "See § 556.420 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/1", some 6⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear expiration date of 90 days after manufacture date", scope := "Type C chicken feed with monensin mycelial cake", quote := "shall bear an expiration date of 90" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/4", some 8⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear expiration date of 8 weeks after manufacture date", scope := "liquid Type B feeds", quote := "shall bear an expiration date of 8" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/5", some 9⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear specified handling warning statement", scope := "all Type A monensin medicated articles", quote := "shall bear the following warning statement:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/6", some 10⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear specified horse caution statement", scope := "all formulations containing monensin", quote := "shall bear the following caution statement:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7", some 11⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear specified statements in addition to (d)(6)", scope := "Type A monensin articles for cattle and goats", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iii", some 14⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iv", some 15⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/v", some 16⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vi", some 17⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vii", some 18⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/viii", some 19⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ix", some 20⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/x", some 21⟩], quote := "shall bear, in addition to the caution" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iv", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/v", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vi", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/viii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ix", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/7/x", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8", some 22⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear specified poultry statements", scope := "Type A monensin articles for chickens, turkeys, quail", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/8/i", some 23⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/ii", some 24⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iii", some 25⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iv", some 26⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/v", some 27⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/vi", some 28⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/vii", some 29⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/viii", some 30⟩], quote := "shall bear the following statements:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8/i", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8/ii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iii", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iv", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8/v", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8/vi", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8/vii", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/8/viii", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/9", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/9/i", some 32⟩, rules := [{ kind := .duty, who := "Type B feeds containing monensin intended for cattle", what := "bear statements specified in referenced paragraphs", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iii", some 14⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iv", some 15⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/v", some 16⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vii", some 18⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/viii", some 19⟩], quote := "See paragraphs (d)(6) and (d)(7)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/9/ii", some 33⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(6) and (d)(7)(i)-(iv), (vii)-(ix)", scope := "Type B monensin dairy cow feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iii", some 14⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iv", some 15⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vii", some 18⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/viii", some 19⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ix", some 20⟩], quote := "Dairy cows (as described in paragraphs (e)(3)(iv)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/9/iii", some 34⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(6) and (d)(7)(i)-(vi)", scope := "Type B monensin goat feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iii", some 14⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/iv", some 15⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/v", some 16⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vi", some 17⟩], quote := "Goats: See paragraphs (d)(6) and (d)(7)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/9/iv", some 35⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(8)(i)-(vi) and (viii)", scope := "Type B monensin chicken feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/8/i", some 23⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/ii", some 24⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iii", some 25⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iv", some 26⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/v", some 27⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/vi", some 28⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/viii", some 30⟩], quote := "Chickens: See paragraphs (d)(8)(i) through (d)(8)(vi)," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/9/v", some 36⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(8)(i)-(iii) and (vii)", scope := "Type B monensin turkey feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/8/i", some 23⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/ii", some 24⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iii", some 25⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/vii", some 29⟩], quote := "Turkeys: See paragraphs (d)(8)(i), (d)(8)(ii)," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/9/vi", some 37⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(8)(i)-(iii)", scope := "Type B monensin quail feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/8/i", some 23⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/ii", some 24⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iii", some 25⟩], quote := "Quail: See paragraphs (d)(8)(i), (d)(8)(ii)," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/10", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/10/i", some 39⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(6) and (d)(7)(i), (v), (vii), (viii)", exc := ["free-choice Type C feeds for (d)(7)(vii)"], scope := "Type C monensin cattle feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/v", some 16⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vii", some 18⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/viii", some 19⟩, ⟨UsLaw.Cfr.T21.«s510.455», "", none⟩], quote := "Type C feeds containing monensin shall bear" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/10/ii", some 40⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(6) and (d)(7)(i), (vii)-(ix)", exc := ["free-choice Type C feeds for (d)(7)(vii)"], scope := "Type C monensin dairy cow feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vii", some 18⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/viii", some 19⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/ix", some 20⟩, ⟨UsLaw.Cfr.T21.«s510.455», "", none⟩], quote := "Dairy cows (as described in paragraphs (e)(3)(iv)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/10/iii", some 41⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(6), (d)(7)(i), (v), and (vi)", scope := "Type C monensin goat feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/6", some 10⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/v", some 16⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/7/vi", some 17⟩], quote := "Goats: See paragraphs (d)(6), (d)(7)(i)," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/10/iv", some 42⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(8)(i), (iv)-(vi), and (viii)", scope := "Type C monensin chicken feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/8/i", some 23⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/iv", some 26⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/v", some 27⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/vi", some 28⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/viii", some 30⟩], quote := "Chickens: See paragraphs (d)(8)(i), (d)(8)(iv)," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/10/v", some 43⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in (d)(8)(i) and (d)(8)(vii)", scope := "Type C monensin turkey feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/8/i", some 23⟩, ⟨UsLaw.Cfr.T21.«s558.355», "d/8/vii", some 29⟩], quote := "Turkeys: See paragraphs (d)(8)(i) and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/10/vi", some 44⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear statements in paragraph (d)(8)(i)", scope := "Type C monensin quail feeds", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/8/i", some 23⟩], quote := "Quail: See paragraph (d)(8)(i) of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/11", some 45⟩, rules := [{ kind := .duty, who := "sponsor", what := "bear caution statement in paragraph (d)(7)(x)", scope := "monensin liquid Type B/C feeds for cattle/goats", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d/7/x", some 21⟩], quote := "shall bear the caution statement specified" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/12", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/12/i", some 47⟩, rules := [{ kind := .procedure, who := "feeder", what := "recirculate tank contents as specified immediately prior to use and daily", scope := "liquid feeds in recirculating tank systems", quote := "Recirculate immediately prior to use for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "d/12/ii", some 48⟩, rules := [{ kind := .procedure, who := "feeder", what := "agitate tank contents as specified immediately prior to use and daily", scope := "liquid feeds in agitation tank systems", quote := "Agitate immediately prior to use for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/1", some 50⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in chicken feed as specified in table", quote := "(1) Chickens— Monensin in grams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/2", some 51⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in turkey feed as specified in table", quote := "(2) Turkeys— Monensin ingrams/ton Combinationin" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/3", some 52⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in cattle feed as specified in table", quote := "(3) Cattle— Monensin in grams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/4", some 53⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in free-choice cattle feeds as specified", refs := [⟨UsLaw.Cfr.T21.«s558.355», "e/4/A", some 54⟩], quote := "(4) Free-choice cattle feeds— Monensinamount" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/4/A", some 54⟩, rules := [{ kind := .effect, who := "free-choice Type C medicated mineral feed", what := "formulated with specified ingredient percentages", amt := "1620 g monensin per ton", refs := [⟨UsLaw.Cfr.T21.«s573.920», "", none⟩], quote := "formulated as mineral granules as follows:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/4/B", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/5", some 56⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in quail and goat feeds as specified", quote := "(5) Minor species— Monensin in grams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/i", some 58⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with avilamycin", refs := [⟨UsLaw.Cfr.T21.«s558.68», "", none⟩], quote := "Avilamycin as in § 558.68." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/ii", some 59⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with chlortetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.128», "", none⟩], quote := "Chlortetracycline as in § 558.128." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/iii", some 60⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with decoquinate", refs := [⟨UsLaw.Cfr.T21.«s558.195», "", none⟩], quote := "Decoquinate as in § 558.195." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/iv", some 61⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with lubabegron", refs := [⟨UsLaw.Cfr.T21.«s558.330», "", none⟩], quote := "Lubabegron as in § 558.330." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/v", some 62⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with lincomycin", refs := [⟨UsLaw.Cfr.T21.«s558.325», "", none⟩], quote := "Lincomycin as in § 558.325." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/vi", some 63⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with melengestrol acetate", refs := [⟨UsLaw.Cfr.T21.«s558.342», "", none⟩], quote := "Melengestrol acetate as in § 558.342." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/vii", some 64⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with oxytetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.450», "", none⟩], quote := "Oxytetracycline as in § 558.450." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/viii", some 65⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with ractopamine", refs := [⟨UsLaw.Cfr.T21.«s558.500», "", none⟩], quote := "Ractopamine as in § 558.500." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/ix", some 66⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with tilmicosin", refs := [⟨UsLaw.Cfr.T21.«s558.618», "", none⟩], quote := "Tilmicosin as in § 558.618." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/x", some 67⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with tylosin", refs := [⟨UsLaw.Cfr.T21.«s558.625», "", none⟩], quote := "Tylosin as in § 558.625." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/xi", some 68⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with virginiamycin", refs := [⟨UsLaw.Cfr.T21.«s558.635», "", none⟩], quote := "Virginiamycin as in § 558.635." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.355», "e/6/xii", some 69⟩, rules := [{ kind := .permission, who := "user", what := "use monensin in combination with zilpaterol", refs := [⟨UsLaw.Cfr.T21.«s558.665», "", none⟩], quote := "Zilpaterol alone or in combination as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1465», "a", some 0⟩, rules := [{ kind := .effect, who := "naltrexone solution", what := "contains 50 milligrams of naltrexone hydrochloride per milliliter", amt := "50 mg/mL", quote := "Each milliliter of solution contains 50" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1465», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor number in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See 053923 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1465», "c", some 2⟩, rules := [{ kind := .duty, who := "user", what := "administer 100 mg per mg carfentanil citrate, one-quarter IV, three-quarters SC", amt := "100 mg/mg carfentanil citrate", scope := "elk and moose", quote := "100 milligrams of naltrexone hydrochloride" },
+        { kind := .permission, who := "user", what := "use as carfentanil citrate antagonist in free-ranging or confined cervidae", scope := "elk and moose", quote := "As an antagonist to carfentanil citrate" },
+        { kind := .prohibition, who := "user", what := "do not use in domestic food-producing animals", scope := "domestic food-producing animals", quote := "Do not use in domestic food-producing" },
+        { kind := .prohibition, who := "user", what := "do not use in free-ranging animals within 45 days before hunting", when := "45 days before or during hunting", scope := "free-ranging elk and moose", quote := "Do not use in free-ranging animals" },
+        { kind := .prohibition, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", scope := "elk and moose", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s558_360 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.360»,
+noncomputable def c_s522_1468 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1468»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.360», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 88 grams morantel tartrate per pound", amt := "88 g/lb", quote := "Each pound of Type A" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.360», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "is No. 066104 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 066104 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.360», "c", some 2⟩, rules := [{ kind := .effect, who := "morantel", what := "subject to related tolerances in § 556.425", refs := [⟨UsLaw.Cfr.T21.«s556.425», "", none⟩], quote := "See § 556.425 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.360», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "must not use in Type B or C feeds containing bentonite", quote := "Do not use in Type B" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.360», "d/2", some 5⟩, rules := [{ kind := .duty, who := "user", what := "consult veterinarian before use in severely debilitated animals or for parasitism", quote := "Consult your veterinarian before using" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.360», "e", some 6⟩, rules := [{ kind := .permission, who := "user", what := "feed morantel tartrate to cattle or goats per table conditions", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "It is used in feed as follows" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1468», "a", some 0⟩, rules := [{ kind := .effect, who := "reconstituted naproxen", what := "forms a 10 percent sterile aqueous solution", amt := "100 mg/mL", quote := "reconstituted with sterile water for injection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1468», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor number in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1468», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer 5 mg/kg IV then 10 mg/kg orally twice daily", amt := "5 mg/kg IV, 10 mg/kg bid oral", scope := "horses", quote := "Five milligrams per kilogram of body" },
+        { kind := .permission, who := "user", what := "use for arthritis, myositis, and musculoskeletal soft tissue diseases", scope := "horses", quote := "For the relief of inflammation and" },
+        { kind := .prohibition, who := "user", what := "do not use in horses intended for food", scope := "horses intended for food", quote := "Not for use in horses intended" },
+        { kind := .prohibition, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", scope := "horses", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s558_363 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.363»,
+noncomputable def c_s522_147 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.147»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 36, 45, 54, 72, or 90 g narasin/lb", amt := "36, 45, 54, 72, 90 g/lb", quote := "containing 36, 45, 54, 72, or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "is No. 058198 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "c", some 2⟩, rules := [{ kind := .effect, who := "narasin", what := "subject to tolerances in § 556.428", refs := [⟨UsLaw.Cfr.T21.«s556.428», "", none⟩], quote := "See § 556.428 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "d", some 3⟩, rules := [{ kind := .effect, who := "narasin Type C swine feeds", what := "expiration date of 2 months (8 weeks) is required", quote := "An expiration date of 2 months" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "e/1", some 5⟩, rules := [{ kind := .permission, who := "user", what := "feed narasin formulations to chickens under specified table conditions", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Chickens— Narasingrams/ton Combination in grams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "e/2", some 6⟩, rules := [{ kind := .permission, who := "user", what := "feed narasin to swine under specified table conditions", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Swine— Narasingrams/ton Combination in grams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "e/3/i", some 8⟩, rules := [{ kind := .permission, who := "user", what := "use narasin Type A articles with avilamycin as in § 558.68", refs := [⟨UsLaw.Cfr.T21.«s558.68», "", none⟩], quote := "Avilamycin as in § 558.68" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.363», "e/3/ii", some 9⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.147», "a", some 0⟩, rules := [{ kind := .effect, who := "atipamezole solution", what := "Each mL contains 5.0 mg atipamezole hydrochloride", amt := "5.0 mg/mL", quote := "contains 5.0 milligrams atipamezole hydrochloride." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.147», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "See Nos. 015914, 052483, 068504, 069043, and 086101", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 015914, 052483, 068504," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.147», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Administer specified dose intramuscularly for reversal of dexmedetomidine or medetomidine", scope := "dogs", quote := "Administer 3,750 mcg/m 2 intramuscularly" },
+        { kind := .effect, who := "atipamezole solution", what := "Indicated for reversal of sedative and analgesic effects", scope := "dogs", quote := "reversal of the sedative and analgesic" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "dogs", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s558_364 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.364»,
+noncomputable def c_s522_1484 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1484»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.364», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 36g narasin and 36g nicarbazin per pound", amt := "36 g/lb", quote := "containing 36 grams narasin and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.364», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "is No. 058198 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.364», "c", some 2⟩, rules := [{ kind := .effect, who := "narasin and nicarbazin", what := "subject to tolerances in §§ 556.428 and 556.445", refs := [⟨UsLaw.Cfr.T21.«s556.428», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.445», "", none⟩], quote := "See §§ 556.428 and 556.445" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.364», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.364», "d/1", some 4⟩, rules := [{ kind := .permission, who := "user", what := "feed narasin and nicarbazin to chickens under specified table conditions", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Chickens— Narasin andnicarbazingrams/ton Combination" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.364», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.364», "d/2/i", some 6⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with avilamycin as in § 558.68", refs := [⟨UsLaw.Cfr.T21.«s558.68», "", none⟩], quote := "Avilamycin as in § 558.68" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.364», "d/2/ii", some 7⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with virginiamycin as in § 558.635", refs := [⟨UsLaw.Cfr.T21.«s558.635», "", none⟩], quote := "Virginiamycin as in § 558.635" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1484», "a", some 0⟩, rules := [{ kind := .effect, who := "neomycin solution", what := "contains 50 mg neomycin sulfate per milliliter", amt := "50 mg/mL", quote := "Each milliliter of solution contains 50" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1484», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor number in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1484», "c", some 2⟩, rules := [{ kind := .duty, who := "user", what := "administer 5 mg/lb daily divided every 6-8 hours for 3-5 days", when := "every 6 to 8 hours", amt := "5 mg/lb daily", scope := "dogs and cats", quote := "Administer 5 mg per pound of" },
+        { kind := .permission, who := "user", what := "use for treatment of acute and chronic neomycin-susceptible bacterial infections", scope := "dogs and cats", quote := "For the treatment of acute and" },
+        { kind := .prohibition, who := "user", what := "do not use parenterally in food-producing animals", scope := "food-producing animals", quote := "Not for parenteral use in food-producing" },
+        { kind := .prohibition, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", scope := "dogs and cats", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s558_365 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.365»,
+noncomputable def c_s522_150 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.150»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.365», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 325 grams neomycin sulfate per pound", amt := "325 g/lb", quote := "containing 325 grams neomycin sulfate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.365», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "is No. 054771 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.365», "c", some 2⟩, rules := [{ kind := .effect, who := "neomycin sulfate", what := "subject to related tolerances in § 556.430", refs := [⟨UsLaw.Cfr.T21.«s556.430», "", none⟩], quote := "See § 556.430 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.365», "d/1", some 4⟩, rules := [{ kind := .effect, who := "medicated feed", what := "restricted to use by or on order of licensed veterinarian", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "Federal law restricts medicated feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.365», "d/2", some 5⟩, rules := [{ kind := .duty, who := "issuer", what := "set VFD expiration date not exceeding 6 months from issuance", quote := "expiration date of VFDs for" },
-        { kind := .prohibition, who := "person", what := "must not refill VFDs for neomycin", quote := "VFDs for neomycin shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.365», "e", some 6⟩, rules := [{ kind := .permission, who := "user", what := "feed neomycin sulfate under specified conditions in table", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Neomycin sulfate is used as follows" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
-
-noncomputable def c_s558_366 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.366»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.366», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 25 percent nicarbazin", amt := "25%", quote := "Type A medicated articles containing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.366», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors", what := "are Nos. 060728, 066104, and 069254 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 060728, 066104, and 069254" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.366», "c", some 2⟩, rules := [{ kind := .effect, who := "nicarbazin", what := "subject to related tolerances in § 556.445", refs := [⟨UsLaw.Cfr.T21.«s556.445», "", none⟩], quote := "See § 556.445 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.366», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.366», "d/1", some 4⟩, rules := [{ kind := .permission, who := "user", what := "feed nicarbazin to chickens under specified table conditions", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Chickens— Nicarbazin ingrams per ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.366», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.366», "d/2/i", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.366», "d/2/ii", some 7⟩, rules := [{ kind := .permission, who := "user", what := "use nicarbazin Type A articles with virginiamycin per § 558.635", refs := [⟨UsLaw.Cfr.T21.«s558.635», "", none⟩], quote := "Virginiamycin as in § 558.635" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s558_4 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.4», "a", some 0⟩, rules := [{ kind := .duty, who := "feed manufacturing facility", what := "possess medicated feed mill license", cond := ["manufacturing Type B or C feed from Category II Type A"], quote := "must possess a medicated feed mill license" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.4», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.4», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "feed manufacturing facility", what := "exempt from medicated feed mill license", exc := ["otherwise specified"], quote := "exempt from the required license" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.4», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "feed manufacturing facility", what := "exempt from medicated feed mill license", exc := ["otherwise specified"], quote := "exempt from the required license" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.4», "c", some 4⟩, rules := [{ kind := .duty, who := "user", what := "conform to conditions of use in subpart B", quote := "shall also conform to the conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.4», "d", some 5⟩, rules := [{ kind := .effect, who := "drug", what := "identify drug category, maximum levels, and assay limits", quote := "identifies each drug by category" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.4», "e", some 6⟩, rules := [{ kind := .effect, who := "combination drug product", what := "Category II requirements apply", cond := ["combination contains drugs from both categories"], quote := "Category II requirements will apply" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s558_415 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.415»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.415», "a", some 0⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "contains 25 grams of novobiocin activity per pound", quote := "Type A medicated article containing 25 grams" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.415», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor in 21 CFR 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.415», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in 21 CFR 556.460", refs := [⟨UsLaw.Cfr.T21.«s556.460», "", none⟩], quote := "See § 556.460 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.415», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.415», "d/1", some 4⟩, rules := [{ kind := .permission, who := "person", what := "use novobiocin in chicken feeds", refs := [⟨UsLaw.Cfr.T21.«s558.415», "b", some 1⟩], quote := "Chickens— Novobiocin amount Indications for use Limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.415», "d/2", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use novobiocin in turkey feeds", refs := [⟨UsLaw.Cfr.T21.«s558.415», "b", some 1⟩], quote := "Turkeys— Novobiocin amount Indications for use Limitations" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.415», "d/3", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use novobiocin in minor species feeds", refs := [⟨UsLaw.Cfr.T21.«s558.415», "b", some 1⟩], quote := "Minor species— Novobiocin amount Indications for use Limitations" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s558_430 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.430»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.430», "a", some 0⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "contains 20 grams of nystatin activity per pound", quote := "Type A medicated article containing 20 grams" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.430», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor in 21 CFR 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.430», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in 21 CFR 556.470", refs := [⟨UsLaw.Cfr.T21.«s556.470», "", none⟩], quote := "See § 556.470 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.430», "d", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use nystatin in animal feeds", refs := [⟨UsLaw.Cfr.T21.«s558.430», "b", some 1⟩], quote := "Conditions of use— Amount in grams/ton Indications" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s522.150», "a", some 0⟩, rules := [{ kind := .effect, who := "azaperone solution", what := "Each mL contains 40 mg azaperone", amt := "40 mg/mL", quote := "contains 40 milligrams (mg) azaperone." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.150», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 058198", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.150», "c", some 2⟩, rules := [{ kind := .other, who := "azaperone", what := "See related tolerances in § 556.68", refs := [⟨UsLaw.Cfr.T21.«s556.68», "", none⟩], quote := "See § 556.68 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.150», "d", some 3⟩, rules := [{ kind := .effect, who := "azaperone solution", what := "Indicated for control of aggressiveness in pigs up to 80 lbs", scope := "pigs up to 80 lbs", quote := "For control of aggressiveness when mixing" },
+        { kind := .procedure, who := "user", what := "Inject 2.2 mg/kg deep intramuscularly", amt := "2.2 mg/kg", scope := "pigs up to 80 lbs", quote := "2.2 mg per kilogram (1 mg" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "pigs up to 80 lbs", quote := "restricts this drug to use by" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s558_450 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.450»,
+noncomputable def c_s522_1503 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1503»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "contains oxytetracycline equivalent amounts per pound", quote := "Oxytetracycline (from oxytetracycline quaternary salt) equivalent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "contains oxytetracycline equivalent amounts per pound", quote := "Oxytetracycline (from oxytetracycline dihydrate base) equivalent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "b/1", some 4⟩, rules := [{ kind := .other, who := "No. 066104", what := "sponsor of Type A medicated articles under (a)(1)", refs := [⟨UsLaw.Cfr.T21.«s558.450», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 066104: Type A medicated articles as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "b/2", some 5⟩, rules := [{ kind := .other, who := "No. 069254", what := "sponsor of Type A medicated articles under (a)(2)", refs := [⟨UsLaw.Cfr.T21.«s558.450», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 069254: Type A medicated articles as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "c", some 6⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in 21 CFR 556.500", refs := [⟨UsLaw.Cfr.T21.«s556.500», "", none⟩], quote := "See § 556.500 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "d/1", some 8⟩, rules := [{ kind := .duty, who := "person", what := "use oxytetracycline VFD feed only on licensed veterinarian order", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "Federal law restricts medicated feed containing this" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "d/2", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "refill VFDs for oxytetracycline or exceed 6 months expiration", quote := "expiration date of VFDs for oxytetracycline medicated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "d/3", some 10⟩, rules := [{ kind := .duty, who := "person", what := "bear required dry feed statement on labeling", refs := [⟨UsLaw.Cfr.T21.«s558.5», "", none⟩], quote := "labeling shall bear the statement: “For use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.450», "e", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use oxytetracycline in animal feeds", refs := [⟨UsLaw.Cfr.T21.«s558.450», "b/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s558.450», "b/2", some 5⟩], quote := "Conditions of use—(1) Chickens— Oxytetracycline amount" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1503», "a", some 0⟩, rules := [{ kind := .effect, who := "neostigmine solution", what := "contains 2 milligrams neostigmine methylsulfate per milliliter", amt := "2 mg/mL", quote := "Each milliliter of solution contains 2" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1503», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor number in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1503», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer specified dosage subcutaneously or intramuscularly according to animal species", scope := "cattle, horses, sheep, swine", quote := "Administer to cattle and horses at" },
+        { kind := .permission, who := "user", what := "repeat doses as indicated", scope := "cattle, horses, sheep, swine", quote := "These doses may be repeated as" },
+        { kind := .permission, who := "user", what := "use for rumen atony, initiating peristalsis, bladder emptying, or skeletal contraction", scope := "cattle, horses, sheep, swine", quote := "For treating rumen atony; initiating peristalsis" },
+        { kind := .prohibition, who := "user", what := "do not use in animals producing milk", scope := "milk-producing animals", quote := "Not for use in animals producing" },
+        { kind := .prohibition, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", scope := "cattle, horses, sheep, swine", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s558_455 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.455»,
+noncomputable def c_s522_158 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.158»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.455», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains specified oxytetracycline and neomycin sulfate specifications", quote := "Type A medicated articles containing oxytetracycline" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.455», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "sponsors are Nos. 066104 and 069254", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 066104 and 069254" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.455», "c", some 2⟩, rules := [{ kind := .effect, who := "food product", what := "related tolerances apply", refs := [⟨UsLaw.Cfr.T21.«s556.430», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.500», "", none⟩], quote := "See §§ 556.430 and 556.500" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.455», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use medicated feed containing drug only by/on licensed veterinarian order", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this veterinary" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.455», "d/2", some 5⟩, rules := [{ kind := .duty, who := "issuer", what := "set expiration date of VFDs within 6 months of issuance", amt := "<= 6 months", quote := "must not exceed 6 months from" },
-        { kind := .prohibition, who := "person", what := "refill VFDs for oxytetracycline and neomycin", quote := "shall not be refilled" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.455», "d/3", some 6⟩, rules := [{ kind := .duty, who := "distributor", what := "cattle feeds bear specified warning statement", quote := "Cattle feeds shall bear the following" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.455», "e", some 7⟩, rules := [{ kind := .permission, who := "user", what := "use oxytetracycline and neomycin as specified in indications and limitations", quote := "It is used in feed as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.455», "ii", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.158», "a", some 0⟩, rules := [{ kind := .effect, who := "bedinvetmab vial", what := "Each vial contains 5, 10, 15, 20, or 30 mg bedinvetmab", amt := "5 to 30 mg/mL", quote := "contains 5, 10, 15, 20," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.158», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.158», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Inject 0.23 mg/lb body weight monthly subcutaneously", amt := "0.23 mg/lb monthly", scope := "dogs", quote := "Administer 0.23 mg/pound (0.5 mg/kilogram)" },
+        { kind := .effect, who := "bedinvetmab", what := "Indicated for control of pain associated with osteoarthritis", scope := "dogs", quote := "control of pain associated with osteoarthritis" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "dogs", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s558_464 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.464»,
+noncomputable def c_s522_161 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.161»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.464», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 53 percent dry or 99.5 percent liquid poloxalene", quote := "Dry Type A medicated articles containing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.464», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "sponsor is No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.464», "c", some 2⟩, rules := [{ kind := .effect, who := "food product", what := "related tolerances apply", refs := [⟨UsLaw.Cfr.T21.«s556.517», "", none⟩], quote := "See § 556.517 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.464», "d/1", some 4⟩, rules := [{ kind := .purpose, who := "poloxalene", what := "prevent legume and wheat pasture bloat in cattle", quote := "For prevention of legume (alfalfa, clover)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.464», "d/2", some 5⟩, rules := [{ kind := .duty, who := "mixer", what := "thoroughly blend and evenly distribute poloxalene in feed prior to use", quote := "must be thoroughly blended and evenly" },
-        { kind := .duty, who := "administrator", what := "administer 1 gram poloxalene per 100 pounds body weight daily", cond := ["exposure to bloat producing conditions"], amt := "1 g / 100 lb", quote := "Dosage is 1 gram of poloxalene" },
-        { kind := .effect, who := "administrator", what := "dose is doubled", cond := ["bloating conditions are severe"], quote := "the dose is doubled" },
-        { kind := .duty, who := "administrator", what := "repeat dosage", cond := ["animals exposed to bloat conditions >12 hours after last treatment"], when := "> 12 hours after last treatment", quote := "Repeat dosage if animals are exposed" },
-        { kind := .prohibition, who := "administrator", what := "exceed higher dosage levels in any 24-hour period", quote := "Do not exceed the higher dosage" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s522.161», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.161», "a/1", some 1⟩, rules := [{ kind := .effect, who := "betamethasone suspension", what := "Contains betamethasone acetate (10.8 mg) and betamethasone disodium phosphate (3 mg)", amt := "13.8 mg/mL", quote := "Betamethasone acetate equivalent to 10.8" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.161», "a/2", some 2⟩, rules := [{ kind := .effect, who := "betamethasone suspension", what := "Contains betamethasone dipropionate (5 mg) and betamethasone sodium phosphate (2 mg)", amt := "7 mg/mL", quote := "Betamethasone dipropionate equivalent to 5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.161», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.161», "b/1", some 4⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor 000061 approved for paragraph (a)(1) product uses", refs := [⟨UsLaw.Cfr.T21.«s522.161», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.161», "c/1", some 7⟩, ⟨UsLaw.Cfr.T21.«s522.161», "c/2/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s522.161», "c/2/ii/A", some 14⟩, ⟨UsLaw.Cfr.T21.«s522.161», "c/2/iii", some 16⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 000061 for product described in paragraph (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.161», "b/2", some 5⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor 000061 approved for paragraph (a)(2) product uses", refs := [⟨UsLaw.Cfr.T21.«s522.161», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.161», "c/1", some 7⟩, ⟨UsLaw.Cfr.T21.«s522.161», "c/2/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s522.161», "c/2/ii/B", some 15⟩, ⟨UsLaw.Cfr.T21.«s522.161», "c/2/iii", some 16⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 000061 for product described in paragraph (a)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.161», "c", some 6⟩, rules := [{ kind := .procedure, who := "user", what := "Inject 0.25 to 0.5 mL/20 lb intramuscularly, up to four injections", amt := "0.25 to 0.5 mL/20 lb", scope := "dogs", quote := "Administer by intramuscular injection 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.161», "c/1/ii", some 9⟩, rules := [{ kind := .effect, who := "betamethasone suspension", what := "Indicated as aid in control of pruritus from dermatoses", scope := "dogs", quote := "control of pruritus associated with dermatoses." },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "dogs", quote := "restricts this drug to use by or on the order of a licensed veterinarian. (2)" },
+        { kind := .procedure, who := "user", what := "Inject 2.5 to 5 mL intra-articularly", amt := "2.5 to 5 mL", scope := "horses", quote := "Administer 2.5 to 5 mL" },
+        { kind := .effect, who := "betamethasone suspension", what := "Indicated for inflammatory joint conditions", scope := "horses", quote := "treatment of various inflammatory joint conditions;" },
+        { kind := .effect, who := "betamethasone suspension", what := "Indicated as aid in control of inflammation from arthropathies", scope := "horses", quote := "control of inflammation associated with various" },
+        { kind := .prohibition, who := "user", what := "Must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "horses", quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 9] }
+
+noncomputable def c_s522_1610 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1610», "a", some 0⟩, rules := [{ kind := .effect, who := "oleate sodium solution", what := "contains 50 milligrams of sodium oleate per milliliter", amt := "50 mg/mL", quote := "Each milliliter of solution contains 50" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1610», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor number in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 037990 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1610», "c", some 2⟩, rules := [{ kind := .duty, who := "user", what := "do not inject over 2 mL per site or 10 mL total", amt := "max 2 mL/site, max 10 mL total", scope := "horses", quote := "Do not inject more than 2" },
+        { kind := .permission, who := "user", what := "use to stimulate cellular blood component infiltration differentiating into fibrous tissue", scope := "horses", quote := "It is used in horses to" },
+        { kind := .prohibition, who := "user", what := "do not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", scope := "horses", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_163 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.163», "a", some 0⟩, rules := [{ kind := .effect, who := "betamethasone suspension", what := "Contains betamethasone dipropionate (5 mg) and betamethasone sodium phosphate (2 mg)", amt := "7 mg/mL", quote := "5 milligrams of betamethasone as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.163», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 000061", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.163», "c", some 2⟩, rules := [{ kind := .effect, who := "betamethasone suspension", what := "Indicated as aid in control of pruritus from dermatoses", scope := "dogs", quote := "control of pruritus associated with dermatoses." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.163», "c/1/ii", some 5⟩, rules := [{ kind := .procedure, who := "user", what := "Inject 0.25 to 0.5 mL/20 lb intramuscularly, up to 4 injections", amt := "0.25 to 0.5 mL/20 lb", scope := "dogs", quote := "administered by intramuscular injection at a" },
+        { kind := .effect, who := "betamethasone suspension", what := "Indicated as aid in control of inflammation from arthropathies", scope := "horses", quote := "control of inflammation associated with various" },
+        { kind := .procedure, who := "user", what := "Inject aseptically 2.5 to 5 mL per joint intraarticularly", amt := "2.5 to 5 mL", scope := "horses", quote := "administered aseptically by intraarticular injection" },
+        { kind := .prohibition, who := "user", what := "Must not use in horses intended for food", scope := "horses", quote := "Not for use in horses intended" },
+        { kind := .purpose, who := "user", what := "Warning regarding corticosteroid-induced parturition risks during late pregnancy", quote := "demonstrated that corticosteroids administered orally or" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_1660a : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1660a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660a», "a", some 0⟩, rules := [{ kind := .effect, who := "oxytetracycline solution", what := "contains 200 milligrams oxytetracycline base per milliliter", amt := "200 mg/mL", quote := "Each milliliter of sterile solution contains" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660a», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor numbers in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 000010, 016592, 054771" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660a», "c", some 2⟩, rules := [{ kind := .other, who := "user", what := "see related tolerances in referenced sections", refs := [⟨UsLaw.Cfr.T21.«s556.500», "", none⟩, ⟨UsLaw.Cfr.T21.«s500.1410», "", none⟩], quote := "See § 556.500 of this chapter;" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660a», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "administer specified dosage intramuscularly, subcutaneously, or intravenously for indicated diseases", scope := "beef cattle, dairy cattle, and calves", quote := "3 to 5 mg per pound" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660a», "d/1/ii", some 9⟩, rules := [{ kind := .duty, who := "user", what := "discontinue treatment at least 28 days prior to slaughter", when := "at least 28 days prior to slaughter", scope := "cattle, calves", quote := "Discontinue treatment at least 28 days" },
+        { kind := .prohibition, who := "user", what := "do not use milk for food during treatment and for 96 hours", when := "during treatment and 96 hours post-treatment", scope := "cattle", quote := "Milk taken from animals during treatment" },
+        { kind := .prohibition, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", scope := "beef cattle, dairy cattle, calves, swine", quote := "Federal law restricts this drug to" },
+        { kind := .permission, who := "user", what := "administer specified doses intramuscularly for indicated swine conditions", scope := "swine", quote := "Sows: 3 mg/lb BW intramuscularly" },
+        { kind := .duty, who := "user", what := "do not inject more than 5 mL per site in adult swine", amt := "max 5 mL/site", scope := "adult swine", quote := "Do not inject more than 5" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 9] }
+
+noncomputable def c_s522_1660b : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1660b»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660b», "a", some 0⟩, rules := [{ kind := .effect, who := "oxytetracycline solution", what := "contains 300 milligrams oxytetracycline base per milliliter", amt := "300 mg/mL", quote := "Each milliliter (mL) of solution contains" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660b», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor number in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 055529 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660b», "c", some 2⟩, rules := [{ kind := .other, who := "user", what := "see related tolerances in referenced section", refs := [⟨UsLaw.Cfr.T21.«s556.500», "", none⟩], quote := "See § 556.500 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660b», "d", some 3⟩, rules := [{ kind := .duty, who := "sponsor", what := "include required veterinary restriction statement on labeling", cond := ["labeled for paragraph (e)(1)(i)(D) or (e)(1)(i)(E)"], refs := [⟨UsLaw.Cfr.T21.«s522.1660b», "e", some 4⟩, ⟨UsLaw.Cfr.T21.«s522.1660b», "e", some 4⟩], quote := "labeling shall also bear the following:" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660b», "e", some 4⟩, rules := [{ kind := .permission, who := "user", what := "administer specified doses intramuscularly, subcutaneously, or intravenously for indicated diseases", scope := "beef cattle, nonlactating dairy cattle, calves", quote := "3 to 5 mg per pound" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1660b», "e/1/ii", some 12⟩, rules := [{ kind := .duty, who := "user", what := "do not exceed 4 consecutive days of treatment", amt := "max 4 consecutive days", scope := "cattle, calves", quote := "however, not to exceed a total" },
+        { kind := .duty, who := "user", what := "do not inject more than 10 mL per site in adult cattle", amt := "max 10 mL/site", scope := "adult cattle", quote := "Do not inject more than 10" },
+        { kind := .duty, who := "user", what := "administer intravenously slowly over at least 5 minutes", when := "intravenous administration", scope := "cattle, calves", quote := "Oxytetracycline should be administered intravenously" },
+        { kind := .duty, who := "user", what := "discontinue treatment at least 28 days prior to slaughter", when := "at least 28 days prior to slaughter", scope := "cattle, calves, swine", quote := "Discontinue treatment at least 28 days" },
+        { kind := .prohibition, who := "user", what := "do not use in lactating dairy animals", scope := "lactating dairy animals", quote := "Not for use in lactating dairy" },
+        { kind := .prohibition, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", cond := ["sponsor No. 055529"], scope := "cattle, calves, swine", refs := [⟨UsLaw.Cfr.T21.«s522.1660b», "b", some 1⟩], quote := "For No. 055529: Federal law" },
+        { kind := .permission, who := "user", what := "administer specified doses intramuscularly for indicated swine conditions", scope := "swine", quote := "Sows: 3 mg/lb BW intramuscularly" },
+        { kind := .duty, who := "user", what := "administer intramuscularly not to exceed 4 consecutive days", amt := "max 4 consecutive days", scope := "swine", quote := "Administer intramuscularly. Treatment should be" },
+        { kind := .duty, who := "user", what := "do not inject more than 5 mL intramuscularly per site", amt := "max 5 mL/site", scope := "swine", quote := "exceeding 5 mL intramuscularly per injection" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 12] }
+
+noncomputable def c_s522_1662 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1662»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1662», "a", some 0⟩, rules := [{ kind := .other, who := "user", what := "see § 556.500 of this chapter for related tolerances", refs := [⟨UsLaw.Cfr.T21.«s556.500», "", none⟩], quote := "For related tolerances see § 556.500" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1662», "b/1", some 2⟩, rules := [{ kind := .other, who := "oxytetracycline hydrochloride", what := "contains 50 mg oxytetracycline hydrochloride per mL", amt := "50 mg/mL", quote := "contains 50 milligrams (mg) oxytetracycline hydrochloride" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1662», "b/2", some 3⟩, rules := [{ kind := .other, who := "sponsor", what := "see No. 069043 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 069043 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1662», "b/3", some 4⟩, rules := [{ kind := .procedure, who := "user", what := "administer 3 to 5 mg/lb body weight per day intramuscularly", amt := "3 to 5 mg/lb/day", quote := "Administer 3 to 5 mg per pound" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1662», "b/3/ii", some 6⟩, rules := [{ kind := .permission, who := "user", what := "treat indicated diseases in beef cattle, calves, nonlactating dairy cattle", quote := "for treatment of diseases due to oxytetracycline-susceptible" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1662», "e/3/i", some 31⟩, rules := [{ kind := .procedure, who := "user", what := "administer by intravenous or intramuscular injection 3 to 5 mg/lb", amt := "3 to 5 mg/lb/day", quote := "Administer by intravenous or intramuscular injection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1662», "e/3/ii", some 32⟩, rules := [{ kind := .permission, who := "user", what := "treat indicated cattle diseases", quote := "For treatment of pneumonia and shipping fever" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1662», "e/3/iii", some 33⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use in female dairy cattle 20 months or older", scope := "female dairy cattle >= 20 months", quote := "not approved for use in female dairy cattle" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 6, some 31, some 32, some 33] }
+
+noncomputable def c_s522_1663 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1663»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1663», "a", some 0⟩, rules := [{ kind := .other, who := "oxytetracycline hydrochloride with lidocaine", what := "contains 50 or 100 mg oxytetracycline hydrochloride and 2% lidocaine", amt := "50 or 100 mg/mL", quote := "contains 50 or 100 milligrams of oxytetracycline" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1663», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see No. 054771 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1663», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use to treat susceptible dog diseases", scope := "dogs", quote := "indicated for use in the treatment of diseases" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1663», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "user", what := "administer intramuscularly 5 mg/lb body weight in divided doses", amt := "5 mg/lb/day", scope := "dogs", quote := "administered intramuscularly at a recommended daily dosage" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1663», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use except by or on order of licensed veterinarian", quote := "restricts this drug to use by or on" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5] }
+
+noncomputable def c_s522_1664 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1664»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1664», "a", some 0⟩, rules := [{ kind := .other, who := "oxytetracycline and flunixin", what := "contains 300 mg oxytetracycline base and 20 mg flunixin base", amt := "300 mg oxytetracycline, 20 mg flunixin per mL", quote := "contains 300 milligrams (mg) oxytetracycline base" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1664», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see No. 055529 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 055529 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1664», "c", some 2⟩, rules := [{ kind := .other, who := "user", what := "see §§ 556.286 and 556.500 of this chapter for tolerances", refs := [⟨UsLaw.Cfr.T21.«s556.286», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.500», "", none⟩], quote := "See §§ 556.286 and 556.500 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1664», "d", some 3⟩, rules := [{ kind := .procedure, who := "user", what := "administer once intramuscularly or subcutaneously 1 mL per 22 lb", amt := "1 mL per 22 lb", scope := "beef and nonlactating dairy cattle", quote := "Administer once as an intramuscular or subcutaneous" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s522_167 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.167»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.167», "a", some 0⟩, rules := [{ kind := .effect, who := "betamethasone suspension", what := "Each mL contains 6 mg betamethasone (phosphate and acetate)", amt := "6 mg/mL", quote := "contains 6 milligrams (mg) betamethasone" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.167», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 010797", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 010797 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.167», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Administer 1.5 mL per joint intra-articularly up to two joints", amt := "1.5 mL/joint", scope := "horses", quote := "Administer 1.5 mL (9 mg" },
+        { kind := .effect, who := "betamethasone suspension", what := "Indicated for pain and inflammation associated with osteoarthritis", scope := "horses", quote := "control of pain and inflammation associated" },
+        { kind := .prohibition, who := "user", what := "Must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "horses", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1680 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1680»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1680», "a", some 0⟩, rules := [{ kind := .other, who := "oxytocin", what := "each mL contains 20 USP units oxytocin", amt := "20 USP units/mL", quote := "Each milliliter (mL) of solution contains 20" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1680», "b", some 1⟩, rules := [{ kind := .other, who := "sponsors", what := "see Nos. 054771 and 061133 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 054771 and 061133 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1680», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer intravenously, intramuscularly, or subcutaneously at recommended obstetrical dosages", quote := "Administer drug intravenously, intramuscularly, or subcutaneously" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1680», "c/1/ii", some 5⟩, rules := [{ kind := .permission, who := "user", what := "use for milk letdown, uterine contracting, and postoperative surgery", quote := "Oxytocin may be used as a uterine contractor" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_1684 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1684»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1684», "a", some 0⟩, rules := [{ kind := .other, who := "pegbovigrastim", what := "single-dose syringe contains 15 mg pegbovigrastim", amt := "15 mg", quote := "syringe contains 15 milligrams of pegbovigrastim" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1684», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see No. 058198 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1684», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer first syringe subcutaneously before calving and second within 24 hours", amt := "2 doses", scope := "cattle", quote := "Administer the first dose (syringe) by subcutaneous" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1696a : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1696a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696a», "a", some 0⟩, rules := [{ kind := .other, who := "suspension", what := "contains penicillin G benzathine and procaine each 150,000 units/mL", amt := "150,000 units/mL each", quote := "contains penicillin G benzathine and penicillin G" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696a», "b/1", some 2⟩, rules := [{ kind := .other, who := "Nos. 054771 and 061133", what := "sponsors for use as in paragraph (d)(1)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 054771 and 061133 for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696a», "b/2", some 3⟩, rules := [{ kind := .other, who := "Nos. 016592 and 061133", what := "sponsors for use as in paragraph (d)(2)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 016592 and 061133 for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696a», "b/3", some 4⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor for use as in paragraph (d)(2)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696a», "c", some 5⟩, rules := [{ kind := .other, who := "user", what := "see § 556.510 of this chapter for related tolerances", refs := [⟨UsLaw.Cfr.T21.«s556.510», "", none⟩], quote := "See § 556.510 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696a», "d", some 6⟩, rules := [{ kind := .procedure, who := "user", what := "administer 2 mL per 150 lb or 1 mL per 10-25 lb", scope := "horses, dogs, and beef cattle", quote := "2 milliliters per 150 pounds of body" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696a», "d/1/ii", some 12⟩, rules := [{ kind := .permission, who := "user", what := "treat susceptible bacterial infections", quote := "Treatment of bacterial infections susceptible to penicillin" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 12] }
+
+noncomputable def c_s522_1696b : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1696b»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "a", some 0⟩, rules := [{ kind := .definition, who := "penicillin G procaine aqueous suspension", what := "each mL contains penicillin G procaine equivalent to 300,000 units penicillin G", quote := "Each milliliter contains penicillin G procaine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Nos. 016592 and 054771", what := "sponsors for use as in paragraph (d)", refs := [⟨UsLaw.Cfr.T21.«s522.1696b», "d", some 5⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 016592 and 054771 for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Nos. 055529 and 061133", what := "sponsors for use as in paragraph (d)(2)", refs := [⟨UsLaw.Cfr.T21.«s522.1696b», "d/1/ii", some 8⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 055529 and 061133 for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "c", some 4⟩, rules := [{ kind := .effect, who := "penicillin G procaine aqueous suspension", what := "related tolerances see 21 CFR 556.510", refs := [⟨UsLaw.Cfr.T21.«s556.510», "", none⟩], quote := "See § 556.510 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "d", some 5⟩, rules := [{ kind := .procedure, who := "user", what := "inject 10,000 units per pound body weight daily intramuscularly", amt := "10,000 units/lb/day", scope := "dogs and cats", quote := "10,000 units per pound body weight daily" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "d/1/ii", some 8⟩, rules := [{ kind := .purpose, who := "penicillin G procaine aqueous suspension", what := "treat infections caused by penicillin-sensitive organisms in dogs and cats", scope := "dogs and cats", quote := "Treatment of infections caused by penicillin-sensitive organisms" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "dogs and cats", quote := "restricts this drug to use by or" },
+        { kind := .procedure, who := "user", what := "inject 3,000 units per pound body weight daily intramuscularly", amt := "3,000 units/lb/day", scope := "cattle, sheep, swine, horses", quote := "3,000 units per pound body weight" },
+        { kind := .purpose, who := "penicillin G procaine aqueous suspension", what := "treat bacterial pneumonia in cattle/sheep, erysipelas in swine, strangles in horses", scope := "cattle, sheep, swine, horses", quote := "Treatment of cattle and sheep for bacterial pneumonia" },
+        { kind := .prohibition, who := "user", what := "must not use in horses intended for food", scope := "horses", quote := "Not for use in horses intended for food" },
+        { kind := .prohibition, who := "user", what := "must not use milk taken during treatment and 48 hours post-treatment", when := "during treatment and 48 hours after", quote := "Milk that has been taken during treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "d/2/iii/A", some 14⟩, rules := [{ kind := .duty, who := "user", what := "limit treatment to 7 days in nonlactating cattle/sheep/swine or 5 in lactating", scope := "Nos. 054771 and 061133", quote := "Do not exceed 7 days of treatment" },
+        { kind := .duty, who := "user", what := "discontinue treatment before slaughter: calves 7 days, cattle 4, sheep 8, swine 6", scope := "Nos. 054771 and 061133", quote := "Discontinue treatment for the following number of days" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "d/2/iii/B", some 15⟩, rules := [{ kind := .duty, who := "user", what := "limit treatment to at most 4 consecutive days", scope := "Nos. 016592 and 055529", quote := "treatment should not exceed 4 consecutive days" },
+        { kind := .duty, who := "user", what := "discontinue treatment before slaughter: cattle 14 days, sheep 9, swine 7", scope := "Nos. 016592 and 055529", quote := "Discontinue treatment for the following number of days" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696b», "d/2/iii/C", some 16⟩, rules := [{ kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "cattle, sheep, swine, horses", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8, some 14, some 15, some 16] }
+
+noncomputable def c_s522_1696c : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1696c»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696c», "a", some 0⟩, rules := [{ kind := .definition, who := "penicillin G procaine in oil", what := "each mL contains penicillin G procaine equivalent to 300,000 units penicillin G", quote := "Each milliliter contains penicillin G procaine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696c», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 054771", what := "sponsor for penicillin G procaine in oil", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1696c», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject 10,000 units per pound once daily in dogs/cats, 3,000 in horses", quote := "Dogs and cats—10,000 units per pound" },
+        { kind := .purpose, who := "penicillin G procaine in oil", what := "treat infections caused by penicillin-susceptible organisms in dogs, cats, horses", quote := "Treatment of infections of dogs, cats, and horses" },
+        { kind := .prohibition, who := "user", what := "must not use in food-producing animals", quote := "Not for use in food-producing animals" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1698 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1698»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1698», "a", some 0⟩, rules := [{ kind := .definition, who := "pentazocine solution", what := "each mL contains pentazocine lactate equivalent to 30 mg pentazocine base", quote := "Each milliliter of solution contains pentazocine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1698», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 054771", what := "sponsor for pentazocine solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1698», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject 0.15 mg pentazocine base per pound daily intravenously or intramuscularly", amt := "0.15 mg/lb/day", scope := "horses", quote := "Administer 0.15 mg pentazocine base per pound" },
+        { kind := .permission, who := "user", what := "may inject second dose intramuscularly 10 to 15 minutes after initial dose", cond := ["severe pain"], scope := "horses", quote := "second dose is recommended by intramuscular injection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1698», "c/1/ii", some 5⟩, rules := [{ kind := .purpose, who := "pentazocine", what := "symptomatic relief of pain due to colic in horses", scope := "horses", quote := "For symptomatic relief of pain due to colic" },
+        { kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human consumption" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "horses", quote := "restricts this drug to use by or" },
+        { kind := .procedure, who := "user", what := "inject 0.75 to 1.50 mg pentazocine base per pound intramuscularly", amt := "0.75 to 1.50 mg/lb", scope := "dogs", quote := "Administer 0.75 to 1.50 mg of pentazocine" },
+        { kind := .purpose, who := "pentazocine", what := "ameliorate pain accompanying postoperative recovery, fracture, trauma, and spinal disorders", scope := "dogs", quote := "For amelioration of pain accompanying postoperative recovery" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "dogs", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_1700 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1700», "a", some 0⟩, rules := [{ kind := .definition, who := "pentobarbital and phenytoin solution", what := "each mL contains 390 mg pentobarbital sodium and 50 mg phenytoin sodium", quote := "Each milliliter (mL) of solution contains 390" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1700», "b", some 1⟩, rules := [{ kind := .effect, who := "Nos. 000061, 051311, 054925, and 086119", what := "sponsors for pentobarbital and phenytoin solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 000061, 051311, 054925, and 086119" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1700», "c", some 2⟩, rules := [{ kind := .duty, who := "sponsor", what := "include required environmental hazard warnings on product labeling", quote := "Product labeling shall bear the following warning" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1700», "d", some 3⟩, rules := [{ kind := .procedure, who := "user", what := "inject 1 mL per 10 pounds body weight intravenously or intracardially", amt := "1 mL/10 lb", scope := "dogs", quote := "Administer 1 mL per 10 pounds of body" },
+        { kind := .purpose, who := "pentobarbital and phenytoin", what := "humane, painless, and rapid euthanasia", scope := "dogs", quote := "For humane, painless, and rapid euthanasia" },
+        { kind := .prohibition, who := "user", what := "must not use in animals intended for food", quote := "Do not use in animals intended for food" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s522_1703 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1703», "a", some 0⟩, rules := [{ kind := .definition, who := "pentobarbital solution", what := "each mL contains 64.8 mg sodium pentobarbital", quote := "Each milliliter of solution contains 64.8 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1703», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 000061", what := "sponsor for pentobarbital solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1703», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer intravenously or intraperitoneally to effect, usually 11-13 mg/lb anesthesia, 2 mg/lb sedation", quote := "administered intravenously “to effect”" },
+        { kind := .purpose, who := "pentobarbital", what := "general anesthetic in dogs/cats/horses, sedation in horses, strychnine poisoning in dogs", quote := "indicated for use as a general anesthetic" },
+        { kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human consumption" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1704 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1704»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1704», "a", some 0⟩, rules := [{ kind := .definition, who := "pentosan polysulfate sodium solution", what := "each mL contains 250 mg pentosan polysulfate sodium", quote := "Each milliliter of solution contains 250 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1704», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 043264", what := "sponsor for pentosan polysulfate sodium", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 043264 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1704», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject 3 mg/kg intramuscularly once weekly for 4 weeks", amt := "3 mg/kg", scope := "horses", quote := "Administer 3 mg per kilogram of body" },
+        { kind := .purpose, who := "pentosan polysulfate sodium", what := "control clinical signs of osteoarthritis in horses", scope := "horses", quote := "control of clinical signs associated with osteoarthritis" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1720 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1720»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1720», "a/1", some 1⟩, rules := [{ kind := .definition, who := "phenylbutazone solution (100 mg/mL)", what := "each mL contains 100 mg phenylbutazone", quote := "Each milliliter of solution contains 100 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1720», "a/2", some 2⟩, rules := [{ kind := .definition, who := "phenylbutazone solution (200 mg/mL)", what := "each mL contains 200 mg phenylbutazone", quote := "Each milliliter of solution contains 200 mg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1720», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1720», "b/1", some 4⟩, rules := [{ kind := .effect, who := "No. 054771", what := "sponsor for paragraph (a)(1) product used as in paragraph (c)", refs := [⟨UsLaw.Cfr.T21.«s522.1720», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.1720», "c", some 7⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 for use of product described" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1720», "b/2", some 5⟩, rules := [{ kind := .effect, who := "Nos. 000061, 054771, 058198, and 061133", what := "sponsors for paragraph (a)(2) product used as in paragraph (c)", refs := [⟨UsLaw.Cfr.T21.«s522.1720», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.1720», "c", some 7⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 000061, 054771, 058198, and 061133 for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1720», "b/3", some 6⟩, rules := [{ kind := .effect, who := "Nos. 058005 and 069043", what := "sponsors for paragraph (a)(2) product used as in paragraph (c)(2)", refs := [⟨UsLaw.Cfr.T21.«s522.1720», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.1720», "c/1/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 058005 and 069043 for use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1720», "c", some 7⟩, rules := [{ kind := .procedure, who := "user", what := "inject 10 mg/lb daily intravenously in three doses, max 800 mg, max 2 days", amt := "10 mg/lb/day, max 800 mg", scope := "dogs", quote := "Administer by intravenous injection 10 mg per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1720», "c/1/ii", some 10⟩, rules := [{ kind := .purpose, who := "phenylbutazone", what := "relief of inflammatory conditions associated with musculoskeletal system", scope := "dogs", quote := "relief of inflammatory conditions associated with the" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "dogs", quote := "restricts this drug to use by or" },
+        { kind := .procedure, who := "user", what := "inject 1 to 2 g per 1,000 lb daily intravenously, max 4 g, max 5 days", amt := "1 to 2 g/1,000 lb", scope := "horses", quote := "Administer by intravenous injection 1 to 2" },
+        { kind := .purpose, who := "phenylbutazone", what := "relief of inflammatory conditions associated with musculoskeletal system", scope := "horses", quote := "relief of inflammatory conditions associated with the musculoskeletal" },
+        { kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human consumption" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "horses", quote := "restricts this drug to use by or" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 10] }
+
+noncomputable def c_s522_1820 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1820»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1820», "a", some 0⟩, rules := [{ kind := .definition, who := "pituitary luteinizing hormone powder for injection", what := "lyophilized extract equivalent to 25 mg standard hormone reconstituted with 5 mL saline", quote := "The drug is a lyophilized pituitary extract" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1820», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 000061", what := "sponsor for pituitary luteinizing hormone powder", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 000061 in § 510.600(c) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1820», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer specified dosage intravenously or subcutaneously, repeating in 1 to 4 weeks", quote := "Cattle and horses: 25 milligrams; swine: 5" },
+        { kind := .purpose, who := "pituitary luteinizing hormone powder", what := "aid in treatment of breeding disorders related to pituitary hypofunction", quote := "aid in the treatment of breeding disorders" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1850 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1850»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1850», "a/1", some 1⟩, rules := [{ kind := .definition, who := "polysulfated glycosaminoglycan (250 mg)", what := "each 1-mL ampule contains 250 mg polysulfated glycosaminoglycan", quote := "Each 1-milliliter (mL) ampule of solution" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1850», "a/2", some 2⟩, rules := [{ kind := .definition, who := "polysulfated glycosaminoglycan (100 mg/mL)", what := "each mL in 5-mL ampules or 20-, 30-, 50-mL vials contains 100 mg", quote := "Each mL of solution packaged in 5-mL" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1850», "b", some 3⟩, rules := [{ kind := .effect, who := "No. 010797", what := "sponsor for polysulfated glycosaminoglycan", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 010797 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1850», "c", some 4⟩, rules := [{ kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1850», "d", some 5⟩, rules := [{ kind := .purpose, who := "polysulfated glycosaminoglycan", what := "treat noninfectious degenerative and/or traumatic joint dysfunction of carpal/hock joints", scope := "horses", quote := "treatment of noninfectious degenerative and/or traumatic joint" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1850», "d/1/ii", some 8⟩, rules := [{ kind := .procedure, who := "user", what := "inject 250 mg intra-articularly weekly for 5 weeks or 500 mg intramuscularly every 4 days for 28 days", scope := "horses", quote := "Intra-articular use (carpal): 250 mg once" },
+        { kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human consumption" },
+        { kind := .purpose, who := "polysulfated glycosaminoglycan", what := "control signs of noninfectious degenerative and/or traumatic arthritis of synovial joints", scope := "dogs", quote := "control of signs associated with noninfectious degenerative" },
+        { kind := .procedure, who := "user", what := "inject 2 mg/lb intramuscularly twice weekly for up to 4 weeks", amt := "2 mg/lb", scope := "dogs", quote := "2 mg per pound of body weight" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 8] }
+
+noncomputable def c_s522_1860 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1860»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1860», "a", some 0⟩, rules := [{ kind := .definition, who := "pradofloxacin solution", what := "each mL contains 200 mg pradofloxacin", quote := "Each milliliter (mL) of solution contains 200" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1860», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 058198", what := "sponsor for pradofloxacin solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1860», "c", some 2⟩, rules := [{ kind := .effect, who := "pradofloxacin", what := "related tolerances see 21 CFR 556.530", refs := [⟨UsLaw.Cfr.T21.«s556.530», "", none⟩], quote := "See § 556.530 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1860», "d", some 3⟩, rules := [{ kind := .procedure, who := "user", what := "inject single dose of 10 mg/kg body weight subcutaneously", amt := "10 mg/kg", scope := "cattle", quote := "Administer a single dose of 10 mg/kg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1860», "d/1/ii", some 6⟩, rules := [{ kind := .purpose, who := "pradofloxacin", what := "treat bovine respiratory disease associated with specified pathogens in specified cattle", scope := "cattle", quote := "treatment of bovine respiratory disease associated with" },
+        { kind := .prohibition, who := "user", what := "must not slaughter cattle for human consumption within 4 days of treatment", when := "within 4 days of treatment", scope := "cattle", quote := "must not be slaughtered within 4 days" },
+        { kind := .prohibition, who := "user", what := "must not use in female dairy cattle 1 year of age and older", scope := "cattle", quote := "Not for use in female dairy cattle" },
+        { kind := .prohibition, who := "user", what := "must not use in beef calves under 2 months, dairy calves, and veal calves", scope := "cattle", quote := "Not for use in beef calves less" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "cattle", quote := "restricts this drug to use by or" },
+        { kind := .prohibition, who := "user", what := "must not use extralabel in food-producing animals", scope := "cattle", quote := "Federal law prohibits the extralabel use" },
+        { kind := .procedure, who := "user", what := "inject single dose of 7.5 mg/kg body weight intramuscularly", amt := "7.5 mg/kg", scope := "swine", quote := "Administer a single dose of 7.5 mg/kg" },
+        { kind := .purpose, who := "pradofloxacin", what := "treat swine respiratory disease associated with specified pathogens in weaned slaughter swine", scope := "swine", quote := "treatment of swine respiratory disease associated with" },
+        { kind := .prohibition, who := "user", what := "must not slaughter swine for human consumption within 2 days of treatment", when := "within 2 days of treatment", scope := "swine", quote := "must not be slaughtered within 2 days" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "swine", quote := "restricts this drug to use by or" },
+        { kind := .prohibition, who := "user", what := "must not use extralabel in food-producing animals", scope := "swine", quote := "Federal law prohibits the extralabel use of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
+
+noncomputable def c_s522_1862 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1862»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1862», "a", some 0⟩, rules := [{ kind := .definition, who := "pralidoxime chloride", what := "vial contains 1 g powder; each mL of constituted solution contains 50 mg", quote := "Each vial contains 1 gram (g)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1862», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 054771", what := "sponsor for pralidoxime powder for injection", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1862», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer atropine then slow IV sterile pralidoxime chloride as specified", quote := "administer as soon as possible after exposure" },
+        { kind := .purpose, who := "pralidoxime powder for injection", what := "antidote for organophosphate poisoning with anticholinesterase activity", scope := "horses, dogs, cats", quote := "antidote in the treatment of poisoning due" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1870 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1870»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1870», "a", some 0⟩, rules := [{ kind := .definition, who := "praziquantel solution", what := "each mL contains 56.8 mg praziquantel", quote := "Each milliliter (mL) of solution contains 56.8" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1870», "b", some 1⟩, rules := [{ kind := .effect, who := "Nos. 058198 and 061133", what := "sponsors for praziquantel solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 058198 and 061133 in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1870», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject subcutaneously or intramuscularly according to dog weight schedule, max 3 mL", scope := "dogs", quote := "Administer by subcutaneous or intramuscular injection for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1870», "c/1/ii", some 5⟩, rules := [{ kind := .purpose, who := "praziquantel", what := "remove Dipylidium caninum, Taenia pisiformis, Echinococcus granulosus, and control Echinococcus multilocularis", scope := "dogs", quote := "removal of canine cestodes Dipylidium caninum" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "dogs", quote := "restricts the drug to use by or" },
+        { kind := .procedure, who := "user", what := "inject subcutaneously or intramuscularly according to cat weight schedule, max 0.6 mL", scope := "cats", quote := "Administer by subcutaneous or intramuscular injection for cats" },
+        { kind := .purpose, who := "praziquantel", what := "remove feline cestodes Dipylidium caninum and Taenia taeniaeformis", scope := "cats", quote := "removal of feline cestodes Dipylidium caninum" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "cats", quote := "restricts the drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_1881 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1881»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1881», "a", some 0⟩, rules := [{ kind := .definition, who := "prednisolone acetate suspension", what := "each mL contains 25 mg prednisolone acetate", quote := "Each milliliter of suspension contains 25 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1881», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 000061", what := "sponsor for prednisolone acetate suspension", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1881», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer 50-100 mg intra-articularly to horses, 10-50 mg IM or 5-25 mg intra-articularly to dogs/cats", quote := "administered to horses intra-articularly at a dosage" },
+        { kind := .purpose, who := "prednisolone acetate suspension", what := "treatment for conditions requiring anti-inflammatory agent, musculoskeletal inflammations, and dermatosis", quote := "indicated in the treatment of dogs, cats" },
+        { kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human consumption" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1883 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1883»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1883», "a", some 0⟩, rules := [{ kind := .definition, who := "prednisolone sodium phosphate solution", what := "each mL contains 20 mg prednisolone sodium phosphate equivalent to 14.88 mg prednisolone", quote := "Each milliliter of solution contains 20 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1883», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 061133", what := "sponsor for prednisolone sodium phosphate solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 061133 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1883», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject 2.5 to 5 mg/lb body weight intravenously initially, followed by maintenance doses", amt := "2.5 to 5 mg/lb", scope := "dogs", quote := "Administer intravenously in a dosage of 2" },
+        { kind := .purpose, who := "prednisolone sodium phosphate", what := "rapid adrenal glucocorticoid and/or anti-inflammatory effect", scope := "dogs", quote := "rapid adrenal glucocorticoid and/or anti-inflammatory effect" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", scope := "dogs", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_1884 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1884»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1884», "a", some 0⟩, rules := [{ kind := .definition, who := "prednisolone sodium succinate injection", what := "each mL contains prednisolone sodium succinate equivalent to 10, 20, or 50 mg prednisolone", quote := "Each milliliter of prednisolone sodium succinate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1884», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 054771", what := "sponsor for 10, 20, and 50 mg prednisolone products", refs := [⟨UsLaw.Cfr.T21.«s522.1884», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.1884», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1884», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject 50 to 100 mg IV over 0.5-1 minute or IM, repeatable at 12, 24, 48 hours", amt := "50 to 100 mg", scope := "horses", quote := "Administer 50 to 100 mg as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1884», "c/1/ii", some 5⟩, rules := [{ kind := .procedure, who := "user", what := "inject 2.5 to 5 mg/lb body weight IV initially, then maintenance doses for shock", amt := "2.5 to 5 mg/lb", scope := "dogs", quote := "Administer by intravenous injection at a range" },
+        { kind := .procedure, who := "user", what := "inject 1 to 5 mg IM up to 30 to 50 mg for inflammatory/allergic conditions", amt := "1 to 50 mg", scope := "dogs and cats", quote := "Administer by intramuscular injection for treatment of" },
+        { kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human consumption" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_1890 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1890»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1890», "a", some 0⟩, rules := [{ kind := .definition, who := "prednisone suspension", what := "each mL contains 10 to 40 mg prednisone", quote := "Each milliliter of suspension contains 10 to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1890», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 000061", what := "sponsor for prednisone suspension", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1890», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject 100 to 400 mg intramuscularly, repeating if necessary", amt := "100 to 400 mg", scope := "horses", quote := "Administer 100 to 400 mg by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1890», "c/1/ii", some 5⟩, rules := [{ kind := .procedure, who := "user", what := "inject 0.25 to 1.0 mg/lb body weight intramuscularly for 3 to 5 days", amt := "0.25 to 1.0 mg/lb", scope := "dogs and cats", quote := "Administer 0.25 to 1.0 mg per" },
+        { kind := .purpose, who := "prednisone suspension", what := "conditions requiring an anti-inflammatory agent", quote := "conditions requiring an anti-inflammatory agent" },
+        { kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human consumption" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_1920 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1920»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1920», "a", some 0⟩, rules := [{ kind := .definition, who := "prochlorperazine and isopropamide solution", what := "each mL contains prochlorperazine edisylate equivalent to 4 mg prochlorperazine and isopropamide iodide equivalent to 0.28 mg isopropamide", quote := "Each milliliter of solution contains prochlorperazine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1920», "b", some 1⟩, rules := [{ kind := .effect, who := "No. 054771", what := "sponsor for prochlorperazine and isopropamide solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1920», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject subcutaneously twice daily according to animal weight table", quote := "Dosage is administered by subcutaneous injection twice" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1920», "c/1/ii", some 5⟩, rules := [{ kind := .procedure, who := "user", what := "administer prochlorperazine and isopropamide sustained release capsules following last injection", quote := "Following the last injection, administer prochlorperazine" },
+        { kind := .purpose, who := "prochlorperazine and isopropamide", what := "treatment for gastrointestinal disturbances associated with emotional stress in dogs and cats", scope := "dogs and cats", quote := "gastrointestinal disturbances are associated with emotional stress" },
+        { kind := .other, who := "user", what := "use drug only by or on order of licensed veterinarian", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_1940 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1940»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1940», "a", some 0⟩, rules := [{ kind := .other, who := "progesterone and estradiol benzoate implant", what := "consists of progesterone and estradiol benzoate", quote := "Each implant consists of progesterone" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1940», "a/1/ii", some 3⟩, rules := [{ kind := .other, who := "progesterone, estradiol benzoate, tylosin implant", what := "consists of progesterone, estradiol benzoate, and tylosin tartrate", quote := "consists of progesterone and estradiol benzoate" },
+        { kind := .other, who := "sponsor", what := "see § 510.600(c) for use in (e)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See sponsors in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1940», "b/1", some 8⟩, rules := [{ kind := .other, who := "No. 054771", what := "approved for uses specified in (e)", refs := [⟨UsLaw.Cfr.T21.«s522.1940», "b/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s522.1940», "b/2", some 9⟩], quote := "No. 054771 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1940», "b/2", some 9⟩, rules := [{ kind := .other, who := "No. 058198", what := "approved for uses specified in (e)", refs := [⟨UsLaw.Cfr.T21.«s522.1940», "b/2", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.1940», "e/3", some 24⟩], quote := "No. 058198 for use as in" },
+        { kind := .other, who := "user", what := "see tolerances in §§ 556.240 and 556.540", refs := [⟨UsLaw.Cfr.T21.«s556.240», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.540», "", none⟩], quote := "See §§ 556.240 and 556.540" },
+        { kind := .duty, who := "implant sponsor", what := "include required veterinary restriction statement on labeling", refs := [⟨UsLaw.Cfr.T21.«s522.1940», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T21.«s522.1940», "b/2", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.1940», "e/3", some 24⟩], quote := "Labeling of implants described in paragraphs" },
+        { kind := .permission, who := "user", what := "implant subcutaneously in ear for beef calves", cond := ["beef calves 45 days older to 400 lbs"], quote := "An implant containing 100 mg progesterone" },
+        { kind := .prohibition, who := "user", what := "reimplant paragraph (a)(1)(i) implant in beef calves", exc := ["used as described in (e)(2)(i)(B)"], quote := "is not approved for repeated implantation" },
+        { kind := .prohibition, who := "user", what := "reimplant paragraph (a)(2)(i) implant in beef calves", quote := "not approved for repeated implantation (reimplantation) with" },
+        { kind := .prohibition, who := "user", what := "use in specified calves, dairy cows, breeding cattle", quote := "Do not use in beef calves" },
+        { kind := .permission, who := "user", what := "implant subcutaneously in ear for growing steers", cond := ["growing beef steers fed for slaughter"], quote := "An implant containing 200 mg progesterone" },
+        { kind := .prohibition, who := "user", what := "reimplant paragraph (a)(1)(ii) implant in growing steers", exc := ["used as in (e)(2)(i)(B) or (C)"], quote := "not approved for repeated implantation (reimplantation) with" },
+        { kind := .prohibition, who := "user", what := "use in specified young calves, dairy, breeding cattle", quote := "Do not use in beef calves less" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1940», "e/3", some 24⟩, rules := [{ kind := .permission, who := "user", what := "implant in ear of steers 400 lbs+", amt := "200 mg progesterone, 20 mg estradiol, 29 mg tylosin", quote := "An implant containing 200 mg progesterone" },
+        { kind := .prohibition, who := "user", what := "reimplant paragraph (a)(2)(ii) implant in growing steers", quote := "not approved for repeated implantation (reimplantation) with" },
+        { kind := .prohibition, who := "user", what := "use in specified young calves, dairy, breeding cattle", quote := "Do not use in beef calves less" }] }],
+    worded := [some 0, some 3, some 8, some 9, some 24] }
+
+noncomputable def c_s522_1962 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.1962»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1962», "a", some 0⟩, rules := [{ kind := .other, who := "promazine hydrochloride solution", what := "contains 50 mg promazine hydrochloride per milliliter", quote := "Each milliliter of solution contains 50" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1962», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1962», "b/1", some 2⟩, rules := [{ kind := .other, who := "No. 054771", what := "approved for uses specified in (c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1962», "b/2", some 3⟩, rules := [{ kind := .other, who := "No. 061133", what := "approved for uses specified in (c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 061133 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1962», "c", some 4⟩, rules := [{ kind := .permission, who := "user", what := "administer promazine to horses", amt := "0.2 to 0.5 mg/lb", quote := "0.2 to 0.5 milligrams per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1962», "c/1/ii/A", some 10⟩, rules := [{ kind := .purpose, who := "promazine", what := "indicated as tranquilizer, preanesthetic, operative, or adjunctive therapy", quote := "For use as a tranquilizer, preanesthetic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.1962», "c/1/ii/B", some 11⟩, rules := [{ kind := .prohibition, who := "user", what := "administer promazine to horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .duty, who := "user", what := "administer promazine by or on order of veterinarian", quote := "Federal law restricts this drug to" },
+        { kind := .permission, who := "user", what := "administer promazine to dogs and cats", amt := "1 to 2 mg/lb", quote := "1 to 2 mg/lb body weight" },
+        { kind := .purpose, who := "promazine", what := "indicated for tranquilization, anesthesia, tetanus, motion sickness", scope := "dogs and cats", quote := "For use as a tranquilizer, preanesthetic" },
+        { kind := .duty, who := "user", what := "administer promazine to dogs/cats under veterinarian order", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 10, some 11] }
+
+noncomputable def c_s522_2002 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2002», "a", some 0⟩, rules := [{ kind := .other, who := "propiopromazine hydrochloride solution", what := "contains 5 or 10 mg propiopromazine hydrochloride/mL", quote := "Each milliliter of solution contains 5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2002», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor of drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2002», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "inject propiopromazine in dogs and cats", amt := "0.05 to 0.5 mg/lb", quote := "Administer 0.05 to 0.5 mg" },
+        { kind := .duty, who := "user", what := "use propiopromazine by or on order of veterinarian", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2005 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2005», "a", some 0⟩, rules := [{ kind := .other, who := "propofol emulsion", what := "contains 10 mg propofol per milliliter", quote := "Each milliliter of emulsion contains 10" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2005», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2005», "b/1", some 2⟩, rules := [{ kind := .other, who := "No. 086064", what := "approved for uses specified in (c) and (d)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 086064 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2005», "b/2", some 3⟩, rules := [{ kind := .other, who := "No. 054771", what := "approved for uses specified in (c) and (d)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2005», "b/3", some 4⟩, rules := [{ kind := .other, who := "Nos. 054771 and 068504", what := "approved for uses specified in (c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 054771 and 068504 for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2005», "c", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer propofol by intravenous injection to dogs", quote := "Administer by intravenous injection according to" },
+        { kind := .purpose, who := "propofol", what := "indicated for general anesthesia in dogs", quote := "As a single injection to provide" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2005», "c/2/ii", some 9⟩, rules := [{ kind := .purpose, who := "propofol", what := "indicated for general anesthesia in dogs", quote := "For induction of general anesthesia; for" },
+        { kind := .duty, who := "user", what := "use propofol in dogs under veterinary order", quote := "Federal law restricts this drug to use by" },
+        { kind := .permission, who := "user", what := "administer propofol by intravenous injection to cats", quote := "Administer by intravenous injection according to" },
+        { kind := .purpose, who := "propofol", what := "indicated for general anesthesia in cats", quote := "As a single injection to provide general" },
+        { kind := .duty, who := "user", what := "use propofol in cats under veterinary order", quote := "Federal law restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 9] }
+
+noncomputable def c_s522_2012 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2012»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2012», "a", some 0⟩, rules := [{ kind := .other, who := "prostalene solution", what := "contains 1 mg prostalene per milliliter", quote := "Each milliliter of solution contains 1" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2012», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor of drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2012», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "inject prostalene subcutaneously for estrus control in mares", amt := "5 mcg/kg body weight", quote := "Administer 5 micrograms per kilogram" },
+        { kind := .prohibition, who := "user", what := "use prostalene in horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .duty, who := "user", what := "use prostalene by or on order of veterinarian", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_204 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.204», "a", some 0⟩, rules := [{ kind := .effect, who := "boldenone undecylenate", what := "Each mL contains 25 or 50 mg boldenone undecylenate", amt := "25 or 50 mg/mL", quote := "contains 25 or 50 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.204», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.204», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Inject 0.5 mg/lb intramuscularly every 3 weeks as needed", amt := "0.5 mg/lb", scope := "horses", quote := "0.5 mg per pound body" },
+        { kind := .effect, who := "boldenone undecylenate", what := "Indicated as aid for treating debilitated horses", scope := "horses", quote := "aid for treating debilitated horses" },
+        { kind := .prohibition, who := "user", what := "Must not administer to horses intended for human consumption", scope := "horses", quote := "Do not administer to horses intended" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "horses", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2063 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2063»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2063», "a", some 0⟩, rules := [{ kind := .other, who := "pyrilamine maleate solution", what := "contains 20 mg pyrilamine maleate per milliliter", quote := "Each milliliter of solution contains 20" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2063», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2063», "b/1", some 2⟩, rules := [{ kind := .other, who := "No. 000061", what := "approved for uses specified in (c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 000061 for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2063», "b/2", some 3⟩, rules := [{ kind := .other, who := "No. 061133", what := "approved for uses specified in (c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 061133 for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2063», "c", some 4⟩, rules := [{ kind := .permission, who := "user", what := "inject pyrilamine in horses or foals", amt := "40-60 mg/100 lbs horses, 20 mg/100 lbs foals", quote := "Horses, 40 to 60 mg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2063», "c/1/ii", some 7⟩, rules := [{ kind := .permission, who := "user", what := "inject pyrilamine by slow intravenous injection", amt := "40-60 mg/100 lbs horses, 20 mg/100 lbs foals", quote := "Horses, 40 to 60 mg/100" },
+        { kind := .purpose, who := "pyrilamine", what := "indicated for treating conditions requiring antihistaminic therapy in horses", quote := "intended for treating horses in conditions" },
+        { kind := .prohibition, who := "user", what := "use pyrilamine in horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .duty, who := "user", what := "use pyrilamine by or on order of veterinarian", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7] }
+
+noncomputable def c_s522_2065 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2065»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2065», "a", some 0⟩, rules := [{ kind := .other, who := "rabacfosadine", what := "powder contains 16.4 mg, constituted solution 8.2 mg/mL", quote := "Each vial of powder contains 16.4" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2065», "b", some 1⟩, rules := [{ kind := .other, who := "No. 058198", what := "sponsor of drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2065», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "infuse rabacfosadine intravenously for lymphoma in dogs", amt := "1 mg/kg body weight", quote := "Administer rabacfosadine at 1 mg/kilogram" },
+        { kind := .duty, who := "user", what := "use rabacfosadine by or on order of veterinarian", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2075 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2075»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2075», "a", some 0⟩, rules := [{ kind := .other, who := "robenacoxib solution", what := "contains 20 mg robenacoxib per milliliter", quote := "Each milliliter of solution contains 20" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2075», "b", some 1⟩, rules := [{ kind := .other, who := "Nos. 058198 and 069043", what := "sponsors of drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 058198 and 069043" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2075», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "inject robenacoxib subcutaneously in dogs", amt := "0.91 mg/lb", quote := "Administer 0.91 mg per pound" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2075», "c/1/ii", some 5⟩, rules := [{ kind := .purpose, who := "robenacoxib", what := "indicated for postoperative pain/inflammation from soft tissue surgery", scope := "dogs", quote := "For the control of postoperative pain" },
+        { kind := .duty, who := "user", what := "use robenacoxib in dogs under veterinary order", quote := "Federal law restricts this drug to use by" },
+        { kind := .permission, who := "user", what := "inject robenacoxib subcutaneously in cats", amt := "0.91 mg/lb", quote := "Administer 0.91 mg per pound (2" },
+        { kind := .purpose, who := "robenacoxib", what := "indicated for postoperative pain/inflammation in cats", quote := "For the control of postoperative pain and" },
+        { kind := .duty, who := "user", what := "use robenacoxib in cats under veterinary order", quote := "Federal law restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_2076 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2076»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2076», "a", some 0⟩, rules := [{ kind := .other, who := "romifidine hydrochloride solution", what := "contains 10 mg romifidine hydrochloride per milliliter", quote := "Each milliliter of solution contains 10" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2076», "b", some 1⟩, rules := [{ kind := .other, who := "No. 000010", what := "sponsor of drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000010 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2076», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer romifidine intravenously to adult horses", amt := "40-120 mcg/kg BW", quote := "40 to 120 micrograms per" },
+        { kind := .purpose, who := "romifidine", what := "indicated for sedation, analgesia, and preanesthesia in adult horses", quote := "For use as a sedative and" },
+        { kind := .prohibition, who := "user", what := "use romifidine in horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .duty, who := "user", what := "use romifidine by or on order of veterinarian", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2092 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2092»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2092», "a", some 0⟩, rules := [{ kind := .other, who := "secobarbital and dibucaine solution", what := "contains 400 mg secobarbital sodium, 25 mg dibucaine HCl/mL", quote := "Each milliliter (mL) of solution" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2092», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor of drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2092», "c", some 2⟩, rules := [{ kind := .duty, who := "drug sponsor", what := "bear prescribed environmental hazard warning statement on product labeling", quote := "Product labeling shall bear the following" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2092», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "inject secobarbital/dibucaine intravenously for euthanasia in dogs", amt := "1 mL per 10 pounds", quote := "Administer 1 mL per 10" },
+        { kind := .prohibition, who := "user", what := "use secobarbital and dibucaine in animals intended for food", quote := "Do not use in animals intended" },
+        { kind := .duty, who := "user", what := "use secobarbital/dibucaine by or on veterinary order", quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s522_2100 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2100», "a/1", some 1⟩, rules := [{ kind := .other, who := "selenium/vitamin E emulsion (horses)", what := "contains 5.48 mg sodium selenite, 50 mg vitamin E/mL", quote := "Each milliliter of emulsion contains 5.48" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2100», "a/2", some 2⟩, rules := [{ kind := .other, who := "No. 000061", what := "sponsor of drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2100», "a/3", some 3⟩, rules := [{ kind := .permission, who := "user", what := "administer selenium and vitamin E to horses", amt := "1 mL per 100 lbs", quote := "Administer 1 milliliter (mL) per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2100», "a/3/ii", some 5⟩, rules := [{ kind := .prohibition, who := "user", what := "use paragraph (a) drug in horses intended for food", quote := "Do not use in horses intended" },
+        { kind := .duty, who := "user", what := "use paragraph (a) drug under veterinary order", quote := "Federal law restricts this drug to use by" },
+        { kind := .other, who := "selenium/vitamin E solution (dogs)", what := "contains 2.19 mg sodium selenite, 50 mg vitamin E/mL", quote := "Each milliliter contains 2.19 mg" },
+        { kind := .other, who := "No. 000061", what := "sponsor for paragraph (b) drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "" },
+        { kind := .permission, who := "user", what := "inject selenium/vitamin E in dogs", amt := "1 mL/20 lbs initial", quote := "Administer by subcutaneous or intramuscular" },
+        { kind := .duty, who := "user", what := "use paragraph (b) drug under veterinary order", quote := "Federal law restricts this drug to use by or" },
+        { kind := .other, who := "selenium/vitamin E solution (calves/sheep/pigs)", what := "contains 2.19 mg selenite sodium, 50 mg vitamin E/mL", quote := "Each milliliter contains 2.19 milligrams" },
+        { kind := .other, who := "No. 000061", what := "sponsor for paragraph (c) drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" },
+        { kind := .permission, who := "user", what := "administer paragraph (c) drug to calves, sheep, and pigs", quote := "Calves: 2.5 to 3.75 milliliters" },
+        { kind := .prohibition, who := "user", what := "use paragraph (c) drug in newborn pigs or pregnant ewes", quote := "Not for use in newborn pigs" },
+        { kind := .duty, who := "user", what := "observe withdrawal periods before slaughter under paragraph (c)", amt := "30 days calves; 14 days sheep/pigs", quote := "Discontinue use 30 days before" },
+        { kind := .duty, who := "user", what := "use paragraph (c) drug under veterinary order", quote := "Federal law restricts this drug to use" },
+        { kind := .other, who := "selenium/vitamin E solution (beef cattle)", what := "contains 10.95 mg selenite sodium, 50 mg vitamin E/mL", quote := "Each milliliter contains 10.95 milligrams" },
+        { kind := .other, who := "Nos. 000061 and 054771", what := "sponsors for paragraph (d) drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 000061 and 054771" },
+        { kind := .permission, who := "user", what := "inject paragraph (d) drug in beef cows and calves", amt := "1 mL per 200 lbs", quote := "Breeding beef cows: 1 milliliter per" },
+        { kind := .duty, who := "user", what := "discontinue paragraph (d) drug 30 days before slaughter", amt := "30 days", quote := "Discontinue use 30 days before treated" },
+        { kind := .duty, who := "user", what := "use paragraph (d) drug under veterinary order", quote := "Federal law restricts this drug to use" },
+        { kind := .other, who := "selenium/vitamin E solution (lambs/pigs)", what := "contains 0.55 mg selenite sodium, 50 mg vitamin E/mL", quote := "Each milliliter contains 0.55 milligram" },
+        { kind := .other, who := "No. 000061", what := "sponsor for paragraph (e) drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" },
+        { kind := .permission, who := "user", what := "inject paragraph (e) drug in lambs and baby pigs", quote := "Newborn lambs: 1 milliliter. Lambs" },
+        { kind := .duty, who := "user", what := "discontinue paragraph (e) drug 14 days before slaughter", amt := "14 days", quote := "Discontinue use 14 days before treated" },
+        { kind := .duty, who := "user", what := "use paragraph (e) drug under veterinary order", quote := "Federal law restricts this drug to use" }] }],
+    worded := [some 1, some 2, some 3, some 5] }
+
+noncomputable def c_s522_2112 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2112»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2112», "a", some 0⟩, rules := [{ kind := .other, who := "sometribove zinc suspension", what := "contains 500 mg sometribove zinc per syringe", quote := "Each single-dose syringe contains 500" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2112», "b", some 1⟩, rules := [{ kind := .other, who := "No. 086106", what := "sponsor of drug", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 086106 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2112», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "inject 500 mg sometribove zinc subcutaneously every 14 days", scope := "lactating dairy cows", quote := "Inject 500 mg every 14" },
+        { kind := .prohibition, who := "user", what := "use sometribove zinc in animals other than lactating cows", quote := "Use in lactating dairy cows only" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2120 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2120»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2120», "a", some 0⟩, rules := [{ kind := .other, who := "spectinomycin hydrochloride solution", what := "contains 100 mg spectinomycin hydrochloride per milliliter", quote := "Each milliliter of solution contains 100" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2120», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2120», "b/1", some 2⟩, rules := [{ kind := .other, who := "Nos. 016592 and 054771", what := "sponsors for paragraph (d)(1) uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 016592 and 054771 for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2120», "b/2", some 3⟩, rules := [{ kind := .other, who := "No. 058198", what := "sponsor for paragraph (d)(2) use", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 058198 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2120», "c", some 4⟩, rules := [{ kind := .other, who := "user", what := "see tolerances in § 556.600", refs := [⟨UsLaw.Cfr.T21.«s556.600», "", none⟩], quote := "See § 556.600 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2120», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2120», "d/1", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer spectinomycin subcutaneously to turkeys and chicks", quote := "Administer 5 mg per poult" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2120», "d/1/ii", some 11⟩, rules := [{ kind := .prohibition, who := "user", what := "use paragraph (d)(1) drug in animals other than specified", quote := "For use only in 1- to" },
+        { kind := .duty, who := "user", what := "use spectinomycin in poultry under veterinary order", quote := "Federal law restricts this drug to use" },
+        { kind := .permission, who := "user", what := "inject spectinomycin intramuscularly in dogs twice daily", amt := "2.5 to 5.0 mg/lb", quote := "Administer 2.5 to 5.0 mg" },
+        { kind := .duty, who := "user", what := "use spectinomycin in dogs under veterinary order", quote := "Federal law restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 11] }
+
+noncomputable def c_s522_2121 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2121», "a", some 0⟩, rules := [{ kind := .effect, who := "spectinomycin sulfate solution", what := "contains 100 mg spectinomycin per milliliter", amt := "100 mg", quote := "Each milliliter of solution contains" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2121», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as Nos. 054771 and 061133", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 054771 and 061133" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2121», "c", some 2⟩, rules := [{ kind := .effect, who := "spectinomycin sulfate", what := "subject to tolerances in 21 CFR 556.600", refs := [⟨UsLaw.Cfr.T21.«s556.600», "", none⟩], quote := "See § 556.600 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2121», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "administer 10 to 15 mg/kg body weight to cattle", amt := "10 to 15 mg/kg", quote := "10 to 15 mg per" },
+        { kind := .prohibition, who := "user", what := "slaughter cattle within 11 days of last treatment", when := "within 11 days of treatment", quote := "Do not slaughter within 11 days" },
+        { kind := .prohibition, who := "user", what := "use in female dairy cattle 20 months or older", quote := "Do not use in female dairy" },
+        { kind := .prohibition, who := "user", what := "use in calves to be processed for veal", quote := "Do not use in calves to" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s522_2150 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2150», "a", some 0⟩, rules := [{ kind := .effect, who := "stanozolol suspension", what := "contains 50 mg stanozolol per milliliter", amt := "50 mg", quote := "Each milliliter of suspension contains 50" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2150», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2150», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer 25 or 50 mg stanozolol to dogs and cats", amt := "25 mg, 50 mg", quote := "For cats and small breeds of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2150», "c/1/ii", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer 25 mg per 100 pounds to horses", amt := "25 mg per 100 lbs", quote := "Administer 25 mg per 100" },
+        { kind := .prohibition, who := "user", what := "administer to horses for more than 4 weeks", when := "after 4 weeks", quote := "for not more than 4 weeks" },
+        { kind := .prohibition, who := "user", what := "use in horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_2220 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "a/1", some 1⟩, rules := [{ kind := .effect, who := "sulfadimethoxine sodium solution", what := "contains 100 mg sulfadimethoxine sodium per milliliter", amt := "100 mg", quote := "100 milligrams (mg) of sulfadimethoxine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "a/2", some 2⟩, rules := [{ kind := .effect, who := "sulfadimethoxine sodium solution", what := "contains 400 mg sulfadimethoxine sodium per milliliter", amt := "400 mg", quote := "400 mg of sulfadimethoxine sodium" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "b/1", some 4⟩, rules := [{ kind := .effect, who := "sponsor No. 069043", what := "authorized for paragraph (a)(1) use in (d)(1)", refs := [⟨UsLaw.Cfr.T21.«s522.2220», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.2220», "d", some 8⟩], quote := "No. 069043 for use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "b/2", some 5⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "authorized for paragraph (a)(2) use in (d)(2), (3), (4)", refs := [⟨UsLaw.Cfr.T21.«s522.2220», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2220», "d/1/ii", some 11⟩], quote := "No. 054771 for use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "b/3", some 6⟩, rules := [{ kind := .effect, who := "sponsors Nos. 016592 and 061133", what := "authorized for paragraph (a)(2) use in (d)(4)", refs := [⟨UsLaw.Cfr.T21.«s522.2220», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2220», "d/1/ii", some 11⟩], quote := "Nos. 016592 and 061133 for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "c", some 7⟩, rules := [{ kind := .effect, who := "sulfadimethoxine", what := "subject to tolerances in 21 CFR 556.640", refs := [⟨UsLaw.Cfr.T21.«s556.640», "", none⟩], quote := "See § 556.640 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "d", some 8⟩, rules := [{ kind := .permission, who := "user", what := "administer to dogs at specified dosages", amt := "25 mg/lb, 12.5 mg/lb", quote := "Administer by subcutaneous, intramuscular, or intravenous" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2220», "d/1/ii", some 11⟩, rules := [{ kind := .prohibition, who := "user", what := "use drug on dogs without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian. (2)" },
+        { kind := .permission, who := "user", what := "administer to dogs and cats at specified dosages", amt := "55 mg/kg, 27.5 mg/kg", quote := "Administer by intravenous or subcutaneous injection" },
+        { kind := .prohibition, who := "user", what := "use on dogs and cats without veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian. (3)" },
+        { kind := .permission, who := "user", what := "administer to horses at specified dosages", amt := "55 mg/kg, 27.5 mg/kg", quote := "Administer by intravenous injection at an" },
+        { kind := .prohibition, who := "user", what := "use in horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "use on horses without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian. (4)" },
+        { kind := .permission, who := "user", what := "administer to cattle at specified dosages", amt := "25 mg/lb, 12.5 mg/lb", quote := "Administer an initial dose of 25" },
+        { kind := .prohibition, who := "user", what := "use milk for food during treatment and for 60 hours", when := "during treatment and 60 hours after", quote := "Milk taken from animals during treatment" },
+        { kind := .prohibition, who := "user", what := "administer to cattle within 5 days of slaughter", when := "within 5 days of slaughter", quote := "Do not administer within 5 days" },
+        { kind := .prohibition, who := "user", what := "use in calves to be processed for veal", quote := "Do not use in calves to" },
+        { kind := .prohibition, who := "user", what := "use on cattle without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 11] }
+
+noncomputable def c_s522_224 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.224»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.224», "a", some 0⟩, rules := [{ kind := .effect, who := "bupivacaine suspension", what := "Each mL contains 13.3 mg bupivacaine", amt := "13.3 mg/mL", quote := "contains 13.3 milligrams (mg) bupivacaine." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.224», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 058198", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.224», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Administer 5.3 mg/kg by infiltration injection at incisional closure", amt := "5.3 mg/kg", scope := "dogs", quote := "Administer 5.3 mg/kg (0.4 mL/kg)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.224», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "bupivacaine suspension", what := "Indicated for local postoperative analgesia in cranial cruciate ligament surgery", scope := "dogs", quote := "local postoperative analgesia for cranial cruciate" },
+        { kind := .procedure, who := "user", what := "Administer 5.3 mg/kg per forelimb as 4-point nerve block", amt := "5.3 mg/kg per forelimb", scope := "cats", quote := "Administer 5.3 mg/kg per forelimb" },
+        { kind := .effect, who := "bupivacaine suspension", what := "Indicated for regional postoperative analgesia following onychectomy", scope := "cats", quote := "regional postoperative analgesia following onychectomy." }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_2240 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2240», "a", some 0⟩, rules := [{ kind := .effect, who := "sulfaethoxypyridazine drug", what := "is an aqueous solution of sulfaethoxypyridazine", quote := "The drug is an aqueous solution" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2240», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2240», "c", some 2⟩, rules := [{ kind := .effect, who := "sulfaethoxypyridazine", what := "subject to tolerances in 21 CFR 556.650", refs := [⟨UsLaw.Cfr.T21.«s556.650», "", none⟩], quote := "See § 556.650 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2240», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "administer 2.5 grams per 100 pounds bodyweight per day", amt := "2.5 g per 100 lbs", quote := "Administer 2.5 grams per 100" },
+        { kind := .prohibition, who := "user", what := "treat cattle within 16 days of slaughter", when := "within 16 days of slaughter", quote := "Do not treat within 16 days" },
+        { kind := .prohibition, who := "user", what := "use milk for food during treatment and 72 hours post-treatment", when := "during treatment and 72 hours after", quote := "Milk that has been taken from" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s522_2260 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2260»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2260», "a", some 0⟩, rules := [{ kind := .effect, who := "sulfamethazine sodium solution", what := "contains 250 mg sulfamethazine sodium per mL", amt := "250 mg", quote := "Each milliliter (mL) of solution" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2260», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 016592", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 016592 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2260», "c", some 2⟩, rules := [{ kind := .effect, who := "sulfamethazine", what := "subject to tolerances in 21 CFR 556.670", refs := [⟨UsLaw.Cfr.T21.«s556.670», "", none⟩], quote := "See § 556.670 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2260», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "administer 20 mL per 50 lbs initially then 20 mL per 100 lbs", amt := "20 mL/50 lbs, 20 mL/100 lbs", quote := "Initially administer 20 mL for each" },
+        { kind := .duty, who := "user", what := "limit treatment to not more than 5 consecutive days", when := "treating cattle", quote := "Treatment should not exceed a total" },
+        { kind := .duty, who := "user", what := "withdraw medication from cattle 10 days prior to slaughter", when := "10 days prior to slaughter", quote := "Withdraw medication from cattle 10 days" },
+        { kind := .prohibition, who := "user", what := "use in female dairy cattle 20 months of age or older", quote := "Do not use in female dairy" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s522_23 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.23», "a", some 0⟩, rules := [{ kind := .effect, who := "solution", what := "contains 10 mg acepromazine maleate per milliliter", amt := "10 mg", quote := "Each milliliter of solution contains 10" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.23», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors Nos. 000010 and 058198", what := "approved for acepromazine solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 000010 and 058198 in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.23», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer specified dosage", amt := "0.25 to 0.5 mg/lb", scope := "dogs", quote := "Dogs: 0.25 to 0.5 mg" },
+        { kind := .procedure, who := "user", what := "administer specified dosage", amt := "0.5 to 1.0 mg/lb", scope := "cats", quote := "Cats: 0.5 to 1.0 mg/lb" },
+        { kind := .procedure, who := "user", what := "administer specified dosage", amt := "2.0 to 4.0 mg/100 lb", scope := "horses", quote := "Horses: 2.0 to 4.0 mg" },
+        { kind := .prohibition, who := "user", what := "do not use in horses intended for human consumption", quote := "Do not use in horses intended for" },
+        { kind := .prohibition, who := "user", what := "drug restricted to use by or on licensed veterinarian's order", quote := "Federal law restricts this drug to use" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_230 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.230», "a", some 0⟩, rules := [{ kind := .effect, who := "buprenorphine solution", what := "Each mL contains 1.8 mg buprenorphine", amt := "1.8 mg/mL", quote := "contains 1.8 milligrams (mg) buprenorphine." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.230», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.230», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Inject 0.24 mg/kg subcutaneously once daily up to 3 days", amt := "0.24 mg/kg", scope := "cats", quote := "Administer 0.24 mg per kilogram" },
+        { kind := .effect, who := "buprenorphine solution", what := "Indicated for postoperative pain associated with surgical procedures", scope := "cats", quote := "control of postoperative pain associated with" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "cats", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_234 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.234»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.234», "a", some 0⟩, rules := [{ kind := .effect, who := "butamisole hydrochloride", what := "Each mL contains 11 mg butamisole hydrochloride", amt := "11 mg/mL", quote := "contains 11 milligrams (mg) butamisole" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.234», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "See Nos. 054771 and 058198", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 054771 and 058198" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.234», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Administer 0.1 mg/lb by subcutaneous injection", amt := "0.1 mg/lb", scope := "dogs", quote := "Administer 0.1 mg per pound" },
+        { kind := .effect, who := "butamisole hydrochloride", what := "Indicated for whipworm and hookworm infections", scope := "dogs", quote := "treatment of infections with whipworms" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", scope := "dogs", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2340 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2340»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2340», "a", some 0⟩, rules := [{ kind := .effect, who := "sulfomyxin for injection", what := "is sterile and derived from Bacillus polymyxa", quote := "Sulfomyxin for injection is sterile" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2340», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2340», "c", some 2⟩, rules := [{ kind := .effect, who := "antibiotic quantities", what := "refer to activity of appropriate standard", refs := [⟨UsLaw.Cfr.T21.«s522.2340», "e/2", some 6⟩], quote := "The quantities of antibiotic in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2340», "d", some 3⟩, rules := [{ kind := .effect, who := "sulfomyxin", what := "subject to tolerances in 21 CFR 556.700", refs := [⟨UsLaw.Cfr.T21.«s556.700», "", none⟩], quote := "See § 556.700 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2340», "e/1", some 5⟩, rules := [{ kind := .purpose, who := "user", what := "use sulfomyxin in chickens and turkeys for E. coli disease", quote := "It is used or intended for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2340», "e/2", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer by subcutaneous injection according to age table", quote := "It is administered by subcutaneous injection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2340», "e/3", some 7⟩, rules := [{ kind := .permission, who := "user", what := "give second injection 3 days later if symptoms persist", cond := ["symptoms persist"], when := "3 days later", quote := "A second injection may be given" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2340», "e/4", some 8⟩, rules := [{ kind := .prohibition, who := "user", what := "use in laying hens", quote := "Not for use in laying hens" },
+        { kind := .prohibition, who := "user", what := "treat chickens within 5 days of slaughter", when := "within 5 days of slaughter", quote := "do not treat chickens within 5" },
+        { kind := .prohibition, who := "user", what := "treat turkeys within 7 days of slaughter", when := "within 7 days of slaughter", quote := "Do not treat turkeys within 7" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s522_2343 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2343»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2343», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2343», "a/1", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "authorized for use in paragraph (d)(1)", refs := [⟨UsLaw.Cfr.T21.«s522.2343», "d", some 5⟩], quote := "No. 054771 for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2343», "a/2", some 2⟩, rules := [{ kind := .effect, who := "sponsor No. 058198", what := "authorized for use in paragraph (d)(2)", refs := [⟨UsLaw.Cfr.T21.«s522.2343», "d/1/ii", some 8⟩], quote := "No. 058198 for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2343», "b", some 3⟩, rules := [{ kind := .effect, who := "testosterone propionate and estradiol benzoate", what := "subject to tolerances in 21 CFR 556.240 and 556.710", refs := [⟨UsLaw.Cfr.T21.«s556.240», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.710», "", none⟩], quote := "See §§ 556.240 and 556.710" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2343», "c", some 4⟩, rules := [{ kind := .duty, who := "sponsor", what := "include veterinarian prescription warning on paragraph (d)(2) labeling", refs := [⟨UsLaw.Cfr.T21.«s522.2343», "d/1/ii", some 8⟩], quote := "Labeling of the implants described in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2343», "d", some 5⟩, rules := [{ kind := .permission, who := "user", what := "implant heifers fed in confinement with testosterone and estradiol", amt := "200 mg, 20 mg", quote := "An implant containing 200 mg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2343», "d/1/ii", some 8⟩, rules := [{ kind := .duty, who := "user", what := "implant pellets subcutaneously in ear only", quote := "Implant pellets subcutaneously in ear only." },
+        { kind := .prohibition, who := "user", what := "reimplant with this or any other cattle ear implant", quote := "Not approved for repeated implantation (reimplantation)" },
+        { kind := .prohibition, who := "user", what := "use in beef calves under 2 months, dairy calves, or veal calves", quote := "Do not use in beef calves" },
+        { kind := .prohibition, who := "user", what := "use in dairy cows or animals for subsequent breeding", quote := "Do not use in dairy cows" },
+        { kind := .permission, who := "user", what := "implant heifers weighing 400 lbs or more with specified formulation", amt := "200 mg, 20 mg, 29 mg", quote := "An implant containing 200 mg testosterone propionate, 20 mg estradiol benzoate, and 29 mg tylosin tartrate" },
+        { kind := .duty, who := "user", what := "implant pellets subcutaneously in ear only for heavier heifers", quote := "" },
+        { kind := .prohibition, who := "user", what := "reimplant heavier heifers with this or any other cattle implant", quote := "" },
+        { kind := .prohibition, who := "user", what := "use in younger beef calves, dairy calves, and veal calves", quote := "" },
+        { kind := .prohibition, who := "user", what := "use in dairy cows or animals for breeding", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8] }
+
+noncomputable def c_s522_2404 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2404», "a", some 0⟩, rules := [{ kind := .effect, who := "reconstituted solution", what := "provides 94 mg thialbarbitone sodium per milliliter", amt := "94 mg/mL", quote := "provides 94 milligrams of thialbarbitone" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2404», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2404», "c/1", some 3⟩, rules := [{ kind := .purpose, who := "user", what := "use as general anesthetic in surgical procedures on specified animals", quote := "The drug is administered as a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2404», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user", what := "administer intravenously at specified species dosage levels", quote := "It is administered intravenously. The drug" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2404», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5] }
+
+noncomputable def c_s522_2424 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2424»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2424», "a", some 0⟩, rules := [{ kind := .effect, who := "reconstituted sodium thiamylal", what := "concentration is 0.5 to 4 percent sodium thiamylal", amt := "0.5 to 4 percent", quote := "desired concentration of 0.5 to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2424», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors", what := "identified as Nos. 054771 and 069043", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 054771 and 069043" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2424», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2424», "c/1/i", some 4⟩, rules := [{ kind := .permission, who := "user", what := "administer 8 mg/lb body weight to dogs and cats", amt := "8 mg/lb", quote := "Dogs and cats: 8 milligrams (mg)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2424», "c/1/ii", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer 40 mg per 5 lbs body weight to swine", amt := "40 mg/5 lbs", quote := "Swine: 40 mg per 5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2424», "c/1/iii", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 g per 300 to 1,100 lbs to horses", amt := "1 g per 300-1100 lbs", quote := "Horses: Light anesthesia, 1 gram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2424», "c/1/iv", some 7⟩, rules := [{ kind := .permission, who := "user", what := "administer 20 mg/5 lbs or 40 mg/7 lbs to cattle", amt := "20 mg/5 lbs, 40 mg/7 lbs", quote := "Cattle: Short duration, 20 mg/5" },
+        { kind := .prohibition, who := "user", what := "use in horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s522_2444a : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2444a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2444a», "a", some 0⟩, rules := [{ kind := .effect, who := "sodium thiopental drug", what := "contains powder for constitution with sterile water", quote := "The drug contains sodium thiopental" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2444a», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2444a», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2444a», "c/1/i", some 4⟩, rules := [{ kind := .permission, who := "user", what := "administer 6 to 9 mg/lb to dogs and cats", amt := "6 to 9 mg/lb", quote := "6 to 9 milligrams (mg)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2444a», "c/1/ii", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer 10 to 12 mg/lb to dogs and cats", amt := "10 to 12 mg/lb", quote := "10 to 12 mg per" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
     worded := [some 0, some 1, some 2, some 4, some 5] }
 
-noncomputable def c_s558_470 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.470»,
+noncomputable def c_s522_2444b : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2444b»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.470», "a", some 0⟩, rules := [{ kind := .effect, who := "molasses-based block", what := "contains 2.2 percent polyoxyethylene (23) lauryl ether", quote := "contains 2.2 percent polyoxyethylene (23)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.470», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "sponsor is No. 067949", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 067949 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.470», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.470», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "use polyoxyethylene block as specified in conditions of use", quote := "Conditions of use—(1) Amount" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2444b», "a", some 0⟩, rules := [{ kind := .effect, who := "powder", what := "contains 750 mg thiopental and 250 mg pentobarbital per gram", amt := "750 mg, 250 mg", quote := "Each gram of powder contains 750" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2444b», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 061133", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 061133 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2444b», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer approximately 10 to 12 mg per pound intravenously", amt := "10 to 12 mg/lb", quote := "For total anesthesia, it is given" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2450 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2450»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2450», "a", some 0⟩, rules := [{ kind := .effect, who := "solution", what := "contains 1 mg tigilanol tiglate per milliliter", amt := "1 mg/mL", quote := "Each milliliter (mL) of solution" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2450», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 086132", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 086132 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2450», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "inject 0.5 mL per cubic centimeter of tumor volume", amt := "0.5 mL/cm3", quote := "Administer as an intratumoral injection" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_246 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.246»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "a/1", some 1⟩, rules := [{ kind := .effect, who := "butorphanol", what := "contains 0.5 milligrams per milliliter", quote := "0.5 milligrams (mg)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "a/2", some 2⟩, rules := [{ kind := .effect, who := "butorphanol", what := "contains 2 milligrams per milliliter", quote := "2 mg; or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "a/3", some 3⟩, rules := [{ kind := .effect, who := "butorphanol", what := "contains 10 milligrams per milliliter", quote := "10 mg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "b/1", some 5⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "sponsor for indicated uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.246», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.246», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.246», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s522.246», "d/1", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.246», "d/1/ii", some 11⟩], quote := "No. 054771 for use of the product" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "b/2", some 6⟩, rules := [{ kind := .effect, who := "sponsors Nos. 000061, 017033, and 059399", what := "sponsor for indicated uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.246», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s522.246», "d/1/ii", some 11⟩], quote := "Nos. 000061, 017033, and 059399 for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "c", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use drug without licensed veterinarian order", quote := "restricts this drug to use by or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "d/1/ii", some 11⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer per indicated amounts, indications, and limitations", quote := "For the relief of chronic nonproductive cough" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.246», "d/1/i", some 10⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 0.025 to 0.05 mg/lb body weight subcutaneously", amt := "0.025 mg/lb - 0.05 mg/lb", quote := "Administer 0.025 mg per pound of body" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 11] }
+
+noncomputable def c_s522_2460 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2460»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2460», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2460», "a/1", some 1⟩, rules := [{ kind := .effect, who := "tildipirosin solution", what := "contains 180 mg tildipirosin per milliliter", amt := "180 mg/mL", quote := "180 milligrams (mg) tildipirosin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2460», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2460», "b", some 3⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 000061", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2460», "c", some 4⟩, rules := [{ kind := .effect, who := "tildipirosin", what := "subject to tolerances in 21 CFR 556.733", refs := [⟨UsLaw.Cfr.T21.«s556.733», "", none⟩], quote := "See § 556.733 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2460», "d", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer 4 mg/kg bodyweight subcutaneously once in cattle neck", amt := "4 mg/kg", quote := "Administer 4 mg/kg of bodyweight" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2460», "d/1/ii", some 8⟩, rules := [{ kind := .prohibition, who := "user", what := "slaughter cattle within 21 days from last treatment", when := "within 21 days from treatment", quote := "Cattle intended for human consumption must" },
+        { kind := .prohibition, who := "user", what := "use in female dairy cattle 20 months of age or older", quote := "Do not use in female dairy" },
+        { kind := .prohibition, who := "user", what := "use in calves to be processed for veal", quote := "Do not use in calves to" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8] }
+
+noncomputable def c_s522_2470 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2470»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2470», "a", some 0⟩, rules := [{ kind := .effect, who := "constituted solution", what := "contains 50 mg tiletamine and 50 mg zolazepam per mL", amt := "50 mg/mL, 50 mg/mL", quote := "Each milliliter of constituted solution contains" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2470», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors", what := "identified as Nos. 017033, 051311, and 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 017033, 051311, and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2470», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2470», "c/1/i/A", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer 3 to 6 mg/lb intramuscularly to dogs", amt := "3 to 6 mg/lb", quote := "An initial intramuscular dosage of 3" },
+        { kind := .duty, who := "user", what := "limit total dog dose to not more than 12 mg/lb", amt := "12 mg/lb", quote := "total dose given should not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2470», "c/1/i/B", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 to 2 mg/lb intravenously to dogs", amt := "1 to 2 mg/lb", quote := "Administer intravenously at 1 to 2" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2470», "c/1/ii/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2470», "c/1/ii/B", some 9⟩, rules := [{ kind := .prohibition, who := "user", what := "use drug in dogs without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian. (2)" },
+        { kind := .permission, who := "user", what := "administer specified intramuscular dosages to cats", amt := "4.4 to 7.2 mg/lb", quote := "An initial intramuscular dosage of 4.4" },
+        { kind := .duty, who := "user", what := "limit total cat dose to not more than 32.7 mg/lb", amt := "32.7 mg/lb", quote := "total dose given (initial dose plus" },
+        { kind := .prohibition, who := "user", what := "use drug in cats without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian." }] }],
+    worded := [some 0, some 1, some 2, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s522_2471 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2471»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2471», "a", some 0⟩, rules := [{ kind := .effect, who := "tilmicosin solution", what := "contains 300 mg tilmicosin base per milliliter", amt := "300 mg/mL", quote := "Each milliliter of solution contains 300" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2471», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 058198", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2471», "c", some 2⟩, rules := [{ kind := .effect, who := "tilmicosin", what := "subject to tolerances in 21 CFR 556.735", refs := [⟨UsLaw.Cfr.T21.«s556.735», "", none⟩], quote := "See § 556.735 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2471», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "administer 10 to 20 mg/kg subcutaneously to cattle", amt := "10 to 20 mg/kg", quote := "10 to 20 milligrams per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2471», "d/1/ii", some 6⟩, rules := [{ kind := .prohibition, who := "user", what := "slaughter treated cattle within 42 days of last treatment", when := "within 42 days of treatment", quote := "Animals intended for human consumption must" },
+        { kind := .prohibition, who := "user", what := "use in lactating dairy cattle 20 months or older", quote := "Do not use in lactating dairy" },
+        { kind := .prohibition, who := "user", what := "use in cattle without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian. (2)" },
+        { kind := .permission, who := "user", what := "administer 10 mg/kg subcutaneously to sheep", amt := "10 mg/kg", quote := "10 mg/kg body weight as" },
+        { kind := .prohibition, who := "user", what := "use in lactating ewes producing milk for human consumption", quote := "Not for use in lactating ewes" },
+        { kind := .prohibition, who := "user", what := "slaughter treated sheep within 42 days of last treatment", when := "within 42 days of treatment", quote := "Animals intended for human consumption must not be slaughtered within 42 days of last treatment. Federal" },
+        { kind := .prohibition, who := "user", what := "use in sheep without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
+
+noncomputable def c_s522_2473 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2473»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2473», "a", some 0⟩, rules := [{ kind := .effect, who := "powder and solution", what := "vial contains 500 mg and solution contains 20 mg/mL", amt := "500 mg, 20 mg/mL", quote := "Each vial of powder contains 500" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2473», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 061133", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 061133 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2473», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 mg/kg body weight intravenously to horses", amt := "1 mg/kg", quote := "Administer a single dose of 1" },
+        { kind := .prohibition, who := "user", what := "use in horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2474 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2474»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2474», "a", some 0⟩, rules := [{ kind := .effect, who := "tolazoline solution", what := "contains tolazoline hydrochloride equivalent to 100 mg base per mL", amt := "100 mg/mL", quote := "Each milliliter of solution contains tolazoline" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2474», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "identified as No. 059399", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 059399 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2474», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer slowly 4 mg/kg or 1.8 mg/lb intravenously to horses", amt := "4 mg/kg, 1.8 mg/lb", quote := "Administer slowly by intravenous injection 4" },
+        { kind := .prohibition, who := "user", what := "use in horses intended for human consumption", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "use drug without licensed veterinarian order", exc := ["by or on veterinarian order"], quote := "Federal law restricts this drug to" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2476 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2476»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "a/1", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 000061", what := "approved for specified uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2476», "d/1/i/A", some 8⟩, ⟨UsLaw.Cfr.T21.«s522.2476», "d/1/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.2476», "d/2/i/A", some 14⟩, ⟨UsLaw.Cfr.T21.«s522.2476», "d/2/ii", some 16⟩], quote := "No. 000061 for use as in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "a/2", some 2⟩, rules := [{ kind := .effect, who := "sponsor No. 058198", what := "approved for use in paragraph (d)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2476», "d", some 5⟩], quote := "No. 058198 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "b", some 3⟩, rules := [{ kind := .effect, who := "FDA", what := "applies related tolerances in § 556.739", refs := [⟨UsLaw.Cfr.T21.«s556.739», "", none⟩], quote := "See § 556.739 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "c", some 4⟩, rules := [{ kind := .duty, who := "sponsor", what := "must place veterinarian restriction statement on labeling", refs := [⟨UsLaw.Cfr.T21.«s522.2476», "d/1/i/B", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.2476», "d/2/i/B", some 15⟩], quote := "Labeling of implants described in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "d/1/i/A", some 8⟩, rules := [{ kind := .permission, who := "user", what := "may administer 140 mg trenbolone acetate implant", when := "126 days prior to slaughter", amt := "140 mg trenbolone acetate", quote := "140 milligrams (mg) trenbolone acetate (one" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "d/1/i/B", some 9⟩, rules := [{ kind := .permission, who := "user", what := "may administer 140 mg trenbolone acetate implant with tylosin", when := "126 days prior to slaughter", amt := "140 mg trenbolone acetate, 29 mg tylosin tartrate", quote := "140 mg trenbolone acetate (one implant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "d/1/ii", some 10⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use in veal calves, dairy, or breeding animals", quote := "Do not use in animals intended for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "d/2/i/A", some 14⟩, rules := [{ kind := .permission, who := "user", what := "may administer 200 mg trenbolone acetate implant", when := "last 63 days prior to slaughter", amt := "200 mg trenbolone acetate", quote := "200 mg trenbolone acetate (one implant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2476», "d/2/i/B", some 15⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use in veal calves, dairy, or breeding animals", quote := "Do not use in calves to be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 8, some 9, some 10, some 14, some 15] }
+
+noncomputable def c_s522_2477 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2477»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2477», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2477», "a/1", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 058198", what := "approved for specified uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/i/B", some 11⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/i/D", some 13⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/ii", some 15⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/i/B", some 19⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/i/D", some 21⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/ii", some 23⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/4/i/A", some 26⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/4/i/B", some 27⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/4/ii", some 28⟩], quote := "No. 058198 for use in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2477», "a/2", some 2⟩, rules := [{ kind := .effect, who := "sponsor No. 000061", what := "approved for specified uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/i/A", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/i/C", some 12⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/i/E", some 14⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/ii", some 15⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/i/A", some 18⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/i/C", some 20⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/i/E", some 22⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/ii", some 23⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/4/i/A", some 26⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/4/ii", some 28⟩], quote := "No. 000061 for use in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2477», "a/3", some 3⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "approved for specified uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/i/A", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/ii", some 15⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/4/i/A", some 26⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/4/ii", some 28⟩], quote := "No. 054771 for use in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2477», "b", some 4⟩, rules := [{ kind := .effect, who := "FDA", what := "applies related tolerances", refs := [⟨UsLaw.Cfr.T21.«s556.240», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.739», "", none⟩], quote := "See §§ 556.240 and 556.739 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2477», "c", some 5⟩, rules := [{ kind := .duty, who := "sponsor", what := "must place veterinarian restriction statement on labeling", refs := [⟨UsLaw.Cfr.T21.«s522.2477», "d/2/i/B", some 11⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/2/i/D", some 13⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/i/B", some 19⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/3/i/D", some 21⟩, ⟨UsLaw.Cfr.T21.«s522.2477», "d/4/i/B", some 27⟩], quote := "Labeling of implants described in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2477», "d", some 6⟩, rules := [{ kind := .permission, who := "user", what := "may administer specified implants to beef cattle", quote := "Conditions of use—(1) Growing beef steers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2477», "d/1", some 7⟩, rules := [{ kind := .prohibition, who := "user", what := "must not reimplant or use in calves, dairy, or breeding cattle", quote := "Not approved for repeated implantation (reimplantation)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s522_2478 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2478»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "implant", what := "implant containing 50 mg trenbolone acetate and 7 mg estradiol benzoate", amt := "50 mg trenbolone acetate, 7 mg estradiol benzoate", quote := "50 milligrams (mg) trenbolone acetate and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "implant", what := "implant containing 100 mg trenbolone acetate and 14 mg estradiol benzoate", amt := "100 mg trenbolone acetate, 14 mg estradiol benzoate", quote := "100 milligrams (mg) trenbolone acetate and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "a/1/iii", some 4⟩, rules := [{ kind := .definition, who := "implant", what := "implant containing 200 mg trenbolone acetate and 28 mg estradiol benzoate", amt := "200 mg trenbolone acetate, 28 mg estradiol benzoate", quote := "200 mg trenbolone acetate and 28" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "a/2/i", some 6⟩, rules := [{ kind := .definition, who := "extended-release implant", what := "implant containing 150 mg trenbolone acetate and 21 mg estradiol benzoate", amt := "150 mg trenbolone acetate, 21 mg estradiol benzoate", quote := "150 mg trenbolone acetate and 21" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "a/2/ii", some 7⟩, rules := [{ kind := .definition, who := "extended-release implant", what := "implant containing 200 mg trenbolone acetate and 28 mg estradiol benzoate", amt := "200 mg trenbolone acetate, 28 mg estradiol benzoate", quote := "200 mg trenbolone acetate and 28" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "b", some 8⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "approved as sponsor", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "c", some 9⟩, rules := [{ kind := .effect, who := "FDA", what := "applies related tolerances", refs := [⟨UsLaw.Cfr.T21.«s556.240», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.739», "", none⟩], quote := "See §§ 556.240 and 556.739 of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "d/1/i/A", some 13⟩, rules := [{ kind := .permission, who := "user", what := "may administer 100 mg trenbolone acetate and 14 mg estradiol benzoate", refs := [⟨UsLaw.Cfr.T21.«s522.2478», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T21.«s522.2478», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T21.«s522.2478», "a/2/ii", some 7⟩], quote := "An implant containing 100 mg trenbolone" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "d/1/i/B", some 14⟩, rules := [{ kind := .permission, who := "user", what := "may administer 200 mg trenbolone acetate and 28 mg estradiol benzoate", refs := [⟨UsLaw.Cfr.T21.«s522.2478», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T21.«s522.2478», "a/1/iii", some 4⟩], quote := "An implant containing 200 mg trenbolone" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "d/1/i/C", some 15⟩, rules := [{ kind := .permission, who := "user", what := "may administer extended-release 150 mg trenbolone acetate implant", refs := [⟨UsLaw.Cfr.T21.«s522.2478», "a/2/i", some 6⟩], quote := "An extended-release implant containing 150 mg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "d/1/i/D", some 16⟩, rules := [{ kind := .permission, who := "user", what := "may administer extended-release 200 mg trenbolone acetate implant", refs := [⟨UsLaw.Cfr.T21.«s522.2478», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T21.«s522.2478», "a/2/ii", some 7⟩], quote := "An extended-release implant containing 200 mg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2478», "d/1/ii", some 17⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use in specified calves, dairy cows, or breeding cattle", refs := [⟨UsLaw.Cfr.T21.«s522.2478», "a/2/i", some 6⟩, ⟨UsLaw.Cfr.T21.«s522.2478», "d/1/i/C", some 15⟩], quote := "Do not use in beef calves less" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s522_2483 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2483»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2483», "a", some 0⟩, rules := [{ kind := .definition, who := "triamcinolone acetonide suspension", what := "suspension containing 2 or 6 mg triamcinolone acetonide per mL", amt := "2 mg/mL or 6 mg/mL", quote := "Each milliliter of suspension contains 2 or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2483», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors No. 000010 and 069043", what := "approved as sponsors", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 000010 and 069043 in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2483», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "may administer triamcinolone acetonide to dogs and cats", quote := "Conditions of use—(1) Dogs and cats" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2483», "c/1/ii", some 8⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", quote := "Do not use in horses intended for" }] }],
+    worded := [some 0, some 1, some 2, some 8] }
+
+noncomputable def c_s522_2582 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2582»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2582», "a", some 0⟩, rules := [{ kind := .definition, who := "triflupromazine hydrochloride solution", what := "solution containing 20 mg triflupromazine hydrochloride per mL", amt := "20 mg/mL", quote := "Each milliliter of solution contains 20 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2582», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "approved as sponsor", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2582», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "may administer triflupromazine to dogs", amt := "0.5 to 2 mg/lb daily", quote := "Administer by intravenous injection at a dosage" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2582», "c/1/ii", some 5⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", quote := "Do not use in horses intended for" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_2610 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2610», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2610», "a/1", some 1⟩, rules := [{ kind := .definition, who := "trimethoprim and sulfadiazine suspension", what := "suspension containing 40 mg trimethoprim and 200 mg sulfadiazine per mL", amt := "40 mg trimethoprim, 200 mg sulfadiazine per mL", quote := "40 milligrams (mg) trimethoprim suspended in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2610», "a/2", some 2⟩, rules := [{ kind := .definition, who := "trimethoprim and sulfadiazine suspension", what := "suspension containing 80 mg trimethoprim and 400 mg sulfadiazine per mL", amt := "80 mg trimethoprim, 400 mg sulfadiazine per mL", quote := "80 mg trimethoprim suspended in a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2610», "b", some 3⟩, rules := [{ kind := .effect, who := "sponsors No. 000061 and 054771", what := "approved as sponsors", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 000061 and 054771 in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2610», "c", some 4⟩, rules := [{ kind := .permission, who := "user", what := "may administer specified suspension to dogs", amt := "1 mL per 20 lb per day", refs := [⟨UsLaw.Cfr.T21.«s522.2610», "a/1", some 1⟩], quote := "Conditions of use—(1) Dogs—(i) Amount. 1" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2610», "c/1/ii", some 7⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use in horses intended for human consumption", quote := "Do not use in horses intended for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7] }
+
+noncomputable def c_s522_2615 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2615»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2615», "a", some 0⟩, rules := [{ kind := .definition, who := "tripelennamine hydrochloride solution", what := "solution containing 20 mg tripelennamine hydrochloride per mL", amt := "20 mg/mL", quote := "Each milliliter of solution contains 20 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2615», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors No. 016592 and 051031", what := "approved as sponsors", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 016592 and 051031 in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2615», "c", some 2⟩, rules := [{ kind := .effect, who := "FDA", what := "applies related tolerances in § 556.741", refs := [⟨UsLaw.Cfr.T21.«s556.741», "", none⟩], quote := "See § 556.741 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2615», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "may administer tripelennamine to dogs and cats", amt := "0.5 mg/lb", quote := "Administer 0.5 mg per pound of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2615», "d/1/ii", some 6⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use in horses or certain calves; must observe withdrawal", quote := "Milk taken during treatment and for 24" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
+
+noncomputable def c_s522_2630 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "a/1", some 1⟩, rules := [{ kind := .definition, who := "100 mg tulathromycin solution", what := "each milliliter contains 100 mg tulathromycin", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "a/2", some 2⟩, rules := [{ kind := .definition, who := "25 mg tulathromycin solution", what := "each milliliter contains 25 mg tulathromycin", quote := "25 mg tulathromycin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "b/1", some 4⟩, rules := [{ kind := .effect, who := "sponsor", what := "authorized for 100 mg/mL product", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2630», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.2630», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s522.2630», "d/1/ii", some 10⟩], quote := "Nos. 000061, 013744, 051311, 054771, 055529, 058198," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "b/2", some 5⟩, rules := [{ kind := .effect, who := "sponsor", what := "authorized for 25 mg/mL product", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2630», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2630», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s522.2630», "d/1/ii", some 10⟩], quote := "Nos. 013744, 051311, 054771, 058198, 068504," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "c", some 6⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in § 556.745", refs := [⟨UsLaw.Cfr.T21.«s556.745», "", none⟩], quote := "See § 556.745 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "d", some 7⟩, rules := [{ kind := .procedure, who := "user", what := "administer 2.5 mg/kg body weight subcutaneously in neck", amt := "2.5 mg/kg", scope := "cattle", quote := "2.5 mg per kilogram (/kg) body weight" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2630», "d/1/ii", some 10⟩, rules := [{ kind := .prohibition, who := "user", what := "do not slaughter cattle within 18 days of last treatment", scope := "cattle", quote := "must not be slaughtered within 18 days" },
+        { kind := .prohibition, who := "user", what := "do not use in female dairy cattle 20 months or older", scope := "cattle", quote := "not approved for use in female dairy cattle" },
+        { kind := .prohibition, who := "user", what := "do not slaughter calves within 22 days of last treatment", scope := "calves", quote := "must not be slaughtered within 22 days" },
+        { kind := .prohibition, who := "user", what := "do not use in ruminating cattle", scope := "ruminating cattle", quote := "Not for use in ruminating cattle." },
+        { kind := .procedure, who := "user", what := "administer 2.5 mg/kg body weight intramuscularly in neck", amt := "2.5 mg/kg", scope := "swine", quote := "2.5 mg/kg body weight as a single" },
+        { kind := .prohibition, who := "user", what := "do not slaughter swine within 5 days of last treatment", scope := "swine", quote := "must not be slaughtered within 5 days" },
+        { kind := .other, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", quote := "Federal law restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 10] }
+
+noncomputable def c_s522_2632 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2632»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2632», "a", some 0⟩, rules := [{ kind := .definition, who := "tulathromycin and ketoprofen solution", what := "milliliter contains 100 mg tulathromycin and 120 mg ketoprofen", quote := "contains 100 milligrams (mg) tulathromycin and 120" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2632», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "sponsor approved for tulathromycin and ketoprofen solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2632», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in §§ 556.345 and 556.745", refs := [⟨UsLaw.Cfr.T21.«s556.345», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.745», "", none⟩], quote := "See §§ 556.345 and 556.745 of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2632», "d", some 3⟩, rules := [{ kind := .procedure, who := "user", what := "administer 2.5 mg tulathromycin and 3 mg ketoprofen per kg", amt := "2.5 mg tulathromycin and 3 mg ketoprofen/kg", scope := "cattle", quote := "Administer as a single subcutaneous injection 2.5 mg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2632», "d/1/ii", some 6⟩, rules := [{ kind := .prohibition, who := "user", what := "do not use in reproducing animals over 1 year of age", scope := "cattle", quote := "Not for use in reproducing animals over 1" },
+        { kind := .prohibition, who := "user", what := "do not slaughter cattle within 18 days of last treatment", scope := "cattle", quote := "must not be slaughtered for human consumption within 18" },
+        { kind := .prohibition, who := "user", what := "do not use in female dairy cattle 1 year or older", scope := "female dairy cattle", quote := "Not for use in female dairy cattle 1" },
+        { kind := .prohibition, who := "user", what := "do not use in beef calves under 2 months, dairy/veal calves", scope := "calves", quote := "Not for use in beef calves less than 2" },
+        { kind := .other, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", quote := "Federal law restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
+
+noncomputable def c_s522_2640 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2640»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2640», "a", some 0⟩, rules := [{ kind := .definition, who := "tylosin solution", what := "milliliter contains 50 or 200 mg tylosin activity", quote := "contains 50 or 200 milligrams (mg) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2640», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2640», "b/1", some 2⟩, rules := [{ kind := .effect, who := "sponsors Nos. 016592 and 058198", what := "approved for 50- or 200-mg/mL solutions under paragraph (e)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2640», "e", some 6⟩, ⟨UsLaw.Cfr.T21.«s522.2640», "e/1/ii", some 9⟩], quote := "Nos. 016592 and 058198 for use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2640», "b/2", some 3⟩, rules := [{ kind := .effect, who := "sponsor No. 061133", what := "approved for 200-mg/mL solution under paragraphs (e)(1) and (2)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2640», "e", some 6⟩, ⟨UsLaw.Cfr.T21.«s522.2640», "e/1/ii", some 9⟩], quote := "No. 061133 for use of a 200-mg/mL" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2640», "c", some 4⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in § 556.746", refs := [⟨UsLaw.Cfr.T21.«s556.746», "", none⟩], quote := "See § 556.746 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2640», "d", some 5⟩, rules := [{ kind := .duty, who := "labeler", what := "bear specified equine warning statements on labeling", quote := "Labeling must bear the warning statements:" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2640», "e", some 6⟩, rules := [{ kind := .procedure, who := "user", what := "administer 8 mg/lb body weight intramuscularly daily up to 5 days", amt := "8 mg/lb", scope := "beef and nonlactating dairy cattle", quote := "Administer 8 mg per pound (mg/lb) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2640», "e/1/ii", some 9⟩, rules := [{ kind := .prohibition, who := "user", what := "do not slaughter cattle within 21 days of last use", scope := "cattle", quote := "must not be slaughtered within 21 days" },
+        { kind := .prohibition, who := "user", what := "do not use in female dairy cattle 20 months or older", scope := "female dairy cattle", quote := "not approved for use in female dairy cattle" },
+        { kind := .prohibition, who := "user", what := "do not use in calves intended for veal", scope := "veal calves", quote := "not approved for use in calves intended to" },
+        { kind := .procedure, who := "user", what := "administer 4 mg/lb body weight intramuscularly twice daily up to 3 days", amt := "4 mg/lb", scope := "swine", quote := "Administer 4 mg/lb of body weight by" },
+        { kind := .prohibition, who := "user", what := "do not slaughter swine within 14 days of last use", scope := "swine", quote := "must not be slaughtered within 14 days" },
+        { kind := .procedure, who := "user", what := "administer 3 to 5 mg/lb intramuscularly every 12 to 24 hours", amt := "3 to 5 mg/lb", scope := "dogs and cats", quote := "Administer 3 to 5 mg/lb of body" },
+        { kind := .other, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", quote := "Federal law restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 9] }
+
+noncomputable def c_s522_2662 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2662»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "a/1", some 1⟩, rules := [{ kind := .definition, who := "20 mg xylazine solution", what := "milliliter contains xylazine hydrochloride equivalent to 20 mg xylazine", quote := "20 milligrams (mg) xylazine." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "a/2", some 2⟩, rules := [{ kind := .definition, who := "100 mg xylazine solution", what := "milliliter contains xylazine hydrochloride equivalent to 100 mg xylazine", quote := "100 mg xylazine." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "a/3", some 3⟩, rules := [{ kind := .definition, who := "300 mg xylazine solution", what := "milliliter contains xylazine hydrochloride equivalent to 300 mg xylazine", quote := "300 mg xylazine." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "b/1", some 5⟩, rules := [{ kind := .effect, who := "sponsor No. 069043", what := "approved for 100 mg/mL product in horses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/1/ii", some 13⟩], quote := "No. 069043 for use of product described" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "b/2", some 6⟩, rules := [{ kind := .effect, who := "sponsor No. 061133", what := "approved for 100 mg/mL product in horses, elk, and deer", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/1/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/A", some 20⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/B", some 21⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/C", some 22⟩], quote := "No. 061133 for use of product described" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "b/3", some 7⟩, rules := [{ kind := .effect, who := "sponsor No. 061651", what := "approved for 20 mg/mL and 100 mg/mL products", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/1/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/A", some 20⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/B", some 21⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/C", some 22⟩], quote := "No. 061651 for use of product described" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "b/4", some 8⟩, rules := [{ kind := .effect, who := "sponsor No. 059399", what := "approved for 20, 100, and 300 mg/mL products", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/1/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/A", some 20⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/B", some 21⟩, ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/C", some 22⟩], quote := "No. 059399 for use of product described" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "c", some 9⟩, rules := [{ kind := .other, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", quote := "Federal law restricts this drug to use by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "d", some 10⟩, rules := [{ kind := .procedure, who := "user", what := "administer 0.5 mg/lb IV or 1.0 mg/lb SC", amt := "0.5 to 1.0 mg/lb", scope := "dogs and cats", quote := "0.5 mg/pound (lb) intravenously or 1.0" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "d/1/ii", some 13⟩, rules := [{ kind := .procedure, who := "user", what := "administer 0.5 mg/lb IV or 1.0 mg/lb IM", amt := "0.5 to 1.0 mg/lb", scope := "horses", quote := "0.5 mg/lb intravenously or 1.0 mg/lb" },
+        { kind := .prohibition, who := "user", what := "do not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/A", some 20⟩, rules := [{ kind := .procedure, who := "user", what := "administer 0.25 to 0.5 mg/lb IM in croup or shoulder", amt := "0.25 to 0.5 mg/lb", scope := "elk", quote := "Elk (Cervus canadensis): 0.25 to 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/B", some 21⟩, rules := [{ kind := .procedure, who := "user", what := "administer 1 to 2 mg/lb IM in croup or shoulder", amt := "1 to 2 mg/lb", scope := "mule deer, sika deer, white-tailed deer", quote := "Mule deer (Odocoileus hemionus), sika deer (Cervus" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2662», "d/3/i/C", some 22⟩, rules := [{ kind := .procedure, who := "user", what := "administer 2 to 4 mg/lb IM in croup or shoulder", amt := "2 to 4 mg/lb", scope := "fallow deer", quote := "Fallow deer (Dama dama): 2 to" },
+        { kind := .prohibition, who := "user", what := "do not use in domestic food-producing animals", quote := "Do not use in domestic food-producing animals." },
+        { kind := .prohibition, who := "user", what := "do not use in Cervidae within 15 days before or during hunting season", scope := "Cervidae", quote := "Do not use in Cervidae less than" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 13, some 20, some 21, some 22] }
+
+noncomputable def c_s522_2670 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2670»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2670», "a", some 0⟩, rules := [{ kind := .definition, who := "yohimbine solution", what := "milliliter contains 2 or 5 mg yohimbine", quote := "contains 2 or 5 milligrams (mg) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2670», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2670», "b/1", some 2⟩, rules := [{ kind := .effect, who := "sponsor No. 059399", what := "approved for 2 mg/mL solution in dogs", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2670», "c", some 4⟩], quote := "No. 059399 for use of in 2" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2670», "b/2", some 3⟩, rules := [{ kind := .effect, who := "sponsor No. 053923", what := "approved for 5 mg/mL solution in deer and elk", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.2670», "c/1/ii", some 7⟩], quote := "No. 053923 for use of in 5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2670», "c", some 4⟩, rules := [{ kind := .procedure, who := "user", what := "administer 0.05 mg/lb (0.11 mg/kg) body weight by IV injection", amt := "0.05 mg/lb", scope := "dogs", quote := "Administer 0.05 mg per pound (0.11" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2670», "c/1/ii", some 7⟩, rules := [{ kind := .prohibition, who := "user", what := "do not use in food-producing animals", scope := "dogs", quote := "Not for use in food-producing animals." },
+        { kind := .other, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", quote := "Federal law restricts this drug to use by" },
+        { kind := .procedure, who := "user", what := "administer 0.2 to 0.3 mg/kg body weight by IV injection", amt := "0.2 to 0.3 mg/kg", scope := "deer and elk", quote := "Administer 0.2 to 0.3 mg per" },
+        { kind := .prohibition, who := "user", what := "do not use in domestic food-producing animals", scope := "deer and elk", quote := "Do not use in domestic food-producing animals." },
+        { kind := .prohibition, who := "user", what := "do not use within 30 days before or during hunting season", scope := "deer and elk", quote := "Do not use for 30 days before" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7] }
+
+noncomputable def c_s522_2680 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2680»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2680», "a", some 0⟩, rules := [{ kind := .definition, who := "zeranol pellet", what := "each pellet contains 12, 18, or 20 mg zeranol", quote := "Each pellet contains 12, 18, or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2680», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 000061", what := "approved sponsor for zeranol pellets", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See 000061 in § 510.600(c) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2680», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in § 556.760", refs := [⟨UsLaw.Cfr.T21.«s556.760», "", none⟩], quote := "See § 556.760 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2680», "d", some 3⟩, rules := [{ kind := .procedure, who := "user", what := "implant 36 mg zeranol (3 pellets of 12 mg) per dose", amt := "36 mg", scope := "beef cattle", quote := "36 mg zeranol (one implant consisting of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2680», "d/1/ii/A", some 7⟩, rules := [{ kind := .purpose, who := "user", what := "indication for weight gain and feed efficiency in growing confinement beef cattle", scope := "growing confinement beef cattle", quote := "For increased rate of weight gain and improved" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2680», "d/1/ii/B", some 8⟩, rules := [{ kind := .prohibition, who := "user", what := "implant pellets subcutaneously only", scope := "beef cattle", quote := "Implant pellets subcutaneously only." },
+        { kind := .prohibition, who := "user", what := "do not reimplant within single production phase", scope := "beef cattle", quote := "Not approved for repeated implantation (reimplantation) with" },
+        { kind := .prohibition, who := "user", what := "do not use in beef calves under 2 months, dairy/veal calves", scope := "calves", quote := "Do not use in beef calves less than" },
+        { kind := .prohibition, who := "user", what := "do not use in replacement beef heifers post-weaning, bulls, dairy cows/heifers", scope := "cattle", quote := "Do not use in replacement beef heifers after" },
+        { kind := .procedure, who := "user", what := "implant 12 mg zeranol (1 pellet of 12 mg) subcutaneously in ear", amt := "12 mg", scope := "feedlot lambs", quote := "12 mg zeranol (one implant consisting of" },
+        { kind := .prohibition, who := "user", what := "do not use in breeding animals", scope := "feedlot lambs", quote := "Do not use in breeding animals." },
+        { kind := .prohibition, who := "user", what := "do not implant animals within 40 days of slaughter", scope := "feedlot lambs", quote := "Do not implant animals within 40 days" },
+        { kind := .prohibition, who := "user", what := "do not use in calves to be processed for veal", scope := "calves", quote := "Do not use in calves to be processed" },
+        { kind := .procedure, who := "user", what := "implant 72 mg zeranol (6 pellets of 12 mg) subcutaneously in ear", amt := "72 mg", scope := "steers fed in confinement for slaughter", quote := "72 mg zeranol (one implant consisting of" },
+        { kind := .procedure, who := "user", what := "implant 138 mg zeranol (6 pellets of 20 mg, 1 of 18 mg) in ear", amt := "138 mg", scope := "pasture cattle", quote := "138 mg zeranol (one implant consisting of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 7, some 8] }
+
+noncomputable def c_s522_2690 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2690»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2690», "a", some 0⟩, rules := [{ kind := .definition, who := "zinc gluconate solution", what := "milliliter contains 13.1 mg zinc as zinc gluconate with L-arginine", quote := "contains 13.1 milligrams zinc as zinc gluconate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2690», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 011788", what := "approved sponsor for zinc gluconate solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 011788 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2690», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "inject volume into each testicle based on metric testicular width", scope := "male dogs 3 to 10 months old", quote := "volume injected into each testicle is based" },
+        { kind := .other, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", quote := "Federal law restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_2694 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.2694»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2694», "a", some 0⟩, rules := [{ kind := .definition, who := "zinc, copper, manganese, and selenium solution", what := "milliliter contains 60mg Zn, 15mg Cu, 10mg Mn, 5mg Se", quote := "contains 60 milligrams (mg) zinc as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2694», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 066679", what := "approved sponsor", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 066679 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.2694», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "administer single subcutaneous injection at specified weight-based volume", scope := "cattle", quote := "Administer a single dose by subcutaneous injection" },
+        { kind := .prohibition, who := "user", what := "do not slaughter cattle within 14 days of last treatment", scope := "cattle", quote := "must not be slaughtered for human food consumption" },
+        { kind := .other, who := "user", what := "restrict drug to use by or on order of licensed veterinarian", quote := "Federal law restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_275 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.275»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.275», "a", some 0⟩, rules := [{ kind := .effect, who := "N-butylscopolammonium bromide", what := "contains 20 milligrams per milliliter of solution", amt := "20 mg/mL", quote := "contains 20 milligrams (mg) N-butylscopolammonium bromide" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.275», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 000010", what := "sponsor for § 522.275", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000010 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.275», "c", some 2⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 0.3 mg/kg slowly intravenously for indicated colic", amt := "0.3 mg/kg", quote := "0.3 mg per kilogram of body weight" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_304 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.304»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.304», "a", some 0⟩, rules := [{ kind := .effect, who := "carprofen", what := "contains 50 milligrams per milliliter of solution", amt := "50 mg/mL", quote := "contains 50 milligrams (mg) carprofen" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.304», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors Nos. 016729, 017033, 054771, 055529, 069043, 086101", what := "sponsors for § 522.304", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 016729, 017033, 054771, 055529" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.304», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.304», "d", some 3⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 2 mg/lb daily or 1 mg/lb twice daily", amt := "2 mg/lb", quote := "2 mg/lb (4.4 mg/kg) body weight" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s558_485 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.485»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 48 or 80 grams per pound pyrantel tartrate", quote := "Type A medicated articles containing 48" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "b/1", some 2⟩, rules := [{ kind := .effect, who := "No. 066104", what := "sponsor for 48 and 80 g/lb pyrantel tartrate in swine", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.485», "e", some 8⟩], quote := "No. 066104: 48 and 80" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Nos. 017135 and 054771", what := "sponsors for 48 g/lb pyrantel tartrate in horses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.485», "ii", some 9⟩], quote := "Nos. 017135 and 054771: 48" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "c", some 4⟩, rules := [{ kind := .effect, who := "food product", what := "related tolerances apply", refs := [⟨UsLaw.Cfr.T21.«s556.560», "", none⟩], quote := "See § 556.560 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "d/1", some 6⟩, rules := [{ kind := .duty, who := "user", what := "consult veterinarian before using pyrantel in severely debilitated animals", refs := [⟨UsLaw.Cfr.T21.«s500.25», "", none⟩], quote := "Consult a veterinarian before using in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "d/2", some 7⟩, rules := [{ kind := .prohibition, who := "mixer", what := "mix pyrantel in Type B or C feeds containing bentonite", quote := "Do not mix in Type B" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "e", some 8⟩, rules := [{ kind := .permission, who := "user", what := "feed pyrantel to swine and horses under specified conditions", quote := "Conditions of use—(1) Swine" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "ii", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "manufacture top dress feed per approved proprietary formula and specifications", quote := "manufactured only per an approved proprietary" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "ii/i", some 10⟩, rules := [{ kind := .permission, who := "user", what := "use pyrantel in combination with carbadox", refs := [⟨UsLaw.Cfr.T21.«s558.115», "", none⟩], quote := "Carbadox as in § 558.115" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "ii/ii", some 11⟩, rules := [{ kind := .permission, who := "user", what := "use pyrantel in combination with lincomycin", refs := [⟨UsLaw.Cfr.T21.«s558.325», "", none⟩], quote := "Lincomycin as in § 558.325" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.485», "ii/iii", some 12⟩, rules := [{ kind := .permission, who := "user", what := "use pyrantel in combination with tylosin", refs := [⟨UsLaw.Cfr.T21.«s558.625», "", none⟩], quote := "Tylosin as in § 558.625" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s558_5 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "a", some 0⟩, rules := [{ kind := .effect, who := "/us/cfr/t21/s558.5", what := "covers specified types of liquid medicated feed", refs := [⟨UsLaw.Cfr.T21.«s558.3», "b/3", some 6⟩, ⟨UsLaw.Cfr.T21.«s558.3», "b/4", some 7⟩], quote := "covers the following types" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Type B feed for further manufacture", what := "is covered by this section", refs := [⟨UsLaw.Cfr.T21.«s558.3», "b/3", some 6⟩], quote := "Type B feed that is intended" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "Type C feed for further manufacture", what := "is covered by this section", quote := "Further manufacture of another Type C" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "Type C feed for top-dressing", what := "is covered by this section", refs := [⟨UsLaw.Cfr.T21.«s558.3», "b/4", some 7⟩], quote := "Top-dressing (adding on top of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "b", some 5⟩, rules := [{ kind := .effect, who := "liquid free-choice medicated feed", what := "covered by this section and section 510.455", refs := [⟨UsLaw.Cfr.T21.«s510.455», "", none⟩], quote := "covered by this section and by § 510.455" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "c", some 6⟩, rules := [{ kind := .duty, who := "sponsor", what := "be approved under section 512 or index listed", quote := "must be approved for such use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "c/1", some 7⟩, rules := [{ kind := .effect, who := "original NADA", what := "qualifies as approval under section 512", quote := "An original NADA" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "c/2", some 8⟩, rules := [{ kind := .effect, who := "supplemental NADA", what := "qualifies as approval under section 512", quote := "A supplemental NADA" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "c/3", some 9⟩, rules := [{ kind := .effect, who := "abbreviated NADA", what := "qualifies as approval under section 512", quote := "An abbreviated NADA" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "d", some 10⟩, rules := [{ kind := .duty, who := "approval applicant", what := "contain chemical and physical stability data or agitation directions", quote := "must contain the following information" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "d/1", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "submit chemical stability data or reference to master file data", quote := "shows the relevant ranges of conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "d/2", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "submit physical stability data or reference to master file data", quote := "shows that the drug is physically" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "d/3", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "provide feed labeling with recirculation or agitation directions", quote := "Feed labeling with recirculation or agitation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "d/3/i", some 14⟩, rules := [{ kind := .duty, who := "user", what := "recirculate liquid feeds in tank systems as specified", cond := ["stored in recirculating tank systems"], amt := "10 minutes, 1 percent per minute", quote := "Recirculate immediately prior to use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "d/3/ii", some 15⟩, rules := [{ kind := .duty, who := "user", what := "agitate liquid feeds in tank systems as specified", cond := ["stored in agitation-type tank systems"], amt := "10 minutes", quote := "Agitate immediately prior to use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "e", some 16⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit data directly, by sponsor, or referencing MF", quote := "data must be submitted as follows" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "e/1", some 17⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit stability data directly in the NADA", quote := "Directly in the NADA" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "e/2", some 18⟩, rules := [{ kind := .procedure, who := "sponsor", what := "submit stability data", quote := "By a sponsor" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "e/3", some 19⟩, rules := [{ kind := .procedure, who := "sponsor", what := "reference master file stability data in NADA with written consent", quote := "To an MF that a sponsor" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "f", some 20⟩, rules := [{ kind := .duty, who := "FDA", what := "publish formula specifications or statement of proprietary formula", quote := "will include the following requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "f/1", some 21⟩, rules := [{ kind := .effect, who := "published approval", what := "includes formula and specifications where owner requests publication", quote := "formula and/or specifications of the liquid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "f/2", some 22⟩, rules := [{ kind := .effect, who := "published approval", what := "includes statement that approval granted for proprietary formula", quote := "approval has been granted for a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "g", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "g/1", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "obtain approved medicated feed mill license", cond := ["manufacturing liquid feed containing Category II drug"], quote := "approved medicated feed mill license is required" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "g/2", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "obtain approved medicated feed mill license", cond := ["manufacturing liquid feed with Category I drug and proprietary formula"], quote := "approved medicated feed mill license is required" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "h", some 26⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include designated non-liquid use labeling statement", cond := ["containing bacitracin, oxytetracycline, or chlortetracycline not approved in liquid"], quote := "must include in its labeling the following statement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "h/i", some 27⟩, rules := [{ kind := .permission, who := "FDA", what := "waive labeling provisions of paragraph h", quote := "labeling provisions of paragraph (h) of this section may be waived" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.5», "j", some 28⟩, rules := [{ kind := .permission, who := "applicant", what := "implement paragraph h labeling without prior approval", quote := "may be implemented without prior approval" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
-
-noncomputable def c_s558_500 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 9 or 45.4 g/lb ractopamine hydrochloride", quote := "Type A medicated articles containing 9" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Nos. 016592 and 058198", what := "sponsors for 9 or 45.4 g/lb ractopamine hydrochloride", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 016592 and 058198: Type" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Nos. 051311 and 066104", what := "sponsors for 45.4 g/lb ractopamine hydrochloride", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 051311 and 066104: Type" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "c", some 4⟩, rules := [{ kind := .effect, who := "food product", what := "related tolerances apply", refs := [⟨UsLaw.Cfr.T21.«s556.570», "", none⟩], quote := "See § 556.570 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/1", some 6⟩, rules := [{ kind := .duty, who := "distributor", what := "labeling of articles and feeds bear breeding restriction statement", quote := "bear the following: “Not for use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/2/i", some 8⟩, rules := [{ kind := .duty, who := "distributor", what := "swine feed labeling state no increased benefit over 4.5 g/ton", quote := "No increased benefit has been shown" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/2/ii", some 9⟩, rules := [{ kind := .duty, who := "distributor", what := "swine feed labeling bear behavioral and injury warning statement", quote := "Ractopamine hydrochloride use may increase" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/2/iii", some 10⟩, rules := [{ kind := .duty, who := "distributor", what := "swine feed labeling bear quality assurance handling recommendations", quote := "see the Pork Quality Assurance (PQA" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/3", some 11⟩, rules := [{ kind := .duty, who := "distributor", what := "tom turkey feed labeling state no increased benefit over 4.6 g/ton", quote := "Labeling of Type B and Type" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/4", some 12⟩, rules := [{ kind := .effect, who := "combination", what := "tylosin in combinations is present as tylosin phosphate", quote := "Tylosin in combinations as tylosin phosphate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/5", some 13⟩, rules := [{ kind := .permission, who := "manufacturer", what := "manufacture ractopamine liquid Type B cattle feeds from dry Type A", quote := "Ractopamine liquid Type B cattle feeds" },
-        { kind := .duty, who := "manufacturer", what := "maintain liquid Type B feeds at specified pH levels", amt := "pH 4.5 to 7.5", quote := "must be maintained at a pH" },
-        { kind := .duty, who := "user", what := "recirculate liquid Type B feeds as specified", quote := "Recirculate immediately prior to use for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/6", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/6/i", some 15⟩, rules := [{ kind := .duty, who := "distributor", what := "cattle feed labeling bear behavioral agitation warning statement", quote := "Behavioral signs such as agitation and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "d/6/ii", some 16⟩, rules := [{ kind := .duty, who := "distributor", what := "cattle feed labeling bear Beef Quality Assurance recommendations", quote := "See the Beef Quality Assurance (BQA)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.500», "e", some 17⟩, rules := [{ kind := .permission, who := "user", what := "feed ractopamine to swine, cattle, and turkeys as specified", refs := [⟨UsLaw.Cfr.T21.«s558.625», "", none⟩], quote := "Conditions of use—(1) Swine" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s558_515 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.515»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated articles", what := "must contain 30 grams per pound", quote := "containing 30 grams per pound" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "is sponsor of robenidine", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in § 556.580", refs := [⟨UsLaw.Cfr.T21.«s556.580», "", none⟩], quote := "See § 556.580 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "d", some 3⟩, rules := [{ kind := .duty, who := "person", what := "feed Type C feed containing robenidine hydrochloride within 50 days", when := "within 50 days from manufacture", quote := "must be fed within 50 days" },
-        { kind := .prohibition, who := "person", what := "must not use in Type B or C feeds containing bentonite", quote := "Do not use in Type B" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "e", some 4⟩, rules := [{ kind := .permission, who := "person", what := "use robenidine hydrochloride in chicken feed under specified conditions", quote := "It is used in feed for chickens" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "f/1", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use robenidine in combination with chlortetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.128», "", none⟩], quote := "Chlortetracycline as in § 558.128" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "f/2", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use robenidine in combination with lincomycin", refs := [⟨UsLaw.Cfr.T21.«s558.325», "", none⟩], quote := "Lincomycin as in § 558.325" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.515», "f/3", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use robenidine in combination with oxytetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.450», "", none⟩], quote := "Oxytetracycline as in § 558.450" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s558_55 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.55», "a", some 0⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "containing 25 percent amprolium", quote := "containing 25 percent amprolium" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.55», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "No. 016592 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 016592 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.55», "c", some 2⟩, rules := [{ kind := .effect, who := "amprolium", what := "related tolerances in § 556.50", refs := [⟨UsLaw.Cfr.T21.«s556.50», "", none⟩], quote := "See § 556.50 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.55», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "do not use in feeds containing bentonite", quote := "Do not use in Type B" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.55», "e", some 4⟩, rules := [{ kind := .permission, who := "user", what := "use amprolium in cattle, chickens, turkeys, pheasants feed", quote := "Conditions of use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.55», "e/i", some 5⟩, rules := [{ kind := .permission, who := "user", what := "use amprolium in combination with virginiamycin", refs := [⟨UsLaw.Cfr.T21.«s558.635», "", none⟩], quote := "Virginiamycin as in § 558.635" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.55», "e/ii", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s558_550 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.550»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated articles", what := "must contain 30 or 60 grams salinomycin sodium per pound", quote := "containing 30 or 60 grams" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "b", some 1⟩, rules := [{ kind := .other, who := "No. 016592", what := "is sponsor for salinomycin uses under paragraph (e)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.550», "e", some 4⟩], quote := "See No. 016592 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in § 556.592", refs := [⟨UsLaw.Cfr.T21.«s556.592», "", none⟩], quote := "See § 556.592 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "must not use salinomycin with pellet binders", quote := "Not approved for use with pellet" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e/1", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use salinomycin in chicken feed under specified conditions", quote := "Chickens— Salinomycin in grams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e/2", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use salinomycin in game bird feed under specified conditions", quote := "Game birds— Salinomycin in grams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e/3/i", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use salinomycin in combination with avilamycin", refs := [⟨UsLaw.Cfr.T21.«s558.68», "", none⟩], quote := "Avilamycin as in § 558.68" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e/3/ii", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use salinomycin in combination with chlortetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.128», "", none⟩], quote := "Chlortetracycline as in § 558.128" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e/3/iii", some 10⟩, rules := [{ kind := .permission, who := "person", what := "use salinomycin in combination with lincomycin", refs := [⟨UsLaw.Cfr.T21.«s558.325», "", none⟩], quote := "Lincomycin as in § 558.325" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e/3/iv", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use salinomycin in combination with oxytetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.450», "", none⟩], quote := "Oxytetracycline as in § 558.450" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.550», "e/3/v", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use salinomycin in combination with virginiamycin", refs := [⟨UsLaw.Cfr.T21.«s558.635», "", none⟩], quote := "Virginiamycin as in § 558.635" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s558_555 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.555»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.555», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.555», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 22.7 g/lb semduramicin as semduramicin sodium", quote := "22.7 grams (g) per pound" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.555», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 22.7 g/lb semduramicin as semduramicin sodium biomass", quote := "22.7 g/lb (50 g/kg) semduramicin" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.555», "b", some 3⟩, rules := [{ kind := .other, who := "No. 066104", what := "is sponsor for uses under paragraphs (d) and (e)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.555», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s558.555», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.555», "d", some 5⟩, ⟨UsLaw.Cfr.T21.«s558.555», "e", some 6⟩], quote := "See No. 066104 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.555», "c", some 4⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in § 556.597", refs := [⟨UsLaw.Cfr.T21.«s556.597», "", none⟩], quote := "See § 556.597 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.555», "d", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use semduramicin sodium in chicken feed under specified conditions", refs := [⟨UsLaw.Cfr.T21.«s558.555», "a/1", some 1⟩], quote := "It is used in chicken feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.555», "e", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use semduramicin sodium biomass in chicken feed under specified conditions", refs := [⟨UsLaw.Cfr.T21.«s558.555», "a/2", some 2⟩], quote := "It is used in chicken feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.555», "f", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use semduramicin in combination with virginiamycin", refs := [⟨UsLaw.Cfr.T21.«s558.635», "", none⟩], quote := "Semduramicin may also be used" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s558_575 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.575»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 25 percent sulfadimethoxine and 15 percent ormetoprim", quote := "25 percent sulfadimethoxine and 15" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 25 percent sulfadimethoxine and 5 percent ormetoprim", quote := "25 percent sulfadimethoxine and 5" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "b/1", some 4⟩, rules := [{ kind := .other, who := "No. 054771", what := "is sponsor for paragraph (a)(1) product uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.575», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s558.575», "e/1", some 11⟩, ⟨UsLaw.Cfr.T21.«s558.575», "e/2", some 12⟩, ⟨UsLaw.Cfr.T21.«s558.575», "e/3", some 13⟩], quote := "No. 054771 for use of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "b/2", some 5⟩, rules := [{ kind := .other, who := "No. 015331", what := "is sponsor for paragraph (a)(2) product uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.575», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.575», "e/3", some 13⟩], quote := "No. 015331 for use of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "c", some 6⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in §§ 556.490 and 556.640", refs := [⟨UsLaw.Cfr.T21.«s556.490», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.640», "", none⟩], quote := "See §§ 556.490 and 556.640" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "d/1", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "use medicated feed without licensed veterinarian VFD order", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "d/2", some 9⟩, rules := [{ kind := .prohibition, who := "licensed veterinarian", what := "set VFD expiration date exceeding 6 months from issuance", amt := "<= 6 months", quote := "must not exceed 6 months" },
-        { kind := .prohibition, who := "person", what := "must not refill VFDs for sulfadimethoxine and ormetoprim", quote := "shall not be refilled" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "e", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "e/1", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use sulfadimethoxine and ormetoprim in chicken feed", quote := "Chickens— Sulfadimethoxineand ormetoprimgrams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "e/2", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use sulfadimethoxine and ormetoprim in turkey feed", quote := "Turkeys— Sulfadimethoxineand ormetoprimgrams/ton" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.575», "e/3", some 13⟩, rules := [{ kind := .permission, who := "person", what := "use sulfadimethoxine and ormetoprim in minor species feeds", quote := "Minor species— Sulfadimethoxineand ormetoprim amount" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s558_58 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "containing 25% amprolium/8% ethopabate or 5% amprolium/1.6% ethopabate", quote := "25 percent amprolium and 8" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "containing 25% amprolium/0.8% ethopabate or 5% amprolium/0.16% ethopabate", quote := "25 percent amprolium and 0.8" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "b", some 3⟩, rules := [{ kind := .effect, who := "sponsor", what := "No. 016592 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 016592 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "c", some 4⟩, rules := [{ kind := .effect, who := "amprolium and ethopabate", what := "related tolerances in §§ 556.50 and 556.260", refs := [⟨UsLaw.Cfr.T21.«s556.50», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.260», "", none⟩], quote := "See §§ 556.50 and 556.260" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "d", some 5⟩, rules := [{ kind := .prohibition, who := "any person", what := "do not use in feeds containing bentonite", quote := "Do not use in Type B" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "e", some 6⟩, rules := [{ kind := .permission, who := "user", what := "use amprolium and ethopabate in chicken feed", quote := "Conditions of use. It is used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "f/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.58», "f/3", some 9⟩, rules := [{ kind := .permission, who := "user", what := "use amprolium and ethopabate with chlortetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.128», "", none⟩], quote := "Chlortetracycline as in § 558.128" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s558_582 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.582»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.582», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated articles", what := "must contain 99 percent sulfamerazine", quote := "containing 99 percent sulfamerazine" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.582», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "is sponsor of sulfamerazine", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.582», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in § 556.660", refs := [⟨UsLaw.Cfr.T21.«s556.660», "", none⟩], quote := "See § 556.660 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.582», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use medicated feed without licensed veterinarian VFD order", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.582», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "licensed veterinarian", what := "set VFD expiration date exceeding 6 months from issuance", amt := "<= 6 months", quote := "must not exceed 6 months" },
-        { kind := .prohibition, who := "person", what := "must not refill VFDs for sulfamerazine", quote := "shall not be refilled" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.582», "e", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use sulfamerazine in fish feed under specified conditions", quote := "It is used in fish feed" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
-
-noncomputable def c_s558_586 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.586»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.586», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated articles", what := "must contain 40 percent sulfaquinoxaline", quote := "containing 40 percent sulfaquinoxaline" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.586», "b", some 1⟩, rules := [{ kind := .other, who := "No. 016592", what := "is sponsor of sulfaquinoxaline", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 016592 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.586», "c", some 2⟩, rules := [{ kind := .other, who := "person", what := "see related tolerances in § 556.685", refs := [⟨UsLaw.Cfr.T21.«s556.685», "", none⟩], quote := "See § 556.685 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.586», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use medicated feed without licensed veterinarian VFD order", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.586», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "licensed veterinarian", what := "set VFD expiration date exceeding 6 months from issuance", amt := "<= 6 months", quote := "must not exceed 6 months" },
-        { kind := .prohibition, who := "person", what := "must not refill VFDs for sulfaquinoxaline", quote := "shall not be refilled" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.586», "e", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use sulfaquinoxaline in chicken, turkey, and rabbit feeds", quote := "Conditions of use—(1) Chickens—" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
-
-noncomputable def c_s558_59 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.59»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.59», "a", some 0⟩, rules := [{ kind := .definition, who := "Type A articles", what := "containing 75 grams apramycin per pound", quote := "containing 75 grams apramycin" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.59», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "No. 058198 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.59», "c", some 2⟩, rules := [{ kind := .effect, who := "apramycin", what := "related tolerances in § 556.52", refs := [⟨UsLaw.Cfr.T21.«s556.52», "", none⟩], quote := "See § 556.52 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.59», "d/1", some 4⟩, rules := [{ kind := .duty, who := "user", what := "use only by or on licensed veterinarian's order", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "use by or on the order" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.59», "d/2", some 5⟩, rules := [{ kind := .duty, who := "issuer", what := "set VFD expiration within 6 months and do not refill", amt := "6 months", quote := "must not exceed 6 months from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.59», "e", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer apramycin in swine feed for colibacillosis", amt := "150 grams/ton", quote := "For control of porcine colibacillosis" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6] }
-
-noncomputable def c_s558_6 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "feed VFD feed to animals", exc := ["by or upon lawful VFD issued by licensed veterinarian"], quote := "may be fed to animals only by or upon" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "feed VFD feed to animals after expiration date", quote := "must not be fed to animals after the expiration date" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "extralabel use feed containing VFD drug", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "a/4", some 4⟩, rules := [{ kind := .duty, who := "veterinarian, distributor, client", what := "retain copy of VFD for 2 years", amt := "2 years", quote := "must retain a copy of the VFD for 2 years" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "a/5", some 5⟩, rules := [{ kind := .duty, who := "involved party", what := "make VFD and records available for inspection", quote := "must make the VFD and any other records specified" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "a/6", some 6⟩, rules := [{ kind := .duty, who := "manufacturer, distributor", what := "prominently display cautionary statement on labeling and advertising", quote := "must prominently and conspicuously display the following cautionary statement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/1", some 8⟩, rules := [{ kind := .duty, who := "veterinarian", what := "be licensed and issuing VFD in context of valid VCPR", quote := "veterinarian issuing the VFD must" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/1/i", some 9⟩, rules := [{ kind := .duty, who := "veterinarian issuing the VFD", what := "be licensed to practice veterinary medicine", quote := "Be licensed to practice veterinary medicine" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/1/ii", some 10⟩, rules := [{ kind := .duty, who := "veterinarian issuing the VFD", what := "operate in professional practice complying with veterinary licensing and VCPR requirements", quote := "Be operating in the course of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/2", some 11⟩, rules := [{ kind := .duty, who := "veterinarian", what := "issue VFD compliant with approved conditions of use", quote := "must only issue a VFD that is in compliance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3", some 12⟩, rules := [{ kind := .duty, who := "veterinarian", what := "ensure required information is fully accurately on VFD", quote := "must ensure that the following information is fully" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/i", some 13⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include veterinarian's name, address, and telephone number on VFD", quote := "The veterinarian's name, address, and telephone" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/ii", some 14⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include client's name, address, and telephone number on VFD", quote := "The client's name, business or home" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/iii", some 15⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include premises where animals specified in VFD are located", quote := "The premises at which the animals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/iv", some 16⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include date of VFD issuance on VFD", quote := "The date of VFD issuance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/v", some 17⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include expiration date not exceeding approval date or 6 months", quote := "The expiration date of the VFD" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/vi", some 18⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include name of VFD drug on VFD", quote := "The name of the VFD drug(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/vii", some 19⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include species and production class of animals on VFD", quote := "The species and production class of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/viii", some 20⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include approximate number of animals to be fed VFD feed", quote := "The approximate number of animals to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/ix", some 21⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include indication for which VFD is issued on VFD", quote := "The indication for which the VFD" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/x", some 22⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include drug level and duration of use on VFD", quote := "The level of VFD drug in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/xi", some 23⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include withdrawal time, special instructions, and cautionary statements", quote := "The withdrawal time, special instructions, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/xii", some 24⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include authorized refills on VFD if permitted", quote := "The number of reorders (refills) authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/xiii", some 25⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include specified statement prohibiting extralabel use on VFD", quote := "The statement: “Use of feed containing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/xiv", some 26⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include affirmation of intent for combination VFD drugs", refs := [⟨UsLaw.Cfr.T21.«s558.6», "b/6", some 34⟩], quote := "An affirmation of intent for combination" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/3/xv", some 27⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include electronic or written signature on VFD", quote := "The veterinarian's electronic or written signature" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/4", some 28⟩, rules := [{ kind := .permission, who := "veterinarian", what := "enter discretionary animal identification details on VFD", quote := "veterinarian may, at his or her discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/4/i", some 29⟩, rules := [{ kind := .permission, who := "veterinarian", what := "enter more specific description of animal location on VFD", quote := "A more specific description of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/4/ii", some 30⟩, rules := [{ kind := .permission, who := "veterinarian", what := "enter approximate age range of animals on VFD", quote := "The approximate age range of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/4/iii", some 31⟩, rules := [{ kind := .permission, who := "veterinarian", what := "enter approximate weight range of animals on VFD", quote := "The approximate weight range of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/4/iv", some 32⟩, rules := [{ kind := .permission, who := "veterinarian", what := "enter other appropriate information identifying animals on VFD", quote := "Any other information the veterinarian deems" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/5", some 33⟩, rules := [{ kind := .duty, who := "veterinarian", what := "include required drug-specific information for each VFD drug", cond := ["VFD authorizes combination of multiple VFD drugs"], quote := "must include the drug-specific information required" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/6", some 34⟩, rules := [{ kind := .duty, who := "veterinarian", what := "affirm intent regarding combination VFD drugs using specified statement", quote := "must affirm his or her intent regarding combination VFD drugs" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/6/i", some 35⟩, rules := [{ kind := .permission, who := "veterinarian", what := "include statement restricting authorization to cited VFD drugs only", quote := "“This VFD only authorizes the use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/6/ii", some 36⟩, rules := [{ kind := .permission, who := "veterinarian", what := "include statement authorizing specific approved combinations in medicated feed", quote := "“This VFD authorizes the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/6/iii", some 37⟩, rules := [{ kind := .permission, who := "veterinarian", what := "include statement authorizing any approved combination in medicated feed", quote := "“This VFD authorizes the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/7", some 38⟩, rules := [{ kind := .duty, who := "veterinarian", what := "issue written nonverbal VFD", quote := "must issue a written (nonverbal) VFD" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/8", some 39⟩, rules := [{ kind := .duty, who := "veterinarian", what := "send copy of VFD to distributor", quote := "must send a copy of the VFD" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "b/9", some 40⟩, rules := [{ kind := .duty, who := "veterinarian", what := "provide copy of VFD to client", quote := "must provide a copy of the VFD to the client" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/1", some 42⟩, rules := [{ kind := .prohibition, who := "distributor", what := "fill VFD", exc := ["VFD contains all information required under paragraph b 3"], quote := "permitted to fill a VFD only if" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/2", some 43⟩, rules := [{ kind := .prohibition, who := "distributor", what := "distribute VFD feed", exc := ["feed complies with VFD and approved conditions"], quote := "permitted to distribute an animal feed containing a VFD drug" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/3", some 44⟩, rules := [{ kind := .duty, who := "distributor", what := "keep receipt and distribution records for 2 years", amt := "2 years", quote := "must keep records of the receipt and distribution" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/4", some 45⟩, rules := [{ kind := .duty, who := "distributor", what := "keep VFD feed manufacturing records for 1 year", cond := ["distributor manufactures the VFD animal feed"], amt := "1 year", quote := "must also keep VFD feed manufacturing records for 1 year" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/5", some 46⟩, rules := [{ kind := .duty, who := "distributor", what := "notify FDA prior to first distribution of VFD feed", quote := "must notify FDA prior to the first time" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/5/i", some 47⟩, rules := [{ kind := .duty, who := "distributor of animal feed containing a VFD drug", what := "include distributor's complete name and business address in notification", quote := "The distributor's complete name and business" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/5/ii", some 48⟩, rules := [{ kind := .duty, who := "distributor of animal feed containing a VFD drug", what := "include distributor's or authorized agent's signature in notification", quote := "The distributor's signature or the signature" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/5/iii", some 49⟩, rules := [{ kind := .duty, who := "distributor of animal feed containing a VFD drug", what := "include date notification was signed", quote := "The date the notification was signed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/6", some 50⟩, rules := [{ kind := .duty, who := "distributor", what := "notify FDA of change in ownership, name, or address", when := "within 30 days of change", amt := "30 days", quote := "must also notify FDA within 30 days" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/7", some 51⟩, rules := [{ kind := .procedure, who := "distributor", what := "submit notifications to designated FDA address or email", quote := "notifications cited in paragraphs (c)(5) and (6) of this section must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.6», "c/8", some 52⟩, rules := [{ kind := .prohibition, who := "distributor", what := "distribute VFD feed to another distributor", exc := ["consignor first obtains written acknowledgment letter"], amt := "2 years", refs := [⟨UsLaw.Cfr.T21.«s558.3», "b/11", some 14⟩], quote := "permitted to distribute a VFD feed to another distributor only if" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
-
-noncomputable def c_s558_612 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.612»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.612», "a", some 0⟩, rules := [{ kind := .other, who := "Type A article", what := "contains 363.2 grams of tiamulin hydrogen fumarate per pound", quote := "Type A article containing 363.2 grams" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.612», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see No. 058198 in 21 CFR 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.612», "c", some 2⟩, rules := [{ kind := .other, who := "related tolerances", what := "see 21 CFR 556.732", refs := [⟨UsLaw.Cfr.T21.«s556.732», "", none⟩], quote := "See § 556.732 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.612», "d/1", some 4⟩, rules := [{ kind := .duty, who := "user", what := "discontinue use of tiamulin", cond := ["signs of toxicity occur"], quote := "If signs of toxicity occur, discontinue use." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.612», "d/2", some 5⟩, rules := [{ kind := .other, who := "tiamulin", what := "effects on swine reproductive performance, pregnancy, and lactation are undetermined", quote := "effects of tiamulin on swine reproductive" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.612», "d/3", some 6⟩, rules := [{ kind := .duty, who := "user", what := "use as sole source of tiamulin", quote := "Use as sole source of tiamulin." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.612», "e", some 7⟩, rules := [{ kind := .permission, who := "user", what := "feed tiamulin hydrogen fumarate to swine as specified", refs := [⟨UsLaw.Cfr.T21.«s558.128», "", none⟩], quote := "Conditions of use—(1) Swine. It is used" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s558_618 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.618»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "a", some 0⟩, rules := [{ kind := .other, who := "Type A medicated article", what := "contains 90.7 grams tilmicosin as tilmicosin phosphate per pound", quote := "Type A medicated article containing 90.7" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see Nos. 016592 and 058198 in 21 CFR 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 016592 and 058198" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "c", some 2⟩, rules := [{ kind := .other, who := "related tolerances", what := "see 21 CFR 556.735", refs := [⟨UsLaw.Cfr.T21.«s556.735», "", none⟩], quote := "See § 556.735 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/1", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "use tilmicosin medicated feed", exc := ["by or on order of licensed veterinarian"], refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "to use by or on the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "refill VFDs for tilmicosin phosphate", quote := "VFDs for tilmicosin phosphate shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/3/i", some 7⟩, rules := [{ kind := .duty, who := "person", what := "include equine access warning on tilmicosin feed labeling", quote := "Labeling of tilmicosin Type B or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/3/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/4", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/4/i", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "issue tilmicosin VFD for swine exceeding 90-day expiration date", quote := "expiration date of VFDs for tilmicosin" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/4/ii", some 11⟩, rules := [{ kind := .duty, who := "person", what := "include bentonite warning on tilmicosin swine feed labeling", quote := "Labeling of tilmicosin Type B or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/4/iii", some 12⟩, rules := [{ kind := .prohibition, who := "person", what := "feed tilmicosin to pigs over 21 days without licensed veterinarian reevaluation", quote := "shall not be fed to pigs" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/5", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/5/i", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "issue tilmicosin VFD for cattle exceeding 45-day expiration date", quote := "expiration date of VFDs for cattle" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/5/ii", some 15⟩, rules := [{ kind := .duty, who := "person", what := "include bentonite, cottonseed meal, or hulls warning on cattle feed labeling", quote := "Labeling of tilmicosin Type B or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "d/5/iii", some 16⟩, rules := [{ kind := .duty, who := "person", what := "initiate feed during first 45 production days, max 14 consecutive days", cond := ["cattle experience BRD outbreak"], quote := "administration of feed containing tilmicosin to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "e", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "e/1", some 18⟩, rules := [{ kind := .permission, who := "user", what := "feed tilmicosin phosphate to swine as specified", quote := "Conditions of use. It is used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.618», "e/2", some 19⟩, rules := [{ kind := .permission, who := "user", what := "feed tilmicosin phosphate to cattle as specified", refs := [⟨UsLaw.Cfr.T21.«s558.355», "d", some 5⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Cattle— Tilmicosinphosphatein grams/ton Combination in grams/ton" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s558_625 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.625»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "a", some 0⟩, rules := [{ kind := .definition, who := "Type A medicated articles", what := "Type A medicated articles containing tylosin phosphate", quote := "Type A medicated articles containing tylosin" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "b/1", some 2⟩, rules := [{ kind := .effect, who := "sponsor No. 016592", what := "approved for Type A medicated articles containing 40 or 100 g/lb", amt := "40 or 100 g/lb", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 016592: Type A medicated articles" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "b/2", some 3⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "approved for Type A medicated article containing 40 g/lb", amt := "40 g/lb", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771: Type A medicated article" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "b/3", some 4⟩, rules := [{ kind := .effect, who := "sponsor No. 058198", what := "approved for Type A medicated articles containing 10, 40, or 100 g/lb", amt := "10, 40, or 100 g/lb", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 058198: Type A medicated articles" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "b/4", some 5⟩, rules := [{ kind := .effect, who := "sponsor No. 066104", what := "approved for Type A medicated articles containing 20 or 40 g/lb", amt := "20 or 40 g/lb", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 066104: Type A medicated articles" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "d/1", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "use tylosin medicated feed without order of licensed veterinarian", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this veterinary feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "d/2", some 9⟩, rules := [{ kind := .duty, who := "issuer", what := "set VFD expiration date within 6 months from issuance date", amt := "6 months", quote := "must not exceed 6 months from the" },
-        { kind := .prohibition, who := "person", what := "refill VFDs for tylosin", quote := "VFDs for tylosin shall not be refilled" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "d/3", some 10⟩, rules := [{ kind := .permission, who := "person", what := "manufacture cattle Type C medicated feeds from compliant tylosin liquid Type B feeds", cond := ["pH between 4.5 and 6.0", "bears directions in (d)(3)(i) or (ii)"], refs := [⟨UsLaw.Cfr.T21.«s558.625», "d/3/i", some 11⟩, ⟨UsLaw.Cfr.T21.«s558.625», "d/3/ii", some 12⟩], quote := "Type C medicated feeds for cattle may" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "d/3/i", some 11⟩, rules := [{ kind := .duty, who := "manufacturer or handler", what := "recirculate stored liquid feed before use and daily as specified", amt := "not less than 10 minutes", quote := "Recirculate immediately prior to use for not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "d/3/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer or handler", what := "agitate stored liquid feed before use and daily as specified", amt := "not less than 10 minutes", quote := "Agitate immediately prior to use for not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "d/4", some 13⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear expiration date of 31 days after manufacture date", amt := "31 days", quote := "must bear an expiration date of 31" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "d/5", some 14⟩, rules := [{ kind := .prohibition, who := "person", what := "use tylosin liquid Type B feed in sodium metabisulfite feed", quote := "Do not use tylosin liquid Type B" },
-        { kind := .prohibition, who := "person", what := "use tylosin liquid Type B feed in feed exceeding 2 percent bentonite", amt := "2 percent", quote := "in any finished feed (supplement, concentrate, or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.625», "e", some 15⟩, rules := [{ kind := .permission, who := "person", what := "use tylosin in swine and cattle feeds per conditions and tables", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Conditions of use—(1) Swine—" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s558_630 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.630»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "a", some 0⟩, rules := [{ kind := .effect, who := "tylosin phosphate and sulfamethazine Type A articles", what := "available in concentrations of 5, 10, 20, or 40 grams each per pound", quote := "available in concentrations of 5, 10," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "b/1", some 2⟩, rules := [{ kind := .permission, who := "sponsor No. 058198", what := "manufacture for use as in paragraph (e)(1)", quote := "No. 058198 for use as in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "b/2", some 3⟩, rules := [{ kind := .permission, who := "sponsor No. 066104", what := "manufacture 10 or 40 grams per pound each for paragraph (e)(2) use", quote := "No. 066104: 10 or 40 grams per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "d/1", some 6⟩, rules := [{ kind := .duty, who := "user of medicated feed containing tylosin and sulfamethazine", what := "use only by or on the order of a licensed veterinarian", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this veterinary feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "d/2", some 7⟩, rules := [{ kind := .prohibition, who := "issuer of VFD for tylosin and sulfamethazine", what := "set expiration date exceeding 6 months from issuance date", quote := "must not exceed 6 months from" },
-        { kind := .prohibition, who := "anyone", what := "refill VFDs for tylosin and sulfamethazine", quote := "shall not be refilled." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "d/3", some 8⟩, rules := [{ kind := .duty, who := "manufacturer or distributor", what := "include bentonite warning statement on labeling", quote := "Labeling shall bear the statement: “Do not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.630», "e", some 9⟩, rules := [{ kind := .permission, who := "sponsor No. 058198 or No. 066104", what := "use tylosin phosphate and sulfamethazine in swine feed under specified conditions", quote := "It is used in feed for swine" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s558_633 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.633»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.633», "a", some 0⟩, rules := [{ kind := .effect, who := "tylvalosin Type A articles", what := "contain 77.12 grams tylvalosin per pound as tylvalosin tartrate", quote := "containing 77.12 grams tylvalosin per pound" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.633», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 066916", what := "sponsor for tylvalosin Type A medicated articles", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 066916 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.633», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.633», "d/1", some 4⟩, rules := [{ kind := .duty, who := "user of medicated feed containing tylvalosin", what := "use only by or on the order of a licensed veterinarian", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this veterinary feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.633», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "refill VFDs for tylvalosin", quote := "VFDs for tylvalosin shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.633», "d/3", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "label crumbled Type C medicated feeds with 7-day expiration date", quote := "Crumbled Type C medicated feeds must bear" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.633», "e", some 7⟩, rules := [{ kind := .permission, who := "sponsor No. 066916", what := "use tylvalosin in swine feed under specified conditions", quote := "Swine: For the control of porcine proliferative" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s558_635 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.635»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.635», "a", some 0⟩, rules := [{ kind := .effect, who := "virginiamycin Type A articles", what := "contain 10, 20, 50, or 227 grams virginiamycin per pound", quote := "containing 10, 20, 50, or 227" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.635», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 066104", what := "sponsor for virginiamycin Type A medicated articles", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 066104 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.635», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.635», "d/1", some 4⟩, rules := [{ kind := .duty, who := "user of medicated feed containing virginiamycin", what := "use only by or on the order of a licensed veterinarian", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "restricts medicated feed containing this veterinary feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.635», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "issuer of VFD for virginiamycin", what := "set expiration date exceeding 6 months from issuance date", quote := "must not exceed 6 months from" },
-        { kind := .prohibition, who := "anyone", what := "refill VFDs for virginiamycin", quote := "VFDs for virginiamycin shall not be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.635», "d/3", some 6⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use in breeding swine over 120 pounds", quote := "Not for use in breeding swine over" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.635», "d/4", some 7⟩, rules := [{ kind := .duty, who := "mixer", what := "dilute Type A article with at least 10 pounds feed ingredient", when := "prior to final mixing in 1 ton Type C feed", quote := "Dilute Type A article with at least" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.635», "e", some 8⟩, rules := [{ kind := .permission, who := "sponsor No. 066104 or No. 058198", what := "use virginiamycin alone or in combination under specified conditions", quote := "Conditions of use—(1) Chickens—" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s558_665 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.665»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated articles", what := "contain 21.77 g zilpaterol hydrochloride per pound", quote := "Type A medicated articles containing 21.77" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "b", some 1⟩, rules := [{ kind := .other, who := "zilpaterol approvals", what := "refer to sponsor 000061 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "c", some 2⟩, rules := [{ kind := .other, who := "zilpaterol tolerances", what := "refer to § 556.765", refs := [⟨UsLaw.Cfr.T21.«s556.765», "", none⟩], quote := "See § 556.765 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "d/1", some 4⟩, rules := [{ kind := .duty, who := "zilpaterol feed labeler", what := "bear specified breeding, equine, and veal caution statements", quote := "Labeling shall bear the following caution" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "d/2", some 5⟩, rules := [{ kind := .duty, who := "Type A and B zilpaterol feed labeler", what := "bear caution statement in paragraph (d)(3)", refs := [⟨UsLaw.Cfr.T21.«s558.665», "d/3", some 6⟩], quote := "shall bear the caution statement in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "d/3", some 6⟩, rules := [{ kind := .duty, who := "complete Type C zilpaterol feed labeler", what := "bear specified 90 mg/head/day and consumption caution statements", quote := "Labeling of complete Type C medicated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "d/4", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "make Type B liquid feeds with 68-680 g/ton zilpaterol", amt := "68 to 680 g/ton", quote := "Type B Liquid Feeds can be" },
-        { kind := .duty, who := "handler of liquid Type B feeds", what := "maintain pH 3.8 to 7.5 and perform specified agitation", amt := "pH 3.8 to 7.5", quote := "must be maintained at a pH" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "e", some 8⟩, rules := [{ kind := .permission, who := "cattle feeder", what := "administer zilpaterol in feed under specified table conditions", refs := [⟨UsLaw.Cfr.T21.«s558.665», "d", some 3⟩], quote := "It is administered in feed as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.665», "f", some 9⟩, rules := [{ kind := .permission, who := "user", what := "use zilpaterol with tylosin under § 558.625", refs := [⟨UsLaw.Cfr.T21.«s558.625», "", none⟩], quote := "Zilpaterol may also be used in" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s558_68 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.68», "a", some 0⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "containing 45.4 or 90.7 grams avilamycin per pound", quote := "contains 45.4 or 90.7 grams" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.68», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "No. 058198 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 058198 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.68», "c", some 2⟩, rules := [{ kind := .effect, who := "avilamycin", what := "related tolerances in § 556.60", refs := [⟨UsLaw.Cfr.T21.«s556.60», "", none⟩], quote := "See § 556.60 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.68», "d/1", some 4⟩, rules := [{ kind := .duty, who := "user", what := "use only by or on licensed veterinarian's order", refs := [⟨UsLaw.Cfr.T21.«s558.6», "", none⟩], quote := "use by or on the order" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.68», "d/2", some 5⟩, rules := [{ kind := .duty, who := "issuer", what := "set VFD expiration within 90 days and do not refill", amt := "90 days", quote := "must not exceed 90 days from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.68», "e", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.68», "e/1", some 7⟩, rules := [{ kind := .permission, who := "user", what := "administer avilamycin in chicken feed as specified", quote := "Chickens— Avilamycin ingrams/ton Combination" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.68», "e/2", some 8⟩, rules := [{ kind := .permission, who := "user", what := "administer avilamycin in swine feed as specified", quote := "Swine— Avilamycin ingrams/ton Combinationin" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s558_680 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.680»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.680», "a", some 0⟩, rules := [{ kind := .effect, who := "Type A medicated article", what := "contains 25 percent zoalene", quote := "Type A medicated article containing 25" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.680», "b", some 1⟩, rules := [{ kind := .other, who := "zoalene sponsors", what := "refer to Nos. 054771 and 058198 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 054771 and 058198" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.680», "c", some 2⟩, rules := [{ kind := .other, who := "zoalene tolerances", what := "refer to § 556.770", refs := [⟨UsLaw.Cfr.T21.«s556.770», "", none⟩], quote := "See § 556.770 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.680», "d", some 3⟩, rules := [{ kind := .permission, who := "poultry feeder", what := "administer zoalene alone or in combination under table conditions", quote := "Conditions of use—(1) Chickens— Zoalene" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.680», "d/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.680», "d/iii", some 5⟩, rules := [{ kind := .permission, who := "user", what := "use zoalene in combination with lincomycin under § 558.325", refs := [⟨UsLaw.Cfr.T21.«s558.325», "", none⟩], quote := "Lincomycin as in § 558.325." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s558_76 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Type A medicated articles", what := "containing equivalent of 10-75 g bacitracin/lb", amt := "10 to 75 grams", quote := "equivalent to 10, 25, 30," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Type A medicated article", what := "containing equivalent of 50 grams bacitracin per pound", amt := "50 grams", quote := "equivalent to 50 grams bacitracin" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "b/1", some 4⟩, rules := [{ kind := .effect, who := "sponsor", what := "No. 054771 for products in paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T21.«s558.76», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s558.76», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 for use of products" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "b/2", some 5⟩, rules := [{ kind := .effect, who := "sponsor", what := "No. 069254 for product in paragraph (a)(2)", refs := [⟨UsLaw.Cfr.T21.«s558.76», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s558.76», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 069254 for use of product" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "c", some 6⟩, rules := [{ kind := .effect, who := "bacitracin methylenedisalicylate", what := "related tolerances in § 556.70", refs := [⟨UsLaw.Cfr.T21.«s556.70», "", none⟩], quote := "See § 556.70 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d", some 7⟩, rules := [{ kind := .permission, who := "user", what := "administer bacitracin methylenedisalicylate in feed", quote := "Conditions of use—(1) Chickens—" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/i", some 8⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with amprolium", refs := [⟨UsLaw.Cfr.T21.«s558.55», "", none⟩], quote := "Amprolium as in § 558.55" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/ii", some 9⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with amprolium and ethopabate", refs := [⟨UsLaw.Cfr.T21.«s558.58», "", none⟩], quote := "Amprolium and ethopabate as in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/iii", some 10⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with chlortetracycline", refs := [⟨UsLaw.Cfr.T21.«s558.128», "", none⟩], quote := "Chlortetracycline as in § 558.128" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/iv", some 11⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with clopidol", refs := [⟨UsLaw.Cfr.T21.«s558.175», "", none⟩], quote := "Clopidol as in § 558.175" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/v", some 12⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with decoquinate", refs := [⟨UsLaw.Cfr.T21.«s558.195», "", none⟩], quote := "Decoquinate as in § 558.195" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/vi", some 13⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with diclazuril", refs := [⟨UsLaw.Cfr.T21.«s558.198», "", none⟩], quote := "Diclazuril as in § 558.198" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/vii", some 14⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with fenbendazole", refs := [⟨UsLaw.Cfr.T21.«s558.258», "", none⟩], quote := "Fenbendazole as in § 558.258" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/viii", some 15⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with halofuginone", refs := [⟨UsLaw.Cfr.T21.«s558.265», "", none⟩], quote := "Halofuginone as in § 558.265" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/ix", some 16⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with ivermectin", refs := [⟨UsLaw.Cfr.T21.«s558.300», "", none⟩], quote := "Ivermectin as in § 558.300" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/x", some 17⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with lasalocid", refs := [⟨UsLaw.Cfr.T21.«s558.311», "", none⟩], quote := "Lasalocid as in § 558.311" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/xi", some 18⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with monensin", refs := [⟨UsLaw.Cfr.T21.«s558.355», "", none⟩], quote := "Monensin as in § 558.355" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/xii", some 19⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with narasin", refs := [⟨UsLaw.Cfr.T21.«s558.363», "", none⟩], quote := "Narasin as in § 558.363" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/xiii", some 20⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with narasin and nicarbazin", refs := [⟨UsLaw.Cfr.T21.«s558.364», "", none⟩], quote := "Narasin and nicarbazin as in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/xiv", some 21⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with nicarbazin", refs := [⟨UsLaw.Cfr.T21.«s558.366», "", none⟩], quote := "Nicarbazin as in § 558.366" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/xv", some 22⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with robenidine", refs := [⟨UsLaw.Cfr.T21.«s558.515», "", none⟩], quote := "Robenidine as in § 558.515" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/xvi", some 23⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with salinomycin", refs := [⟨UsLaw.Cfr.T21.«s558.550», "", none⟩], quote := "Salinomycin as in § 558.550" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.76», "d/xvii", some 24⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with semduramicin or zoalene", refs := [⟨UsLaw.Cfr.T21.«s558.555», "", none⟩, ⟨UsLaw.Cfr.T21.«s558.680», "", none⟩], quote := "Semduramicin as in § 558.555" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s558_78 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.78»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "a", some 0⟩, rules := [{ kind := .definition, who := "Type A medicated articles", what := "containing bacitracin zinc equivalent to 10-50 g/lb bacitracin", amt := "10 to 50 grams", quote := "equivalent to 10, 25, 40," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor", what := "No. 054771 in § 510.600(c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "c", some 2⟩, rules := [{ kind := .effect, who := "bacitracin zinc", what := "related tolerances in § 556.70", refs := [⟨UsLaw.Cfr.T21.«s556.70», "", none⟩], quote := "See § 556.70 of this chapter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/1", some 4⟩, rules := [{ kind := .permission, who := "user", what := "administer bacitracin zinc in animal feed as specified", quote := "Conditions of use. (1) It is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/2/i", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer to growing cattle to stimulate growth", amt := "35 to 70 mg/head/day", quote := "To aid in stimulating growth" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/2/ii", some 7⟩, rules := [{ kind := .permission, who := "user", what := "administer to growing cattle for weight gain", amt := "35 to 70 mg/head/day", quote := "For increased rate of weight" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/i", some 9⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with amprolium and ethopabate", refs := [⟨UsLaw.Cfr.T21.«s558.58», "", none⟩], quote := "Amprolium and ethopabate as in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/ii", some 10⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with clopidol", refs := [⟨UsLaw.Cfr.T21.«s558.175», "", none⟩], quote := "Clopidol as in § 558.175" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/iii", some 11⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with decoquinate", refs := [⟨UsLaw.Cfr.T21.«s558.195», "", none⟩], quote := "Decoquinate as in § 558.195" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/iv", some 12⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with lasalocid", refs := [⟨UsLaw.Cfr.T21.«s558.311», "", none⟩], quote := "Lasalocid as in § 558.311" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/v", some 13⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with monensin", refs := [⟨UsLaw.Cfr.T21.«s558.355», "", none⟩], quote := "Monensin as in § 558.355" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/vi", some 14⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with narasin", refs := [⟨UsLaw.Cfr.T21.«s558.363», "", none⟩], quote := "Naracin as in § 558.363" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/vii", some 15⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with nicarbazin", refs := [⟨UsLaw.Cfr.T21.«s558.366», "", none⟩], quote := "Nicarbazin as in § 558.366" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/viii", some 16⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with robenidine", refs := [⟨UsLaw.Cfr.T21.«s558.515», "", none⟩], quote := "Robenidine as in § 558.515" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.78», "d/3/ix", some 17⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with salinomycin", refs := [⟨UsLaw.Cfr.T21.«s558.550», "", none⟩], quote := "Salinomycin as in § 558.550" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s558_95 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s558.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "a", some 0⟩, rules := [{ kind := .definition, who := "bambermycins Type A medicated articles", what := "Type A medicated articles containing specified amounts", amt := "2, 4, or 10 g/lb", quote := "Type A medicated articles containing 2," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "see sponsor No. 016592 in referenced section", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 016592 in § 510.600(c)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "c", some 2⟩, rules := [{ kind := .other, who := "tolerances", what := "see related tolerances in referenced section", refs := [⟨UsLaw.Cfr.T21.«s556.75», "", none⟩], quote := "See § 556.75 of this chapter." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "d/1", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "may manufacture liquid Type B feeds from dry articles", quote := "may be manufactured from dry bambermycins" },
-        { kind := .duty, who := "manufacturer", what := "ensure liquid Type B feed meets pH and moisture", amt := "pH 3.8-7.5, 30-45% moisture", quote := "liquid Type B feeds must have" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "d/2", some 5⟩, rules := [{ kind := .effect, who := "liquid Type B feed", what := "expiration date is 8 weeks after manufacture", amt := "8 weeks", quote := "expiration date for the liquid Type" },
-        { kind := .effect, who := "dry Type C feed", what := "expiration date is 1 week after manufacture", amt := "1 week", quote := "expiration date for the dry Type" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "e", some 6⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in animal medicated feeds", quote := "Use in medicated feed as follows" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v", some 7⟩, rules := [{ kind := .other, who := "user", what := "use bambermycins loose mineral feed as specified", quote := "Used as a free-choice Type C" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/A", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with loose mineral feed specifications", quote := "Specifications. Ingredient International Feed No. Percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/B", some 9⟩, rules := [{ kind := .effect, who := "loose mineral feed", what := "amount is 120 grams per ton", amt := "120 g/ton", quote := "Amount per ton. 120 grams." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/C", some 10⟩, rules := [{ kind := .purpose, who := "loose mineral feed", what := "for increased rate of weight gain", quote := "For increased rate of weight gain." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D", some 11⟩, rules := [{ kind := .duty, who := "user", what := "feed loose mineral feed according to limitations", amt := "10 to 40 mg/head/day", quote := "Feed continuously to provide 10 to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/i", some 12⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with amprolium", refs := [⟨UsLaw.Cfr.T21.«s558.55», "", none⟩], quote := "Amprolium as in § 558.55." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/ii", some 13⟩, rules := [{ kind := .permission, who := "user", what := "use in combination with amprolium and ethopabate", refs := [⟨UsLaw.Cfr.T21.«s558.58», "", none⟩], quote := "Amprolium and ethopabate as in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/iii", some 14⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with clopidol", refs := [⟨UsLaw.Cfr.T21.«s558.175», "", none⟩], quote := "Clopidol as in § 558.175." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/iv", some 15⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with diclazuril", refs := [⟨UsLaw.Cfr.T21.«s558.198», "", none⟩], quote := "Diclazuril as in § 558.198." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/v", some 16⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with halofuginone", refs := [⟨UsLaw.Cfr.T21.«s558.265», "", none⟩], quote := "Halofuginone as in § 558.265." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/vi", some 17⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with lasalocid", refs := [⟨UsLaw.Cfr.T21.«s558.311», "", none⟩], quote := "Lasalocid as in § 558.311." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/vii", some 18⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with monensin", refs := [⟨UsLaw.Cfr.T21.«s558.355», "", none⟩], quote := "Monensin as in § 558.355." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/viii", some 19⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with narasin", refs := [⟨UsLaw.Cfr.T21.«s558.363», "", none⟩], quote := "Narasin as in § 558.363." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/ix", some 20⟩, rules := [{ kind := .permission, who := "user", what := "use with narasin and nicarbazin", refs := [⟨UsLaw.Cfr.T21.«s558.364», "", none⟩], quote := "Narasin and nicarbazin as in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/x", some 21⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with nicarbazin", refs := [⟨UsLaw.Cfr.T21.«s558.366», "", none⟩], quote := "Nicarbazin as in § 558.366." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/xi", some 22⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with salinomycin", refs := [⟨UsLaw.Cfr.T21.«s558.550», "", none⟩], quote := "Salinomycin as in § 558.550." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s558.95», "v/D/xii", some 23⟩, rules := [{ kind := .permission, who := "user", what := "use bambermycins in combination with zoalene", refs := [⟨UsLaw.Cfr.T21.«s558.680», "", none⟩], quote := "Zoalene as in § 558.680." }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s570_13 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.13», "", none⟩, rules := [{ kind := .effect, who := "packaging material regulations", what := "part 181 prior-sanction regulations incorporated into Subchapter E for feed and pet food", quote := "Regulations providing for the use of" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_14 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.14», "", none⟩, rules := [{ kind := .effect, who := "packaging material regulations", what := "parts 174 through 179 regulations incorporated into Subchapter E for feed and pet food", quote := "Regulations providing for the use of" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_15 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.15», "a", some 0⟩, rules := [{ kind := .power, who := "Commissioner", what := "propose regulations prescribing safe food additive use conditions upon own initiative", quote := "The Commissioner upon his own initiative" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.15», "b", some 1⟩, rules := [{ kind := .procedure, who := "Commissioner", what := "proceed upon proposal as provided in part 10 of this chapter", quote := "Action upon a proposal made by" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s570_17 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.17», "", none⟩, rules := [{ kind := .exemption, who := "investigational food additive", what := "exempt from section 409 requirements under stated conditions", refs := [⟨UsLaw.Cfr.T21.«s570.17», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s570.17», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s570.17», "c", some 2⟩], quote := "shall be exempt from the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.17», "a", some 0⟩, rules := [{ kind := .duty, who := "investigational food additive sponsor", what := "bear specified in vitro/laboratory research animal warning label", cond := ["intended for in vitro or laboratory research"], quote := "bears a label which states prominently," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.17», "b", some 1⟩, rules := [{ kind := .duty, who := "investigational food additive sponsor", what := "obtain marketing permission and authorization, and bear specified animal caution label", cond := ["edible products from non-laboratory animals marketed"], refs := [⟨UsLaw.Cfr.T21.«s511.1», "", none⟩, ⟨UsLaw.Cfr.T9.«s309.17», "", none⟩], quote := "permission for the marketing of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.17», "c", some 2⟩, rules := [{ kind := .duty, who := "study sponsor", what := "comply with part 58 regulations", cond := ["for nonclinical laboratory studies in food-producing animals"], quote := "the study is conducted in compliance" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s570_18 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.18», "a", some 0⟩, rules := [{ kind := .effect, who := "food additives with similar effects", what := "regarded as a class and considered related food additives", quote := "Food additives that cause similar or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.18», "b", some 1⟩, rules := [{ kind := .power, who := "FDA", what := "limit common component, biological activity, or total related food additives", quote := "Tolerances established for such related food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.18», "c", some 2⟩, rules := [{ kind := .effect, who := "tolerance for class additives", what := "equals lowest numerical tolerance in class", exc := ["quantitative methods available or higher tolerance justified"], quote := "the tolerance for the total of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.18», "d", some 3⟩, rules := [{ kind := .procedure, who := "evaluator", what := "determine quantity of combined residues within tolerance under paragraphs (d)(1)-(4)", refs := [⟨UsLaw.Cfr.T21.«s570.18», "d/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s570.18», "d/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s570.18», "d/3", some 6⟩, ⟨UsLaw.Cfr.T21.«s570.18», "d/4", some 7⟩], quote := "quantity of combined residues that are" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.18», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "evaluator", what := "determine quantity of each residue present", quote := "Determine the quantity of each residue" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.18», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "evaluator", what := "divide quantity by solitary tolerance and multiply by 100 for percentage", quote := "Divide the quantity of each residue" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.18», "d/3", some 6⟩, rules := [{ kind := .procedure, who := "evaluator", what := "add percentages obtained for all residues present", quote := "Add the percentages so obtained for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.18», "d/4", some 7⟩, rules := [{ kind := .prohibition, who := "food handler", what := "permit sum of residue percentages to exceed 100 percent", amt := "100 percent", quote := "The sum of the percentages shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s570_19 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.19»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.19», "", none⟩, rules := [{ kind := .effect, who := "processed food", what := "not regarded as adulterated", cond := ["residues conform to raw commodity exemption or tolerance", "good manufacturing practice followed removing residue", "residue concentration not greater than raw commodity tolerance"], quote := "processed food will not be regarded" },
-        { kind := .effect, who := "processed food", what := "deemed adulterated", cond := ["residue concentration higher than raw commodity tolerance"], exc := ["higher concentration permitted under section 409"], quote := "the processed food is adulterated unless" },
-        { kind := .prohibition, who := "any person", what := "not legalize ready-to-eat food by blending to reduce residue below raw commodity tolerance", quote := "may not be legalized by blending" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_20 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.20», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioner", what := "consider biological properties, method adequacy, and consumption levels, guided by NAS-NRC publications", refs := [⟨UsLaw.Cfr.T21.«s570.20», "a", some 0⟩], quote := "Commissioner will give full consideration to" },
-        { kind := .prohibition, who := "Commissioner", what := "not deny petition solely for following alternative procedures if results are reliable", refs := [⟨UsLaw.Cfr.T21.«s570.20», "a", some 0⟩], quote := "petition will not be denied, however" },
-        { kind := .effect, who := "principles in NAS-NRC publications", what := "apply to any substance classifiable as a food additive", refs := [⟨UsLaw.Cfr.T21.«s570.20», "a", some 0⟩], quote := "publications will apply to any substance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.20», "b", some 1⟩, rules := [{ kind := .duty, who := "Commissioner", what := "advise whether planned experiments will yield adequate data for safety evaluation", when := "upon written request describing use and experiments", refs := [⟨UsLaw.Cfr.T21.«s570.20», "b", some 1⟩], quote := "Commissioner will advise a person who" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s570_203 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.203», "", none⟩, rules := [{ kind := .effect, who := "definitions in § 570.3", what := "apply to terms in this subpart", refs := [⟨UsLaw.Cfr.T21.«s570.3», "", none⟩], quote := "definitions and interpretations of terms in" },
-        { kind := .definition, who := "Amendment", what := "data submitted regarding filed GRAS notice before response letter or evaluation ceases", refs := [⟨UsLaw.Cfr.T21.«s570.265», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s570.265», "b/3", some 8⟩], quote := "Amendment means any data and information" },
-        { kind := .definition, who := "GRAS", what := "generally recognized as safe", quote := "GRAS means generally recognized as" },
-        { kind := .definition, who := "GRAS notice", what := "submission stating substance is GRAS under intended use and not premarket-approved", refs := [⟨UsLaw.Cfr.T21.«s570.30», "", none⟩], quote := "GRAS notice means a submission that" },
-        { kind := .definition, who := "Notified substance", what := "substance that is the subject of GRAS notice", quote := "Notified substance means the substance that" },
-        { kind := .definition, who := "Notifier", what := "person responsible for GRAS notice", quote := "Notifier means the person (e.g.," },
-        { kind := .definition, who := "Qualified expert", what := "individual qualified by training and experience to evaluate animal food substance safety", quote := "Qualified expert means an individual who" },
-        { kind := .definition, who := "Supplement", what := "data submitted regarding filed GRAS notice after response letter or evaluation ceases", refs := [⟨UsLaw.Cfr.T21.«s570.265», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s570.265», "b/3", some 8⟩], quote := "Supplement means any data and information" },
-        { kind := .definition, who := "We, our, and us", what := "United States Food and Drug Administration (FDA)", quote := "We, our, and us refer" },
-        { kind := .definition, who := "You and your", what := "notifier", quote := "You and your refer to a" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_205 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.205», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "notify FDA of view that substance is GRAS and not subject to premarket approval", quote := "Any person may notify FDA of" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_210 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.210», "a", some 0⟩, rules := [{ kind := .procedure, who := "notifier", what := "send GRAS notice to Division of Animal Feeds at Rockville MD address", refs := [⟨UsLaw.Cfr.T21.«s570.210», "a", some 0⟩], quote := "Send your GRAS notice to the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.210», "b", some 1⟩, rules := [{ kind := .permission, who := "notifier", what := "submit GRAS notice electronically or in single paper copy", refs := [⟨UsLaw.Cfr.T21.«s570.210», "b", some 1⟩], quote := "submit your GRAS notice, you may" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s570_215 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.215»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.215», "", none⟩, rules := [{ kind := .permission, who := "notifier", what := "incorporate identified data previously submitted to CVM remaining in CVM records", quote := "You may incorporate into your GRAS" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_220 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.220», "a", some 0⟩, rules := [{ kind := .duty, who := "notifier", what := "submit data for seven parts on separate pages or sets of pages", refs := [⟨UsLaw.Cfr.T21.«s570.225», "", none⟩, ⟨UsLaw.Cfr.T21.«s570.255», "", none⟩], quote := "submit the data and information specified" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.220», "b", some 1⟩, rules := [{ kind := .duty, who := "notifier", what := "include each of seven parts or explain why omitted part does not apply", refs := [⟨UsLaw.Cfr.T21.«s570.220», "b", some 1⟩], quote := "must include each of the seven" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s570_225 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "a", some 0⟩, rules := [{ kind := .duty, who := "notifier", what := "date and sign Part 1 by responsible official, attorney, or agent", refs := [⟨UsLaw.Cfr.T21.«s570.225», "a", some 0⟩], quote := "Part 1 of your GRAS notice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "b", some 1⟩, rules := [{ kind := .prohibition, who := "notifier", what := "not include trade secret or confidential commercial information in Part 1", exc := ["required by paragraph (c)(8)"], refs := [⟨UsLaw.Cfr.T21.«s570.225», "c/8", some 14⟩], quote := "must not include any information that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/1", some 3⟩, rules := [{ kind := .duty, who := "notifier", what := "inform FDA of submission of GRAS notice under this subpart", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩], quote := "Inform us that you are submitting" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/2", some 4⟩, rules := [{ kind := .duty, who := "notifier", what := "provide organization name and address in Part 1", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩], quote := "Provide the name and address of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/3", some 5⟩, rules := [{ kind := .duty, who := "notifier", what := "provide name of notified substance using descriptive term in Part 1", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩], quote := "Provide the name of the notified" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/4", some 6⟩, rules := [{ kind := .duty, who := "notifier", what := "describe intended conditions of use of notified substance in Part 1", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩], quote := "Describe the intended conditions of use" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/5", some 7⟩, rules := [{ kind := .duty, who := "notifier", what := "inform FDA of statutory basis for GRAS conclusion in Part 1", refs := [⟨UsLaw.Cfr.T21.«s570.30», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s570.30», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s570.30», "c", some 2⟩], quote := "Inform us of the statutory basis" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/6", some 8⟩, rules := [{ kind := .duty, who := "notifier", what := "state view that notified substance is GRAS and not subject to premarket approval", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩], quote := "State your view that the notified" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/7", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/7/i", some 10⟩, rules := [{ kind := .duty, who := "notifier", what := "agree to make basis data and information available upon FDA request", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c/7", some 9⟩], quote := "Agree to make the data and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/7/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/7/ii/A", some 12⟩, rules := [{ kind := .duty, who := "notifier", what := "agree to allow FDA review and copying during business hours at specified address", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c/7/ii", some 11⟩], quote := "allow us to review and copy" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/7/ii/B", some 13⟩, rules := [{ kind := .duty, who := "notifier", what := "agree to provide FDA complete copy of data electronically or on paper", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c/7/ii", some 11⟩], quote := "provide us with a complete copy" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/8", some 14⟩, rules := [{ kind := .duty, who := "notifier", what := "state view whether Parts 2 through 7 data are FOIA exempt", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩], quote := "State your view as to whether" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/9", some 15⟩, rules := [{ kind := .duty, who := "notifier", what := "certify GRAS notice is complete, representative, and balanced with unfavorable information", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩], quote := "Certify that, to the best of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.225», "c/10", some 16⟩, rules := [{ kind := .duty, who := "notifier", what := "state name and position or title of person signing GRAS notice", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c", some 2⟩], quote := "State both the name and the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s570_230 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "a", some 0⟩, rules := [{ kind := .duty, who := "notifier", what := "include scientific data and information identifying notified substance in Part 2", refs := [⟨UsLaw.Cfr.T21.«s570.230», "", none⟩], quote := "Scientific data and information that identifies" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "a/1", some 1⟩, rules := [{ kind := .permission, who := "notifier", what := "include chemical name, registry numbers, formula, quantitative composition, and properties", refs := [⟨UsLaw.Cfr.T21.«s570.230», "a", some 0⟩], quote := "Examples of appropriate data and information" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "notifier", what := "include taxonomic source data when source is biological material", refs := [⟨UsLaw.Cfr.T21.«s570.230», "a/2", some 2⟩], quote := "taxonomic source (e.g., genus, species)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "notifier", what := "identify part of plant or animal used as source", refs := [⟨UsLaw.Cfr.T21.«s570.230», "a/2", some 2⟩], quote := "part of any plant or animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "a/2/iii", some 5⟩, rules := [{ kind := .duty, who := "notifier", what := "identify any known toxicants that could be in biological source", refs := [⟨UsLaw.Cfr.T21.«s570.230», "a/2", some 2⟩], quote := "Any known toxicants that could be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "b", some 6⟩, rules := [{ kind := .duty, who := "notifier", what := "describe method of manufacture in sufficient detail to evaluate safety", refs := [⟨UsLaw.Cfr.T21.«s570.230», "", none⟩], quote := "description of the method of manufacture" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "c", some 7⟩, rules := [{ kind := .duty, who := "notifier", what := "include animal food grade specifications for material in Part 2", refs := [⟨UsLaw.Cfr.T21.«s570.230», "", none⟩], quote := "Specifications for material that is of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.230», "d", some 8⟩, rules := [{ kind := .duty, who := "notifier", what := "include data on intended physical or technical effect and quantity", cond := ["necessary to demonstrate safety"], refs := [⟨UsLaw.Cfr.T21.«s570.230», "", none⟩], quote := "relevant data and information bearing on" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s570_235 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.235»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "a/1", some 1⟩, rules := [{ kind := .duty, who := "notifier", what := "provide animal consumption amounts in animal food as part of total diet", quote := "The amount of the notified substance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "a/2", some 2⟩, rules := [{ kind := .duty, who := "notifier", what := "provide expected amount of other substances formed due to use", cond := ["applicable"], quote := "When applicable, the amount of any" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "a/3", some 3⟩, rules := [{ kind := .duty, who := "notifier", what := "provide amount of other substances present naturally or from manufacture", cond := ["applicable"], quote := "When applicable, the amount of any" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "a/4", some 4⟩, rules := [{ kind := .duty, who := "notifier", what := "provide data establishing animal consumption amounts of notified and other substances", refs := [⟨UsLaw.Cfr.T21.«s570.235», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s570.235», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s570.235», "a/3", some 3⟩], quote := "The data and information you rely" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "b/1", some 6⟩, rules := [{ kind := .duty, who := "notifier", what := "provide potential residue quantities humans may be exposed to in tissues", cond := ["intended use is in food for food-producing animals"], refs := [⟨UsLaw.Cfr.T21.«s570.235», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T21.«s570.235», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T21.«s570.235», "b/1/iii", some 9⟩], quote := "The potential quantities of any residues" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "b/1/i", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "b/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "b/1/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.235», "b/2", some 10⟩, rules := [{ kind := .duty, who := "notifier", what := "provide data establishing potential residue quantities humans may be exposed to", cond := ["intended use is in food for food-producing animals"], refs := [⟨UsLaw.Cfr.T21.«s570.235», "b/1", some 6⟩], quote := "The data and information you rely" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s570_240 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.240», "", none⟩, rules := [{ kind := .duty, who := "notifier", what := "include data and information on self-limiting levels of use", cond := ["amount added is limited by unpalatability or impracticality"], scope := "Part 4 of GRAS notice", quote := "you must include data and information" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_245 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.245»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.245», "", none⟩, rules := [{ kind := .duty, who := "notifier", what := "include evidence of substantial pre-1958 consumption history", cond := ["GRAS conclusion based on common use in food"], scope := "Part 5 of GRAS notice", quote := "you must include evidence of a" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_250 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "a/1", some 1⟩, rules := [{ kind := .duty, who := "notifier", what := "explain why data show notified substance is safe for animals and humans", scope := "Part 6 of GRAS notice", quote := "You must explain why the data" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "a/2", some 2⟩, rules := [{ kind := .duty, who := "notifier", what := "cite list identifying generally available and non-generally available data", scope := "Part 6 of GRAS notice", refs := [⟨UsLaw.Cfr.T21.«s570.250», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s570.255», "", none⟩], quote := "you must identify what specific data" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "b", some 3⟩, rules := [{ kind := .duty, who := "notifier", what := "explain how generally available data show substance is GRAS among experts", scope := "Part 6 of GRAS notice", refs := [⟨UsLaw.Cfr.T21.«s570.250», "a", some 0⟩], quote := "You must explain how the generally" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "c/1", some 5⟩, rules := [{ kind := .duty, who := "notifier", what := "identify, discuss, and contextualize data inconsistent with GRAS status", exc := ["stating lack of awareness under (c)(2)"], scope := "Part 6 of GRAS notice", refs := [⟨UsLaw.Cfr.T21.«s570.250», "c/2", some 6⟩], quote := "Identify, discuss, and place in context" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "c/2", some 6⟩, rules := [{ kind := .duty, who := "notifier", what := "state lack of awareness of data inconsistent with GRAS status", exc := ["identifying inconsistent data under (c)(1)"], scope := "Part 6 of GRAS notice", refs := [⟨UsLaw.Cfr.T21.«s570.250», "c/1", some 5⟩], quote := "State that you have reviewed the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "d", some 7⟩, rules := [{ kind := .duty, who := "notifier", what := "identify specific data viewed as exempt from FOIA disclosure", cond := ["viewing notice data as exempt under FOIA"], scope := "Part 6 of GRAS notice", quote := "you must identify the specific data" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.250», "e", some 8⟩, rules := [{ kind := .duty, who := "notifier", what := "explain basis for GRAS status when non-public safety data considered", cond := ["non-public safety-related data considered for GRAS status"], scope := "Part 6 of GRAS notice", quote := "you must explain how there could" }] }],
-    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s570_255 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.255»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.255», "a", some 0⟩, rules := [{ kind := .duty, who := "notifier", what := "list all data discussed in Part 6 supporting safety view", scope := "Part 7 of GRAS notice", refs := [⟨UsLaw.Cfr.T21.«s570.250», "a/1", some 1⟩], quote := "you must include a list of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.255», "b", some 1⟩, rules := [{ kind := .duty, who := "notifier", what := "specify which listed data are generally available and which are not", scope := "Part 7 of GRAS notice", refs := [⟨UsLaw.Cfr.T21.«s570.255», "a", some 0⟩], quote := "You must specify which data and" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s570_260 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.260», "a", some 0⟩, rules := [{ kind := .permission, who := "notifier", what := "submit timely amendment to filed GRAS notice", when := "before FDA letter response or evaluation cessation", refs := [⟨UsLaw.Cfr.T21.«s570.265», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s570.265», "b/3", some 8⟩], quote := "You may submit a timely amendment" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.260», "b", some 1⟩, rules := [{ kind := .permission, who := "notifier", what := "request in writing that FDA cease evaluating GRAS notice", when := "before FDA responds by letter", refs := [⟨UsLaw.Cfr.T21.«s570.265», "b/1", some 6⟩], quote := "you may request in writing that" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s570_265 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.265»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.265», "a/1", some 1⟩, rules := [{ kind := .duty, who := "FDA", what := "evaluate submission initially to determine whether to file as GRAS notice", quote := "We will conduct an initial evaluation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.265», "a/2", some 2⟩, rules := [{ kind := .duty, who := "FDA", what := "send letter informing notifier of date of filing", cond := ["FDA files submission as GRAS notice"], quote := "we will send you a letter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.265», "a/3", some 3⟩, rules := [{ kind := .duty, who := "FDA", what := "send letter informing notifier and stating reasons for not filing", cond := ["FDA does not file submission"], quote := "we will send you a letter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.265», "a/4", some 4⟩, rules := [{ kind := .duty, who := "FDA", what := "consider timely amendment or inform notifier it is not considered", when := "before responding by letter under (b)(1)", refs := [⟨UsLaw.Cfr.T21.«s570.265», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s570.265», "b", some 5⟩], quote := "We will consider any timely amendment" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.265», "b/1", some 6⟩, rules := [{ kind := .duty, who := "FDA", what := "respond by letter based on evaluation of notice", when := "within 180 days of filing", amt := "180 days; 90 days extension", quote := "Within 180 days of filing, we" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.265», "b/2", some 7⟩, rules := [{ kind := .duty, who := "FDA", what := "inform notifier in writing of extension", cond := ["FDA extends timeframe"], when := "no later than 180 days of filing", amt := "180 days", quote := "we will inform you in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.265», "b/3", some 8⟩, rules := [{ kind := .duty, who := "FDA", what := "send letter informing notifier of decision on cease request", cond := ["notifier requests cessation under § 570.260(b)"], refs := [⟨UsLaw.Cfr.T21.«s570.260», "b", some 1⟩], quote := "we will send you a letter" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.265», "c", some 9⟩, rules := [{ kind := .duty, who := "FDA", what := "send subsequent letter about notice", cond := ["circumstances warrant"], quote := "we will send you a subsequent" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s570_275 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.275»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.275», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.275», "a/1", some 1⟩, rules := [{ kind := .effect, who := "data in GRAS notice", what := "considered mandatory submission under FOIA and public information rules", quote := "Considered a mandatory, rather than voluntary" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.275», "a/2", some 2⟩, rules := [{ kind := .effect, who := "data in GRAS notice", what := "available for public disclosure in accordance with part 20", when := "as of date FDA receives GRAS notice", quote := "Available for public disclosure in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.275», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.275», "b/1", some 4⟩, rules := [{ kind := .duty, who := "FDA", what := "make list of filed GRAS notices readily accessible to public", refs := [⟨UsLaw.Cfr.T21.«s570.225», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s570.225», "c/5", some 7⟩], quote := "A list of filed GRAS notices" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.275», "b/2", some 5⟩, rules := [{ kind := .duty, who := "FDA", what := "make text of issued letter readily accessible to public", refs := [⟨UsLaw.Cfr.T21.«s570.265», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s570.265», "c", some 9⟩], quote := "The text of any letter that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.275», "b/3", some 6⟩, rules := [{ kind := .duty, who := "FDA", what := "make cease evaluation decision letter readily accessible to public", cond := ["request to cease evaluation is granted"], refs := [⟨UsLaw.Cfr.T21.«s570.265», "b/3", some 8⟩], quote := "The text of any letter that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.275», "c", some 7⟩, rules := [{ kind := .duty, who := "FDA", what := "disclose all remaining non-exempt data and information under part 20", quote := "We will disclose all remaining data" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s570_280 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.280»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.280», "", none⟩, rules := [{ kind := .permission, who := "notifier", what := "submit supplement to filed GRAS notice", cond := ["circumstances warrant"], when := "after FDA letter response or evaluation cessation", refs := [⟨UsLaw.Cfr.T21.«s570.265», "b/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s570.265», "b/3", some 8⟩], quote := "you may submit a supplement to" }] }],
-    worded := [none] }
-
-noncomputable def c_s570_3 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "a", some 0⟩, rules := [{ kind := .definition, who := "Secretary", what := "the Secretary of Health and Human Services", quote := "Secretary means the Secretary of Health" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "b", some 1⟩, rules := [{ kind := .definition, who := "Department", what := "the Department of Health and Human Services", quote := "Department means the Department of Health" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "c", some 2⟩, rules := [{ kind := .definition, who := "Commissioner", what := "the Commissioner of Food and Drugs", quote := "Commissioner means the Commissioner of Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "d", some 3⟩, rules := [{ kind := .definition, who := "act", what := "Federal Food, Drug, and Cosmetic Act approved June 25, 1936", refs := [⟨UsLaw.Usc.T21.«s301», "", none⟩], quote := "As used in this part, the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "e", some 4⟩, rules := [{ kind := .definition, who := "Food additives", what := "non-exempt substances reasonably expected to become food components or affect characteristics", quote := "Food additives includes all substances not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "f", some 5⟩, rules := [{ kind := .definition, who := "Common use in food", what := "substantial history of consumption prior to January 1, 1958", when := "prior to January 1, 1958", quote := "Common use in food means a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "g", some 6⟩, rules := [{ kind := .definition, who := "substance", what := "food, feed, or component consisting of one or more ingredients", quote := "The word substance in the definition" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "h", some 7⟩, rules := [{ kind := .definition, who := "Scientific procedures", what := "application of scientific data, information, methods, and principles establishing safety", quote := "Scientific procedures include the application of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "h/i", some 8⟩, rules := [{ kind := .definition, who := "Safe or safety", what := "reasonable certainty among competent scientists that substance is not harmful", quote := "Safe or safety means that there" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "h/i/1", some 9⟩, rules := [{ kind := .duty, who := "safety evaluator", what := "consider probable consumption of substance and formed substances", quote := "The probable consumption of the substance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "h/i/2", some 10⟩, rules := [{ kind := .duty, who := "safety evaluator", what := "consider cumulative dietary effect including chemically or pharmacologically related substances", quote := "The cumulative effect of the substance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "h/i/3", some 11⟩, rules := [{ kind := .duty, who := "safety evaluator", what := "consider expert safety factors generally recognized as appropriate", quote := "Safety factors which, in the opinion" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "j", some 12⟩, rules := [{ kind := .definition, who := "nonperishable processed food", what := "processed food not subject to rapid decay rendering it unfit", quote := "The term nonperishable processed food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "k", some 13⟩, rules := [{ kind := .procedure, who := "safety determinations", what := "follow § 570.30 for general recognition of safety", refs := [⟨UsLaw.Cfr.T21.«s570.30», "", none⟩], quote := "General recognition of safety shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "l", some 14⟩, rules := [{ kind := .definition, who := "Prior sanction", what := "explicit pre-Sept 6, 1958 approval granted by FDA or USDA", when := "prior to September 6, 1958", quote := "Prior sanction means an explicit approval" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "m", some 15⟩, rules := [{ kind := .definition, who := "Food", what := "human food, pet food, animal feed, and migrating packaging substances", quote := "Food includes human food, substances migrating" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.3», "n", some 16⟩, rules := [{ kind := .definition, who := "Food-producing animal", what := "animal used to produce human food", quote := "Food-producing animal means an animal" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s570_30 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "a", some 0⟩, rules := [{ kind := .effect, who := "general recognition of safety", what := "based only on qualified experts' views via scientific procedures or common pre-1958 use", quote := "may be based only on the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "b", some 1⟩, rules := [{ kind := .effect, who := "GRAS through scientific procedures", what := "requires same evidence as food additive approval and addresses animal/human safety", quote := "shall require the same quantity and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "c/1", some 3⟩, rules := [{ kind := .effect, who := "GRAS through pre-1958 common use", what := "based solely on same species food use prior to January 1, 1958", quote := "shall be based solely on food" },
-        { kind := .effect, who := "ingredient not in pre-1958 common use", what := "achieve GRAS only through scientific procedures", quote := "may achieve general recognition of safety" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "c/2", some 4⟩, rules := [{ kind := .permission, who := "person", what := "establish GRAS via non-US pre-1958 use documented by corroborated, generally available information", quote := "may be generally recognized as safe" },
-        { kind := .procedure, who := "person", what := "notify FDA of conclusion that substance is GRAS via foreign common use", refs := [⟨UsLaw.Cfr.T21.«s570.30», "c/2", some 4⟩], quote := "should notify FDA of that view" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "d", some 5⟩, rules := [{ kind := .effect, who := "natural biological nutrient ingredient widely consumed pre-1958", what := "ordinarily regarded as GRAS without specific listing", quote := "will ordinarily be regarded as GRAS" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "e", some 6⟩, rules := [{ kind := .duty, who := "any person", what := "obtain food additive regulation before adding ingredient that is not GRAS or prior-sanctioned", quote := "requires a food additive regulation promulgated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "f/1", some 8⟩, rules := [{ kind := .duty, who := "food ingredient listed in part 582", what := "comply with applicable specifications or be of suitable purity", refs := [⟨UsLaw.Cfr.T21.«s570.30», "f", some 7⟩], quote := "complies with any applicable specifications, or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "f/2", some 9⟩, rules := [{ kind := .duty, who := "food ingredient listed in part 582", what := "perform appropriate function in food or food-contact article", refs := [⟨UsLaw.Cfr.T21.«s570.30», "f", some 7⟩], quote := "performs an appropriate function in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "f/3", some 10⟩, rules := [{ kind := .duty, who := "food ingredient listed in part 582", what := "use at level no higher than necessary for intended purpose", refs := [⟨UsLaw.Cfr.T21.«s570.30», "f", some 7⟩], quote := "used at a level no higher" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "g", some 11⟩, rules := [{ kind := .power, who := "FDA", what := "reconsider and change GRAS status pursuant to § 570.38 upon new information", refs := [⟨UsLaw.Cfr.T21.«s570.38», "", none⟩], quote := "Any change in status shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "h", some 12⟩, rules := [{ kind := .effect, who := "substance affirmed GRAS with GMP limitation", what := "regarded as GRAS if conditions of use are not significantly different", refs := [⟨UsLaw.Cfr.T21.«s570.35», "", none⟩], quote := "regarded as GRAS if its conditions" },
-        { kind := .duty, who := "manufacturer", what := "independently establish GRAS or follow food additive regulation if conditions significantly differ", refs := [⟨UsLaw.Cfr.T21.«s570.35», "", none⟩], quote := "manufacturer may not rely on the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "i", some 13⟩, rules := [{ kind := .duty, who := "any person", what := "use ingredient affirmed with limitations only within established limitations", refs := [⟨UsLaw.Cfr.T21.«s570.35», "", none⟩], quote := "used in food only within such" },
-        { kind := .duty, who := "any person", what := "obtain food additive regulation for use not complying with established limitations", refs := [⟨UsLaw.Cfr.T21.«s570.35», "", none⟩], quote := "limitation shall require a food additive" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.30», "j", some 14⟩, rules := [{ kind := .power, who := "Commissioner", what := "affirm food ingredient as GRAS for specific uses without general evaluation", refs := [⟨UsLaw.Cfr.T21.«s570.35», "", none⟩], quote := "may be affirmed as GRAS and" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s570_35 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.35», "a", some 0⟩, rules := [{ kind := .power, who := "Commissioner", what := "affirm on own initiative that substance is GRAS under intended use", quote := "Commissioner, on his own initiative, may" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.35», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Commissioner", what := "place data on public file and publish proposal notice in Federal Register", when := "proposing GRAS affirmation on own initiative", quote := "he will place all of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.35», "b/2", some 3⟩, rules := [{ kind := .right, who := "any person", what := "review data and file comments within 60 days of notice", quote := "notice will allow a period of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.35», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Commissioner", what := "publish notice listing GRAS conditions of use if convincing evidence exists", refs := [⟨UsLaw.Cfr.T21.«s570.30», "", none⟩], quote := "publish a notice in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.35», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Commissioner", what := "publish Federal Register notice pursuant to § 570.38 if convincing evidence lacks", refs := [⟨UsLaw.Cfr.T21.«s570.38», "", none⟩], quote := "shall publish a notice thereof in" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s570_38 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "a", some 0⟩, rules := [{ kind := .power, who := "Commissioner", what := "publish Federal Register notice determining substance is food additive and not GRAS", refs := [⟨UsLaw.Cfr.T21.«s570.35», "b/4", some 5⟩], quote := "publish a notice in the Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "b/1", some 2⟩, rules := [{ kind := .power, who := "Commissioner", what := "issue notice proposing to determine substance is not GRAS and a food additive", refs := [⟨UsLaw.Cfr.T21.«s571.130», "b", some 1⟩], quote := "may issue a notice in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "b/2", some 3⟩, rules := [{ kind := .right, who := "any person", what := "review data and file comments within 60-day period", quote := "notice will allow a period of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Commissioner", what := "publish Federal Register notice of non-GRAS determination or GRAS listing order", quote := "publish a notice thereof in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "c/1", some 6⟩, rules := [{ kind := .power, who := "Commissioner", what := "promulgate food additive regulation governing additive use", refs := [⟨UsLaw.Cfr.T21.«s570.38», "c", some 5⟩], quote := "promulgate a food additive regulation governing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "c/2", some 7⟩, rules := [{ kind := .power, who := "Commissioner", what := "promulgate interim food additive regulation governing additive use", refs := [⟨UsLaw.Cfr.T21.«s570.38», "c", some 5⟩], quote := "promulgate an interim food additive regulation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "c/3", some 8⟩, rules := [{ kind := .power, who := "Commissioner", what := "require discontinuation of additive use", refs := [⟨UsLaw.Cfr.T21.«s570.38», "c", some 5⟩], quote := "require discontinuation of the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "c/4", some 9⟩, rules := [{ kind := .power, who := "Commissioner", what := "adopt combination of regulatory approaches for different uses or levels", refs := [⟨UsLaw.Cfr.T21.«s570.38», "c", some 5⟩], quote := "adopt any combination of the above" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.38», "d", some 10⟩, rules := [{ kind := .duty, who := "Commissioner", what := "concurrently propose separate regulation covering known prior-sanctioned use", quote := "concurrently propose a separate regulation covering" },
-        { kind := .effect, who := "failure to submit proof of prior sanction", what := "constitutes waiver of right to assert or rely on sanction", quote := "failure of any person to come" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s570_6 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s570.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "a", some 0⟩, rules := [{ kind := .effect, who := "FDA informal opinions", what := "were given to inquirers pursuant to section 402(a)(1)", quote := "Over the years the Food and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "b", some 1⟩, rules := [{ kind := .effect, who := "FDA advice to inquirers", what := "classified articles into one of four food additive statuses", refs := [⟨UsLaw.Cfr.T21.«s570.6», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s570.6», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s570.6», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s570.6», "b/4", some 5⟩], quote := "Since enactment of the Food Additives" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "c", some 6⟩, rules := [{ kind := .duty, who := "FDA or user", what := "reexamine previously approved articles in light of current scientific information", quote := "must be reexamined in the light" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "d", some 7⟩, rules := [{ kind := .effect, who := "FDA", what := "revokes all prior food additive status opinions described in paragraph (c)", refs := [⟨UsLaw.Cfr.T21.«s570.6», "c", some 6⟩], quote := "all food additive status opinions of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "e", some 8⟩, rules := [{ kind := .power, who := "FDA", what := "replace prior opinions if recipient submitted required copies by deadline", when := "on or before July 23, 1970", refs := [⟨UsLaw.Cfr.T21.«s570.6», "c", some 6⟩], quote := "will be replaced by qualified and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s570.6», "f", some 9⟩, rules := [{ kind := .exemption, who := "opinion letters", what := "section does not apply to food additives or Subchapter E regulations", quote := "This section does not apply to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s571_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s571.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "submit food additive petitions electronically or on compact disk", quote := "can be submitted using both CVM's eSubmitter" },
-        { kind := .duty, who := "petitioner", what := "provide English translation for foreign material", cond := ["foreign language material submitted"], quote := "shall be accompanied by an accurate and complete" },
-        { kind := .duty, who := "petitioner", what := "state mailing address and email address in petition", quote := "petition shall state petitioner's mailing address" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "b", some 1⟩, rules := [{ kind := .effect, who := "information", what := "incorporated and considered upon specific reference", cond := ["submitted and retained in FDA files"], refs := [⟨UsLaw.Cfr.T21.«s571.1», "b", some 1⟩], quote := "may be incorporated in, and will be" },
-        { kind := .prohibition, who := "FDA", what := "consider unpublished reference without author's written authorization", cond := ["furnished by person other than applicant"], exc := ["use is authorized in signed written statement"], quote := "will not be considered unless use of" },
-        { kind := .duty, who := "petitioner", what := "accompany published reference with reprints or photostatic copies", quote := "should be accompanied by reprints or photostatic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "c", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "include specified data and follow prescribed petition form", refs := [⟨UsLaw.Cfr.T21.«s25.30», "", none⟩, ⟨UsLaw.Cfr.T21.«s25.32», "", none⟩, ⟨UsLaw.Cfr.T21.«s25.40», "", none⟩], quote := "Petitions shall include the following data" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "d", some 3⟩, rules := [{ kind := .duty, who := "FDA", what := "notify petitioner of filing date or incompleteness", quote := "petitioner will be notified of the date" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "e", some 4⟩, rules := [{ kind := .duty, who := "petitioner", what := "sign petition personally, by attorney, or authorized official", quote := "petition must be signed by the petitioner" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "f", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "submit lettered headings data on separate sheets", quote := "should be submitted on separate sheets" },
-        { kind := .permission, who := "petitioner", what := "incorporate earlier application data by specific reference", quote := "petition may incorporate it by specific reference" },
-        { kind := .permission, who := "petitioner", what := "refer to manufacturer master file with written permission", cond := ["manufacturer gives written permission"], quote := "may refer to the master file if" },
-        { kind := .permission, who := "manufacturer", what := "authorize specific reference to master file without disclosure", quote := "may authorize specific reference to the data" },
-        { kind := .permission, who := "petitioner", what := "reference published data", quote := "Nothing herein shall prevent reference to published" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "g", some 6⟩, rules := [{ kind := .duty, who := "FDA", what := "retain but not file petition lacking prescribed data", quote := "petition shall be retained but shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/1", some 8⟩, rules := [{ kind := .effect, who := "specified petition data", what := "available for public disclosure", exc := ["extraordinary circumstances are shown"], when := "after filing notice published or unfiled notice", refs := [⟨UsLaw.Cfr.T21.«s571.1», "h/1/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s571.1», "h/1/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s571.1», "h/1/iii", some 11⟩, ⟨UsLaw.Cfr.T21.«s571.1», "h/1/iv", some 12⟩, ⟨UsLaw.Cfr.T21.«s571.1», "h/1/v", some 13⟩], quote := "following data and information in a food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/1/i", some 9⟩, rules := [{ kind := .effect, who := "safety and functionality data", what := "available for public disclosure", refs := [⟨UsLaw.Cfr.T21.«s571.1», "h/1", some 8⟩], quote := "All safety and functionality data and information" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/1/ii", some 10⟩, rules := [{ kind := .effect, who := "test or study protocol", what := "available for public disclosure", exc := ["exempt as trade secret or confidential info"], refs := [⟨UsLaw.Cfr.T21.«s20.61», "", none⟩, ⟨UsLaw.Cfr.T21.«s571.1», "h/1", some 8⟩], quote := "protocol for a test or study, unless" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/1/iii", some 11⟩, rules := [{ kind := .effect, who := "adverse reaction and consumer reports", what := "available for public disclosure after deleting identifying names", refs := [⟨UsLaw.Cfr.T21.«s571.1», "h/1", some 8⟩], quote := "Adverse reaction reports, product experience reports" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/1/iv", some 12⟩, rules := [{ kind := .effect, who := "ingredient list", what := "available for public disclosure with trade secrets deleted", refs := [⟨UsLaw.Cfr.T21.«s20.61», "", none⟩, ⟨UsLaw.Cfr.T21.«s571.1», "h/1", some 8⟩], quote := "list of all ingredients contained in a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/1/v", some 13⟩, rules := [{ kind := .effect, who := "assay or analytical method", what := "available for public disclosure", exc := ["serves no regulatory purpose and exempt"], refs := [⟨UsLaw.Cfr.T21.«s20.61», "", none⟩, ⟨UsLaw.Cfr.T21.«s571.1», "h/1", some 8⟩], quote := "assay method or other analytical method, unless" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/2/i", some 15⟩, rules := [{ kind := .effect, who := "manufacturing methods and processes", what := "not available for public disclosure", exc := ["previously disclosed or abandoned non-trade secret"], refs := [⟨UsLaw.Cfr.T21.«s20.61», "", none⟩, ⟨UsLaw.Cfr.T21.«s20.81», "", none⟩], quote := "Manufacturing methods or processes, including quality control" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/2/ii", some 16⟩, rules := [{ kind := .effect, who := "production, sales, and distribution data", what := "not available for public disclosure except aggregated nonrevealing", exc := ["previously disclosed or abandoned non-trade secret"], refs := [⟨UsLaw.Cfr.T21.«s20.61», "", none⟩, ⟨UsLaw.Cfr.T21.«s20.81», "", none⟩], quote := "Production, sales, distribution, and similar data" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/2/iii", some 17⟩, rules := [{ kind := .effect, who := "quantitative or semiquantitative formulas", what := "not available for public disclosure", exc := ["previously disclosed or abandoned non-trade secret"], refs := [⟨UsLaw.Cfr.T21.«s20.61», "", none⟩, ⟨UsLaw.Cfr.T21.«s20.81», "", none⟩], quote := "Quantitative or semiquantitative formulas." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/3", some 18⟩, rules := [{ kind := .effect, who := "correspondence and oral discussion summaries", what := "available for public disclosure when regulation published", when := "when regulation published in Federal Register", quote := "All correspondence and written summaries of oral" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "h/4", some 19⟩, rules := [{ kind := .definition, who := "safety and functionality data", what := "all studies and tests on animals, humans, identity", refs := [⟨UsLaw.Cfr.T21.«s571.1», "", none⟩], quote := "safety and functionality data include all studies" },
-        { kind := .duty, who := "Commissioner", what := "notify petitioner of petition acceptance within 15 days", when := "within 15 days after receipt", quote := "Commissioner will notify the petitioner of acceptance" },
-        { kind := .permission, who := "petitioner", what := "supplement deficient petition or request filing as submitted", quote := "may supplement a deficient petition after being" },
-        { kind := .duty, who := "Commissioner", what := "file petition and notify petitioner upon written request", cond := ["petitioner requests filing as submitted"], quote := "petition shall be filed and the petitioner" },
-        { kind := .duty, who := "Commissioner", what := "publish notice of filing in Federal Register", when := "within 30 days from filing date", quote := "Commissioner will publish in the Federal Register" },
-        { kind := .duty, who := "Commissioner", what := "mail copy of filing notice to petitioner", when := "when original forwarded to Federal Register", quote := "copy of the notice will be mailed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "j", some 21⟩, rules := [{ kind := .power, who := "Commissioner", what := "request production methods description or food additive samples", when := "while petition under consideration", quote := "Commissioner may request a full description of" },
-        { kind := .duty, who := "Commissioner", what := "specify adequate sample quantity in request", quote := "Commissioner shall specify in the request for" },
-        { kind := .effect, who := "90-day time limit", what := "moved forward 1 day per submission delay", refs := [⟨UsLaw.Cfr.T21.«s571.1», "j", some 21⟩], quote := "computing the 90-day limit for the purposes" },
-        { kind := .effect, who := "petition", what := "deemed withdrawn without prejudice", cond := ["sample not submitted within 180 days"], refs := [⟨UsLaw.Cfr.T21.«s571.1», "j", some 21⟩], quote := "petition will be considered withdrawn without prejudice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.1», "k", some 22⟩, rules := [{ kind := .duty, who := "petitioner", what := "include statement of compliance or noncompliance with part 58", cond := ["nonclinical laboratory studies are involved"], quote := "petitions filed with the Commissioner under section" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22] }
-
-noncomputable def c_s571_100 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s571.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s571.100», "a", some 0⟩, rules := [{ kind := .duty, who := "Commissioner", what := "forward regulation or deny petition and notify petitioner", when := "within 90 days after filing", amt := "90 days", refs := [⟨UsLaw.Cfr.T21.«s571.100», "a", some 0⟩], quote := "Commissioner will forward for publication in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.100», "b", some 1⟩, rules := [{ kind := .power, who := "Commissioner", what := "extend 90-day period up to 180 days", cond := ["Commissioner determines additional time is needed"], amt := "180 days", refs := [⟨UsLaw.Cfr.T21.«s571.100», "b", some 1⟩], quote := "extend the 90-day period for not" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s571_102 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s571.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s571.102», "", none⟩, rules := [{ kind := .effect, who := "food additive regulation", what := "becomes effective upon publication in Federal Register", refs := [⟨UsLaw.Cfr.T21.«s571.100», "a", some 0⟩], quote := "shall become effective upon publication in the" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_110 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s571.110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s571.110», "", none⟩, rules := [{ kind := .procedure, who := "interested person", what := "follow part 12 for objections and hearings", quote := "governed by part 12 of this chapter." }] }],
-    worded := [none] }
-
-noncomputable def c_s571_115 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s571.115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s571.115», "", none⟩, rules := [{ kind := .duty, who := "person", what := "satisfy part 500 subpart E requirements", cond := ["additive creates potential human food cancer risk"], quote := "must satisfy the requirements of subpart E" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_130 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s571.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s571.130», "a", some 0⟩, rules := [{ kind := .power, who := "Commissioner", what := "propose issuing, amending, or repealing food additive regulation", quote := "Commissioner, on his own initiative or on" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.130», "b", some 1⟩, rules := [{ kind := .duty, who := "petitioner", what := "provide facts and data showing new information or experience", refs := [⟨UsLaw.Cfr.T21.«s571.1», "", none⟩], quote := "petition shall include an assertion of facts" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s571_6 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s571.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s571.6», "", none⟩, rules := [{ kind := .permission, who := "petitioner", what := "submit additional information in support of filed petition", quote := "petitioner may submit additional information or data" },
-        { kind := .effect, who := "petition", what := "given new filing date restarting time limitation", cond := ["Commissioner determines amendment is substantive"], quote := "petition as amended will be given a" },
-        { kind := .duty, who := "petitioner", what := "include statement of compliance or noncompliance with part 58", cond := ["nonclinical laboratory studies are involved"], quote := "additional information and data submitted in support" }] }],
-    worded := [none] }
-
-noncomputable def c_s571_7 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s571.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s571.7», "a", some 0⟩, rules := [{ kind := .permission, who := "petitioner", what := "withdraw petition pending clarification without prejudice", cond := ["notified of inadequacy to justify regulation"], quote := "petitioner may withdraw the petition pending its" },
-        { kind := .effect, who := "time limitation", what := "begins to run anew from refiling date", when := "upon refiling", quote := "time limitation will begin to run anew" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s571.7», "b", some 1⟩, rules := [{ kind := .right, who := "petitioner", what := "withdraw petition without prejudice before order forwarded", when := "before order forwarded to Federal Register", refs := [⟨UsLaw.Cfr.T21.«s571.100», "a", some 0⟩], quote := "petitioner may withdraw the petition without prejudice" },
-        { kind := .effect, who := "time limitation", what := "begins to run anew upon refiling", when := "upon refiling", quote := "Upon refiling the time limitation will begin" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s573_120 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.120», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use acrylamide-acrylic acid resin in animal feeds", cond := ["prescribed conditions met"], refs := [⟨UsLaw.Cfr.T21.«s573.120», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.120», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.120», "c", some 5⟩], quote := "may be safely used in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.120», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "produce additive by specified polymerization or copolymerization", refs := [⟨UsLaw.Cfr.T21.«s573.120», "", none⟩], quote := "additive is produced by polymerization of acrylamide" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.120», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.120», "b/1", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain minimum molecular weight of 3 million", amt := "3000000", refs := [⟨UsLaw.Cfr.T21.«s573.120», "", none⟩], quote := "minimum molecular weight of 3 million." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.120», "b/2", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain viscosity between 3,000 and 6,000 centipoises", amt := "3000 to 6000 centipoises", refs := [⟨UsLaw.Cfr.T21.«s573.120», "", none⟩], quote := "Viscosity range: 3,000 to 6,000 centipoises" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.120», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit residual acrylamide to not more than 0.05 percent", amt := "0.05 percent", refs := [⟨UsLaw.Cfr.T21.«s573.120», "", none⟩], quote := "Residual acrylamide: Not more than 0.05" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.120», "c", some 5⟩, rules := [{ kind := .duty, who := "user", what := "use only as thickener or suspending agent in nonmedicated feed suspensions", refs := [⟨UsLaw.Cfr.T21.«s573.120», "", none⟩], quote := "used as a thickener and suspending agent" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s573_130 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.130»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.130», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use aminoglycoside 3'-phosphotransferase II in cotton, rape, tomatoes", cond := ["prescribed conditions met"], refs := [⟨UsLaw.Cfr.T21.«s573.130», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.130», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.130», "c", some 2⟩], quote := "may be safely used in the development" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.130», "a", some 0⟩, rules := [{ kind := .definition, who := "aminoglycoside 3'-phosphotransferase II", what := "enzyme catalyzing phosphorylation of aminoglycoside antibiotics", refs := [⟨UsLaw.Cfr.T21.«s573.130», "", none⟩], quote := "enzyme aminoglycoside 3′-phosphotransferase II (CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.130», "b", some 1⟩, rules := [{ kind := .definition, who := "aminoglycoside 3'-phosphotransferase II", what := "protein encoded by kan r gene from E. coli", refs := [⟨UsLaw.Cfr.T21.«s573.130», "", none⟩], quote := "encoded by the kan r gene originally" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.130», "c", some 2⟩, rules := [{ kind := .prohibition, who := "user", what := "exceed amount reasonably required for selection of plant cells", refs := [⟨UsLaw.Cfr.T21.«s573.130», "", none⟩], quote := "level of the additive does not exceed" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s573_140 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use ammoniated cottonseed meal safely in animal feed", cond := ["prescribed conditions met"], refs := [⟨UsLaw.Cfr.T21.«s573.140», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.140», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.140», "c", some 2⟩], quote := "may be safely used in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "a", some 0⟩, rules := [{ kind := .definition, who := "ammoniated cottonseed meal", what := "product from treating cottonseed meal with ammonia at 50 psig", amt := "50 psi", refs := [⟨UsLaw.Cfr.T21.«s573.140», "", none⟩], quote := "product obtained by the treatment of cottonseed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "b", some 1⟩, rules := [{ kind := .permission, who := "user", what := "feed to ruminants up to 20 percent total ration", amt := "20 percent", refs := [⟨UsLaw.Cfr.T21.«s573.140», "", none⟩], quote := "feed of ruminants as a source of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "c/1", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear name of the additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.140», "", none⟩], quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "c/2", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state maximum percentage equivalent crude protein from nonprotein nitrogen", refs := [⟨UsLaw.Cfr.T21.«s573.140», "", none⟩], quote := "maximum percentage of equivalent crude protein from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "c/3", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "provide directions limiting additive to 20 percent total ration", amt := "20 percent", refs := [⟨UsLaw.Cfr.T21.«s573.140», "", none⟩], quote := "Directions for use to provide not more" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "c/4", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "c/4/i", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state nonprotein nitrogen sources limit to one-third total protein", amt := "33.33 percent", refs := [⟨UsLaw.Cfr.T21.«s573.140», "", none⟩], quote := "not more than one-third of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "c/4/ii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state additive not to be given debilitated or starved animals", refs := [⟨UsLaw.Cfr.T21.«s573.140», "", none⟩], quote := "additive is not to be given to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.140», "c/4/iii", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include specified warning statement on label", refs := [⟨UsLaw.Cfr.T21.«s573.140», "", none⟩], quote := "Warning—This feed should be used only in" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s573_160 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.160», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use ammoniated rice hulls safely in animal feed", cond := ["prescribed conditions met"], refs := [⟨UsLaw.Cfr.T21.«s573.160», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.160», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.160», "c", some 2⟩], quote := "may be safely used in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.160», "a", some 0⟩, rules := [{ kind := .definition, who := "ammoniated rice hulls", what := "ground rice hulls treated with monocalcium phosphate and ammonia", amt := "350 deg F, 175 psi", refs := [⟨UsLaw.Cfr.T21.«s573.160», "", none⟩], quote := "product obtained by the treatment of ground" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.160», "b", some 1⟩, rules := [{ kind := .permission, who := "user", what := "feed to beef cattle up to 20 percent total ration", amt := "20 percent", refs := [⟨UsLaw.Cfr.T21.«s573.160», "", none⟩], quote := "feed of beef cattle as a source" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.160», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.160», "c/1", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "bear name of the additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.160», "", none⟩], quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.160», "c/2", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "state maximum percentage equivalent crude protein from nonprotein nitrogen", refs := [⟨UsLaw.Cfr.T21.«s573.160», "", none⟩], quote := "maximum percentage of equivalent crude protein from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.160», "c/3", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include 20 percent use directions and mandatory warning statement", amt := "20 percent", refs := [⟨UsLaw.Cfr.T21.«s573.160», "", none⟩], quote := "Directions for use to provide not more" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s573_170 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.170»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "", none⟩, rules := [{ kind := .permission, who := "complete swine feed manufacturers", what := "safely use ammonium formate in complete swine feeds", refs := [⟨UsLaw.Cfr.T21.«s573.170», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.170», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.170», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.170», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s573.170», "e", some 7⟩], quote := "may be safely used in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "a", some 0⟩, rules := [{ kind := .effect, who := "ammonium formate", what := "is manufactured by specified continuous loop reaction of ammonia and formic acid", quote := "The additive is manufactured by the reaction" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "b", some 1⟩, rules := [{ kind := .effect, who := "ammonium formate", what := "is used as feed acidifying agent in complete swine feeds", amt := "<= 1.2%", quote := "used or intended for use as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "c", some 2⟩, rules := [{ kind := .prohibition, who := "complete swine feed manufacturers", what := "exceed 1.2 percent formic acid and formate salts from all added sources", cond := ["multiple sources used in combination"], amt := "<= 1.2%", quote := "cannot exceed 1.2 percent of complete" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "d/1", some 4⟩, rules := [{ kind := .duty, who := "ammonium formate distributor", what := "include name of the additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.170», "d", some 3⟩], quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "d/2", some 5⟩, rules := [{ kind := .duty, who := "ammonium formate distributor", what := "include adequate directions for use and required mixing statements", refs := [⟨UsLaw.Cfr.T21.«s573.170», "d", some 3⟩], quote := "Adequate directions for use including a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "d/3", some 6⟩, rules := [{ kind := .duty, who := "ammonium formate distributor", what := "include specified caution statement on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.170», "d", some 3⟩], quote := "Cautions for use including this statement:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "e", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "e/1", some 8⟩, rules := [{ kind := .duty, who := "ammonium formate distributor", what := "include appropriate warnings and safety precautions on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.170», "e", some 7⟩], quote := "Appropriate warnings and safety precautions concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "e/2", some 9⟩, rules := [{ kind := .duty, who := "ammonium formate distributor", what := "include statements identifying ammonium formate as corrosive and severe irritant", refs := [⟨UsLaw.Cfr.T21.«s573.170», "e", some 7⟩], quote := "Statements identifying ammonium formate in formic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "e/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "e/3/i", some 11⟩, rules := [{ kind := .duty, who := "ammonium formate distributor", what := "include emergency aid statements reflecting SARA and OSHA regulations", refs := [⟨UsLaw.Cfr.T21.«s573.170», "e", some 7⟩, ⟨UsLaw.Cfr.T21.«s573.170», "e/3", some 10⟩], quote := "Statements reflecting requirements of applicable sections" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.170», "e/3/ii", some 12⟩, rules := [{ kind := .duty, who := "ammonium formate distributor", what := "include contact address and telephone number for adverse reactions or MSDS", refs := [⟨UsLaw.Cfr.T21.«s573.170», "e", some 7⟩, ⟨UsLaw.Cfr.T21.«s573.170», "e/3", some 10⟩], quote := "Contact address and telephone number for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s573_180 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a", some 0⟩, rules := [{ kind := .effect, who := "anhydrous ammonia", what := "is applied directly to corn plant material and blended before ensiling", refs := [⟨UsLaw.Cfr.T21.«s573.180», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/2/ii", some 6⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/2/iii", some 7⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/2/iv", some 8⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/3/i", some 10⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/3/ii", some 11⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/3/iii", some 12⟩, ⟨UsLaw.Cfr.T21.«s573.180», "a/3/iv", some 13⟩], quote := "applied directly to corn plant material" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/1/i", some 2⟩, rules := [{ kind := .effect, who := "anhydrous ammonia", what := "is applied as component of specified aqueous premix", amt := "16% to 17% ammonia; >= 83% crude protein", quote := "applied as a component of an" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "premix distributor", what := "bear specified expiration date, feeding limitation, and mineral supplementation warning", amt := "<= 10 weeks", refs := [⟨UsLaw.Cfr.T21.«s573.180», "b", some 14⟩], quote := "the labeling shall bear an expiration" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/2/i", some 5⟩, rules := [{ kind := .effect, who := "anhydrous ammonia", what := "is applied directly to corn plant material for cattle rations", quote := "applied directly to corn plant material for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/2/ii", some 6⟩, rules := [{ kind := .prohibition, who := "cattle feed manufacturers", what := "apply anhydrous ammonia at rate exceeding 0.35 percent of corn", amt := "<= 0.35%", quote := "applied at a rate not to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/2/iii", some 7⟩, rules := [{ kind := .effect, who := "corn plant material", what := "contains 30 to 35 percent dry matter", amt := "30% to 35%", quote := "applied to corn plant material containing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/2/iv", some 8⟩, rules := [{ kind := .effect, who := "anhydrous ammonia", what := "is applied so that 75 to 85 percent is liquid", amt := "75% to 85%", quote := "applied so that 75 to 85" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/3/i", some 10⟩, rules := [{ kind := .effect, who := "anhydrous ammonia", what := "is applied after dilution to 15 to 30 percent aqueous solution", amt := "15% to 30%", quote := "applied after being diluted to a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/3/ii", some 11⟩, rules := [{ kind := .prohibition, who := "cattle feed manufacturers", what := "apply solution exceeding equivalent of 0.3 percent of corn", amt := "<= 0.3%", quote := "applied at a rate not to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/3/iii", some 12⟩, rules := [{ kind := .effect, who := "corn plant material", what := "contains 28 to 38 percent dry matter", amt := "28% to 38%", quote := "applied to corn plant material containing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "a/3/iv", some 13⟩, rules := [{ kind := .duty, who := "cattle feed manufacturers", what := "feed aqueous ammonia treated silage to dairy cattle only", quote := "to be fed to dairy cattle" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.180», "b", some 14⟩, rules := [{ kind := .duty, who := "anhydrous ammonia distributor", what := "bear name, concentration, maximum equivalent crude protein, and directions on labeling", quote := "labeling shall bear, in addition to" }] }],
-    worded := [some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s573_200 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.200», "a", some 0⟩, rules := [{ kind := .definition, who := "condensed animal protein hydrolysate", what := "product scraped from cured hides of slaughtered cattle hydrolyzed with heat/acid", quote := "condensed animal protein hydrolysate is produced" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.200», "b", some 1⟩, rules := [{ kind := .duty, who := "additive manufacturer", what := "conform to specified moisture, protein, salt, and phosphorus specifications", amt := "45% to 50% moisture; >= 24% protein; <= 15% salt; >= 2.25% phosphorus", quote := "additive shall conform to the following" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.200», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.200», "c/1", some 3⟩, rules := [{ kind := .effect, who := "condensed animal protein hydrolysate", what := "is used in poultry and swine feed", amt := "<= 5% by weight", refs := [⟨UsLaw.Cfr.T21.«s573.200», "c", some 2⟩], quote := "In poultry and swine feed in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.200», "c/2", some 4⟩, rules := [{ kind := .effect, who := "condensed animal protein hydrolysate", what := "is used in cattle feed concentrates", amt := "<= 10% by weight", refs := [⟨UsLaw.Cfr.T21.«s573.200», "c", some 2⟩], quote := "In feed concentrates for cattle in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.200», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.200», "d/1", some 6⟩, rules := [{ kind := .duty, who := "additive distributor", what := "bear name of additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.200», "d", some 5⟩], quote := "The name of the additive, condensed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.200», "d/2", some 7⟩, rules := [{ kind := .duty, who := "additive distributor", what := "bear adequate directions including maximum species quantities and guaranteed analysis", refs := [⟨UsLaw.Cfr.T21.«s573.200», "d", some 5⟩], quote := "Adequate directions for use including maximum" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s573_210 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "", none⟩, rules := [{ kind := .permission, who := "complete swine feed manufacturers", what := "safely use benzoic acid in manufacture of complete swine feeds", refs := [⟨UsLaw.Cfr.T21.«s573.210», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.210», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.210», "c", some 2⟩], quote := "may be safely used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "a", some 0⟩, rules := [{ kind := .effect, who := "benzoic acid", what := "is used as feed acidifying agent in complete swine feeds", amt := "<= 0.5%", quote := "used or intended for use as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "b", some 1⟩, rules := [{ kind := .effect, who := "benzoic acid", what := "consists of >= 99.5 percent benzoic acid and <= 0.01 percent biphenyls/benzoate", amt := ">= 99.5%; <= 0.01%", quote := "consists of not less than 99.5" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "c/1", some 3⟩, rules := [{ kind := .duty, who := "benzoic acid distributor", what := "include name of the additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.210», "c", some 2⟩], quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "c/2", some 4⟩, rules := [{ kind := .duty, who := "benzoic acid distributor", what := "include adequate directions and required mixing statement on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.210», "c", some 2⟩], quote := "Adequate directions for use including a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "c/3", some 5⟩, rules := [{ kind := .duty, who := "benzoic acid distributor", what := "include appropriate warnings and safety precautions on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.210», "c", some 2⟩], quote := "Appropriate warnings and safety precautions concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "c/4", some 6⟩, rules := [{ kind := .duty, who := "benzoic acid distributor", what := "include warning statement identifying benzoic acid as possible irritant", refs := [⟨UsLaw.Cfr.T21.«s573.210», "c", some 2⟩], quote := "A warning statement identifying benzoic acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "c/5", some 7⟩, rules := [{ kind := .duty, who := "benzoic acid distributor", what := "include emergency aid information on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.210», "c", some 2⟩], quote := "Information about emergency aid in case" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.210», "c/6", some 8⟩, rules := [{ kind := .duty, who := "benzoic acid distributor", what := "include contact address and phone for adverse reactions or MSDS", refs := [⟨UsLaw.Cfr.T21.«s573.210», "c", some 2⟩], quote := "Contact address and telephone number for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s573_220 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.220», "", none⟩, rules := [{ kind := .permission, who := "ruminant feed manufacturers", what := "safely use feed grade biuret in ruminant feed", refs := [⟨UsLaw.Cfr.T21.«s573.220», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.220», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.220», "c", some 2⟩], quote := "may be safely used in ruminant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.220», "a", some 0⟩, rules := [{ kind := .effect, who := "feed grade biuret", what := "results from pyrolysis of urea conforming to specified chemical limits", amt := ">= 55% biuret; <= 15% urea; <= 30% cyanuric acid/triuret; <= 0.5% mineral oil; >= 35% nitrogen", quote := "resulting from the controlled pyrolysis of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.220», "b", some 1⟩, rules := [{ kind := .effect, who := "feed grade biuret", what := "is used in ruminant feeds as source of nonprotein nitrogen", quote := "used in ruminant feeds as a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.220», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.220», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.220», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain name of additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.220», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.220», "c/1", some 3⟩], quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.220», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain maximum percentage of equivalent crude protein from nonprotein nitrogen", refs := [⟨UsLaw.Cfr.T21.«s573.220», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.220», "c/1", some 3⟩], quote := "The maximum percentage of equivalent crude" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.220», "c/2", some 6⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "recommend balancing diet when nonprotein nitrogen crude protein exceeds one-third total", refs := [⟨UsLaw.Cfr.T21.«s573.220», "c", some 2⟩], quote := "label shall recommend that the diet" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s573_225 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.225»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.225», "", none⟩, rules := [{ kind := .permission, who := "animal feed manufacturers", what := "safely use 1,3-butylene glycol in animal feed", refs := [⟨UsLaw.Cfr.T21.«s573.225», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.225», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.225», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.225», "d", some 3⟩], quote := "may be safely used in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.225», "a", some 0⟩, rules := [{ kind := .duty, who := "additive manufacturer", what := "comply with specifications in § 173.220(a)", refs := [⟨UsLaw.Cfr.T21.«s173.220», "a", some 0⟩], quote := "complies with the specifications in §" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.225», "b", some 1⟩, rules := [{ kind := .effect, who := "1,3-butylene glycol", what := "is intended for use in swine feed as energy source", quote := "intended for use in swine feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.225», "c", some 2⟩, rules := [{ kind := .prohibition, who := "swine feed manufacturers", what := "mix additive exceeding 9 percent of dry matter of total ration", amt := "<= 9%", quote := "at levels not to exceed 9" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.225», "d", some 3⟩, rules := [{ kind := .procedure, who := "swine feed manufacturers", what := "mix additive with liquid equipment and mix not less than 5 minutes", amt := ">= 5 minutes", quote := "should be mixed in feed with" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s573_230 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "", none⟩, rules := [{ kind := .permission, who := "complete swine and poultry feed manufacturers", what := "safely use calcium formate in complete swine and poultry feeds", refs := [⟨UsLaw.Cfr.T21.«s573.230», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.230», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s573.230», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s573.230», "d", some 5⟩, ⟨UsLaw.Cfr.T21.«s573.230», "e", some 9⟩], quote := "may be safely used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "a", some 0⟩, rules := [{ kind := .effect, who := "calcium formate", what := "is manufactured by specified reaction to produce powder of >= 99.0% purity", amt := ">= 99.0%", refs := [⟨UsLaw.Cfr.T21.«s573.230», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.230», "a/2", some 2⟩], quote := "additive is manufactured by the reaction" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "a/1", some 1⟩, rules := [{ kind := .effect, who := "calcium formate", what := "consists of minimum 30.5 percent calcium and minimum 68.5 percent formate", amt := ">= 30.5% calcium; >= 68.5% formate", refs := [⟨UsLaw.Cfr.T21.«s573.230», "a", some 0⟩], quote := "consists of minimum 30.5 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "a/2", some 2⟩, rules := [{ kind := .effect, who := "calcium formate", what := "contains trimethylolpropane not exceeding 125 parts per million", amt := "<= 125 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.230», "a", some 0⟩], quote := "Trimethylolpropane (TMP) not to exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "b", some 3⟩, rules := [{ kind := .effect, who := "calcium formate", what := "is used as feed acidifying agent in complete feeds", amt := "<= 1.2%", quote := "used or intended for use as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "c", some 4⟩, rules := [{ kind := .prohibition, who := "feed manufacturers", what := "exceed 1.2 percent formic acid and formate salts from all added sources", cond := ["multiple sources used in combination"], amt := "<= 1.2%", quote := "cannot exceed 1.2 percent of complete" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "d/1", some 6⟩, rules := [{ kind := .duty, who := "calcium formate distributor", what := "include name of additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.230», "d", some 5⟩], quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "d/2", some 7⟩, rules := [{ kind := .duty, who := "calcium formate distributor", what := "include adequate directions and specified mixing/labeling statement", refs := [⟨UsLaw.Cfr.T21.«s573.230», "d", some 5⟩], quote := "Adequate directions for use including a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "d/3", some 8⟩, rules := [{ kind := .duty, who := "calcium formate distributor", what := "include specified caution statement regarding cumulative formate salts", refs := [⟨UsLaw.Cfr.T21.«s573.230», "d", some 5⟩], quote := "Cautions for use including this statement:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "e/1", some 10⟩, rules := [{ kind := .duty, who := "calcium formate distributor", what := "include appropriate warnings and safety precautions on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.230», "e", some 9⟩], quote := "Appropriate warnings and safety precautions concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "e/2", some 11⟩, rules := [{ kind := .duty, who := "calcium formate distributor", what := "include statements identifying calcium formate as possible severe irritant", refs := [⟨UsLaw.Cfr.T21.«s573.230», "e", some 9⟩], quote := "Statements identifying calcium formate as a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "e/3", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "e/3/i", some 13⟩, rules := [{ kind := .duty, who := "calcium formate distributor", what := "include emergency aid statements reflecting SARA and OSHA regulations", refs := [⟨UsLaw.Cfr.T21.«s573.230», "e", some 9⟩, ⟨UsLaw.Cfr.T21.«s573.230», "e/3", some 12⟩], quote := "Statements reflecting requirements of applicable sections" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.230», "e/3/ii", some 14⟩, rules := [{ kind := .duty, who := "calcium formate distributor", what := "include contact address and telephone number for adverse reactions or SDS", refs := [⟨UsLaw.Cfr.T21.«s573.230», "e", some 9⟩, ⟨UsLaw.Cfr.T21.«s573.230», "e/3", some 12⟩], quote := "Contact address and telephone number for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s573_240 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.240», "", none⟩, rules := [{ kind := .permission, who := "livestock feed manufacturers", what := "safely use calcium periodate in accordance with prescribed conditions", refs := [⟨UsLaw.Cfr.T21.«s573.240», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.240», "b", some 1⟩], quote := "may be safely used in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.240», "a", some 0⟩, rules := [{ kind := .effect, who := "calcium periodate", what := "is produced by reacting calcium iodate with calcium hydroxide or oxide", amt := ">= 60% penta calcium orthoperiodate; 28% to 31% iodine", quote := "produced by reacting calcium iodate with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.240», "b", some 1⟩, rules := [{ kind := .effect, who := "calcium periodate", what := "is used in salt for livestock as iodine source", quote := "used or intended for use in" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s573_260 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.260», "", none⟩, rules := [{ kind := .permission, who := "animal feed manufacturers", what := "safely use calcium silicate as anticaking agent in animal feed", amt := "<= 2%", quote := "may be safely used as an" }] }],
-    worded := [none] }
-
-noncomputable def c_s573_280 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.280»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.280», "", none⟩, rules := [{ kind := .permission, who := "animal feed manufacturers", what := "safely use feed-grade calcium stearate and sodium stearate in animal feed", refs := [⟨UsLaw.Cfr.T21.«s573.280», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.280», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.280», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s573.280», "d", some 5⟩], quote := "may be safely used in an" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.280», "a", some 0⟩, rules := [{ kind := .effect, who := "feed-grade calcium and sodium stearates", what := "are salts of fatty acid mixture with associated acids <= 35%", amt := "<= 35%", quote := "are the calcium or sodium salts" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.280», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.280», "b/1", some 2⟩, rules := [{ kind := .effect, who := "feed-grade calcium and sodium stearates", what := "contain unsaponifiable matter not exceeding 2 percent", amt := "<= 2%", refs := [⟨UsLaw.Cfr.T21.«s573.280», "b", some 1⟩], quote := "Unsaponifiable matter does not exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.280», "b/2", some 3⟩, rules := [{ kind := .effect, who := "feed-grade calcium and sodium stearates", what := "are free of chick-edema factor", refs := [⟨UsLaw.Cfr.T21.«s573.280», "b", some 1⟩], quote := "They are free of chick-edema" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.280», "c", some 4⟩, rules := [{ kind := .effect, who := "additive manufacturer", what := "exposes additives in aqueous solution for >= 1 hour to > 180 °F", amt := ">= 1 hour; > 180 °F", quote := "exposed for 1 hour or longer" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.280», "d", some 5⟩, rules := [{ kind := .effect, who := "animal feed manufacturers", what := "use additives as anticaking agents under current good manufacturing practices", quote := "used as anticaking agents in animal" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s573_300 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.300», "", none⟩, rules := [{ kind := .permission, who := "animal feed manufacturers", what := "safely use choline xanthate as added choline source in feed", quote := "may be safely used as a" }] }],
-    worded := [none] }
-
-noncomputable def c_s573_302 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "", none⟩, rules := [{ kind := .permission, who := "cattle feed manufacturers", what := "safely use chromium DL-methionine chelate in cattle feed", refs := [⟨UsLaw.Cfr.T21.«s573.302», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.302», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.302», "d", some 11⟩, ⟨UsLaw.Cfr.T21.«s573.302», "e", some 14⟩], quote := "may be safely used as a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "a", some 0⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "is manufactured by reacting chromium salt with excess DL-methionine", quote := "manufactured by the reaction of a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "b", some 1⟩, rules := [{ kind := .prohibition, who := "cattle feed manufacturers", what := "add additive exceeding 0.5 mg chromium per kg feed", amt := "<= 0.5 mg/kg", quote := "level not to exceed 0.5" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c/1", some 3⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "contains 5 to 6 percent total chromium", amt := "5% to 6%", refs := [⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩], quote := "Total chromium content, 5 to 6" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c/2", some 4⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "contains chelated chromium of not less than 98 percent total", amt := ">= 98%", refs := [⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩], quote := "Chelated chromium content, not less than" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c/3", some 5⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "contains 80 to 85 percent total DL-methionine", amt := "80% to 85%", refs := [⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩], quote := "Total DL-Methionine content, 80 to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c/4", some 6⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "contains less than 20 ppm hexavalent chromium", amt := "< 20 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩], quote := "Hexavalent chromium content, less than 20" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c/5", some 7⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "contains less than 0.1 ppm arsenic", amt := "< 0.1 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩], quote := "Arsenic, less than 0.1 ppm." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c/6", some 8⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "contains less than 0.05 ppm cadmium", amt := "< 0.05 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩], quote := "Cadmium, less than 0.05 ppm." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c/7", some 9⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "contains less than 0.1 ppm lead", amt := "< 0.1 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩], quote := "Lead, less than 0.1 ppm." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "c/8", some 10⟩, rules := [{ kind := .effect, who := "chromium DL-methionine chelate", what := "contains less than 0.05 ppm mercury", amt := "< 0.05 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.302», "c", some 2⟩], quote := "Mercury, less than 0.05 ppm." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "d/1", some 12⟩, rules := [{ kind := .duty, who := "cattle feed manufacturers", what := "incorporate per ton complete feed >= 1 lb premix with <= 453.6 mg Cr/lb", amt := ">= 1 lb/ton; <= 453.6 mg/lb", refs := [⟨UsLaw.Cfr.T21.«s573.302», "d", some 11⟩], quote := "It shall be incorporated into each" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "d/2", some 13⟩, rules := [{ kind := .prohibition, who := "cattle feed manufacturers", what := "exceed 0.5 ppm supplemental chromium in complete cattle feed", amt := "<= 0.5 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.302», "d", some 11⟩], quote := "Chromium from all sources of supplemental" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "e", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "e/1", some 15⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain name of additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.302», "e", some 14⟩], quote := "The label and labeling of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "e/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "e/2/i", some 17⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain minimum and maximum guarantees for added chromium content", refs := [⟨UsLaw.Cfr.T21.«s573.302», "e", some 14⟩, ⟨UsLaw.Cfr.T21.«s573.302», "e/2", some 16⟩], quote := "Minimum and maximum guarantees for added" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "e/2/ii", some 18⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain adequate directions and specified caution statement", refs := [⟨UsLaw.Cfr.T21.«s573.302», "e", some 14⟩, ⟨UsLaw.Cfr.T21.«s573.302», "e/2", some 16⟩], quote := "Adequate directions for use and cautions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.302», "e/2/iii", some 19⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain appropriate warnings and safety precautions concerning the chelate", refs := [⟨UsLaw.Cfr.T21.«s573.302», "e", some 14⟩, ⟨UsLaw.Cfr.T21.«s573.302», "e/2", some 16⟩], quote := "Appropriate warnings and safety precautions concerning" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s573_304 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "", none⟩, rules := [{ kind := .permission, who := "animal feed manufacturers", what := "safely use chromium propionate in animal feed", refs := [⟨UsLaw.Cfr.T21.«s573.304», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.304», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s573.304», "d", some 12⟩, ⟨UsLaw.Cfr.T21.«s573.304», "e", some 18⟩], quote := "may be safely used in animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "a", some 0⟩, rules := [{ kind := .effect, who := "chromium propionate", what := "is manufactured by reacting chromium salt with propionic acid", quote := "manufactured by the reaction of a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "poultry feed manufacturers", what := "exceed 0.2 mg chromium from propionate per kg feed", amt := "<= 0.2 mg/kg", refs := [⟨UsLaw.Cfr.T21.«s573.304», "b", some 1⟩], quote := "level not to exceed 0.2" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "horse feed manufacturers", what := "exceed intake of 4 mg chromium from propionate per horse daily", amt := "<= 4 mg/day", refs := [⟨UsLaw.Cfr.T21.«s573.304», "b", some 1⟩], quote := "level not to exceed an intake" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "c/1", some 5⟩, rules := [{ kind := .effect, who := "chromium propionate", what := "contains 8 to 10 percent total chromium", amt := "8% to 10%", refs := [⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩], quote := "Total chromium content, 8 to 10" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "c/2", some 6⟩, rules := [{ kind := .effect, who := "chromium propionate", what := "contains less than 2 ppm hexavalent chromium", amt := "< 2 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩], quote := "Hexavalent chromium content, less than 2" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "c/3", some 7⟩, rules := [{ kind := .effect, who := "chromium propionate", what := "contains less than 1 ppm arsenic", amt := "< 1 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩], quote := "Arsenic, less than 1 ppm." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "c/4", some 8⟩, rules := [{ kind := .effect, who := "chromium propionate", what := "contains less than 1 ppm cadmium", amt := "< 1 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩], quote := "Cadmium, less than 1 ppm." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "c/5", some 9⟩, rules := [{ kind := .effect, who := "chromium propionate", what := "contains less than 0.5 ppm lead", amt := "< 0.5 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩], quote := "Lead, less than 0.5 ppm." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "c/6", some 10⟩, rules := [{ kind := .effect, who := "chromium propionate", what := "contains less than 0.5 ppm mercury", amt := "< 0.5 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩], quote := "Mercury, less than 0.5 ppm." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "c/7", some 11⟩, rules := [{ kind := .effect, who := "chromium propionate", what := "has viscosity of not more than 2,000 centipoise", amt := "<= 2000 cP", refs := [⟨UsLaw.Cfr.T21.«s573.304», "c", some 4⟩], quote := "Viscosity, not more than 2,000" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "d/1", some 13⟩, rules := [{ kind := .duty, who := "feed manufacturers", what := "incorporate per ton feed >= 1 lb premix with <= 181.4 mg Cr/lb", amt := ">= 1 lb/ton; <= 181.4 mg/lb", refs := [⟨UsLaw.Cfr.T21.«s573.304», "d", some 12⟩], quote := "It shall be incorporated into each" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "d/2", some 14⟩, rules := [{ kind := .duty, who := "premix manufacturer", what := "follow good manufacturing practices and maintain complete production records", refs := [⟨UsLaw.Cfr.T21.«s573.304», "d", some 12⟩], quote := "premix manufacturer shall follow good manufacturing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "d/3", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "d/3/i", some 16⟩, rules := [{ kind := .prohibition, who := "poultry feed manufacturers", what := "exceed 0.2 ppm supplemental chromium in complete poultry feed", amt := "<= 0.2 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.304», "d", some 12⟩, ⟨UsLaw.Cfr.T21.«s573.304», "d/3", some 15⟩], quote := "A level of 0.2 ppm" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "d/3/ii", some 17⟩, rules := [{ kind := .prohibition, who := "horse feed manufacturers", what := "exceed intake of 4 mg supplemental chromium per horse per day", amt := "<= 4 mg/day", refs := [⟨UsLaw.Cfr.T21.«s573.304», "d", some 12⟩, ⟨UsLaw.Cfr.T21.«s573.304», "d/3", some 15⟩], quote := "An intake of 4 mg per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "e", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "e/1", some 19⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain name of additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.304», "e", some 18⟩], quote := "The label and labeling of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "e/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "e/2/i", some 21⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain guarantee for added chromium content", refs := [⟨UsLaw.Cfr.T21.«s573.304», "e", some 18⟩, ⟨UsLaw.Cfr.T21.«s573.304», "e/2", some 20⟩], quote := "A guarantee for added chromium content." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "e/2/ii", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "e/2/ii/A", some 23⟩, rules := [{ kind := .duty, who := "poultry feed distributor", what := "contain specified caution statement limiting supplemental chromium to 0.2 ppm", refs := [⟨UsLaw.Cfr.T21.«s573.304», "e", some 18⟩, ⟨UsLaw.Cfr.T21.«s573.304», "e/2", some 20⟩, ⟨UsLaw.Cfr.T21.«s573.304», "e/2/ii", some 22⟩], quote := "Chromium from all sources of supplemental" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.304», "e/2/ii/B", some 24⟩, rules := [{ kind := .duty, who := "horse feed distributor", what := "contain specified caution statement limiting supplemental chromium to 4 mg/horse/day", refs := [⟨UsLaw.Cfr.T21.«s573.304», "e", some 18⟩, ⟨UsLaw.Cfr.T21.«s573.304», "e/2", some 20⟩, ⟨UsLaw.Cfr.T21.«s573.304», "e/2/ii", some 22⟩], quote := "Chromium from all sources of supplemental" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s573_310 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.310», "a", some 0⟩, rules := [{ kind := .definition, who := "crambe meal, heat toasted", what := "seed meal of Crambe abyssinica obtained after oil removal and toasting", quote := "additive is the seed meal of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.310», "b", some 1⟩, rules := [{ kind := .effect, who := "crambe meal, heat toasted", what := "conforms to specified compositional limits, soluble nitrogen, and absent myrosinase", amt := "<= 11% moisture; <= 4% oil; >= 24% protein; <= 26% fiber; <= 4% glucosinolate; <= 0.1% goitrin; <= 1.4% nitrile; >= 50% soluble N", quote := "additive conforms to the following percent-by-weight" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.310», "c", some 2⟩, rules := [{ kind := .effect, who := "crambe meal, heat toasted", what := "is used in feedlot cattle feed as protein source", amt := "<= 4.2% total ration", quote := "amount not to exceed 4.2 percent" }] }],
+noncomputable def c_s522_311 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.311», "a", some 0⟩, rules := [{ kind := .effect, who := "cefovecin", what := "constituted solution contains 80 milligrams per milliliter", amt := "80 mg/mL", quote := "contains 80 milligrams (mg) cefovecin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.311», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors Nos. 054771 and 086163", what := "sponsors for § 522.311", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 054771 and 086163 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.311», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use drug without licensed veterinarian order", quote := "restricts this drug to use by or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.311», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.311», "d/1/ii", some 6⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer per indicated specifications for dogs and cats", quote := "For the treatment of skin infections (secondary" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.311», "d/1/i", some 5⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 3.6 mg/lb body weight as single subcutaneous injection", amt := "3.6 mg/lb", quote := "Administer 3.6 mg/pound (lb) (8 mg/kilograms" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
+
+noncomputable def c_s522_313a : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.313a»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ceftiofur crystalline free acid", what := "contains 100 milligrams ceftiofur equivalents per milliliter", amt := "100 mg/mL", quote := "contains 100 milligrams (mg) ceftiofur equivalents" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "a/2", some 2⟩, rules := [{ kind := .effect, who := "ceftiofur crystalline free acid", what := "contains 200 milligrams ceftiofur equivalents per milliliter", amt := "200 mg/mL", quote := "Each mL contains 200 mg ceftiofur" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "b", some 3⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "sponsor for § 522.313a", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "c", some 4⟩, rules := [{ kind := .effect, who := "ceftiofur crystalline free acid", what := "subject to related tolerances in § 556.113", refs := [⟨UsLaw.Cfr.T21.«s556.113», "", none⟩], quote := "See § 556.113 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/1/i", some 7⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 5.0 mg CE/kg body weight intramuscularly in neck", amt := "5.0 mg/kg", quote := "5.0 mg CE per kilogram (kg)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/1/ii", some 8⟩, rules := [{ kind := .purpose, who := "ceftiofur crystalline free acid", what := "treatment and control of swine respiratory disease", quote := "For the treatment of swine respiratory disease" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/1/iii", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not slaughter swine within 14 days following treatment", quote := "14-day pre-slaughter withdrawal period is required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/2/i", some 11⟩, rules := [{ kind := .procedure, who := "administrator", what := "inject subcutaneously in ear of cattle as directed", quote := "For subcutaneous (SC) injection in the posterior" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/2/i/A", some 12⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 6.6 mg ceftiofur equivalents per kg body weight", amt := "6.6 mg/kg", quote := "6.6 mg ceftiofur equivalents per kg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/2/i/B", some 13⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 6.6 mg ceftiofur equivalents per kg twice", amt := "6.6 mg/kg", quote := "6.6 mg ceftiofur equivalents per kg of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/2/ii/A", some 15⟩, rules := [{ kind := .purpose, who := "ceftiofur crystalline free acid", what := "indications for single-dose regimen in cattle", quote := "Single-dose regimen: For the treatment of bovine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/2/ii/B", some 16⟩, rules := [{ kind := .procedure, who := "administrator", what := "two-dose regimen metritis indications and limitations for cattle", quote := "Two-dose regimen: For the treatment of acute" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/3/i", some 19⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer two 3.0 mg/lb intramuscular injections 4 days apart", amt := "3.0 mg/lb", quote := "Two intramuscular injections, 4 days apart" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/3/ii", some 20⟩, rules := [{ kind := .purpose, who := "ceftiofur crystalline free acid", what := "treatment of lower respiratory tract infections in horses", quote := "For the treatment of lower respiratory tract" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313a», "d/3/iii", some 21⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use in horses intended for human consumption", quote := "Do not use in horses intended for human" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 15, some 16, some 19, some 20, some 21] }
+
+noncomputable def c_s522_313b : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.313b»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "a/1", some 1⟩, rules := [{ kind := .effect, who := "ceftiofur hydrochloride", what := "contains 50 mg ceftiofur equivalents/mL in specified vehicles", amt := "50 mg/mL", quote := "equivalent to 50 milligrams (mg) of ceftiofur" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "a/2", some 2⟩, rules := [{ kind := .effect, who := "ceftiofur hydrochloride", what := "contains 50 mg ceftiofur equivalents/mL in polysorbate vehicle", amt := "50 mg/mL", quote := "equivalent to 50 mg ceftiofur equivalents in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "a/3", some 3⟩, rules := [{ kind := .effect, who := "ceftiofur hydrochloride", what := "contains 50 mg ceftiofur equivalents/mL in specified vehicles", amt := "50 mg/mL", quote := "equivalent to 50 mg ceftiofur equivalents in the inactive vehicles aluminum" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "b/1", some 5⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "sponsor for products in paragraphs (a)(1) and (a)(2)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.313b», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.313b», "a/2", some 2⟩], quote := "No. 054771 for products described in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "b/2", some 6⟩, rules := [{ kind := .effect, who := "sponsor No. 055529", what := "sponsor for product in paragraph (a)(3)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.313b», "a/3", some 3⟩], quote := "No. 055529 for the product described" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "c", some 7⟩, rules := [{ kind := .effect, who := "ceftiofur hydrochloride", what := "subject to related tolerances in § 556.113", refs := [⟨UsLaw.Cfr.T21.«s556.113», "", none⟩], quote := "See § 556.113 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "d", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use drug extra-label in cattle and swine for prevention", quote := "Federal law prohibits extra-label use of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "e", some 9⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 3 to 5 mg/kg intramuscularly daily for 3 days", amt := "3 mg/kg - 5 mg/kg", quote := "3 to 5 mg per kilogram (/kg)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "e/1/ii", some 12⟩, rules := [{ kind := .procedure, who := "administrator", what := "indications, withdrawal times, and cattle use conditions", quote := "For treatment and control of swine bacterial" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "e/2/i/A", some 16⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 1.1 to 2.2 mg/kg daily for 3-5 days", amt := "1.1 mg/kg - 2.2 mg/kg", quote := "1.1 to 2.2 mg/kg of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "e/2/i/B", some 17⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 2.2 mg/kg twice at 48 hour interval", amt := "2.2 mg/kg", quote := "2.2 mg/kg of body weight administered" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313b», "e/2/i/C", some 18⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 2.2 mg/kg daily for 5 consecutive days", amt := "2.2 mg/kg", quote := "2.2 mg/kg of body weight at 24-hour" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 12, some 16, some 17, some 18] }
+
+noncomputable def c_s522_313c : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.313c»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313c», "a", some 0⟩, rules := [{ kind := .effect, who := "ceftiofur sodium", what := "contains 50 milligrams ceftiofur equivalents per milliliter", amt := "50 mg/mL", quote := "contains 50 milligrams (mg) ceftiofur equivalents" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313c», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors Nos. 017033 and 054771", what := "sponsors for § 522.313c", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 017033 and 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313c», "c", some 2⟩, rules := [{ kind := .effect, who := "ceftiofur sodium", what := "subject to related tolerances in § 556.113", refs := [⟨UsLaw.Cfr.T21.«s556.113», "", none⟩], quote := "See § 556.113 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313c», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use drug extra-label in specified species for prevention", quote := "Federal law prohibits extra-label use of this" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313c», "e", some 4⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 3 to 5 mg/kg intramuscularly for 3 days", amt := "3 mg/kg - 5 mg/kg", quote := "3 to 5 mg per kilogram (/kg) body" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.313c», "e/1/ii", some 7⟩, rules := [{ kind := .procedure, who := "administrator", what := "indications and dosage across cattle, sheep, goats, poultry, horses, dogs", quote := "For treatment and control of swine bacterial" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7] }
+
+noncomputable def c_s522_380 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.380»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.380», "a", some 0⟩, rules := [{ kind := .effect, who := "chloral hydrate, pentobarbital, magnesium sulfate", what := "contains 42.5 mg chloral hydrate, 8.86 mg pentobarbital, 21.2 mg magnesium sulfate per mL", quote := "Each milliliter of solution contains 42.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.380», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "sponsor for § 522.380", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.380», "c", some 2⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 20 to 50 mL per 100 pounds intravenously", amt := "20 mL/100 lb - 50 mL/100 lb", quote := "Administer 20 to 50 milliliters per" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s573_320 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.320»,
+noncomputable def c_s522_390 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.390»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.320», "", none⟩, rules := [{ kind := .permission, who := "ruminant feed manufacturers", what := "safely use diammonium phosphate in ruminant feed", refs := [⟨UsLaw.Cfr.T21.«s573.320», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.320», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.320», "c", some 2⟩], quote := "may be safely used in ruminant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.320», "a", some 0⟩, rules := [{ kind := .effect, who := "diammonium phosphate", what := "results from neutralization of specified phosphoric acid with anhydrous ammonia", amt := ">= 106.25% crude protein; 20% P; <= 1:100 F:P; <= 75 ppm As; <= 30 ppm Pb", quote := "product resulting from the neutralization of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.320», "b", some 1⟩, rules := [{ kind := .effect, who := "diammonium phosphate", what := "supplies not more than 2 percent equivalent crude protein daily", amt := "<= 2% crude protein", quote := "supplies not more than 2 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.320», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.320», "c/1", some 3⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain name of additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.320», "c", some 2⟩], quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.320», "c/2", some 4⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "contain maximum percentage of equivalent crude protein from nonprotein nitrogen", refs := [⟨UsLaw.Cfr.T21.«s573.320», "c", some 2⟩], quote := "The maximum percentage of equivalent crude" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.320», "c/3", some 5⟩, rules := [{ kind := .duty, who := "feed additive distributor", what := "provide adequate directions and prominent warning statement if crude protein > 2%", cond := ["contains > 2% equivalent crude protein"], refs := [⟨UsLaw.Cfr.T21.«s573.320», "c", some 2⟩], quote := "adequate directions for use and a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s573_340 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.340», "a", some 0⟩, rules := [{ kind := .definition, who := "diatomaceous earth", what := "siliceous skeletal material derived from various species of diatoms", quote := "additive consists of siliceous skeletal material" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.340», "b", some 1⟩, rules := [{ kind := .duty, who := "additive manufacturer", what := "conform to specifications for lead, arsenic, and fluorine", amt := "<= 15 ppm Pb; <= 20 ppm As; <= 600 ppm F", quote := "additive shall conform to the following" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.340», "c", some 2⟩, rules := [{ kind := .effect, who := "diatomaceous earth", what := "is used as carrier or anticaking agent in animal feeds", amt := "<= 2% total ration", quote := "used or intended for use as" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s522.390», "a", some 0⟩, rules := [{ kind := .effect, who := "chloramphenicol", what := "contains 100 milligrams chloramphenicol per milliliter", amt := "100 mg/mL", quote := "contains 100 milligrams of chloramphenicol" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.390», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsors Nos. 054771 and 069043", what := "sponsors for § 522.390", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 054771 and 069043 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.390», "c", some 2⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 5 to 15 mg/lb intramuscularly or intravenously", amt := "5 mg/lb - 15 mg/lb", quote := "5 to 15 milligrams per pound" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s573_360 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.360»,
+noncomputable def c_s522_454 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.454»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.360», "", none⟩, rules := [{ kind := .permission, who := "animal feed manufacturers", what := "safely use disodium EDTA in animal feeds", refs := [⟨UsLaw.Cfr.T21.«s573.360», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.360», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.360», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.360», "d", some 3⟩], quote := "may be safely used in animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.360», "a", some 0⟩, rules := [{ kind := .effect, who := "disodium EDTA", what := "contains minimum 99 percent disodium ethylenediaminetetraacetate dihydrate", amt := ">= 99%", quote := "contains a minimum of 99 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.360», "b", some 1⟩, rules := [{ kind := .effect, who := "disodium EDTA", what := "is used to solubilize trace minerals added to animal feeds", quote := "used to solubilize trace minerals in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.360», "c", some 2⟩, rules := [{ kind := .prohibition, who := "animal feed manufacturers", what := "use additive exceeding 240 parts per million in finished feed", amt := "<= 240 ppm", quote := "not to exceed 240 parts per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.360», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.360», "d/1", some 4⟩, rules := [{ kind := .duty, who := "additive distributor", what := "bear name of additive on label and labeling", refs := [⟨UsLaw.Cfr.T21.«s573.360», "d", some 3⟩], quote := "The name of the additive; and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.360», "d/2", some 5⟩, rules := [{ kind := .duty, who := "additive distributor", what := "bear adequate mixing directions to ensure uniform blend in feed", refs := [⟨UsLaw.Cfr.T21.«s573.360», "d", some 3⟩], quote := "Adequate mixing directions to ensure that" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.454», "a", some 0⟩, rules := [{ kind := .effect, who := "clodronate disodium", what := "contains 60 milligrams clodronate disodium per milliliter", amt := "60 mg/mL", quote := "contains 60 milligrams (mg) clodronate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.454», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 043264", what := "sponsor for § 522.454", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 043264 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.454», "c", some 2⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 1.8 mg/kg intramuscularly up to 900 mg maximum | max: 900 mg", amt := "1.8 mg/kg", quote := "Administer 1.8 mg per kilogram of" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s573_380 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.380»,
+noncomputable def c_s522_460 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.460»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.380», "", none⟩, rules := [{ kind := .permission, who := "animal feed manufacturers", what := "safely use ethoxyquin in animal feeds", refs := [⟨UsLaw.Cfr.T21.«s573.380», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.380», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.380», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.380», "d", some 6⟩], quote := "may be safely used in animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.380», "a", some 0⟩, rules := [{ kind := .effect, who := "ethoxyquin", what := "is intended for use as specified oxidation preservative or pet-food aid", quote := "intended for use only: (1) As" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.380», "b", some 1⟩, rules := [{ kind := .prohibition, who := "animal feed manufacturers", what := "exceed 150 parts per million ethoxyquin in or on treated article", amt := "<= 150 ppm", quote := "shall not exceed 150 parts per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.380», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.380», "c/1", some 3⟩, rules := [{ kind := .duty, who := "additive distributor", what := "contain name of additive on container and intermediate premix labeling", refs := [⟨UsLaw.Cfr.T21.«s573.380», "c", some 2⟩], quote := "The name of the additive, ethoxyquin." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.380», "c/2", some 4⟩, rules := [{ kind := .duty, who := "additive distributor", what := "contain statement of concentration or strength contained therein", refs := [⟨UsLaw.Cfr.T21.«s573.380», "c", some 2⟩], quote := "A statement of the concentration or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.380», "c/3", some 5⟩, rules := [{ kind := .duty, who := "additive distributor", what := "provide adequate use directions to achieve compliant finished article concentration", refs := [⟨UsLaw.Cfr.T21.«s573.380», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.380», "c", some 2⟩], quote := "Adequate use directions to provide for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.380», "d", some 6⟩, rules := [{ kind := .duty, who := "feed manufacturer", what := "bear specified preservative statement on animal feed label", refs := [⟨UsLaw.Cfr.T21.«s573.380», "d", some 6⟩], quote := "The label of any animal feed" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "a/1", some 1⟩, rules := [{ kind := .effect, who := "cloprostenol sodium", what := "contains cloprostenol sodium equivalent to 125 µg cloprostenol/mL", amt := "125 µg/mL", quote := "125 micrograms (µg) of cloprostenol" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "a/2", some 2⟩, rules := [{ kind := .effect, who := "cloprostenol sodium", what := "contains cloprostenol sodium equivalent to 250 µg cloprostenol/mL", amt := "250 µg/mL", quote := "250 µg of cloprostenol" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "b/1", some 4⟩, rules := [{ kind := .effect, who := "sponsor No. 000061", what := "sponsor for paragraph (a)(1) product uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.460», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.460», "c/1/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.460», "c/1/ix", some 17⟩], quote := "No. 000061 for use of product described in paragraph (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "b/2", some 5⟩, rules := [{ kind := .effect, who := "sponsor No. 000061", what := "sponsor for paragraph (a)(2) product uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.460», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.460», "c/1/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.460», "c/1/viii", some 16⟩, ⟨UsLaw.Cfr.T21.«s522.460», "c/1/ix", some 17⟩], quote := "No. 000061 for use of product described in paragraph (a)(2)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "b/3", some 6⟩, rules := [{ kind := .effect, who := "sponsor No. 068504", what := "sponsor for paragraph (a)(2) product uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.460», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.460», "c/1/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.460», "c/1/vii", some 15⟩, ⟨UsLaw.Cfr.T21.«s522.460», "c/1/ix", some 17⟩], quote := "No. 068504 for use of product" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/i", some 9⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 375 µg intramuscularly to induce abortion", amt := "375 µg", quote := "Administer 375 µg by intramuscular injection to induce" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/ii", some 10⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 500 µg intramuscularly for unobserved or non-detected estrus", amt := "500 µg", quote := "Administer 500 µg by intramuscular injection for unobserved" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/iii", some 11⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 500 µg intramuscularly for pyometra or chronic endometritis", amt := "500 µg", quote := "Administer 500 µg by intramuscular injection for treatment of pyometra" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/iv", some 12⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 500 µg intramuscularly for mummified fetus", amt := "500 µg", quote := "Administer 500 µg by intramuscular injection for treatment of mummified" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/v", some 13⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 500 µg intramuscularly for luteal cysts", amt := "500 µg", quote := "Administer 500 µg by intramuscular injection for treatment of luteal" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/vi", some 14⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 500 µg intramuscularly for abortion", amt := "500 µg", quote := "Administer 500 µg by intramuscular injection for abortion" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/vii", some 15⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 500 µg intramuscularly for estrus synchronization", amt := "500 µg", quote := "Administer 500 µg by intramuscular injection as a single" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/viii", some 16⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer regimen with gonadorelin acetate for FTAI synchronization", refs := [⟨UsLaw.Cfr.T21.«s522.1077», "a/1", some 1⟩], quote := "For use with gonadorelin acetate to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.460», "c/1/ix", some 17⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer regimen with gonadorelin for FTAI synchronization", refs := [⟨UsLaw.Cfr.T21.«s522.1077», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.1077», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.1077», "a/3", some 3⟩], quote := "For use with gonadorelin to synchronize" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s573_400 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.400»,
+noncomputable def c_s522_468 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.468»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use Ethoxyquin safely in listed dehydrated forage crops", refs := [⟨UsLaw.Cfr.T21.«s573.400», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.400», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.400», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.400», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s573.400», "e", some 4⟩, ⟨UsLaw.Cfr.T21.«s573.400», "f", some 7⟩], quote := "may be safely used in the dehydrated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "a", some 0⟩, rules := [{ kind := .permission, who := "anyone", what := "add Ethoxyquin to specified dehydrated forage crops", scope := "animal feed only", quote := "It may be added to dehydrated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "b", some 1⟩, rules := [{ kind := .duty, who := "user", what := "use additive only as chemical preservative", quote := "Such additive is used only as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "c", some 2⟩, rules := [{ kind := .duty, who := "user", what := "add Ethoxyquin in specified oil mixture before grinding", quote := "It is added to the dehydrated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 150 parts per million Ethoxyquin in crop", amt := "<= 150 ppm", quote := "shall not exceed 150 parts per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "e/1", some 5⟩, rules := [{ kind := .duty, who := "packager", what := "include name of additive on market package label", refs := [⟨UsLaw.Cfr.T21.«s573.400», "", none⟩], quote := "The name of the additive as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "e/2", some 6⟩, rules := [{ kind := .duty, who := "packager", what := "include directions for incorporation with specified oil directive", refs := [⟨UsLaw.Cfr.T21.«s573.400», "c", some 2⟩], quote := "Directions for the incorporation of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "f/1", some 8⟩, rules := [{ kind := .duty, who := "packager", what := "include specified preservative statement on treated crop label", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.400», "f/2", some 9⟩, rules := [{ kind := .duty, who := "packager", what := "include statement \"For use in animal feed only\"", quote := "The statement “For use in animal" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.468», "a", some 0⟩, rules := [{ kind := .effect, who := "colistimethate sodium powder", what := "reconstituted solution contains 133 mg/mL colistin activity", amt := "133 mg/mL", quote := "solution contains colistimethate sodium equivalent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.468», "b", some 1⟩, rules := [{ kind := .effect, who := "sponsor No. 054771", what := "sponsor for § 522.468", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.468», "c", some 2⟩, rules := [{ kind := .effect, who := "colistimethate sodium", what := "subject to related tolerances in § 556.167", refs := [⟨UsLaw.Cfr.T21.«s556.167», "", none⟩], quote := "See § 556.167 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.468», "d/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.468», "d/1/i", some 5⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 0.2 milligram colistin activity per chicken", amt := "0.2 mg", quote := "0.2 milligram colistin activity per chicken" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.468», "d/1/ii", some 6⟩, rules := [{ kind := .purpose, who := "colistimethate sodium", what := "control of early mortality associated with Escherichia coli", quote := "Control of early mortality associated with Escherichia" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.468», "d/1/iii", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not use in laying hens or turkeys", quote := "Not for use in laying hens" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.468», "d/2", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
 
-noncomputable def c_s573_420 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.420»,
+noncomputable def c_s522_480 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.480»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.420», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use ethyl cellulose safely in animal feed", refs := [⟨UsLaw.Cfr.T21.«s573.420», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.420», "b", some 1⟩], quote := "may be safely used in animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.420», "a", some 0⟩, rules := [{ kind := .definition, who := "ethyl cellulose", what := "cellulose ether with <= 2.6 ethoxy groups per anhydroglucose", amt := "<= 2.6 ethoxy groups per anhydroglucose", quote := "The food additive is a cellulose" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.420», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.420», "b/1", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use ethyl cellulose as binder or filler", quote := "As a binder or filler in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.420», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 80 percent ethyl cellulose content of tracer", amt := "<= 80%", quote := "shall not exceed 80 percent of" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.480», "a", some 0⟩, rules := [{ kind := .effect, who := "repository corticotropin", what := "contains 40 or 80 U.S.P. units per milliliter", quote := "contains 40 or 80 U.S.P." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.480», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.480», "b/1", some 2⟩, rules := [{ kind := .effect, who := "sponsor No. 061133", what := "sponsor for uses in paragraphs (c)(1) and (c)(2)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.480», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s522.480», "c/1/ii", some 7⟩], quote := "No. 061133 for use as in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.480», "b/2", some 3⟩, rules := [{ kind := .effect, who := "sponsor No. 043264", what := "sponsor for uses in paragraphs (c)(2) and (c)(3)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.480», "c/1/ii", some 7⟩], quote := "No. 043264 for use as in paragraph (c)(2) and (3)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.480», "c", some 4⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer one unit per pound body weight intramuscularly", amt := "1 unit/lb", quote := "Administer one unit per pound of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.480», "c/1/ii", some 7⟩, rules := [{ kind := .procedure, who := "administrator", what := "indications and conditions of use for dogs and cats", quote := "As a diagnostic aid to test" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7] }
 
-noncomputable def c_s573_440 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.440»,
+noncomputable def c_s522_500 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.500»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.440», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use ethylene dichloride safely in animal feed manufacture", refs := [⟨UsLaw.Cfr.T21.«s573.440», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.440», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.440», "c", some 2⟩], quote := "may be safely used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.440», "a", some 0⟩, rules := [{ kind := .duty, who := "user", what := "use ethylene dichloride as solvent in animal byproducts", quote := "It is used as a solvent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.440», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "leave over 300 ppm ethylene dichloride on byproducts", amt := "<= 300 ppm", quote := "shall not exceed 300 parts per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.440», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "add extracted animal byproduct exceeding 13 percent ration", amt := "<= 13%", quote := "in no event at levels exceeding" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.500», "a", some 0⟩, rules := [{ kind := .effect, who := "sponsor No. 043264", what := "sponsor for § 522.500", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 043264 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.500», "b", some 1⟩, rules := [{ kind := .effect, who := "cosyntropin injection", what := "contains 0.25 mg cosyntropin per milliliter", amt := "0.25 mg/mL", quote := "Each milliliter (mL) contains 0.25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.500», "c", some 2⟩, rules := [{ kind := .procedure, who := "administrator", what := "administer 0.25 mg intravenously or intramuscularly to dog", amt := "0.25 mg", quote := "Administer 0.25 mg (1 mL) per" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s573_450 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.450»,
+noncomputable def c_s522_52 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.52»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "a", some 0⟩, rules := [{ kind := .definition, who := "fermented ammoniated condensed whey", what := "product produced by Lactobacillus delbrueckii fermentation with ammonia", quote := "The product is produced by the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "b", some 1⟩, rules := [{ kind := .effect, who := "fermented ammoniated condensed whey", what := "must contain 35-55% crude protein, <= 42% nonprotein nitrogen", amt := "35% to 55% crude protein; <= 42% nonprotein nitrogen", quote := "The product contains 35 to 55" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "c", some 2⟩, rules := [{ kind := .duty, who := "user", what := "use product as protein and nonprotein nitrogen for cattle", quote := "The product is used as a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "d/1", some 4⟩, rules := [{ kind := .duty, who := "user", what := "store product in closed vented agitated tank under 110°F", amt := "<= 110 °F", quote := "Store in a closed vented tank" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 30 percent dietary crude protein from nonprotein nitrogen", amt := "<= 30%", quote := "shall not exceed 30 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "d/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "d/3/i", some 7⟩, rules := [{ kind := .permission, who := "anyone", what := "mix additive with grain or roughage prior to feeding", quote := "Mixed with grain, roughage, or grain" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "d/3/ii", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 80 percent condensed whey in free-choice liquid feeds", amt := "<= 80%", quote := "shall not exceed 80 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "e/1", some 10⟩, rules := [{ kind := .duty, who := "packager", what := "include name of additive on label", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "e/2", some 11⟩, rules := [{ kind := .duty, who := "packager", what := "include maximum percentage of equivalent crude protein from nonprotein nitrogen", quote := "The maximum percentage of equivalent crude" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.450», "e/3", some 12⟩, rules := [{ kind := .duty, who := "packager", what := "include adequate directions conforming to paragraph (d)", refs := [⟨UsLaw.Cfr.T21.«s573.450», "d/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s573.450», "d/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s573.450», "d/3", some 6⟩], quote := "Adequate directions for use in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.52», "a", some 0⟩, rules := [{ kind := .effect, who := "alfaxalone", what := "Each mL contains 10 mg alfaxalone", amt := "10 mg/mL", quote := "contains 10 milligrams (mg) alfaxalone" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.52», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.52», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Administer specified dose intravenously for feline anesthesia induction", scope := "cats", refs := [⟨UsLaw.Cfr.T21.«s522.52», "c", some 2⟩], quote := "Administer by intravenous injection over approximately" },
+        { kind := .procedure, who := "user", what := "Administer specified intravenous bolus for feline anesthesia maintenance", scope := "cats", refs := [⟨UsLaw.Cfr.T21.«s522.52», "c", some 2⟩], quote := "Administer an intravenous bolus containing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.52», "c/1/ii", some 7⟩, rules := [{ kind := .procedure, who := "user", what := "Administer specified dose intravenously for canine anesthesia induction", scope := "dogs", refs := [⟨UsLaw.Cfr.T21.«s522.52», "c/1/ii", some 7⟩], quote := "Administer by intravenous injection over approximately 60" },
+        { kind := .procedure, who := "user", what := "Administer specified intravenous bolus for canine anesthesia maintenance", scope := "dogs", refs := [⟨UsLaw.Cfr.T21.«s522.52», "c/1/ii", some 7⟩], quote := "Administer an intravenous bolus containing 1.2" },
+        { kind := .effect, who := "alfaxalone", what := "Indicated for induction and maintenance of anesthesia", scope := "dogs and cats", quote := "induction and maintenance of anesthesia and" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", quote := "restricts this drug to use by or" },
+        { kind := .effect, who := "alfaxalone", what := "Alfaxalone is a Class IV controlled substance", quote := "Alfaxalone is a Class IV controlled substance." }] }],
+    worded := [some 0, some 1, some 2, some 7] }
 
-noncomputable def c_s573_460 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.460»,
+noncomputable def c_s522_522 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.522»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use formaldehyde safely in animal feed manufacture", refs := [⟨UsLaw.Cfr.T21.«s573.460», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.460», "b/1", some 15⟩], quote := "may be safely used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "mix soybean and sunflower aqueous blend with animal fat", quote := "An aqueous blend of soybean and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "add 37 percent formaldehyde solution to oilseed-fat mixture", amt := "4%", quote := "Formaldehyde (37 percent solution) is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/1/iii/A", some 5⟩, rules := [{ kind := .duty, who := "packager", what := "state name of additive on dried mixture label", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/1/iii/B", some 6⟩, rules := [{ kind := .duty, who := "packager", what := "provide directions limiting consumed feed mixture to 25 percent", amt := "<= 25%", quote := "feed as consumed does not contain" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/2/i", some 8⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "prepare oilseed blend containing 25-35% protein and 20-45% fat", amt := "25% to 35% protein; 20% to 45% fat", quote := "An aqueous blend of oilseed and/or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/2/ii", some 9⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "add 37 percent formaldehyde solution at 2.7 percent dry matter", amt := "2.7%", quote := "Formaldehyde (37 percent solution) is added" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/2/iii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/2/iii/A", some 11⟩, rules := [{ kind := .duty, who := "packager", what := "state name of additive on dried mixture label", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/2/iii/B", some 12⟩, rules := [{ kind := .duty, who := "packager", what := "include specified supplement limit and dietary mineral statement", amt := "<= 12.5%", quote := "This supplement is not to exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "a/2/iii/C", some 13⟩, rules := [{ kind := .duty, who := "packager", what := "guarantee crude fat level within 5 percent of analyzed", amt := "-5% to +5%", quote := "The minimum and maximum levels of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/1", some 15⟩, rules := [{ kind := .permission, who := "anyone", what := "use formaldehyde solution to maintain feed Salmonella-negative", amt := "5.4 lb per ton", quote := "The food additive is formaldehyde (CAS" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/2", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/2/i", some 17⟩, rules := [{ kind := .duty, who := "packager", what := "include name of additive on label and labeling", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/2/ii", some 18⟩, rules := [{ kind := .duty, who := "packager", what := "include statement not to apply solution stored below 40°F", amt := "40 °F", quote := "A statement that formaldehyde solution which" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/2/iii", some 19⟩, rules := [{ kind := .duty, who := "packager", what := "provide uniform spray directions and specified prominent label statement", quote := "Adequate directions for use including a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/2/iv", some 20⟩, rules := [{ kind := .duty, who := "packager", what := "carry specified Salmonella-negative label statement on treated feed", refs := [⟨UsLaw.Cfr.T21.«s573.460», "b/1", some 15⟩], quote := "The labeling for feed or feed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/3", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/3/i", some 22⟩, rules := [{ kind := .duty, who := "packager", what := "include appropriate warnings and safety precautions on label", quote := "Appropriate warnings and safety precautions concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/3/ii", some 23⟩, rules := [{ kind := .duty, who := "packager", what := "identify formaldehyde as poison with potential adverse respiratory effects", quote := "Statements identifying formaldehyde as a poison" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/3/iii", some 24⟩, rules := [{ kind := .duty, who := "packager", what := "provide emergency aid information for accidental inhalation on label", quote := "Information about emergency aid in case" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/3/iv", some 25⟩, rules := [{ kind := .duty, who := "packager", what := "include statements reflecting applicable SARA and OSHA safety requirements", quote := "Statements reflecting requirements of applicable sections" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.460», "b/3/v", some 26⟩, rules := [{ kind := .duty, who := "packager", what := "include contact address and phone for adverse reactions or MSDS", quote := "Contact address and phone number for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.522», "a", some 0⟩, rules := [{ kind := .effect, who := "danofloxacin solution", what := "contains 180 mg danofloxacin per milliliter", quote := "Each milliliter of solution contains" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.522», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor of danofloxacin solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.522», "c", some 2⟩, rules := [{ kind := .other, who := "user", what := "see related tolerances in § 556.169", refs := [⟨UsLaw.Cfr.T21.«s556.169», "", none⟩], quote := "See § 556.169 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.522», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.522», "d/1/i", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer 6 mg per kilogram subcutaneously repeated in 48 hours", amt := "6 mg/kg", quote := "6 mg per kilogram (/kg) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.522», "d/1/ii", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer 8 mg/kg as single subcutaneous dose", amt := "8 mg/kg", quote := "8 mg/kg of body weight" },
+        { kind := .duty, who := "user", what := "not slaughter animals within 4 days from last treatment", scope := "cattle", quote := "should not be slaughtered within 4 days" },
+        { kind := .prohibition, who := "user", what := "not use in cattle intended for dairy production", scope := "dairy cattle", quote := "Do not use in cattle intended" },
+        { kind := .prohibition, who := "user", what := "not use in calves to be processed for veal", scope := "calves", quote := "Do not use in calves to" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" },
+        { kind := .prohibition, who := "user", what := "not use extra-label in food-producing animals", scope := "food-producing animals", quote := "prohibits the extra-label use of this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
 
-noncomputable def c_s573_480 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.480»,
+noncomputable def c_s522_533 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.533»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use formic acid safely in animal feed", refs := [⟨UsLaw.Cfr.T21.«s573.480», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.480», "b", some 3⟩], quote := "may be safely used in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "include formic acid in top foot of stored silage", amt := "top 1 foot", quote := "The top foot of silage stored" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "livestock owner", what := "feed treated silage to livestock within 4 weeks", when := "within 4 weeks of treatment", quote := "Silage should not be fed to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 1.2 percent formic acid in complete feed", amt := "<= 1.2%", quote := "levels not to exceed 1.2 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/1", some 4⟩, rules := [{ kind := .effect, who := "formic acid additive", what := "must consist of not less than 85 percent formic acid", amt := ">= 85%", quote := "The additive consists of not less" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/2/i", some 6⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 1,000 ppm free methyl alcohol in additive", amt := "<= 1,000 ppm", quote := "Free methyl alcohol not to exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/2/ii", some 7⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 1,000 ppm methyl formate in additive", amt := "<= 1,000 ppm", quote := "Methyl formate not to exceed 1,000" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/2/iii", some 8⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 15 percent moisture in additive", amt := "<= 15%", quote := "Moisture not to exceed 15 percent." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/3", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 1.2 percent complete feed from all formate sources", amt := "<= 1.2%", quote := "cannot exceed 1.2 percent of complete" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/4", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/4/i", some 11⟩, rules := [{ kind := .duty, who := "packager", what := "include name of additive on label and labeling", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/4/ii", some 12⟩, rules := [{ kind := .duty, who := "packager", what := "include adequate directions and treated complete feed labeling requirement", quote := "Adequate directions for use including a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/4/iii", some 13⟩, rules := [{ kind := .duty, who := "packager", what := "include specified Caution statement on label", quote := "Cautions for use including this statement:" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/5", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/5/i", some 15⟩, rules := [{ kind := .duty, who := "packager", what := "include warnings and safety precautions concerning 85 percent formic acid", quote := "Appropriate warnings and safety precautions concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/5/ii", some 16⟩, rules := [{ kind := .duty, who := "packager", what := "identify formic acid as corrosive and possible severe irritant", quote := "Statements identifying formic acid (85 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/5/iii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/5/iii/A", some 18⟩, rules := [{ kind := .duty, who := "packager", what := "include statements reflecting applicable SARA and OSHA safety rules", quote := "Statements reflecting requirements of applicable sections" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.480», "b/5/iii/B", some 19⟩, rules := [{ kind := .duty, who := "packager", what := "include contact address and phone for reporting or SDS request", quote := "Contact address and telephone number for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.533», "a/1", some 1⟩, rules := [{ kind := .effect, who := "deslorelin implant", what := "contains 2.1 mg deslorelin acetate per implant", quote := "Each implant contains 2.1 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.533», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.533», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.533», "b/1", some 4⟩, rules := [{ kind := .other, who := "No. 051311", what := "sponsor of product described in paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.533», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.533», "c", some 6⟩], quote := "No. 051311 for use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.533», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.533», "c", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer one implant per mare subcutaneously in the neck", amt := "1 implant", scope := "horses and ponies", quote := "One implant per mare subcutaneously" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.533», "c/1/ii", some 9⟩, rules := [{ kind := .prohibition, who := "user", what := "not use in horses or ponies intended for human consumption", scope := "horses and ponies", quote := "Do not use in horses or" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 9] }
 
-noncomputable def c_s573_485 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.485»,
+noncomputable def c_s522_535 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.535»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use fumonisin esterase to degrade fumonisins in feed", refs := [⟨UsLaw.Cfr.T21.«s573.485», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.485», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.485», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s573.485», "d", some 9⟩], quote := "may be safely used to degrade" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "a", some 0⟩, rules := [{ kind := .definition, who := "fumonisin esterase", what := "carboxylesterase produced by engineered Komagataella phaffii expressing Sphingopyxis gene", quote := "Fumonisin esterase, a carboxylesterase, is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "use methanol in Komagataella phaffii fermentation media", quote := "The fermentation media for the Komagataella" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "allow viable genetically engineered Komagataella phaffii in additive", quote := "Viable genetically engineered Komagataella phaffii" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "b/3", some 4⟩, rules := [{ kind := .definition, who := "unit of fumonisin esterase activity", what := "enzymatic activity releasing 1 micromole tricarballylic acid per minute", quote := "One unit of fumonisin esterase activity" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "c", some 5⟩, rules := [{ kind := .duty, who := "feed mixer", what := "incorporate at least 15 units fumonisin esterase per kg", amt := ">= 15 units/kg", quote := "The additive is incorporated at a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "c/1", some 6⟩, rules := [{ kind := .prohibition, who := "feed mixer", what := "exceed 10 ppm total fumonisins in complete swine feed", amt := "<= 10 ppm", quote := "Complete swine feeds cannot contain more" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "c/2", some 7⟩, rules := [{ kind := .prohibition, who := "feed mixer", what := "exceed 50 ppm total fumonisins in slaughter poultry feed", amt := "<= 50 ppm", quote := "Complete feed for poultry being raised" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "c/3", some 8⟩, rules := [{ kind := .prohibition, who := "feed mixer", what := "exceed 15 ppm total fumonisins in breeding/laying poultry feed", amt := "<= 15 ppm", quote := "Complete feed for breeding poultry and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "d", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "d/1", some 10⟩, rules := [{ kind := .duty, who := "packager", what := "display common name dried Komagataella phaffii fermentation product", quote := "shall contain the common or usual" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "d/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "d/2/i", some 12⟩, rules := [{ kind := .duty, who := "packager", what := "include adequate directions for uniform application and mixing", quote := "Adequate directions for use including a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "d/2/ii", some 13⟩, rules := [{ kind := .duty, who := "packager", what := "guarantee minimum fumonisin esterase activity under paragraph (b)(3)", refs := [⟨UsLaw.Cfr.T21.«s573.485», "b/3", some 4⟩], quote := "A guarantee for the minimum amount" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "d/2/iii", some 14⟩, rules := [{ kind := .duty, who := "packager", what := "include warning that additive is a respiratory sensitizer", quote := "Appropriate warning and safety precaution statements" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.485», "d/2/iv", some 15⟩, rules := [{ kind := .duty, who := "packager", what := "include cautionary statement concerning maximum fumonisin content", refs := [⟨UsLaw.Cfr.T21.«s573.485», "c", some 5⟩], quote := "A cautionary statement concerning the maximum" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.535», "a", some 0⟩, rules := [{ kind := .effect, who := "desoxycorticosterone suspension", what := "contains 25 mg desoxycorticosterone pivalate per milliliter", quote := "contains 25 milligrams (mg) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.535», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.535», "b/1", some 2⟩, rules := [{ kind := .other, who := "No. 043264", what := "sponsor of product for specified uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.535», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s522.535», "c/1/ii", some 7⟩], quote := "No. 043264 for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.535», "b/2", some 3⟩, rules := [{ kind := .other, who := "No. 058198", what := "sponsor of product for specified uses", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.535», "c/1/ii", some 7⟩], quote := "No. 058198 for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.535», "c", some 4⟩, rules := [{ kind := .permission, who := "user", what := "administer initial dose of 2.2 mg/kg subcutaneously", amt := "2.2 mg/kg", quote := "Administer an initial dose of 2.2" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.535», "c/1/ii", some 7⟩, rules := [{ kind := .permission, who := "user", what := "administer initial dose of 1 mg/lb intramuscularly every 25 days", amt := "1 mg/lb", quote := "Initial dose of 1 milligram per" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7] }
 
-noncomputable def c_s573_490 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.490»,
+noncomputable def c_s522_536 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.536»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use gamma-linolenic acid safflower meal in animal feed", refs := [⟨UsLaw.Cfr.T21.«s573.490», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.490», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.490», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s573.490», "d", some 6⟩], quote := "resulting additive may be safely used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "a", some 0⟩, rules := [{ kind := .effect, who := "gamma-linolenic acid safflower meal", what := "must contain >=20% protein, <=40% fiber, <=10% moisture, <=2% fat", amt := ">= 20% protein; <= 40% fiber; <= 10% moisture; <= 2% fat", quote := "The additive shall contain not less" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 55 percent gamma-linolenic acid in crude fat", amt := "<= 55%", quote := "Gamma-linolenic acid content not to exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 0.5 percent total stearidonic and cis,cis-6,9-octadecadienoic acid", amt := "<= 0.5%", quote := "Total content of stearidonic acid and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "b/3", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure palmitic, stearic, oleic, linoleic acids exceed 40 percent", amt := "> 40%", quote := "Total content of palmitic, stearic, oleic," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "c", some 5⟩, rules := [{ kind := .duty, who := "user", what := "use additive in cattle and poultry feeds as protein", quote := "The additive is used or intended" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "d/1", some 7⟩, rules := [{ kind := .duty, who := "packager", what := "state additive name or safflower meal on label", quote := "The name of the additive or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "d/2", some 8⟩, rules := [{ kind := .duty, who := "packager", what := "provide adequate directions for cattle and poultry feeds", quote := "Adequate directions for use in cattle" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.490», "e", some 9⟩, rules := [{ kind := .permission, who := "anyone", what := "identify additive by common name safflower meal", quote := "The additive may be identified by" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.536», "a", some 0⟩, rules := [{ kind := .effect, who := "detomidine solution", what := "contains 10 mg detomidine hydrochloride per milliliter", quote := "contains 10 milligrams of detomidine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.536», "b", some 1⟩, rules := [{ kind := .other, who := "Nos. 015914, 052483, 059399", what := "sponsors of detomidine solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 015914, 052483, and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.536», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer 20 or 40 mcg/kg IV or IM to horses", amt := "20 or 40 mcg/kg", scope := "horses", quote := "20 or 40 micrograms per" },
+        { kind := .prohibition, who := "user", what := "not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s573_492 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.492»,
+noncomputable def c_s522_540 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.540»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use gamma-linolenic acid safflower oil safely in animal food", refs := [⟨UsLaw.Cfr.T21.«s573.492», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.492», "b", some 6⟩, ⟨UsLaw.Cfr.T21.«s573.492», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s573.492», "d", some 12⟩], quote := "may be safely used in animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "a/1", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "blend engineered safflower oil with non-engineered oleic safflower oil", refs := [⟨UsLaw.Cfr.T21.«s573.492», "a/2", some 2⟩], quote := "may be blended with oil obtained" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "gamma-linolenic acid safflower oil", what := "crude fat content must be not less than 99.5 percent", amt := ">= 99.5%", quote := "Crude fat content of the additive" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "gamma-linolenic acid safflower oil", what := "gamma-linolenic acid content must be 350 to 450 mg/g", amt := "350 to 450 mg/g", quote := "Gamma-linolenic acid content is between 350" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "a/2/iii", some 5⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 0.3 percent stearidonic and cis,cis-6,9-octadecadienoic acid", amt := "<= 0.3%", quote := "must not exceed a total of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "b/1", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "provide dog over 36 mg GLA per kg body weight", amt := "<= 36 mg GLA/kg/day; <= 86 mg oil/kg/day", quote := "cannot provide more than 36 mg" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "b/2", some 8⟩, rules := [{ kind := .duty, who := "dog food manufacturer", what := "adjust inclusion for varying GLA concentrations and dog food formulas", refs := [⟨UsLaw.Cfr.T21.«s573.492», "b/1", some 7⟩], quote := "Adjustments must be made for differing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "c/1", some 10⟩, rules := [{ kind := .prohibition, who := "anyone", what := "provide cat over 33 mg GLA per kg body weight", amt := "<= 33 mg GLA/kg/day; <= 79 mg oil/kg/day", quote := "cannot provide more than 33 mg" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "c/2", some 11⟩, rules := [{ kind := .duty, who := "cat food manufacturer", what := "adjust inclusion for varying GLA concentrations and cat food formulas", refs := [⟨UsLaw.Cfr.T21.«s573.492», "c/1", some 10⟩], quote := "Adjustments must be made for differing" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "d", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "d/1", some 13⟩, rules := [{ kind := .duty, who := "packager", what := "state name or GLA safflower oil on label", quote := "The name of the additive, gamma-linolenic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "d/2", some 14⟩, rules := [{ kind := .duty, who := "packager", what := "guarantee minimum content of gamma-linolenic acid on label", quote := "A guarantee for the minimum content" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.492», "d/3", some 15⟩, rules := [{ kind := .duty, who := "packager", what := "provide directions ensuring finished food complies with paragraphs (b)-(c)", refs := [⟨UsLaw.Cfr.T21.«s573.492», "b", some 6⟩, ⟨UsLaw.Cfr.T21.«s573.492», "c", some 9⟩], quote := "Adequate directions for use such that" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dexamethasone solution", what := "contains 2 mg dexamethasone per milliliter", quote := "contains 2 milligrams (mg) dexamethasone." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/2/i", some 3⟩, rules := [{ kind := .other, who := "Nos. 000061, 016592, 061133", what := "sponsors for use as in paragraph (a)(3)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3", some 5⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/A", some 7⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/B", some 8⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/C", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/D", some 10⟩], quote := "Nos. 000061, 016592, and 061133" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/2/ii", some 4⟩, rules := [{ kind := .other, who := "No. 058005", what := "sponsor for use in horses and cattle", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/C", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/D", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3/ii/A", some 12⟩, ⟨UsLaw.Cfr.T21.«s522.540», "a/3/ii/B", some 13⟩], quote := "No. 058005 for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/A", some 7⟩, rules := [{ kind := .permission, who := "user", what := "administer 0.25 to 1 mg IV or IM to dogs", amt := "0.25 to 1 mg", scope := "dogs", quote := "Dogs. 0.25 to 1 mg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/B", some 8⟩, rules := [{ kind := .permission, who := "user", what := "administer 0.125 to 0.5 mg IV or IM to cats", amt := "0.125 to 0.5 mg", scope := "cats", quote := "Cats. 0.125 to 0.5 mg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/C", some 9⟩, rules := [{ kind := .permission, who := "user", what := "administer 2.5 to 5 mg IV or IM to horses", amt := "2.5 to 5 mg", scope := "horses", quote := "Horses. 2.5 to 5 mg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/3/i/D", some 10⟩, rules := [{ kind := .permission, who := "user", what := "administer 5 to 20 mg IV or IM to cattle", amt := "5 to 20 mg", scope := "cattle", quote := "Cattle. 5 to 20 mg," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/3/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/3/ii/A", some 12⟩, rules := [{ kind := .permission, who := "user", what := "use for primary bovine ketosis and anti-inflammatory in cattle and horses", scope := "cattle and horses", quote := "For the treatment of primary bovine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "a/3/ii/B", some 13⟩, rules := [{ kind := .permission, who := "user", what := "use as anti-inflammatory agent in dogs and cats", scope := "dogs and cats", quote := "As an anti-inflammatory agent in" },
+        { kind := .prohibition, who := "user", what := "not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended for human consumption." },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by or on the order of a licensed veterinarian. (b)(1)" },
+        { kind := .effect, who := "dexamethasone solution (b)", what := "contains 2.0 mg dexamethasone or 4.0 mg sodium phosphate", quote := "contains 2.0 mg of dexamethasone" },
+        { kind := .other, who := "No. 061133", what := "sponsor of drug under paragraph (b)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 061133 in § 510.600(c) of this chapter. (3)" },
+        { kind := .permission, who := "user", what := "administer 0.25 to 1 mg IV to dogs for 3-5 days", amt := "0.25 to 1 mg", scope := "dogs", quote := "Administer 0.25 to 1 mg" },
+        { kind := .effect, who := "dexamethasone solution (c)", what := "contains 2.0 mg dexamethasone or 4.0 mg sodium phosphate", quote := "contains 2.0 mg of dexamethasone or 4.0 mg of dexamethasone sodium phosphate (equivalent to 3.0 mg of dexamethasone). (2)" },
+        { kind := .other, who := "No. 061133", what := "sponsor of drug under paragraph (c)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 061133 in § 510.600(c) of this chapter. (3) Conditions" },
+        { kind := .permission, who := "user", what := "administer 2.5 to 5.0 mg IV to horses", amt := "2.5 to 5.0 mg", scope := "horses", quote := "Administer 2.5 to 5.0 mg" },
+        { kind := .effect, who := "dexamethasone solution (d)", what := "contains 2.0 mg dexamethasone or 4.0 mg sodium phosphate", quote := "contains 2.0 mg of dexamethasone or 4.0 mg of dexamethasone sodium phosphate (equivalent to 3.0 mg of dexamethasone). (2) Sponsors." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "d/2/i", some 32⟩, rules := [{ kind := .other, who := "Nos. 016592, 051031", what := "sponsors for IV or IM use of 2 mg injection", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "Nos. 016592 and 051031 for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "d/2/ii", some 33⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor for IV use of 2 mg injection", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "No. 054771 for intravenous use" },
+        { kind := .permission, who := "user", what := "administer 0.25 to 1 mg IV or IM to dogs", amt := "0.25 to 1 mg", scope := "dogs", quote := "Dogs: 0.25 to 1 mg." },
+        { kind := .permission, who := "user", what := "administer 0.125 to 0.5 mg IV or IM to cats", amt := "0.125 to 0.5 mg", scope := "cats", quote := "Cats: 0.125 to 0.5 mg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.540», "d/3/i/C", some 38⟩, rules := [{ kind := .permission, who := "user", what := "administer 2.5 to 5 mg IV or IM to horses", amt := "2.5 to 5 mg", scope := "horses", quote := "Horses: 2.5 to 5 mg." },
+        { kind := .effect, who := "dexamethasone solution (e)", what := "contains 4.0 mg dexamethasone sodium phosphate per milliliter", quote := "contains 4.0 mg of dexamethasone" },
+        { kind := .other, who := "No. 069043", what := "sponsor of drug under paragraph (e)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 069043 in § 510.600(c)" },
+        { kind := .permission, who := "user", what := "administer 0.25 to 1 mg IV to dogs for 3-5 days", amt := "0.25 to 1 mg", scope := "dogs", quote := "Dogs: 0.25 to 1 mg;" },
+        { kind := .permission, who := "user", what := "administer 2.5 to 5 mg IV to horses", amt := "2.5 to 5 mg", scope := "horses", quote := "Horses: 2.5 to 5 mg. (ii)" },
+        { kind := .prohibition, who := "user", what := "not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 32, some 33, some 38] }
 
-noncomputable def c_s573_496 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.496»,
+noncomputable def c_s522_558 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.558»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use guanidinoacetic acid safely in poultry feeds", refs := [⟨UsLaw.Cfr.T21.«s573.496», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s573.496», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s573.496», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s573.496», "d", some 5⟩, ⟨UsLaw.Cfr.T21.«s573.496», "e", some 11⟩], quote := "may be safely used in poultry" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "react glycine with cyanamide in aqueous solution", quote := "The additive is manufactured by reacting" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "b", some 1⟩, rules := [{ kind := .prohibition, who := "feed mixer", what := "exceed 0.12 percent guanidinoacetic acid of complete feed", amt := "<= 0.12%", refs := [⟨UsLaw.Cfr.T21.«s573.496», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s573.496», "b/2", some 3⟩], quote := "levels not to exceed 0.12 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "b/1", some 2⟩, rules := [{ kind := .purpose, who := "feed mixer", what := "spare arginine in broiler chicken and turkey feeds", quote := "To spare arginine in broiler chicken" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "b/2", some 3⟩, rules := [{ kind := .purpose, who := "feed mixer", what := "serve as precursor of creatine in poultry feeds", quote := "As a precursor of creatine in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "c", some 4⟩, rules := [{ kind := .effect, who := "guanidinoacetic acid additive", what := "must consist of >= 97 percent guanidinoacetic acid", amt := ">= 97%", quote := "consists of not less than 97" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "d/1", some 6⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 0.5 percent dicyandiamide in additive", amt := "<= 0.5%", quote := "Dicyandiamide not to exceed 0.5 percent;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "d/2", some 7⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 0.01 percent cyanamide in additive", amt := "<= 0.01%", quote := "Cyanamide not to exceed 0.01 percent;" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "d/3", some 8⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 15 ppm melamine in additive", amt := "<= 15 ppm", quote := "Melamine not to exceed 15 parts" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "d/4", some 9⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 35 ppm sum of ammeline, ammelide, cyanuric acid", amt := "<= 35 ppm", quote := "Sum of ammeline, ammelide, and cyanuric" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "d/5", some 10⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 1 percent water in additive", amt := "<= 1%", quote := "Water not to exceed 1 percent." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "e/1", some 12⟩, rules := [{ kind := .duty, who := "packager", what := "include name of additive on label and labeling", quote := "shall contain the name of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "e/2", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "e/2/i", some 14⟩, rules := [{ kind := .duty, who := "packager", what := "state maximum use level must not exceed 0.12 percent feed", amt := "<= 0.12%", quote := "A statement to indicate the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.496», "e/2/ii", some 15⟩, rules := [{ kind := .duty, who := "packager", what := "provide adequate directions for use", quote := "Adequate directions for use." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.558», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.558», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dexmedetomidine solution", what := "contains 0.1 mg dexmedetomidine hydrochloride per milliliter", quote := "0.1 milligrams (mg) dexmedetomidine hydrochloride;" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.558», "a/2", some 2⟩, rules := [{ kind := .effect, who := "dexmedetomidine solution", what := "contains 0.5 mg dexmedetomidine hydrochloride per milliliter", quote := "0.5 mg dexmedetomidine hydrochloride." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.558», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.558», "b/1", some 4⟩, rules := [{ kind := .other, who := "Nos. 017033, 068504, 069043, 086101, 086117", what := "sponsors for product described in paragraph (a)(2)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.558», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.558», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s522.558», "c/1/ii", some 11⟩], quote := "Nos. 017033, 068504, 069043, 086101, and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.558», "b/2", some 5⟩, rules := [{ kind := .other, who := "No. 052483", what := "sponsor for products described in paragraph (a)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.558», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.558», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.558», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s522.558», "c/1/ii", some 11⟩], quote := "No. 052483 for use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.558», "c", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer 375 mcg/m2 IV or 500 mcg/m2 IM to dogs", scope := "dogs", quote := "administer 375 micrograms (µg) per" },
+        { kind := .permission, who := "user", what := "administer 125 or 375 mcg/m2 IM to dogs as preanesthetic", scope := "dogs", quote := "administer 125 µg/m 2 of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.558», "c/1/ii", some 11⟩, rules := [{ kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", scope := "dogs", quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian. (2)" },
+        { kind := .permission, who := "user", what := "administer 40 mcg/kg IM to cats", amt := "40 mcg/kg", scope := "cats", quote := "40 µg/killogram by intramuscular injection." },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", scope := "cats", quote := "Federal law restricts this drug to use by or on the order of a licensed veterinarian." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 11] }
 
-noncomputable def c_s573_500 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.500»,
+noncomputable def c_s522_56 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.56»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "safely use condensed, extracted glutamic acid fermentation product", scope := "in animal feed", quote := "may be safely used in animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "a", some 0⟩, rules := [{ kind := .definition, who := "condensed, extracted glutamic acid fermentation product", what := "concentrated mixture of extraction liquor and Corynebacterium glutamicum cells", quote := "The additive is a concentrated mixture" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "b/1", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive in poultry feed as protein source", amt := "<= 5% total ration", quote := "as a source of protein in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "b/2", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive in cattle feed as protein source", amt := "<= 10% of feed", quote := "as a source of protein in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "c/1", some 5⟩, rules := [{ kind := .duty, who := "additive packager", what := "state name of additive on label and labeling", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "c/2", some 6⟩, rules := [{ kind := .duty, who := "additive packager", what := "state concentration of additive contained in any mixture", quote := "A statement of the concentration" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.500», "c/3", some 7⟩, rules := [{ kind := .duty, who := "additive packager", what := "provide adequate directions for use on labeling", quote := "Adequate directions for use." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.56», "a", some 0⟩, rules := [{ kind := .effect, who := "amikacin solution", what := "Each mL contains 50 mg amikacin sulfate", amt := "50 mg/mL", quote := "contains 50 milligrams (mg) of amikacin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.56», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 069043", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 069043 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.56», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Inject 5 mg/lb twice daily intramuscularly or subcutaneously", amt := "5 mg/lb", scope := "dogs", quote := "5 mg/pound (lb) of body weight" },
+        { kind := .effect, who := "amikacin solution", what := "Indicated for susceptible genitourinary, skin, and soft tissue infections", scope := "dogs", quote := "For treatment of genitourinary tract infections" },
+        { kind := .prohibition, who := "user", what := "Must not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s573_520 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.520»,
+noncomputable def c_s522_563 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.563»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.520», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "safely use hemicellulose extract in animal feed", quote := "may be safely used in animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.520», "a", some 0⟩, rules := [{ kind := .definition, who := "hemicellulose extract", what := "extract from wood treatment containing primarily pentose and hexose sugars", quote := "The additive is produced from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.520», "b", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive in liquid or dry state", amt := "liquid >= 55% carb; dry >= 84% carb", quote := "may be used in a liquid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.520», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive as source of metabolizable energy", scope := "in animal feed", quote := "is used as a source of" }] }],
-    worded := [none, some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.563», "a", some 0⟩, rules := [{ kind := .effect, who := "diatrizoate solution", what := "contains specified percentages diatrizoate meglumine and diatrizoate sodium", quote := "Each milliliter of solution contains" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.563», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor of diatrizoate solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.563», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer specified doses for diagnostic imaging in dogs and cats", scope := "dogs and cats", quote := "For excretion urography, administer 0.5" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s573_530 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.530»,
+noncomputable def c_s522_62 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.62»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.530», "a", some 0⟩, rules := [{ kind := .definition, who := "hydrogenated corn syrup", what := "product produced by hydrogenation of corn syrup over nickel catalyst", quote := "The product is produced by hydrogenation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.530», "b", some 1⟩, rules := [{ kind := .effect, who := "hydrogenated corn syrup", what := "contains 70 percent hydrogenated corn syrup and maximum 0.5 percent reducing sugars", amt := "70% product; <= 0.5% reducing sugars", quote := "contains 70 percent hydrogenated corn syrup" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.530», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use product as humectant and plasticizer", scope := "soft-moist dog and cat foods", quote := "is used as a humectant and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.530», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 15 percent of total weight of pet food", amt := "<= 15% pet food formulation", quote := "shall not exceed 15 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.530», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.530», "e/1", some 5⟩, rules := [{ kind := .duty, who := "product labeler", what := "bear name of additive on labeling", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.530», "e/2", some 6⟩, rules := [{ kind := .duty, who := "product labeler", what := "bear adequate directions for use complying with paragraph (d)", refs := [⟨UsLaw.Cfr.T21.«s573.530», "d", some 3⟩], quote := "Adequate directions for use in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.62», "a", some 0⟩, rules := [{ kind := .effect, who := "aminopentamide solution", what := "Each mL contains 0.5 mg aminopentamide hydrogen sulfate", amt := "0.5 mg/mL", quote := "contains 0.5 milligram (mg) aminopentamide" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.62», "b", some 1⟩, rules := [{ kind := .other, who := "sponsor", what := "Sponsor is No. 054771", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.62», "c", some 2⟩, rules := [{ kind := .procedure, who := "user", what := "Inject subcutaneously or intramuscularly every 8 to 12 hours", scope := "dogs and cats", quote := "Administer by subcutaneous or intramuscular injection" },
+        { kind := .effect, who := "aminopentamide solution", what := "Indicated for vomiting, diarrhea, nausea, visceral spasms, or gastritis", scope := "dogs and cats", quote := "For the treatment of vomiting and/or" },
+        { kind := .prohibition, who := "user", what := "Must not use without licensed veterinarian order", quote := "restricts this drug to use by or" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s573_540 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.540»,
+noncomputable def c_s522_650 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.650»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.540», "a", some 0⟩, rules := [{ kind := .definition, who := "hydrolyzed leather meal", what := "product from leather scraps treated with steam under pressure", quote := "Hydrolyzed leather meal is produced from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.540», "b", some 1⟩, rules := [{ kind := .duty, who := "additive manufacturer", what := "conform to specified percent-by-weight specifications", amt := "moisture 5-10%, protein >=60%, fat >=5%, fiber <=6%, Cr <=2.75%", quote := "shall conform to the following percent-by-weight" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.540», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive as protein source in swine feeds", amt := "<= 1.0% by weight finished feed", quote := "used or intended for use as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.540», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.540», "d/1", some 4⟩, rules := [{ kind := .duty, who := "additive labeler", what := "bear name of additive, hydrolyzed leather meal", quote := "The name of the additive, hydrolyzed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.540», "d/2", some 5⟩, rules := [{ kind := .duty, who := "additive labeler", what := "bear adequate directions to provide complying finished feeds", refs := [⟨UsLaw.Cfr.T21.«s573.540», "c", some 2⟩], quote := "Adequate directions to provide finished feeds" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.650», "a", some 0⟩, rules := [{ kind := .effect, who := "dihydrostreptomycin sulfate injection", what := "contains dihydrostreptomycin sulfate equivalent to 500 mg dihydrostreptomycin per mL", quote := "contains dihydrostreptomycin sulfate equivalent to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.650», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor of dihydrostreptomycin sulfate injection", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.650», "c", some 2⟩, rules := [{ kind := .other, who := "user", what := "see related tolerance in § 556.200", refs := [⟨UsLaw.Cfr.T21.«s556.200», "", none⟩], quote := "See § 556.200 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.650», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "administer 5 mg/lb IM every 12 hours for 3-5 days", amt := "5 mg/lb", quote := "Administer 5 milligrams per pound" },
+        { kind := .duty, who := "user", what := "discontinue use 30 days before slaughter for food", quote := "Discontinue use 30 days before" },
+        { kind := .prohibition, who := "user", what := "not use in animals producing milk", scope := "milk-producing animals", quote := "Not for use in animals producing" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s573_550 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.550»,
+noncomputable def c_s522_690 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.690»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "safely use 25-hydroxyvitamin D3 in accordance with conditions", quote := "may be safely used in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "a/1", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive in feed or drinking water of chickens", amt := "<= 69 ppb feed; <= 34.5 ppb water", quote := "In feed or drinking water of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive in feed of turkeys", amt := "<= 92 ppb in feed", quote := "92 ppb in feed; or" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive in drinking water of turkeys", amt := "<= 25 ppb (<=3wk), 36 ppb (4-11wk), 45 ppb (>11wk)", quote := "In drinking water, 25 ppb for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "b", some 5⟩, rules := [{ kind := .effect, who := "25-hydroxyvitamin D3", what := "consists of not less than 94 percent 25-hydroxyvitamin D3", amt := ">= 94%", quote := "consists of not less than 94" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "c", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "c/1", some 7⟩, rules := [{ kind := .effect, who := "25-hydroxyvitamin D3", what := "contains not more than 1 percent of any individual sterol", amt := "<= 1%", quote := "Not more than 1 percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "c/2", some 8⟩, rules := [{ kind := .effect, who := "25-hydroxyvitamin D3", what := "contains not more than 5 percent water", amt := "<= 5% water", quote := "Not more than 5 percent water." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "c/3", some 9⟩, rules := [{ kind := .effect, who := "25-hydroxyvitamin D3", what := "contains not more than 20 ppm lead", amt := "<= 20 ppm lead", quote := "Not more than 20 parts per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "c/4", some 10⟩, rules := [{ kind := .effect, who := "25-hydroxyvitamin D3", what := "contains not more than 20 ppm aluminum", amt := "<= 20 ppm aluminum", quote := "Not more than 20 ppm aluminum." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "c/5", some 11⟩, rules := [{ kind := .effect, who := "25-hydroxyvitamin D3", what := "contains <= 1.0 percent solvents and non-detectable 2',4',5',7' tetraiodofluorescin", amt := "<= 1.0% solvents", quote := "Not more than 1.0 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "c/6", some 12⟩, rules := [{ kind := .effect, who := "25-hydroxyvitamin D3", what := "contains not more than 1 ppb 1, 25-dihydroxycholecalciferol", amt := "<= 1 ppb", quote := "Not more than 1 ppb 1," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "d", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "d/1", some 14⟩, rules := [{ kind := .duty, who := "additive labeler", what := "contain name of additive on label and labeling", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "d/2", some 15⟩, rules := [{ kind := .duty, who := "additive labeler", what := "state chicken maximum use levels on labeling", quote := "A statement to indicate the maximum" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "d/3", some 16⟩, rules := [{ kind := .duty, who := "additive labeler", what := "state turkey maximum use levels on labeling", quote := "A statement to indicate for turkeys" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "d/4", some 17⟩, rules := [{ kind := .duty, who := "additive labeler", what := "provide directions ensuring uniform blending throughout feed or water", quote := "Adequate use directions to ensure that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "d/5", some 18⟩, rules := [{ kind := .duty, who := "premix labeler", what := "include expiration date on all premix labeling", quote := "An expiration date on all premix" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.550», "d/6", some 19⟩, rules := [{ kind := .duty, who := "premix labeler", what := "state premix cannot be used simultaneously in feed and water", quote := "statement on all premix labeling (feed" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "a/1", some 1⟩, rules := [{ kind := .effect, who := "dinoprost solution", what := "contains dinoprost tromethamine equivalent to 5 mg dinoprost per mL", quote := "5 milligrams (mg) dinoprost; or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "a/2", some 2⟩, rules := [{ kind := .effect, who := "dinoprost solution", what := "contains dinoprost tromethamine equivalent to 12.5 mg dinoprost per mL", quote := "12.5 mg dinoprost." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "b/1", some 4⟩, rules := [{ kind := .other, who := "Nos. 054771, 061133", what := "sponsors for use of 5 mg product", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.690», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/A", some 11⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/B", some 12⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/C", some 13⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/D", some 14⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/E", some 15⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/F", some 16⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/G", some 17⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/2/i", some 19⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/2/ii/A", some 21⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/2/ii/B", some 22⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/3/i", some 25⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/3/ii", some 26⟩], quote := "Nos. 054771 and 061133 for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "b/2", some 5⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor for use of 12.5 mg product", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.690», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/A", some 11⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/B", some 12⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/C", some 13⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/D", some 14⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/E", some 15⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/F", some 16⟩, ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/G", some 17⟩], quote := "No. 054771 for use of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "c", some 6⟩, rules := [{ kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/i", some 9⟩, rules := [{ kind := .permission, who := "user", what := "administer 25 mg IM (5mg/mL) or IM/subcutaneously (12.5mg/mL) in cattle", amt := "25 mg", scope := "cattle", quote := "25 mg as an intramuscular injection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/A", some 11⟩, rules := [{ kind := .permission, who := "user", what := "use for estrus synchronization in beef cows and heifers", scope := "cattle", quote := "For estrus synchronization in beef cows," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/B", some 12⟩, rules := [{ kind := .permission, who := "user", what := "use for unobserved estrus in lactating dairy cows", scope := "dairy cows", quote := "For unobserved (silent) estrus in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/C", some 13⟩, rules := [{ kind := .permission, who := "user", what := "use for pyometra in cattle", scope := "cattle", quote := "For treatment of pyometra (chronic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/D", some 14⟩, rules := [{ kind := .permission, who := "user", what := "use for abortion in beef cows and replacement dairy heifers", scope := "cattle", quote := "For abortion in beef cows, beef" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/E", some 15⟩, rules := [{ kind := .permission, who := "user", what := "use with gonadorelin injection to synchronize estrous cycles for FTAI", scope := "lactating dairy cows", refs := [⟨UsLaw.Cfr.T21.«s522.1077», "", none⟩], quote := "For use with gonadorelin injection" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/F", some 16⟩, rules := [{ kind := .permission, who := "user", what := "use with progesterone intravaginal inserts for estrus synchronization", scope := "lactating dairy cows", refs := [⟨UsLaw.Cfr.T21.«s529.1940», "", none⟩], quote := "For use with progesterone intravaginal inserts as in § 529.1940 of this chapter for synchronization of estrus in lactating dairy cows." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/1/ii/G", some 17⟩, rules := [{ kind := .permission, who := "user", what := "use with progesterone intravaginal inserts for estrus synchronization", scope := "beef cows and heifers", refs := [⟨UsLaw.Cfr.T21.«s529.1940», "", none⟩], quote := "For use with progesterone intravaginal inserts as in § 529.1940 of this chapter for synchronization of estrus in suckled" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/2/i", some 19⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 mg per 100 lbs IM as single injection", amt := "1 mg / 100 lbs", scope := "horses", quote := "1 mg per 100 pounds" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/2/ii/A", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/2/ii/B", some 22⟩, rules := [{ kind := .prohibition, who := "user", what := "not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/3/i", some 25⟩, rules := [{ kind := .permission, who := "user", what := "administer 10 mg IM as single injection", amt := "10 mg", scope := "swine", quote := "10 mg as a single intramuscular" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.690», "d/3/ii", some 26⟩, rules := [{ kind := .permission, who := "user", what := "use for parturition induction in swine", scope := "swine", quote := "For parturition induction in swine." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 21, some 22, some 25, some 26] }
 
-noncomputable def c_s573_560 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s573.560»,
+noncomputable def c_s522_723 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.723»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s573.560», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "safely use iron ammonium citrate in animal feed", quote := "may be safely used in animal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.560», "a", some 0⟩, rules := [{ kind := .definition, who := "iron ammonium citrate", what := "the chemical green ferric ammonium citrate", quote := "The additive is the chemical green" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.560», "b", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "use additive as anticaking agent in salt for animals", amt := "<= 25 ppm (0.0025%) finished salt", quote := "used or intended for use as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.560», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.560», "c/1", some 3⟩, rules := [{ kind := .duty, who := "additive labeler", what := "bear name of additive on label or labeling", quote := "The name of the additive." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s573.560», "c/2", some 4⟩, rules := [{ kind := .duty, who := "additive labeler", what := "bear adequate directions to provide complying final product", refs := [⟨UsLaw.Cfr.T21.«s573.560», "b", some 1⟩], quote := "Adequate directions to provide a final" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T21.«s522.723», "a", some 0⟩, rules := [{ kind := .effect, who := "diprenorphine solution", what := "contains 2 mg diprenorphine hydrochloride per milliliter", quote := "contains 2 milligrams of diprenorphine" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.723», "b", some 1⟩, rules := [{ kind := .other, who := "No. 053923", what := "sponsor of diprenorphine solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 053923 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.723», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer intramuscularly or intravenously to wild and exotic animals", scope := "wild and exotic animals", quote := "administered intramuscularly or intravenously at" },
+        { kind := .prohibition, who := "user", what := "not use in domestic food-producing animals", scope := "domestic food-producing animals", quote := "Do not use in domestic food-producing" },
+        { kind := .prohibition, who := "user", what := "not use within 30 days before or during hunting season", scope := "free-ranging wild animals", quote := "Do not use 30 days before," },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "Federal law restricts this drug" },
+        { kind := .duty, who := "distributor", what := "restrict distribution to zoo, wildlife, or exotic animal practice or research", quote := "Distribution is restricted to veterinarians engaged" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def all : List Coverage := [c_s558_300, c_s558_305, c_s558_311, c_s558_325, c_s558_330, c_s558_340, c_s558_342, c_s558_348, c_s558_355, c_s558_360, c_s558_363, c_s558_364, c_s558_365, c_s558_366, c_s558_4, c_s558_415, c_s558_430, c_s558_450, c_s558_455, c_s558_464, c_s558_470, c_s558_485, c_s558_5, c_s558_500, c_s558_515, c_s558_55, c_s558_550, c_s558_555, c_s558_575, c_s558_58, c_s558_582, c_s558_586, c_s558_59, c_s558_6, c_s558_612, c_s558_618, c_s558_625, c_s558_630, c_s558_633, c_s558_635, c_s558_665, c_s558_68, c_s558_680, c_s558_76, c_s558_78, c_s558_95, c_s570_13, c_s570_14, c_s570_15, c_s570_17, c_s570_18, c_s570_19, c_s570_20, c_s570_203, c_s570_205, c_s570_210, c_s570_215, c_s570_220, c_s570_225, c_s570_230, c_s570_235, c_s570_240, c_s570_245, c_s570_250, c_s570_255, c_s570_260, c_s570_265, c_s570_275, c_s570_280, c_s570_3, c_s570_30, c_s570_35, c_s570_38, c_s570_6, c_s571_1, c_s571_100, c_s571_102, c_s571_110, c_s571_115, c_s571_130, c_s571_6, c_s571_7, c_s573_120, c_s573_130, c_s573_140, c_s573_160, c_s573_170, c_s573_180, c_s573_200, c_s573_210, c_s573_220, c_s573_225, c_s573_230, c_s573_240, c_s573_260, c_s573_280, c_s573_300, c_s573_302, c_s573_304, c_s573_310, c_s573_320, c_s573_340, c_s573_360, c_s573_380, c_s573_400, c_s573_420, c_s573_440, c_s573_450, c_s573_460, c_s573_480, c_s573_485, c_s573_490, c_s573_492, c_s573_496, c_s573_500, c_s573_520, c_s573_530, c_s573_540, c_s573_550, c_s573_560]
+noncomputable def c_s522_770 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.770»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.770», "a", some 0⟩, rules := [{ kind := .effect, who := "doramectin solution", what := "contains 10 mg doramectin per milliliter", quote := "contains 10 milligrams of doramectin." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.770», "b", some 1⟩, rules := [{ kind := .other, who := "Nos. 054771, 069043", what := "sponsors of doramectin solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See Nos. 054771 and 069043" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.770», "c", some 2⟩, rules := [{ kind := .other, who := "user", what := "see related tolerances in § 556.222", refs := [⟨UsLaw.Cfr.T21.«s556.222», "", none⟩], quote := "See § 556.222 of this chapter." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.770», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "administer 200 mcg/kg subcutaneously or intramuscularly to cattle", amt := "200 mcg/kg", scope := "cattle", quote := "200 micrograms per kilogram (10" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.770», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "user", what := "not slaughter cattle for human consumption within 35 days", scope := "cattle", quote := "Do not slaughter cattle for" },
+        { kind := .prohibition, who := "user", what := "not use in female dairy cattle 20 months or older", scope := "female dairy cattle", quote := "Not for use in female dairy" },
+        { kind := .prohibition, who := "user", what := "not use in calves to be processed for veal", scope := "calves", quote := "Do not use in calves to" },
+        { kind := .permission, who := "user", what := "administer 300 mcg/kg IM as single injection to swine", amt := "300 mcg/kg", scope := "swine", quote := "300 micrograms per kilogram (10" },
+        { kind := .duty, who := "user", what := "not slaughter swine for human consumption within 24 days", scope := "swine", quote := "Do not slaughter swine for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
+
+noncomputable def c_s522_772 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.772»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.772», "a", some 0⟩, rules := [{ kind := .effect, who := "doramectin and levamisole solution", what := "contains 5 mg doramectin and 150 mg levamisole HCl per mL", quote := "contains 5 milligrams (mg) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.772», "b", some 1⟩, rules := [{ kind := .other, who := "No. 054771", what := "sponsor of doramectin and levamisole solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 054771 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.772», "c", some 2⟩, rules := [{ kind := .other, who := "user", what := "see related tolerances in §§ 556.222 and 556.350", refs := [⟨UsLaw.Cfr.T21.«s556.222», "", none⟩, ⟨UsLaw.Cfr.T21.«s556.350», "", none⟩], quote := "See §§ 556.222 and 556.350" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.772», "d", some 3⟩, rules := [{ kind := .permission, who := "user", what := "inject subcutaneously 0.2 mg doramectin and 6 mg levamisole HCl/kg", amt := "0.2 mg doramectin and 6 mg levamisole HCl per kg", scope := "cattle", quote := "Inject subcutaneously in the neck" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.772», "d/1/ii", some 6⟩, rules := [{ kind := .prohibition, who := "user", what := "not use in breeding beef bulls over 1 year or dairy calves", scope := "beef bulls, dairy calves, veal calves", quote := "Not for use in beef bulls" },
+        { kind := .duty, who := "user", what := "not slaughter cattle within 15 days following last treatment", scope := "cattle", quote := "Cattle must not be slaughtered" },
+        { kind := .prohibition, who := "user", what := "not use in female dairy cattle 20 months or older", scope := "female dairy cattle", quote := "Not for use in female dairy" },
+        { kind := .prohibition, who := "user", what := "not use in beef calves under 2 months, dairy calves, veal calves", scope := "calves", quote := "Not for use in beef calves" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 6] }
+
+noncomputable def c_s522_784 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.784»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.784», "a", some 0⟩, rules := [{ kind := .effect, who := "doxylamine solution", what := "contains 11.36 mg doxylamine succinate per milliliter", quote := "contains 11.36 milligrams (mg) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.784», "b", some 1⟩, rules := [{ kind := .other, who := "No. 000061", what := "sponsor of doxylamine solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.784», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer 25 mg/100 lbs IM, SQ, or IV to horses", amt := "25 mg / 100 lbs", scope := "horses", quote := "Administer 25 mg per hundred" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.784», "c/1/ii", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer 0.5 to 1 mg/lb IM or SQ to dogs and cats", amt := "0.5 to 1 mg/lb", scope := "dogs and cats", quote := "Administer 0.5 to 1 mg" },
+        { kind := .prohibition, who := "user", what := "not use in horses intended for human consumption", scope := "horses", quote := "Do not use in horses intended" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 5] }
+
+noncomputable def c_s522_800 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.800», "a", some 0⟩, rules := [{ kind := .effect, who := "droperidol and fentanyl solution", what := "contains 20 mg droperidol and 0.4 mg fentanyl citrate per mL", quote := "contains 20 milligrams (mg) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.800», "b", some 1⟩, rules := [{ kind := .other, who := "No. 000061", what := "sponsor of droperidol and fentanyl solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 000061 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.800», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.800», "c/1/i/A", some 5⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 mL/15-20 lbs IM with atropine sulfate for analgesia", amt := "1 mL / 15-20 lbs", quote := "1 milliliter (mL) per 15" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.800», "c/1/i/B", some 6⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 mL/25-60 lbs IV with atropine sulfate for analgesia", amt := "1 mL / 25-60 lbs", quote := "1 mL per 25 to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.800», "c/1/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.800», "c/1/ii/A", some 8⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 mL/40 lbs IM with atropine and pentobarbital for anesthesia", amt := "1 mL / 40 lbs", quote := "Administer 1 mL per 40" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.800», "c/1/ii/B", some 9⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 mL/25-60 lbs IV with atropine and pentobarbital for anesthesia", amt := "1 mL / 25-60 lbs", quote := "Administer 1 mL per 25" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s522_810 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.810», "a", some 0⟩, rules := [{ kind := .effect, who := "embutramide, chloroquine, and lidocaine solution", what := "contains 135 mg embutramide, 45 mg chloroquine phosphate, 1.9 mg lidocaine per mL", quote := "contains 135 milligrams (mg) embutramide;" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.810», "b", some 1⟩, rules := [{ kind := .other, who := "No. 069043", what := "sponsor of solution", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩], quote := "See No. 069043 in § 510.600(c)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.810», "c", some 2⟩, rules := [{ kind := .permission, who := "user", what := "administer 1 mL per 5 pounds body weight for euthanasia", amt := "1 mL / 5 lbs", scope := "dogs", quote := "One mL per 5 pounds" },
+        { kind := .prohibition, who := "user", what := "not use in animals intended for food", scope := "food animals", quote := "Not for use in animals intended" },
+        { kind := .duty, who := "user", what := "restrict drug to use by or on order of veterinarian", quote := "restricts this drug to use by" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s522_812 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s522.812»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "a/1", some 1⟩, rules := [{ kind := .effect, who := "enrofloxacin solution", what := "contains 22.7 mg enrofloxacin per mL", quote := "22.7 milligrams (mg) enrofloxacin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "a/2", some 2⟩, rules := [{ kind := .effect, who := "enrofloxacin solution", what := "contains 100 mg enrofloxacin per mL", quote := "100 mg enrofloxacin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "b/1", some 4⟩, rules := [{ kind := .effect, who := "sponsor", what := "sponsors enrofloxacin product described in (a)(1)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.812», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s522.812», "e", some 8⟩], quote := "Nos. 016729, 017033, 055529, 058198, 069043" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "b/2", some 5⟩, rules := [{ kind := .effect, who := "sponsor", what := "sponsors enrofloxacin product described in (a)(2)", refs := [⟨UsLaw.Cfr.T21.«s510.600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.812», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s522.812», "e/2/i", some 13⟩, ⟨UsLaw.Cfr.T21.«s522.812», "e/2/ii", some 16⟩], quote := "Nos. 051311, 055529, 058005, 058198, 061133" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "c", some 6⟩, rules := [{ kind := .effect, who := "enrofloxacin", what := "tolerance referenced in § 556.226", refs := [⟨UsLaw.Cfr.T21.«s556.226», "", none⟩], quote := "See § 556.226 of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "d", some 7⟩, rules := [{ kind := .prohibition, who := "user", what := "must not use drug without licensed veterinarian order", quote := "restricts this drug to use by" },
+        { kind := .prohibition, who := "user", what := "must not use drug extra-label in food-producing animals", quote := "prohibits the extra-label use of this drug" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "e", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "e/1/i", some 10⟩, rules := [{ kind := .procedure, who := "user", what := "administer 2.5 mg/kg initially IM then tablets", refs := [⟨UsLaw.Cfr.T21.«s522.812», "a/1", some 1⟩], quote := "2.5 mg per kilogram (/kg)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "e/1/ii", some 11⟩, rules := [{ kind := .purpose, who := "user", what := "manage bacterial diseases susceptible to enrofloxacin", refs := [⟨UsLaw.Cfr.T21.«s522.812», "a/1", some 1⟩], quote := "management of diseases associated with bacteria" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "e/2/i", some 13⟩, rules := [{ kind := .procedure, who := "user", what := "administer single-dose or multiple-day therapy subcutaneously", refs := [⟨UsLaw.Cfr.T21.«s522.812», "a/2", some 2⟩], quote := "administer 7.5 to 12.5 mg/kg" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "e/2/ii", some 16⟩, rules := [{ kind := .purpose, who := "user", what := "treat or control BRD in cattle", refs := [⟨UsLaw.Cfr.T21.«s522.812», "a/2", some 2⟩], quote := "treatment of BRD associated with" },
+        { kind := .prohibition, who := "user", what := "must not slaughter treated animals within 28 days", quote := "must not be slaughtered within 28 days" },
+        { kind := .prohibition, who := "user", what := "must not use in female dairy cattle 20+ months", quote := "not approved for female dairy cattle" },
+        { kind := .prohibition, who := "user", what := "must not use in calves to be processed for veal", quote := "Do not use in calves to be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "e/3/i/A", some 22⟩, rules := [{ kind := .procedure, who := "user", what := "administer 7.5 mg/kg once IM or SC for SRD", quote := "Administer 7.5 mg/kg of body weight" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "e/3/i/B", some 23⟩, rules := [{ kind := .procedure, who := "user", what := "administer 7.5 mg/kg once IM or SC for colibacillosis", quote := "Administer 7.5 mg/kg of body weight once" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s522.812», "e/3/ii", some 24⟩, rules := [{ kind := .prohibition, who := "user", what := "must not slaughter swine within 5 days of injection", quote := "must not be slaughtered within 5 days" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 16, some 22, some 23, some 24] }
+
+noncomputable def all : List Coverage := [c_s522_1452, c_s522_1465, c_s522_1468, c_s522_147, c_s522_1484, c_s522_150, c_s522_1503, c_s522_158, c_s522_161, c_s522_1610, c_s522_163, c_s522_1660a, c_s522_1660b, c_s522_1662, c_s522_1663, c_s522_1664, c_s522_167, c_s522_1680, c_s522_1684, c_s522_1696a, c_s522_1696b, c_s522_1696c, c_s522_1698, c_s522_1700, c_s522_1703, c_s522_1704, c_s522_1720, c_s522_1820, c_s522_1850, c_s522_1860, c_s522_1862, c_s522_1870, c_s522_1881, c_s522_1883, c_s522_1884, c_s522_1890, c_s522_1920, c_s522_1940, c_s522_1962, c_s522_2002, c_s522_2005, c_s522_2012, c_s522_204, c_s522_2063, c_s522_2065, c_s522_2075, c_s522_2076, c_s522_2092, c_s522_2100, c_s522_2112, c_s522_2120, c_s522_2121, c_s522_2150, c_s522_2220, c_s522_224, c_s522_2240, c_s522_2260, c_s522_23, c_s522_230, c_s522_234, c_s522_2340, c_s522_2343, c_s522_2404, c_s522_2424, c_s522_2444a, c_s522_2444b, c_s522_2450, c_s522_246, c_s522_2460, c_s522_2470, c_s522_2471, c_s522_2473, c_s522_2474, c_s522_2476, c_s522_2477, c_s522_2478, c_s522_2483, c_s522_2582, c_s522_2610, c_s522_2615, c_s522_2630, c_s522_2632, c_s522_2640, c_s522_2662, c_s522_2670, c_s522_2680, c_s522_2690, c_s522_2694, c_s522_275, c_s522_304, c_s522_311, c_s522_313a, c_s522_313b, c_s522_313c, c_s522_380, c_s522_390, c_s522_454, c_s522_460, c_s522_468, c_s522_480, c_s522_500, c_s522_52, c_s522_522, c_s522_533, c_s522_535, c_s522_536, c_s522_540, c_s522_558, c_s522_56, c_s522_563, c_s522_62, c_s522_650, c_s522_690, c_s522_723, c_s522_770, c_s522_772, c_s522_784, c_s522_800, c_s522_810, c_s522_812]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s558_300, c_s558_305, c_s558_311, c_s558_325, c_s558_330, c_s558_340, c_s558_342, c_s558_348, c_s558_355, c_s558_360, c_s558_363, c_s558_364, c_s558_365, c_s558_366, c_s558_4, c_s558_415, c_s558_430, c_s558_450, c_s558_455, c_s558_464, c_s558_470, c_s558_485, c_s558_5].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s558_500, c_s558_515, c_s558_55, c_s558_550, c_s558_555, c_s558_575, c_s558_58, c_s558_582, c_s558_586, c_s558_59, c_s558_6, c_s558_612, c_s558_618, c_s558_625, c_s558_630, c_s558_633, c_s558_635, c_s558_665, c_s558_68, c_s558_680, c_s558_76, c_s558_78, c_s558_95, c_s570_13, c_s570_14, c_s570_15].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s570_17, c_s570_18, c_s570_19, c_s570_20, c_s570_203, c_s570_205, c_s570_210, c_s570_215, c_s570_220, c_s570_225, c_s570_230, c_s570_235, c_s570_240, c_s570_245, c_s570_250, c_s570_255, c_s570_260, c_s570_265, c_s570_275, c_s570_280, c_s570_3, c_s570_30, c_s570_35, c_s570_38, c_s570_6, c_s571_1, c_s571_100, c_s571_102, c_s571_110, c_s571_115, c_s571_130, c_s571_6, c_s571_7, c_s573_120, c_s573_130, c_s573_140, c_s573_160, c_s573_170, c_s573_180, c_s573_200, c_s573_210, c_s573_220, c_s573_225, c_s573_230, c_s573_240, c_s573_260, c_s573_280, c_s573_300, c_s573_302].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s573_304, c_s573_310, c_s573_320, c_s573_340, c_s573_360, c_s573_380, c_s573_400, c_s573_420, c_s573_440, c_s573_450, c_s573_460, c_s573_480, c_s573_485, c_s573_490, c_s573_492, c_s573_496, c_s573_500, c_s573_520, c_s573_530, c_s573_540, c_s573_550, c_s573_560].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s522_1452, c_s522_1465, c_s522_1468, c_s522_147, c_s522_1484, c_s522_150, c_s522_1503, c_s522_158, c_s522_161, c_s522_1610, c_s522_163, c_s522_1660a, c_s522_1660b, c_s522_1662, c_s522_1663, c_s522_1664, c_s522_167, c_s522_1680, c_s522_1684, c_s522_1696a, c_s522_1696b, c_s522_1696c, c_s522_1698, c_s522_1700, c_s522_1703, c_s522_1704, c_s522_1720, c_s522_1820, c_s522_1850, c_s522_1860, c_s522_1862, c_s522_1870, c_s522_1881, c_s522_1883, c_s522_1884, c_s522_1890, c_s522_1920, c_s522_1940, c_s522_1962, c_s522_2002, c_s522_2005, c_s522_2012, c_s522_204, c_s522_2063, c_s522_2065, c_s522_2075, c_s522_2076, c_s522_2092, c_s522_2100, c_s522_2112, c_s522_2120, c_s522_2121, c_s522_2150, c_s522_2220, c_s522_224, c_s522_2240, c_s522_2260, c_s522_23, c_s522_230, c_s522_234, c_s522_2340, c_s522_2343, c_s522_2404, c_s522_2424, c_s522_2444a, c_s522_2444b, c_s522_2450].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s522_246, c_s522_2460, c_s522_2470, c_s522_2471, c_s522_2473, c_s522_2474, c_s522_2476, c_s522_2477, c_s522_2478, c_s522_2483, c_s522_2582, c_s522_2610, c_s522_2615, c_s522_2630, c_s522_2632, c_s522_2640, c_s522_2662, c_s522_2670, c_s522_2680, c_s522_2690, c_s522_2694, c_s522_275, c_s522_304, c_s522_311, c_s522_313a, c_s522_313b, c_s522_313c, c_s522_380, c_s522_390, c_s522_454, c_s522_460, c_s522_468, c_s522_480, c_s522_500, c_s522_52, c_s522_522, c_s522_533, c_s522_535, c_s522_536, c_s522_540, c_s522_558, c_s522_56, c_s522_563, c_s522_62, c_s522_650, c_s522_690].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s522_723, c_s522_770, c_s522_772, c_s522_784, c_s522_800, c_s522_810, c_s522_812].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T21.N16

@@ -1,16 +1,16 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T16.S3
 import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S3
-import UsLaw.Usc.T15.S5
-import UsLaw.Usc.T18.S3
-import UsLaw.Usc.T19.S0
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T15.S2
+import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T18.S0
+import UsLaw.Usc.T18.S1
+import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T28.S2
-import UsLaw.Usc.T44.S0
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T7.S1
+import UsLaw.Usc.T38.S2
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Usc.T15.N0
 open UsLaw
@@ -27,10 +27,1540 @@ noncomputable def c_s10 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s10», "", none⟩, rules := [{ kind := .power, who := "court", what := "summon additional parties from any district", quote := "court may cause them to be" }] }],
     worded := [none] }
 
+noncomputable def c_s1001 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1001»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1001», "", none⟩, rules := [{ kind := .effect, who := "prize-fight film", what := "divested of interstate commerce character and subject to state police power", refs := [⟨UsLaw.Usc.T15.«s1001», "", none⟩], quote := "is divested of its character as a subject of interstate" }] }],
+    worded := [none] }
+
+noncomputable def c_s1002 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1002»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1002», "", none⟩, rules := [{ kind := .permission, who := "toll authority", what := "charge tolls for transit over Golden Gate Bridge", refs := [⟨UsLaw.Usc.T15.«s1002», "", none⟩], quote := "Tolls may be charged for the passage" },
+        { kind := .exemption, who := "official military, naval, and civilian Army and Navy personnel and conveyances", what := "use Golden Gate Bridge free of toll", refs := [⟨UsLaw.Usc.T15.«s1002», "", none⟩], quote := "shall have the use of such bridge free of toll" }] }],
+    worded := [none] }
+
+noncomputable def c_s1003 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1003»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1003», "a", some 0⟩, rules := [{ kind := .procedure, who := "bridge toll user", what := "present and surrender official authorization certifying entitlement to free passage", refs := [⟨UsLaw.Usc.T15.«s1003», "a", some 0⟩], quote := "shall be granted upon the presentation and surrender" },
+        { kind := .duty, who := "Secretary of the Army and Secretary of the Navy", what := "prescribe regulations designating officers to issue authorizations", refs := [⟨UsLaw.Usc.T15.«s1003», "a", some 0⟩], quote := "prescribed by the Secretary of the Army and the Secretary of the Navy" },
+        { kind := .effect, who := "Golden Gate Bridge and Highway District", what := "accept designated signatures as prima facie evidence", refs := [⟨UsLaw.Usc.T15.«s1003», "a", some 0⟩], quote := "shall be accepted by such bridge and highway district as prima facie evidence" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1003», "b", some 1⟩, rules := [{ kind := .permission, who := "Secretary of Army, Secretary of Navy, Golden Gate Bridge District", what := "establish toll exemption by other acceptable device or agreements", refs := [⟨UsLaw.Usc.T15.«s1003», "b", some 1⟩], quote := "may enter into any appropriate agreements" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1004 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1004»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1004», "", none⟩, rules := [{ kind := .penalty, who := "person unlawfully securing or issuing toll exemption authorization", what := "misdemeanor punished by fine up to $100 or imprisonment up to 10 days", amt := "<= $100", refs := [⟨UsLaw.Usc.T15.«s1004», "", none⟩], quote := "punished by a fine of not more than $100" }] }],
+    worded := [none] }
+
+noncomputable def c_s1005 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1005»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1005», "", none⟩, rules := [{ kind := .permission, who := "toll authority", what := "charge tolls for transit over San Francisco-Oakland Bay Bridge", refs := [⟨UsLaw.Usc.T15.«s1005», "", none⟩], quote := "Tolls may be charged for the passage or transit" },
+        { kind := .exemption, who := "military, Coast Guard, naval, Army/Navy/CG civilian, and National Ocean Survey personnel", what := "use San Francisco-Oakland Bay Bridge toll-free on official duty", refs := [⟨UsLaw.Usc.T15.«s1005», "", none⟩], quote := "" },
+        { kind := .exemption, who := "military, civilian, National Ocean Survey personnel and dependents on Yerba Buena/Treasure Island", what := "use San Francisco-Oakland Bay Bridge toll-free", refs := [⟨UsLaw.Usc.T15.«s1005», "", none⟩], quote := "shall have the use of such bridge free of toll: Provided further" }] }],
+    worded := [none] }
+
+noncomputable def c_s1006 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1006»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1006», "a", some 0⟩, rules := [{ kind := .right, who := "eligible traffic or person", what := "use San Francisco-Oakland Bay Bridge free of toll", cond := ["authorization is presented and surrendered at toll lanes"], quote := "shall be granted upon the presentation" },
+        { kind := .duty, who := "designated officer or official", what := "issue and sign authorization in accordance with prescribed regulations", quote := "shall be issued and signed by" },
+        { kind := .power, who := "Secretary of the Department", what := "prescribe regulations for designating officers or officials to issue authorizations", quote := "regulations which shall be prescribed by" },
+        { kind := .duty, who := "Secretary of the Department", what := "furnish names and signatures of designated officers to California Toll Bridge Authority", quote := "signatures of officers so designated shall" },
+        { kind := .duty, who := "California Toll Bridge Authority", what := "accept signed authorizations as prima facie evidence of facts stated", quote := "authorizations signed by them shall be accepted" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1006», "b", some 1⟩, rules := [{ kind := .permission, who := "eligible person", what := "establish right to toll-free bridge use by acceptable other device", quote := "right to use the San Francisco-Oakland" },
+        { kind := .power, who := "Secretary of appropriate Department and California Toll Bridge Authority", what := "enter into agreements securing effective, convenient, and just exercise of right", quote := "may enter into any appropriate agreements" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1007 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1007»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1007», "", none⟩, rules := [{ kind := .penalty, who := "whoever", what := "fine, imprisonment up to ten days, or both", cond := ["knowingly secures or attempts unauthorized toll exemption", "or knowingly issues unauthorized certification"], amt := "max $100 fine; max 10 days imprisonment", refs := [⟨UsLaw.Usc.T15.«s1005», "", none⟩, ⟨UsLaw.Usc.T15.«s1006», "", none⟩, ⟨UsLaw.Usc.T15.«s1007», "", none⟩], quote := "shall be guilty of a misdemeanor" }] }],
+    worded := [none] }
+
+noncomputable def c_s1011 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1011»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1011», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "continued State regulation and taxation of insurance is in public interest", quote := "continued regulation and taxation by the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1012 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1012»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1012», "a", some 0⟩, rules := [{ kind := .effect, who := "business of insurance and engaged persons", what := "subject to State laws relating to regulation or taxation of insurance", quote := "shall be subject to the laws" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1012», "b", some 1⟩, rules := [{ kind := .effect, who := "Act of Congress", what := "not invalidate, impair, or supersede State insurance laws", exc := ["Act specifically relates to business of insurance"], quote := "No Act of Congress shall be" },
+        { kind := .effect, who := "Sherman Act, Clayton Act, and Federal Trade Commission Act", what := "apply to business of insurance where not regulated by State law", when := "after June 30, 1948", quote := "shall be applicable to the business" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1013 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1013»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "a", some 0⟩, rules := [{ kind := .exemption, who := "business of insurance", what := "exempt from Sherman, Clayton, FTC, and Robinson-Patman Acts", when := "until June 30, 1948", quote := "shall not apply to the business" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "b", some 1⟩, rules := [{ kind := .effect, who := "Sherman Act", what := "applies to agreements or acts of boycott, coercion, or intimidation", quote := "render the said Sherman Act inapplicable" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/1", some 3⟩, rules := [{ kind := .effect, who := "antitrust laws", what := "not modified, impaired, or superseded regarding business of health insurance", refs := [⟨UsLaw.Usc.T15.«s1013», "c/2", some 4⟩], quote := "Nothing contained in this chapter shall" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/2/A", some 5⟩, rules := [{ kind := .exemption, who := "contract, combination, or conspiracy", what := "paragraph (1) does not apply", cond := ["to collect, compile, or disseminate historical loss data"], refs := [⟨UsLaw.Usc.T15.«s1013», "c/1", some 3⟩], quote := "Paragraph (1) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/2/B", some 6⟩, rules := [{ kind := .exemption, who := "contract, combination, or conspiracy", what := "paragraph (1) does not apply", cond := ["to determine loss development factor for historical loss data"], refs := [⟨UsLaw.Usc.T15.«s1013», "c/1", some 3⟩], quote := "Paragraph (1) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/2/C", some 7⟩, rules := [{ kind := .exemption, who := "contract, combination, or conspiracy", what := "paragraph (1) does not apply", cond := ["to perform actuarial services not involving restraint of trade"], refs := [⟨UsLaw.Usc.T15.«s1013», "c/1", some 3⟩], quote := "Paragraph (1) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/2/D", some 8⟩, rules := [{ kind := .exemption, who := "contract, combination, or conspiracy", what := "paragraph (1) does not apply", cond := ["to develop or disseminate standard policy form without adherence requirement"], refs := [⟨UsLaw.Usc.T15.«s1013», "c/1", some 3⟩], quote := "Paragraph (1) shall not apply" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3/A", some 10⟩, rules := [{ kind := .definition, who := "antitrust laws", what := "meaning given in referenced section, including section 45 for unfair competition", scope := "c", quote := "term “antitrust laws” has the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3/B", some 11⟩, rules := [{ kind := .definition, who := "business of health insurance (including the business of dental insurance and limited-scope dental benefits)", what := "excludes life insurance (including annuities) and property or casualty insurance", scope := "c", refs := [⟨UsLaw.Usc.T15.«s1013», "c/3/B/i", some 12⟩, ⟨UsLaw.Usc.T15.«s1013», "c/3/B/ii", some 13⟩], quote := "does not include—" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3/B/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3/B/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3/B/ii/I", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3/B/ii/II", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3/C", some 16⟩, rules := [{ kind := .definition, who := "historical loss data", what := "information respecting claims paid or reserves held for reported claims", scope := "c", quote := "term “historical loss data” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1013», "c/3/D", some 17⟩, rules := [{ kind := .definition, who := "loss development factor", what := "adjustment to reserves for reported claims to bring to ultimate paid basis", scope := "c", quote := "term “loss development factor” means" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1014 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1014»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1014», "", none⟩, rules := [{ kind := .effect, who := "National Labor Relations Act, Fair Labor Standards Act, and Merchant Marine Act", what := "application to business of insurance is not affected by this chapter", quote := "Nothing contained in this chapter shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1015 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1015»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1015», "", none⟩, rules := [{ kind := .definition, who := "State", what := "includes several States, Alaska, Hawaii, Puerto Rico, Guam, and District of Columbia", quote := "term “State” includes the several" }] }],
+    worded := [none] }
+
+noncomputable def c_s1021 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1021»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "policy to use all practicable means to promote full employment and growth", quote := "continuing policy and responsibility of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "establishes national goal of full opportunities for useful paid employment", quote := "establishes as a national goal the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "c", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "inflation requires coordinated fiscal, monetary, regulatory, and structural policy reform", quote := "inflation is a major national problem" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "d", some 3⟩, rules := [{ kind := .purpose, who := "Full Employment and Balanced Growth Act of 1978", what := "improve coordination and integration of Federal policies and programs", quote := "purpose of the Full Employment and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Federal Government", what := "using Act or chapter to control private production, employment, resources, wages, prices", exc := ["authorized under other Federal laws"], quote := "no provisions of such Act or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "f", some 5⟩, rules := [{ kind := .purpose, who := "Full Employment and Balanced Growth Act of 1978", what := "maximize and place primary emphasis upon expansion of private employment", refs := [⟨UsLaw.Usc.T15.«s1021», "f/1", some 6⟩, ⟨UsLaw.Usc.T15.«s1021», "f/2", some 7⟩, ⟨UsLaw.Usc.T15.«s1021», "f/3", some 8⟩, ⟨UsLaw.Usc.T15.«s1021», "f/4", some 9⟩], quote := "purpose of the Full Employment and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "f/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "f/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "f/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "f/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "g", some 10⟩, rules := [{ kind := .purpose, who := "Congress", what := "trade deficits require strong national export policy and related Government measures", quote := "trade deficits are a major national" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "h", some 11⟩, rules := [{ kind := .purpose, who := "Full Employment and Balanced Growth Act of 1978", what := "achieve balanced Federal budget consistent with specified medium-term goals", quote := "achieve a balanced Federal budget consistent" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "i", some 12⟩, rules := [{ kind := .purpose, who := "Federal Government", what := "provide incentives for private enterprise investment needs and depressed areas", quote := "continuing policy and responsibility of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1021», "j", some 13⟩, rules := [{ kind := .purpose, who := "Full Employment and Balanced Growth Act of 1978", what := "rely principally on private sector for economic expansion and job creation", quote := "rely principally on the private sector" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s1022 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1022»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "annually transmit Economic Report and Council report to Congress, Governors, officials", when := "not later than 10 days after budget submission", refs := [⟨UsLaw.Usc.T15.«s1022», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1022», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T15.«s1022», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T15.«s1022», "a/3", some 5⟩, ⟨UsLaw.Usc.T15.«s1022», "a/4", some 6⟩], quote := "President shall annually transmit to the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "b", some 7⟩, rules := [{ kind := .permission, who := "President", what := "transmit supplementary reports to Congress with supplementary or revised recommendations", quote := "President may transmit from time to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "c", some 8⟩, rules := [{ kind := .procedure, who := "Congress", what := "refer Economic Report and supplementary reports to statutory joint committee", quote := "shall, when transmitted to Congress, be" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "d", some 9⟩, rules := [{ kind := .definition, who := "percentage rate of unemployment", what := "percentage of civilian labor force computed under BLS procedures on October 27, 1978", quote := "percentage rate of unemployment as a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022», "e", some 10⟩, rules := [{ kind := .definition, who := "inflation, prices, and reasonable price stability", what := "rate of change or level of consumer price index from BLS", quote := "refer to the rate of change" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1022a : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1022a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "incorporate medium-term goals in Economic Reports and necessary policies in Budgets", quote := "President shall incorporate (as part of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "President", what := "include interim goal of reducing unemployment to 3% (20+) and 4% (16+)", when := "within five calendar years after first Economic Report", quote := "interim numerical goals for—" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "b/2", some 3⟩, rules := [{ kind := .duty, who := "President", what := "include interim goal of reducing inflation to not more than 3%", when := "within five calendar years after first Economic Report", quote := "reducing the rate of inflation, as" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "b/3", some 4⟩, rules := [{ kind := .duty, who := "President", what := "include interim goal of reducing Federal outlays share of GNP", amt := "<=21% by 1981; <=20% by 1983 and thereafter", quote := "reducing the share of the Nation’s" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "c/1", some 6⟩, rules := [{ kind := .duty, who := "President", what := "include goal of achieving and maintaining full employment and balanced budget", when := "upon achieving unemployment goals in subsection (b)(1)", refs := [⟨UsLaw.Usc.T15.«s1022a», "b/1", some 2⟩], quote := "each succeeding Economic Report shall have" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "c/2", some 7⟩, rules := [{ kind := .duty, who := "President", what := "include goal of achieving zero percent inflation rate by 1988", when := "upon achieving inflation goal in subsection (b)(2)", refs := [⟨UsLaw.Usc.T15.«s1022a», "b/2", some 3⟩], quote := "each succeeding Economic Report shall have" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "c/3", some 8⟩, rules := [{ kind := .duty, who := "President", what := "include goal of establishing Federal outlays share of GNP at 20% or less", when := "upon achieving outlays goal in subsection (b)(3)", refs := [⟨UsLaw.Usc.T15.«s1022a», "b/3", some 4⟩], quote := "each succeeding Economic Report shall have" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "d", some 9⟩, rules := [{ kind := .duty, who := "President", what := "review goals, report progress to Congress, and propose corrective measures", when := "in second Economic Report after October 27, 1978", quote := "President shall review the numerical goals" },
+        { kind := .power, who := "President", what := "recommend modification of timetables and annual numerical goals for subsection (b)", quote := "President may recommend modification of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "e", some 10⟩, rules := [{ kind := .duty, who := "President", what := "include interim goal to reduce unemployment to subsection (b)(1) levels", when := "if unemployment exceeds 3% (20+) or 4% (16+) after prior achievement", refs := [⟨UsLaw.Usc.T15.«s1022a», "b/1", some 2⟩], quote := "each succeeding Economic Report shall include" },
+        { kind := .power, who := "President", what := "recommend modification of timetable for unemployment reduction under subsection (d) authority", refs := [⟨UsLaw.Usc.T15.«s1022a», "d", some 9⟩], quote := "President may, under the authority provided" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "f", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "f/1", some 12⟩, rules := [{ kind := .duty, who := "Federal Government", what := "make every effort to reduce improper differentials in unemployment rates", quote := "every effort shall be made to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "f/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "f/2/A", some 14⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "take practicable action to achieve objectives regarding unemployment differentials", quote := "take such action as practicable to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "f/2/B", some 15⟩, rules := [{ kind := .duty, who := "Secretary of Labor", what := "make studies, develop information, make recommendations, and submit annual report", quote := "make studies, develop information, and make" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "f/2/C", some 16⟩, rules := [{ kind := .power, who := "Secretary of Labor", what := "make recommendations to Congress related to objectives of this paragraph", quote := "make recommendations, as deemed necessary, to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "g", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "g/1", some 18⟩, rules := [{ kind := .definition, who := "middle-aged and older persons", what := "any individual forty-five years of age or older", scope := "§", quote := "includes any individual forty-five years of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022a», "g/2", some 19⟩, rules := [{ kind := .definition, who := "veteran", what := "same as defined in section 4211(1) or (2) of title 38", scope := "§", refs := [⟨UsLaw.Usc.T38.«s4211», "1", some 0⟩, ⟨UsLaw.Usc.T38.«s4211», "2", some 3⟩], quote := "shall mean the same as defined" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s1022b : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1022b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1022b», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "present analysis of goals in the Economic Report", quote := "analysis shall be presented in the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022b», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "use mutually reinforcing means to extent practicable", quote := "those means which are mutually reinforcing" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1022c : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1022c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "A", some 0⟩, rules := [{ kind := .duty, who := "President", what := "consider energy, transportation, and environmental improvement in budget", quote := "development of energy sources and supplies" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "B", some 1⟩, rules := [{ kind := .duty, who := "President", what := "consider problems and needs of smaller businesses in budget", quote := "proper attention to the problems and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "C", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "C/i", some 3⟩, rules := [{ kind := .duty, who := "President", what := "consider agricultural policy assuring adequate nutritional production levels", quote := "production levels adequate to meet the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "C/ii", some 4⟩, rules := [{ kind := .duty, who := "President", what := "consider agricultural policy assuring farm income at full parity", quote := "farm and ranch income at full" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "C/iii", some 5⟩, rules := [{ kind := .duty, who := "President", what := "consider agricultural policy assuring rural conservation commitment", quote := "renewed commitment to the protection and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "C/iv", some 6⟩, rules := [{ kind := .duty, who := "President", what := "consider agricultural policy supporting rural community conditions", quote := "support for programs and public services" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "D", some 7⟩, rules := [{ kind := .duty, who := "President", what := "consider needs of urban areas in budget", quote := "proper attention to the relationship between" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "E", some 8⟩, rules := [{ kind := .duty, who := "President", what := "consider health, education, child care, and housing in budget", quote := "proper attention to the quality and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "F", some 9⟩, rules := [{ kind := .duty, who := "President", what := "consider Federal aid to State and local governments in budget", quote := "policies concerning Federal aid to State" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "G", some 10⟩, rules := [{ kind := .duty, who := "President", what := "consider national defense and needed international programs in budget", quote := "national defense and other needed international" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "H", some 11⟩, rules := [{ kind := .duty, who := "President", what := "consider effects of Federal procurement and facility closures in budget", quote := "proper attention to the relationship between" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "I", some 12⟩, rules := [{ kind := .duty, who := "President", what := "consider balancing the Federal budget in budget", quote := "proper attention to balancing the Federal" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "J", some 13⟩, rules := [{ kind := .duty, who := "President", what := "consider dislocation of jobs caused by Federal policies in budget", quote := "proper attention to the dislocation of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "K", some 14⟩, rules := [{ kind := .duty, who := "President", what := "consider policies to increase exports and improve competitive position", quote := "policies and programs designed to increase" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022c», "L", some 15⟩, rules := [{ kind := .duty, who := "President", what := "consider other priority policies and programs deemed appropriate", quote := "such other priority policies and programs" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s1022d : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1022d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1022d», "a", some 0⟩, rules := [{ kind := .duty, who := "President", what := "recommend outlay and receipt levels consistent with short-term goals", refs := [⟨UsLaw.Usc.T15.«s1022a», "", none⟩], quote := "recommend levels of outlays and receipts" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022d», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "provide five-year projections consistent with medium-term goals", refs := [⟨UsLaw.Usc.T15.«s1022a», "", none⟩], quote := "provide five-year projections of outlays" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022d», "c", some 2⟩, rules := [{ kind := .duty, who := "President", what := "set forth budget elements and determine proposals considering priority areas", refs := [⟨UsLaw.Usc.T15.«s1022c», "", none⟩], quote := "principal elements in the President’s Budget" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1022e : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1022e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "a", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "determine price stability objective shall be pursued by specified methods", refs := [⟨UsLaw.Usc.T15.«s1022a», "", none⟩, ⟨UsLaw.Usc.T15.«s1022b», "", none⟩], quote := "objective of achieving reasonable price stability" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "b", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "find coordinated fiscal, monetary, and targeted policies combat inflation", quote := "coordinated use of fiscal and monetary" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c", some 2⟩, rules := [{ kind := .duty, who := "President", what := "initiate specific policies to reduce the rate of inflation", quote := "President shall initiate specific policies to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c/1", some 3⟩, rules := [{ kind := .power, who := "President", what := "include sector inflationary trend information system in structural policies", quote := "effective information system to monitor and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c/2", some 4⟩, rules := [{ kind := .power, who := "President", what := "include shortage alleviation programs in structural policies", quote := "programs and policies for alleviating shortages" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c/3", some 5⟩, rules := [{ kind := .power, who := "President", what := "include agricultural and critical materials stockpiles in structural policies", quote := "establishment of stockpiles of agricultural commodities" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c/4", some 6⟩, rules := [{ kind := .power, who := "President", what := "include productivity encouragement in structural policies", quote := "encouragement to labor and management to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c/5", some 7⟩, rules := [{ kind := .power, who := "President", what := "include private sector competition recommendations in structural policies", quote := "recommendations to increase competition in the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c/6", some 8⟩, rules := [{ kind := .power, who := "President", what := "include removal or modification of inflationary regulations in structural policies", quote := "removal or proper modification of such" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c/7", some 9⟩, rules := [{ kind := .power, who := "President", what := "include export and competitive position increases in structural policies", quote := "increasing exports and improving the international" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022e», "c/8", some 10⟩, rules := [{ kind := .power, who := "President", what := "include other administrative actions and legislative recommendations in structural policies", quote := "such other administrative actions and recommendations" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1022f : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1022f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1022f», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "establish advisory board or boards", quote := "advisory board or boards (including regional" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1022f», "b", some 1⟩, rules := [{ kind := .duty, who := "President", what := "include broad representation on boards, take steps for compensation", quote := "board or boards shall include appropriate" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1023 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1023»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "a/1", some 1⟩, rules := [{ kind := .establishment, who := "Council of Economic Advisers", what := "created in the Executive Office of the President", quote := "created in the Executive Office of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "a/2/A", some 3⟩, rules := [{ kind := .other, who := "President", what := "appoint Council chairman with advice and consent of Senate", quote := "appointed by the President by and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "a/2/B", some 4⟩, rules := [{ kind := .other, who := "President", what := "appoint two Council members", quote := "2 shall be appointed by the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "a/3", some 5⟩, rules := [{ kind := .duty, who := "each member", what := "possess exceptional qualifications in economics and policy analysis", refs := [⟨UsLaw.Usc.T15.«s1021», "", none⟩], quote := "person who, as a result of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "a/4", some 6⟩, rules := [{ kind := .duty, who := "President", what := "designate one member as vice chairman", quote := "designate 1 of the members of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "b", some 7⟩, rules := [{ kind := .power, who := "Council of Economic Advisers", what := "employ and compensate specialists and other officers and employees", quote := "authorized to employ, and fix the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "c/1", some 9⟩, rules := [{ kind := .duty, who := "Council of Economic Advisers", what := "assist and advise the President in preparing Economic Report", quote := "assist and advise the President in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "c/2", some 10⟩, rules := [{ kind := .duty, who := "Council of Economic Advisers", what := "gather, analyze economic trends and submit studies to President", refs := [⟨UsLaw.Usc.T15.«s1021», "", none⟩], quote := "gather timely and authoritative information concerning" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "c/3", some 11⟩, rules := [{ kind := .duty, who := "Council of Economic Advisers", what := "appraise Federal programs and make recommendations to President", refs := [⟨UsLaw.Usc.T15.«s1021», "", none⟩], quote := "appraise the various programs and activities" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "c/4", some 12⟩, rules := [{ kind := .duty, who := "Council of Economic Advisers", what := "recommend national economic policies to the President", quote := "develop and recommend to the President" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "c/5", some 13⟩, rules := [{ kind := .duty, who := "Council of Economic Advisers", what := "furnish requested studies, reports, and recommendations to President", quote := "make and furnish such studies, reports" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "d", some 14⟩, rules := [{ kind := .duty, who := "Council of Economic Advisers", what := "make annual report to President in December", when := "December of each year", quote := "make an annual report to the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "e", some 15⟩, rules := [{ kind := .duty, who := "Council of Economic Advisers", what := "seek and obtain agency cooperation in developing specialized studies", quote := "seek and obtain the cooperation of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "e/1", some 16⟩, rules := [{ kind := .power, who := "Council of Economic Advisers", what := "constitute advisory committees, consult outside representatives and advisory boards", refs := [⟨UsLaw.Usc.T15.«s1022f», "", none⟩], quote := "may constitute such advisory committees and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "e/2", some 17⟩, rules := [{ kind := .duty, who := "Council of Economic Advisers", what := "utilize services, facilities, and information of other agencies", quote := "utilize the services, facilities, and information" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1023», "f", some 18⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary appropriations for Council functions", quote := "authorized to be appropriated such sums" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
+
+noncomputable def c_s1024 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1024»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "a", some 0⟩, rules := [{ kind := .establishment, who := "Joint Economic Committee", what := "composed of ten Senators and ten Representatives", quote := "established a Joint Economic Committee, to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Joint Economic Committee", what := "make continuing study of matters relating to Economic Report", quote := "make a continuing study of matters" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Joint Economic Committee", what := "study means of coordinating programs to further policy", quote := "study means of coordinating programs in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Joint Economic Committee", what := "file annual report with Senate and House by March 1", when := "not later than March 1", quote := "file a report with the Senate" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "c", some 5⟩, rules := [{ kind := .procedure, who := "Joint Economic Committee", what := "fill vacancies in same manner; select chairman and vice chairman", quote := "filled in the same manner as" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "d", some 6⟩, rules := [{ kind := .power, who := "Joint Economic Committee", what := "hold hearings, hire personnel, procure printing, utilize agency services", amt := "<= 25 cents per hundred words", quote := "empowered to appoint and fix the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "e", some 7⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorize necessary appropriations disbursed by Secretary of the Senate", quote := "authorized to be appropriated for each" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1024», "f", some 8⟩, rules := [{ kind := .exemption, who := "one individual", what := "exempt from certain federal employee restriction laws during specified investigation", refs := [⟨UsLaw.Usc.T18.«s281», "", none⟩, ⟨UsLaw.Usc.T18.«s283», "", none⟩, ⟨UsLaw.Usc.T18.«s284», "", none⟩], quote := "shall not be considered as service" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1025 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1025»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1025», "", none⟩, rules := [{ kind := .power, who := "Joint Economic Committee", what := "issue monthly publication entitled \"Economic Indicators\" with specified distribution", quote := "Joint Economic Committee is authorized to" }] }],
+    worded := [none] }
+
+noncomputable def c_s1051 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1051»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/1", some 1⟩, rules := [{ kind := .permission, who := "owner of a trademark", what := "request registration of trademark on principal register", quote := "owner of a trademark used in commerce" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include domicile, citizenship, first use dates, goods, and drawing", quote := "The application shall include specification of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/A", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "specify belief that verifier is owner of mark", quote := "the person making the verification believes that" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/B", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "specify that facts in application are accurate", quote := "to the best of the verifier’s knowledge" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/C", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "specify that mark is in use in commerce", quote := "the mark is in use in commerce" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/D", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "specify that no other person has right to use mark", quote := "to the best of the verifier’s knowledge" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/D/i", some 8⟩, rules := [{ kind := .duty, who := "applicant claiming concurrent use", what := "state exceptions to claim of exclusive use", refs := [⟨UsLaw.Usc.T15.«s1051», "a/3/D", some 7⟩], quote := "state exceptions to the claim of exclusive" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/D/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/D/ii/I", some 10⟩, rules := [{ kind := .duty, who := "applicant claiming concurrent use", what := "specify any concurrent use by others", refs := [⟨UsLaw.Usc.T15.«s1051», "a/3/D", some 7⟩], quote := "any concurrent use by others" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/D/ii/II", some 11⟩, rules := [{ kind := .duty, who := "applicant claiming concurrent use", what := "specify goods and areas of concurrent use", refs := [⟨UsLaw.Usc.T15.«s1051», "a/3/D", some 7⟩], quote := "the goods on or in connection with" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/D/ii/III", some 12⟩, rules := [{ kind := .duty, who := "applicant claiming concurrent use", what := "specify periods of each concurrent use", refs := [⟨UsLaw.Usc.T15.«s1051», "a/3/D", some 7⟩], quote := "the periods of each use" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/3/D/ii/IV", some 13⟩, rules := [{ kind := .duty, who := "applicant claiming concurrent use", what := "specify goods and area desired for registration", refs := [⟨UsLaw.Usc.T15.«s1051», "a/3/D", some 7⟩], quote := "the goods and area for which the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "a/4", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with rules or regulations prescribed by Director", quote := "applicant shall comply with such rules or" },
+        { kind := .power, who := "Director", what := "promulgate rules prescribing application and filing date requirements", quote := "Director shall promulgate rules prescribing the requirements" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b/1", some 16⟩, rules := [{ kind := .permission, who := "person with bona fide intention to use trademark", what := "request registration of trademark on principal register", quote := "person who has a bona fide intention" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b/2", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "include domicile, citizenship, intended goods, and drawing", quote := "application shall include specification of the applicant’s" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b/3", some 18⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "register mark until applicant meets subsections (c) and (d)", refs := [⟨UsLaw.Usc.T15.«s1051», "c", some 24⟩, ⟨UsLaw.Usc.T15.«s1051», "d", some 25⟩], quote := "no mark shall be registered until the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b/3/A", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "specify belief that verifier is entitled to use mark", quote := "person making the verification believes that he" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b/3/B", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "specify bona fide intention to use mark in commerce", quote := "applicant’s bona fide intention to use the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b/3/C", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "specify that recited facts are accurate", quote := "to the best of the verifier’s knowledge" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b/3/D", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "specify that no other person has right to use mark", quote := "no other person has the right to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "b/4", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with rules or regulations prescribed by Director", quote := "applicant shall comply with such rules or" },
+        { kind := .power, who := "Director", what := "promulgate rules prescribing application and filing date requirements", quote := "Director shall promulgate rules prescribing the requirements" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "c", some 24⟩, rules := [{ kind := .permission, who := "applicant under subsection (b)", what := "amend application to conform to subsection (a) requirements", cond := ["applicant has made use of mark in commerce"], refs := [⟨UsLaw.Usc.T15.«s1051», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1051», "b", some 15⟩], quote := "amending his or her application to bring" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "d", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "d/1", some 26⟩, rules := [{ kind := .duty, who := "applicant under subsection (b)", what := "file verified statement of use and specimens", when := "within 6 months after notice of allowance", refs := [⟨UsLaw.Usc.T15.«s1051», "b", some 15⟩], quote := "applicant shall file in the Patent and" },
+        { kind := .duty, who := "USPTO", what := "register mark and issue certificate of registration", cond := ["statement of use is examined and accepted"], quote := "mark shall be registered in the Patent" },
+        { kind := .permission, who := "USPTO", what := "examine factors set forth in section 1052(a) through (e)", quote := "examination may include an examination of the" },
+        { kind := .duty, who := "USPTO", what := "specify registered goods or services in notice of registration", quote := "notice of registration shall specify the goods" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "d/2", some 27⟩, rules := [{ kind := .duty, who := "Director", what := "extend statement of use filing time for 6 months", cond := ["written request filed before 6-month expiration"], refs := [⟨UsLaw.Usc.T15.«s1051», "d/1", some 26⟩], quote := "Director shall extend, for one additional 6-month" },
+        { kind := .power, who := "Director", what := "further extend filing time for periods up to 24 months", cond := ["applicant shows good cause before last extension expires"], refs := [⟨UsLaw.Usc.T15.«s1051», "d/1", some 26⟩], quote := "Director may, upon a showing of good" },
+        { kind := .duty, who := "applicant requesting extension", what := "include verified statement of continued bona fide intent and fee", refs := [⟨UsLaw.Usc.T15.«s1051», "d/1", some 26⟩], quote := "request for an extension under this paragraph" },
+        { kind := .power, who := "Director", what := "issue regulations setting good cause guidelines", quote := "Director shall issue regulations setting forth guidelines" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "d/3", some 28⟩, rules := [{ kind := .duty, who := "Director", what := "notify applicant of acceptance or refusal and reasons", quote := "Director shall notify any applicant who files" },
+        { kind := .permission, who := "applicant", what := "amend statement of use", quote := "applicant may amend the statement of use" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "d/4", some 29⟩, rules := [{ kind := .effect, who := "application", what := "abandoned for failure to timely file statement or extension", exc := ["delay shown to be unintentional"], refs := [⟨UsLaw.Usc.T15.«s1051», "d/1", some 26⟩, ⟨UsLaw.Usc.T15.«s1051», "d/2", some 27⟩], quote := "result in abandonment of the application" },
+        { kind := .power, who := "Director", what := "extend time for filing up to aggregate maximum period", cond := ["delay in responding shown to be unintentional"], refs := [⟨UsLaw.Usc.T15.«s1051», "d/1", some 26⟩, ⟨UsLaw.Usc.T15.«s1051», "d/2", some 27⟩], quote := "time for filing may be extended, but" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "e", some 30⟩, rules := [{ kind := .permission, who := "applicant not domiciled in US", what := "designate US resident for service of process and notices", quote := "applicant may designate, by a document filed" },
+        { kind := .permission, who := "server", what := "serve designated person by leaving or mailing copy", quote := "notices or process may be served upon" },
+        { kind := .permission, who := "server", what := "serve notices or process on Director", cond := ["designee cannot be found or applicant designates none"], quote := "notices or process may be served on" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1051», "f", some 31⟩, rules := [{ kind := .permission, who := "third party", what := "submit evidence relevant to ground for refusal of registration", quote := "third party may submit for consideration for" },
+        { kind := .duty, who := "third party", what := "identify ground for refusal and concisely describe evidence", quote := "third-party submission shall identify the ground for" },
+        { kind := .duty, who := "Director", what := "determine within 2 months whether to include evidence in record", when := "within 2 months after submission filed", quote := "Director shall determine whether the evidence should" },
+        { kind := .power, who := "Director", what := "establish procedures and fee for third-party evidence submissions", quote := "Director shall establish by regulation appropriate procedures" },
+        { kind := .effect, who := "record of application", what := "limited to evidence and related ground for refusal", cond := ["Director determines third-party evidence should be included"], quote := "only the evidence and the ground for" },
+        { kind := .effect, who := "Director determination", what := "final and non-reviewable without prejudice in other proceedings", quote := "shall be final and non-reviewable" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s1052 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1052»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1052», "", none⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "refuse trademark registration on principal register on account of nature", exc := ["mark meets subsection exceptions"], quote := "No trademark by which the goods of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1052», "a", some 0⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "register immoral, scandalous, disparaging, or prohibited wine/spirit geographical marks", refs := [⟨UsLaw.Usc.T15.«s1052», "", none⟩], quote := "Consists of or comprises immoral, deceptive, or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1052», "b", some 1⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "register flag, coat of arms, or insignia of government", refs := [⟨UsLaw.Usc.T15.«s1052», "", none⟩], quote := "flag or coat of arms or other" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1052», "c", some 2⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "register unconsented living person name/portrait or deceased President name/portrait", refs := [⟨UsLaw.Usc.T15.«s1052», "", none⟩], quote := "Consists of or comprises a name, portrait," }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1052», "d", some 3⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "register mark confusingly similar to registered mark or prior mark", exc := ["concurrent registration authorized"], refs := [⟨UsLaw.Usc.T15.«s1052», "", none⟩], quote := "Consists of or comprises a mark which" },
+        { kind := .power, who := "Director", what := "issue concurrent registrations under conditions and limitations", cond := ["confusion, mistake, or deception is not likely"], quote := "concurrent registrations may be issued to such" },
+        { kind := .power, who := "Director", what := "issue concurrent registrations pursuant to court determination", quote := "Concurrent registrations may also be issued by" },
+        { kind := .duty, who := "Director", what := "prescribe conditions and limitations in concurrent registrations", quote := "Director shall prescribe conditions and limitations as" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1052», "e", some 4⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "register descriptive, geographically descriptive, deceptively misdescriptive, surname, or functional mark", refs := [⟨UsLaw.Usc.T15.«s1052», "", none⟩], quote := "Consists of a mark which (1) when" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1052», "f", some 5⟩, rules := [{ kind := .permission, who := "USPTO", what := "register distinctive mark despite exclusions in (e)(1), (e)(2), or (e)(4)", refs := [⟨UsLaw.Usc.T15.«s1052», "e", some 4⟩], quote := "nothing in this chapter shall prevent the" },
+        { kind := .power, who := "Director", what := "accept 5-year substantially exclusive continuous use as prima facie distinctiveness", quote := "Director may accept as prima facie evidence" },
+        { kind := .effect, who := "mark likely to cause dilution", what := "refused only via opposition proceeding, or canceled via petition", quote := "mark which would be likely to cause" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1053 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1053»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1053», "", none⟩, rules := [{ kind := .right, who := "applicant", what := "register service mark in same manner and effect as trademark", quote := "service marks shall be registrable, in the" },
+        { kind := .duty, who := "applicant", what := "conform applications and procedure to trademark registration rules", quote := "Applications and procedure under this section shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1054 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1054»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1054», "", none⟩, rules := [{ kind := .right, who := "legitimate controlling person or entity", what := "register collective and certification marks", exc := ["certification mark falsely represents owner/user makes goods"], quote := "collective and certification marks, including indications of" },
+        { kind := .duty, who := "applicant", what := "conform applications and procedure to trademark registration rules", quote := "Applications and procedure under this section shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s1055 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1055»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1055», "", none⟩, rules := [{ kind := .effect, who := "mark use by related company", what := "inures to benefit of registrant or applicant", exc := ["mark is used to deceive public"], quote := "such use shall inure to the benefit" },
+        { kind := .effect, who := "mark use by related company", what := "does not affect validity of mark or registration", exc := ["mark is used to deceive public"], quote := "such use shall not affect the validity" },
+        { kind := .effect, who := "controlled first use of mark", what := "inures to benefit of registrant or applicant", quote := "first use of a mark by a" }] }],
+    worded := [none] }
+
+noncomputable def c_s1056 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1056»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1056», "a", some 0⟩, rules := [{ kind := .power, who := "Director", what := "require disclaimer of unregistrable component of mark", quote := "Director may require the applicant to disclaim" },
+        { kind := .permission, who := "applicant", what := "voluntarily disclaim component of mark sought to be registered", quote := "applicant may voluntarily disclaim a component of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1056», "b", some 1⟩, rules := [{ kind := .effect, who := "disclaimer", what := "does not prejudice existing or later rights in disclaimed matter", quote := "No disclaimer, including those made under subsection" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1057 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1057»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "a", some 0⟩, rules := [{ kind := .duty, who := "USPTO", what := "issue signed certificate of registration containing specified contents", quote := "Certificates of registration of marks registered upon" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "b", some 1⟩, rules := [{ kind := .effect, who := "certificate of registration", what := "prima facie evidence of validity, ownership, and exclusive right", quote := "prima facie evidence of the validity of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "c", some 2⟩, rules := [{ kind := .effect, who := "application filing", what := "constructive use conferring nationwide priority contingent on registration", exc := ["prior unabandoned use, prior application, or priority foreign application"], refs := [⟨UsLaw.Usc.T15.«s1057», "c/1", some 3⟩, ⟨UsLaw.Usc.T15.«s1057», "c/2", some 4⟩, ⟨UsLaw.Usc.T15.«s1057», "c/3", some 5⟩], quote := "filing of the application to register such" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "prior user", what := "constructive use priority does not apply against", cond := ["mark not abandoned", "used prior to filing"], refs := [⟨UsLaw.Usc.T15.«s1057», "c", some 2⟩], quote := "has used the mark" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "prior applicant", what := "constructive use priority does not apply against", cond := ["mark not abandoned", "filed prior application"], refs := [⟨UsLaw.Usc.T15.«s1057», "c", some 2⟩], quote := "has filed an application to register" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "c/3", some 5⟩, rules := [{ kind := .exemption, who := "foreign priority filer", what := "constructive use priority does not apply against", cond := ["mark not abandoned", "filed timely application"], refs := [⟨UsLaw.Usc.T15.«s1057», "c", some 2⟩], quote := "has filed a foreign application to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "d", some 6⟩, rules := [{ kind := .power, who := "Director", what := "issue certificate of registration to applicant's assignee", cond := ["assignment is first recorded in USPTO"], quote := "certificate of registration of a mark may" },
+        { kind := .duty, who := "Director", what := "issue new certificate to assignee for unexpired term", cond := ["owner requests, makes proper showing, and pays fee"], quote := "Director shall, at the request of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "e", some 7⟩, rules := [{ kind := .power, who := "Director", what := "permit registration to be surrendered for cancellation", cond := ["owner applies"], quote := "Director may permit any registration to be" },
+        { kind := .power, who := "Director", what := "permit registration amendment or partial disclaimer for good cause", cond := ["owner applies, pays fee, and mark character unaltered"], quote := "Director for good cause may permit any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "f", some 8⟩, rules := [{ kind := .effect, who := "authenticated certified USPTO records copies", what := "admissible as evidence where originals would be evidence", quote := "authenticated by the seal of the United" },
+        { kind := .right, who := "any person", what := "obtain copies upon application and payment of prescribed fee", quote := "any person making application therefor and paying" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "g", some 9⟩, rules := [{ kind := .duty, who := "USPTO", what := "issue corrected certificate without charge for material Office mistake", quote := "certificate stating the fact and nature of" },
+        { kind := .power, who := "Director", what := "issue new certificate of registration without charge", cond := ["material mistake incurred through fault of USPTO"], quote := "discretion of the Director a new certificate" },
+        { kind := .effect, who := "certificates of correction issued under USPTO rules", what := "have same force and effect as if authorized by statute", quote := "All certificates of correction heretofore issued in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1057», "h", some 10⟩, rules := [{ kind := .power, who := "Director", what := "issue certificate of correction or new certificate for applicant's good-faith mistake", cond := ["mistake shown in good faith, fee paid, republication unnecessary"], quote := "Director is authorized to issue a certificate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1058 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1058»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "a", some 0⟩, rules := [{ kind := .effect, who := "registration", what := "remains in force for 10 years", quote := "Each registration shall remain in force" },
+        { kind := .duty, who := "Director", what := "cancel registration of mark", exc := ["owner files affidavit meeting subsection (b)"], when := "within periods of subsection (a)", refs := [⟨UsLaw.Usc.T15.«s1058», "b", some 4⟩], quote := "shall be canceled by the Director unless" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "owner", what := "file affidavit", when := "within 1 year before 6 years expire", refs := [⟨UsLaw.Usc.T15.«s1058», "a", some 0⟩], quote := "Within the 1-year period immediately preceding" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "owner", what := "file affidavit", when := "within 1 year before 10 years expire", refs := [⟨UsLaw.Usc.T15.«s1058», "a", some 0⟩], quote := "Within the 1-year period immediately preceding" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "a/3", some 3⟩, rules := [{ kind := .permission, who := "owner", what := "file required affidavit with fee and surcharge", when := "within 6-month grace period", refs := [⟨UsLaw.Usc.T15.«s1058», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1058», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s1058», "b", some 4⟩], quote := "may file the affidavit required under this" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "b/1/A", some 6⟩, rules := [{ kind := .duty, who := "affidavit", what := "state mark is in use in commerce", quote := "state that the mark is in use" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "b/1/B", some 7⟩, rules := [{ kind := .duty, who := "affidavit", what := "set forth goods and services in use", quote := "set forth the goods and services recited" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "b/1/C", some 8⟩, rules := [{ kind := .duty, who := "affidavit", what := "be accompanied by required specimens or facsimiles", quote := "accompanied by such number of specimens" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "b/1/D", some 9⟩, rules := [{ kind := .duty, who := "affidavit", what := "be accompanied by prescribed fee", quote := "accompanied by the fee prescribed" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "b/2/A", some 11⟩, rules := [{ kind := .duty, who := "affidavit", what := "set forth goods and services not in use", quote := "set forth the goods and services recited" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "b/2/B", some 12⟩, rules := [{ kind := .duty, who := "affidavit", what := "show nonuse is excused without intent to abandon", quote := "include a showing that any nonuse is" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "b/2/C", some 13⟩, rules := [{ kind := .duty, who := "affidavit", what := "be accompanied by prescribed fee", quote := "accompanied by the fee prescribed by the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "c", some 14⟩, rules := [{ kind := .permission, who := "owner", what := "correct deficient submission upon paying surcharge", when := "within prescribed time after notice", refs := [⟨UsLaw.Usc.T15.«s1058», "a", some 0⟩], quote := "deficiency may be corrected after the statutory" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "d", some 15⟩, rules := [{ kind := .duty, who := "Director", what := "attach notice of requirement to certificate or notice", quote := "Special notice of the requirement for such" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "e", some 16⟩, rules := [{ kind := .duty, who := "Director", what := "notify owner of acceptance or refusal with reasons", quote := "Director shall notify any owner who files" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1058», "f", some 17⟩, rules := [{ kind := .permission, who := "owner", what := "designate resident agent for service of process", cond := ["owner not domiciled in US"], quote := "owner may designate, by a document filed" },
+        { kind := .effect, who := "notices or process", what := "may be served on designated person or Director", refs := [⟨UsLaw.Usc.T15.«s1058», "f", some 17⟩], quote := "notices or process may be served upon" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1059 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1059»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1059», "a", some 0⟩, rules := [{ kind := .permission, who := "registrant", what := "renew registration for 10 years", when := "within 1 year before end or grace", refs := [⟨UsLaw.Usc.T15.«s1059», "a", some 0⟩], quote := "each registration may be renewed for periods" },
+        { kind := .permission, who := "registrant", what := "correct deficient application upon paying surcharge", when := "within prescribed time after notice", refs := [⟨UsLaw.Usc.T15.«s1059», "a", some 0⟩], quote := "deficiency may be corrected within the time" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1059», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "notify registrant of refusal and reasons", cond := ["Director refuses renewal"], quote := "Director shall notify the registrant of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1059», "c", some 2⟩, rules := [{ kind := .permission, who := "registrant", what := "designate resident agent for service", cond := ["registrant not domiciled in US"], quote := "registrant may designate, by a document filed" },
+        { kind := .effect, who := "notices or process", what := "may be served on designated person or Director", refs := [⟨UsLaw.Usc.T15.«s1059», "c", some 2⟩], quote := "notices or process may be served upon" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1060 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1060»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1060», "a/1", some 1⟩, rules := [{ kind := .effect, who := "mark", what := "assignable with good will of business", quote := "" },
+        { kind := .prohibition, who := "applicant", what := "assign application prior to amendment or use statement", exc := ["assignment to successor of ongoing business"], quote := "no application to register a mark under" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1060», "a/2", some 2⟩, rules := [{ kind := .effect, who := "assignment", what := "need not include good will of other marks", quote := "not be necessary to include the good" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1060», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person", what := "make assignments by instruments in writing duly executed", quote := "Assignments shall be by instruments in writing" },
+        { kind := .effect, who := "acknowledgment or record", what := "constitutes prima facie evidence of execution", quote := "prima facie evidence of execution" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1060», "a/4", some 4⟩, rules := [{ kind := .effect, who := "assignment", what := "void against subsequent bona fide purchaser", exc := ["recorded within 3 months or before purchase"], quote := "void against any subsequent purchaser for valuable" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1060», "a/5", some 5⟩, rules := [{ kind := .duty, who := "United States Patent and Trademark Office", what := "maintain record of information on assignments", quote := "Office shall maintain a record of information" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1060», "b", some 6⟩, rules := [{ kind := .permission, who := "assignee", what := "designate resident agent for service", cond := ["assignee not domiciled in US"], quote := "assignee not domiciled in the United States" },
+        { kind := .effect, who := "notices or process", what := "may be served on designated person or Director", refs := [⟨UsLaw.Usc.T15.«s1060», "b", some 6⟩], quote := "notices or process may be served upon" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s1061 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1061»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1061», "", none⟩, rules := [{ kind := .permission, who := "person", what := "make acknowledgments and verifications before authorized officer", quote := "Acknowledgments and verifications required under this chapter" },
+        { kind := .effect, who := "acknowledgment or verification", what := "valid if complying with local laws", quote := "valid if they comply with the laws" }] }],
+    worded := [none] }
+
+noncomputable def c_s1062 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1062»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1062», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "refer application to examiner", when := "upon filing and fee payment", quote := "Director shall refer the application to the" },
+        { kind := .duty, who := "Director", what := "publish mark in Official Gazette", cond := ["applicant entitled to registration"], quote := "Director shall cause the mark to be" },
+        { kind := .permission, who := "Director", what := "publish mark subject to rights in concurrent use", cond := ["claiming concurrent use or interference"], quote := "mark, if otherwise registrable, may be" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1062», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1062», "b/1", some 2⟩, rules := [{ kind := .duty, who := "examiner", what := "notify applicant of refusal and reasons", cond := ["applicant not entitled to registration"], quote := "examiner shall notify the applicant thereof and" },
+        { kind := .permission, who := "applicant", what := "reply or amend application", refs := [⟨UsLaw.Usc.T15.«s1062», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s1062», "b/2", some 3⟩], quote := "applicant may reply or amend the application" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1062», "b/2", some 3⟩, rules := [{ kind := .right, who := "applicant", what := "60 days to 6 months to respond", refs := [⟨UsLaw.Usc.T15.«s1062», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s1062», "b/3", some 4⟩], quote := "applicant shall have a period of 6" },
+        { kind := .effect, who := "application", what := "deemed abandoned", cond := ["applicant fails to timely respond"], exc := ["unintentional delay shown"], refs := [⟨UsLaw.Usc.T15.«s1062», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s1062», "b/3", some 4⟩], quote := "application shall be deemed to have been" },
+        { kind := .power, who := "Director", what := "prescribe fee to accompany request to revive", quote := "Director may prescribe a fee to accompany" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1062», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "provide by regulation for response time extensions", refs := [⟨UsLaw.Usc.T15.«s1062», "b/2", some 3⟩], quote := "Director shall provide, by regulation, for" },
+        { kind := .duty, who := "Director", what := "allow requested extensions aggregating up to 6 months", refs := [⟨UsLaw.Usc.T15.«s1062», "b/1", some 2⟩], quote := "Director shall allow the applicant to obtain" },
+        { kind := .power, who := "Director", what := "set individual extension periods and prescribe fees", quote := "Director may set by regulation the time" },
+        { kind := .procedure, who := "applicant", what := "file extension request on or before reply deadline", refs := [⟨UsLaw.Usc.T15.«s1062», "b/1", some 2⟩], quote := "request for extension shall be filed on" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1062», "c", some 5⟩, rules := [{ kind := .permission, who := "registrant", what := "file affidavit claiming chapter benefits", cond := ["registered under 1881 or 1905 Act"], when := "prior to expiration of registration", quote := "registrant of a mark registered under the" },
+        { kind := .duty, who := "Director", what := "publish notice and notify registrant of affidavit requirement", refs := [⟨UsLaw.Usc.T15.«s1062», "c", some 5⟩], quote := "Director shall publish notice thereof with a" },
+        { kind := .exemption, who := "mark", what := "exempt from provisions of referred section", cond := ["published under subsection (c)"], refs := [⟨UsLaw.Usc.T15.«s1062», "c", some 5⟩], quote := "Marks published under this subsection shall not" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1063 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1063»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1063», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "file opposition within thirty days after publication", cond := ["believes person would be damaged"], quote := "may, upon payment of the prescribed fee" },
+        { kind := .duty, who := "Director", what := "extend time for filing opposition upon written request", when := "requested prior to thirty days expiring", quote := "time for filing opposition shall be extended" },
+        { kind := .power, who := "Director", what := "grant further extensions of time for good cause", quote := "further extensions of time for filing opposition" },
+        { kind := .duty, who := "Director", what := "notify applicant of each extension of opposition time", quote := "Director shall notify the applicant of each" },
+        { kind := .permission, who := "person", what := "amend opposition under conditions prescribed by Director", quote := "opposition may be amended under such conditions" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1063», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1063», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "register mark and issue certificate", exc := ["registration is successfully opposed"], refs := [⟨UsLaw.Usc.T15.«s1063», "b", some 1⟩], quote := "mark entitled to registration on the principal" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1063», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "issue notice of allowance to applicant", exc := ["registration is successfully opposed"], refs := [⟨UsLaw.Usc.T15.«s1063», "b", some 1⟩], quote := "notice of allowance shall be issued to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1064 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1064»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1064», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1064», "1", some 0⟩, rules := [{ kind := .permission, who := "person", what := "petition to cancel registration", when := "within 5 years from registration date", refs := [⟨UsLaw.Usc.T15.«s1064», "", none⟩], quote := "Within five years from the date of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1064», "2", some 1⟩, rules := [{ kind := .permission, who := "person", what := "petition to cancel registration", when := "within 5 years from publication date", refs := [⟨UsLaw.Usc.T15.«s1064», "", none⟩], quote := "Within five years from the date of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1064», "3", some 2⟩, rules := [{ kind := .permission, who := "person", what := "petition to cancel registration", when := "at any time", refs := [⟨UsLaw.Usc.T15.«s1064», "", none⟩], quote := "At any time if the registered mark" },
+        { kind := .effect, who := "registered mark", what := "not deemed generic solely from unique product identification", quote := "registered mark shall not be deemed to" },
+        { kind := .effect, who := "test for genericness", what := "determined by primary significance to relevant public", quote := "primary significance of the registered mark to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1064», "4", some 3⟩, rules := [{ kind := .permission, who := "person", what := "petition to cancel registration", cond := ["mark not republished under section 1062(c)"], when := "at any time", refs := [⟨UsLaw.Usc.T15.«s1064», "", none⟩], quote := "At any time if the mark is" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1064», "5", some 4⟩, rules := [{ kind := .permission, who := "person", what := "petition to cancel certification mark registration", when := "at any time", refs := [⟨UsLaw.Usc.T15.«s1064», "", none⟩], quote := "At any time in the case of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1064», "6", some 5⟩, rules := [{ kind := .permission, who := "person", what := "petition to cancel registration", when := "after 3 years from registration date", refs := [⟨UsLaw.Usc.T15.«s1064», "", none⟩], quote := "At any time after the 3-year" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s1065 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1065»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1065», "", none⟩, rules := [{ kind := .right, who := "owner", what := "right to use registered mark becomes incontestable", cond := ["continuous use for five consecutive years"], exc := ["grounds under paragraphs (3), (5), (6)"], refs := [⟨UsLaw.Usc.T15.«s1065», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s1065», "2", some 1⟩, ⟨UsLaw.Usc.T15.«s1065», "3", some 2⟩, ⟨UsLaw.Usc.T15.«s1065», "4", some 3⟩], quote := "right of the owner to use such" },
+        { kind := .effect, who := "incontestable right", what := "applies to 1881 or 1905 Act marks", when := "within 1 year after 5-year period", refs := [⟨UsLaw.Usc.T15.«s1065», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s1065», "2", some 1⟩, ⟨UsLaw.Usc.T15.«s1065», "3", some 2⟩, ⟨UsLaw.Usc.T15.«s1065», "4", some 3⟩], quote := "incontestable right with reference to a mark" },
+        { kind := .duty, who := "Director", what := "notify registrant filing affidavit of filing thereof", quote := "Director shall notify any registrant who files" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1065», "1", some 0⟩, rules := [{ kind := .effect, who := "incontestability", what := "conditioned on no adverse final ownership decision", refs := [⟨UsLaw.Usc.T15.«s1065», "", none⟩], quote := "there has been no final decision adverse" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1065», "2", some 1⟩, rules := [{ kind := .effect, who := "incontestability", what := "conditioned on no pending adverse proceeding", refs := [⟨UsLaw.Usc.T15.«s1065», "", none⟩], quote := "there is no proceeding involving said rights" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1065», "3", some 2⟩, rules := [{ kind := .duty, who := "owner", what := "file affidavit with Director within one year", when := "within 1 year after 5-year period", refs := [⟨UsLaw.Usc.T15.«s1065», "", none⟩, ⟨UsLaw.Usc.T15.«s1065», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s1065», "2", some 1⟩], quote := "affidavit is filed with the Director within" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1065», "4", some 3⟩, rules := [{ kind := .prohibition, who := "mark", what := "no incontestable right acquired in generic mark", refs := [⟨UsLaw.Usc.T15.«s1065», "", none⟩], quote := "no incontestable right shall be acquired" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1066 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1066»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1066», "", none⟩, rules := [{ kind := .power, who := "Director", what := "declare interference exists", cond := ["petition shows extraordinary circumstances"], quote := "Director may declare that an interference exists" },
+        { kind := .prohibition, who := "Director", what := "declare interference between application and incontestable mark", quote := "No interference shall be declared between an" }] }],
+    worded := [none] }
+
+noncomputable def c_s1066a : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1066a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "a", some 0⟩, rules := [{ kind := .permission, who := "any person", what := "file petition to expunge registration for nonuse in commerce", quote := "any person may file a petition to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "b/1", some 2⟩, rules := [{ kind := .duty, who := "petitioner", what := "identify registration subject to petition", refs := [⟨UsLaw.Usc.T15.«s1066a», "b", some 1⟩], quote := "identify the registration that is the subject" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "b/2", some 3⟩, rules := [{ kind := .duty, who := "petitioner", what := "identify each good or service alleged never used", refs := [⟨UsLaw.Usc.T15.«s1066a», "b", some 1⟩], quote := "identify each good or service recited in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "b/3/A", some 5⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth elements of reasonable investigation conducted", refs := [⟨UsLaw.Usc.T15.«s1066a», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1066a», "b/3", some 4⟩], quote := "the elements of the reasonable investigation" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "b/3/B", some 6⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth additional facts supporting nonuse allegation", refs := [⟨UsLaw.Usc.T15.«s1066a», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1066a», "b/3", some 4⟩], quote := "any additional facts that support the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "b/4", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "include supporting evidence relied upon", refs := [⟨UsLaw.Usc.T15.«s1066a», "b", some 1⟩], quote := "include any supporting evidence on which" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "b/5", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "accompany petition with fee prescribed by Director", refs := [⟨UsLaw.Usc.T15.«s1066a», "b", some 1⟩], quote := "be accompanied by the fee prescribed" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "c/1", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "determine prima facie case institute proceeding and notify parties", refs := [⟨UsLaw.Usc.T15.«s1066a», "b/2", some 3⟩], quote := "determine whether the petition sets forth" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "c/2", some 11⟩, rules := [{ kind := .power, who := "Director", what := "promulgate regulations regarding reasonable investigation and prima facie evidence", refs := [⟨UsLaw.Usc.T15.«s1066a», "b/3", some 4⟩], quote := "promulgate regulations regarding what constitutes a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "c/3", some 12⟩, rules := [{ kind := .effect, who := "Director's determination", what := "determination whether to institute proceeding is final and nonreviewable", exc := ["j"], refs := [⟨UsLaw.Usc.T15.«s1066a», "j", some 26⟩], quote := "shall be final and non-reviewable" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "d", some 13⟩, rules := [{ kind := .procedure, who := "Director", what := "use examination procedures under ref except as provided by regulation", refs := [⟨UsLaw.Usc.T15.«s1066a», "d/1", some 14⟩, ⟨UsLaw.Usc.T15.«s1066a», "d/2", some 15⟩, ⟨UsLaw.Usc.T15.«s1066a», "d/3", some 16⟩], quote := "procedures for ex parte expungement shall" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "d/1", some 14⟩, rules := [{ kind := .power, who := "Director", what := "set response and extension times by regulation", refs := [⟨UsLaw.Usc.T15.«s1066a», "d", some 13⟩], quote := "set response and extension times particular" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "d/2", some 15⟩, rules := [{ kind := .power, who := "Director", what := "set limits governing timing and number of petitions", refs := [⟨UsLaw.Usc.T15.«s1066a», "d", some 13⟩], quote := "set limits governing the timing and number" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "d/3", some 16⟩, rules := [{ kind := .power, who := "Director", what := "define relation of proceeding to other proceedings", refs := [⟨UsLaw.Usc.T15.«s1066a», "d", some 13⟩], quote := "define the relation of a proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "e", some 17⟩, rules := [{ kind := .procedure, who := "registrant", what := "submit documentary evidence of use consistent with definition", quote := "documentary evidence of use shall be consistent" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "f", some 18⟩, rules := [{ kind := .permission, who := "registrant", what := "offer evidence showing nonuse is due to special circumstances", refs := [⟨UsLaw.Usc.T15.«s1066a», "g", some 19⟩], quote := "registrant may offer evidence showing that" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "g", some 19⟩, rules := [{ kind := .duty, who := "examiner", what := "find registration should be cancelled for goods never used", exc := ["f"], refs := [⟨UsLaw.Usc.T15.«s1066a», "f", some 18⟩, ⟨UsLaw.Usc.T15.«s1066a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1066a», "h", some 20⟩], quote := "examiner shall find that the registration" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "h", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "h/1", some 21⟩, rules := [{ kind := .power, who := "Director", what := "institute expungement proceeding on own initiative upon discovering information", refs := [⟨UsLaw.Usc.T15.«s1066a», "d", some 13⟩], quote := "institute an ex parte expungement proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "h/2", some 22⟩, rules := [{ kind := .effect, who := "subsection (h)", what := "does not limit any other authority of Director", refs := [⟨UsLaw.Usc.T15.«s1066a», "h", some 20⟩], quote := "Nothing in this subsection shall be" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "i/1", some 24⟩, rules := [{ kind := .procedure, who := "petitioner or Director", what := "file petition or institute proceeding between 3 and 10 years", refs := [⟨UsLaw.Usc.T15.«s1066a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1066a», "h", some 20⟩], quote := "at any time following the expiration" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "i/2", some 25⟩, rules := [{ kind := .procedure, who := "petitioner or Director", what := "file petition or institute proceeding after 3 years from registration", when := "within 3 years after December 27, 2020", refs := [⟨UsLaw.Usc.T15.«s1066a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1066a», "h", some 20⟩, ⟨UsLaw.Usc.T15.«s1066a», "i/1", some 24⟩], quote := "for a period of 3 years" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "j", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "j/1", some 27⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "institute later expungement proceeding on same goods while pending", quote := "no later ex parte expungement proceeding" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "j/2", some 28⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "initiate further expungement proceedings on goods determined used", quote := "no further ex parte expungement proceedings" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066a», "k", some 29⟩, rules := [{ kind := .effect, who := "section", what := "does not affect use in commerce requirements", refs := [⟨UsLaw.Usc.T15.«s1051», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1091», "", none⟩], quote := "Nothing in this section shall affect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
+
+noncomputable def c_s1066b : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1066b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "a", some 0⟩, rules := [{ kind := .permission, who := "any person", what := "file petition to reexamine registration for nonuse on relevant date", refs := [⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "any person may file a petition to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "b/1", some 2⟩, rules := [{ kind := .definition, who := "relevant date", what := "initial filing date of application", refs := [⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "date on which the application was initially" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "b/2/A", some 4⟩, rules := [{ kind := .definition, who := "relevant date", what := "date amendment to allege use was filed", refs := [⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1066b», "b/2", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "b/2/B", some 5⟩, rules := [{ kind := .definition, who := "relevant date", what := "expiration date of period for filing statement of use", refs := [⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1066b», "b/2", some 3⟩], quote := "the period for filing a statement of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "c/1", some 7⟩, rules := [{ kind := .duty, who := "petitioner", what := "identify registration subject to petition", refs := [⟨UsLaw.Usc.T15.«s1066b», "c", some 6⟩], quote := "identify the registration that is the subject" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "c/2", some 8⟩, rules := [{ kind := .duty, who := "petitioner", what := "identify goods or services alleged not in use", refs := [⟨UsLaw.Usc.T15.«s1066b», "c", some 6⟩, ⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "identify each good and service recited in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "c/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "c/3/A", some 10⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth elements of reasonable investigation conducted", refs := [⟨UsLaw.Usc.T15.«s1066b», "c", some 6⟩, ⟨UsLaw.Usc.T15.«s1066b», "c/3", some 9⟩, ⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "the elements of the reasonable investigation" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "c/3/B", some 11⟩, rules := [{ kind := .duty, who := "petitioner", what := "set forth additional facts supporting allegation of nonuse", refs := [⟨UsLaw.Usc.T15.«s1066b», "c", some 6⟩, ⟨UsLaw.Usc.T15.«s1066b», "c/3", some 9⟩, ⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "any additional facts that support the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "c/4", some 12⟩, rules := [{ kind := .duty, who := "petitioner", what := "include supporting evidence relied upon", refs := [⟨UsLaw.Usc.T15.«s1066b», "c", some 6⟩], quote := "include supporting evidence on which the petitioner" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "c/5", some 13⟩, rules := [{ kind := .duty, who := "petitioner", what := "accompany petition with fee prescribed by Director", refs := [⟨UsLaw.Usc.T15.«s1066b», "c", some 6⟩], quote := "be accompanied by the fee prescribed by" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "d/1", some 15⟩, rules := [{ kind := .duty, who := "Director", what := "determine prima facie case institute reexamination and notify parties", refs := [⟨UsLaw.Usc.T15.«s1066b», "c/2", some 8⟩], quote := "determine whether the petition sets forth a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "d/2", some 16⟩, rules := [{ kind := .power, who := "Director", what := "promulgate regulations regarding reasonable investigation and prima facie evidence", refs := [⟨UsLaw.Usc.T15.«s1066b», "c/3", some 9⟩, ⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "promulgate regulations regarding what constitutes a reasonable" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "d/3", some 17⟩, rules := [{ kind := .effect, who := "Director's determination", what := "determination whether to institute reexamination is final and nonreviewable", exc := ["j"], refs := [⟨UsLaw.Usc.T15.«s1066b», "j", some 28⟩], quote := "shall be final and non-reviewable, and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "e", some 18⟩, rules := [{ kind := .procedure, who := "Director", what := "use established examination procedures except as provided by regulation", refs := [⟨UsLaw.Usc.T15.«s1066b», "e/1", some 19⟩, ⟨UsLaw.Usc.T15.«s1066b», "e/2", some 20⟩, ⟨UsLaw.Usc.T15.«s1066b», "e/3", some 21⟩], quote := "procedures for reexamination shall be the same" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "e/1", some 19⟩, rules := [{ kind := .power, who := "Director", what := "set response and extension times by regulation", refs := [⟨UsLaw.Usc.T15.«s1066b», "e", some 18⟩], quote := "set response and extension times particular" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "e/2", some 20⟩, rules := [{ kind := .power, who := "Director", what := "set limits governing timing and number of petitions", refs := [⟨UsLaw.Usc.T15.«s1066b», "e", some 18⟩], quote := "set limits governing the timing and number" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "e/3", some 21⟩, rules := [{ kind := .power, who := "Director", what := "define relation of proceeding to other proceedings", refs := [⟨UsLaw.Usc.T15.«s1066b», "e", some 18⟩], quote := "define the relation of a reexamination" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "f", some 22⟩, rules := [{ kind := .procedure, who := "registrant", what := "submit documentary evidence of use consistent with definition", quote := "documentary evidence of use shall be consistent" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "g", some 23⟩, rules := [{ kind := .duty, who := "examiner", what := "find registration should be cancelled if not used before relevant date", refs := [⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "examiner shall find that the registration should" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "h", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "h/1", some 25⟩, rules := [{ kind := .power, who := "Director", what := "institute ex parte reexamination on own initiative upon discovering information", refs := [⟨UsLaw.Usc.T15.«s1066b», "e", some 18⟩, ⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "institute an ex parte reexamination proceeding if" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "h/2", some 26⟩, rules := [{ kind := .effect, who := "subsection (h)", what := "does not limit any other authority of Director", refs := [⟨UsLaw.Usc.T15.«s1066b», "h", some 24⟩], quote := "Nothing in this subsection shall be construed" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "i", some 27⟩, rules := [{ kind := .procedure, who := "petitioner or Director", what := "file petition or institute proceeding within 5 years of registration", refs := [⟨UsLaw.Usc.T15.«s1066b», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1066b», "h/1", some 25⟩], quote := "not later than 5 years after" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "j", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "j/1", some 29⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "institute later reexamination on same goods while proceeding pending", quote := "no later ex parte reexamination proceeding may" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "j/2", some 30⟩, rules := [{ kind := .prohibition, who := "USPTO", what := "initiate further reexaminations on goods determined used before date", refs := [⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "no further ex parte reexamination proceedings may" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1066b», "k", some 31⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "applies as appropriate to registrations under referenced section", refs := [⟨UsLaw.Usc.T15.«s1066b», "b", some 1⟩], quote := "The provisions of subsection (b) apply" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s1067 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1067»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1067», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "give notice and direct Board to decide registration rights", quote := "Director shall give notice to all parties" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1067», "b", some 1⟩, rules := [{ kind := .establishment, who := "Trademark Trial and Appeal Board", what := "includes Director Deputy Commissioner for Patents Trademarks and judges", quote := "Trademark Trial and Appeal Board shall include" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1067», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "deem judge appointment effective on initial appointment by Director", cond := ["held office before August 12, 2008"], quote := "deem the appointment of an administrative trademark" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1067», "d", some 3⟩, rules := [{ kind := .right, who := "USPTO", what := "assert de facto officer defense to appointment challenge", quote := "It shall be a defense to a challenge" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1068 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1068»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1068», "", none⟩, rules := [{ kind := .power, who := "Director", what := "determine mark registrations modify registrations or set aside Board decisions", quote := "Director may refuse to register the opposed" }] }],
+    worded := [none] }
+
+noncomputable def c_s1069 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1069»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1069», "", none⟩, rules := [{ kind := .power, who := "adjudicator", what := "consider and apply equitable principles of laches estoppel acquiescence", quote := "equitable principles of laches, estoppel, and" }] }],
+    worded := [none] }
+
+noncomputable def c_s1070 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1070»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1070», "", none⟩, rules := [{ kind := .right, who := "party", what := "appeal final decision of examiner to Board upon fee payment", quote := "appeal may be taken to the Trademark" }] }],
+    worded := [none] }
+
+noncomputable def c_s1071 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1071»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "a/1", some 1⟩, rules := [{ kind := .right, who := "dissatisfied party", what := "appeal to Federal Circuit waiving subsection (b) action", quote := "may appeal to the United States Court" },
+        { kind := .effect, who := "appeal to Federal Circuit", what := "dismissed if adverse party elects subsection (b)", when := "within twenty days after notice", quote := "such appeal shall be dismissed if" },
+        { kind := .procedure, who := "appellant", what := "file civil action under subsection (b)", when := "within thirty days thereafter", quote := "appellant shall have thirty days thereafter" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "appellant", what := "file written notice of appeal with Director", when := "within time prescribed, not less than 60 days", quote := "appellant shall file in the United States" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "transmit certified list of record documents to court", quote := "Director shall transmit to the United States" },
+        { kind := .power, who := "court", what := "request original or certified copies of documents", when := "during pendency of the appeal", quote := "court may request that the Director forward" },
+        { kind := .duty, who := "Director", what := "submit explanatory brief in ex parte case", quote := "Director shall submit to that court" },
+        { kind := .duty, who := "court", what := "give hearing notice to Director and parties", when := "before hearing an appeal", quote := "court shall, before hearing an appeal" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Federal Circuit", what := "review decision on record before Patent and Trademark Office", quote := "Federal Circuit shall review the decision" },
+        { kind := .duty, who := "Federal Circuit", what := "issue mandate and opinion to Director", when := "upon its determination", quote := "court shall issue its mandate and" },
+        { kind := .prohibition, who := "court", what := "enter final judgment for applicant before registration", exc := ["applicant prevails without constructive use"], refs := [⟨UsLaw.Usc.T15.«s1071», "b/1", some 6⟩], quote := "no final judgment shall be entered" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "b/1", some 6⟩, rules := [{ kind := .right, who := "dissatisfied person", what := "remedy by civil action", exc := ["appeal taken to Federal Circuit"], when := "within time appointed, not less than 60 days", refs := [⟨UsLaw.Usc.T15.«s1071», "a", some 0⟩], quote := "may, unless appeal has been taken" },
+        { kind := .power, who := "court", what := "adjudge entitlement to registration or cancellation", quote := "court may adjudge that an applicant" },
+        { kind := .power, who := "Director", what := "take necessary action upon court adjudication", quote := "adjudication shall authorize the Director" },
+        { kind := .prohibition, who := "court", what := "enter final judgment for applicant before registration", exc := ["applicant prevails without constructive use"], quote := "no final judgment shall be entered" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "party to proceeding", what := "make Director a party to inter partes proceeding", quote := "Director shall not be made a party" },
+        { kind := .duty, who := "clerk of court", what := "notify Director of filing of complaint", quote := "he shall be notified of the filing" },
+        { kind := .right, who := "Director", what := "intervene in civil action", quote := "shall have the right to intervene" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "b/3", some 8⟩, rules := [{ kind := .duty, who := "plaintiff", what := "serve copy of complaint on Director", cond := ["there is no adverse party"], quote := "copy of the complaint shall be served" },
+        { kind := .duty, who := "plaintiff", what := "pay all expenses of proceeding", cond := ["there is no adverse party"], exc := ["court finds expenses unreasonable"], quote := "all the expenses of the proceeding shall" },
+        { kind := .right, who := "any party", what := "admit Patent and Trademark Office record on motion", quote := "record in the United States Patent and" },
+        { kind := .effect, who := "admitted USPTO record", what := "has same effect as if originally taken in suit", quote := "admitted, shall have the same effect" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1071», "b/4", some 9⟩, rules := [{ kind := .permission, who := "plaintiff", what := "institute suit against party in interest", cond := ["there is an adverse party"], quote := "suit may be instituted against the party" },
+        { kind := .right, who := "party in interest", what := "become party to action", quote := "any party in interest may become a" },
+        { kind := .power, who := "Eastern District of Virginia", what := "exercise jurisdiction and issue summons to any marshal", cond := ["adverse parties in plural districts or foreign country"], quote := "Eastern District of Virginia shall have jurisdiction" },
+        { kind := .procedure, who := "plaintiff", what := "serve summons on foreign adverse party by publication or otherwise", quote := "Summons against adverse parties residing in foreign" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1072 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1072»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1072», "", none⟩, rules := [{ kind := .effect, who := "registration on principal register", what := "constitutes constructive notice of claim of ownership", quote := "shall be constructive notice of the registrant’s" }] }],
+    worded := [none] }
+
+noncomputable def c_s1091 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1091»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1091», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "keep continuation of register called supplemental register", quote := "Director shall keep a continuation of the" },
+        { kind := .permission, who := "mark owner", what := "register mark on supplemental register", cond := ["mark lawful in commerce and capable of distinguishing"], exc := ["unregistrable under specified subsections"], quote := "may be registered on the supplemental register" },
+        { kind := .exemption, who := "mark owner", what := "register mark on supplemental register despite specified section", cond := ["in lawful use in commerce since before 1993-12-08"], quote := "Nothing in this section shall prevent the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1091», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "refer application to examiner of marks", when := "upon application filing and fee payment", quote := "Director shall refer the application to the" },
+        { kind := .duty, who := "Director", what := "grant registration if applicant entitled", quote := "registration shall be granted" },
+        { kind := .effect, who := "unentitled applicant", what := "provisions of specified subsection apply", quote := "provisions of subsection (b) of section 1062 of this title" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1091», "c", some 2⟩, rules := [{ kind := .definition, who := "mark", what := "any matter not functional capable of distinguishing goods or services", scope := "/us/usc/t15/s1091", quote := "mark may consist of any trademark" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1092 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1092»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1092», "", none⟩, rules := [{ kind := .prohibition, who := "Director", what := "publish supplemental register mark for opposition", quote := "shall not be published for or be" },
+        { kind := .duty, who := "Director", what := "publish supplemental register marks on registration", quote := "shall be published on registration in the" },
+        { kind := .right, who := "damaged person", what := "apply to Director to cancel supplemental register registration", quote := "apply to the Director to cancel such" },
+        { kind := .duty, who := "Director", what := "refer cancellation application to Board", quote := "Director shall refer such application to the" },
+        { kind := .duty, who := "Board", what := "give notice of cancellation petition to registrant", quote := "Board which shall give notice thereof to" },
+        { kind := .duty, who := "Director", what := "cancel registration if registrant unentitled or mark abandoned", exc := ["Director reconsiders and modifies or sets aside"], quote := "registration shall be canceled by the Director" },
+        { kind := .prohibition, who := "court", what := "enter final judgment before mark registered", exc := ["applicant prevails without constructive use"], quote := "no final judgment shall be entered in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1092», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1092», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1093 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1093»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1093», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "issue supplemental register certificates conspicuously different from principal certificates", quote := "certificates of registration for marks registered on" }] }],
+    worded := [none] }
+
+noncomputable def c_s1094 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1094»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1094», "", none⟩, rules := [{ kind := .effect, who := "chapter provisions", what := "govern supplemental register so far as applicable", quote := "provisions of this chapter shall govern so" },
+        { kind := .exemption, who := "supplemental register applications and registrations", what := "excluded from advantages of specified provisions", quote := "shall not be subject to or receive" },
+        { kind := .effect, who := "supplemental register registrations", what := "subject to ex parte expungement and reexamination", refs := [⟨UsLaw.Usc.T15.«s1066a», "", none⟩, ⟨UsLaw.Usc.T15.«s1066b», "", none⟩], quote := "subject to ex parte expungement and" }] }],
+    worded := [none] }
+
+noncomputable def c_s1095 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1095»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1095», "", none⟩, rules := [{ kind := .effect, who := "supplemental register registration", what := "does not preclude registration on principal register", quote := "shall not preclude registration by the registrant" },
+        { kind := .effect, who := "supplemental register registration", what := "does not constitute admission mark lacks distinctiveness", quote := "shall not constitute an admission that the" }] }],
+    worded := [none] }
+
+noncomputable def c_s1096 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1096»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1096», "", none⟩, rules := [{ kind := .prohibition, who := "registrant", what := "file supplemental registration with Treasury or stop importations", quote := "shall not be filed in the Department" }] }],
+    worded := [none] }
+
 noncomputable def c_s11 : Coverage :=
   { sec := UsLaw.Usc.T15.«s11»,
     items := [
       { loc := ⟨UsLaw.Usc.T15.«s11», "", none⟩, rules := [{ kind := .penalty, who := "property", what := "forfeited, seized, and condemned if owned under unlawful combination", quote := "shall be forfeited to the United" }] }],
+    worded := [none] }
+
+noncomputable def c_s1111 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1111»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1111», "", none⟩, rules := [{ kind := .permission, who := "registrant", what := "give notice of registration by displaying specified notices", quote := "may give notice that his mark is" },
+        { kind := .penalty, who := "registrant failing to give notice", what := "no recovery of profits or damages", exc := ["defendant had actual notice of registration"], quote := "no profits and no damages shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s1112 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1112»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1112», "", none⟩, rules := [{ kind := .power, who := "Director", what := "establish classification of goods and services", quote := "Director may establish a classification of goods" },
+        { kind := .permission, who := "applicant", what := "apply to register mark for multiple goods or services", quote := "applicant may apply to register a mark" },
+        { kind := .duty, who := "applicant", what := "pay fee equaling sum of fees for each class", cond := ["application covers goods in plurality of classes"], quote := "fee equaling the sum of the fees" },
+        { kind := .power, who := "Director", what := "issue single registration certificate for multiclass mark", quote := "Director may issue a single certificate of" }] }],
+    worded := [none] }
+
+noncomputable def c_s1113 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1113»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1113», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "establish fees for applications and mark services", quote := "Director shall establish fees for the filing" },
+        { kind := .power, who := "Director", what := "adjust fees annually to reflect CPI fluctuations", when := "once each year", quote := "may be adjusted by the Director once" },
+        { kind := .permission, who := "Director", what := "ignore fee changes of less than 1 percent", quote := "Changes of less than 1 percent may" },
+        { kind := .effect, who := "established fee", what := "takes effect only after 30 days following publication", when := "at least 30 days after notice", quote := "No fee established under this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1113», "b", some 1⟩, rules := [{ kind := .power, who := "Director", what := "waive fee on occasional Government request", quote := "Director may waive the payment of any" },
+        { kind := .exemption, who := "Indian Arts and Crafts Board", what := "exempt from fees to register Indian product marks", quote := "Indian Arts and Crafts Board will not" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1114 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1114»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "1", some 0⟩, rules := [{ kind := .penalty, who := "unauthorized user of registered mark", what := "liable in civil action for infringement remedies", quote := "shall be liable in a civil action" },
+        { kind := .right, who := "registrant", what := "recover profits or damages for imitation of mark", cond := ["acts committed with knowledge of intent to deceive"], quote := "registrant shall not be entitled to recover" },
+        { kind := .definition, who := "any person", what := "includes United States, States, and their instrumentalities and officers", scope := "/us/usc/t15/s1114/1", quote := "term “any person” includes the United" },
+        { kind := .effect, who := "United States and States", what := "subject to chapter same as nongovernmental entities", quote := "shall be subject to the provisions of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/A", some 2⟩, rules := [{ kind := .effect, who := "innocent printer", what := "remedies against printer limited to injunction against future printing", cond := ["solely in business of printing for others"], refs := [⟨UsLaw.Usc.T15.«s1114», "2/E", some 18⟩], quote := "entitled as against such infringer or violator" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/B", some 3⟩, rules := [{ kind := .effect, who := "innocent publisher or distributor", what := "remedies limited to injunction against future advertising presentation", cond := ["infringement in paid advertising matter"], refs := [⟨UsLaw.Usc.T15.«s1114», "2/E", some 18⟩], quote := "limited to an injunction against the presentation" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/C", some 4⟩, rules := [{ kind := .prohibition, who := "court", what := "grant injunctive relief delaying periodical or electronic communication transmission", cond := ["delay due to customary sound business practice"], quote := "Injunctive relief shall not be available to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/i/I", some 7⟩, rules := [{ kind := .exemption, who := "domain name registration authority", what := "not liable for monetary relief or injunctive relief", exc := ["subclause (II) applies"], refs := [⟨UsLaw.Usc.T15.«s1114», "2/D/i/II", some 8⟩, ⟨UsLaw.Usc.T15.«s1114», "2/D/ii", some 12⟩], quote := "shall not be liable for monetary relief" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/i/II", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/i/II/aa", some 9⟩, rules := [{ kind := .effect, who := "domain name registration authority", what := "subject to injunctive relief", cond := ["authority failed to deposit sufficient documents with court"], refs := [⟨UsLaw.Usc.T15.«s1114», "2/D/i/I", some 7⟩], quote := "not expeditiously deposited with a court" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/i/II/bb", some 10⟩, rules := [{ kind := .effect, who := "domain name registration authority", what := "subject to injunctive relief", cond := ["authority modified domain name pending action without order"], refs := [⟨UsLaw.Usc.T15.«s1114», "2/D/i/I", some 7⟩], quote := "transferred, suspended, or otherwise modified the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/i/II/cc", some 11⟩, rules := [{ kind := .effect, who := "domain name registration authority", what := "subject to injunctive relief", cond := ["authority willfully failed to comply with court order"], refs := [⟨UsLaw.Usc.T15.«s1114», "2/D/i/I", some 7⟩], quote := "willfully failed to comply with any such" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/ii/I", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/ii/II", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/iii", some 15⟩, rules := [{ kind := .exemption, who := "domain name registration authority", what := "not liable for damages for registration or maintenance", exc := ["bad faith intent to profit shown"], quote := "shall not be liable for damages under" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/iv", some 16⟩, rules := [{ kind := .penalty, who := "misrepresenting person", what := "liable for damages, costs, and fees to registrant", cond := ["knowing material misrepresentation that domain infringes"], refs := [⟨UsLaw.Usc.T15.«s1114», "2/D/ii", some 12⟩], quote := "person making the knowing and material misrepresentation" },
+        { kind := .power, who := "court", what := "grant injunctive relief to domain name registrant", quote := "court may also grant injunctive relief to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/D/v", some 17⟩, rules := [{ kind := .right, who := "domain name registrant", what := "file civil action against mark owner", cond := ["domain suspended, disabled, or transferred under policy"], refs := [⟨UsLaw.Usc.T15.«s1114», "2/D/ii/II", some 14⟩], quote := "may, upon notice to the mark owner" },
+        { kind := .power, who := "court", what := "grant injunctive relief to domain name registrant", quote := "court may grant injunctive relief to the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/E", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/E/i", some 19⟩, rules := [{ kind := .definition, who := "violator", what := "person who violates referenced section", scope := "/us/usc/t15/s1114/2", quote := "term “violator” means a person who" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "2/E/ii", some 20⟩, rules := [{ kind := .definition, who := "violating matter", what := "matter that is subject of violation under referenced section", scope := "/us/usc/t15/s1114/2", quote := "term “violating matter” means matter that" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "3/A", some 22⟩, rules := [{ kind := .exemption, who := "person engaging in referenced conduct", what := "not liable for violation of rights under chapter", cond := ["complies with requirements of referenced paragraph"], quote := "not liable on account of such conduct" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "3/B", some 23⟩, rules := [{ kind := .exemption, who := "technology manufacturer, licensee, or licensor", what := "not liable under chapter for motion picture content alteration", cond := ["technology provides clear and conspicuous alteration notice"], quote := "not liable on account of such manufacture" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "3/C", some 24⟩, rules := [{ kind := .effect, who := "notice requirement", what := "applies only to technology manufactured after 180-day period", when := "after 180-day period beginning 2005-04-27", refs := [⟨UsLaw.Usc.T15.«s1114», "3/B", some 23⟩], quote := "shall apply only with respect to technology" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1114», "3/D", some 25⟩, rules := [{ kind := .effect, who := "failure to qualify for exemption", what := "creates no inference of trademark infringement liability", refs := [⟨UsLaw.Usc.T15.«s1114», "3/A", some 22⟩, ⟨UsLaw.Usc.T15.«s1114», "3/B", some 23⟩], quote := "not be construed to create an inference" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s1115 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1115»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "a", some 0⟩, rules := [{ kind := .effect, who := "registration of mark", what := "is admissible and prima facie evidence of validity, ownership, and exclusive right", quote := "shall be admissible in evidence and shall" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/1", some 2⟩, rules := [{ kind := .effect, who := "defense", what := "registration or incontestable right obtained fraudulently defeats conclusive evidence", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "obtained fraudulently; or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/2", some 3⟩, rules := [{ kind := .effect, who := "defense", what := "mark abandoned by registrant defeats conclusive evidence", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "mark has been abandoned by the registrant" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/3", some 4⟩, rules := [{ kind := .effect, who := "defense", what := "mark used to misrepresent source defeats conclusive evidence", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "misrepresent the source of the goods" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/4", some 5⟩, rules := [{ kind := .effect, who := "defense", what := "fair good faith descriptive or individual name use defeats conclusive evidence", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "used fairly and in good faith" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/5", some 6⟩, rules := [{ kind := .effect, who := "defense", what := "continuous prior use without knowledge defeats conclusive evidence in proved area", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "adopted without knowledge of the registrant’s" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/6", some 7⟩, rules := [{ kind := .effect, who := "defense", what := "prior registration and use without abandonment defeats conclusive evidence in proved area", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "registered and used prior to the registration" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/7", some 8⟩, rules := [{ kind := .effect, who := "defense", what := "mark used to violate antitrust laws defeats conclusive evidence", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "used to violate the antitrust laws" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/8", some 9⟩, rules := [{ kind := .effect, who := "defense", what := "mark functionality defeats conclusive evidence", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "That the mark is functional; or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1115», "b/9", some 10⟩, rules := [{ kind := .effect, who := "defense", what := "equitable principles applicable defeat conclusive evidence", refs := [⟨UsLaw.Usc.T15.«s1115», "b", some 1⟩], quote := "That equitable principles, including laches, estoppel" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s1116 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1116»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "a", some 0⟩, rules := [{ kind := .power, who := "court", what := "grant injunctions according to equitable principles to prevent violations", quote := "have power to grant injunctions, according to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "b", some 1⟩, rules := [{ kind := .duty, who := "clerk of the court or judge", what := "transfer certified copy of court papers to enforcing court", when := "when required by enforcing court", quote := "transfer without delay to said court a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "c", some 2⟩, rules := [{ kind := .duty, who := "clerk of the court", what := "give notice of action, subsequent registration, or judgment to Director", when := "within one month after filing or entry", quote := "give notice thereof in writing to the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/1/A", some 5⟩, rules := [{ kind := .power, who := "court", what := "grant ex parte seizure order for goods, marks, means, and records", quote := "grant an order under subsection (a)" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/1/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/1/B/i", some 7⟩, rules := [{ kind := .definition, who := "counterfeit mark", what := "counterfeit of registered mark in use for goods or services", refs := [⟨UsLaw.Usc.T15.«s1116», "d/1/B", some 6⟩], quote := "a counterfeit of a mark that is" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/1/B/ii", some 8⟩, rules := [{ kind := .definition, who := "counterfeit mark", what := "spurious designation identical with or substantially indistinguishable from covered designation", refs := [⟨UsLaw.Usc.T15.«s1116», "d/1/B", some 6⟩], quote := "a spurious designation that is identical" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/2", some 9⟩, rules := [{ kind := .prohibition, who := "court", what := "receive application without reasonable notice to United States attorney", exc := ["applicant gave reasonable notice"], quote := "shall not receive an application under this" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/3/A", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "base application on affidavit or verified complaint establishing required facts", refs := [⟨UsLaw.Usc.T15.«s1116», "d/3", some 10⟩], quote := "be based on an affidavit or the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/3/B", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "include required paragraph (5) information in application", refs := [⟨UsLaw.Usc.T15.«s1116», "d/3", some 10⟩, ⟨UsLaw.Usc.T15.«s1116», "d/5", some 23⟩], quote := "contain the additional information required by" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/A", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "provide adequate security determined by court", refs := [⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩], quote := "provides the security determined adequate by the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/B/i", some 16⟩, rules := [{ kind := .effect, who := "court finding", what := "non-ex parte order is inadequate", refs := [⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩, ⟨UsLaw.Usc.T15.«s1116», "d/4/B", some 15⟩], quote := "an order other than an ex parte" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/B/ii", some 17⟩, rules := [{ kind := .effect, who := "court finding", what := "applicant has not publicized requested seizure", refs := [⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩, ⟨UsLaw.Usc.T15.«s1116», "d/4/B", some 15⟩], quote := "applicant has not publicized the requested seizure" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/B/iii", some 18⟩, rules := [{ kind := .effect, who := "court finding", what := "applicant likely to show use of counterfeit mark", refs := [⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩, ⟨UsLaw.Usc.T15.«s1116», "d/4/B", some 15⟩], quote := "applicant is likely to succeed in showing" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/B/iv", some 19⟩, rules := [{ kind := .effect, who := "court finding", what := "immediate and irreparable injury will occur absent seizure", refs := [⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩, ⟨UsLaw.Usc.T15.«s1116», "d/4/B", some 15⟩], quote := "immediate and irreparable injury will occur" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/B/v", some 20⟩, rules := [{ kind := .effect, who := "court finding", what := "seized matter will be located at identified place", refs := [⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩, ⟨UsLaw.Usc.T15.«s1116», "d/4/B", some 15⟩], quote := "matter to be seized will be located" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/B/vi", some 21⟩, rules := [{ kind := .effect, who := "court finding", what := "harm to applicant outweighs harm to legitimate interests of person", refs := [⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩, ⟨UsLaw.Usc.T15.«s1116», "d/4/B", some 15⟩], quote := "harm to the applicant of denying the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/4/B/vii", some 22⟩, rules := [{ kind := .effect, who := "court finding", what := "person would destroy, move, hide, or make matter inaccessible", refs := [⟨UsLaw.Usc.T15.«s1116», "d/4", some 13⟩, ⟨UsLaw.Usc.T15.«s1116», "d/4/B", some 15⟩], quote := "destroy, move, hide, or otherwise make" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/5", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/5/A", some 24⟩, rules := [{ kind := .procedure, who := "court", what := "set forth findings of fact and conclusions of law in order", refs := [⟨UsLaw.Usc.T15.«s1116», "d/5", some 23⟩], quote := "findings of fact and conclusions of law" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/5/B", some 25⟩, rules := [{ kind := .procedure, who := "court", what := "set forth particular description of matter and places to be seized", refs := [⟨UsLaw.Usc.T15.«s1116», "d/5", some 23⟩], quote := "particular description of the matter to be" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/5/C", some 26⟩, rules := [{ kind := .procedure, who := "court", what := "set forth seizure time period ending within seven days of order", refs := [⟨UsLaw.Usc.T15.«s1116», "d/5", some 23⟩], quote := "end not later than seven days after" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/5/D", some 27⟩, rules := [{ kind := .procedure, who := "court", what := "set forth amount of security required", refs := [⟨UsLaw.Usc.T15.«s1116», "d/5", some 23⟩], quote := "amount of security required to be provided" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/5/E", some 28⟩, rules := [{ kind := .procedure, who := "court", what := "set forth date for required hearing", refs := [⟨UsLaw.Usc.T15.«s1116», "d/5", some 23⟩, ⟨UsLaw.Usc.T15.«s1116», "d/10/A", some 34⟩], quote := "date for the hearing required under paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/6", some 29⟩, rules := [{ kind := .duty, who := "court", what := "protect person against publicity about order and seizure", quote := "take appropriate action to protect the person" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/7", some 30⟩, rules := [{ kind := .duty, who := "court", what := "take custody of seized materials and enter protective order for records", quote := "Any materials seized under this subsection shall" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/8", some 31⟩, rules := [{ kind := .duty, who := "court", what := "seal order and supporting documents until opportunity to contest", exc := ["after seizure has been carried out"], quote := "sealed until the person against whom the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/9", some 32⟩, rules := [{ kind := .duty, who := "court", what := "order service and seizure by law enforcement officer and protect secrets", quote := "order that service of a copy of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/10/A", some 34⟩, rules := [{ kind := .duty, who := "court", what := "hold hearing between 10 and 15 days after order", exc := ["waived by all parties", "good cause or consent"], quote := "shall hold a hearing, unless waived by" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/10/B", some 35⟩, rules := [{ kind := .power, who := "court", what := "modify time limits for discovery under Rules of Civil Procedure", quote := "make such orders modifying the time limits" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1116», "d/11", some 36⟩, rules := [{ kind := .right, who := "person suffering damage", what := "recover damages, attorney's fees, and prejudgment interest for wrongful seizure", quote := "cause of action against the applicant for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36] }
+
+noncomputable def c_s1117 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1117»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "a", some 0⟩, rules := [{ kind := .right, who := "plaintiff", what := "recover defendant's profits, damages sustained, and costs of the action", quote := "entitled, subject to the provisions of sections" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "b/1", some 2⟩, rules := [{ kind := .duty, who := "court", what := "enter treble damages and attorney's fees for intentional counterfeit use", exc := ["court finds extenuating circumstances"], refs := [⟨UsLaw.Usc.T15.«s1117», "b", some 1⟩], quote := "enter judgment for three times such profits" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "b/2", some 3⟩, rules := [{ kind := .duty, who := "court", what := "enter treble damages and attorney's fees for knowingly providing goods", exc := ["court finds extenuating circumstances"], refs := [⟨UsLaw.Usc.T15.«s1117», "b", some 1⟩], quote := "providing goods or services necessary to the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "c/1", some 5⟩, rules := [{ kind := .right, who := "plaintiff", what := "elect statutory damages of $1,000 to $200,000 per counterfeit mark", amt := "$1,000 to $200,000", refs := [⟨UsLaw.Usc.T15.«s1117», "c", some 4⟩], quote := "not less than $1,000 or more" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "c/2", some 6⟩, rules := [{ kind := .right, who := "plaintiff", what := "elect statutory damages up to $2,000,000 for willful use", cond := ["court finds use was willful"], amt := "up to $2,000,000", refs := [⟨UsLaw.Usc.T15.«s1117», "c", some 4⟩], quote := "not more than $2,000,000 per" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "d", some 7⟩, rules := [{ kind := .right, who := "plaintiff", what := "elect statutory damages of $1,000 to $100,000 per domain name", amt := "$1,000 to $100,000", quote := "not less than $1,000 and not" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1117», "e", some 8⟩, rules := [{ kind := .effect, who := "false contact information", what := "creates rebuttable presumption of willful violation", quote := "rebuttable presumption that the violation is willful" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1118 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1118»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1118», "", none⟩, rules := [{ kind := .power, who := "court", what := "order infringing articles, marks, and means of making delivered and destroyed", quote := "order that all labels, signs, prints" }] }],
+    worded := [none] }
+
+noncomputable def c_s1119 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1119»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1119», "", none⟩, rules := [{ kind := .power, who := "court", what := "determine registration rights, cancel or restore registrations, and rectify register", quote := "court may determine the right to registration" }] }],
+    worded := [none] }
+
+noncomputable def c_s1120 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1120»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1120», "", none⟩, rules := [{ kind := .penalty, who := "person procuring false registration", what := "liable in civil action for damages sustained in consequence", quote := "liable in a civil action by any" }] }],
+    worded := [none] }
+
+noncomputable def c_s1121 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1121»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1121», "a", some 0⟩, rules := [{ kind := .power, who := "district and territorial courts", what := "original jurisdiction of actions arising under chapter", quote := "original jurisdiction and the courts of appeal" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1121», "b", some 1⟩, rules := [{ kind := .prohibition, who := "State or political subdivision", what := "require alteration or differing display of registered mark", quote := "No State or other jurisdiction of the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1122 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1122»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1122», "a", some 0⟩, rules := [{ kind := .effect, who := "United States", what := "not be immune from suit for Lanham Act violation", quote := "shall not be immune from suit" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1122», "b", some 1⟩, rules := [{ kind := .effect, who := "State or instrumentality", what := "not be immune from federal suit for Lanham Act violation", quote := "shall not be immune, under the eleventh amendment" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1122», "c", some 2⟩, rules := [{ kind := .effect, who := "plaintiff", what := "remedies at law and in equity are available", refs := [⟨UsLaw.Usc.T15.«s1122», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1122», "b", some 1⟩], quote := "remedies (including remedies both at law" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1123 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1123»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1123», "", none⟩, rules := [{ kind := .power, who := "Director", what := "make rules and regulations for conduct of PTO proceedings", quote := "The Director shall make rules and regulations" }] }],
+    worded := [none] }
+
+noncomputable def c_s1124 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1124»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1124», "", none⟩, rules := [{ kind := .prohibition, who := "customhouse of the United States", what := "admit to entry article copying or simulating protected mark", exc := ["/us/usc/t19/s1526/d"], quote := "no article of imported merchandise which shall" },
+        { kind := .right, who := "domestic or foreign manufacturer or trader", what := "require name, residence, manufacturing locality, and trademark recorded", quote := "may require his name and residence" },
+        { kind := .power, who := "Secretary of the Treasury", what := "prescribe regulations for recording manufacturer and trademark books", quote := "under such regulations as the Secretary" },
+        { kind := .permission, who := "domestic or foreign manufacturer or trader", what := "furnish facsimiles of name, locality, or registered trademark", quote := "may furnish to the Department facsimiles" },
+        { kind := .duty, who := "Secretary of the Treasury", what := "transmit copies of recorded facsimiles to customs officers", quote := "Secretary of the Treasury shall cause" }] }],
+    worded := [none] }
+
+noncomputable def c_s1125 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1125»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "a/1/A", some 2⟩, rules := [{ kind := .effect, who := "person using false designation", what := "liable in civil action for likely confusion or mistake", quote := "shall be liable in a civil action" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "a/1/B", some 3⟩, rules := [{ kind := .effect, who := "person using false designation", what := "liable in civil action for commercial misrepresentation", quote := "in commercial advertising or promotion, misrepresents" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "a/2", some 4⟩, rules := [{ kind := .definition, who := "any person", what := "includes any State, instrumentality, officer, or employee", scope := "a", quote := "the term “any person” includes any State" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "a/3", some 5⟩, rules := [{ kind := .procedure, who := "person asserting trade dress protection", what := "prove unregistered trade dress is not functional", quote := "has the burden of proving that" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "b", some 6⟩, rules := [{ kind := .prohibition, who := "importer", what := "import goods marked or labeled in contravention of section", quote := "shall not be imported into the United States" },
+        { kind := .right, who := "owner, importer, or consignee", what := "have recourse by protest, appeal, or Lanham Act remedy", quote := "may have any recourse by protest" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/1", some 8⟩, rules := [{ kind := .right, who := "owner of a famous mark", what := "injunction against mark or trade name causing dilution", quote := "shall be entitled to an injunction" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/A", some 10⟩, rules := [{ kind := .definition, who := "famous mark", what := "mark widely recognized by US consuming public as source", quote := "a mark is famous if it" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/A/i", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/A/ii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/A/iii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/A/iv", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/B", some 15⟩, rules := [{ kind := .definition, who := "dilution by blurring", what := "association impairing distinctiveness of famous mark", quote := "“dilution by blurring” is association arising" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/B/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/B/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/B/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/B/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/B/v", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/B/vi", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/2/C", some 22⟩, rules := [{ kind := .definition, who := "dilution by tarnishment", what := "association harming reputation of famous mark", quote := "“dilution by tarnishment” is association arising" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/3/A", some 24⟩, rules := [{ kind := .exemption, who := "fair use of famous mark", what := "not actionable as dilution by blurring or tarnishment", quote := "Any fair use, including a nominative" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/3/A/i", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/3/A/ii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/3/B", some 27⟩, rules := [{ kind := .exemption, who := "news reporting and news commentary", what := "not actionable as dilution by blurring or tarnishment", quote := "All forms of news reporting and news commentary" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/3/C", some 28⟩, rules := [{ kind := .exemption, who := "noncommercial use of a mark", what := "not actionable as dilution by blurring or tarnishment", quote := "Any noncommercial use of a mark" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/4", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/4/A", some 30⟩, rules := [{ kind := .procedure, who := "person asserting trade dress protection", what := "prove unregistered trade dress is nonfunctional and famous", quote := "has the burden of proving that—" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/4/B", some 31⟩, rules := [{ kind := .procedure, who := "person asserting trade dress protection", what := "prove unregistered matter is famous separate from registered marks", cond := ["claimed trade dress includes registered mark"], quote := "the unregistered matter, taken as a whole" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/5", some 32⟩, rules := [{ kind := .right, who := "owner of the famous mark", what := "injunctive relief and damages or profits", cond := ["c/5/A", "c/5/B"], refs := [⟨UsLaw.Usc.T15.«s1117», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1118», "", none⟩], quote := "shall also be entitled to the remedies" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/5/A", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/5/B", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/5/B/i", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/5/B/ii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/6", some 37⟩, rules := [{ kind := .exemption, who := "owner of valid registration", what := "registration is complete bar to State law dilution action", refs := [⟨UsLaw.Usc.T15.«s1125», "c/6/A", some 38⟩, ⟨UsLaw.Usc.T15.«s1125», "c/6/B/i", some 40⟩, ⟨UsLaw.Usc.T15.«s1125», "c/6/B/ii", some 41⟩], quote := "shall be a complete bar to an action" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/6/A", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/6/B/i", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/6/B/ii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "c/7", some 42⟩, rules := [{ kind := .effect, who := "subsection (c)", what := "does not impair, modify, or supersede patent laws", quote := "Nothing in this subsection shall be construed" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/A", some 45⟩, rules := [{ kind := .effect, who := "person", what := "liable in civil action for bad faith cyberpiracy", cond := ["d/1/A/i", "d/1/A/ii"], quote := "A person shall be liable in a civil action" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/A/i", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/A/ii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/A/ii/I", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/A/ii/II", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/A/ii/III", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/I", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/II", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/III", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/IV", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/V", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/VI", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/VII", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/VIII", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/i/IX", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/B/ii", some 62⟩, rules := [{ kind := .effect, who := "person", what := "bad faith intent shall not be found", cond := ["reasonable grounds to believe use was lawful"], quote := "Bad faith intent described under subparagraph (A)" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/C", some 63⟩, rules := [{ kind := .power, who := "court", what := "order forfeiture, cancellation, or transfer of domain name", quote := "court may order the forfeiture or cancellation" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/D", some 64⟩, rules := [{ kind := .effect, who := "person", what := "liable for use only if registrant or authorized licensee", quote := "liable for using a domain name under" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/1/E", some 65⟩, rules := [{ kind := .definition, who := "traffics in", what := "transactions including sales, purchases, loans, and transfers", scope := "d/1", quote := "the term “traffics in” refers to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/A", some 67⟩, rules := [{ kind := .right, who := "owner of a mark", what := "file in rem civil action against domain name", cond := ["d/2/A/i", "d/2/A/ii"], quote := "may file an in rem civil action" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/A/i", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/A/ii", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/A/ii/I", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/A/ii/II", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/A/ii/II/aa", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/A/ii/II/bb", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/B", some 74⟩, rules := [{ kind := .effect, who := "actions under d/2/A/ii", what := "constitute service of process", refs := [⟨UsLaw.Usc.T15.«s1125», "d/2/A/ii", some 69⟩], quote := "shall constitute service of process" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/C", some 75⟩, rules := [{ kind := .effect, who := "domain name", what := "deemed to have situs where authority located or documents deposited", refs := [⟨UsLaw.Usc.T15.«s1125», "d/2/C/i", some 76⟩, ⟨UsLaw.Usc.T15.«s1125», "d/2/C/ii", some 77⟩], quote := "shall be deemed to have its situs" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/C/i", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/C/ii", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/D/i", some 79⟩, rules := [{ kind := .effect, who := "court", what := "in rem remedies limited to forfeiture, cancellation, or transfer", quote := "remedies in an in rem action under this" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/D/i/I", some 80⟩, rules := [{ kind := .duty, who := "domain name authority", what := "deposit documents establishing court control over domain name", when := "upon receipt of written notification of complaint", quote := "expeditiously deposit with the court documents" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/D/i/II", some 81⟩, rules := [{ kind := .prohibition, who := "domain name authority", what := "transfer, suspend, or modify domain name during action", exc := ["upon order of the court"], quote := "not transfer, suspend, or otherwise modify" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/2/D/ii", some 82⟩, rules := [{ kind := .exemption, who := "domain name authority", what := "not liable for relief except for bad faith or reckless disregard", quote := "shall not be liable for injunctive or monetary" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/3", some 83⟩, rules := [{ kind := .effect, who := "cyberpiracy civil and in rem actions", what := "in addition to any other civil action or remedy", refs := [⟨UsLaw.Usc.T15.«s1125», "d/1", some 44⟩, ⟨UsLaw.Usc.T15.«s1125», "d/2", some 66⟩], quote := "shall be in addition to any other" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1125», "d/4", some 84⟩, rules := [{ kind := .effect, who := "in rem jurisdiction", what := "in addition to any other in rem or in personam jurisdiction", refs := [⟨UsLaw.Usc.T15.«s1125», "d/2", some 66⟩], quote := "jurisdiction established under paragraph (2) shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 40, some 41, some 42, some 43, some 45, some 46, some 47, some 48, some 49, some 50, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 79, some 80, some 81, some 82, some 83, some 84] }
+
+noncomputable def c_s1126 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1126»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "keep a register of marks communicated by international bureaus", quote := "Director shall keep a register of all marks" },
+        { kind := .power, who := "Director", what := "place marks communicated by international bureaus upon register", quote := "may place the marks so communicated upon such register" },
+        { kind := .effect, who := "register of marks", what := "show specified registration data and continue prior register", quote := "This register shall show a facsimile of the mark" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "b", some 1⟩, rules := [{ kind := .right, who := "eligible foreign person", what := "receive section benefits to give effect to convention, treaty or law", quote := "shall be entitled to the benefits of this section" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Director", what := "grant mark registration to subsection (b) person before home registration", exc := ["applicant alleges use in commerce"], refs := [⟨UsLaw.Usc.T15.«s1126», "b", some 1⟩], quote := "No registration of a mark in the United States" },
+        { kind := .definition, who := "country of origin of the applicant", what := "country of establishment, domicile, or nationality", refs := [⟨UsLaw.Usc.T15.«s1126», "b", some 1⟩], quote := "country of origin of the applicant is the country" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "d", some 3⟩, rules := [{ kind := .effect, who := "trademark application", what := "accorded same force and effect as if filed on foreign date", refs := [⟨UsLaw.Usc.T15.«s1126», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1126», "e", some 8⟩, ⟨UsLaw.Usc.T15.«s1126», "d/1", some 4⟩, ⟨UsLaw.Usc.T15.«s1126», "d/2", some 5⟩, ⟨UsLaw.Usc.T15.«s1126», "d/3", some 6⟩, ⟨UsLaw.Usc.T15.«s1126», "d/4", some 7⟩], quote := "shall be accorded the same force and effect" },
+        { kind := .permission, who := "trademark applicant", what := "base priority on subsequent regularly filed foreign application", cond := ["prior application withdrawn, abandoned, or disposed without rights"], quote := "right provided in this section may be based" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "file US application within six months from first foreign filing", quote := "application in the United States is filed within six months" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "conform application to chapter including bona fide intent to use", quote := "application conforms as nearly as practicable" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "d/3", some 6⟩, rules := [{ kind := .effect, who := "third party rights", what := "unaffected by registration obtained under this subsection", quote := "rights acquired by third parties before the date" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "d/4", some 7⟩, rules := [{ kind := .prohibition, who := "registration owner", what := "sue for acts committed prior to registration date", exc := ["registration is based on use in commerce"], quote := "nothing in this subsection shall entitle the owner" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "e", some 8⟩, rules := [{ kind := .permission, who := "foreign applicant", what := "register duly registered foreign mark on principal or supplemental register", quote := "mark duly registered in the country of origin" },
+        { kind := .duty, who := "foreign applicant", what := "submit proof of foreign registration within period prescribed by Director", quote := "Such applicant shall submit, within such time period" },
+        { kind := .procedure, who := "foreign applicant", what := "state bona fide intention to use mark in commerce", quote := "application must state the applicant’s bona fide intention" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "f", some 9⟩, rules := [{ kind := .effect, who := "domestic registration", what := "independent of foreign registration and governed by chapter", refs := [⟨UsLaw.Usc.T15.«s1126», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1126», "c", some 2⟩, ⟨UsLaw.Usc.T15.«s1126», "d", some 3⟩, ⟨UsLaw.Usc.T15.«s1126», "e", some 8⟩], quote := "shall be independent of the registration in the country" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "g", some 10⟩, rules := [{ kind := .effect, who := "trade or commercial names", what := "protected without obligation of filing or registration", refs := [⟨UsLaw.Usc.T15.«s1126», "b", some 1⟩], quote := "shall be protected without the obligation of filing" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "h", some 11⟩, rules := [{ kind := .right, who := "designated person", what := "effective protection against unfair competition and chapter remedies", refs := [⟨UsLaw.Usc.T15.«s1126», "b", some 1⟩], quote := "shall be entitled to effective protection against unfair competition" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1126», "i", some 12⟩, rules := [{ kind := .right, who := "US citizen or resident", what := "same benefits granted to persons described in subsection (b)", refs := [⟨UsLaw.Usc.T15.«s1126», "b", some 1⟩], quote := "Citizens or residents of the United States shall have" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s1127 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1127»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1127», "", none⟩, rules := [{ kind := .definition, who := "United States", what := "all territory under its jurisdiction and control", quote := "United States includes and embraces all territory" },
+        { kind := .definition, who := "commerce", what := "all commerce which may lawfully be regulated by Congress", quote := "word “commerce” means all commerce which may lawfully" },
+        { kind := .definition, who := "principal register", what := "register provided for by sections 1051 to 1072 of this title", quote := "term “principal register” refers to the register" },
+        { kind := .definition, who := "supplemental register", what := "register provided for by sections 1091 to 1096 of this title", quote := "term “supplemental register” refers to the register" },
+        { kind := .definition, who := "person", what := "natural or juristic person, including governments and their instrumentalities", quote := "term “person” and any other word or term" },
+        { kind := .definition, who := "juristic person", what := "firm, corporation, union, association, or other organization suable", quote := "term “juristic person” includes a firm, corporation" },
+        { kind := .effect, who := "United States and States", what := "subject to chapter provisions like nongovernmental entities", quote := "shall be subject to the provisions of this chapter" },
+        { kind := .definition, who := "applicant and registrant", what := "embrace legal representatives, predecessors, successors and assigns", quote := "terms “applicant” and “registrant” embrace the legal representatives" },
+        { kind := .definition, who := "Director", what := "Under Secretary of Commerce for Intellectual Property and Director USPTO", quote := "term “Director” means the Under Secretary of Commerce" },
+        { kind := .definition, who := "related company", what := "person whose use of mark is controlled by owner", quote := "term “related company” means any person whose use" },
+        { kind := .definition, who := "trade name and commercial name", what := "any name used by a person to identify business or vocation", quote := "terms “trade name” and “commercial name” mean any name" },
+        { kind := .definition, who := "trademark", what := "word, name, symbol, or device used or intended to identify goods", quote := "term “trademark” includes any word, name, symbol" },
+        { kind := .definition, who := "service mark", what := "word, name, symbol, or device used or intended to identify services", quote := "term “service mark” means any word, name, symbol" },
+        { kind := .permission, who := "applicant", what := "register distinctive radio or TV features as service marks", quote := "Titles, character names, and other distinctive features" },
+        { kind := .definition, who := "certification mark", what := "mark used or intended to certify origin, material, quality, or labor", quote := "term “certification mark” means any word, name, symbol" },
+        { kind := .definition, who := "collective mark", what := "trademark or service mark used or intended to indicate membership or collective", quote := "term “collective mark” means a trademark or service mark" },
+        { kind := .definition, who := "mark", what := "any trademark, service mark, collective mark, or certification mark", quote := "term “mark” includes any trademark, service mark" },
+        { kind := .definition, who := "use in commerce", what := "bona fide use of mark in ordinary course of trade", quote := "term “use in commerce” means the bona fide use" },
+        { kind := .effect, who := "mark", what := "deemed in use in commerce on goods and services under specified conditions", quote := "mark shall be deemed to be in use in commerce" },
+        { kind := .effect, who := "mark", what := "deemed abandoned upon discontinuance without intent to resume or genericness", quote := "mark shall be deemed to be “abandoned” if either" },
+        { kind := .definition, who := "colorable imitation", what := "mark resembling registered mark likely to cause confusion, mistake, or deception", quote := "term “colorable imitation” includes any mark" },
+        { kind := .definition, who := "registered mark", what := "mark registered in USPTO under chapter or specified prior Acts", quote := "term “registered mark” means a mark registered in" },
+        { kind := .definition, who := "marks registered in the Patent and Trademark Office", what := "registered marks", quote := "phrase “marks registered in the Patent and Trademark Office”" },
+        { kind := .definition, who := "Act of March 3, 1881, Act of February 20, 1905, Act of March 19, 1920", what := "respective Act as amended", quote := "“Act of March 3, 1881”, “Act of February 20, 1905”" },
+        { kind := .definition, who := "counterfeit", what := "spurious mark identical with, or substantially indistinguishable from, registered mark", quote := "“counterfeit” is a spurious mark which is identical" },
+        { kind := .definition, who := "domain name", what := "alphanumeric designation registered with authority as electronic address on Internet", quote := "term “domain name” means any alphanumeric designation" },
+        { kind := .definition, who := "Internet", what := "meaning given in referenced statute", quote := "term “Internet” has the meaning given that term" },
+        { kind := .effect, who := "singular and plural words", what := "words in singular include plural and vice versa", quote := "Words used in the singular include the plural" },
+        { kind := .purpose, who := "Congress", what := "intent of chapter to regulate commerce, protect marks, and prevent deception", quote := "intent of this chapter is to regulate commerce" }] }],
+    worded := [none] }
+
+noncomputable def c_s1141 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "1", some 0⟩, rules := [{ kind := .definition, who := "basic application", what := "mark application filed with Office of Contracting Party forming international basis", quote := "term “basic application” means the application for" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "2", some 1⟩, rules := [{ kind := .definition, who := "basic registration", what := "mark registration granted by Office of Contracting Party forming international basis", quote := "term “basic registration” means the registration of a mark" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "3", some 2⟩, rules := [{ kind := .definition, who := "Contracting Party", what := "country or inter-governmental organization party to Madrid Protocol", quote := "term “Contracting Party” means any country or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "4", some 3⟩, rules := [{ kind := .definition, who := "date of recordal", what := "date request for extension of protection is recorded on International Register", quote := "term “date of recordal” means the date on which" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "5", some 4⟩, rules := [{ kind := .definition, who := "declaration of bona fide intention to use the mark in commerce", what := "verified statement required from applicant or holder seeking US extension", refs := [⟨UsLaw.Usc.T15.«s1141», "5/A", some 5⟩, ⟨UsLaw.Usc.T15.«s1141», "5/B", some 6⟩, ⟨UsLaw.Usc.T15.«s1141», "5/C", some 7⟩], quote := "term “declaration of bona fide intention to use" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "5/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "5/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "5/C", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "6", some 8⟩, rules := [{ kind := .definition, who := "extension of protection", what := "protection resulting from international registration extending to US under Madrid Protocol", quote := "term “extension of protection” means the protection resulting" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "7", some 9⟩, rules := [{ kind := .definition, who := "holder of an international registration", what := "person in whose name international registration is recorded", quote := "“holder” of an international registration is the natural" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "8", some 10⟩, rules := [{ kind := .definition, who := "international application", what := "application for international registration filed under Madrid Protocol", quote := "term “international application” means an application for international" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "9", some 11⟩, rules := [{ kind := .definition, who := "International Bureau", what := "International Bureau of the World Intellectual Property Organization", quote := "term “International Bureau” means the International Bureau of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "10", some 12⟩, rules := [{ kind := .definition, who := "International Register", what := "official collection of international registration data maintained by International Bureau", quote := "term “International Register” means the official collection" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "11", some 13⟩, rules := [{ kind := .definition, who := "international registration", what := "registration of mark granted under Madrid Protocol", quote := "term “international registration” means the registration of a mark" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "12", some 14⟩, rules := [{ kind := .definition, who := "international registration date", what := "date assigned to international registration by International Bureau", quote := "term “international registration date” means the date assigned" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "13", some 15⟩, rules := [{ kind := .definition, who := "Madrid Protocol", what := "Protocol Relating to Madrid Agreement adopted at Madrid on June 27, 1989", quote := "term “Madrid Protocol” means the Protocol Relating" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "14", some 16⟩, rules := [{ kind := .definition, who := "notification of refusal", what := "USPTO notice to International Bureau declaring extension cannot be granted", quote := "term “notification of refusal” means the notice sent by" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "15", some 17⟩, rules := [{ kind := .definition, who := "Office of a Contracting Party", what := "responsible national or common office of Contracting Party recognized by Bureau", refs := [⟨UsLaw.Usc.T15.«s1141», "15/A", some 18⟩, ⟨UsLaw.Usc.T15.«s1141», "15/B", some 19⟩], quote := "term “Office of a Contracting Party” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "15/A", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "15/B", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "16", some 20⟩, rules := [{ kind := .definition, who := "office of origin", what := "Office of Contracting Party where basic application filed or registration granted", quote := "term “office of origin” means the Office of a Contracting" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141», "17", some 21⟩, rules := [{ kind := .definition, who := "opposition period", what := "time allowed for filing opposition in USPTO including granted extensions", quote := "term “opposition period” means the time allowed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s1141a : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141a»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141a», "a", some 0⟩, rules := [{ kind := .permission, who := "basic applicant or registrant", what := "file international application by submitting written application and fees to USPTO", quote := "may file an international application by submitting" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141a», "b", some 1⟩, rules := [{ kind := .duty, who := "owner filing under subsection (a)", what := "be US national, be US domiciliary, or have US establishment", refs := [⟨UsLaw.Usc.T15.«s1141a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1141a», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s1141a», "b/2", some 3⟩, ⟨UsLaw.Usc.T15.«s1141a», "b/3", some 4⟩], quote := "qualified owner, under subsection (a), shall" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141a», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141a», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141a», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1141b : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141b»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141b», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "examine international application to certify correspondence with basic application or registration", quote := "Director shall examine the international application for" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141b», "b", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "transmit certified international application to International Bureau", quote := "Director shall transmit the international application to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1141c : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141c»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141c», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "notify International Bureau if basic application or registration restricted, abandoned, canceled, expired", refs := [⟨UsLaw.Usc.T15.«s1141c», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s1141c», "2", some 1⟩], quote := "Director shall notify the International Bureau whenever" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141c», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141c», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1141d : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141d»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141d», "", none⟩, rules := [{ kind := .permission, who := "international registration holder", what := "request extension of protection directly with Bureau or via USPTO", refs := [⟨UsLaw.Usc.T15.«s1141d», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s1141d», "2", some 1⟩], quote := "may request an extension of protection of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141d», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141d», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1141e : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141e»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141e», "a", some 0⟩, rules := [{ kind := .right, who := "international registration holder", what := "receive benefits of extension of protection to US under Madrid Protocol", quote := "shall be entitled to the benefits of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141e», "b", some 1⟩, rules := [{ kind := .prohibition, who := "trademark owner", what := "use international registration based on US basic application/registration for US benefits", quote := "cannot be used to obtain the benefits" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1141f : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141f»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141f», "a", some 0⟩, rules := [{ kind := .effect, who := "extension request", what := "deemed properly filed in US if accompanied by verified intent declaration", quote := "shall be deemed to be properly filed" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141f», "b", some 1⟩, rules := [{ kind := .effect, who := "proper filing of extension request", what := "constitutes constructive use of mark conferring statutory rights", exc := ["extension of protection is refused"], refs := [⟨UsLaw.Usc.T15.«s1141f», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1141f», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s1141f», "b/2", some 3⟩, ⟨UsLaw.Usc.T15.«s1141f», "b/3", some 4⟩], quote := "shall constitute constructive use of the mark" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141f», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141f», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141f», "b/3", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1141g : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141g»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141g», "", none⟩, rules := [{ kind := .right, who := "international registration holder", what := "claim priority date for US extension request", cond := ["request claims priority", "date of registration or recordal within 6 months"], refs := [⟨UsLaw.Usc.T15.«s1141g», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s1141g», "2", some 1⟩], quote := "shall be entitled to claim a date" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141g», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141g», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s1141h : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141h»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "examine request and cause mark to be published in Official Gazette", quote := "shall cause the mark to be published" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "a/2", some 2⟩, rules := [{ kind := .effect, who := "request for extension of protection", what := "subject to opposition under referenced provision", refs := [⟨UsLaw.Usc.T15.«s1141h», "c", some 6⟩], quote := "shall be subject to opposition" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "Director", what := "refuse extension on ground mark not used in commerce", quote := "Extension of protection shall not be refused" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "refuse extension to mark not registrable on Principal Register", quote := "Extension of protection shall be refused" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "b", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "declare in notification of refusal extension cannot be granted", cond := ["request is refused under subsection (a)"], refs := [⟨UsLaw.Usc.T15.«s1141h», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1141h», "c", some 6⟩], quote := "Director shall declare in a notification" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "c/1/A", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "transmit to International Bureau notification of refusal based on examination", when := "within 18 months of request notification", quote := "Director shall transmit to the International Bureau" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "c/1/B", some 9⟩, rules := [{ kind := .duty, who := "Director", what := "transmit to International Bureau notification of refusal based on opposition", when := "within 18 months of request notification", quote := "Director shall transmit to the International Bureau" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "c/1/C", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "transmit to International Bureau notification of possibility of opposition", when := "within 18 months of request notification", quote := "Director shall transmit to the International Bureau" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "c/2", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "transmit notification of refusal on basis of opposition", cond := ["Director sent notification under paragraph (1)(C)"], when := "earlier of 7 months from start or 1 month from end", refs := [⟨UsLaw.Usc.T15.«s1141h», "c/1/C", some 10⟩], quote := "Director shall, if applicable, transmit" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "c/3", some 12⟩, rules := [{ kind := .prohibition, who := "Director", what := "transmit grounds for refusal other than those in notification", when := "after expiration of applicable time period", refs := [⟨UsLaw.Usc.T15.«s1141h», "c/1", some 7⟩, ⟨UsLaw.Usc.T15.«s1141h», "c/2", some 11⟩], quote := "no grounds for refusal of such request" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "c/4", some 13⟩, rules := [{ kind := .duty, who := "Director", what := "not refuse request and issue certificate of extension", cond := ["notification not sent within applicable time period"], refs := [⟨UsLaw.Usc.T15.«s1141h», "c/1", some 7⟩, ⟨UsLaw.Usc.T15.«s1141h», "c/2", some 11⟩], quote := "Director shall issue a certificate of extension" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141h», "d", some 14⟩, rules := [{ kind := .permission, who := "holder of international registration", what := "designate US resident agent for service of process or notices", quote := "may designate, by a document filed" },
+        { kind := .permission, who := "anyone", what := "serve notice or process on designated person or Director", quote := "notice or process may be served" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s1141i : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141i»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141i», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "issue certificate of extension of protection and publish notice", exc := ["request for extension is refused"], quote := "Director shall issue a certificate of extension" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141i», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141i», "b/1", some 2⟩, rules := [{ kind := .effect, who := "extension of protection", what := "has same effect and validity as Principal Register registration", when := "from date certificate is issued", refs := [⟨UsLaw.Usc.T15.«s1141i», "a", some 0⟩], quote := "shall have the same effect and validity" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141i», "b/2", some 3⟩, rules := [{ kind := .effect, who := "holder of international registration", what := "has same rights and remedies as Principal Register owner", when := "from date certificate is issued", refs := [⟨UsLaw.Usc.T15.«s1141i», "a", some 0⟩], quote := "shall have the same rights and remedies" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1141j : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141j»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141j», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "cancel extension of protection for canceled goods and services", cond := ["International Bureau notifies PTO of registration cancellation"], quote := "Director shall cancel any extension of protection" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141j», "b", some 1⟩, rules := [{ kind := .effect, who := "extension of protection", what := "ceases to be valid as of expiration date", cond := ["International Bureau does not renew international registration"], quote := "shall cease to be valid as of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141j», "c", some 2⟩, rules := [{ kind := .permission, who := "holder of canceled international registration", what := "file application under section 1051 or 1126", cond := ["canceled under article 6(4) Madrid Protocol"], quote := "may file an application, under section 1051" },
+        { kind := .effect, who := "application filed under subsection (c)", what := "treated as filed on international registration or recordal date", cond := ["filed within 3 months and complies with chapter"], quote := "Such an application shall be treated as" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s1141k : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141k»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "a", some 0⟩, rules := [{ kind := .effect, who := "extension of protection", what := "remains in force for term of underlying international registration", quote := "shall remain in force for the term" },
+        { kind := .duty, who := "Director", what := "cancel extension of protection", exc := ["holder files required affidavits within specified time periods"], refs := [⟨UsLaw.Usc.T15.«s1141k», "b", some 4⟩], quote := "shall be canceled by the Director unless" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "file affidavit within 1-year period preceding 6 years", refs := [⟨UsLaw.Usc.T15.«s1141k», "b", some 4⟩], quote := "Within the 1-year period immediately preceding" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "file affidavit within 1-year period preceding each 10-year period", refs := [⟨UsLaw.Usc.T15.«s1141k», "b", some 4⟩], quote := "Within the 1-year period immediately preceding" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "a/3", some 3⟩, rules := [{ kind := .permission, who := "holder of international registration", what := "file required affidavit within 6-month grace period with fees", refs := [⟨UsLaw.Usc.T15.«s1141k», "b", some 4⟩], quote := "holder may file the affidavit required" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "b/1/A", some 6⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "state that mark is in use in commerce", quote := "state that the mark is in use" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "b/1/B", some 7⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "set forth goods and services mark is used with", quote := "set forth the goods and services recited" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "b/1/C", some 8⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "accompany affidavit with required specimens or facsimiles", quote := "be accompanied by such number of specimens" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "b/1/D", some 9⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "accompany affidavit with fee prescribed by Director", quote := "accompanied by the fee prescribed by the Director; or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "b/2/A", some 11⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "set forth goods and services mark is not used with", quote := "set forth the goods and services recited" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "b/2/B", some 12⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "include showing that nonuse is excused without intent to abandon", quote := "include a showing that any nonuse is" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "b/2/C", some 13⟩, rules := [{ kind := .procedure, who := "holder of international registration", what := "accompany affidavit with fee prescribed by Director", quote := "accompanied by the fee prescribed by the Director." }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "c", some 14⟩, rules := [{ kind := .permission, who := "holder of international registration", what := "correct deficient submission within prescribed time with surcharge", cond := ["submission was filed within subsection (a) period"], refs := [⟨UsLaw.Usc.T15.«s1141k», "a", some 0⟩], quote := "deficiency may be corrected after the statutory" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "d", some 15⟩, rules := [{ kind := .duty, who := "Director", what := "attach special notice of affidavit requirement to certificate", quote := "Special notice of the requirement for such" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "e", some 16⟩, rules := [{ kind := .duty, who := "Director", what := "notify holder of acceptance or refusal of affidavit", quote := "Director shall notify the holder of the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1141k», "f", some 17⟩, rules := [{ kind := .permission, who := "holder of international registration", what := "designate US resident agent for service of process or notices", cond := ["holder is not domiciled in US"], quote := "holder may designate, by a document filed" },
+        { kind := .permission, who := "anyone", what := "serve notices or process on designated person or Director", quote := "notices or process may be served" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s1141l : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141l»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141l», "", none⟩, rules := [{ kind := .permission, who := "holder of international registration", what := "assign extension of protection with goodwill", cond := ["assignee meets specified Contracting Party connection criteria"], quote := "An extension of protection may be assigned" }] }],
+    worded := [none] }
+
+noncomputable def c_s1141m : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141m»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141m», "", none⟩, rules := [{ kind := .effect, who := "continuous use period", what := "begins no earlier than date certificate of extension is issued", quote := "may begin no earlier than the date" }] }],
+    worded := [none] }
+
+noncomputable def c_s1141n : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1141n»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1141n», "", none⟩, rules := [{ kind := .effect, who := "extension of protection", what := "has same rights that accrued to registration prior to issuance", cond := ["same owner, mark, and goods or services"], quote := "extension of protection shall have the same" }] }],
+    worded := [none] }
+
+noncomputable def c_s1151 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1151»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1151», "", none⟩, rules := [{ kind := .purpose, who := "Congress", what := "clarify Department of Commerce functions as technical information clearinghouse", quote := "The purpose of this chapter is" }] }],
+    worded := [none] }
+
+noncomputable def c_s1152 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1152»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1152», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "establish and maintain clearinghouse for technical and engineering information", quote := "Secretary of Commerce (hereinafter referred to as" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1152», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "search, collect, classify, coordinate, record, and catalog information", quote := "search for, collect, classify, coordinate" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1152», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "make technical information available to industry, government, and public", quote := "make such information available to industry" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1152», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "effect removal of security restrictions on scientific and technical data", cond := ["national security permits and competent authority consents"], quote := "effect, within the limits of his" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1153 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1153»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1153», "", none⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "make, amend, and rescind orders, rules, and regulations", quote := "authorized to make, amend, and rescind" },
+        { kind := .power, who := "Secretary of Commerce", what := "establish schedule of reasonable fees or charges for services", quote := "establish, from time to time, a" },
+        { kind := .purpose, who := "Congress", what := "ensure clearinghouse services are self-sustaining to fullest extent feasible", quote := "policy of this chapter, to the fullest" },
+        { kind := .exemption, who := "Federal agencies", what := "fee requirements for services or publications furnished", quote := "nothing herein shall be construed to require" }] }],
+    worded := [none] }
+
+noncomputable def c_s1154 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1154»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1154», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "refer military-value scientific or technical information to armed services", quote := "directed to refer to the armed services" },
+        { kind := .duty, who := "Secretary of Commerce", what := "refer relevant scientific or technical information to other agency heads", quote := "refer to the heads of other Government" }] }],
+    worded := [none] }
+
+noncomputable def c_s1155 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1155»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1155», "", none⟩, rules := [{ kind := .duty, who := "Secretary of Commerce", what := "respect and preserve certified security classifications of technical information", quote := "Secretary shall respect and preserve the security" },
+        { kind := .other, who := "Congress", what := "maintain existing statutes relating to classification of information", quote := "nothing in this chapter shall be construed" }] }],
+    worded := [none] }
+
+noncomputable def c_s1156 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1156»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1156», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "utilize personnel and facilities of Department of Commerce", quote := "Secretary may utilize any personnel, facilities" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1156», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary of Commerce", what := "call upon other Government departments and agencies for cooperation", quote := "authorized to call upon other departments" },
+        { kind := .duty, who := "Secretary of Commerce", what := "utilize existing facilities to full extent deemed feasible", quote := "directed to utilize existing facilities to the" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1157 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1157»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1157», "", none⟩, rules := [{ kind := .other, who := "Congress", what := "preserve other legislation pertaining to Department of Commerce", quote := "Nothing in this chapter shall be construed" }] }],
+    worded := [none] }
+
+noncomputable def c_s1171 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1171»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "a/1", some 1⟩, rules := [{ kind := .definition, who := "gambling device", what := "slot machine or mechanical drum/reel device delivering money by chance", quote := "The term “gambling device” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "a/2", some 2⟩, rules := [{ kind := .definition, who := "gambling device", what := "other machine or device manufactured primarily for gambling", quote := "any other machine or mechanical device" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "a/3", some 3⟩, rules := [{ kind := .definition, who := "gambling device", what := "subassembly or unattached essential part intended for gambling device", quote := "any subassembly or essential part intended" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "b", some 4⟩, rules := [{ kind := .definition, who := "State", what := "includes DC, Puerto Rico, Virgin Islands, and Guam", quote := "The term “State” includes the District" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "c", some 5⟩, rules := [{ kind := .definition, who := "possession of the United States", what := "any US possession not named in paragraph (b)", refs := [⟨UsLaw.Usc.T15.«s1171», "b", some 4⟩], quote := "The term “possession of the United" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "d", some 6⟩, rules := [{ kind := .definition, who := "interstate or foreign commerce", what := "commerce between State/possession and outside, or through outside point", quote := "term “interstate or foreign commerce” means" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "e", some 7⟩, rules := [{ kind := .definition, who := "intrastate commerce", what := "commerce wholly within one State or possession of US", quote := "term “intrastate commerce” means commerce" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1171», "f", some 8⟩, rules := [{ kind := .definition, who := "boundaries", what := "same meaning given term in referenced provision", quote := "term “boundaries” has the same meaning" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s1172 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1172»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1172», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "knowingly transport gambling device to State or possession from outside", exc := ["State/subdivision exempt, legal licensed gambling, or enumerated lawful"], quote := "unlawful knowingly to transport any gambling device" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1172», "b", some 1⟩, rules := [{ kind := .other, who := "Federal Trade Commission", what := "authority under Federal Trade Commission Act not interfered with", quote := "Nothing in this chapter shall be construed" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1172», "c", some 2⟩, rules := [{ kind := .exemption, who := "person", what := "transport gambling device on vessel on voyage into State", cond := ["use permitted under referenced section and device remains on board"], refs := [⟨UsLaw.Usc.T15.«s1172», "c/1", some 3⟩, ⟨UsLaw.Usc.T15.«s1172», "c/2", some 4⟩], quote := "This section does not prohibit the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1172», "c/1", some 3⟩, rules := [{ kind := .effect, who := "vessel voyage transport", what := "meets first condition for exception", quote := "use of the gambling device on a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1172», "c/2", some 4⟩, rules := [{ kind := .effect, who := "vessel voyage transport", what := "meets second condition for exception", quote := "gambling device remains on board that vessel" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s1173 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1173»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person engaged in manufacturing gambling devices", what := "not manufacture any gambling device during any calendar year", cond := ["activities in any way affect commerce"], exc := ["registered with Attorney General after November 30 preceding"], refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not engage in business of repairing, selling, or using devices", cond := ["sells, ships, or delivers knowing interstate introduction"], exc := ["registered with Attorney General after November 30 preceding"], refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not engage in business of repairing, selling, or using devices", cond := ["buys or receives knowing transported in interstate commerce"], exc := ["registered with Attorney General after November 30 preceding"], refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person registering pursuant to subsection (a)", what := "set forth required information in registration", refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1173», "c", some 8⟩, ⟨UsLaw.Usc.T15.«s1173», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1173», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s1173», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "b/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturer of device defined in paragraph (a)(1) or (a)(2)", what := "number seriatim and permanently affix number, name, trade name, date", refs := [⟨UsLaw.Usc.T15.«s1171», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1171», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "b/2", some 7⟩, rules := [{ kind := .duty, who := "manufacturer of device defined in paragraph (a)(3)", what := "number seriatim and permanently affix number, name, trade name, date", cond := ["size of device permits it"], refs := [⟨UsLaw.Usc.T15.«s1171», "a/3", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "c/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "c/1/A", some 10⟩, rules := [{ kind := .duty, who := "person required to register under subsection (a)", what := "maintain monthly record of each gambling device acquired", when := "on and after registration date or first day of year", refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "c/1/B", some 11⟩, rules := [{ kind := .duty, who := "person required to register under subsection (a)", what := "maintain monthly record of each gambling device owned or possessed", when := "on and after registration date or first day of year", refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "c/1/C", some 12⟩, rules := [{ kind := .duty, who := "person required to register under subsection (a)", what := "maintain monthly record of each gambling device sold or shipped", when := "on and after registration date or first day of year", refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "c/2", some 13⟩, rules := [{ kind := .duty, who := "person required to maintain record", what := "show name and address of seller or buyer and carrier", refs := [⟨UsLaw.Usc.T15.«s1173», "c/1/A", some 10⟩, ⟨UsLaw.Usc.T15.«s1173», "c/1/C", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "c/2/A", some 14⟩, rules := [{ kind := .duty, who := "person required to maintain record", what := "show information required to be affixed by subsection (b)(1)", refs := [⟨UsLaw.Usc.T15.«s1171», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s1171», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s1173», "b/1", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "c/2/B", some 15⟩, rules := [{ kind := .duty, who := "person required to maintain record", what := "show subsection (b)(2) information, or catalog listing, description, location", refs := [⟨UsLaw.Usc.T15.«s1171», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s1173», "b/2", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "d", some 16⟩, rules := [{ kind := .duty, who := "person required to make record", what := "keep record at designated place for at least five years", amt := "5 years", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "e", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "e/1", some 18⟩, rules := [{ kind := .prohibition, who := "person required to be registered under subsection (a)", what := "not sell, deliver, ship, own, or alter markings on devices", refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1173», "b", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "e/2", some 19⟩, rules := [{ kind := .prohibition, who := "person", what := "not knowingly make or cause false entry in required record", quote := "knowingly to make or cause to be made" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1173», "f", some 20⟩, rules := [{ kind := .right, who := "Agents of Federal Bureau of Investigation", what := "access to and right to copy required records at reasonable times", refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩], quote := "" },
+        { kind := .power, who := "United States district court", what := "issue order compelling production of records for inspection or copying", refs := [⟨UsLaw.Usc.T15.«s1173», "a", some 0⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s1174 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1174»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1174», "", none⟩, rules := [{ kind := .duty, who := "shipper or transporter of gambling device", what := "plainly and clearly label or mark device and package", quote := "plainly and clearly labeled or marked so" }] }],
+    worded := [none] }
+
+noncomputable def c_s1175 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1175»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not manufacture, repair, sell, transport, possess, or use gambling device", scope := "DC, possessions, Indian country, special maritime/territorial jurisdiction", refs := [⟨UsLaw.Usc.T18.«s1151», "", none⟩, ⟨UsLaw.Usc.T18.«s7», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/1/A", some 3⟩, rules := [{ kind := .exemption, who := "person", what := "section does not prohibit repair, transport, possession, or use", exc := ["voyage begins and ends in Hawaii", "b/2 applies"], scope := "vessel not within boundaries of any State or possession", refs := [⟨UsLaw.Usc.T15.«s1175», "b/2", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/1/B", some 4⟩, rules := [{ kind := .exemption, who := "person", what := "section does not prohibit transport or possession on a voyage", cond := ["b/1/A applies to portion", "device remains on board"], exc := ["voyage begins and ends in Hawaii", "b/2 applies"], scope := "vessel within boundaries of any State or possession", refs := [⟨UsLaw.Usc.T15.«s1175», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T15.«s1175», "b/2", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/1/B/i", some 5⟩, rules := [{ kind := .exemption, who := "vessel operator", what := "transport or possession of gambling device allowed", cond := ["use on portion not a violation"], refs := [⟨UsLaw.Usc.T15.«s1175», "b/1/B", some 4⟩], quote := "use of the gambling device on" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/1/B/ii", some 6⟩, rules := [{ kind := .exemption, who := "vessel operator", what := "transport or possession of gambling device allowed", cond := ["gambling device remains on board vessel"], refs := [⟨UsLaw.Usc.T15.«s1175», "b/1/B", some 4⟩], quote := "the gambling device remains on board" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/1/C", some 7⟩, rules := [{ kind := .exemption, who := "person", what := "section does not prohibit repair, transport, possession, or use", exc := ["voyage begins and ends in Hawaii", "b/2 applies"], scope := "vessel on voyage beginning in Indiana wholly within Indiana", refs := [⟨UsLaw.Usc.T15.«s1175», "b/2", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2/A", some 9⟩, rules := [{ kind := .effect, who := "paragraph (1)(A)", what := "does not apply to repair or use on covered voyage", cond := ["State or possession enacted statute prohibiting repair or use"], refs := [⟨UsLaw.Usc.T15.«s1175», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T15.«s1175», "b/2/B", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2/B", some 10⟩, rules := [{ kind := .definition, who := "voyage or segment of a voyage referred to in subparagraph (A)", what := "begins and ends in same State without intervening outside stop", refs := [⟨UsLaw.Usc.T15.«s1175», "b/2/A", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2/B/i", some 11⟩, rules := [{ kind := .definition, who := "voyage or segment", what := "voyage beginning and ending in same jurisdiction", refs := [⟨UsLaw.Usc.T15.«s1175», "b/2/B", some 10⟩], quote := "that begins and ends in the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2/B/ii", some 12⟩, rules := [{ kind := .definition, who := "voyage or segment", what := "voyage without intervening stop outside the jurisdiction", refs := [⟨UsLaw.Usc.T15.«s1175», "b/2/B", some 10⟩], quote := "during which the vessel does not" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2/C", some 13⟩, rules := [{ kind := .exemption, who := "voyage or segment of a voyage", what := "not described in subparagraph (B)", cond := ["part of out-of-state voyage reached within 3 days"], exc := ["occurs within boundaries of Hawaii"], refs := [⟨UsLaw.Usc.T15.«s1175», "b/2/B", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2/C/i", some 14⟩, rules := [{ kind := .exemption, who := "voyage or segment", what := "not described in subparagraph (B)", cond := ["begins and ends in same State"], exc := ["occurs within boundaries of Hawaii"], refs := [⟨UsLaw.Usc.T15.«s1175», "b/2/C", some 13⟩, ⟨UsLaw.Usc.T15.«s1175», "b/2/B", some 10⟩], quote := "that begins and ends in the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2/C/ii", some 15⟩, rules := [{ kind := .exemption, who := "voyage or segment", what := "not described in subparagraph (B)", cond := ["part of voyage to another destination"], exc := ["occurs within boundaries of Hawaii"], refs := [⟨UsLaw.Usc.T15.«s1175», "b/2/C", some 13⟩, ⟨UsLaw.Usc.T15.«s1175», "b/2/B", some 10⟩], quote := "that is part of a voyage" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "b/2/C/iii", some 16⟩, rules := [{ kind := .exemption, who := "voyage or segment", what := "not described in subparagraph (B)", cond := ["reaches destination within 3 days"], exc := ["occurs within boundaries of Hawaii"], refs := [⟨UsLaw.Usc.T15.«s1175», "b/2/C", some 13⟩, ⟨UsLaw.Usc.T15.«s1175», "b/2/B", some 10⟩], quote := "in which the vessel reaches the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "c", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "c/1", some 18⟩, rules := [{ kind := .exemption, who := "person", what := "section does not prohibit repair, transport, possession, or use", cond := ["voyage described in paragraph (2)"], scope := "vessel operating in Alaska providing passenger sleeping accommodations", refs := [⟨UsLaw.Usc.T15.«s1175», "c/2", some 21⟩], quote := "" },
+        { kind := .prohibition, who := "State of Alaska", what := "not make repair, transport, possession, or use a violation", cond := ["voyage described in paragraph (2)"], scope := "vessel operating in Alaska providing passenger sleeping accommodations", refs := [⟨UsLaw.Usc.T15.«s1175», "c/2", some 21⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "c/1/A", some 19⟩, rules := [{ kind := .power, who := "State of Alaska", what := "prohibit use of gambling device when docked, anchored, or near port", amt := "3 nautical miles", scope := "within its boundaries", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "c/1/B", some 20⟩, rules := [{ kind := .power, who := "State of Alaska", what := "require gambling devices to remain on board the vessel", scope := "within its boundaries", quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "c/2", some 21⟩, rules := [{ kind := .definition, who := "voyage referred to in paragraph (1)", what := "voyage with outside stop, 2 Alaska stops, 60+ hours duration", amt := "60 hours", refs := [⟨UsLaw.Usc.T15.«s1175», "c/1", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "c/2/A", some 22⟩, rules := [{ kind := .definition, who := "voyage", what := "includes stop in Canada or outside Alaska", refs := [⟨UsLaw.Usc.T15.«s1175», "c/2", some 21⟩], quote := "includes a stop in Canada or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "c/2/B", some 23⟩, rules := [{ kind := .definition, who := "voyage", what := "includes stops in 2 different Alaska ports", refs := [⟨UsLaw.Usc.T15.«s1175», "c/2", some 21⟩], quote := "includes stops in at least 2" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1175», "c/2/C", some 24⟩, rules := [{ kind := .definition, who := "voyage", what := "voyage of at least 60 hours duration", refs := [⟨UsLaw.Usc.T15.«s1175», "c/2", some 21⟩], quote := "is of at least 60 hours" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
+
+noncomputable def c_s1176 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1176»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1176», "", none⟩, rules := [{ kind := .penalty, who := "person violating section 1172, 1173, 1174, or 1175", what := "fine of not more than $5,000 or imprisonment up to 2 years", amt := "$5000, 2 years", refs := [⟨UsLaw.Usc.T15.«s1172», "", none⟩, ⟨UsLaw.Usc.T15.«s1173», "", none⟩, ⟨UsLaw.Usc.T15.«s1174», "", none⟩, ⟨UsLaw.Usc.T15.«s1175», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_s1177 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1177»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1177», "", none⟩, rules := [{ kind := .effect, who := "gambling device involved in violation of this chapter", what := "seized and forfeited to the United States", quote := "shall be seized and forfeited" },
+        { kind := .effect, who := "customs laws on seizure, forfeiture, and condemnation", what := "apply to seizures and forfeitures under this chapter", quote := "All provisions of law relating to" },
+        { kind := .duty, who := "officers or agents authorized by the Attorney General", what := "perform duties imposed upon customs collector under customs laws", quote := "such duties as are imposed upon" }] }],
+    worded := [none] }
+
+noncomputable def c_s1178 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1178»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1178», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1178», "1", some 0⟩, rules := [{ kind := .exemption, who := "machine or mechanical device for parimutuel betting", what := "provisions of this chapter do not apply", quote := "None of the provisions of this chapter" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1178», "2", some 1⟩, rules := [{ kind := .exemption, who := "non-gambling machine delivering no money or property by chance", what := "provisions of this chapter do not apply", quote := "None of the provisions of this chapter" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1178», "3", some 2⟩, rules := [{ kind := .exemption, who := "claw, crane, or digger machine actuated by crank", what := "provisions of this chapter do not apply", quote := "None of the provisions of this chapter" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1191 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1191»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "a", some 0⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, corporation, association, or business enterprise", quote := "“person” means an individual, partnership, corporation" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "b", some 1⟩, rules := [{ kind := .definition, who := "commerce", what := "commerce among States, with foreign nations, territories, or DC", quote := "“commerce” means commerce among the several" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "c", some 2⟩, rules := [{ kind := .definition, who := "territory", what := "insular possessions and any territory of the United States", quote := "“territory” includes the insular possessions" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "d", some 3⟩, rules := [{ kind := .definition, who := "article of wearing apparel", what := "costume or article of clothing worn by individuals", quote := "“article of wearing apparel” means any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "e", some 4⟩, rules := [{ kind := .definition, who := "interior furnishing", what := "furnishing made of fabric or related material for spaces", quote := "“interior furnishing” means any type of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "f", some 5⟩, rules := [{ kind := .definition, who := "fabric", what := "material produced from fiber, film, or substitute for products", refs := [⟨UsLaw.Usc.T15.«s1191», "h", some 7⟩], quote := "“fabric” means any material (except" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "g", some 6⟩, rules := [{ kind := .definition, who := "related material", what := "paper, plastic, rubber, synthetic film, or foam for products", refs := [⟨UsLaw.Usc.T15.«s1191», "h", some 7⟩], quote := "“related material” means paper, plastic, rubber" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "h", some 7⟩, rules := [{ kind := .definition, who := "product", what := "article of wearing apparel or interior furnishing", quote := "“product” means any article of wearing" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "i", some 8⟩, rules := [{ kind := .definition, who := "Commission", what := "Consumer Product Safety Commission", quote := "“Commission” means the Consumer Product" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1191», "j", some 9⟩, rules := [{ kind := .definition, who := "Federal Trade Commission Act", what := "Act entitled An Act to create a Federal Trade Commission", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "“Federal Trade Commission Act” means the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s1192 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1192»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1192», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "not manufacture, sell, import, transport, or deliver nonconforming product or material", refs := [⟨UsLaw.Usc.T15.«s1193», "", none⟩, ⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "shall be unlawful and shall be an" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1192», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not manufacture, sell, or offer nonconforming product shipped in commerce", refs := [⟨UsLaw.Usc.T15.«s1193», "", none⟩, ⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "shall be unlawful and shall be an" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1193 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1193»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "institute proceedings for standard or regulation", cond := ["standard or regulation may be needed"], quote := "it shall institute proceedings" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "base standard or regulation on specified findings and state objectively", quote := "Each standard, regulation, or amendment thereto" },
+        { kind := .effect, who := "standard, regulation, or amendment", what := "become effective twelve months from promulgation date", exc := ["Commission finds earlier or later date in public interest"], amt := "12 months", quote := "shall become effective twelve months from" },
+        { kind := .exemption, who := "inventory or trade items", what := "exempt fabrics, materials, or products in inventory or trade", exc := ["Commission withdraws or limits exemption for dangerous flammability"], quote := "shall exempt fabrics related materials, or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "obtain testimony, books, records, or other pertinent writings", quote := "The Commission may obtain from any person" },
+        { kind := .effect, who := "trade secret or related information", what := "considered confidential except for official duties or chapter proceedings", refs := [⟨UsLaw.Usc.T18.«s1905», "", none⟩], quote := "shall be considered confidential for the purpose" },
+        { kind := .prohibition, who := "Commission or officer or employee", what := "withhold information from duly authorized committees of Congress", quote := "Nothing in this section shall authorize" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "d", some 3⟩, rules := [{ kind := .procedure, who := "Commission", what := "make standards and regulations under section 553 with oral presentation", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩], quote := "Standards, regulations, and amendments to standards" },
+        { kind := .duty, who := "Commission", what := "keep transcript of any oral presentation", quote := "A transcript shall be kept of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "e/1", some 5⟩, rules := [{ kind := .right, who := "adversely affected person", what := "file petition for judicial review within 60 days", when := "prior to 60th day after issuance", refs := [⟨UsLaw.Usc.T28.«s2112», "", none⟩], quote := "may at any time prior to" },
+        { kind := .duty, who := "clerk of the court", what := "transmit copy of petition forthwith to Commission", quote := "A copy of the petition shall" },
+        { kind := .duty, who := "Commission", what := "file record of proceedings in court", refs := [⟨UsLaw.Usc.T28.«s2112», "", none⟩], quote := "Commission thereupon shall file in the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "e/2", some 6⟩, rules := [{ kind := .power, who := "court", what := "order additional evidence taken before Commission", cond := ["evidence is material and reasonable grounds for omission"], quote := "the court may order such additional" },
+        { kind := .power, who := "Commission", what := "modify findings or make new findings based on additional evidence", quote := "The Commission may modify its findings" },
+        { kind := .duty, who := "Commission", what := "file modified findings and recommendations with court", quote := "it shall file such modified or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "e/3", some 7⟩, rules := [{ kind := .power, who := "court", what := "review standard or regulation and grant appropriate relief", refs := [⟨UsLaw.Usc.T5.«s701», "", none⟩], quote := "court shall have jurisdiction to review" },
+        { kind := .prohibition, who := "court", what := "affirm standard unless findings supported by substantial evidence", refs := [⟨UsLaw.Usc.T15.«s1193», "b", some 1⟩], quote := "shall not be affirmed unless the" },
+        { kind := .definition, who := "record", what := "standard, notice, transcript, written submission, and relevant information", quote := "the term “record” means the standard" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "e/4", some 8⟩, rules := [{ kind := .effect, who := "judgment of court", what := "be final subject to Supreme Court review", refs := [⟨UsLaw.Usc.T28.«s1254», "", none⟩], quote := "judgment of the court affirming or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "e/5", some 9⟩, rules := [{ kind := .effect, who := "remedies in subsection", what := "be in addition to any other legal remedies", quote := "remedies provided for in this subsection" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "f", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "furnish certified copy of transcript upon request and payment", quote := "A certified copy of the transcript" },
+        { kind := .effect, who := "certified copy of transcript", what := "admissible in any criminal, import exclusion, or other chapter proceeding", quote := "shall be admissible in any criminal" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "g", some 11⟩, rules := [{ kind := .power, who := "Commission", what := "commence proceeding by proposed rulemaking notice or advance notice", quote := "A proceeding for the promulgation of" },
+        { kind := .duty, who := "Commission", what := "transmit notice within 10 calendar days to specified congressional committees", when := "within 10 calendar days", quote := "Commission shall transmit such notice within" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "g/1", some 12⟩, rules := [{ kind := .duty, who := "advance notice", what := "identify item and nature of risk of injury", quote := "identify the fabric, related material, or" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "g/2", some 13⟩, rules := [{ kind := .duty, who := "advance notice", what := "include summary of regulatory alternatives under consideration", quote := "include a summary of each of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "g/3", some 14⟩, rules := [{ kind := .duty, who := "advance notice", what := "include info on existing standards and reasons they are inadequate", refs := [⟨UsLaw.Usc.T15.«s1193», "g/1", some 12⟩], quote := "include information with respect to any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "g/4", some 15⟩, rules := [{ kind := .duty, who := "advance notice", what := "invite comments on risk and alternatives within 30 to 60 days", amt := "30 to 60 days", quote := "invite interested persons to submit to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "g/5", some 16⟩, rules := [{ kind := .duty, who := "advance notice", what := "invite submission of existing standard as proposed regulation within 30+ days", amt := "at least 30 days", quote := "invite any person (other than the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "g/6", some 17⟩, rules := [{ kind := .duty, who := "advance notice", what := "invite statement of intention to modify or develop voluntary standard", amt := "at least 30 days", refs := [⟨UsLaw.Usc.T15.«s1193», "g/1", some 12⟩], quote := "invite any person (other than the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h/1", some 19⟩, rules := [{ kind := .power, who := "Commission", what := "publish submitted standard as proposed regulation", cond := ["standard would eliminate or adequately reduce risk"], refs := [⟨UsLaw.Usc.T15.«s1193», "g/1", some 12⟩, ⟨UsLaw.Usc.T15.«s1193», "g/5", some 16⟩], quote := "Commission may publish such standard, in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h/2", some 20⟩, rules := [{ kind := .duty, who := "Commission", what := "terminate proceeding and publish notice of reliance on existing voluntary standard", cond := ["compliance reduces risk and substantial compliance likely"], exc := ["voluntary standard is not in existence"], refs := [⟨UsLaw.Usc.T15.«s1193», "h/2/A", some 21⟩, ⟨UsLaw.Usc.T15.«s1193», "h/2/B", some 22⟩], quote := "Commission shall terminate any proceeding to" },
+        { kind := .effect, who := "voluntary standard", what := "considered in existence when finally approved by developing organization", quote := "voluntary standard shall be considered to" },
+        { kind := .duty, who := "Commission", what := "afford opportunity for written comments before relying on voluntary standard", quote := "Before relying upon any voluntary standard" },
+        { kind := .duty, who := "Commission", what := "consider comments in making reliance determination", quote := "Commission shall consider such comments in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h/2/A", some 21⟩, rules := [{ kind := .other, who := "Commission", what := "condition that compliance reduces risk of injury", refs := [⟨UsLaw.Usc.T15.«s1193», "g/6", some 17⟩], quote := "compliance with any standard submitted to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h/2/B", some 22⟩, rules := [{ kind := .other, who := "Commission", what := "condition that substantial compliance with standard is likely", quote := "it is likely that there will" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h/3", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h/3/A", some 24⟩, rules := [{ kind := .duty, who := "Commission", what := "devise procedures to monitor compliance with relied-upon voluntary standards", refs := [⟨UsLaw.Usc.T15.«s1193», "h/2", some 20⟩], quote := "The Commission shall devise procedures" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h/3/B", some 25⟩, rules := [{ kind := .duty, who := "Commission", what := "devise procedures to monitor compliance with Commission-participated voluntary standards", quote := "which were developed with the participation" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "h/3/C", some 26⟩, rules := [{ kind := .duty, who := "Commission", what := "devise procedures to monitor compliance with Commission-monitored voluntary standards", quote := "whose development the Commission has monitored" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "i", some 27⟩, rules := [{ kind := .prohibition, who := "Commission", what := "propose regulation unless publishing text, alternatives, and preliminary regulatory analysis", quote := "No regulation may be proposed by" },
+        { kind := .duty, who := "Commission", what := "transmit notice within 10 calendar days to congressional committees", when := "within 10 calendar days", quote := "Commission shall transmit such notice within 10" },
+        { kind := .permission, who := "any person", what := "submit existing standard or portion as proposed regulation", quote := "Nothing in this subsection shall preclude" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "i/1", some 28⟩, rules := [{ kind := .duty, who := "preliminary regulatory analysis", what := "contain preliminary description of potential benefits, costs, and affected persons", quote := "a preliminary description of the potential" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "i/2", some 29⟩, rules := [{ kind := .duty, who := "preliminary regulatory analysis", what := "contain discussion of reasons submitted standard was not published", refs := [⟨UsLaw.Usc.T15.«s1193», "g/5", some 16⟩], quote := "a discussion of the reasons any" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "i/3", some 30⟩, rules := [{ kind := .duty, who := "preliminary regulatory analysis", what := "contain reasons why assisted voluntary standard efforts would be inadequate", refs := [⟨UsLaw.Usc.T15.«s1193», "g/1", some 12⟩, ⟨UsLaw.Usc.T15.«s1193», "g/6", some 17⟩], quote := "a discussion of the reasons for" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "i/4", some 31⟩, rules := [{ kind := .duty, who := "preliminary regulatory analysis", what := "contain description of reasonable alternatives, costs, benefits, and exclusion explanation", quote := "a description of any reasonable alternatives" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/1", some 33⟩, rules := [{ kind := .prohibition, who := "Commission", what := "promulgate regulation unless preparing final regulatory analysis", quote := "The Commission shall not promulgate a" },
+        { kind := .duty, who := "Commission", what := "publish final regulatory analysis with regulation", quote := "Commission shall publish its final regulatory" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/1/A", some 34⟩, rules := [{ kind := .duty, who := "final regulatory analysis", what := "contain description of potential benefits, costs, and affected persons", quote := "A description of the potential benefits" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/1/B", some 35⟩, rules := [{ kind := .duty, who := "final regulatory analysis", what := "contain description of considered alternatives, benefits, costs, and rejection reasons", quote := "A description of any alternatives to" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/1/C", some 36⟩, rules := [{ kind := .duty, who := "final regulatory analysis", what := "contain summary of public comment issues and Commission assessment", quote := "A summary of any significant issues" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/2", some 37⟩, rules := [{ kind := .prohibition, who := "Commission", what := "promulgate regulation unless making and including required findings", refs := [⟨UsLaw.Usc.T15.«s1193», "j/2/A", some 38⟩, ⟨UsLaw.Usc.T15.«s1193», "j/2/B", some 41⟩, ⟨UsLaw.Usc.T15.«s1193», "j/2/C", some 42⟩], quote := "The Commission shall not promulgate a" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/2/A", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/2/A/i", some 39⟩, rules := [{ kind := .other, who := "Commission", what := "finding that voluntary standard compliance will not adequately reduce risk", quote := "compliance with such voluntary standard is" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/2/A/ii", some 40⟩, rules := [{ kind := .other, who := "Commission", what := "finding that substantial compliance with voluntary standard is unlikely", quote := "it is unlikely that there will" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/2/B", some 41⟩, rules := [{ kind := .other, who := "Commission", what := "finding that expected benefits reasonably relate to costs", quote := "benefits expected from the regulation bear" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/2/C", some 42⟩, rules := [{ kind := .other, who := "Commission", what := "finding that regulation imposes least burdensome requirement", quote := "regulation imposes the least burdensome requirement" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/3/A", some 44⟩, rules := [{ kind := .exemption, who := "regulatory analysis", what := "exempt from independent judicial review", quote := "Any regulatory analysis prepared under subsection" },
+        { kind := .effect, who := "regulatory analysis", what := "constitute part of rulemaking record upon judicial review", refs := [⟨UsLaw.Usc.T15.«s1193», "i", some 27⟩, ⟨UsLaw.Usc.T15.«s1193», "j/1", some 33⟩], quote := "contents of any such regulatory analysis" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "j/3/B", some 45⟩, rules := [{ kind := .effect, who := "subparagraph (A)", what := "not alter judicial review standards applicable to Commission action", refs := [⟨UsLaw.Usc.T15.«s1193», "j/3/A", some 44⟩], quote := "provisions of subparagraph (A) shall not" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1193», "k", some 46⟩, rules := [{ kind := .duty, who := "Commission", what := "grant or deny petition to initiate rulemaking within reasonable time", quote := "Commission shall grant, in whole or" },
+        { kind := .duty, who := "Commission", what := "state reasons for granting or denying petition", quote := "Commission shall state the reasons for" },
+        { kind := .prohibition, who := "Commission", what := "deny petition based on voluntary standard unless existing, effective, and complied with", quote := "Commission may not deny any such" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 44, some 45, some 46] }
+
+noncomputable def c_s1194 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1194»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "enforce designated sections under Federal Trade Commission Act provisions", refs := [⟨UsLaw.Usc.T15.«s1192», "", none⟩, ⟨UsLaw.Usc.T15.«s1194», "", none⟩, ⟨UsLaw.Usc.T15.«s1195», "", none⟩, ⟨UsLaw.Usc.T15.«s1197», "b", some 1⟩], quote := "sections 1192, 1194, 1195, and" },
+        { kind := .permission, who := "State attorney general", what := "bring civil action for injunction against standard or regulation violation", refs := [⟨UsLaw.Usc.T15.«s1193», "", none⟩], quote := "attorney general may bring a civil" },
+        { kind := .procedure, who := "State attorney general", what := "apply procedural requirements of section 2076(o) to action", quote := "procedural requirements of section 2073 of this title shall apply" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "prevent violations using Federal Trade Commission Act powers and duties", refs := [⟨UsLaw.Usc.T15.«s1192», "", none⟩], quote := "Commission is authorized and directed to" },
+        { kind := .penalty, who := "violator", what := "subject to Federal Trade Commission Act penalties, privileges, and immunities", refs := [⟨UsLaw.Usc.T15.«s1192», "", none⟩], quote := "subject to the penalties and entitled" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "c", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "prescribe necessary rules and regulations including record maintenance", quote := "Commission is authorized and directed to" },
+        { kind := .effect, who := "violation of rules and regulations", what := "unlawful and an unfair method of competition and deceptive practice", quote := "violation of such rules and regulations" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "d/1", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "cause inspections, analyses, tests, and examinations of suspected products", quote := "cause inspections, analyses, tests, and" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "d/2", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "cooperate on chapter purposes with government entities or any person", quote := "cooperate on matters related to the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/1", some 7⟩, rules := [{ kind := .penalty, who := "knowing violator", what := "civil penalty up to $100,000 per violation and $15,000,000 series cap", amt := "$100000; $15000000", refs := [⟨UsLaw.Usc.T15.«s1193», "", none⟩], quote := "subject to a civil penalty not" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/2", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "consider enumerated factors in determining penalty amount sought", refs := [⟨UsLaw.Usc.T15.«s1193», "", none⟩], quote := "Commission shall consider the nature, circumstances" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/3", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "compromise any civil penalty under subsection", quote := "Any civil penalty under this subsection" },
+        { kind := .duty, who := "Commission", what := "consider enumerated factors in compromising, remitting, or mitigating penalty", quote := "Commission shall consider the nature, circumstances" },
+        { kind := .power, who := "Commission", what := "deduct finalized or compromised penalty from sums owed by US", quote := "may be deducted from any sums" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/4", some 10⟩, rules := [{ kind := .definition, who := "knowingly", what := "actual knowledge or knowledge presumed possessed by reasonable person", refs := [⟨UsLaw.Usc.T15.«s1194», "e/1", some 7⟩], quote := "term “knowingly” means (A) having" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/A", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "adjust maximum penalty amounts for inflation", refs := [⟨UsLaw.Usc.T15.«s1194», "e/1", some 7⟩], quote := "maximum penalty amounts authorized in paragraph" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/B", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "publish adjusted maximum penalty schedule every five years", when := "by December 1, 2011 and every 5 years thereafter", quote := "Commission shall prescribe and publish in" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/C", some 14⟩, rules := [{ kind := .duty, who := "Commission", what := "prescribe penalty schedule by increasing amounts by cost-of-living adjustment", refs := [⟨UsLaw.Usc.T15.«s1194», "e/1", some 7⟩, ⟨UsLaw.Usc.T15.«s1194», "e/5/C/i", some 15⟩, ⟨UsLaw.Usc.T15.«s1194», "e/5/C/ii", some 16⟩, ⟨UsLaw.Usc.T15.«s1194», "e/5/C/iii", some 17⟩, ⟨UsLaw.Usc.T15.«s1194», "e/5/C/iv", some 18⟩], quote := "schedule of maximum authorized penalties shall" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/C/i", some 15⟩, rules := [{ kind := .procedure, who := "Commission", what := "round penalty increases between $1,000 and $10,000 to nearest $1,000", amt := "$1000", quote := "nearest multiple of $1,000" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/C/ii", some 16⟩, rules := [{ kind := .procedure, who := "Commission", what := "round penalty increases between $10,000 and $100,000 to nearest $5,000", amt := "$5000", quote := "nearest multiple of $5,000" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/C/iii", some 17⟩, rules := [{ kind := .procedure, who := "Commission", what := "round penalty increases between $100,000 and $200,000 to nearest $10,000", amt := "$10000", quote := "nearest multiple of $10,000" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/C/iv", some 18⟩, rules := [{ kind := .procedure, who := "Commission", what := "round penalty increases greater than $200,000 to nearest $25,000", amt := "$25000", quote := "nearest multiple of $25,000" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/D", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/D/i", some 20⟩, rules := [{ kind := .definition, who := "Consumer Price Index", what := "Consumer Price Index for all-urban consumers published by Labor Department", quote := "term “Consumer Price Index” means the" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/D/ii", some 21⟩, rules := [{ kind := .definition, who := "cost-of-living adjustment for the preceding five years", what := "percentage by which June CPI of preceding year exceeds last adjusted June CPI", refs := [⟨UsLaw.Usc.T15.«s1194», "e/5/D/ii/I", some 22⟩, ⟨UsLaw.Usc.T15.«s1194», "e/5/D/ii/II", some 23⟩], quote := "percentage by which—" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/D/ii/I", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1194», "e/5/D/ii/II", some 23⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s1195 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1195»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1195», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "bring suit in district court to enjoin violation", cond := ["reason to believe person violating or about to violate", "in public interest to enjoin"], quote := "Commission may bring suit in the district" },
+        { kind := .duty, who := "court", what := "grant temporary injunction or restraining order without bond", cond := ["upon proper showing"], quote := "temporary injunction or restraining order shall be granted" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1195», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "institute proceedings by process of libel for seizure and confiscation", cond := ["reason to believe product manufactured or introduced in violation"], quote := "may institute proceedings by process of libel" },
+        { kind := .procedure, who := "court", what := "conform proceedings to admiralty in rem with jury trial on demand", quote := "shall conform as nearly as may be" },
+        { kind := .power, who := "court", what := "consolidate proceedings pending in two or more jurisdictions", cond := ["upon seasonable application upon notice"], quote := "may be consolidated for trial by order" },
+        { kind := .duty, who := "court", what := "give prompt notice of consolidation and transmit records", cond := ["granting order of consolidation"], quote := "shall cause prompt notification thereof to be given" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1195», "c", some 2⟩, rules := [{ kind := .duty, who := "court", what := "allow party in interest to obtain representative sample", cond := ["application seasonably made before trial"], quote := "shall by order allow any party in interest" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1195», "d", some 3⟩, rules := [{ kind := .duty, who := "court", what := "dispose of condemned materials by destruction, delivery under bond, or sale", cond := ["products, fabrics, or related materials are condemned"], quote := "shall be disposed of by destruction" },
+        { kind := .duty, who := "court", what := "pay proceeds less costs into United States Treasury", cond := ["disposed of by sale"], quote := "proceeds, less costs and charges, shall be paid" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s1196 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1196»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1196», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1196», "1", some 0⟩, rules := [{ kind := .penalty, who := "person violating /us/usc/t15/s1192 or /us/usc/t15/s1197/b", what := "imprisonment for not more than 5 years", cond := ["knowing and willful violation"], amt := "not more than 5 years", refs := [⟨UsLaw.Usc.T15.«s1192», "", none⟩, ⟨UsLaw.Usc.T15.«s1197», "b", some 1⟩], quote := "imprisonment for not more than 5 years" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1196», "2", some 1⟩, rules := [{ kind := .penalty, who := "person violating /us/usc/t15/s1192 or /us/usc/t15/s1197/b", what := "fine determined under title 18", refs := [⟨UsLaw.Usc.T15.«s1192», "", none⟩, ⟨UsLaw.Usc.T15.«s1197», "b", some 1⟩], quote := "a fine determined under" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1196», "3", some 2⟩, rules := [{ kind := .penalty, who := "person violating /us/usc/t15/s1192 or /us/usc/t15/s1197/b", what := "both fine and imprisonment", refs := [⟨UsLaw.Usc.T15.«s1192», "", none⟩, ⟨UsLaw.Usc.T15.«s1197», "b", some 1⟩], quote := "both." }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s1197 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1197»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1197», "a", some 0⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from prosecution for violating /us/usc/t15/s1192", cond := ["establishes good faith guaranty of conformity", "has not affected flammability by further processing"], refs := [⟨UsLaw.Usc.T15.«s1192», "", none⟩], quote := "No person shall be subject to prosecution" },
+        { kind := .effect, who := "guaranty", what := "must be separate, continuing seller-to-buyer, or continuing filed with Commission", quote := "Such guaranty shall be either" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1197», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "furnish false guaranty with reason to believe introduction in commerce", exc := ["relying in good faith on received signed guaranty"], quote := "It shall be unlawful for any person to furnish" },
+        { kind := .effect, who := "person violating subsection", what := "guilty of unfair method of competition and unfair or deceptive act", quote := "guilty of an unfair method of competition" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s1198 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1198»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1198», "", none⟩, rules := [{ kind := .prohibition, who := "customs", what := "deliver imported product, fabric, or material from custody", exc := ["as provided in /us/usc/t19/s1499"], quote := "shall not be delivered from customs custody" },
+        { kind := .duty, who := "Secretary of the Treasury", what := "demand redelivery and assert claim for liquidated damages", cond := ["delivered under bond and fails to conform"], quote := "Secretary of the Treasury shall demand redelivery" },
+        { kind := .effect, who := "liquidated damages", what := "not less than 10 percent of nonconforming merchandise value", cond := ["assessed liquidated damages for non-redelivery within prior 5 years"], amt := ">= 10 percent", quote := "liquidated damages shall be not less than" }] }],
+    worded := [none] }
+
+noncomputable def c_s1199 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1199»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1199», "", none⟩, rules := [{ kind := .effect, who := "chapter provisions", what := "are in addition to other laws and severable if invalid", quote := "shall be held to be in addition" }] }],
     worded := [none] }
 
 noncomputable def c_s12 : Coverage :=
@@ -42,1980 +1572,81 @@ noncomputable def c_s12 : Coverage :=
       { loc := ⟨UsLaw.Usc.T15.«s12», "b", some 1⟩, rules := [{ kind := .other, who := "Clayton Act", what := "citation of Act", quote := "cited as the “Clayton Act”" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s13 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s13»,
+noncomputable def c_s1200 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1200»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s13», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person engaged in commerce", what := "not discriminate in price between purchasers", exc := ["cost differentials or quantity limits apply"], quote := "unlawful for any person engaged in" },
-        { kind := .power, who := "Federal Trade Commission", what := "fix and establish quantity limits after investigation and hearing", quote := "Commission may, after due investigation and" },
-        { kind := .permission, who := "seller", what := "select own customers in bona fide transactions", quote := "nothing herein contained shall prevent persons" },
-        { kind := .permission, who := "seller", what := "change prices in response to changing market conditions", quote := "nothing herein contained shall prevent price" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s13», "b", some 1⟩, rules := [{ kind := .procedure, who := "person charged", what := "burden of rebutting prima-facie case by showing justification", quote := "burden of rebutting the prima-facie case" },
-        { kind := .power, who := "Federal Trade Commission", what := "issue order terminating discrimination", exc := ["justification affirmatively shown"], quote := "Commission is authorized to issue an" },
-        { kind := .right, who := "seller", what := "rebut prima-facie case by showing good faith meeting competition", quote := "showing that his lower price or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s13», "c", some 2⟩, rules := [{ kind := .prohibition, who := "person engaged in commerce", what := "not pay or receive commission except for services rendered", quote := "unlawful for any person engaged in commerce, in the course of such commerce, to pay" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s13», "d", some 3⟩, rules := [{ kind := .prohibition, who := "person engaged in commerce", what := "not pay customer for services unless proportionally available", quote := "unlawful for any person engaged in commerce to pay or contact" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s13», "e", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not furnish services or facilities unless proportionally available", quote := "unlawful for any person to discriminate" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s13», "f", some 5⟩, rules := [{ kind := .prohibition, who := "person engaged in commerce", what := "not knowingly induce or receive prohibited price discrimination", quote := "unlawful for any person engaged in commerce, in the course of such commerce, knowingly" }] }],
+      { loc := ⟨UsLaw.Usc.T15.«s1200», "", none⟩, rules := [{ kind := .exemption, who := "common carrier, contract carrier, or freight forwarder", what := "chapter does not apply to ordinary course transporting", quote := "shall not apply (a) to any common carrier" },
+        { kind := .exemption, who := "converter, processor, or finisher", what := "chapter does not apply to performing contract or commission service", exc := ["causes product to become subject contrary to contract"], quote := "to any converter, processor, or finisher" },
+        { kind := .exemption, who := "product, fabric, or related material", what := "chapter does not apply when shipped for conforming processing", quote := "to any product, fabric, or related material" }] }],
+    worded := [none] }
+
+noncomputable def c_s1201 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1201»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1201», "a", some 0⟩, rules := [{ kind := .duty, who := "Consumer Product Safety Commission", what := "conduct continuing study and investigation of burning losses", quote := "Consumer Product Safety Commission shall conduct" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1201», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1201», "b/1", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "conduct research into flammability of products, fabrics, and materials", quote := "conduct research into the flammability of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1201», "b/2", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "conduct feasibility studies on reduction of flammability", quote := "conduct feasibility studies on reduction of" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1201», "b/3", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "develop flammability test methods and testing devices", quote := "develop flammability test methods and testing" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1201», "b/4", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "offer training in flammability test methods and devices", quote := "offer appropriate training in the use" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s13a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s13a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s13a», "", none⟩, rules := [{ kind := .prohibition, who := "person engaged in commerce", what := "not grant secret discriminatory rebates, undersell, or predatory price", quote := "unlawful for any person engaged in" },
-        { kind := .penalty, who := "violator", what := "fine up to $5,000, imprisonment up to 1 year", amt := "up to $5,000", quote := "fined not more than $5,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s13b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s13b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s13b», "", none⟩, rules := [{ kind := .permission, who := "cooperative association", what := "return net earnings or surplus to members", quote := "Nothing in this Act shall prevent" }] }],
-    worded := [none] }
-
-noncomputable def c_s13c : Coverage :=
-  { sec := UsLaw.Usc.T15.«s13c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s13c», "", none⟩, rules := [{ kind := .exemption, who := "non-profit institutions", what := "exempt from Robinson-Patman Act for purchases for own use", scope := "non-profit institutions", quote := "Nothing in the Act approved June" }] }],
-    worded := [none] }
-
-noncomputable def c_s14 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s14»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s14», "", none⟩, rules := [{ kind := .prohibition, who := "person engaged in commerce", what := "not lease or sell conditioned on not dealing competitor goods", quote := "unlawful for any person engaged in" }] }],
-    worded := [none] }
-
-noncomputable def c_s15 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15», "a", some 0⟩, rules := [{ kind := .right, who := "injured person", what := "sue in district court and recover threefold damages and fees", exc := ["b"], quote := "recover threefold the damages by him" },
-        { kind := .power, who := "court", what := "award prejudgment simple interest on actual damages", cond := ["prompt motion made and just in circumstances"], refs := [⟨UsLaw.Usc.T15.«s15», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s15», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s15», "a/3", some 3⟩], quote := "court may award under this section" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "b/1", some 5⟩, rules := [{ kind := .effect, who := "foreign state", what := "recovery capped at actual damages and costs and fees", exc := ["b/2"], refs := [⟨UsLaw.Usc.T15.«s15», "a", some 0⟩], quote := "may not recover under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "b/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "b/2/A", some 7⟩, rules := [{ kind := .right, who := "foreign state", what := "recover threefold damages", cond := ["state denied commercial activity immunity"], refs := [⟨UsLaw.Usc.T15.«s15», "b/1", some 5⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "b/2/B", some 8⟩, rules := [{ kind := .right, who := "foreign state", what := "recover threefold damages", cond := ["state waives all foreign state defenses"], refs := [⟨UsLaw.Usc.T15.«s15», "b/1", some 5⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "b/2/C", some 9⟩, rules := [{ kind := .right, who := "foreign state", what := "recover threefold damages", cond := ["state engages primarily in commercial activities"], refs := [⟨UsLaw.Usc.T15.«s15», "b/1", some 5⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "b/2/D", some 10⟩, rules := [{ kind := .right, who := "foreign state", what := "recover threefold damages", cond := ["state does not function as procurement entity"], refs := [⟨UsLaw.Usc.T15.«s15», "b/1", some 5⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "c", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "c/1", some 12⟩, rules := [{ kind := .definition, who := "commercial activity", what := "meaning given in referenced section", quote := "“commercial activity” shall have the meaning" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15», "c/2", some 13⟩, rules := [{ kind := .definition, who := "foreign state", what := "meaning given in referenced section", quote := "“foreign state” shall have the meaning" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s15a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15a», "", none⟩, rules := [{ kind := .right, who := "United States", what := "sue and recover threefold damages and cost of suit", quote := "recover threefold the damages by it" },
-        { kind := .power, who := "court", what := "award prejudgment simple interest on actual damages", cond := ["prompt motion made and just in circumstances"], refs := [⟨UsLaw.Usc.T15.«s15a», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s15a», "2", some 1⟩, ⟨UsLaw.Usc.T15.«s15a», "3", some 2⟩, ⟨UsLaw.Usc.T15.«s15a», "4", some 3⟩], quote := "court may award under this section" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15a», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15a», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15a», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15a», "4", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s15b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15b», "", none⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "commence antitrust damages action within 4 years after accrual", when := "within 4 years after accrual", refs := [⟨UsLaw.Usc.T15.«s15», "", none⟩, ⟨UsLaw.Usc.T15.«s15a», "", none⟩, ⟨UsLaw.Usc.T15.«s15c», "", none⟩], quote := "forever barred unless commenced within four" },
-        { kind := .effect, who := "cause of action", what := "barred actions not revived", quote := "No cause of action barred under" }] }],
-    worded := [none] }
-
-noncomputable def c_s15c : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "a/1", some 1⟩, rules := [{ kind := .power, who := "State attorney general", what := "bring parens patriae action for injury to property", refs := [⟨UsLaw.Usc.T15.«s15c», "b/2", some 8⟩], quote := "may bring a civil action in" },
-        { kind := .duty, who := "court", what := "exclude duplicated or allocable monetary relief", refs := [⟨UsLaw.Usc.T15.«s15c», "b/2", some 8⟩], quote := "The court shall exclude from" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "a/2", some 2⟩, rules := [{ kind := .duty, who := "court", what := "award threefold damages and suit costs including attorney's fee", amt := "3 * total damage sustained", quote := "The court shall award the State" },
-        { kind := .power, who := "court", what := "award simple interest on total damage", cond := ["award is just in circumstances"], quote := "The court may award under this" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "a/2/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "a/2/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "b/1", some 7⟩, rules := [{ kind := .duty, who := "State attorney general", what := "cause notice to be given by publication", refs := [⟨UsLaw.Usc.T15.«s15c», "a/1", some 1⟩], quote := "cause notice thereof to be given" },
-        { kind := .power, who := "court", what := "direct further notice to persons", cond := ["notice by publication denies due process"], quote := "court may direct further notice to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "b/2", some 8⟩, rules := [{ kind := .right, who := "natural person", what := "elect to exclude portion of claim by filing notice", refs := [⟨UsLaw.Usc.T15.«s15c», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s15c», "b/1", some 7⟩], quote := "may elect to exclude from adjudication" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "b/3", some 9⟩, rules := [{ kind := .effect, who := "final judgment", what := "res judicata as to claim of person failing to exclude", refs := [⟨UsLaw.Usc.T15.«s15c», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s15c», "b/1", some 7⟩], quote := "shall be res judicata as to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "c", some 10⟩, rules := [{ kind := .prohibition, who := "person", what := "dismiss or compromise action without court approval", refs := [⟨UsLaw.Usc.T15.«s15c», "a/1", some 1⟩], quote := "shall not be dismissed or compromised" },
-        { kind := .duty, who := "person", what := "give notice of proposed dismissal or compromise as directed", refs := [⟨UsLaw.Usc.T15.«s15c», "a/1", some 1⟩], quote := "notice of any proposed dismissal or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "d/1", some 12⟩, rules := [{ kind := .duty, who := "court", what := "determine amount of plaintiffs' attorney's fee", refs := [⟨UsLaw.Usc.T15.«s15c», "a", some 0⟩], quote := "plaintiffs’ attorney’s fee, if any, shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15c», "d/2", some 13⟩, rules := [{ kind := .power, who := "court", what := "award reasonable attorney's fee to prevailing defendant", cond := ["State attorney general acted in bad faith"], refs := [⟨UsLaw.Usc.T15.«s15c», "a", some 0⟩], quote := "court may, in its discretion, award" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s15d : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15d», "", none⟩, rules := [{ kind := .power, who := "court", what := "permit aggregate damages proved by statistical or reasonable methods", quote := "damages may be proved and assessed" }] }],
-    worded := [none] }
-
-noncomputable def c_s15e : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15e», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15e», "1", some 0⟩, rules := [{ kind := .power, who := "district court", what := "authorize distribution of recovered monetary relief", quote := "be distributed in such manner as" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15e», "2", some 1⟩, rules := [{ kind := .effect, who := "monetary relief", what := "deemed civil penalty and deposited as State general revenues", quote := "be deemed a civil penalty by" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s15f : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15f», "a", some 0⟩, rules := [{ kind := .duty, who := "Attorney General of the United States", what := "give written notice of antitrust action to State attorney general", quote := "shall promptly give written notification thereof" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15f», "b", some 1⟩, rules := [{ kind := .duty, who := "Attorney General of the United States", what := "make investigative files or materials available upon request", quote := "make available to him, to the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s15g : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15g»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15g», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15g», "1", some 0⟩, rules := [{ kind := .definition, who := "State attorney general", what := "chief legal officer or authorized person excluding contingency fee retainers", refs := [⟨UsLaw.Usc.T15.«s15g», "1/A", some 1⟩, ⟨UsLaw.Usc.T15.«s15g», "1/B", some 2⟩], quote := "The term “State attorney general” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15g», "1/A", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15g», "1/B", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s15g», "2", some 3⟩, rules := [{ kind := .definition, who := "State", what := "State, DC, Puerto Rico, or territory or possession", quote := "The term “State” means a State" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s15g», "3", some 4⟩, rules := [{ kind := .definition, who := "natural persons", what := "excludes proprietorships or partnerships", quote := "does not include proprietorships or partnerships" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s15h : Coverage :=
-  { sec := UsLaw.Usc.T15.«s15h»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s15h», "", none⟩, rules := [{ kind := .effect, who := "sections 15c through 15g", what := "apply in State unless State provides by law for nonapplicability", refs := [⟨UsLaw.Usc.T15.«s15c», "", none⟩, ⟨UsLaw.Usc.T15.«s15d», "", none⟩, ⟨UsLaw.Usc.T15.«s15e», "", none⟩, ⟨UsLaw.Usc.T15.«s15f», "", none⟩, ⟨UsLaw.Usc.T15.«s15g», "", none⟩], quote := "shall apply in any State, unless" }] }],
-    worded := [none] }
-
-noncomputable def c_s16 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s16»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s16», "a", some 0⟩, rules := [{ kind := .effect, who := "final judgment or decree", what := "prima facie evidence against defendant in subsequent antitrust actions", exc := ["consent judgment entered before testimony taken"], quote := "shall be prima facie evidence against" },
-        { kind := .prohibition, who := "court", what := "give collateral estoppel effect to specified FTC findings", quote := "collateral estoppel effect shall not be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "b", some 1⟩, rules := [{ kind := .duty, who := "United States", what := "file proposed consent judgment and publish in Federal Register", when := "at least 60 days prior to effective date", quote := "shall be filed with the district" },
-        { kind := .duty, who := "United States", what := "file and publish comments and responses within 60 days", when := "within sixty-day period", quote := "Any written comments relating to such" },
-        { kind := .duty, who := "United States", what := "make proposal and determinative documents available to public", quote := "Copies of such proposal and any" },
-        { kind := .duty, who := "United States", what := "file, publish, and furnish competitive impact statement", refs := [⟨UsLaw.Usc.T15.«s16», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s16», "b/2", some 3⟩, ⟨UsLaw.Usc.T15.«s16», "b/3", some 4⟩, ⟨UsLaw.Usc.T15.«s16», "b/4", some 5⟩, ⟨UsLaw.Usc.T15.«s16», "b/5", some 6⟩, ⟨UsLaw.Usc.T15.«s16», "b/6", some 7⟩], quote := "shall file with the district court" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "b/6", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "c", some 8⟩, rules := [{ kind := .duty, who := "United States", what := "publish summaries and document lists in newspapers", when := "at least 60 days prior to effective date", refs := [⟨UsLaw.Usc.T15.«s16», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s16», "c/i", some 9⟩, ⟨UsLaw.Usc.T15.«s16», "c/ii", some 10⟩, ⟨UsLaw.Usc.T15.«s16», "c/iii", some 11⟩], quote := "cause to be published, commencing at" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "c/i", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "c/ii", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "c/iii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "d", some 12⟩, rules := [{ kind := .duty, who := "United States", what := "receive and consider written comments on consent judgment proposal", when := "during 60-day period", refs := [⟨UsLaw.Usc.T15.«s16», "b", some 1⟩], quote := "United States shall receive and consider" },
-        { kind := .duty, who := "Attorney General or his designee", what := "establish procedures to carry out public comment provisions", quote := "Attorney General or his designee shall" },
-        { kind := .prohibition, who := "court", what := "shorten 60-day period without extraordinary circumstances and public interest", quote := "shall not be shortened except by" },
-        { kind := .duty, who := "United States", what := "file and publish response to comments in Federal Register", when := "at close of comment period", quote := "file with the district court and" },
-        { kind := .power, who := "district court", what := "authorize alternative dissemination method for comments and responses", cond := ["Federal Register publication expense exceeds benefits"], quote := "authorize an alternative method of public" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "e", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "e/1", some 14⟩, rules := [{ kind := .duty, who := "court", what := "determine entry of consent judgment is in public interest", refs := [⟨UsLaw.Usc.T15.«s16», "e/1/A", some 15⟩, ⟨UsLaw.Usc.T15.«s16», "e/1/B", some 16⟩], quote := "shall determine that the entry of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "e/1/A", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "e/1/B", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "e/2", some 17⟩, rules := [{ kind := .effect, who := "section 16", what := "requires no evidentiary hearing or permission to intervene", quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "f", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "f/1", some 19⟩, rules := [{ kind := .power, who := "court", what := "take testimony of Government officials or expert witnesses", quote := "take testimony of Government officials or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "f/2", some 20⟩, rules := [{ kind := .power, who := "court", what := "appoint special master and consultants and obtain advice", quote := "appoint a special master and such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "f/3", some 21⟩, rules := [{ kind := .power, who := "court", what := "authorize participation by interested persons or agencies", quote := "authorize full or limited participation in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "f/4", some 22⟩, rules := [{ kind := .power, who := "court", what := "review comments and responses filed under subsection (d)", refs := [⟨UsLaw.Usc.T15.«s16», "d", some 12⟩], quote := "review any comments including any objections" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "f/5", some 23⟩, rules := [{ kind := .power, who := "court", what := "take other action in public interest deemed appropriate", quote := "take such other action in the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "g", some 24⟩, rules := [{ kind := .duty, who := "defendant", what := "file description of communications with United States", exc := ["counsel of record alone with DOJ alone"], when := "not later than 10 days after filing proposal", refs := [⟨UsLaw.Usc.T15.«s16», "b", some 1⟩], quote := "each defendant shall file with the" },
-        { kind := .duty, who := "defendant", what := "certify compliance with communication filing requirement", when := "prior to entry of consent judgment", quote := "each defendant shall certify to the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "h", some 25⟩, rules := [{ kind := .prohibition, who := "party", what := "use consent judgment proceedings or impact statement as evidence", refs := [⟨UsLaw.Usc.T15.«s16», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s16», "e", some 13⟩, ⟨UsLaw.Usc.T15.«s16», "f", some 18⟩], quote := "shall not be admissible against any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s16», "i", some 26⟩, rules := [{ kind := .effect, who := "statute of limitations", what := "suspended during pendency of United States proceeding plus one year", quote := "running of the statute of limitations" },
-        { kind := .prohibition, who := "claimant", what := "commence action under section 15 or 15c outside limitations", exc := ["commenced during suspension or within 4 years of accrual"], refs := [⟨UsLaw.Usc.T15.«s15c», "", none⟩], quote := "shall be forever barred unless commenced" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26] }
-
-noncomputable def c_s17 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s17»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s17», "", none⟩, rules := [{ kind := .definition, who := "labor of a human being", what := "not a commodity or article of commerce", quote := "labor of a human being is" },
-        { kind := .exemption, who := "labor, agricultural, or horticultural organizations", what := "exempt from antitrust laws for mutual help operations", quote := "Nothing contained in the antitrust laws" }] }],
-    worded := [none] }
-
-noncomputable def c_s18 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s18»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s18», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "acquire stock or assets substantially lessening competition or creating monopoly", quote := "No person engaged in commerce or" },
-        { kind := .exemption, who := "person", what := "acquiring stock solely for investment without lessening competition", quote := "This section shall not apply to" },
-        { kind := .exemption, who := "corporation", what := "forming and holding stock in lawful subsidiaries not lessening competition", quote := "Nor shall anything contained in this" },
-        { kind := .exemption, who := "common carrier", what := "constructing and acquiring branch lines without substantial competition", quote := "Nor shall anything herein contained be" },
-        { kind := .exemption, who := "transactions", what := "consummated under authority of specified agencies or Secretaries", quote := "Nothing contained in this section shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s18a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s18a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not acquire voting securities or assets without notification and waiting period", cond := ["/us/usc/t15/s18a/a/1", "/us/usc/t15/s18a/a/2"], exc := ["/us/usc/t15/s18a/c"], refs := [⟨UsLaw.Usc.T15.«s18a», "c", some 20⟩, ⟨UsLaw.Usc.T15.«s18a», "d/1", some 34⟩, ⟨UsLaw.Usc.T15.«s18a», "b/1", some 11⟩], quote := "no person shall acquire, directly or indirectly" },
-        { kind := .duty, who := "acquired person in tender offer", what := "file notification pursuant to rules under subsection (d)", cond := ["/us/usc/t15/s18a/a/1", "/us/usc/t15/s18a/a/2"], refs := [⟨UsLaw.Usc.T15.«s18a», "d", some 33⟩], quote := "shall file notification pursuant to rules under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "a/2/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "a/2/B/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "a/2/B/ii/I", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "a/2/B/ii/II", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "a/2/B/ii/III", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/1/A", some 12⟩, rules := [{ kind := .effect, who := "waiting period", what := "begins on receipt of completed notification or statement of noncompliance", refs := [⟨UsLaw.Usc.T15.«s18a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s18a», "b/1/A/i", some 13⟩, ⟨UsLaw.Usc.T15.«s18a», "b/1/A/ii", some 14⟩], quote := "begin on the date of the receipt" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/1/A/i", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/1/A/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/1/B", some 15⟩, rules := [{ kind := .effect, who := "waiting period", what := "ends on 30th day after receipt, or 15th for cash tender", refs := [⟨UsLaw.Usc.T15.«s18a», "e/2", some 53⟩, ⟨UsLaw.Usc.T15.«s18a», "g/2", some 57⟩], quote := "end on the thirtieth day after" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/2", some 16⟩, rules := [{ kind := .power, who := "FTC and Assistant Attorney General", what := "terminate waiting period and allow acquisition to proceed", quote := "may, in individual cases, terminate the" },
-        { kind := .duty, who := "FTC and Assistant Attorney General", what := "promptly publish in Federal Register notice of intent not to act", when := "waiting period terminated", quote := "promptly shall cause to be published in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/3/A", some 18⟩, rules := [{ kind := .definition, who := "voting securities", what := "securities entitling holder to vote for directors or similar persons", quote := "The term “voting securities” means any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "b/3/B", some 19⟩, rules := [{ kind := .procedure, who := "anyone", what := "aggregate voting securities or assets held by person and affiliates", quote := "shall be determined by aggregating the amount" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/1", some 21⟩, rules := [{ kind := .exemption, who := "acquisitions of goods or realty", what := "exempt from requirements of section", cond := ["transferred in ordinary course of business"], quote := "transferred in the ordinary course of business" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/2", some 22⟩, rules := [{ kind := .exemption, who := "acquisitions of obligations not voting securities", what := "exempt from requirements of section", quote := "acquisitions of bonds, mortgages, deeds of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/3", some 23⟩, rules := [{ kind := .exemption, who := "acquisitions of voting securities", what := "exempt from section if acquiring person already owns at least 50%", quote := "at least 50 per centum of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/4", some 24⟩, rules := [{ kind := .exemption, who := "transfers involving government entity", what := "exempt from requirements of section", quote := "transfers to or from a Federal agency" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/5", some 25⟩, rules := [{ kind := .exemption, who := "transactions specifically exempt from antitrust laws", what := "exempt from requirements of section", quote := "transactions specifically exempted from the antitrust laws" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/6", some 26⟩, rules := [{ kind := .exemption, who := "transactions exempt from antitrust laws on agency approval", what := "exempt from section if copies contemporaneously filed with FTC and DOJ", quote := "transactions specifically exempted from the antitrust laws" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/7", some 27⟩, rules := [{ kind := .exemption, who := "transactions requiring specified agency approvals", what := "exempt from section, with statutory exceptions", quote := "transactions which require agency approval under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/8", some 28⟩, rules := [{ kind := .exemption, who := "transactions requiring specified agency approvals", what := "exempt if copies contemporaneously filed with FTC and DOJ 30 days prior", quote := "transactions which require agency approval under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/9", some 29⟩, rules := [{ kind := .exemption, who := "acquisitions solely for investment up to 10%", what := "exempt from requirements of section", quote := "acquisitions, solely for the purpose of investment" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/10", some 30⟩, rules := [{ kind := .exemption, who := "acquisitions not increasing percentage share", what := "exempt from requirements of section", quote := "do not increase, directly or indirectly" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/11", some 31⟩, rules := [{ kind := .exemption, who := "acquisitions solely for investment by specified institutions", what := "exempt from requirements of section", quote := "acquisitions, solely for the purpose of investment" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "c/12", some 32⟩, rules := [{ kind := .exemption, who := "transactions exempted under subsection (d)(2)(B)", what := "exempt from requirements of section", refs := [⟨UsLaw.Usc.T15.«s18a», "d/2/B", some 37⟩], quote := "such other acquisitions, transfers, or transactions" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "d", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "d/1", some 34⟩, rules := [{ kind := .duty, who := "FTC", what := "require by rule premerger notification form, material, and information", quote := "shall require that the notification required under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "d/2", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "d/2/A", some 36⟩, rules := [{ kind := .power, who := "FTC", what := "define terms used in section", quote := "define the terms used in this section" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "d/2/B", some 37⟩, rules := [{ kind := .power, who := "FTC", what := "exempt classes of transactions not likely to violate antitrust laws", quote := "exempt, from the requirements of this section" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "d/2/C", some 38⟩, rules := [{ kind := .power, who := "FTC", what := "prescribe rules necessary to carry out purposes of section", quote := "prescribe such other rules as may be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/A", some 41⟩, rules := [{ kind := .power, who := "FTC or Assistant Attorney General", what := "require submission of additional information or documentary material", when := "prior to expiration of waiting period", refs := [⟨UsLaw.Usc.T15.«s18a», "b/1", some 11⟩, ⟨UsLaw.Usc.T15.«s18a», "a", some 0⟩], quote := "require the submission of additional information or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/i", some 43⟩, rules := [{ kind := .duty, who := "FTC and Assistant Attorney General", what := "designate senior official to hear petitions regarding additional information requests", refs := [⟨UsLaw.Usc.T15.«s18a», "e/1/B/i/I", some 44⟩, ⟨UsLaw.Usc.T15.«s18a», "e/1/B/i/II", some 45⟩], quote := "shall each designate a senior official who" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/i/I", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/i/II", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/ii", some 46⟩, rules := [{ kind := .procedure, who := "FTC and DOJ", what := "internal review procedures must include reasonable deadlines for expedited review", refs := [⟨UsLaw.Usc.T15.«s18a», "e/1/B/i", some 43⟩], quote := "Internal review procedures for petitions filed pursuant" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/iii", some 47⟩, rules := [{ kind := .duty, who := "FTC and Assistant Attorney General", what := "conduct internal review and implement merger review process reforms", when := "not later than 90 days after December 21, 2000", quote := "conduct an internal review and implement reforms" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/iv", some 48⟩, rules := [{ kind := .duty, who := "FTC and Assistant Attorney General", what := "issue or amend industry guidance and regulations to implement reforms", when := "not later than 120 days after December 21, 2000", quote := "issue or amend their respective industry guidance" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/v", some 49⟩, rules := [{ kind := .duty, who := "FTC and Assistant Attorney General", what := "report to Congress on adopted reforms, implementation, and effects", when := "not later than 180 days after December 21, 2000", refs := [⟨UsLaw.Usc.T15.«s18a», "e/1/B/v/I", some 50⟩, ⟨UsLaw.Usc.T15.«s18a», "e/1/B/v/II", some 51⟩, ⟨UsLaw.Usc.T15.«s18a», "e/1/B/v/III", some 52⟩], quote := "shall each report to Congress" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/v/I", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/v/II", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/1/B/v/III", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "e/2", some 53⟩, rules := [{ kind := .power, who := "FTC or Assistant Attorney General", what := "extend waiting period up to 30 days (10 for cash tender)", refs := [⟨UsLaw.Usc.T15.«s18a», "b/1", some 11⟩, ⟨UsLaw.Usc.T15.«s18a», "e/1", some 40⟩, ⟨UsLaw.Usc.T15.«s18a», "g/2", some 57⟩], quote := "may extend the 30-day waiting period" },
-        { kind := .power, who := "United States district court", what := "further extend waiting period upon agency application", refs := [⟨UsLaw.Usc.T15.«s18a», "g/2", some 57⟩], quote := "further extended only by the United States" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "f", some 54⟩, rules := [{ kind := .procedure, who := "chief judge of district court", what := "immediately notify circuit chief judge upon motion and certification", quote := "chief judge of such district court shall" },
-        { kind := .duty, who := "chief judge of court of appeals", what := "designate district judge to whom action is assigned for all purposes", quote := "who shall designate a United States district" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "g", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "g/1", some 56⟩, rules := [{ kind := .penalty, who := "noncompliant person, officer, director, or partner", what := "civil penalty up to $10,000 per day of violation", amt := "<= $10000 / day", quote := "liable to the United States for a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "g/2", some 57⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "g/2/A", some 58⟩, rules := [{ kind := .power, who := "United States district court", what := "order compliance upon agency application", when := "failure substantially to comply with notification or request", refs := [⟨UsLaw.Usc.T15.«s18a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s18a», "e/1", some 40⟩], quote := "may order compliance" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "g/2/B", some 59⟩, rules := [{ kind := .duty, who := "United States district court", what := "extend waiting period until substantial compliance", exc := ["tender offer noncompliance by acquired person"], refs := [⟨UsLaw.Usc.T15.«s18a», "b/1", some 11⟩, ⟨UsLaw.Usc.T15.«s18a», "e/2", some 53⟩], quote := "shall extend the waiting period specified in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "g/2/C", some 60⟩, rules := [{ kind := .power, who := "United States district court", what := "grant necessary or appropriate equitable relief", quote := "may grant such other equitable relief as" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "h", some 61⟩, rules := [{ kind := .exemption, who := "material filed pursuant to section", what := "exempt from disclosure under 5 USC 552 and public disclosure", exc := ["relevant to administrative or judicial proceeding"], quote := "shall be exempt from disclosure under" },
-        { kind := .effect, who := "section", what := "does not prevent disclosure to Congress or authorized committees", quote := "Nothing in this section is intended to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "i", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "i/1", some 63⟩, rules := [{ kind := .effect, who := "agency action or inaction under section", what := "does not bar proceeding or action under any other law", quote := "shall not bar any proceeding or any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "i/2", some 64⟩, rules := [{ kind := .effect, who := "section", what := "does not limit authority to secure information under other law", quote := "Nothing contained in this section shall limit" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "j", some 65⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s18a», "k", some 66⟩, rules := [{ kind := .effect, who := "statutory deadline", what := "extends to next non-holiday business day if ending on weekend/holiday", quote := "then such period shall be extended to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66] }
-
-noncomputable def c_s18b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s18b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s18b», "a", some 0⟩, rules := [{ kind := .definition, who := "foreign entity of concern", what := "meaning given in cited reference", quote := "term “foreign entity of concern” has the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18b», "b", some 1⟩, rules := [{ kind := .duty, who := "person filing notification under 15 USC 18a", what := "include content regarding subsidy received from foreign entity of concern", quote := "shall include in such notification content regarding" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18b», "c", some 2⟩, rules := [{ kind := .duty, who := "FTC", what := "require by rule notification form, material, and information regarding subsidies", quote := "shall require that the notification required under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s18b», "d", some 3⟩, rules := [{ kind := .effect, who := "/us/usc/t15/s18b/b", what := "takes effect on date rule under subsection (c) takes effect", refs := [⟨UsLaw.Usc.T15.«s18b», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s18b», "c", some 2⟩], quote := "Subsection (b) shall take effect on" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s19 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s19»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve simultaneously as director or officer in two competing corporations", cond := ["/us/usc/t15/s19/a/1/A", "/us/usc/t15/s19/a/1/B"], exc := ["banks, banking associations, trust companies", "/us/usc/t15/s19/a/2"], amt := "> $10000000", refs := [⟨UsLaw.Usc.T15.«s19», "a/5", some 10⟩], quote := "No person shall, at the same time" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/2", some 4⟩, rules := [{ kind := .definition, who := "competitive sales", what := "gross revenues for products and services sold in competition with other", quote := "“competitive sales” means the gross revenues" },
-        { kind := .definition, who := "total sales", what := "gross revenues for all products and services sold over fiscal year", quote := "“total sales” means the gross revenues" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/2/A", some 5⟩, rules := [{ kind := .exemption, who := "simultaneous service", what := "exempt if competitive sales of either corporation are under statutory threshold", amt := "< $1000000", refs := [⟨UsLaw.Usc.T15.«s19», "a/5", some 10⟩], quote := "competitive sales of either corporation are less" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/2/B", some 6⟩, rules := [{ kind := .exemption, who := "simultaneous service", what := "exempt if competitive sales of either corporation are under 2% total", quote := "less than 2 per centum of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/2/C", some 7⟩, rules := [{ kind := .exemption, who := "simultaneous service", what := "exempt if competitive sales of each corporation are under 4% total", quote := "less than 4 per centum of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/3", some 8⟩, rules := [{ kind := .procedure, who := "anyone", what := "determine eligibility by capital, surplus, and undivided profits at year end", quote := "eligibility of a director or officer under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/4", some 9⟩, rules := [{ kind := .definition, who := "officer", what := "officer elected or chosen by the Board of Directors", quote := "term “officer” means an officer elected" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "a/5", some 10⟩, rules := [{ kind := .effect, who := "$10,000,000 and $1,000,000 thresholds", what := "adjusted annually on October 1 based on gross national product change", quote := "shall be increased (or decreased) as of" },
-        { kind := .duty, who := "FTC", what := "publish adjusted amounts by January 31 of each year", when := "not later than January 31 of each year", quote := "Federal Trade Commission shall publish the adjusted" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s19», "b", some 11⟩, rules := [{ kind := .effect, who := "eligible director or officer", what := "eligibility continues for one year after event causing ineligibility", quote := "his eligibility to act in such capacity" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s2 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s2», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not monopolize, attempt, or conspire to monopolize commerce", amt := "fine <= $100,000,000; prison <= 10 years", quote := "Every person who shall monopolize, or attempt" }] }],
-    worded := [none] }
-
-noncomputable def c_s21 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s21»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s21», "a", some 0⟩, rules := [{ kind := .power, who := "Surface Transportation Board, FCC, Secretary of Transportation, Board of Governors, FTC", what := "enforce compliance with sections 13, 14, 18, and 19 of this title", refs := [⟨UsLaw.Usc.T15.«s13», "", none⟩, ⟨UsLaw.Usc.T15.«s14», "", none⟩, ⟨UsLaw.Usc.T15.«s18», "", none⟩, ⟨UsLaw.Usc.T15.«s19», "", none⟩], quote := "Authority to enforce compliance with sections" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission, Board, or Secretary", what := "issue and serve complaint and notice of hearing at least 30 days", when := "reason to believe person violates sections 13, 14, 18, or 19", refs := [⟨UsLaw.Usc.T15.«s13», "", none⟩, ⟨UsLaw.Usc.T15.«s14», "", none⟩, ⟨UsLaw.Usc.T15.«s18», "", none⟩, ⟨UsLaw.Usc.T15.«s19», "", none⟩], quote := "shall issue and serve upon such person" },
-        { kind := .right, who := "person complained of", what := "appear at place and time fixed and show cause against order", quote := "shall have the right to appear" },
-        { kind := .right, who := "Attorney General", what := "intervene and appear in said proceeding", quote := "shall have the right to intervene" },
-        { kind := .permission, who := "any person", what := "apply to intervene and be allowed on good cause shown", quote := "may make application, and upon good" },
-        { kind := .duty, who := "Commission, Board, or Secretary", what := "reduce testimony in proceeding to writing and file in office", quote := "testimony in any such proceeding shall" },
-        { kind := .duty, who := "Commission, Board, or Secretary", what := "make written report of findings and issue cease and desist order", cond := ["opinion that provisions have been or are violated"], refs := [⟨UsLaw.Usc.T15.«s18», "", none⟩, ⟨UsLaw.Usc.T15.«s19», "", none⟩], quote := "shall make a report in writing" },
-        { kind := .power, who := "Commission, Board, or Secretary", what := "modify or set aside any report or order", when := "before expiration of review time or record filed", refs := [⟨UsLaw.Usc.T15.«s21», "c", some 2⟩], quote := "may at any time, upon such" },
-        { kind := .power, who := "Commission, Board, or Secretary", what := "reopen and alter, modify, or set aside report or order", cond := ["conditions of fact or law changed or public interest requires"], when := "after expiration of time for review petition", quote := "may at any time, after notice" },
-        { kind := .right, who := "person", what := "obtain review of reopened report or order in court of appeals", when := "within sixty days after service of report or order", refs := [⟨UsLaw.Usc.T15.«s21», "c", some 2⟩], quote := "within sixty days after service upon" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "c", some 2⟩, rules := [{ kind := .right, who := "person required to cease and desist", what := "obtain review of order in appropriate court of appeals", when := "within sixty days after date of service", quote := "may obtain a review of such order" },
-        { kind := .duty, who := "clerk of the court", what := "forthwith transmit copy of petition to commission, board, or Secretary", quote := "forthwith transmitted by the clerk of" },
-        { kind := .duty, who := "commission, board, or Secretary", what := "file in the court the record in the proceeding", quote := "shall file in the court the record" },
-        { kind := .power, who := "court of appeals", what := "affirm, modify, set aside, enforce order, and issue ancillary writs", when := "upon filing of petition", quote := "shall have jurisdiction of the proceeding" },
-        { kind := .effect, who := "findings of commission, board, or Secretary", what := "be conclusive if supported by substantial evidence", cond := ["supported by substantial evidence"], quote := "if supported by substantial evidence, shall" },
-        { kind := .duty, who := "court of appeals", what := "issue order commanding obedience to extent order is affirmed", quote := "court shall issue its own order" },
-        { kind := .power, who := "court of appeals", what := "order additional evidence taken before commission, board, or Secretary", cond := ["evidence is material and reasonable grounds for failure"], quote := "court may order such additional evidence" },
-        { kind := .power, who := "commission, board, or Secretary", what := "modify findings or make new findings and recommend order changes", quote := "may modify its findings as to the" },
-        { kind := .effect, who := "judgment and decree of court of appeals", what := "be final except subject to review by Supreme Court on certiorari", quote := "judgment and decree of the court" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "d", some 3⟩, rules := [{ kind := .effect, who := "jurisdiction of court of appeals", what := "be exclusive to affirm, enforce, modify, or set aside orders", when := "upon filing of record", quote := "jurisdiction of the court of appeals" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "e", some 4⟩, rules := [{ kind := .effect, who := "order of agency or court judgment", what := "not relieve or absolve any person from liability under antitrust laws", quote := "No order of the commission, board" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "f", some 5⟩, rules := [{ kind := .permission, who := "anyone duly authorized", what := "serve complaints, orders, and other processes by specified methods", quote := "may be served by anyone duly authorized" },
-        { kind := .effect, who := "verified return or return post office receipt", what := "be proof of service", quote := "shall be proof of the same" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "g/1", some 7⟩, rules := [{ kind := .effect, who := "order issued under subsection (b)", what := "become final upon expiration of time for filing review petition", cond := ["no petition duly filed within such time"], refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "upon the expiration of the time" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "g/2", some 8⟩, rules := [{ kind := .effect, who := "order issued under subsection (b)", what := "become final upon expiration of time to petition for certiorari", cond := ["order affirmed or dismissed and no petition filed"], refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "upon the expiration of the time" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "g/3", some 9⟩, rules := [{ kind := .effect, who := "order issued under subsection (b)", what := "become final upon denial of petition for certiorari", cond := ["order affirmed or petition for review dismissed"], refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "upon the denial of a petition" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "g/4", some 10⟩, rules := [{ kind := .effect, who := "order issued under subsection (b)", what := "become final thirty days after mandate of Supreme Court issues", cond := ["Supreme Court directs affirmance or dismissal"], refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "upon the expiration of thirty days" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "h", some 11⟩, rules := [{ kind := .effect, who := "order rendered in accordance with Supreme Court mandate", what := "become final thirty days after rendered unless correction proceeding instituted", refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "shall become final upon the expiration" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "i", some 12⟩, rules := [{ kind := .effect, who := "order rendered in accordance with court of appeals mandate", what := "become final thirty days after rendered unless correction proceeding instituted", refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "shall become final on the expiration" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "j", some 13⟩, rules := [{ kind := .effect, who := "order rendered upon rehearing", what := "become final as though no prior order had been rendered", refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "shall become final in the same" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "k", some 14⟩, rules := [{ kind := .definition, who := "mandate", what := "final mandate, if recalled within thirty days from issuance", quote := "“mandate”, in case a mandate has" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s21», "l", some 15⟩, rules := [{ kind := .penalty, who := "person violating final order under subsection (b)", what := "civil penalty of not more than $5,000 for each violation", amt := "<= $5,000", refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "forfeit and pay to the United" },
-        { kind := .effect, who := "each separate violation or each day of continuing failure", what := "be deemed a separate offense", refs := [⟨UsLaw.Usc.T15.«s21», "b", some 1⟩], quote := "Each separate violation of any such" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s21a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s21a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s21a», "", none⟩, rules := [{ kind := .effect, who := "rights of action, litigation, and FTC orders prior to June 19, 1936", what := "not be affected", when := "prior to June 19, 1936", quote := "Nothing herein contained shall affect rights" },
-        { kind := .power, who := "FTC", what := "reopen original proceedings and serve supplementary complaint", cond := ["reason to believe person committed post-June 19, 1936 violations"], when := "prior cease and desist order pending or in effect", quote := "may reopen such original proceedings and" },
-        { kind := .procedure, who := "FTC and respondent", what := "conduct same proceedings on supplementary complaint as provided in section 21", refs := [⟨UsLaw.Usc.T15.«s21», "", none⟩], quote := "same proceedings shall be had upon" },
-        { kind := .duty, who := "FTC", what := "issue written report and order modifying or amending original order", cond := ["opinion that charged act has been committed"], quote := "shall make a report in writing" },
-        { kind := .effect, who := "modified or amended FTC order", what := "be subject to review and enforcement under section 21", refs := [⟨UsLaw.Usc.T15.«s21», "", none⟩], quote := "as to review and enforcement of" },
-        { kind := .effect, who := "original FTC order", what := "remain in full force and effect if modified order set aside", quote := "original order shall not be affected" }] }],
-    worded := [none] }
-
-noncomputable def c_s22 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s22»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s22», "", none⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "bring antitrust suit against corporation in inhabitant, found, or business district", quote := "Any suit, action, or proceeding" },
-        { kind := .procedure, who := "plaintiff", what := "serve process in district where corporation is inhabitant or found", quote := "all process in such cases may" }] }],
-    worded := [none] }
-
-noncomputable def c_s23 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s23»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s23», "", none⟩, rules := [{ kind := .power, who := "court of the United States", what := "run subpoenas for witnesses into any other district", scope := "civil or criminal antitrust cases brought by United States", quote := "subpoenas for witnesses who are required" },
-        { kind := .prohibition, who := "court of the United States", what := "issue civil subpoena beyond 100 miles outside district without permission", exc := ["permission of trial court upon application and cause"], scope := "civil antitrust cases", quote := "no writ of subpoena shall issue" }] }],
-    worded := [none] }
-
-noncomputable def c_s24 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s24»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s24», "", none⟩, rules := [{ kind := .effect, who := "corporate antitrust penal violation", what := "be deemed also violation by authorizing directors, officers, or agents", quote := "shall be deemed to be also" },
-        { kind := .penalty, who := "individual director, officer, or agent", what := "fine up to $5,000, imprisonment up to one year, or both", amt := "<= $5,000, <= 1 year", quote := "fine of not exceeding $5,000" }] }],
-    worded := [none] }
-
-noncomputable def c_s25 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s25»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s25», "", none⟩, rules := [{ kind := .establishment, who := "several district courts of the United States", what := "jurisdiction to prevent and restrain violations of this Act", quote := "invested with jurisdiction to prevent and" },
-        { kind := .duty, who := "several United States attorneys", what := "institute equity proceedings to prevent and restrain violations of this Act", quote := "shall be the duty of the" },
-        { kind := .procedure, who := "United States attorney", what := "institute proceedings by petition praying violation be enjoined", quote := "proceedings may be by way of" },
-        { kind := .duty, who := "district court", what := "proceed as soon as may be to hearing and determination", when := "parties complained of duly notified", quote := "court shall proceed, as soon as" },
-        { kind := .power, who := "district court", what := "make temporary restraining order or prohibition pending petition", quote := "court may at any time make" },
-        { kind := .power, who := "district court", what := "cause other parties to be summoned and served across districts", cond := ["ends of justice require other parties brought"], quote := "court may cause them to be" }] }],
-    worded := [none] }
-
-noncomputable def c_s26 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s26»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s26», "", none⟩, rules := [{ kind := .right, who := "person, firm, corporation, or association", what := "sue for and have injunctive relief against threatened antitrust damage", exc := ["against STB-regulated common carrier, except by United States"], refs := [⟨UsLaw.Usc.T15.«s13», "", none⟩, ⟨UsLaw.Usc.T15.«s14», "", none⟩, ⟨UsLaw.Usc.T15.«s18», "", none⟩, ⟨UsLaw.Usc.T15.«s19», "", none⟩], quote := "entitled to sue for and have" },
-        { kind := .power, who := "court of the United States", what := "issue preliminary injunction upon proper bond and immediate irreparable loss", quote := "preliminary injunction may issue" },
-        { kind := .duty, who := "court of the United States", what := "award cost of suit including reasonable attorney's fee to plaintiff", cond := ["plaintiff substantially prevails"], quote := "court shall award the cost of" }] }],
-    worded := [none] }
-
-noncomputable def c_s26a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s26a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person engaged in commerce", what := "impose condition limiting credit instruments for gasohol or synthetic fuel", cond := ["no similar limitation on conventional motor fuel"], exc := ["as provided in subsection (b)"], refs := [⟨UsLaw.Usc.T15.«s26a», "b", some 3⟩], quote := "limits the use of credit instruments" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person engaged in commerce", what := "unreasonably discriminate against or limit gasohol or synthetic fuel transfer", cond := ["sold for use, consumption, or resale within US"], exc := ["as provided in subsection (b)"], refs := [⟨UsLaw.Usc.T15.«s26a», "b", some 3⟩], quote := "otherwise unreasonably discriminates against or unreasonably" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "person referred to in subsection (a)", what := "section 26a does not preclude reasonable fee for credit", cond := ["fee equals no more than actual credit costs"], refs := [⟨UsLaw.Usc.T15.«s26a», "a", some 0⟩], quote := "imposing a reasonable fee for credit" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "person supplying sufficient gasohol and synthetic motor fuels", what := "prohibitions in this section do not apply", cond := ["supplies satisfy customer needs on equivalent terms"], refs := [⟨UsLaw.Usc.T15.«s26a», "a", some 0⟩], quote := "prohibitions in this section shall not" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "b/3/A", some 7⟩, rules := [{ kind := .exemption, who := "person referred to in subsection (a)", what := "section 26a does not preclude reasonable pump labeling requirements", refs := [⟨UsLaw.Usc.T15.«s26a», "a", some 0⟩], quote := "preclude any person referred to in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "b/3/B", some 8⟩, rules := [{ kind := .exemption, who := "person referred to in subsection (a)", what := "section 26a does not preclude appropriate product liability disclaimers", refs := [⟨UsLaw.Usc.T15.«s26a», "a", some 0⟩], quote := "preclude such person from issuing" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "b/3/C", some 9⟩, rules := [{ kind := .exemption, who := "person referred to in subsection (a)", what := "section 26a does not require providing advertising support", refs := [⟨UsLaw.Usc.T15.«s26a», "a", some 0⟩], quote := "require such person to provide" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "b/3/D", some 10⟩, rules := [{ kind := .exemption, who := "person referred to in subsection (a)", what := "section 26a does not require furnishing facilities at own expense", refs := [⟨UsLaw.Usc.T15.«s26a», "a", some 0⟩], quote := "require such person to furnish" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26a», "c", some 11⟩, rules := [{ kind := .definition, who := "United States", what := "States, DC, territories, insular possessions, and other jurisdictional places", quote := "“United States” includes the several States" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s26b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s26b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩, rules := [{ kind := .effect, who := "covered major league baseball conduct", what := "subject to antitrust laws like other sports businesses", refs := [⟨UsLaw.Usc.T15.«s26b», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s26b», "c", some 8⟩, ⟨UsLaw.Usc.T15.«s26b», "d", some 13⟩], quote := "directly relating to or affecting employment" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any court", what := "not rely on enactment to change antitrust application", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩], quote := "No court shall rely on the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "b/1", some 2⟩, rules := [{ kind := .effect, who := "specified minor league conduct", what := "not affected or made subject to antitrust laws", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩], quote := "relating to or affecting employment to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Professional Baseball Agreement and minor league relationships", what := "not affected or made subject to antitrust laws", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩], quote := "commonly known as the “Professional Baseball" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "b/3", some 4⟩, rules := [{ kind := .effect, who := "specified baseball franchise and commercial operations", what := "not affected or made subject to antitrust laws", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩], quote := "franchise expansion, location or relocation, franchise" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "b/4", some 5⟩, rules := [{ kind := .effect, who := "conduct protected by Sports Broadcasting Act", what := "not affected or made subject to antitrust laws", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1291», "", none⟩], quote := "conduct, acts, practices, or agreements protected" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "b/5", some 6⟩, rules := [{ kind := .effect, who := "relationship with umpires or other baseball employees", what := "not affected or made subject to antitrust laws", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩], quote := "relationship between persons in the business" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "b/6", some 7⟩, rules := [{ kind := .effect, who := "conduct of persons outside major league baseball", what := "not affected or made subject to antitrust laws", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩], quote := "not in the business of organized" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "c", some 8⟩, rules := [{ kind := .right, who := "major league baseball player", what := "standing to sue under this section", refs := [⟨UsLaw.Usc.T15.«s26b», "c/1", some 9⟩, ⟨UsLaw.Usc.T15.«s26b», "c/2", some 10⟩, ⟨UsLaw.Usc.T15.«s26b», "c/3", some 11⟩, ⟨UsLaw.Usc.T15.«s26b», "c/4", some 12⟩], quote := "Only a major league baseball player" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "c/1", some 9⟩, rules := [{ kind := .definition, who := "major league baseball player", what := "current party to contract or current major league player", scope := "/us/usc/t15/s26b", quote := "party to a major league player’s" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "c/2", some 10⟩, rules := [{ kind := .definition, who := "major league baseball player", what := "contract party or playing at time of injury", scope := "/us/usc/t15/s26b", quote := "playing baseball at the major league" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "c/3", some 11⟩, rules := [{ kind := .definition, who := "major league baseball player", what := "former player claiming injury seeking subsequent contract", exc := ["alleged violation involves minor league employment"], scope := "/us/usc/t15/s26b", quote := "claims he has been injured in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "c/4", some 12⟩, rules := [{ kind := .definition, who := "major league baseball player", what := "party or playing at end of season before CBA expired", scope := "/us/usc/t15/s26b", quote := "conclusion of the last full championship" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "d", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "d/1", some 14⟩, rules := [{ kind := .definition, who := "person", what := "any entity including individual, partnership, corporation, trust, or association", scope := "/us/usc/t15/s26b", quote := "“person” means any entity, including an" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "d/2", some 15⟩, rules := [{ kind := .effect, who := "dual-impact baseball conduct", what := "challengeable under subsection (a) only for direct major league employment components", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s26b», "b", some 1⟩], quote := "only those components, portions or aspects" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "d/3", some 16⟩, rules := [{ kind := .effect, who := "directly", what := "not governed by interpretation of 29 U.S.C. 151 et seq.", scope := "a", refs := [⟨UsLaw.Usc.T15.«s26b», "a", some 0⟩], quote := "interpretation of the term “directly” shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "d/4", some 17⟩, rules := [{ kind := .effect, who := "nonstatutory labor exemption", what := "not affected as applied to organized professional baseball", quote := "application to organized professional baseball of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s26b», "d/5", some 18⟩, rules := [{ kind := .effect, who := "subsection (b) coverage", what := "not to be strictly or narrowly construed", refs := [⟨UsLaw.Usc.T15.«s26b», "b", some 1⟩], quote := "shall not be strictly or narrowly" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s27 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s27»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s27», "", none⟩, rules := [{ kind := .effect, who := "partial invalidity", what := "does not affect remainder of Act", quote := "shall not affect, impair, or invalidate" }] }],
-    worded := [none] }
-
-noncomputable def c_s29 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s29»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s29», "a", some 0⟩, rules := [{ kind := .procedure, who := "any appellant", what := "appeal from final judgment to court of appeals", refs := [⟨UsLaw.Usc.T28.«s1291», "", none⟩, ⟨UsLaw.Usc.T28.«s2107», "", none⟩], quote := "any appeal from a final judgement" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s29», "b", some 1⟩, rules := [{ kind := .right, who := "appellant", what := "direct appeal to Supreme Court", cond := ["district judge orders immediate consideration within thirty days", "party applied within fifteen days of notice"], refs := [⟨UsLaw.Usc.T15.«s29», "a", some 0⟩], quote := "appeal from a final judgment pursuant" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s3 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not restrain trade in or with Territories or DC", amt := "fine <= $100,000,000; prison <= 10 years", quote := "is declared illegal. Every person who shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s3», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not monopolize trade in or with Territories or DC", amt := "fine <= $100,000,000; prison <= 10 years", quote := "Every person who shall monopolize, or attempt" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s34 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s34»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s34», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s34», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s34», "1/A", some 1⟩, rules := [{ kind := .definition, who := "local government", what := "general function governmental unit established by State law", scope := "/us/usc/t15/s34, /us/usc/t15/s35, /us/usc/t15/s36", quote := "city, county, parish, town, township," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s34», "1/B", some 2⟩, rules := [{ kind := .definition, who := "local government", what := "special function governmental unit established by State law", scope := "/us/usc/t15/s34, /us/usc/t15/s35, /us/usc/t15/s36", quote := "school district, sanitary district, or any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s34», "2", some 3⟩, rules := [{ kind := .definition, who := "person", what := "Clayton Act meaning excluding defined local government", scope := "/us/usc/t15/s34, /us/usc/t15/s35, /us/usc/t15/s36", refs := [⟨UsLaw.Usc.T15.«s34», "1", some 0⟩], quote := "given it in subsection (a) of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s34», "3", some 4⟩, rules := [{ kind := .definition, who := "State", what := "meaning given in section 4G(2) of Clayton Act", scope := "/us/usc/t15/s34, /us/usc/t15/s35, /us/usc/t15/s36", quote := "meaning given it in section 4G(2)" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s35 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s35»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s35», "a", some 0⟩, rules := [{ kind := .prohibition, who := "antitrust plaintiff", what := "recover damages, interest, costs, or fees from local government", refs := [⟨UsLaw.Usc.T15.«s15», "", none⟩, ⟨UsLaw.Usc.T15.«s15a», "", none⟩, ⟨UsLaw.Usc.T15.«s15c», "", none⟩], quote := "No damages, interest on damages, costs," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s35», "b", some 1⟩, rules := [{ kind := .exemption, who := "cases commenced before effective date", what := "exempt from subsection (a) unless defendant establishes inequity", exc := ["defendant establishes inequity not to apply"], refs := [⟨UsLaw.Usc.T15.«s35», "a", some 0⟩], quote := "Subsection (a) shall not apply to" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s36 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s36»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s36», "a", some 0⟩, rules := [{ kind := .prohibition, who := "antitrust plaintiff", what := "recover damages, costs, fees against person acting under local direction", refs := [⟨UsLaw.Usc.T15.«s15», "", none⟩, ⟨UsLaw.Usc.T15.«s15a», "", none⟩, ⟨UsLaw.Usc.T15.«s15c», "", none⟩], quote := "No damages, interest on damages, costs" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s36», "b", some 1⟩, rules := [{ kind := .exemption, who := "cases commenced before effective date", what := "exempt from subsection (a) prohibition", refs := [⟨UsLaw.Usc.T15.«s36», "a", some 0⟩], quote := "Subsection (a) shall not apply with" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s37 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s37»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s37», "a", some 0⟩, rules := [{ kind := .exemption, who := "charitable gift annuities or remainder trusts", what := "exempt from antitrust laws and similar State laws", exc := ["State opts out under subsection (d)"], refs := [⟨UsLaw.Usc.T15.«s37», "d", some 5⟩], quote := "shall not apply to charitable gift" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37», "b", some 1⟩, rules := [{ kind := .right, who := "person involved in charitable annuities or trusts", what := "immunity from antitrust suit, discovery, and trial", exc := ["State opts out under subsection (d)"], refs := [⟨UsLaw.Usc.T15.«s37», "d", some 5⟩], quote := "shall have immunity from suit under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37», "c", some 2⟩, rules := [{ kind := .effect, who := "qualifying annuity or trust", what := "conclusively presumed charitable gift annuity or remainder trust", exc := ["IRS final determination disallows qualification"], refs := [⟨UsLaw.Usc.T15.«s37», "c/1", some 3⟩, ⟨UsLaw.Usc.T15.«s37», "c/2", some 4⟩, ⟨UsLaw.Usc.T15.«s37a», "", none⟩], quote := "conclusively presumed for the purposes of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37», "c/1", some 3⟩, rules := [{ kind := .effect, who := "IRS filing treatment", what := "triggers conclusive presumption of qualification", refs := [⟨UsLaw.Usc.T15.«s37», "c", some 2⟩], quote := "in any filing by the donor with" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37», "c/2", some 4⟩, rules := [{ kind := .effect, who := "donee document treatment", what := "triggers conclusive presumption of qualification", refs := [⟨UsLaw.Usc.T15.«s37», "c", some 2⟩], quote := "in any schedule, form, or written" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37», "d", some 5⟩, rules := [{ kind := .effect, who := "State opt-out statute enacted by Dec 8, 1998", what := "makes subsections (a) and (b) inapplicable to State law", when := "enacted not later than December 8, 1998", refs := [⟨UsLaw.Usc.T15.«s37», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s37», "b", some 1⟩], quote := "Subsections (a) and (b) shall" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s37a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s37a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s37a», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37a», "1", some 0⟩, rules := [{ kind := .definition, who := "antitrust laws", what := "Clayton Act definition plus FTC Act section 45 unfair competition", scope := "/us/usc/t15/s37, /us/usc/t15/s37a", refs := [⟨UsLaw.Usc.T15.«s12», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s45», "", none⟩], quote := "has the meaning given it in subsection" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37a», "2", some 1⟩, rules := [{ kind := .definition, who := "charitable remainder trust", what := "meaning given in section 664(d) of title 26", scope := "/us/usc/t15/s37, /us/usc/t15/s37a", refs := [⟨UsLaw.Usc.T26.«s664», "d", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37a», "3", some 2⟩, rules := [{ kind := .definition, who := "charitable gift annuity", what := "meaning given in section 501(m)(5) of title 26", scope := "/us/usc/t15/s37, /us/usc/t15/s37a", refs := [⟨UsLaw.Usc.T26.«s501», "m/5", some 296⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37a», "4", some 3⟩, rules := [{ kind := .definition, who := "final determination", what := "IRS determination disallowing deduction after administrative remedies exhausted", scope := "/us/usc/t15/s37, /us/usc/t15/s37a", refs := [⟨UsLaw.Usc.T26.«s501», "m/5", some 296⟩, ⟨UsLaw.Usc.T26.«s664», "d", some 12⟩], quote := "includes an Internal Revenue Service determination," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37a», "5", some 4⟩, rules := [{ kind := .definition, who := "person", what := "meaning given in section 1(a) of Clayton Act", scope := "/us/usc/t15/s37, /us/usc/t15/s37a", refs := [⟨UsLaw.Usc.T15.«s12», "a", some 0⟩], quote := "meaning given it in subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37a», "6", some 5⟩, rules := [{ kind := .definition, who := "State", what := "meaning given in section 4G(2) of Clayton Act", scope := "/us/usc/t15/s37, /us/usc/t15/s37a", refs := [⟨UsLaw.Usc.T15.«s15g», "2", some 3⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s37b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s37b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/1/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/1/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/2/A", some 8⟩, rules := [{ kind := .purpose, who := "Congress", what := "confirm antitrust laws do not prohibit residency matching programs", refs := [⟨UsLaw.Usc.T15.«s37b», "b/2", some 21⟩], quote := "confirm that the antitrust laws do" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "a/2/B", some 9⟩, rules := [{ kind := .purpose, who := "Congress", what := "protect residency matching sponsors and participants from antitrust litigation burden", refs := [⟨UsLaw.Usc.T15.«s37b», "b/2", some 21⟩], quote := "ensure that those who sponsor, conduct" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/A/i", some 13⟩, rules := [{ kind := .definition, who := "antitrust laws", what := "Clayton Act definition plus FTC Act section 45 unfair competition", scope := "b", refs := [⟨UsLaw.Usc.T15.«s12», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s45», "", none⟩], quote := "has the meaning given such term in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/A/ii", some 14⟩, rules := [{ kind := .definition, who := "antitrust laws", what := "includes similar State laws", scope := "b", refs := [⟨UsLaw.Usc.T15.«s37b», "b/1/A/i", some 13⟩], quote := "includes any State law similar to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/B/i", some 16⟩, rules := [{ kind := .definition, who := "graduate medical education program", what := "residency program for training post-medical school graduates", scope := "b", quote := "residency program for the medical education" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/B/ii", some 17⟩, rules := [{ kind := .definition, who := "graduate medical education program", what := "fellowship program providing more advanced training", scope := "b", quote := "program, known as a specialty or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/B/iii", some 18⟩, rules := [{ kind := .definition, who := "graduate medical education program", what := "entity operating, sponsoring, or participating in program", scope := "b", quote := "institution or organization that operates, sponsors" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/C", some 19⟩, rules := [{ kind := .definition, who := "graduate medical education residency matching program", what := "program using algorithm and rules to match student and program preferences", scope := "b", quote := "uses an algorithm and matching rules" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/1/D", some 20⟩, rules := [{ kind := .definition, who := "student", what := "individual seeking admission to graduate medical education program", scope := "b", quote := "individual who seeks to be admitted" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/2", some 21⟩, rules := [{ kind := .effect, who := "residency matching program conduct", what := "not unlawful under antitrust laws and inadmissible in Federal court", quote := "not be unlawful under the antitrust" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "b/3", some 22⟩, rules := [{ kind := .effect, who := "program stipend-fixing agreements", what := "not exempt from antitrust laws", refs := [⟨UsLaw.Usc.T15.«s37b», "b/2", some 21⟩], quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s37b», "c", some 23⟩, rules := [{ kind := .effect, who := "this section", what := "effective April 10, 2004 and applies retrospectively", when := "on April 10, 2004", quote := "shall take effect on April 10," }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s38 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s38»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s38», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s38», "a/1", some 1⟩, rules := [{ kind := .definition, who := "association", what := "any arrangement for concerted action", scope := "/us/usc/t15/s38", quote := "any association, exchange, pool, combination," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s38», "a/2", some 2⟩, rules := [{ kind := .definition, who := "marine insurance companies", what := "persons, companies, or associations authorized to write marine insurance", scope := "/us/usc/t15/s38", quote := "authorized to write marine insurance or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s38», "b", some 3⟩, rules := [{ kind := .effect, who := "marine insurance association", what := "not illegal under antitrust laws for specified marine insurance purposes", refs := [⟨UsLaw.Usc.T15.«s12», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s4 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s4», "", none⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "prevent and restrain violations of sections 1 to 7", refs := [⟨UsLaw.Usc.T15.«s1», "", none⟩, ⟨UsLaw.Usc.T15.«s2», "", none⟩, ⟨UsLaw.Usc.T15.«s3», "", none⟩, ⟨UsLaw.Usc.T15.«s5», "", none⟩, ⟨UsLaw.Usc.T15.«s6», "", none⟩, ⟨UsLaw.Usc.T15.«s6a», "", none⟩, ⟨UsLaw.Usc.T15.«s7», "", none⟩], quote := "district courts of the United States are" },
-        { kind := .duty, who := "United States attorneys", what := "institute proceedings in equity under direction of Attorney General", refs := [⟨UsLaw.Usc.T15.«s1», "", none⟩, ⟨UsLaw.Usc.T15.«s2», "", none⟩, ⟨UsLaw.Usc.T15.«s3», "", none⟩, ⟨UsLaw.Usc.T15.«s5», "", none⟩, ⟨UsLaw.Usc.T15.«s6», "", none⟩, ⟨UsLaw.Usc.T15.«s6a», "", none⟩, ⟨UsLaw.Usc.T15.«s7», "", none⟩], quote := "shall be the duty of the several" },
-        { kind := .procedure, who := "court", what := "proceed to hearing and make temporary restraining orders", refs := [⟨UsLaw.Usc.T15.«s1», "", none⟩, ⟨UsLaw.Usc.T15.«s2», "", none⟩, ⟨UsLaw.Usc.T15.«s3», "", none⟩, ⟨UsLaw.Usc.T15.«s5», "", none⟩, ⟨UsLaw.Usc.T15.«s6», "", none⟩, ⟨UsLaw.Usc.T15.«s6a», "", none⟩, ⟨UsLaw.Usc.T15.«s7», "", none⟩], quote := "the court shall proceed, as soon as" }] }],
-    worded := [none] }
-
-noncomputable def c_s41 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s41»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s41», "", none⟩, rules := [{ kind := .establishment, who := "Federal Trade Commission", what := "created with five members appointed by President with Senate consent", quote := "A commission is created and established," }] }],
-    worded := [none] }
-
-noncomputable def c_s42 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s42»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s42», "", none⟩, rules := [{ kind := .power, who := "Federal Trade Commission", what := "appoint secretary, attorneys, and staff and incur expenses", quote := "commission shall appoint a secretary, who" }] }],
-    worded := [none] }
-
-noncomputable def c_s43 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s43»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s43», "", none⟩, rules := [{ kind := .effect, who := "Federal Trade Commission", what := "principal office in Washington and authority to meet anywhere", quote := "principal office of the Commission shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s44 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s44»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s44», "", none⟩, rules := [{ kind := .definition, who := "Commerce", what := "commerce among States, foreign nations, DC, or Territories", scope := "/us/usc/t15/ch2/schI", quote := "“Commerce” means commerce among the several" },
-        { kind := .definition, who := "Corporation", what := "entities organized for profit with or without stock certificates, except partnerships", scope := "/us/usc/t15/ch2/schI", quote := "“Corporation” shall be deemed to include" },
-        { kind := .definition, who := "Documentary evidence", what := "documents, papers, correspondence, books of account, and financial/corporate records", scope := "/us/usc/t15/ch2/schI", quote := "“Documentary evidence” includes all documents" },
-        { kind := .definition, who := "Acts to regulate commerce", what := "49 USC subtitle IV, Communications Act of 1934, and amendments", scope := "/us/usc/t15/ch2/schI", quote := "“Acts to regulate commerce” means subtitle" },
-        { kind := .definition, who := "Antitrust Acts", what := "Sherman Act, specified Wilson Tariff Act sections, and Clayton Act", scope := "/us/usc/t15/ch2/schI", quote := "“Antitrust Acts” means the Act" },
-        { kind := .definition, who := "Banks", what := "types of banks and financial institutions referred to in [ref]", scope := "/us/usc/t15/ch2/schI", quote := "“Banks” means the types of banks" },
-        { kind := .definition, who := "Foreign law enforcement agency", what := "foreign agencies, authorities, or multinational organizations with investigative/enforcement authority", scope := "/us/usc/t15/ch2/schI", quote := "“Foreign law enforcement agency” means" }] }],
-    worded := [none] }
-
-noncomputable def c_s45 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s45»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/1", some 1⟩, rules := [{ kind := .effect, who := "unfair methods of competition and deceptive practices", what := "declared unlawful in or affecting commerce", quote := "are hereby declared unlawful." }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "prevent non-exempt entities from using unfair competition or deceptive practices", refs := [⟨UsLaw.Usc.T15.«s45», "a/1", some 1⟩], quote := "empowered and directed to prevent persons" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "unfair methods of competition", what := "exempts foreign commerce methods other than imports", exc := ["a/3/A, a/3/B"], quote := "This subsection shall not apply to" },
-        { kind := .effect, who := "unfair methods of competition", what := "applies only for injury to US export business", cond := ["a/3/A/ii"], quote := "only for injury to export business" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/3/A", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/3/A/i", some 5⟩, rules := [{ kind := .effect, who := "foreign commerce method of competition", what := "satisfies exception if having direct, substantial, foreseeable effect on non-foreign/import commerce", quote := "on commerce which is not commerce" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/3/A/ii", some 6⟩, rules := [{ kind := .effect, who := "foreign commerce method of competition", what := "satisfies exception if having direct, substantial, foreseeable effect on US export commerce", quote := "on export commerce with foreign nations" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/3/B", some 7⟩, rules := [{ kind := .effect, who := "foreign commerce effect", what := "must give rise to claim under this subsection", quote := "gives rise to a claim under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/4/A", some 9⟩, rules := [{ kind := .definition, who := "unfair or deceptive acts or practices", what := "includes foreign commerce acts causing US injury or involving US conduct", scope := "a", quote := "includes such acts or practices involving" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/4/A/i", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/4/A/ii", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "a/4/B", some 12⟩, rules := [{ kind := .effect, who := "remedies available to the Commission", what := "available for foreign commerce acts, including restitution to victims", refs := [⟨UsLaw.Usc.T15.«s45», "a/4/A", some 9⟩], quote := "All remedies available to the Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "b", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "issue complaint and notice of hearing at least 30 days out", when := "reason to believe violation and public interest", quote := "it shall issue and serve upon" },
-        { kind := .right, who := "person complained of", what := "appear and show cause why cease and desist order should not issue", quote := "shall have the right to appear" },
-        { kind := .power, who := "Commission", what := "permit intervention upon application and good cause shown", quote := "may be allowed by the Commission" },
-        { kind := .duty, who := "Commission", what := "reduce testimony to writing and file in office", quote := "testimony in any such proceeding shall" },
-        { kind := .duty, who := "Commission", what := "make written report of findings and issue cease and desist order", cond := ["Commission finds method or practice prohibited"], quote := "it shall make a report in" },
-        { kind := .power, who := "Commission", what := "modify or set aside any report or order", when := "before record filed in court of appeals", quote := "Commission may at any time, upon" },
-        { kind := .power, who := "Commission", what := "reopen and alter, modify, or set aside report or order", cond := ["conditions of fact or law changed or public interest"], when := "after petition time expires and no petition", quote := "reopen and alter, modify, or set" },
-        { kind := .right, who := "person, partnership, or corporation", what := "obtain review in court of appeals within 60 days of service", when := "after reopening report or order entered", refs := [⟨UsLaw.Usc.T15.«s45», "c", some 14⟩], quote := "may, within sixty days after service" },
-        { kind := .duty, who := "Commission", what := "reopen order to consider altering, modifying, or setting aside", cond := ["request makes satisfactory showing of changed conditions"], quote := "Commission shall reopen any such order" },
-        { kind := .duty, who := "Commission", what := "determine whether to alter, modify, or set aside order", when := "within 120 days after request filed", quote := "not later than 120 days after" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "c", some 14⟩, rules := [{ kind := .right, who := "person, partnership, or corporation", what := "obtain review in court of appeals by filing petition within 60 days", quote := "may obtain a review of such" },
-        { kind := .duty, who := "clerk of the court", what := "forthwith transmit copy of petition to Commission", quote := "shall be forthwith transmitted by the" },
-        { kind := .duty, who := "Commission", what := "file in court the record in the proceeding", when := "upon transmission of petition copy", quote := "Commission shall file in the court" },
-        { kind := .power, who := "court of appeals", what := "affirm, modify, set aside, and enforce order, or issue writs", when := "upon filing of petition", quote := "shall have power to make and" },
-        { kind := .effect, who := "findings of the Commission", what := "conclusive if supported by evidence", quote := "if supported by evidence, shall be" },
-        { kind := .duty, who := "court of appeals", what := "issue order commanding obedience to affirmed Commission order", quote := "court shall thereupon issue its own" },
-        { kind := .power, who := "court of appeals", what := "order additional evidence to be taken before Commission", cond := ["evidence material and reasonable grounds for prior failure"], quote := "court may order such additional evidence" },
-        { kind := .duty, who := "Commission", what := "file modified/new findings and recommendation with return of additional evidence", quote := "it shall file such modified or" },
-        { kind := .effect, who := "court judgment and decree", what := "final, except subject to Supreme Court review upon certiorari", quote := "judgment and decree of the court" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "d", some 15⟩, rules := [{ kind := .effect, who := "court of appeals", what := "exclusive jurisdiction to affirm, enforce, modify, or set aside orders", when := "upon filing of record", quote := "jurisdiction of the court of appeals" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "e", some 16⟩, rules := [{ kind := .effect, who := "Commission order or court judgment", what := "does not relieve any person from antitrust liability", quote := "shall in anywise relieve or absolve" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "f", some 17⟩, rules := [{ kind := .procedure, who := "Commission", what := "serve complaints, orders, processes personally, at residence/office, or by registered/certified mail", quote := "may be served by anyone duly" },
-        { kind := .effect, who := "verified return or post office receipt", what := "proof of service of complaint, order, or process", quote := "shall be proof of the same" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/1", some 19⟩, rules := [{ kind := .effect, who := "Commission order", what := "becomes final upon expiration of review petition time if unfiled", refs := [⟨UsLaw.Usc.T15.«s45», "b", some 13⟩], quote := "Upon the expiration of the time" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/2", some 20⟩, rules := [{ kind := .effect, who := "Commission order", what := "becomes final 60 days after service if review petition filed", exc := ["stayed by Commission, court of appeals, or Supreme Court"], refs := [⟨UsLaw.Usc.T15.«s45», "g/2/A", some 21⟩, ⟨UsLaw.Usc.T15.«s45», "g/2/B", some 22⟩, ⟨UsLaw.Usc.T15.«s45», "g/2/C", some 23⟩, ⟨UsLaw.Usc.T15.«s45», "g/4", some 28⟩], quote := "upon the sixtieth day after such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/2/A", some 21⟩, rules := [{ kind := .power, who := "Commission", what := "stay cease and desist order", quote := "the Commission;" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/2/B", some 22⟩, rules := [{ kind := .power, who := "court of appeals", what := "stay order if petition pending and Commission denied/ignored stay request", when := "30 days elapsed after stay application", quote := "an appropriate court of appeals of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/2/C", some 23⟩, rules := [{ kind := .power, who := "Supreme Court", what := "stay order if petition for certiorari is pending", quote := "the Supreme Court, if an" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/3", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/3/A", some 25⟩, rules := [{ kind := .effect, who := "Commission order", what := "final upon expiration of certiorari petition time if affirmed/dismissed", scope := "m/1/B, [ref]", quote := "upon the expiration of the time allowed for filing a petition for certiorari, if the order of the Commission has been affirmed" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/3/B", some 26⟩, rules := [{ kind := .effect, who := "Commission order", what := "final upon denial of certiorari if affirmed/dismissed below", scope := "m/1/B, [ref]", quote := "upon the denial of a petition for certiorari, if the order of the Commission has been affirmed" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/3/C", some 27⟩, rules := [{ kind := .effect, who := "Commission order", what := "final 30 days after Supreme Court mandate affirming/dismissing", scope := "m/1/B, [ref]", quote := "upon the expiration of 30 days from the date of issuance of a mandate of the Supreme Court directing that the order of the Commission be affirmed" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/4", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/4/A", some 29⟩, rules := [{ kind := .effect, who := "divestiture order provision", what := "final upon expiration of certiorari petition time if affirmed/dismissed", quote := "upon the expiration of the time allowed for filing a petition for certiorari, if the order of the Commission has been affirmed or the petition for review has been dismissed by the court of appeals and no petition for certiorari has been duly filed;" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/4/B", some 30⟩, rules := [{ kind := .effect, who := "divestiture order provision", what := "final upon denial of certiorari if affirmed/dismissed below", quote := "upon the denial of a petition for certiorari, if the order of the Commission has been affirmed or the petition for review has been dismissed by the court of appeals;" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "g/4/C", some 31⟩, rules := [{ kind := .effect, who := "divestiture order provision", what := "final 30 days after Supreme Court mandate affirming/dismissing", quote := "upon the expiration of 30 days from the date of issuance of a mandate of the Supreme Court directing that the order of the Commission be affirmed or the petition for review be dismissed." }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "h", some 32⟩, rules := [{ kind := .effect, who := "Commission order", what := "final 30 days after modification/setting aside mandate, unless correction proceedings begun", quote := "shall become final upon the expiration" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "i", some 33⟩, rules := [{ kind := .effect, who := "Commission order", what := "final 30 days after modified/set aside, unless correction proceedings begun", cond := ["certiorari expired, denied, or decision affirmed"], quote := "rendered in accordance with the mandate" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "j", some 34⟩, rules := [{ kind := .effect, who := "Commission order on rehearing", what := "becomes final as though no prior order had been rendered", cond := ["certiorari expired, denied, or decision affirmed"], quote := "shall become final in the same" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "k", some 35⟩, rules := [{ kind := .definition, who := "mandate", what := "final mandate, if mandate recalled within 30 days of issuance", scope := "/us/usc/t15/s45", quote := "means the final mandate." }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "l", some 36⟩, rules := [{ kind := .penalty, who := "violator of final Commission order", what := "civil penalty of up to $10,000 per violation or day", amt := "<= $10,000", quote := "shall forfeit and pay to the" },
-        { kind := .power, who := "United States district courts", what := "grant mandatory injunctions and further equitable relief to enforce orders", quote := "empowered to grant mandatory injunctions and" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "m", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "m/1/A", some 39⟩, rules := [{ kind := .power, who := "Commission", what := "commence civil action for civil penalty for knowing rule violation", amt := "<= $10,000", refs := [⟨UsLaw.Usc.T15.«s45», "a/1", some 1⟩], quote := "Commission may commence a civil action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "m/1/B", some 40⟩, rules := [{ kind := .power, who := "Commission", what := "commence civil action for civil penalty for knowing practice violation", amt := "<= $10,000", refs := [⟨UsLaw.Usc.T15.«s45», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s45», "b", some 13⟩], quote := "Commission may commence a civil action to obtain a civil penalty" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "m/1/C", some 41⟩, rules := [{ kind := .effect, who := "continuing failure to comply", what := "each day treated as separate violation for penalty assessment", refs := [⟨UsLaw.Usc.T15.«s45», "m/1/A", some 39⟩, ⟨UsLaw.Usc.T15.«s45», "m/1/B", some 40⟩], quote := "each day of continuance of such" },
-        { kind := .duty, who := "court", what := "consider culpability, prior conduct, ability to pay, and justice in penalties", refs := [⟨UsLaw.Usc.T15.«s45», "m/1/A", some 39⟩, ⟨UsLaw.Usc.T15.«s45», "m/1/B", some 40⟩], quote := "court shall take into account the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "m/2", some 42⟩, rules := [{ kind := .right, who := "defendant not subject to original order", what := "issues of fact tried de novo and review of Commission determination", refs := [⟨UsLaw.Usc.T15.«s45», "b", some 13⟩, ⟨UsLaw.Usc.T15.«s45», "m/1/B", some 40⟩], quote := "issues of fact in such action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "m/3", some 43⟩, rules := [{ kind := .power, who := "Commission", what := "compromise or settle civil penalty action with public statement and court approval", quote := "Commission may compromise or settle any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45», "n", some 44⟩, rules := [{ kind := .prohibition, who := "Commission", what := "declare act/practice unlawful as unfair", exc := ["causes substantial unavoidable consumer injury not outweighed by benefits"], quote := "shall have no authority under this" },
-        { kind := .power, who := "Commission", what := "consider established public policies as evidence of unfairness", quote := "Commission may consider established public policies" },
-        { kind := .prohibition, who := "Commission", what := "use public policy considerations as primary basis for unfairness determination", quote := "considerations may not serve as a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 39, some 40, some 41, some 42, some 43, some 44] }
-
-noncomputable def c_s45a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s45a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s45a», "", none⟩, rules := [{ kind := .duty, who := "person labeling product \"Made in America\"", what := "label consistently with FTC decisions and orders under [ref]", cond := ["representing product was domestic origin in commerce"], quote := "such label shall be consistent with" },
-        { kind := .power, who := "Federal Trade Commission", what := "consider percentage of imported components consistent with domestic origin decisions", quote := "Commission may periodically consider an appropriate" },
-        { kind := .permission, who := "product marketer", what := "use \"Made in America\" label with imported components if disclosed", quote := "Nothing in this section shall preclude" },
-        { kind := .duty, who := "Federal Trade Commission", what := "administer section and issue rules pursuant to [ref]", quote := "Commission shall administer this section pursuant" },
-        { kind := .effect, who := "rule violation under section", what := "treated as violation of rule under [ref] regarding deceptive practices", quote := "such violation shall be treated by" },
-        { kind := .effect, who := "/us/usc/t15/s45a", what := "effective upon publication in Federal Register of Notice of provisions", quote := "This section shall be effective upon" },
-        { kind := .duty, who := "Federal Trade Commission", what := "publish Notice in Federal Register", when := "within six months after September 13, 1994", quote := "Commission shall publish such notice within" }] }],
-    worded := [none] }
-
-noncomputable def c_s45b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s45b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Trade Commission", quote := "means the Federal Trade Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a/2", some 2⟩, rules := [{ kind := .definition, who := "covered communication", what := "review, assessment, or analysis of goods, services, or conduct", quote := "means a written, oral, or pictorial review" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a/3/A", some 4⟩, rules := [{ kind := .definition, who := "form contract", what := "contract with standardized terms meeting specified conditions", exc := ["employer-employee or independent contractor contract"], refs := [⟨UsLaw.Usc.T15.«s45b», "a/3/A/i", some 5⟩, ⟨UsLaw.Usc.T15.«s45b», "a/3/A/ii", some 6⟩, ⟨UsLaw.Usc.T15.«s45b», "a/3/B", some 7⟩], quote := "means a contract with standardized terms" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a/3/A/i", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a/3/A/ii", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a/3/B", some 7⟩, rules := [{ kind := .exemption, who := "employer-employee or independent contractor contract", what := "excluded from definition of form contract", refs := [⟨UsLaw.Usc.T15.«s45b», "a/3/A", some 4⟩], quote := "does not include an employer-employee or independent contractor contract" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "a/4", some 8⟩, rules := [{ kind := .definition, who := "pictorial", what := "pictures, photographs, video, illustrations, and symbols", quote := "includes pictures, photographs, video, illustrations, and symbols" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/1/A", some 11⟩, rules := [{ kind := .effect, who := "provision of form contract", what := "void from inception", exc := ["exceptions in paragraphs 2 or 3 apply"], refs := [⟨UsLaw.Usc.T15.«s45b», "b/2", some 14⟩, ⟨UsLaw.Usc.T15.«s45b», "b/3", some 22⟩], quote := "void from the inception of such contract" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/1/B", some 12⟩, rules := [{ kind := .effect, who := "provision of form contract", what := "void from inception", exc := ["exceptions in paragraphs 2 or 3 apply"], refs := [⟨UsLaw.Usc.T15.«s45b», "b/2", some 14⟩, ⟨UsLaw.Usc.T15.«s45b», "b/3", some 22⟩], quote := "void from the inception of such contract" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/1/C", some 13⟩, rules := [{ kind := .effect, who := "provision of form contract", what := "void from inception", exc := ["exceptions in paragraphs 2 or 3 apply"], refs := [⟨UsLaw.Usc.T15.«s45b», "b/2", some 14⟩, ⟨UsLaw.Usc.T15.«s45b», "b/3", some 22⟩], quote := "void from the inception of such contract" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/2", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/2/A", some 15⟩, rules := [{ kind := .right, who := "any person", what := "duty of confidentiality imposed by law unaffected", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩], quote := "Nothing in paragraph (1) shall be construed to affect" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/2/B", some 16⟩, rules := [{ kind := .right, who := "any person", what := "cause of action for defamation, libel, or slander unaffected", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩], quote := "Nothing in paragraph (1) shall be construed to affect" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/2/C", some 17⟩, rules := [{ kind := .right, who := "hosting party", what := "right to remove or refuse to display certain content", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩, ⟨UsLaw.Usc.T15.«s45b», "b/2/C/i", some 18⟩, ⟨UsLaw.Usc.T15.«s45b», "b/2/C/ii", some 19⟩, ⟨UsLaw.Usc.T15.«s45b», "b/2/C/iii", some 20⟩], quote := "any party’s right to remove or refuse to display" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/2/C/i", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/2/C/ii", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/2/C/iii", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/2/D", some 21⟩, rules := [{ kind := .right, who := "party", what := "right to establish terms for commercial photo or video creation", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩], quote := "party’s right to establish terms and conditions" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/3", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/3/A", some 23⟩, rules := [{ kind := .exemption, who := "provision of form contract", what := "voidness rule does not apply to trade secret protections", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/3/B", some 24⟩, rules := [{ kind := .exemption, who := "provision of form contract", what := "voidness rule does not apply to personal privacy protections", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/3/C", some 25⟩, rules := [{ kind := .exemption, who := "provision of form contract", what := "voidness rule does not apply to law enforcement privacy records", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/3/D", some 26⟩, rules := [{ kind := .exemption, who := "provision of form contract", what := "voidness rule does not apply to unlawful or specified content", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩, ⟨UsLaw.Usc.T15.«s45b», "b/2/C", some 17⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "b/3/E", some 27⟩, rules := [{ kind := .exemption, who := "provision of form contract", what := "voidness rule does not apply to computer viruses or damaging code", refs := [⟨UsLaw.Usc.T15.«s45b», "b/1", some 10⟩], quote := "Paragraph (1) shall not apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "c", some 28⟩, rules := [{ kind := .prohibition, who := "person", what := "must not offer form contract containing void provision", refs := [⟨UsLaw.Usc.T15.«s45b», "b", some 9⟩], quote := "unlawful for a person to offer a form contract" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "d/1", some 30⟩, rules := [{ kind := .effect, who := "violation of subsection (c)", what := "treated as violation of FTC Act unfair or deceptive practice rule", refs := [⟨UsLaw.Usc.T15.«s45b», "c", some 28⟩, ⟨UsLaw.Usc.T15.«s45», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "treated as a violation of a rule defining" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "d/2", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "d/2/A", some 32⟩, rules := [{ kind := .power, who := "Commission", what := "enforce section with FTC Act jurisdiction, powers, and duties", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "Commission shall enforce this section in the same manner" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "d/2/B", some 33⟩, rules := [{ kind := .penalty, who := "person violating section", what := "subject to penalties and entitled to privileges of FTC Act", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "subject to the penalties and entitled to the privileges" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩, rules := [{ kind := .power, who := "attorney general of a State", what := "bring civil action as parens patriae for residents", refs := [⟨UsLaw.Usc.T15.«s45b», "c", some 28⟩, ⟨UsLaw.Usc.T15.«s45b», "e/2", some 36⟩], quote := "may, as parens patriae, bring a civil action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/A", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/A/i", some 38⟩, rules := [{ kind := .duty, who := "attorney general of a State", what := "notify Commission in writing before initiating civil action", exc := ["not feasible before initiating action"], refs := [⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩, ⟨UsLaw.Usc.T15.«s45b», "d/1", some 30⟩, ⟨UsLaw.Usc.T15.«s45b», "e/2/A/iii", some 40⟩], quote := "shall notify the Commission in writing" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/A/ii", some 39⟩, rules := [{ kind := .procedure, who := "attorney general of a State", what := "include copy of complaint in notification to Commission", refs := [⟨UsLaw.Usc.T15.«s45b», "e/2/A/i", some 38⟩], quote := "notification required by clause (i) with respect to a civil action shall include" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/A/iii", some 40⟩, rules := [{ kind := .duty, who := "attorney general of a State", what := "notify Commission immediately upon instituting action", cond := ["not feasible to provide prior notification"], refs := [⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩, ⟨UsLaw.Usc.T15.«s45b», "e/2/A/i", some 38⟩], quote := "shall notify the Commission immediately upon instituting" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/B", some 41⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/B/i", some 42⟩, rules := [{ kind := .power, who := "Commission", what := "intervene in civil action brought by State attorney general", refs := [⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩, ⟨UsLaw.Usc.T15.«s45b», "d/1", some 30⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/B/ii", some 43⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/B/ii/I", some 44⟩, rules := [{ kind := .right, who := "Commission", what := "be heard on all matters arising in civil action", cond := ["Commission intervenes"], refs := [⟨UsLaw.Usc.T15.«s45b», "e/2/B", some 41⟩], quote := "be heard on all matters arising" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/2/B/ii/II", some 45⟩, rules := [{ kind := .power, who := "Commission", what := "file petitions for appeal of decision in civil action", cond := ["Commission intervenes"], refs := [⟨UsLaw.Usc.T15.«s45b», "e/2/B", some 41⟩], quote := "file petitions for appeal of a decision" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/3", some 46⟩, rules := [{ kind := .right, who := "attorney general of a State", what := "exercise State law investigatory powers unaffected", quote := "Nothing in this subsection may be construed to prevent" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/4", some 47⟩, rules := [{ kind := .prohibition, who := "attorney general of a State", what := "must not bring parallel action against FTC-named defendant", when := "during pendency of Commission action", refs := [⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩, ⟨UsLaw.Usc.T15.«s45b», "c", some 28⟩], quote := "attorney general of a State may not, during the pendency" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/5", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/5/A", some 49⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/5/A/i", some 50⟩, rules := [{ kind := .procedure, who := "attorney general of a State", what := "may bring action in US district court meeting venue requirements", refs := [⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩, ⟨UsLaw.Usc.T28.«s1391», "", none⟩], quote := "district court of the United States that meets applicable requirements" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/5/A/ii", some 51⟩, rules := [{ kind := .procedure, who := "attorney general of a State", what := "may bring action in another court of competent jurisdiction", refs := [⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩], quote := "another court of competent jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/5/B", some 52⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "serve process in district where defendant inhabits or is found", refs := [⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩], quote := "process may be served in any district" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/5/B/i", some 53⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/5/B/ii", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/6", some 55⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/6/A", some 56⟩, rules := [{ kind := .power, who := "authorized State consumer protection officer", what := "bring civil action under paragraph (1)", refs := [⟨UsLaw.Usc.T15.«s45b», "e/1", some 35⟩], quote := "any other consumer protection officer of a State who is authorized" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "e/6/B", some 57⟩, rules := [{ kind := .right, who := "authorized official of a State", what := "initiate or continue State law proceeding in State court", quote := "Nothing in this subsection may be construed to prohibit" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "f", some 58⟩, rules := [{ kind := .duty, who := "Commission", what := "commence education and outreach on best practices for businesses", when := "not later than 60 days after December 14, 2016", quote := "Commission shall commence conducting education and outreach" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "g", some 59⟩, rules := [{ kind := .right, who := "person", what := "State law causes of action unaffected", quote := "Nothing in this section shall be construed to affect any cause of action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "h", some 60⟩, rules := [{ kind := .right, who := "United States", what := "FTC Act and other Federal law unaffected", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "Nothing in this section shall be construed to limit, impair, or supersede" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "i", some 61⟩, rules := [{ kind := .effect, who := "section", what := "takes effect on December 14, 2016", exc := ["subsections (b), (c), (d), or (e) applicability dates"], refs := [⟨UsLaw.Usc.T15.«s45b», "i/1", some 62⟩, ⟨UsLaw.Usc.T15.«s45b», "i/2", some 63⟩], quote := "section shall take effect on December 14, 2016" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "i/1", some 62⟩, rules := [{ kind := .effect, who := "subsections (b) and (c)", what := "apply to contracts in effect on or after March 14, 2017", refs := [⟨UsLaw.Usc.T15.«s45b», "b", some 9⟩, ⟨UsLaw.Usc.T15.«s45b», "c", some 28⟩], quote := "subsections (b) and (c) shall apply with respect to contracts" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45b», "i/2", some 63⟩, rules := [{ kind := .effect, who := "subsections (d) and (e)", what := "apply to contracts in effect on or after December 14, 2017", refs := [⟨UsLaw.Usc.T15.«s45b», "d", some 29⟩, ⟨UsLaw.Usc.T15.«s45b», "e", some 34⟩], quote := "subsections (d) and (e) shall apply with respect to contracts" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63] }
-
-noncomputable def c_s45c : Coverage :=
-  { sec := UsLaw.Usc.T15.«s45c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a/1/A", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "must not circumvent ticket purchasing controls or order rules", exc := ["research or investigation exceptions apply"], refs := [⟨UsLaw.Usc.T15.«s45c», "a/2", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a/1/B", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "must not sell ticket obtained in violation of subparagraph (A)", cond := ["person participated, controlled, or knew ticket acquired unlawfully"], exc := ["research or investigation exceptions apply"], refs := [⟨UsLaw.Usc.T15.«s45c», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T15.«s45c», "a/1/B/i", some 4⟩, ⟨UsLaw.Usc.T15.«s45c», "a/1/B/ii", some 5⟩, ⟨UsLaw.Usc.T15.«s45c», "a/2", some 6⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a/1/B/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a/1/B/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a/2/A", some 7⟩, rules := [{ kind := .exemption, who := "person", what := "create or use software to investigate, enforce, or defend", refs := [⟨UsLaw.Usc.T15.«s45c», "a/1", some 1⟩], quote := "It shall not be unlawful under this section" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "a/2/B", some 8⟩, rules := [{ kind := .exemption, who := "person", what := "create or use software for security flaw research", refs := [⟨UsLaw.Usc.T15.«s45c», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s45c», "a/1/A", some 2⟩], quote := "It shall not be unlawful under this section" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "b", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "b/1", some 10⟩, rules := [{ kind := .effect, who := "violation of subsection (a)", what := "treated as FTC Act unfair or deceptive practice rule violation", refs := [⟨UsLaw.Usc.T15.«s45c», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "treated as a violation of a rule defining" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "b/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "b/2/A", some 12⟩, rules := [{ kind := .power, who := "Commission", what := "enforce section with FTC Act jurisdiction, powers, and duties", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "Commission shall enforce this section in the same manner" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "b/2/B", some 13⟩, rules := [{ kind := .penalty, who := "person violating subsection (a)", what := "subject to penalties and entitled to privileges of FTC Act", refs := [⟨UsLaw.Usc.T15.«s45c», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "subject to the penalties and entitled to the privileges" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "b/2/C", some 14⟩, rules := [{ kind := .right, who := "Federal Trade Commission", what := "authority preserved under other law", quote := "Nothing in this section shall be construed to limit" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/1/A", some 17⟩, rules := [{ kind := .power, who := "attorney general of a State", what := "bring civil action to enjoin further violation", refs := [⟨UsLaw.Usc.T15.«s45c», "a", some 0⟩], quote := "attorney general of the State may, as parens patriae, bring a civil action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/1/B", some 18⟩, rules := [{ kind := .power, who := "attorney general of a State", what := "bring civil action to compel compliance", refs := [⟨UsLaw.Usc.T15.«s45c», "a", some 0⟩], quote := "attorney general of the State may, as parens patriae, bring a civil action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/1/C", some 19⟩, rules := [{ kind := .power, who := "attorney general of a State", what := "bring civil action to obtain damages, restitution, or compensation", refs := [⟨UsLaw.Usc.T15.«s45c», "a", some 0⟩], quote := "attorney general of the State may, as parens patriae, bring a civil action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/A", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/A/i", some 22⟩, rules := [{ kind := .duty, who := "attorney general of a State", what := "notify Commission at least 10 days before initiating action", exc := ["not feasible before initiating action"], refs := [⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩, ⟨UsLaw.Usc.T15.«s45c», "c/2/A/iii", some 24⟩], quote := "notify the Commission in writing that the attorney general intends" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/A/ii", some 23⟩, rules := [{ kind := .procedure, who := "attorney general of a State", what := "include copy of complaint in notification to Commission", refs := [⟨UsLaw.Usc.T15.«s45c», "c/2/A/i", some 22⟩], quote := "notification required by clause (i) with respect to a civil action shall include" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/A/iii", some 24⟩, rules := [{ kind := .duty, who := "attorney general of a State", what := "notify Commission immediately upon instituting civil action", cond := ["not feasible to provide prior notification"], refs := [⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩, ⟨UsLaw.Usc.T15.«s45c», "c/2/A/i", some 22⟩], quote := "shall notify the Commission immediately upon instituting" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/B", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/B/i", some 26⟩, rules := [{ kind := .power, who := "Commission", what := "intervene in civil action brought by State attorney general", refs := [⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/B/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/B/ii/I", some 28⟩, rules := [{ kind := .right, who := "Commission", what := "be heard on all matters arising in civil action", cond := ["Commission intervenes"], refs := [⟨UsLaw.Usc.T15.«s45c», "c/2/B", some 25⟩], quote := "be heard on all matters arising" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/2/B/ii/II", some 29⟩, rules := [{ kind := .power, who := "Commission", what := "file petitions for appeal of decision in civil action", cond := ["Commission intervenes"], refs := [⟨UsLaw.Usc.T15.«s45c», "c/2/B", some 25⟩], quote := "file petitions for appeal of a decision" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/3", some 30⟩, rules := [{ kind := .right, who := "attorney general of a State", what := "exercise State law investigatory powers unaffected", quote := "Nothing in this subsection may be construed to prevent" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/4", some 31⟩, rules := [{ kind := .prohibition, who := "attorney general of a State", what := "must not bring parallel action against Commission-named defendant", when := "during pendency of Commission action", refs := [⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩, ⟨UsLaw.Usc.T15.«s45c», "a", some 0⟩], quote := "attorney general of a State may not, during the pendency" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/5", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/5/A", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/5/A/i", some 34⟩, rules := [{ kind := .procedure, who := "attorney general of a State", what := "may bring action in US district court meeting venue requirements", refs := [⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩, ⟨UsLaw.Usc.T28.«s1391», "", none⟩], quote := "district court of the United States that meets applicable requirements" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/5/A/ii", some 35⟩, rules := [{ kind := .procedure, who := "attorney general of a State", what := "may bring action in another court of competent jurisdiction", refs := [⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩], quote := "another court of competent jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/5/B", some 36⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "serve process in district where defendant inhabits or is found", refs := [⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩], quote := "process may be served in any district" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/5/B/i", some 37⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/5/B/ii", some 38⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/6", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/6/A", some 40⟩, rules := [{ kind := .power, who := "authorized State consumer protection officer", what := "bring civil action under paragraph (1)", refs := [⟨UsLaw.Usc.T15.«s45c», "c/1", some 16⟩], quote := "any other consumer protection officer of a State who is authorized" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45c», "c/6/B", some 41⟩, rules := [{ kind := .right, who := "authorized official of a State", what := "initiate or continue State law proceeding in State court", quote := "Nothing in this subsection may be construed to prohibit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s45d : Coverage :=
-  { sec := UsLaw.Usc.T15.«s45d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s45d», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "must not engage in unfair or deceptive treatment practice", quote := "unlawful to engage in an unfair or deceptive act" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45d», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45d», "b/1", some 2⟩, rules := [{ kind := .effect, who := "violation of subsection (a)", what := "treated as violation of FTC Act section 18 rule", refs := [⟨UsLaw.Usc.T15.«s45d», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s57a», "", none⟩], quote := "treated as a violation of a rule under section 18" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45d», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45d», "b/2/A", some 4⟩, rules := [{ kind := .power, who := "Federal Trade Commission", what := "enforce section with FTC Act jurisdiction, powers, and duties", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "Federal Trade Commission shall enforce this section" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45d», "b/2/B", some 5⟩, rules := [{ kind := .penalty, who := "person violating subsection (a)", what := "subject to penalties and entitled to privileges of FTC Act", refs := [⟨UsLaw.Usc.T15.«s45d», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "subject to the penalties and entitled to the privileges" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45d», "c", some 6⟩, rules := [{ kind := .right, who := "Federal Trade Commission or FDA", what := "authority preserved under other law", quote := "Nothing in this subtitle shall be construed to limit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s45e : Coverage :=
-  { sec := UsLaw.Usc.T15.«s45e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a", some 0⟩, rules := [{ kind := .establishment, who := "Federal Trade Commission", what := "advisory office within Bureau of Consumer Protection", quote := "shall establish an office within the Bureau of Consumer Protection" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/1", some 1⟩, rules := [{ kind := .duty, who := "advisory office", what := "monitor fraud targeting seniors and coordinate with other agencies", quote := "advisory office shall monitor the market" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "disseminate senior fraud information, including common schemes", refs := [⟨UsLaw.Usc.T15.«s45e», "a/2", some 2⟩], quote := "disseminate to seniors and families and caregivers" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "disseminate complaint reporting instructions and Consumer Sentinel information", refs := [⟨UsLaw.Usc.T15.«s45e», "a/2", some 2⟩], quote := "disseminate to seniors and families and caregivers of seniors information" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "Commission", what := "provide public information on FTC enforcement actions on request", refs := [⟨UsLaw.Usc.T15.«s45e», "a/2", some 2⟩], quote := "provide publicly available information of any enforcement action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "maintain website resource on fraud targeting seniors", refs := [⟨UsLaw.Usc.T15.«s45e», "a/2", some 2⟩], quote := "maintain a website to serve as a resource" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/3", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/3/A", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "establish procedures to log complaints and share with law enforcement", refs := [⟨UsLaw.Usc.T15.«s45e», "a/3", some 7⟩], quote := "log and acknowledge the receipt of complaints" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "a/3/B", some 9⟩, rules := [{ kind := .duty, who := "Commission", what := "establish procedures to provide fraud information to victims and others", refs := [⟨UsLaw.Usc.T15.«s45e», "a/3", some 7⟩], quote := "provide to individuals described in subparagraph (A)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "b", some 10⟩, rules := [{ kind := .duty, who := "Commission", what := "commence carrying out requirements of section", when := "not later than 1 year after March 15, 2022", quote := "Commission shall commence carrying out the requirements" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45e», "c", some 11⟩, rules := [{ kind := .prohibition, who := "United States", what := "must not authorize additional funds to carry out section", quote := "No additional funds are authorized to be appropriated" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s45f : Coverage :=
-  { sec := UsLaw.Usc.T15.«s45f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/i/I", some 4⟩, rules := [{ kind := .duty, who := "online marketplace", what := "require high-volume third party seller bank account or payee info", when := "within 10 days of qualifying", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A", some 2⟩], quote := "require any high-volume third party seller" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/i/II", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/i/II/aa", some 6⟩, rules := [{ kind := .permission, who := "seller", what := "provide bank account or payee information directly to online marketplace", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A/i/I", some 4⟩], quote := "To the online marketplace." }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/i/II/bb", some 7⟩, rules := [{ kind := .permission, who := "seller", what := "provide bank or payee info to contracted third party", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A/i/I", some 4⟩], quote := "To a payment processor or other" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/ii/I", some 9⟩, rules := [{ kind := .duty, who := "online marketplace", what := "require individual seller to provide individual name", when := "within 10 days of qualifying", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A", some 2⟩], quote := "With respect to a high-volume third party" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/ii/II", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/ii/II/aa", some 11⟩, rules := [{ kind := .permission, who := "seller", what := "provide valid government id copy for individual representative", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A/ii/II", some 10⟩], quote := "A copy of a valid government-issued" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/ii/II/bb", some 12⟩, rules := [{ kind := .permission, who := "seller", what := "provide valid government record or tax document copy", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A/ii/II", some 10⟩], quote := "A copy of a valid government-issued" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/iii", some 13⟩, rules := [{ kind := .duty, who := "online marketplace", what := "require high-volume third party seller tax identification number", when := "within 10 days of qualifying", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A", some 2⟩], quote := "A business tax identification number" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/A/iv", some 14⟩, rules := [{ kind := .duty, who := "online marketplace", what := "require current working email address and phone number", when := "within 10 days of qualifying", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A", some 2⟩], quote := "A current working email address and" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/B", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/B/i", some 16⟩, rules := [{ kind := .duty, who := "online marketplace", what := "notify high-volume third party sellers to keep information current", when := "periodically, not less than annually", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A", some 2⟩], quote := "periodically, but not less than annually," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/B/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/B/ii/I", some 18⟩, rules := [{ kind := .duty, who := "online marketplace", what := "require certification that seller provided changes to information", when := "within 10 days after notice", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/B/i", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/B/ii/II", some 19⟩, rules := [{ kind := .duty, who := "online marketplace", what := "require certification that seller information has no changes", when := "within 10 days after notice", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/B/i", some 16⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/1/C", some 20⟩, rules := [{ kind := .duty, who := "online marketplace", what := "suspend future sales activity of seller failing required submissions", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1", some 1⟩], quote := "suspend any future sales activity of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/2/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/2/A/i", some 23⟩, rules := [{ kind := .duty, who := "online marketplace", what := "verify information collected from seller", when := "within 10 days after collection", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/A", some 2⟩], quote := "verify the information collected under paragraph" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/2/A/ii", some 24⟩, rules := [{ kind := .duty, who := "online marketplace", what := "verify changes to collected information", when := "within 10 days of notification", refs := [⟨UsLaw.Usc.T15.«s45f», "a/1/B", some 15⟩], quote := "verify any change to such information" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/2/B", some 25⟩, rules := [{ kind := .effect, who := "valid government-issued tax document", what := "information contained presumed verified as of document issuance date", quote := "any information contained in such document" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/3", some 26⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use data collected under this section for other purposes", exc := ["required by law"], refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "may not be used for any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "a/4", some 27⟩, rules := [{ kind := .duty, who := "online marketplace", what := "implement and maintain reasonable data security safeguards", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "implement and maintain reasonable security procedures" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/A", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/A/i", some 31⟩, rules := [{ kind := .duty, who := "online marketplace", what := "require identity and product sourcing information from qualifying sellers", amt := "$20,000 or more annual gross revenues", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B", some 35⟩], quote := "require any high-volume third party seller" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/A/ii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/A/ii/I", some 33⟩, rules := [{ kind := .duty, who := "online marketplace", what := "disclose seller information to consumers on product listing page", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B", some 35⟩], quote := "on the product listing page (including" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/A/ii/II", some 34⟩, rules := [{ kind := .duty, who := "online marketplace", what := "disclose seller info in order confirmation and transaction history", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B", some 35⟩], quote := "in the order confirmation message or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B/i", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B/i/I", some 37⟩, rules := [{ kind := .definition, who := "identity information", what := "includes full seller name, company name, or operating name", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/A", some 30⟩], quote := "the full name of the seller," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B/i/II", some 38⟩, rules := [{ kind := .definition, who := "identity information", what := "includes physical address of seller", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/A", some 30⟩], quote := "the physical address of the seller" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B/i/III", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B/i/III/aa", some 40⟩, rules := [{ kind := .definition, who := "contact information", what := "includes current working phone number", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B/i", some 36⟩], quote := "a current working phone number" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B/i/III/bb", some 41⟩, rules := [{ kind := .definition, who := "contact information", what := "includes current working email address", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B/i", some 36⟩], quote := "a current working email address" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B/i/III/cc", some 42⟩, rules := [{ kind := .definition, who := "contact information", what := "includes other means of direct electronic messaging", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B/i", some 36⟩], quote := "other means of direct electronic messaging" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/1/B/ii", some 43⟩, rules := [{ kind := .duty, who := "online marketplace", what := "disclose whether different supplier used and supply supplier identity", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B/i", some 36⟩], quote := "Whether the high-volume third party seller" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/2/A", some 45⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/2/A/i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/2/A/i/I", some 47⟩, rules := [{ kind := .permission, who := "online marketplace", what := "disclose only country and State of seller's residence", cond := ["seller certifies only residential address exists"], refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B/i", some 36⟩], quote := "disclose only the country and, if" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/2/A/i/II", some 48⟩, rules := [{ kind := .duty, who := "online marketplace", what := "inform consumers that inquiries must be submitted electronically", cond := ["partial disclosure granted for residential address"], refs := [⟨UsLaw.Usc.T15.«s45f», "b/2/A/i", some 46⟩], quote := "inform consumers that there is no" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/2/A/ii", some 49⟩, rules := [{ kind := .permission, who := "online marketplace", what := "disclose physical address used for product returns", cond := ["seller certifies address is for product returns"], refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B/i/II", some 38⟩], quote := "disclose the seller’s physical address for" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/2/A/iii", some 50⟩, rules := [{ kind := .duty, who := "online marketplace", what := "inform consumers no phone available and direct inquiries electronically", cond := ["seller certifies having only personal phone number"], refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B/i/III/aa", some 40⟩], quote := "inform consumers that there is no" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/2/B", some 51⟩, rules := [{ kind := .duty, who := "online marketplace", what := "suspend future sales activity of non-responsive or misrepresenting seller", refs := [⟨UsLaw.Usc.T15.«s45f», "b/1/B/i", some 36⟩, ⟨UsLaw.Usc.T15.«s45f», "b/2/A", some 45⟩], quote := "suspend any future sales activity of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/3", some 52⟩, rules := [{ kind := .duty, who := "online marketplace", what := "disclose clear reporting mechanism on high-volume seller product listings", quote := "disclose to consumers in a clear" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "b/4", some 53⟩, rules := [{ kind := .duty, who := "online marketplace", what := "suspend future sales activity of seller noncompliant with disclosure", refs := [⟨UsLaw.Usc.T15.«s45f», "b", some 28⟩], quote := "suspend any future sales activity of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "c", some 54⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "c/1", some 55⟩, rules := [{ kind := .effect, who := "violation of subsection (a) or (b)", what := "treated as violation of rule under FTC Act section 18(a)(1)(B)", refs := [⟨UsLaw.Usc.T15.«s45f», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s45f», "b", some 28⟩, ⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "treated as a violation of a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "c/2", some 56⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "c/2/A", some 57⟩, rules := [{ kind := .duty, who := "Commission", what := "enforce subsections (a) and (b) under FTC Act powers", refs := [⟨UsLaw.Usc.T15.«s45f», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s45f», "b", some 28⟩, ⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "Commission shall enforce subsections (a) and" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "c/2/B", some 58⟩, rules := [{ kind := .effect, who := "violator of subsection (a) or (b)", what := "subject to penalties and entitled to privileges under FTC Act", refs := [⟨UsLaw.Usc.T15.«s45f», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s45f», "b", some 28⟩, ⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "subject to the penalties, and entitled" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "c/3", some 59⟩, rules := [{ kind := .power, who := "Commission", what := "promulgate regulations regarding collection, verification, or disclosure of information", refs := [⟨UsLaw.Usc.T5.«s553», "", none⟩, ⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "Commission may promulgate regulations under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "c/4", some 60⟩, rules := [{ kind := .effect, who := "section", what := "does not limit Commission authority under other law", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "Nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d", some 61⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/1", some 62⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/1/A", some 63⟩, rules := [{ kind := .power, who := "State attorney general", what := "bring federal civil action to enjoin violation affecting State residents", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "enjoin further such violation by the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/1/B", some 64⟩, rules := [{ kind := .power, who := "State attorney general", what := "bring federal civil action to enforce compliance", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "enforce compliance with this section or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/1/C", some 65⟩, rules := [{ kind := .power, who := "State attorney general", what := "bring federal civil action to obtain civil penalties", refs := [⟨UsLaw.Usc.T15.«s45f», "c", some 54⟩], quote := "obtain civil penalties in the amount" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/1/D", some 66⟩, rules := [{ kind := .power, who := "State attorney general", what := "bring federal civil action to obtain remedies permitted under State law", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "obtain other remedies permitted under State" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/1/E", some 67⟩, rules := [{ kind := .power, who := "State attorney general", what := "bring federal civil action to obtain damages, restitution, or compensation", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "obtain damages, restitution, or other" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/2", some 68⟩, rules := [{ kind := .duty, who := "State attorney general", what := "provide written notice and complaint copy to FTC prior to action", exc := ["prior notice not feasible"], refs := [⟨UsLaw.Usc.T15.«s45f», "d/1", some 62⟩], quote := "provide prior written notice of any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/3", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/3/A", some 70⟩, rules := [{ kind := .right, who := "Commission", what := "intervene in State civil action", refs := [⟨UsLaw.Usc.T15.«s45f», "d/1", some 62⟩, ⟨UsLaw.Usc.T15.«s45f», "d/2", some 68⟩], quote := "to intervene in the action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/3/B", some 71⟩, rules := [{ kind := .right, who := "Commission", what := "be heard on all matters arising in intervened action", refs := [⟨UsLaw.Usc.T15.«s45f», "d/3/A", some 70⟩], quote := "to be heard on all matters" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/3/C", some 72⟩, rules := [{ kind := .right, who := "Commission", what := "file petitions for appeal in intervened action", refs := [⟨UsLaw.Usc.T15.«s45f», "d/3/A", some 70⟩], quote := "to file petitions for appeal" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/4", some 73⟩, rules := [{ kind := .prohibition, who := "State attorney general, official, or agency", what := "bring separate action while FTC action is pending against defendant", refs := [⟨UsLaw.Usc.T15.«s45f», "d/1", some 62⟩], quote := "no State attorney general, or official" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/5", some 74⟩, rules := [{ kind := .effect, who := "paragraph (1)", what := "does not restrict State investigative or subpoena powers", refs := [⟨UsLaw.Usc.T15.«s45f», "d/1", some 62⟩], quote := "nothing in this section shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/6", some 75⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/6/A", some 76⟩, rules := [{ kind := .power, who := "authorized State officer", what := "bring civil action under paragraph (1)", exc := ["private person acting on behalf of State AG"], refs := [⟨UsLaw.Usc.T15.«s45f», "d/1", some 62⟩], quote := "any other officer of a State" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "d/6/B", some 77⟩, rules := [{ kind := .effect, who := "subsection (d)", what := "does not prohibit State official proceedings under State law", refs := [⟨UsLaw.Usc.T15.«s45f», "d", some 61⟩], quote := "Nothing in this subsection may be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "e", some 78⟩, rules := [{ kind := .effect, who := "invalid provision", what := "invalidity does not affect remaining provisions or differing applications", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "remainder of this section and the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f", some 79⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/1", some 80⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Trade Commission", quote := "Commission” means the Federal Trade Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/2", some 81⟩, rules := [{ kind := .definition, who := "consumer product", what := "term as defined in 15 U.S.C. 2301 and 16 CFR 700.1", refs := [⟨UsLaw.Usc.T15.«s2301», "", none⟩, ⟨UsLaw.Cfr.T16.«s700.1», "", none⟩], quote := "consumer product” has the meaning given" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/3", some 82⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/3/A", some 83⟩, rules := [{ kind := .definition, who := "high-volume third party seller", what := "third party seller with 200+ sales and $5,000+ gross revenues", amt := "200 sales, $5,000 gross revenues", quote := "high-volume third party seller” means a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/3/B", some 84⟩, rules := [{ kind := .effect, who := "transaction or revenue calculation", what := "online marketplace counts only platform-made and platform-processed transactions", refs := [⟨UsLaw.Usc.T15.«s45f», "f/3/A", some 83⟩], quote := "online marketplace shall only be required" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/4", some 85⟩, rules := [{ kind := .definition, who := "online marketplace", what := "person or entity operating consumer-directed electronically based or accessed platform", refs := [⟨UsLaw.Usc.T15.«s45f», "f/4/A", some 86⟩, ⟨UsLaw.Usc.T15.«s45f», "f/4/B", some 87⟩, ⟨UsLaw.Usc.T15.«s45f», "f/4/C", some 88⟩], quote := "online marketplace” means any person or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/4/A", some 86⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/4/B", some 87⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/4/C", some 88⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/5", some 89⟩, rules := [{ kind := .definition, who := "seller", what := "person selling, offering, or contracting consumer product on marketplace platform", quote := "seller” means a person who sells," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/6", some 90⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/6/A", some 91⟩, rules := [{ kind := .definition, who := "third party seller", what := "independent seller of consumer products through marketplace platform", quote := "third party seller” means any seller," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/6/B", some 92⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/6/B/i", some 93⟩, rules := [{ kind := .exemption, who := "seller operating the platform", what := "excluded from definition of third party seller", refs := [⟨UsLaw.Usc.T15.«s45f», "f/6/A", some 91⟩], quote := "seller who operates the online marketplace’s" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/6/B/ii", some 94⟩, rules := [{ kind := .exemption, who := "publicly known business entity under contract and verified", what := "excluded from definition of third party seller", refs := [⟨UsLaw.Usc.T15.«s45f», "f/6/A", some 91⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/6/B/ii/I", some 95⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/6/B/ii/II", some 96⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/6/B/ii/III", some 97⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "f/7", some 98⟩, rules := [{ kind := .definition, who := "verify", what := "to confirm information provided to online marketplace pursuant to section", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "verify” means to confirm information" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "g", some 99⟩, rules := [{ kind := .prohibition, who := "State, territory, or political subdivision", what := "establish or enforce law conflicting with this section", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "No State or political subdivision of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45f», "h", some 100⟩, rules := [{ kind := .effect, who := "section", what := "takes effect 180 days after December 29, 2022", refs := [⟨UsLaw.Usc.T15.«s45f», "", none⟩], quote := "section shall take effect 180 days" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100] }
-
-noncomputable def c_s45g : Coverage :=
-  { sec := UsLaw.Usc.T15.«s45g»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "provide fraud ban notification to member", cond := ["member received message from banned member"], refs := [⟨UsLaw.Usc.T15.«s45g», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s45g», "a/3", some 8⟩], quote := "shall provide to a member of the online" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/2/A", some 3⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "include banned member's username and most recent interaction time", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/2/B", some 4⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "include statement banned member may have used false identity", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "A statement, as applicable, that the banned" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/2/C", some 5⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "include statement not to send cash or financial info", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "A statement that a member should not" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/2/D", some 6⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "include best practices to avoid online fraud", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "Information regarding best practices to avoid online" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/2/E", some 7⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "include customer service contact information", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "Contact information to reach the customer service" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/A/i", some 10⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "provide clear and conspicuous fraud ban notification", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/A/ii", some 11⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "provide notification by email, text, or consented means", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "provided by email, text message, or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/B/i", some 13⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "provide fraud ban notification within 24 hours of ban", exc := ["a/3/B/ii", "a/3/B/iii"], when := "within 24 hours of fraud ban", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "provide a fraud ban notification under paragraph (1)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/B/ii", some 14⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "provide notification not later than 3 days after ban", cond := ["provider judges circumstances require delay"], exc := ["a/3/B/iii"], when := "not later than 3 days after ban", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s45g», "a/3/B/i", some 13⟩], quote := "provide the notification not later than 3" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/B/iii", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/B/iii/I", some 16⟩, rules := [{ kind := .prohibition, who := "online dating service provider", what := "provide notification before requested law enforcement delay ends", cond := ["law enforcement requests delay for investigation"], refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "may not provide the notification before the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/3/B/iii/II", some 17⟩, rules := [{ kind := .duty, who := "online dating service provider", what := "provide notification within 3 days after delay period ends", cond := ["law enforcement requests delay for investigation"], when := "not later than 3 days after delay", refs := [⟨UsLaw.Usc.T15.«s45g», "a/1", some 1⟩], quote := "shall provide the notification not later than 3" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "a/4", some 18⟩, rules := [{ kind := .exemption, who := "online dating service provider", what := "not liable for compliance actions under this subsection", refs := [⟨UsLaw.Usc.T15.«s45g», "a", some 0⟩], quote := "is not liable to a member, a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/1", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/1/A", some 21⟩, rules := [{ kind := .effect, who := "violation of this section", what := "treated as violation of FTC Act unfair or deceptive rule", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "shall be treated as a violation of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/1/B", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/1/B/i", some 23⟩, rules := [{ kind := .duty, who := "Commission", what := "enforce section using FTC Act powers and jurisdiction", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "The Commission shall enforce this section in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/1/B/ii", some 24⟩, rules := [{ kind := .effect, who := "violator of this section", what := "subject to FTC Act penalties, privileges, and immunities", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "Any person who violates this section shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/1/B/iii", some 25⟩, rules := [{ kind := .effect, who := "section", what := "does not limit Commission authority under other law", quote := "Nothing in this section may be construed" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/A", some 27⟩, rules := [{ kind := .power, who := "State attorney general", what := "bring civil action in district court as parens patriae", cond := ["State residents threatened or affected by violation"], refs := [⟨UsLaw.Usc.T15.«s45g», "b/2/B", some 28⟩], quote := "attorney general of the State may, as" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/B", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/B/i", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/B/i/I", some 30⟩, rules := [{ kind := .duty, who := "State attorney general", what := "notify Commission in writing before initiating civil action", exc := ["b/2/B/i/III"], refs := [⟨UsLaw.Usc.T15.«s45g», "b/2/A", some 27⟩], quote := "shall notify the Commission in writing that" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/B/i/II", some 31⟩, rules := [{ kind := .duty, who := "State attorney general", what := "include copy of complaint in Commission notification", refs := [⟨UsLaw.Usc.T15.«s45g», "b/2/B/i/I", some 30⟩], quote := "notification required by subclause (I) shall include" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/B/i/III", some 32⟩, rules := [{ kind := .duty, who := "State attorney general", what := "notify Commission immediately upon instituting action", cond := ["advance notification not feasible"], refs := [⟨UsLaw.Usc.T15.«s45g», "b/2/A", some 27⟩, ⟨UsLaw.Usc.T15.«s45g», "b/2/B/i/I", some 30⟩], quote := "shall notify the Commission immediately upon instituting" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/B/ii", some 33⟩, rules := [{ kind := .power, who := "Commission", what := "intervene, be heard, and file appeal in civil action", refs := [⟨UsLaw.Usc.T15.«s45g», "b/2/B/i/I", some 30⟩], quote := "Commission may intervene in the civil action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/B/ii/I", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/B/ii/II", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/C", some 36⟩, rules := [{ kind := .prohibition, who := "State attorney general", what := "bring action during pending Commission civil action", cond := ["against defendant named in Commission complaint"], refs := [⟨UsLaw.Usc.T15.«s45g», "b/2/A", some 27⟩], quote := "no attorney general of a State may" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/D", some 37⟩, rules := [{ kind := .effect, who := "paragraph", what := "does not prevent State investigations or evidence gathering", refs := [⟨UsLaw.Usc.T15.«s45g», "b", some 19⟩], quote := "nothing in this subsection may be construed" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "b/2/E", some 38⟩, rules := [{ kind := .power, who := "State consumer protection officer", what := "bring civil action subject to attorney general requirements", refs := [⟨UsLaw.Usc.T15.«s45g», "b/2/A", some 27⟩], quote := "any other consumer protection officer of a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "c", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "c/1", some 40⟩, rules := [{ kind := .prohibition, who := "State or political subdivision", what := "maintain or enforce fraud ban notification laws", quote := "may not maintain, enforce, prescribe, or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "c/2", some 41⟩, rules := [{ kind := .effect, who := "subsection", what := "does not preempt State contract or tort laws", refs := [⟨UsLaw.Usc.T15.«s45g», "c", some 39⟩], quote := "may not be construed to preempt any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/1", some 43⟩, rules := [{ kind := .definition, who := "banned member", what := "member whose account is subject of fraud ban", refs := [⟨UsLaw.Usc.T15.«s45g», "d/3", some 45⟩, ⟨UsLaw.Usc.T15.«s45g», "d/4", some 46⟩, ⟨UsLaw.Usc.T15.«s45g», "d/5", some 49⟩], quote := "“banned member” means a member of an" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/2", some 44⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Trade Commission", quote := "“Commission” means the Federal Trade Commission." }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/3", some 45⟩, rules := [{ kind := .definition, who := "fraud ban", what := "account termination or suspension for significant fraudulent risk", refs := [⟨UsLaw.Usc.T15.«s45g», "d/4", some 46⟩, ⟨UsLaw.Usc.T15.«s45g», "d/5", some 49⟩, ⟨UsLaw.Usc.T15.«s45g», "d/6", some 52⟩], quote := "“fraud ban” means the termination or suspension" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/4", some 46⟩, rules := [{ kind := .definition, who := "member", what := "individual submitting required info and allowed account", refs := [⟨UsLaw.Usc.T15.«s45g», "d/4/A", some 47⟩, ⟨UsLaw.Usc.T15.«s45g», "d/4/B", some 48⟩, ⟨UsLaw.Usc.T15.«s45g», "d/6", some 52⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/4/A", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/4/B", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/5", some 49⟩, rules := [{ kind := .definition, who := "online dating service", what := "website or mobile service offering romantic introductions", refs := [⟨UsLaw.Usc.T15.«s45g», "d/5/A", some 50⟩, ⟨UsLaw.Usc.T15.«s45g», "d/5/B", some 51⟩, ⟨UsLaw.Usc.T15.«s45g», "d/4", some 46⟩], quote := "“online dating service” means a service that—" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/5/A", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/5/B", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/6", some 52⟩, rules := [{ kind := .definition, who := "online dating service provider", what := "person in business of offering online dating service", refs := [⟨UsLaw.Usc.T15.«s45g», "d/5", some 49⟩], quote := "“online dating service provider” means a person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "d/7", some 53⟩, rules := [{ kind := .definition, who := "State", what := "each State, DC, territory, possession, or Indian Tribe", quote := "“State” means each State of the United" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s45g», "e", some 54⟩, rules := [{ kind := .effect, who := "section", what := "takes effect on October 20, 2027", when := "October 20, 2027", quote := "shall take effect on the date that" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
-
-noncomputable def c_s46 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s46»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s46», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "investigate organization and business of persons or corporations", exc := ["banks, savings and loans, credit unions, common carriers"], quote := "To gather and compile information concerning" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "require annual or special reports from persons or corporations", exc := ["banks, savings and loans, credit unions, common carriers"], quote := "To require, by general or special orders" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "investigate compliance with antitrust final decrees upon own initiative", quote := "to make investigation, upon its own initiative" },
-        { kind := .duty, who := "Commission", what := "make antitrust compliance investigation and report", when := "upon application of Attorney General", refs := [⟨UsLaw.Usc.T15.«s46», "c", some 2⟩], quote := "upon the application of the Attorney General" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "d", some 3⟩, rules := [{ kind := .duty, who := "Commission", what := "investigate and report antitrust violations", when := "upon direction of President or Congress", quote := "Upon the direction of the President" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "e", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "investigate and recommend business readjustment for antitrust compliance", when := "upon application of Attorney General", quote := "Upon the application of the Attorney General" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "f", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "publish portions of information in the public interest", quote := "To make public from time to time" },
-        { kind := .duty, who := "Commission", what := "make annual and special reports and recommendations to Congress", quote := "to make annual and special reports to" },
-        { kind := .prohibition, who := "Commission", what := "disclose trade secrets or confidential commercial information", exc := ["authorized law enforcement disclosures"], quote := "Commission shall not have any authority to" },
-        { kind := .permission, who := "Commission", what := "disclose confidential information to Federal or State law enforcement", when := "upon prior certification of confidentiality and official purpose", quote := "disclose such information (1) to officers and" },
-        { kind := .permission, who := "Commission", what := "disclose confidential information to foreign law enforcement agency", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "g", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "classify corporations and make rules and regulations", quote := "classify corporations and (except as provided" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "h", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "investigate foreign trade conditions and report to Congress", quote := "To investigate, from time to time, trade" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "i", some 8⟩, rules := [{ kind := .power, who := "Commission", what := "conduct investigations of foreign antitrust law violations", quote := "conduct investigations of possible violations of foreign" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j", some 9⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/1", some 10⟩, rules := [{ kind := .power, who := "Commission", what := "provide investigative assistance to foreign law enforcement agency", when := "upon qualifying written request", refs := [⟨UsLaw.Usc.T15.«s46», "j/2", some 11⟩], quote := "provide the assistance described in paragraph (2)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/2", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/2/A", some 12⟩, rules := [{ kind := .power, who := "Commission", what := "conduct investigations to collect information pertinent to foreign request", quote := "conduct such investigation as the Commission deems" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/2/B", some 13⟩, rules := [{ kind := .power, who := "Commission", what := "seek and accept appointment by district court to assist foreign tribunals", quote := "seek and accept appointment by a United" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3", some 14⟩, rules := [{ kind := .duty, who := "Commission", what := "consider relevant factors when deciding to provide foreign assistance", refs := [⟨UsLaw.Usc.T15.«s46», "j/3/A", some 15⟩, ⟨UsLaw.Usc.T15.«s46», "j/3/B", some 16⟩, ⟨UsLaw.Usc.T15.«s46», "j/3/C", some 17⟩], quote := "the Commission shall consider all relevant factors" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/A", some 15⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether foreign agency agreed to or will provide reciprocity", refs := [⟨UsLaw.Usc.T15.«s46», "j", some 9⟩], quote := "whether the requesting agency has agreed to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/B", some 16⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether complying with request prejudices US public interest", refs := [⟨UsLaw.Usc.T15.«s46», "j", some 9⟩], quote := "whether compliance with the request would prejudice" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/3/C", some 17⟩, rules := [{ kind := .duty, who := "Commission", what := "consider whether foreign proceeding concerns acts injuring significant persons", refs := [⟨UsLaw.Usc.T15.«s46», "j", some 9⟩], quote := "whether the requesting agency’s investigation or enforcement" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4", some 18⟩, rules := [{ kind := .power, who := "Commission", what := "negotiate and conclude international agreement for reciprocal assistance", when := "with approval and oversight of Secretary of State", refs := [⟨UsLaw.Usc.T15.«s46», "j/4/A", some 19⟩, ⟨UsLaw.Usc.T15.«s46», "j/4/B", some 20⟩, ⟨UsLaw.Usc.T15.«s46», "j/4/C", some 21⟩], quote := "negotiate and conclude an international agreement" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/A", some 19⟩, rules := [{ kind := .power, who := "Commission", what := "agree internationally to provide investigative assistance under subsection (j)", refs := [⟨UsLaw.Usc.T15.«s46», "j", some 9⟩], quote := "provide assistance using the powers set forth" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/B", some 20⟩, rules := [{ kind := .power, who := "Commission", what := "agree internationally to disclose materials under subsection (f)", refs := [⟨UsLaw.Usc.T15.«s46», "f", some 5⟩], quote := "disclose materials and information in accordance with" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/4/C", some 21⟩, rules := [{ kind := .power, who := "Commission", what := "agree internationally to cooperate and protect received materials", quote := "engage in further cooperation, and protect materials" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/5", some 22⟩, rules := [{ kind := .effect, who := "Commission", what := "authority granted is in addition to other authority", quote := "The authority provided by this subsection is" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/6", some 23⟩, rules := [{ kind := .prohibition, who := "Commission", what := "act regarding banks, savings institutions, credit unions, common carriers", exc := ["in accordance with undesignated proviso"], quote := "shall not authorize the Commission to take" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "j/7", some 24⟩, rules := [{ kind := .prohibition, who := "Commission", what := "provide investigative assistance to state sponsor of international terrorism", exc := ["determination is rescinded"], quote := "The Commission may not provide investigative assistance" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "k", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "k/1", some 26⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit evidence of Federal criminal violations to Attorney General", quote := "to transmit such evidence to the Attorney" },
-        { kind := .permission, who := "Attorney General", what := "institute criminal proceedings under appropriate statutes", quote := "who may institute criminal proceedings under appropriate" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "k/2", some 27⟩, rules := [{ kind := .duty, who := "Commission", what := "endeavor to ensure foreign criminal materials may be used in US", quote := "Commission shall endeavor to ensure, with respect" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l", some 28⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for cooperative arrangements", refs := [⟨UsLaw.Usc.T15.«s46», "l/1", some 29⟩, ⟨UsLaw.Usc.T15.«s46», "l/2", some 30⟩], quote := "To expend appropriated funds for" },
-        { kind := .effect, who := "Commission", what := "bank exception does not limit necessary non-banking entity investigations", quote := "shall not be construed to limit the" },
-        { kind := .prohibition, who := "officer or employee of Commission", what := "disclose line-of-business data identifying particular establishment", quote := "No officer or employee of the Commission" },
-        { kind := .prohibition, who := "any person", what := "examine line-of-business reports unless designated sworn FTC personnel", quote := "No one other than designated sworn officers" },
-        { kind := .power, who := "Commission", what := "conduct studies and prepare reports on insurance business", when := "upon request by majority of specified Congressional committee", quote := "Commission shall have authority to conduct studies" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/1", some 29⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for cooperative law enforcement groups", quote := "operating expenses and other costs of bilateral" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2", some 30⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/A", some 31⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for meals during consultations and meetings", quote := "incidental expenses as meals taken in the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/B", some 32⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for travel to or from meetings", quote := "travel and transportation to or from such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s46», "l/2/C", some 33⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds for lodging or subsistence", quote := "other related lodging or subsistence" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s46a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s46a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s46a», "", none⟩, rules := [{ kind := .prohibition, who := "Commission", what := "initiate new investigations from legislative resolution unless concurrent", when := "after June 16, 1933", quote := "no new investigations shall be initiated by" }] }],
-    worded := [none] }
-
-noncomputable def c_s47 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s47»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s47», "", none⟩, rules := [{ kind := .power, who := "court", what := "refer antitrust equity suit to Commission as master in chancery", when := "court finds complainant entitled to relief", quote := "the court may, upon the conclusion of" },
-        { kind := .duty, who := "Commission", what := "proceed upon notice and procedure prescribed by court", quote := "The Commission shall proceed upon such notice" },
-        { kind := .power, who := "court", what := "adopt or reject Commission report and enter decree", quote := "the court may adopt or reject such" }] }],
-    worded := [none] }
-
-noncomputable def c_s48 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s48»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s48», "", none⟩, rules := [{ kind := .duty, who := "departments and bureaus of Government", what := "furnish records, papers, and information to Commission upon request", when := "directed by the President", quote := "when directed by the President shall furnish" },
-        { kind := .duty, who := "departments and bureaus of Government", what := "detail officials and employees to Commission as directed", when := "directed by the President", quote := "shall detail from time to time such" }] }],
-    worded := [none] }
-
-noncomputable def c_s49 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s49»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s49», "", none⟩, rules := [{ kind := .right, who := "Commission", what := "access and copy documentary evidence of entities investigated", quote := "have access to, for the purpose of" },
-        { kind := .power, who := "Commission", what := "require witness attendance and production of documentary evidence by subpoena", quote := "have power to require by subpoena the" },
-        { kind := .power, who := "member of Commission", what := "sign subpoenas and administer oaths, examine witnesses, receive evidence", quote := "Any member of the Commission may sign" },
-        { kind := .power, who := "district court of United States", what := "order person to comply with Commission subpoena", quote := "issue an order requiring such person, partnership" },
-        { kind := .power, who := "district court of United States", what := "issue writs of mandamus commanding compliance with subchapter or orders", when := "upon application of Attorney General", quote := "jurisdiction to issue writs of mandamus commanding" },
-        { kind := .power, who := "Commission", what := "order testimony taken by deposition in pending proceeding or investigation", quote := "The Commission may order testimony to be" },
-        { kind := .right, who := "witness", what := "receive same fees and mileage paid in federal courts", quote := "Witnesses summoned before the Commission shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s5 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s5», "", none⟩, rules := [{ kind := .power, who := "court", what := "summon additional parties regardless of residence district", quote := "the court may cause them to be" }] }],
-    worded := [none] }
-
-noncomputable def c_s50 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s50»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s50», "", none⟩, rules := [{ kind := .penalty, who := "any person", what := "fine up to $5,000, imprisonment up to 1 year, or both", cond := ["refusing to testify or produce evidence under court order"], amt := "$1,000 to $5,000", quote := "punished by a fine of not less" },
-        { kind := .penalty, who := "any person", what := "fine up to $5,000, imprisonment up to 3 years, or both", cond := ["willfully falsifying, altering, removing, or withholding records"], amt := "$1,000 to $5,000", quote := "fine of not less than $1,000" },
-        { kind := .penalty, who := "corporation", what := "forfeit $100 per day of default on report filing", when := "failure continues thirty days after notice", amt := "$100 per day", quote := "forfeit to the United States the sum" },
-        { kind := .duty, who := "United States attorney", what := "prosecute for recovery of report forfeitures under Attorney General direction", quote := "duty of the various United States attorneys" },
-        { kind := .penalty, who := "officer or employee of Commission", what := "fine up to $5,000, imprisonment up to 1 year, or both", cond := ["unauthorized publication of information obtained by Commission"], amt := "up to $5,000", quote := "fine not exceeding $5,000, or" }] }],
-    worded := [none] }
-
-noncomputable def c_s51 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s51»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s51», "", none⟩, rules := [{ kind := .effect, who := "subchapter", what := "does not prevent, modify, or repeal antitrust or commerce acts", quote := "Nothing contained in this subchapter shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s52 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s52»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s52», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s52», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person, partnership, or corporation", what := "disseminate false advertisement via mail or in commerce inducing purchases", refs := [⟨UsLaw.Usc.T15.«s52», "a", some 0⟩], quote := "It shall be unlawful for any person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s52», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person, partnership, or corporation", what := "disseminate false advertisement inducing purchases in or affecting commerce", refs := [⟨UsLaw.Usc.T15.«s52», "a", some 0⟩], quote := "By any means, for the purpose of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s52», "b", some 3⟩, rules := [{ kind := .effect, who := "false advertisement", what := "constitutes unfair or deceptive act or practice in or affecting commerce", refs := [⟨UsLaw.Usc.T15.«s52», "a", some 0⟩], quote := "shall be an unfair or deceptive act" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s53 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s53»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s53», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "bring suit to enjoin dissemination of advertisement", cond := ["Commission has reason to believe a/1 and a/2"], refs := [⟨UsLaw.Usc.T15.«s53», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s53», "a/2", some 2⟩], quote := "may bring suit in a district court" },
-        { kind := .duty, who := "court", what := "grant temporary injunction or restraining order without bond", cond := ["proper showing"], quote := "temporary injunction or restraining order shall" },
-        { kind := .permission, who := "Commission", what := "bring suit where defendant resides, transacts business, or venue proper", refs := [⟨UsLaw.Usc.T15.«s53», "a", some 0⟩], quote := "Any suit may be brought where" },
-        { kind := .power, who := "court", what := "add other person, partnership, or corporation as party", cond := ["interests of justice require"], quote := "cause such other person, partnership, or" },
-        { kind := .permission, who := "person serving process", what := "serve process wherever defendant may be found", quote := "process may be served on any person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "b", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "bring suit to enjoin act or practice", cond := ["Commission has reason to believe b/1 and b/2"], refs := [⟨UsLaw.Usc.T15.«s53», "b/1", some 4⟩, ⟨UsLaw.Usc.T15.«s53», "b/2", some 5⟩], quote := "may bring suit in a district court" },
-        { kind := .power, who := "court", what := "grant temporary restraining order or preliminary injunction without bond", cond := ["proper showing", "notice to defendant"], quote := "temporary restraining order or a preliminary injunction" },
-        { kind := .duty, who := "court", what := "dissolve temporary restraining order or preliminary injunction", cond := ["complaint not filed within period specified"], quote := "order or injunction shall be dissolved" },
-        { kind := .power, who := "Commission", what := "seek permanent injunction", quote := "Commission may seek, and after proper" },
-        { kind := .power, who := "court", what := "issue permanent injunction", cond := ["proper proof"], quote := "court may issue, a permanent injunction" },
-        { kind := .permission, who := "Commission", what := "bring suit where defendant resides, transacts business, or venue proper", refs := [⟨UsLaw.Usc.T15.«s53», "b", some 3⟩], quote := "Any suit may be brought where" },
-        { kind := .power, who := "court", what := "add other person, partnership, or corporation as party", cond := ["interests of justice require"], quote := "cause such other person, partnership, or" },
-        { kind := .permission, who := "person serving process", what := "serve process wherever defendant may be found", quote := "process may be served on any person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "c", some 6⟩, rules := [{ kind := .power, who := "person authorized by Commission", what := "serve any process of Commission under this section", refs := [⟨UsLaw.Usc.T15.«s53», "c/1", some 7⟩, ⟨UsLaw.Usc.T15.«s53», "c/2", some 8⟩, ⟨UsLaw.Usc.T15.«s53», "c/3", some 9⟩], quote := "may be served by any person" },
-        { kind := .effect, who := "verified return", what := "constitute proof of service of process", quote := "verified return by the person serving" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "c/1", some 7⟩, rules := [{ kind := .procedure, who := "person serving process", what := "deliver copy to person, partner, officer, or director", quote := "delivering a copy of such process" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "c/2", some 8⟩, rules := [{ kind := .procedure, who := "person serving process", what := "leave copy at residence or principal office or business", quote := "leaving a copy of such process" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "c/3", some 9⟩, rules := [{ kind := .procedure, who := "person serving process", what := "mail copy by registered or certified mail", quote := "mailing a copy of such process" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "d", some 10⟩, rules := [{ kind := .duty, who := "court", what := "exclude publication issue from restraining order or injunction", cond := ["satisfaction of court as to d/1 and d/2"], refs := [⟨UsLaw.Usc.T15.«s53», "d/1", some 11⟩, ⟨UsLaw.Usc.T15.«s53», "d/2", some 12⟩], quote := "court shall exclude such issue from" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "d/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s53», "d/2", some 12⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s54 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s54»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s54», "a", some 0⟩, rules := [{ kind := .penalty, who := "violator", what := "misdemeanor punished by fine, imprisonment, or both", cond := ["commodity injurious to health or intent to defraud"], amt := "max $5000 fine, max 6 months prison", quote := "be guilty of a misdemeanor, and upon" },
-        { kind := .penalty, who := "violator", what := "misdemeanor punished by fine, imprisonment, or both", cond := ["conviction committed after first conviction"], amt := "max $10000 fine, max 1 year prison", quote := "punishment shall be by a fine of" },
-        { kind := .effect, who := "meats and meat food products", what := "conclusively presumed not injurious to health", cond := ["inspected, marked, and labeled under Meat Inspection Act"], when := "at time leaving official establishments", quote := "conclusively presumed not injurious to health" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s54», "b", some 1⟩, rules := [{ kind := .exemption, who := "advertising medium or publisher", what := "not liable under this section", exc := ["manufacturer, packer, distributor, or seller", "refused request for name and address"], quote := "No publisher, radio-broadcast licensee, or agency" },
-        { kind := .exemption, who := "advertising agency", what := "not liable under this section", exc := ["refused request for name and address of manufacturer"], quote := "No advertising agency shall be liable" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s55 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s55»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s55», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "a/1", some 1⟩, rules := [{ kind := .definition, who := "false advertisement", what := "advertisement other than labeling which is misleading materially", scope := "/us/usc/t15/s52, /us/usc/t15/s53, /us/usc/t15/s54", refs := [⟨UsLaw.Usc.T15.«s52», "", none⟩, ⟨UsLaw.Usc.T15.«s53», "", none⟩, ⟨UsLaw.Usc.T15.«s54», "", none⟩], quote := "term “false advertisement” means an advertisement" },
-        { kind := .exemption, who := "drug advertisement", what := "not deemed false", cond := ["disseminated only to medical profession", "no false fact", "formula disclosed"], quote := "No advertisement of a drug shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "a/2", some 2⟩, rules := [{ kind := .effect, who := "oleomargarine or margarine advertisement", what := "deemed misleading materially", cond := ["representations suggest it is a dairy product"], quote := "advertisement shall be deemed misleading in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "b", some 3⟩, rules := [{ kind := .definition, who := "food", what := "specified articles used for food, drink, or chewing gum", scope := "/us/usc/t15/s52, /us/usc/t15/s53, /us/usc/t15/s54", refs := [⟨UsLaw.Usc.T15.«s52», "", none⟩, ⟨UsLaw.Usc.T15.«s53», "", none⟩, ⟨UsLaw.Usc.T15.«s54», "", none⟩], quote := "term “food” means (1) articles used" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "c", some 4⟩, rules := [{ kind := .definition, who := "drug", what := "specified articles recognized in pharmacopoeia, or affecting body", scope := "/us/usc/t15/s52, /us/usc/t15/s53, /us/usc/t15/s54", refs := [⟨UsLaw.Usc.T15.«s52», "", none⟩, ⟨UsLaw.Usc.T15.«s53», "", none⟩, ⟨UsLaw.Usc.T15.«s54», "", none⟩], quote := "term “drug” means (1) articles recognized" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "d", some 5⟩, rules := [{ kind := .definition, who := "device", what := "instrument, apparatus, or similar article meeting specified criteria", exc := ["used in subsection (a)"], scope := "/us/usc/t15/s52, /us/usc/t15/s53, /us/usc/t15/s54", refs := [⟨UsLaw.Usc.T15.«s55», "d/1", some 6⟩, ⟨UsLaw.Usc.T15.«s55», "d/2", some 7⟩, ⟨UsLaw.Usc.T15.«s55», "d/3", some 8⟩, ⟨UsLaw.Usc.T15.«s52», "", none⟩, ⟨UsLaw.Usc.T15.«s53», "", none⟩, ⟨UsLaw.Usc.T15.«s54», "", none⟩], quote := "term “device” (except when used in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "e", some 9⟩, rules := [{ kind := .definition, who := "cosmetic", what := "articles applied to human body for cleansing or beautifying", exc := ["soap"], scope := "/us/usc/t15/s52, /us/usc/t15/s53, /us/usc/t15/s54", refs := [⟨UsLaw.Usc.T15.«s52», "", none⟩, ⟨UsLaw.Usc.T15.«s53», "", none⟩, ⟨UsLaw.Usc.T15.«s54», "", none⟩], quote := "term “cosmetic” means (1) articles to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "f", some 10⟩, rules := [{ kind := .definition, who := "oleomargarine or margarine", what := "specified substances, mixtures, and compounds", refs := [⟨UsLaw.Usc.T15.«s55», "f/1", some 11⟩, ⟨UsLaw.Usc.T15.«s55», "f/2", some 12⟩], quote := "term “oleomargarine” or “margarine” includes" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "f/1", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s55», "f/2", some 12⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s56 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s56»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "commence, defend, intervene in, and supervise civil litigation", cond := ["notification given under a/1/A", "Attorney General fails under a/1/B"], exc := ["provided in paragraph (2) or (3)"], refs := [⟨UsLaw.Usc.T15.«s56», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T15.«s56», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s56», "a/2", some 4⟩, ⟨UsLaw.Usc.T15.«s56», "a/3/A", some 11⟩], quote := "Commission may commence, defend, or intervene" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Commission", what := "give written notification and undertake consultation with Attorney General", quote := "Commission gives written notification and undertakes" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/2", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "exclusively commence, defend, and supervise litigation of specified actions", exc := ["provided in paragraph (3)", "Commission authorizes Attorney General"], refs := [⟨UsLaw.Usc.T15.«s56», "a/2/A", some 5⟩, ⟨UsLaw.Usc.T15.«s56», "a/2/B", some 6⟩, ⟨UsLaw.Usc.T15.«s56», "a/2/C", some 7⟩, ⟨UsLaw.Usc.T15.«s56», "a/2/D", some 8⟩, ⟨UsLaw.Usc.T15.«s56», "a/2/E", some 9⟩, ⟨UsLaw.Usc.T15.«s56», "a/3/A", some 11⟩], quote := "Commission shall have exclusive authority to" },
-        { kind := .duty, who := "Commission", what := "inform Attorney General of exercise of exclusive authority", refs := [⟨UsLaw.Usc.T15.«s56», "a/2", some 4⟩], quote := "Commission shall inform the Attorney General" },
-        { kind := .right, who := "Attorney General", what := "intervene on behalf of United States", refs := [⟨UsLaw.Usc.T15.«s56», "a/2", some 4⟩], quote := "shall not preclude the Attorney General" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/2/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/2/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/2/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/2/D", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/2/E", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/3/A", some 11⟩, rules := [{ kind := .power, who := "Commission", what := "represent itself before Supreme Court", cond := ["written request within 10 days", "a/3/A/i or a/3/A/ii met"], when := "within 10 days after judgment", refs := [⟨UsLaw.Usc.T15.«s56», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s56», "a/2", some 4⟩, ⟨UsLaw.Usc.T15.«s56», "a/3/A/i", some 12⟩, ⟨UsLaw.Usc.T15.«s56», "a/3/A/ii", some 13⟩], quote := "represent itself through any of its attorneys" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/3/A/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/3/A/ii", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/3/B", some 14⟩, rules := [{ kind := .prohibition, who := "Attorney General", what := "agree to settlement, compromise, dismissal, or confess error", exc := ["Commission concurs"], refs := [⟨UsLaw.Usc.T15.«s56», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s56», "a/2", some 4⟩], quote := "Attorney General may not agree to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/3/C", some 15⟩, rules := [{ kind := .definition, who := "Attorney General", what := "Solicitor General", scope := "a/3", refs := [⟨UsLaw.Usc.T15.«s56», "a/3", some 10⟩], quote := "term “Attorney General” includes the Solicitor" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/4", some 16⟩, rules := [{ kind := .effect, who := "Attorney General", what := "has one-half time required to comply with procedural requirement", cond := ["Commission right may be extinguished by deadline"], refs := [⟨UsLaw.Usc.T15.«s56», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s56», "a/3/A/ii", some 13⟩], quote := "Attorney General shall have one-half of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "a/5", some 17⟩, rules := [{ kind := .effect, who := "subsection a", what := "applies notwithstanding 28 USC chapter 31 or other law", refs := [⟨UsLaw.Usc.T15.«s56», "a", some 0⟩], quote := "subsection shall apply notwithstanding chapter 31" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "b", some 18⟩, rules := [{ kind := .duty, who := "Commission", what := "certify facts to Attorney General for criminal penalty", cond := ["reason to believe person liable"], refs := [⟨UsLaw.Usc.T15.«s56», "b", some 18⟩], quote := "Commission shall certify the facts to" },
-        { kind := .duty, who := "Attorney General", what := "cause appropriate criminal proceedings to be brought", cond := ["Commission certifies facts"], refs := [⟨UsLaw.Usc.T15.«s56», "b", some 18⟩], quote := "duty it shall be to cause" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "c", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "c/1", some 20⟩, rules := [{ kind := .power, who := "Commission", what := "designate Commission attorneys to assist Attorney General in foreign litigation", cond := ["concurrence of Attorney General"], quote := "Commission may designate Commission attorneys to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "c/2", some 21⟩, rules := [{ kind := .power, who := "Commission", what := "expend appropriated funds to reimburse Attorney General for foreign counsel", cond := ["agreement with Attorney General"], quote := "Commission is authorized to expend appropriated" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "c/3", some 22⟩, rules := [{ kind := .effect, who := "subsection c", what := "does not authorize payment of claims except from permanent appropriation", refs := [⟨UsLaw.Usc.T15.«s56», "c", some 19⟩], quote := "Nothing in this subsection authorizes the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s56», "c/4", some 23⟩, rules := [{ kind := .effect, who := "subsection c authority", what := "is in addition to other authority of Commission or AG", refs := [⟨UsLaw.Usc.T15.«s56», "c", some 19⟩], quote := "authority provided by this subsection is" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s57 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57», "", none⟩, rules := [{ kind := .effect, who := "remainder of subchapter", what := "unaffected if any provision or application is held invalid", quote := "remainder of this subchapter, and the" }] }],
-    worded := [none] }
-
-noncomputable def c_s57a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "a/1/A", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "prescribe interpretive rules and general statements of policy", exc := ["subsection (h) applies"], refs := [⟨UsLaw.Usc.T15.«s57a», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s57a», "h", some 62⟩], quote := "interpretive rules and general statements of policy" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "prescribe rules defining unfair or deceptive acts or practices", exc := ["subsection (h) applies", "standard or certification trade rule"], refs := [⟨UsLaw.Usc.T15.«s57a», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s57a», "h", some 62⟩], quote := "rules which define with specificity acts" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "a/2", some 4⟩, rules := [{ kind := .effect, who := "Commission", what := "lacks authority under subchapter to prescribe trade regulation rules", refs := [⟨UsLaw.Usc.T15.«s57a», "", none⟩], quote := "shall have no authority under this subchapter" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/1", some 6⟩, rules := [{ kind := .procedure, who := "Commission", what := "proceed under rulemaking requirements and informal hearing procedures", when := "prescribing rule under (a)(1)(B)", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩, ⟨UsLaw.Usc.T15.«s57a», "e/1/B", some 38⟩], quote := "proceed in accordance with" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/2/A", some 8⟩, rules := [{ kind := .duty, who := "Commission", what := "publish advance notice of proposed rulemaking in Federal Register", when := "prior to publishing notice under (1)(A)", refs := [⟨UsLaw.Usc.T15.«s57a», "b/1", some 6⟩], quote := "publish an advance notice of proposed rulemaking" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/2/A/i", some 9⟩, rules := [{ kind := .duty, who := "advance notice", what := "contain description of inquiry, objectives, and regulatory alternatives", refs := [⟨UsLaw.Usc.T15.«s57a», "b/2/A", some 8⟩], quote := "contain a brief description of the area" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/2/A/ii", some 10⟩, rules := [{ kind := .duty, who := "advance notice", what := "invite response of interested parties and suggestions", refs := [⟨UsLaw.Usc.T15.«s57a», "b/2/A", some 8⟩], quote := "invite the response of interested parties" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/2/B", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "submit advance notice to designated congressional committees", refs := [⟨UsLaw.Usc.T15.«s57a», "b/2/A", some 8⟩], quote := "submit such advance notice of proposed rulemaking" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/2/C", some 12⟩, rules := [{ kind := .duty, who := "Commission", what := "submit proposed rule notice to committees 30 days prior", refs := [⟨UsLaw.Usc.T15.«s57a», "b/1", some 6⟩], quote := "30 days before the publication of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/3", some 13⟩, rules := [{ kind := .power, who := "Commission", what := "issue proposed rulemaking notice only if practices are prevalent", refs := [⟨UsLaw.Usc.T15.«s57a», "b/1", some 6⟩, ⟨UsLaw.Usc.T15.«s57a», "b/3/A", some 14⟩, ⟨UsLaw.Usc.T15.«s57a», "b/3/B", some 15⟩], quote := "issue a notice of proposed rulemaking pursuant" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/3/A", some 14⟩, rules := [{ kind := .effect, who := "Commission", what := "determine prevalence based on issued cease and desist orders", refs := [⟨UsLaw.Usc.T15.«s57a», "b/3", some 13⟩], quote := "issued cease and desist orders regarding such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "b/3/B", some 15⟩, rules := [{ kind := .effect, who := "Commission", what := "determine prevalence based on widespread pattern of practices", refs := [⟨UsLaw.Usc.T15.«s57a», "b/3", some 13⟩], quote := "indicates a widespread pattern of unfair" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩, rules := [{ kind := .duty, who := "Commission", what := "conduct informal hearings under specified procedure", refs := [⟨UsLaw.Usc.T15.«s57a», "b/1", some 6⟩, ⟨UsLaw.Usc.T15.«s57a», "c/1/A", some 18⟩, ⟨UsLaw.Usc.T15.«s57a», "c/1/B", some 19⟩, ⟨UsLaw.Usc.T15.«s57a», "c/1/C", some 20⟩, ⟨UsLaw.Usc.T15.«s57a», "c/2", some 21⟩, ⟨UsLaw.Usc.T15.«s57a», "c/3", some 24⟩, ⟨UsLaw.Usc.T15.«s57a», "c/4/A", some 26⟩, ⟨UsLaw.Usc.T15.«s57a», "c/4/B", some 27⟩, ⟨UsLaw.Usc.T15.«s57a», "c/5", some 28⟩], quote := "conduct any informal hearings required by subsection" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/1/A", some 18⟩, rules := [{ kind := .duty, who := "Commission", what := "provide for conduct of proceedings by hearing officers", refs := [⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩], quote := "provide for the conduct of proceedings" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/1/B", some 19⟩, rules := [{ kind := .duty, who := "presiding officer", what := "make recommended decision and report to chief presiding officer", refs := [⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩], quote := "officer who presides over the rulemaking" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/1/C", some 20⟩, rules := [{ kind := .prohibition, who := "presiding officer", what := "consult person on fact in issue without notice", exc := ["required for ex parte matters authorized by law"], refs := [⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩], quote := "no presiding officer shall consult any person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/2", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/2/A", some 22⟩, rules := [{ kind := .right, who := "interested person", what := "present position orally or by documentary submission", refs := [⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩, ⟨UsLaw.Usc.T15.«s57a», "c/3", some 24⟩], quote := "present his position orally or by documentary" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/2/B", some 23⟩, rules := [{ kind := .right, who := "interested person", what := "present rebuttal submissions and conduct cross-examination on material facts", cond := ["Commission determines disputed issues of material fact"], refs := [⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩], quote := "present such rebuttal submissions and to conduct" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/3", some 24⟩, rules := [{ kind := .power, who := "Commission", what := "prescribe rules and rulings to avoid hearing costs or delay", refs := [⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩, ⟨UsLaw.Usc.T15.«s57a», "c/2", some 21⟩], quote := "prescribe such rules and make such rulings" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/4/A", some 26⟩, rules := [{ kind := .power, who := "Commission", what := "limit group representation and manner of cross-examination", cond := ["group members cannot agree upon single representative"], exc := ["subparagraph (B) applies"], refs := [⟨UsLaw.Usc.T15.«s57a», "c/2", some 21⟩, ⟨UsLaw.Usc.T15.«s57a», "c/3", some 24⟩, ⟨UsLaw.Usc.T15.«s57a», "c/4/B", some 27⟩], quote := "limiting the representation of such interest" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/4/B", some 27⟩, rules := [{ kind := .right, who := "group member", what := "conduct cross-examination on issues affecting particular interests", cond := ["good faith effort made", "substantial issues not presented"], refs := [⟨UsLaw.Usc.T15.«s57a», "c/4/A", some 26⟩], quote := "shall not be denied under the authority" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "c/5", some 28⟩, rules := [{ kind := .duty, who := "Commission", what := "take verbatim transcript of oral presentation and cross-examination", refs := [⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩], quote := "verbatim transcript shall be taken of any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "d", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "d/1", some 30⟩, rules := [{ kind := .duty, who := "Commission", what := "include prevalence, context, and economic effect in statement", when := "promulgating rule under (a)(1)(B)", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "statement of basis and purpose to accompany" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "d/2/A", some 32⟩, rules := [{ kind := .definition, who := "Commission", what := "person authorized to act in behalf of Commission", scope := "d, b, c", refs := [⟨UsLaw.Usc.T15.«s57a», "d", some 29⟩, ⟨UsLaw.Usc.T15.«s57a», "b", some 5⟩, ⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩], quote := "includes any person authorized to act in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "d/2/B", some 33⟩, rules := [{ kind := .procedure, who := "Commission", what := "prescribe substantive amendment or repeal under subsection (a)(1)(B) procedures", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s57a», "g", some 58⟩], quote := "substantive amendment to, or repeal of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "d/3", some 34⟩, rules := [{ kind := .effect, who := "rule violation", what := "constitutes unfair or deceptive practice violation", exc := ["Commission expressly provides otherwise in rule"], when := "rule under (a)(1)(B) takes effect", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "subsequent violation thereof shall constitute an unfair" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/1/A", some 37⟩, rules := [{ kind := .right, who := "interested person", what := "petition for judicial review within 60 days of rule", when := "within 60 days after rule promulgated", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "may file a petition, in the United" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/1/B", some 38⟩, rules := [{ kind := .definition, who := "rulemaking record", what := "rule, statement, transcript, submissions, and relevant information", scope := "/us/usc/t15/s57a", refs := [⟨UsLaw.Usc.T15.«s57a», "c/5", some 28⟩], quote := "term “rulemaking record” means the rule" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/2", some 39⟩, rules := [{ kind := .power, who := "court", what := "order Commission to provide opportunity for additional submissions", refs := [⟨UsLaw.Usc.T15.«s57a», "e/1/A", some 37⟩], quote := "court may order the Commission to provide" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/3", some 40⟩, rules := [{ kind := .duty, who := "court", what := "review rule under chapter 7 of title 5", refs := [⟨UsLaw.Usc.T15.«s57a», "e/1/A", some 37⟩, ⟨UsLaw.Usc.T15.«s57a», "e/3/A", some 41⟩, ⟨UsLaw.Usc.T15.«s57a», "e/3/B", some 42⟩], quote := "court shall have jurisdiction to review the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/3/A", some 41⟩, rules := [{ kind := .duty, who := "court", what := "set aside rule if unsupported by substantial evidence", refs := [⟨UsLaw.Usc.T15.«s57a», "e/3", some 40⟩, ⟨UsLaw.Usc.T15.«s57a», "e/1/B", some 38⟩], quote := "not supported by substantial evidence in the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/3/B", some 42⟩, rules := [{ kind := .duty, who := "court", what := "set aside rule if disclosure of disputed facts precluded", refs := [⟨UsLaw.Usc.T15.«s57a», "e/3", some 40⟩, ⟨UsLaw.Usc.T15.«s57a», "e/3/B/i", some 43⟩, ⟨UsLaw.Usc.T15.«s57a», "e/3/B/ii", some 44⟩], quote := "has precluded disclosure of disputed material facts" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/3/B/i", some 43⟩, rules := [{ kind := .other, who := "petitioner", what := "Commission determination that petitioner cannot cross-examine or rebut", refs := [⟨UsLaw.Usc.T15.«s57a», "e/3/B", some 42⟩, ⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩], quote := "determination under subsection (c) that the petitioner" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/3/B/ii", some 44⟩, rules := [{ kind := .other, who := "Commission", what := "Commission rule or ruling limiting cross-examination or rebuttal", refs := [⟨UsLaw.Usc.T15.«s57a», "e/3/B", some 42⟩, ⟨UsLaw.Usc.T15.«s57a», "c", some 16⟩], quote := "rule or ruling under subsection (c) limiting" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/4", some 45⟩, rules := [{ kind := .effect, who := "court judgment", what := "final subject to Supreme Court review", refs := [⟨UsLaw.Usc.T15.«s57a», "e/3", some 40⟩], quote := "judgment of the court affirming or setting" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/5/A", some 47⟩, rules := [{ kind := .other, who := "remedies", what := "additional to other legal remedies", refs := [⟨UsLaw.Usc.T15.«s57a», "e", some 35⟩], quote := "Remedies under the preceding paragraphs of this" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/5/B", some 48⟩, rules := [{ kind := .effect, who := "United States Courts of Appeal", what := "exclusive jurisdiction of judicial review actions", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "Courts of Appeal shall have exclusive jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "e/5/C", some 49⟩, rules := [{ kind := .procedure, who := "petitioner", what := "review hearing determination only under subsection (e)", refs := [⟨UsLaw.Usc.T15.«s57a», "e/3/B", some 42⟩, ⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "reviewed only in a proceeding under this" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "f", some 50⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "f/1", some 51⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "f/2", some 52⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "f/2/A", some 53⟩, rules := [{ kind := .definition, who := "bank", what := "national banks and Federal branches/agencies of foreign banks", scope := "/us/usc/t15/s57a", refs := [⟨UsLaw.Usc.T15.«s57a», "f/2", some 52⟩], quote := "national banks and Federal branches and Federal" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "f/2/B", some 54⟩, rules := [{ kind := .definition, who := "bank", what := "member banks, certain foreign branches, commercial lending companies", scope := "/us/usc/t15/s57a", refs := [⟨UsLaw.Usc.T15.«s57a», "f/2", some 52⟩], quote := "member banks of the Federal Reserve System" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "f/2/C", some 55⟩, rules := [{ kind := .definition, who := "bank", what := "FDIC-insured banks and insured State branches of foreign banks", scope := "/us/usc/t15/s57a", refs := [⟨UsLaw.Usc.T15.«s57a», "f/2", some 52⟩], quote := "banks insured by the Federal Deposit Insurance" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "f/3", some 56⟩, rules := [{ kind := .definition, who := "savings and loan institution", what := "same meaning as in specified reference", scope := "/us/usc/t15/s57a", quote := "savings and loan institution” has the same" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "f/4", some 57⟩, rules := [{ kind := .definition, who := "Federal credit union", what := "same meaning as in sections 1766 and 1786", scope := "/us/usc/t15/s57a", quote := "Federal credit union” has the same meaning" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "g", some 58⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "g/1", some 59⟩, rules := [{ kind := .right, who := "regulated person", what := "petition Commission for exemption from trade regulation rule", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩], quote := "petition the Commission for an exemption from" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "g/2", some 60⟩, rules := [{ kind := .power, who := "Commission", what := "exempt person or class from rule", cond := ["application not necessary to prevent unfair/deceptive practice"], refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s57a», "g/1", some 59⟩], quote := "Commission may exempt such person or class" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "g/3", some 61⟩, rules := [{ kind := .effect, who := "rule applicability", what := "not stayed by pendency of exemption or judicial proceedings", refs := [⟨UsLaw.Usc.T15.«s57a», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s57a», "g/1", some 59⟩], quote := "Neither the pendency of a proceeding under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "h", some 62⟩, rules := [{ kind := .prohibition, who := "Commission", what := "promulgate rule in pending children advertising proceeding", refs := [⟨UsLaw.Usc.T15.«s57a», "", none⟩], quote := "Commission shall not have any authority to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "i", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "i/1", some 64⟩, rules := [{ kind := .definition, who := "outside party", what := "person other than Commissioner, employee, or contractor", scope := "i", refs := [⟨UsLaw.Usc.T15.«s57a», "i", some 63⟩], quote := "outside party” means any person other than" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "i/2", some 65⟩, rules := [{ kind := .duty, who := "Commission", what := "promulgate rule authorizing meetings with outside parties", refs := [⟨UsLaw.Usc.T15.«s57a», "i/1", some 64⟩, ⟨UsLaw.Usc.T15.«s57a», "i/2/A", some 66⟩, ⟨UsLaw.Usc.T15.«s57a», "i/2/B", some 67⟩], quote := "publish a proposed rule, and not later" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "i/2/A", some 66⟩, rules := [{ kind := .duty, who := "rule", what := "require notice of outside meeting in weekly calendar", refs := [⟨UsLaw.Usc.T15.«s57a», "i/2", some 65⟩], quote := "notice of any such meeting shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "i/2/B", some 67⟩, rules := [{ kind := .duty, who := "rule", what := "require verbatim record or summary in rulemaking record", refs := [⟨UsLaw.Usc.T15.«s57a», "i/2", some 65⟩], quote := "verbatim record or a summary of any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57a», "j", some 68⟩, rules := [{ kind := .duty, who := "Commission", what := "promulgate rule prohibiting ex parte communications by investigative personnel", exc := ["communication required for ex parte matters under law"], refs := [⟨UsLaw.Usc.T15.«s57a», "", none⟩], quote := "prohibit any officer, employee, or agent" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68] }
-
-noncomputable def c_s57b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "commence civil action for rule violation in district/state court", cond := ["person, partnership, or corporation violates rule"], refs := [⟨UsLaw.Usc.T15.«s57b», "b", some 3⟩], quote := "Commission may commence a civil action against" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "a/2", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "commence civil action following final cease and desist order", cond := ["dishonest or fraudulent act", "final order issued"], refs := [⟨UsLaw.Usc.T15.«s57b», "b", some 3⟩], quote := "Commission may commence a civil action against" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "b", some 3⟩, rules := [{ kind := .power, who := "court", what := "grant relief necessary to redress injury to consumers", exc := ["exemplary or punitive damages"], scope := "actions under subsection (a)", refs := [⟨UsLaw.Usc.T15.«s57b», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s57b», "a/2", some 2⟩], quote := "court in an action under subsection (a)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "c/1", some 5⟩, rules := [{ kind := .effect, who := "Commission findings", what := "conclusive as to material facts in subsequent civil action", cond := ["final cease and desist order issued"], exc := ["order expressly provides otherwise", "final by non-appeal"], refs := [⟨UsLaw.Usc.T15.«s57b», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s57b», "a/2", some 2⟩], quote := "findings of the Commission as to the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "c/2", some 6⟩, rules := [{ kind := .duty, who := "court", what := "cause notice to be given to allegedly injured persons", refs := [⟨UsLaw.Usc.T15.«s57b», "", none⟩], quote := "court shall cause notice of an action" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "d", some 7⟩, rules := [{ kind := .prohibition, who := "Commission", what := "bring action more than 3 years after violation", exc := ["action commenced within one year of final order"], refs := [⟨UsLaw.Usc.T15.«s57b», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s57b», "a/2", some 2⟩], quote := "No action may be brought by the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b», "e", some 8⟩, rules := [{ kind := .other, who := "remedies", what := "additional to other Federal or State remedies", refs := [⟨UsLaw.Usc.T15.«s57b», "", none⟩], quote := "Remedies provided in this section are in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s57b_1 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57b–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "“civil investigative demand” and “demand”", what := "demand issued by Commission under subsection (c)(1)", refs := [⟨UsLaw.Usc.T15.«s57b–1», "c/1", some 15⟩], quote := "mean any demand issued by" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "“Commission investigation”", what := "inquiry conducted by investigator regarding unfair acts or antitrust violations", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩], quote := "means any inquiry conducted by" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "“Commission investigator”", what := "attorney or investigator employed by Commission charged with enforcing provisions", quote := "means any attorney or investigator" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "“custodian”", what := "custodian or deputy custodian designated under referenced section", quote := "means the custodian or any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/5", some 5⟩, rules := [{ kind := .definition, who := "“documentary material”", what := "original or copy of document or data compilation", quote := "includes the original or any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/6", some 6⟩, rules := [{ kind := .definition, who := "“person”", what := "natural person, partnership, corporation, association, or legal entity", quote := "means any natural person, partnership," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/7", some 7⟩, rules := [{ kind := .definition, who := "“violation”", what := "unfair or deceptive act or practice or antitrust violation", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/8", some 8⟩], quote := "means any act or omission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/8", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/8/A", some 9⟩, rules := [{ kind := .definition, who := "“antitrust violation”", what := "unfair method of competition", scope := "a/8", quote := "any unfair method of competition" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/8/B", some 10⟩, rules := [{ kind := .definition, who := "“antitrust violation”", what := "Clayton Act violation or federal restraint of trade violation", scope := "a/8", quote := "any violation of the Clayton" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/8/C", some 11⟩, rules := [{ kind := .definition, who := "“antitrust violation”", what := "foreign antitrust violation under International Antitrust Enforcement Assistance Act", scope := "a/8", quote := "any violation of any of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "a/8/D", some 12⟩, rules := [{ kind := .definition, who := "“antitrust violation”", what := "pre-transaction activity that may result in unfair competition or violation", scope := "a/8", quote := "any activity in preparation for" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "b", some 13⟩, rules := [{ kind := .duty, who := "Commission", what := "conduct actions respecting unfair or deceptive practices under subsection (c)", refs := [⟨UsLaw.Usc.T15.«s57b–1», "c", some 14⟩], quote := "shall be conducted pursuant to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/1", some 15⟩, rules := [{ kind := .power, who := "Commission", what := "issue civil investigative demand for materials, answers, or oral testimony", when := "before institution of subchapter proceedings", quote := "Commission may, before the institution" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/2", some 16⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "state nature of alleged violation conduct and applicable law", quote := "Each civil investigative demand shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/3", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/3/A", some 18⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "describe each class of documentary material with definiteness", quote := "describe each class of documentary" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/3/B", some 19⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "prescribe reasonable return date for documentary material", quote := "prescribe a return date or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/3/C", some 20⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "identify custodian to whom material shall be made available", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/4", some 4⟩], quote := "identify the custodian to whom" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/4", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/4/A", some 22⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "describe each class of tangible things with definiteness", quote := "describe each class of tangible" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/4/B", some 23⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "prescribe reasonable return date for tangible things", quote := "prescribe a return date or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/4/C", some 24⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "identify custodian to whom tangible things shall be submitted", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/4", some 4⟩], quote := "identify the custodian to whom" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/5", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/5/A", some 26⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "propound with definiteness reports produced or questions answered", quote := "propound with definiteness and certainty" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/5/B", some 27⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "prescribe date for submitting written reports or answers", quote := "prescribe a date or dates" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/5/C", some 28⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "identify custodian to whom reports or answers submitted", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/4", some 4⟩], quote := "identify the custodian to whom" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/6", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/6/A", some 30⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "prescribe date, time, and place oral testimony commences", quote := "prescribe a date, time, and" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/6/B", some 31⟩, rules := [{ kind := .duty, who := "civil investigative demand", what := "identify investigating investigator and custodian receiving transcript", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s57b–1», "a/4", some 4⟩], quote := "identify a Commission investigator who" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/7/A", some 33⟩, rules := [{ kind := .power, who := "Commission investigator", what := "serve civil investigative demand within territorial jurisdiction of US court", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩], quote := "served by any Commission investigator" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/7/B", some 34⟩, rules := [{ kind := .power, who := "Commission", what := "serve demand or petition outside US court jurisdiction per FRCP", quote := "served upon any person who" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/7/C", some 35⟩, rules := [{ kind := .effect, who := "United States District Court for the District of Columbia", what := "has jurisdiction respecting compliance as if person personally within jurisdiction", quote := "shall have the same jurisdiction" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/8", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/8/A", some 37⟩, rules := [{ kind := .procedure, who := "Commission", what := "serve entity by delivering copy to partner, officer, or agent", quote := "delivering a duly executed copy" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/8/B", some 38⟩, rules := [{ kind := .procedure, who := "Commission", what := "serve entity by delivering copy to principal office or business", quote := "delivering a duly executed copy" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/8/C", some 39⟩, rules := [{ kind := .procedure, who := "Commission", what := "serve entity by registered or certified mail to principal office", quote := "depositing a duly executed copy" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/9", some 40⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/9/A", some 41⟩, rules := [{ kind := .procedure, who := "Commission", what := "serve natural person by delivering duly executed copy", quote := "delivering a duly executed copy" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/9/B", some 42⟩, rules := [{ kind := .procedure, who := "Commission", what := "serve natural person by registered or certified mail to address", quote := "depositing a duly executed copy" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/10", some 43⟩, rules := [{ kind := .effect, who := "verified return of service", what := "constitutes proof of service of demand or enforcement petition", quote := "setting forth the manner of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/11", some 44⟩, rules := [{ kind := .duty, who := "person producing documentary material", what := "produce under sworn certificate confirming all required material produced", quote := "shall be made under a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/12", some 45⟩, rules := [{ kind := .duty, who := "person submitting tangible things", what := "submit under sworn certificate confirming all required things submitted", quote := "shall be made under a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/13", some 46⟩, rules := [{ kind := .duty, who := "person responding to reporting requirement", what := "answer under oath separately and fully unless objected to", quote := "Each reporting requirement or question" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/A", some 48⟩, rules := [{ kind := .duty, who := "Commission investigator", what := "put witness on oath, record, transcribe, and transmit transcript", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s57b–1», "a/4", some 4⟩], quote := "Any Commission investigator before whom" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/B", some 49⟩, rules := [{ kind := .duty, who := "Commission investigator", what := "exclude all unauthorized persons from oral testimony location", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩], quote := "shall exclude from the place" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/C", some 50⟩, rules := [{ kind := .procedure, who := "Commission investigator and witness", what := "take oral testimony in district where person resides, is found, or transacts business", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩], quote := "shall be taken in the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/D/i", some 52⟩, rules := [{ kind := .right, who := "person compelled for oral testimony", what := "be accompanied, represented, and advised by an attorney", quote := "accompanied, represented, and advised by" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/D/ii", some 53⟩, rules := [{ kind := .right, who := "person testifying or attorney", what := "object on record to question on grounds of right or privilege", quote := "object on the record to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/D/iii", some 54⟩, rules := [{ kind := .power, who := "Commission", what := "compel testimony under referenced provisions if self-incrimination privilege claimed", quote := "testimony of such person may" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/E/i", some 56⟩, rules := [{ kind := .procedure, who := "Commission investigator and witness", what := "examine, correct, and sign transcript unless waived or excused", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩], quote := "afford the witness (who may" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/E/ii", some 57⟩, rules := [{ kind := .duty, who := "Commission investigator", what := "sign transcript stating reason if unsigned during 30-day period", when := "during the 30-day period", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩], quote := "Commission investigator shall sign the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/F", some 58⟩, rules := [{ kind := .duty, who := "Commission investigator", what := "certify transcript and deliver or mail to custodian", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s57b–1», "a/4", some 4⟩], quote := "certify on the transcript that" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/G", some 59⟩, rules := [{ kind := .duty, who := "Commission investigator", what := "furnish copy of transcript to witness only", exc := ["Commission limits witness to inspection"], refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/3", some 3⟩], quote := "furnish a copy of the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "c/14/H", some 60⟩, rules := [{ kind := .right, who := "witness appearing for oral testimony", what := "receive same fees and mileage paid in federal district courts", quote := "entitled to the same fees" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "d", some 61⟩, rules := [{ kind := .effect, who := "materials received under demand", what := "subject to procedures established in referenced section", quote := "shall be subject to the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "e", some 62⟩, rules := [{ kind := .power, who := "Commission", what := "petition district court to enforce demand if person fails to comply", quote := "Commission, through such officers or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "f", some 63⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "f/1", some 64⟩, rules := [{ kind := .permission, who := "person served with demand", what := "petition Commission to modify or set aside demand", when := "within 20 days or before return date", refs := [⟨UsLaw.Usc.T15.«s57b–1», "c", some 14⟩], quote := "person may file with the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "f/2", some 65⟩, rules := [{ kind := .effect, who := "compliance time", what := "tolled during petition pendency except for portions not challenged", refs := [⟨UsLaw.Usc.T15.«s57b–1», "f/1", some 64⟩], quote := "shall not run during the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "g", some 66⟩, rules := [{ kind := .permission, who := "person complying with demand", what := "petition district court to order custodian to perform required duty", refs := [⟨UsLaw.Usc.T15.«s57b–1», "a/4", some 4⟩], quote := "person may file, in the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "h", some 67⟩, rules := [{ kind := .power, who := "district court", what := "hear petition, determine matter, and enter orders carrying section into effect", quote := "court shall have jurisdiction to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "i", some 68⟩, rules := [{ kind := .prohibition, who := "Commission", what := "issue subpoena or demand without Commissioner signature under resolution or delegate power", quote := "Commission shall have no authority" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "j", some 69⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "j/1", some 70⟩, rules := [{ kind := .exemption, who := "specified proceedings", what := "exempt from provisions of this section", quote := "provisions of this section shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–1», "j/2", some 71⟩, rules := [{ kind := .exemption, who := "other federal agencies", what := "jurisdiction, duties, or powers not affected by this section", quote := "apply to or affect the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 48, some 49, some 50, some 52, some 53, some 54, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71] }
-
-noncomputable def c_s57b_2 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57b–2»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "a/1", some 1⟩, rules := [{ kind := .definition, who := "material", what := "documentary material, tangible things, reports, answers, transcripts", quote := "The term “material” means documentary" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Federal agency", what := "has meaning given in section 552(e)", refs := [⟨UsLaw.Usc.T5.«s552», "e", some 140⟩], quote := "has the meaning given it in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "Commission", what := "paragraph 2 through 7 procedures apply", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/2", some 5⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/7", some 27⟩], quote := "procedures established in paragraph (2) through" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/2/A", some 6⟩, rules := [{ kind := .duty, who := "Commission", what := "designate custodian and deputies for materials", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/2/A", some 6⟩], quote := "designate a duly authorized agent to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/2/B", some 7⟩, rules := [{ kind := .duty, who := "person", what := "make documentary material available to custodian", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/2/B", some 7⟩], quote := "make such material available for inspection" },
-        { kind := .permission, who := "person", what := "substitute copies for originals upon written agreement", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/2/B", some 7⟩], quote := "substitute copies for originals of all" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/3/A", some 9⟩, rules := [{ kind := .duty, who := "custodian", what := "take physical possession and assume responsibility", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/3/A", some 9⟩], quote := "take physical possession of such material" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/3/B", some 10⟩, rules := [{ kind := .permission, who := "custodian", what := "prepare copies and make things available", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/3/B", some 10⟩], quote := "may prepare such copies of the" },
-        { kind := .permission, who := "officer or employee", what := "use materials in taking oral testimony", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/3/B", some 10⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/3/C", some 11⟩], quote := "may be used by any such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/3/C", some 11⟩, rules := [{ kind := .prohibition, who := "anyone", what := "examine materials in custodian possession", exc := ["authorized officer/employee", "producer consents"], refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/3/C", some 11⟩], quote := "no documentary material, tangible things, reports" },
-        { kind := .permission, who := "Commission", what := "disclose to Congress", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/3/C", some 11⟩], quote := "disclosure to either House of the" },
-        { kind := .duty, who := "Commission", what := "immediately notify owner of Congressional request", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/3/C", some 11⟩], quote := "immediately shall notify the owner or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/3/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/3/D/i", some 13⟩, rules := [{ kind := .right, who := "person", what := "examine produced material or written reports", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/3/D/i", some 13⟩], quote := "shall be available for examination by" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/3/D/ii", some 14⟩, rules := [{ kind := .right, who := "person", what := "examine written answers and oral transcripts", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/3/D/ii", some 14⟩], quote := "shall be available for examination by" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/4", some 15⟩, rules := [{ kind := .permission, who := "custodian", what := "deliver material to staff for proceeding", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/4", some 15⟩], quote := "custodian may deliver to any officer" },
-        { kind := .duty, who := "officer or employee", what := "return non-record material after proceeding", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/4", some 15⟩], quote := "shall return to the custodian any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/5", some 16⟩, rules := [{ kind := .duty, who := "custodian", what := "return unentered material upon written request", cond := ["b/5/A", "b/5/B"], refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/5", some 16⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/5/A", some 17⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/5/B", some 18⟩], quote := "shall, upon written request of the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/5/A", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/5/B", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/6", some 19⟩, rules := [{ kind := .permission, who := "custodian", what := "deliver copies to Federal law enforcement", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/6", some 19⟩], quote := "may deliver to any officers or" },
-        { kind := .permission, who := "custodian", what := "make tangible things available to Federal enforcement", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/6", some 19⟩], quote := "may make such things available for" },
-        { kind := .prohibition, who := "custodian", what := "provide materials before receiving Federal certification", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/6", some 19⟩], quote := "shall not be made available to" },
-        { kind := .duty, who := "officer or employee", what := "use materials only under Commission conditions", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/6", some 19⟩], quote := "may be used by any officer" },
-        { kind := .permission, who := "custodian", what := "provide materials to State law enforcement", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/6", some 19⟩], quote := "may make such materials available to" },
-        { kind := .permission, who := "custodian", what := "provide materials to foreign law enforcement", cond := ["b/6/A", "b/6/B", "b/6/C", "b/6/D"], refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/6", some 19⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/6/A", some 20⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/6/B", some 21⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/6/C", some 25⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/6/D", some 26⟩], quote := "may make such material available to" },
-        { kind := .prohibition, who := "anyone", what := "disclose antitrust material to foreign agency", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/6", some 19⟩], quote := "Nothing in the preceding sentence authorizes" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/6/A", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/6/B", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/6/B/i", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/6/B/ii", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/6/B/iii", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/6/C", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/6/D", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/7", some 27⟩, rules := [{ kind := .duty, who := "Commission", what := "promptly designate successor custodian and notify", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/7", some 27⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/7/A", some 28⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/7/B", some 29⟩], quote := "Commission promptly shall" },
-        { kind := .effect, who := "successor custodian", what := "succeeds to duties without prior default liability", refs := [⟨UsLaw.Usc.T15.«s57b–2», "b/7", some 27⟩, ⟨UsLaw.Usc.T15.«s57b–2», "b/2/A", some 6⟩], quote := "shall have (with regard to the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/7/A", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "b/7/B", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "c", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "c/1", some 31⟩, rules := [{ kind := .effect, who := "marked information", what := "considered confidential and protected from disclosure", exc := ["accordance with paragraphs 2 and 3"], refs := [⟨UsLaw.Usc.T15.«s57b–2», "c/1", some 31⟩, ⟨UsLaw.Usc.T15.«s57b–2», "c/2", some 32⟩, ⟨UsLaw.Usc.T15.«s57b–2», "c/3", some 33⟩], quote := "shall be considered confidential when so" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "c/2", some 32⟩, rules := [{ kind := .duty, who := "Commission", what := "notify person 10 days before disclosure", refs := [⟨UsLaw.Usc.T15.«s57b–2», "c/2", some 32⟩], quote := "notify such person in writing that" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "c/3", some 33⟩, rules := [{ kind := .right, who := "person", what := "sue in district court to restrain", refs := [⟨UsLaw.Usc.T15.«s57b–2», "c/3", some 33⟩], quote := "bring an action in the district" },
-        { kind := .right, who := "person", what := "file stay application with court", refs := [⟨UsLaw.Usc.T15.«s57b–2», "c/3", some 33⟩], quote := "file with the appropriate district court" },
-        { kind := .prohibition, who := "Commission", what := "disclose documents pending stay ruling", refs := [⟨UsLaw.Usc.T15.«s57b–2», "c/3", some 33⟩], quote := "shall not be disclosed until the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "d", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "d/1", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "d/1/A", some 36⟩, rules := [{ kind := .permission, who := "Commission", what := "disclose to Congress with owner notice", refs := [⟨UsLaw.Usc.T15.«s57b–2», "d/1/A", some 36⟩], quote := "disclosure of information to either House" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "d/1/B", some 37⟩, rules := [{ kind := .permission, who := "Commission", what := "disclose study results protecting trade secrets", refs := [⟨UsLaw.Usc.T15.«s57b–2», "d/1/B", some 37⟩], quote := "disclosure of the results of any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "d/1/C", some 38⟩, rules := [{ kind := .permission, who := "Commission", what := "disclose relevant material in adjudicative proceedings", refs := [⟨UsLaw.Usc.T15.«s57b–2», "d/1/C", some 38⟩], quote := "disclosure of relevant and material information" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "d/1/D", some 39⟩, rules := [{ kind := .permission, who := "Commission", what := "disclose disaggregated information to Federal agency", refs := [⟨UsLaw.Usc.T15.«s57b–2», "d/1/D", some 39⟩, ⟨UsLaw.Usc.T44.«s3512», "", none⟩], quote := "disclosure to a Federal agency of" },
-        { kind := .duty, who := "recipient agency", what := "use information solely for economic policy", refs := [⟨UsLaw.Usc.T15.«s57b–2», "d/1/D", some 39⟩], quote := "recipient agency shall use such disaggregated" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "d/2", some 40⟩, rules := [{ kind := .effect, who := "proceeding disclosures", what := "governed by Commission rules or court orders", refs := [⟨UsLaw.Usc.T15.«s57b–2», "d/2", some 40⟩], quote := "shall be governed by the rules" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "e", some 41⟩, rules := [{ kind := .effect, who := "section", what := "does not supersede other disclosure limits", refs := [⟨UsLaw.Usc.T15.«s57b–2», "e", some 41⟩], quote := "Nothing in this section shall supersede" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "f", some 42⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "f/1", some 43⟩, rules := [{ kind := .exemption, who := "investigative material", what := "exempt from mandatory public disclosure laws", exc := ["f/2/B"], refs := [⟨UsLaw.Usc.T15.«s57b–2», "f/1", some 43⟩, ⟨UsLaw.Usc.T15.«s57b–2», "f/2/B", some 49⟩], quote := "shall not be required to be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "f/2", some 44⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "f/2/A", some 45⟩, rules := [{ kind := .exemption, who := "Commission", what := "not required to disclose foreign materials", exc := ["f/2/B"], refs := [⟨UsLaw.Usc.T15.«s57b–2», "f/2/A", some 45⟩, ⟨UsLaw.Usc.T15.«s57b–2», "f/2/A/i", some 46⟩, ⟨UsLaw.Usc.T15.«s57b–2», "f/2/A/ii", some 47⟩, ⟨UsLaw.Usc.T15.«s57b–2», "f/2/A/iii", some 48⟩, ⟨UsLaw.Usc.T15.«s57b–2», "f/2/B", some 49⟩], quote := "Commission shall not be required to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "f/2/A/i", some 46⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "f/2/A/ii", some 47⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "f/2/A/iii", some 48⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2», "f/2/B", some 49⟩, rules := [{ kind := .effect, who := "subsection (f)", what := "preserves Congressional access and court compliance", refs := [⟨UsLaw.Usc.T15.«s57b–2», "f/2/B", some 49⟩], quote := "Nothing in this subsection shall authorize" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49] }
-
-noncomputable def c_s57b_2a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57b–2a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "a", some 0⟩, rules := [{ kind := .effect, who := "Commission", what := "Right to Financial Privacy Act applies", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "a", some 0⟩], quote := "Right to Financial Privacy Act (" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "b/1", some 2⟩, rules := [{ kind := .power, who := "court", what := "order delayed notice or disclosure prohibition", cond := ["reason to believe adverse result"], refs := [⟨UsLaw.Usc.T15.«s57b–2a», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "g", some 16⟩], quote := "court may issue an order delaying" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "b/2", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "delay notification upon written certification", cond := ["reason to believe adverse result"], refs := [⟨UsLaw.Usc.T15.«s57b–2a», "b/2", some 3⟩, ⟨UsLaw.Usc.T18.«s2705», "", none⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "g", some 16⟩], quote := "Commission may delay notification (including extending" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "c/1", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "apply ex parte to prohibit disclosure", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "c/1", some 5⟩], quote := "Commission may apply ex parte to" },
-        { kind := .power, who := "judge or magistrate judge", what := "prohibit disclosure up to 60 days", amt := "60 days", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "c/1", some 5⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "g", some 16⟩], quote := "enter such an order granting the" },
-        { kind := .power, who := "judge or magistrate judge", what := "grant extensions of up to 30 days", amt := "30 days; total 9 months", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "c/1", some 5⟩], quote := "may grant extensions of this order" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "c/2", some 6⟩, rules := [{ kind := .other, who := "subsection (c)", what := "applies only when recipient not subject", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "c/2", some 6⟩], quote := "apply only in connection with compulsory" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "c/3", some 7⟩, rules := [{ kind := .prohibition, who := "court", what := "prohibit disclosure to a Federal agency", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "c/3", some 7⟩], quote := "No order issued under this subsection" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "d", some 8⟩, rules := [{ kind := .exemption, who := "process recipient", what := "immune from non-notice liability", exc := ["d/1", "d/2", "d/3"], refs := [⟨UsLaw.Usc.T15.«s57b–2a», "d", some 8⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "d/1", some 9⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "d/2", some 10⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "d/3", some 11⟩], quote := "shall not be liable under any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "d/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "d/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "d/3", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "e", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "e/1", some 13⟩, rules := [{ kind := .right, who := "Commission", what := "bring judicial proceedings in District Courts", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "e/1", some 13⟩], quote := "judicial proceedings initiated by the Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "e/2", some 14⟩, rules := [{ kind := .duty, who := "court", what := "hold proceedings in camera on application", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "e/2", some 14⟩], quote := "shall be held in camera and" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "f", some 15⟩, rules := [{ kind := .exemption, who := "section", what := "inapplicable to antitrust investigations or proceedings", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "f", some 15⟩], quote := "section shall not apply to an" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g", some 16⟩, rules := [{ kind := .definition, who := "adverse result", what := "statutory enumerated adverse consequences", refs := [⟨UsLaw.Usc.T15.«s57b–2a», "g", some 16⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "g/1", some 17⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "g/2", some 18⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "g/3", some 19⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "g/4", some 20⟩, ⟨UsLaw.Usc.T15.«s57b–2a», "g/5", some 21⟩], quote := "adverse result” means—" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g/1", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g/2", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g/3", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g/4", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g/5", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g/5/A", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g/5/B", some 23⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2a», "g/5/C", some 24⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s57b_2b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57b–2b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "entity in (d)(2) or (d)(3)", what := "not liable for providing material or failing to give notice", cond := ["entity reasonably believes material is relevant", "material relevant under (A) or (B)"], refs := [⟨UsLaw.Usc.T15.«s57b–2b», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T15.«s57b–2b», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s57b–2b», "d/2", some 16⟩, ⟨UsLaw.Usc.T15.«s57b–2b», "d/3", some 17⟩], quote := "shall not be liable to any person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "a/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "a/2/A", some 5⟩, rules := [{ kind := .effect, who := "entity in (d)(2) or (d)(3)", what := "not exempt from liability for underlying conduct reported", refs := [⟨UsLaw.Usc.T15.«s57b–2b», "d/2", some 16⟩, ⟨UsLaw.Usc.T15.«s57b–2b», "d/3", some 17⟩], quote := "for the underlying conduct reported" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "a/2/B", some 6⟩, rules := [{ kind := .effect, who := "entity in (d)(2) or (d)(3)", what := "not exempt from liability to Federal agency for providing material", refs := [⟨UsLaw.Usc.T15.«s57b–2b», "d/2", some 16⟩, ⟨UsLaw.Usc.T15.«s57b–2b», "d/3", some 17⟩], quote := "to any Federal agency for providing" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "b", some 7⟩, rules := [{ kind := .exemption, who := "entity in (d)(1)", what := "exempt from liability for voluntary disclosure to Commission", refs := [⟨UsLaw.Usc.T15.«s57b–2b», "d/1", some 15⟩], quote := "be exempt from liability for making" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "b/1/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "b/1/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "b/1/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "b/2", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "c", some 13⟩, rules := [{ kind := .exemption, who := "entity in (d)", what := "not liable for providing consumer complaints or failing to give notice", refs := [⟨UsLaw.Usc.T15.«s57b–2b», "d", some 14⟩], quote := "shall not be liable to any person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "d", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "d/1", some 15⟩, rules := [{ kind := .definition, who := "entity", what := "financial institution as defined in referenced law", refs := [⟨UsLaw.Usc.T15.«s57b–2b», "d", some 14⟩], quote := "A financial institution as defined in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "d/2", some 16⟩, rules := [{ kind := .definition, who := "entity", what := "bank, thrift, investment company, credit card entity, or money order entity", refs := [⟨UsLaw.Usc.T15.«s57b–2b», "d", some 14⟩], quote := "a bank or thrift institution" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "d/3", some 17⟩, rules := [{ kind := .definition, who := "entity", what := "courier, mail agency, membership organization, payment provider, registrar, or ADR provider", refs := [⟨UsLaw.Usc.T15.«s57b–2b», "d", some 14⟩], quote := "A courier service, a commercial mail" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–2b», "d/4", some 18⟩, rules := [{ kind := .definition, who := "entity", what := "Internet service provider or telephone service provider", refs := [⟨UsLaw.Usc.T15.«s57b–2b», "d", some 14⟩], quote := "An Internet service provider or provider" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s57b_3 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57b–3»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "rule", what := "Commission rule under section 46 or referenced law", refs := [⟨UsLaw.Usc.T15.«s57b–3», "a/1/A", some 2⟩, ⟨UsLaw.Usc.T15.«s57b–3», "a/1/B", some 3⟩, ⟨UsLaw.Usc.T15.«s57b–3», "a/1/C", some 4⟩], quote := "The term “rule” means any rule" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a/1/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a/1/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a/1/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "a/2", some 5⟩, rules := [{ kind := .definition, who := "rulemaking", what := "Commission process for formulating or amending a rule", refs := [⟨UsLaw.Usc.T15.«s57b–3», "a/1", some 1⟩], quote := "The term “rulemaking” means any Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Commission", what := "issue preliminary regulatory analysis when publishing notice of proposed rulemaking", refs := [⟨UsLaw.Usc.T15.«s57b–3», "b/1/A", some 8⟩, ⟨UsLaw.Usc.T15.«s57b–3», "b/1/B", some 9⟩, ⟨UsLaw.Usc.T15.«s57b–3», "b/1/C", some 10⟩], quote := "the Commission shall issue a preliminary" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/1/A", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/1/B", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/1/C", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/2", some 11⟩, rules := [{ kind := .duty, who := "Commission", what := "issue final regulatory analysis when promulgating final rule", refs := [⟨UsLaw.Usc.T15.«s57b–3», "b/2/A", some 12⟩, ⟨UsLaw.Usc.T15.«s57b–3», "b/2/B", some 13⟩, ⟨UsLaw.Usc.T15.«s57b–3», "b/2/C", some 14⟩, ⟨UsLaw.Usc.T15.«s57b–3», "b/2/D", some 15⟩, ⟨UsLaw.Usc.T15.«s57b–3», "b/2/E", some 16⟩], quote := "the Commission shall issue a final" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/2/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/2/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/2/C", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/2/D", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/2/E", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/3/A", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/3/A/i", some 19⟩, rules := [{ kind := .power, who := "Commission", what := "consider closely related rules as one rule", quote := "consider a series of closely related" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/3/A/ii", some 20⟩, rules := [{ kind := .power, who := "Commission", what := "incorporate regulatory data or incorporate analysis by reference", quote := "incorporate any data or analysis contained" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/3/B", some 21⟩, rules := [{ kind := .duty, who := "Commission", what := "state manner public may obtain regulatory analysis copies", quote := "The Commission shall include, in each" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/4", some 22⟩, rules := [{ kind := .power, who := "Commission", what := "delay regulatory analysis requirements by publishing emergency finding", when := "not later than publication of final rule", quote := "delay the completion of any of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "b/5", some 23⟩, rules := [{ kind := .effect, who := "regulatory analysis requirements", what := "does not alter substantive or procedural standards", quote := "not be construed to alter in" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "c", some 24⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "c/1", some 25⟩, rules := [{ kind := .prohibition, who := "court", what := "must not review contents or adequacy of regulatory analysis", exc := ["court sets aside rule for entire failure"], quote := "shall not be subject to any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "c/2", some 26⟩, rules := [{ kind := .prohibition, who := "court", what := "must not invalidate or affect Commission action for noncompliance", exc := ["court sets aside rule for entire failure"], refs := [⟨UsLaw.Usc.T15.«s57b–3», "c/1", some 25⟩], quote := "no Commission action may be invalidated" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "c/3", some 27⟩, rules := [{ kind := .effect, who := "subsection (c)", what := "does not alter judicial review standards", quote := "do not alter the substantive or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "d", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "d/1", some 29⟩, rules := [{ kind := .duty, who := "Commission", what := "publish regulatory agenda at least semiannually and publish schedule", when := "first Monday in October each year", quote := "The Commission shall publish at least" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "d/2", some 30⟩, rules := [{ kind := .duty, who := "Commission", what := "describe rule, state objectives and legal basis, and specify dates", refs := [⟨UsLaw.Usc.T15.«s57b–3», "d/2/A", some 31⟩, ⟨UsLaw.Usc.T15.«s57b–3», "d/2/B", some 32⟩, ⟨UsLaw.Usc.T15.«s57b–3», "d/2/C", some 33⟩], quote := "For each rule listed in a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "d/2/A", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "d/2/B", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "d/2/C", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "d/3", some 34⟩, rules := [{ kind := .duty, who := "Commission", what := "state name, address, and telephone of responsible Commission employee", quote := "Each regulatory agenda shall state the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–3», "d/4", some 35⟩, rules := [{ kind := .prohibition, who := "Commission", what := "must not propose or promulgate unlisted rule without explanation", quote := "The Commission shall not propose or" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
-
-noncomputable def c_s57b_4 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57b–4»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b–4», "a", some 0⟩, rules := [{ kind := .definition, who := "Board of Governors", what := "Board of Governors of the Federal Reserve System", quote := "the term “Board of Governors’ means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–4», "b", some 1⟩, rules := [{ kind := .effect, who := "good faith reliance", what := "constitutes defense in administrative or judicial proceeding", cond := ["entity relies on rule or interpretation of Board", "Board has rulemaking authority"], refs := [⟨UsLaw.Usc.T15.«s57b–4», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s57b–4», "b/2", some 3⟩], quote := "shall constitute a defense in any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–4», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–4», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–4», "c", some 4⟩, rules := [{ kind := .effect, who := "subsection (b)", what := "applies even if relied-upon rule or statement is later invalidated", refs := [⟨UsLaw.Usc.T15.«s57b–4», "b", some 1⟩], quote := "The provisions of subsection (b) shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–4», "d", some 5⟩, rules := [{ kind := .duty, who := "Board of Governors", what := "dispose of interpretation or approval request as soon as practicable", cond := ["Board has rulemaking authority", "Commission has enforcement authority"], refs := [⟨UsLaw.Usc.T15.«s57b–4», "d/1", some 6⟩, ⟨UsLaw.Usc.T15.«s57b–4», "d/2", some 7⟩], quote := "the Board of Governors shall dispose" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–4», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–4», "d/2", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s57b_5 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57b–5»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57b–5», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Commission", what := "must not study, investigate, or prosecute non-violative cooperative conduct", refs := [⟨UsLaw.Usc.T7.«s291», "", none⟩, ⟨UsLaw.Usc.T7.«s292», "", none⟩], quote := "The Commission shall not have any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57b–5», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Commission", what := "must not conduct study or investigation of agricultural marketing orders", quote := "The Commission shall not have any" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s57c : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57c», "", none⟩, rules := [{ kind := .appropriation, who := "Congress", what := "authorizes Commission appropriations for fiscal years 1994 through 1998", when := "expired 1998-09-30", amt := "$111,000,000", quote := "There are authorized to be appropriated" }] }],
-    worded := [none] }
-
-noncomputable def c_s57c_1 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57c–1»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57c–1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s57c–1», "a/1", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "retain or employ foreign agency personnel on temporary basis", quote := "retain or employ officers or employees" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57c–1», "a/2", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "detail Commission officers or employees to foreign government agencies", quote := "detail officers or employees of the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57c–1», "b", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "accept payment or reimbursement from foreign government agency", quote := "The Commission may accept payment or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s57c–1», "c", some 4⟩, rules := [{ kind := .effect, who := "foreign person appointed under (a)(1)", what := "subject to federal employee standards of conduct laws", refs := [⟨UsLaw.Usc.T15.«s57c–1», "a/1", some 1⟩], quote := "shall be subject to the provisions" }] }],
+noncomputable def c_s1202 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1202»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T15.«s1202», "a", some 0⟩, rules := [{ kind := .exemption, who := "fabric, related material, or product", what := "chapter does not apply to exports labeled for export", cond := ["stamped or labeled for export", "in fact exported"], exc := ["Commission determines unreasonable risk to US residents", "intended for US installation abroad"], quote := "This chapter shall not apply to any fabric" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1202», "b", some 1⟩, rules := [{ kind := .exemption, who := "imported fabric, related material, or product", what := "chapter does not apply to processing or bonded storage for export", cond := ["labeled for export", "in fact exported"], exc := ["Commission determines unreasonable risk to US residents", "intended for US installation abroad"], quote := "This chapter shall not apply to any fabric" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1202», "c", some 2⟩, rules := [{ kind := .duty, who := "exporter", what := "file statement with Commission not less than 30 days before export", when := "not less than 30 days before export", quote := "such person shall file a statement" },
+        { kind := .duty, who := "Commission", what := "promptly notify foreign government of exportation and standard basis", when := "upon receipt of statement", quote := "Commission, upon receipt of such statement, shall promptly" },
+        { kind := .effect, who := "statement", what := "specify anticipated shipment date, destination country and port, and quantity", quote := "Any statement filed with the Commission" },
+        { kind := .power, who := "Commission", what := "exempt person from 30-day requirement down to 10 days before", cond := ["for good cause shown upon petition"], quote := "Commission may, for good cause shown, exempt" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1202», "d", some 3⟩, rules := [{ kind := .power, who := "Consumer Product Safety Commission", what := "prohibit export by order or take appropriate disposition action", cond := ["not in conformity with applicable standard"], exc := ["importing country timely notifies Commission of acceptance"], quote := "Consumer Product Safety Commission may prohibit, by order" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1202», "e", some 4⟩, rules := [{ kind := .exemption, who := "fabric or related material", what := "section does not apply to export permitted under section 2066(e)", refs := [⟨UsLaw.Usc.T15.«s2066», "e", some 9⟩], quote := "Nothing in this section shall apply to" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s57c_2 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s57c–2»,
+noncomputable def c_s1203 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1203»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s57c–2», "", none⟩, rules := [{ kind := .power, who := "Commission", what := "accept reimbursement from law enforcement agency for statutory activity", quote := "The Commission may accept payment or" }] }],
-    worded := [none] }
-
-noncomputable def c_s58 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s58»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s58», "", none⟩, rules := [{ kind := .effect, who := "subchapter", what := "cited as Federal Trade Commission Act", quote := "may be cited as the “Federal" }] }],
-    worded := [none] }
-
-noncomputable def c_s6 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s6»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s6», "", none⟩, rules := [{ kind := .penalty, who := "property in interstate or foreign transit under unlawful contract", what := "forfeiture to the United States and seizure", refs := [⟨UsLaw.Usc.T15.«s1», "", none⟩], quote := "shall be forfeited to the United States" }] }],
-    worded := [none] }
-
-noncomputable def c_s61 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s61»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s61», "", none⟩, rules := [{ kind := .definition, who := "export trade", what := "trade or commerce in goods exported to foreign nation", quote := "The words “export trade” wherever used" },
-        { kind := .definition, who := "trade within the United States", what := "trade or commerce among States, Territories, or District", quote := "The words “trade within the United" },
-        { kind := .definition, who := "association", what := "corporation or combination of two or more entities", quote := "The word “association” wherever used in" }] }],
-    worded := [none] }
-
-noncomputable def c_s62 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s62»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s62», "", none⟩, rules := [{ kind := .exemption, who := "export trade association", what := "not illegal under Sherman Act for sole export activities", exc := ["restrains domestic trade or competitor's export trade", "enhances or depresses domestic prices"], quote := "Nothing contained in the Sherman Act" }] }],
-    worded := [none] }
-
-noncomputable def c_s63 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s63»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s63», "", none⟩, rules := [{ kind := .exemption, who := "corporation", what := "may acquire stock of corporation organized solely for export trade", exc := ["effect may restrain trade or substantially lessen competition"], quote := "Nothing contained in [ref] shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s64 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s64»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s64», "", none⟩, rules := [{ kind := .effect, who := "unfair methods of competition prohibition", what := "extends to export trade competitors outside United States", quote := "construed as extending to unfair methods" }] }],
-    worded := [none] }
-
-noncomputable def c_s65 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s65»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s65», "", none⟩, rules := [{ kind := .duty, who := "export trade association", what := "file verified written statement with Commission", when := "within 30 days after creation", quote := "within thirty days after its creation" },
-        { kind := .duty, who := "export trade association", what := "file annual statement with Commission", when := "on the 1st day of January", quote := "on the 1st day of January" },
-        { kind := .duty, who := "export trade association", what := "furnish required organization, business, and conduct information to Commission", quote := "shall also furnish to the Commission" },
-        { kind := .penalty, who := "export trade association", what := "forfeits $100 per day and loses statutory antitrust benefits", cond := ["association fails to file statement or furnish information"], amt := "$100", refs := [⟨UsLaw.Usc.T15.«s62», "", none⟩, ⟨UsLaw.Usc.T15.«s63», "", none⟩], quote := "forfeit to the United States the" },
-        { kind := .duty, who := "United States attorneys", what := "prosecute civil suit to recover forfeiture", quote := "duty of the various United States" },
-        { kind := .duty, who := "Commission", what := "summon association and conduct investigation upon reason to believe violation", quote := "shall summon such association, its officers" },
-        { kind := .power, who := "Commission", what := "recommend readjustment of association business", when := "Commission concludes law violated", quote := "may make to such association recommendations" },
-        { kind := .duty, who := "Commission", what := "refer findings and recommendations to Attorney General", cond := ["association fails to comply with recommendations"], quote := "said Commission shall refer its findings" },
-        { kind := .power, who := "Commission", what := "exercise powers given in Federal Trade Commission Act", quote := "Commission shall have all the powers" }] }],
-    worded := [none] }
-
-noncomputable def c_s66 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s66»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s66», "", none⟩, rules := [{ kind := .effect, who := "subchapter", what := "cited as Webb-Pomerene Act", quote := "may be cited as the “Webb-Pomerene" }] }],
-    worded := [none] }
-
-noncomputable def c_s68 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s68», "a", some 0⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, corporation, association, or other business enterprise", quote := "The term “person” means an" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68», "b", some 1⟩, rules := [{ kind := .definition, who := "wool", what := "fiber from sheep, lamb, Angora goat, or Cashmere goat", quote := "The term “wool” means the fiber" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68», "c", some 2⟩, rules := [{ kind := .definition, who := "recycled wool", what := "resulting fiber made from unconsumed or consumed wool products", quote := "The term “recycled wool” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68», "d", some 3⟩, rules := [{ kind := .definition, who := "wool product", what := "product or portion containing or purporting to contain wool", refs := [⟨UsLaw.Usc.T15.«s68», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s68», "c", some 2⟩], quote := "The term “wool product” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68», "e", some 4⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Trade Commission", quote := "The term “Commission” means the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68», "f", some 5⟩, rules := [{ kind := .definition, who := "Federal Trade Commission Act", what := "Act approved September 26, 1914, and Act approved March 21, 1938", quote := "The term “Federal Trade Commission Act”" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68», "g", some 6⟩, rules := [{ kind := .definition, who := "commerce", what := "commerce among States, foreign nations, Territories, or District", quote := "The term “commerce” means commerce" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68», "h", some 7⟩, rules := [{ kind := .definition, who := "Territory", what := "insular possessions and any Territory of the United States", quote := "The term “Territory” includes the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s68a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68a», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "not introduce, manufacture, sell, transport, or distribute misbranded wool products", exc := ["common carrier in ordinary course", "branded for export per purchaser specifications"], scope := "in commerce", refs := [⟨UsLaw.Usc.T15.«s68b», "", none⟩], quote := "is unlawful and shall be an unfair" },
-        { kind := .effect, who := "any person", what := "guilty of unfair method of competition under FTC Act", cond := ["manufactures, delivers, ships, sells misbranded wool products"], exc := ["common carrier in ordinary course", "branded for export per purchaser specifications"], scope := "in commerce", refs := [⟨UsLaw.Usc.T15.«s68b», "", none⟩], quote := "guilty of an unfair method of competition" },
-        { kind := .exemption, who := "common or contract carrier", what := "section does not apply to wool product in ordinary course", quote := "To any common carrier or contract carrier" },
-        { kind := .exemption, who := "exporter", what := "section does not apply to products branded per foreign laws", quote := "To any person manufacturing, delivering for shipment" }] }],
-    worded := [none] }
-
-noncomputable def c_s68b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/1", some 1⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["falsely or deceptively stamped, tagged, labeled, or identified"], quote := "falsely or deceptively stamped, tagged, labeled" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/2/A", some 3⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", exc := ["label shows fiber weight percentages per statutory categories", "deviation unavoidable despite due care"], refs := [⟨UsLaw.Usc.T15.«s68c», "", none⟩], quote := "the percentage of the total fiber weight" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/2/B", some 4⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", exc := ["label shows maximum percentage of nonfibrous loading matter"], refs := [⟨UsLaw.Usc.T15.«s68c», "", none⟩], quote := "the maximum percentage of the total weight" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/2/C", some 5⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", exc := ["label shows name of manufacturer or subject person"], refs := [⟨UsLaw.Usc.T15.«s68a», "", none⟩], quote := "the name of the manufacturer of the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/2/D", some 6⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", exc := ["label shows country where processed or manufactured"], refs := [⟨UsLaw.Usc.T15.«s68c», "", none⟩], quote := "the name of the country where processed" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/3", some 7⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["fiber other than wool present and wool percentages not legible"], quote := "percentages by weight of the wool contents" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/4", some 8⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["represented as wool but not 100 percent or illegible"], quote := "represented as wool, if the percentages" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5", some 9⟩, rules := [{ kind := .power, who := "Commission", what := "adopt standards or deviations for average fiber diameter by regulation", quote := "average fiber diameter of such wool product" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/A", some 10⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 80s and fiber exceeds 19.75 microns"], quote := "does not average 19.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/B", some 11⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 90s and fiber exceeds 19.25 microns"], quote := "does not average 19.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/C", some 12⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 100s and fiber exceeds 18.75 microns"], quote := "does not average 18.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/D", some 13⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 110s and fiber exceeds 18.25 microns"], quote := "does not average 18.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/E", some 14⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 120s and fiber exceeds 17.75 microns"], quote := "does not average 17.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/F", some 15⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 130s and fiber exceeds 17.25 microns"], quote := "does not average 17.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/G", some 16⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 140s and fiber exceeds 16.75 microns"], quote := "does not average 16.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/H", some 17⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 150s and fiber exceeds 16.25 microns"], quote := "does not average 16.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/I", some 18⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 160s and fiber exceeds 15.75 microns"], quote := "does not average 15.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/J", some 19⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 170s and fiber exceeds 15.25 microns"], quote := "does not average 15.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/K", some 20⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 180s and fiber exceeds 14.75 microns"], quote := "does not average 14.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/L", some 21⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 190s and fiber exceeds 14.25 microns"], quote := "does not average 14.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/M", some 22⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 200s and fiber exceeds 13.75 microns"], quote := "does not average 13.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/N", some 23⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 210s and fiber exceeds 13.25 microns"], quote := "does not average 13.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/O", some 24⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 220s and fiber exceeds 12.75 microns"], quote := "does not average 12.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/P", some 25⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 230s and fiber exceeds 12.25 microns"], quote := "does not average 12.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/Q", some 26⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 240s and fiber exceeds 11.75 microns"], quote := "does not average 11.75 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/5/R", some 27⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as Super 250s and fiber exceeds 11.25 microns"], quote := "does not average 11.25 microns or" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/6", some 28⟩, rules := [{ kind := .effect, who := "wool product identified as cashmere", what := "average fiber diameter coefficient of variation shall not exceed 24 percent", quote := "coefficient of variation around the mean" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/6/A", some 29⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as cashmere but not undercoat of cashmere goat"], quote := "not the fine (dehaired) undercoat fibers" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/6/B", some 30⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["identified as cashmere and average diameter exceeds 19 microns"], quote := "average diameter of the fiber of such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "a/6/C", some 31⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", cond := ["cashmere fibers over 30 microns exceed 3 percent weight"], quote := "contains more than 3 percent (by weight)" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "b", some 32⟩, rules := [{ kind := .permission, who := "person identifying wool product", what := "include other nonviolating information on identification or substitute", refs := [⟨UsLaw.Usc.T15.«s68c», "", none⟩], quote := "may contain other information not violating" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "c", some 33⟩, rules := [{ kind := .permission, who := "person subject to section 68a", what := "replace nonconforming identification with substitute containing required info", cond := ["reasonable cause to believe identification nonconforming"], refs := [⟨UsLaw.Usc.T15.«s68a», "", none⟩, ⟨UsLaw.Usc.T15.«s68c», "", none⟩], quote := "may replace same with a substitute" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "d", some 34⟩, rules := [{ kind := .exemption, who := "apparel linings, paddings, trimmings", what := "section does not require fiber content designation", exc := ["customarily represented", "product purports to contain wool"], quote := "This section shall not be construed as" },
-        { kind := .power, who := "Commission", what := "determine apparel classes customarily represented or with insignificant textile content", quote := "may determine and publicly announce the classes" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "e", some 35⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed falsely advertised in mail order promotions", exc := ["promotional material clearly states domestic, imported, or both"], quote := "considered to be falsely or deceptively advertised" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68b», "f", some 36⟩, rules := [{ kind := .effect, who := "wool product", what := "deemed misbranded", exc := ["label placed on neck center or inner side conspicuous place"], quote := "misbranded if a stamp, tag, label" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
-
-noncomputable def c_s68c : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68c», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer or first introducer", what := "affix required identification to wool product until sold to consumer", refs := [⟨UsLaw.Usc.T15.«s68b», "", none⟩], quote := "shall affix thereto the stamp, tag" },
-        { kind := .exemption, who := "substitute label affixer", what := "manufacturer name need not appear if substitute affixer name appears", quote := "Provided, That the name of the manufacturer" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68c», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not cause or participate in removal or mutilation of identification", quote := "Any person who shall cause or participate" },
-        { kind := .effect, who := "violator", what := "guilty of unfair method of competition under FTC Act", cond := ["removes or mutilates identification with intent to violate subchapter"], quote := "guilty of an unfair method of competition" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68c», "c", some 2⟩, rules := [{ kind := .effect, who := "package of wool products", what := "deemed wool product and must bear required identification", exc := ["package transparent", "or packaged hosiery meets packaging disclosure conditions"], refs := [⟨UsLaw.Usc.T15.«s68b», "", none⟩], quote := "package of wool products intended for sale" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s68d : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68d», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "enforce subchapter under FTC Act rules, regulations, and procedure", quote := "shall be enforced by the Federal Trade" },
-        { kind := .power, who := "Commission", what := "prevent violations, make disclosure rules, cause inspections, and cooperate", quote := "authorized and directed to prevent any person" },
-        { kind := .penalty, who := "violator", what := "subject to FTC Act penalties, privileges, and immunities", quote := "subject to the penalties and entitled to" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68d», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer of wool products", what := "maintain proper fiber content records and preserve for three years", quote := "shall maintain proper records showing the fiber" },
-        { kind := .penalty, who := "manufacturer of wool products", what := "forfeit $100 per day of failure to maintain or preserve", amt := "$100 per day", quote := "shall forfeit to the United States the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s68e : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68e», "a", some 0⟩, rules := [{ kind := .effect, who := "noncompliant wool products", what := "liable to condemnation and seizure by process of libel", quote := "liable to be proceeded against in the" },
-        { kind := .power, who := "Commission", what := "bring libel cases conforming to suits in rem in admiralty", quote := "may be brought by the Commission" },
-        { kind := .power, who := "court", what := "dispose of condemned wool products by destruction, sale, or delivery", quote := "disposed of, in the discretion of" },
-        { kind := .duty, who := "court", what := "pay sale proceeds less costs into United States Treasury", quote := "proceeds, less legal costs and charges" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68e», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "sue in federal district or territorial court to enjoin violations", refs := [⟨UsLaw.Usc.T15.«s68e», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s68e», "b/2", some 3⟩], quote := "may bring suit in the district court" },
-        { kind := .duty, who := "court", what := "grant temporary injunction or restraining order without bond upon proper showing", quote := "temporary injunction or restraining order shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68e», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s68e», "b/2", some 3⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s68f : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68f», "", none⟩, rules := [{ kind := .duty, who := "importer", what := "identify imported wool products and include required information in invoices", exc := ["made more than twenty years prior to importation"], refs := [⟨UsLaw.Usc.T19.«s1481», "", none⟩], quote := "All wool products imported into the United" },
-        { kind := .effect, who := "violator", what := "guilty of unfair method of competition under FTC Act", cond := ["falsifies or fails to set forth information in invoices"], quote := "shall be an unfair method of competition" },
-        { kind := .power, who := "Commission", what := "prohibit person falsifying invoices or declarations from importing wool products", exc := ["bond filed with Secretary of Treasury"], quote := "may thenceforth be prohibited by the Commission" },
-        { kind := .power, who := "Secretary of the Treasury", what := "require verified statement of fiber content under prescribed regulations", quote := "may be required under regulations prescribed by" }] }],
-    worded := [none] }
-
-noncomputable def c_s68g : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68g»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68g», "a", some 0⟩, rules := [{ kind := .right, who := "person charged under section 68a", what := "avoid liability by establishing good-faith guaranty that product not misbranded", refs := [⟨UsLaw.Usc.T15.«s68a», "", none⟩], quote := "No person shall be guilty under" },
-        { kind := .effect, who := "guaranty", what := "must be separate guaranty or continuing guaranty filed with Commission", quote := "Said guaranty shall be either" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s68g», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not furnish false guaranty with reason to believe product introduced", exc := ["good-faith reliance on domestic supplier guaranty"], quote := "Any person who furnishes a false guaranty" },
-        { kind := .effect, who := "person furnishing false guaranty", what := "guilty of unfair method of competition under FTC Act", quote := "guilty of an unfair method of competition" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s68h : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68h»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68h», "", none⟩, rules := [{ kind := .penalty, who := "willful violator", what := "fined up to $5,000, imprisoned up to one year, or both", amt := "$5000 max, 1 year max", refs := [⟨UsLaw.Usc.T15.«s68a», "", none⟩, ⟨UsLaw.Usc.T15.«s68c», "", none⟩, ⟨UsLaw.Usc.T15.«s68f», "", none⟩, ⟨UsLaw.Usc.T15.«s68g», "b", some 1⟩], quote := "fined not more than $5,000, or" },
-        { kind := .duty, who := "Commission", what := "certify pertinent facts to Attorney General upon reasonable belief of violation", quote := "certify all pertinent facts to the Attorney" },
-        { kind := .duty, who := "Attorney General", what := "cause appropriate enforcement proceedings to be brought", quote := "duty it shall be to cause appropriate" }] }],
-    worded := [none] }
-
-noncomputable def c_s68i : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68i»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68i», "", none⟩, rules := [{ kind := .effect, who := "subchapter provisions", what := "apply in addition to and not in limitation of other Acts", quote := "in addition to, and not in substitution" }] }],
-    worded := [none] }
-
-noncomputable def c_s68j : Coverage :=
-  { sec := UsLaw.Usc.T15.«s68j»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s68j», "", none⟩, rules := [{ kind := .exemption, who := "carpets, rugs, mats, upholsteries", what := "subchapter does not apply to manufacture, shipment, sale, or dealers", quote := "None of the provisions of this subchapter" }] }],
-    worded := [none] }
-
-noncomputable def c_s69 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "a", some 0⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, corporation, association, business trust, or organized group", quote := "The term “person” means an individual" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "b", some 1⟩, rules := [{ kind := .definition, who := "fur", what := "animal skin with attached hair, raw or processed, excluding leather", quote := "The term “fur” means any animal" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "c", some 2⟩, rules := [{ kind := .definition, who := "used fur", what := "fur worn or used by an ultimate consumer", quote := "The term “used fur” means fur" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "d", some 3⟩, rules := [{ kind := .definition, who := "fur product", what := "wearing apparel made in whole or part of fur", quote := "The term “fur product” means any" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "e", some 4⟩, rules := [{ kind := .definition, who := "waste fur", what := "severed pelt ears, throats, or scrap pieces, including mats", quote := "The term “waste fur” means the" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "f", some 5⟩, rules := [{ kind := .definition, who := "invoice", what := "written account, list, or catalog issued in commercial fur dealing", quote := "The term “invoice” means a written" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "g", some 6⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Trade Commission", quote := "The term “Commission” means the Federal" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "h", some 7⟩, rules := [{ kind := .definition, who := "Federal Trade Commission Act", what := "Act approved September 26, 1914, as amended", refs := [⟨UsLaw.Usc.T15.«s41», "", none⟩], quote := "The term “Federal Trade Commission Act”" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "i", some 8⟩, rules := [{ kind := .definition, who := "Fur Products Name Guide", what := "register issued by the Commission pursuant to section 69e", refs := [⟨UsLaw.Usc.T15.«s69e», "", none⟩], quote := "The term “Fur Products Name Guide”" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "j", some 9⟩, rules := [{ kind := .definition, who := "commerce", what := "interstate, territorial, or foreign commerce described", quote := "The term “commerce” means commerce between" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69», "k", some 10⟩, rules := [{ kind := .definition, who := "United States", what := "several States, District of Columbia, and Territories and possessions", quote := "The term “United States” means the" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s69a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "not introduce, sell, advertise, transport, or distribute misbranded fur product in commerce", quote := "is unlawful and shall be an unfair" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not manufacture, sell, advertise, transport, or distribute misbranded fur product made from commerce fur", quote := "is unlawful and shall be an unfair" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "c", some 2⟩, rules := [{ kind := .prohibition, who := "any person", what := "not introduce, sell, advertise, transport, or distribute falsely advertised or invoiced fur", quote := "is unlawful and shall be an unfair" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "d", some 3⟩, rules := [{ kind := .prohibition, who := "any person", what := "not remove or mutilate required fur product label prior to delivery", exc := ["provided in subsection (e) of this section"], quote := "unlawful to remove or mutilate" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "e", some 4⟩, rules := [{ kind := .permission, who := "any person introducing, selling, or processing fur product", what := "substitute conforming label showing substitute identifier", refs := [⟨UsLaw.Usc.T15.«s69a», "d", some 3⟩], quote := "may substitute for the label affixed" },
-        { kind := .duty, who := "any person substituting a label", what := "keep and preserve substitution records for at least three years", quote := "shall keep such records" },
-        { kind := .penalty, who := "any person substituting a label", what := "forfeit $100 per day for failure to maintain records", amt := "$100 per day", quote := "shall forfeit to the United States" },
-        { kind := .effect, who := "any person substituting a label", what := "committing record failure or misbranding is unfair method of competition", quote := "shall be guilty of an unfair method" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "f", some 5⟩, rules := [{ kind := .exemption, who := "common carrier, contract carrier, or freight forwarder", what := "subsections (a), (b), and (c) do not apply", when := "ordinary course of business", refs := [⟨UsLaw.Usc.T15.«s69a», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s69a», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s69a», "c", some 2⟩], quote := "shall not apply to any common carrier" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "g", some 6⟩, rules := [{ kind := .exemption, who := "fur product", what := "subchapter does not apply", cond := ["fur obtained by trapping or hunting", "sold face to face by trapper", "apparel sales not primary income"], refs := [⟨UsLaw.Usc.T15.«s69a», "g/1", some 7⟩, ⟨UsLaw.Usc.T15.«s69a», "g/2", some 8⟩], quote := "No provision of this subchapter shall apply" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "g/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69a», "g/2", some 8⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s69b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "", none⟩, rules := [{ kind := .effect, who := "fur product", what := "deemed misbranded if false label, missing required items, or wrong animal name", refs := [⟨UsLaw.Usc.T15.«s69b», "1", some 0⟩, ⟨UsLaw.Usc.T15.«s69b», "2", some 1⟩, ⟨UsLaw.Usc.T15.«s69b», "3", some 8⟩], quote := "shall be considered to be misbranded" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "2/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "2/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "2/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "2/D", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "2/E", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "2/F", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69b», "3", some 8⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s69c : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "a", some 0⟩, rules := [{ kind := .effect, who := "fur product or fur", what := "deemed falsely or deceptively advertised", refs := [⟨UsLaw.Usc.T15.«s69c», "a/1", some 1⟩, ⟨UsLaw.Usc.T15.«s69c», "a/2", some 2⟩, ⟨UsLaw.Usc.T15.«s69c», "a/3", some 3⟩, ⟨UsLaw.Usc.T15.«s69c», "a/4", some 4⟩, ⟨UsLaw.Usc.T15.«s69c», "a/5", some 5⟩, ⟨UsLaw.Usc.T15.«s69c», "a/6", some 6⟩], quote := "considered to be falsely or deceptively advertised" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "a/6", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b", some 7⟩, rules := [{ kind := .effect, who := "fur product or fur", what := "deemed falsely or deceptively invoiced", refs := [⟨UsLaw.Usc.T15.«s69c», "b/1", some 8⟩, ⟨UsLaw.Usc.T15.«s69c», "b/2", some 15⟩], quote := "considered to be falsely or deceptively invoiced" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b/1/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b/1/B", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b/1/C", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b/1/D", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b/1/E", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b/1/F", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69c», "b/2", some 15⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s69d : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69d», "a", some 0⟩, rules := [{ kind := .duty, who := "importer", what := "label imported fur products and include required information in invoices", quote := "Fur products imported into the United States" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69d», "b", some 1⟩, rules := [{ kind := .effect, who := "violator", what := "invoice falsification or omission is unfair method of competition", quote := "shall be an unfair method of competition" },
-        { kind := .power, who := "Commission", what := "prohibit importation of fur products or furs except upon double bond", quote := "may thenceforth be prohibited by the Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69d», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary of the Treasury", what := "prescribe regulations requiring verified statement of compliance for imports", quote := "may be required under regulations prescribed" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s69e : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69e»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69e», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "issue Fur Products Name Guide register after public hearings", when := "within six months after August 8, 1951", quote := "issue, after holding public hearings, a register" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69e», "b", some 1⟩, rules := [{ kind := .power, who := "Commission", what := "add to or delete from register after public hearings", quote := "may, from time to time" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69e», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "require qualifying statements when animal name connotes geographic origin", quote := "may require whenever such name is used" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s69f : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69f»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "a/1", some 1⟩, rules := [{ kind := .power, who := "Federal Trade Commission", what := "enforce designated sections under Federal Trade Commission Act rules", refs := [⟨UsLaw.Usc.T15.«s69a», "", none⟩, ⟨UsLaw.Usc.T15.«s69d», "", none⟩, ⟨UsLaw.Usc.T15.«s69h», "b", some 1⟩], quote := "shall be enforced by the Federal" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "a/2", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "prevent violations of designated sections under FTCA jurisdiction", refs := [⟨UsLaw.Usc.T15.«s69a», "", none⟩, ⟨UsLaw.Usc.T15.«s69d», "", none⟩, ⟨UsLaw.Usc.T15.«s69h», "b", some 1⟩], quote := "authorized and directed to prevent any person" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "b", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "prescribe rules governing disclosure of information and administration", quote := "authorized and directed to prescribe rules" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "c", some 4⟩, rules := [{ kind := .power, who := "Commission", what := "inspect, test fur products, and cooperate with other government agencies", quote := "authorized (1) to cause inspections" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "d/1", some 6⟩, rules := [{ kind := .duty, who := "manufacturer or dealer in fur products or furs", what := "maintain and preserve required records for at least three years", quote := "shall maintain proper records showing" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69f», "d/2", some 7⟩, rules := [{ kind := .penalty, who := "manufacturer or dealer in fur products or furs", what := "forfeit $100 per day for neglect or refusal to maintain records", amt := "$100 per day", quote := "forfeit to the United States the sum" }] }],
+      { loc := ⟨UsLaw.Usc.T15.«s1203», "a", some 0⟩, rules := [{ kind := .prohibition, who := "State or political subdivision", what := "establish or continue flammability standard for same risk", exc := ["identical to Federal standard", "exempt under subsection (b) or (c)"], refs := [⟨UsLaw.Usc.T15.«s1203», "b", some 1⟩, ⟨UsLaw.Usc.T15.«s1203», "c", some 2⟩], quote := "no State or political subdivision of a State" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1203», "b", some 1⟩, rules := [{ kind := .permission, who := "Federal Government, State, or political subdivision", what := "establish and continue non-identical standard for own use", cond := ["provides higher degree of protection"], quote := "may establish and continue in effect a flammability" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1203», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1203», "c/1", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "exempt State or political subdivision standard from subsection (a) by regulation", cond := ["compliance causes no federal violation", "provides significantly higher protection", "no undue burden"], refs := [⟨UsLaw.Usc.T15.«s1203», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s1203», "c/1/A", some 4⟩, ⟨UsLaw.Usc.T15.«s1203», "c/1/B", some 5⟩, ⟨UsLaw.Usc.T15.«s1203», "c/2", some 6⟩], quote := "Commission may, by regulation promulgated in accordance" },
+        { kind := .duty, who := "Commission", what := "consider and make findings on feasibility, cost, distribution, and uniformity", scope := "determining burden on interstate commerce", quote := "Commission shall consider and make appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1203», "c/1/A", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1203», "c/1/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1203», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "Commission", what := "promulgate exemption regulation only after notice and opportunity for oral views", quote := "may be promulgated by the Commission only after" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1203», "d", some 7⟩, rules := [{ kind := .definition, who := "flammability standard or other regulation", what := "includes standard continued in effect by section 11 of Act", quote := "includes a standard of flammability continued" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s69g : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69g»,
+noncomputable def c_s1204 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1204»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69g», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69g», "a/1", some 1⟩, rules := [{ kind := .effect, who := "fur product or fur", what := "liable to condemnation and seizure upon reasonable cause of violation", quote := "liable to be proceeded against" },
-        { kind := .power, who := "Commission", what := "bring libel proceedings in rem in district court", quote := "may be brought by the Commission" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69g», "a/2", some 2⟩, rules := [{ kind := .power, who := "district court", what := "dispose of condemned fur products by destruction, sale, release, or charity", quote := "disposed of, in the discretion of" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69g», "b", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "bring suit for temporary injunction or restraining order", refs := [⟨UsLaw.Usc.T15.«s69g», "b/1", some 4⟩, ⟨UsLaw.Usc.T15.«s69g», "b/2", some 5⟩], quote := "Commission may bring suit" },
-        { kind := .right, who := "Commission", what := "obtain temporary injunction or restraining order without bond upon proper showing", refs := [⟨UsLaw.Usc.T15.«s69g», "b/1", some 4⟩, ⟨UsLaw.Usc.T15.«s69g», "b/2", some 5⟩], quote := "temporary injunction or restraining order shall" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69g», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s69g», "b/2", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Usc.T15.«s1204», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "transmit copy of promulgated flammability regulation to Congress", refs := [⟨UsLaw.Usc.T15.«s1193», "", none⟩], quote := "Commission shall transmit to the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1204», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1204», "b/1", some 2⟩, rules := [{ kind := .effect, who := "flammability regulation", what := "shall not take effect if both Houses adopt concurrent resolution", when := "within 90 calendar days of continuous session", refs := [⟨UsLaw.Usc.T15.«s1204», "a", some 0⟩], quote := "Any regulation specified in subsection (a) shall not" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1204», "b/2", some 3⟩, rules := [{ kind := .effect, who := "flammability regulation", what := "shall not take effect if one House adopts and other does not disapprove", when := "within 60 days adoption and 30 days transmittal", refs := [⟨UsLaw.Usc.T15.«s1204», "a", some 0⟩], quote := "Any regulation specified in subsection (a) shall not" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1204», "c", some 4⟩, rules := [{ kind := .effect, who := "Congressional action or inaction", what := "creates no presumption of validity or approval of regulation", quote := "shall not be construed as an expression" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1204», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T15.«s1204», "d/1", some 6⟩, rules := [{ kind := .definition, who := "continuity of session", what := "broken only by adjournment of Congress sine die", quote := "continuity of session is broken only" }] },
+      { loc := ⟨UsLaw.Usc.T15.«s1204», "d/2", some 7⟩, rules := [{ kind := .effect, who := "continuous session computation", what := "excludes days either House adjourned more than three days", refs := [⟨UsLaw.Usc.T15.«s1204», "b", some 1⟩], quote := "are excluded in the computation of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s69h : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69h»,
+noncomputable def c_s1211 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1211»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69h», "a", some 0⟩, rules := [{ kind := .exemption, who := "any person", what := "avoid liability under section 69a by establishing good faith guaranty", quote := "No person shall be guilty under" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69h», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any person", what := "not furnish false guaranty with reason to believe commerce involvement", exc := ["relying upon good faith guaranty"], quote := "unlawful for any person to furnish" },
-        { kind := .effect, who := "any person", what := "furnishing false guaranty is unfair method of competition under FTCA", quote := "guilty of an unfair method of competition" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s69i : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69i»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69i», "a", some 0⟩, rules := [{ kind := .penalty, who := "any person willfully violating designated sections", what := "misdemeanor, fine up to $5,000, imprisonment up to one year, or both", amt := "up to $5,000", refs := [⟨UsLaw.Usc.T15.«s69a», "", none⟩, ⟨UsLaw.Usc.T15.«s69d», "", none⟩, ⟨UsLaw.Usc.T15.«s69h», "b", some 1⟩], quote := "guilty of a misdemeanor and upon conviction" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s69i», "b", some 1⟩, rules := [{ kind := .duty, who := "Commission", what := "certify pertinent facts to Attorney General upon belief of misdemeanor", quote := "shall certify all pertinent facts" },
-        { kind := .duty, who := "Attorney General", what := "cause appropriate proceedings to be brought", quote := "whose duty it shall be to cause" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s69j : Coverage :=
-  { sec := UsLaw.Usc.T15.«s69j»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s69j», "", none⟩, rules := [{ kind := .effect, who := "subchapter provisions", what := "are in addition to and not in limitation of other Acts", quote := "held to be in addition to" }] }],
+      { loc := ⟨UsLaw.Usc.T15.«s1211», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "introduce or deliver in interstate commerce refrigerator lacking inside release device", exc := ["equipped with device conforming to standards"], refs := [⟨UsLaw.Usc.T15.«s1213», "", none⟩], quote := "It shall be unlawful for any person to introduce" }] }],
     worded := [none] }
 
-noncomputable def c_s6a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s6a»,
+noncomputable def c_s1212 : Coverage :=
+  { sec := UsLaw.Usc.T15.«s1212»,
     items := [
-      { loc := ⟨UsLaw.Usc.T15.«s6a», "", none⟩, rules := [{ kind := .exemption, who := "non-import foreign trade conduct", what := "sections 1 to 7 do not apply", exc := ["/us/usc/t15/s6a/1, /us/usc/t15/s6a/2"], refs := [⟨UsLaw.Usc.T15.«s1», "", none⟩, ⟨UsLaw.Usc.T15.«s2», "", none⟩, ⟨UsLaw.Usc.T15.«s3», "", none⟩, ⟨UsLaw.Usc.T15.«s4», "", none⟩, ⟨UsLaw.Usc.T15.«s5», "", none⟩, ⟨UsLaw.Usc.T15.«s6», "", none⟩, ⟨UsLaw.Usc.T15.«s7», "", none⟩], quote := "Sections 1 to 7 of this title" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6a», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s6a», "1/A", some 1⟩, rules := [{ kind := .effect, who := "foreign trade conduct", what := "exception applies if direct, substantial effect on domestic/import commerce", refs := [⟨UsLaw.Usc.T15.«s6a», "2", some 3⟩], quote := "on trade or commerce which is not" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6a», "1/B", some 2⟩, rules := [{ kind := .effect, who := "foreign trade conduct", what := "exception applies if effect on US export commerce", refs := [⟨UsLaw.Usc.T15.«s6a», "2", some 3⟩], quote := "on export trade or export commerce with" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s6a», "2", some 3⟩, rules := [{ kind := .effect, who := "foreign trade conduct", what := "exception applies if effect gives rise to antitrust claim", refs := [⟨UsLaw.Usc.T15.«s1», "", none⟩, ⟨UsLaw.Usc.T15.«s2», "", none⟩, ⟨UsLaw.Usc.T15.«s3», "", none⟩, ⟨UsLaw.Usc.T15.«s4», "", none⟩, ⟨UsLaw.Usc.T15.«s5», "", none⟩, ⟨UsLaw.Usc.T15.«s6», "", none⟩, ⟨UsLaw.Usc.T15.«s7», "", none⟩], quote := "such effect gives rise to a claim" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s7 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s7»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s7», "", none⟩, rules := [{ kind := .definition, who := "person or persons", what := "includes corporations and associations under US, Territory, State, foreign law", refs := [⟨UsLaw.Usc.T15.«s1», "", none⟩, ⟨UsLaw.Usc.T15.«s2», "", none⟩, ⟨UsLaw.Usc.T15.«s3», "", none⟩, ⟨UsLaw.Usc.T15.«s4», "", none⟩, ⟨UsLaw.Usc.T15.«s5», "", none⟩, ⟨UsLaw.Usc.T15.«s6», "", none⟩, ⟨UsLaw.Usc.T15.«s6a», "", none⟩], quote := "shall be deemed to include corporations and" }] }],
+      { loc := ⟨UsLaw.Usc.T15.«s1212», "", none⟩, rules := [{ kind := .penalty, who := "person violating /us/usc/t15/s1211", what := "guilty of misdemeanor; imprisonment up to 1 year, fine up to $1,000, or both", amt := "up to 1 year; up to $1,000", refs := [⟨UsLaw.Usc.T15.«s1211», "", none⟩], quote := "shall be guilty of a misdemeanor and shall" }] }],
     worded := [none] }
 
-noncomputable def c_s70 : Coverage :=
-  { sec := UsLaw.Usc.T15.«s70»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s70», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "a", some 0⟩, rules := [{ kind := .definition, who := "person", what := "individual, partnership, corporation, association, or other business enterprise", quote := "The term “person” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "b", some 1⟩, rules := [{ kind := .definition, who := "fiber", what := "unit of matter capable of being spun into yarn or fabric", quote := "The term “fiber” or “textile fiber” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "c", some 2⟩, rules := [{ kind := .definition, who := "natural fiber", what := "fiber existing as such in natural state", quote := "The term “natural fiber” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "d", some 3⟩, rules := [{ kind := .definition, who := "manufactured fiber", what := "fiber derived from substance not a fiber at manufacturing point", quote := "The term “manufactured fiber” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "e", some 4⟩, rules := [{ kind := .definition, who := "yarn", what := "strand of textile fiber suitable for fabricating into fabric", quote := "The term “yarn” means a strand" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "f", some 5⟩, rules := [{ kind := .definition, who := "fabric", what := "material produced from natural or manufactured fiber, yarn, or substitute", quote := "The term “fabric” means any material" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "g", some 6⟩, rules := [{ kind := .definition, who := "household textile articles", what := "articles customarily used in household regardless of where actually used", quote := "The term “household textile articles” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "h", some 7⟩, rules := [{ kind := .definition, who := "textile fiber product", what := "fiber, yarn, fabric, or household textile article, excluding Wool Act products", refs := [⟨UsLaw.Usc.T15.«s70», "h/1", some 8⟩, ⟨UsLaw.Usc.T15.«s70», "h/2", some 9⟩, ⟨UsLaw.Usc.T15.«s70», "h/3", some 10⟩], quote := "The term “textile fiber product” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "h/1", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "h/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "h/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "i", some 11⟩, rules := [{ kind := .definition, who := "affixed", what := "attached to textile fiber product in any manner", quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "j", some 12⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Trade Commission", quote := "The term “Commission” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "k", some 13⟩, rules := [{ kind := .definition, who := "commerce", what := "commerce among States, foreign nations, Territories, or District of Columbia", quote := "The term “commerce” means" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "l", some 14⟩, rules := [{ kind := .definition, who := "Territory", what := "insular possessions and any Territory of the United States", quote := "The term “Territory” includes" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70», "m", some 15⟩, rules := [{ kind := .definition, who := "ultimate consumer", what := "person obtaining textile fiber product with no intent to resell", quote := "The term “ultimate consumer” means" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s70a : Coverage :=
-  { sec := UsLaw.Usc.T15.«s70a»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not introduce, sell, advertise, transport, or import misbranded textile fiber products", quote := "is unlawful, and shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not sell, advertise, deliver, or transport misbranded advertised textile fiber products", quote := "is unlawful, and shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not sell, advertise, deliver, or transport misbranded textile fiber products after shipment", quote := "is unlawful, and shall be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "d/1", some 4⟩, rules := [{ kind := .exemption, who := "common carrier, contract carrier, freight forwarder", what := "section 70a does not apply to handling in ordinary course of business", refs := [⟨UsLaw.Usc.T15.«s70a», "", none⟩], quote := "This section shall not apply—" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "d/2", some 5⟩, rules := [{ kind := .exemption, who := "processor or finisher", what := "section 70a does not apply if fiber content not changed contrary to contract", refs := [⟨UsLaw.Usc.T15.«s70a», "", none⟩], quote := "This section shall not apply—" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "d/3", some 6⟩, rules := [{ kind := .exemption, who := "anyone", what := "section 70a does not apply to textile fiber products for export", refs := [⟨UsLaw.Usc.T15.«s70a», "", none⟩], quote := "This section shall not apply—" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "d/4", some 7⟩, rules := [{ kind := .exemption, who := "publisher or advertising agency", what := "section 70a does not apply if furnishing advertiser name and address", exc := ["the publisher is manufacturer, distributor, or seller"], refs := [⟨UsLaw.Usc.T15.«s70a», "", none⟩], quote := "This section shall not apply—" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70a», "d/5", some 8⟩, rules := [{ kind := .exemption, who := "textile fiber product", what := "section 70a does not apply until produced in consumer form", cond := ["covered by invoice correctly disclosing required information"], refs := [⟨UsLaw.Usc.T15.«s70a», "", none⟩, ⟨UsLaw.Usc.T15.«s70b», "", none⟩], quote := "This section shall not apply—" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s70b : Coverage :=
-  { sec := UsLaw.Usc.T15.«s70b»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "a", some 0⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "misbranded if falsely or deceptively identified as to constituent fibers", quote := "shall be misbranded if it" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "b", some 1⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "misbranded unless required identification plainly legibly affixed", refs := [⟨UsLaw.Usc.T15.«s70c», "b", some 1⟩], quote := "shall be misbranded if a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "b/1", some 2⟩, rules := [{ kind := .effect, who := "identification", what := "must designate constituent fibers by generic name in predominance order", cond := ["fiber weight is 5 percent or more of total"], quote := "designating with equal prominence each" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "b/2", some 3⟩, rules := [{ kind := .effect, who := "identification", what := "must state percentage of each fiber by weight", quote := "The percentage of each fiber" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "b/3", some 4⟩, rules := [{ kind := .effect, who := "identification", what := "must state name or Commission identification of manufacturer or subject person", refs := [⟨UsLaw.Usc.T15.«s70a», "", none⟩], quote := "The name, or other identification" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "b/4", some 5⟩, rules := [{ kind := .effect, who := "imported textile fiber product", what := "must identify country where processed or manufactured", cond := ["product is imported"], quote := "If it is an imported" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "b/5", some 6⟩, rules := [{ kind := .effect, who := "domestic textile fiber product", what := "must identify if processed or manufactured in United States", cond := ["product processed or manufactured in US"], quote := "If it is a textile" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "c", some 7⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "falsely or deceptively advertised if content disclosed without required subsection (b) info", exc := ["percentages need not be stated"], refs := [⟨UsLaw.Usc.T15.«s70b», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s70b», "b/2", some 3⟩], quote := "shall be considered to be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "d", some 8⟩, rules := [{ kind := .permission, who := "anyone", what := "may include additional nonviolating information on identification or advertisement", quote := "may contain other information not" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "e", some 9⟩, rules := [{ kind := .effect, who := "package of textile fiber products", what := "misbranded unless package labeled, transparent, or meets hosiery exception", refs := [⟨UsLaw.Usc.T15.«s70b», "b", some 1⟩], quote := "shall be misbranded unless such" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "f", some 10⟩, rules := [{ kind := .exemption, who := "severed fabric", what := "fiber content need not be designated when severed from labeled bolt", exc := ["represented as containing other percentages"], quote := "This section shall not be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "g", some 11⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "falsely or deceptively advertised if fur-bearing animal name or symbol used", exc := ["product is fur or fur product", "name used with fiber, hair, or blend"], quote := "shall be considered to be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "h", some 12⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "misbranded if reused stuffing unless upholstered product bears approved label", quote := "shall be misbranded if it" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "i", some 13⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "falsely advertised in mail order material unless origin clearly stated", quote := "shall be considered to be" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "j", some 14⟩, rules := [{ kind := .effect, who := "textile fiber product", what := "misbranded if identification not affixed at inside neck or conspicuous place", quote := "shall be misbranded if a" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "k", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "k/1", some 16⟩, rules := [{ kind := .duty, who := "anyone", what := "mark specified socks with country of origin on package front", refs := [⟨UsLaw.Usc.T15.«s70b», "k/2", some 17⟩], quote := "shall be marked as legibly," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70b», "k/2", some 17⟩, rules := [{ kind := .exemption, who := "package", what := "exempt from sock origin marking if containing several different types of goods", refs := [⟨UsLaw.Usc.T15.«s70b», "k/1", some 16⟩], quote := "shall not be subject to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s70c : Coverage :=
-  { sec := UsLaw.Usc.T15.«s70c»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s70c», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not remove or mutilate required identification prior to consumer sale", quote := "it shall be unlawful, except" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70c», "b", some 1⟩, rules := [{ kind := .permission, who := "person introducing, selling, or advertising textile product", what := "may substitute identification conforming to requirements showing own registered identification", refs := [⟨UsLaw.Usc.T15.«s70b», "", none⟩, ⟨UsLaw.Usc.T15.«s70c», "b/1", some 2⟩, ⟨UsLaw.Usc.T15.«s70c», "b/2", some 3⟩], quote := "may substitute for the stamp," }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70c», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s70c», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T15.«s70c», "c", some 4⟩, rules := [{ kind := .duty, who := "person breaking package", what := "must affix identification to each unit taken from broken package", refs := [⟨UsLaw.Usc.T15.«s70b», "", none⟩], quote := "such person shall affix a" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s70d : Coverage :=
-  { sec := UsLaw.Usc.T15.«s70d»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T15.«s70d», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer of textile fiber products", what := "maintain and preserve records showing fiber content for three years", quote := "shall maintain proper records showing" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70d», "b", some 1⟩, rules := [{ kind := .duty, who := "person substituting identification", what := "keep and preserve records of removed identification and source for three years", refs := [⟨UsLaw.Usc.T15.«s70c», "b", some 1⟩], quote := "shall keep such records as" }] },
-      { loc := ⟨UsLaw.Usc.T15.«s70d», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "not neglect or refuse to maintain or preserve required records", refs := [⟨UsLaw.Usc.T15.«s70d», "a", some 0⟩, ⟨UsLaw.Usc.T15.«s70d», "b", some 1⟩], quote := "is unlawful, and any person" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s1, c_s10, c_s11, c_s12, c_s13, c_s13a, c_s13b, c_s13c, c_s14, c_s15, c_s15a, c_s15b, c_s15c, c_s15d, c_s15e, c_s15f, c_s15g, c_s15h, c_s16, c_s17, c_s18, c_s18a, c_s18b, c_s19, c_s2, c_s21, c_s21a, c_s22, c_s23, c_s24, c_s25, c_s26, c_s26a, c_s26b, c_s27, c_s29, c_s3, c_s34, c_s35, c_s36, c_s37, c_s37a, c_s37b, c_s38, c_s4, c_s41, c_s42, c_s43, c_s44, c_s45, c_s45a, c_s45b, c_s45c, c_s45d, c_s45e, c_s45f, c_s45g, c_s46, c_s46a, c_s47, c_s48, c_s49, c_s5, c_s50, c_s51, c_s52, c_s53, c_s54, c_s55, c_s56, c_s57, c_s57a, c_s57b, c_s57b_1, c_s57b_2, c_s57b_2a, c_s57b_2b, c_s57b_3, c_s57b_4, c_s57b_5, c_s57c, c_s57c_1, c_s57c_2, c_s58, c_s6, c_s61, c_s62, c_s63, c_s64, c_s65, c_s66, c_s68, c_s68a, c_s68b, c_s68c, c_s68d, c_s68e, c_s68f, c_s68g, c_s68h, c_s68i, c_s68j, c_s69, c_s69a, c_s69b, c_s69c, c_s69d, c_s69e, c_s69f, c_s69g, c_s69h, c_s69i, c_s69j, c_s6a, c_s7, c_s70, c_s70a, c_s70b, c_s70c, c_s70d]
+noncomputable def all : List Coverage := [c_s1, c_s10, c_s1001, c_s1002, c_s1003, c_s1004, c_s1005, c_s1006, c_s1007, c_s1011, c_s1012, c_s1013, c_s1014, c_s1015, c_s1021, c_s1022, c_s1022a, c_s1022b, c_s1022c, c_s1022d, c_s1022e, c_s1022f, c_s1023, c_s1024, c_s1025, c_s1051, c_s1052, c_s1053, c_s1054, c_s1055, c_s1056, c_s1057, c_s1058, c_s1059, c_s1060, c_s1061, c_s1062, c_s1063, c_s1064, c_s1065, c_s1066, c_s1066a, c_s1066b, c_s1067, c_s1068, c_s1069, c_s1070, c_s1071, c_s1072, c_s1091, c_s1092, c_s1093, c_s1094, c_s1095, c_s1096, c_s11, c_s1111, c_s1112, c_s1113, c_s1114, c_s1115, c_s1116, c_s1117, c_s1118, c_s1119, c_s1120, c_s1121, c_s1122, c_s1123, c_s1124, c_s1125, c_s1126, c_s1127, c_s1141, c_s1141a, c_s1141b, c_s1141c, c_s1141d, c_s1141e, c_s1141f, c_s1141g, c_s1141h, c_s1141i, c_s1141j, c_s1141k, c_s1141l, c_s1141m, c_s1141n, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s1156, c_s1157, c_s1171, c_s1172, c_s1173, c_s1174, c_s1175, c_s1176, c_s1177, c_s1178, c_s1191, c_s1192, c_s1193, c_s1194, c_s1195, c_s1196, c_s1197, c_s1198, c_s1199, c_s12, c_s1200, c_s1201, c_s1202, c_s1203, c_s1204, c_s1211, c_s1212]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1, c_s10, c_s11, c_s12, c_s13, c_s13a, c_s13b, c_s13c, c_s14, c_s15, c_s15a, c_s15b, c_s15c, c_s15d, c_s15e, c_s15f, c_s15g, c_s15h, c_s16, c_s17, c_s18, c_s18a, c_s18b, c_s19, c_s2, c_s21, c_s21a, c_s22, c_s23, c_s24, c_s25, c_s26, c_s26a, c_s26b, c_s27, c_s29, c_s3, c_s34, c_s35, c_s36, c_s37, c_s37a, c_s37b, c_s38, c_s4, c_s41, c_s42, c_s43, c_s44, c_s45].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s45a, c_s45b, c_s45c, c_s45d, c_s45e, c_s45f, c_s45g, c_s46].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s46a, c_s47, c_s48, c_s49, c_s5, c_s50, c_s51, c_s52, c_s53, c_s54, c_s55, c_s56, c_s57, c_s57a, c_s57b, c_s57b_1, c_s57b_2, c_s57b_2a, c_s57b_2b, c_s57b_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok3 : [c_s57b_4, c_s57b_5, c_s57c, c_s57c_1, c_s57c_2, c_s58, c_s6, c_s61, c_s62, c_s63, c_s64, c_s65, c_s66, c_s68, c_s68a, c_s68b, c_s68c, c_s68d, c_s68e, c_s68f, c_s68g, c_s68h, c_s68i, c_s68j, c_s69, c_s69a, c_s69b, c_s69c, c_s69d, c_s69e, c_s69f, c_s69g, c_s69h, c_s69i, c_s69j, c_s6a, c_s7, c_s70, c_s70a, c_s70b, c_s70c, c_s70d].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s1, c_s10, c_s1001, c_s1002, c_s1003, c_s1004, c_s1005, c_s1006, c_s1007, c_s1011, c_s1012, c_s1013, c_s1014, c_s1015, c_s1021, c_s1022, c_s1022a, c_s1022b, c_s1022c, c_s1022d, c_s1022e, c_s1022f, c_s1023, c_s1024, c_s1025, c_s1051, c_s1052, c_s1053, c_s1054, c_s1055, c_s1056, c_s1057, c_s1058, c_s1059, c_s1060, c_s1061, c_s1062, c_s1063, c_s1064, c_s1065, c_s1066, c_s1066a, c_s1066b].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1067, c_s1068, c_s1069, c_s1070, c_s1071, c_s1072, c_s1091, c_s1092, c_s1093, c_s1094, c_s1095, c_s1096, c_s11, c_s1111, c_s1112, c_s1113, c_s1114, c_s1115, c_s1116, c_s1117, c_s1118, c_s1119, c_s1120, c_s1121, c_s1122, c_s1123, c_s1124, c_s1125, c_s1126, c_s1127, c_s1141, c_s1141a, c_s1141b, c_s1141c, c_s1141d, c_s1141e, c_s1141f, c_s1141g, c_s1141h, c_s1141i, c_s1141j, c_s1141k, c_s1141l].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s1141m, c_s1141n, c_s1151, c_s1152, c_s1153, c_s1154, c_s1155, c_s1156, c_s1157, c_s1171, c_s1172, c_s1173, c_s1174, c_s1175, c_s1176, c_s1177, c_s1178, c_s1191, c_s1192, c_s1193, c_s1194, c_s1195, c_s1196, c_s1197, c_s1198, c_s1199, c_s12, c_s1200, c_s1201, c_s1202, c_s1203, c_s1204, c_s1211, c_s1212].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T15.N0

@@ -1,11 +1,11 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T11.S0
-import UsLaw.Usc.T28.S1
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T45.S0
 import UsLaw.Usc.T45.S1
-import UsLaw.Usc.T49.S0
 import UsLaw.Usc.T49.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T49.S2
+import UsLaw.Usc.T5.S2
 
 namespace UsLaw.Rules.Usc.T45.N1
 open UsLaw
@@ -148,7 +148,7 @@ noncomputable def c_s661 : Coverage :=
       { loc := ⟨UsLaw.Usc.T45.«s661», "", none⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T45.«s661», "1", some 0⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Transportation", quote := "“Secretary” means the Secretary of Transportation." }] },
       { loc := ⟨UsLaw.Usc.T45.«s661», "2", some 1⟩, rules := [{ kind := .definition, who := "Board", what := "Surface Transportation Board", quote := "“Board” means the Surface Transportation Board." }] },
-      { loc := ⟨UsLaw.Usc.T45.«s661», "3", some 2⟩, rules := [{ kind := .definition, who := "Railroad", what := "rail carrier subject to part A of subtitle IV", refs := [⟨UsLaw.Usc.T49.«stIV», "ptA", some 0⟩], quote := "“Railroad” means any rail carrier subject" }] },
+      { loc := ⟨UsLaw.Usc.T45.«s661», "3", some 2⟩, rules := [{ kind := .definition, who := "Railroad", what := "rail carrier subject to part A of subtitle IV", quote := "“Railroad” means any rail carrier subject" }] },
       { loc := ⟨UsLaw.Usc.T45.«s661», "4", some 3⟩, rules := [{ kind := .definition, who := "Certificate", what := "certificates issued by trustees pursuant to Bankruptcy Act", quote := "“Certificate” means certificates issued by trustees" }] }],
     worded := [none, some 0, some 1, some 2, some 3] }
 
@@ -265,7 +265,7 @@ noncomputable def c_s702 : Coverage :=
       { loc := ⟨UsLaw.Usc.T45.«s702», "12", some 11⟩, rules := [{ kind := .definition, who := "Office", what := "Rail Services Planning Office", quote := "“Office” means the Rail Services Planning" }] },
       { loc := ⟨UsLaw.Usc.T45.«s702», "13", some 12⟩, rules := [{ kind := .definition, who := "profitable railroad", what := "railroad not in reorganization excluding Conrail/Amtrak", quote := "“profitable railroad” means a railroad which" }] },
       { loc := ⟨UsLaw.Usc.T45.«s702», "14", some 13⟩, rules := [{ kind := .definition, who := "rail properties", what := "assets controlled by railroad useful in transportation", quote := "“rail properties” means assets or rights" }] },
-      { loc := ⟨UsLaw.Usc.T45.«s702», "15", some 14⟩, rules := [{ kind := .definition, who := "railroad", what := "rail carrier subject to subtitle IV part A", refs := [⟨UsLaw.Usc.T49.«stIV», "ptA", some 0⟩], quote := "“railroad” means a rail carrier subject" }] },
+      { loc := ⟨UsLaw.Usc.T45.«s702», "15", some 14⟩, rules := [{ kind := .definition, who := "railroad", what := "rail carrier subject to subtitle IV part A", quote := "“railroad” means a rail carrier subject" }] },
       { loc := ⟨UsLaw.Usc.T45.«s702», "16", some 15⟩, rules := [{ kind := .definition, who := "railroad in reorganization", what := "railroad in bankruptcy proceeding without reorganizability determination", quote := "“railroad in reorganization” means a railroad" }] },
       { loc := ⟨UsLaw.Usc.T45.«s702», "17", some 16⟩, rules := [{ kind := .definition, who := "Region", what := "specified Midwest and Northeast States and DC", quote := "“Region” means the States of Maine" }] },
       { loc := ⟨UsLaw.Usc.T45.«s702», "17A", some 17⟩, rules := [{ kind := .definition, who := "sale date", what := "closing date of Conrail initial public offering", quote := "“sale date” means the date on" }] },
@@ -1541,7 +1541,7 @@ noncomputable def c_s915 : Coverage :=
       { loc := ⟨UsLaw.Usc.T45.«s915», "c", some 23⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T45.«s915», "c/1", some 24⟩, rules := [{ kind := .effect, who := "Commission action or order on pre-November 1, 1979 application", what := "subject to court review only under specified APA provisions", refs := [⟨UsLaw.Usc.T5.«s706», "2/A", some 2⟩, ⟨UsLaw.Usc.T5.«s706», "2/B", some 3⟩, ⟨UsLaw.Usc.T5.«s706», "2/C", some 4⟩, ⟨UsLaw.Usc.T5.«s706», "2/D", some 5⟩], quote := "subject to review by the court only" }] },
       { loc := ⟨UsLaw.Usc.T45.«s915», "c/2", some 25⟩, rules := [{ kind := .prohibition, who := "Commission", what := "stay action or order on pre-November 1, 1979 application", refs := [⟨UsLaw.Usc.T45.«s915», "c", some 23⟩], quote := "may not be stayed by the Commission" }] },
-      { loc := ⟨UsLaw.Usc.T45.«s915», "d", some 26⟩, rules := [{ kind := .effect, who := "bankruptcy court", what := "authority over Milwaukee Railroad abandonments and sales governed by referenced section", refs := [⟨UsLaw.Usc.T45.«s915», "d", some 26⟩], quote := "governed by the provisions of [ref], rather" }] },
+      { loc := ⟨UsLaw.Usc.T45.«s915», "d", some 26⟩, rules := [{ kind := .effect, who := "bankruptcy court", what := "authority over Milwaukee Railroad abandonments and sales governed by referenced section", refs := [⟨UsLaw.Usc.T45.«s915», "d", some 26⟩], quote := "governed by the provisions of section 904 of this title, rather" }] },
       { loc := ⟨UsLaw.Usc.T45.«s915», "e", some 27⟩, rules := [{ kind := .effect, who := "section", what := "not affect priorities or timing of employee protection payments", refs := [⟨UsLaw.Usc.T45.«s915», "", none⟩], quote := "Nothing in this section shall be deemed" }] }],
     worded := [some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
 

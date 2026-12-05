@@ -1,15 +1,15 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T11.S0
-import UsLaw.Usc.T15.S4
-import UsLaw.Usc.T20.S1
-import UsLaw.Usc.T26.S0
+import UsLaw.Usc.T15.S1
+import UsLaw.Usc.T20.S0
 import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S2
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T26.S5
 import UsLaw.Usc.T26.S6
 import UsLaw.Usc.T28.S0
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T29.S0
 import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Usc.T11.N1
@@ -954,7 +954,7 @@ noncomputable def c_s365 : Coverage :=
       { loc := ⟨UsLaw.Usc.T11.«s365», "n/2/B", some 88⟩, rules := [{ kind := .duty, who := "licensee", what := "make all royalty payments due for duration and extension of contract", cond := ["licensee elects to retain rights"], refs := [⟨UsLaw.Usc.T11.«s365», "n/1/B", some 83⟩], quote := "licensee shall make all royalty payments due" }] },
       { loc := ⟨UsLaw.Usc.T11.«s365», "n/2/C", some 89⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s365», "n/2/C/i", some 90⟩, rules := [{ kind := .effect, who := "licensee retaining rights", what := "deemed to waive right of setoff with respect to contract", cond := ["licensee elects to retain rights"], refs := [⟨UsLaw.Usc.T11.«s365», "n/1/B", some 83⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s365», "n/2/C/ii", some 91⟩, rules := [{ kind := .effect, who := "licensee retaining rights", what := "deemed to waive allowable claim arising from performance of contract", cond := ["licensee elects to retain rights"], refs := [⟨UsLaw.Usc.T11.«s365», "n/1/B", some 83⟩], quote := "any claim allowable under [ref] arising from" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s365», "n/2/C/ii", some 91⟩, rules := [{ kind := .effect, who := "licensee retaining rights", what := "deemed to waive allowable claim arising from performance of contract", cond := ["licensee elects to retain rights"], refs := [⟨UsLaw.Usc.T11.«s365», "n/1/B", some 83⟩], quote := "any claim allowable under section 503(b) of this title arising from" }] },
       { loc := ⟨UsLaw.Usc.T11.«s365», "n/3", some 92⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s365», "n/3/A", some 93⟩, rules := [{ kind := .duty, who := "trustee", what := "provide held intellectual property to licensee on written request", cond := ["licensee elects to retain rights"], refs := [⟨UsLaw.Usc.T11.«s365», "n/1/B", some 83⟩], quote := "provide to the licensee any intellectual property" }] },
       { loc := ⟨UsLaw.Usc.T11.«s365», "n/3/B", some 94⟩, rules := [{ kind := .prohibition, who := "trustee", what := "interfere with rights of licensee to intellectual property on written request", cond := ["licensee elects to retain rights"], refs := [⟨UsLaw.Usc.T11.«s365», "n/1/B", some 83⟩], quote := "not interfere with the rights of the licensee" }] },
@@ -2416,7 +2416,7 @@ noncomputable def c_s726 : Coverage :=
       { loc := ⟨UsLaw.Usc.T11.«s726», "a/6", some 13⟩, rules := [{ kind := .duty, who := "trustee", what := "distribute remaining property to debtor", quote := "sixth, to the debtor." }] },
       { loc := ⟨UsLaw.Usc.T11.«s726», "b", some 14⟩, rules := [{ kind := .duty, who := "trustee", what := "pay claims pro rata within each paragraph", refs := [⟨UsLaw.Usc.T11.«s726», "a/2", some 4⟩, ⟨UsLaw.Usc.T11.«s726», "a/3", some 10⟩, ⟨UsLaw.Usc.T11.«s726», "a/4", some 11⟩, ⟨UsLaw.Usc.T11.«s726», "a/5", some 12⟩], quote := "shall be made pro rata among" }] },
       { loc := ⟨UsLaw.Usc.T11.«s726», "c", some 15⟩, rules := [{ kind := .duty, who := "trustee", what := "segregate and distribute community property", refs := [⟨UsLaw.Usc.T11.«s726», "c/1", some 16⟩, ⟨UsLaw.Usc.T11.«s726», "c/2", some 17⟩], quote := "such property or proceeds shall be segregated" }] },
-      { loc := ⟨UsLaw.Usc.T11.«s726», "c/1", some 16⟩, rules := [{ kind := .duty, who := "trustee", what := "pay allowed claims as interest of justice requires", quote := "Claims allowed under [ref] shall be paid" }] },
+      { loc := ⟨UsLaw.Usc.T11.«s726», "c/1", some 16⟩, rules := [{ kind := .duty, who := "trustee", what := "pay allowed claims as interest of justice requires", quote := "Claims allowed under section 503 of this title shall be paid" }] },
       { loc := ⟨UsLaw.Usc.T11.«s726», "c/2", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T11.«s726», "c/2/A", some 18⟩, rules := [{ kind := .duty, who := "trustee", what := "pay community claims from specified community property", quote := "First, community claims against the debtor" }] },
       { loc := ⟨UsLaw.Usc.T11.«s726», "c/2/B", some 19⟩, rules := [{ kind := .duty, who := "trustee", what := "pay unpaid community claims from solely liable property", quote := "Second, to the extent that community" }] },

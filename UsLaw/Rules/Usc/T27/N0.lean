@@ -1,9 +1,9 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T18.S3
+import UsLaw.Usc.T15.S5
+import UsLaw.Usc.T18.S2
 import UsLaw.Usc.T27.S0
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T47.S0
 
 namespace UsLaw.Rules.Usc.T27.N0
@@ -34,7 +34,7 @@ noncomputable def c_s122a : Coverage :=
       { loc := ⟨UsLaw.Usc.T27.«s122a», "b/2", some 7⟩, rules := [{ kind := .purpose, who := "attorney general", what := "enforce compliance with State law", quote := "enforce compliance with the State law." }] },
       { loc := ⟨UsLaw.Usc.T27.«s122a», "c", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T27.«s122a», "c/1", some 9⟩, rules := [{ kind := .power, who := "district courts of the United States", what := "jurisdiction over action brought under section by attorney general", exc := ["against person authorized to produce, sell, store liquor in State"], refs := [⟨UsLaw.Usc.T27.«s122a», "b", some 5⟩], quote := "district courts of the United States shall" }] },
-      { loc := ⟨UsLaw.Usc.T27.«s122a», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "action brought under 28 USC 1391 or where liquor recipient resides", refs := [⟨UsLaw.Usc.T28.«s1391», "", none⟩], quote := "brought only in accordance with [ref] or" }] },
+      { loc := ⟨UsLaw.Usc.T27.«s122a», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "plaintiff", what := "action brought under 28 USC 1391 or where liquor recipient resides", refs := [⟨UsLaw.Usc.T28.«s1391», "", none⟩], quote := "brought only in accordance with section 1391 of title 28 or" }] },
       { loc := ⟨UsLaw.Usc.T27.«s122a», "c/3", some 11⟩, rules := [{ kind := .effect, who := "action under this section", what := "limited to actions seeking injunctive relief", refs := [⟨UsLaw.Usc.T27.«s122a», "b", some 5⟩], quote := "limited to actions seeking injunctive relief (a" }] },
       { loc := ⟨UsLaw.Usc.T27.«s122a», "c/4", some 12⟩, rules := [{ kind := .procedure, who := "district court", what := "action under this section shall be tried before the court", quote := "shall be tried before the court." }] },
       { loc := ⟨UsLaw.Usc.T27.«s122a», "d", some 13⟩, rules := [] },

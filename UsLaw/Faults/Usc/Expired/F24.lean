@@ -1,14 +1,18 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Usc.T43.S0
 import UsLaw.Usc.T43.S1
 import UsLaw.Usc.T43.S2
 import UsLaw.Usc.T43.S3
 import UsLaw.Usc.T43.S4
+import UsLaw.Usc.T43.S5
+import UsLaw.Usc.T43.S6
 import UsLaw.Usc.T44.S0
 import UsLaw.Usc.T45.S0
+import UsLaw.Usc.T45.S1
 import UsLaw.Usc.T46.S0
+import UsLaw.Usc.T46.S1
+import UsLaw.Usc.T46.S2
 import UsLaw.Usc.T46.S3
-import UsLaw.Usc.T47.S1
+import UsLaw.Usc.T47.S0
 
 namespace UsLaw.Faults.Usc.Expired.F24
 open UsLaw

@@ -120,13 +120,17 @@ for f in sorted((B / "usc").glob("t*.json")):
         if not p.get("active") or p.get("status") != "in-force":
             continue
         text = p.get("text", "")
+        anchor = {}
+        for h, w in p.get("refwords", []):
+            anchor.setdefault(canon(h.split("#")[0]), w)
         for r in p.get("refs", []):
             if not r.startswith("/us/usc/"):
                 continue
             r = canon(r.split("#")[0])
             res, det, ev = usc_check_target(r)
             if res != "ok":
-                emit("usc", res, p["id"], r, "(hyperlink)", det, ev, text)
+                # the words of the link as the Code prints them ("section 4605 of title 26")
+                emit("usc", res, p["id"], r, anchor.get(r) or "(hyperlink)", det, ev, text)
         for r in p.get("rel", []) + p.get("secrefs", []):
             if r.get("historical") or r.get("inline") or r.get("range"):
                 continue

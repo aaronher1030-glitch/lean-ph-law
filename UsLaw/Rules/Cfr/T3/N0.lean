@@ -1,7 +1,7 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T3.S0
-import UsLaw.Usc.T29.S1
-import UsLaw.Usc.T5.S0
+import UsLaw.Usc.T29.S3
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T3.N0
 open UsLaw
@@ -152,17 +152,17 @@ noncomputable def c_s102_150 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T3.«s102.150», "a/1", some 1⟩, rules := [{ kind := .exemption, who := "agency", what := "making each existing facility accessible not necessarily required", refs := [⟨UsLaw.Cfr.T3.«s102.150», "a", some 0⟩], quote := "Necessarily require the agency to make" }] },
       { loc := ⟨UsLaw.Cfr.T3.«s102.150», "a/2", some 2⟩, rules := [{ kind := .exemption, who := "agency", what := "taking action substantially impairing historic properties not required", scope := "historic preservation programs", refs := [⟨UsLaw.Cfr.T3.«s102.150», "a", some 0⟩], quote := "require the agency to take any" }] },
       { loc := ⟨UsLaw.Cfr.T3.«s102.150», "a/3", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "take alternate actions and carry burden of proof of undue burdens", refs := [⟨UsLaw.Cfr.T3.«s102.150», "a", some 0⟩], quote := "agency has the burden of proving" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "b", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "meet accessibility requirements and prioritize most integrated setting", refs := [⟨UsLaw.Cfr.T3.«s102.150», "b/i", some 5⟩, ⟨UsLaw.Cfr.T3.«s102.150», "b/ii", some 6⟩, ⟨UsLaw.Cfr.T3.«s102.150», "b/iii", some 7⟩], quote := "The agency may comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "b/i", some 5⟩, rules := [{ kind := .permission, who := "agency", what := "use audio-visual materials to depict inaccessible historic property portions", refs := [⟨UsLaw.Cfr.T3.«s102.150», "b", some 4⟩], quote := "Using audio-visual materials and devices" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "b/ii", some 6⟩, rules := [{ kind := .permission, who := "agency", what := "assign guides through inaccessible historic property portions", refs := [⟨UsLaw.Cfr.T3.«s102.150», "b", some 4⟩], quote := "Assigning persons to guide individuals with" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "b/iii", some 7⟩, rules := [{ kind := .permission, who := "agency", what := "adopt other innovative methods for historic preservation program accessibility", refs := [⟨UsLaw.Cfr.T3.«s102.150», "b", some 4⟩], quote := "Adopting other innovative methods" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "c", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "comply with section obligations by dates specified", when := "by November 7, 1988 or September 6, 1991", quote := "The agency shall comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "develop transition plan with public participation", when := "by March 6, 1989", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d/1", some 10⟩, ⟨UsLaw.Cfr.T3.«s102.150», "d/2", some 11⟩, ⟨UsLaw.Cfr.T3.«s102.150», "d/3", some 12⟩, ⟨UsLaw.Cfr.T3.«s102.150», "d/4", some 13⟩], quote := "the agency shall develop, by March" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d/1", some 10⟩, rules := [{ kind := .duty, who := "transition plan", what := "identify physical obstacles limiting program accessibility", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d", some 9⟩], quote := "Identify physical obstacles in the agency's" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d/2", some 11⟩, rules := [{ kind := .duty, who := "transition plan", what := "describe in detail methods used to make facilities accessible", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d", some 9⟩], quote := "Describe in detail the methods that" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d/3", some 12⟩, rules := [{ kind := .duty, who := "transition plan", what := "specify schedule and annual steps if longer than one year", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d", some 9⟩], quote := "Specify the schedule for taking the" }] },
-      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d/4", some 13⟩, rules := [{ kind := .duty, who := "transition plan", what := "indicate official responsible for implementation", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d", some 9⟩], quote := "Indicate the official responsible for implementation" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "b", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "meet accessibility requirements and prioritize most integrated setting", refs := [⟨UsLaw.Cfr.T3.«s102.150», "b/2/i", some 7⟩, ⟨UsLaw.Cfr.T3.«s102.150», "b/2/ii", some 8⟩, ⟨UsLaw.Cfr.T3.«s102.150», "b/2/iii", some 9⟩], quote := "The agency may comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "b/2/i", some 7⟩, rules := [{ kind := .permission, who := "agency", what := "use audio-visual materials to depict inaccessible historic property portions", refs := [⟨UsLaw.Cfr.T3.«s102.150», "b", some 4⟩], quote := "Using audio-visual materials and devices" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "b/2/ii", some 8⟩, rules := [{ kind := .permission, who := "agency", what := "assign guides through inaccessible historic property portions", refs := [⟨UsLaw.Cfr.T3.«s102.150», "b", some 4⟩], quote := "Assigning persons to guide individuals with" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "b/2/iii", some 9⟩, rules := [{ kind := .permission, who := "agency", what := "adopt other innovative methods for historic preservation program accessibility", refs := [⟨UsLaw.Cfr.T3.«s102.150», "b", some 4⟩], quote := "Adopting other innovative methods" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "c", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "comply with section obligations by dates specified", when := "by November 7, 1988 or September 6, 1991", quote := "The agency shall comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "develop transition plan with public participation", when := "by March 6, 1989", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d/1", some 12⟩, ⟨UsLaw.Cfr.T3.«s102.150», "d/2", some 13⟩, ⟨UsLaw.Cfr.T3.«s102.150», "d/3", some 14⟩, ⟨UsLaw.Cfr.T3.«s102.150», "d/4", some 15⟩], quote := "the agency shall develop, by March" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d/1", some 12⟩, rules := [{ kind := .duty, who := "transition plan", what := "identify physical obstacles limiting program accessibility", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d", some 11⟩], quote := "Identify physical obstacles in the agency's" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d/2", some 13⟩, rules := [{ kind := .duty, who := "transition plan", what := "describe in detail methods used to make facilities accessible", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d", some 11⟩], quote := "Describe in detail the methods that" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d/3", some 14⟩, rules := [{ kind := .duty, who := "transition plan", what := "specify schedule and annual steps if longer than one year", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d", some 11⟩], quote := "Specify the schedule for taking the" }] },
+      { loc := ⟨UsLaw.Cfr.T3.«s102.150», "d/4", some 15⟩, rules := [{ kind := .duty, who := "transition plan", what := "indicate official responsible for implementation", refs := [⟨UsLaw.Cfr.T3.«s102.150», "d", some 11⟩], quote := "Indicate the official responsible for implementation" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
 noncomputable def c_s102_151 : Coverage :=
   { sec := UsLaw.Cfr.T3.«s102.151»,

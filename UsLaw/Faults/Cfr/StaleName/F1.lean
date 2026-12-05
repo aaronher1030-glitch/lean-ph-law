@@ -1,36 +1,40 @@
 import UsLaw.Kernel.Fault
+import UsLaw.Cfr.T17.S6
+import UsLaw.Cfr.T17.S7
 import UsLaw.Cfr.T17.S8
-import UsLaw.Cfr.T17.S9
 import UsLaw.Cfr.T18.S0
-import UsLaw.Cfr.T18.S1
+import UsLaw.Cfr.T18.S2
 import UsLaw.Cfr.T18.S3
 import UsLaw.Cfr.T18.S4
-import UsLaw.Cfr.T18.S6
+import UsLaw.Cfr.T18.S5
 import UsLaw.Cfr.T19.S0
-import UsLaw.Cfr.T19.S2
-import UsLaw.Cfr.T19.S4
+import UsLaw.Cfr.T19.S1
+import UsLaw.Cfr.T19.S10
+import UsLaw.Cfr.T19.S3
+import UsLaw.Cfr.T19.S5
 import UsLaw.Cfr.T19.S6
+import UsLaw.Cfr.T19.S7
 import UsLaw.Cfr.T19.S8
 import UsLaw.Cfr.T19.S9
 import UsLaw.Cfr.T20.S1
 import UsLaw.Cfr.T20.S10
 import UsLaw.Cfr.T20.S11
 import UsLaw.Cfr.T20.S12
-import UsLaw.Cfr.T20.S13
-import UsLaw.Cfr.T20.S17
+import UsLaw.Cfr.T20.S14
 import UsLaw.Cfr.T20.S18
 import UsLaw.Cfr.T20.S2
 import UsLaw.Cfr.T20.S3
 import UsLaw.Cfr.T20.S4
+import UsLaw.Cfr.T20.S5
 import UsLaw.Cfr.T20.S6
-import UsLaw.Cfr.T20.S7
 import UsLaw.Cfr.T20.S9
-import UsLaw.Cfr.T21.S11
-import UsLaw.Cfr.T21.S21
-import UsLaw.Cfr.T21.S6
+import UsLaw.Cfr.T21.S12
+import UsLaw.Cfr.T21.S24
+import UsLaw.Cfr.T21.S7
+import UsLaw.Cfr.T22.A0
+import UsLaw.Cfr.T22.S0
 import UsLaw.Cfr.T22.S1
 import UsLaw.Cfr.T22.S10
-import UsLaw.Cfr.T22.S11
 import UsLaw.Cfr.T22.S2
 import UsLaw.Cfr.T22.S3
 import UsLaw.Cfr.T22.S4
@@ -38,7 +42,7 @@ import UsLaw.Cfr.T22.S5
 import UsLaw.Cfr.T22.S7
 import UsLaw.Cfr.T22.S8
 import UsLaw.Cfr.T22.S9
-import UsLaw.Cfr.T23.S0
+import UsLaw.Cfr.T23.S1
 
 namespace UsLaw.Faults.Cfr.StaleName.F1
 open UsLaw
@@ -57,8 +61,8 @@ noncomputable def f_e458297655a8 : Fault := { id := "e458297655a8", kind := .sta
 noncomputable def f_d750db48d058 : Fault := { id := "d750db48d058", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s240.17Ad-21T», "c", some 9⟩, words := "Division of Market Regulation", evidence := .reading "Division of Market Regulation" "The SEC renamed the Division of Market Regulation to the Division of Trading and Markets in 2007.", note := "The SEC renamed the Division of Market Regulation to the Division of Trading and Markets in 2007." }
 /-- /us/cfr/t17/s240.21F-4/f: Lists the Office of Thrift Supervision as current, though it was abolished in July 2011 under the Dodd-Frank Act. -/
 noncomputable def f_30ab812b33fa : Fault := { id := "30ab812b33fa", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s240.21F-4», "f", some 47⟩, words := "the Office of Thrift Supervision", evidence := .reading "the Office of Thrift Supervision" "Lists the Office of Thrift Supervision as current, though it was abolished in July 2011 under the Dodd-Frank Act.", note := "Lists the Office of Thrift Supervision as current, though it was abolished in July 2011 under the Dodd-Frank Act." }
-/-- /us/cfr/t17/s248.3/ii/H/4: The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act. -/
-noncomputable def f_abbc9be3c477 : Fault := { id := "abbc9be3c477", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s248.3», "ii/H/4", some 26⟩, words := "Director of the Office of Thrift Supervision", evidence := .reading "Director of the Office of Thrift Supervision" "The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act.", note := "The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act." }
+/-- /us/cfr/t17/s248.3/m/4: The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act. -/
+noncomputable def f_abbc9be3c477 : Fault := { id := "abbc9be3c477", kind := .staleName, site := ⟨UsLaw.Cfr.T17.«s248.3», "m/4", some 58⟩, words := "Director of the Office of Thrift Supervision", evidence := .reading "Director of the Office of Thrift Supervision" "The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act.", note := "The Office of Thrift Supervision was abolished in July 2011 under the Dodd-Frank Act." }
 /-- /us/cfr/t18/s1309.1/k: The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979. -/
 noncomputable def f_1d6e9d301a97 : Fault := { id := "1d6e9d301a97", kind := .staleName, site := ⟨UsLaw.Cfr.T18.«s1309.1», "k", some 27⟩, words := "Secretary of the Department of Health, Education, and Welfare", evidence := .reading "Secretary of the Department of Health, Education, and Welfare" "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979.", note := "The Department of Health, Education, and Welfare was reorganized into HHS and the Department of Education in 1979." }
 /-- /us/cfr/t18/s2.78/b/9: The Federal Energy Office was replaced by the Federal Energy Administration in 1974 and later absorbed into the Department of Energy in 1977. -/
@@ -89,8 +93,8 @@ noncomputable def f_ed913c2b0050 : Fault := { id := "ed913c2b0050", kind := .sta
 noncomputable def f_812997376a98 : Fault := { id := "812997376a98", kind := .staleName, site := ⟨UsLaw.Cfr.T19.«s125.3», "", none⟩, words := "Federal Procurement Regulations", evidence := .reading "Federal Procurement Regulations" "The Federal Procurement Regulations were replaced by the Federal Acquisition Regulation (FAR) in 1984.", note := "The Federal Procurement Regulations were replaced by the Federal Acquisition Regulation (FAR) in 1984." }
 /-- /us/cfr/t19/s125.3: The U.S. Customs Service was reorganized into U.S. Customs and Border Protection (and ICE) in 2003. -/
 noncomputable def f_eaf99c5fdbb5 : Fault := { id := "eaf99c5fdbb5", kind := .staleName, site := ⟨UsLaw.Cfr.T19.«s125.3», "", none⟩, words := "U.S. Customs Service", evidence := .reading "U.S. Customs Service" "The U.S. Customs Service was reorganized into U.S. Customs and Border Protection (and ICE) in 2003.", note := "The U.S. Customs Service was reorganized into U.S. Customs and Border Protection (and ICE) in 2003." }
-/-- /us/cfr/t19/s127.36/ii: The General Accounting Office was renamed the Government Accountability Office in 2004. -/
-noncomputable def f_ae0a436246c9 : Fault := { id := "ae0a436246c9", kind := .staleName, site := ⟨UsLaw.Cfr.T19.«s127.36», "ii", some 3⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
+/-- /us/cfr/t19/s127.36/a/2/ii: The General Accounting Office was renamed the Government Accountability Office in 2004. -/
+noncomputable def f_ae0a436246c9 : Fault := { id := "ae0a436246c9", kind := .staleName, site := ⟨UsLaw.Cfr.T19.«s127.36», "a/2/ii", some 4⟩, words := "General Accounting Office", evidence := .reading "General Accounting Office" "The General Accounting Office was renamed the Government Accountability Office in 2004.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004." }
 /-- /us/cfr/t19/s148.88/a: United States Customs Service was merged into U.S. Customs and Border Protection in 2003. -/
 noncomputable def f_0ce7e426609e : Fault := { id := "0ce7e426609e", kind := .staleName, site := ⟨UsLaw.Cfr.T19.«s148.88», "a", some 0⟩, words := "United States Customs Service", evidence := .reading "United States Customs Service" "United States Customs Service was merged into U.S. Customs and Border Protection in 2003.", note := "United States Customs Service was merged into U.S. Customs and Border Protection in 2003." }
 /-- /us/cfr/t19/s148.89/a: United States Customs Service was merged into U.S. Customs and Border Protection in 2003. -/
@@ -129,8 +133,8 @@ noncomputable def f_2ce463bdbffa : Fault := { id := "2ce463bdbffa", kind := .sta
 noncomputable def f_718fd83e9ced : Fault := { id := "718fd83e9ced", kind := .staleName, site := ⟨UsLaw.Cfr.T20.«s295.2», "", none⟩, words := "Trust Territory of the Pacific Islands", evidence := .reading "Trust Territory of the Pacific Islands" "The Trust Territory of the Pacific Islands was dissolved in 1994.", note := "The Trust Territory of the Pacific Islands was dissolved in 1994." }
 /-- /us/cfr/t20/s301.1: The Interstate Commerce Commission was abolished by the ICC Termination Act of 1995 (effective 1996). -/
 noncomputable def f_42f0258925b8 : Fault := { id := "42f0258925b8", kind := .staleName, site := ⟨UsLaw.Cfr.T20.«s301.1», "", none⟩, words := "Interstate Commerce Commission is hereby authorized", evidence := .reading "Interstate Commerce Commission is hereby authorized" "The Interstate Commerce Commission was abolished by the ICC Termination Act of 1995 (effective 1996).", note := "The Interstate Commerce Commission was abolished by the ICC Termination Act of 1995 (effective 1996)." }
-/-- /us/cfr/t20/s401.20/b/i: The Health Care Financing Administration (HCFA) was renamed the Centers for Medicare & Medicaid Services (CMS) in 2001. -/
-noncomputable def f_3ae08e122249 : Fault := { id := "3ae08e122249", kind := .staleName, site := ⟨UsLaw.Cfr.T20.«s401.20», "b/i", some 2⟩, words := "Health Care Financing Administration's (HCFA)", evidence := .reading "Health Care Financing Administration's (HCFA)" "The Health Care Financing Administration (HCFA) was renamed the Centers for Medicare & Medicaid Services (CMS) in 2001.", note := "The Health Care Financing Administration (HCFA) was renamed the Centers for Medicare & Medicaid Services (CMS) in 2001." }
+/-- /us/cfr/t20/s401.20/b/1/i: The Health Care Financing Administration (HCFA) was renamed the Centers for Medicare & Medicaid Services (CMS) in 2001. -/
+noncomputable def f_3ae08e122249 : Fault := { id := "3ae08e122249", kind := .staleName, site := ⟨UsLaw.Cfr.T20.«s401.20», "b/1/i", some 3⟩, words := "Health Care Financing Administration's (HCFA)", evidence := .reading "Health Care Financing Administration's (HCFA)" "The Health Care Financing Administration (HCFA) was renamed the Centers for Medicare & Medicaid Services (CMS) in 2001.", note := "The Health Care Financing Administration (HCFA) was renamed the Centers for Medicare & Medicaid Services (CMS) in 2001." }
 /-- /us/cfr/t20/s401.25: The General Accounting Office was renamed the Government Accountability Office in 2004 by Public Law 108-271. -/
 noncomputable def f_8688fcf62e61 : Fault := { id := "8688fcf62e61", kind := .staleName, site := ⟨UsLaw.Cfr.T20.«s401.25», "", none⟩, words := "the General Accounting Office,", evidence := .reading "the General Accounting Office," "The General Accounting Office was renamed the Government Accountability Office in 2004 by Public Law 108-271.", note := "The General Accounting Office was renamed the Government Accountability Office in 2004 by Public Law 108-271." }
 /-- /us/cfr/t20/s404.1035: The Subversive Activities Control Board was defunded and ceased operations in 1973. -/

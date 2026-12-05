@@ -1,34 +1,32 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T14.S0
-import UsLaw.Cfr.T14.S1
+import UsLaw.Cfr.T14.S10
 import UsLaw.Cfr.T14.S11
 import UsLaw.Cfr.T14.S12
 import UsLaw.Cfr.T14.S13
 import UsLaw.Cfr.T14.S15
-import UsLaw.Cfr.T14.S17
-import UsLaw.Cfr.T14.S2
-import UsLaw.Cfr.T14.S21
-import UsLaw.Cfr.T14.S3
-import UsLaw.Cfr.T14.S4
+import UsLaw.Cfr.T14.S16
+import UsLaw.Cfr.T14.S18
+import UsLaw.Cfr.T14.S20
 import UsLaw.Cfr.T14.S5
 import UsLaw.Cfr.T14.S6
 import UsLaw.Cfr.T14.S7
-import UsLaw.Cfr.T15.S0
+import UsLaw.Cfr.T14.S9
+import UsLaw.Cfr.T15.A0
+import UsLaw.Cfr.T15.S1
 import UsLaw.Cfr.T15.S3
 import UsLaw.Cfr.T15.S4
 import UsLaw.Cfr.T15.S6
-import UsLaw.Cfr.T15.S7
-import UsLaw.Cfr.T15.S8
 import UsLaw.Cfr.T16.S0
+import UsLaw.Cfr.T16.S1
 import UsLaw.Cfr.T16.S2
+import UsLaw.Cfr.T16.S3
 import UsLaw.Cfr.T16.S4
 import UsLaw.Cfr.T16.S5
 import UsLaw.Cfr.T16.S6
-import UsLaw.Cfr.T16.S7
 import UsLaw.Cfr.T17.S0
-import UsLaw.Cfr.T17.S3
-import UsLaw.Cfr.T17.S6
-import UsLaw.Cfr.T17.S7
+import UsLaw.Cfr.T17.S1
+import UsLaw.Cfr.T17.S4
+import UsLaw.Cfr.T17.S5
 
 namespace UsLaw.Faults.Cfr.Expired.F2
 open UsLaw
@@ -71,10 +69,10 @@ noncomputable def f_3fb67456b9cc : Fault := { id := "3fb67456b9cc", kind := .exp
 noncomputable def f_9c1067536377 : Fault := { id := "9c1067536377", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s156.2», "a", some 0⟩, words := "by November 30, 1988", evidence := .reading "by November 30, 1988" "The November 30, 1988 deadline to submit a letter of interest has long passed.", note := "The November 30, 1988 deadline to submit a letter of interest has long passed." }
 /-- /us/cfr/t14/s158.30/h: The section's sunset date of May 9, 2008 has long passed, yet the section remains on the books. -/
 noncomputable def f_8ea3da6b1c63 : Fault := { id := "8ea3da6b1c63", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s158.30», "h", some 34⟩, words := "This section will expire May 9, 2008.", evidence := .reading "This section will expire May 9, 2008." "The section's sunset date of May 9, 2008 has long passed, yet the section remains on the books.", note := "The section's sunset date of May 9, 2008 has long passed, yet the section remains on the books." }
-/-- /us/cfr/t14/s21.191/h/i/1: The January 31, 2008 cutoff date for issuing certificates under paragraph (i)(1) has long passed. -/
-noncomputable def f_f3da954dce49 : Fault := { id := "f3da954dce49", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s21.191», "h/i/1", some 9⟩, words := "certificate will not be issued under this paragraph (i) for these aircraft after January 31, 2008", evidence := .reading "certificate will not be issued under this paragraph (i) for these aircraft after January 31, 2008" "The January 31, 2008 cutoff date for issuing certificates under paragraph (i)(1) has long passed.", note := "The January 31, 2008 cutoff date for issuing certificates under paragraph (i)(1) has long passed." }
-/-- /us/cfr/t14/s21.191/ii: The October 22, 2025 cutoff date for issuing certificates under paragraph (i)(2) has passed as of 2026-12-05. -/
-noncomputable def f_87409cdf9fd1 : Fault := { id := "87409cdf9fd1", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s21.191», "ii", some 12⟩, words := "certificate will not be issued under this paragraph (i)(2) for these aircraft after October 22, 2025", evidence := .reading "certificate will not be issued under this paragraph (i)(2) for these aircraft after October 22, 2025" "The October 22, 2025 cutoff date for issuing certificates under paragraph (i)(2) has passed as of 2026-12-05.", note := "The October 22, 2025 cutoff date for issuing certificates under paragraph (i)(2) has passed as of 2026-12-05." }
+/-- /us/cfr/t14/s21.191/i/1: The January 31, 2008 cutoff date for issuing certificates under paragraph (i)(1) has long passed. -/
+noncomputable def f_f3da954dce49 : Fault := { id := "f3da954dce49", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s21.191», "i/1", some 9⟩, words := "certificate will not be issued under this paragraph (i) for these aircraft after January 31, 2008", evidence := .reading "certificate will not be issued under this paragraph (i) for these aircraft after January 31, 2008" "The January 31, 2008 cutoff date for issuing certificates under paragraph (i)(1) has long passed.", note := "The January 31, 2008 cutoff date for issuing certificates under paragraph (i)(1) has long passed." }
+/-- /us/cfr/t14/s21.191/i/2/ii: The October 22, 2025 cutoff date for issuing certificates under paragraph (i)(2) has passed as of 2026-12-05. -/
+noncomputable def f_87409cdf9fd1 : Fault := { id := "87409cdf9fd1", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s21.191», "i/2/ii", some 12⟩, words := "certificate will not be issued under this paragraph (i)(2) for these aircraft after October 22, 2025", evidence := .reading "certificate will not be issued under this paragraph (i)(2) for these aircraft after October 22, 2025" "The October 22, 2025 cutoff date for issuing certificates under paragraph (i)(2) has passed as of 2026-12-05.", note := "The October 22, 2025 cutoff date for issuing certificates under paragraph (i)(2) has passed as of 2026-12-05." }
 /-- /us/cfr/t14/s216.6: The 30-day grandfathering window for operations begun before August 9, 1967 has long since expired. -/
 noncomputable def f_7d0c1f2e5b81 : Fault := { id := "7d0c1f2e5b81", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s216.6», "", none⟩, words := "within 30 days after the effective date of this part", evidence := .reading "within 30 days after the effective date of this part" "The 30-day grandfathering window for operations begun before August 9, 1967 has long since expired.", note := "The 30-day grandfathering window for operations begun before August 9, 1967 has long since expired." }
 /-- /us/cfr/t14/s221.105/b: The compliance deadline 'By December 31, 2019' has fully passed, leaving an obsolete date in a live rule. -/
@@ -123,8 +121,8 @@ noncomputable def f_ca544318650b : Fault := { id := "ca544318650b", kind := .exp
 noncomputable def f_e5b8ef9313c8 : Fault := { id := "e5b8ef9313c8", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s91.326», "d/1", some 45⟩, words := "until December 1, 2026", evidence := .reading "until December 1, 2026" "The December 1, 2026 deadline for continuing to operate has passed as of December 5, 2026.", note := "The December 1, 2026 deadline for continuing to operate has passed as of December 5, 2026." }
 /-- /us/cfr/t14/s91.326/d/4: The December 1, 2026 termination date has passed as of December 5, 2026. -/
 noncomputable def f_ac368d8da1f9 : Fault := { id := "ac368d8da1f9", kind := .expired, site := ⟨UsLaw.Cfr.T14.«s91.326», "d/4", some 48⟩, words := "terminates on December 1, 2026", evidence := .reading "terminates on December 1, 2026" "The December 1, 2026 termination date has passed as of December 5, 2026.", note := "The December 1, 2026 termination date has passed as of December 5, 2026." }
-/-- /us/cfr/t15/p736/app-Supplement-No-1-to-Part-736/ii/3: Paragraph (g) expired on December 1, 2025, which has passed as of December 5, 2026. -/
-noncomputable def f_1d81da7735ed : Fault := { id := "1d81da7735ed", kind := .expired, site := ⟨UsLaw.Cfr.T15.«p736/app-Supplement-No-1-to-Part-736», "ii/3", some 31⟩, words := "Paragraph (g) expires on December 1, 2025.", evidence := .reading "Paragraph (g) expires on December 1, 2025." "Paragraph (g) expired on December 1, 2025, which has passed as of December 5, 2026.", note := "Paragraph (g) expired on December 1, 2025, which has passed as of December 5, 2026." }
+/-- /us/cfr/t15/p736/app-Supplement-No-1-to-Part-736/g/3: Paragraph (g) expired on December 1, 2025, which has passed as of December 5, 2026. -/
+noncomputable def f_1d81da7735ed : Fault := { id := "1d81da7735ed", kind := .expired, site := ⟨UsLaw.Cfr.T15.«p736/app-Supplement-No-1-to-Part-736», "g/3", some 34⟩, words := "Paragraph (g) expires on December 1, 2025.", evidence := .reading "Paragraph (g) expires on December 1, 2025." "Paragraph (g) expired on December 1, 2025, which has passed as of December 5, 2026.", note := "Paragraph (g) expired on December 1, 2025, which has passed as of December 5, 2026." }
 /-- /us/cfr/t15/p783/app-Supplement-No-1-to-Part-783: The December 1, 2008 due date for 2008 initial reports has long since passed. -/
 noncomputable def f_a0de145a1052 : Fault := { id := "a0de145a1052", kind := .expired, site := ⟨UsLaw.Cfr.T15.«p783/app-Supplement-No-1-to-Part-783», "", none⟩, words := "December 1, 2008 for:(1) Any activities", evidence := .reading "December 1, 2008 for:(1) Any activities" "The December 1, 2008 due date for 2008 initial reports has long since passed.", note := "The December 1, 2008 due date for 2008 initial reports has long since passed." }
 /-- /us/cfr/t15/s2011.208: The OMB clearance notice states an expiration date of April 30, 1997, which has long passed. -/
@@ -169,10 +167,10 @@ noncomputable def f_04978fbafedd : Fault := { id := "04978fbafedd", kind := .exp
 noncomputable def f_90d8072aab28 : Fault := { id := "90d8072aab28", kind := .expired, site := ⟨UsLaw.Cfr.T16.«s1.153», "d", some 27⟩, words := "on or before October 15, 2024", evidence := .reading "on or before October 15, 2024" "The October 15, 2024 submission deadline has passed, while the rule still states it as a live requirement.", note := "The October 15, 2024 submission deadline has passed, while the rule still states it as a live requirement." }
 /-- /us/cfr/t16/s1034.110/a: Imposes a live duty with a compliance deadline of April 9, 1987, which has long passed. -/
 noncomputable def f_87d10183fa9d : Fault := { id := "87d10183fa9d", kind := .expired, site := ⟨UsLaw.Cfr.T16.«s1034.110», "a", some 0⟩, words := "by April 9, 1987, evaluate its current policies", evidence := .reading "by April 9, 1987, evaluate its current policies" "Imposes a live duty with a compliance deadline of April 9, 1987, which has long passed.", note := "Imposes a live duty with a compliance deadline of April 9, 1987, which has long passed." }
-/-- /us/cfr/t16/s1204.1/ii/D: The January 17, 1983 deadline to apply for an effective-date extension has long passed. -/
-noncomputable def f_e8135d785901 : Fault := { id := "e8135d785901", kind := .expired, site := ⟨UsLaw.Cfr.T16.«s1204.1», "ii/D", some 8⟩, words := "received not later than January 17, 1983", evidence := .reading "received not later than January 17, 1983" "The January 17, 1983 deadline to apply for an effective-date extension has long passed.", note := "The January 17, 1983 deadline to apply for an effective-date extension has long passed." }
-/-- /us/cfr/t16/s1204.1/ii/D/iii: The May 27, 1983 maximum extended effective date has long passed. -/
-noncomputable def f_0ba634accec5 : Fault := { id := "0ba634accec5", kind := .expired, site := ⟨UsLaw.Cfr.T16.«s1204.1», "ii/D/iii", some 11⟩, words := "not later than May 27, 1983", evidence := .reading "not later than May 27, 1983" "The May 27, 1983 maximum extended effective date has long passed.", note := "The May 27, 1983 maximum extended effective date has long passed." }
+/-- /us/cfr/t16/s1204.1/b/2/ii/D: The January 17, 1983 deadline to apply for an effective-date extension has long passed. -/
+noncomputable def f_e8135d785901 : Fault := { id := "e8135d785901", kind := .expired, site := ⟨UsLaw.Cfr.T16.«s1204.1», "b/2/ii/D", some 11⟩, words := "received not later than January 17, 1983", evidence := .reading "received not later than January 17, 1983" "The January 17, 1983 deadline to apply for an effective-date extension has long passed.", note := "The January 17, 1983 deadline to apply for an effective-date extension has long passed." }
+/-- /us/cfr/t16/s1204.1/c/2/iii: The May 27, 1983 maximum extended effective date has long passed. -/
+noncomputable def f_0ba634accec5 : Fault := { id := "0ba634accec5", kind := .expired, site := ⟨UsLaw.Cfr.T16.«s1204.1», "c/2/iii", some 18⟩, words := "not later than May 27, 1983", evidence := .reading "not later than May 27, 1983" "The May 27, 1983 maximum extended effective date has long passed.", note := "The May 27, 1983 maximum extended effective date has long passed." }
 /-- /us/cfr/t16/s1210.20/c: The anti-stockpiling prohibition only applied between July 12, 1993, and July 12, 1994, which has long expired. -/
 noncomputable def f_a0513d55588a : Fault := { id := "a0513d55588a", kind := .expired, site := ⟨UsLaw.Cfr.T16.«s1210.20», "c", some 2⟩, words := "between July 12, 1993 and July 12, 1994", evidence := .reading "between July 12, 1993 and July 12, 1994" "The anti-stockpiling prohibition only applied between July 12, 1993, and July 12, 1994, which has long expired.", note := "The anti-stockpiling prohibition only applied between July 12, 1993, and July 12, 1994, which has long expired." }
 /-- /us/cfr/t16/s1212.20/c: The stockpiling prohibition for December 22, 1999 to December 22, 2000 has long expired. -/
@@ -208,17 +206,17 @@ noncomputable def f_0e1f57cb477f : Fault := { id := "0e1f57cb477f", kind := .exp
 /-- /us/cfr/t17/s1.66/a: The 1993 transitional no-action deadlines of April 26 and June 11, 1993 have long passed. -/
 noncomputable def f_5d73d3324de7 : Fault := { id := "5d73d3324de7", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s1.66», "a", some 0⟩, words := "submits to the National Futures Association by April 26, 1993", evidence := .reading "submits to the National Futures Association by April 26, 1993" "The 1993 transitional no-action deadlines of April 26 and June 11, 1993 have long passed.", note := "The 1993 transitional no-action deadlines of April 26 and June 11, 1993 have long passed." }
 /-- /us/cfr/t17/s149.150/c: Compliance deadlines of October 21, 1986 and August 22, 1989 have long passed while phrased as live duties. -/
-noncomputable def f_9a1ea17f34d7 : Fault := { id := "9a1ea17f34d7", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s149.150», "c", some 8⟩, words := "comply with the obligations established under this section by October 21, 1986", evidence := .reading "comply with the obligations established under this section by October 21, 1986" "Compliance deadlines of October 21, 1986 and August 22, 1989 have long passed while phrased as live duties.", note := "Compliance deadlines of October 21, 1986 and August 22, 1989 have long passed while phrased as live duties." }
+noncomputable def f_9a1ea17f34d7 : Fault := { id := "9a1ea17f34d7", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s149.150», "c", some 10⟩, words := "comply with the obligations established under this section by October 21, 1986", evidence := .reading "comply with the obligations established under this section by October 21, 1986" "Compliance deadlines of October 21, 1986 and August 22, 1989 have long passed while phrased as live duties.", note := "Compliance deadlines of October 21, 1986 and August 22, 1989 have long passed while phrased as live duties." }
 /-- /us/cfr/t17/s149.150/d: The February 23, 1987 transition plan deadline has long passed while phrased as a live duty. -/
-noncomputable def f_766ff162864d : Fault := { id := "766ff162864d", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s149.150», "d", some 9⟩, words := "develop, by February 23, 1987, a transition plan", evidence := .reading "develop, by February 23, 1987, a transition plan" "The February 23, 1987 transition plan deadline has long passed while phrased as a live duty.", note := "The February 23, 1987 transition plan deadline has long passed while phrased as a live duty." }
+noncomputable def f_766ff162864d : Fault := { id := "766ff162864d", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s149.150», "d", some 11⟩, words := "develop, by February 23, 1987, a transition plan", evidence := .reading "develop, by February 23, 1987, a transition plan" "The February 23, 1987 transition plan deadline has long passed while phrased as a live duty.", note := "The February 23, 1987 transition plan deadline has long passed while phrased as a live duty." }
 /-- /us/cfr/t17/s160.18/b/1: The March 31, 2002 compliance deadline has long passed but remains written as a live duty. -/
 noncomputable def f_8ad4c7b205f8 : Fault := { id := "8ad4c7b205f8", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s160.18», "b/1", some 2⟩, words := "By March 31, 2002, you must", evidence := .reading "By March 31, 2002, you must" "The March 31, 2002 compliance deadline has long passed but remains written as a live duty.", note := "The March 31, 2002 compliance deadline has long passed but remains written as a live duty." }
 /-- /us/cfr/t17/s230.240/c: Paragraph (c) states the section expired on February 11, 2018, yet it remains on the books. -/
 noncomputable def f_643697efdaad : Fault := { id := "643697efdaad", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s230.240», "c", some 4⟩, words := "will expire on February 11, 2018", evidence := .reading "will expire on February 11, 2018" "Paragraph (c) states the section expired on February 11, 2018, yet it remains on the books.", note := "Paragraph (c) states the section expired on February 11, 2018, yet it remains on the books." }
-/-- /us/cfr/t17/s232.405/ii/C: The Inline XBRL phase-in cutoff dates ending June 15, 2021 have passed while the rule remains drafted as an active phase-in. -/
-noncomputable def f_bc62e44f13f2 : Fault := { id := "bc62e44f13f2", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s232.405», "ii/C", some 54⟩, words := "ends on or after June 15, 2021.", evidence := .reading "ends on or after June 15, 2021." "The Inline XBRL phase-in cutoff dates ending June 15, 2021 have passed while the rule remains drafted as an active phase-in.", note := "The Inline XBRL phase-in cutoff dates ending June 15, 2021 have passed while the rule remains drafted as an active phase-in." }
-/-- /us/cfr/t17/s239.13/ii/v: The September 2, 2014 filing deadline has long passed while remaining listed as an active Form S-3 eligibility path. -/
-noncomputable def f_7c8b9659a41a : Fault := { id := "7c8b9659a41a", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s239.13», "ii/v", some 11⟩, words := "on or before September 2, 2014", evidence := .reading "on or before September 2, 2014" "The September 2, 2014 filing deadline has long passed while remaining listed as an active Form S-3 eligibility path.", note := "The September 2, 2014 filing deadline has long passed while remaining listed as an active Form S-3 eligibility path." }
+/-- /us/cfr/t17/s232.405/i/i/C: The Inline XBRL phase-in cutoff dates ending June 15, 2021 have passed while the rule remains drafted as an active phase-in. -/
+noncomputable def f_bc62e44f13f2 : Fault := { id := "bc62e44f13f2", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s232.405», "i/i/C", some 62⟩, words := "ends on or after June 15, 2021.", evidence := .reading "ends on or after June 15, 2021." "The Inline XBRL phase-in cutoff dates ending June 15, 2021 have passed while the rule remains drafted as an active phase-in.", note := "The Inline XBRL phase-in cutoff dates ending June 15, 2021 have passed while the rule remains drafted as an active phase-in." }
+/-- /us/cfr/t17/s239.13/b/2/v: The September 2, 2014 filing deadline has long passed while remaining listed as an active Form S-3 eligibility path. -/
+noncomputable def f_7c8b9659a41a : Fault := { id := "7c8b9659a41a", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s239.13», "b/2/v", some 19⟩, words := "on or before September 2, 2014", evidence := .reading "on or before September 2, 2014" "The September 2, 2014 filing deadline has long passed while remaining listed as an active Form S-3 eligibility path.", note := "The September 2, 2014 filing deadline has long passed while remaining listed as an active Form S-3 eligibility path." }
 /-- /us/cfr/t17/s239.33/b/2/v: The September 2, 2014 deadline to file a final prospectus under this eligibility rule has long passed. -/
 noncomputable def f_4d89249c076f : Fault := { id := "4d89249c076f", kind := .expired, site := ⟨UsLaw.Cfr.T17.«s239.33», "b/2/v", some 23⟩, words := "on or before September 2, 2014.", evidence := .reading "on or before September 2, 2014." "The September 2, 2014 deadline to file a final prospectus under this eligibility rule has long passed.", note := "The September 2, 2014 deadline to file a final prospectus under this eligibility rule has long passed." }
 /-- /us/cfr/t17/s240.10A-3/a/5/i/A: The July 31, 2005 implementation compliance deadline has long passed. -/

@@ -1,7 +1,7 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T13.S0
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T15.S6
+import UsLaw.Usc.T26.S4
 
 namespace UsLaw.Rules.Usc.T13.N0
 open UsLaw

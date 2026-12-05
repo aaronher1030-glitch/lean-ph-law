@@ -1,29 +1,26 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T36.S0
-import UsLaw.Cfr.T36.S2
-import UsLaw.Cfr.T36.S6
+import UsLaw.Cfr.T36.S10
+import UsLaw.Cfr.T36.S8
+import UsLaw.Cfr.T36.S9
+import UsLaw.Cfr.T37.S2
 import UsLaw.Cfr.T37.S3
-import UsLaw.Cfr.T37.S4
 import UsLaw.Cfr.T38.S1
-import UsLaw.Cfr.T38.S3
+import UsLaw.Cfr.T38.S2
 import UsLaw.Cfr.T38.S4
+import UsLaw.Cfr.T38.S5
 import UsLaw.Cfr.T38.S6
 import UsLaw.Cfr.T38.S7
 import UsLaw.Cfr.T38.S8
-import UsLaw.Cfr.T38.S9
-import UsLaw.Cfr.T39.S0
-import UsLaw.Cfr.T39.S3
-import UsLaw.Cfr.T40.S0
-import UsLaw.Cfr.T40.S10
-import UsLaw.Cfr.T40.S14
-import UsLaw.Cfr.T40.S25
-import UsLaw.Cfr.T40.S27
-import UsLaw.Cfr.T40.S29
-import UsLaw.Cfr.T40.S30
-import UsLaw.Cfr.T40.S42
-import UsLaw.Cfr.T40.S43
-import UsLaw.Cfr.T40.S83
-import UsLaw.Cfr.T40.S84
+import UsLaw.Cfr.T39.S1
+import UsLaw.Cfr.T39.S2
+import UsLaw.Cfr.T40.A0
+import UsLaw.Cfr.T40.A1
+import UsLaw.Cfr.T40.A2
+import UsLaw.Cfr.T40.A3
+import UsLaw.Cfr.T40.S2
+import UsLaw.Cfr.T40.S4
+import UsLaw.Cfr.T40.S5
+import UsLaw.Cfr.T40.S6
 
 namespace UsLaw.Faults.Cfr.Expired.F9
 open UsLaw
@@ -39,19 +36,19 @@ noncomputable def f_e2ef43d70dc2 : Fault := { id := "e2ef43d70dc2", kind := .exp
 /-- /us/cfr/t36/s812.110/a: The August 24, 1987 self-evaluation deadline has long passed while remaining phrased as a live duty. -/
 noncomputable def f_ccb1da1f80d1 : Fault := { id := "ccb1da1f80d1", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s812.110», "a", some 0⟩, words := "agency shall, by August 24, 1987", evidence := .reading "agency shall, by August 24, 1987" "The August 24, 1987 self-evaluation deadline has long passed while remaining phrased as a live duty.", note := "The August 24, 1987 self-evaluation deadline has long passed while remaining phrased as a live duty." }
 /-- /us/cfr/t36/s812.150/c: The October 21, 1986 and August 22, 1989 compliance deadlines have long passed while remaining phrased as live duties. -/
-noncomputable def f_e91c990fc8c4 : Fault := { id := "e91c990fc8c4", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s812.150», "c", some 8⟩, words := "comply with the obligations established under this section by October 21, 1986", evidence := .reading "comply with the obligations established under this section by October 21, 1986" "The October 21, 1986 and August 22, 1989 compliance deadlines have long passed while remaining phrased as live duties.", note := "The October 21, 1986 and August 22, 1989 compliance deadlines have long passed while remaining phrased as live duties." }
+noncomputable def f_e91c990fc8c4 : Fault := { id := "e91c990fc8c4", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s812.150», "c", some 10⟩, words := "comply with the obligations established under this section by October 21, 1986", evidence := .reading "comply with the obligations established under this section by October 21, 1986" "The October 21, 1986 and August 22, 1989 compliance deadlines have long passed while remaining phrased as live duties.", note := "The October 21, 1986 and August 22, 1989 compliance deadlines have long passed while remaining phrased as live duties." }
 /-- /us/cfr/t36/s812.150/d: The February 23, 1987 deadline to develop a transition plan has long passed while remaining phrased as a live duty. -/
-noncomputable def f_877cf2db9ae3 : Fault := { id := "877cf2db9ae3", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s812.150», "d", some 9⟩, words := "develop, by February 23, 1987, a transition plan", evidence := .reading "develop, by February 23, 1987, a transition plan" "The February 23, 1987 deadline to develop a transition plan has long passed while remaining phrased as a live duty.", note := "The February 23, 1987 deadline to develop a transition plan has long passed while remaining phrased as a live duty." }
+noncomputable def f_877cf2db9ae3 : Fault := { id := "877cf2db9ae3", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s812.150», "d", some 11⟩, words := "develop, by February 23, 1987, a transition plan", evidence := .reading "develop, by February 23, 1987, a transition plan" "The February 23, 1987 deadline to develop a transition plan has long passed while remaining phrased as a live duty.", note := "The February 23, 1987 deadline to develop a transition plan has long passed while remaining phrased as a live duty." }
 /-- /us/cfr/t36/s9.4/a: The four-year moratorium beginning September 28, 1976 expired on September 28, 1980, yet remains written as a live prohibition. -/
 noncomputable def f_704859b08b61 : Fault := { id := "704859b08b61", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s9.4», "a", some 0⟩, words := "For a period of four years after September 28, 1976", evidence := .reading "For a period of four years after September 28, 1976" "The four-year moratorium beginning September 28, 1976 expired on September 28, 1980, yet remains written as a live prohibition.", note := "The four-year moratorium beginning September 28, 1976 expired on September 28, 1980, yet remains written as a live prohibition." }
 /-- /us/cfr/t36/s909.110/a: The August 24, 1987 deadline for the self-evaluation has long passed. -/
 noncomputable def f_cbd14a5bb48b : Fault := { id := "cbd14a5bb48b", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s909.110», "a", some 0⟩, words := "shall, by August 24, 1987, evaluate", evidence := .reading "shall, by August 24, 1987, evaluate" "The August 24, 1987 deadline for the self-evaluation has long passed.", note := "The August 24, 1987 deadline for the self-evaluation has long passed." }
 /-- /us/cfr/t36/s909.150/c: The October 21, 1986 compliance deadline has long passed while still phrased as a live duty. -/
-noncomputable def f_c45ae758555a : Fault := { id := "c45ae758555a", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s909.150», "c", some 8⟩, words := "comply with the obligations established under this section by October 21, 1986", evidence := .reading "comply with the obligations established under this section by October 21, 1986" "The October 21, 1986 compliance deadline has long passed while still phrased as a live duty.", note := "The October 21, 1986 compliance deadline has long passed while still phrased as a live duty." }
+noncomputable def f_c45ae758555a : Fault := { id := "c45ae758555a", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s909.150», "c", some 10⟩, words := "comply with the obligations established under this section by October 21, 1986", evidence := .reading "comply with the obligations established under this section by October 21, 1986" "The October 21, 1986 compliance deadline has long passed while still phrased as a live duty.", note := "The October 21, 1986 compliance deadline has long passed while still phrased as a live duty." }
 /-- /us/cfr/t36/s909.150/c: The August 22, 1989 deadline for structural changes has long passed while still phrased as a live duty. -/
-noncomputable def f_bf7a84e517b7 : Fault := { id := "bf7a84e517b7", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s909.150», "c", some 8⟩, words := "changes shall be made by August 22, 1989", evidence := .reading "changes shall be made by August 22, 1989" "The August 22, 1989 deadline for structural changes has long passed while still phrased as a live duty.", note := "The August 22, 1989 deadline for structural changes has long passed while still phrased as a live duty." }
+noncomputable def f_bf7a84e517b7 : Fault := { id := "bf7a84e517b7", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s909.150», "c", some 10⟩, words := "changes shall be made by August 22, 1989", evidence := .reading "changes shall be made by August 22, 1989" "The August 22, 1989 deadline for structural changes has long passed while still phrased as a live duty.", note := "The August 22, 1989 deadline for structural changes has long passed while still phrased as a live duty." }
 /-- /us/cfr/t36/s909.150/d: The February 23, 1987 deadline to develop a transition plan has long passed while still phrased as a live duty. -/
-noncomputable def f_7308724c61e0 : Fault := { id := "7308724c61e0", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s909.150», "d", some 9⟩, words := "develop, by February 23, 1987, a transition plan", evidence := .reading "develop, by February 23, 1987, a transition plan" "The February 23, 1987 deadline to develop a transition plan has long passed while still phrased as a live duty.", note := "The February 23, 1987 deadline to develop a transition plan has long passed while still phrased as a live duty." }
+noncomputable def f_7308724c61e0 : Fault := { id := "7308724c61e0", kind := .expired, site := ⟨UsLaw.Cfr.T36.«s909.150», "d", some 11⟩, words := "develop, by February 23, 1987, a transition plan", evidence := .reading "develop, by February 23, 1987, a transition plan" "The February 23, 1987 deadline to develop a transition plan has long passed while still phrased as a live duty.", note := "The February 23, 1987 deadline to develop a transition plan has long passed while still phrased as a live duty." }
 /-- /us/cfr/t37/s201.33/d/5: The live permissive rule for submitting Notices of Intent to Enforce through December 31, 1997 has long expired. -/
 noncomputable def f_d2139a2fa65d : Fault := { id := "d2139a2fa65d", kind := .expired, site := ⟨UsLaw.Cfr.T37.«s201.33», "d/5", some 44⟩, words := "through December 31, 1997", evidence := .reading "through December 31, 1997" "The live permissive rule for submitting Notices of Intent to Enforce through December 31, 1997 has long expired.", note := "The live permissive rule for submitting Notices of Intent to Enforce through December 31, 1997 has long expired." }
 /-- /us/cfr/t37/s201.38/e/2: The December 31, 2017 deadline for submitting electronic designations has fully passed while the rule still reads as a live obligation. -/
@@ -65,7 +62,7 @@ noncomputable def f_6cf9a1a0ccbe : Fault := { id := "6cf9a1a0ccbe", kind := .exp
 /-- /us/cfr/t37/s210.30/c/1/i/B: The September 9, 2024 deadline to adopt and publish requirements has passed, yet it remains phrased as a live duty. -/
 noncomputable def f_30be842e9f76 : Fault := { id := "30be842e9f76", kind := .expired, site := ⟨UsLaw.Cfr.T37.«s210.30», "c/1/i/B", some 6⟩, words := "no later than September 9, 2024", evidence := .reading "no later than September 9, 2024" "The September 9, 2024 deadline to adopt and publish requirements has passed, yet it remains phrased as a live duty.", note := "The September 9, 2024 deadline to adopt and publish requirements has passed, yet it remains phrased as a live duty." }
 /-- /us/cfr/t37/s351.5/c/1: Paragraph (c)(1) applies only to proceedings scheduled to commence prior to January 1, 2011, which has long passed. -/
-noncomputable def f_efe0b032b9fb : Fault := { id := "efe0b032b9fb", kind := .expired, site := ⟨UsLaw.Cfr.T37.«s351.5», "c/1", some 3⟩, words := "scheduled to commence prior to January 1, 2011", evidence := .reading "scheduled to commence prior to January 1, 2011" "Paragraph (c)(1) applies only to proceedings scheduled to commence prior to January 1, 2011, which has long passed.", note := "Paragraph (c)(1) applies only to proceedings scheduled to commence prior to January 1, 2011, which has long passed." }
+noncomputable def f_efe0b032b9fb : Fault := { id := "efe0b032b9fb", kind := .expired, site := ⟨UsLaw.Cfr.T37.«s351.5», "c/1", some 5⟩, words := "scheduled to commence prior to January 1, 2011", evidence := .reading "scheduled to commence prior to January 1, 2011" "Paragraph (c)(1) applies only to proceedings scheduled to commence prior to January 1, 2011, which has long passed.", note := "Paragraph (c)(1) applies only to proceedings scheduled to commence prior to January 1, 2011, which has long passed." }
 /-- /us/cfr/t37/s355.2/a: The July 8, 2019 deadline to commence the initial proceeding has fully passed while still phrased as an active duty. -/
 noncomputable def f_01a6cd062c6f : Fault := { id := "01a6cd062c6f", kind := .expired, site := ⟨UsLaw.Cfr.T37.«s355.2», "a", some 0⟩, words := "publication no later than July 8, 2019", evidence := .reading "publication no later than July 8, 2019" "The July 8, 2019 deadline to commence the initial proceeding has fully passed while still phrased as an active duty.", note := "The July 8, 2019 deadline to commence the initial proceeding has fully passed while still phrased as an active duty." }
 /-- /us/cfr/t37/s381.4/a: Paragraph (a)(1)-(8) lists rates for 2013-2017, which has expired, while paragraph (c) references the 2023-2027 license period. -/
@@ -165,7 +162,7 @@ noncomputable def f_c993ab3d7f3e : Fault := { id := "c993ab3d7f3e", kind := .exp
 /-- /us/cfr/t40/p63/app-Table-9-to-Subpart-UUUUU-of-Part-63: The December 31, 2023 applicability deadline has passed, leaving obsolete transitional entries in the table. -/
 noncomputable def f_58ecce240b2b : Fault := { id := "58ecce240b2b", kind := .expired, site := ⟨UsLaw.Cfr.T40.«p63/app-Table-9-to-Subpart-UUUUU-of-Part-63», "", none⟩, words := "Applies only through December 31, 2023.", evidence := .reading "Applies only through December 31, 2023." "The December 31, 2023 applicability deadline has passed, leaving obsolete transitional entries in the table.", note := "The December 31, 2023 applicability deadline has passed, leaving obsolete transitional entries in the table." }
 /-- /us/cfr/t40/s1054.145/n/1: The interim option to certify through model year 2019 has fully passed as of 2026. -/
-noncomputable def f_ec2f7d804b30 : Fault := { id := "ec2f7d804b30", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s1054.145», "n/1", some 9⟩, words := "through model year 2019", evidence := .reading "through model year 2019" "The interim option to certify through model year 2019 has fully passed as of 2026.", note := "The interim option to certify through model year 2019 has fully passed as of 2026." }
+noncomputable def f_ec2f7d804b30 : Fault := { id := "ec2f7d804b30", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s1054.145», "n/1", some 14⟩, words := "through model year 2019", evidence := .reading "through model year 2019" "The interim option to certify through model year 2019 has fully passed as of 2026.", note := "The interim option to certify through model year 2019 has fully passed as of 2026." }
 /-- /us/cfr/t40/s1065.20/e/7/ii: The allowance 'Prior to July 1, 2013, you may' has fully passed and is obsolete. -/
 noncomputable def f_59e0c8421158 : Fault := { id := "59e0c8421158", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s1065.20», "e/7/ii", some 22⟩, words := "Prior to July 1, 2013, you may", evidence := .reading "Prior to July 1, 2013, you may" "The allowance 'Prior to July 1, 2013, you may' has fully passed and is obsolete.", note := "The allowance 'Prior to July 1, 2013, you may' has fully passed and is obsolete." }
 /-- /us/cfr/t40/s112.20/a/1/i: The February 18, 1995 resubmission deadline has long passed while remaining stated as a live duty. -/
@@ -184,10 +181,10 @@ noncomputable def f_012c72969f1b : Fault := { id := "012c72969f1b", kind := .exp
 noncomputable def f_35d40c2613df : Fault := { id := "35d40c2613df", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s12.150», "c", some 4⟩, words := "by November 13, 1987", evidence := .reading "by November 13, 1987" "The November 13, 1987 and September 14, 1990 compliance deadlines have long passed.", note := "The November 13, 1987 and September 14, 1990 compliance deadlines have long passed." }
 /-- /us/cfr/t40/s12.150/d: The March 14, 1988 deadline to develop a transition plan has long passed. -/
 noncomputable def f_ccd69964b797 : Fault := { id := "ccd69964b797", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s12.150», "d", some 5⟩, words := "by March 14, 1988", evidence := .reading "by March 14, 1988" "The March 14, 1988 deadline to develop a transition plan has long passed.", note := "The March 14, 1988 deadline to develop a transition plan has long passed." }
-/-- /us/cfr/t40/s122.21/ii/m/1/B/1: The July 3, 1989 filing deadline for variance requests based on pre-1987 guidelines has long passed while remaining written as a live rule. -/
-noncomputable def f_e622f2827905 : Fault := { id := "e622f2827905", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s122.21», "ii/m/1/B/1", some 213⟩, words := "July 3, 1989, for a request based", evidence := .reading "July 3, 1989, for a request based" "The July 3, 1989 filing deadline for variance requests based on pre-1987 guidelines has long passed while remaining written as a live rule.", note := "The July 3, 1989 filing deadline for variance requests based on pre-1987 guidelines has long passed while remaining written as a live rule." }
-/-- /us/cfr/t40/s122.21/ii/m/2/A/1: The September 25, 1978 filing deadline for initial variance requests has long passed while remaining in the rule. -/
-noncomputable def f_a99fd1af3f99 : Fault := { id := "a99fd1af3f99", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s122.21», "ii/m/2/A/1", some 217⟩, words := "September 25, 1978, for a pollutant", evidence := .reading "September 25, 1978, for a pollutant" "The September 25, 1978 filing deadline for initial variance requests has long passed while remaining in the rule.", note := "The September 25, 1978 filing deadline for initial variance requests has long passed while remaining in the rule." }
+/-- /us/cfr/t40/s122.21/m/1/i/B/1: The July 3, 1989 filing deadline for variance requests based on pre-1987 guidelines has long passed while remaining written as a live rule. -/
+noncomputable def f_e622f2827905 : Fault := { id := "e622f2827905", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s122.21», "m/1/i/B/1", some 369⟩, words := "July 3, 1989, for a request based", evidence := .reading "July 3, 1989, for a request based" "The July 3, 1989 filing deadline for variance requests based on pre-1987 guidelines has long passed while remaining written as a live rule.", note := "The July 3, 1989 filing deadline for variance requests based on pre-1987 guidelines has long passed while remaining written as a live rule." }
+/-- /us/cfr/t40/s122.21/m/2/i/A/1: The September 25, 1978 filing deadline for initial variance requests has long passed while remaining in the rule. -/
+noncomputable def f_a99fd1af3f99 : Fault := { id := "a99fd1af3f99", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s122.21», "m/2/i/A/1", some 375⟩, words := "September 25, 1978, for a pollutant", evidence := .reading "September 25, 1978, for a pollutant" "The September 25, 1978 filing deadline for initial variance requests has long passed while remaining in the rule.", note := "The September 25, 1978 filing deadline for initial variance requests has long passed while remaining in the rule." }
 /-- /us/cfr/t40/s123.35/b/3: The December 9, 2002 and December 8, 2004 designation deadlines have passed while still stated as live duties. -/
 noncomputable def f_d471ed6027ad : Fault := { id := "d471ed6027ad", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s123.35», "b/3", some 6⟩, words := "meets your criteria by December 9, 2002", evidence := .reading "meets your criteria by December 9, 2002" "The December 9, 2002 and December 8, 2004 designation deadlines have passed while still stated as live duties.", note := "The December 9, 2002 and December 8, 2004 designation deadlines have passed while still stated as live duties." }
 /-- /us/cfr/t40/s123.35/d/3: The December 10, 2001 schedule approval and March 8, 2007 permitting deadlines have long passed. -/
@@ -226,8 +223,8 @@ noncomputable def f_8af15b08d66e : Fault := { id := "8af15b08d66e", kind := .exp
 noncomputable def f_ed458dc26f28 : Fault := { id := "ed458dc26f28", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s130.10», "d/8", some 40⟩, words := "no later than June 4, 1989", evidence := .reading "no later than June 4, 1989" "The June 4, 1989 approval or disapproval deadline has long passed while remaining phrased as a live duty.", note := "The June 4, 1989 approval or disapproval deadline has long passed while remaining phrased as a live duty." }
 /-- /us/cfr/t40/s130.10/d/9: The June 4, 1990 implementation deadline has long passed while remaining phrased as a live duty. -/
 noncomputable def f_ece76b984627 : Fault := { id := "ece76b984627", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s130.10», "d/9", some 41⟩, words := "not later than June 4, 1990", evidence := .reading "not later than June 4, 1990" "The June 4, 1990 implementation deadline has long passed while remaining phrased as a live duty.", note := "The June 4, 1990 implementation deadline has long passed while remaining phrased as a live duty." }
-/-- /us/cfr/t40/s141.132/ii/iii/B: The reduced bromate monitoring rule in paragraph (b)(3)(ii)(A) expired on March 31, 2009, well before 2026. -/
-noncomputable def f_a370a69fe348 : Fault := { id := "a370a69fe348", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s141.132», "ii/iii/B", some 12⟩, words := "Until March 31, 2009, systems required", evidence := .reading "Until March 31, 2009, systems required" "The reduced bromate monitoring rule in paragraph (b)(3)(ii)(A) expired on March 31, 2009, well before 2026.", note := "The reduced bromate monitoring rule in paragraph (b)(3)(ii)(A) expired on March 31, 2009, well before 2026." }
+/-- /us/cfr/t40/s141.132/b/2/iii/B: The reduced bromate monitoring rule in paragraph (b)(3)(ii)(A) expired on March 31, 2009, well before 2026. -/
+noncomputable def f_a370a69fe348 : Fault := { id := "a370a69fe348", kind := .expired, site := ⟨UsLaw.Cfr.T40.«s141.132», "b/2/iii/B", some 21⟩, words := "Until March 31, 2009, systems required", evidence := .reading "Until March 31, 2009, systems required" "The reduced bromate monitoring rule in paragraph (b)(3)(ii)(A) expired on March 31, 2009, well before 2026.", note := "The reduced bromate monitoring rule in paragraph (b)(3)(ii)(A) expired on March 31, 2009, well before 2026." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_047a9af49e26, f_f022967dc855, f_fb5b80b4ba25, f_e2ef43d70dc2, f_ccb1da1f80d1, f_e91c990fc8c4, f_877cf2db9ae3, f_704859b08b61, f_cbd14a5bb48b, f_c45ae758555a].all Fault.ok = true := by decide +kernel

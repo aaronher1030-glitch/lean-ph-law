@@ -1,5 +1,5 @@
-import UsLaw.Usc.T10.S3
-import UsLaw.Usc.T12.S3
+import UsLaw.Usc.T10.S2
+import UsLaw.Usc.T12.S2
 import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T26.S1
 import UsLaw.Usc.T26.S2
@@ -7,6 +7,7 @@ import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T26.S4
 import UsLaw.Usc.T26.S5
 import UsLaw.Usc.T26.S6
+import UsLaw.Usc.T26.S7
 import UsLaw.Usc.T38.S1
 
 namespace UsLaw.Usc.T26.Refs9

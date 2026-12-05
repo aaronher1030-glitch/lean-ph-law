@@ -1,11 +1,9 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T26.S3
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T41.S0
 import UsLaw.Usc.T44.S0
-import UsLaw.Usc.T44.S1
-import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Usc.T44.N1
@@ -274,7 +272,7 @@ noncomputable def c_s2204 : Coverage :=
       { loc := ⟨UsLaw.Usc.T44.«s2204», "b/2/A", some 15⟩, rules := [{ kind := .other, who := "five-year period", what := "five years after Archivist obtains custody", amt := "5 years", refs := [⟨UsLaw.Usc.T44.«s2204», "b/2", some 14⟩, ⟨UsLaw.Usc.T44.«s2203», "g/1", some 11⟩], quote := "date which is 5 years after the" }] },
       { loc := ⟨UsLaw.Usc.T44.«s2204», "b/2/B", some 16⟩, rules := [{ kind := .other, who := "processing completion", what := "date Archivist completes processing and organization of records", refs := [⟨UsLaw.Usc.T44.«s2204», "b/2", some 14⟩], quote := "date on which the Archivist completes the" }] },
       { loc := ⟨UsLaw.Usc.T44.«s2204», "b/3", some 17⟩, rules := [{ kind := .power, who := "Archivist", what := "determine restriction of access and establish administrative appeal procedures", refs := [⟨UsLaw.Usc.T44.«s2204», "b/1", some 9⟩, ⟨UsLaw.Usc.T44.«s2204», "e", some 22⟩], quote := "determination whether access to a Presidential record" }] },
-      { loc := ⟨UsLaw.Usc.T44.«s2204», "c/1", some 19⟩, rules := [{ kind := .effect, who := "Presidential records", what := "administered under FOIA except 552(b)(5), deemed records of NARA", refs := [⟨UsLaw.Usc.T44.«s2204», "a", some 0⟩, ⟨UsLaw.Usc.T44.«s2204», "b", some 8⟩], quote := "administered in accordance with [ref], United States" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s2204», "c/1", some 19⟩, rules := [{ kind := .effect, who := "Presidential records", what := "administered under FOIA except 552(b)(5), deemed records of NARA", refs := [⟨UsLaw.Usc.T44.«s2204», "a", some 0⟩, ⟨UsLaw.Usc.T44.«s2204», "b", some 8⟩], quote := "administered in accordance with section 552 of title 5, United States" }] },
       { loc := ⟨UsLaw.Usc.T44.«s2204», "c/2", some 20⟩, rules := [{ kind := .effect, who := "Act", what := "does not confirm, limit, or expand any constitutionally-based privilege", quote := "Nothing in this Act shall be construed" }] },
       { loc := ⟨UsLaw.Usc.T44.«s2204», "d", some 21⟩, rules := [{ kind := .power, who := "Archivist", what := "exercise discretion or authority of deceased or disabled President", exc := ["otherwise provided by President in written notice"], refs := [⟨UsLaw.Usc.T44.«s2208», "", none⟩], quote := "shall be exercised by the Archivist unless" }] },
       { loc := ⟨UsLaw.Usc.T44.«s2204», "e", some 22⟩, rules := [{ kind := .power, who := "United States District Court for the District of Columbia", what := "jurisdiction over former President actions asserting Archivist violated rights or privileges", quote := "United States District Court for the District" }] },
@@ -874,7 +872,7 @@ noncomputable def c_s3107 : Coverage :=
 noncomputable def c_s311 : Coverage :=
   { sec := UsLaw.Usc.T44.«s311»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s311», "a", some 0⟩, rules := [{ kind := .exemption, who := "purchases from GPO appropriations", what := "exempt from subtitle I of title 40 and specified procurement provisions", refs := [⟨UsLaw.Usc.T40.«stI», "", none⟩, ⟨UsLaw.Usc.T41.«stI», "dC", some 19⟩], quote := "Purchases may be made from appropriations" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s311», "a", some 0⟩, rules := [{ kind := .exemption, who := "purchases from GPO appropriations", what := "exempt from subtitle I of title 40 and specified procurement provisions", quote := "Purchases may be made from appropriations" }] },
       { loc := ⟨UsLaw.Usc.T44.«s311», "b", some 1⟩, rules := [{ kind := .power, who := "Director of the Government Publishing Office", what := "negotiate purchases and contracts when competition by advertising is impracticable", quote := "may negotiate purchases and contracts for" },
         { kind := .prohibition, who := "Director of the Government Publishing Office", what := "not award negotiated contract without written justification and certification", quote := "may not award a contract under" },
         { kind := .duty, who := "Government Publishing Office", what := "maintain justification for at least 6 years after determination", amt := "6 years", quote := "shall be maintained in the Government" },
@@ -1530,105 +1528,390 @@ noncomputable def c_s3513 : Coverage :=
       { loc := ⟨UsLaw.Usc.T44.«s3513», "c", some 4⟩, rules := [{ kind := .duty, who := "Director", what := "review CFPB rules on same terms as Federal Reserve", quote := "Director shall treat or review" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s501 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s501»,
+noncomputable def c_s3514 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3514»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s501», "", none⟩, rules := [{ kind := .duty, who := "Congress, Executive Office, Judiciary, and executive entities", what := "do printing, binding, and blank-book work at GPO", exc := ["1", "2"], quote := "shall be done at the Government" },
-        { kind := .prohibition, who := "Government Publishing Office", what := "not do printing or binding unless authorized by law", exc := ["authorized by law"], quote := "may be done at the Government" }] },
-      { loc := ⟨UsLaw.Usc.T44.«s501», "1", some 0⟩, rules := [{ kind := .exemption, who := "urgent or necessary work", what := "exempted if Joint Committee on Printing considers necessary done elsewhere", quote := "classes of work the Joint Committee" }] },
-      { loc := ⟨UsLaw.Usc.T44.«s501», "2", some 1⟩, rules := [{ kind := .exemption, who := "field printing", what := "exempted if approved by Joint Committee on Printing", quote := "printing in field printing plants operated" }] }],
-    worded := [none, some 0, some 1] }
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "keep Congress informed of major activities under subchapter", quote := "keep the Congress and congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/1/B", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "submit annual report on activities to Congress", quote := "submit a report on such activities" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2/A/i", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "include summary of initiatives to reduce information burdens", refs := [⟨UsLaw.Usc.T44.«s3514», "a/1/B", some 3⟩], quote := "a summary of accomplishments and planned" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2/A/ii", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "include list of all violations of subchapter", refs := [⟨UsLaw.Usc.T44.«s3514», "a/1/B", some 3⟩], quote := "a list of all violations of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2/A/iii", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "include list of increases in information burden", refs := [⟨UsLaw.Usc.T44.«s3514», "a/1/B", some 3⟩], quote := "a list of any increase in" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2/A/iv", some 9⟩, rules := [{ kind := .duty, who := "Director", what := "include list of agencies not reducing burdens", refs := [⟨UsLaw.Usc.T44.«s3514», "a/1/B", some 3⟩], quote := "a list of agencies that in" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2/B", some 10⟩, rules := [{ kind := .duty, who := "Director", what := "include description of improved statistical information quality", refs := [⟨UsLaw.Usc.T44.«s3514», "a/1/B", some 3⟩], quote := "improved the quality and utility of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2/C", some 11⟩, rules := [{ kind := .duty, who := "Director", what := "include description of improved public access to information", refs := [⟨UsLaw.Usc.T44.«s3514», "a/1/B", some 3⟩], quote := "improved public access to Government information" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "a/2/D", some 12⟩, rules := [{ kind := .duty, who := "Director", what := "include description of improved performance through IRM", refs := [⟨UsLaw.Usc.T44.«s3514», "a/1/B", some 3⟩], quote := "improved program performance and the accomplishment" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3514», "b", some 13⟩, rules := [{ kind := .duty, who := "Director", what := "base reports on performance results without burdening public", quote := "preparation of any report required by" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s502 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s502»,
+noncomputable def c_s3515 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3515»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s502», "", none⟩, rules := [{ kind := .power, who := "Director of the Government Publishing Office", what := "contract elsewhere for printing work with Joint Committee approval", quote := "may be produced elsewhere under contracts" }] }],
+      { loc := ⟨UsLaw.Usc.T44.«s3515», "", none⟩, rules := [{ kind := .duty, who := "each agency", what := "make services personnel and facilities available to Director", exc := ["agency is independent regulatory agency"], quote := "make its services, personnel, and facilities" }] }],
     worded := [none] }
 
-noncomputable def c_s503 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s503»,
+noncomputable def c_s3516 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3516»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s503», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary of Veterans Affairs", what := "use specified equipment for printing and binding for VA use", refs := [⟨UsLaw.Usc.T44.«s503», "b", some 1⟩, ⟨UsLaw.Usc.T44.«s501», "", none⟩], quote := "may use the equipment described in" }] },
-      { loc := ⟨UsLaw.Usc.T44.«s503», "b", some 1⟩, rules := [{ kind := .definition, who := "equipment referred to in subsection (a)", what := "printing and binding equipment used for occupational therapy in VA facilities", refs := [⟨UsLaw.Usc.T44.«s503», "a", some 0⟩], quote := "is the printing and binding equipment" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s504 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s504»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T44.«s504», "", none⟩, rules := [{ kind := .power, who := "Joint Committee on Printing", what := "permit Director to authorize agencies to purchase printing directly", quote := "may permit the Director of the" }] }],
+      { loc := ⟨UsLaw.Usc.T44.«s3516», "", none⟩, rules := [{ kind := .duty, who := "Director", what := "promulgate rules regulations or procedures for subchapter", quote := "promulgate rules, regulations, or procedures necessary" }] }],
     worded := [none] }
 
-noncomputable def c_s505 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s505»,
+noncomputable def c_s3517 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3517»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s505», "", none⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "sell duplicate plates under regulations of Joint Committee on Printing", quote := "shall sell, under regulations of the" }] }],
+      { loc := ⟨UsLaw.Usc.T44.«s3517», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "provide agencies and persons opportunity to comment", quote := "provide interested agencies and persons early" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3517», "b", some 1⟩, rules := [{ kind := .permission, who := "any person", what := "request Director to review information collection", quote := "request the Director to review any" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3517», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "respond to request within 60 days", exc := ["request is frivolous"], quote := "respond to the request within 60" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3517», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Director", what := "take appropriate remedial action if necessary", exc := ["request is frivolous"], quote := "take appropriate remedial action, if necessary" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3518 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3518»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "a", some 0⟩, rules := [{ kind := .effect, who := "agency IRM authority", what := "subject to authority of Director under subchapter", quote := "authority of an agency under any" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "b", some 1⟩, rules := [{ kind := .effect, who := "Commerce Secretary and OMB Director", what := "authority under Reorganization Plan No 1 not affected", quote := "Nothing in this subchapter shall be" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "c/1/A", some 4⟩, rules := [{ kind := .exemption, who := "collection of information", what := "subchapter inapplicable during criminal investigation prosecution or disposition", quote := "during the conduct of a Federal" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "c/1/B", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "c/1/B/i", some 6⟩, rules := [{ kind := .exemption, who := "collection of information", what := "subchapter inapplicable during civil action involving United States", quote := "a civil action to which the" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "c/1/B/ii", some 7⟩, rules := [{ kind := .exemption, who := "collection of information", what := "subchapter inapplicable during administrative action against specific entities", quote := "an administrative action or investigation involving" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "c/1/C", some 8⟩, rules := [{ kind := .exemption, who := "collection of information", what := "subchapter inapplicable to compulsory process under antitrust laws", quote := "by compulsory process pursuant to the" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "c/1/D", some 9⟩, rules := [{ kind := .exemption, who := "collection of information", what := "subchapter inapplicable during intelligence or cryptologic communications activities", quote := "during the conduct of intelligence activities" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "c/2", some 10⟩, rules := [{ kind := .effect, who := "subchapter", what := "applies to general investigations of category of entities", exc := ["information collected in antitrust investigation under c/1/C"], refs := [⟨UsLaw.Usc.T44.«s3518», "c/1/C", some 8⟩], quote := "applies to the collection of information" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "d", some 11⟩, rules := [{ kind := .effect, who := "Commerce Secretary and OMB Director", what := "authority under title 40 not altered", refs := [⟨UsLaw.Usc.T40.«s11331», "", none⟩, ⟨UsLaw.Usc.T40.«s11332», "", none⟩], quote := "Nothing in this subchapter shall be interpreted as increasing or decreasing the authority conferred by sections 11331 and 11332" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3518», "e", some 12⟩, rules := [{ kind := .effect, who := "President OMB and agencies", what := "substantive authority under United States laws not altered", quote := "Nothing in this subchapter shall be interpreted as increasing or decreasing the authority of the President" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s3519 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3519»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T44.«s3519», "", none⟩, rules := [{ kind := .duty, who := "Director and OIRA personnel", what := "furnish information required by Comptroller General", quote := "furnish such information as the Comptroller" },
+        { kind := .right, who := "Comptroller General", what := "access all records of Office of Information and Regulatory Affairs", quote := "access to all books, documents, papers" }] }],
     worded := [none] }
 
-noncomputable def c_s506 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s506»,
+noncomputable def c_s3520 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3520»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s506», "", none⟩, rules := [{ kind := .prohibition, who := "Director of the Government Publishing Office", what := "not print document or report until illustrations or maps are ready", when := "illustrations or maps are ready", quote := "may not be printed by the" }] }],
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "a", some 0⟩, rules := [{ kind := .duty, who := "head of each agency", what := "designate nonpolitical appointee as Chief Data Officer", quote := "designate a nonpolitical appointee employee in" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "b", some 1⟩, rules := [{ kind := .procedure, who := "head of each agency", what := "designate Chief Data Officer based on demonstrated training", quote := "designated on the basis of demonstrated" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "be responsible for lifecycle data management", quote := "responsible for lifecycle data management" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "coordinate with agency officials to meet data needs", quote := "coordinate with any official in the" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/3", some 5⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "manage agency data assets", quote := "manage data assets of the agency" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/4", some 6⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "consult with agency statistical official", refs := [⟨UsLaw.Usc.T44.«s3520», "c/3", some 5⟩, ⟨UsLaw.Usc.T44.«s3520», "c/5", some 7⟩], quote := "consult with any statistical official of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/5", some 7⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "carry out agency requirements under specified sections", refs := [⟨UsLaw.Usc.T44.«s3506», "", none⟩, ⟨UsLaw.Usc.T44.«s3507», "", none⟩, ⟨UsLaw.Usc.T44.«s3511», "", none⟩], quote := "carry out the requirements of the" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/6", some 8⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "ensure agency data conforms with best practices", quote := "ensure that, to the extent practicable, agency data conforms" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/7", some 9⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "engage public and contractors in using public data", quote := "engage agency employees, the public, and" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/8", some 10⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "support agency Performance Improvement Officer", quote := "support the Performance Improvement Officer of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/9", some 11⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "support agency Evaluation Officer", quote := "support the Evaluation Officer of the" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/10", some 12⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "review infrastructure impact on data accessibility", quote := "review the impact of the infrastructure" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/11", some 13⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "ensure agency maximizes use of data", refs := [⟨UsLaw.Usc.T44.«s3561», "", none⟩], quote := "ensure that, to the extent practicable, the agency maximizes" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/12", some 14⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "identify points of contact for open data", quote := "identify points of contact for roles" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/13", some 15⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "serve as liaison on using data statistically", refs := [⟨UsLaw.Usc.T44.«s3561», "", none⟩], quote := "serve as the agency liaison to" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "c/14", some 16⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "comply with subchapter III regulation and guidance", quote := "comply with any regulation and guidance" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "d", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "d/1", some 18⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "delegate subsection (c) responsibility to statistical agency head", refs := [⟨UsLaw.Usc.T44.«s3520», "c", some 2⟩], quote := "delegate any responsibility under subsection (c)" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "d/2", some 19⟩, rules := [{ kind := .duty, who := "delegatee", what := "consult with Chief Data Officer in carrying out responsibility", refs := [⟨UsLaw.Usc.T44.«s3520», "d/1", some 18⟩], quote := "consult with the Chief Data Officer" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "d/3", some 20⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "defer to delegatee regarding necessary delegation of responsibility", refs := [⟨UsLaw.Usc.T44.«s3520», "d/1", some 18⟩], quote := "defer to the individual to whom" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520», "e", some 21⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "submit annual compliance report to congressional committees", quote := "submit to the Committee on Homeland" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s3520A : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3520A»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "a", some 0⟩, rules := [{ kind := .establishment, who := "Chief Data Officer Council", what := "established in Office of Management and Budget", quote := "established in the Office of Management" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "establish Governmentwide best practices for data", quote := "establish Governmentwide best practices for the" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Council", what := "promote and encourage data sharing agreements", quote := "promote and encourage data sharing agreements" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Council", what := "identify ways to improve evidence production", quote := "identify ways in which agencies can" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Council", what := "consult with public and private data users", quote := "consult with the public and engage" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Council", what := "evaluate new technology solutions for data", quote := "identify and evaluate new technology solutions" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "c/1", some 8⟩, rules := [{ kind := .duty, who := "Chief Data Officer", what := "serve as member of Council", quote := "serve as a member of the Council" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "c/2", some 9⟩, rules := [{ kind := .power, who := "Director", what := "select Chair of Council from members", quote := "select the Chair of the Council" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "c/3", some 10⟩, rules := [{ kind := .duty, who := "Administrator of the Office of Electronic Government", what := "serve as member of Council", quote := "serve as a member of the Council." }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "c/4", some 11⟩, rules := [{ kind := .power, who := "Director", what := "appoint representative for CIOs and Evaluation Officers", quote := "appoint a representative for all Chief" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "d", some 12⟩, rules := [{ kind := .duty, who := "Council", what := "submit biennial report to Director and committees", quote := "submit to the Director, the Committee" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "e/1", some 14⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "submit report on Council duties to Congress", when := "not later than 4 years after enactment", quote := "submit to Congress a report on" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3520A», "e/2", some 15⟩, rules := [{ kind := .effect, who := "Council", what := "terminated and section repealed 2 years after GAO report", refs := [⟨UsLaw.Usc.T44.«s3520A», "e/1", some 14⟩], quote := "Council shall terminate and this section" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s3521 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3521»,
+    items := [
+      { loc := ⟨UsLaw.Usc.T44.«s3521», "", none⟩, rules := [{ kind := .appropriation, who := "Office of Information and Regulatory Affairs", what := "appropriations authorized to carry out subchapter", when := "fiscal years 1996 through 2001", amt := "$8,000,000", quote := "authorized to be appropriated to the" }] }],
     worded := [none] }
 
-noncomputable def c_s507 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s507»,
+noncomputable def c_s3551 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3551»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s507», "", none⟩, rules := [{ kind := .prohibition, who := "Director of the Government Publishing Office", what := "not act on printing order after one year without copy/illustrations", exc := ["furnished within that period"], amt := "1 year", quote := "may not be acted upon by" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T44.«s3551», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3551», "1", some 0⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide comprehensive framework for information security controls", quote := "provide a comprehensive framework for ensuring" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3551», "2", some 1⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide effective governmentwide management of information security risks", quote := "recognize the highly networked nature of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3551», "3", some 2⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide for development of minimum controls", quote := "provide for development and maintenance of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3551», "4", some 3⟩, rules := [{ kind := .purpose, who := "Congress", what := "provide mechanism for improved oversight of security programs", quote := "provide a mechanism for improved oversight" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3551», "5", some 4⟩, rules := [{ kind := .purpose, who := "Congress", what := "acknowledge commercially developed products offer effective solutions", quote := "acknowledge that commercially developed information security" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3551», "6", some 5⟩, rules := [{ kind := .purpose, who := "Congress", what := "recognize selection of security solutions should be agency choice", quote := "recognize that the selection of specific" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s508 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s508»,
+noncomputable def c_s3552 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3552»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s508», "", none⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "submit paper estimates to Joint Committee on Printing each session", when := "beginning of each session of Congress", quote := "shall submit to the Joint Committee" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "a", some 0⟩, rules := [{ kind := .effect, who := "section 3502 definitions", what := "apply to subchapter", exc := ["provided under subsection (b)"], refs := [⟨UsLaw.Usc.T44.«s3502», "", none⟩, ⟨UsLaw.Usc.T44.«s3552», "b", some 1⟩], quote := "definitions under section 3502 shall" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/1", some 2⟩, rules := [{ kind := .definition, who := "binding operational directive", what := "compulsory direction safeguarding federal information and systems", refs := [⟨UsLaw.Usc.T44.«s3552», "b/1/A", some 3⟩, ⟨UsLaw.Usc.T44.«s3552», "b/1/B", some 4⟩, ⟨UsLaw.Usc.T44.«s3552», "b/1/C", some 5⟩], quote := "“binding operational directive” means a compulsory" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/1/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/1/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/1/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/2", some 6⟩, rules := [{ kind := .definition, who := "incident", what := "occurrence jeopardizing integrity confidentiality or availability or violating law", refs := [⟨UsLaw.Usc.T44.«s3552», "b/2/A", some 7⟩, ⟨UsLaw.Usc.T44.«s3552», "b/2/B", some 8⟩], quote := "“incident” means an occurrence that" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/2/A", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/2/B", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/3", some 9⟩, rules := [{ kind := .definition, who := "information security", what := "protecting information and systems from unauthorized access use disruption", refs := [⟨UsLaw.Usc.T44.«s3552», "b/3/A", some 10⟩, ⟨UsLaw.Usc.T44.«s3552», "b/3/B", some 11⟩, ⟨UsLaw.Usc.T44.«s3552», "b/3/C", some 12⟩], quote := "“information security” means protecting information" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/3/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/3/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/3/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/4", some 13⟩, rules := [{ kind := .definition, who := "information technology", what := "meaning given in referenced statute", quote := "“information technology” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/5", some 14⟩, rules := [{ kind := .definition, who := "intelligence community", what := "meaning given in National Security Act of 1947", quote := "“intelligence community” has the meaning" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/A", some 16⟩, rules := [{ kind := .definition, who := "national security system", what := "information system with national defense intelligence or classified functions", refs := [⟨UsLaw.Usc.T44.«s3552», "b/6/B", some 24⟩], quote := "“national security system” means any" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/A/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/A/i/I", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/A/i/II", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/A/i/III", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/A/i/IV", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/A/i/V", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/A/ii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/6/B", some 24⟩, rules := [{ kind := .exemption, who := "national security system", what := "excludes routine administrative and business applications", refs := [⟨UsLaw.Usc.T44.«s3552», "b/6/A/i/V", some 22⟩], quote := "does not include a system that" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3552», "b/7", some 25⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Homeland Security", quote := "“Secretary” means the Secretary of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s509 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s509»,
+noncomputable def c_s3553 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3553»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s509», "", none⟩, rules := [{ kind := .duty, who := "Joint Committee on Printing", what := "fix standards of paper for public printing and binding", quote := "shall fix upon standards of paper" },
-        { kind := .duty, who := "Director of the Government Publishing Office", what := "advertise in six newspapers or trade journals for sealed proposals", amt := "6 newspapers or trade journals", quote := "shall advertise in six newspapers or" },
-        { kind := .duty, who := "Director of the Government Publishing Office", what := "furnish samples of paper standards to applicants desiring to bid", quote := "shall furnish samples of the standard" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a", some 0⟩, rules := [{ kind := .duty, who := "Director", what := "oversee agency information security policies and practices", quote := "Director shall oversee agency information security" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Director", what := "develop and oversee implementation of information security policies", quote := "developing and overseeing the implementation of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Director", what := "require agencies provide commensurate information security protections", quote := "requiring agencies, consistent with the standards" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a/3", some 5⟩, rules := [{ kind := .duty, who := "Director", what := "ensure Secretary carries out subsection (b) functions", refs := [⟨UsLaw.Usc.T44.«s3553», "b", some 9⟩], quote := "ensuring that the Secretary carries out" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a/4", some 6⟩, rules := [{ kind := .duty, who := "Director", what := "coordinate development of NIST standards with national security offices", quote := "coordinating the development of standards and" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a/5", some 7⟩, rules := [{ kind := .duty, who := "Director", what := "oversee compliance with subchapter and enforce accountability", quote := "overseeing agency compliance with the requirements" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "a/6", some 8⟩, rules := [{ kind := .duty, who := "Director", what := "coordinate security policies with information resources management policies", quote := "coordinating information security policies and procedures" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b", some 9⟩, rules := [{ kind := .duty, who := "Secretary", what := "administer implementation of agency information security policies", refs := [⟨UsLaw.Usc.T44.«s3553», "e/2", some 38⟩, ⟨UsLaw.Usc.T44.«s3553», "e/3", some 39⟩], quote := "Secretary, in consultation with the Director," }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/1", some 10⟩, rules := [{ kind := .duty, who := "Secretary", what := "assist Director in carrying out subsection (a) functions", refs := [⟨UsLaw.Usc.T44.«s3553», "a/1", some 1⟩, ⟨UsLaw.Usc.T44.«s3553», "a/2", some 2⟩, ⟨UsLaw.Usc.T44.«s3553», "a/3", some 5⟩, ⟨UsLaw.Usc.T44.«s3553», "a/5", some 7⟩, ⟨UsLaw.Usc.T44.«s3553», "a/6", some 8⟩], quote := "assisting the Director in carrying out" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/2", some 11⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and oversee binding operational directives to agencies", refs := [⟨UsLaw.Usc.T44.«s3553», "a/1", some 1⟩], quote := "developing and overseeing the implementation of binding operational directives" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/2/A", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/2/B", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/2/C", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/2/D", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/3", some 16⟩, rules := [{ kind := .duty, who := "Secretary", what := "monitor agency implementation of security policies and practices", quote := "monitoring agency implementation of information security" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/4", some 17⟩, rules := [{ kind := .duty, who := "Secretary", what := "convene meetings with senior agency officials", quote := "convening meetings with senior agency officials" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/5", some 18⟩, rules := [{ kind := .duty, who := "Secretary", what := "coordinate Government-wide efforts on information security policies", quote := "coordinating Government-wide efforts on information security" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/6", some 19⟩, rules := [{ kind := .duty, who := "Secretary", what := "provide operational and technical assistance to agencies", quote := "providing operational and technical assistance to" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/6/A", some 20⟩, rules := [{ kind := .duty, who := "Secretary", what := "operate Federal information security incident center", refs := [⟨UsLaw.Usc.T44.«s3556», "", none⟩], quote := "operating the Federal information security incident" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/6/B", some 21⟩, rules := [{ kind := .permission, who := "Secretary", what := "deploy, operate, and maintain continuous diagnostic technology", quote := "deploying, operating, and maintaining technology to" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/6/C", some 22⟩, rules := [{ kind := .duty, who := "Secretary", what := "compile and analyze data on agency information security", quote := "compiling and analyzing data on agency" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/6/D", some 23⟩, rules := [{ kind := .duty, who := "Secretary", what := "develop and conduct targeted operational evaluations", quote := "developing and conducting targeted operational evaluations," }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/7", some 24⟩, rules := [{ kind := .duty, who := "Secretary", what := "hunt for and identify threats within Federal information systems", quote := "hunting for and identifying, with or" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/8", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/8/A", some 26⟩, rules := [{ kind := .permission, who := "Secretary", what := "provide services and functions to assist agency compliance", refs := [⟨UsLaw.Usc.T44.«s3554», "b", some 32⟩], quote := "providing services, functions, and capabilities, including" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/8/B", some 27⟩, rules := [{ kind := .permission, who := "Secretary", what := "deploy, operate, and maintain secure technology platforms", quote := "deploying, operating, and maintaining secure technology" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "b/9", some 28⟩, rules := [{ kind := .duty, who := "Secretary", what := "take other actions determined necessary under subsection", quote := "other actions as the Director or" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "c", some 29⟩, rules := [{ kind := .duty, who := "Director", what := "submit annual report on security policy effectiveness to Congress", when := "not later than March 1 of each year", refs := [⟨UsLaw.Usc.T44.«s3553», "c/1", some 30⟩, ⟨UsLaw.Usc.T44.«s3553», "c/2", some 31⟩, ⟨UsLaw.Usc.T44.«s3553», "c/3", some 32⟩, ⟨UsLaw.Usc.T44.«s3553», "c/4", some 33⟩, ⟨UsLaw.Usc.T44.«s3553», "c/5", some 34⟩], quote := "submit to Congress a report on" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "c/1", some 30⟩, rules := [{ kind := .duty, who := "Director", what := "include summary of annual incidents in report", refs := [⟨UsLaw.Usc.T44.«s3554», "c/1", some 67⟩], quote := "summary of the incidents described in" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "c/2", some 31⟩, rules := [{ kind := .duty, who := "Director", what := "include description of major incident reporting threshold", quote := "description of the threshold for reporting" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "c/3", some 32⟩, rules := [{ kind := .duty, who := "Director", what := "include summary of evaluations under section 3555", refs := [⟨UsLaw.Usc.T44.«s3555», "", none⟩], quote := "summary of the results of evaluations" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "c/4", some 33⟩, rules := [{ kind := .duty, who := "Director", what := "include assessment of agency compliance with standards", quote := "assessment of agency compliance with standards" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "c/5", some 34⟩, rules := [{ kind := .duty, who := "Director", what := "include assessment of compliance with breach notification policies", quote := "assessment of agency compliance with data" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "d", some 35⟩, rules := [{ kind := .exemption, who := "national security systems", what := "exempt from Director and Secretary authorities under section", exc := ["under subsection (a)(5) or subsection (c)"], refs := [⟨UsLaw.Usc.T44.«s3553», "a/5", some 7⟩, ⟨UsLaw.Usc.T44.«s3553», "c", some 29⟩], quote := "authorities and functions of the Director" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "e", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "e/1", some 37⟩, rules := [{ kind := .effect, who := "authorities of the Director under (a)(1) and (a)(2)", what := "delegated to Secretary of Defense or DNI", refs := [⟨UsLaw.Usc.T44.«s3553», "a/1", some 1⟩, ⟨UsLaw.Usc.T44.«s3553», "a/2", some 2⟩, ⟨UsLaw.Usc.T44.«s3553», "e/2", some 38⟩, ⟨UsLaw.Usc.T44.«s3553», "e/3", some 39⟩], quote := "authorities of the Director described in" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "e/2", some 38⟩, rules := [{ kind := .definition, who := "systems described in this paragraph", what := "DOD-operated or DOD-contracted systems with debilitating mission impact", quote := "systems described in this paragraph are" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "e/3", some 39⟩, rules := [{ kind := .definition, who := "systems described in this paragraph", what := "intelligence community systems with debilitating mission impact", quote := "systems described in this paragraph are" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "f", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "f/1", some 41⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider applicable NIST standards issued by Secretary of Commerce", refs := [⟨UsLaw.Usc.T44.«s3553», "b", some 9⟩], quote := "Secretary shall consider any applicable standards" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "f/2", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "f/2/A", some 43⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult with NIST Director regarding operational directives", quote := "consult with the Director of the National" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "f/2/B", some 44⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure binding operational directives do not conflict with standards", refs := [⟨UsLaw.Usc.T44.«s3553», "b/2", some 11⟩], quote := "ensure that binding operational directives issued" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "f/3", some 45⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "direct Secretary of Commerce regarding standards development", quote := "Nothing in this subchapter shall be construed" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "g", some 46⟩, rules := [{ kind := .duty, who := "Secretary", what := "exercise authority subject to presidential direction and Director coordination", quote := "Secretary shall exercise the authority under this" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/1", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/1/A", some 49⟩, rules := [{ kind := .power, who := "Secretary", what := "issue emergency directive to agency head regarding system operation", exc := ["system described in (d), (e)(2), or (e)(3)"], refs := [⟨UsLaw.Usc.T44.«s3553», "h/1/B", some 50⟩], quote := "Secretary may issue an emergency directive" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/1/B", some 50⟩, rules := [{ kind := .exemption, who := "national security and defense and intelligence systems", what := "exempt from Secretary authorities under subsection (h)", refs := [⟨UsLaw.Usc.T44.«s3553», "d", some 35⟩, ⟨UsLaw.Usc.T44.«s3553», "e/2", some 38⟩, ⟨UsLaw.Usc.T44.«s3553», "e/3", some 39⟩], quote := "authorities of the Secretary under this subsection" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/A", some 52⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish procedures governing issuance of emergency directives", refs := [⟨UsLaw.Usc.T44.«s3553», "h/2/A/i", some 53⟩, ⟨UsLaw.Usc.T44.«s3553», "h/2/A/ii", some 54⟩, ⟨UsLaw.Usc.T44.«s3553», "h/2/A/iii", some 55⟩], quote := "establish procedures governing the circumstances under which" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/A/i", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/A/ii", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/A/iii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/B", some 56⟩, rules := [{ kind := .duty, who := "Secretary", what := "specify reasons for action and duration of directive", quote := "specify the reasons for the required action" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/C", some 57⟩, rules := [{ kind := .duty, who := "Secretary", what := "minimize impact of directive by least intrusive means and shortest period", refs := [⟨UsLaw.Usc.T44.«s3553», "h/2/C/i", some 58⟩, ⟨UsLaw.Usc.T44.«s3553», "h/2/C/ii", some 59⟩], quote := "minimize the impact of a directive" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/C/i", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/C/ii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/D", some 60⟩, rules := [{ kind := .duty, who := "Secretary", what := "notify Director and affected agency head immediately upon issuance", quote := "notify the Director and the head of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/E", some 61⟩, rules := [{ kind := .duty, who := "Secretary", what := "consult NIST Director regarding directive implementing NIST standards", quote := "consult with the Director of the National" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/F", some 62⟩, rules := [{ kind := .duty, who := "Secretary", what := "ensure directives under subsection do not conflict with standards", quote := "ensure that directives issued under this subsection" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/G", some 63⟩, rules := [{ kind := .duty, who := "Secretary", what := "consider applicable NIST standards issued by Secretary of Commerce", quote := "consider any applicable standards or guidelines developed" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/2/H", some 64⟩, rules := [{ kind := .duty, who := "Secretary", what := "submit annual report to appropriate committees regarding paragraph (1)(A) actions", when := "not later than February 1 of each year", refs := [⟨UsLaw.Usc.T44.«s3553», "h/1/A", some 49⟩], quote := "submit to the appropriate congressional committees" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A", some 66⟩, rules := [{ kind := .power, who := "Secretary", what := "authorize use of intrusion detection and prevention capabilities", cond := ["imminent threat", "directive inadequate", "risk outweighs adverse consequences", "prior notice given", "consistent with law", "in accord with advance procedures"], refs := [⟨UsLaw.Usc.T44.«s3553», "h/3/A/i", some 67⟩, ⟨UsLaw.Usc.T44.«s3553», "h/3/A/ii", some 68⟩, ⟨UsLaw.Usc.T44.«s3553», "h/3/A/iii", some 69⟩, ⟨UsLaw.Usc.T44.«s3553», "h/3/A/iv", some 70⟩, ⟨UsLaw.Usc.T44.«s3553», "h/3/A/v", some 73⟩, ⟨UsLaw.Usc.T44.«s3553», "h/3/A/vi", some 74⟩], quote := "Secretary may authorize the use under this" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A/i", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A/ii", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A/iii", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A/iv", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A/iv/I", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A/iv/II", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A/v", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/A/vi", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/B", some 75⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "delegate authority to authorize intrusion detection capabilities", refs := [⟨UsLaw.Usc.T44.«s3553», "h/3/A", some 66⟩], quote := "authority under this paragraph may not be" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/3/C", some 76⟩, rules := [{ kind := .duty, who := "Secretary", what := "establish advance procedures for capabilities use and submit to Congress", refs := [⟨UsLaw.Usc.T44.«s3553», "h/3/A", some 66⟩], quote := "establish procedures governing the circumstances under which" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/4", some 77⟩, rules := [{ kind := .prohibition, who := "Secretary", what := "direct action or use capabilities beyond specified protection purposes", refs := [⟨UsLaw.Usc.T44.«s3553», "h/4/A", some 78⟩, ⟨UsLaw.Usc.T44.«s3553», "h/4/B", some 79⟩], quote := "Secretary may direct or authorize lawful action" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/4/A", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/4/B", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/4/B/i", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "h/4/B/ii", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "i", some 82⟩, rules := [{ kind := .duty, who := "Director and Secretary", what := "submit annual report on subsection (a)(5) actions", when := "not later than February 1 of each year", refs := [⟨UsLaw.Usc.T44.«s3553», "a/5", some 7⟩], quote := "Director and the Secretary shall submit" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "j", some 83⟩, rules := [{ kind := .other, who := "Secretary", what := "need not provide notice to private entity before issuing directive", refs := [⟨UsLaw.Usc.T44.«s3553», "b/2", some 11⟩], quote := "Nothing in this section shall be construed" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "k", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "k/1", some 85⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "Senate Appropriations and Homeland Security and Governmental Affairs Committees", scope := "this section", quote := "Committee on Appropriations and the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "k/2", some 86⟩, rules := [{ kind := .definition, who := "appropriate congressional committees", what := "House Appropriations, Homeland Security, Oversight, and Science Committees", scope := "this section", quote := "Committee on Appropriations, the Committee on" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "l", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "l/1", some 88⟩, rules := [{ kind := .power, who := "Secretary and agency head", what := "access, retain, and share information for cybersecurity protection purposes", exc := ["national security, DOD, or intelligence systems"], refs := [⟨UsLaw.Usc.T44.«s3553», "l/2", some 89⟩], quote := "Secretary in carrying out this section and" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3553», "l/2", some 89⟩, rules := [{ kind := .exemption, who := "national security, DOD, and intelligence systems", what := "exempt from information sharing authority under paragraph (1)", refs := [⟨UsLaw.Usc.T44.«s3553», "l/1", some 88⟩, ⟨UsLaw.Usc.T44.«s3553», "e/2", some 38⟩, ⟨UsLaw.Usc.T44.«s3553», "e/3", some 39⟩], quote := "Paragraph (1) shall not apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89] }
 
-noncomputable def c_s510 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s510»,
+noncomputable def c_s3554 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3554»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s510», "", none⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "specify in advertisements minimum portions and 1,000-ream condition", amt := "1,000 reams", quote := "The advertisements for proposals shall specify" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/A", some 2⟩, rules := [{ kind := .duty, who := "head of each agency", what := "provide risk-commensurate information security protections for agency information and systems", refs := [⟨UsLaw.Usc.T44.«s3554», "a/1/A/i", some 3⟩, ⟨UsLaw.Usc.T44.«s3554», "a/1/A/ii", some 4⟩], quote := "providing information security protections commensurate" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/A/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/A/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/B", some 5⟩, rules := [{ kind := .duty, who := "head of each agency", what := "comply with information security requirements, directives, standards, and guidelines", refs := [⟨UsLaw.Usc.T44.«s3554», "a/1/B/i", some 6⟩, ⟨UsLaw.Usc.T44.«s3554», "a/1/B/ii", some 7⟩, ⟨UsLaw.Usc.T44.«s3554», "a/1/B/iii", some 8⟩, ⟨UsLaw.Usc.T44.«s3554», "a/1/B/iv", some 9⟩, ⟨UsLaw.Usc.T44.«s3554», "a/1/B/v", some 10⟩, ⟨UsLaw.Usc.T44.«s3554», "a/1/B/vi", some 11⟩], quote := "complying with the requirements of this subchapter" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/B/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/B/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/B/iii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/B/iv", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/B/v", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/B/vi", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/1/C", some 12⟩, rules := [{ kind := .duty, who := "head of each agency", what := "ensure information security processes integrate with agency strategic planning", quote := "ensuring that information security management processes" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/2", some 13⟩, rules := [{ kind := .duty, who := "head of each agency", what := "ensure senior officials provide information security for operational systems", refs := [⟨UsLaw.Usc.T44.«s3554», "a/2/A", some 14⟩, ⟨UsLaw.Usc.T44.«s3554», "a/2/B", some 15⟩, ⟨UsLaw.Usc.T44.«s3554», "a/2/C", some 16⟩, ⟨UsLaw.Usc.T44.«s3554», "a/2/D", some 17⟩], quote := "ensure that senior agency officials provide" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/2/A", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/2/B", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/2/C", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/2/D", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3", some 18⟩, rules := [{ kind := .duty, who := "head of each agency", what := "delegate compliance authority to agency Chief Information Officer", refs := [⟨UsLaw.Usc.T44.«s3554», "a/3/A", some 19⟩, ⟨UsLaw.Usc.T44.«s3554», "a/3/B", some 24⟩, ⟨UsLaw.Usc.T44.«s3554», "a/3/C", some 25⟩, ⟨UsLaw.Usc.T44.«s3554», "a/3/D", some 26⟩, ⟨UsLaw.Usc.T44.«s3554», "a/3/E", some 27⟩], quote := "delegate to the agency Chief Information" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/A", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/A/i", some 20⟩, rules := [{ kind := .duty, who := "senior agency information security officer", what := "carry out Chief Information Officer responsibilities under this section", quote := "carry out the Chief Information Officer’s" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/A/ii", some 21⟩, rules := [{ kind := .duty, who := "senior agency information security officer", what := "possess professional qualifications required to administer functions under this section", quote := "possess professional qualifications, including training" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/A/iii", some 22⟩, rules := [{ kind := .duty, who := "senior agency information security officer", what := "have information security duties as primary duty", quote := "have information security duties as that" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/A/iv", some 23⟩, rules := [{ kind := .duty, who := "senior agency information security officer", what := "head office with resources assisting agency compliance with this section", quote := "head an office with the mission" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/B", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/C", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/D", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/3/E", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/4", some 28⟩, rules := [{ kind := .duty, who := "head of each agency", what := "ensure agency has sufficient trained personnel to comply with requirements", quote := "ensure that the agency has trained" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/5", some 29⟩, rules := [{ kind := .duty, who := "head of each agency", what := "ensure agency Chief Information Officer reports annually to agency head", quote := "ensure that the agency Chief Information" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/6", some 30⟩, rules := [{ kind := .duty, who := "head of each agency", what := "ensure senior agency officials carry out delegated responsibilities", refs := [⟨UsLaw.Usc.T44.«s3554», "a/3", some 18⟩], quote := "carry out responsibilities under this subchapter" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "a/7", some 31⟩, rules := [{ kind := .duty, who := "head of each agency", what := "ensure all personnel are held accountable for program compliance", refs := [⟨UsLaw.Usc.T44.«s3554», "b", some 32⟩], quote := "ensure that all personnel are held" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b", some 32⟩, rules := [{ kind := .duty, who := "each agency", what := "develop, document, and implement agency-wide information security program", refs := [⟨UsLaw.Usc.T44.«s3554», "b/1", some 33⟩, ⟨UsLaw.Usc.T44.«s3554», "b/2", some 34⟩, ⟨UsLaw.Usc.T44.«s3554», "b/3", some 43⟩, ⟨UsLaw.Usc.T44.«s3554», "b/4", some 44⟩, ⟨UsLaw.Usc.T44.«s3554», "b/5", some 47⟩, ⟨UsLaw.Usc.T44.«s3554», "b/6", some 51⟩, ⟨UsLaw.Usc.T44.«s3554», "b/7", some 52⟩, ⟨UsLaw.Usc.T44.«s3554», "b/8", some 65⟩], quote := "Each agency shall develop, document, and" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/1", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2/A", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2/B", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2/C", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2/D", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2/D/i", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2/D/ii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2/D/iii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/2/D/iv", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/3", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/4", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/4/A", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/4/B", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/5", some 47⟩, rules := [{ kind := .duty, who := "each agency", what := "periodically test and evaluate security policies and practices at least annually", refs := [⟨UsLaw.Usc.T44.«s3554», "b/5/A", some 48⟩, ⟨UsLaw.Usc.T44.«s3554», "b/5/B", some 49⟩, ⟨UsLaw.Usc.T44.«s3554», "b/5/C", some 50⟩], quote := "periodic testing and evaluation of the" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/5/A", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/5/B", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/5/C", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/6", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/A", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/B", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/i", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/ii", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/iii", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/iii/I", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/iii/II", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/iii/III", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/iii/III/aa", some 62⟩, rules := [{ kind := .duty, who := "each agency", what := "notify congressional committees within 7 days of major incident determination", when := "not later than 7 days after conclusion", refs := [⟨UsLaw.Usc.T44.«s3554», "c/1", some 67⟩], quote := "not later than 7 days after" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/iii/III/bb", some 63⟩, rules := [{ kind := .duty, who := "each agency", what := "provide additional incident information to congressional committees within reasonable time", refs := [⟨UsLaw.Usc.T44.«s3554», "c/1/A/i", some 69⟩], quote := "within a reasonable period of time" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/7/C/iii/IV", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "b/8", some 65⟩, rules := [{ kind := .duty, who := "agency", what := "include information system continuity of operations plans and procedures", quote := "plans and procedures to ensure continuity" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A", some 68⟩, rules := [{ kind := .duty, who := "each agency", what := "submit annual information security report to specified officials and committees", refs := [⟨UsLaw.Usc.T44.«s3554», "c/1/A/i", some 69⟩, ⟨UsLaw.Usc.T44.«s3554», "c/1/A/ii", some 74⟩, ⟨UsLaw.Usc.T44.«s3554», "c/1/A/iii", some 75⟩, ⟨UsLaw.Usc.T44.«s3554», "c/1/A/iv", some 78⟩], quote := "submit to the Director, the Secretary" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/i", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/i/I", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/i/II", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/i/III", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/i/IV", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/ii", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/iii", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/iii/I", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/iii/II", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/A/iv", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/B", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/B/i", some 80⟩, rules := [{ kind := .duty, who := "each agency", what := "submit annual report in unclassified form with optional classified annex", quote := "Each report submitted under subparagraph (A)" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/1/B/ii", some 81⟩, rules := [{ kind := .duty, who := "head of each agency", what := "maximize inclusion of information in unclassified version of report", refs := [⟨UsLaw.Usc.T44.«s3554», "c/1/A", some 68⟩], quote := "ensure that, to the greatest extent" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "c/2", some 82⟩, rules := [{ kind := .duty, who := "each agency", what := "address adequacy and effectiveness of security policies in management plans", quote := "Each agency shall address the adequacy" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "d", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "d/1", some 84⟩, rules := [{ kind := .duty, who := "each agency", what := "include time periods and resources in performance plan", refs := [⟨UsLaw.Usc.T44.«s3554», "d/1/A", some 85⟩, ⟨UsLaw.Usc.T44.«s3554», "d/1/B", some 86⟩, ⟨UsLaw.Usc.T44.«s3554», "b", some 32⟩], quote := "include as part of the performance" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "d/1/A", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "d/1/B", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "d/2", some 87⟩, rules := [{ kind := .duty, who := "each agency", what := "base performance plan description on required risk assessments", refs := [⟨UsLaw.Usc.T44.«s3554», "d/1", some 84⟩, ⟨UsLaw.Usc.T44.«s3554», "b/1", some 33⟩], quote := "The description under paragraph (1) shall" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3554», "e", some 88⟩, rules := [{ kind := .duty, who := "each agency", what := "provide timely public notice and comment on certain proposed policies", cond := ["policies affect communication with the public"], quote := "Each agency shall provide the public" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88] }
 
-noncomputable def c_s511 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s511»,
+noncomputable def c_s3555 : Coverage :=
+  { sec := UsLaw.Usc.T44.«s3555»,
     items := [
-      { loc := ⟨UsLaw.Usc.T44.«s511», "", none⟩, rules := [{ kind := .duty, who := "Joint Committee on Printing", what := "open sealed proposals and award contracts to lowest and best bidder", quote := "shall be opened in the presence" },
-        { kind := .prohibition, who := "Joint Committee on Printing", what := "not consider proposal lacking $5,000 bond or certified check", amt := "$5,000", quote := "may not consider a proposal that" },
-        { kind := .prohibition, who := "Joint Committee on Printing", what := "not consider proposal from unknown person without evidence of dealer/manufacturer status", quote := "may not consider a proposal from" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "a/1", some 1⟩, rules := [{ kind := .duty, who := "each agency", what := "have independent evaluation of agency information security program performed annually", when := "annually", quote := "Each year each agency shall have" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "a/2", some 2⟩, rules := [{ kind := .duty, who := "each agency", what := "include testing, assessment, and national security system presentations in evaluation", refs := [⟨UsLaw.Usc.T44.«s3555», "a/2/A", some 3⟩, ⟨UsLaw.Usc.T44.«s3555», "a/2/B", some 4⟩, ⟨UsLaw.Usc.T44.«s3555», "a/2/C", some 5⟩], quote := "Each evaluation under this section shall" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "a/2/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "a/2/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "a/2/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Inspector General", what := "perform annual evaluation or engage independent external auditor", exc := ["subsection (c) applies"], scope := "agency with Inspector General under title 5", refs := [⟨UsLaw.Usc.T44.«s3555», "c", some 9⟩], quote := "annual evaluation required by this section" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "b/2", some 8⟩, rules := [{ kind := .duty, who := "head of each agency", what := "engage independent external auditor to perform annual evaluation", exc := ["subsection (c) applies", "paragraph (1) applies"], refs := [⟨UsLaw.Usc.T44.«s3555», "b/1", some 7⟩, ⟨UsLaw.Usc.T44.«s3555», "c", some 9⟩], quote := "engage an independent external auditor to" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "c", some 9⟩, rules := [{ kind := .duty, who := "agency head", what := "designate entity to perform evaluation of national security system", scope := "agency operating national security system", refs := [⟨UsLaw.Usc.T44.«s3555», "c/1", some 10⟩, ⟨UsLaw.Usc.T44.«s3555», "c/2", some 11⟩], quote := "directly relating to a national security" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "c/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "c/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "d", some 12⟩, rules := [{ kind := .permission, who := "evaluator", what := "base evaluation in whole or in part on existing audit", quote := "may be based in whole or" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "e", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "e/1", some 14⟩, rules := [{ kind := .duty, who := "head of each agency", what := "submit annual evaluation results to Director by established date", when := "annually, by date established by Director", quote := "submit to the Director the results" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "e/2", some 15⟩, rules := [{ kind := .effect, who := "agency head", what := "limit national security system evaluation results submitted to summary assessment", scope := "portion relating to national security system", quote := "evaluation results submitted to the Director" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "f", some 16⟩, rules := [{ kind := .duty, who := "agencies and evaluators", what := "take appropriate steps to protect sensitive information from disclosure", quote := "Agencies and evaluators shall take appropriate" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "g", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "g/1", some 18⟩, rules := [{ kind := .duty, who := "Director", what := "summarize evaluation results in annual report to Congress", refs := [⟨UsLaw.Usc.T44.«s3553», "c", some 29⟩], quote := "Director shall summarize the results of" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "g/2", some 19⟩, rules := [{ kind := .duty, who := "Director", what := "summarize national security systems information with appropriate protections", quote := "Director’s report to Congress under this" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "g/3", some 20⟩, rules := [{ kind := .effect, who := "Director of National Intelligence", what := "provide evaluations only through congressional oversight committees", scope := "systems under DNI or Defense Secretary", quote := "made available to Congress only through" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "h", some 21⟩, rules := [{ kind := .duty, who := "Comptroller General", what := "periodically evaluate and report to Congress on agency security and compliance", refs := [⟨UsLaw.Usc.T44.«s3555», "h/1", some 22⟩, ⟨UsLaw.Usc.T44.«s3555», "h/2", some 23⟩], quote := "Comptroller General shall periodically evaluate" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "h/1", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "h/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "i", some 24⟩, rules := [{ kind := .power, who := "Comptroller General", what := "provide technical assistance to Inspector General or agency head", quote := "Comptroller General may provide technical" }] },
+      { loc := ⟨UsLaw.Usc.T44.«s3555», "j", some 25⟩, rules := [{ kind := .duty, who := "Director", what := "ensure development of guidance for evaluating program effectiveness", quote := "Director, in consultation with the Secretary" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s512 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s512»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T44.«s512», "", none⟩, rules := [{ kind := .effect, who := "contract for furnishing paper", what := "is not valid until approved by Joint Committee on Printing", quote := "is not valid until approved by" },
-        { kind := .duty, who := "Joint Committee on Printing", what := "designate reasonable time for performance in paper contract award", quote := "shall designate a reasonable time for" },
-        { kind := .duty, who := "contractor", what := "give bond in amount fixed and approved by Committee", quote := "The contractor shall give bond in" }] }],
-    worded := [none] }
-
-noncomputable def c_s513 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s513»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T44.«s513», "", none⟩, rules := [{ kind := .duty, who := "Director of the Government Publishing Office", what := "compare paper lots with standard and reject nonconforming paper", quote := "shall compare every lot of paper" },
-        { kind := .power, who := "Joint Committee on Printing", what := "accept nonconforming paper or envelopes at discount protecting Government", quote := "may be accepted by the Committee" }] }],
-    worded := [none] }
-
-noncomputable def c_s514 : Coverage :=
-  { sec := UsLaw.Usc.T44.«s514»,
-    items := [
-      { loc := ⟨UsLaw.Usc.T44.«s514», "", none⟩, rules := [{ kind := .power, who := "Joint Committee on Printing", what := "determine paper quality differences between Director and contractor finally", quote := "shall determine differences of opinion between" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2119, c_s2120, c_s2201, c_s2202, c_s2203, c_s2204, c_s2205, c_s2206, c_s2207, c_s2208, c_s2209, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2307, c_s2308, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2701, c_s2702, c_s2703, c_s2704, c_s2705, c_s2706, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s2909, c_s2910, c_s2911, c_s2912, c_s301, c_s302, c_s303, c_s304, c_s305, c_s306, c_s307, c_s308, c_s309, c_s310, c_s3101, c_s3102, c_s3103, c_s3104, c_s3105, c_s3106, c_s3107, c_s311, c_s312, c_s313, c_s314, c_s315, c_s316, c_s317, c_s318, c_s3301, c_s3302, c_s3303, c_s3303a, c_s3308, c_s3309, c_s3310, c_s3311, c_s3312, c_s3313, c_s3314, c_s3501, c_s3502, c_s3503, c_s3504, c_s3505, c_s3506, c_s3507, c_s3508, c_s3509, c_s3510, c_s3511, c_s3512, c_s3513, c_s501, c_s502, c_s503, c_s504, c_s505, c_s506, c_s507, c_s508, c_s509, c_s510, c_s511, c_s512, c_s513, c_s514]
+noncomputable def all : List Coverage := [c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2119, c_s2120, c_s2201, c_s2202, c_s2203, c_s2204, c_s2205, c_s2206, c_s2207, c_s2208, c_s2209, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2307, c_s2308, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2701, c_s2702, c_s2703, c_s2704, c_s2705, c_s2706, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s2909, c_s2910, c_s2911, c_s2912, c_s301, c_s302, c_s303, c_s304, c_s305, c_s306, c_s307, c_s308, c_s309, c_s310, c_s3101, c_s3102, c_s3103, c_s3104, c_s3105, c_s3106, c_s3107, c_s311, c_s312, c_s313, c_s314, c_s315, c_s316, c_s317, c_s318, c_s3301, c_s3302, c_s3303, c_s3303a, c_s3308, c_s3309, c_s3310, c_s3311, c_s3312, c_s3313, c_s3314, c_s3501, c_s3502, c_s3503, c_s3504, c_s3505, c_s3506, c_s3507, c_s3508, c_s3509, c_s3510, c_s3511, c_s3512, c_s3513, c_s3514, c_s3515, c_s3516, c_s3517, c_s3518, c_s3519, c_s3520, c_s3520A, c_s3521, c_s3551, c_s3552, c_s3553, c_s3554, c_s3555]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
 theorem ok0 : [c_s2105, c_s2106, c_s2107, c_s2108, c_s2109, c_s2110, c_s2111, c_s2112, c_s2113, c_s2114, c_s2115, c_s2116, c_s2117, c_s2118, c_s2119, c_s2120, c_s2201, c_s2202, c_s2203, c_s2204, c_s2205, c_s2206, c_s2207, c_s2208, c_s2209, c_s2301, c_s2302, c_s2303, c_s2304, c_s2305, c_s2306, c_s2307, c_s2308, c_s2501, c_s2502, c_s2503, c_s2504, c_s2505, c_s2506, c_s2701, c_s2702].all (fun c => c.ok && c.complete) = true := by decide +kernel
 theorem ok1 : [c_s2703, c_s2704, c_s2705, c_s2706, c_s2901, c_s2902, c_s2903, c_s2904, c_s2905, c_s2906, c_s2907, c_s2908, c_s2909, c_s2910, c_s2911, c_s2912, c_s301, c_s302, c_s303, c_s304, c_s305, c_s306, c_s307, c_s308, c_s309, c_s310, c_s3101, c_s3102, c_s3103, c_s3104, c_s3105, c_s3106, c_s3107, c_s311, c_s312, c_s313, c_s314, c_s315, c_s316, c_s317, c_s318, c_s3301, c_s3302, c_s3303, c_s3303a, c_s3308, c_s3309, c_s3310, c_s3311, c_s3312, c_s3313, c_s3314, c_s3501, c_s3502, c_s3503, c_s3504].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s3505, c_s3506, c_s3507, c_s3508, c_s3509, c_s3510, c_s3511, c_s3512, c_s3513, c_s501, c_s502, c_s503, c_s504, c_s505, c_s506, c_s507, c_s508, c_s509, c_s510, c_s511, c_s512, c_s513, c_s514].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s3505, c_s3506, c_s3507, c_s3508, c_s3509, c_s3510, c_s3511, c_s3512, c_s3513, c_s3514, c_s3515, c_s3516, c_s3517, c_s3518].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s3519, c_s3520, c_s3520A, c_s3521, c_s3551, c_s3552, c_s3553, c_s3554, c_s3555].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Usc.T44.N1

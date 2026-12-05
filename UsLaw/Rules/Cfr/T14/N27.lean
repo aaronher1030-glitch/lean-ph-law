@@ -1,1367 +1,2629 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T14.S0
+import UsLaw.Cfr.T14.S18
 import UsLaw.Cfr.T14.S19
-import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T18.S4
-import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T31.S0
-import UsLaw.Usc.T42.S14
-import UsLaw.Usc.T44.S0
-import UsLaw.Usc.T5.S0
-import UsLaw.Usc.T51.S0
+import UsLaw.Cfr.T14.S2
+import UsLaw.Cfr.T14.S20
+import UsLaw.Cfr.T14.S6
+import UsLaw.Cfr.T14.S9
+import UsLaw.Cfr.T34.S5
+import UsLaw.Usc.T5.S1
 
 namespace UsLaw.Rules.Cfr.T14.N27
 open UsLaw
 
-noncomputable def c_s1203_301 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.301»,
+noncomputable def c_s5_25 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.25»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.301», "", none⟩, rules := [{ kind := .duty, who := "classifiers", what := "identify classification level of each document portion and unclassified portions", quote := "Classifiers shall identify the level of" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "identify qualifying accountable executive", quote := "Any person required to have an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "b/1", some 6⟩, rules := [{ kind := .duty, who := "accountable executive", what := "ensure SMS properly implemented and performing across pertinent areas", quote := "Ensure that the SMS is properly" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "b/2", some 7⟩, rules := [{ kind := .duty, who := "accountable executive", what := "develop and sign safety policy", quote := "Develop and sign the safety policy" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "b/3", some 8⟩, rules := [{ kind := .duty, who := "accountable executive", what := "communicate safety policy throughout organization", quote := "Communicate the safety policy throughout the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "b/4", some 9⟩, rules := [{ kind := .duty, who := "accountable executive", what := "regularly review safety policy", quote := "Regularly review the safety policy to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "b/5", some 10⟩, rules := [{ kind := .duty, who := "accountable executive", what := "review safety performance and direct corrective actions", refs := [⟨UsLaw.Cfr.T14.«s5.75», "", none⟩], quote := "Regularly review the safety performance and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "c", some 11⟩, rules := [{ kind := .duty, who := "accountable executive", what := "designate sufficient management personnel for specified responsibilities", quote := "The accountable executive must designate sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "c/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "c/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "c/4", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.25», "c/5", some 16⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s5_27 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.27», "", none⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "develop emergency response plan addressing required elements", cond := ["emergency response procedures are necessary"], quote := "Where emergency response procedures are necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.27», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.27», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.27», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s5_3 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.3», "", none⟩, rules := [{ kind := .definition, who := "Hazard, Risk, Risk control, Safety assurance, SMS, Safety objective, Safety performance, Safety policy, Safety promotion, Safety Risk Management", what := "terms defined for part 5", scope := "part 5", quote := "Hazard means a condition or an object" }] }],
     worded := [none] }
 
-noncomputable def c_s1203_302 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.302»,
+noncomputable def c_s5_5 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.302», "", none⟩, rules := [{ kind := .permission, who := "NASA", what := "classify compilation of individually unclassified items revealing additional classified association", cond := ["compiled information reveals additional association"], quote := "A compilation of items that are" },
-        { kind := .definition, who := "compilations", what := "aggregate of pre-existing unclassified items of information", quote := "compilations mean an aggregate of pre-existing" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s5.5», "a", some 0⟩, rules := [{ kind := .duty, who := "person developing SMS", what := "include safety policy, risk management, assurance, and promotion", refs := [⟨UsLaw.Cfr.T14.«s5.5», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s5.5», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s5.5», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s5.5», "a/4", some 4⟩], quote := "An SMS under this part must be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.5», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.5», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.5», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.5», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.5», "b", some 5⟩, rules := [{ kind := .duty, who := "person required to develop and implement SMS", what := "maintain SMS in accordance with this part", quote := "must maintain the SMS in accordance with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s5_51 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.51», "", none⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "apply safety risk management to specified circumstances", quote := "Any person required to have an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.51», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.51», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.51», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.51», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s5_53 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.53», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "analyze systems when applying safety risk management", refs := [⟨UsLaw.Cfr.T14.«s5.51», "", none⟩, ⟨UsLaw.Cfr.T14.«s5.53», "c", some 7⟩, ⟨UsLaw.Cfr.T14.«s5.55», "c", some 2⟩], quote := "When applying safety risk management, any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.53», "b", some 1⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "consider specified information in conducting system analysis", quote := "In conducting the system analysis, the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.53», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.53», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.53», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.53», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.53», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.53», "c", some 7⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "develop and maintain processes to identify hazards", quote := "Any person required to have an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s5_55 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.55», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.55», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "develop and maintain processes to analyze safety risk", refs := [⟨UsLaw.Cfr.T14.«s5.53», "c", some 7⟩], quote := "Develop and maintain processes to analyze" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.55», "b", some 1⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "define process for risk assessment", quote := "Define a process for conducting risk" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.55», "c", some 2⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "develop and maintain processes for safety risk controls", refs := [⟨UsLaw.Cfr.T14.«s5.55», "b", some 1⟩], quote := "Develop and maintain processes to develop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.55», "d", some 3⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "evaluate risk acceptability before implementing control", when := "before safety risk control is implemented", quote := "Evaluate whether the risk will be" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s5_57 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.57», "", none⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "provide notice of operating environment hazard to interfacing persons", cond := ["hazard identified in operating environment"], quote := "If a person required to have" }] }],
     worded := [none] }
 
-noncomputable def c_s1203_303 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.303»,
+noncomputable def c_s5_7 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.303», "", none⟩, rules := [{ kind := .duty, who := "NASA", what := "establish distribution controls ensuring access only to eligible individuals with need-to-know", quote := "NASA shall establish controls over the" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s5.7», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized part 121 operator with SMS on/before May 28, 2024", what := "revise SMS to meet part 5 requirements", when := "no later than May 28, 2025", quote := "revise its SMS to meet the requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.7», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant for part 121 authorization on/after May 28, 2024", what := "develop and implement SMS meeting part 5 requirements", quote := "must develop and implement an SMS that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.7», "c", some 2⟩, rules := [{ kind := .duty, who := "person required to implement SMS under section", what := "maintain SMS while authorized under part 121", quote := "maintain the SMS as long as the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.7», "d", some 3⟩, rules := [{ kind := .duty, who := "person required to implement SMS under section", what := "make necessary SMS info and data available to Administrator", when := "upon request", quote := "make available to the Administrator, upon request" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s5_71 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "develop and maintain processes and systems to acquire data", quote := "Any person required to have an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "b", some 9⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "develop and maintain processes analyzing acquired data", refs := [⟨UsLaw.Cfr.T14.«s5.71», "a", some 0⟩], quote := "Any person required to have an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.71», "c", some 10⟩, rules := [{ kind := .duty, who := "dual TC and PC holder", what := "submit confidential employee report summary to Administrator", when := "once every 6 months", refs := [⟨UsLaw.Cfr.T14.«s5.71», "a/7", some 7⟩], quote := "Any person that holds both a" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s5_73 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.73», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "conduct assessments of safety performance against objectives", refs := [⟨UsLaw.Cfr.T14.«s5.55», "c", some 2⟩], quote := "Any person required to have an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.73», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.73», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.73», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.73», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.73», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.73», "b", some 6⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "use safety risk management process", cond := ["ineffective controls or new hazards identified"], refs := [⟨UsLaw.Cfr.T14.«s5.73», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s5.73», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s5.73», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s5.73», "a/5", some 5⟩], quote := "Upon completion of the assessment, if" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s5_75 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.75»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.75», "", none⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "establish and implement processes to correct performance deficiencies", refs := [⟨UsLaw.Cfr.T14.«s5.73», "", none⟩], quote := "Any person required to have an" }] }],
     worded := [none] }
 
-noncomputable def c_s1203_304 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.304»,
+noncomputable def c_s5_9 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.304», "", none⟩, rules := [{ kind := .duty, who := "NASA", what := "assess and weigh classification impediments and costs against national security detriments", quote := "Impeditive effects and added costs inherent" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s5.9», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.9», "a/1", some 1⟩, rules := [{ kind := .duty, who := "authorized part 135 or § 91.147 operator before May 28, 2024", what := "develop and implement SMS meeting part 5 requirements", when := "no later than May 28, 2027", refs := [⟨UsLaw.Cfr.T14.«s91.147», "", none⟩], quote := "Develop and implement an SMS that meets" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.9», "a/2", some 2⟩, rules := [{ kind := .duty, who := "authorized part 135 or § 91.147 operator before May 28, 2024", what := "submit declaration of compliance to FAA", when := "no later than May 28, 2027", refs := [⟨UsLaw.Cfr.T14.«s91.147», "", none⟩], quote := "Submit to the FAA, a declaration" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.9», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant for part 135 or § 91.147 LOA on/after May 28, 2024", what := "develop and implement SMS meeting part 5 requirements", refs := [⟨UsLaw.Cfr.T14.«s91.147», "", none⟩], quote := "must develop and implement an SMS that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.9», "c", some 4⟩, rules := [{ kind := .duty, who := "person required to implement SMS under section", what := "maintain SMS while authorized under part 135 or § 91.147", refs := [⟨UsLaw.Cfr.T14.«s91.147», "", none⟩], quote := "maintain the SMS as long as the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.9», "d", some 5⟩, rules := [{ kind := .duty, who := "person required to implement SMS under section", what := "make necessary SMS info and data available to Administrator", when := "upon request", quote := "make available to the Administrator, upon request" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.9», "e", some 6⟩, rules := [{ kind := .exemption, who := "organization with single pilot performing all necessary functions", what := "exempt from specified SMS requirements", refs := [⟨UsLaw.Cfr.T14.«s5.21», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s5.21», "a/5", some 5⟩, ⟨UsLaw.Cfr.T14.«s5.21», "c", some 9⟩, ⟨UsLaw.Cfr.T14.«s5.23», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s5.23», "a/3", some 7⟩, ⟨UsLaw.Cfr.T14.«s5.23», "b", some 8⟩, ⟨UsLaw.Cfr.T14.«s5.25», "b/3", some 8⟩, ⟨UsLaw.Cfr.T14.«s5.25», "c", some 11⟩, ⟨UsLaw.Cfr.T14.«s5.27», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s5.27», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s5.71», "a/7", some 7⟩, ⟨UsLaw.Cfr.T14.«s5.93», "", none⟩, ⟨UsLaw.Cfr.T14.«s5.97», "d", some 3⟩], quote := "following requirements do not apply to those" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s5_91 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.91»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s5.91», "", none⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "provide training to designated individuals", refs := [⟨UsLaw.Cfr.T14.«s5.23», "", none⟩], quote := "Any person required to have an" }] }],
     worded := [none] }
 
-noncomputable def c_s1203_305 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.305»,
+noncomputable def c_s5_93 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.93»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.305», "", none⟩, rules := [{ kind := .effect, who := "Restricted Data or Formerly Restricted Data", what := "classified when originated or by operation of law under AEA", quote := "Restricted Data or Formerly Restricted Data" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T14.«s5.93», "", none⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "develop and maintain means for communicating safety information", quote := "Any person required to have an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.93», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.93», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.93», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.93», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1203_400 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.400»,
+noncomputable def c_s5_95 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.95»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "", none⟩, rules := [{ kind := .duty, who := "original classifiers", what := "classify technological, operational, and scientific information causing national security damage", refs := [⟨UsLaw.Cfr.T14.«s1203.400», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s1203.400», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s1203.400», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203.400», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s1203.400», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s1203.400», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s1203.400», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s1203.400», "h", some 7⟩], quote := "must be classified if its unauthorized" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.400», "h", some 7⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1203_401 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.401», "", none⟩, rules := [{ kind := .effect, who := "public disclosure", what := "does not preclude initial or continued classification of information", quote := "Public disclosure, regardless of source or" },
-        { kind := .duty, who := "NASA", what := "immediately reevaluate compromised information to determine if downgrading is indicated", when := "public disclosure occurs", quote := "such disclosure requires an immediate reevaluation" },
-        { kind := .duty, who := "NASA", what := "give similar reevaluation to related items across all incorporating programs", when := "public disclosure occurs", quote := "Similar consideration must be given to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_402 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.402», "", none⟩, rules := [{ kind := .permission, who := "NASA", what := "classify physical objects only if classified information is derivable by observation", exc := ["information derivable by observation"], quote := "Items of equipment or other physical" },
-        { kind := .duty, who := "classifying authority", what := "assign overall classification at least as high as highest revealed item", quote := "The overall classification assigned to equipment" },
-        { kind := .duty, who := "classifying authority", what := "base object classification determination on finding at least one aspect requires protection", quote := "such determination must be based on" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_404 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.404», "", none⟩, rules := [{ kind := .duty, who := "cognizant NASA office", what := "obtain appropriate security classification if raw data results require protection", cond := ["processing raw data results require protection"], quote := "it is the responsibility of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_405 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.405», "", none⟩, rules := [{ kind := .effect, who := "proprietary information", what := "subject to examination for classification under subpart D criteria", quote := "Proprietary information made available to NASA" },
-        { kind := .duty, who := "NASA", what := "categorize accepted proprietary proposals under § 1203.400 criteria", cond := ["proposal accepted by NASA"], refs := [⟨UsLaw.Cfr.T14.«s1203.400», "", none⟩], quote := "it should be categorized in accordance" },
-        { kind := .duty, who := "NASA", what := "advise contractor of safeguarding reasons and instruct to protect proposal", cond := ["NASA rejects proposal but warrants classification"], exc := ["security considerations preclude release"], refs := [⟨UsLaw.Cfr.T14.«s1203.400», "", none⟩], quote := "the contractor should be advised of" },
-        { kind := .duty, who := "NASA", what := "advise contractor proposal is not under NASA jurisdiction", cond := ["involved Government activity cannot be identified"], quote := "the contractor should be advised that" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_406 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.406»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.406», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.406», "a", some 0⟩, rules := [{ kind := .duty, who := "NASA", what := "maintain reasonably uniform classification of official information across Government", quote := "Classification of official information must be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.406», "b", some 1⟩, rules := [{ kind := .duty, who := "Office of Protective Services", what := "coordinate with ISOO and NDC to determine current classification guides", quote := "The Office of Protective Services will" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s5.95», "", none⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "develop and maintain specified SMS documentation", quote := "Any person required to have an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.95», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.95», "b", some 1⟩, rules := [] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s1203_407 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.407»,
+noncomputable def c_s5_97 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s5.97»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.407», "a", some 0⟩, rules := [{ kind := .duty, who := "original classification authority", what := "establish declassification date or event based on sensitivity duration", when := "at original classification", refs := [⟨UsLaw.Cfr.T14.«s1203.407», "b", some 1⟩], quote := "the original classification authority shall establish" },
-        { kind := .effect, who := "classified information", what := "automatically declassified upon reaching established date or event", quote := "Upon reaching the date or event," },
-        { kind := .prohibition, who := "original classification authority", what := "exceed paragraph (b) timeframe for declassification date or event", exc := ["reveals confidential human source or WMD"], refs := [⟨UsLaw.Cfr.T14.«s1203.407», "b", some 1⟩], quote := "the date or event shall not" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.407», "b", some 1⟩, rules := [{ kind := .duty, who := "original classification authority", what := "mark information for declassification at 10 years, or up to 25", cond := ["unable to determine earlier declassification date"], quote := "information shall be marked for declassification" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.407», "c", some 2⟩, rules := [{ kind := .power, who := "original classification authority", what := "extend classification duration up to 25 years, change level, or reclassify", cond := ["standards and procedures under Order followed"], quote := "An original classification authority may extend" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.407», "d", some 3⟩, rules := [{ kind := .prohibition, who := "NASA", what := "maintain information classified indefinitely", quote := "No information may remain classified indefinitely." },
-        { kind := .duty, who := "NASA", what := "apply appropriate declassification information to indefinite or incomplete legacy classifications", quote := "shall have appropriate declassification information applied" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T14.«s5.97», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.97», "a", some 0⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "maintain safety risk management process output records", when := "retained while control remains relevant", quote := "Maintain records of outputs of safety" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.97», "b", some 1⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "maintain safety assurance process output records", when := "retained for minimum 5 years", quote := "Maintain records of outputs of safety" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.97», "c", some 2⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "maintain training record for each individual", when := "retained while individual is employed", refs := [⟨UsLaw.Cfr.T14.«s5.91», "", none⟩], quote := "Maintain a record of all training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s5.97», "d", some 3⟩, rules := [{ kind := .duty, who := "person required to have SMS", what := "retain communication records", when := "minimum 24 consecutive calendar months", refs := [⟨UsLaw.Cfr.T14.«s5.93», "", none⟩, ⟨UsLaw.Cfr.T14.«s5.57», "", none⟩], quote := "Retain records of all communications provided" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1203_408 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.408»,
+noncomputable def c_s6 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.408», "", none⟩, rules := [{ kind := .duty, who := "Center Security Classification Officers", what := "assist Center personnel with classification matters and guide interpretation", refs := [⟨UsLaw.Cfr.T14.«s1203.408», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s1203.408», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s1203.408», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203.408», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s1203.408», "e", some 4⟩], quote := "Center Security Classification Officers, as the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.408», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.408», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.408», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.408», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.408», "e", some 4⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "a", some 0⟩, rules := [{ kind := .procedure, who := "air carrier", what := "record general and working funds available on demand", quote := "Record here all general and working" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "b", some 1⟩, rules := [{ kind := .duty, who := "each air carrier", what := "subdivide account 1010 to segregate US and foreign currency balances", quote := "Each air carrier shall subdivide this account" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "c", some 2⟩, rules := [{ kind := .procedure, who := "air carrier", what := "record notes receivable and accounts receivable in accounts 1200 and 1270", quote := "Record here current notes receivable including" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "d", some 3⟩, rules := [{ kind := .prohibition, who := "air carrier", what := "not offset balances payable to associated companies against account amounts", quote := "Balances payable to associated companies shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "air carrier", what := "record cost of flight equipment replacement parts in account 1300", quote := "Flight equipment replacement parts of a type" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "air carrier", what := "record unissued fuel inventories for carrier operations in account 1300", quote := "Unissued fuel inventories for use in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "d/3", some 6⟩, rules := [{ kind := .procedure, who := "air carrier", what := "record unissued materials and supplies in account 1300", quote := "Unissued and unapplied materials and supplies" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "e", some 7⟩, rules := [{ kind := .procedure, who := "air carrier", what := "record losses or gains on flight equipment expendable parts as capital", quote := "Any losses sustained or gains realized upon" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "f", some 8⟩, rules := [{ kind := .procedure, who := "air carrier", what := "charge items in account 1300 to expense accounts as issued", quote := "Items in this account shall be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "g", some 9⟩, rules := [{ kind := .permission, who := "air carrier", what := "charge small supply materials and supplies to expense when purchased", quote := "Materials and supplies held in small supply" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "h", some 10⟩, rules := [{ kind := .prohibition, who := "air carrier", what := "establish allowance for inventory adjustment applicable to materials and supplies", quote := "An allowance for inventory adjustment applicable to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "h/i", some 11⟩, rules := [{ kind := .duty, who := "air carrier", what := "establish subaccounts within account 1300 for each class of supplies", quote := "Subaccounts shall be established within this account" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "h/c", some 12⟩, rules := [{ kind := .duty, who := "air carrier", what := "apply accrual rate adjustments to current and subsequent accounting periods", quote := "Where changing conditions necessitate a revision or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s6», "h/d", some 13⟩, rules := [{ kind := .procedure, who := "air carrier", what := "record ground property and equipment costs in specified balance sheet accounts", quote := "Nonairborne equipment of all types and classes" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s60_1 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.1», "a", some 0⟩, rules := [{ kind := .purpose, who := "/us/cfr/t14/s60", what := "governs qualification and use of FSTDs for flight crewmember certification or qualification", quote := "This part prescribes the rules governing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.1», "b", some 1⟩, rules := [{ kind := .effect, who := "/us/cfr/t14/s60", what := "part applies to each person using or applying to use an FSTD", quote := "The rules of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.1», "c", some 2⟩, rules := [{ kind := .effect, who := "each person using FSTD for certification or qualification", what := "subject to falsification requirements of § 60.33", refs := [⟨UsLaw.Cfr.T14.«s60.33», "", none⟩], quote := "The requirements of § 60.33 regarding" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s60_11 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.11», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "must not use, allow, or offer FSTD for crew training unless qualified", refs := [⟨UsLaw.Cfr.T14.«s60.11», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s60.11», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s60.11», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s60.11», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s60.11», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s60.7», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.23», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.25», "", none⟩], quote := "No person may use or allow" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.11», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.11», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.11», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.11», "e", some 4⟩, rules := [] }],
     worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s1203_409 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.409»,
+noncomputable def c_s60_13 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.409», "a", some 0⟩, rules := [{ kind := .duty, who := "unauthorized originator", what := "contact Center Information Security Officer to arrange review and safeguarding", cond := ["unauthorized person develops information believed classified"], quote := "that person must contact the Center's" },
-        { kind := .duty, who := "non-NASA personnel", what := "forward believed-classified information to NASA Central Registry, Office of Protective Services", quote := "Persons other than NASA employees should" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.409», "b", some 1⟩, rules := [{ kind := .duty, who := "NASA", what := "promptly return information lacking primary NASA interest under safeguards", refs := [⟨UsLaw.Cfr.T14.«s1203.405», "", none⟩], quote := "Information in which NASA does not" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.409», "c", some 2⟩, rules := [{ kind := .duty, who := "NASA", what := "process agency determination requests within 90 days or send to ISOO", quote := "Material received from another agency for" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T14.«s60.13», "a", some 0⟩, rules := [{ kind := .duty, who := "validation data package", what := "must include manufacturer's flight test data and relevant post-type-certificate data", exc := ["provided in paragraph (b) or (c)"], refs := [⟨UsLaw.Cfr.T14.«s60.13», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s60.13», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.13», "b", some 1⟩, rules := [{ kind := .permission, who := "validation data package", what := "may contain independent flight test data developed per flight test methods in QPS", quote := "The validation data package may contain" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.13», "c", some 2⟩, rules := [{ kind := .permission, who := "validation data package", what := "may contain predicted data, engineering simulation, manuals, public domain data", cond := ["acceptable to responsible Flight Standards office"], quote := "The validation data package may also" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.13», "d", some 3⟩, rules := [{ kind := .duty, who := "data or material", what := "must be submitted in form and manner acceptable to responsible Flight Standards office", quote := "Data or other material or elements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.13», "e", some 4⟩, rules := [{ kind := .power, who := "responsible Flight Standards office", what := "may require additional objective data including flight testing", cond := ["validation data package does not support qualification requirements"], quote := "The responsible Flight Standards office may" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.13», "f", some 5⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "must notify responsible Flight Standards office when learning revised data is available", quote := "the sponsor must notify the responsible" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s1203_410 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.410»,
+noncomputable def c_s60_14 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "a", some 0⟩, rules := [{ kind := .prohibition, who := "NASA", what := "classify, maintain, or delay declassification for improper purposes", refs := [⟨UsLaw.Cfr.T14.«s1203.410», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s1203.410», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203.410», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s1203.410», "a/4", some 4⟩], quote := "In no case shall information" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "b", some 5⟩, rules := [{ kind := .prohibition, who := "NASA", what := "classify basic scientific research information not clearly related to national security", quote := "Basic scientific research information not clearly" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "c", some 6⟩, rules := [{ kind := .prohibition, who := "NASA", what := "reclassify publicly released declassified information without specified reviews, approvals, and notices", exc := ["document review, senior written approval, ISOO coordination"], quote := "Information may not be reclassified after" },
-        { kind := .duty, who := "Archivist of the United States", what := "suspend public access to National Archives records pending ISOO approval", when := "notified of NASA reclassification determination", quote := "who shall suspend public access pending" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "d", some 7⟩, rules := [{ kind := .prohibition, who := "NASA", what := "classify or reclassify undisclosed information post-access-request without specified review and direction", exc := ["document-by-document review under designated leadership"], refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T44.«s2204», "c/1", some 19⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "Information that has not previously been" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "e", some 8⟩, rules := [{ kind := .permission, who := "NASA", what := "classify compilations of individually unclassified items revealing additional protected association", refs := [⟨UsLaw.Cfr.T14.«s1203.410», "e/1", some 9⟩, ⟨UsLaw.Cfr.T14.«s1203.410», "e/2", some 10⟩], quote := "Compilations of items of information that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "e/1", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.410», "e/2", some 10⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.14», "", none⟩, rules := [{ kind := .duty, who := "sponsor", what := "must make available special equipment and personnel for evaluations upon notification", quote := "the sponsor must make available all" }] }],
+    worded := [none] }
+
+noncomputable def c_s60_15 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "a", some 0⟩, rules := [{ kind := .duty, who := "sponsor", what := "request Flight Standards office evaluation and TPAA concurring letter", scope := "for each FSTD", quote := "the sponsor must submit a request" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "b", some 1⟩, rules := [{ kind := .duty, who := "management representative", what := "sign confirmation statement", refs := [⟨UsLaw.Cfr.T14.«s60.9», "c", some 4⟩, ⟨UsLaw.Cfr.T14.«s60.15», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s60.15», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s60.15», "b/3", some 4⟩], quote := "must sign a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "b/1", some 2⟩, rules := [{ kind := .duty, who := "sponsor", what := "have qualified pilot determine performance and handling represent aircraft", refs := [⟨UsLaw.Cfr.T14.«s60.15», "d", some 18⟩], quote := "This determination must be made by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "b/2", some 3⟩, rules := [{ kind := .duty, who := "sponsor", what := "have qualified pilot or trained person determine systems represent aircraft", refs := [⟨UsLaw.Cfr.T14.«s60.15», "b/1", some 2⟩], quote := "This determination must be made by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "b/3", some 4⟩, rules := [{ kind := .duty, who := "sponsor", what := "have qualified pilot or trained person determine cockpit represents configuration", refs := [⟨UsLaw.Cfr.T14.«s60.15», "b/1", some 2⟩], quote := "This determination must be made by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c", some 5⟩, rules := [{ kind := .duty, who := "sponsor", what := "meet evaluation standard in effect at evaluation time", exc := ["previously qualified under § 60.17"], refs := [⟨UsLaw.Cfr.T14.«s60.17», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.15», "c/1", some 6⟩], quote := "must meet the standard that is" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/1", some 6⟩, rules := [{ kind := .permission, who := "sponsor", what := "request application of standard in effect when FSTD ordered", cond := ["FAA changes standard", "c/1/i", "c/1/ii", "c/1/iii"], refs := [⟨UsLaw.Cfr.T14.«s60.15», "c/1/i", some 7⟩, ⟨UsLaw.Cfr.T14.«s60.15», "c/1/ii", some 8⟩, ⟨UsLaw.Cfr.T14.«s60.15», "c/1/iii", some 9⟩], quote := "a sponsor may request that the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "sponsor", what := "notify Flight Standards office that FSTD ordered", when := "within 30 days of standard publication", quote := "notifies the responsible Flight Standards office" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/1/ii", some 8⟩, rules := [{ kind := .duty, who := "sponsor", what := "request standard at order time be used", when := "within 90 days of notification", refs := [⟨UsLaw.Cfr.T14.«s60.15», "c/1/i", some 7⟩], quote := "requests that the standard in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/1/iii", some 9⟩, rules := [{ kind := .duty, who := "sponsor", what := "conduct evaluation", when := "within 24 months of standard publication", quote := "evaluation is conducted within 24 months" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/2", some 10⟩, rules := [{ kind := .duty, who := "sponsor", what := "include required FSTD details in order notification", refs := [⟨UsLaw.Cfr.T14.«s60.15», "c/1/i", some 7⟩], quote := "This notification must include a description" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/3", some 11⟩, rules := [{ kind := .permission, who := "sponsor", what := "use current tests, tolerances, or requirements during initial evaluation", cond := ["sponsor provides acceptable QTG updates"], quote := "may be used during the initial" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/4", some 12⟩, rules := [{ kind := .effect, who := "standards used for initial qualification evaluation", what := "apply to all subsequent evaluations of the FSTD", quote := "will be used for all subsequent" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/5", some 13⟩, rules := [{ kind := .permission, who := "FSTD sponsor or manufacturer", what := "request Administrator approval of deviation from QPS requirements", quote := "may submit a request to the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/5/i", some 14⟩, rules := [{ kind := .duty, who := "FSTD sponsor or manufacturer", what := "submit deviation request with required justification", refs := [⟨UsLaw.Cfr.T14.«s60.15», "c/5", some 13⟩], quote := "Requests for deviation must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/5/ii", some 15⟩, rules := [{ kind := .power, who := "Administrator", what := "consider deviation from QPS tables and requirements", refs := [⟨UsLaw.Cfr.T14.«s60.15», "c/5", some 13⟩], quote := "The Administrator may consider deviation from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/5/iii", some 16⟩, rules := [{ kind := .power, who := "Administrator", what := "issue deviations to manufacturer for multiple FSTDs", refs := [⟨UsLaw.Cfr.T14.«s60.15», "c/5", some 13⟩], quote := "Deviations may be issued to an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "c/5/iv", some 17⟩, rules := [{ kind := .power, who := "Administrator", what := "terminate or revise deviation grant", cond := ["FAA changes standards or issues conflicting directive"], refs := [⟨UsLaw.Cfr.T14.«s60.15», "c/1", some 6⟩, ⟨UsLaw.Cfr.T14.«s60.23», "b", some 3⟩], quote := "the Administrator may terminate or revise" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "d", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "d/1", some 19⟩, rules := [{ kind := .duty, who := "sponsor", what := "designate pilot contributing to confirmation statement", refs := [⟨UsLaw.Cfr.T14.«s60.15», "b", some 1⟩], quote := "Be designated by the sponsor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "d/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "d/2/i", some 21⟩, rules := [{ kind := .duty, who := "contributing pilot", what := "be qualified in aircraft being simulated", refs := [⟨UsLaw.Cfr.T14.«s60.15», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "d/2/ii", some 22⟩, rules := [{ kind := .duty, who := "contributing pilot", what := "be qualified in aircraft similar in size and configuration", refs := [⟨UsLaw.Cfr.T14.«s60.15», "b", some 1⟩], quote := "an aircraft similar in size and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "e", some 23⟩, rules := [{ kind := .duty, who := "sponsor", what := "accomplish subjective and objective tests at sponsor training facility", exc := ["applicable QPS provides otherwise"], refs := [⟨UsLaw.Cfr.T14.«s60.15», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s60.15», "f", some 24⟩], quote := "must be accomplished at the sponsor's" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "f", some 24⟩, rules := [{ kind := .duty, who := "person seeking to qualify FSTD", what := "provide Flight Standards office necessary access to FSTD", quote := "must provide the responsible Flight Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g", some 25⟩, rules := [{ kind := .duty, who := "responsible Flight Standards office", what := "issue Statement of Qualification containing specified items", cond := ["FSTD passes evaluation for initial qualification"], refs := [⟨UsLaw.Cfr.T14.«s60.15», "g/1", some 26⟩, ⟨UsLaw.Cfr.T14.«s60.15», "g/2", some 27⟩, ⟨UsLaw.Cfr.T14.«s60.15», "g/3", some 28⟩, ⟨UsLaw.Cfr.T14.«s60.15», "g/4", some 29⟩, ⟨UsLaw.Cfr.T14.«s60.15», "g/5", some 30⟩, ⟨UsLaw.Cfr.T14.«s60.15», "g/6", some 31⟩, ⟨UsLaw.Cfr.T14.«s60.15», "g/7", some 32⟩], quote := "the responsible Flight Standards office issues" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/3", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/4", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/5", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/6", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "g/7", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "h", some 33⟩, rules := [{ kind := .duty, who := "sponsor", what := "update QTG with FAA-witnessed and QPS objective test results", when := "after Flight Standards office completes evaluation", quote := "the sponsor must update the Qualification" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.15», "h/i", some 34⟩, rules := [{ kind := .effect, who := "updated QTG", what := "becomes Master Qualification Test Guide", when := "upon issuance of Statement of Qualification", quote := "becomes the Master Qualification Test Guide" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
+
+noncomputable def c_s60_16 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "a", some 0⟩, rules := [{ kind := .duty, who := "sponsor", what := "undergo additional qualification process before expanded use", refs := [⟨UsLaw.Cfr.T14.«s60.16», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s60.16», "a/2", some 5⟩], quote := "is required to undergo an additional" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "sponsor", what := "submit to Flight Standards office required MQTG modifications", quote := "Must submit to the responsible Flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "sponsor", what := "describe to Flight Standards office required FSTD modifications", quote := "Must describe to the responsible Flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "sponsor", what := "submit confirmation statement that designated pilot subjectively evaluated FSTD", refs := [⟨UsLaw.Cfr.T14.«s60.15», "c", some 5⟩, ⟨UsLaw.Cfr.T14.«s60.15», "d", some 18⟩], quote := "Must submit to the responsible Flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "sponsor", what := "have FSTD pass full initial qualification evaluation", cond := ["Flight Standards office determines full evaluation necessary"], quote := "Consisting of all the elements of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "sponsor", what := "have FSTD pass designated initial qualification evaluation elements", cond := ["Flight Standards office designates elements necessary"], quote := "Consisting of those elements of an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "b", some 8⟩, rules := [{ kind := .duty, who := "responsible Flight Standards office", what := "consider FSTD qualification, modifications, and MQTG factors", refs := [⟨UsLaw.Cfr.T14.«s60.16», "a/2", some 5⟩], quote := "responsible Flight Standards office considers factors" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "c", some 9⟩, rules := [{ kind := .effect, who := "FSTD", what := "becomes qualified for additional uses", when := "amended Statement of Qualification is issued", refs := [⟨UsLaw.Cfr.T14.«s60.15», "h", some 33⟩], quote := "FSTD is qualified for the additional" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.16», "d", some 10⟩, rules := [{ kind := .prohibition, who := "sponsor", what := "modify FSTD", exc := ["described in § 60.23"], refs := [⟨UsLaw.Cfr.T14.«s60.23», "", none⟩], quote := "sponsor may not modify the FSTD" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s1203_411 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.411»,
+noncomputable def c_s60_17 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.411», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agency", what := "disseminate outside agency without originating agency consent", exc := ["provided by presidential directives through NSC"], quote := "classified information originating in one agency" },
-        { kind := .effect, who := "Department of Defense", what := "considered one agency for dissemination restrictions", quote := "the Department of Defense shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.411», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Executive Branch", what := "disseminate classified information outside Executive Branch without equivalent protection conditions", quote := "Classified information shall not be disseminated" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1203_412 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.412»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.412», "a", some 0⟩, rules := [{ kind := .duty, who := "NASA", what := "issue classification guide for each classified system, program, or project", refs := [⟨UsLaw.Cfr.T14.«s1203.412», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s1203.412», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203.412», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s1203.412», "a/4", some 4⟩], quote := "A classification guide, based upon classification" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.412», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.412», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.412», "a/3", some 3⟩, rules := [{ kind := .duty, who := "original classification authority", what := "mark declassification for 10 years, or up to 25 years", cond := ["earlier specific date or event undetermined"], quote := "If the original classification authority cannot" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.412», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.412», "a/5", some 5⟩, rules := [{ kind := .duty, who := "NASA", what := "forward all security classification guides to OPS for review and approval", quote := "All security classification guides should be" },
-        { kind := .duty, who := "Office of Protective Services", what := "maintain list of all classification guides in current use", quote := "The Office of Protective Services will" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.412», "b", some 6⟩, rules := [{ kind := .duty, who := "originator", what := "review classification guides for currency and accuracy every five years", quote := "Classification guides shall be reviewed by" },
-        { kind := .duty, who := "originator", what := "annotate record copy and show review date when no changes made", cond := ["no changes are made"], quote := "If no changes are made, the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1203_500 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "a", some 0⟩, rules := [{ kind := .exemption, who := "derivative classifier", what := "need not possess original classification authority", quote := "need not possess original classification authority" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "b/1", some 2⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "be identified by name/position or personal identifier", quote := "Be identified by name and position" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "b/2", some 3⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "observe and respect original classification decisions", quote := "Observe and respect original classification decisions" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "b/3", some 4⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "carry forward pertinent classification markings", quote := "Carry forward to any newly created" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "b/3/i", some 5⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "carry forward longest declassification period or marking", cond := ["based on multiple sources"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "b/3/ii", some 6⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "carry forward listing of source materials", cond := ["based on multiple sources"], quote := "A listing of the source materials" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "c", some 7⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "use classified addendum or prepare product for dissemination", quote := "use a classified addendum when classified" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.500», "d", some 8⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "receive derivative classification principles training biennially", quote := "receive training in the proper application" },
-        { kind := .effect, who := "derivative classifier", what := "derivative classification authority is suspended", exc := ["received required training biennially"], quote := "have their authority to apply derivative" },
-        { kind := .power, who := "designated officials", what := "grant waiver from required derivative classification training", quote := "A waiver may be granted by" },
-        { kind := .duty, who := "individual granted waiver", what := "receive training as soon as practicable", when := "waiver is granted", quote := "receive such training as soon as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1203_501 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.501», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.501», "a", some 0⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "observe and respect original classification decisions", quote := "Observe and respect original classification decisions" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.501», "b", some 1⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "verify information current classification level so far practicable", quote := "Verify the information's current level" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.501», "c", some 2⟩, rules := [{ kind := .duty, who := "derivative classifier", what := "carry forward assigned authorized markings to new documents", quote := "Carry forward to newly created documents" },
-        { kind := .duty, who := "derivative classifier", what := "use longest declassification date or event", cond := ["classified on basis of multiple sources"], quote := "longest period of classification shall be" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1203_600 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.600», "", none⟩, rules := [{ kind := .duty, who := "NASA", what := "declassify or downgrade information when security permits", quote := "Information shall be declassified or downgraded" },
-        { kind := .duty, who := "NASA", what := "coordinate classified information reviews with interested agencies", quote := "NASA reviews of classified information shall" },
-        { kind := .duty, who := "NASA", what := "continue protecting information meeting classification requirements", refs := [⟨UsLaw.Cfr.T14.«s1203.400», "", none⟩], quote := "will continue to be protected in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_601 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.601», "", none⟩, rules := [{ kind := .permission, who := "DCA official", what := "declassify or downgrade information under NASA final jurisdiction", quote := "may declassify or downgrade information that" },
-        { kind := .duty, who := "DCA official", what := "declassify or downgrade information under subpart F", quote := "shall take such action in accordance" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_602 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.602»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.602», "", none⟩, rules := [{ kind := .duty, who := "NASA", what := "declassify or downgrade information through authorized DCA official", quote := "Information shall be declassified or downgraded" },
-        { kind := .permission, who := "designated successor or official", what := "make decision to declassify or downgrade information", quote := "may also make a decision to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_603 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.603»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NASA", what := "establish and conduct systematic declassification review program", quote := "NASA must establish and conduct a" },
-        { kind := .duty, who := "NASA Office of Protective Services", what := "prioritize record review coordinated with Center offices", quote := "shall prioritize the review of such" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Archivist", what := "conduct systematic declassification review program for records", quote := "The Archivist shall conduct a systematic" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/2/i", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/2/ii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/2/iii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3", some 6⟩, rules := [{ kind := .duty, who := "Chairperson, NISPC", what := "designate experienced personnel to assist Archivist", quote := "designate experienced personnel to assist the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/i", some 7⟩, rules := [{ kind := .duty, who := "designated personnel", what := "provide guidance and assistance to NARA", quote := "Provide guidance and assistance to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/ii", some 8⟩, rules := [{ kind := .duty, who := "designated personnel", what := "develop reports of separated information with recommendations", quote := "Develop reports of information or document" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/iii", some 9⟩, rules := [{ kind := .duty, who := "designated personnel", what := "develop systematic declassification review guidelines", quote := "Develop, in coordination with NASA organizational" },
-        { kind := .permission, who := "Archivist and DISOO", what := "use systematic declassification guidelines", cond := ["approved by Senior Agency Official"], quote := "guidelines are authorized for use by" },
-        { kind := .duty, who := "NASA", what := "review guidelines every five years and revise", exc := ["earlier review requested by Archivist"], quote := "guidelines shall be reviewed at least" },
-        { kind := .duty, who := "NASA", what := "provide copies of guidelines to ISOO", quote := "Copies of the declassification guidelines promulgated" },
-        { kind := .duty, who := "NASA", what := "survey exempt classified records for future scheduling", quote := "All security classified records exempt from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/iii/A", some 10⟩, rules := [{ kind := .duty, who := "NASA", what := "mark information to be declassified under guidelines", quote := "guidelines shall be so marked" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/iii/B", some 11⟩, rules := [{ kind := .duty, who := "custodian", what := "list and refer protected information to Chairperson", quote := "shall be listed by category by" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/iii/B/1", some 12⟩, rules := [{ kind := .duty, who := "custodian", what := "identify information or material involved", quote := "Identify the information or material involved" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/iii/B/2", some 13⟩, rules := [{ kind := .duty, who := "custodian", what := "recommend classification beyond 25 years", quote := "Recommend classification beyond 25 years to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/iii/B/3", some 14⟩, rules := [{ kind := .duty, who := "Administrator", what := "delegate classification category determination authority to SAO", quote := "The Administrator shall delegate to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "a/3/iii/B/4", some 15⟩, rules := [{ kind := .power, who := "DISOO", what := "require information to be declassified", cond := ["classified in violation of the Order"], quote := "Director may require the information to" },
-        { kind := .right, who := "NASA ISPC", what := "appeal DISOO declassification decision to NSC", quote := "decision by the Director may be" },
-        { kind := .effect, who := "NASA information", what := "information remains classified pending appeal decision", quote := "information shall remain classified pending a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.603», "b", some 16⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s1203_604 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.604»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "a", some 0⟩, rules := [{ kind := .effect, who := "classified information", what := "subject to declassification review by originating agency", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T14.«s1203.604», "b", some 4⟩, ⟨UsLaw.Cfr.T14.«s1203.604», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s1203.604», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203.604», "a/3", some 3⟩], quote := "all information classified under the Order" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "b", some 4⟩, rules := [{ kind := .exemption, who := "Presidential papers", what := "exempt from mandatory declassification review", refs := [⟨UsLaw.Cfr.T14.«s1203.604», "a", some 0⟩], quote := "solely advise and assist the President" },
-        { kind := .power, who := "Archivist", what := "review, downgrade, and declassify former presidential papers", refs := [⟨UsLaw.Usc.T44.«s2107», "", none⟩, ⟨UsLaw.Usc.T44.«s2111», "", none⟩, ⟨UsLaw.Usc.T44.«s2203», "", none⟩], quote := "Archivist shall have the authority to" },
-        { kind := .duty, who := "Archivist", what := "provide procedures for consultation with interested agencies", quote := "Procedures developed by the Archivist shall" },
-        { kind := .duty, who := "Archivist", what := "notify agencies with subject matter interest promptly", quote := "Agencies with primary subject matter interest" },
-        { kind := .right, who := "requester or agency", what := "appeal Archivist final decision to the Panel", quote := "decision by the Archivist may be" },
-        { kind := .effect, who := "Presidential papers", what := "information remains classified pending appeal decision", quote := "information shall remain classified pending a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "c/1", some 6⟩, rules := [{ kind := .duty, who := "requester", what := "submit internal NASA mandatory review requests to OPS", quote := "Requests originating within NASA shall, in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "c/2", some 7⟩, rules := [{ kind := .permission, who := "requester", what := "submit external requests directly to NASA OPS", quote := "may submit the request to: National" },
-        { kind := .duty, who := "requester", what := "state phrase \"Mandatory Declassification Review\" in request", quote := "phrase, “Mandatory Declassification Review,” must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "d/1", some 9⟩, rules := [{ kind := .prohibition, who := "NASA", what := "process FOIA requests under MDR process", quote := "cannot be processed under the MDR" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩, rules := [{ kind := .duty, who := "NASA", what := "locate responsive document within 30 days", quote := "enable NASA to locate it with" },
-        { kind := .duty, who := "NASA", what := "notify requester if more time is required", when := "more time is required", quote := "NASA will notify the requester" },
-        { kind := .duty, who := "NASA", what := "declassify and release information not requiring protection", exc := ["withholding otherwise warranted under applicable law"], quote := "information or any portion thereof that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "e/1", some 12⟩, rules := [{ kind := .duty, who := "NASA Office of Protective Services", what := "complete initial request review within 365 days", refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "initial request shall be completed within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "e/2", some 13⟩, rules := [{ kind := .duty, who := "NASA Office of Protective Services", what := "acknowledge receipt of request promptly", refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "Receipt of the request shall be" },
-        { kind := .duty, who := "NASA Office of Protective Services", what := "determine declassification and provide available information", exc := ["withholding warranted under applicable law"], refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "shall determine whether, under the declassification" },
-        { kind := .duty, who := "NASA Office of Protective Services", what := "give reasons and notice of appeal rights", cond := ["information not released in whole/part"], refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "requestor shall be given a brief" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "e/3", some 14⟩, rules := [{ kind := .duty, who := "NASA Information Security Program Committee", what := "decide appeals finally within 120 working days", refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "All appeals of denials of requests" },
-        { kind := .duty, who := "NASA Information Security Program Committee", what := "advise requester appeal determination is final", refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "requester shall be advised that the" },
-        { kind := .right, who := "requester", what := "appeal NASA decision to ISCAP", cond := ["dissatisfied with NASA appeal decision"], refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "requester may initiate an appeal to" },
-        { kind := .duty, who := "NASA", what := "notify requester of reasons for continued classification", cond := ["continued classification is required"], refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "requester shall be notified of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "e/4", some 15⟩, rules := [{ kind := .duty, who := "NASA", what := "determine declassification of foreign government information", refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "determined only in accordance with § 1203.703" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "e/5", some 16⟩, rules := [{ kind := .duty, who := "NASA Office of Protective Services", what := "refer request and documents to originating agency", cond := ["information classified by another agency"], refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "refer copies of the request and" },
-        { kind := .permission, who := "NASA Office of Protective Services", what := "inform requester of referral", when := "after consultation with originating agency", refs := [⟨UsLaw.Cfr.T14.«s1203.604», "d/2", some 10⟩], quote := "may, after consultation with the originating" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "f", some 17⟩, rules := [{ kind := .duty, who := "NASA", what := "refuse to confirm or deny requested information", cond := ["fact of existence is itself classifiable"], quote := "refuse to confirm or deny the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "g", some 18⟩, rules := [], read := false },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "ii", some 19⟩, rules := [{ kind := .duty, who := "Archivist of the United States", what := "downgrade or declassify information transferred to GSA", quote := "shall be downgraded or declassified by" },
-        { kind := .exemption, who := "NASA", what := "issue notices of downgrading or declassification actions", when := "material marked with specific dates/events", quote := "not necessary to issue notices of" },
-        { kind := .duty, who := "authority making changes", what := "ensure prompt notification of early declassification changes", when := "actions taken earlier than scheduled", quote := "ensure prompt notification to all addressees" },
-        { kind := .duty, who := "recipient", what := "effect changes and notify downstream addressees", when := "upon receipt of notification", quote := "recipients shall effect the proper changes" },
-        { kind := .permission, who := "custodian", what := "attach notice to storage unit instead of remarking", cond := ["prompt remarking is unduly burdensome"], quote := "custodian may attach declassification, downgrading" },
-        { kind := .duty, who := "custodian", what := "promptly remark items withdrawn from storage units", exc := ["transferred between units with attached notice"], quote := "withdrawn from such storage units shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "ii/i", some 20⟩, rules := [{ kind := .duty, who := "NASA", what := "facilitate access and expedite review for FRUS", quote := "NASA shall assist these editors by" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.604», "ii/ii", some 21⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
-
-noncomputable def c_s1203_800 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.800», "", none⟩, rules := [{ kind := .establishment, who := "NASA", what := "NASA Information Security Program Committee", refs := [⟨UsLaw.Usc.T51.«s20132», "", none⟩, ⟨UsLaw.Usc.T51.«s20133», "", none⟩], quote := "there is established a NASA Information" },
-        { kind := .effect, who := "NASA Assistant Administrator for Protective Services", what := "Committee Chairperson", quote := "shall be the Chairperson of the" },
-        { kind := .effect, who := "Information Security Program Manager", what := "Committee Executive Secretary", quote := "designated to act as the Committee" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_801 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.801», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairperson", what := "report to Administrator concerning Program management", quote := "Chairperson reports to the Administrator concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.801», "b", some 1⟩, rules := [{ kind := .duty, who := "NASA Information Security Program Committee", what := "act on declassification appeals, suggestions, and complaints", quote := "Committee shall act on all appeals" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.801», "c", some 2⟩, rules := [{ kind := .duty, who := "Executive Secretary", what := "maintain records produced by Committee and subunits", quote := "Executive Secretary of the Committee shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.801», "d", some 3⟩, rules := [{ kind := .duty, who := "NASA Office of Protective Services", what := "provide staff, investigative, and support services", quote := "Office of Protective Services will provide" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1203_802 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.802»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "", none⟩, rules := [{ kind := .effect, who := "NASA Information Security Program Committee", what := "membership consists of designated and nominated persons", refs := [⟨UsLaw.Cfr.T14.«s1203.802», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s1203.802», "b", some 5⟩, ⟨UsLaw.Cfr.T14.«s1203.802», "c", some 6⟩, ⟨UsLaw.Cfr.T14.«s1203.802», "d", some 7⟩, ⟨UsLaw.Cfr.T14.«s1203.802», "e", some 8⟩], quote := "Committee membership will consist of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Associate Administrator for Aeronautics", what := "nominate one person to Committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Associate Administrator for Science Missions Directorate", what := "nominate one person to Committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Associate Administrator for Human Explorations and Operations", what := "nominate one person to Committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Associate Administrator for International and Interagency Relations", what := "nominate one person to Committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "b", some 5⟩, rules := [{ kind := .duty, who := "Associate Administrator", what := "nominate one person to Committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "c", some 6⟩, rules := [{ kind := .duty, who := "General Counsel", what := "nominate one person to Committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "d", some 7⟩, rules := [{ kind := .duty, who := "Chief Information Officer", what := "nominate one person to Committee", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.802», "e", some 8⟩, rules := [{ kind := .permission, who := "Chairperson", what := "designate other members upon specific request", quote := "Other members may be designated upon" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1203_803 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.803»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.803», "", none⟩, rules := [{ kind := .power, who := "Chairperson", what := "establish ad hoc panels or subcommittees", quote := "authorized to establish such ad hoc" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_804 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.804»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.804», "a", some 0⟩, rules := [{ kind := .procedure, who := "NASA Information Security Program Committee", what := "meetings held at call of Chairperson", quote := "Meetings will be held at the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.804», "b", some 1⟩, rules := [{ kind := .duty, who := "Executive Secretary", what := "maintain Committee records and meeting minutes", quote := "minutes of each meeting will be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1203_900 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.900», "", none⟩, rules := [{ kind := .establishment, who := "NASA", what := "NASA Information Security Program Committee", refs := [⟨UsLaw.Usc.T51.«s20132», "", none⟩, ⟨UsLaw.Usc.T51.«s20133», "", none⟩], quote := "there is established a NASA Information" },
-        { kind := .effect, who := "NASA Assistant Administrator for Protective Services", what := "Committee Chairperson", quote := "shall be the Chairperson of the" },
-        { kind := .effect, who := "Information Security Program Manager", what := "Committee Executive Secretary", quote := "designated to act as the Committee" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_901 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.901»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.901», "a", some 0⟩, rules := [{ kind := .duty, who := "Chairperson", what := "report to Administrator concerning Program management", quote := "Chairperson reports to the Administrator concerning" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.901», "b", some 1⟩, rules := [{ kind := .duty, who := "NASA Information Security Program Committee", what := "act on declassification appeals, suggestions, and complaints", quote := "Committee shall act on all appeals" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.901», "c", some 2⟩, rules := [{ kind := .duty, who := "Executive Secretary", what := "maintain records produced by Committee and subunits", quote := "Executive Secretary of the Committee shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.901», "d", some 3⟩, rules := [{ kind := .duty, who := "NASA Office of Protective Services", what := "provide staff, investigative, and support services", quote := "Office of Protective Services, will provide" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1203_902 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.902»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "", none⟩, rules := [{ kind := .effect, who := "NASA Information Security Program Committee", what := "membership consists of designated and nominated persons", refs := [⟨UsLaw.Cfr.T14.«s1203.902», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s1203.902», "b", some 6⟩, ⟨UsLaw.Cfr.T14.«s1203.902», "c", some 7⟩], quote := "Committee will consist of the Chairperson" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Associate Administrator for Aero-Space Technology", what := "nominate one person to Committee", quote := "nominate one person to Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Associate Administrator for Space Science", what := "nominate one person to Committee", quote := "nominate one person to Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Associate Administrator for Space Flight", what := "nominate one person to Committee", quote := "nominate one person to Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Associate Administrator for External Relations", what := "nominate one person to Committee", quote := "nominate one person to Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Associate Administrator for Life and Microgravity Sciences and Applications", what := "nominate one person to Committee", quote := "nominate one person to Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "b", some 6⟩, rules := [{ kind := .duty, who := "Associate Deputy Administrator", what := "nominate one person to Committee", quote := "nominate one person to Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.902», "c", some 7⟩, rules := [{ kind := .duty, who := "General Counsel", what := "nominate one person to Committee", quote := "nominate one person to Committee" },
-        { kind := .permission, who := "Chairperson", what := "designate other members upon specific request", quote := "Other members may be designated upon" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1203_903 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.903»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.903», "", none⟩, rules := [{ kind := .power, who := "Chairperson", what := "establish ad hoc panels or subcommittees", quote := "authorized to establish such ad hoc" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203_904 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203.904»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.904», "a", some 0⟩, rules := [{ kind := .procedure, who := "NASA Information Security Program Committee", what := "meetings held at call of Chairperson", quote := "Meetings will be held at the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203.904», "b", some 1⟩, rules := [{ kind := .duty, who := "Executive Secretary", what := "maintain Committee records and meeting minutes", quote := "minutes of each meeting will be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1203a_100 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203a.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.100», "a", some 0⟩, rules := [{ kind := .power, who := "NASA Centers and Component Facilities", what := "establish and maintain designated security areas", quote := "security areas may be established and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.100», "b", some 1⟩, rules := [{ kind := .purpose, who := "NASA", what := "sets forth security areas rules and procedures", refs := [⟨UsLaw.Cfr.T14.«s1203a.100», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203a.100», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s1203a.100», "b/3", some 4⟩], quote := "This part sets forth" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.100», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.100», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.100», "b/3", some 4⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1203a_101 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203a.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.101», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.101», "a", some 0⟩, rules := [{ kind := .definition, who := "Security area", what := "physically defined area established for protection of facilities, property, or information", quote := "Security area. A physically defined area" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.101», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Controlled area", what := "area where security measures safeguard property, hazardous materials, or vital operations", quote := "Controlled area. An area in which" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.101», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Limited area", what := "area with permanent physical barriers and access controls safeguarding classified or unclassified property", quote := "Limited area. An area in which" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.101», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Exclusion area", what := "permanent facility dedicated solely to safeguarding Classified National Security Information", quote := "Exclusion area. An area that is" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.101», "b", some 4⟩, rules := [{ kind := .definition, who := "Temporary security area", what := "designated interim security area needed for at most 30 days", quote := "Temporary security area. A designated interim" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.101», "c", some 5⟩, rules := [{ kind := .definition, who := "Permanent security area", what := "designated security area needed for exceeding 30 days", quote := "Permanent security area. A designated security" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1203a_102 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203a.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "a/1", some 1⟩, rules := [{ kind := .power, who := "Center Directors and Executive Director", what := "establish, maintain, and protect Controlled, Limited, or Exclusion areas", refs := [⟨UsLaw.Cfr.T14.«s1203a.102», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203a.102», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T14.«s1203a.102», "a/1/iii", some 4⟩], quote := "may establish, maintain, and protect" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "a/2", some 5⟩, rules := [{ kind := .duty, who := "Center Directors and Executive Director", what := "obtain concurrence of Assistant Administrator prior to establishing permanent security area", when := "prior to establishment", quote := "concurrence of the Assistant Administrator" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "a/3/i", some 7⟩, rules := [{ kind := .procedure, who := "Center Directors and Executive Director", what := "submit required information 15 workdays prior to establishing permanent security area", when := "15 workdays prior to establishment", refs := [⟨UsLaw.Cfr.T14.«s1203a.102», "b", some 8⟩], quote := "information will be submitted to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "b", some 8⟩, rules := [{ kind := .other, who := "NASA", what := "specify required content of permanent security area establishment notice", refs := [⟨UsLaw.Cfr.T14.«s1203a.102», "a/3/i", some 7⟩], quote := "statement that the property is owned" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "ii", some 9⟩, rules := [{ kind := .procedure, who := "Center", what := "furnish specified information to Assistant Administrator within 30 workdays of effective date", when := "within 30 workdays of effective date", refs := [⟨UsLaw.Cfr.T14.«s1203a.102», "a/3/i", some 7⟩], quote := "information set forth in paragraph (d)(3)(i)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "ii/1", some 10⟩, rules := [{ kind := .duty, who := "NASA", what := "post signs at entrances and intervals along perimeter of designated area", quote := "Provide for the posting of signs" },
-        { kind := .power, who := "Assistant Administrator for Protective Services", what := "approve use of signs being used pursuant to State statute", quote := "may approve the use of signs" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "ii/2", some 11⟩, rules := [{ kind := .duty, who := "NASA", what := "regulate authorized personnel entry and movement within the area", quote := "Regulate authorized personnel entry and movement" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "ii/3", some 12⟩, rules := [{ kind := .duty, who := "NASA", what := "deny entry of unauthorized persons or property", quote := "Deny entry of unauthorized persons or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.102», "ii/4", some 13⟩, rules := [{ kind := .duty, who := "NASA", what := "prevent unauthorized removal of classified information, material, or property", quote := "Prevent unauthorized removal of classified information" },
-        { kind := .duty, who := "NASA", what := "return area immediately to normal controls once permanent need ceases", when := "once need no longer exists", quote := "area will be returned immediately to" },
-        { kind := .procedure, who := "NASA", what := "inform Assistant Administrator of permanent security area revocations within 15 workdays", when := "within 15 workdays", quote := "Assistant Administrator for Protective Services will" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1203a_103 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203a.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.103», "a", some 0⟩, rules := [{ kind := .permission, who := "employees and visitors", what := "enter security area", cond := ["have need for access and meet criteria"], refs := [⟨UsLaw.Cfr.T14.«s1203a.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s1203a.103», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203a.103», "a/3", some 3⟩], quote := "may enter a security area" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.103», "a/1", some 1⟩, rules := [{ kind := .other, who := "entrant", what := "be authorized alone or escorted by authorized employee for controlled area", quote := "Controlled area. Be authorized to enter" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.103», "a/2", some 2⟩, rules := [{ kind := .other, who := "entrant", what := "possess clearance or national agency check, or be escorted", quote := "Limited area. Possess a security clearance" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.103», "a/3", some 3⟩, rules := [{ kind := .other, who := "entrant", what := "possess security clearance equal to classified information or material involved", quote := "Exclusion area. Possess a security clearance" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.103», "b", some 4⟩, rules := [{ kind := .power, who := "Center Directors and Executive Director", what := "rescind previously granted authorizations to enter a security area", quote := "may rescind previously granted authorizations to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1203a_104 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203a.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.104», "a", some 0⟩, rules := [{ kind := .power, who := "Center Directors and Executive Director", what := "order removal or eviction of person violating security area provisions", quote := "may order the removal or eviction" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.104», "b", some 1⟩, rules := [{ kind := .penalty, who := "violator", what := "fine under title 18 or imprisonment up to 1 year, or both", cond := ["willfully violates, attempts, or conspires"], amt := "up to $5,000, 1 year", refs := [⟨UsLaw.Usc.T18.«s799», "", none⟩], quote := "may be subject to prosecution under" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1203a_105 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203a.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203a.105», "", none⟩, rules := [{ kind := .procedure, who := "Director of NASA Center or Component Facility", what := "publish supplemental instructions in Federal Register and send to Assistant Administrator", cond := ["finds necessary to issue supplemental instructions"], quote := "instructions must first be published in" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203b_100 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.100», "", none⟩, rules := [{ kind := .purpose, who := "NASA", what := "establish guidelines for arrest authority and exercise of physical force", refs := [⟨UsLaw.Usc.T51.«s20133», "", none⟩, ⟨UsLaw.Usc.T51.«s20134», "", none⟩], quote := "establishing guidelines for the exercise of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203b_101 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.101», "", none⟩, rules := [{ kind := .other, who := "NASA and contractor security personnel", what := "applies only to security personnel authorized to exercise arrest authority", refs := [⟨UsLaw.Usc.T51.«s20134», "", none⟩], quote := "applies to only those NASA and" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203b_102 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.102», "", none⟩, rules := [{ kind := .definition, who := "Accredited Course of Training", what := "instruction by NASA Protective Services Training Academy or equivalent Federal agency course", refs := [⟨UsLaw.Cfr.T14.«s1203b.103», "a/1", some 1⟩], quote := "Accredited Course of Training. A course" },
-        { kind := .definition, who := "Arrest", what := "act restricting movement by force or show of authority, excluding brief detention", quote := "Arrest. An act, resulting in the" },
-        { kind := .definition, who := "Contractor", what := "NASA contractors and subcontractors at all levels", quote := "Contractor. NASA contractors and subcontractors at" }] }],
-    worded := [none] }
-
-noncomputable def c_s1203b_103 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.103», "a", some 0⟩, rules := [{ kind := .permission, who := "NASA security force personnel", what := "exercise arrest authority", cond := ["graduated accredited course and certified in writing"], refs := [⟨UsLaw.Cfr.T14.«s1203b.103», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s1203b.103», "a/2", some 2⟩], quote := "may exercise arrest authority, provided that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.103», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.103», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.103», "b", some 3⟩, rules := [{ kind := .permission, who := "NASA security force personnel", what := "make warrantless arrest", cond := ["guarding property and felony or offense committed"], refs := [⟨UsLaw.Cfr.T14.«s1203b.103», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s1203b.103», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s1203b.103», "b/3", some 6⟩], quote := "authority of NASA security force personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.103», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.103», "b/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.103», "b/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.103», "c", some 7⟩, rules := [{ kind := .duty, who := "Office of General Counsel or Chief Counsel", what := "provide guidance as to applicability of these regulations", quote := "shall provide guidance as to the" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.17», "a", some 0⟩, rules := [{ kind := .effect, who := "FSTD qualified before May 31, 2016", what := "retains qualification basis while meeting evaluated standards", exc := ["specified by directive, QPS, or paragraph (e)"], refs := [⟨UsLaw.Cfr.T14.«s60.17», "e", some 6⟩], quote := "will retain its qualification basis as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.17», "b", some 1⟩, rules := [{ kind := .prohibition, who := "sponsor", what := "use or offer pre-May 30, 2008 FSTD", exc := ["issued Statement of Qualification with required lists"], when := "after May 30, 2014", quote := "no sponsor may use or allow" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.17», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.17», "c/i", some 3⟩, rules := [{ kind := .effect, who := "requalification basis", what := "original evaluation standards", cond := ["lost under § 60.27 and restored in under 2 years"], refs := [⟨UsLaw.Cfr.T14.«s60.27», "", none⟩], quote := "then the qualification basis (in terms" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.17», "c/ii", some 4⟩, rules := [{ kind := .effect, who := "requalification basis", what := "standards current at re-qualification application", cond := ["lost under § 60.27 and not restored for 2+ years"], refs := [⟨UsLaw.Cfr.T14.«s60.27», "", none⟩], quote := "then the qualification basis (in terms" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.17», "d", some 5⟩, rules := [{ kind := .duty, who := "sponsor", what := "undergo initial qualification evaluation for qualification level change", exc := ["paragraph (e) applies"], when := "initiated on or after May 30, 2008", refs := [⟨UsLaw.Cfr.T14.«s60.17», "e", some 6⟩], quote := "requires an evaluation for initial qualification" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.17», "e", some 6⟩, rules := [{ kind := .power, who := "responsible Flight Standards office", what := "downgrade qualified FSTD without initial evaluation", cond := ["sponsor requests permanent downgrade"], quote := "may downgrade a qualified FSTD without" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.17», "f", some 7⟩, rules := [{ kind := .permission, who := "sponsor", what := "adopt current tests and tolerances for continuing qualification", cond := ["validation data available and Flight Standards office approves"], quote := "sponsor may adopt tests and associated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s1203b_104 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.104»,
+noncomputable def c_s60_19 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.104», "a", some 0⟩, rules := [{ kind := .procedure, who := "security force personnel", what := "announce authority and arrest prior to custody", exc := ["announcement useless or dangerous"], when := "prior to custody", quote := "should announce their authority and that" },
-        { kind := .duty, who := "security force personnel", what := "identify themselves and authority to arrested person as soon as possible", cond := ["dispensed with prior announcement"], when := "as soon as reasonably possible", quote := "must subsequently identify themselves and their" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.104», "b", some 1⟩, rules := [{ kind := .permission, who := "security force personnel", what := "search arrested person and immediately surrounding area for weapons and evidence", when := "at time and place of arrest", quote := "may search the arrested person and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.104», "c", some 2⟩, rules := [{ kind := .procedure, who := "security force personnel", what := "transfer custody of arrested person to Federal or local law enforcement", when := "as soon as possible", quote := "Custody of the person arrested should" }] }],
-    worded := [some 0, some 1, some 2] }
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "a", some 0⟩, rules := [{ kind := .prohibition, who := "sponsor", what := "use or offer FSTD for flight crewmember training", exc := ["a/1 and a/2 accomplished"], refs := [⟨UsLaw.Cfr.T14.«s60.19», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s60.19», "a/2", some 2⟩], quote := "No sponsor may use or allow" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "a/1", some 1⟩, rules := [{ kind := .duty, who := "sponsor", what := "accomplish appropriate objective tests each year", quote := "Accomplishes all appropriate objective tests each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "a/2", some 2⟩, rules := [{ kind := .duty, who := "sponsor", what := "complete functional preflight check", when := "within preceding 24 hours", quote := "Completes a functional preflight check within" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "b/1", some 4⟩, rules := [{ kind := .effect, who := "continuing qualification evaluation", what := "consists of objective and subjective tests", quote := "This evaluation consists of objective tests" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "b/2", some 5⟩, rules := [{ kind := .duty, who := "sponsor", what := "contact Flight Standards office to schedule evaluation", when := "not later than 60 days before due", quote := "sponsor must contact the responsible Flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "b/3", some 6⟩, rules := [{ kind := .duty, who := "sponsor", what := "provide Flight Standards office access to MQTG and FSTD", quote := "sponsor must provide the responsible Flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "b/4", some 7⟩, rules := [{ kind := .power, who := "responsible Flight Standards office", what := "establish continuing evaluation frequency in Statement of Qualification", quote := "frequency of the responsible Flight Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "b/5", some 8⟩, rules := [{ kind := .effect, who := "evaluation conducted in 3 months before or after due month", what := "considered conducted in due calendar month", quote := "considered to have been conducted in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "b/6", some 9⟩, rules := [{ kind := .prohibition, who := "sponsor", what := "use or offer FSTD for training", exc := ["passed evaluation within specified timeframe or grace period"], refs := [⟨UsLaw.Cfr.T14.«s60.19», "b/5", some 8⟩], quote := "No sponsor may use or allow" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "c", some 10⟩, rules := [{ kind := .prohibition, who := "sponsor", what := "use or offer FSTD for training", exc := ["sponsor maintains log and meets discrepancy requirements"], refs := [⟨UsLaw.Cfr.T14.«s60.19», "c/1", some 11⟩, ⟨UsLaw.Cfr.T14.«s60.19», "c/2", some 12⟩], quote := "No sponsor may use or allow" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "c/1", some 11⟩, rules := [{ kind := .duty, who := "sponsor", what := "maintain discrepancy log", quote := "Maintains a discrepancy log" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "c/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "c/2/i", some 13⟩, rules := [{ kind := .duty, who := "sponsor", what := "enter discrepancy in log until corrected", refs := [⟨UsLaw.Cfr.T14.«s60.25», "b", some 1⟩], quote := "description of each discrepancy is entered" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "c/2/ii", some 14⟩, rules := [{ kind := .duty, who := "sponsor", what := "enter corrective action description, person's identity, and date", quote := "corrective action taken for each discrepancy" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.19», "c/2/iii", some 15⟩, rules := [{ kind := .duty, who := "sponsor", what := "keep discrepancy log in or adjacent to FSTD", quote := "discrepancy log is kept in a" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
 
-noncomputable def c_s1203b_105 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.105»,
+noncomputable def c_s60_2 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.105», "", none⟩, rules := [{ kind := .permission, who := "security force personnel", what := "use reasonable and necessary non-deadly physical force", cond := ["has right to make arrest"], refs := [⟨UsLaw.Cfr.T14.«s1203b.103», "", none⟩], quote := "may use only that non-deadly" },
-        { kind := .prohibition, who := "security force officer", what := "use non-deadly physical force solely based on verbal abuse", quote := "Verbal abuse alone by the offender" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.2», "a", some 0⟩, rules := [{ kind := .effect, who := "person using or causing use of FSTD", what := "subject to sponsor rules", cond := ["person knows device lacks sponsor", "use is claimed or mistakenly credited"], refs := [⟨UsLaw.Cfr.T14.«s60.2», "b", some 3⟩], quote := "The rules of this part that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "person", what := "subject to FSTD sponsor rules", cond := ["person knows FSTD lacks approved sponsor"], quote := "That person knows that the FSTD" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "person", what := "subject to FSTD sponsor rules", cond := ["FSTD use claimed or mistakenly credited"], quote := "The use of the FSTD by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.2», "b", some 3⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from paragraph (a) sponsor rules", cond := ["conditions in paragraphs (b)(1) through (b)(4) are all met"], refs := [⟨UsLaw.Cfr.T14.«s60.2», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s60.2», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s60.2», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s60.2», "b/3", some 6⟩, ⟨UsLaw.Cfr.T14.«s60.2», "b/4", some 7⟩], quote := "A situation in which paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.2», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.2», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.2», "b/3", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.2», "b/4", some 7⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s60_20 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.20», "", none⟩, rules := [{ kind := .duty, who := "person discovering discrepancy", what := "write description of discrepancy into log", when := "at end of preflight or use session", quote := "must write or cause to be" }] }],
     worded := [none] }
 
-noncomputable def c_s1203b_106 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.106»,
+noncomputable def c_s60_21 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.106», "", none⟩, rules := [{ kind := .permission, who := "NASA security force personnel", what := "use deadly force", cond := ["necessary under reasonable belief of imminent danger of death or injury"], refs := [⟨UsLaw.Cfr.T14.«s1203b.106», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s1203b.106», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s1203b.106», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s1203b.106», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s1203b.106», "e", some 4⟩], quote := "may use deadly force only when" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.106», "a", some 0⟩, rules := [{ kind := .prohibition, who := "NASA security force personnel", what := "use deadly force solely to prevent escape of fleeing suspect", quote := "Deadly force may not be used" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.106», "b", some 1⟩, rules := [{ kind := .prohibition, who := "NASA security force personnel", what := "fire firearms solely to disable moving vehicles", quote := "Firearms may not be fired solely" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.106», "c", some 2⟩, rules := [{ kind := .duty, who := "NASA security force personnel", what := "give verbal warning to submit prior to using deadly force", cond := ["feasible and would not increase danger"], when := "prior to use of deadly force", quote := "verbal warning to submit to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.106», "d", some 3⟩, rules := [{ kind := .prohibition, who := "NASA security force personnel", what := "fire warning shots outside prison context", scope := "outside of the prison context", quote := "Warning shots are not permitted outside" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.106», "e", some 4⟩, rules := [{ kind := .duty, who := "NASA", what := "train officers in alternative methods and tactics for handling resisting subjects", quote := "Officers will be trained in alternative" },
-        { kind := .duty, who := "officers", what := "use alternative methods when deadly force is not authorized", cond := ["use of deadly force not authorized"], quote := "must be used when the use" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T14.«s60.21», "a", some 0⟩, rules := [{ kind := .power, who := "responsible Flight Standards office", what := "issue interim qualification level for FSTD", cond := ["sponsor provides required manufacturer data, methodology, and QTG results"], refs := [⟨UsLaw.Cfr.T14.«s60.21», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s60.21», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s60.21», "a/3", some 3⟩], quote := "may issue an interim qualification level" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.21», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.21», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.21», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.21», "b", some 4⟩, rules := [{ kind := .effect, who := "interim qualification", what := "deemed initial qualification", exc := ["Flight Standards office rescinds", "or terminates after two years"], quote := "deemed to have been issued initial" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.21», "c", some 5⟩, rules := [{ kind := .duty, who := "sponsor", what := "apply for initial qualification based on final data package", exc := ["Flight Standards office determines otherwise"], when := "within 12 months of release and under 2 years of interim", refs := [⟨UsLaw.Cfr.T14.«s60.15», "", none⟩], quote := "sponsor must apply for initial qualification" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.21», "d", some 6⟩, rules := [{ kind := .prohibition, who := "sponsor", what := "modify FSTD with interim qualification", exc := ["in accordance with § 60.23"], refs := [⟨UsLaw.Cfr.T14.«s60.23», "", none⟩], quote := "may be modified only in accordance" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1203b_107 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.107»,
+noncomputable def c_s60_23 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.23»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NASA security force personnel", what := "give order to halt or desist before firing", cond := ["possible"], refs := [⟨UsLaw.Cfr.T14.«s1203b.106», "", none⟩], quote := "Give an order to halt or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "NASA security force personnel", what := "fire if shots are likely to harm innocent bystanders", cond := ["possible"], refs := [⟨UsLaw.Cfr.T14.«s1203b.106», "", none⟩], quote := "Do not fire if shots are" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "a/3", some 3⟩, rules := [{ kind := .duty, who := "NASA security force personnel", what := "shoot to stop", cond := ["possible"], refs := [⟨UsLaw.Cfr.T14.«s1203b.106», "", none⟩], quote := "Shoot to stop." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "b", some 4⟩, rules := [{ kind := .prohibition, who := "NASA security force personnel", what := "fire warning shots", quote := "Warning shots are not authorized." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "c/1", some 6⟩, rules := [{ kind := .duty, who := "Center Chief of Security", what := "report weapon discharge incident to Assistant Administrator for Protective Services expeditiously", when := "as expeditiously as possible", quote := "incident shall be reported to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "c/2", some 7⟩, rules := [{ kind := .duty, who := "Center Director or Assistant Administrator", what := "suspend officer with pay or reassign to non-firearm duties", when := "promptly pending investigation", quote := "officer shall be promptly suspended from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "c/3", some 8⟩, rules := [{ kind := .duty, who := "Center Director or Executive Director", what := "appoint investigating officer to investigate weapon discharge", quote := "shall appoint an investigating officer to" },
-        { kind := .duty, who := "investigating officer", what := "submit written report of findings and recommendations", when := "upon conclusion of investigation", quote := "investigating officer shall submit a written" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "c/4", some 9⟩, rules := [{ kind := .duty, who := "Center Director or Assistant Administrator", what := "determine disposition appropriate to case with advice of Counsel", when := "upon conclusion of investigation", quote := "shall determine the disposition appropriate to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.107», "d", some 10⟩, rules := [{ kind := .duty, who := "NASA", what := "inspect firearms periodically and keep in good working order", quote := "Firearms will be periodically inspected and" },
-        { kind := .duty, who := "NASA", what := "inspect ammunition, holsters, and related equipment periodically", quote := "Ammunition, holsters, and related equipment will" },
-        { kind := .duty, who := "NASA", what := "store firearms and ammunition securely separated in locked containers", quote := "Firearms and ammunition will be securely" },
-        { kind := .prohibition, who := "NASA", what := "store firearms in a loaded condition", quote := "Firearms will not be stored in" },
-        { kind := .prohibition, who := "NASA", what := "store firearms or ammunition with money, drugs, precious materials, or classified information", quote := "Neither firearms nor ammunition will be" },
-        { kind := .duty, who := "NASA Headquarters and Installations", what := "adopt procedures for records maintenance on issuance of firearms and ammunition", quote := "Headquarters and each Installation shall adopt" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "a/1", some 1⟩, rules := [{ kind := .definition, who := "modified FSTD", what := "FSTD with appliances added or removed changing Statement or MQTG", scope := "part 60", quote := "FSTD is said to have been" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "a/2", some 2⟩, rules := [{ kind := .definition, who := "modified FSTD", what := "FSTD with dynamics, performance, handling, or affected MQTG changes", scope := "part 60", quote := "Changes are made to either software" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "b", some 3⟩, rules := [{ kind := .duty, who := "sponsor", what := "ensure FSTD is modified according to FSTD Directive", cond := ["FAA determines modification necessary for safety of flight"], quote := "must ensure that the FSTD is" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c", some 4⟩, rules := [{ kind := .prohibition, who := "sponsor", what := "use or offer modified FSTD for training", exc := ["sponsor notified office and TPAA and satisfied condition"], refs := [⟨UsLaw.Cfr.T14.«s60.23», "c/1", some 5⟩, ⟨UsLaw.Cfr.T14.«s60.23», "c/2", some 10⟩], quote := "sponsor may not use, or allow" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c/1/i", some 6⟩, rules := [{ kind := .effect, who := "condition allowing modified FSTD use", what := "21 days pass from notification with no response", refs := [⟨UsLaw.Cfr.T14.«s60.23», "c", some 4⟩], quote := "Twenty-one days have passed since the sponsor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c/1/ii", some 7⟩, rules := [{ kind := .effect, who := "condition allowing modified FSTD use", what := "21 days pass with one approval and one nonresponse", refs := [⟨UsLaw.Cfr.T14.«s60.23», "c", some 4⟩], quote := "Twenty-one days have passed since the sponsor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c/1/iii", some 8⟩, rules := [{ kind := .effect, who := "condition allowing modified FSTD use", what := "both offices approve within 21 days of notification", refs := [⟨UsLaw.Cfr.T14.«s60.23», "c", some 4⟩], quote := "Fewer than twenty-one days have passed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c/1/iv", some 9⟩, rules := [{ kind := .effect, who := "condition allowing modified FSTD use", what := "sponsor successfully completes required Flight Standards office evaluation", refs := [⟨UsLaw.Cfr.T14.«s60.23», "c", some 4⟩], quote := "sponsor has successfully completed any evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "c/2", some 10⟩, rules := [{ kind := .duty, who := "sponsor", what := "submit notification in specified content, form, and manner", refs := [⟨UsLaw.Cfr.T14.«s60.23», "c", some 4⟩], quote := "notification is submitted with the content" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "d", some 11⟩, rules := [{ kind := .duty, who := "sponsor", what := "post addendum to Statement of Qualification", cond := ["modification affects Statement of Qualification"], when := "until permanent updated statement is posted", quote := "sponsor must post an addendum to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.23», "e", some 12⟩, rules := [{ kind := .duty, who := "sponsor", what := "update MQTG with test results and objective data", cond := ["modification affects objective test or MQTG section"], refs := [⟨UsLaw.Cfr.T14.«s60.13», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.15», "h", some 33⟩, ⟨UsLaw.Cfr.T14.«s60.15», "h/i", some 34⟩], quote := "MQTG must be updated with current" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s60_25 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.25», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "knowingly use or misrepresent FSTD with required MMI component", quote := "No person may knowingly use or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.25», "b", some 1⟩, rules := [{ kind := .duty, who := "sponsor", what := "repair or replace MMI component", exc := ["Flight Standards office requires or authorizes otherwise"], when := "within 30 calendar days", refs := [⟨UsLaw.Cfr.T14.«s60.25», "a", some 0⟩], quote := "must be repaired or replaced within" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.25», "c", some 2⟩, rules := [{ kind := .duty, who := "sponsor", what := "make current MMI component list readily available adjacent to FSTD", quote := "list of the current MMI components" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s60_27 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "a/1", some 1⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "lost automatically", refs := [⟨UsLaw.Cfr.T14.«s60.7», "b/5", some 10⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b/6", some 11⟩, ⟨UsLaw.Cfr.T14.«s60.7», "d/2", some 15⟩], quote := "qualification is automatically lost when" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "a/2", some 2⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "lost automatically", refs := [⟨UsLaw.Cfr.T14.«s60.19», "", none⟩], quote := "qualification is automatically lost when" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "a/3", some 3⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "lost automatically", quote := "qualification is automatically lost when" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "a/4", some 4⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "lost automatically", quote := "qualification is automatically lost when" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "b/1/i", some 7⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "restored", cond := ["initial qualification evaluation passed"], refs := [⟨UsLaw.Cfr.T14.«s60.15», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.17», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s60.27», "a", some 0⟩], quote := "qualification is restored when" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "b/1/ii", some 8⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "restored", cond := ["specified initial evaluation elements passed"], refs := [⟨UsLaw.Cfr.T14.«s60.15», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.17», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s60.27», "a", some 0⟩], quote := "qualification is restored when" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "b/2", some 9⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "restored", cond := ["office advises evaluation not necessary"], refs := [⟨UsLaw.Cfr.T14.«s60.27», "a", some 0⟩], quote := "qualification is restored when" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.27», "c", some 10⟩, rules := [{ kind := .duty, who := "responsible Flight Standards office", what := "consider specified factors in paragraph (b) determinations", refs := [⟨UsLaw.Cfr.T14.«s60.27», "b", some 5⟩], quote := "considers factors including the number" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s1203b_108 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.108»,
+noncomputable def c_s60_29 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.29»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "establish committee to exercise management oversight over arrest authority implementation", quote := "Administrator shall establish a committee to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "b", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "establish reporting requirement for NASA Headquarters and Centers", quote := "Administrator shall establish a reporting requirement" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "c", some 2⟩, rules := [{ kind := .duty, who := "Assistant Administrator for Protective Services", what := "ensure arrest-authorized personnel receive instructions and demonstrate unarmed and firearm skills", when := "before performing these duties", refs := [⟨UsLaw.Cfr.T14.«s1203b.108», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s1203b.108», "c/2", some 4⟩], quote := "will ensure that all persons who" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "c/2", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "d", some 5⟩, rules := [{ kind := .duty, who := "Associate Assistant Administrator for Protective Services", what := "ensure periodic refresher training and semiannual firearm requalification", refs := [⟨UsLaw.Cfr.T14.«s1203b.108», "d/1", some 6⟩, ⟨UsLaw.Cfr.T14.«s1203b.108», "d/2", some 7⟩, ⟨UsLaw.Cfr.T14.«s1203b.108», "d/3", some 8⟩], quote := "Associate Assistant Administrator for Protective Services" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "d/1", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "d/3", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.108», "e", some 9⟩, rules := [{ kind := .power, who := "Executive Director and Center Directors", what := "issue local policies and supplemental requirements subject to Headquarters approval", quote := "Center Directors shall issue local policies" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1203b_109 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1203b.109»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1203b.109», "", none⟩, rules := [{ kind := .effect, who := "regulations", what := "create no legal rights and place no limitations on lawful activities", quote := "not intended to, and may not" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1000 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1000», "", none⟩, rules := [{ kind := .purpose, who := "NASA", what := "prescribe inspection procedures and prohibit unauthorized facility entry", quote := "establishes NASA policy and prescribes baseline" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1001 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1001», "a", some 0⟩, rules := [{ kind := .power, who := "NASA", what := "conduct inspections as condition of entry, presence, or exit", quote := "reserves the right to conduct an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1001», "b", some 1⟩, rules := [{ kind := .purpose, who := "NASA", what := "comply with heightened security measures to protect facilities", quote := "intended to comply with the heightened" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1204_1002 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1002», "", none⟩, rules := [{ kind := .duty, who := "Center Directors and Executive Director for Headquarters Operations", what := "implement provisions and coordinate with other affected agencies", quote := "responsible for implementing the provisions of" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1003 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1003», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1003», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NASA officials", what := "post consent to inspection notice at all entrances", quote := "conspicuously posted with the following notices" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1003», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NASA officials", what := "post unauthorized weapons prohibition notice at all entrances", quote := "conspicuously posted with the following notices" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1003», "b", some 3⟩, rules := [{ kind := .prohibition, who := "non-security personnel", what := "conduct inspections pursuant to this subpart", quote := "Only NASA security personnel or members" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1003», "c", some 4⟩, rules := [{ kind := .duty, who := "NASA security personnel", what := "not conduct inspection and deny entry or escort individual", cond := ["individual does not consent to inspection"], quote := "individual will be denied entry to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1003», "d", some 5⟩, rules := [{ kind := .duty, who := "NASA security personnel", what := "deny entry or escort individual and notify law enforcement", cond := ["individual possesses unauthorized safety or security threats"], quote := "appropriate law enforcement authorities will be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1003», "e", some 6⟩, rules := [{ kind := .duty, who := "individual in unauthorized possession of US property", what := "relinquish property to security representative pending proper authorization", quote := "required to relinquish the property to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1204_1004 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1004», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "enter any NASA real property or facility without authorization", quote := "Unauthorized entry upon any NASA real" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1005 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1005», "a", some 0⟩, rules := [{ kind := .other, who := "any person", what := "consult notice in 1204.1003(a)(2) for consequences", refs := [⟨UsLaw.Cfr.T14.«s1204.1003», "a/2", some 2⟩], quote := "Refer to the notice in §" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1005», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1005», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "authorized officer, agent, employee, or contractor", what := "prohibition on carrying firearms or dangerous materials does not apply", refs := [⟨UsLaw.Cfr.T14.«s1204.1003», "a/2", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1005», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "person with prior written approval from Security Office", what := "prohibition on carrying firearms does not apply for lawful purpose", refs := [⟨UsLaw.Cfr.T14.«s1204.1003», "a/2", some 2⟩], quote := "after written prior approval has been" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1204_1006 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1006», "", none⟩, rules := [{ kind := .penalty, who := "violator of these regulations", what := "fine under Title 18, imprisonment up to one year, both", refs := [⟨UsLaw.Usc.T18.«s799», "", none⟩], quote := "shall be fined under this title" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1100 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1100», "", none⟩, rules := [{ kind := .purpose, who := "NASA", what := "establish security and traffic policies for NASA installations", quote := "establishes policies pursuant to the requirements" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1101 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "a", some 0⟩, rules := [{ kind := .purpose, who := "NASA", what := "establish and maintain traffic safety program at all installations", quote := "effective, standardized, and comprehensive traffic safety" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "b", some 1⟩, rules := [{ kind := .duty, who := "all persons on or in NASA installation", what := "comply with vehicular and pedestrian traffic requirements", quote := "shall comply with the vehicular and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "c/1", some 3⟩, rules := [{ kind := .duty, who := "driver on NASA property", what := "possess valid license and registration and display required tags", quote := "driver shall be in possession of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "driver with suspended or revoked license", what := "drive vehicle on NASA property during suspension or revocation", quote := "shall not drive any vehicle in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "c/3", some 5⟩, rules := [{ kind := .duty, who := "driver on NASA property", what := "drive safely and comply with signals, signs, and rules", refs := [⟨UsLaw.Cfr.T14.«s1204.1102», "", none⟩], quote := "Drivers shall drive in a careful" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "c/4", some 6⟩, rules := [{ kind := .prohibition, who := "driver on NASA property", what := "block entrances, driveways, walks, loading platforms, or fire hydrants", quote := "Drivers shall not block entrances" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "c/5", some 7⟩, rules := [{ kind := .prohibition, who := "driver on NASA property", what := "park without authority, in unauthorized locations, or over 18 hours", quote := "Drivers shall not park without" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1101», "d", some 8⟩, rules := [{ kind := .duty, who := "NASA officials", what := "post copy of subpart at each installation", quote := "copy of this subpart shall be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1204_1102 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1102», "a", some 0⟩, rules := [{ kind := .power, who := "Center Directors and Executive Director for Headquarters Operations", what := "establish traffic rules, specify punishments, and issue citations", quote := "delegated the authority to establish specific" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1102», "b", some 1⟩, rules := [{ kind := .duty, who := "all persons on NASA installation", what := "comply with locally established traffic rules and regulations", quote := "responsible for compliance with locally established" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1204_1103 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1103»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1103», "", none⟩, rules := [{ kind := .duty, who := "Center Directors and Executive Director for Headquarters Operations", what := "issue local policies and procedural requirements implementing regulation", quote := "shall issue local policies and procedural" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1104 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1104», "", none⟩, rules := [{ kind := .penalty, who := "traffic violator on NASA installation", what := "punishment under local policies and procedures", refs := [⟨UsLaw.Usc.T18.«s799», "", none⟩, ⟨UsLaw.Usc.T18.«s3559», "a/6", some 6⟩, ⟨UsLaw.Cfr.T14.«s1204.1102», "", none⟩, ⟨UsLaw.Cfr.T14.«s1204.1103», "", none⟩], quote := "subject to punishment as provided for" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1400 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1400», "", none⟩, rules := [{ kind := .purpose, who := "NASA", what := "establish conditions and procedures for non-Government aircraft using airfields", quote := "establishes the responsibility and sets forth" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1401 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Wallops Airport", what := "aeronautical facility part of Wallops Flight Facility, Virginia", quote := "The aeronautical facility which is part" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "b/1", some 5⟩, rules := [{ kind := .definition, who := "Shuttle Landing Facility (SLF)", what := "aeronautical facility part of Kennedy Space Center, Florida", quote := "The aeronautical facility which is a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "b/2", some 6⟩, rules := [{ kind := .definition, who := "Moffett Federal Airfield (MFA)", what := "aeronautical facility part of Ames Research Center, California", quote := "The aeronautical facility which is part" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "c", some 7⟩, rules := [{ kind := .definition, who := "Aircraft not Operated for the Benefit of the Federal Government", what := "aircraft not government owned, leased, or lacking official business", quote := "Aircraft which are not owned or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "d", some 8⟩, rules := [{ kind := .definition, who := "Official Business", what := "business in US Government interest transacted with government personnel", quote := "Business, in the interest of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "e", some 9⟩, rules := [{ kind := .definition, who := "User", what := "entity owning, operating, or using non-benefit aircraft requesting permission", quote := "An individual partnership or corporation owning," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "f", some 10⟩, rules := [{ kind := .definition, who := "Hold Harmless Agreement", what := "agreement acknowledging conditions, assuming risk, releasing US Government liability", quote := "An agreement executed by the user" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "g", some 11⟩, rules := [{ kind := .definition, who := "Use Permit", what := "written permission signed by authorized approving official to use airfield", quote := "The written permission signed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1401», "h", some 12⟩, rules := [{ kind := .definition, who := "Certificate of Insurance", what := "certificate evidencing insurance in force for non-benefit aircraft", refs := [⟨UsLaw.Cfr.T14.«s1204.1404», "b", some 4⟩], quote := "A certificate signed by an authorized" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s1204_1402 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1402», "a", some 0⟩, rules := [{ kind := .power, who := "approving authorities", what := "permit use of NASA airfield facilities by non-benefit aircraft", quote := "shall be within the sole discretion" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1402», "b", some 1⟩, rules := [{ kind := .prohibition, who := "aircraft not operated for Federal Government benefit", what := "land or use NASA airfield facilities", exc := ["declared in-flight emergency", "determined by approving authority"], refs := [⟨UsLaw.Cfr.T14.«s1204.1406», "", none⟩], quote := "are not permitted to land or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1402», "c", some 2⟩, rules := [{ kind := .effect, who := "use of NASA airfield facility", what := "free of charge with no consideration exacted or received", scope := "non-benefit aircraft", quote := "shall be free of charge and" },
-        { kind := .duty, who := "user", what := "agree to conditions, risk, hold harmless, and maintain insurance", when := "receiving permission", quote := "shall agree to become familiar with" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1402», "d", some 3⟩, rules := [{ kind := .permission, who := "approving authority", what := "grant permission to use NASA airfield facility", cond := ["consistent with limitations", "not competing with vicinity fee airport"], quote := "Permission to use a NASA airfield" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1402», "e", some 4⟩, rules := [{ kind := .prohibition, who := "approving authority", what := "permit aircraft arriving from or destined outside continental US", exc := ["in-flight emergency", "previously arranged and approved"], refs := [⟨UsLaw.Cfr.T14.«s1204.1406», "", none⟩], quote := "In no event, except for an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1402», "f", some 5⟩, rules := [{ kind := .permission, who := "approving authority", what := "grant permission to use NASA airfields", cond := ["user has contract capacity", "aircraft complies with FAA requirements"], quote := "Permission to use NASA airfields may" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1402», "g", some 6⟩, rules := [{ kind := .effect, who := "permission to use NASA airfields", what := "consists only of right to land, park, and takeoff", exc := ["declared in-flight emergency"], quote := "will consist only of the right" },
-        { kind := .prohibition, who := "NASA", what := "provide maintenance or fuel services", exc := ["following an in-flight emergency"], quote := "such services will not be provided" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1204_1403 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1403», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1403», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1403», "b", some 1⟩, rules := [{ kind := .effect, who := "Wallops Airport", what := "facilities, runways, tower operations, and equipment available as specified", quote := "There are three hard surfaced runways" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1403», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1403», "e/1", some 4⟩, rules := [{ kind := .permission, who := "airfield operator", what := "make Shuttle Landing Facility available on individual emergency basis", cond := ["user has prior permission"], quote := "may be made available on an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1403», "e/2", some 5⟩, rules := [{ kind := .permission, who := "airfield operator", what := "make Moffett Federal Airfield available on individual emergency basis", cond := ["user has prior permission"], quote := "may be made available on an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1403», "e/3", some 6⟩, rules := [{ kind := .prohibition, who := "airfield operator", what := "provide facilities or services not described in this section", exc := ["individual prior permission basis", "emergency basis"], quote := "No facilities or services other than" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1403», "f", some 7⟩, rules := [{ kind := .duty, who := "NASA", what := "publish status changes to KSC, WFF, and MFA", scope := "FAA or DOD aeronautical publications", quote := "Changes to the status of the" }] }],
-    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1204_1404 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "a/2", some 2⟩, rules := [{ kind := .duty, who := "prospective user", what := "submit written request for use of Wallops Airport", quote := "must be in writing and addressed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "b/1", some 5⟩, rules := [{ kind := .duty, who := "prospective user", what := "fully identify prospective user and aircraft in request", quote := "Fully identify the prospective user and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "b/2", some 6⟩, rules := [{ kind := .duty, who := "prospective user", what := "state proposed use purpose and why NASA airfield proposed", quote := "State the purpose of the proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "b/3", some 7⟩, rules := [{ kind := .duty, who := "prospective user", what := "indicate expected annual use, dates, and times in request", quote := "Indicate the expected annual use, to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "b/4", some 8⟩, rules := [{ kind := .duty, who := "prospective user", what := "state prepared to fully comply with subpart and permit", quote := "State that the prospective user is" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "c", some 9⟩, rules := [{ kind := .duty, who := "designated NASA official", what := "request info and send regulation and agreement, or send denial", when := "receipt of written request", quote := "will request additional information, if necessary," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "d", some 10⟩, rules := [{ kind := .duty, who := "user", what := "return signed original Hold Harmless Agreement and retain copy aboard", quote := "The signed original of the Hold" },
-        { kind := .duty, who := "user", what := "exhibit retained agreement copy upon proper demand", quote := "Such copy shall be exhibited upon" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "e", some 11⟩, rules := [{ kind := .duty, who := "prospective user", what := "forward Certificate of Insurance and subrogation waiver with agreement", quote := "the user shall forward to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "f", some 12⟩, rules := [{ kind := .duty, who := "designated NASA official", what := "forward received required documents and proposed permit to approving authority", refs := [⟨UsLaw.Cfr.T14.«s1204.1404», "b", some 4⟩, ⟨UsLaw.Cfr.T14.«s1204.1404», "c", some 9⟩, ⟨UsLaw.Cfr.T14.«s1204.1404», "d", some 10⟩, ⟨UsLaw.Cfr.T14.«s1204.1404», "e", some 11⟩], quote := "will be forwarded with a proposed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1404», "g", some 13⟩, rules := [{ kind := .duty, who := "designated NASA official", what := "forward executed permit or denial notification to prospective user", when := "after approving authority has acted", quote := "will forward the executed use permit" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s1204_1405 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1405»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1405», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1405», "a", some 0⟩, rules := [{ kind := .power, who := "Director of Center Support Operations, Kennedy Space Center", what := "approve, disapprove, and establish limitations for Shuttle Landing Facility", quote := "Director of Center Support Operations, Kennedy" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1405», "b", some 1⟩, rules := [{ kind := .power, who := "Director of Suborbital Projects and Operations, Goddard Space Flight Center", what := "approve, disapprove, and establish limitations for Wallops Airport", quote := "Director of Suborbital Projects and Operations," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1405», "c", some 2⟩, rules := [{ kind := .power, who := "Chief, Airfield Management Office, Ames Research Center", what := "approve, disapprove, and establish limitations for Moffett Federal Airfield", quote := "Chief, Airfield Management Office, Ames" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1204_1406 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1406»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1406», "a", some 0⟩, rules := [{ kind := .right, who := "aircraft in declared in-flight emergency", what := "land at NASA airfield without advance authorization", quote := "may land at a NASA airfield." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1406», "b", some 1⟩, rules := [{ kind := .power, who := "NASA personnel", what := "use any method to clear emergency aircraft or wreckage", quote := "may use any method or means" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1406», "c", some 2⟩, rules := [{ kind := .duty, who := "emergency user", what := "pay billed costs resulting from emergency landing", quote := "will be billed for all costs" },
-        { kind := .prohibition, who := "NASA", what := "charge landing fee for emergency landing", quote := "No landing fee will be charged," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1406», "d", some 3⟩, rules := [{ kind := .duty, who := "pilot, crew member, or passenger", what := "file complete landing and emergency report with airfield manager", quote := "a complete report covering the landing" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1406», "e", some 4⟩, rules := [{ kind := .duty, who := "owner or operator", what := "arrange service payment and execute Hold Harmless Agreement before takeoff", when := "before permitted takeoff", quote := "shall make arrangements acceptable to the" },
-        { kind := .power, who := "approving authority", what := "require certificate of insurance covering takeoff after emergency landing", refs := [⟨UsLaw.Cfr.T14.«s1204.1404», "", none⟩], quote := "may also be required to furnish" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1204_1407 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1407», "", none⟩, rules := [{ kind := .effect, who := "non-benefit aircraft landing without prior permission", what := "violates this subpart unless bona fide emergency", quote := "is in violation of this subpart." },
-        { kind := .power, who := "approving authority", what := "require unauthorized aircraft to pay user fee", amt := ">= $100", quote := "to pay a user fee of" },
-        { kind := .duty, who := "approving authority", what := "require full compliance and explanatory report before departure", quote := "will require full compliance with this" },
-        { kind := .duty, who := "approving authority", what := "refer deliberate or repeated violation to Aircraft Management Office", cond := ["violation appears deliberate or repeated"], quote := "the matter will be referred to" },
-        { kind := .power, who := "Aircraft Management Office, NASA Headquarters", what := "grant departure authorization for deliberate or repeated violations", quote := "which will then grant any departure" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1501 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1501», "a", some 0⟩, rules := [{ kind := .purpose, who := "NASA", what := "implement Executive Order 12372 and Intergovernmental Cooperation Act section 401", quote := "implement Executive Order 12372, “Intergovernmental" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1501», "b", some 1⟩, rules := [{ kind := .purpose, who := "NASA", what := "foster intergovernmental partnership through state and local coordination processes", quote := "intended to foster an intergovernmental partnership" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1501», "c", some 2⟩, rules := [{ kind := .effect, who := "these regulations", what := "create no right or benefit enforceable at law", quote := "not intended to create any right" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1204_1502 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1502», "", none⟩, rules := [{ kind := .definition, who := "Administrator", what := "Administrator of NASA or delegated official or employee", quote := "Administrator means the Administrator of the" },
-        { kind := .definition, who := "Agency", what := "U.S. National Aeronautics and Space Administration", quote := "Agency means the U.S. National" },
-        { kind := .definition, who := "Order", what := "Executive Order 12372 as amended", quote := "Order means Executive Order 12372," },
-        { kind := .definition, who := "State", what := "any State, DC, PR, NMI, Guam, Samoa, VI, or Trust Territory", quote := "State means any of the 50" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1503 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1503», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "publish description of Agency programs and activities subject to regulations", scope := "Federal Register", quote := "publishes in the Federal Register a" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1505 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1505», "", none⟩, rules := [{ kind := .duty, who := "Administrator", what := "consult and seek advice from substantially affected federal agencies", quote := "consults with and seeks advice from" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1506 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1506»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1506», "a", some 0⟩, rules := [{ kind := .permission, who := "state", what := "select published Agency program or activity for intergovernmental review", refs := [⟨UsLaw.Cfr.T14.«s1204.1503», "", none⟩], quote := "may select any program or activity" },
-        { kind := .duty, who := "state", what := "consult with local elected officials before selecting programs", when := "before selecting programs and activities", quote := "shall consult with local elected officials." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1506», "b", some 1⟩, rules := [{ kind := .duty, who := "state adopting process", what := "notify Administrator of selected Agency programs and activities", quote := "shall notify the Administrator of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1506», "c", some 2⟩, rules := [{ kind := .permission, who := "state", what := "notify Administrator of selection changes at any time", quote := "may notify the Administrator of changes" },
-        { kind := .duty, who := "state", what := "submit assurance of consultation with local officials for change", quote := "shall submit to the Administrator an" },
-        { kind := .power, who := "Agency", what := "establish deadlines for states to inform of selection changes", quote := "may establish deadlines by which states" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1506», "d", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "use state process as soon as feasible after notification", quote := "uses a state's process as soon" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s1204_1507 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1507»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1507», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1507», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "use official state process to determine local views", refs := [⟨UsLaw.Cfr.T14.«s1204.1506», "", none⟩], quote := "Uses the official state process to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1507», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "communicate with officials through state process early in planning cycle", refs := [⟨UsLaw.Cfr.T14.«s1204.1506», "", none⟩], quote := "Communicates with state and local elected" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1507», "b", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "provide notice of proposed direct Federal development to affected entities", cond := ["no state process", "development not selected"], quote := "provides notice to directly affected state," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1507», "b/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1507», "b/2", some 5⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1204_1508 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1508»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1508», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "provide at least 60 days to comment on proposed development", exc := ["unusual circumstances"], amt := ">= 60 days", quote := "gives state processes or state, areawide," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1508», "b", some 1⟩, rules := [{ kind := .effect, who := "comment time limitations", what := "apply where review, coordination, and communication has been delegated", refs := [⟨UsLaw.Cfr.T14.«s1204.1508», "a", some 0⟩], quote := "This section also applies to comments" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1204_1509 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1509», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "follow procedures in 1204.1510", cond := ["single point contact designated", "recommendation transmitted for selected program"], refs := [⟨UsLaw.Cfr.T14.«s1204.1509», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s1204.1509», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s1204.1506», "", none⟩, ⟨UsLaw.Cfr.T14.«s1204.1510», "", none⟩], quote := "follows the procedures in § 1204.1510" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1509», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1509», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1509», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "single point of contact", what := "not obligated to transmit comments absent state process recommendation", quote := "is not obligated to transmit comments" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1509», "b/2", some 5⟩, rules := [{ kind := .duty, who := "single point of contact", what := "transmit all differing comments if transmitting state process recommendation", quote := "all comments from state, areawide, regional," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1509», "c", some 6⟩, rules := [{ kind := .permission, who := "state and local entities", what := "submit comments to Agency", cond := ["state has no process or cannot submit recommendation"], quote := "may submit comments to the Agency." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1509», "d", some 7⟩, rules := [{ kind := .permission, who := "state and local entities", what := "submit comments to Agency on nonselected program or activity", quote := "may submit comments to the Agency." },
-        { kind := .duty, who := "Administrator", what := "follow 1204.1510 procedures if single point transmits nonselected recommendation", refs := [⟨UsLaw.Cfr.T14.«s1204.1510», "", none⟩], quote := "follows the procedures of § 1204.1510" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1509», "e", some 8⟩, rules := [{ kind := .duty, who := "Administrator", what := "consider comments not constituting state process recommendation", quote := "considers comments which do not constitute" }] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s1204_1510 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1510», "a", some 0⟩, rules := [{ kind := .duty, who := "Administrator", what := "accept recommendation, reach mutual solution, or provide written explanation", when := "state provides recommendation through single contact", refs := [⟨UsLaw.Cfr.T14.«s1204.1510», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s1204.1510», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s1204.1510», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1510», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1510», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1510», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Administrator", what := "supplement written explanation by telephone or other telecommunication", quote := "may also supplement the written explanation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1510», "b", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1510», "b/1", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform single contact Agency will not implement decision for ten days", amt := ">= 10 days", quote := "will not implement its decision for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1510», "b/2", some 6⟩, rules := [{ kind := .duty, who := "Administrator", what := "inform single contact waiting period infeasible due to unusual circumstances", quote := "determined that, because of unusual circumstances," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1510», "c", some 7⟩, rules := [{ kind := .effect, who := "single point of contact", what := "presumed to receive notification five days after mailing date", amt := "5 days", quote := "presumed to have received written notification" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s1204_1511 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1511»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1511», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1511», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Administrator", what := "identify proposed direct Federal development impacting interstate areas", quote := "Identifying proposed direct Federal development that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1511», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Administrator", what := "notify appropriate officials in participating states selecting program or activity", quote := "Notifying appropriate officials and entities in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1511», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Administrator", what := "make efforts to identify and notify entities in nonparticipating states", quote := "Making efforts to identify and notify" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1511», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Administrator", what := "respond pursuant to 1204.1510 upon recommendation from delegated areawide agency", refs := [⟨UsLaw.Cfr.T14.«s1204.1510», "", none⟩], quote := "Responding pursuant to § 1204.1510 of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1511», "b", some 5⟩, rules := [{ kind := .duty, who := "Administrator", what := "use 1204.1510 procedures when recommendation provided through single point", refs := [⟨UsLaw.Cfr.T14.«s1204.1510», "", none⟩], quote := "uses the procedures in § 1204.1510" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1204_1513 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1513»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1513», "", none⟩, rules := [{ kind := .power, who := "Administrator", what := "waive any provision of these regulations", cond := ["emergency"], quote := "may waive any provision of these" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_1600 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.1600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.1600», "", none⟩, rules := [{ kind := .permission, who := "NASA authorizing official", what := "issue Government motor vehicle at preceding day close for residence travel", cond := ["employee on TDY", "travel authorized by vehicle", "significant time savings"], quote := "a Government motor vehicle may be" },
-        { kind := .permission, who := "NASA employee", what := "take motor vehicle to residence and return next working day", cond := ["returning after working hours", "significant time savings determined"], quote := "the motor vehicle may be taken" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_400 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.400», "", none⟩, rules := [{ kind := .purpose, who := "NASA", what := "establish small business policy and outline delegation of authority", quote := "establishes NASA's small business policy and" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_401 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.401», "a", some 0⟩, rules := [{ kind := .purpose, who := "NASA", what := "enable small businesses and minority institutions opportunity to participate equitably", quote := "policy to enable small businesses (including" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.401», "b", some 1⟩, rules := [{ kind := .purpose, who := "NASA", what := "secure contract performance and expand small business participation in R&D", quote := "primary consideration shall be that of" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1204_402 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.402», "a", some 0⟩, rules := [{ kind := .duty, who := "Associate Administrator for Small Business Programs", what := "conduct activities in NPD 1000.3 and represent NASA before agencies", quote := "responsible for the activities described in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.402», "b", some 1⟩, rules := [{ kind := .duty, who := "Center Directors and Associate Administrator", what := "nominate qualified individual in contracting office as small business specialist", quote := "shall nominate a qualified individual in" },
-        { kind := .permission, who := "Center Director", what := "assign small business duties part-time with concurrence of Associate Administrator", cond := ["acquisition volume or functions do not warrant full-time specialist"], quote := "duties may be assigned to procurement" },
-        { kind := .duty, who := "NASA Centers", what := "establish and maintain liaison with SBA PCR or Regional Office", quote := "NASA Centers shall establish and maintain" },
-        { kind := .duty, who := "Small Business Specialists", what := "perform duties delineated in NASA FAR Supplement 1819.201(e)(ii)", quote := "Small Business Specialists shall perform the" },
-        { kind := .duty, who := "Associate Administrator for Small Business Programs", what := "assign Small Business Technical Advisor to contracting activities having SBA PCR", quote := "Associate Administrator for Small Business Programs" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1204_403 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.403», "", none⟩, rules := [{ kind := .other, who := "NASA", what := "describes general policy for small business programs", quote := "general policy for small business programs" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_500 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.500», "", none⟩, rules := [{ kind := .establishment, who := "NASA", what := "establishes delegations of authority and designations of officials", quote := "establishes various delegations of authority to" }] }],
-    worded := [none] }
-
-noncomputable def c_s1204_501 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/1", some 1⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "prescribe agency real estate policies, procedures, and regulations", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "b/1", some 13⟩], quote := "Prescribe agency real estate policies, procedures" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/i", some 3⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "acquire interests in real property and sign declarations of taking", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Acquire (by purchase, lease, condemnation" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/ii", some 4⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "use facilities of Federal and other agencies with consent", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Use, with their consent, the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/iii", some 5⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "exercise Uniform Relocation Assistance and Real Property Acquisition Policies Act authority", refs := [⟨UsLaw.Usc.T42.«s4601», "", none⟩, ⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Determine entitlement to and quantum of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/iv", some 6⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "grant easements, leaseholds, licenses, permits, or other interests in NASA property", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Grant easements, leaseholds, licenses, permits" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/v", some 7⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "grant or approve real property use for nonappropriated fund activities", cond := ["concurred by NASA Office of Chief Financial Officer"], refs := [⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Grant the use of NASA-owned" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/vi", some 8⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "sell and dispose of real property under Property Act", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Sell and otherwise dispose of real" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/vii", some 9⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "exercise control over acquisition, utilization, and disposal of relocatable structures", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Exercise control over the acquisition, utilization" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/viii", some 10⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "request other government agencies act as real estate agent for NASA", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Request other government agencies to act" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "a/2/ix", some 11⟩, rules := [{ kind := .power, who := "Assistant Administrator and Division Director", what := "authorize other NASA officials to take specific implementing real property actions", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩], quote := "Authorize other NASA officials to take" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "b/1", some 13⟩, rules := [{ kind := .prohibition, who := "Assistant Administrator and Division Director", what := "redelegate authority prescribed in paragraph (a)(1)", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "a/1", some 1⟩], quote := "paragraph (a)(1) of this section may not" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "b/2", some 14⟩, rules := [{ kind := .permission, who := "Assistant Administrator and Division Director", what := "redelegate authority in paragraph (a)(2) with power of further redelegation", refs := [⟨UsLaw.Cfr.T14.«s1204.501», "a/2", some 2⟩], quote := "paragraph (a)(2) of this section may be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.501», "c", some 15⟩, rules := [{ kind := .duty, who := "delegatees", what := "ensure feedback provided to keep Administrator fully and currently informed", quote := "shall ensure that feedback is provided" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15] }
-
-noncomputable def c_s1204_503 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "a", some 0⟩, rules := [{ kind := .purpose, who := "executive agencies", what := "grant easements not adverse to US interests", quote := "authorizes executive agencies to grant" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "b", some 1⟩, rules := [{ kind := .power, who := "designated officials", what := "take actions in connection with granting easements", quote := "are delegated authority to take actions" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "c/1", some 3⟩, rules := [{ kind := .power, who := "Real Estate Branch Chief", what := "authorize or grant easements in NASA real property", cond := ["determination that grant not adverse to US"], refs := [⟨UsLaw.Cfr.T14.«s1204.503», "d", some 5⟩], quote := "exercise the authority of the National" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "c/2", some 4⟩, rules := [{ kind := .power, who := "Real Estate Branch Chief", what := "redelegate easement authority to warranted contracting officers", quote := "may redelegate this authority to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/1", some 6⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless Center Director approved", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "responsible Center Director has provided approval" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/2/i", some 8⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless certified not required", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "interest in real property to be conveyed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/2/ii", some 9⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless certified not adverse", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "will not be adverse to the interests" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/3", some 10⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless consideration received", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "Monetary or other benefit, including any" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/4", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/4/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/4/i/A", some 13⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless instrument allows termination", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "failure to comply with any term" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/4/i/B", some 14⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless instrument allows termination", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "nonuse of the easement for a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/4/i/C", some 15⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless instrument allows termination", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "An abandonment of the easement." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/4/ii", some 16⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless instrument requires written notice", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "written notice of the termination shall" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/4/iii", some 17⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless restoration provisions included", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "restoration provisions are provided for in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "d/4/iv", some 18⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant easement under c unless required provisions included", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "c", some 2⟩], quote := "reservations, exceptions, limitations, benefits, burdens" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "e", some 19⟩, rules := [{ kind := .power, who := "designated officials", what := "grant waivers from paragraph d restrictions", refs := [⟨UsLaw.Cfr.T14.«s1204.503», "d", some 5⟩], quote := "authority for the waiver may be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "f", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "f/1", some 21⟩, rules := [{ kind := .permission, who := "Real Estate Contracting Officer", what := "utilize services of Corps of Engineers", quote := "Utilize the services of the Corps" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "f/2", some 22⟩, rules := [{ kind := .power, who := "Real Estate Contracting Officer", what := "delegate authority to Corps of Engineers", cond := ["conditions in d and e are met"], refs := [⟨UsLaw.Cfr.T14.«s1204.503», "d", some 5⟩, ⟨UsLaw.Cfr.T14.«s1204.503», "e", some 19⟩], quote := "Delegate authority to the Corps of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.503», "g", some 23⟩, rules := [{ kind := .duty, who := "NASA officials", what := "file copy of easement document in Central Depository", quote := "One copy of each document granting" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1204_504 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.504»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "a", some 0⟩, rules := [{ kind := .power, who := "designated officials", what := "grant agreements for use of NASA real property", quote := "This authority is delegated to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Real Property", what := "land, structures, appurtenances, and related personal property", quote := "Real Property refers to land, buildings" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "b/2", some 3⟩, rules := [{ kind := .definition, who := "State", what := "States, DC, Puerto Rico, and US possessions", quote := "State means the States of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "b/3", some 4⟩, rules := [{ kind := .definition, who := "Person", what := "corporation, partnership, firm, association, trust, estate, entity", quote := "Person includes any corporation, partnership, firm" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "c/1", some 6⟩, rules := [{ kind := .power, who := "Real Estate Branch Chief", what := "grant leasehold, permit, or license to any person", exc := ["proposed for NASA exchange use"], refs := [⟨UsLaw.Cfr.T14.«s1204.504», "d", some 8⟩], quote := "grant a leasehold, permit, or license" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "c/2", some 7⟩, rules := [{ kind := .power, who := "Real Estate Branch Chief", what := "redelegate grant authority to warranted contracting officers", quote := "may redelegate this authority to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/1", some 9⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant leasehold, permit, license unless Center Director approved", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "responsible Center Director has provided approval" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/2", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/2/i", some 11⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant leasehold, permit, license unless certified not required", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "interest or rights to be granted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/2/ii", some 12⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant leasehold, permit, license unless certified not adverse", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "will not be adverse to the interests" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/3", some 13⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant leasehold unless fair market value consideration received", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "fair market value monetary consideration is" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/4", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/4/i", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/4/i/A", some 16⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant interest unless instrument allows unilateral termination", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "Default by the grantee; or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/4/i/B", some 17⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant interest unless instrument allows unilateral termination", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "Abandonment of the property by the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/4/i/C", some 18⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant interest unless instrument allows unilateral termination", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "Force majeure circumstances including a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/4/ii", some 19⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant interest unless instrument includes liability, insurance protections", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "liability waiver, indemnification requirements, environmental" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/4/iii", some 20⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant interest unless instrument includes restoration provisions", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "restoration provisions are provided for in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "d/4/iv", some 21⟩, rules := [{ kind := .prohibition, who := "NASA officials", what := "grant interest unless approved terms are included", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "c", some 5⟩], quote := "reservations, exceptions, limitations, benefits, burdens" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "e", some 22⟩, rules := [{ kind := .power, who := "designated officials", what := "grant waivers from paragraph d restrictions", refs := [⟨UsLaw.Cfr.T14.«s1204.504», "d", some 8⟩], quote := "request may be submitted to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.504», "f", some 23⟩, rules := [{ kind := .duty, who := "NASA officials", what := "file copy of document in Central Depository", quote := "One copy of each document granting" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
-
-noncomputable def c_s1204_505 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.505», "a", some 0⟩, rules := [{ kind := .purpose, who := "NASA", what := "designate officials authorized to certify documents for federal courts", quote := "designates NASA officials authorized to certify" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.505», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.505», "b/1", some 2⟩, rules := [{ kind := .power, who := "General Counsel", what := "execute certificates of full faith and credit", quote := "execute certificates of full faith and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.505», "b/2", some 3⟩, rules := [{ kind := .power, who := "Deputy General Counsel", what := "execute certificates of full faith and credit", quote := "execute certificates of full faith and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.505», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.505», "b/4", some 5⟩, rules := [{ kind := .power, who := "Assistant General Counsels", what := "execute certificates of full faith and credit", quote := "execute certificates of full faith and" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1204_508 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.508»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.508», "", none⟩, rules := [{ kind := .purpose, who := "NASA", what := "comply with Civil Rights Act of 1964", quote := "policy to comply with the Civil" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.508», "a", some 0⟩, rules := [{ kind := .purpose, who := "NASA", what := "describe policy on nondiscrimination in federally assisted programs", quote := "describes the Agency's policy to ensure" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.508», "b", some 1⟩, rules := [{ kind := .purpose, who := "NASA", what := "describe requirements for processing discrimination complaints and reviews", quote := "describes the requirements for processing complaints" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.508», "c", some 2⟩, rules := [{ kind := .effect, who := "NASA and Department of Education", what := "delegate specific civil rights compliance duties between agencies", quote := "delegates both the agencies as responsible" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s1204_509 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1204.509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.509», "a", some 0⟩, rules := [{ kind := .power, who := "Assistant Administrator, Office of Strategic Infrastructure", what := "act for Administrator regarding liquidated damages assessments", quote := "delegated the authority to act for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.509», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Assistant Administrator, Office of Strategic Infrastructure", what := "redelegate authority except by virtue of succession", quote := "None authorized except by virtue of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1204.509», "c", some 2⟩, rules := [{ kind := .duty, who := "designated official", what := "assure feedback is provided to Administrator", quote := "will assure that feedback is provided" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1206_100 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.100», "", none⟩, rules := [{ kind := .purpose, who := "NASA", what := "establish policies and procedures for record release", quote := "establishes the policies, responsibilities, and procedures" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_101 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.101», "a", some 0⟩, rules := [{ kind := .duty, who := "NASA", what := "make available all jurisdiction records to public", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "make available to the fullest extent practicable" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.101», "b", some 1⟩, rules := [{ kind := .effect, who := "any person", what := "not entitled to service or record not required", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "does not entitle any person" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.101», "c", some 2⟩, rules := [{ kind := .effect, who := "the disclosure", what := "unauthorized exempt record disclosure not FOIA release", quote := "is not an official release of information" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1206_200 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "a/1", some 1⟩, rules := [{ kind := .duty, who := "NASA", what := "publish descriptions of headquarters and centers in FR", scope := "/us/cfr/t14/chV", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "a", some 0⟩], quote := "Description of NASA Headquarters and NASA Centers" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "a/2", some 2⟩, rules := [{ kind := .duty, who := "NASA", what := "publish general course and methods in FR", scope := "/us/cfr/t14/chV", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "a", some 0⟩], quote := "Statements of the general course and method" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "a/3", some 3⟩, rules := [{ kind := .duty, who := "NASA", what := "publish rules of procedure and form descriptions in FR", scope := "/us/cfr/t14/chV", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "a", some 0⟩], quote := "Rules of procedure, descriptions of forms available" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "a/4", some 4⟩, rules := [{ kind := .duty, who := "NASA", what := "publish substantive rules and general policies in FR", scope := "/us/cfr/t14/chV", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "a", some 0⟩], quote := "Substantive rules of general applicability adopted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "a/5", some 5⟩, rules := [{ kind := .duty, who := "NASA", what := "publish revisions and repeals of items in FR", scope := "/us/cfr/t14/chV", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "a", some 0⟩], quote := "Each amendment, revision, or repeal" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "b/1/i", some 8⟩, rules := [{ kind := .duty, who := "NASA", what := "make final opinions and orders available", exc := ["exempt under FOIA", "promptly published and sold"], refs := [⟨UsLaw.Cfr.T14.«s1206.200», "b/1", some 7⟩], quote := "All final opinions (including concurring and dissenting" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "b/1/ii", some 9⟩, rules := [{ kind := .duty, who := "NASA", what := "make unpublished statements of policy and interpretations available", exc := ["exempt under FOIA", "promptly published and sold"], refs := [⟨UsLaw.Cfr.T14.«s1206.200», "b/1", some 7⟩], quote := "Those statements of NASA policy and interpretations" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "b/1/iii", some 10⟩, rules := [{ kind := .duty, who := "NASA", what := "make administrative staff manuals affecting public available", exc := ["exempt under FOIA", "promptly published and sold"], refs := [⟨UsLaw.Cfr.T14.«s1206.200», "b/1", some 7⟩], quote := "Administrative staff manuals (or similar issuances)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "b/1/iv", some 11⟩, rules := [{ kind := .duty, who := "NASA", what := "make frequently requested released records available", exc := ["exempt under FOIA", "promptly published and sold"], refs := [⟨UsLaw.Cfr.T14.«s1206.200», "b/1", some 7⟩], quote := "Copies of all records, regardless of form" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "b/2", some 12⟩, rules := [{ kind := .duty, who := "NASA", what := "make general index of frequently requested records available", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "b/1/iv", some 11⟩], quote := "general index of records referred to under" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "b/2/i", some 13⟩, rules := [{ kind := .duty, who := "NASA", what := "provide post-1996 covered records electronically in library", when := "created after November 1, 1996", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "b/1/i", some 8⟩, ⟨UsLaw.Cfr.T14.«s1206.200», "b/1/ii", some 9⟩, ⟨UsLaw.Cfr.T14.«s1206.200», "b/1/iii", some 10⟩, ⟨UsLaw.Cfr.T14.«s1206.200», "b/1/iv", some 11⟩], quote := "shall be available electronically, through an electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "b/2/ii", some 14⟩, rules := [{ kind := .duty, who := "NASA", what := "delete identifying details to prevent unwarranted privacy invasion", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "b", some 6⟩], quote := "identifying details shall be deleted" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "c/1", some 16⟩, rules := [{ kind := .duty, who := "NASA", what := "make other records promptly available upon request", exc := ["exempt from disclosure", "purchasable from readily available sources"], refs := [⟨UsLaw.Cfr.T14.«s1206.200», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s1206.200», "b", some 6⟩], quote := "make such records promptly available to any person" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.200», "c/2", some 17⟩, rules := [{ kind := .duty, who := "NASA", what := "maintain post-1996 records and requester guide in library", when := "created after November 1, 1996", refs := [⟨UsLaw.Cfr.T14.«s1206.200», "b/1/iv", some 11⟩], quote := "maintain records in its electronic library" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17] }
-
-noncomputable def c_s1206_201 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.201», "", none⟩, rules := [{ kind := .duty, who := "each Center", what := "determine, identify, and post records for public disclosure", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "responsible for determining which of its records" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_202 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.202»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.202», "", none⟩, rules := [{ kind := .exemption, who := "NASA", what := "need not reproduce purchasable publications and documents", exc := ["cannot be purchased readily from available sources"], refs := [⟨UsLaw.Usc.T5.«s552», "a/2", some 7⟩], quote := "not required to be made available or" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_203 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.203»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.203», "", none⟩, rules := [{ kind := .effect, who := "records reasonably available to public", what := "deemed published in FR when incorporated by reference", quote := "deemed published in the Federal Register when" }] }],
-    worded := [none] }
-
-noncomputable def c_s1206_300 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "a", some 0⟩, rules := [{ kind := .duty, who := "a requester", what := "include name, address, and fee statement in request", refs := [⟨UsLaw.Cfr.T14.«s1206.301», "", none⟩, ⟨UsLaw.Cfr.T14.«s1206.302», "", none⟩, ⟨UsLaw.Cfr.T14.«s1206.507», "", none⟩], quote := "must include his/her name, and an email" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "b", some 1⟩, rules := [{ kind := .permission, who := "a requester", what := "send request to NASA Headquarters FOIA Public Liaison", cond := ["requester does not know Center maintaining records"], quote := "may send his/her request(s) to the NASA's" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "c", some 2⟩, rules := [{ kind := .other, who := "NASA", what := "maintains paper files as official files", quote := "official files are primarily paper files" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "d", some 3⟩, rules := [{ kind := .permission, who := "a member of the public", what := "submit FOIA request by specified methods", quote := "may submit a FOIA request for an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "e", some 4⟩, rules := [{ kind := .permission, who := "a requester", what := "send request to HQ FOIA Office", cond := ["unable to determine proper NASA FOIA Office"], refs := [⟨UsLaw.Cfr.T14.«s1206.300», "e/1", some 5⟩, ⟨UsLaw.Cfr.T14.«s1206.300», "e/2", some 6⟩], quote := "may send the request to the NASA" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "e/1", some 5⟩, rules := [{ kind := .other, who := "NASA", what := "provides Center locations and addresses on website", quote := "visit our website at https://www.nasa.gov/FOIA/Contacts.html" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "e/2", some 6⟩, rules := [{ kind := .effect, who := "misdirected request", what := "may take up to ten additional working days", quote := "take up to ten (10) additional" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "f", some 7⟩, rules := [{ kind := .duty, who := "a requester", what := "comply with identity verification provisions", cond := ["making request about himself or herself"], refs := [⟨UsLaw.Cfr.T14.«s1212.202», "", none⟩], quote := "comply with the verification of identity provisions" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "g", some 8⟩, rules := [{ kind := .permission, who := "a requester", what := "submit authorization, declaration, or death proof for access", cond := ["request pertains to a third party"], refs := [⟨UsLaw.Usc.T28.«s1746», "", none⟩], quote := "may receive greater access by submitting either" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.300», "h", some 9⟩, rules := [{ kind := .power, who := "each Center FOIA office", what := "require additional information to verify third-party consent", quote := "may require a requester to supply additional" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s1206_301 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.301», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.301», "a", some 0⟩, rules := [{ kind := .duty, who := "a request", what := "be addressed to FOIA office or identify FOIA", refs := [⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩], quote := "must be addressed to an appropriate FOIA" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.301», "b", some 1⟩, rules := [{ kind := .duty, who := "requesters", what := "describe records sought in sufficient detail", refs := [⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩], quote := "describe the records sought in sufficient detail" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.301», "c", some 2⟩, rules := [{ kind := .duty, who := "NASA", what := "inform requester of needed information or insufficiency", cond := ["request does not reasonably describe records"], refs := [⟨UsLaw.Usc.T5.«s552», "a/6", some 63⟩], quote := "shall inform the requester what additional information" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.301», "d", some 3⟩, rules := [{ kind := .duty, who := "requesters", what := "respond to clarification within twenty working days", when := "within 20 working days", quote := "must be postmarked or received by electronic" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.301», "e", some 4⟩, rules := [{ kind := .exemption, who := "NASA", what := "need not comply with blanket or categorical request", cond := ["not reasonably feasible to determine record sought"], quote := "need not comply with a blanket or" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.301», "f", some 5⟩, rules := [{ kind := .duty, who := "NASA", what := "attempt to identify records and consult with requester", quote := "will in good faith attempt to identify" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.301», "g", some 6⟩, rules := [{ kind := .exemption, who := "NASA", what := "not required to create or compile records", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "not required to create or compile records" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s1206_302 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "a", some 0⟩, rules := [{ kind := .duty, who := "a request", what := "explicitly state fee agreement or waiver request", cond := ["processing fees will likely exceed statutory entitlements"], refs := [⟨UsLaw.Cfr.T14.«s1206.507», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s1206.507», "c", some 2⟩], quote := "must explicitly state a willingness to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FOIA office", what := "notify requester to provide assurance or advance payment", cond := ["fees exceed agreed amount or statutory entitlements", "estimated fees exceed $250.00"], amt := "$250.00", refs := [⟨UsLaw.Cfr.T14.«s1206.302», "b", some 1⟩], quote := "He/she must provide assurance of payment" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "b/2", some 3⟩, rules := [{ kind := .duty, who := "FOIA office", what := "notify requester of inability to comply without payment", cond := ["fees exceed agreed amount or statutory entitlements"], refs := [⟨UsLaw.Cfr.T14.«s1206.302», "b", some 1⟩], quote := "FOIA office will not be able to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "b/3", some 4⟩, rules := [{ kind := .duty, who := "FOIA office", what := "notify requester they may reduce scope", cond := ["fees exceed agreed amount or statutory entitlements"], refs := [⟨UsLaw.Cfr.T14.«s1206.302», "b", some 1⟩], quote := "He/she may wish to limit the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "c", some 5⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "presume lack of interest and close request", cond := ["written response not received within 20 days"], when := "within 20 working days", quote := "administratively close the request without further notification" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "d/1", some 7⟩, rules := [{ kind := .duty, who := "a commercial-use requester", what := "state willingness to pay all processing fees", exc := ["stating willingness under (d)(2)"], refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s1206.302», "d", some 6⟩], quote := "State a willingness to pay all fess" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "d/2", some 8⟩, rules := [{ kind := .duty, who := "a commercial-use requester", what := "state willingness to pay initial search costs", exc := ["stating willingness under (d)(1)"], refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s1206.302», "d", some 6⟩], quote := "State a willingness to pay fees to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "e", some 9⟩, rules := [{ kind := .duty, who := "the requester", what := "state processing order for multiple documents", cond := ["requester only willing to pay limited amount"], quote := "state the order in which he/she would" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "f", some 10⟩, rules := [{ kind := .duty, who := "the request", what := "include sufficient justification to substantiate fee waiver", cond := ["requester is seeking a fee waiver"], quote := "must include sufficient justification to substantiate a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "g", some 11⟩, rules := [{ kind := .permission, who := "a requester", what := "state willingness to pay fees if waiver denied", cond := ["requester is seeking a fee waiver"], quote := "may also choose to state a willingness" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "h", some 12⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "bill requester prior to releasing documents", exc := ["total amount of processing fees under $50.00"], amt := "$50.00", refs := [⟨UsLaw.Cfr.T14.«s1206.302», "h/1", some 13⟩, ⟨UsLaw.Cfr.T14.«s1206.302», "h/2", some 14⟩], quote := "requester will be billed prior to releasing" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "h/1", some 13⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "notify requester of chargeable fee in determination", cond := ["exact amount not known at request time"], refs := [⟨UsLaw.Cfr.T14.«s1206.302», "h", some 12⟩], quote := "requester will be notified in the initial" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "h/2", some 14⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "notify requester of advance payment requirements after estimating", cond := ["advance payment of fees is required"], refs := [⟨UsLaw.Cfr.T14.«s1206.302», "h", some 12⟩], quote := "requester will be notified after the FOIA" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "i", some 15⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "begin processing only after description and fees resolved", quote := "begin processing a request only after the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "j", some 16⟩, rules := [{ kind := .duty, who := "NASA", what := "send fee refund as appropriate", cond := ["determined on appeal requester entitled to waiver"], quote := "refund will be sent as appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.302», "k", some 17⟩, rules := [{ kind := .power, who := "NASA", what := "refuse waiver or reduction if unpaid fees owed", cond := ["unpaid fees remain owed for another request"], quote := "may refuse to consider a waiver or" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "a/1", some 1⟩, rules := [{ kind := .duty, who := "responsible Flight Standards office", what := "notify sponsor in writing that qualification standards not met", exc := ["paragraph (c) applies"], refs := [⟨UsLaw.Cfr.T14.«s60.29», "c", some 11⟩], quote := "notifies the sponsor in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "a/2", some 2⟩, rules := [{ kind := .duty, who := "responsible Flight Standards office", what := "set reasonable period of at least 7 days for sponsor submission", exc := ["paragraph (c) applies"], amt := ">= 7 days", refs := [⟨UsLaw.Cfr.T14.«s60.29», "c", some 11⟩], quote := "sets a reasonable period" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "a/3", some 3⟩, rules := [{ kind := .duty, who := "responsible Flight Standards office", what := "notify sponsor of qualification determination after considering material", exc := ["paragraph (c) applies"], refs := [⟨UsLaw.Cfr.T14.«s60.29», "c", some 11⟩], quote := "notifies the sponsor about the determination" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "a/4", some 4⟩, rules := [{ kind := .effect, who := "disqualification action", what := "effective at least 30 days after sponsor receives notice", exc := ["emergency found under paragraph (c)", "sponsor petitions for reconsideration"], amt := ">= 30 days", refs := [⟨UsLaw.Cfr.T14.«s60.29», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T14.«s60.29», "a/4/ii", some 6⟩], quote := "becomes effective not less than 30" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "a/4/i", some 5⟩, rules := [{ kind := .exemption, who := "responsible Flight Standards office", what := "make qualification withdrawal effective without 30 days notice", cond := ["emergency requires immediate safety action"], refs := [⟨UsLaw.Cfr.T14.«s60.29», "c", some 11⟩], quote := "The responsible Flight Standards office finds" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "a/4/ii", some 6⟩, rules := [{ kind := .exemption, who := "responsible Flight Standards office", what := "stay effective date of disqualification action", cond := ["sponsor petitions for reconsideration"], refs := [⟨UsLaw.Cfr.T14.«s60.29», "b", some 7⟩], quote := "The sponsor petitions the Executive Director" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "b/1", some 8⟩, rules := [{ kind := .procedure, who := "sponsor", what := "petition for reconsideration within 30 days of disqualification notice receipt", amt := "30 days", quote := "must petition for reconsideration of that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "b/2", some 9⟩, rules := [{ kind := .procedure, who := "sponsor", what := "address reconsideration petition to Executive Director Flight Standards Service", quote := "must address its petition to the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "b/3", some 10⟩, rules := [{ kind := .effect, who := "petition for reconsideration", what := "suspends effectiveness of disqualification determination", exc := ["emergency found under paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s60.29», "c", some 11⟩], quote := "suspends the effectiveness of the determination" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "c", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "c/1", some 12⟩, rules := [{ kind := .power, who := "responsible Flight Standards office", what := "withdraw FSTD qualification effective day sponsor receives notice", cond := ["emergency requiring immediate action exists"], refs := [⟨UsLaw.Cfr.T14.«s60.29», "c/2", some 13⟩], quote := "withdraws qualification of some or all" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "c/2", some 13⟩, rules := [{ kind := .duty, who := "responsible Flight Standards office", what := "articulate reasons for emergency finding in notice", cond := ["emergency requiring immediate action exists"], quote := "articulates the reasons for its finding" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "d/1", some 15⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "restored", cond := ["full evaluation for initial qualification passed"], refs := [⟨UsLaw.Cfr.T14.«s60.15», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.17», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s60.29», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s60.29», "c", some 11⟩], quote := "qualification lost under paragraph (a) or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "d/2", some 16⟩, rules := [{ kind := .effect, who := "FSTD qualification", what := "restored", cond := ["necessary initial qualification elements passed"], refs := [⟨UsLaw.Cfr.T14.«s60.15», "", none⟩, ⟨UsLaw.Cfr.T14.«s60.17», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s60.29», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s60.29», "c", some 11⟩], quote := "qualification lost under paragraph (a) or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.29», "e", some 17⟩, rules := [{ kind := .duty, who := "responsible Flight Standards office", what := "consider specified factors in paragraph (d) restoration determinations", refs := [⟨UsLaw.Cfr.T14.«s60.29», "d", some 14⟩], quote := "considers factors including the reason" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
 
-noncomputable def c_s1206_303 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.303»,
+noncomputable def c_s60_3 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.303», "a", some 0⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "provide records in requested format", cond := ["records readily reproducible to that specific format"], quote := "will provide the records in the requested" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.303», "b", some 1⟩, rules := [{ kind := .power, who := "the FOIA office", what := "charge direct costs to convert records to format", cond := ["records not maintained in requested format"], quote := "may charge direct costs associated with converting" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_304 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.304»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.304», "", none⟩, rules := [{ kind := .permission, who := "a requester", what := "ask for expedited processing of a request", refs := [⟨UsLaw.Cfr.T14.«s1206.400», "", none⟩], quote := "may ask for expedited processing of a" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.3», "", none⟩, rules := [{ kind := .effect, who := "terms applicable to part 60", what := "defined in part 1 of this chapter and appendix F", refs := [⟨UsLaw.Cfr.T14.«s1», "", none⟩], quote := "other terms and definitions applicable to" }] }],
     worded := [none] }
 
-noncomputable def c_s1206_305 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.305»,
+noncomputable def c_s60_31 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.31»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.305», "a", some 0⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "acknowledge request and assign individualized tracking number", exc := ["instances in (e) or (f) apply", "processing takes 10 working days or less"], when := "within 10 working days", refs := [⟨UsLaw.Cfr.T14.«s1206.305», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s1206.305», "f", some 5⟩], quote := "acknowledge the request and assign it an" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.305», "b", some 1⟩, rules := [{ kind := .duty, who := "a FOIA office", what := "inform requester of date used for responsive records", exc := ["date begins search is used"], quote := "inform the requester of that date" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.305», "c", some 2⟩, rules := [{ kind := .prohibition, who := "a FOIA office", what := "consider records excluded under FOIA as responsive", refs := [⟨UsLaw.Usc.T5.«s552», "c/1", some 134⟩, ⟨UsLaw.Usc.T5.«s552», "c/2", some 137⟩, ⟨UsLaw.Usc.T5.«s552», "c/3", some 138⟩], quote := "shall not be considered responsive to a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.305», "d", some 3⟩, rules := [{ kind := .power, who := "the Head of a Center", what := "grant or deny requests for Center records", quote := "authorized to grant or to deny any" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.305», "e", some 4⟩, rules := [{ kind := .power, who := "the FOIA office", what := "refer request to or consult another FOIA office", cond := ["records in possession not created at Center"], refs := [⟨UsLaw.Cfr.T14.«s1206.308», "", none⟩], quote := "may refer a request to or consult" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.305», "f", some 5⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "forward misdirected request within 10 working days", when := "within 10 working days of receipt", quote := "promptly forward it to that FOIA office" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s1206_306 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.306»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.306», "a", some 0⟩, rules := [{ kind := .duty, who := "NASA", what := "determine grant or denial within twenty working days", exc := ["unusual or exceptional circumstances"], when := "within 20 working days of receipt", quote := "have twenty (20) working days from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.306», "b", some 1⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "begin processing request", cond := ["fees not expected to exceed $50.00", "scope complies with § 1206.301"], amt := "$50.00", refs := [⟨UsLaw.Cfr.T14.«s1206.301», "", none⟩], quote := "will begin processing the request" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.306», "c", some 2⟩, rules := [{ kind := .duty, who := "the FOIA office", what := "notify requester in writing of grant or denial", cond := ["office contacted requester and requester provided response"], quote := "notify the requester in writing of the" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s1206_307 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.307»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "", none⟩, rules := [{ kind := .duty, who := "NASA", what := "withhold records", cond := ["foresee harm to protected interest or disclosure prohibited"], quote := "NASA shall withhold records only when" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "a/1", some 1⟩, rules := [{ kind := .duty, who := "FOIA office", what := "advise requester in writing record is exempt in full or part", quote := "advise the requester in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "a/2", some 2⟩, rules := [{ kind := .duty, who := "FOIA office", what := "advise requester records do not exist or are not reasonably described", quote := "advise the requester in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "a/3", some 3⟩, rules := [{ kind := .duty, who := "FOIA office", what := "advise requester record not readily reproducible in format requested", quote := "advise the requester in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "a/4/i", some 5⟩, rules := [{ kind := .duty, who := "FOIA office", what := "advise denial is procedural when fee waiver not granted", quote := "advise the requester in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "a/4/ii", some 6⟩, rules := [{ kind := .duty, who := "FOIA office", what := "advise denial is procedural when expedited processing not provided", quote := "advise the requester in writing that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "b/1", some 8⟩, rules := [{ kind := .duty, who := "FOIA office", what := "include responsible person name title or position in denial notification", quote := "The denial notification must include" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "b/2", some 9⟩, rules := [{ kind := .duty, who := "FOIA office", what := "include brief statement of reasons and applied exemptions in denial", quote := "The denial notification must include" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "b/3", some 10⟩, rules := [{ kind := .duty, who := "FOIA office", what := "include estimate of volume of withheld records in denial", exc := ["estimate would harm protected interest"], quote := "The denial notification must include" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "b/4", some 11⟩, rules := [{ kind := .duty, who := "NASA", what := "include appeal info liaison availability and dispute resolution notice", quote := "A statement that the denial may" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "c", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "c/1", some 13⟩, rules := [{ kind := .duty, who := "FOIA office", what := "segregate and release non-exempt material", exc := ["intertwined leaving only meaningless words"], quote := "Segregate and release the non-exempt material" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "c/2", some 14⟩, rules := [{ kind := .duty, who := "FOIA office", what := "indicate redacted amount and FOIA exemptions on released portions", exc := ["indication harms protected interest"], quote := "Indicate on the released portion(s)" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.307», "c/3", some 15⟩, rules := [{ kind := .duty, who := "FOIA office", what := "place exemption at place of excision", cond := ["technically feasible"], quote := "place the exemption at the place" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s1206_308 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.308»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "a", some 0⟩, rules := [{ kind := .other, who := "FOIA office", what := "conduct referrals and consultations within or outside Agency", quote := "Referrals and consultations can occur within" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "b/1", some 2⟩, rules := [{ kind := .permission, who := "FOIA office", what := "consult with responsible FOIA office before deciding release", quote := "Consult with the other FOIA office" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "b/2", some 3⟩, rules := [{ kind := .permission, who := "FOIA office", what := "refer request and records to responsible FOIA office", quote := "Refer the request, along with the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "c", some 4⟩, rules := [{ kind := .duty, who := "FOIA office", what := "notify requester of partial referral and provide FOIA contact info", cond := ["refers part of request to internal office"], quote := "notify the requester of the partial" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "d", some 5⟩, rules := [{ kind := .duty, who := "FOIA office", what := "refer request and records originating with other agency to it", quote := "generally refer the request and any" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "e", some 6⟩, rules := [{ kind := .duty, who := "FOIA office", what := "document referral, keep copy, notify requester, provide contact info", exc := ["identification discloses sensitive exempt fact"], quote := "document the referral and maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "f/1", some 8⟩, rules := [{ kind := .duty, who := "FOIA office", what := "make release determination after consultation if record is NASA primary interest", quote := "make the release determination itself" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "f/2", some 9⟩, rules := [{ kind := .duty, who := "FOIA office", what := "make release determination after consultation if NASA better positioned", quote := "make the release determination itself" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "f/3", some 10⟩, rules := [{ kind := .duty, who := "FOIA office", what := "make release determination after consultation if originating agency not subject FOIA", quote := "make the release determination itself" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "f/4", some 11⟩, rules := [{ kind := .duty, who := "FOIA office", what := "make release determination after consultation if more efficient or practical", quote := "make the release determination itself" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "g", some 12⟩, rules := [{ kind := .duty, who := "FOIA office", what := "refer request for classified records to classifying agency", quote := "must refer the request to that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "h", some 13⟩, rules := [{ kind := .duty, who := "FOIA office", what := "return request for records under another agency purview and close", quote := "return the request to the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.308», "h/i", some 14⟩, rules := [{ kind := .duty, who := "Agency", what := "handle consultations and referrals by initial receipt date", quote := "All consultations and referrals received by" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s1206_400 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "a", some 0⟩, rules := [{ kind := .duty, who := "FOIA office", what := "process requests in order received in each track normally", quote := "FOIA office will normally process requests" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "b/1", some 2⟩, rules := [{ kind := .duty, who := "FOIA office", what := "place simple request in simple track", quote := "Simple—A request that can be processed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "b/2", some 3⟩, rules := [{ kind := .duty, who := "FOIA office", what := "place complex request in complex track", quote := "Complex—A request that will take" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "b/3", some 4⟩, rules := [{ kind := .duty, who := "FOIA office", what := "process request in expedited track if exceptional need shown", refs := [⟨UsLaw.Cfr.T14.«s1206.400», "c", some 5⟩], quote := "processed in this track if the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "c/1", some 6⟩, rules := [{ kind := .duty, who := "FOIA office", what := "process on expedited basis for imminent threat to life safety", quote := "Requests and appeals will be processed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "c/2", some 7⟩, rules := [{ kind := .duty, who := "FOIA office", what := "process on expedited basis for urgency to inform public", refs := [⟨UsLaw.Cfr.T14.«s1206.400», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T14.«s1206.400», "c/2/ii", some 9⟩], quote := "Requests and appeals will be processed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "c/2/i", some 8⟩, rules := [{ kind := .effect, who := "person primarily engaged in disseminating information", what := "includes representative of news media in most situations", quote := "representative of the news media and" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "requested information", what := "must have particular value lost if not quickly disseminated", refs := [⟨UsLaw.Cfr.T14.«s1206.400», "c/2", some 7⟩], quote := "To substantiate paragraph (c)(2) of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "c/3", some 10⟩, rules := [{ kind := .duty, who := "FOIA office", what := "process on expedited basis for loss of substantial due process", quote := "Requests and appeals will be processed" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "d", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "d/1", some 12⟩, rules := [{ kind := .duty, who := "requester", what := "explain in detail how request meets expedited criteria", refs := [⟨UsLaw.Cfr.T14.«s1206.400», "c", some 5⟩], quote := "Explains in detail how the request" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "d/2", some 13⟩, rules := [{ kind := .duty, who := "requester", what := "certify explanation is true and correct", quote := "Certifies that the explanation is true" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "d/3", some 14⟩, rules := [{ kind := .duty, who := "requester", what := "substantiate public interest", cond := ["request made referencing paragraph (c)(2)"], refs := [⟨UsLaw.Cfr.T14.«s1206.400», "c/2", some 7⟩], quote := "requester must substantiate the public interest" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "e", some 15⟩, rules := [{ kind := .permission, who := "requester", what := "request expedited processing at any time from responsible FOIA office", quote := "request for expedited processing may be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "f", some 16⟩, rules := [{ kind := .duty, who := "FOIA office", what := "notify requester of expedited processing decision within 10 calendar days", when := "within 10 calendar days of receipt", quote := "must notify the requester of its" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "g", some 17⟩, rules := [{ kind := .duty, who := "FOIA office", what := "process granted expedited request on first-in first-out basis", quote := "processed on a first-in, first-out" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "h", some 18⟩, rules := [{ kind := .duty, who := "FOIA office", what := "notify requester of expedited denial appeal info and queue placement", quote := "notify the requester and provide information" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.400», "h/i", some 19⟩, rules := [{ kind := .right, who := "requester", what := "appeal for non-response if expedited decision not sent in 10 days", when := "within 10 calendar days from receipt", quote := "requester may file an appeal for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s1206_401 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.401», "a", some 0⟩, rules := [{ kind := .duty, who := "FOIA staff", what := "send acknowledgement letter with tracking number within 10 working days", when := "within 10 working days of receipt", quote := "FOIA staff will send an acknowledgement" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.401», "b", some 1⟩, rules := [{ kind := .definition, who := "initial determination", what := "decision on locating records and making available or withholding", quote := "An initial determination is a decision" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.401», "c", some 2⟩, rules := [{ kind := .duty, who := "FOIA office", what := "make determination and send letter within 20 working days", exc := ["unusual circumstances exist"], when := "within 20 working days of receipt", refs := [⟨UsLaw.Cfr.T14.«s1206.403», "", none⟩], quote := "initial determination letter within 20 working" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.401», "d", some 3⟩, rules := [{ kind := .effect, who := "basic time limit", what := "begins on receipt by appropriate office or maximum 10 days", amt := "10 working days", quote := "basic time limit for a misdirected" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.401», "e", some 4⟩, rules := [{ kind := .duty, who := "FOIA office", what := "include reasons, official name and title, and appeal and dispute rights", cond := ["determination does not comply fully with request"], quote := "Any notification of an initial determination" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s1206_402 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.402», "a", some 0⟩, rules := [{ kind := .permission, who := "FOIA office", what := "suspend 20-day period once awaiting clarifying information from requester", quote := "may make one request to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.402», "b", some 1⟩, rules := [{ kind := .permission, who := "FOIA office", what := "suspend 20-day period as necessary to clarify fee issues", quote := "temporarily suspend (toll) the 20-day" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s1206_403 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.403»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "a", some 0⟩, rules := [{ kind := .permission, who := "FOIA office", what := "extend determination time limits up to 10 working days", cond := ["unusual circumstances exist"], when := "before expiration of 20 working days", amt := "10 working days", refs := [⟨UsLaw.Cfr.T14.«s1206.403», "b", some 3⟩], quote := "time limits for an initial determination" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "a/1", some 1⟩, rules := [{ kind := .duty, who := "FOIA office", what := "notify requester in writing of unusual circumstances", refs := [⟨UsLaw.Cfr.T14.«s1206.403», "a", some 0⟩], quote := "unusual circumstances surrounding the extension" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "a/2", some 2⟩, rules := [{ kind := .duty, who := "FOIA office", what := "notify requester in writing of expected completion date", refs := [⟨UsLaw.Cfr.T14.«s1206.403», "a", some 0⟩], quote := "date by which the FOIA office" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "b", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "b/1", some 4⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "search and collection of records from other offices", quote := "need to search for and collect" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "b/2", some 5⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "search, collection, and examination of voluminous documents", quote := "search for, collect, and appropriately" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "b/3", some 6⟩, rules := [{ kind := .definition, who := "unusual circumstances", what := "coordination or consultation with interested NASA office or agency", quote := "need to coordinate and/or consult with" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "c/1", some 8⟩, rules := [{ kind := .duty, who := "FOIA office", what := "offer opportunity to limit scope or arrange alternative timeframe", cond := ["processing will or expected to exceed 30 days"], amt := "30 working days", quote := "Provide the opportunity to limit the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "c/2", some 9⟩, rules := [{ kind := .duty, who := "FOIA office", what := "provide contact info for NASA FOIA Public Liaison", cond := ["processing will or expected to exceed 30 days"], amt := "30 working days", quote := "Provide contact information for the NASA" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "c/3", some 10⟩, rules := [{ kind := .duty, who := "FOIA office", what := "offer right to seek dispute resolution from OGIS", cond := ["processing will or expected to exceed 30 days"], amt := "30 working days", quote := "Offer the right of the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "c/4", some 11⟩, rules := [{ kind := .duty, who := "FOIA office", what := "provide information regarding intended determination", cond := ["processing will or expected to exceed 30 days"], amt := "30 working days", quote := "Provide information regarding the intended determination" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "c/5", some 12⟩, rules := [{ kind := .duty, who := "FOIA office", what := "make available designated FOIA contact and FOIA Public Liaison", cond := ["processing will or expected to exceed 30 days"], amt := "30 working days", refs := [⟨UsLaw.Cfr.T14.«s1206.403», "c", some 7⟩], quote := "Shall make available its designated FOIA" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.403», "d", some 13⟩, rules := [{ kind := .effect, who := "requester refusal", what := "may be considered factor in determining exceptional circumstances", quote := "requester's refusal to reasonably modify the" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "maintain MQTG and each amendment for each sponsored FSTD", quote := "maintain the following records for each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/2", some 2⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "maintain record of FSTD modifications affected under § 60.23", refs := [⟨UsLaw.Cfr.T14.«s60.23», "", none⟩], quote := "maintain the following records for each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "maintain copy of qualification evaluation results since original Statement", quote := "Results of the qualification evaluations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "maintain copy of objective test results for 2 years", amt := "2 years", refs := [⟨UsLaw.Cfr.T14.«s60.19», "a", some 0⟩], quote := "Results of the objective tests conducted" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/3/iii", some 6⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "maintain copy of continuing qualification evaluations for specified period", amt := "2 years", quote := "Results of the previous three continuing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/3/iv", some 7⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "maintain comments obtained under § 60.9(b) for at least 90 days", amt := ">= 90 days", refs := [⟨UsLaw.Cfr.T14.«s60.9», "b", some 1⟩], quote := "Comments obtained in accordance with §" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/4", some 8⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "maintain record of discrepancy log entries with specified details for 2 years", amt := "2 years", refs := [⟨UsLaw.Cfr.T14.«s60.31», "a/4/i", some 9⟩, ⟨UsLaw.Cfr.T14.«s60.31», "a/4/ii", some 10⟩, ⟨UsLaw.Cfr.T14.«s60.31», "a/4/iii", some 11⟩, ⟨UsLaw.Cfr.T14.«s60.31», "a/4/iv", some 12⟩], quote := "A record of all discrepancies entered" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/4/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/4/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/4/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "a/4/iv", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.31», "b", some 13⟩, rules := [{ kind := .duty, who := "FSTD sponsor", what := "maintain specified records in plain language or acceptable coded form", quote := "must be maintained in plain language" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s1206_500 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.500»,
+noncomputable def c_s60_35 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.35»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "a", some 0⟩, rules := [{ kind := .definition, who := "Search", what := "all time spent looking for material responsive to request", quote := "Search includes all time spent looking" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "b", some 1⟩, rules := [{ kind := .permission, who := "FOIA offices", what := "bill search charges when record cannot be located or disclosed", refs := [⟨UsLaw.Cfr.T14.«s1206.308», "", none⟩], quote := "Search charges, as set forth in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "c", some 2⟩, rules := [{ kind := .duty, who := "FOIA offices", what := "charge fees based on receipt date unless waiver granted", refs := [⟨UsLaw.Cfr.T14.«s1206.506», "", none⟩, ⟨UsLaw.Cfr.T14.«s1206.507», "", none⟩], quote := "FOIA offices shall charge the following" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "d/1", some 4⟩, rules := [{ kind := .effect, who := "search fee", what := "average quarter-hour GS-6 Step 5 base salary plus DC locality plus 16%", scope := "clerical search personnel", quote := "Clerical—Based on a GS-6, Step" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "d/2", some 5⟩, rules := [{ kind := .effect, who := "search fee", what := "average quarter-hour GS-11 Step 7 pay plus DC locality plus 16%", scope := "professional search personnel", quote := "Professional—Based on a GS-11, Step" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "d/3", some 6⟩, rules := [{ kind := .effect, who := "search fee", what := "average quarter-hour GS-14 Step 2 pay plus DC locality plus 16%", scope := "managerial search personnel", quote := "Managerial—Based on GS-14, Step" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "e", some 7⟩, rules := [{ kind := .duty, who := "FOIA offices", what := "charge requesters direct costs for search requiring new programming", quote := "Requesters will be charged the direct" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.500», "f", some 8⟩, rules := [{ kind := .duty, who := "FOIA offices", what := "charge additional retrieval costs per NARA Transactional Billing Rate Schedule", quote := "additional costs shall be charged in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+      { loc := ⟨UsLaw.Cfr.T14.«s60.35», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any device", what := "be eligible for Level C or D FFS qualification", exc := ["necessary equipment and appliances are installed and operating"], scope := "Level C or Level D FFS", quote := "No device will be eligible for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.35», "b", some 1⟩, rules := [{ kind := .prohibition, who := "any device", what := "be eligible for Level A or B FFS qualification", exc := ["necessary equipment and appliances are installed and operating"], scope := "Level A or Level B FFS", quote := "No device will be eligible for" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s1206_501 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.501»,
+noncomputable def c_s60_37 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.37»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.501», "a", some 0⟩, rules := [{ kind := .definition, who := "Review", what := "process of examining located document to determine disclosability", quote := "Review means the process of examining" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.501», "b", some 1⟩, rules := [{ kind := .effect, who := "review fees", what := "assessed in connection with initial review of record", quote := "Review fees will be assessed in" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.501», "c", some 2⟩, rules := [{ kind := .duty, who := "FOIA office", what := "charge review fees to commercial use requesters", quote := "Review fees will be charged to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.501», "d", some 3⟩, rules := [{ kind := .prohibition, who := "FOIA office", what := "charge for review at administrative appeal stage of initial exemptions", exc := ["appellate authority determines exemption no longer applies"], quote := "No charge will be made for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.501», "e", some 4⟩, rules := [{ kind := .effect, who := "review fees", what := "charged at same rates as search fees under § 1206.500", refs := [⟨UsLaw.Cfr.T14.«s1206.500», "", none⟩], quote := "charged at the same rates as" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.501», "f", some 5⟩, rules := [{ kind := .permission, who := "FOIA office", what := "charge review fees even if record is not disclosed", quote := "Review fees can be charged even" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.501», "g", some 6⟩, rules := [{ kind := .prohibition, who := "FOIA office", what := "include costs of resolving issues of law or policy in review fees", refs := [⟨UsLaw.Cfr.T14.«s1206.501», "", none⟩], quote := "Review fees will not include costs" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T14.«s60.37», "a", some 0⟩, rules := [{ kind := .power, who := "responsible Flight Standards office", what := "issue US statement of qualification based on contracting State evaluation", refs := [⟨UsLaw.Cfr.T14.«s60.37», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s60.37», "a/2", some 2⟩], quote := "may be used as the basis" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.37», "a/1", some 1⟩, rules := [{ kind := .power, who := "responsible Flight Standards office", what := "issue US statement of qualification under BASA", quote := "A BASA between the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.37», "a/2", some 2⟩, rules := [{ kind := .power, who := "responsible Flight Standards office", what := "issue US statement of qualification under SIP", refs := [⟨UsLaw.Cfr.T14.«s60.37», "a/1", some 1⟩], quote := "A Simulator Implementation Procedure (SIP) established" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.37», "b", some 3⟩, rules := [{ kind := .duty, who := "simulator implementation procedure", what := "contain conditions and limitations on qualification validation and issuance", quote := "The SIP must contain any conditions" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1206_502 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.502»,
+noncomputable def c_s60_4 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "a", some 0⟩, rules := [{ kind := .definition, who := "Duplication", what := "reproducing copy of record or information necessary to respond", quote := "Duplication is reproducing a copy of" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "b", some 1⟩, rules := [{ kind := .duty, who := "FOIA offices", what := "honor format preference if readily reproducible; otherwise cease processing upon refusal", quote := "FOIA offices shall honor a requester's" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "c", some 2⟩, rules := [{ kind := .duty, who := "FOIA office", what := "provide one copy per request at regular copy rate per page", cond := ["standard-sized photocopies or scans supplied"], quote := "FOIA office will provide one copy" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "d", some 3⟩, rules := [{ kind := .duty, who := "FOIA offices", what := "charge direct costs plus quarter-hour personnel rates for electronic media", quote := "charge the direct costs of producing" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "e", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "pay page copy fee and quarter-hour personnel scanning charges", cond := ["NASA staff must scan paper documents"], quote := "requester shall pay the appropriate copy" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "f", some 5⟩, rules := [{ kind := .duty, who := "FOIA offices", what := "charge direct costs and specified per-page or contractor duplication fees", amt := "$0.15 per page, $0.30 double-sided", quote := "standard-sized copies of documents such as" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "g", some 6⟩, rules := [{ kind := .effect, who := "charge", what := "personnel time at specified rates or direct costs; computer time direct costs", cond := ["request requires computerized search or printout"], quote := "charge for the time of personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "h", some 7⟩, rules := [{ kind := .permission, who := "FOIA offices", what := "charge reasonable standard fees for additional search or duplication direct costs", quote := "Reasonable standard fees may be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "h/i", some 8⟩, rules := [{ kind := .permission, who := "NASA", what := "elect to provide special services and charge full cost", refs := [⟨UsLaw.Cfr.T14.«s1206.502», "h/i/1", some 9⟩, ⟨UsLaw.Cfr.T14.«s1206.502», "h/i/2", some 10⟩, ⟨UsLaw.Cfr.T14.«s1206.502», "h/i/3", some 11⟩], quote := "Complying with requests for special services" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "h/i/1", some 9⟩, rules := [{ kind := .effect, who := "special service fee", what := "full cost of certifying records are true copies", refs := [⟨UsLaw.Cfr.T14.«s1206.502», "h/i", some 8⟩], quote := "Certifying that records are true copies" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "h/i/2", some 10⟩, rules := [{ kind := .effect, who := "special service fee", what := "full cost of sending records by special methods", refs := [⟨UsLaw.Cfr.T14.«s1206.502», "h/i", some 8⟩], quote := "Sending records by special methods such" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.502», "h/i/3", some 11⟩, rules := [{ kind := .effect, who := "special service fee", what := "full cost of packaging and mailing bulky records", refs := [⟨UsLaw.Cfr.T14.«s1206.502», "h/i", some 8⟩], quote := "Packaging and mailing bulky records that" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s60.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.4», "a", some 0⟩, rules := [{ kind := .effect, who := "appendix A to part 60", what := "contains QPS for Airplane Flight Simulators", quote := "Appendix A contains the QPS for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.4», "b", some 1⟩, rules := [{ kind := .effect, who := "appendix B to part 60", what := "contains QPS for Airplane Flight Training Devices", quote := "Appendix B contains the QPS for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.4», "c", some 2⟩, rules := [{ kind := .effect, who := "appendix C to part 60", what := "contains QPS for Helicopter Flight Simulators", quote := "Appendix C contains the QPS for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.4», "d", some 3⟩, rules := [{ kind := .effect, who := "appendix D to part 60", what := "contains QPS for Helicopter Flight Training Devices", quote := "Appendix D contains the QPS for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.4», "e", some 4⟩, rules := [{ kind := .effect, who := "appendix E to part 60", what := "contains QPS for Quality Management Systems for FSTDs", quote := "Appendix E contains the QPS for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.4», "f", some 5⟩, rules := [{ kind := .effect, who := "appendix F to part 60", what := "contains QPS for Definitions and Abbreviations for FSTDs", quote := "Appendix F contains the QPS for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s60_5 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.5», "a", some 0⟩, rules := [{ kind := .prohibition, who := "sponsor", what := "must not use, allow, or offer FSTD for crew training or evaluation", exc := ["sponsor established and follows approved quality management system"], when := "after May 30, 2010", quote := "no sponsor may use or allow" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.5», "b", some 1⟩, rules := [{ kind := .duty, who := "QMS program", what := "must provide process for identifying deficiencies and documenting program changes", quote := "The QMS program must provide a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.5», "c", some 2⟩, rules := [{ kind := .duty, who := "sponsor", what := "must change program and obtain approval before implementation upon notification of deficiency", quote := "the sponsor must, after notification by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.5», "d", some 3⟩, rules := [{ kind := .permission, who := "sponsor", what := "may petition Executive Director of Flight Standards Service for reconsideration of finding", when := "within 30 days after receiving notice", refs := [⟨UsLaw.Cfr.T14.«s60.5», "c", some 2⟩], quote := "the sponsor may file a petition" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s60_7 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "a", some 0⟩, rules := [{ kind := .right, who := "person", what := "eligible to apply to be sponsor of an FSTD", cond := ["conditions in (a)(1) and (a)(2) are met"], refs := [⟨UsLaw.Cfr.T14.«s60.7», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s60.7», "a/2", some 2⟩], quote := "A person is eligible to apply" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b", some 3⟩, rules := [{ kind := .definition, who := "sponsor", what := "person meeting conditions in paragraphs (b)(1) through (b)(6)", refs := [⟨UsLaw.Cfr.T14.«s60.7», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b/3", some 8⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b/4", some 9⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b/5", some 10⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b/6", some 11⟩, ⟨UsLaw.Cfr.T14.«s60.5», "", none⟩], quote := "A person is a sponsor if" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b/5", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "b/6", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "c", some 12⟩, rules := [{ kind := .penalty, who := "person", what := "forfeits right to sponsor FSTD and ineligible to apply for 12 months", cond := ["use requirements of (b)(2) and (b)(5) or (b)(6) not met"], refs := [⟨UsLaw.Cfr.T14.«s60.7», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b/5", some 10⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b/6", some 11⟩], quote := "the person will forfeit the right" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "d", some 13⟩, rules := [{ kind := .permission, who := "FSTD sponsor", what := "may sponsor any number of other FSTDs", cond := ["condition in (d)(1) or (d)(2) is met"], refs := [⟨UsLaw.Cfr.T14.«s60.7», "d/1", some 14⟩, ⟨UsLaw.Cfr.T14.«s60.7», "d/2", some 15⟩, ⟨UsLaw.Cfr.T14.«s60.7», "b", some 3⟩], quote := "an FSTD sponsor may sponsor any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "d/1", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.7», "d/2", some 15⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s60_9 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s60.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "a", some 0⟩, rules := [{ kind := .duty, who := "sponsor", what := "must allow responsible Flight Standards office upon request to inspect FSTD and records", quote := "The sponsor must allow the responsible" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "b/1", some 2⟩, rules := [{ kind := .duty, who := "sponsor", what := "must establish mechanism to receive written comments regarding FSTD and operation", quote := "Establish a mechanism to receive written" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "b/2", some 3⟩, rules := [{ kind := .duty, who := "sponsor", what := "must post Statement of Qualification in or adjacent to FSTD physically or electronically", quote := "Post in or adjacent to the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "c", some 4⟩, rules := [{ kind := .duty, who := "sponsor", what := "must identify by name one individual to be management representative", refs := [⟨UsLaw.Cfr.T14.«s60.9», "c/1", some 5⟩, ⟨UsLaw.Cfr.T14.«s60.9», "c/2", some 6⟩, ⟨UsLaw.Cfr.T14.«s60.9», "c/3", some 10⟩, ⟨UsLaw.Cfr.T14.«s60.9», "c/4", some 11⟩], quote := "identify to the responsible Flight Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "c/1", some 5⟩, rules := [{ kind := .prohibition, who := "FSTD", what := "must not have more than one person serving as management representative", quote := "one FSTD must not have more" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "c/2", some 6⟩, rules := [{ kind := .duty, who := "management representative", what := "must monitor qualification, ensure QMS implementation, and regularly brief sponsor management", refs := [⟨UsLaw.Cfr.T14.«s60.9», "c/2/i", some 7⟩, ⟨UsLaw.Cfr.T14.«s60.9», "c/2/ii", some 8⟩, ⟨UsLaw.Cfr.T14.«s60.9», "c/2/iii", some 9⟩], quote := "Each MR must be an employee" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "c/2/i", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "c/2/ii", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "c/2/iii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "c/3", some 10⟩, rules := [{ kind := .effect, who := "management representative", what := "serves as primary contact point between sponsor and responsible Flight Standards office", quote := "The MR serves as the primary" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s60.9», "c/4", some 11⟩, rules := [{ kind := .permission, who := "management representative", what := "may delegate paragraph (c)(2) and (c)(3) duties to individual at each location", refs := [⟨UsLaw.Cfr.T14.«s60.9», "c/2", some 6⟩, ⟨UsLaw.Cfr.T14.«s60.9», "c/3", some 10⟩], quote := "The MR may delegate the duties" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s1206_503 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.503»,
+noncomputable def c_s61_1 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "a", some 0⟩, rules := [{ kind := .prohibition, who := "NASA", what := "charge search fees", exc := ["records sought for commercial use"], quote := "No search fees will be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "b", some 1⟩, rules := [{ kind := .prohibition, who := "NASA", what := "charge search fees or duplication fees", cond := ["NASA fails to comply with time limits"], exc := ["described in paragraphs (b)(1) through (3)"], refs := [⟨UsLaw.Cfr.T14.«s1206.503», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s1206.503», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s1206.503», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s1206.503», "b/3", some 4⟩], quote := "it may not charge search fees" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "b/1", some 2⟩, rules := [{ kind := .effect, who := "NASA failure to comply with time limit", what := "excused for an additional 10 days", cond := ["unusual circumstances apply", "timely written notice provided"], refs := [⟨UsLaw.Cfr.T14.«s1206.503», "b", some 1⟩], quote := "shall be excused for an additional" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "b/2", some 3⟩, rules := [{ kind := .permission, who := "NASA", what := "charge search fees or duplication fees", cond := ["unusual circumstances apply", "over 5,000 pages necessary", "required notice and discussion steps taken"], refs := [⟨UsLaw.Cfr.T14.«s1206.503», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s552», "a/6/B/ii", some 76⟩], quote := "the Agency may charge search fees" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "b/3", some 4⟩, rules := [{ kind := .effect, who := "NASA failure to comply with time limits", what := "excused for length of time in order", cond := ["court determined exceptional circumstances exist"], refs := [⟨UsLaw.Cfr.T14.«s1206.503», "b", some 1⟩], quote := "shall be excused for the length" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "c", some 5⟩, rules := [{ kind := .prohibition, who := "NASA", what := "charge search or review fees for quarter-hour", exc := ["more than half period required"], quote := "No search or review fees will" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "d", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "d/1", some 7⟩, rules := [{ kind := .duty, who := "NASA", what := "provide first 100 duplication pages free", exc := ["requester seeking records for commercial use"], quote := "The first 100 pages of duplication" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "d/2", some 8⟩, rules := [{ kind := .duty, who := "NASA", what := "provide first two hours search free", exc := ["requester seeking records for commercial use"], quote := "The first two hours of search." }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.503», "e", some 9⟩, rules := [{ kind := .prohibition, who := "NASA", what := "charge any fee", cond := ["calculated fee is under $50.00"], amt := "$50.00", refs := [⟨UsLaw.Cfr.T14.«s1206.504», "", none⟩], quote := "no fee will be charged." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "a/1", some 1⟩, rules := [{ kind := .effect, who := "14 CFR 61", what := "prescribes airman certificates and ratings requirements, conditions, privileges, and limitations", exc := ["provided in 14 CFR parts 107 and 194"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "a/2", some 2⟩, rules := [{ kind := .effect, who := "14 CFR 61", what := "prescribes airman authorization requirements, conditions, privileges, and limitations", exc := ["provided in 14 CFR parts 107 and 194"], quote := "The requirements for issuing pilot, flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "a/3", some 3⟩, rules := [{ kind := .effect, who := "14 CFR 61", what := "prescribes requirements for certificates/ratings for Administrator-approved courses", exc := ["provided in 14 CFR parts 107 and 194"], quote := "The requirements for issuing pilot, flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "b", some 4⟩, rules := [{ kind := .definition, who := "accredited", what := "has meaning defined in 34 CFR 600.2", refs := [⟨UsLaw.Cfr.T34.«s600.2», "", none⟩], quote := "Accredited has the same meaning as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "b/i", some 5⟩, rules := [{ kind := .definition, who := "authorized instructor", what := "ground instructor compliant with 14 CFR 61.217 conducting authorized ground training", refs := [⟨UsLaw.Cfr.T14.«s61.217», "", none⟩], quote := "A person who holds a ground" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "b/ii", some 6⟩, rules := [{ kind := .definition, who := "authorized instructor", what := "flight instructor compliant with 14 CFR 61.197 conducting authorized training", refs := [⟨UsLaw.Cfr.T14.«s61.197», "", none⟩], quote := "A person who holds a flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "b/iii", some 7⟩, rules := [{ kind := .definition, who := "authorized instructor", what := "person authorized by Administrator to provide training under specified parts", quote := "A person authorized by the Administrator" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "i", some 8⟩, rules := [{ kind := .definition, who := "cross-country time", what := "flight time by certificate holder landing elsewhere via dead reckoning/navigation", exc := ["provided in paragraphs (ii) through (vii)"], refs := [⟨UsLaw.Cfr.T14.«s61.1», "i/A", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.1», "i/B", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.1», "i/C", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.1», "i/D", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.1», "i/D", some 12⟩], quote := "time acquired during flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "i/A", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "i/B", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "i/C", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "i/D", some 12⟩, rules := [{ kind := .definition, who := "cross-country time", what := "flight time for specified certificates/ratings with landing over 50 nm", amt := "50 nautical miles", refs := [⟨UsLaw.Cfr.T14.«s61.1», "i/D", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.1», "i/D", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.1», "i/D", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "c", some 8⟩], quote := "at least a straight-line distance" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "v/C/i", some 17⟩, rules := [{ kind := .definition, who := "pilot time", what := "time serving as required pilot flight crewmember", quote := "Serves as a required pilot flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "v/C/ii", some 18⟩, rules := [{ kind := .definition, who := "pilot time", what := "time receiving authorized training in aircraft or approved simulator/device", quote := "Receives training from an authorized instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "v/C/iii", some 19⟩, rules := [{ kind := .definition, who := "pilot time", what := "time giving training as authorized instructor in aircraft or simulator/device", quote := "Gives training as an authorized instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.1», "v/C/iv", some 20⟩, rules := [{ kind := .definition, who := "pilot time", what := "time serving as SIC under 14 CFR 135.99(c) meeting 61.159(c)", refs := [⟨UsLaw.Cfr.T14.«s135.99», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.159», "c", some 15⟩], quote := "Serves as second in command in" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s1206_504 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.504»,
+noncomputable def c_s61_100 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.504», "a", some 0⟩, rules := [{ kind := .duty, who := "NASA", what := "charge for processing requests under FOIA", refs := [⟨UsLaw.Cfr.T14.«s1206.504», "", none⟩], quote := "NASA shall charge for processing requests" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.504», "b", some 1⟩, rules := [{ kind := .duty, who := "NASA", what := "place request on hold until written commitment", cond := ["actual or estimated fees exceed $50.00"], amt := "$50.00", quote := "request shall be placed on hold" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.504», "c", some 2⟩, rules := [{ kind := .duty, who := "FOIA office", what := "stop processing and notify requester", cond := ["actual cost exceeds agreed amount"], quote := "FOIA office will stop processing" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.504», "d", some 3⟩, rules := [{ kind := .effect, who := "direct costs", what := "included on invoice as appropriate", quote := "Direct costs, meaning those expenditures that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.504», "e", some 4⟩, rules := [{ kind := .permission, who := "NASA", what := "charge interest on unpaid bill", when := "starting 31st day following billing date", refs := [⟨UsLaw.Usc.T31.«s3717», "", none⟩], quote := "NASA may charge interest on any" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.504», "f", some 5⟩, rules := [{ kind := .duty, who := "NASA", what := "send releaseable documents following initial determination", cond := ["processing fees are less than $50.00"], amt := "$50.00", quote := "NASA will send all releaseable documents" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.504», "g", some 6⟩, rules := [{ kind := .duty, who := "NASA", what := "send final billing when initial determination completed", quote := "Final billing will be sent when" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s61.100», "a", some 0⟩, rules := [{ kind := .exemption, who := "applicant on island", what := "exempt from 61.99(a)(1) if overwater flight exceeds 10 NM", amt := "10 nautical miles", refs := [⟨UsLaw.Cfr.T14.«s61.99», "a/1", some 1⟩], quote := "need not comply with the requirements" },
+        { kind := .duty, who := "applicant on island", what := "complete dual flight between airports with 3 landings", cond := ["other civil airports available without 10 NM overwater"], amt := "10 nautical miles, 3 landings", quote := "must show completion of a dual" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.100», "b", some 1⟩, rules := [{ kind := .effect, who := "recreational pilot certificate", what := "issued with passenger carrying limitation beyond 10 NM from island", amt := "10 nautical miles", refs := [⟨UsLaw.Cfr.T14.«s61.100», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.99», "a/1", some 1⟩], quote := "issued a pilot certificate with an" },
+        { kind := .permission, who := "recreational pilot certificate holder", what := "amend limitation to include another island upon meeting paragraph (a)", refs := [⟨UsLaw.Cfr.T14.«s61.100», "a", some 0⟩], quote := "limitation may be subsequently amended to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.100», "c", some 2⟩, rules := [{ kind := .right, who := "applicant", what := "have island passenger carrying limitation removed upon meeting 61.99(a)(1)", refs := [⟨UsLaw.Cfr.T14.«s61.99», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.100», "b", some 1⟩], quote := "may have the limitation(s) in paragraph" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s61_101 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "a/1", some 1⟩, rules := [{ kind := .permission, who := "recreational pilot", what := "carry no more than one passenger", amt := "1 passenger", quote := "Carry no more than one passenger" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not pay less than pro rata share of flight expenses", cond := ["expenses involve only fuel, oil, airport, rental fees"], quote := "Not pay less than the pro" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "b", some 3⟩, rules := [{ kind := .permission, who := "recreational pilot", what := "act as pilot in command within 50 NM of departure", cond := ["b/1", "b/2", "b/3", "b/4"], amt := "50 nautical miles", refs := [⟨UsLaw.Cfr.T14.«s61.101», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.101», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.101», "b/3", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.101», "b/4", some 7⟩], quote := "act as pilot in command of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "receive ground and flight training for departure airport procedures", quote := "Received ground and flight training for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "receive training for area, terrain, and navigational aids near departure", quote := "Received ground and flight training for the area" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "b/3", some 6⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "be found proficient at departure airport and within 50 NM", amt := "50 nautical miles", quote := "Been found proficient to operate the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "b/4", some 7⟩, rules := [{ kind := .duty, who := "recreational pilot", what := "carry endorsement permitting flight within 50 NM in aircraft", amt := "50 nautical miles", quote := "Received from an authorized instructor a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "c", some 8⟩, rules := [{ kind := .permission, who := "recreational pilot", what := "act as PIC on flight exceeding 50 NM from departure", cond := ["c/1", "c/2", "c/3"], amt := "50 nautical miles", refs := [⟨UsLaw.Cfr.T14.«s61.101», "c/1", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.101», "c/2", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.101», "c/3", some 11⟩], quote := "flight that exceeds 50 nautical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "receive ground and flight training on cross-country training requirements", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "be found proficient in cross-country flying", quote := "Been found proficient in cross-country flying" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "c/3", some 11⟩, rules := [{ kind := .duty, who := "recreational pilot", what := "carry endorsement certifying cross-country training and proficiency in aircraft", quote := "Received from an authorized instructor a logbook endorsement, which is carried" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, rules := [{ kind := .permission, who := "recreational pilot", what := "act as PIC in Class B, C, D airspace or tower airports", cond := ["d/1", "d/2", "d/3"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d/1", some 13⟩, ⟨UsLaw.Cfr.T14.«s61.101», "d/2", some 17⟩, ⟨UsLaw.Cfr.T14.«s61.101», "d/3", some 18⟩], quote := "act as pilot in command of an aircraft in Class" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "d/1", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "d/1/i", some 14⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "receive training on radios, communications, navigation systems, and radar", quote := "The use of radios, communications" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "d/1/ii", some 15⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "receive training at tower airports including 3 full stop landings", amt := "3 takeoffs and landings", quote := "Operations at airports with an operating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "d/1/iii", some 16⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "receive training on Class B, C, D part 91 rules", quote := "Applicable flight rules of part 91" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "d/2", some 17⟩, rules := [{ kind := .procedure, who := "recreational pilot", what := "be found proficient in specified airspace knowledge and operation areas", refs := [⟨UsLaw.Cfr.T14.«s61.101», "d/1", some 13⟩], quote := "Been found proficient in those aeronautical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "d/3", some 18⟩, rules := [{ kind := .duty, who := "recreational pilot", what := "carry endorsement certifying proficiency in specified airspace operations", refs := [⟨UsLaw.Cfr.T14.«s61.101», "d/1", some 13⟩], quote := "logbook endorsement, which is carried on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/1/i", some 21⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC of aircraft certificated for over 4 occupants", exc := ["d", "h/i"], amt := "4 occupants", refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/1/ii", some 22⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC of multi-powerplant aircraft", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "With more than one powerplant" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/1/iii", some 23⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC of aircraft over 180 HP non-rotorcraft", exc := ["d", "h/i"], amt := "180 horsepower", refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "powerplant of more than 180 horsepower" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/1/iv", some 24⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC of aircraft with retractable landing gear", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "With retractable landing gear" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/2", some 25⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC of multiengine, powered-lift, glider, airship, balloon, etc.", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "classified as a multiengine airplane, powered-lift" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/3", some 26⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC carrying passenger or property for hire", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "carrying a passenger or property for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/4", some 27⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC for compensation or hire", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "For compensation or hire" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/5", some 28⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC in furtherance of a business", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "In furtherance of a business" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/6", some 29⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC between sunset and sunrise", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "Between sunset and sunrise" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/7", some 30⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC in Class A, B, C, D airspace or tower airport", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "Class A, B, C, and D" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/8", some 31⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC above 10,000 feet MSL or 2,000 feet AGL", exc := ["d", "h/i"], amt := "10000 feet MSL, 2000 feet AGL", refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "altitude of more than 10,000 feet" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/9", some 32⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC when visibility is less than 3 SM", exc := ["d", "h/i"], amt := "3 statute miles", refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "visibility is less than 3 statute" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/10", some 33⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC without visual reference to the surface", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "Without visual reference to the surface" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/11", some 34⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC outside United States without country authorization", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "flight outside the United States, unless" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/12", some 35⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC to demonstrate aircraft as salesperson", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "demonstrate that aircraft in flight as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/13", some 36⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC of charity passenger airlift", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "passenger-carrying airlift and sponsored by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "e/14", some 37⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC towing any object", exc := ["d", "h/i"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "d", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩], quote := "That is towing any object" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "f", some 38⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as flight crewmember if aircraft requires multiple pilots", exc := ["f/1", "f/2"], refs := [⟨UsLaw.Cfr.T14.«s61.101», "f/1", some 39⟩, ⟨UsLaw.Cfr.T14.«s61.101», "f/2", some 40⟩], quote := "act as a pilot flight crewmember" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "f/1", some 39⟩, rules := [{ kind := .effect, who := "crewmember exception", what := "receiving flight training on board an airship", quote := "Receiving flight training from a person" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "f/2", some 40⟩, rules := [{ kind := .effect, who := "crewmember exception", what := "no person other than required flight crewmember carried", quote := "No person other than a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "g", some 41⟩, rules := [{ kind := .prohibition, who := "recreational pilot", what := "not act as PIC without training and endorsement", cond := ["logged under 400 hours", "no PIC time in 180 days"], amt := "400 flight hours, 180 days", refs := [⟨UsLaw.Cfr.T14.«s61.56», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.57», "", none⟩], quote := "not act as pilot in command" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "h", some 42⟩, rules := [{ kind := .effect, who := "recreational pilot certificate", what := "carry notation that holder does not meet ICAO requirements", quote := "recreational pilot certificate issued under this" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩, rules := [{ kind := .permission, who := "recreational pilot", what := "fly as sole occupant to obtain additional ratings under instructor", refs := [⟨UsLaw.Cfr.T14.«s61.101», "i/1", some 44⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i/2", some 45⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i/3", some 46⟩], quote := "fly as the sole occupant of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "i/1", some 44⟩, rules := [{ kind := .effect, who := "solo flight condition", what := "aircraft without appropriate category or class rating", quote := "which the pilot does not hold" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "i/2", some 45⟩, rules := [{ kind := .effect, who := "solo flight condition", what := "flight within airspace requiring communication with ATC", quote := "Within airspace that requires communication with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "i/3", some 46⟩, rules := [{ kind := .effect, who := "solo flight condition", what := "flight between sunset and sunrise if visibility at least 5 SM", amt := "5 statute miles", quote := "flight or surface visibility is at" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "j", some 47⟩, rules := [{ kind := .duty, who := "recreational pilot", what := "meet 61.87 requirements and carry endorsement for solo flight", refs := [⟨UsLaw.Cfr.T14.«s61.87», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.101», "i", some 43⟩, ⟨UsLaw.Cfr.T14.«s61.101», "j/1", some 48⟩, ⟨UsLaw.Cfr.T14.«s61.101», "j/2", some 49⟩, ⟨UsLaw.Cfr.T14.«s61.101», "j/3", some 50⟩], quote := "meet the appropriate aeronautical knowledge and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "j/1", some 48⟩, rules := [{ kind := .procedure, who := "authorized instructor", what := "give training in make and model for solo flight", quote := "Has given the recreational pilot training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "j/2", some 49⟩, rules := [{ kind := .procedure, who := "authorized instructor", what := "find recreational pilot met applicable requirements of 61.87", refs := [⟨UsLaw.Cfr.T14.«s61.87», "", none⟩], quote := "met the applicable requirements of §" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "j/3", some 50⟩, rules := [{ kind := .procedure, who := "authorized instructor", what := "find recreational pilot competent for solo flight", quote := "competent to make solo flights in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.101», "k", some 51⟩, rules := [{ kind := .permission, who := "recreational pilot", what := "act as PIC without medical certificate under part 67", cond := ["holds valid driver's license", "meets 61.23(c)(3)", "complies with 61.113(i)"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "c/3", some 48⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "act as pilot in command of an aircraft without holding" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51] }
+
+noncomputable def c_s61_102 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.102», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "prescribe private pilot certificate requirements, conditions, and general operating rules", quote := "prescribes the requirements for the issuance" }] }],
+    worded := [none] }
+
+noncomputable def c_s61_103 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "be at least 17 years old for rating other than glider/balloon", cond := ["rating in other than glider or balloon"], amt := "17 years", quote := "Be at least 17 years of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "be at least 16 years old for glider or balloon rating", cond := ["rating in a glider or balloon"], amt := "16 years", quote := "Be at least 16 years of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "c", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "read, speak, write, and understand English language", quote := "able to read, speak, write, and" },
+        { kind := .power, who := "Administrator", what := "place operating limitations on certificate for safe operation", cond := ["applicant unable to meet English requirements medically"], quote := "Administrator may place such operating limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "d/1", some 4⟩, rules := [{ kind := .procedure, who := "authorized instructor", what := "train or review home study on aeronautical knowledge areas", refs := [⟨UsLaw.Cfr.T14.«s61.105», "b", some 1⟩], quote := "Conducted the training or reviewed the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "d/2", some 5⟩, rules := [{ kind := .procedure, who := "authorized instructor", what := "certify person is prepared for required knowledge test", quote := "Certified that the person is prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "e", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "pass required knowledge test on aeronautical knowledge areas", refs := [⟨UsLaw.Cfr.T14.«s61.105», "b", some 1⟩], quote := "Pass the required knowledge test on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "f", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "f/1", some 8⟩, rules := [{ kind := .procedure, who := "authorized instructor", what := "conduct training in specified areas of operation", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b", some 1⟩], quote := "Conducted the training in the areas" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "f/2", some 9⟩, rules := [{ kind := .procedure, who := "authorized instructor", what := "certify person is prepared for required practical test", quote := "Certified that the person is prepared for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "g", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "meet aeronautical experience requirements before applying for practical test", when := "before applying for practical test", quote := "Meet the aeronautical experience requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "h", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "pass practical test on applicable areas of operation", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b", some 1⟩], quote := "Pass a practical test on the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "i", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with applicable sections of part for rating sought", quote := "Comply with the appropriate sections of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.103», "j", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "hold student pilot, sport pilot, or recreational pilot certificate", quote := "Hold a U.S. student pilot certificate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s61_105 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "log ground training or complete home-study course on knowledge", refs := [⟨UsLaw.Cfr.T14.«s61.105», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/6", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/7", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/8", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/9", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/10", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/11", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/12", some 13⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/13/i", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.105», "b/13/ii", some 16⟩], quote := "receive and log ground training from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/1", some 2⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "applicable Federal Aviation Regulations relating to private pilot privileges and operations", quote := "Applicable Federal Aviation Regulations of this" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/2", some 3⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "accident reporting requirements of National Transportation Safety Board", quote := "Accident reporting requirements of the National" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/3", some 4⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "use of applicable portions of AIM and FAA advisory circulars", quote := "Use of the applicable portions of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/4", some 5⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "use of aeronautical charts for navigation by pilotage, dead reckoning, systems", quote := "charts for VFR navigation using pilotage" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/5", some 6⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "radio communication procedures", quote := "Radio communication procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/6", some 7⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "recognition of critical weather, windshear avoidance, and procurement of forecasts", quote := "Recognition of critical weather situations from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/7", some 8⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "safe and efficient aircraft operation, collision avoidance, and wake turbulence", quote := "Safe and efficient operation of aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/8", some 9⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "effects of density altitude on takeoff and climb performance", quote := "Effects of density altitude on takeoff" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/9", some 10⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "weight and balance computations", quote := "Weight and balance computations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/10", some 11⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "principles of aerodynamics, powerplants, and aircraft systems", quote := "Principles of aerodynamics, powerplants, and aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/11", some 12⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "stall awareness, spin entry, spins, and spin recovery techniques", cond := ["airplane or glider category rating sought"], quote := "Stall awareness, spin entry, spins" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/12", some 13⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "aeronautical decision making and judgment", quote := "Aeronautical decision making and judgment" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/13/i", some 15⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "preflight action for runway lengths, takeoff and landing distances, weather, fuel", quote := "How to obtain information on runway" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.105», "b/13/ii", some 16⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "preflight action planning for alternatives and flight delays", quote := "How to plan for alternatives if" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s61_107 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant for private pilot certificate", what := "receive and log training from authorized instructor on applicable areas", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3", some 29⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4", some 40⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5", some 52⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6", some 66⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7", some 78⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/8", some 88⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9", some 97⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10", some 108⟩], quote := "must receive and log ground and flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1", some 2⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for airplane single-engine rating", scope := "airplane single-engine rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/1/i", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/iii", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/iv", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/v", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/vi", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/vii", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/viii", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/ix", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/x", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/xi", some 13⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/1/xii", some 14⟩], quote := "For an airplane category rating with a single-engine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/ix", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/x", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/xi", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/1/xii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2", some 15⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for airplane multiengine rating", scope := "airplane multiengine rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/2/i", some 16⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/ii", some 17⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/iii", some 18⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/iv", some 19⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/v", some 20⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/vi", some 21⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/vii", some 22⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/viii", some 23⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/ix", some 24⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/x", some 25⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/xi", some 26⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/xii", some 27⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/2/xiii", some 28⟩], quote := "For an airplane category rating with a multiengine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/iv", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/v", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/vi", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/vii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/viii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/ix", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/x", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/xi", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/xii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/2/xiii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3", some 29⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for rotorcraft helicopter rating", scope := "rotorcraft helicopter rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/3/i", some 30⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/ii", some 31⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/iii", some 32⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/iv", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/v", some 34⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/vi", some 35⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/vii", some 36⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/viii", some 37⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/ix", some 38⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/3/x", some 39⟩], quote := "For a rotorcraft category rating with a helicopter" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/iii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/iv", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/v", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/vi", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/vii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/viii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/ix", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/3/x", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4", some 40⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for rotorcraft gyroplane rating", scope := "rotorcraft gyroplane rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/4/i", some 41⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/ii", some 42⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/iii", some 43⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/iv", some 44⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/v", some 45⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/vi", some 46⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/vii", some 47⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/viii", some 48⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/ix", some 49⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/x", some 50⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/4/xi", some 51⟩], quote := "For a rotorcraft category rating with a gyroplane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/i", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/ii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/iii", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/iv", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/v", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/vi", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/vii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/viii", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/ix", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/x", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/4/xi", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5", some 52⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for powered-lift category rating", scope := "powered-lift category rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/5/i", some 53⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/ii", some 54⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/iii", some 55⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/iv", some 56⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/v", some 57⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/vi", some 58⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/vii", some 59⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/viii", some 60⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/ix", some 61⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/x", some 62⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/xi", some 63⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/xii", some 64⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/5/xiii", some 65⟩], quote := "For a powered-lift category rating:" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/i", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/ii", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/iii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/iv", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/v", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/vi", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/vii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/viii", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/ix", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/x", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/xi", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/xii", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/5/xiii", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6", some 66⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for glider category rating", scope := "glider category rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/6/i", some 67⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/ii", some 68⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/iii", some 69⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/iv", some 70⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/v", some 71⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/vi", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/vii", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/viii", some 74⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/ix", some 75⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/x", some 76⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/6/xi", some 77⟩], quote := "For a glider category rating:" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/i", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/ii", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/iii", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/iv", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/v", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/vi", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/vii", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/viii", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/ix", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/x", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/6/xi", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7", some 78⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for lighter-than-air airship rating", scope := "lighter-than-air airship rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/7/i", some 79⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7/ii", some 80⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7/iii", some 81⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7/iv", some 82⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7/v", some 83⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7/vi", some 84⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7/vii", some 85⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7/viii", some 86⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/7/ix", some 87⟩], quote := "For a lighter-than-air category rating with an airship" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/i", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/ii", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/iii", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/iv", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/v", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/vi", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/vii", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/viii", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/7/ix", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8", some 88⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for lighter-than-air balloon rating", scope := "lighter-than-air balloon rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/8/i", some 89⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/8/ii", some 90⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/8/iii", some 91⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/8/iv", some 92⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/8/v", some 93⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/8/vi", some 94⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/8/vii", some 95⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/8/viii", some 96⟩], quote := "For a lighter-than-air category rating with a balloon" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8/i", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8/ii", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8/iii", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8/iv", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8/v", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8/vi", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8/vii", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/8/viii", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9", some 97⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for powered parachute category rating", scope := "powered parachute category rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/9/i", some 98⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/ii", some 99⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/iii", some 100⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/iv", some 101⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/v", some 102⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/vi", some 103⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/vii", some 104⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/viii", some 105⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/ix", some 106⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/9/x", some 107⟩], quote := "For a powered parachute category rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/i", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/ii", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/iii", some 100⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/iv", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/v", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/vi", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/vii", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/viii", some 105⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/ix", some 106⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/9/x", some 107⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10", some 108⟩, rules := [{ kind := .definition, who := "areas of operation", what := "listed training areas for weight-shift-control aircraft category rating", scope := "weight-shift-control aircraft category rating", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/10/i", some 109⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/ii", some 110⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/iii", some 111⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/iv", some 112⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/v", some 113⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/vi", some 114⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/vii", some 115⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/viii", some 116⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/ix", some 117⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/x", some 118⟩, ⟨UsLaw.Cfr.T14.«s61.107», "b/10/xi", some 119⟩], quote := "For a weight-shift-control aircraft category rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/i", some 109⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/ii", some 110⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/iii", some 111⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/iv", some 112⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/v", some 113⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/vi", some 114⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/vii", some 115⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/viii", some 116⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/ix", some 117⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/x", some 118⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.107», "b/10/xi", some 119⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114, some 115, some 116, some 117, some 118, some 119] }
+
+noncomputable def c_s61_109 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.109»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "log at least 40 hours flight time with specified training", exc := ["/us/cfr/t14/s61.109/k"], amt := "40 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.109», "k", some 96⟩], quote := "must log at least 40 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include 3 hours cross-country flight training", amt := "3 hours", quote := "3 hours of cross-country flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include 3 hours night flight training", exc := ["/us/cfr/t14/s61.110"], amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.110», "", none⟩], quote := "3 hours of night flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include one cross-country flight over 100 nautical miles", amt := "100 nautical miles", quote := "One cross-country flight of over 100 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include 10 full-stop takeoffs and landings at airport", amt := "10 takeoffs, 10 landings", quote := "10 takeoffs and 10 landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/3", some 5⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include 3 hours instrument reference flight training", amt := "3 hours", quote := "3 hours of flight training in a single-engine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/4", some 6⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include 3 hours practical test preparation within 2 calendar months", when := "preceding 2 calendar months", amt := "3 hours", quote := "3 hours of flight training with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/5", some 7⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include 10 hours solo flight time", amt := "10 hours", quote := "10 hours of solo flight time in a single-engine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/5/i", some 8⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include 5 hours solo cross-country time", amt := "5 hours", quote := "5 hours of solo cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/5/ii", some 9⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include one 150 nautical miles solo cross-country flight", amt := "150 nautical miles", quote := "One solo cross country flight of 150 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "a/5/iii", some 10⟩, rules := [{ kind := .duty, who := "applicant for airplane single-engine private pilot certificate", what := "include 3 full-stop tower airport takeoffs and landings", amt := "3 takeoffs, 3 landings", quote := "Three takeoffs and three landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b", some 11⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "log at least 40 hours flight time with specified training", exc := ["/us/cfr/t14/s61.109/k"], amt := "40 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/2", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.109», "k", some 96⟩], quote := "must log at least 40 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/1", some 12⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include 3 hours cross-country flight training", amt := "3 hours", quote := "3 hours of cross-country flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/2", some 13⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include 3 hours night flight training", exc := ["/us/cfr/t14/s61.110"], amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.110», "", none⟩], quote := "3 hours of night flight training in a multiengine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/2/i", some 14⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include one cross-country flight over 100 nautical miles", amt := "100 nautical miles", quote := "One cross-country flight of over 100 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/2/ii", some 15⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include 10 full-stop takeoffs and landings at airport", amt := "10 takeoffs, 10 landings", quote := "10 takeoffs and 10 landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/3", some 16⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include 3 hours instrument reference flight training", amt := "3 hours", quote := "3 hours of flight training in a multiengine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/4", some 17⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include 3 hours practical test preparation within 2 calendar months", when := "preceding 2 calendar months", amt := "3 hours", quote := "3 hours of flight training with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/5", some 18⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include 10 hours solo flight time", amt := "10 hours", quote := "10 hours of solo flight time in an airplane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/5/i", some 19⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include 5 hours solo cross-country time", amt := "5 hours", quote := "5 hours of solo cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/5/ii", some 20⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include one 150 nautical miles solo cross-country flight", amt := "150 nautical miles", quote := "One solo cross country flight of 150 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "b/5/iii", some 21⟩, rules := [{ kind := .duty, who := "applicant for airplane multiengine private pilot certificate", what := "include 3 full-stop tower airport takeoffs and landings", amt := "3 takeoffs, 3 landings", quote := "Three takeoffs and three landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c", some 22⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "log at least 40 hours flight time with specified training", exc := ["/us/cfr/t14/s61.109/k"], amt := "40 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/3", some 29⟩, ⟨UsLaw.Cfr.T14.«s61.109», "k", some 96⟩], quote := "must log at least 40 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/1", some 23⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include 3 hours cross-country flight training", amt := "3 hours", quote := "3 hours of cross-country flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/2", some 24⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include 3 hours night flight training", exc := ["/us/cfr/t14/s61.110"], amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.110», "", none⟩], quote := "3 hours of night flight training in a helicopter" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/2/i", some 25⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include one cross-country flight over 50 nautical miles", amt := "50 nautical miles", quote := "One cross-country flight of over 50 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/2/ii", some 26⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include 10 full-stop takeoffs and landings at airport", amt := "10 takeoffs, 10 landings", quote := "10 takeoffs and 10 landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/3", some 27⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include 3 hours practical test preparation within 2 calendar months", when := "preceding 2 calendar months", amt := "3 hours", quote := "3 hours of flight training with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/4", some 28⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include 10 hours solo flight time", amt := "10 hours", quote := "10 hours of solo flight time in a helicopter" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/4/i", some 29⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include 3 hours cross-country time", amt := "3 hours", quote := "3 hours cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/4/ii", some 30⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include one 100 nautical miles solo cross-country flight", amt := "100 nautical miles", quote := "One solo cross country flight of 100 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "c/4/iii", some 31⟩, rules := [{ kind := .duty, who := "applicant for helicopter private pilot certificate", what := "include 3 full-stop tower airport takeoffs and landings", amt := "3 takeoffs, 3 landings", quote := "Three takeoffs and three landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d", some 32⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "log at least 40 hours flight time with specified training", exc := ["/us/cfr/t14/s61.109/k"], amt := "40 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/4", some 40⟩, ⟨UsLaw.Cfr.T14.«s61.109», "k", some 96⟩], quote := "must log at least 40 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/1", some 33⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include 3 hours cross-country flight training", amt := "3 hours", quote := "3 hours of cross-country flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/2", some 34⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include 3 hours night flight training", exc := ["/us/cfr/t14/s61.110"], amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.110», "", none⟩], quote := "3 hours of night flight training in a gyroplane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/2/i", some 35⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include one cross-country flight over 50 nautical miles", amt := "50 nautical miles", quote := "One cross-country flight of over 50 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/2/ii", some 36⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include 10 full-stop takeoffs and landings at airport", amt := "10 takeoffs, 10 landings", quote := "10 takeoffs and 10 landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/3", some 37⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include 3 hours practical test preparation within 2 calendar months", when := "preceding 2 calendar months", amt := "3 hours", quote := "3 hours of flight training with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/4", some 38⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include 10 hours solo flight time", amt := "10 hours", quote := "10 hours of solo flight time in a gyroplane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/4/i", some 39⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include 3 hours cross-country time", amt := "3 hours", quote := "3 hours of cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/4/ii", some 40⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include one 100 nautical miles solo cross-country flight", amt := "100 nautical miles", quote := "One solo cross country flight of 100 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "d/4/iii", some 41⟩, rules := [{ kind := .duty, who := "applicant for gyroplane private pilot certificate", what := "include 3 full-stop tower airport takeoffs and landings", amt := "3 takeoffs, 3 landings", quote := "Three takeoffs and three landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e", some 42⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "log at least 40 hours flight time with specified training", exc := ["/us/cfr/t14/s61.109/k"], amt := "40 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/5", some 52⟩, ⟨UsLaw.Cfr.T14.«s61.109», "k", some 96⟩], quote := "must log at least 40 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/1", some 43⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include 3 hours cross-country flight training", amt := "3 hours", quote := "3 hours of cross-country flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/2", some 44⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include 3 hours night flight training", exc := ["/us/cfr/t14/s61.110"], amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.110», "", none⟩], quote := "3 hours of night flight training in a powered-lift" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/2/i", some 45⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include one cross-country flight over 100 nautical miles", amt := "100 nautical miles", quote := "One cross-country flight of over 100 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/2/ii", some 46⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include 10 full-stop takeoffs and landings at airport", amt := "10 takeoffs, 10 landings", quote := "10 takeoffs and 10 landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/3", some 47⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include 3 hours instrument reference flight training", amt := "3 hours", quote := "3 hours of flight training in a powered-lift" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/4", some 48⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include 3 hours practical test preparation within 2 calendar months", when := "preceding 2 calendar months", amt := "3 hours", quote := "3 hours of flight training with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/5", some 49⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include 10 hours solo flight time", amt := "10 hours", quote := "10 hours of solo flight time in a powered-lift" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/5/i", some 50⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include 5 hours cross-country time", amt := "5 hours", quote := "5 hours cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/5/ii", some 51⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include one 150 nautical miles solo cross-country flight", amt := "150 nautical miles", quote := "One solo cross country flight of 150 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "e/5/iii", some 52⟩, rules := [{ kind := .duty, who := "applicant for powered-lift private pilot certificate", what := "include 3 full-stop tower airport takeoffs and landings", amt := "3 takeoffs, 3 landings", quote := "Three takeoffs and three landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "f/1", some 54⟩, rules := [{ kind := .duty, who := "applicant for glider private pilot certificate without heavier-than-air experience", what := "log at least 10 hours flight time in glider", cond := ["not logged 40 hours in heavier-than-air aircraft"], amt := "10 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/6", some 66⟩], quote := "must log at least 10 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "f/1/i", some 55⟩, rules := [{ kind := .duty, who := "applicant for glider private pilot certificate without heavier-than-air experience", what := "include 20 glider flights including 3 practical test prep flights", cond := ["not logged 40 hours in heavier-than-air aircraft"], when := "preceding 2 calendar months", amt := "20 flights", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/6", some 66⟩], quote := "20 flights in a glider in the areas" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "f/1/ii", some 56⟩, rules := [{ kind := .duty, who := "applicant for glider private pilot certificate without heavier-than-air experience", what := "include 2 hours solo glider flight time with 10 launches", cond := ["not logged 40 hours in heavier-than-air aircraft"], amt := "2 hours, 10 launches", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/6", some 66⟩], quote := "2 hours of solo flight time in a glider" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "f/2", some 57⟩, rules := [{ kind := .duty, who := "applicant for glider private pilot certificate with heavier-than-air experience", what := "log at least 3 hours flight time in glider", cond := ["logged 40 hours in heavier-than-air aircraft"], amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/6", some 66⟩], quote := "must log at least 3 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "f/2/i", some 58⟩, rules := [{ kind := .duty, who := "applicant for glider private pilot certificate with heavier-than-air experience", what := "include 10 solo flights in a glider", cond := ["logged 40 hours in heavier-than-air aircraft"], amt := "10 flights", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/6", some 66⟩], quote := "10 solo flights in a glider in the areas" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "f/2/ii", some 59⟩, rules := [{ kind := .duty, who := "applicant for glider private pilot certificate with heavier-than-air experience", what := "include 3 test prep training flights within 2 calendar months", cond := ["logged 40 hours in heavier-than-air aircraft"], when := "preceding 2 calendar months", amt := "3 flights", quote := "3 training flights with an authorized instructor in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g", some 60⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "log required aeronautical experience in airships", quote := "must log at least" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g/1", some 61⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "log 25 hours flight training in airships", amt := "25 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/7", some 78⟩], quote := "25 hours of flight training in airships" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g/1/i", some 62⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "include 3 hours cross-country flight training", amt := "3 hours", quote := "3 hours of cross-country flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g/1/ii", some 63⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "include 3 hours night flight training", exc := ["/us/cfr/t14/s61.110"], amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.110», "", none⟩], quote := "3 hours of night flight training in an airship" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g/1/ii/A", some 64⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "include cross-country flight over 25 nautical miles", amt := "25 nautical miles", quote := "cross-country flight of over 25 nautical miles" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g/1/ii/B", some 65⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "include 5 full-stop takeoffs and landings at airport", amt := "5 takeoffs, 5 landings", quote := "Five takeoffs and five landings to a full stop" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g/2", some 66⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "include 3 hours instrument reference flight training", amt := "3 hours", quote := "3 hours of flight training in an airship" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g/3", some 67⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "include 3 hours practical test preparation within 2 calendar months", when := "preceding 2 calendar months", amt := "3 hours", quote := "Three hours of flight training with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "g/4", some 68⟩, rules := [{ kind := .duty, who := "applicant for airship private pilot certificate", what := "include 5 hours PIC duty flight training", amt := "5 hours", quote := "5 hours performing the duties of pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h", some 69⟩, rules := [{ kind := .duty, who := "applicant for balloon private pilot certificate", what := "log 10 hours flight training including six training flights", amt := "10 hours, 6 flights", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/8", some 88⟩], quote := "must log at least 10 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h/1", some 70⟩, rules := [{ kind := .duty, who := "applicant for gas balloon private pilot certificate", what := "include two flights of 2 hours each", cond := ["training performed in gas balloon"], amt := "2 flights", quote := "at least two flights of 2 hours each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h/1/i", some 71⟩, rules := [{ kind := .duty, who := "applicant for gas balloon private pilot certificate", what := "include 1 practical test prep training flight within 2 months", cond := ["training performed in gas balloon"], when := "preceding 2 calendar months", amt := "1 flight", quote := "At least one training flight with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h/1/ii", some 72⟩, rules := [{ kind := .duty, who := "applicant for gas balloon private pilot certificate", what := "include 1 PIC duties flight with authorized instructor", cond := ["training performed in gas balloon"], amt := "1 flight", quote := "At least one flight performing the duties of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h/1/iii", some 73⟩, rules := [{ kind := .duty, who := "applicant for gas balloon private pilot certificate", what := "include 1 controlled ascent flight to 3,000 feet", cond := ["training performed in gas balloon"], amt := "1 flight, 3000 feet", quote := "At least one flight involving a controlled ascent" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h/2", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h/2/i", some 75⟩, rules := [{ kind := .duty, who := "applicant for balloon with airborne heater private pilot certificate", what := "include two 1-hour practical test prep flights within 2 months", cond := ["training performed in airborne heater balloon"], when := "preceding 2 calendar months", amt := "2 flights", quote := "At least two training flights of 1 hour" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h/2/ii", some 76⟩, rules := [{ kind := .duty, who := "applicant for balloon with airborne heater private pilot certificate", what := "include 1 solo flight in balloon with airborne heater", cond := ["training performed in airborne heater balloon"], amt := "1 flight", quote := "One solo flight in a balloon with an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "h/2/iii", some 77⟩, rules := [{ kind := .duty, who := "applicant for balloon with airborne heater private pilot certificate", what := "include 1 flight involving controlled ascent to 2,000 feet", cond := ["training performed in airborne heater balloon"], amt := "1 flight, 2000 feet", quote := "At least one flight involving a controlled ascent" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "i", some 78⟩, rules := [{ kind := .duty, who := "applicant for powered parachute private pilot certificate", what := "log 25 hours flight time with specified training", amt := "25 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/9", some 97⟩], quote := "must log at least 25 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "i/1", some 79⟩, rules := [{ kind := .duty, who := "applicant for powered parachute private pilot certificate", what := "include 1 hour cross-country flight training", amt := "1 hour, 25 nautical miles", quote := "One hour of cross-country flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "i/2", some 80⟩, rules := [{ kind := .duty, who := "applicant for powered parachute private pilot certificate", what := "include 3 hours night flight training with 10 pattern operations", exc := ["/us/cfr/t14/s61.110"], amt := "3 hours, 10 takeoffs, 10 landings", refs := [⟨UsLaw.Cfr.T14.«s61.110», "", none⟩], quote := "3 hours of night flight training in a powered" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "i/3", some 81⟩, rules := [{ kind := .duty, who := "applicant for powered parachute private pilot certificate", what := "include 3 hours test prep training within 2 calendar months", when := "preceding 2 calendar months", amt := "3 hours", quote := "Three hours of flight training with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "i/4", some 82⟩, rules := [{ kind := .duty, who := "applicant for powered parachute private pilot certificate", what := "include 3 hours solo flight time", amt := "3 hours", quote := "Three hours of solo flight time in a powered" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "i/4/i", some 83⟩, rules := [{ kind := .duty, who := "applicant for powered parachute private pilot certificate", what := "include 1 solo cross-country flight of at least 25 nm", amt := "1 flight, 25 nautical miles", quote := "One solo cross-country flight with a landing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "i/4/ii", some 84⟩, rules := [{ kind := .duty, who := "applicant for powered parachute private pilot certificate", what := "include 20 solo full-stop takeoffs and landings", amt := "20 takeoffs, 20 landings", quote := "Twenty solo takeoffs and landings to a full" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "i/5", some 85⟩, rules := [{ kind := .duty, who := "applicant for powered parachute private pilot certificate", what := "include 3 takeoffs and landings at tower airport", amt := "3 takeoffs, 3 landings", quote := "Three takeoffs and landings (with each landing involving" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j", some 86⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "log 40 hours flight time with specified training", amt := "40 hours", refs := [⟨UsLaw.Cfr.T14.«s61.107», "b/10", some 108⟩], quote := "must log at least 40 hours of flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/1", some 87⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 3 hours cross-country flight training", amt := "3 hours", quote := "Three hours of cross-country flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/2", some 88⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 3 hours night flight training", exc := ["/us/cfr/t14/s61.110"], amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.110», "", none⟩], quote := "3 hours of night flight training in a weight-shift-control" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/2/i", some 89⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 1 cross-country flight over 75 nautical miles", amt := "75 nautical miles", quote := "One cross-country flight of over 75 nautical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/2/ii", some 90⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 10 pattern takeoffs and landings at airport", amt := "10 takeoffs, 10 landings", quote := "Ten takeoffs and landings (with each landing involving" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/3", some 91⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 3 hours test prep training within 2 calendar months", when := "preceding 2 calendar months", amt := "3 hours", quote := "Three hours of flight training with an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/4", some 92⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 10 hours solo flight time", amt := "10 hours", quote := "Ten hours of solo flight time in a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/4/i", some 93⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 5 hours solo cross-country time", amt := "5 hours", quote := "Five hours of solo cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/4/ii", some 94⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 1 solo cross-country flight over 100 nautical miles", amt := "100 nautical miles", quote := "One solo cross-country flight over 100 nautical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "j/5", some 95⟩, rules := [{ kind := .duty, who := "applicant for weight-shift-control aircraft private pilot certificate", what := "include 3 takeoffs and landings at tower airport", amt := "3 takeoffs, 3 landings", quote := "Three takeoffs and landings (with each landing involving" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "k/1", some 97⟩, rules := [{ kind := .permission, who := "applicant", what := "credit maximum 2.5 hours simulator or training device training", cond := ["received from an authorized instructor"], exc := ["/us/cfr/t14/s61.109/k/2"], amt := "2.5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.109», "k/2", some 98⟩], quote := "maximum of 2.5 hours of training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "k/2", some 98⟩, rules := [{ kind := .permission, who := "applicant in part 142 course", what := "credit maximum 5 hours simulator or training device training", cond := ["accomplished in part 142 course"], amt := "5 hours", quote := "maximum of 5 hours of training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "k/3", some 99⟩, rules := [{ kind := .duty, who := "applicant completing approved part 142 private pilot course", what := "have only 35 hours total aeronautical experience", exc := ["fewer hours approved by Administrator"], amt := "35 hours", quote := "need only have a total of 35 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "l", some 100⟩, rules := [{ kind := .permission, who := "sport pilot certificate holder", what := "credit sport pilot instructor training toward aeronautical experience requirements", cond := ["/us/cfr/t14/s61.109/l/1", "/us/cfr/t14/s61.109/l/2", "/us/cfr/t14/s61.109/l/3"], refs := [⟨UsLaw.Cfr.T14.«s61.109», "l/1", some 101⟩, ⟨UsLaw.Cfr.T14.«s61.109», "l/2", some 102⟩, ⟨UsLaw.Cfr.T14.«s61.109», "l/3", some 103⟩], quote := "may credit flight training received from a flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "l/1", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "l/2", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "l/3", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "l/3/i", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.109», "l/3/ii", some 105⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105] }
+
+noncomputable def c_s61_11 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.11», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person holding expired certificate or rating", what := "not act as PIC or required pilot crewmember", quote := "No person who holds an expired" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.11», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.11», "b/1", some 2⟩, rules := [{ kind := .effect, who := "pre-1949 or horsepower-limited ATP certificate", what := "expired and will not be reissued", quote := "expired and will not be reissued" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.11», "b/2", some 3⟩, rules := [{ kind := .effect, who := "pre-July 1, 1945 private or commercial certificate", what := "expired and will not be reissued", quote := "expired and will not be reissued" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.11», "b/3", some 4⟩, rules := [{ kind := .effect, who := "pre-July 1, 1945 lighter-than-air or free-balloon rating certificate", what := "expired and will not be reissued", quote := "expired and will not be reissued" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.11», "c", some 5⟩, rules := [{ kind := .permission, who := "holder of eligible ATP certificate", what := "have certificate reissued without expiration date", cond := ["issued after April 30, 1949", "lacks horsepower limitation", "bears expiration date"], quote := "may have that airline transport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.11», "d", some 6⟩, rules := [{ kind := .permission, who := "holder of eligible private or commercial certificate", what := "have certificate reissued without expiration date", cond := ["issued after June 30, 1945", "bears expiration date"], quote := "may have that pilot certificate reissued" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.11», "e", some 7⟩, rules := [{ kind := .permission, who := "holder of eligible lighter-than-air or free-balloon certificate", what := "have certificate reissued without expiration date", cond := ["issued after June 30, 1945", "bears expiration date"], quote := "may have that pilot certificate reissued" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s61_110 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.110», "a", some 0⟩, rules := [{ kind := .exemption, who := "person training and residing in Alaska", what := "exempt from subpart night flight training requirements", cond := ["receives training in and resides in Alaska"], scope := "State of Alaska", refs := [⟨UsLaw.Cfr.T14.«s61.110», "b", some 1⟩], quote := "not required to comply with the night flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.110», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.110», "b/1", some 2⟩, rules := [{ kind := .permission, who := "person training and residing in Alaska without night training", what := "be issued pilot certificate with \"Night flying prohibited\" limitation", cond := ["receives training in and resides in Alaska"], quote := "May be issued a pilot certificate with a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.110», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person issued Alaska limited certificate", what := "comply with night flight training within 12 calendar months", when := "within 12 calendar months", quote := "Must comply with the appropriate night flight training" },
+        { kind := .effect, who := "pilot certificate with Alaska limitation", what := "certificate becomes invalid for use after 12 calendar months", when := "after 12 calendar months", quote := "certificate will become invalid for use until the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.110», "b/2/i", some 4⟩, rules := [{ kind := .procedure, who := "holder of Alaska limited certificate", what := "accomplish appropriate night flight training requirements to remove limitation", quote := "Accomplishes the appropriate night flight training requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.110», "b/2/ii", some 5⟩, rules := [{ kind := .procedure, who := "holder of Alaska limited certificate", what := "present logbook or endorsement to examiner to remove limitation", quote := "Presents to an examiner a logbook or training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.110», "c", some 6⟩, rules := [{ kind := .permission, who := "person not meeting night flying requirements", what := "be issued private pilot certificate with \"Night flying prohibited\" limitation", cond := ["not meeting night flying requirements"], refs := [⟨UsLaw.Cfr.T14.«s61.109», "d/2", some 34⟩, ⟨UsLaw.Cfr.T14.«s61.109», "i/2", some 80⟩, ⟨UsLaw.Cfr.T14.«s61.109», "j/2", some 88⟩], quote := "may be issued a private pilot certificate with" },
+        { kind := .power, who := "examiner", what := "remove \"Night flying prohibited\" limitation upon compliance", cond := ["holder complies with appropriate requirements"], refs := [⟨UsLaw.Cfr.T14.«s61.109», "d/2", some 34⟩, ⟨UsLaw.Cfr.T14.«s61.109», "i/2", some 80⟩, ⟨UsLaw.Cfr.T14.«s61.109», "j/2", some 88⟩], quote := "limitation may be removed by an examiner if" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s1206_505 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.505»,
+noncomputable def c_s61_111 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.111»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.505», "a", some 0⟩, rules := [{ kind := .prohibition, who := "FOIA office", what := "require advance payment before work commenced", exc := ["described in paragraphs (b), (c), and (f)"], refs := [⟨UsLaw.Cfr.T14.«s1206.505», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s1206.505», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s1206.505», "f", some 5⟩], quote := "shall not require the requester to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.505», "b", some 1⟩, rules := [{ kind := .permission, who := "FOIA office", what := "require advance payment up to anticipated fee", cond := ["total fee will exceed $250.00"], amt := "$250.00", quote := "may require that the requester make" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.505», "c", some 2⟩, rules := [{ kind := .permission, who := "FOIA office", what := "require full past debt plus interest", cond := ["requester previously failed to pay within 30 days"], quote := "may require the requester to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.505», "d", some 3⟩, rules := [{ kind := .permission, who := "FOIA office", what := "require further proof of identity", cond := ["reasonable basis requester misrepresented identity"], quote := "may require that the requester provide" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.505», "e", some 4⟩, rules := [{ kind := .effect, who := "request", what := "not considered received until payment received", cond := ["FOIA office requires advance payment"], quote := "request shall not be considered received" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.505», "f", some 5⟩, rules := [{ kind := .duty, who := "FOIA office", what := "require advance payment before continuing processing", when := "advance payment is required to initiate processing", quote := "FOIA office will require payment before" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.505», "g", some 6⟩, rules := [{ kind := .exemption, who := "statutory fee schedule program records", what := "fee schedule of this section does not apply", refs := [⟨UsLaw.Cfr.T14.«s1206.505», "", none⟩], quote := "fee schedule of this section does" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+      { loc := ⟨UsLaw.Cfr.T14.«s61.111», "a", some 0⟩, rules := [{ kind := .exemption, who := "island-based applicant", what := "exempt from § 61.109 cross-country flight training requirements", cond := ["island requires overwater flight over 10 nm"], exc := ["/us/cfr/t14/s61.111/b"], amt := "10 nautical miles", refs := [⟨UsLaw.Cfr.T14.«s61.109», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.111», "b", some 1⟩], quote := "need not comply with the requirements of that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.111», "b", some 1⟩, rules := [{ kind := .duty, who := "island-based applicant with civil airports available", what := "complete two round-trip solo flights between farthest available airports", cond := ["airports available within 10 nm over water"], amt := "2 flights, 10 nautical miles", refs := [⟨UsLaw.Cfr.T14.«s61.111», "a", some 0⟩], quote := "must show completion of two round-trip solo" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.111», "c", some 2⟩, rules := [{ kind := .duty, who := "FAA", what := "issue private pilot certificate with passenger-carrying limitation", cond := ["applicant complies with paragraph (a) or (b)"], amt := "10 nautical miles", refs := [⟨UsLaw.Cfr.T14.«s61.109», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.111», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.111», "b", some 1⟩], quote := "will be issued a pilot certificate with an" },
+        { kind := .permission, who := "island-based pilot", what := "amend limitation to include another island upon complying with paragraph (b)", refs := [⟨UsLaw.Cfr.T14.«s61.111», "b", some 1⟩], quote := "limitation may be subsequently amended to include another" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.111», "d", some 3⟩, rules := [{ kind := .right, who := "applicant meeting § 61.109 cross-country requirements", what := "have passenger-carrying limitation removed", cond := ["cross-country requirements of § 61.109 met"], refs := [⟨UsLaw.Cfr.T14.«s61.109», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.111», "c", some 2⟩], quote := "may have the limitation in paragraph (c)" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s1206_506 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.506»,
+noncomputable def c_s61_113 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.113»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "a", some 0⟩, rules := [{ kind := .duty, who := "requester", what := "justify entitlement to fee waiver", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "", none⟩], quote := "The burden is on the requester" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "b", some 1⟩, rules := [{ kind := .duty, who := "NASA", what := "consider fee waiver requests case-by-case", refs := [⟨UsLaw.Cfr.T14.«s1206.506», "", none⟩], quote := "Requests for a waiver or reduction" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "c", some 2⟩, rules := [{ kind := .duty, who := "NASA", what := "furnish records without charge or reduced rate", cond := ["disclosure is in public interest"], refs := [⟨UsLaw.Cfr.T14.«s1206.506», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s1206.506», "c/2", some 4⟩], quote := "Records shall be furnished without charge" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "c/1", some 3⟩, rules := [{ kind := .definition, who := "public interest", what := "likely to contribute significantly to public understanding", quote := "Is likely to contribute significantly to" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "c/2", some 4⟩, rules := [{ kind := .definition, who := "public interest", what := "not primarily in requester's commercial interest", quote := "Is not primarily in the commercial" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/1", some 6⟩, rules := [{ kind := .duty, who := "Agency", what := "consider if disclosure sheds light on Government", refs := [⟨UsLaw.Cfr.T14.«s1206.506», "c/1", some 3⟩], quote := "Disclosure of the requested information would" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/2", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/2/i", some 8⟩, rules := [{ kind := .definition, who := "significantly contribute to public understanding", what := "disclosure is meaningfully informative about Government operations", refs := [⟨UsLaw.Cfr.T14.«s1206.506», "d/2", some 7⟩], quote := "Disclosure of the requested records must" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/2/ii", some 9⟩, rules := [{ kind := .duty, who := "NASA", what := "consider contribution to broad audience and requester expertise", refs := [⟨UsLaw.Cfr.T14.«s1206.506», "d/2", some 7⟩], quote := "The disclosure must contribute to the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/3", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/3/i", some 11⟩, rules := [{ kind := .duty, who := "NASA", what := "identify whether requester has commercial interest", refs := [⟨UsLaw.Cfr.T14.«s1206.506», "c/2", some 4⟩], quote := "NASA, and its Centers processing requests," }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/3/ii", some 12⟩, rules := [{ kind := .duty, who := "NASA", what := "determine whether commercial interest is primary", refs := [⟨UsLaw.Cfr.T14.«s1206.506», "c/2", some 4⟩, ⟨UsLaw.Cfr.T14.«s1206.506», "d/1", some 6⟩, ⟨UsLaw.Cfr.T14.«s1206.506», "d/2", some 7⟩], quote := "NASA must determine whether that is" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/4", some 13⟩, rules := [{ kind := .duty, who := "NASA", what := "grant waiver for satisfying records", cond := ["only some records satisfy requirements"], refs := [⟨UsLaw.Cfr.T14.«s1206.506», "", none⟩], quote := "a waiver shall be granted for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "d/5", some 14⟩, rules := [{ kind := .duty, who := "requester", what := "pay incurred costs if waiver denied", cond := ["requester committed to pay then requested waiver"], refs := [⟨UsLaw.Cfr.T14.«s1206.506», "d", some 5⟩], quote := "requester shall be required to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "e", some 15⟩, rules := [{ kind := .permission, who := "FOIA office", what := "make staff available to assist reformulating request", quote := "FOIA offices may make available their" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "f", some 16⟩, rules := [{ kind := .duty, who := "NASA", what := "grant partial waiver for satisfying records", cond := ["only some records satisfy requirements"], refs := [⟨UsLaw.Cfr.T14.«s1206.506», "", none⟩], quote := "partial waiver shall be granted for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "g", some 17⟩, rules := [{ kind := .procedure, who := "requester", what := "submit waiver request when request first submitted", quote := "Requests for a waiver or reduction" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "h", some 18⟩, rules := [{ kind := .duty, who := "requester", what := "pay incurred costs if waiver denied", cond := ["requester committed to pay then requested waiver"], quote := "requester will be required to pay" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "i", some 19⟩, rules := [{ kind := .duty, who := "FOIA office", what := "rely on waiver justification in request letter", quote := "FOIA office will rely on the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.506», "j", some 20⟩, rules := [{ kind := .permission, who := "FOIA office", what := "make staff available to assist reformulating request", quote := "FOIA offices may make available their" }] }],
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "a", some 0⟩, rules := [{ kind := .prohibition, who := "private pilot", what := "act as pilot in command for compensation or hire", exc := ["provided in paragraphs (b) through (i)"], refs := [⟨UsLaw.Cfr.T14.«s61.113», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.113», "c", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.113», "d", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.113», "e", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.113», "f", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.113», "g", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.113», "h", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i", some 15⟩], quote := "no person who holds a private pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "b", some 1⟩, rules := [{ kind := .permission, who := "private pilot", what := "act as pilot in command for compensation or hire", cond := ["incidental to business or employment", "no passengers or property for compensation"], refs := [⟨UsLaw.Cfr.T14.«s61.113», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.113», "b/2", some 3⟩], quote := "act as pilot in command of an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "c", some 4⟩, rules := [{ kind := .prohibition, who := "private pilot", what := "pay less than pro rata share of operating expenses", cond := ["flight with passengers"], quote := "may not pay less than the pro" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "d", some 5⟩, rules := [{ kind := .permission, who := "private pilot", what := "act as pilot in command of event flight", cond := ["sponsor and pilot comply with 91.146"], refs := [⟨UsLaw.Cfr.T14.«s91.146», "", none⟩], quote := "act as pilot in command of a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "e", some 6⟩, rules := [{ kind := .permission, who := "private pilot", what := "be reimbursed for search and location operating expenses", cond := ["only fuel oil airport fees rental", "sanctioned by designated agency or organization"], refs := [⟨UsLaw.Cfr.T14.«s61.113», "e/1", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.113», "e/2", some 8⟩], quote := "reimbursed for aircraft operating expenses that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "e/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "e/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "f", some 9⟩, rules := [{ kind := .permission, who := "private pilot salesman", what := "demonstrate aircraft in flight to prospective buyer", cond := ["at least 200 hours logged flight"], amt := "200 hours", quote := "demonstrate an aircraft in flight to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "g", some 10⟩, rules := [{ kind := .permission, who := "private pilot", what := "act as pilot in command towing glider or ultralight", cond := ["meets requirements of 61.69"], refs := [⟨UsLaw.Cfr.T14.«s61.69», "", none⟩], quote := "act as a pilot in command" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "h", some 11⟩, rules := [{ kind := .permission, who := "private pilot", what := "act as pilot in command for production flight test", cond := ["light-sport category", "powered parachute or weight-shift-control", "100 hours PIC in category class", "familiar with production flight testing processes"], amt := "100 hours", refs := [⟨UsLaw.Cfr.T14.«s21.190», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.113», "h/1", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.113», "h/2", some 13⟩, ⟨UsLaw.Cfr.T14.«s61.113», "h/3", some 14⟩], quote := "act as pilot in command for the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "h/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "h/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "h/3", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "i", some 15⟩, rules := [{ kind := .permission, who := "private pilot", what := "act as PIC or required flightcrew member without medical certificate", cond := ["driver's license held", "meets 61.23(c)(3)", "complies with section and specified limitations"], amt := "7 occupants, 12,500 pounds, 6 passengers", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c/3", some 48⟩, ⟨UsLaw.Cfr.T14.«s68.7», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/ii", some 19⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/3/i", some 22⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/3/ii", some 23⟩], quote := "act as pilot in command or serve" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "i/2/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "i/3/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.113», "i/3/ii", some 23⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 18, some 19, some 22, some 23] }
+
+noncomputable def c_s61_115 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.115»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.115», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.115», "a/1", some 1⟩, rules := [{ kind := .effect, who := "private pilot certificate", what := "contain limitation restricting privileges to balloon with airborne heater", cond := ["applicant takes practical test in balloon with heater"], quote := "pilot certificate will contain a limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.115», "a/2", some 2⟩, rules := [{ kind := .permission, who := "private pilot", what := "have limitation removed", cond := ["obtains required experience in gas balloon", "receives authorized instructor logbook endorsement"], quote := "limitation may be removed when the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.115», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.115», "b/1", some 4⟩, rules := [{ kind := .effect, who := "private pilot certificate", what := "contain limitation restricting privileges to gas balloon", cond := ["applicant takes practical test in gas balloon"], quote := "pilot certificate will contain a limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.115», "b/2", some 5⟩, rules := [{ kind := .permission, who := "private pilot", what := "have limitation removed", cond := ["obtains experience in balloon with heater", "receives authorized instructor logbook endorsement"], quote := "limitation may be removed when the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s61_117 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.117»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.117», "", none⟩, rules := [{ kind := .prohibition, who := "private pilot", what := "act as second in command for compensation or hire", exc := ["provided in 61.113"], refs := [⟨UsLaw.Cfr.T14.«s61.113», "", none⟩], quote := "no private pilot may, for compensation" }] }],
+    worded := [none] }
+
+noncomputable def c_s61_121 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.121»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.121», "", none⟩, rules := [{ kind := .purpose, who := "commercial pilot certificates and ratings", what := "prescribe requirements, issuance conditions, and general operating rules", quote := "This subpart prescribes the requirements for" }] }],
+    worded := [none] }
+
+noncomputable def c_s61_123 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.123»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "be at least 18 years of age", amt := "18 years", quote := "Be at least 18 years of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "b", some 1⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "read speak write and understand English", quote := "Be able to read, speak, write," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "c", some 2⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "receive ground training logbook endorsement from authorized instructor", refs := [⟨UsLaw.Cfr.T14.«s61.123», "c/1", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.123», "c/2", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.125», "", none⟩], quote := "Receive a logbook endorsement from an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "d", some 5⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "pass required aeronautical knowledge test", refs := [⟨UsLaw.Cfr.T14.«s61.125», "", none⟩], quote := "Pass the required knowledge test on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "e", some 6⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "receive training and practical test preparation endorsement", refs := [⟨UsLaw.Cfr.T14.«s61.123», "e/1", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.123», "e/2", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.127», "b", some 1⟩], quote := "Receive the required training and a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "e/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "e/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "f", some 9⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "meet applicable aeronautical experience requirements before practical test", when := "before applying for practical test", quote := "Meet the aeronautical experience requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "g", some 10⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "pass required practical test on areas of operation", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b", some 1⟩], quote := "Pass the required practical test on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "h", some 11⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "hold at least private pilot certificate or meet 61.73", refs := [⟨UsLaw.Cfr.T14.«s61.73», "", none⟩], quote := "Hold at least a private pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.123», "h/i", some 12⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "comply with applicable sections of this part", quote := "Comply with the sections of this" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s61_125 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.125»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "receive and log ground training or complete home-study course", refs := [⟨UsLaw.Cfr.T14.«s61.125», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/4", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/5", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/6", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/7", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/8", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/9", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/10", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/11", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/12", some 13⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/13", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/14", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/15", some 16⟩, ⟨UsLaw.Cfr.T14.«s61.125», "b/16", some 17⟩], quote := "receive and log ground training from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/4", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/5", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/6", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/7", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/8", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/9", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/10", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/11", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/12", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/13", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/14", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/15", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.125», "b/16", some 17⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s61_127 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.127»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "a", some 0⟩, rules := [{ kind := .duty, who := "commercial pilot applicant", what := "receive and log ground and flight training on areas of operation", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.127», "b/2", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.127», "b/3", some 26⟩, ⟨UsLaw.Cfr.T14.«s61.127», "b/4", some 37⟩, ⟨UsLaw.Cfr.T14.«s61.127», "b/5", some 48⟩, ⟨UsLaw.Cfr.T14.«s61.127», "b/6", some 61⟩, ⟨UsLaw.Cfr.T14.«s61.127», "b/7", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.127», "b/8", some 85⟩], quote := "receive and log ground and flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/ix", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/x", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/1/xi", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/i", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/ii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/iii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/iv", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/v", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/vi", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/vii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/viii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/ix", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/x", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/2/xi", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/iv", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/v", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/vi", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/vii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/viii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/ix", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/3/x", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/i", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/ii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/iii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/iv", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/v", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/vi", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/vii", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/viii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/ix", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/4/x", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/i", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/ii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/iii", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/iv", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/v", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/vi", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/vii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/viii", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/ix", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/x", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/xi", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/5/xii", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/i", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/ii", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/iii", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/iv", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/v", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/vi", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/vii", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/viii", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/ix", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/x", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/6/xi", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/i", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/ii", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/iii", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/iv", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/v", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/vi", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/vii", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/viii", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/ix", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/x", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/7/xi", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/i", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/ii", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/iii", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/iv", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/v", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/vi", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/vii", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/viii", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/ix", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/x", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.127», "b/8/xi", some 96⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96] }
+
+noncomputable def c_s61_129 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.129»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log 100 hours in powered aircraft, including 50 in airplanes", exc := ["/us/cfr/t14/s61.129/i"], amt := "100 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "100 hours in powered aircraft" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log 50 hours of pilot-in-command flight time in airplanes", exc := ["/us/cfr/t14/s61.129/i"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "50 hours in airplanes" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log 50 hours PIC cross-country flight, 10 in airplanes", exc := ["/us/cfr/t14/s61.129/i"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "50 hours in cross-country flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/3/i", some 6⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log 10 hours instrument training, 5 in single engine airplane", exc := ["/us/cfr/t14/s61.129/i"], amt := "10 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "Ten hours of instrument training using" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/3/ii", some 7⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log 10 hours training in complex, turbine, or TAA", exc := ["/us/cfr/t14/s61.129/i"], amt := "10 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "j", some 110⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "10 hours of training in a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/3/iii", some 8⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log one 2-hour day cross-country over 100 NM straight-line", exc := ["/us/cfr/t14/s61.129/i"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One 2-hour cross country flight in a single engine airplane in daytime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/3/iv", some 9⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log one 2-hour night cross-country over 100 NM straight-line", exc := ["/us/cfr/t14/s61.129/i"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One 2-hour cross country flight in a single engine airplane in nighttime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/3/v", some 10⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log 3 hours single-engine test prep with instructor", exc := ["/us/cfr/t14/s61.129/i"], when := "within preceding 2 calendar months", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "Three hours in a single-engine airplane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/4/i", some 12⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log qualifying 300 NM solo or PIC cross-country flight", exc := ["/us/cfr/t14/s61.129/i"], refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.129», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One cross-country flight of not less" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "a/4/ii", some 13⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane single-engine)", what := "log 5 hours night VFR with 10 towered pattern landings", exc := ["/us/cfr/t14/s61.129/i"], amt := "5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.129», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "5 hours in night VFR conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/1", some 15⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log 100 hours in powered aircraft, including 50 in airplanes", exc := ["/us/cfr/t14/s61.129/i"], amt := "100 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "100 hours in powered aircraft, of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/2", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/2/i", some 17⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log 50 hours of pilot-in-command flight time in airplanes", exc := ["/us/cfr/t14/s61.129/i"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "50 hours in airplanes; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/2/ii", some 18⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log 50 hours PIC cross-country flight, 10 in airplanes", exc := ["/us/cfr/t14/s61.129/i"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "50 hours in cross-country flight of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/3/i", some 20⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log 10 hours instrument training, 5 in multiengine airplane", exc := ["/us/cfr/t14/s61.129/i"], amt := "10 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/2", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "Ten hours of instrument training using" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/3/ii", some 21⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log 10 hours training in multiengine complex, turbine, or seaplane", exc := ["/us/cfr/t14/s61.129/i"], amt := "10 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "10 hours of training in a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/3/iii", some 22⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log one 2-hour day cross-country over 100 NM straight-line", exc := ["/us/cfr/t14/s61.129/i"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One 2-hour cross country flight in a multiengine airplane in daytime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/3/iv", some 23⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log one 2-hour night cross-country over 100 NM straight-line", exc := ["/us/cfr/t14/s61.129/i"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One 2-hour cross country flight in a multiengine airplane in nighttime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/3/v", some 24⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log 3 hours multiengine test prep with instructor", exc := ["/us/cfr/t14/s61.129/i"], when := "within preceding 2 calendar months", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "Three hours in a multiengine airplane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/4", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/4/i", some 26⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log qualifying 300 NM solo or PIC cross-country flight", exc := ["/us/cfr/t14/s61.129/i"], refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/2", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.129», "b/2", some 16⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One cross-country flight of not less" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "b/4/ii", some 27⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airplane multiengine)", what := "log 5 hours night VFR with 10 towered pattern landings", exc := ["/us/cfr/t14/s61.129/i"], amt := "5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/2", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.129», "b/2", some 16⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "5 hours in night VFR conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/1", some 29⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log 100 hours in powered aircraft, 50 in helicopters", exc := ["/us/cfr/t14/s61.129/i"], amt := "100 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "100 hours in powered aircraft, of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/2", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/2/i", some 31⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log 35 hours PIC flight time in helicopters", exc := ["/us/cfr/t14/s61.129/i"], amt := "35 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "35 hours in helicopters; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/2/ii", some 32⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log 10 hours PIC cross-country flight in helicopters", exc := ["/us/cfr/t14/s61.129/i"], amt := "10 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "10 hours in cross-country flight in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/3/i", some 34⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log 5 hours instrument helicopter training", exc := ["/us/cfr/t14/s61.129/i"], amt := "5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/3", some 26⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "Five hours on the control and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/3/ii", some 35⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log one 2-hour day cross-country over 50 NM straight-line", exc := ["/us/cfr/t14/s61.129/i"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One 2-hour cross country flight in a helicopter in daytime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/3/iii", some 36⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log one 2-hour night cross-country over 50 NM straight-line", exc := ["/us/cfr/t14/s61.129/i"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One 2-hour cross country flight in a helicopter in nighttime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/3/iv", some 37⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log 3 hours helicopter test prep with instructor", exc := ["/us/cfr/t14/s61.129/i"], when := "within preceding 2 calendar months", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "Three hours in a helicopter with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/4", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/4/i", some 39⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log qualifying 3-point cross-country flight over 50 NM", exc := ["/us/cfr/t14/s61.129/i"], refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/3", some 26⟩, ⟨UsLaw.Cfr.T14.«s61.129», "c/2", some 30⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One cross-country flight with landings at" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "c/4/ii", some 40⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft helicopter)", what := "log 5 hours night VFR with 10 pattern landings", exc := ["/us/cfr/t14/s61.129/i"], amt := "5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/3", some 26⟩, ⟨UsLaw.Cfr.T14.«s61.129», "c/2", some 30⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "5 hours in night VFR conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/1", some 42⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log 100 hours in powered aircraft, 25 in gyroplanes", amt := "100 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "d", some 41⟩], quote := "100 hours in powered aircraft, of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/2", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/2/i", some 44⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log 10 hours PIC flight time in gyroplanes", amt := "10 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "d", some 41⟩], quote := "10 hours in gyroplanes; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/2/ii", some 45⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log 3 hours PIC cross-country flight in gyroplanes", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "d", some 41⟩], quote := "3 hours in cross-country flight in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/3", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/3/i", some 47⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log 2.5 hours instrument gyroplane training", amt := "2.5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/4", some 37⟩], quote := "2.5 hours on the control and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/3/ii", some 48⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log one 2-hour day cross-country over 50 NM straight-line", amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/4", some 37⟩], quote := "One 2-hour cross country flight in a gyroplane in daytime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/3/iii", some 49⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log 2 hours night airport training with 10 pattern landings", amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/4", some 37⟩], quote := "Two hours of flight training during" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/3/iv", some 50⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log 3 hours gyroplane test prep with instructor", when := "within preceding 2 calendar months", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/4", some 37⟩], quote := "Three hours in a gyroplane with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/4", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/4/i", some 52⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log qualifying 3-point cross-country flight over 50 NM", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/4", some 37⟩, ⟨UsLaw.Cfr.T14.«s61.129», "d/2", some 43⟩], quote := "One cross-country flight with landings at" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "d/4/ii", some 53⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (rotorcraft gyroplane)", what := "log 5 hours night VFR with 10 pattern landings", amt := "5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/4", some 37⟩, ⟨UsLaw.Cfr.T14.«s61.129», "d/2", some 43⟩], quote := "5 hours in night VFR conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/1", some 55⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log 100 hours in powered aircraft, 50 in powered-lift", exc := ["/us/cfr/t14/s61.129/i"], amt := "100 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "100 hours in powered aircraft, of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/2", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/2/i", some 57⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log 50 hours PIC flight time in a powered-lift", exc := ["/us/cfr/t14/s61.129/i"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "50 hours in a powered-lift;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/2/ii", some 58⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log 50 hours PIC cross-country, 10 in powered-lift", exc := ["/us/cfr/t14/s61.129/i"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "50 hours in cross-country flight of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/3", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/3/i", some 60⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log 10 hours instrument training, 5 in powered-lift", exc := ["/us/cfr/t14/s61.129/i"], amt := "10 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/5", some 48⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "Ten hours of instrument training using" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/3/ii", some 61⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log one 2-hour day cross-country over 100 NM straight-line", exc := ["/us/cfr/t14/s61.129/i"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One 2-hour cross country flight in a powered-lift in daytime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/3/iii", some 62⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log one 2-hour night cross-country over 100 NM straight-line", exc := ["/us/cfr/t14/s61.129/i"], amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One 2-hour cross country flight in a powered-lift in nighttime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/3/iv", some 63⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log 3 hours powered-lift test prep with instructor", exc := ["/us/cfr/t14/s61.129/i"], when := "within preceding 2 calendar months", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "3 hours in a powered-lift with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/4", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/4/i", some 65⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log qualifying 300 NM solo or PIC cross-country flight", exc := ["/us/cfr/t14/s61.129/i"], refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/5", some 48⟩, ⟨UsLaw.Cfr.T14.«s61.129», "e/2", some 56⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "One cross-country flight of not less" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "e/4/ii", some 66⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (powered-lift)", what := "log 5 hours night VFR with 10 towered pattern landings", exc := ["/us/cfr/t14/s61.129/i"], amt := "5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/5", some 48⟩, ⟨UsLaw.Cfr.T14.«s61.129», "e/2", some 56⟩, ⟨UsLaw.Cfr.T14.«s61.129», "i", some 102⟩], quote := "5 hours in night VFR conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "f", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "f/1", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "f/1/i", some 69⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (glider, 25 hours option)", what := "log 3 hours or 10 flights glider training", when := "within preceding 2 calendar months", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/6", some 61⟩], quote := "Three hours of flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "f/1/ii", some 70⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (glider, 25 hours option)", what := "log 2 hours solo flight including at least 10 solo flights", amt := "2 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/6", some 61⟩], quote := "2 hours of solo flight that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "f/2", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "f/2/i", some 72⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (glider, 200 hours option)", what := "log 3 hours or 10 flights glider training", when := "within preceding 2 calendar months", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/6", some 61⟩], quote := "Three hours of flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "f/2/ii", some 73⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (glider, 200 hours option)", what := "log 5 solo flights in a glider", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/6", some 61⟩], quote := "5 solo flights in a glider" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/1", some 75⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log 50 hours flight time in airships", amt := "50 hours", quote := "50 hours in airships." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/2", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/2/i", some 77⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log 10 hours cross-country PIC flight time in airships", amt := "10 hours", quote := "10 hours of cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/2/ii", some 78⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log 10 hours night PIC flight time in airships", amt := "10 hours", quote := "10 hours of night flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/3", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/3/i", some 80⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log instrument training using a view-limiting device", refs := [⟨UsLaw.Cfr.T14.«s61.129», "g/3", some 79⟩], quote := "Instrument training using a view-limiting device" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/3/ii", some 81⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log 20 hours instrument flight time, 10 in airships", amt := "20 hours", quote := "Twenty hours of instrument flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/4", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/4/i", some 83⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log 3 hours airship test prep with instructor", when := "within preceding 2 calendar months", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/7", some 73⟩], quote := "Three hours in an airship with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/4/ii", some 84⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log one hour day cross-country over 25 NM straight-line", amt := "1 hour", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/7", some 73⟩], quote := "One hour cross country flight in an airship in daytime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/4/iii", some 85⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log one hour night cross-country over 25 NM straight-line", amt := "1 hour", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/7", some 73⟩], quote := "One hour cross country flight in an airship in nighttime" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/5", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/5/i", some 87⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log qualifying 3-point cross-country flight over 25 NM", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/7", some 73⟩], quote := "One cross-country flight with landings at" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "g/5/ii", some 88⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airship)", what := "log 5 hours night VFR with 10 pattern landings", amt := "5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/7", some 73⟩], quote := "5 hours in night VFR conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/1", some 90⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (balloon)", what := "log 20 hours in balloons", amt := "20 hours", quote := "20 hours in balloons;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/2", some 91⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (balloon)", what := "log 10 flights in balloons", amt := "10 flights", quote := "10 flights in balloons;" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/3", some 92⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (balloon)", what := "log 2 flights in balloons as pilot in command", amt := "2 flights", quote := "Two flights in balloons as the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4/i", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4/i/A", some 95⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (gas balloon)", what := "log two 2-hour gas balloon test prep flights", when := "within preceding 2 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/8", some 85⟩], quote := "Two training flights of 2 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4/i/B", some 96⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (gas balloon)", what := "log 2 PIC duties flights with instructor", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/8", some 85⟩], quote := "2 flights performing the duties of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4/i/C", some 97⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (gas balloon)", what := "log one controlled ascent to 5,000 feet above launch", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/8", some 85⟩], quote := "One flight involving a controlled ascent" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4/ii", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4/ii/A", some 99⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airborne heater balloon)", what := "log two 1-hour balloon test prep flights", when := "within preceding 2 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/8", some 85⟩], quote := "Two training flights of 1 hour" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4/ii/B", some 100⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airborne heater balloon)", what := "log 2 solo flights on appropriate areas of operation", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/8", some 85⟩], quote := "Two solo flights in a balloon" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "h/4/ii/C", some 101⟩, rules := [{ kind := .duty, who := "applicant for commercial pilot certificate (airborne heater balloon)", what := "log one controlled ascent to 3,000 feet above launch", refs := [⟨UsLaw.Cfr.T14.«s61.127», "b/8", some 85⟩], quote := "One flight involving a controlled ascent" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "i/1", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "i/1/i", some 104⟩, rules := [{ kind := .permission, who := "non-part-142 applicant", what := "credit up to 50 simulator hours toward airplane or powered-lift rating", amt := "50 hours", quote := "Credit a maximum of 50 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "i/1/ii", some 105⟩, rules := [{ kind := .permission, who := "non-part-142 applicant", what := "credit up to 25 simulator hours toward helicopter rating", amt := "25 hours", quote := "Credit a maximum of 25 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "i/2", some 106⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "i/2/i", some 107⟩, rules := [{ kind := .permission, who := "part 142 applicant", what := "credit up to 100 simulator hours toward airplane or powered-lift", amt := "100 hours", quote := "Credit a maximum of 100 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "i/2/ii", some 108⟩, rules := [{ kind := .permission, who := "part 142 applicant", what := "credit up to 50 simulator hours toward helicopter rating", amt := "50 hours", quote := "Credit a maximum of 50 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "i/3", some 109⟩, rules := [{ kind := .effect, who := "applicant completing part 142 airplane or powered-lift course", what := "deemed to meet total aeronautical experience requirement", cond := ["completed 190 hours", "completed approved course"], amt := "190 hours", quote := "is considered to have met the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "j", some 110⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "j/1", some 111⟩, rules := [{ kind := .duty, who := "technically advanced airplane", what := "equip with electronic PFD containing specified flight instruments", exc := ["authorized by the Administrator"], refs := [⟨UsLaw.Cfr.T14.«s61.129», "j", some 110⟩], quote := "An electronic Primary Flight Display (PFD)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "j/2", some 112⟩, rules := [{ kind := .duty, who := "technically advanced airplane", what := "equip with electronic MFD displaying moving map with GPS", exc := ["authorized by the Administrator"], refs := [⟨UsLaw.Cfr.T14.«s61.129», "j", some 110⟩], quote := "An electronic Multifunction Display (MFD) that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "j/3", some 113⟩, rules := [{ kind := .duty, who := "technically advanced airplane", what := "equip with two-axis autopilot integrated with guidance system", exc := ["authorized by the Administrator"], refs := [⟨UsLaw.Cfr.T14.«s61.129», "j", some 110⟩], quote := "A two axis autopilot integrated with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.129», "j/4", some 114⟩, rules := [{ kind := .duty, who := "technically advanced airplane", what := "maintain continuous visibility of PFD and MFD display elements", exc := ["authorized by the Administrator"], refs := [⟨UsLaw.Cfr.T14.«s61.129», "j/1", some 111⟩, ⟨UsLaw.Cfr.T14.«s61.129», "j/2", some 112⟩], quote := "The display elements described in paragraphs" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 103, some 104, some 105, some 106, some 107, some 108, some 109, some 110, some 111, some 112, some 113, some 114] }
+
+noncomputable def c_s61_13 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "make application on form and manner acceptable to Administrator", quote := "must make that application on a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant for foreign certification services", what := "show evidence prescribed fee paid", quote := "must show evidence that the appropriate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "a/3", some 3⟩, rules := [{ kind := .power, who := "Administrator", what := "refuse airman certificate, rating, or authorization", cond := ["applicant neither US citizen nor resident alien"], quote := "may be refused issuance of any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "a/4", some 4⟩, rules := [{ kind := .right, who := "applicant", what := "receive airman certificate, rating, or authorization", cond := ["training and certification requirements satisfactorily accomplished"], exc := ["refused under paragraph (a)(3)"], refs := [⟨UsLaw.Cfr.T14.«s61.13», "a/3", some 3⟩], quote := "is entitled to receive that airman" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "b/1", some 6⟩, rules := [{ kind := .permission, who := "Administrator", what := "issue certificate, rating, or authorization with appropriate limitation", cond := ["b/1/i", "b/1/ii", "b/1/iii"], quote := "may be issued an airman certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "b/1/i", some 7⟩, rules := [{ kind := .other, who := "applicant", what := "meet all other certification requirements sought", quote := "Applicant is able to meet all" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "b/1/ii", some 8⟩, rules := [{ kind := .other, who := "physical limitation", what := "recorded with FAA on applicant's medical records", quote := "Physical limitation has been recorded with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "b/1/iii", some 9⟩, rules := [{ kind := .other, who := "Administrator", what := "determine inability to perform area will not adversely affect safety", quote := "Administrator determines that the applicant's inability" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "b/2", some 10⟩, rules := [{ kind := .permission, who := "Administrator", what := "remove limitation on airman certificate", cond := ["satisfactory proficiency in area of operation demonstrated"], quote := "may be removed, provided that person" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "c/1", some 12⟩, rules := [{ kind := .effect, who := "Category II or III pilot authorization", what := "issued by letter of authorization with instrument rating or ATP", quote := "is issued by a letter of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "c/2", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "c/2/i", some 14⟩, rules := [{ kind := .effect, who := "original Category II pilot authorization", what := "contains limitation of 1600 feet RVR and 150-foot decision height", amt := "1600 feet RVR, 150-foot decision height", quote := "limitation is 1,600 feet RVR" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "c/2/ii", some 15⟩, rules := [{ kind := .effect, who := "original Category III pilot authorization", what := "initial limitation specified in authorization document", quote := "initial limitation is specified in the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "c/3/i", some 17⟩, rules := [{ kind := .effect, who := "Category II limitation", what := "removed upon showing 3 Category II ILS approaches since sixth month", when := "since beginning of sixth preceding month", amt := "3 Category II ILS approaches", quote := "a limitation is removed when the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "c/3/ii", some 18⟩, rules := [{ kind := .effect, who := "Category III limitation", what := "removed as specified in authorization", quote := "a limitation is removed as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "c/4", some 19⟩, rules := [{ kind := .permission, who := "applicant", what := "use Administrator-approved flight simulator or flight training device", refs := [⟨UsLaw.Cfr.T14.«s61.13», "c/3", some 16⟩], quote := "flight simulator or flight training device" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "d/1", some 21⟩, rules := [{ kind := .prohibition, who := "person with suspended certificate", what := "not apply for certificate, rating, or authorization", exc := ["authorized by Administrator"], when := "during period of suspension", quote := "may not apply for any certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.13», "d/2", some 22⟩, rules := [{ kind := .prohibition, who := "person with revoked certificate", what := "not apply for certificate, rating, or authorization", exc := ["authorized by Administrator"], when := "for 1 year after revocation date", amt := "1 year", quote := "may not apply for any certificate" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22] }
+
+noncomputable def c_s61_131 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.131»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.131», "a", some 0⟩, rules := [{ kind := .exemption, who := "Alaska resident flight student", what := "exempt from night flight training requirements of subpart", cond := ["receives training and resides in Alaska"], scope := "Alaska", refs := [⟨UsLaw.Cfr.T14.«s61.131», "b", some 1⟩], quote := "not required to comply with the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.131», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.131», "b/1", some 2⟩, rules := [{ kind := .permission, who := "FAA / examiner", what := "issue pilot certificate with limitation night flying prohibited", cond := ["receives training and resides in Alaska", "omits night training"], refs := [⟨UsLaw.Cfr.T14.«s61.131», "b", some 1⟩], quote := "May be issued a pilot certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.131», "b/2", some 3⟩, rules := [{ kind := .duty, who := "pilot certificate holder with night flying limitation", what := "comply with subpart night flight training within 12 calendar months", when := "within 12 calendar months after issuance", quote := "Must comply with the appropriate night" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.131», "b/2/i", some 4⟩, rules := [{ kind := .right, who := "pilot certificate holder with night flying limitation", what := "have night flying prohibited limitation removed", cond := ["accomplishes night flight training", "presents instructor endorsement to examiner"], refs := [⟨UsLaw.Cfr.T14.«s61.131», "b/2/ii", some 5⟩], quote := "The person may have the “night" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.131», "b/2/ii", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s61_133 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.133»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.133», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.133», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "commercial pilot certificate holder", what := "act as PIC carrying persons or property for compensation", cond := ["qualified in accordance with part and applicable parts"], quote := "may act as pilot in command" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.133», "a/1/ii", some 3⟩, rules := [{ kind := .permission, who := "commercial pilot certificate holder", what := "act as PIC for compensation or hire", cond := ["qualified in accordance with part and applicable parts"], quote := "For compensation or hire" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.133», "a/2/i", some 5⟩, rules := [{ kind := .permission, who := "commercial pilot with lighter-than-air airship rating", what := "give flight training endorsements and act as PIC under IFR", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.133», "a/2/ii", some 11⟩, rules := [{ kind := .permission, who := "commercial pilot with lighter-than-air balloon rating", what := "give training endorsements and logbook solo endorsements for balloon", quote := "For a balloon—(A) Give flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.133», "b/2/i", some 19⟩, rules := [{ kind := .effect, who := "pilot certificate", what := "contain limitation restricting privileges to balloon with airborne heater", cond := ["applicant takes practical test in balloon with heater"], quote := "The pilot certificate will contain a limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.133», "b/2/ii", some 20⟩, rules := [{ kind := .right, who := "commercial pilot certificate holder", what := "remove balloon heater limitation upon aeronautical experience and endorsement", refs := [⟨UsLaw.Cfr.T14.«s61.133», "b/2/i", some 19⟩], quote := "The limitation specified in paragraph (b)(2)(i)" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 11, some 19, some 20] }
+
+noncomputable def c_s61_14 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "", none⟩, rules := [{ kind := .effect, who := "Director of the Federal Register", what := "approve material incorporated by reference into part", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "Certain material is incorporated by reference" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/1", some 1⟩, rules := [{ kind := .effect, who := "FAA-S-8081-3B", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Recreational Pilot Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/2", some 2⟩, rules := [{ kind := .effect, who := "FAA-S-8081-7C", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Flight Instructor Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/3", some 3⟩, rules := [{ kind := .effect, who := "FAA-S-8081-8C", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Flight Instructor Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/4", some 4⟩, rules := [{ kind := .effect, who := "FAA-S-8081-9E", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Flight Instructor Instrument Practical Test Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/5", some 5⟩, rules := [{ kind := .effect, who := "FAA-S-8081-15B", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Private Pilot Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/6", some 6⟩, rules := [{ kind := .effect, who := "FAA-S-8081-16C", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Commercial Pilot Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/7", some 7⟩, rules := [{ kind := .effect, who := "FAA-S-8081-17A", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Private Pilot Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/8", some 8⟩, rules := [{ kind := .effect, who := "FAA-S-8081-18A", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Commercial Pilot Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/9", some 9⟩, rules := [{ kind := .effect, who := "FAA-S-8081-20A", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.58», "", none⟩], quote := "Airline Transport Pilot and Aircraft Type" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/10", some 10⟩, rules := [{ kind := .effect, who := "FAA-S-8081-22A", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Private Pilot Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/11", some 11⟩, rules := [{ kind := .effect, who := "FAA-S-8081-23B", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Commercial Pilot Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/12", some 12⟩, rules := [{ kind := .effect, who := "FAA-S-8081-29B", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.321», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.419», "", none⟩], quote := "Sport Pilot and Flight Instructors with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/13", some 13⟩, rules := [{ kind := .effect, who := "FAA-S-8081-30B", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.321», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.419», "", none⟩], quote := "Sport Pilot and Flight Instructors with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/14", some 14⟩, rules := [{ kind := .effect, who := "FAA-S-8081-31B", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.321», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.419», "", none⟩], quote := "Sport Pilot and Flight Instructors with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "a/15", some 15⟩, rules := [{ kind := .effect, who := "FAA-S-8081-32A", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Private Pilot Practical Test Standards for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/1", some 17⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-2", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Commercial Pilot for Powered-Lift Category" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/2", some 18⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-3", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.57», "", none⟩], quote := "Instrument Rating—Powered-Lift Airman Certification Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/3", some 19⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-6C", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Private Pilot for Airplane Category Airman" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/4", some 20⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-7B", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Commercial Pilot for Airplane Category Airman" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/5", some 21⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-8C", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.57», "", none⟩], quote := "Instrument Rating—Airplane Airman Certification Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/6", some 22⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-11A", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.58», "", none⟩], quote := "Airline Transport Pilot and Type Rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/7", some 23⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-13", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Private Pilot for Powered-Lift Category" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/8", some 24⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-14", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.57», "", none⟩], quote := "Instrument Rating—Helicopter Airman Certification Standards" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/9", some 25⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-15", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Private Pilot for Rotorcraft Category Helicopter" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/10", some 26⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-16", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Commercial Pilot for Rotorcraft Category Helicopter" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/11", some 27⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-17", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.58», "", none⟩], quote := "Airline Transport Pilot and Type Rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/12", some 28⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-25", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Flight Instructor for Airplane Category Airman" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/13", some 29⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-26", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.321», "", none⟩], quote := "Sport Pilot for Rotorcraft Category Helicopter—Simplified" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/14", some 30⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-27", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Flight Instructor for Powered-Lift Category" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/15", some 31⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-28", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Flight Instructor—Instrument Rating Powered-Lift Airman" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/16", some 32⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-29", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩], quote := "Flight Instructor for Rotorcraft Category Helicopter" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.14», "b/17", some 33⟩, rules := [{ kind := .effect, who := "FAA-S-ACS-31", what := "approved for incorporation by reference", refs := [⟨UsLaw.Cfr.T14.«s61.43», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.419», "", none⟩], quote := "Flight Instructor with a Sport Pilot" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
+
+noncomputable def c_s61_15 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "a/1", some 1⟩, rules := [{ kind := .penalty, who := "Administrator", what := "deny application for up to 1 year", cond := ["drug-related statute violation conviction"], when := "up to 1 year after conviction", amt := "up to 1 year", quote := "Denial of an application for any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "a/2", some 2⟩, rules := [{ kind := .penalty, who := "Administrator", what := "suspend or revoke certificate, rating, or authorization", cond := ["drug-related statute violation conviction"], quote := "Suspension or revocation of any certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "b/1", some 4⟩, rules := [{ kind := .penalty, who := "Administrator", what := "deny application for up to 1 year", cond := ["act prohibited by § 91.17(a) or § 91.19(a) committed"], when := "up to 1 year after act", amt := "up to 1 year", refs := [⟨UsLaw.Cfr.T14.«s91.17», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s91.19», "a", some 0⟩], quote := "Denial of an application for a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "b/2", some 5⟩, rules := [{ kind := .penalty, who := "Administrator", what := "suspend or revoke certificate, rating, or authorization", cond := ["act prohibited by § 91.17(a) or § 91.19(a) committed"], refs := [⟨UsLaw.Cfr.T14.«s91.17», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s91.19», "a", some 0⟩], quote := "Suspension or revocation of any certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "c/1", some 7⟩, rules := [{ kind := .definition, who := "motor vehicle action", what := "conviction after November 29, 1990 for operating impaired", quote := "A conviction after November 29, 1990" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "c/2", some 8⟩, rules := [{ kind := .definition, who := "motor vehicle action", what := "license cancellation, suspension, revocation after Nov 29, 1990", quote := "The cancellation, suspension, or revocation of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "c/3", some 9⟩, rules := [{ kind := .definition, who := "motor vehicle action", what := "license application denial after November 29, 1990", quote := "The denial after November 29, 1990" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "d/1", some 11⟩, rules := [{ kind := .penalty, who := "Administrator", what := "deny application for up to 1 year", cond := ["motor vehicle action within 3 years of previous"], exc := ["resulting from same incident or factual circumstances"], when := "up to 1 year after last action", amt := "up to 1 year", quote := "Denial of an application for any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "d/2", some 12⟩, rules := [{ kind := .penalty, who := "Administrator", what := "suspend or revoke certificate, rating, or authorization", cond := ["motor vehicle action within 3 years of previous"], exc := ["resulting from same incident or factual circumstances"], quote := "Suspension or revocation of any certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "e", some 13⟩, rules := [{ kind := .duty, who := "certificate holder", what := "provide written report of motor vehicle action to FAA", when := "within 60 days after action", amt := "60 days", refs := [⟨UsLaw.Cfr.T14.«s61.15», "e/1", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.15», "e/2", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.15», "e/3", some 16⟩, ⟨UsLaw.Cfr.T14.«s61.15», "e/4", some 17⟩, ⟨UsLaw.Cfr.T14.«s61.15», "e/5", some 18⟩], quote := "shall provide a written report of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "e/1", some 14⟩, rules := [{ kind := .procedure, who := "certificate holder", what := "report person's name, address, birth date, and certificate number", quote := "The person's name, address, date of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "e/2", some 15⟩, rules := [{ kind := .procedure, who := "certificate holder", what := "report violation type resulting in conviction or action", quote := "The type of violation that resulted" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "e/3", some 16⟩, rules := [{ kind := .procedure, who := "certificate holder", what := "report date of conviction or administrative action", quote := "The date of the conviction or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "e/4", some 17⟩, rules := [{ kind := .procedure, who := "certificate holder", what := "report State holding record of conviction or action", quote := "The State that holds the record" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "e/5", some 18⟩, rules := [{ kind := .procedure, who := "certificate holder", what := "report whether action arose from previously reported action's circumstances", quote := "A statement of whether the motor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "f", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "f/1", some 20⟩, rules := [{ kind := .penalty, who := "Administrator", what := "deny application for up to 1 year", cond := ["person fails to comply with paragraph (e)"], when := "up to 1 year after motor vehicle action", amt := "up to 1 year", refs := [⟨UsLaw.Cfr.T14.«s61.15», "e", some 13⟩], quote := "Denial of an application for any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.15», "f/2", some 21⟩, rules := [{ kind := .penalty, who := "Administrator", what := "suspend or revoke certificate, rating, or authorization", cond := ["person fails to comply with paragraph (e)"], refs := [⟨UsLaw.Cfr.T14.«s61.15», "e", some 13⟩], quote := "Suspension or revocation of any certificate" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s61_151 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.151»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.151», "", none⟩, rules := [{ kind := .purpose, who := "FAA", what := "prescribes airline transport pilot certification requirements and operating rules", quote := "This subpart prescribes the requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s61_153 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.153»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "be at least 23 years of age", cond := ["certificate obtained under §§ 61.159 61.161 or 61.163"], refs := [⟨UsLaw.Cfr.T14.«s61.159», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.161», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.163», "", none⟩], quote := "be at least 23 years of age" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "be at least 21 years of age", cond := ["certificate obtained under § 61.160"], refs := [⟨UsLaw.Cfr.T14.«s61.160», "", none⟩], quote := "be at least 21 years of age" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "b", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "read speak write and understand English language", exc := ["medical reasons prevent meeting requirement"], quote := "Be able to read, speak, write" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "c", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "be of good moral character", quote := "Be of good moral character" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "d/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "hold commercial pilot certificate with instrument rating", quote := "Holds a commercial pilot certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "d/2", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "meet military experience requirements under § 61.73", refs := [⟨UsLaw.Cfr.T14.«s61.73», "", none⟩], quote := "Meet the military experience requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "d/3", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "hold qualifying foreign ATP license or commercial pilot license", refs := [⟨UsLaw.Cfr.T14.«s61.153», "d/3/i", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.153», "d/3/ii", some 10⟩], quote := "Holds either a foreign airline transport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "d/3/i", some 9⟩, rules := [{ kind := .duty, who := "foreign license", what := "be issued by ICAO contracting State", quote := "Was issued by a contracting State" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "d/3/ii", some 10⟩, rules := [{ kind := .duty, who := "foreign license", what := "contain no geographical limitations", quote := "Contains no geographical limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "e", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "receive graduation certificate certifying completion of § 61.156 training program", when := "before applying for knowledge test", refs := [⟨UsLaw.Cfr.T14.«s61.156», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.153», "g", some 13⟩], quote := "receive a graduation certificate from an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "f", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "meet aeronautical experience requirements of this subpart", when := "before applying for practical test", quote := "Meet the aeronautical experience requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "g", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "pass knowledge test on aeronautical knowledge areas of § 61.155(c)", refs := [⟨UsLaw.Cfr.T14.«s61.155», "c", some 2⟩], quote := "Pass a knowledge test on the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "h", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "pass practical test on areas of operation in § 61.157(e)", refs := [⟨UsLaw.Cfr.T14.«s61.157», "e", some 16⟩], quote := "Pass the practical test on the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.153», "h/i", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with applicable sections of this subpart", quote := "Comply with the sections of this" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s61_155 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.155»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "a", some 0⟩, rules := [{ kind := .procedure, who := "FAA", what := "knowledge test based on § 61.155(c) knowledge areas", refs := [⟨UsLaw.Cfr.T14.«s61.155», "c/1", some 3⟩], quote := "The knowledge test for an airline" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "b", some 1⟩, rules := [{ kind := .exemption, who := "applicant for additional type rating", what := "not required to pass knowledge test", cond := ["certificate lists appropriate aircraft category and class"], quote := "is not required to pass a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/1", some 3⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "applicable Federal Aviation Regulations relating to ATP privileges and operations", quote := "Applicable Federal Aviation Regulations of this" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/2", some 4⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "meteorology and adverse weather effects", quote := "Meteorology, including knowledge of and effects" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/3", some 5⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "weather and NOTAM collection dissemination interpretation and use", quote := "General system of weather and NOTAM" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/4", some 6⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "interpretation and use of weather charts reports and symbols", quote := "Interpretation and use of weather charts" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/5", some 7⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "National Weather Service functions in National Airspace System", quote := "National Weather Service functions as they" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/6", some 8⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "windshear and microburst awareness identification and avoidance", quote := "Windshear and microburst awareness, identification" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/7", some 9⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "principles of air navigation under IMC", quote := "Principles of air navigation under instrument" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/8", some 10⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "air traffic control procedures and pilot responsibilities", quote := "Air traffic control procedures and pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/9", some 11⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "aircraft loading weight and balance and performance effect", quote := "Aircraft loading, weight and balance" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/10", some 12⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "aerodynamics relating to flight characteristics and performance", quote := "Aerodynamics relating to an aircraft's flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/11", some 13⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "human factors", quote := "Human factors" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/12", some 14⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "aeronautical decision making and judgment", quote := "Aeronautical decision making and judgment" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/13", some 15⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "crew resource management communication and coordination", quote := "Crew resource management to include crew" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.155», "c/14", some 16⟩, rules := [{ kind := .definition, who := "aeronautical knowledge area", what := "content of ATP certification training program in § 61.156", refs := [⟨UsLaw.Cfr.T14.«s61.156», "", none⟩], quote := "content of the airline transport pilot" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+
+noncomputable def c_s61_156 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.156»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "", none⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "present graduation certificate certifying completed approved training", refs := [⟨UsLaw.Cfr.T14.«s61.156», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.156», "b", some 14⟩], quote := "must present a graduation certificate from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "receive at least 30 hours classroom instruction", amt := "30 hours", quote := "must receive at least 30 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "receive at least 8 hours aerodynamics instruction", amt := "8 hours", quote := "At least 8 hours of instruction" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "receive at least 2 hours meteorology instruction", amt := "2 hours", quote := "At least 2 hours of instruction" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "receive at least 14 hours air carrier operations instruction", amt := "14 hours", quote := "At least 14 hours of instruction" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/vii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/viii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/3/ix", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "a/4", some 13⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "receive at least 6 hours leadership and CRM instruction", amt := "6 hours", quote := "At least 6 hours of instruction" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "b", some 14⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "receive at least 10 hours FSTD turbine airplane training", amt := "10 hours", quote := "must receive at least 10 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "b/1", some 15⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "receive at least 6 hours Level C FFS training", amt := "6 hours", quote := "At least 6 hours of training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "b/1/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "b/1/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "b/1/iii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "b/2", some 19⟩, rules := [{ kind := .permission, who := "applicant for knowledge test", what := "complete remaining FSTD training in Level 4 or higher FSTD", quote := "The remaining FSTD training may be" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "b/2/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "b/2/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.156», "c", some 22⟩, rules := [{ kind := .power, who := "Administrator", what := "issue deviation authority from weight requirement in paragraph (b)(1)", refs := [⟨UsLaw.Cfr.T14.«s61.156», "b/1", some 15⟩], quote := "may issue deviation authority from the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
+
+noncomputable def c_s61_157 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.157»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "FAA", what := "airline transport pilot practical test given for specified category/class/type ratings", refs := [⟨UsLaw.Cfr.T14.«s61.157», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.157», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.157», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.157», "a/1/iv", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.157», "a/1/v", some 6⟩], quote := "The practical test for an airline" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/2", some 7⟩, rules := [{ kind := .duty, who := "applicant for ATP practical test", what := "meet eligibility aeronautical knowledge and aeronautical experience requirements", refs := [⟨UsLaw.Cfr.T14.«s61.153», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "a/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "b/1", some 11⟩, rules := [{ kind := .duty, who := "applicant for type rating", what := "receive and log ground and flight training from authorized instructor", exc := ["employee completes certificate holder's approved training program"], refs := [⟨UsLaw.Cfr.T14.«s61.157», "c", some 14⟩], quote := "Must receive and log ground and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "b/2", some 12⟩, rules := [{ kind := .duty, who := "applicant for type rating", what := "receive logbook endorsement certifying training completion", exc := ["employee completes certificate holder's approved training program"], refs := [⟨UsLaw.Cfr.T14.«s61.157», "c", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.157», "e", some 16⟩], quote := "Must receive a logbook endorsement from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "b/3", some 13⟩, rules := [{ kind := .duty, who := "applicant for type rating", what := "perform practical test in actual or simulated instrument conditions", exc := ["aircraft not capable of instrument maneuvers"], refs := [⟨UsLaw.Cfr.T14.«s61.157», "v/ix/1", some 36⟩], quote := "Must perform the practical test in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "c", some 14⟩, rules := [{ kind := .exemption, who := "certificate holder employee", what := "exempt from paragraph (b) upon presenting qualifying training record", refs := [⟨UsLaw.Cfr.T14.«s61.157», "b", some 10⟩], quote := "does not need to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "d", some 15⟩, rules := [{ kind := .effect, who := "applicant pilot certificate", what := "include type ratings and limitations at ATP certification level", cond := ["applicant passes practical test in same category and class"], quote := "will be included at the airline" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e", some 16⟩, rules := [{ kind := .procedure, who := "FAA", what := "practical test includes normal and abnormal procedures within specified areas", refs := [⟨UsLaw.Cfr.T14.«s61.157», "e/i", some 17⟩, ⟨UsLaw.Cfr.T14.«s61.157», "e/ii", some 18⟩, ⟨UsLaw.Cfr.T14.«s61.157», "e/iii", some 19⟩, ⟨UsLaw.Cfr.T14.«s61.157», "e/iv", some 20⟩, ⟨UsLaw.Cfr.T14.«s61.157», "e/v", some 21⟩, ⟨UsLaw.Cfr.T14.«s61.157», "e/vi", some 22⟩, ⟨UsLaw.Cfr.T14.«s61.157», "e/vii", some 23⟩, ⟨UsLaw.Cfr.T14.«s61.157», "e/viii", some 24⟩], quote := "A practical test will include normal" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e/i", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e/ii", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e/iii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e/iv", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e/v", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e/vi", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e/vii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "e/viii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "i", some 25⟩, rules := [{ kind := .procedure, who := "FAA", what := "practical test for airplane multiengine includes specified areas of operation", quote := "" },
+        { kind := .procedure, who := "FAA", what := "practical test for powered-lift includes specified areas of operation", refs := [⟨UsLaw.Cfr.T14.«s61.157», "v/i", some 27⟩, ⟨UsLaw.Cfr.T14.«s61.157», "v/ii", some 28⟩, ⟨UsLaw.Cfr.T14.«s61.157», "v/iii", some 29⟩, ⟨UsLaw.Cfr.T14.«s61.157», "v/iv", some 30⟩, ⟨UsLaw.Cfr.T14.«s61.157», "v/v", some 31⟩, ⟨UsLaw.Cfr.T14.«s61.157», "v/vi", some 32⟩, ⟨UsLaw.Cfr.T14.«s61.157», "v/vii", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.157», "v/viii", some 34⟩], quote := "For a powered-lift category rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/i", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/ii", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/iii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/iv", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/v", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/vi", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/vii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/viii", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/ix", some 35⟩, rules := [{ kind := .effect, who := "applicant", what := "checks under parts 121 135 or 91 satisfy flight proficiency", refs := [⟨UsLaw.Cfr.T14.«s121.441», "", none⟩, ⟨UsLaw.Cfr.T14.«s135.293», "", none⟩, ⟨UsLaw.Cfr.T14.«s135.297», "", none⟩], quote := "satisfies the flight proficiency requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/ix/1", some 36⟩, rules := [{ kind := .effect, who := "type rating", what := "type rating limited to VFR only", cond := ["aircraft not capable of instrument maneuvers"], quote := "The rating is limited to “VFR" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/ix/2", some 37⟩, rules := [{ kind := .duty, who := "applicant", what := "add type rating to certificate having instrument privileges in category/class", cond := ["aircraft not capable of instrument maneuvers"], quote := "The type rating is added to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.157», "v/ix/3", some 38⟩, rules := [{ kind := .right, who := "applicant", what := "remove VFR only limitation upon practical test or qualification", refs := [⟨UsLaw.Cfr.T14.«s61.73», "d", some 16⟩], quote := "limitation may be removed for that" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38] }
+
+noncomputable def c_s61_159 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.159»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "have at least 1,500 hours pilot time", exc := ["b, c, d"], amt := "1500 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.159», "c", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.159», "d", some 20⟩], quote := "must have at least 1,500 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 500 hours cross-country time", amt := "500 hours", quote := "500 hours of cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 100 hours night flight time", amt := "100 hours", quote := "100 hours of night flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include 50 hours flight time in airplane class sought", amt := "50 hours", quote := "50 hours of flight time in" },
+        { kind := .permission, who := "applicant", what := "credit maximum 25 hours full flight simulator training", cond := ["approved training course under parts 121, 135, 141, 142"], amt := "25 hours", quote := "A maximum of 25 hours of training" },
+        { kind := .prohibition, who := "applicant", what := "use flight training device or aviation training device", quote := "may not be used to satisfy this" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include 75 hours instrument flight time", amt := "75 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.159», "a/4/ii", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.159», "a/4/iii", some 7⟩], quote := "75 hours of instrument flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/4/i", some 5⟩, rules := [{ kind := .prohibition, who := "applicant", what := "receive credit for over 25 hours simulated instrument time", exc := ["a/4/ii"], amt := "25 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a/4/ii", some 6⟩], quote := "may not receive credit for more than" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/4/ii", some 6⟩, rules := [{ kind := .permission, who := "applicant", what := "credit maximum 50 hours simulator training", cond := ["conducted by part 142 certificated training center"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a/4", some 4⟩], quote := "A maximum of 50 hours of training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "accomplish simulator training in device representing airplane", quote := "must be accomplished in a full flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/5", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include 250 hours airplane flight time as PIC/SIC", amt := "250 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a/5/i", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.159», "a/5/ii", some 12⟩], quote := "250 hours of flight time in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/5/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/5/i/A", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 100 hours cross-country time", amt := "100 hours", quote := "100 hours of cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/5/i/B", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 25 hours night flight time", amt := "25 hours", quote := "25 hours of night flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/5/ii", some 12⟩, rules := [{ kind := .permission, who := "qualified military pilot", what := "credit powered-lift horizontal flight time toward PIC requirement", exc := ["removed for proficiency lack or disciplinary action"], refs := [⟨UsLaw.Cfr.T14.«s61.73», "b/1", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.73», "c/1", some 11⟩], quote := "may credit flight time in a powered-lift" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "a/6", some 13⟩, rules := [{ kind := .prohibition, who := "applicant", what := "obtain over 100 hours experience in simulator or FTD", amt := "100 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.160», "", none⟩], quote := "Not more than 100 hours of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "b", some 14⟩, rules := [{ kind := .permission, who := "qualified pilot", what := "substitute night landings for night flight time", amt := "25 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a/2", some 2⟩], quote := "may substitute each additional night takeoff and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "c", some 15⟩, rules := [{ kind := .permission, who := "commercial pilot", what := "log SIC pilot time toward aeronautical experience", cond := ["employed by part 119 certificate holder under 135", "c/1", "c/2", "c/3"], refs := [⟨UsLaw.Cfr.T14.«s61.159», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.160», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.159», "c/1", some 16⟩, ⟨UsLaw.Cfr.T14.«s61.159», "c/2", some 17⟩, ⟨UsLaw.Cfr.T14.«s61.159», "c/3", some 18⟩, ⟨UsLaw.Cfr.T14.«s61.159», "c/4", some 19⟩], quote := "may log second-in-command pilot time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "c/1", some 16⟩, rules := [{ kind := .duty, who := "commercial pilot", what := "accomplish experience in approved SIC professional development program", refs := [⟨UsLaw.Cfr.T14.«s135.99», "", none⟩], quote := "must be accomplished as part of a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "c/2", some 17⟩, rules := [{ kind := .duty, who := "commercial pilot", what := "conduct flight operation per certificate holder's operations specification", quote := "must be conducted in accordance with the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "c/3", some 18⟩, rules := [{ kind := .duty, who := "pilot in command", what := "certify SIC pilot time in pilot's logbook", quote := "must certify in the pilot's logbook" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "c/4", some 19⟩, rules := [{ kind := .prohibition, who := "commercial pilot", what := "log time as PIC or meet paragraph (a)(5)", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a/5", some 8⟩], quote := "may not be logged as pilot-in-command time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/1", some 21⟩, rules := [{ kind := .permission, who := "commercial pilot", what := "log flight-engineer time toward required total pilot time", cond := ["required by manual", "under part 121", "in training", "d/1/iv"], amt := "500 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.160», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.159», "d/1/iv", some 25⟩], quote := "may log the following flight engineer flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/1/i", some 22⟩, rules := [{ kind := .duty, who := "commercial pilot", what := "acquire time in airplane required to have flight engineer", quote := "Is acquired in an airplane required to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/1/ii", some 23⟩, rules := [{ kind := .duty, who := "commercial pilot", what := "acquire time in part 121 operations requiring flight engineer", quote := "Is acquired while engaged in operations under" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/1/iii", some 24⟩, rules := [{ kind := .duty, who := "commercial pilot", what := "acquire time while participating in part 121 training program", quote := "Is acquired while the person is participating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/1/iv", some 25⟩, rules := [{ kind := .prohibition, who := "commercial pilot", what := "exceed 1 hour per 3 hours or 500 total hours", amt := "500 hours", quote := "Does not exceed more than 1 hour" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/2", some 26⟩, rules := [{ kind := .permission, who := "commercial pilot", what := "log military flight engineer time toward required total pilot time", cond := ["required by manual", "in military training", "d/2/iii"], amt := "500 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.160», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.159», "d/2/iii", some 29⟩], quote := "may log the following flight engineer flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/2/i", some 27⟩, rules := [{ kind := .duty, who := "commercial pilot", what := "acquire time as Armed Forces flight engineer crewmember", quote := "Is acquired as a U.S. Armed Forces'" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/2/ii", some 28⟩, rules := [{ kind := .duty, who := "commercial pilot", what := "acquire time participating in Armed Forces training program", quote := "Is acquired while the person is participating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "d/2/iii", some 29⟩, rules := [{ kind := .prohibition, who := "commercial pilot", what := "exceed 1 hour per 3 hours or 500 total hours", amt := "500 hours", quote := "Does not exceed 1 hour for each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "e", some 30⟩, rules := [{ kind := .effect, who := "applicant", what := "issued ATP certificate with ICAO limitation", cond := ["applicant credits time under (b)-(d) and § 61.51(f)(4)"], refs := [⟨UsLaw.Cfr.T14.«s61.159», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.159», "c", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.159», "d", some 20⟩, ⟨UsLaw.Cfr.T14.«s61.51», "f/4", some 57⟩], quote := "is issued an airline transport pilot certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.159», "f", some 31⟩, rules := [{ kind := .right, who := "applicant", what := "receive ATP certificate without ICAO limitation", cond := ["presents satisfactory evidence and meets aeronautical experience"], refs := [⟨UsLaw.Cfr.T14.«s61.159», "e", some 30⟩], quote := "is entitled to an airline transport pilot" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
+
+noncomputable def c_s61_16 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.16», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.16», "a", some 0⟩, rules := [{ kind := .penalty, who := "Administrator", what := "deny application for up to 1 year", cond := ["alcohol test refusal or failure to authorize release"], when := "up to 1 year after refusal", amt := "up to 1 year", refs := [⟨UsLaw.Cfr.T14.«s91.17», "c", some 6⟩, ⟨UsLaw.Cfr.T14.«s91.17», "d", some 11⟩], quote := "Denial of an application for any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.16», "b", some 1⟩, rules := [{ kind := .penalty, who := "Administrator", what := "suspend or revoke certificate, rating, or authorization", cond := ["alcohol test refusal or failure to authorize release"], refs := [⟨UsLaw.Cfr.T14.«s91.17», "c", some 6⟩, ⟨UsLaw.Cfr.T14.«s91.17», "d", some 11⟩], quote := "Suspension or revocation of any certificate" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s61_160 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "a", some 0⟩, rules := [{ kind := .permission, who := "qualified military pilot", what := "apply for ATP certificate multiengine rating with 750 hours", cond := ["presents DD-214/service record and graduation record"], exc := ["removed for proficiency lack or disciplinary action"], amt := "750 hours", refs := [⟨UsLaw.Cfr.T14.«s61.160», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.160», "a/2", some 2⟩], quote := "may apply for an airline transport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "a/1", some 1⟩, rules := [{ kind := .duty, who := "military applicant", what := "present DD-214 honorable discharge or active service record", quote := "An official Form DD-214" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "a/2", some 2⟩, rules := [{ kind := .duty, who := "military applicant", what := "present record of undergraduate pilot training school graduation", quote := "An official U.S. Armed Forces record" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "b", some 3⟩, rules := [{ kind := .permission, who := "qualified degree graduate", what := "apply for ATP certificate multiengine rating with 1,000 hours", cond := ["bachelor's with aviation major", "60 credits", "commercial", "transcripts"], amt := "1000 hours", refs := [⟨UsLaw.Cfr.T14.«s61.160», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b/3", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b/4", some 9⟩], quote := "may apply for an airline transport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "b/1", some 4⟩, rules := [{ kind := .duty, who := "degree applicant", what := "hold bachelor's aviation degree from authorized institution", refs := [⟨UsLaw.Cfr.T14.«s61.1», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.169», "", none⟩], quote := "Holds a Bachelor's degree with an aviation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "b/2", some 5⟩, rules := [{ kind := .duty, who := "degree applicant", what := "complete 60 semester credit hours of recognized aviation coursework", amt := "60 credit hours", quote := "Completes 60 semester credit hours of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "b/3", some 6⟩, rules := [{ kind := .duty, who := "degree applicant", what := "hold commercial pilot certificate airplane multiengine/instrument per approved curriculum", refs := [⟨UsLaw.Cfr.T14.«s141.26», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b/3/i", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b/3/ii", some 8⟩], quote := "Holds a commercial pilot certificate with an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "b/3/i", some 7⟩, rules := [{ kind := .duty, who := "degree applicant", what := "complete ground training in approved part 141 curriculum", quote := "The required ground training was completed as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "b/3/ii", some 8⟩, rules := [{ kind := .duty, who := "degree applicant", what := "complete flight training in approved part 141 curriculum", refs := [⟨UsLaw.Cfr.T14.«s141.26», "", none⟩], quote := "The required flight training was completed as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "b/4", some 9⟩, rules := [{ kind := .duty, who := "degree applicant", what := "present official transcripts or documentation certifying paragraph (b)(1)-(3) compliance", refs := [⟨UsLaw.Cfr.T14.«s61.160», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b/3", some 6⟩], quote := "Presents official transcripts or other documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "c", some 10⟩, rules := [{ kind := .permission, who := "qualified associate graduate", what := "apply for ATP certificate multiengine rating with 1,250 hours", cond := ["associate degree", "30 credits", "commercial", "transcripts"], amt := "1250 hours", refs := [⟨UsLaw.Cfr.T14.«s61.160», "c/1", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c/2", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c/3", some 13⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c/4", some 16⟩], quote := "may apply for an airline transport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "c/1", some 11⟩, rules := [{ kind := .duty, who := "associate applicant", what := "hold associate degree with aviation major from authorized institution", refs := [⟨UsLaw.Cfr.T14.«s61.1», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.169», "", none⟩], quote := "Holds an Associate's degree with an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "c/2", some 12⟩, rules := [{ kind := .duty, who := "associate applicant", what := "complete at least 30 semester credit hours of recognized coursework", amt := "30 credit hours", quote := "Completes at least 30 semester credit" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "c/3", some 13⟩, rules := [{ kind := .duty, who := "associate applicant", what := "hold commercial pilot certificate per approved part 141 curriculum", refs := [⟨UsLaw.Cfr.T14.«s141.26», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c/3/i", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c/3/ii", some 15⟩], quote := "Holds a commercial pilot certificate with an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "c/3/i", some 14⟩, rules := [{ kind := .duty, who := "associate applicant", what := "complete ground training in approved part 141 curriculum", quote := "The required ground training was completed as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "c/3/ii", some 15⟩, rules := [{ kind := .duty, who := "associate applicant", what := "complete flight training in approved part 141 curriculum", refs := [⟨UsLaw.Cfr.T14.«s141.26», "", none⟩], quote := "The required flight training was completed as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "c/4", some 16⟩, rules := [{ kind := .duty, who := "associate applicant", what := "present official transcripts or documentation certifying paragraph (c)(1)-(3) compliance", refs := [⟨UsLaw.Cfr.T14.«s61.160», "c/1", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c/2", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c/3", some 13⟩], quote := "Presents official transcripts or other documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "d", some 17⟩, rules := [{ kind := .permission, who := "partial-credit bachelor's graduate", what := "apply for ATP certificate multiengine rating with 1,250 hours", cond := ["30 to 59 credits and satisfies (b)"], amt := "1250 hours", refs := [⟨UsLaw.Cfr.T14.«s61.160», "b", some 3⟩], quote := "may apply for an airline transport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "e", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "meet § 61.159 experience with 200 hours cross-country", amt := "200 hours", refs := [⟨UsLaw.Cfr.T14.«s61.160», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.160», "d", some 17⟩, ⟨UsLaw.Cfr.T14.«s61.159», "", none⟩], quote := "must otherwise meet the aeronautical experience" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "f", some 19⟩, rules := [{ kind := .permission, who := "person with 1,500 hours", what := "apply for ATP multiengine rating with 200 cross-country hours", amt := "1500 hours", refs := [⟨UsLaw.Cfr.T14.«s61.159», "", none⟩], quote := "may apply for an airline transport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "g", some 20⟩, rules := [{ kind := .effect, who := "restricted ATP certificate", what := "subject to § 61.167(b) and contain restricted endorsement", refs := [⟨UsLaw.Cfr.T14.«s61.167», "b", some 11⟩], quote := "is subject to the pilot in command" },
+        { kind := .right, who := "pilot", what := "receive ATP certificate without limitation", cond := ["presents evidence of § 61.159 experience and § 61.153(a)(1) age"], refs := [⟨UsLaw.Cfr.T14.«s61.159», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.153», "a/1", some 1⟩], quote := "The pilot is entitled to an airline" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.160», "h", some 21⟩, rules := [{ kind := .effect, who := "applicant", what := "issued ATP certificate with ICAO limitation", cond := ["does not meet ICAO Annex 1 requirements"], refs := [⟨UsLaw.Cfr.T14.«s61.160», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.160», "b", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.160», "c", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.160», "d", some 17⟩], quote := "is issued an airline transport pilot certificate" },
+        { kind := .right, who := "applicant", what := "receive ATP certificate without ICAO limitation", cond := ["presents evidence of meeting ICAO and § 61.159 requirements"], refs := [⟨UsLaw.Cfr.T14.«s61.159», "", none⟩], quote := "An applicant is entitled to an airline" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s61_161 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "have at least 1,200 hours total pilot time", amt := "1200 hours", refs := [⟨UsLaw.Cfr.T14.«s61.161», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.161», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.161», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.161», "a/4", some 4⟩], quote := "must have at least 1,200 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 500 hours cross-country time", amt := "500 hours", quote := "500 hours of cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include 100 hours night flight time with 15 in helicopters", amt := "100 hours", quote := "100 hours of night flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include 200 hours helicopter flight time with 75 PIC/SIC", amt := "200 hours", quote := "200 hours of flight time in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include 75 hours instrument time with 50 flight, 25 helicopter", amt := "75 hours", quote := "75 hours of instrument flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "b/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "accomplish simulator training in device representing rotorcraft", refs := [⟨UsLaw.Cfr.T14.«s61.161», "a/4", some 4⟩], quote := "must be accomplished in a full flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "b/2", some 7⟩, rules := [{ kind := .prohibition, who := "applicant", what := "receive credit for over 25 hours simulated instrument time", exc := ["b/3"], amt := "25 hours", refs := [⟨UsLaw.Cfr.T14.«s61.161», "b/3", some 8⟩], quote := "may receive credit for not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "b/3", some 8⟩, rules := [{ kind := .permission, who := "applicant", what := "credit maximum 50 hours simulator training", cond := ["in approved course under part 142"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.161», "a/4", some 4⟩], quote := "A maximum of 50 hours of training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "c", some 9⟩, rules := [{ kind := .permission, who := "applicant", what := "count § 61.159(c) flight time toward helicopter ATP requirements", refs := [⟨UsLaw.Cfr.T14.«s61.159», "c", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.161», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.161», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.161», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.161», "a/4", some 4⟩], quote := "Flight time logged under § 61.159(c) may" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "d", some 10⟩, rules := [{ kind := .effect, who := "applicant", what := "issued ATP certificate with ICAO limitation", cond := ["credits time under (c) and § 61.51(f)(4)"], refs := [⟨UsLaw.Cfr.T14.«s61.161», "c", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.51», "f/4", some 57⟩], quote := "is issued an airline transport pilot certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.161», "e", some 11⟩, rules := [{ kind := .right, who := "applicant", what := "receive ATP certificate without ICAO limitation", cond := ["presents evidence of meeting ICAO and aeronautical experience"], refs := [⟨UsLaw.Cfr.T14.«s61.161», "d", some 10⟩], quote := "An applicant is entitled to an airline" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s61_163 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.163»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "have at least 1,500 hours total pilot time", amt := "1500 hours", refs := [⟨UsLaw.Cfr.T14.«s61.163», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.163», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.163», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.163», "a/4", some 6⟩], quote := "must have at least 1,500 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 500 hours cross-country time", amt := "500 hours", quote := "500 hours of cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 100 hours night flight time", amt := "100 hours", quote := "100 hours of night flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "include 250 hours powered-lift time as PIC/SIC", amt := "250 hours", refs := [⟨UsLaw.Cfr.T14.«s61.163», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.163», "a/3/ii", some 5⟩], quote := "250 hours in a powered-lift as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/3/i", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 100 hours cross-country time", amt := "100 hours", quote := "100 hours of cross-country time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/3/ii", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "include at least 25 hours night flight time", amt := "25 hours", quote := "25 hours of night flight time" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/4/i", some 7⟩, rules := [{ kind := .prohibition, who := "applicant", what := "receive credit for over 25 hours simulated instrument time", exc := ["a/4/ii"], amt := "25 hours", refs := [⟨UsLaw.Cfr.T14.«s61.163», "a/4/ii", some 8⟩], quote := "may not receive credit for more than" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/4/ii", some 8⟩, rules := [{ kind := .permission, who := "applicant", what := "credit maximum 50 hours simulator training", cond := ["accomplished in part 142 course"], amt := "50 hours", refs := [⟨UsLaw.Cfr.T14.«s61.163», "a/4", some 6⟩], quote := "A maximum of 50 hours of training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "a/4/iii", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "accomplish simulator training in device representing powered-lift", quote := "must be accomplished in a flight simulator" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "b", some 10⟩, rules := [{ kind := .prohibition, who := "applicant", what := "obtain over 100 hours experience in simulator or FTD", amt := "100 hours", refs := [⟨UsLaw.Cfr.T14.«s61.163», "a", some 0⟩], quote := "Not more than 100 hours of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "c", some 11⟩, rules := [{ kind := .permission, who := "applicant", what := "count § 61.159(c) flight time toward powered-lift ATP requirements", refs := [⟨UsLaw.Cfr.T14.«s61.159», "c", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.163», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.163», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.163», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.163», "a/4", some 6⟩], quote := "Flight time logged under § 61.159(c) may" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "d", some 12⟩, rules := [{ kind := .effect, who := "applicant", what := "issued ATP certificate with ICAO limitation", cond := ["applicant credits time under paragraph (c)"], refs := [⟨UsLaw.Cfr.T14.«s61.163», "c", some 11⟩], quote := "is issued an airline transport pilot certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.163», "e", some 13⟩, rules := [{ kind := .right, who := "applicant", what := "receive ATP certificate without ICAO limitation", cond := ["presents evidence of meeting ICAO and aeronautical experience"], refs := [⟨UsLaw.Cfr.T14.«s61.163», "d", some 12⟩], quote := "An applicant is entitled to an airline" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s61_165 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.165»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "meet eligibility requirements of § 61.153", refs := [⟨UsLaw.Cfr.T14.«s61.153», "", none⟩], quote := "Meet the eligibility requirements of § 61.153" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "pass knowledge test on § 61.155(c) areas", refs := [⟨UsLaw.Cfr.T14.«s61.155», "c", some 2⟩], quote := "Pass a knowledge test on the aeronautical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with requirements in § 61.157(b) if appropriate", refs := [⟨UsLaw.Cfr.T14.«s61.157», "b", some 10⟩], quote := "Comply with the requirements in § 61.157(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "meet aeronautical experience requirements of § 61.161", refs := [⟨UsLaw.Cfr.T14.«s61.161», "", none⟩], quote := "Meet the applicable aeronautical experience requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "pass practical test on § 61.157(e)(4) operations", quote := "Pass the practical test on the areas" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "b/1", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "meet eligibility requirements of § 61.153", refs := [⟨UsLaw.Cfr.T14.«s61.153», "", none⟩], quote := "Meet the eligibility requirements of § 61.153" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "b/2", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "pass knowledge test on § 61.155(c) areas", refs := [⟨UsLaw.Cfr.T14.«s61.155», "c", some 2⟩], quote := "Pass a knowledge test on the aeronautical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "b/3", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with requirements in § 61.157(b) if appropriate", refs := [⟨UsLaw.Cfr.T14.«s61.157», "b", some 10⟩], quote := "Comply with the requirements in § 61.157(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "b/4", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "meet aeronautical experience requirements of § 61.159", refs := [⟨UsLaw.Cfr.T14.«s61.159», "", none⟩], quote := "Meet the applicable aeronautical experience requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "b/5", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "pass practical test on § 61.157(e)(1) operations", quote := "Pass the practical test on the areas" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "c", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "c/1", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "meet eligibility requirements of § 61.153", refs := [⟨UsLaw.Cfr.T14.«s61.153», "", none⟩], quote := "Meet the eligibility requirements of § 61.153" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "c/2", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "complete ATP certification training program under § 61.156", refs := [⟨UsLaw.Cfr.T14.«s61.156», "", none⟩], quote := "Successfully complete the airline transport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "c/3", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "pass multiengine knowledge test on § 61.155(c) areas", refs := [⟨UsLaw.Cfr.T14.«s61.155», "c", some 2⟩], quote := "Pass a knowledge test for an airplane" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "c/4", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with requirements in § 61.157(b) if appropriate", refs := [⟨UsLaw.Cfr.T14.«s61.157», "b", some 10⟩], quote := "Comply with the requirements in § 61.157(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "c/5", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "meet aeronautical experience requirements of § 61.159 or § 61.160", refs := [⟨UsLaw.Cfr.T14.«s61.159», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.160», "", none⟩], quote := "Meet the aeronautical experience requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "c/6", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "pass practical test on § 61.157(e)(2) operations", quote := "Pass the practical test on the areas" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "d", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "d/1", some 20⟩, rules := [{ kind := .duty, who := "applicant", what := "meet eligibility requirements of § 61.153", refs := [⟨UsLaw.Cfr.T14.«s61.153», "", none⟩], quote := "Meet the eligibility requirements of § 61.153" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "d/2", some 21⟩, rules := [{ kind := .duty, who := "applicant", what := "pass required knowledge test on § 61.155(c) areas", refs := [⟨UsLaw.Cfr.T14.«s61.155», "c", some 2⟩], quote := "Pass a required knowledge test on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "d/3", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with requirements in § 61.157(b) if appropriate", refs := [⟨UsLaw.Cfr.T14.«s61.157», "b", some 10⟩], quote := "Comply with the requirements in § 61.157(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "d/4", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "meet aeronautical experience requirements of § 61.163", refs := [⟨UsLaw.Cfr.T14.«s61.163», "", none⟩], quote := "Meet the applicable aeronautical experience requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "d/5", some 24⟩, rules := [{ kind := .duty, who := "applicant", what := "pass required practical test on § 61.157(e)(3) operations", quote := "Pass the required practical test on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "e", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "e/1", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "meet eligibility of § 61.153 except paragraph (g)", refs := [⟨UsLaw.Cfr.T14.«s61.153», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.153», "g", some 13⟩], quote := "Meet the eligibility requirements of § 61.153" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "e/2", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with requirements in § 61.157(b) if applicable", refs := [⟨UsLaw.Cfr.T14.«s61.157», "b", some 10⟩], quote := "Comply with the requirements in § 61.157(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "e/3", some 28⟩, rules := [{ kind := .duty, who := "applicant", what := "meet applicable aeronautical experience of subpart G", quote := "Meet the applicable aeronautical experience requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "e/4", some 29⟩, rules := [{ kind := .duty, who := "applicant", what := "pass practical test on § 61.157(e) areas", refs := [⟨UsLaw.Cfr.T14.«s61.157», "e", some 16⟩], quote := "Pass a practical test on the areas" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "f", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "f/1", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "meet eligibility requirements of § 61.153", refs := [⟨UsLaw.Cfr.T14.«s61.153», "", none⟩], quote := "Meet the eligibility requirements of § 61.153" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "f/2", some 32⟩, rules := [{ kind := .duty, who := "applicant", what := "pass knowledge test on § 61.155(c) areas for multiengine", refs := [⟨UsLaw.Cfr.T14.«s61.155», "c", some 2⟩], quote := "Pass a required knowledge test on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "f/3", some 33⟩, rules := [{ kind := .duty, who := "applicant", what := "comply with requirements in § 61.157(b) if applicable", refs := [⟨UsLaw.Cfr.T14.«s61.157», "b", some 10⟩], quote := "Comply with the requirements in § 61.157(b)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "f/4", some 34⟩, rules := [{ kind := .duty, who := "applicant", what := "meet aeronautical experience requirements of § 61.159", refs := [⟨UsLaw.Cfr.T14.«s61.159», "", none⟩], quote := "Meet the applicable aeronautical experience requirements" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.165», "f/5", some 35⟩, rules := [{ kind := .duty, who := "applicant", what := "pass practical test on § 61.157(e)(2) operations", quote := "Pass a practical test on the areas" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35] }
+
+noncomputable def c_s61_167 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.167»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/1", some 1⟩, rules := [{ kind := .right, who := "airline transport pilot", what := "have same privileges as commercial pilot with instrument rating", refs := [⟨UsLaw.Cfr.T14.«s61.129», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.65», "", none⟩], quote := "entitled to the same privileges" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "airline transport pilot", what := "instruct other pilots in air transportation and endorse records", cond := ["met experience of 61.159, 61.161, or 61.163", "met age of 61.153(a)(1)"], refs := [⟨UsLaw.Cfr.T14.«s61.159», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.161», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.163», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.153», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "airline transport pilot", what := "instruct in flight simulators and training devices and endorse records", cond := ["met experience of 61.159, 61.161, or 61.163", "met age of 61.153(a)(1)"], refs := [⟨UsLaw.Cfr.T14.«s61.167», "a/2/i", some 3⟩], quote := "In flight simulators, and flight training devices" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/2/iii", some 5⟩, rules := [{ kind := .prohibition, who := "airline transport pilot", what := "instruct other than as provided in this section", exc := ["holds flight instructor certificate under subpart H"], quote := "Only as provided in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/2/iv", some 6⟩, rules := [{ kind := .prohibition, who := "airline transport pilot", what := "instruct in aircraft under this section", exc := ["aircraft has functioning dual controls"], quote := "only if the aircraft has functioning" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/3/i", some 8⟩, rules := [{ kind := .prohibition, who := "airline transport pilot", what := "instruct for more than 8 hours in 24 consecutive hours", amt := "8 hours", quote := "more than 8 hours in any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/3/ii", some 9⟩, rules := [{ kind := .prohibition, who := "airline transport pilot", what := "instruct for more than 36 hours in 7 consecutive days", amt := "36 hours", quote := "more than 36 hours in any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "a/4", some 10⟩, rules := [{ kind := .prohibition, who := "airline transport pilot", what := "instruct in Category II or Category III operations", exc := ["trained and tested under Category II or III"], quote := "instruct in Category II or Category III" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "b", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "b/1", some 12⟩, rules := [{ kind := .prohibition, who := "airline transport pilot", what := "act as pilot in command under parts 121, 91.1053, or 135.243", cond := ["not satisfied age 61.153(a)(1) or experience 61.159"], refs := [⟨UsLaw.Cfr.T14.«s61.153», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.159», "", none⟩, ⟨UsLaw.Cfr.T14.«s91.1053», "a/2/i", some 5⟩, ⟨UsLaw.Cfr.T14.«s135.243», "a/1", some 1⟩], quote := "Act as pilot in command in operations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.167», "b/2", some 13⟩, rules := [{ kind := .prohibition, who := "airline transport pilot", what := "serve as second in command in three-pilot flag or supplemental operations", cond := ["not satisfied age 61.153(a)(1) or experience 61.159"], refs := [⟨UsLaw.Cfr.T14.«s61.153», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.159», "", none⟩], quote := "Serve as second in command in flag" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s61_169 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.169»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.169», "a", some 0⟩, rules := [{ kind := .permission, who := "accredited institution of higher education", what := "apply for letter of authorization certifying graduates", refs := [⟨UsLaw.Cfr.T14.«s61.1», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.160», "", none⟩], quote := "may apply for a letter of authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.169», "b", some 1⟩, rules := [{ kind := .duty, who := "institution of higher education", what := "comply with provisions of letter of authorization", quote := "must comply with the provisions" },
+        { kind := .prohibition, who := "institution of higher education", what := "certify graduate for ATP certificate", exc := ["graduate satisfied requirements of § 61.160"], refs := [⟨UsLaw.Cfr.T14.«s61.160», "", none⟩], quote := "may not certify a graduate unless" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.169», "c", some 2⟩, rules := [{ kind := .power, who := "Administrator", what := "rescind or amend letter of authorization", cond := ["institution not complying or unable to comply"], quote := "may rescind or amend a letter of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s61_17 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.17», "a", some 0⟩, rules := [{ kind := .effect, who := "temporary certificate or rating", what := "issued for up to 120 days until permanent certificate", amt := "120 days", quote := "issued for up to 120 days" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.17», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.17», "b/1", some 2⟩, rules := [{ kind := .effect, who := "temporary certificate or rating", what := "expires on expiration date shown on certificate", quote := "On the expiration date shown on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.17», "b/2", some 3⟩, rules := [{ kind := .effect, who := "temporary certificate or rating", what := "expires upon receipt of permanent certificate", quote := "Upon receipt of the permanent certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.17», "b/3", some 4⟩, rules := [{ kind := .effect, who := "temporary certificate or rating", what := "expires upon receipt of notice sought certificate is denied/revoked", quote := "Upon receipt of a notice that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s61_181 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.181»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.181», "", none⟩, rules := [{ kind := .purpose, who := "subpart H", what := "prescribes requirements, conditions, and limitations for flight instructor certificates", scope := "/us/cfr/t14/s61/subpart_H", quote := "This subpart prescribes the requirements" }] }],
+    worded := [none] }
+
+noncomputable def c_s61_183 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.183»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "a", some 0⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "be at least 18 years of age", amt := "18 years", quote := "Be at least 18 years of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "b", some 1⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "read, speak, write, and understand English", quote := "Be able to read, speak, write" },
+        { kind := .power, who := "Administrator", what := "place operating limitations on flight instructor certificate", cond := ["unable to meet English requirements medically"], quote := "Administrator may place such operating limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "c/1", some 3⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "hold commercial or airline transport certificate with appropriate rating", quote := "Hold either a commercial pilot certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "c/2", some 4⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "hold appropriate instrument rating or privileges", cond := ["applying for airplane, powered-lift, or instrument rating"], refs := [⟨UsLaw.Cfr.T14.«s61.183», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.183», "c/2/ii", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.183», "c/2/iii", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.183», "c/2/iv", some 8⟩], quote := "An instrument rating, or privileges on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "c/2/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "c/2/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "c/2/iii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "c/2/iv", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "d", some 9⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "receive logbook endorsement on fundamentals of instructing", refs := [⟨UsLaw.Cfr.T14.«s61.185», "", none⟩], quote := "Receive a logbook endorsement from an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "e", some 10⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "pass knowledge test on fundamentals of instructing", exc := ["holds instructor certificate, teacher certificate, or college teacher"], refs := [⟨UsLaw.Cfr.T14.«s61.185», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.183», "e/1", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.183», "e/2", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.183», "e/3", some 13⟩], quote := "Pass a knowledge test on the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "e/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "e/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "e/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "f", some 14⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "pass knowledge test on appropriate aeronautical knowledge areas", refs := [⟨UsLaw.Cfr.T14.«s61.185», "a/2", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.185», "a/3", some 9⟩], quote := "Pass a knowledge test on the aeronautical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "g", some 15⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "receive logbook endorsement on areas of operation", refs := [⟨UsLaw.Cfr.T14.«s61.187», "b", some 1⟩], quote := "Receive a logbook endorsement from an authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "h", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "h/1", some 17⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "pass practical test in representative aircraft", quote := "Aircraft that is representative of the category" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "h/2", some 18⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "pass practical test in simulator or flight training device", quote := "Flight simulator or approved flight training device" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "i", some 19⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "accomplish spin training, endorsement, and demonstration for airplane or glider", cond := ["applying for airplane or glider rating"], quote := "Accomplish the following for a flight instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "j", some 22⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "log at least 15 hours PIC in appropriate category and class", amt := "15 hours", quote := "Log at least 15 hours as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.183», "k", some 23⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "comply with appropriate sections applying to rating sought", quote := "Comply with the appropriate sections of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 22, some 23] }
+
+noncomputable def c_s61_185 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.185»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a", some 0⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "receive and log ground training from authorized instructor", refs := [⟨UsLaw.Cfr.T14.«s61.185», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.185», "a/2", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.185», "a/3", some 9⟩], quote := "must receive and log ground training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/1/iv", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/1/v", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/1/vi", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "a/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "b", some 10⟩, rules := [{ kind := .exemption, who := "applicant", what := "exempt from receiving fundamentals of instructing ground training", cond := ["instructor certificate holder, 7th+ grade teacher, or college teacher"], refs := [⟨UsLaw.Cfr.T14.«s61.185», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.185», "b/1", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.185», "b/2", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.185», "b/3", some 13⟩], quote := "do not need to comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "b/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "b/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.185», "b/3", some 13⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s61_187 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.187»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "a", some 0⟩, rules := [{ kind := .duty, who := "flight instructor applicant", what := "receive and log training and obtain logbook proficiency endorsement", refs := [⟨UsLaw.Cfr.T14.«s61.187», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.187», "b/2", some 17⟩, ⟨UsLaw.Cfr.T14.«s61.187», "b/3", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.187», "b/4", some 47⟩, ⟨UsLaw.Cfr.T14.«s61.187», "b/5", some 61⟩, ⟨UsLaw.Cfr.T14.«s61.187», "b/6", some 78⟩, ⟨UsLaw.Cfr.T14.«s61.187», "b/7", some 93⟩], quote := "must receive and log flight and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/ix", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/x", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/xi", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/xii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/xiii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/1/xiv", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/ii", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/iii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/iv", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/v", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/vi", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/vii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/viii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/ix", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/x", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/xi", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/xii", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/xiii", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/xiv", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/2/xv", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/i", some 34⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/ii", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/iii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/iv", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/v", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/vi", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/vii", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/viii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/ix", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/x", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/xi", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/xii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/3/xiii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/i", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/ii", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/iii", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/iv", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/v", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/vi", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/vii", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/viii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/ix", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/x", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/xi", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/xii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/4/xiii", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/i", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/ii", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/iii", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/iv", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/v", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/vi", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/vii", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/viii", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/ix", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/x", some 71⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/xi", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/xii", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/xiii", some 74⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/xiv", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/xv", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/5/xvi", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6", some 78⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/i", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/ii", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/iii", some 81⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/iv", some 82⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/v", some 83⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/vi", some 84⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/vii", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/viii", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/ix", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/x", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/xi", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/xii", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/xiii", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/6/xiv", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/i", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/ii", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/iii", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/iv", some 97⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/v", some 98⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/vi", some 99⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/vii", some 100⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/viii", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/ix", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "b/7/x", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "c", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "c/1", some 105⟩, rules := [{ kind := .permission, who := "flight instructor applicant", what := "accomplish flight training in representative aircraft", quote := "In an aircraft that is representative" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.187», "c/2", some 106⟩, rules := [{ kind := .permission, who := "flight instructor applicant", what := "accomplish flight training in simulator or flight training device", quote := "In a flight simulator or flight training" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 99, some 100, some 101, some 102, some 103, some 104, some 105, some 106] }
+
+noncomputable def c_s61_189 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.189»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.189», "a", some 0⟩, rules := [{ kind := .duty, who := "flight instructor", what := "sign logbook of each person given flight or ground training", quote := "must sign the logbook of each" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.189», "b", some 1⟩, rules := [{ kind := .duty, who := "flight instructor", what := "maintain record of solo, knowledge, and practical test endorsements", refs := [⟨UsLaw.Cfr.T14.«s61.189», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.189», "b/2", some 3⟩], quote := "must maintain a record in a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.189», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.189», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.189», "c", some 4⟩, rules := [{ kind := .duty, who := "flight instructor", what := "retain required records for at least 3 years", amt := "3 years", refs := [⟨UsLaw.Cfr.T14.«s61.189», "b", some 1⟩], quote := "must retain the records required by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s61_19 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "holder of certificate with expiration date", what := "not exercise certificate privileges after expiration date", when := "after expiration date", quote := "may not, after that date, exercise" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "a/2", some 2⟩, rules := [{ kind := .effect, who := "certificate issued under part", what := "valid unless surrendered, suspended, or revoked", exc := ["issued with an expiration date"], quote := "is valid unless it is surrendered" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "b/1", some 4⟩, rules := [{ kind := .effect, who := "pre-April 1, 2016 paper student pilot certificate", what := "expires 60 calendar months after medical exam date", cond := ["student pilot under 40 years old"], amt := "60 calendar months", quote := "60 calendar months after the month" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "b/2", some 5⟩, rules := [{ kind := .effect, who := "pre-April 1, 2016 paper student pilot certificate", what := "expires 24 calendar months after medical exam date", cond := ["student pilot has reached 40th birthday"], amt := "24 calendar months", quote := "24 calendar months after the month" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "b/3", some 6⟩, rules := [{ kind := .effect, who := "pre-April 1, 2016 paper student pilot certificate", what := "expires 60 calendar months after issuance month", cond := ["seeking glider, balloon, or sport pilot certificate"], amt := "60 calendar months", quote := "60 calendar months after the month" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "c/1", some 8⟩, rules := [{ kind := .effect, who := "pilot certificate", what := "issued without an expiration date", quote := "issued without an expiration date." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "c/2", some 9⟩, rules := [{ kind := .permission, who := "foreign-license-based pilot certificate holder", what := "exercise privileges only while foreign license is effective", quote := "may exercise the privileges of that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "d/1", some 11⟩, rules := [{ kind := .effect, who := "flight instructor certificate", what := "issued without expiration date", cond := ["issued on or after December 1, 2024"], quote := "issued without an expiration date." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "d/2", some 12⟩, rules := [{ kind := .effect, who := "flight instructor certificate", what := "expires 24 calendar months from issuance/renewal/reinstatement month", cond := ["issued before December 1, 2024"], amt := "24 calendar months", quote := "expires 24 calendar months from the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "e", some 13⟩, rules := [{ kind := .effect, who := "ground instructor certificate", what := "issued without an expiration date", quote := "issued without an expiration date." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "f", some 14⟩, rules := [{ kind := .duty, who := "holder of suspended or revoked certificate", what := "return certificate to FAA when requested", quote := "must return that certificate to the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.19», "g", some 15⟩, rules := [{ kind := .prohibition, who := "paper pilot certificate holder", what := "not exercise privileges after March 31, 2010", exc := ["temporary certificate", "paragraph (b) student certificate"], when := "after March 31, 2010", refs := [⟨UsLaw.Cfr.T14.«s61.17», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.19», "b", some 3⟩], quote := "may not exercise the privileges of" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s61_191 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.191»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.191», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant for additional flight instructor rating", what := "meet applicable eligibility requirements in § 61.183", refs := [⟨UsLaw.Cfr.T14.«s61.183», "", none⟩], quote := "must meet the eligibility requirements listed" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.191», "b", some 1⟩, rules := [{ kind := .exemption, who := "applicant for additional flight instructor rating", what := "exempt from fundamentals of instructing knowledge test", refs := [⟨UsLaw.Cfr.T14.«s61.185», "a/1", some 1⟩], quote := "not required to pass the knowledge" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s61_193 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.193»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a", some 0⟩, rules := [{ kind := .power, who := "flight instructor", what := "conduct training, checking events, and issue specified endorsements", refs := [⟨UsLaw.Cfr.T14.«s61.193», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.193», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.193», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.193», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.193», "a/5", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.193», "a/6", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.193», "a/7", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.193», "a/8", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.193», "a/9", some 9⟩], quote := "authorized within the limitations of that" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "b", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "b/1", some 11⟩, rules := [{ kind := .power, who := "flight instructor", what := "accept application for student pilot or remote pilot certificate", refs := [⟨UsLaw.Cfr.T14.«s61.56», "", none⟩], quote := "Accept an application for a student" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "b/2", some 12⟩, rules := [{ kind := .power, who := "flight instructor", what := "verify identity of applicant", quote := "Verify the identity of the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "b/3", some 13⟩, rules := [{ kind := .power, who := "flight instructor", what := "verify eligibility requirements under § 61.83 or § 107.61", refs := [⟨UsLaw.Cfr.T14.«s61.83», "", none⟩, ⟨UsLaw.Cfr.T14.«s107.61», "", none⟩], quote := "Verify that an applicant for a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.193», "c", some 14⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct operations requiring air carrier certificate or Administrator authorization", refs := [⟨UsLaw.Cfr.T14.«s61.193», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.193», "b", some 10⟩], quote := "do not permit a person who" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s61_195 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.195»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "", none⟩, rules := [{ kind := .duty, who := "flight instructor certificate holder", what := "comply with limitations", quote := "subject to the following limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "a", some 0⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct over 8 hours flight training", when := "in 24-consecutive-hour period", amt := "8 hours", quote := "may not conduct more than 8" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct flight training in aircraft", exc := ["holds category and class instructor rating"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.195», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.195», "c", some 5⟩], quote := "may not conduct flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "b/2", some 3⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct flight training in aircraft", exc := ["holds category and class pilot rating"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.195», "b/3", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.195», "c", some 5⟩], quote := "Holds a pilot certificate with the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "b/3", some 4⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct flight training in aircraft", exc := ["meets paragraph (e) requirements"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "b/1", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.195», "b/2", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.195», "c", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.195», "e", some 23⟩], quote := "Meets the requirements of paragraph (e)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "c/1/i", some 7⟩, rules := [{ kind := .permission, who := "flight instructor", what := "conduct instrument training for specified certificates", cond := ["holds instrument rating on instructor certificate", "meets paragraph (b) requirements"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.195», "c/2", some 9⟩], quote := "may conduct instrument training for the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "c/1/ii", some 8⟩, rules := [{ kind := .permission, who := "flight instructor", what := "conduct instrument training for specified certificates", cond := ["holds instrument rating on instructor certificate", "holds commercial or ATP appropriate ratings", "trainee holds appropriate ratings"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "c/2", some 9⟩], quote := "Hold a commercial pilot certificate or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "c/2", some 9⟩, rules := [{ kind := .permission, who := "flight instructor", what := "conduct instrument training in multiengine airplane", cond := ["holds instrument instructor rating", "meets paragraph (b) requirements"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "b", some 1⟩], quote := "conducting the instrument training in a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/1/i", some 12⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse student logbook for solo privileges", exc := ["given required solo flight training"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "d/1/ii", some 13⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/1/ii", some 13⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse student logbook for solo privileges", exc := ["determined student prepared safely"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "d/1/i", some 12⟩], quote := "Determined that the student is prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/2", some 14⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse student logbook for solo cross-country", exc := ["determined preparation planning procedures adequate"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/3/i", some 16⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse student solo in Class B airspace", exc := ["given Class B ground and flight training"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "d/3/ii", some 17⟩], quote := "Given that student ground and flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/3/ii", some 17⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse student solo in Class B airspace", exc := ["determined student proficient to operate safely"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "d/3/i", some 16⟩], quote := "Determined that the student is proficient" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/4", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/4/i", some 19⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse recreational pilot logbook", exc := ["given required ground and flight training"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "d/4/ii", some 20⟩], quote := "Given that pilot the ground and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/4/ii", some 20⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse recreational pilot logbook", exc := ["determined recreational pilot proficient"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "d/4/i", some 19⟩], quote := "Determined that the recreational pilot is" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/5", some 21⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse pilot logbook for flight review", exc := ["reviewed pilot under section 61.56(a)"], refs := [⟨UsLaw.Cfr.T14.«s61.56», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "d/6", some 22⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "endorse logbook for instrument proficiency check", exc := ["tested pilot under section 61.57(d)"], refs := [⟨UsLaw.Cfr.T14.«s61.57», "d", some 28⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "e", some 23⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "give instruction in type-rating aircraft", exc := ["holds type rating on pilot certificate"], quote := "may not give flight instruction, including" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "f", some 24⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "give certificate training in specified aircraft", exc := ["has 5 PIC hours in specific make/model"], amt := "5 flight hours", quote := "may not give training required for" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "g/1", some 26⟩, rules := [{ kind := .duty, who := "flight instructor", what := "perform all training from compliant aircraft", refs := [⟨UsLaw.Cfr.T14.«s91.109», "", none⟩], quote := "must perform all training from in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "g/2", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "g/2/i", some 28⟩, rules := [{ kind := .duty, who := "flight instructor", what := "train in aircraft with two pilot stations", quote := "must provide that flight training in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "g/2/ii", some 29⟩, rules := [{ kind := .duty, who := "flight instructor", what := "provide pre-solo training in two-station aircraft", cond := ["single-place aircraft"], quote := "pre-solo flight training must have been" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/1/i", some 32⟩, rules := [{ kind := .duty, who := "authorized instructor", what := "give initial flight instructor ground training", cond := ["held appropriate rating 24 months", "gave 40 hours ground training"], amt := "24 calendar months, 40 hours", quote := "ground training provided to an initial" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/1/ii", some 33⟩, rules := [{ kind := .duty, who := "authorized instructor", what := "give initial flight instructor ground training", cond := ["holds rating", "gave 100 hours ground training"], amt := "100 hours", quote := "given at least 100 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/2/i", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/2/i/A", some 36⟩, rules := [{ kind := .permission, who := "flight instructor", what := "provide initial flight instructor flight training", cond := ["held certificate 24 months", "gave 200 hours flight training"], amt := "24 calendar months, 200 hours", refs := [⟨UsLaw.Cfr.T14.«s61.183», "", none⟩], quote := "Have held a flight instructor certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/2/i/B", some 37⟩, rules := [{ kind := .permission, who := "flight instructor", what := "provide initial flight instructor glider training", cond := ["held certificate 24 months", "gave 80 hours flight training"], amt := "24 calendar months, 80 hours", refs := [⟨UsLaw.Cfr.T14.«s61.183», "", none⟩], quote := "For training in preparation for a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/2/ii", some 38⟩, rules := [{ kind := .permission, who := "flight instructor", what := "provide initial flight instructor flight training", cond := ["endorsed 5 test applicants in 24 months", "80 percent passed first attempt"], amt := "24 calendar months, 5 applicants, 80 percent", refs := [⟨UsLaw.Cfr.T14.«s61.183», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/i", some 41⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii", some 46⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/iii", some 53⟩], quote := "Have trained and endorsed, during the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/i", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/i/A", some 42⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include flight instructor responsibilities training", amt := "25 hours", quote := "include at least 25 hours of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/i/B", some 43⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include teaching methods training", quote := "Teaching methods, procedures, and techniques applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/i/C", some 44⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include proper evaluation methods training", quote := "Methods of proper evaluation of an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/i/D", some 45⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include corrective action training", quote := "Corrective action in the case of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii/A", some 47⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include scenario-based training", amt := "10 hours", quote := "Scenario-based training to develop the flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii/B", some 48⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include instructional knowledge in abnormal/emergency procedures", quote := "Instructional knowledge and proficiency to teach" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii/C", some 49⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include risk management training", quote := "Risk management and potential results of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii/D", some 50⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include proper evaluation flight training", quote := "Methods of proper evaluation of an initial" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii/E", some 51⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include corrective action flight training", quote := "Corrective action in the case of unsatisfactory" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii/F", some 52⟩, rules := [{ kind := .duty, who := "flight instructor enhanced program", what := "include detection of adverse personal characteristics", quote := "Methods to detect personal characteristics of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/iii", some 53⟩, rules := [{ kind := .duty, who := "enrolled flight instructor", what := "pass end-of-course written and flight tests", refs := [⟨UsLaw.Cfr.T14.«s61.195», "h/3/i", some 41⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii", some 46⟩], quote := "satisfactorily complete an end-of-course written" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/iv", some 54⟩, rules := [{ kind := .permission, who := "flight instructor enhanced program", what := "use FFS or FTD for flight training", refs := [⟨UsLaw.Cfr.T14.«s61.195», "h/3/iv/A", some 55⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/iv/B", some 56⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/iv/C", some 57⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii", some 46⟩], quote := "A full flight simulator or flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/iv/A", some 55⟩, rules := [{ kind := .duty, who := "certificate holder", what := "ensure FFS or FTD is qualified", refs := [⟨UsLaw.Cfr.T14.«s60.17», "", none⟩], quote := "Qualified and maintained in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/iv/B", some 56⟩, rules := [{ kind := .duty, who := "certificate holder", what := "ensure FFS or FTD Administrator approved", refs := [⟨UsLaw.Cfr.T14.«s61.4», "a", some 0⟩], quote := "Approved by the Administrator pursuant to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/iv/C", some 57⟩, rules := [{ kind := .duty, who := "certificate holder", what := "use FFS or FTD per approved course", quote := "Used in accordance with the part" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/v", some 58⟩, rules := [{ kind := .permission, who := "part 141 enhanced program", what := "use advanced aviation training device", amt := "5 hours", refs := [⟨UsLaw.Cfr.T14.«s61.195», "h/3/v/A", some 59⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/v/B", some 60⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/ii", some 46⟩], quote := "maximum of 5 hours of training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/v/A", some 59⟩, rules := [{ kind := .duty, who := "part 141 enhanced program", what := "ensure device is Administrator approved", refs := [⟨UsLaw.Cfr.T14.«s61.4», "c", some 5⟩], quote := "Approved by the Administrator pursuant to §" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/v/B", some 60⟩, rules := [{ kind := .duty, who := "part 141 enhanced program", what := "use device in accordance with part 141", quote := "Used in accordance with part 141" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/vi", some 61⟩, rules := [{ kind := .prohibition, who := "certificate holder or person", what := "use or serve as program instructor", exc := ["certificated and meets specified role qualifications"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "h/3/vi/A", some 62⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/vi/B", some 63⟩, ⟨UsLaw.Cfr.T14.«s61.195», "h/3/vi/C", some 64⟩], quote := "No certificate holder may use a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/vi/A", some 62⟩, rules := [{ kind := .permission, who := "qualified instructor", what := "serve as program instructor", cond := ["chief or assistant chief in 141"], quote := "Serves as a chief instructor or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/vi/B", some 63⟩, rules := [{ kind := .permission, who := "qualified instructor", what := "serve as program instructor", cond := ["manager or assistant in 142 center"], quote := "Serves as a training center program" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/vi/C", some 64⟩, rules := [{ kind := .permission, who := "qualified instructor", what := "serve as program instructor", cond := ["meets assistant chief qualifications under 141.36(d)"], refs := [⟨UsLaw.Cfr.T14.«s141.36», "d", some 21⟩], quote := "Meets the qualifications of an assistant" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "h/3/vii", some 65⟩, rules := [{ kind := .duty, who := "part 141 school or 142 center", what := "issue graduation certificate to successful completers", refs := [⟨UsLaw.Cfr.T14.«s61.31», "k", some 68⟩, ⟨UsLaw.Cfr.T14.«s61.57», "f", some 60⟩, ⟨UsLaw.Cfr.T14.«s61.57», "g", some 68⟩, ⟨UsLaw.Cfr.T14.«s61.67», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.68», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/1", some 69⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/2", some 70⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/3", some 71⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/4", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/5", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/6", some 74⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/7", some 75⟩], quote := "must issue a graduation certificate to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "k/1", some 69⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct night vision goggle training", exc := ["holds category and class ratings"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "k/2", some 70⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/3", some 71⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/4", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/5", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/6", some 74⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/7", some 75⟩], quote := "Has a pilot and flight instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "k/2", some 70⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct night vision goggle training", exc := ["holds required type rating"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "k/1", some 69⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/3", some 71⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/4", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/5", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/6", some 74⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/7", some 75⟩], quote := "has a type rating on his" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "k/3", some 71⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct night vision goggle training", exc := ["PIC qualified under section 61.31(k)"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "k", some 68⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/1", some 69⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/2", some 70⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/4", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/5", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/6", some 74⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/7", some 75⟩], quote := "qualified for night vision goggle operations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "k/4", some 72⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct night vision goggle training", exc := ["logged 100 NVG operations sole manipulator"], amt := "100 operations", refs := [⟨UsLaw.Cfr.T14.«s61.195», "k/1", some 69⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/2", some 70⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/3", some 71⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/5", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/6", some 74⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/7", some 75⟩], quote := "logged 100 night vision goggle" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "k/5", some 73⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct night vision goggle training", exc := ["logged 20 NVG operations in category/class/type"], amt := "20 operations", refs := [⟨UsLaw.Cfr.T14.«s61.195», "k/1", some 69⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/2", some 70⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/3", some 71⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/4", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/6", some 74⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/7", some 75⟩], quote := "logged 20 night vision goggle operations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "k/6", some 74⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct night vision goggle training", exc := ["PIC qualified under 61.57(f) or (g)"], refs := [⟨UsLaw.Cfr.T14.«s61.57», "f", some 60⟩, ⟨UsLaw.Cfr.T14.«s61.57», "g", some 68⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/1", some 69⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/2", some 70⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/3", some 71⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/4", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/5", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/7", some 75⟩], quote := "qualified to act as pilot in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "k/7", some 75⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "conduct night vision goggle training", exc := ["has authorized FAA endorsement"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "k", some 68⟩, ⟨UsLaw.Cfr.T14.«s61.57», "f", some 60⟩, ⟨UsLaw.Cfr.T14.«s61.57», "g", some 68⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/1", some 69⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/2", some 70⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/3", some 71⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/4", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/5", some 73⟩, ⟨UsLaw.Cfr.T14.«s61.195», "k/6", some 74⟩], quote := "Has a logbook endorsement from an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "l", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "l/1", some 77⟩, rules := [{ kind := .permission, who := "flight instructor", what := "train instrument control solely by reference", cond := ["holds instructor category and class rating"], quote := "Holds a flight instructor certificate with" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "l/2", some 78⟩, rules := [{ kind := .permission, who := "flight instructor", what := "train instrument control solely by reference", cond := ["holds instructor instrument rating", "holds commercial/ATP rating", "trainee holds category/class"], quote := "Holds an instrument rating appropriate to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.195», "m", some 79⟩, rules := [{ kind := .prohibition, who := "flight instructor", what := "instruct in simplified flight controls aircraft", exc := ["holds category/class rating before section 61.31(l) endorsement"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "l", some 86⟩], quote := "may not conduct instruction in a" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 35, some 36, some 37, some 38, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79] }
+
+noncomputable def c_s61_197 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.197»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "exercise flight instructor certificate privileges", cond := ["satisfied recent experience within preceding 24 months"], amt := "24 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.197», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.197», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.197», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.197», "b", some 4⟩], quote := "may exercise the privileges of the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "a/1", some 1⟩, rules := [{ kind := .effect, who := "recent experience 24-month period", what := "starts month certificate issued", quote := "month the FAA issued the flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "a/2", some 2⟩, rules := [{ kind := .effect, who := "recent experience 24-month period", what := "starts month requirements accomplished", refs := [⟨UsLaw.Cfr.T14.«s61.197», "b", some 4⟩], quote := "month the recent experience requirements of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "a/3", some 3⟩, rules := [{ kind := .effect, who := "recent experience 24-month period", what := "starts last month of current period", cond := ["accomplished within 3 preceding calendar months"], amt := "3 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.197», "b", some 4⟩], quote := "last month of the flight instructor's" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/1/i", some 6⟩, rules := [{ kind := .permission, who := "flight instructor", what := "establish recent experience by practical test", scope := "listed rating", quote := "One of the ratings listed on" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/1/ii", some 7⟩, rules := [{ kind := .permission, who := "flight instructor", what := "establish recent experience by practical test", scope := "additional rating", quote := "An additional flight instructor rating; or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2/i", some 9⟩, rules := [{ kind := .permission, who := "flight instructor", what := "establish recent experience by applicant endorsements", cond := ["endorsed 5 test applicants in 24 months", "80 percent passed first attempt"], amt := "24 calendar months, 5 applicants, 80 percent", quote := "During the preceding 24 calendar months," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2/ii", some 10⟩, rules := [{ kind := .permission, who := "flight instructor", what := "establish recent experience by check airman service", cond := ["served as check pilot or 121/135 instructor in 24 months"], amt := "24 calendar months", quote := "Within the preceding 24 calendar months," }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2/iii", some 11⟩, rules := [{ kind := .permission, who := "flight instructor", what := "establish recent experience by refresher course", cond := ["completed refresher course in preceding 3 months"], amt := "3 calendar months", quote := "successfully completed an approved flight instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2/iv", some 12⟩, rules := [{ kind := .permission, who := "flight instructor", what := "establish recent experience by military proficiency check", cond := ["passed military instructor check in 24 months"], amt := "24 calendar months", quote := "passed an official U.S. Armed Forces" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2/v", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/A", some 14⟩, rules := [{ kind := .duty, who := "flight instructor", what := "hold certificate and meet recent experience", cond := ["establishing experience via FAA-sponsored proficiency program"], refs := [⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/B", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/C", some 16⟩], quote := "Holds a flight instructor certificate and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/B", some 15⟩, rules := [{ kind := .duty, who := "flight instructor", what := "complete one phase of proficiency program", when := "preceding 12 calendar months", amt := "12 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/A", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/C", some 16⟩], quote := "completed at least one phase of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/C", some 16⟩, rules := [{ kind := .duty, who := "flight instructor", what := "conduct 15 flight activities evaluating 5 pilots", when := "preceding 24 calendar months", amt := "15 flight activities, 5 pilots", refs := [⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/A", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.197», "b/2/v/B", some 15⟩], quote := "conducted at least 15 flight activities" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "c", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "exercise flight instructor privileges", cond := ["failed recent experience in 24 months"], exc := ["reinstated under section 61.199", "relief under paragraph (f)"], refs := [⟨UsLaw.Cfr.T14.«s61.199», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.197», "b", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.197», "f", some 20⟩], quote := "may not exercise flight instructor privileges" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "d", some 18⟩, rules := [{ kind := .permission, who := "practical test applicant", what := "accomplish practical test in FFS or FTD", cond := ["per approved part 142 course"], refs := [⟨UsLaw.Cfr.T14.«s61.197», "b/1", some 5⟩], quote := "practical test required by paragraph (b)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "e", some 19⟩, rules := [{ kind := .permission, who := "unexpired certificate holder", what := "renew certificate by establishing recent experience", cond := ["certificate issued before December 1, 2024", "established prior to expiration"], when := "before December 1, 2024", refs := [⟨UsLaw.Cfr.T14.«s61.40», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.199», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.197», "b", some 4⟩], quote := "may renew that certificate by establishing" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.197», "f", some 20⟩, rules := [{ kind := .permission, who := "person qualifying under 61.40", what := "establish recent experience per paragraph (b)", refs := [⟨UsLaw.Cfr.T14.«s61.40», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.197», "b", some 4⟩], quote := "establish recent experience in accordance with" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s1206_507 : Coverage :=
-  { sec := UsLaw.Cfr.T14.«s1206.507»,
+noncomputable def c_s61_199 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.199»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "a", some 0⟩, rules := [{ kind := .duty, who := "FOIA office", what := "determine fee category if requester fails to indicate", quote := "FOIA office will make a determination" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "b", some 1⟩, rules := [{ kind := .effect, who := "fee category", what := "determined by underlying requester identity and use", quote := "fee category will be determined by" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c", some 2⟩, rules := [{ kind := .effect, who := "FOIA requester categories", what := "established as four specific categories", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "b", some 1⟩], quote := "broken them down to four for" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/1", some 3⟩, rules := [{ kind := .duty, who := "NASA", what := "assess full direct costs for commercial use", quote := "assess charges to recover the full" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/2", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "show authorized research under auspices of institution", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/2/i", some 5⟩, ⟨UsLaw.Cfr.T14.«s1206.507», "c/2/ii", some 9⟩], quote := "requesters must show that the request" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/2/i", some 5⟩, rules := [{ kind := .definition, who := "educational institution", what := "school that operates a program of scholarly research", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/2", some 4⟩], quote := "Educational institution is any school that" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/2/i/A", some 6⟩, rules := [{ kind := .effect, who := "request on Department of Geology letterhead", what := "presumed to be from educational institution", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/2/i", some 5⟩], quote := "would be presumed to be from" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/2/i/B", some 7⟩, rules := [{ kind := .effect, who := "request for murder mystery research", what := "not presumed to be institutional request", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/2/i", some 5⟩], quote := "would not be presumed to be" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/2/i/C", some 8⟩, rules := [{ kind := .effect, who := "student request with syllabus", what := "qualifies under educational institution category", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/2/i", some 5⟩], quote := "would qualify as part of the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/2/ii", some 9⟩, rules := [{ kind := .duty, who := "non-commercial scientific institution", what := "conduct scientific research not promoting product", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/2", some 4⟩], quote := "must be solely for the purpose" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/3/i", some 11⟩, rules := [{ kind := .duty, who := "NASA", what := "charge media requesters duplication alone over 100", amt := "100 pages", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/3/ii", some 12⟩], quote := "NASA shall provide documents to requesters" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/3/ii", some 12⟩, rules := [{ kind := .definition, who := "representative of the news media", what := "person or entity gathering and distributing news", quote := "Representative of the news media is" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/3/iii", some 13⟩, rules := [{ kind := .duty, who := "FOIA staff", what := "exclude unsupported requester from news media category", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "c/3/ii", some 12⟩], quote := "will not be included in the" }] },
-      { loc := ⟨UsLaw.Cfr.T14.«s1206.507», "c/4", some 14⟩, rules := [{ kind := .duty, who := "NASA", what := "charge other requesters per fee table", refs := [⟨UsLaw.Cfr.T14.«s1206.507», "b", some 1⟩], quote := "NASA shall charge requesters who do" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "a/1", some 1⟩, rules := [{ kind := .permission, who := "flight instructor", what := "reinstate privileges by refresher course or practical test", cond := ["filed application", "3 months or less elapsed"], amt := "3 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.197», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.199», "a/2", some 2⟩], quote := "3 calendar months or less have" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "a/2/i", some 3⟩, rules := [{ kind := .duty, who := "flight instructor", what := "pass practical test for held rating", cond := ["filed application", "over 3 months elapsed"], amt := "3 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.183», "h", some 16⟩, ⟨UsLaw.Cfr.T14.«s61.197», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.199», "a/2/ii", some 4⟩], quote := "flight instructor certification practical test, as" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "a/2/ii", some 4⟩, rules := [{ kind := .duty, who := "flight instructor", what := "pass practical test for additional rating", cond := ["filed application", "over 3 months elapsed"], amt := "3 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.197», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.199», "a/2/i", some 3⟩], quote := "practical test for an additional rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "a/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "a/3/i", some 6⟩, rules := [{ kind := .permission, who := "military instructor or examiner", what := "reinstate privileges by proficiency check record", cond := ["passed military check in preceding 6 months"], amt := "6 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.197», "", none⟩], quote := "Passed a U.S. Armed Forces instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "a/3/ii", some 7⟩, rules := [{ kind := .permission, who := "military instructor or examiner", what := "reinstate privileges by training course record", cond := ["completed military course in preceding 6 months"], amt := "6 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.197», "", none⟩], quote := "Completed a U.S. Armed Forces instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "b/1", some 9⟩, rules := [{ kind := .effect, who := "flight instructor rating on pilot certificate", what := "is no longer valid and not exchangeable", quote := "no longer valid and may not" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.199», "b/2", some 10⟩, rules := [{ kind := .permission, who := "holder of rating on pilot certificate", what := "be issued flight instructor certificate", cond := ["passes required knowledge and practical test"], quote := "issued a flight instructor certificate with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10] }
 
-noncomputable def all : List Coverage := [c_s1203_301, c_s1203_302, c_s1203_303, c_s1203_304, c_s1203_305, c_s1203_400, c_s1203_401, c_s1203_402, c_s1203_404, c_s1203_405, c_s1203_406, c_s1203_407, c_s1203_408, c_s1203_409, c_s1203_410, c_s1203_411, c_s1203_412, c_s1203_500, c_s1203_501, c_s1203_600, c_s1203_601, c_s1203_602, c_s1203_603, c_s1203_604, c_s1203_800, c_s1203_801, c_s1203_802, c_s1203_803, c_s1203_804, c_s1203_900, c_s1203_901, c_s1203_902, c_s1203_903, c_s1203_904, c_s1203a_100, c_s1203a_101, c_s1203a_102, c_s1203a_103, c_s1203a_104, c_s1203a_105, c_s1203b_100, c_s1203b_101, c_s1203b_102, c_s1203b_103, c_s1203b_104, c_s1203b_105, c_s1203b_106, c_s1203b_107, c_s1203b_108, c_s1203b_109, c_s1204_1000, c_s1204_1001, c_s1204_1002, c_s1204_1003, c_s1204_1004, c_s1204_1005, c_s1204_1006, c_s1204_1100, c_s1204_1101, c_s1204_1102, c_s1204_1103, c_s1204_1104, c_s1204_1400, c_s1204_1401, c_s1204_1402, c_s1204_1403, c_s1204_1404, c_s1204_1405, c_s1204_1406, c_s1204_1407, c_s1204_1501, c_s1204_1502, c_s1204_1503, c_s1204_1505, c_s1204_1506, c_s1204_1507, c_s1204_1508, c_s1204_1509, c_s1204_1510, c_s1204_1511, c_s1204_1513, c_s1204_1600, c_s1204_400, c_s1204_401, c_s1204_402, c_s1204_403, c_s1204_500, c_s1204_501, c_s1204_503, c_s1204_504, c_s1204_505, c_s1204_508, c_s1204_509, c_s1206_100, c_s1206_101, c_s1206_200, c_s1206_201, c_s1206_202, c_s1206_203, c_s1206_300, c_s1206_301, c_s1206_302, c_s1206_303, c_s1206_304, c_s1206_305, c_s1206_306, c_s1206_307, c_s1206_308, c_s1206_400, c_s1206_401, c_s1206_402, c_s1206_403, c_s1206_500, c_s1206_501, c_s1206_502, c_s1206_503, c_s1206_504, c_s1206_505, c_s1206_506, c_s1206_507]
+noncomputable def c_s61_2 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not exercise privileges of certificate, rating, endorsement, authorization", cond := ["surrendered, suspended, revoked or expired"], refs := [⟨UsLaw.Cfr.T14.«s61.2», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not exercise privileges of flight instructor certificate", cond := ["surrendered, suspended, revoked or expired"], refs := [⟨UsLaw.Cfr.T14.«s61.2», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not exercise privileges of foreign pilot certificate", cond := ["surrendered, suspended, revoked or expired"], scope := "aircraft of foreign registry", refs := [⟨UsLaw.Cfr.T14.«s61.3», "b", some 16⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not exercise privileges of U.S. pilot certificate", cond := ["foreign pilot certificate surrendered, suspended, revoked, expired"], refs := [⟨UsLaw.Cfr.T14.«s61.75», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.77», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not exercise privileges of medical certificate", cond := ["surrendered, suspended, revoked, or expired"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "d", some 61⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not use official government driver's license", cond := ["driver's license surrendered, suspended, revoked, expired"], refs := [⟨UsLaw.Cfr.T14.«s61.2», "a/6", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "b/1", some 8⟩, rules := [{ kind := .prohibition, who := "person", what := "not exercise airman certificate privileges", exc := ["meets airman recent experience and medical requirements"], refs := [⟨UsLaw.Cfr.T14.«s61.2», "b/1", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.2», "b/2", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "not exercise foreign pilot license privileges", exc := ["meets issuing country's experience and medical requirements"], scope := "within the United States", refs := [⟨UsLaw.Cfr.T14.«s61.3», "b", some 16⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s61_21 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.21», "a", some 0⟩, rules := [{ kind := .effect, who := "Category II or III pilot authorization", what := "expires at end of sixth month after issuance/renewal", amt := "6 calendar months", quote := "expires at the end of the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.21», "b", some 1⟩, rules := [{ kind := .permission, who := "authorization holder", what := "renew authorization for aircraft type upon passing practical test", quote := "may be renewed for each type" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.21», "c", some 2⟩, rules := [{ kind := .prohibition, who := "Administrator", what := "not renew authorization beyond 12 calendar months from practical test", amt := "12 calendar months", quote := "will not be renewed beyond 12" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.21», "d", some 3⟩, rules := [{ kind := .effect, who := "authorization holder", what := "practical test considered passed in expiration month", cond := ["passed practical test in month before authorization expires"], quote := "considered to have passed it during" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s61_211 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.211», "", none⟩, rules := [{ kind := .purpose, who := "FAA", what := "prescribe ground instructor certification requirements and limitations", quote := "prescribes the requirements for the issuance" }] }],
+    worded := [none] }
+
+noncomputable def c_s61_213 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.213»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "be at least 18 years of age", quote := "Be at least 18 years of age" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "read, write, speak, and understand English", quote := "Be able to read, write, speak" },
+        { kind := .power, who := "Administrator", what := "place operating limitations on ground instructor certificate", cond := ["applicant unable to meet language requirements medically"], refs := [⟨UsLaw.Cfr.T14.«s61.213», "a/2", some 2⟩], quote := "Administrator may place such operating limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "pass fundamentals of instructing knowledge test", exc := ["applicant exempt under paragraph (b)"], refs := [⟨UsLaw.Cfr.T14.«s61.213», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.213», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.213», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.213», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.213», "a/3/iv", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.213», "a/3/v", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.213», "a/3/vi", some 9⟩], quote := "pass a knowledge test on the fundamentals" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/3/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/3/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/3/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/4/i", some 11⟩, rules := [{ kind := .duty, who := "basic ground instructor applicant", what := "pass aeronautical knowledge test under §§ 61.97, 61.105, 61.309", refs := [⟨UsLaw.Cfr.T14.«s61.97», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.105», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.309», "", none⟩], quote := "For a basic ground instructor rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/4/ii", some 12⟩, rules := [{ kind := .duty, who := "advanced ground instructor applicant", what := "pass aeronautical knowledge test under cited sections", refs := [⟨UsLaw.Cfr.T14.«s61.97», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.105», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.125», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.155», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.309», "", none⟩], quote := "For an advanced ground instructor rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "a/4/iii", some 13⟩, rules := [{ kind := .duty, who := "instrument ground instructor applicant", what := "pass knowledge test on aeronautical knowledge in § 61.65", refs := [⟨UsLaw.Cfr.T14.«s61.65», "", none⟩], quote := "For an instrument ground instructor rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "b", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "b/1", some 15⟩, rules := [{ kind := .exemption, who := "applicant", what := "fundamentals of instructing knowledge test not required", cond := ["applicant holds ground or flight instructor certificate"], refs := [⟨UsLaw.Cfr.T14.«s61.213», "a/3", some 3⟩], quote := "Holds a ground instructor certificate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "b/2", some 16⟩, rules := [{ kind := .exemption, who := "applicant", what := "fundamentals of instructing knowledge test not required", cond := ["applicant holds teacher's certificate for 7th grade+"], refs := [⟨UsLaw.Cfr.T14.«s61.213», "a/3", some 3⟩], quote := "Holds a teacher's certificate issued by" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.213», "b/3", some 17⟩, rules := [{ kind := .exemption, who := "applicant", what := "fundamentals of instructing knowledge test not required", cond := ["employed as teacher at accredited college/university"], refs := [⟨UsLaw.Cfr.T14.«s61.213», "a/3", some 3⟩], quote := "Is employed as a teacher at" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s61_215 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.215»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "a/1", some 1⟩, rules := [{ kind := .permission, who := "basic ground instructor", what := "provide ground training in required aeronautical knowledge areas", quote := "Ground training in the aeronautical knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "a/2", some 2⟩, rules := [{ kind := .permission, who := "basic ground instructor", what := "provide ground training for specified flight reviews", quote := "Ground training required for a sport" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "a/3", some 3⟩, rules := [{ kind := .permission, who := "basic ground instructor", what := "recommend for sport, recreational, or private knowledge test", quote := "A recommendation for a knowledge test" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "b/1", some 5⟩, rules := [{ kind := .permission, who := "advanced ground instructor", what := "provide ground training for any certificate/rating except instrument", quote := "Ground training on the aeronautical knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "b/2", some 6⟩, rules := [{ kind := .permission, who := "advanced ground instructor", what := "provide ground training required for any non-instrument flight review", quote := "The ground training required for any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "b/3", some 7⟩, rules := [{ kind := .permission, who := "advanced ground instructor", what := "recommend for any knowledge test except instrument rating", quote := "A recommendation for a knowledge test" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "c/1", some 9⟩, rules := [{ kind := .permission, who := "instrument ground instructor", what := "provide ground training in instrument rating aeronautical knowledge", quote := "Ground training in the aeronautical knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "c/2", some 10⟩, rules := [{ kind := .permission, who := "instrument ground instructor", what := "provide ground training for instrument proficiency check", quote := "Ground training required for an instrument" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "c/3", some 11⟩, rules := [{ kind := .permission, who := "instrument ground instructor", what := "recommend for instrument rating knowledge test", quote := "A recommendation for a knowledge test" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "d", some 12⟩, rules := [{ kind := .permission, who := "ground instructor certificate holder", what := "endorse logbook or training record within rating limitations", refs := [⟨UsLaw.Cfr.T14.«s61.215», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.215», "b", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.215», "c", some 8⟩], quote := "endorse the logbook or other training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.215», "e", some 13⟩, rules := [{ kind := .prohibition, who := "person", what := "provide ground training to initial flight instructor applicant", exc := ["authorized instructor under § 61.195(h)(1)"], refs := [⟨UsLaw.Cfr.T14.«s61.195», "h/1", some 31⟩], quote := "may only be provided by an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s61_217 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.217»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.217», "", none⟩, rules := [{ kind := .prohibition, who := "ground instructor certificate holder", what := "perform ground instructor duties", exc := ["recent experience requirement met in preceding 12 months"], when := "preceding 12 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.217», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.217», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.217», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.217», "d", some 3⟩], quote := "may not perform the duties of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.217», "a", some 0⟩, rules := [{ kind := .permission, who := "ground instructor certificate holder", what := "meet recent experience via instructor employment or activity", when := "preceding 12 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.217», "", none⟩], quote := "Employment or activity as a ground" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.217», "b", some 1⟩, rules := [{ kind := .permission, who := "ground instructor certificate holder", what := "meet recent experience via flight instructor ground/flight training", when := "preceding 12 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.217», "", none⟩], quote := "Employment or activity as a flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.217», "c", some 2⟩, rules := [{ kind := .permission, who := "ground instructor certificate holder", what := "meet recent experience via flight instructor refresher course", when := "preceding 12 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.217», "", none⟩], quote := "Completion of an approved flight instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.217», "d", some 3⟩, rules := [{ kind := .permission, who := "ground instructor certificate holder", what := "meet recent experience via authorized instructor endorsement", when := "preceding 12 calendar months", refs := [⟨UsLaw.Cfr.T14.«s61.217», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.213», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.213», "a/4", some 10⟩], quote := "An endorsement from an authorized instructor" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s61_23 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "person", what := "hold a first-class medical certificate", refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩], quote := "Must hold a first-class medical certificate:" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "person", what := "hold a first-class medical certificate", refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩], quote := "Must hold a first-class medical certificate:" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/1/iii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "hold a first-class medical certificate", cond := ["pilot reached 60th birthday"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩], quote := "Must hold a first-class medical certificate:" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/2/i", some 6⟩, rules := [{ kind := .duty, who := "person", what := "hold at least second-class medical certificate", refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.23», "a/1/ii", some 3⟩], quote := "Must hold at least a second" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/2/ii", some 7⟩, rules := [{ kind := .duty, who := "person", what := "hold at least second-class medical certificate", refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩], quote := "Must hold at least a second" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/2/iii", some 8⟩, rules := [{ kind := .duty, who := "person", what := "hold at least second-class medical certificate", exc := ["provided in paragraph (b)(5)"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b/5", some 21⟩], quote := "Must hold at least a second" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/3/i", some 10⟩, rules := [{ kind := .duty, who := "person", what := "hold at least third-class medical certificate", exc := ["operating under conditions of § 61.113(i)"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "Must hold at least a third-class" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/3/ii", some 11⟩, rules := [{ kind := .duty, who := "person", what := "hold at least third-class medical certificate", exc := ["operating under conditions of § 61.113(i)"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "Must hold at least a third-class" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/3/iii", some 12⟩, rules := [{ kind := .duty, who := "person", what := "hold at least third-class medical certificate", exc := ["operating under conditions of § 61.113(i)"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "Must hold at least a third-class" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "a/3/iv", some 13⟩, rules := [{ kind := .duty, who := "person", what := "hold at least third-class medical certificate", exc := ["operating under conditions of § 61.113(i)"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "Must hold at least a third-class" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/1", some 15⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", refs := [⟨UsLaw.Cfr.T14.«s61.23», "b/1/i", some 16⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b/1/ii", some 17⟩], quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/1/i", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/1/ii", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/2", some 18⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/3", some 19⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/4", some 20⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/5", some 21⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", cond := ["providing flight training per § 61.133(a)(2)(ii)"], refs := [⟨UsLaw.Cfr.T14.«s61.133», "a/2/ii", some 11⟩], quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/6", some 22⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", refs := [⟨UsLaw.Cfr.T14.«s61.23», "b/6/i", some 23⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b/6/ii", some 24⟩], quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/6/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/6/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/7", some 25⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", cond := ["not PIC or required flight crewmember"], quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/8", some 26⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/9", some 27⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/10", some 28⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/11", some 29⟩, rules := [{ kind := .exemption, who := "military pilot", what := "not required to hold medical certificate", cond := ["shows up-to-date military flight status", "flight needs at most third-class certificate", "flight is domestic US airspace operation"], refs := [⟨UsLaw.Cfr.T14.«s61.23», "b/11/i", some 30⟩, ⟨UsLaw.Cfr.T14.«s61.23», "b/11/ii", some 31⟩], quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/11/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/11/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "b/12", some 32⟩, rules := [{ kind := .exemption, who := "person", what := "not required to hold medical certificate", quote := "not required to hold a medical" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1", some 34⟩, rules := [{ kind := .duty, who := "person", what := "hold and possess medical certificate or US driver's license", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c/1/i", some 35⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c/1/ii", some 36⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c/1/iii", some 37⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c/1/iv", some 38⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c/1/v", some 39⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c/1/vi", some 40⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c/1/vii", some 41⟩, ⟨UsLaw.Cfr.T14.«s61.23», "c/1/viii", some 42⟩], quote := "must hold and possess either a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1/i", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1/ii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1/iii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1/iv", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1/v", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1/vi", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1/vii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/1/viii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/2", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/2/i", some 44⟩, rules := [{ kind := .duty, who := "person using US driver's license", what := "comply with license restrictions and applicable motor vehicle orders", when := "exercising sport pilot privileges", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩], quote := "Comply with each restriction and limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/2/ii", some 45⟩, rules := [{ kind := .duty, who := "person using US driver's license", what := "have been eligible for at least third-class certificate", cond := ["person has applied for medical certificate"], when := "exercising sport pilot privileges", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩], quote := "Have been found eligible for the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/2/iii", some 46⟩, rules := [{ kind := .prohibition, who := "person using US driver's license", what := "not have had medical certificate suspended revoked or withdrawn", when := "exercising sport pilot privileges", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩], quote := "Not have had his or her" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/2/iv", some 47⟩, rules := [{ kind := .prohibition, who := "person using US driver's license", what := "not operate aircraft if knowing disqualifying medical condition", when := "exercising sport pilot privileges", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.316», "", none⟩], quote := "Not know or have reason to" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/i", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/i/A", some 50⟩, rules := [{ kind := .duty, who := "person using US driver's license", what := "comply with all medical requirements on driver's license", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "Comply with all medical requirements or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/i/B", some 51⟩, rules := [{ kind := .duty, who := "person using US driver's license", what := "have held part 67 medical certificate after July 14, 2006", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "have held a medical certificate issued" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/i/C", some 52⟩, rules := [{ kind := .duty, who := "person using US driver's license", what := "complete medical education course within preceding 24 calendar months", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s68.3», "", none⟩, ⟨UsLaw.Cfr.T14.«s68.3», "b/1", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "Complete the medical education course set" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/i/D", some 53⟩, rules := [{ kind := .duty, who := "person using US driver's license", what := "receive comprehensive medical examination within preceding 48 calendar months", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "Receive a comprehensive medical examination from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/i/E", some 54⟩, rules := [{ kind := .duty, who := "person using US driver's license", what := "be under care and treatment of physician", cond := ["diagnosed with condition impacting ability to fly"], when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "be under the care and treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/ii", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/ii/A", some 56⟩, rules := [{ kind := .permission, who := "person using US driver's license", what := "hold most recently issued certificate including special issuance authorization", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "May include an authorization for special" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/ii/B", some 57⟩, rules := [{ kind := .effect, who := "most recently issued medical certificate", what := "may be expired", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "May be expired; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/ii/C", some 58⟩, rules := [{ kind := .prohibition, who := "most recently issued medical certificate", what := "cannot have been suspended or revoked", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "Cannot have been suspended or revoked." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/iii", some 59⟩, rules := [{ kind := .prohibition, who := "person using US driver's license", what := "most recent Special Issuance authorization cannot have been withdrawn", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "cannot have been withdrawn; and" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "c/3/iv", some 60⟩, rules := [{ kind := .prohibition, who := "person using US driver's license", what := "most recent airman medical certificate application cannot be denied", when := "operating under § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.23», "c", some 33⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "cannot have been completed and denied." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.23», "d", some 61⟩, rules := [{ kind := .effect, who := "medical certificate", what := "expires per table based on class, age, and operation", quote := "Use the following table to determine" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61] }
+
+noncomputable def c_s61_25 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.25», "a", some 0⟩, rules := [{ kind := .procedure, who := "applicant", what := "accompany name change application with certificate and verifying document", refs := [⟨UsLaw.Cfr.T14.«s61.25», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.25», "a/2", some 2⟩], quote := "An application to change the name" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.25», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.25», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.25», "b", some 3⟩, rules := [{ kind := .duty, who := "FAA", what := "return inspection documents to applicant after inspection", refs := [⟨UsLaw.Cfr.T14.«s61.25», "a", some 0⟩], quote := "documents in paragraph (a) of this" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s61_27 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.27», "a", some 0⟩, rules := [{ kind := .permission, who := "certificate holder", what := "voluntarily surrender certificate for cancellation, lower grade, or deleted ratings", refs := [⟨UsLaw.Cfr.T14.«s61.27», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.27», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.27», "a/3", some 3⟩], quote := "may voluntarily surrender it for:" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.27», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.27», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.27», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.27», "b", some 4⟩, rules := [{ kind := .duty, who := "requester", what := "include signed statement acknowledging reissuance requires passing tests", refs := [⟨UsLaw.Cfr.T14.«s61.27», "a", some 0⟩], quote := "must include the following signed statement" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s61_29 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.29»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "a", some 0⟩, rules := [{ kind := .procedure, who := "requester", what := "request replacement airman certificate by letter with fee or approved manner", refs := [⟨UsLaw.Cfr.T14.«s61.29», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.29», "a/2", some 2⟩], quote := "A request for the replacement of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "b", some 3⟩, rules := [{ kind := .procedure, who := "requester", what := "request replacement medical certificate by letter with fee or approved manner", refs := [⟨UsLaw.Cfr.T14.«s61.29», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.29», "b/2", some 5⟩], quote := "A request for the replacement of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "c", some 6⟩, rules := [{ kind := .procedure, who := "requester", what := "request replacement knowledge test report by letter with fee or approved manner", refs := [⟨UsLaw.Cfr.T14.«s61.29», "c/1", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.29», "c/2", some 8⟩], quote := "A request for the replacement of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "c/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "d", some 9⟩, rules := [{ kind := .duty, who := "requester", what := "state name, address, birth details, and certificate or test info in letter", refs := [⟨UsLaw.Cfr.T14.«s61.29», "d/1", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.29», "d/2", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.29», "d/3", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.29», "d/4", some 13⟩, ⟨UsLaw.Cfr.T14.«s61.29», "d/4/i", some 14⟩, ⟨UsLaw.Cfr.T14.«s61.29», "d/4/ii", some 15⟩, ⟨UsLaw.Cfr.T14.«s61.29», "d/4/iii", some 16⟩], quote := "requesting replacement of a lost or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "d/1", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "d/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "d/3", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "d/4", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "d/4/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "d/4/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "d/4/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "e", some 17⟩, rules := [{ kind := .permission, who := "person", what := "obtain temporary authority document from Aerospace Medical Division or Airman Branch", refs := [⟨UsLaw.Cfr.T14.«s61.29», "e/1", some 18⟩, ⟨UsLaw.Cfr.T14.«s61.29», "e/2", some 19⟩], quote := "may obtain, in a form or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "e/1", some 18⟩, rules := [{ kind := .permission, who := "person", what := "carry temporary document for up to 60 days pending duplicate", exc := ["notified certificate has been suspended or revoked"], refs := [⟨UsLaw.Cfr.T14.«s61.29», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.29», "b", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.29», "c", some 6⟩], quote := "Document may be carried as an" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.29», "e/2", some 19⟩, rules := [{ kind := .duty, who := "requester", what := "include date duplicate certificate or test report was previously requested", quote := "Request for such a document must" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s61_3 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/1/i", some 2⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["has pilot certificate in physical possession or aircraft"], scope := "civil aircraft of the United States", refs := [⟨UsLaw.Cfr.T14.«s61.19», "", none⟩], quote := "No person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/1/ii", some 3⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["has special purpose pilot authorization accessible"], scope := "civil aircraft of the United States", refs := [⟨UsLaw.Cfr.T14.«s61.77», "", none⟩], quote := "No person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/1/iii", some 4⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["has temporary certificate in possession or aircraft"], scope := "civil aircraft of the United States", refs := [⟨UsLaw.Cfr.T14.«s61.17», "", none⟩], quote := "No person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/1/iv", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["has temporary authority document accessible"], scope := "civil aircraft of the United States", refs := [⟨UsLaw.Cfr.T14.«s61.29», "e", some 17⟩], quote := "No person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/1/v", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["has approved certificate verification plan document accessible"], when := "flight operation for part 119 holder", scope := "civil aircraft of the United States", refs := [⟨UsLaw.Cfr.T14.«s61.3», "a/1/v", some 6⟩], quote := "No person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/1/vi", some 7⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["has fractional manager temporary document accessible"], when := "flight operation for fractional ownership program manager", scope := "civil aircraft of the United States", refs := [⟨UsLaw.Cfr.T14.«s61.3», "a/1/vi", some 7⟩], quote := "No person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/1/vii", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use pilot license issued by foreign country", when := "operating aircraft within a foreign country", refs := [⟨UsLaw.Cfr.T14.«s61.3», "a/1/vii", some 8⟩], quote := "a pilot license issued by that country" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/2", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["has photo identification in possession or aircraft"], scope := "civil aircraft of the United States", refs := [⟨UsLaw.Cfr.T14.«s61.3», "a/2", some 9⟩], quote := "No person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/2/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/2/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/2/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/2/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/2/v", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "a/2/vi", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "b", some 16⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["has valid certificate issued or validated by registry"], scope := "civil aircraft of foreign registry in US", refs := [⟨UsLaw.Cfr.T14.«s61.29», "e", some 17⟩], quote := "No person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "b/1", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "b/2", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "not serve as required pilot flight crewmember", exc := ["c/2"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩, ⟨UsLaw.Cfr.T14.«s61.3», "c/2", some 21⟩], quote := "A person may serve as a required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/i", some 22⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", when := "student pilot seeking glider, balloon rating or privileges", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "exercising the privileges of a student pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/ii", some 23⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", cond := ["holds a U.S. driver's license"], when := "student pilot seeking sport pilot certificate", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "seeking a sport pilot certificate with other" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/iii", some 24⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", cond := ["holds a U.S. driver's license"], when := "student seeking weight-shift-control or powered parachute rating", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "seeking a pilot certificate with a weight-shift-control" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/iv", some 25⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", when := "exercising sport pilot glider or balloon privileges", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "exercising the privileges of a sport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/v", some 26⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", cond := ["eligible for third-class medical at recent application", "not suspended, revoked, or withdrawn"], when := "exercising sport pilot certificate with driver's license", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "exercising the privileges of a sport pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/v/A", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/v/B", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/vi", some 29⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", when := "exercising balloon private privileges or balloon training", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩, ⟨UsLaw.Cfr.T14.«s61.133», "a/2/ii", some 11⟩], quote := "holding a pilot certificate with a balloon" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/vi/A", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/vi/B", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/vii", some 32⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", when := "piloting or providing training in a glider", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "piloting or providing training in a glider" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/viii", some 33⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", when := "exercising flight instructor privileges, not PIC or crewmember", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "exercising the privileges of a flight instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/ix", some 34⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", when := "exercising ground instructor certificate privileges", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "exercising the privileges of a ground instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/x", some 35⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", cond := ["possesses evidence of current medical qualification"], when := "operating aircraft within foreign country with foreign license", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "operating an aircraft within a foreign country" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/xi", some 36⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", cond := ["holds accessible foreign medical certificate"], when := "operating under foreign-based U.S. pilot certificate", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩, ⟨UsLaw.Cfr.T14.«s61.75», "", none⟩], quote := "operating an aircraft with a U.S." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/xii", some 37⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", cond := ["has military medical examination and flight status"], when := "pilot of the U.S. Armed Forces", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "pilot of the U.S. Armed Forces" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/xiii", some 38⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", cond := ["holds U.S. driver's license"], when := "operations conducted under conditions of § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "operations conducted under the conditions and limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/xiv", some 39⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", cond := ["holds U.S. driver's license"], when := "flight instructor under conditions of § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩, ⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩], quote := "exercising the privileges of a flight instructor" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "c/2/xv", some 40⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from medical certificate requirement", when := "PIC on special medical flight test", refs := [⟨UsLaw.Cfr.T14.«s61.3», "c/1", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/1", some 42⟩, rules := [{ kind := .duty, who := "person holding flight instructor certificate", what := "have certificate or acceptable documentation physically or readily accessible", when := "exercising privileges of flight instructor certificate", refs := [⟨UsLaw.Cfr.T14.«s61.3», "d/1", some 42⟩], quote := "must have that certificate, or other documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/2", some 43⟩, rules := [{ kind := .prohibition, who := "person", what := "not give required solo training, endorse applicants, logbooks", exc := ["d/3"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "d/2", some 43⟩, ⟨UsLaw.Cfr.T14.«s61.3», "d/3", some 51⟩], quote := "no person other than the holder of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/2/i", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/2/ii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/2/ii/A", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/2/ii/B", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/2/ii/C", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/2/iii", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/2/iv", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/3", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/3/i", some 52⟩, rules := [{ kind := .exemption, who := "commercial pilot with lighter-than-air rating", what := "exempt from flight instructor certificate requirement", when := "giving training in lighter-than-air aircraft", refs := [⟨UsLaw.Cfr.T14.«s61.3», "d/2", some 43⟩], quote := "commercial pilot certificate with a lighter-than-air" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/3/ii", some 53⟩, rules := [{ kind := .exemption, who := "airline transport pilot", what := "exempt from flight instructor certificate requirement", when := "training under approved part 121 or 135 program", refs := [⟨UsLaw.Cfr.T14.«s61.3», "d/2", some 43⟩], quote := "airline transport pilot certificate with a rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/3/iii", some 54⟩, rules := [{ kind := .exemption, who := "person qualified under subpart C of part 142", what := "exempt from flight instructor certificate requirement", when := "training conducted under approved part 142 program", refs := [⟨UsLaw.Cfr.T14.«s61.3», "d/2", some 43⟩], quote := "qualified in accordance with subpart C of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/3/iv", some 55⟩, rules := [{ kind := .exemption, who := "ground instructor", what := "exempt from flight instructor certificate requirement", when := "training given in accordance with ground privileges", refs := [⟨UsLaw.Cfr.T14.«s61.3», "d/2/i", some 44⟩, ⟨UsLaw.Cfr.T14.«s61.3», "d/2/ii/C", some 48⟩, ⟨UsLaw.Cfr.T14.«s61.3», "d/2/iii", some 49⟩], quote := "holder of a ground instructor certificate in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "d/3/v", some 56⟩, rules := [{ kind := .exemption, who := "authorized flight instructor under § 61.41", what := "exempt from flight instructor certificate requirement", when := "endorsing logbook for training given", refs := [⟨UsLaw.Cfr.T14.«s61.3», "d/2/iii", some 49⟩, ⟨UsLaw.Cfr.T14.«s61.41», "", none⟩], quote := "authorized flight instructor under § 61.41" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "e", some 57⟩, rules := [{ kind := .prohibition, who := "person", what := "not act as PIC under IFR or below VFR minimums", exc := ["holds required category, class, type, or instrument ratings"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "e/1", some 58⟩, ⟨UsLaw.Cfr.T14.«s61.3», "e/2", some 59⟩, ⟨UsLaw.Cfr.T14.«s61.3», "e/3", some 60⟩, ⟨UsLaw.Cfr.T14.«s61.3», "e/4", some 61⟩], quote := "No person may act as pilot in" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "e/1", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "e/2", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "e/3", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "e/4", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "f", some 62⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "f/1", some 63⟩, rules := [{ kind := .prohibition, who := "person", what := "not act as PIC during Category II operations", exc := ["conducting Category II under part 121 or 135"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "f/1/i", some 64⟩, ⟨UsLaw.Cfr.T14.«s61.3», "f/1/ii", some 65⟩], quote := "Act as pilot in command of a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "f/1/i", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "f/1/ii", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "f/2", some 66⟩, rules := [{ kind := .prohibition, who := "person", what := "not act as SIC during Category II operations", exc := ["conducting Category II under part 121 or 135"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "f/2/i", some 67⟩, ⟨UsLaw.Cfr.T14.«s61.3», "f/2/ii", some 68⟩, ⟨UsLaw.Cfr.T14.«s61.3», "f/2/iii", some 69⟩], quote := "Act as second in command of a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "f/2/i", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "f/2/ii", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "f/2/iii", some 69⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "g", some 70⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "g/1", some 71⟩, rules := [{ kind := .prohibition, who := "person", what := "not act as PIC during Category III operations", exc := ["conducting Category III under part 121 or 135"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "g/1/i", some 72⟩, ⟨UsLaw.Cfr.T14.«s61.3», "g/1/ii", some 73⟩], quote := "Act as pilot in command of a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "g/1/i", some 72⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "g/1/ii", some 73⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "g/2", some 74⟩, rules := [{ kind := .prohibition, who := "person", what := "not act as SIC during Category III operations", exc := ["conducting Category III under part 121 or 135"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "g/2/i", some 75⟩, ⟨UsLaw.Cfr.T14.«s61.3», "g/2/ii", some 76⟩, ⟨UsLaw.Cfr.T14.«s61.3», "g/2/iii", some 77⟩], quote := "Act as second in command of a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "g/2/i", some 75⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "g/2/ii", some 76⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "g/2/iii", some 77⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "h", some 78⟩, rules := [{ kind := .power, who := "Administrator", what := "issue Category II or III authorization to small Category A pilot", cond := ["safely performed", "does not involve carriage for hire"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "h/1", some 79⟩, ⟨UsLaw.Cfr.T14.«s61.3», "h/2", some 80⟩], quote := "The Administrator may issue a certificate of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "h/1", some 79⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "h/2", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "i/2/i", some 84⟩, rules := [{ kind := .duty, who := "person holding ground instructor certificate", what := "have ground instructor certificate or temporary document accessible", when := "exercising privileges of that certificate", refs := [⟨UsLaw.Cfr.T14.«s61.29», "e", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "i/2/ii", some 85⟩, rules := [{ kind := .prohibition, who := "person", what := "not give ground training or endorse knowledge test or logbook", exc := ["ii/i, ii/ii, ii/iii, ii/iv, ii/v"], refs := [⟨UsLaw.Cfr.T14.«s61.3», "i/2/ii", some 85⟩, ⟨UsLaw.Cfr.T14.«s61.3», "i/3/i", some 88⟩, ⟨UsLaw.Cfr.T14.«s61.3», "i/3/ii", some 89⟩, ⟨UsLaw.Cfr.T14.«s61.3», "i/3/iii", some 90⟩, ⟨UsLaw.Cfr.T14.«s61.3», "i/3/iv", some 91⟩, ⟨UsLaw.Cfr.T14.«s61.3», "i/3/v", some 92⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "i/3/i", some 88⟩, rules := [{ kind := .exemption, who := "flight instructor", what := "exempt from ground instructor certificate requirement", when := "training given under privileges of flight instructor certificate", refs := [⟨UsLaw.Cfr.T14.«s61.3», "i/2/ii", some 85⟩], quote := "flight instructor certificate issued under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "i/3/ii", some 89⟩, rules := [{ kind := .exemption, who := "commercial pilot with lighter-than-air rating", what := "exempt from ground instructor certificate requirement", when := "training given in lighter-than-air aircraft", refs := [⟨UsLaw.Cfr.T14.«s61.3», "i/2/ii", some 85⟩], quote := "commercial pilot certificate with a lighter-than-air" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "i/3/iii", some 90⟩, rules := [{ kind := .exemption, who := "airline transport pilot", what := "exempt from ground instructor certificate requirement", when := "training under approved part 121 or 135 program", refs := [⟨UsLaw.Cfr.T14.«s61.3», "i/2/ii", some 85⟩], quote := "airline transport pilot certificate with a rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "i/3/iv", some 91⟩, rules := [{ kind := .exemption, who := "person qualified under subpart C of part 142", what := "exempt from ground instructor certificate requirement", when := "training under approved part 142 program", refs := [⟨UsLaw.Cfr.T14.«s61.3», "i/2/ii", some 85⟩], quote := "qualified in accordance with subpart C of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "i/3/v", some 92⟩, rules := [{ kind := .exemption, who := "authorized flight instructor under § 61.41", what := "exempt from ground instructor certificate requirement", when := "endorsing pilot logbook to show ground training given", refs := [⟨UsLaw.Cfr.T14.«s61.3», "i/2/ii", some 85⟩, ⟨UsLaw.Cfr.T14.«s61.41», "", none⟩], quote := "authorized flight instructor under § 61.41" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "l", some 103⟩, rules := [{ kind := .duty, who := "required person", what := "present airman certificate, medical certificate, authorization, photo identification", when := "upon request", refs := [⟨UsLaw.Cfr.T14.«s61.3», "l/1", some 104⟩, ⟨UsLaw.Cfr.T14.«s61.3», "l/2", some 105⟩, ⟨UsLaw.Cfr.T14.«s61.3», "l/3", some 106⟩, ⟨UsLaw.Cfr.T14.«s61.3», "l/4", some 107⟩], quote := "must present it and their photo identification" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "l/1", some 104⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "l/2", some 105⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "l/3", some 106⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "l/4", some 107⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.3», "m", some 108⟩, rules := [{ kind := .prohibition, who := "person", what := "not exercise sport pilot privileges", exc := ["already holds appropriate category and class rating"], refs := [⟨UsLaw.Cfr.T14.«s61.313», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.317», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.321», "", none⟩], quote := "No person may exercise sport pilot privileges" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 80, some 84, some 85, some 88, some 89, some 90, some 91, some 92, some 103, some 104, some 105, some 106, some 107, some 108] }
+
+noncomputable def c_s61_301 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.301»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "a", some 0⟩, rules := [{ kind := .purpose, who := "FAA", what := "prescribes eligibility, knowledge, proficiency, experience, endorsements, privileges, limits", refs := [⟨UsLaw.Cfr.T14.«s61.301», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.301», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.301», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.301», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.301», "a/5", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.301», "a/6", some 6⟩], quote := "prescribes the following requirements that apply" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "b", some 7⟩, rules := [{ kind := .effect, who := "person", what := "other part 61 provisions apply to flight time and testing", quote := "Other provisions of this part apply" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.301», "c", some 8⟩, rules := [{ kind := .effect, who := "sport pilot certificate applicant/holder", what := "subpart applies", refs := [⟨UsLaw.Cfr.T14.«s61.303», "", none⟩], quote := "This subpart applies to applicants for" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s61_303 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.303»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "a", some 0⟩, rules := [{ kind := .duty, who := "pilot operating § 61.316 aircraft", what := "comply with table operating limits and endorsement requirements", refs := [⟨UsLaw.Cfr.T14.«s61.316», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.2», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.101», "c", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.315», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.321», "", none⟩], quote := "Use the following table to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/1", some 2⟩, rules := [{ kind := .duty, who := "driver's license user", what := "comply with driver's license restrictions and vehicle orders", quote := "Comply with each restriction and limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/2", some 3⟩, rules := [{ kind := .duty, who := "driver's license user", what := "have been found eligible for third-class medical", cond := ["person has applied for medical certificate"], quote := "Have been found eligible for the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/3", some 4⟩, rules := [{ kind := .duty, who := "driver's license user", what := "not have medical suspended, revoked, or Authorization withdrawn", cond := ["person has held medical certificate"], quote := "Not have had his or her" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.303», "b/4", some 5⟩, rules := [{ kind := .duty, who := "driver's license user", what := "not know of medical condition preventing safe operation", quote := "Not know or have reason to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s61_305 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.305»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.305», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.305», "a", some 0⟩, rules := [{ kind := .duty, who := "sport pilot applicant", what := "be at least 17 years old", exc := ["applying to operate glider or balloon"], amt := "17 years", quote := "Be at least 17 years old" },
+        { kind := .duty, who := "sport pilot glider/balloon applicant", what := "be at least 16 years old", amt := "16 years", quote := "16 years old if you are" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.305», "b", some 1⟩, rules := [{ kind := .duty, who := "sport pilot applicant", what := "read, speak, write, and understand English", quote := "Be able to read, speak, write" },
+        { kind := .power, who := "FAA", what := "place limits on certificate for safe aircraft operation", cond := ["cannot meet English requirements for medical reasons"], refs := [⟨UsLaw.Cfr.T14.«s61.305», "b", some 1⟩], quote := "FAA may place limits on your" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s61_307 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.307»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.307», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.307», "a", some 0⟩, rules := [{ kind := .duty, who := "sport pilot applicant", what := "pass knowledge test on § 61.309 aeronautical knowledge areas", refs := [⟨UsLaw.Cfr.T14.«s61.309», "", none⟩], quote := "pass a knowledge test on the" },
+        { kind := .duty, who := "sport pilot applicant", what := "receive logbook endorsement certifying test preparation before knowledge test", refs := [⟨UsLaw.Cfr.T14.«s61.309», "", none⟩], quote := "Before you may take the knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.307», "b", some 1⟩, rules := [{ kind := .duty, who := "sport pilot applicant", what := "pass practical test on §§ 61.309 and 61.311 areas", refs := [⟨UsLaw.Cfr.T14.«s61.309», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.311», "", none⟩], quote := "pass a practical test on the" },
+        { kind := .duty, who := "sport pilot applicant", what := "receive flight instructor endorsement before practical test", refs := [⟨UsLaw.Cfr.T14.«s61.309», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.311», "", none⟩], quote := "Before you may take the practical" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s61_309 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.309»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "", none⟩, rules := [{ kind := .duty, who := "sport pilot applicant", what := "log ground training or complete home-study course", refs := [⟨UsLaw.Cfr.T14.«s61.309», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.309», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.309», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.309», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.309», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.309», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.309», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.309», "h", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.309», "i", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.309», "j", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.309», "k", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.309», "l/1", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.309», "l/2", some 13⟩], quote := "receive and log ground training from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "j", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "l", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "l/1", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.309», "l/2", some 13⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s61_31 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.31»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "a/1", some 1⟩, rules := [{ kind := .duty, who := "person acting as pilot in command", what := "hold a type rating for large aircraft", refs := [⟨UsLaw.Cfr.T14.«s61.31», "a", some 0⟩], quote := "must hold a type rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "a/2", some 2⟩, rules := [{ kind := .duty, who := "person acting as pilot in command", what := "hold a type rating for turbojet-powered airplanes", refs := [⟨UsLaw.Cfr.T14.«s61.31», "a", some 0⟩], quote := "must hold a type rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "a/3", some 3⟩, rules := [{ kind := .duty, who := "person acting as pilot in command", what := "hold a type rating for powered-lift", refs := [⟨UsLaw.Cfr.T14.«s61.31», "a", some 0⟩], quote := "must hold a type rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "a/4", some 4⟩, rules := [{ kind := .duty, who := "person acting as pilot in command", what := "hold a type rating for Administrator specified aircraft", refs := [⟨UsLaw.Cfr.T14.«s61.31», "a", some 0⟩], quote := "must hold a type rating" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b", some 5⟩, rules := [{ kind := .permission, who := "person", what := "operate without type rating up to 60 days", cond := ["b/1", "b/2", "b/3", "b/4/i", "b/4/ii", "b/4/iii", "b/4/iv"], amt := "60 days", refs := [⟨UsLaw.Cfr.T14.«s61.31», "b/1", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.31», "b/2", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.31», "b/3", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.31», "b/4/i", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.31», "b/4/ii", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.31», "b/4/iii", some 12⟩, ⟨UsLaw.Cfr.T14.«s61.31», "b/4/iv", some 13⟩], quote := "may be authorized to operate without" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/3", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/4", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/4/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/4/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/4/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/4/iv", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "b/5", some 14⟩, rules := [{ kind := .power, who := "Administrator", what := "authorize additional period up to 60 days", cond := ["flight cannot be accomplished within limit"], amt := "60 days", refs := [⟨UsLaw.Cfr.T14.«s61.31», "b", some 5⟩], quote := "may authorize an additional period" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "c", some 15⟩, rules := [{ kind := .prohibition, who := "person lacking applicable ratings", what := "act as pilot in command carrying person or for compensation", exc := ["holds category, class, and required type rating"], quote := "may not act as pilot in command" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "d", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "d/1", some 17⟩, rules := [{ kind := .duty, who := "person serving as pilot in command", what := "hold appropriate category, class, and type rating", exc := ["d/2"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "d/2", some 18⟩], quote := "Hold the appropriate category, class" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "d/2", some 18⟩, rules := [{ kind := .duty, who := "person serving as pilot in command", what := "receive required training and solo flight endorsement", exc := ["d/1"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "d/1", some 17⟩], quote := "Have received training required by this part" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "e/1", some 20⟩, rules := [{ kind := .prohibition, who := "person", what := "act as pilot in command of complex airplane", exc := ["e/2", "e/1/i, e/1/ii"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "e/1/i", some 21⟩, ⟨UsLaw.Cfr.T14.«s61.31», "e/1/ii", some 22⟩, ⟨UsLaw.Cfr.T14.«s61.31», "e/2", some 23⟩], quote := "no person may act as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "e/1/i", some 21⟩, rules := [{ kind := .duty, who := "person seeking PIC of complex airplane", what := "receive and log ground and flight training", refs := [⟨UsLaw.Cfr.T14.«s61.31», "e/1", some 20⟩], quote := "Received and logged ground and flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "e/1/ii", some 22⟩, rules := [{ kind := .duty, who := "person seeking PIC of complex airplane", what := "receive one-time logbook endorsement from authorized instructor", refs := [⟨UsLaw.Cfr.T14.«s61.31», "e/1", some 20⟩], quote := "Received a one-time endorsement" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "e/2", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "e/2/i", some 24⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from complex airplane training and endorsement", cond := ["logged complex PIC time before August 4, 1997"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "e/1", some 20⟩], quote := "not required if" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "e/2/ii", some 25⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from complex airplane training and endorsement", cond := ["completed approved training and competency check under 135.293"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "e/1", some 20⟩, ⟨UsLaw.Cfr.T14.«s135.293», "", none⟩], quote := "not required if" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "f/1", some 27⟩, rules := [{ kind := .prohibition, who := "person", what := "act as pilot in command of high-performance airplane", exc := ["f/2", "f/1/i, f/1/ii"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "f/1/i", some 28⟩, ⟨UsLaw.Cfr.T14.«s61.31», "f/1/ii", some 29⟩, ⟨UsLaw.Cfr.T14.«s61.31», "f/2", some 30⟩], quote := "no person may act as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "f/1/i", some 28⟩, rules := [{ kind := .duty, who := "person seeking PIC of high-performance airplane", what := "receive and log ground and flight training", refs := [⟨UsLaw.Cfr.T14.«s61.31», "f/1", some 27⟩], quote := "Received and logged ground and flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "f/1/ii", some 29⟩, rules := [{ kind := .duty, who := "person seeking PIC of high-performance airplane", what := "receive one-time logbook endorsement from authorized instructor", refs := [⟨UsLaw.Cfr.T14.«s61.31», "f/1", some 27⟩], quote := "Received a one-time endorsement" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "f/2", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "f/2/i", some 31⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from high-performance training and endorsement", cond := ["logged high-performance PIC time before August 4, 1997"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "f/1", some 27⟩], quote := "not required if" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "f/2/ii", some 32⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from high-performance training and endorsement", cond := ["completed approved training and competency check under 135.293"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "f/1", some 27⟩, ⟨UsLaw.Cfr.T14.«s135.293», "", none⟩], quote := "not required if" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1", some 34⟩, rules := [{ kind := .prohibition, who := "person", what := "act as PIC of pressurized aircraft without ground endorsement", exc := ["g/3"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "g/1/i", some 35⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/1/ii", some 36⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/1/iii", some 37⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/1/iv", some 38⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/1/v", some 39⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/1/vi", some 40⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/1/vii", some 41⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/1/viii", some 42⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/1/ix", some 43⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/3", some 48⟩], quote := "no person may act as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/i", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/ii", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/iii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/iv", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/v", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/vi", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/vii", some 41⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/viii", some 42⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/1/ix", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/2", some 44⟩, rules := [{ kind := .prohibition, who := "person", what := "act as PIC of pressurized aircraft without flight endorsement", exc := ["g/3"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "g/2/i", some 45⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/2/ii", some 46⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/2/iii", some 47⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/3", some 48⟩], quote := "no person may act as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/2/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/2/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/2/iii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/3", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/3/i", some 49⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from pressurized aircraft training and endorsement", cond := ["served as PIC before April 15, 1991"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "g/1", some 34⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/2", some 44⟩], quote := "not required if that person can document" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/3/ii", some 50⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from pressurized aircraft training and endorsement", cond := ["completed proficiency check before April 15, 1991"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "g/1", some 34⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/2", some 44⟩], quote := "not required if that person can document" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/3/iii", some 51⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from pressurized aircraft training and endorsement", cond := ["completed military pilot-in-command check"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "g/1", some 34⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/2", some 44⟩], quote := "not required if that person can document" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "g/3/iv", some 52⟩, rules := [{ kind := .exemption, who := "person", what := "exempt from pressurized aircraft training and endorsement", cond := ["completed PIC check under part 121, 125, 135"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "g/1", some 34⟩, ⟨UsLaw.Cfr.T14.«s61.31», "g/2", some 44⟩], quote := "not required if that person can document" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "h", some 53⟩, rules := [{ kind := .prohibition, who := "person", what := "serve as PIC of type-specific training aircraft", exc := ["h/1", "h/2"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "h/1", some 54⟩, ⟨UsLaw.Cfr.T14.«s61.31», "h/2", some 55⟩], quote := "No person may serve as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "h/1", some 54⟩, rules := [{ kind := .duty, who := "person serving as PIC under paragraph h", what := "receive and log type-specific training", refs := [⟨UsLaw.Cfr.T14.«s61.31», "h", some 53⟩], quote := "Received and logged type-specific training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "h/2", some 55⟩, rules := [{ kind := .duty, who := "person serving as PIC under paragraph h", what := "receive logbook endorsement from authorized instructor", refs := [⟨UsLaw.Cfr.T14.«s61.31», "h", some 53⟩], quote := "Received a logbook endorsement" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "i/1/i", some 58⟩, rules := [{ kind := .duty, who := "authorized instructor", what := "include specified maneuvers in tailwheel flight training", refs := [⟨UsLaw.Cfr.T14.«s61.31», "h/2", some 55⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "i/1/ii", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "j/1/i", some 64⟩, rules := [{ kind := .prohibition, who := "person", what := "act as PIC of glider using ground-tow", exc := ["completed ground-tow training and received endorsement"], quote := "No person may act as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "j/1/ii", some 65⟩, rules := [{ kind := .prohibition, who := "person", what := "act as PIC of glider using aerotow", exc := ["completed aerotow training and received endorsement"], quote := "No person may act as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "j/1/iii", some 66⟩, rules := [{ kind := .prohibition, who := "person", what := "act as PIC of glider using self-launch", exc := ["completed self-launch training and received endorsement"], quote := "No person may act as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "k/1/iv", some 73⟩, rules := [{ kind := .duty, who := "authorized instructor", what := "include performance and scene interpretation in NVG ground training", refs := [⟨UsLaw.Cfr.T14.«s61.31», "j/1/iii", some 66⟩], quote := "Night vision goggle performance and scene" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "k/1/v", some 74⟩, rules := [{ kind := .duty, who := "authorized instructor", what := "include flight planning in NVG ground training", refs := [⟨UsLaw.Cfr.T14.«s61.31», "j/1/iii", some 66⟩], quote := "Night vision goggle operation flight planning" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "k/3/iii/A", some 84⟩, rules := [{ kind := .duty, who := "pilot completing NVG manufacturer check", what := "be employed by law enforcement agency", refs := [⟨UsLaw.Cfr.T14.«s61.31», "k/1/v", some 74⟩], quote := "Is employed by a Federal, State" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "k/3/iii/B", some 85⟩, rules := [{ kind := .duty, who := "pilot completing NVG manufacturer check", what := "have logged at least 20 NVG PIC hours", amt := "20 hours", refs := [⟨UsLaw.Cfr.T14.«s61.31», "k/1/v", some 74⟩], quote := "Has logged at least 20 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "l", some 86⟩, rules := [{ kind := .prohibition, who := "person", what := "act as PIC with simplified flight controls", exc := ["ii/l/1", "ii/l/2"], refs := [⟨UsLaw.Cfr.T14.«s61.31», "l/1", some 87⟩, ⟨UsLaw.Cfr.T14.«s61.31», "l/2", some 88⟩], quote := "No person may act as pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "l/1", some 87⟩, rules := [{ kind := .duty, who := "person seeking PIC with simplified flight controls", what := "receive and log model-specific flight training", refs := [⟨UsLaw.Cfr.T14.«s61.31», "l", some 86⟩], quote := "Received and logged model-specific flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "l/2", some 88⟩, rules := [{ kind := .duty, who := "person seeking PIC with simplified flight controls", what := "receive logbook endorsement from authorized instructor", refs := [⟨UsLaw.Cfr.T14.«s61.31», "l", some 86⟩], quote := "Received a logbook endorsement" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "m/1", some 90⟩, rules := [{ kind := .exemption, who := "pilot", what := "exempt from category and class ratings", cond := ["aircraft not identified by category or class"], refs := [⟨UsLaw.Cfr.T14.«s61.5», "b", some 10⟩], quote := "does not require a pilot to hold" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "m/2", some 91⟩, rules := [{ kind := .exemption, who := "applicant or certificate holder", what := "exempt from rating limitations of this section", refs := [⟨UsLaw.Cfr.T14.«s61.31», "m/2/iii/A", some 95⟩, ⟨UsLaw.Cfr.T14.«s61.31», "m/2/iii/B", some 96⟩, ⟨UsLaw.Cfr.T14.«s61.101», "h", some 42⟩, ⟨UsLaw.Cfr.T14.«s61.316», "", none⟩], quote := "rating limitations of this section do not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "m/2/iii/A", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.31», "m/2/iii/B", some 96⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 58, some 59, some 64, some 65, some 66, some 73, some 74, some 84, some 85, some 86, some 87, some 88, some 90, some 91, some 95, some 96] }
+
+noncomputable def c_s61_311 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "", none⟩, rules := [{ kind := .duty, who := "sport pilot applicant", what := "log ground and flight training on applicable areas", refs := [⟨UsLaw.Cfr.T14.«s61.311», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.311», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.311», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.311», "d", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.311», "e", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.311», "f", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.311», "g", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.311», "h", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.311», "i", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.311», "j", some 9⟩, ⟨UsLaw.Cfr.T14.«s61.311», "k", some 10⟩, ⟨UsLaw.Cfr.T14.«s61.311», "l", some 11⟩, ⟨UsLaw.Cfr.T14.«s61.311», "m", some 12⟩], quote := "receive and log ground and flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "f", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "g", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "h", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "j", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "k", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "l", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.311», "m", some 12⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s61_313 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.313»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.313», "a", some 0⟩, rules := [{ kind := .duty, who := "sport pilot applicant", what := "log table aeronautical experience for category and class", refs := [⟨UsLaw.Cfr.T14.«s61.311», "", none⟩], quote := "Use the following table to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.313», "b/1", some 2⟩, rules := [{ kind := .permission, who := "sport pilot applicant", what := "credit up to 2.5 hours flight training device", amt := "2.5 hours", quote := "can use up to 2.5 hours" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.313», "b/2", some 3⟩, rules := [{ kind := .duty, who := "authorized instructor", what := "possess appropriate aircraft rating or privilege sought", when := "providing flight simulation training device training", refs := [⟨UsLaw.Cfr.T14.«s61.313», "b/1", some 2⟩], quote := "must be provided by an authorized" }] }],
+    worded := [some 0, some 2, some 3] }
+
+noncomputable def c_s61_315 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.315»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "a", some 0⟩, rules := [{ kind := .permission, who := "sport pilot certificate holder", what := "act as pilot in command of qualifying aircraft", exc := ["c"], refs := [⟨UsLaw.Cfr.T14.«s61.316», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "you may act as pilot in command" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "b", some 1⟩, rules := [{ kind := .permission, who := "sport pilot certificate holder", what := "share operating expenses of flight with passenger", cond := ["expenses involve only fuel, oil, airport, rental"], quote := "You may share the operating expenses" },
+        { kind := .duty, who := "sport pilot certificate holder", what := "pay at least half operating expenses of flight", amt := ">= 50%", quote := "You must pay at least half" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/1", some 3⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as pilot in command carrying passenger/property for hire", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "That is carrying a passenger or property" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as pilot in command for compensation or hire", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "For compensation or hire." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/3", some 5⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as pilot in command in furtherance of business", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "In furtherance of a business." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/4", some 6⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC carrying more than one passenger", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "While carrying more than one passenger." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/5", some 7⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC at night", exc := ["provided in § 61.329"], refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.329», "", none⟩], quote := "At night, except as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/6", some 8⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC in Class A airspace", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "In Class A airspace." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/7", some 9⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC in controlled airspace/towered airport", exc := ["requirements of § 61.325 met"], refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.325», "", none⟩], quote := "unless you have met the requirements specified" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/8", some 10⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC outside the United States", exc := ["prior authorization from destination country"], refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "Outside the United States, unless you have" },
+        { kind := .effect, who := "sport pilot certificate", what := "carry limitation that holder does not meet ICAO", quote := "Your sport pilot certificate carries the limit" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/9", some 11⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "demonstrate aircraft in flight to buyer if salesperson", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "To demonstrate the aircraft in flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/10", some 12⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC in charity passenger-carrying airlift", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "In a passenger-carrying airlift sponsored" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/11", some 13⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC above 10000 MSL or 2000 AGL", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "At an altitude of more than 10,000" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/12", some 14⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC when visibility under 3 miles", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "flight or surface visibility is less than" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/13", some 15⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC without visual reference to surface", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "Without visual reference to the surface." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/14", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/14/i", some 17⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC if VH > 87 knots", exc := ["requirements of § 61.327(b) met"], refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.327», "b", some 3⟩], quote := "Has a VH greater than 87 knots" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/14/ii", some 18⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC if VH <= 87 knots", exc := ["§ 61.327(a) met or logged PIC before 2010-04-02"], refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.327», "a", some 0⟩], quote := "Has a VH less than or equal" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/15", some 19⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC contrary to airworthiness operating limitation", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "Contrary to any operating limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/16", some 20⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC contrary to pilot/medical limit/endorsement", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "Contrary to any limit on your pilot" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/17", some 21⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC contrary to driver's license restriction", cond := ["using driver's license to satisfy requirement"], refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "Contrary to any restriction or limitation" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/18", some 22⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC while towing any object", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "While towing any object." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/19", some 23⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as crewmember when multiple pilots required", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩], quote := "As a pilot flight crewmember on any" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/20", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/20/i", some 25⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC with retractable gear", exc := ["requirements of § 61.331(a) met"], refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.331», "a", some 0⟩], quote := "Has retractable landing gear, unless" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/20/ii", some 26⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC with manual pitch prop", exc := ["requirements of § 61.331(b) met"], refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.331», "b", some 3⟩], quote := "Is an airplane with a manual controllable" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.315», "c/21", some 27⟩, rules := [{ kind := .prohibition, who := "sport pilot certificate holder", what := "act as PIC in aircraft requiring type rating", refs := [⟨UsLaw.Cfr.T14.«s61.315», "c", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.31», "a", some 0⟩], quote := "That requires a pilot to hold" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s61_316 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.316»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a", some 0⟩, rules := [{ kind := .permission, who := "sport pilot certificate holder", what := "act as PIC of aircraft meeting performance limits", refs := [⟨UsLaw.Cfr.T14.«s61.316», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.316», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.316», "a/3", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.316», "a/4", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.316», "a/5", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.316», "a/6", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.316», "a/7", some 7⟩, ⟨UsLaw.Cfr.T14.«s61.316», "a/8", some 8⟩, ⟨UsLaw.Cfr.T14.«s61.316», "a/9", some 9⟩], quote := "you may act as pilot in command" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/1", some 1⟩, rules := [{ kind := .effect, who := "aircraft", what := "must have VS1 speed under specified knots", amt := "45 knots, 59 knots", quote := "maximum stalling speed or minimum steady flight" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/2", some 2⟩, rules := [{ kind := .effect, who := "aircraft", what := "must have maximum seating capacity specified", amt := "2 persons, 4 persons", quote := "maximum seating capacity of two persons" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/3", some 3⟩, rules := [{ kind := .effect, who := "aircraft", what := "must have non-pressurized cabin if equipped", quote := "non-pressurized cabin, if equipped with a" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/4", some 4⟩, rules := [{ kind := .effect, who := "gyroplane", what := "must have fixed-pitch teetering two-blade rotor", quote := "fixed-pitch, semi-rigid, teetering, two-blade rotor system" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/5", some 5⟩, rules := [{ kind := .effect, who := "powered aircraft", what := "partial power loss must not prevent controlled descent", exc := ["balloon or airship"], quote := "loss of partial power would not adversely" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/6", some 6⟩, rules := [{ kind := .effect, who := "helicopter", what := "must be certificated with simplified flight controls", quote := "certificated with the simplified flight controls" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/7", some 7⟩, rules := [{ kind := .effect, who := "glider", what := "may have fixed or retractable landing gear", quote := "fixed or retractable landing gear." }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/8", some 8⟩, rules := [{ kind := .effect, who := "powered aircraft", what := "must have fixed landing gear", exc := ["glider", "provided in (b)"], refs := [⟨UsLaw.Cfr.T14.«s61.316», "b", some 10⟩], quote := "fixed landing gear except as provided" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "a/9", some 9⟩, rules := [{ kind := .effect, who := "powered aircraft", what := "must have fixed ground-adjustable or automated prop", exc := ["glider", "provided in (b)"], refs := [⟨UsLaw.Cfr.T14.«s61.316», "b", some 10⟩], quote := "fixed, ground-adjustable, or an automated" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.316», "b", some 10⟩, rules := [{ kind := .permission, who := "sport pilot certificate holder", what := "act as PIC with retractable gear or pitch prop", cond := ["training and endorsement requirements of § 61.331 met"], refs := [⟨UsLaw.Cfr.T14.«s61.331», "", none⟩], quote := "you may act as pilot in command" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s61_317 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.317»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.317», "", none⟩, rules := [{ kind := .effect, who := "sport pilot certificate", what := "issued without aircraft category and class ratings", quote := "Your sport pilot certificate does not list" },
+        { kind := .duty, who := "FAA", what := "provide logbook endorsement for authorized category and class", quote := "The FAA will provide you with" }] }],
+    worded := [none] }
+
+noncomputable def c_s61_321 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.321»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.321», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.321», "a/1", some 1⟩, rules := [{ kind := .duty, who := "sport pilot seeking additional category/class", what := "receive endorsement from authorized instructor on knowledge and proficiency", refs := [⟨UsLaw.Cfr.T14.«s61.321», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.309», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.311», "", none⟩], quote := "Receive a logbook endorsement from the authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.321», "a/2", some 2⟩, rules := [{ kind := .duty, who := "sport pilot seeking additional category/class", what := "complete proficiency check from another authorized instructor", refs := [⟨UsLaw.Cfr.T14.«s61.321», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.14», "", none⟩], quote := "Successfully complete a proficiency check from" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.321», "a/3", some 3⟩, rules := [{ kind := .duty, who := "sport pilot seeking additional category/class", what := "complete application and present to proficiency check instructor", refs := [⟨UsLaw.Cfr.T14.«s61.321», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.321», "a/2", some 2⟩], quote := "Complete an application for those privileges" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.321», "a/4", some 4⟩, rules := [{ kind := .duty, who := "sport pilot seeking additional category/class", what := "receive category and class logbook endorsement from examiner instructor", refs := [⟨UsLaw.Cfr.T14.«s61.321», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.321», "a/2", some 2⟩], quote := "Receive a logbook endorsement from the authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.321», "b", some 5⟩, rules := [{ kind := .duty, who := "sport pilot seeking airplane single-engine or helicopter", what := "accomplish practical test specified in § 61.307(b)", refs := [⟨UsLaw.Cfr.T14.«s61.307», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.316», "", none⟩], quote := "successfully accomplish a practical test for that" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s61_325 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.325»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.325», "", none⟩, rules := [{ kind := .duty, who := "sport pilot seeking controlled airspace privileges", what := "receive and log required ground and flight training", refs := [⟨UsLaw.Cfr.T14.«s61.316», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.325», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.325», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.325», "c", some 2⟩], quote := "must receive and log ground and flight" },
+        { kind := .duty, who := "authorized instructor providing training", what := "provide logbook endorsement certifying proficiency in required areas", refs := [⟨UsLaw.Cfr.T14.«s61.325», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.325», "b", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.325», "c", some 2⟩], quote := "must provide a logbook endorsement that certifies" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.325», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.325», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.325», "c", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s61_327 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.327»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.327», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.327», "a/1", some 1⟩, rules := [{ kind := .duty, who := "sport pilot seeking airplane VH <= 87 knots", what := "receive and log training in airplane VH <= 87", exc := ["c"], refs := [⟨UsLaw.Cfr.T14.«s61.327», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.327», "c", some 6⟩], quote := "Receive and log ground and flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.327», "a/2", some 2⟩, rules := [{ kind := .duty, who := "sport pilot seeking airplane VH <= 87 knots", what := "receive endorsement certifying proficiency in airplane VH <= 87", exc := ["c"], refs := [⟨UsLaw.Cfr.T14.«s61.327», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.327», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.327», "c", some 6⟩], quote := "Receive a logbook endorsement from the authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.327», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.327», "b/1", some 4⟩, rules := [{ kind := .duty, who := "sport pilot seeking aircraft VH > 87 knots", what := "receive and log training in aircraft VH > 87", refs := [⟨UsLaw.Cfr.T14.«s61.327», "b", some 3⟩], quote := "Receive and log ground and flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.327», "b/2", some 5⟩, rules := [{ kind := .duty, who := "sport pilot seeking aircraft VH > 87 knots", what := "receive endorsement certifying proficiency in aircraft VH > 87", refs := [⟨UsLaw.Cfr.T14.«s61.327», "b", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.327», "b/1", some 4⟩], quote := "Receive a logbook endorsement from the authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.327», "c", some 6⟩, rules := [{ kind := .exemption, who := "sport pilot logging PIC time before 2010-04-02", what := "training and endorsements required by (a) not required", when := "before 2010-04-02", refs := [⟨UsLaw.Cfr.T14.«s61.327», "a", some 0⟩], quote := "training and endorsements required by paragraph (a)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s61_329 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.329»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.329», "", none⟩, rules := [{ kind := .permission, who := "sport pilot certificate holder", what := "act as PIC during night operations", cond := ["conditions of (a), (b), and (c) satisfied"], refs := [⟨UsLaw.Cfr.T14.«s61.329», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.329», "b", some 3⟩, ⟨UsLaw.Cfr.T14.«s61.329», "c", some 4⟩], quote := "You may act as pilot in command" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.329», "a", some 0⟩, rules := [{ kind := .duty, who := "sport pilot seeking night privileges", what := "receive 3 hours night flight training including cross-country/landings", amt := "3 hours", refs := [⟨UsLaw.Cfr.T14.«s61.329», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.329», "a/2", some 2⟩], quote := "Receive 3 hours of night flight training" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.329», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.329», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.329», "b", some 3⟩, rules := [{ kind := .duty, who := "sport pilot operating at night", what := "hold medical certificate or meet § 61.113(i)", refs := [⟨UsLaw.Cfr.T14.«s61.113», "i/2/i", some 18⟩, ⟨UsLaw.Cfr.T14.«s61.316», "", none⟩], quote := "Either hold a medical certificate issued under" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.329», "c", some 4⟩, rules := [{ kind := .duty, who := "sport pilot seeking night privileges", what := "receive logbook endorsement certifying night training and proficiency", refs := [⟨UsLaw.Cfr.T14.«s61.329», "a", some 0⟩], quote := "Receive a logbook endorsement from an authorized" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s61_33 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.33»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.33», "", none⟩, rules := [{ kind := .procedure, who := "Administrator", what := "give prescribed tests at designated times, places, persons", quote := "Tests prescribed by or under this part" }] }],
+    worded := [none] }
+
+noncomputable def c_s61_331 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.331»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.331», "a", some 0⟩, rules := [{ kind := .duty, who := "sport pilot seeking retractable gear privileges", what := "satisfy § 61.31(e) or receive training and endorsement", exc := ["c"], refs := [⟨UsLaw.Cfr.T14.«s61.331», "a/1", some 1⟩, ⟨UsLaw.Cfr.T14.«s61.331», "a/2", some 2⟩, ⟨UsLaw.Cfr.T14.«s61.31», "e", some 19⟩, ⟨UsLaw.Cfr.T14.«s61.331», "c", some 6⟩], quote := "you must either" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.331», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.331», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.331», "b", some 3⟩, rules := [{ kind := .duty, who := "sport pilot seeking manual pitch propeller privileges", what := "satisfy § 61.31(e) or receive training and endorsement", refs := [⟨UsLaw.Cfr.T14.«s61.331», "b/1", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.331», "b/2", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.31», "e", some 19⟩], quote := "you must either" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.331», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.331», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.331», "c", some 6⟩, rules := [{ kind := .exemption, who := "pilot logging PIC water time before 2025-10-22", what := "training and endorsement required by (a) not required", when := "before 2025-10-22", refs := [⟨UsLaw.Cfr.T14.«s61.331», "a", some 0⟩], quote := "training and endorsement required by paragraph (a)" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s61_35 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.35»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "have endorsement certifying preparation, if required", refs := [⟨UsLaw.Cfr.T14.«s61.35», "a", some 0⟩], quote := "Received an endorsement, if required" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant for ATP multiengine knowledge test", what := "have graduation certificate under § 61.156", refs := [⟨UsLaw.Cfr.T14.«s61.35», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.156», "", none⟩], quote := "graduation certificate for the airline transport" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant for knowledge test", what := "have proper identification at time of application", refs := [⟨UsLaw.Cfr.T14.«s61.35», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.35», "a/3/i", some 4⟩, ⟨UsLaw.Cfr.T14.«s61.35», "a/3/ii", some 5⟩, ⟨UsLaw.Cfr.T14.«s61.35», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.35», "a/3/iv", some 9⟩], quote := "Proper identification at the time of" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/3/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/3/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/3/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/3/iii/A", some 7⟩, rules := [{ kind := .duty, who := "knowledge test applicant other than ATP multiengine", what := "meet or will meet certificate age requirements", refs := [⟨UsLaw.Cfr.T14.«s61.35», "a/3/iii", some 6⟩], quote := "applicant meets or will meet the" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/3/iii/B", some 8⟩, rules := [{ kind := .duty, who := "applicant for ATP multiengine knowledge test", what := "be at least 18 years of age", amt := "18 years", refs := [⟨UsLaw.Cfr.T14.«s61.35», "a/3/iii", some 6⟩, ⟨UsLaw.Cfr.T14.«s61.159», "", none⟩, ⟨UsLaw.Cfr.T14.«s61.160», "", none⟩], quote := "applicant is at least 18 years" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "a/3/iv", some 9⟩, rules := [{ kind := .duty, who := "applicant using post office box address", what := "provide current residential address", refs := [⟨UsLaw.Cfr.T14.«s61.35», "a/3", some 3⟩], quote := "applicant must provide a current residential" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.35», "b", some 10⟩, rules := [{ kind := .duty, who := "Administrator", what := "specify minimum passing grade for knowledge test", quote := "Administrator shall specify the minimum passing" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s61_37 : Coverage :=
+  { sec := UsLaw.Cfr.T14.«s61.37»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "copy or intentionally remove any knowledge test", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Copy or intentionally remove any knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "give or receive test part or copy", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Give to another applicant or receive" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "give or receive assistance during test period", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Give assistance on, or receive assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/4", some 4⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "take any part of test for another person", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Take any part of a knowledge" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/5", some 5⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "be represented by or represent another person", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Be represented by, or represent, another" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/6", some 6⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "use unauthorized material or aid during test", exc := ["specifically authorized by Administrator"], refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Use any material or aid during" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "a/7", some 7⟩, rules := [{ kind := .prohibition, who := "applicant for knowledge test", what := "intentionally cause, assist, or participate in prohibited act", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Intentionally cause, assist, or participate" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "b/1", some 9⟩, rules := [{ kind := .prohibition, who := "applicant found committing prohibited act", what := "apply for certificate, rating, or authorization for 1 year", when := "1 year after committing act", amt := "1 year", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.37», "b", some 8⟩], quote := "Applying for any certificate, rating, or" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "b/2", some 10⟩, rules := [{ kind := .prohibition, who := "applicant found committing prohibited act", what := "apply for and take any test for 1 year", when := "1 year after committing act", amt := "1 year", refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩, ⟨UsLaw.Cfr.T14.«s61.37», "b", some 8⟩], quote := "Applying for and taking any test" }] },
+      { loc := ⟨UsLaw.Cfr.T14.«s61.37», "c", some 11⟩, rules := [{ kind := .power, who := "Administrator", what := "suspend or revoke applicant's certificate or rating", cond := ["person committed act prohibited by paragraph (a)"], refs := [⟨UsLaw.Cfr.T14.«s61.37», "a", some 0⟩], quote := "Any certificate or rating held by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def all : List Coverage := [c_s5_25, c_s5_27, c_s5_3, c_s5_5, c_s5_51, c_s5_53, c_s5_55, c_s5_57, c_s5_7, c_s5_71, c_s5_73, c_s5_75, c_s5_9, c_s5_91, c_s5_93, c_s5_95, c_s5_97, c_s6, c_s60_1, c_s60_11, c_s60_13, c_s60_14, c_s60_15, c_s60_16, c_s60_17, c_s60_19, c_s60_2, c_s60_20, c_s60_21, c_s60_23, c_s60_25, c_s60_27, c_s60_29, c_s60_3, c_s60_31, c_s60_35, c_s60_37, c_s60_4, c_s60_5, c_s60_7, c_s60_9, c_s61_1, c_s61_100, c_s61_101, c_s61_102, c_s61_103, c_s61_105, c_s61_107, c_s61_109, c_s61_11, c_s61_110, c_s61_111, c_s61_113, c_s61_115, c_s61_117, c_s61_121, c_s61_123, c_s61_125, c_s61_127, c_s61_129, c_s61_13, c_s61_131, c_s61_133, c_s61_14, c_s61_15, c_s61_151, c_s61_153, c_s61_155, c_s61_156, c_s61_157, c_s61_159, c_s61_16, c_s61_160, c_s61_161, c_s61_163, c_s61_165, c_s61_167, c_s61_169, c_s61_17, c_s61_181, c_s61_183, c_s61_185, c_s61_187, c_s61_189, c_s61_19, c_s61_191, c_s61_193, c_s61_195, c_s61_197, c_s61_199, c_s61_2, c_s61_21, c_s61_211, c_s61_213, c_s61_215, c_s61_217, c_s61_23, c_s61_25, c_s61_27, c_s61_29, c_s61_3, c_s61_301, c_s61_303, c_s61_305, c_s61_307, c_s61_309, c_s61_31, c_s61_311, c_s61_313, c_s61_315, c_s61_316, c_s61_317, c_s61_321, c_s61_325, c_s61_327, c_s61_329, c_s61_33, c_s61_331, c_s61_35, c_s61_37]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1203_301, c_s1203_302, c_s1203_303, c_s1203_304, c_s1203_305, c_s1203_400, c_s1203_401, c_s1203_402, c_s1203_404, c_s1203_405, c_s1203_406, c_s1203_407, c_s1203_408, c_s1203_409, c_s1203_410, c_s1203_411, c_s1203_412, c_s1203_500, c_s1203_501, c_s1203_600, c_s1203_601, c_s1203_602, c_s1203_603, c_s1203_604, c_s1203_800, c_s1203_801, c_s1203_802, c_s1203_803, c_s1203_804, c_s1203_900, c_s1203_901, c_s1203_902, c_s1203_903, c_s1203_904, c_s1203a_100, c_s1203a_101, c_s1203a_102, c_s1203a_103, c_s1203a_104, c_s1203a_105, c_s1203b_100, c_s1203b_101, c_s1203b_102, c_s1203b_103, c_s1203b_104, c_s1203b_105, c_s1203b_106, c_s1203b_107, c_s1203b_108, c_s1203b_109, c_s1204_1000, c_s1204_1001, c_s1204_1002, c_s1204_1003, c_s1204_1004, c_s1204_1005, c_s1204_1006, c_s1204_1100, c_s1204_1101, c_s1204_1102, c_s1204_1103, c_s1204_1104, c_s1204_1400, c_s1204_1401, c_s1204_1402, c_s1204_1403, c_s1204_1404, c_s1204_1405, c_s1204_1406].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s1204_1407, c_s1204_1501, c_s1204_1502, c_s1204_1503, c_s1204_1505, c_s1204_1506, c_s1204_1507, c_s1204_1508, c_s1204_1509, c_s1204_1510, c_s1204_1511, c_s1204_1513, c_s1204_1600, c_s1204_400, c_s1204_401, c_s1204_402, c_s1204_403, c_s1204_500, c_s1204_501, c_s1204_503, c_s1204_504, c_s1204_505, c_s1204_508, c_s1204_509, c_s1206_100, c_s1206_101, c_s1206_200, c_s1206_201, c_s1206_202, c_s1206_203, c_s1206_300, c_s1206_301, c_s1206_302, c_s1206_303, c_s1206_304, c_s1206_305, c_s1206_306, c_s1206_307, c_s1206_308, c_s1206_400, c_s1206_401, c_s1206_402, c_s1206_403, c_s1206_500, c_s1206_501, c_s1206_502, c_s1206_503].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s1206_504, c_s1206_505, c_s1206_506, c_s1206_507].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s5_25, c_s5_27, c_s5_3, c_s5_5, c_s5_51, c_s5_53, c_s5_55, c_s5_57, c_s5_7, c_s5_71, c_s5_73, c_s5_75, c_s5_9, c_s5_91, c_s5_93, c_s5_95, c_s5_97, c_s6, c_s60_1, c_s60_11, c_s60_13, c_s60_14, c_s60_15, c_s60_16, c_s60_17, c_s60_19, c_s60_2, c_s60_20, c_s60_21, c_s60_23, c_s60_25, c_s60_27, c_s60_29, c_s60_3, c_s60_31, c_s60_35, c_s60_37, c_s60_4, c_s60_5, c_s60_7].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s60_9, c_s61_1, c_s61_100, c_s61_101, c_s61_102, c_s61_103, c_s61_105, c_s61_107, c_s61_109].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s61_11, c_s61_110, c_s61_111, c_s61_113, c_s61_115, c_s61_117, c_s61_121, c_s61_123, c_s61_125, c_s61_127, c_s61_129, c_s61_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s61_131, c_s61_133, c_s61_14, c_s61_15, c_s61_151, c_s61_153, c_s61_155, c_s61_156, c_s61_157, c_s61_159, c_s61_16, c_s61_160, c_s61_161, c_s61_163, c_s61_165, c_s61_167, c_s61_169, c_s61_17].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok4 : [c_s61_181, c_s61_183, c_s61_185, c_s61_187, c_s61_189, c_s61_19, c_s61_191, c_s61_193, c_s61_195, c_s61_197, c_s61_199, c_s61_2, c_s61_21, c_s61_211, c_s61_213].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok5 : [c_s61_215, c_s61_217, c_s61_23, c_s61_25, c_s61_27, c_s61_29, c_s61_3, c_s61_301, c_s61_303, c_s61_305, c_s61_307, c_s61_309, c_s61_31].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok6 : [c_s61_311, c_s61_313, c_s61_315, c_s61_316, c_s61_317, c_s61_321, c_s61_325, c_s61_327, c_s61_329, c_s61_33, c_s61_331, c_s61_35, c_s61_37].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T14.N27

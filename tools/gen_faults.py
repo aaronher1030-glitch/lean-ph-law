@@ -9,7 +9,7 @@ the strongest evidence available (see UsLaw/Kernel/Fault.lean); the evidence is 
 evaluate it, and a fault whose evidence would not check is written to data only, marked unproved. 300 faults a file,
 each file with a `decide +kernel` theorem that every fault in it checks.
 """
-import json, re, sys, hashlib
+import json, re, sys, hashlib, unicodedata
 from collections import defaultdict, Counter
 from pathlib import Path
 
@@ -25,6 +25,22 @@ def canon(i):
 def lit(s):
     s = re.sub(r"\s+", " ", str(s or "")).strip()
     return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+
+
+def unquoted(w):
+    """As `UsLaw.unquoted`: the words with every passage in quotation marks left out (one never closed runs to the end)."""
+    out, q = [], None
+    for ch in w:
+        if q is None:
+            if ch == "“":
+                q = "”"
+            elif ch == '"':
+                q = '"'
+            else:
+                out.append(ch)
+        elif ch == q:
+            q = None
+    return "".join(out)
 
 
 def chars(s):
@@ -43,25 +59,43 @@ struct = {}
 for ln in open(B / "struct.jsonl", encoding="utf-8"):
     sid, st, subs = json.loads(ln)
     struct[sid] = (st, subs)
+# the corpora beyond the codes (gen_ext.py): uncodified statutes, presidential instruments, holdings, guidance
+EXT = B / "ext"
+if (EXT / "lean_index.json").exists():
+    index.update({k: tuple(v) for k, v in json.load(open(EXT / "lean_index.json", encoding="utf-8")).items()})
+    for ln in open(EXT / "struct.jsonl", encoding="utf-8"):
+        sid, st, subs = json.loads(ln)
+        struct[sid] = (st, subs)
+CORPUS_DIR = {"usc": "Usc", "cfr": "Cfr", "pl": "Stat", "pres": "Pres", "scotus": "Scotus", "fr": "Guid"}
 nums = defaultdict(set)
 for sid in struct:
-    m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s([^/]+)$", sid)
+    m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s(\d[^/]*)$", sid)
     if m:
         nums[(m.group(1), m.group(2).lower())].add(m.group(3))
 
 
 def bucket(corpus, num):
-    """As in gen_struct.py: a CFR section's part, a Code section's leading number."""
+    """As `UsLaw.keyOf` and gen_struct.py: a CFR section's part, a Code section's leading digits."""
     if corpus == "cfr":
         return num.split(".", 1)[0]
-    m = re.match(r"\d+", num)
-    return m.group(0) if m else num
+    return re.match(r"\d*", num).group(0)
 
 
 groups = defaultdict(lambda: defaultdict(set))
 for (corpus, t), ns_ in nums.items():
     for x in ns_:
         groups[(corpus, t)][bucket(corpus, x)].add(x)
+# the parts of each title's index, [first key, last key] in order (gen_struct.py)
+index_parts = json.load(open(B / "index_parts.json", encoding="utf-8"))
+
+
+def part_range(corpus, t, key):
+    """The n parts from part i of the title's index that hold every section under `key` (as `Index.lacks` checks them):
+    the parts before i end below the key, the parts after them begin above it."""
+    parts = index_parts[f"{corpus}:{t}"]["parts"]
+    i = next((k for k, (a, b) in enumerate(parts) if not b < key), len(parts))
+    j = max((k for k, (a, b) in enumerate(parts) if not key < a), default=-1)
+    return i, max(0, j - i + 1)
 
 
 def quote_of(c):
@@ -95,9 +129,15 @@ def count(sid, p):
 
 def split(i):
     m = SECRE.match(canon(i))
-    if not m:
-        return None, None
-    return m.group(1), m.group(2) or ""
+    if m:
+        return m.group(1), m.group(2) or ""
+    # a unit of the other corpora: the longest prefix that is a unit
+    parts = canon(i).split("/")
+    for k in range(len(parts), 3, -1):
+        s = "/".join(parts[:k])
+        if s in struct and not s.startswith(("/us/usc/", "/us/cfr/")):
+            return s, "/".join(parts[k:])
+    return None, None
 
 
 def site_of(citing):
@@ -119,6 +159,11 @@ KIND_FAMILY = {}
 stats = Counter()
 
 
+def check_source(v):
+    """Where a mechanical candidate's verdict came from: the record alone, or a reviewer's judgment of the words."""
+    return "check, on the record alone" if v.get("by") == "record" else "check, judged by a reviewer"
+
+
 def add(fid, kind, site, target, words, note, ev, ev_ok, proves, source, sev=""):
     if ev.startswith(('.reading ""', '.compilerNote ""')) or (ev.startswith(".overlap") and ev.split("⟩ ", 1)[1].startswith('""')):
         ev_ok = False        # Lean's check needs a quote: kept in data/faults.jsonl, not in the Lean layer
@@ -136,42 +181,104 @@ def ref_evidence(target, kind_hint):
             if not live(s, p):
                 return f".inactive {index[s][0]} {lit(p)}", True, "refToInactive", {index[s][1]}
             return None, False, None, set()
+        if not live(s, ""):
+            # a subdivision of a section the Code lists as repealed, omitted, transferred or renumbered: what the
+            # structure proves is the section's status, not a missing subdivision
+            return f".inactive {index[s][0]} {lit('')}", True, "refToInactive", {index[s][1]}
         return f".missing {index[s][0]} {lit(p)}", True, "danglingRef", {index[s][1]}
-    m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s([^/]+)", canon(target))
+    m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s(\d[^/]*)", canon(target))
     if m and (m.group(1), m.group(2).lower()) in nums:
         corpus, t, n = m.group(1), m.group(2).lower(), m.group(3)
         ns = f"UsLaw.{corpus.capitalize()}.T{t}"
         g = groups[(corpus, t)]
         b = bucket(corpus, n)
         word = "part" if corpus == "cfr" else "leading number"
-        if b in g:   # not among the sections that share its part (CFR) or leading number (Code)
-            return (f".notAmong {lit(n)} {lit(f'/us/{corpus}/t{t}, {word} {b}')} {ns}.Idx.«b{b}»", n not in g[b], "danglingRef",
-                    {f"{ns}.Index"})
-        # no section at all with that part or leading number
-        return f".notAmong {lit(b)} {lit(f'/us/{corpus}/t{t}, every {word}')} {ns}.Idx.keys", True, "danglingRef", {f"{ns}.Index"}
+        # not among the sections that share its part (CFR) or leading digits (Code), which the title's index, checked
+        # against the structure, places in the n parts from part i
+        i, j = part_range(corpus, t, b)
+        return (f".notAmong {lit(n)} {lit(f'/us/{corpus}/t{t}, {word} {b}')} {ns}.Idx.index {i} {j}", n not in g.get(b, ()), "danglingRef",
+                {f"{ns}.Index"})
     return None, False, None, set()
 
 
 # 1. mechanical candidates, by triage verdict
 cand = {}
-for ln in open(B / "candidates.jsonl", encoding="utf-8"):
-    c = json.loads(ln)
-    cand[c["cid"]] = c
+for f in (B / "candidates.jsonl", EXT / "candidates.jsonl"):
+    if f.exists():
+        for ln in open(f, encoding="utf-8"):
+            c = json.loads(ln)
+            cand[c["cid"]] = c
 verdict = {}
-for f in ("triage.jsonl",):
-    if (B / f).exists():
-        for ln in open(B / f, encoding="utf-8"):
+by_pattern = {}     # the triage judges a pattern (corpus, kind, target) from its places; a new place takes its verdict
+for f in (B / "triage.jsonl", EXT / "triage.jsonl"):
+    if f.exists():
+        for ln in open(f, encoding="utf-8"):
             try:
                 r = json.loads(ln)
             except Exception:
                 continue
             for cid in r.get("cids", []):
                 verdict[cid] = r
+            if isinstance(r.get("key"), list):
+                by_pattern.setdefault(tuple(r["key"]), r)
+# a regulation whose authority is a statute section the Code marks repealed, transferred, omitted, renumbered or vacant:
+# the record alone decides (as triage.py does)
+AUTO = {"repealed", "transferred", "omitted", "renumbered", "vacant"}
+# verdicts on the candidates of an earlier parse (CFR identifiers mapped by cfr_remap.py) carry over to the same
+# candidate now: the same citing provision, target and words. A target that was missing and is now in the structure
+# as repealed, omitted or transferred (or the reverse) is the same reference, typed by what the structure now shows.
+NORMK = {"ref-to-inactive": "dangling-ref", "authority-inactive": "authority-missing"}
+
+
+def ckey(c, words=True):
+    """The same candidate across parses; a link of the Code's own was earlier quoted as "(hyperlink)" and now in its
+    words, so links are matched without them."""
+    return (c.get("corpus"), NORMK.get(c["kind"], c["kind"]), canon(c["citing"]), canon(c["target"]), c.get("phrase", "") if words else None)
+
+
+SEQ = ("designation-gap", "duplicate-designation")
+
+
+def skey(c):
+    """A skipped or doubled designation the new nesting placed elsewhere in its section: the same words ("(18) then
+    (20)") in the same section."""
+    m = re.match(r"^(/us/(?:usc|cfr)/t[^/]+/(?:s[^/]+|p[^/]+/app-[^/]+))", canon(c["citing"]))
+    return (c.get("corpus"), c["kind"], m.group(1) if m else c["citing"], c.get("phrase", "")) if c["kind"] in SEQ else None
+
+
+carried, by_seq = {}, defaultdict(list)
+if (B / "candidates.prev.jsonl").exists():
+    for ln in open(B / "candidates.prev.jsonl", encoding="utf-8"):
+        c = json.loads(ln)
+        if c["cid"] in verdict:
+            carried.setdefault(ckey(c, c.get("phrase") != "(hyperlink)"), (c["kind"], verdict[c["cid"]]))
+            if skey(c):
+                by_seq[skey(c)].append((c["kind"], verdict[c["cid"]]))
+by_seq = {k: v[0] for k, v in by_seq.items() if len(v) == 1}     # only where the words name one place
 imports_of = {}
 for cid, c in cand.items():
     if c["kind"] == "so-in-original":
         continue
     v = verdict.get(cid)
+    ck = ckey(c) if ckey(c) in carried else ckey(c, False)
+    if not v and ck not in carried and skey(c) in by_seq:
+        carried[ck] = by_seq[skey(c)]
+    if not v and ck in carried:
+        was, v = carried[ck]
+        stats["verdict carried over from the earlier parse"] += 1
+        if was != c["kind"]:
+            ts, _ = split(c["target"])
+            st = struct.get(ts, ("",))[0] if ts else ""
+            stats[f"retyped: {was} -> {c['kind']}"] += 1
+            if st and st != "in-force":
+                v = {**v, "why": f"cites a section the Code lists as {st}"}
+    if not v and (c.get("corpus"), c["kind"], c["target"]) in by_pattern:
+        v = by_pattern[(c.get("corpus"), c["kind"], c["target"])]
+        stats["verdict of the pattern applied to a new place"] += 1
+    if not v and c["kind"] == "authority-inactive" and (c.get("evidence") or {}).get("status") in AUTO:
+        st = c["evidence"]["status"]
+        v = {"v": "fault", "t": "dead-target", "why": f"authority cites a statute section the Code marks {st}", "by": "record"}
+        stats["authority judged on the record alone (new place)"] += 1
     if not v:
         stats["candidate not yet triaged"] += 1
         continue
@@ -186,7 +293,7 @@ for cid, c in cand.items():
     ev, ok, kind, imps = None, False, None, set()
     if k in ("dangling-ref", "ref-to-inactive"):
         ev, ok, kind, imps = ref_evidence(c["target"], k)
-        if v.get("t") == "wrong-title":
+        if v.get("t") == "wrong-title" and kind != "refToInactive":   # a cited section the Code lists as gone keeps that type
             kind = "danglingRef"
     elif k == "authority-missing":
         ev, ok, kind, imps = ref_evidence(c["target"], k)
@@ -224,14 +331,15 @@ for cid, c in cand.items():
         if len(c.get("text", "")) >= 1500:   # cut at 1,500 characters: the balance of a cut text proves nothing
             ev, ok, kind = f".reading {lit(quote_of(c))} {lit(c.get('detail', ''))}", True, "unbalancedParens"
             imports_of[cid] = {index[s][1]}
-            add(cid, kind, (s, p), "", "", v.get("why", ""), ev, ok, False, "check+" + str(v.get("by")))
+            add(cid, kind, (s, p), "", "", v.get("why", ""), ev, ok, False, check_source(v))
             continue
-        words = re.sub(r"“[^”]*”|\"[^\"]*\"", "", c.get("text", ""))
+        # the fault quotes the provision's own words in full, and Lean computes their balance from them
+        c = {**c, "phrase": c.get("text", "")}
         d, lo = 0, 0
-        for ch in words:
+        for ch in unquoted(re.sub(r"\s+", " ", c["phrase"]).strip()):
             d += (ch == "(") - (ch == ")")
             lo = min(lo, d)
-        ev, ok, kind = f".parens {chars(''.join(ch for ch in words if ch in '()'))}", (d != 0 or lo < 0), "unbalancedParens"
+        ev, ok, kind = ".parens", (d != 0 or lo < 0), "unbalancedParens"
     elif k == "definition-ref-missing":
         ev, ok, kind = f".reading {lit(quote_of(c))} {lit(c.get('detail', ''))}", True, "definitionRefMissing"
     if ev is None or not ok:
@@ -249,7 +357,7 @@ for cid, c in cand.items():
         ev, ok, imps = f".reading {lit(quote_of(c))} {lit(v.get('why', '') or c.get('detail', ''))}", True, set()
     imports_of[cid] = imps | {index[s][1]}
     add(cid, kind, (s, p), canon(c["target"]), c.get("phrase", ""), v.get("why", ""), ev, ok, not ev.startswith((".reading", ".compilerNote")),
-        "check+" + str(v.get("by")))
+        check_source(v))
 
 # 2. "So in original": the official compiler's own flags
 SUB = {"probably-should-be": "typo", "missing-word": "missingWord", "extra-punctuation": "punctuation", "missing-punctuation": "punctuation",
@@ -270,7 +378,7 @@ for cid, c in cand.items():
 TYPEKIND = {"wrong-reference": "wrongReference", "contradiction": "contradiction", "circular": "circular", "undefined-term": "undefinedTerm",
             "impossible-condition": "impossibleCondition", "expired": "expired", "numeric-inconsistency": "numericInconsistency",
             "drafting-error": "typo", "stale-name": "staleName"}
-for corpus in ("usc", "cfr"):
+for corpus in ("usc", "cfr", "stat", "pres", "guid", "scotus"):
     f = B / f"verify_{corpus}.jsonl"
     if not f.exists():
         continue
@@ -306,13 +414,32 @@ if (B / "def_triage.jsonl").exists():
             f".overlap {lloc(sa, pa)} {lit(r['term'])} {lit(r.get('why', ''))}", True, False,
             "definitions compared, conflict confirmed by a reviewer", r.get("sev", ""))
 
+# 5. provisions the Supreme Court held unconstitutional that the Code still prints in force (ext_scotus.py): the kernel
+# checks that the provision is in force; the holding (the official table's entry or the opinion's) is recorded
+if (EXT / "held.jsonl").exists():
+    for ln in open(EXT / "held.jsonl", encoding="utf-8"):
+        r = json.loads(ln)
+        s, p = split(r["provision"])
+        if not s or s not in struct or not has(s, p):
+            stats["held unconstitutional: provision not in the structure"] += 1
+            continue
+        if not live(s, p):
+            stats["held unconstitutional: provision no longer in force (not a fault)"] += 1
+            continue
+        if r.get("v") != "still":
+            stats[f"held unconstitutional: reviewer found the words {r.get('v')} (not a fault)"] += 1
+            continue
+        imports_of[r["cid"]] = {index[s][1]}
+        add(r["cid"], "heldUnconstitutional", (s, p), r.get("case_id", ""), r.get("case", ""), r.get("why", ""),
+            f".held {lloc(s, p)} {lit(r['case'])} {lit(r['holding'])}", True, False, r.get("source", "official table"), r.get("sev", ""))
+
 # ---- write ----
 FAM = {"danglingRef": "reference", "refToInactive": "reference", "wrongLevelWord": "reference", "refToReserved": "reference",
        "authorityMissing": "reference", "authorityInactive": "reference", "definitionRefMissing": "reference", "wrongReference": "reference",
        "duplicateDesignation": "structure", "designationGap": "structure", "unbalancedParens": "structure",
        "typo": "text", "missingWord": "text", "punctuation": "text", "compilerFlagged": "text",
        "contradiction": "logic", "circular": "logic", "conflictingDefinition": "logic", "undefinedTerm": "logic", "impossibleCondition": "logic", "numericInconsistency": "logic",
-       "expired": "currency", "staleName": "currency"}
+       "expired": "currency", "staleName": "currency", "heldUnconstitutional": "currency"}
 (L / "data").mkdir(exist_ok=True)
 with open(L / "data" / "faults.jsonl", "w", encoding="utf-8") as fo:
     for f in sorted(faults, key=lambda x: (FAM[x["kind"]], x["kind"], x["site"][0], x["site"][1])):
@@ -322,9 +449,18 @@ with open(L / "data" / "faults.jsonl", "w", encoding="utf-8") as fo:
 ok = [f for f in faults if f["ev_ok"]]
 by_kind = defaultdict(list)
 for f in ok:
-    corpus = "Usc" if "/usc/" in f["site"][0] else "Cfr"
+    corpus = CORPUS_DIR[f["site"][0].split("/")[2]]
     by_kind[(corpus, f["kind"])].append(f)
 mods = []
+
+
+def chars_lit(w):
+    """A Lean list of the characters of `w`: a character literal where one is plain, else Char.ofNat (both elaborate to
+    Char.ofNat n, as the kernel unfolds a string literal)."""
+    return "[" + ", ".join(f"'{c}'" if c.isprintable() and c not in "'\\" and not unicodedata.combining(c) and ord(c) < 0x10000
+                           else f"Char.ofNat {ord(c)}" for c in w) + "]"
+
+
 d0 = L / "UsLaw" / "Faults"
 for (corpus, kind), fs in sorted(by_kind.items()):
     d = d0 / corpus / (kind[0].upper() + kind[1:])
@@ -336,15 +472,27 @@ for (corpus, kind), fs in sorted(by_kind.items()):
         imps = sorted(set().union(*[imports_of[f["id"]] for f in ch]))
         ns = f"UsLaw.Faults.{corpus}.{kind[0].upper() + kind[1:]}.F{k // per}"
         lines = ["import UsLaw.Kernel.Fault"] + [f"import {m}" for m in imps] + ["", f"namespace {ns}", "open UsLaw", ""]
-        names = []
+        names, counted = [], []
         for f in ch:
             s, p = f["site"]
             nm = "f_" + f["id"]
             names.append(nm)
+            ev = f["ev"]
+            if ev == ".parens":
+                # the words as characters, for the kernel to count; `counted` below proves them the words
+                lines.append(f"def w_{f['id']} : List Char := {chars_lit(f['words'])}")
+                ev = f".parens w_{f['id']}"
+                counted.append(nm)
             lines.append(f"/-- {f['site'][0]}{'/' + p if p else ''}: {re.sub(r'/-|-/', '/ -', f['note'][:200])} -/")
             lines.append(f"noncomputable def {nm} : Fault := {{ id := {lit(f['id'])}, kind := .{kind}, site := {lloc(s, p)}, "
-                         f"words := {lit(f['words'][:300])}, evidence := {f['ev']}, note := {lit(f['note'][:300])} }}")
+                         f"words := {lit(f['words'] if kind == 'unbalancedParens' else f['words'][:300])}, evidence := {ev}, note := {lit(f['note'][:300])} }}")
         lines.append("")
+        if counted:
+            lines.append("set_option maxRecDepth 100000 in")
+            lines.append("/-- The characters each parenthesis fault counts are its words (the elaborator compares them one by one, "
+                         "hence the depth). -/")
+            lines.append(f"theorem counted : {' ∧ '.join(n + '.counted' for n in counted)} := "
+                         + ("rfl" if len(counted) == 1 else "⟨" + ", ".join("rfl" for _ in counted) + "⟩"))
         # one theorem per chunk: the kernel's memory is per declaration, and a proof that a provision does not exist
         # compares against every subdivision of its section
         cs = CHUNK_PARENS if kind == "unbalancedParens" else CHUNK

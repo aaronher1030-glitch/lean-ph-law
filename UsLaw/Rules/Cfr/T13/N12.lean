@@ -1,26 +1,25 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T13.S4
 import UsLaw.Cfr.T13.S5
-import UsLaw.Cfr.T15.S0
-import UsLaw.Cfr.T21.S27
-import UsLaw.Cfr.T5.S12
-import UsLaw.Usc.T15.S0
-import UsLaw.Usc.T15.S6
-import UsLaw.Usc.T16.S13
+import UsLaw.Cfr.T15.S4
+import UsLaw.Cfr.T21.S4
+import UsLaw.Cfr.T5.S1
+import UsLaw.Usc.T15.S4
+import UsLaw.Usc.T15.S8
+import UsLaw.Usc.T16.S2
 import UsLaw.Usc.T19.S2
-import UsLaw.Usc.T2.S2
-import UsLaw.Usc.T21.S1
-import UsLaw.Usc.T29.S1
+import UsLaw.Usc.T2.S5
+import UsLaw.Usc.T21.S2
+import UsLaw.Usc.T29.S3
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
 import UsLaw.Usc.T40.S0
-import UsLaw.Usc.T42.S12
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T42.S14
-import UsLaw.Usc.T42.S15
-import UsLaw.Usc.T42.S16
-import UsLaw.Usc.T43.S3
-import UsLaw.Usc.T7.S4
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S28
+import UsLaw.Usc.T43.S1
+import UsLaw.Usc.T7.S3
 
 namespace UsLaw.Rules.Cfr.T13.N12
 open UsLaw
@@ -474,21 +473,21 @@ noncomputable def c_s301_4 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s301.4»,
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s301.4», "a", some 0⟩, rules := [{ kind := .effect, who := "Project", what := "no minimum Investment Rate applies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b", some 1⟩, rules := [{ kind := .effect, who := "EDA", what := "maximum Investment Rate determined under Table 1", exc := ["\"otherwise provided by this paragraph\""], amt := "<= 90%", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/ii", some 9⟩, ⟨UsLaw.Cfr.T13.«s301.4», "ii/c", some 14⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/i/A", some 3⟩, rules := [{ kind := .procedure, who := "EDA", what := "prioritize economic distress level over geographic preferences", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/i/A/1", some 4⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/i/A/2", some 5⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/i/A/3", some 6⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/i/A/4", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/i/A/1", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/i/A/2", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/i/A/3", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/i/A/4", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/i/B", some 8⟩, rules := [{ kind := .right, who := "Project", what := "eligible for maximum allowable Investment Rate", when := "\"between the time EDA receives the application\"", quote := "" },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b", some 1⟩, rules := [{ kind := .effect, who := "EDA", what := "maximum Investment Rate determined under Table 1", exc := ["\"otherwise provided by this paragraph\""], amt := "<= 90%", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s301.4», "c", some 20⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A", some 4⟩, rules := [{ kind := .procedure, who := "EDA", what := "prioritize economic distress level over geographic preferences", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/1", some 5⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/2", some 6⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/3", some 7⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/4", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/A/4", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/i/B", some 9⟩, rules := [{ kind := .right, who := "Project", what := "eligible for maximum allowable Investment Rate", when := "\"between the time EDA receives the application\"", quote := "" },
         { kind := .duty, who := "Eligible Applicant", what := "establish relative needs of Region", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/ii", some 9⟩, rules := [{ kind := .effect, who := "Project", what := "maximum allowable Investment Rate set by Table 1", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "i", some 10⟩, rules := [{ kind := .effect, who := "Projects under part 303", what := "minimum Investment Rate is 60 percent", amt := "60%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "ii", some 11⟩, rules := [{ kind := .effect, who := "Projects under part 303", what := "maximum Investment Rate set by most distressed unit", exc := ["\"otherwise provided in paragraph (b)(3)(iii)\""], amt := "<= 80%", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/ii", some 9⟩, ⟨UsLaw.Cfr.T13.«s301.4», "ii/i", some 12⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "ii/i", some 12⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "establish maximum Investment Rate up to 100 percent", cond := ["\"Project merits, and is not otherwise feasible\""], amt := "<= 100%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "ii/ii", some 13⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "establish maximum Investment Rate up to 100 percent", cond := ["\"of no or only incidental benefit\""], amt := "<= 100%", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "ii/c", some 14⟩, rules := [{ kind := .power, who := "EDA", what := "provide additional Investment Rate criteria and standards", scope := "\"Federal Funding Opportunity announcements\"", quote := "" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/1/ii", some 10⟩, rules := [{ kind := .effect, who := "Project", what := "maximum allowable Investment Rate set by Table 1", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/3/i", some 13⟩, rules := [{ kind := .effect, who := "Projects under part 303", what := "minimum Investment Rate is 60 percent", amt := "60%", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/3/ii", some 14⟩, rules := [{ kind := .effect, who := "Projects under part 303", what := "maximum Investment Rate set by most distressed unit", exc := ["\"otherwise provided in paragraph (b)(3)(iii)\""], amt := "<= 80%", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/1/ii", some 10⟩, ⟨UsLaw.Cfr.T13.«s301.4», "b/4/i", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/4/i", some 17⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "establish maximum Investment Rate up to 100 percent", cond := ["\"Project merits, and is not otherwise feasible\""], amt := "<= 100%", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "b/4/ii", some 18⟩, rules := [{ kind := .power, who := "Assistant Secretary", what := "establish maximum Investment Rate up to 100 percent", cond := ["\"of no or only incidental benefit\""], amt := "<= 100%", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s301.4», "c", some 20⟩, rules := [{ kind := .power, who := "EDA", what := "provide additional Investment Rate criteria and standards", scope := "\"Federal Funding Opportunity announcements\"", quote := "" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 13, some 14, some 17, some 18, some 20] }
 
 noncomputable def c_s301_5 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s301.5»,
@@ -969,7 +968,7 @@ noncomputable def c_s306_3 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s306.3», "a", some 0⟩, rules := [{ kind := .procedure, who := "EDA", what := "provide Investment Assistance generally not exceeding 12 to 18 months", amt := "12 to 18 months", quote := "EDA will provide Investment Assistance under" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s306.3», "b", some 1⟩, rules := [{ kind := .power, who := "EDA", what := "waive local government cooperation requirement for regional/national Projects", refs := [⟨UsLaw.Cfr.T13.«s301.2», "b", some 1⟩], quote := "EDA may waive the requirement set" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s306.3», "c", some 2⟩, rules := [{ kind := .effect, who := "EDA", what := "Investment Rate determined in accordance with section 301.4(b)(4)", quote := "The Investment Rate for Investments under" }] }],
+      { loc := ⟨UsLaw.Cfr.T13.«s306.3», "c", some 2⟩, rules := [{ kind := .effect, who := "EDA", what := "Investment Rate determined in accordance with section 301.4(b)(4)", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/4", some 16⟩], quote := "The Investment Rate for Investments under" }] }],
     worded := [some 0, some 1, some 2] }
 
 noncomputable def c_s306_4 : Coverage :=
@@ -994,7 +993,7 @@ noncomputable def c_s306_6 : Coverage :=
     items := [
       { loc := ⟨UsLaw.Cfr.T13.«s306.6», "a", some 0⟩, rules := [{ kind := .procedure, who := "EDA", what := "provide Investment Assistance for period outlined in FFO", quote := "EDA will provide Investment Assistance under" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s306.6», "b", some 1⟩, rules := [{ kind := .power, who := "EDA", what := "waive local government cooperation requirement for regional/national Projects", refs := [⟨UsLaw.Cfr.T13.«s301.2», "b", some 1⟩], quote := "EDA may waive the requirement set" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s306.6», "c", some 2⟩, rules := [{ kind := .effect, who := "EDA", what := "Investment Rate determined under section 301.4(b)(4)", quote := "The Investment Rate for Investments under" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s306.6», "c", some 2⟩, rules := [{ kind := .effect, who := "EDA", what := "Investment Rate determined under section 301.4(b)(4)", refs := [⟨UsLaw.Cfr.T13.«s301.4», "b/4", some 16⟩], quote := "The Investment Rate for Investments under" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s306.6», "d", some 3⟩, rules := [{ kind := .duty, who := "Recipient", what := "allocate at least 80 percent funding to direct delivery", amt := "80 percent", quote := "At least 80 percent of EDA" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
@@ -1124,15 +1123,15 @@ noncomputable def c_s307_15 : Coverage :=
         { kind := .effect, who := "minimum interest rate", what := "lower of prime rate minus 4 percent or state maximum", quote := "minimum interest rate an RLF Recipient" },
         { kind := .effect, who := "interest rate", what := "not less than lower of 4 percent or 75% prime", quote := "In no event shall the interest" },
         { kind := .exemption, who := "RLF Recipient", what := "minimum interest rate not required above 10 percent", cond := ["prime exceeds 14 percent", "compromises financing strategy"], quote := "minimum RLF interest rate is not" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1", some 5⟩, rules := [{ kind := .duty, who := "RLF Recipient", what := "leverage at least two dollars additional investment per RLF dollar", amt := "2 dollars per 1 dollar", quote := "RLF loans must leverage additional investment" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1/i", some 6⟩, rules := [{ kind := .definition, who := "additional investment", what := "capital invested by borrower or others", quote := "Capital invested by the borrower or" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1/ii", some 7⟩, rules := [{ kind := .definition, who := "additional investment", what := "financing from private entities", quote := "Financing from private entities" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1/iii", some 8⟩, rules := [{ kind := .definition, who := "additional investment", what := "non-guaranteed portions and 90% of guaranteed portions of federal loans", amt := "90%", quote := "non-guaranteed portions and 90 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1/iv", some 9⟩, rules := [{ kind := .definition, who := "additional investment", what := "loans from other state and local lending programs", quote := "Loans from other State and local" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/2", some 10⟩, rules := [{ kind := .prohibition, who := "private investments", what := "include accrued equity in borrower's assets", quote := "Private investments shall not include accrued" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "d", some 11⟩, rules := [{ kind := .power, who := "EDA", what := "establish mandatory RLF certification program", quote := "EDA may establish a mandatory RLF" },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1", some 7⟩, rules := [{ kind := .duty, who := "RLF Recipient", what := "leverage at least two dollars additional investment per RLF dollar", amt := "2 dollars per 1 dollar", quote := "RLF loans must leverage additional investment" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1/i", some 8⟩, rules := [{ kind := .definition, who := "additional investment", what := "capital invested by borrower or others", quote := "Capital invested by the borrower or" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1/ii", some 9⟩, rules := [{ kind := .definition, who := "additional investment", what := "financing from private entities", quote := "Financing from private entities" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1/iii", some 10⟩, rules := [{ kind := .definition, who := "additional investment", what := "non-guaranteed portions and 90% of guaranteed portions of federal loans", amt := "90%", quote := "non-guaranteed portions and 90 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/1/iv", some 11⟩, rules := [{ kind := .definition, who := "additional investment", what := "loans from other state and local lending programs", quote := "Loans from other State and local" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "c/2", some 12⟩, rules := [{ kind := .prohibition, who := "private investments", what := "include accrued equity in borrower's assets", quote := "Private investments shall not include accrued" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.15», "d", some 13⟩, rules := [{ kind := .power, who := "EDA", what := "establish mandatory RLF certification program", quote := "EDA may establish a mandatory RLF" },
         { kind := .duty, who := "RLF Recipient", what := "satisfactorily complete RLF certification program", cond := ["required by EDA"], refs := [⟨UsLaw.Cfr.T13.«s307.12», "", none⟩], quote := "the RLF Recipient must satisfactorily complete" }] }],
-    worded := [some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+    worded := [some 1, some 2, some 3, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
 noncomputable def c_s307_16 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s307.16»,
@@ -1174,16 +1173,16 @@ noncomputable def c_s307_18 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T13.«s307.18», "a/1/v", some 6⟩, rules := [{ kind := .duty, who := "RLF Recipient", what := "execute amended financial assistance award as necessary", quote := "shall execute an amended financial assistance" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s307.18», "a/1/vi", some 7⟩, rules := [{ kind := .duty, who := "RLF Recipient", what := "fulfill other conditions reasonably requested by EDA", quote := "fulfills any other conditions reasonably requested" }] },
       { loc := ⟨UsLaw.Cfr.T13.«s307.18», "a/2", some 8⟩, rules := [{ kind := .effect, who := "New Lending Area designation", what := "remains in place until EDA approves subsequent request", quote := "designation shall remain in place until" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b", some 9⟩, rules := [{ kind := .permission, who := "RLF Recipient", what := "consolidate two or more RLFs into one combined RLF", cond := ["EDA prior written approval", "conditions met"], refs := [⟨UsLaw.Cfr.T13.«s307.18», "b/i", some 10⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/ii", some 11⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/iii", some 12⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/iv", some 13⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/v", some 14⟩], quote := "may consolidate two or more EDA-funded" },
-        { kind := .permission, who := "RLF Recipients", what := "merge EDA-funded RLFs into one surviving RLF", cond := ["EDA prior written approval", "conditions met"], refs := [⟨UsLaw.Cfr.T13.«s307.18», "i", some 15⟩, ⟨UsLaw.Cfr.T13.«s307.18», "ii", some 16⟩], quote := "Two or more RLF Recipients may" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/i", some 10⟩, rules := [{ kind := .effect, who := "RLF Recipient", what := "must be up-to-date with reports under § 307.14", refs := [⟨UsLaw.Cfr.T13.«s307.14», "", none⟩], quote := "up-to-date with all reports in" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/ii", some 11⟩, rules := [{ kind := .effect, who := "RLF Recipient", what := "must demonstrate rational basis for undertaking consolidation", quote := "demonstrates a rational basis for undertaking" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/iii", some 12⟩, rules := [{ kind := .effect, who := "RLF Recipient", what := "must amend and consolidate Plan for RLF consolidation", quote := "amends and consolidates its Plan to" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/iv", some 13⟩, rules := [{ kind := .duty, who := "EDA", what := "determine new Investment Rate for New Lending Area prior to disbursement", refs := [⟨UsLaw.Cfr.T13.«s301.4», "", none⟩], quote := "EDA shall determine a new Investment" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/v", some 14⟩, rules := [{ kind := .effect, who := "RLF Recipient", what := "must fulfill other conditions reasonably requested by EDA", quote := "fulfills any other conditions reasonably requested" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "i", some 15⟩, rules := [{ kind := .effect, who := "replacement RLF Recipient", what := "must be up-to-date with reports under § 307.14", refs := [⟨UsLaw.Cfr.T13.«s307.14», "", none⟩], quote := "replacement RLF Recipient is up-to-date" }] },
-      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "ii", some 16⟩, rules := [{ kind := .effect, who := "surviving RLF Recipient", what := "must amend and consolidate Plan, obtain approvals, transfer assets", refs := [⟨UsLaw.Cfr.T13.«s301.4», "", none⟩], quote := "surviving RLF Recipient amends and consolidates" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
+      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b", some 9⟩, rules := [{ kind := .permission, who := "RLF Recipient", what := "consolidate two or more RLFs into one combined RLF", cond := ["EDA prior written approval", "conditions met"], refs := [⟨UsLaw.Cfr.T13.«s307.18», "b/1/i", some 11⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/1/ii", some 12⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/1/iii", some 13⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/1/iv", some 14⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/1/v", some 15⟩], quote := "may consolidate two or more EDA-funded" },
+        { kind := .permission, who := "RLF Recipients", what := "merge EDA-funded RLFs into one surviving RLF", cond := ["EDA prior written approval", "conditions met"], refs := [⟨UsLaw.Cfr.T13.«s307.18», "b/2/i", some 17⟩, ⟨UsLaw.Cfr.T13.«s307.18», "b/2/ii", some 18⟩], quote := "Two or more RLF Recipients may" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/1/i", some 11⟩, rules := [{ kind := .effect, who := "RLF Recipient", what := "must be up-to-date with reports under § 307.14", refs := [⟨UsLaw.Cfr.T13.«s307.14», "", none⟩], quote := "up-to-date with all reports in" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/1/ii", some 12⟩, rules := [{ kind := .effect, who := "RLF Recipient", what := "must demonstrate rational basis for undertaking consolidation", quote := "demonstrates a rational basis for undertaking" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/1/iii", some 13⟩, rules := [{ kind := .effect, who := "RLF Recipient", what := "must amend and consolidate Plan for RLF consolidation", quote := "amends and consolidates its Plan to" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/1/iv", some 14⟩, rules := [{ kind := .duty, who := "EDA", what := "determine new Investment Rate for New Lending Area prior to disbursement", refs := [⟨UsLaw.Cfr.T13.«s301.4», "", none⟩], quote := "EDA shall determine a new Investment" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/1/v", some 15⟩, rules := [{ kind := .effect, who := "RLF Recipient", what := "must fulfill other conditions reasonably requested by EDA", quote := "fulfills any other conditions reasonably requested" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/2/i", some 17⟩, rules := [{ kind := .effect, who := "replacement RLF Recipient", what := "must be up-to-date with reports under § 307.14", refs := [⟨UsLaw.Cfr.T13.«s307.14», "", none⟩], quote := "replacement RLF Recipient is up-to-date" }] },
+      { loc := ⟨UsLaw.Cfr.T13.«s307.18», "b/2/ii", some 18⟩, rules := [{ kind := .effect, who := "surviving RLF Recipient", what := "must amend and consolidate Plan, obtain approvals, transfer assets", refs := [⟨UsLaw.Cfr.T13.«s301.4», "", none⟩], quote := "surviving RLF Recipient amends and consolidates" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 17, some 18] }
 
 noncomputable def c_s307_19 : Coverage :=
   { sec := UsLaw.Cfr.T13.«s307.19»,

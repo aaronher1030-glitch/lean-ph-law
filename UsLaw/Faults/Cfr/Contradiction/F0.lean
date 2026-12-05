@@ -1,61 +1,63 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T10.S10
-import UsLaw.Cfr.T12.S21
-import UsLaw.Cfr.T15.S3
-import UsLaw.Cfr.T19.S4
-import UsLaw.Cfr.T20.S14
-import UsLaw.Cfr.T21.S12
+import UsLaw.Cfr.T10.A0
+import UsLaw.Cfr.T12.S2
+import UsLaw.Cfr.T15.A0
+import UsLaw.Cfr.T19.S3
+import UsLaw.Cfr.T20.S13
+import UsLaw.Cfr.T21.S1
 import UsLaw.Cfr.T21.S13
 import UsLaw.Cfr.T21.S14
-import UsLaw.Cfr.T21.S25
-import UsLaw.Cfr.T21.S3
-import UsLaw.Cfr.T21.S6
+import UsLaw.Cfr.T21.S15
+import UsLaw.Cfr.T21.S2
+import UsLaw.Cfr.T21.S7
 import UsLaw.Cfr.T22.S5
-import UsLaw.Cfr.T24.S6
+import UsLaw.Cfr.T24.S5
 import UsLaw.Cfr.T25.S12
-import UsLaw.Cfr.T27.S1
-import UsLaw.Cfr.T30.S19
+import UsLaw.Cfr.T27.S12
+import UsLaw.Cfr.T30.S0
 import UsLaw.Cfr.T31.S9
-import UsLaw.Cfr.T32.S10
-import UsLaw.Cfr.T32.S6
-import UsLaw.Cfr.T33.S5
-import UsLaw.Cfr.T33.S9
-import UsLaw.Cfr.T34.S1
-import UsLaw.Cfr.T37.S2
-import UsLaw.Cfr.T37.S4
-import UsLaw.Cfr.T38.S0
-import UsLaw.Cfr.T40.S17
-import UsLaw.Cfr.T40.S25
-import UsLaw.Cfr.T40.S31
-import UsLaw.Cfr.T40.S33
-import UsLaw.Cfr.T40.S35
-import UsLaw.Cfr.T40.S37
-import UsLaw.Cfr.T40.S38
+import UsLaw.Cfr.T32.S1
+import UsLaw.Cfr.T32.S8
+import UsLaw.Cfr.T33.S1
+import UsLaw.Cfr.T33.S6
+import UsLaw.Cfr.T34.S10
+import UsLaw.Cfr.T37.S1
+import UsLaw.Cfr.T37.S3
+import UsLaw.Cfr.T38.S6
+import UsLaw.Cfr.T40.A1
+import UsLaw.Cfr.T40.A3
+import UsLaw.Cfr.T40.S12
+import UsLaw.Cfr.T40.S30
 import UsLaw.Cfr.T40.S48
-import UsLaw.Cfr.T40.S64
+import UsLaw.Cfr.T40.S54
+import UsLaw.Cfr.T40.S55
+import UsLaw.Cfr.T40.S62
+import UsLaw.Cfr.T40.S66
 import UsLaw.Cfr.T40.S76
-import UsLaw.Cfr.T41.S5
-import UsLaw.Cfr.T42.S14
-import UsLaw.Cfr.T42.S19
-import UsLaw.Cfr.T42.S8
-import UsLaw.Cfr.T45.S18
-import UsLaw.Cfr.T45.S7
-import UsLaw.Cfr.T46.S26
-import UsLaw.Cfr.T46.S27
+import UsLaw.Cfr.T40.S78
+import UsLaw.Cfr.T40.S80
+import UsLaw.Cfr.T41.S4
+import UsLaw.Cfr.T42.S10
+import UsLaw.Cfr.T42.S16
+import UsLaw.Cfr.T42.S5
+import UsLaw.Cfr.T45.S10
+import UsLaw.Cfr.T45.S12
+import UsLaw.Cfr.T46.S21
+import UsLaw.Cfr.T46.S22
 import UsLaw.Cfr.T47.S0
 import UsLaw.Cfr.T47.S15
 import UsLaw.Cfr.T47.S8
-import UsLaw.Cfr.T49.S14
-import UsLaw.Cfr.T49.S20
-import UsLaw.Cfr.T49.S28
-import UsLaw.Cfr.T49.S6
+import UsLaw.Cfr.T49.S1
+import UsLaw.Cfr.T49.S13
+import UsLaw.Cfr.T49.S21
+import UsLaw.Cfr.T49.S5
 import UsLaw.Cfr.T49.S7
-import UsLaw.Cfr.T50.S4
-import UsLaw.Cfr.T7.S15
+import UsLaw.Cfr.T50.S2
+import UsLaw.Cfr.T7.S14
 import UsLaw.Cfr.T7.S24
-import UsLaw.Cfr.T7.S44
-import UsLaw.Cfr.T7.S53
-import UsLaw.Cfr.T9.S1
+import UsLaw.Cfr.T7.S32
+import UsLaw.Cfr.T7.S49
+import UsLaw.Cfr.T9.S7
 
 namespace UsLaw.Faults.Cfr.Contradiction.F0
 open UsLaw
@@ -68,8 +70,8 @@ noncomputable def f_b759281b8289 : Fault := { id := "b759281b8289", kind := .con
 noncomputable def f_f6e7396509e7 : Fault := { id := "f6e7396509e7", kind := .contradiction, site := ⟨UsLaw.Cfr.T15.«p742/app-Supplement-No-1-to-Part-742», "4", some 3⟩, words := "exports to Iran of dimethyl methylphosphonate", evidence := .reading "exports to Iran of dimethyl methylphosphonate" "Paragraph (1) sets April 28, 1986, while paragraph (4) sets February 22, 1989, for exports to Iran of the same three chemicals.", note := "Paragraph (1) sets April 28, 1986, while paragraph (4) sets February 22, 1989, for exports to Iran of the same three chemicals." }
 /-- /us/cfr/t15/p742/app-Supplement-No-8-to-Part-742/b/5: Paragraphs (b)(2) and (b)(3) require twelve entries per CSV line, while (b)(5) requires six entries per line. -/
 noncomputable def f_75ebfba94564 : Fault := { id := "75ebfba94564", kind := .contradiction, site := ⟨UsLaw.Cfr.T15.«p742/app-Supplement-No-8-to-Part-742», "b/5", some 60⟩, words := "Each line must consist of six entries", evidence := .reading "Each line must consist of six entries" "Paragraphs (b)(2) and (b)(3) require twelve entries per CSV line, while (b)(5) requires six entries per line.", note := "Paragraphs (b)(2) and (b)(3) require twelve entries per CSV line, while (b)(5) requires six entries per line." }
-/-- /us/cfr/t19/s122.187/ii/2: Paragraph (b)(1)(ii) sets a 30-day deadline from notice date to appeal, while (c)(1) sets a 10-day deadline from receipt. -/
-noncomputable def f_bb018791d310 : Fault := { id := "bb018791d310", kind := .contradiction, site := ⟨UsLaw.Cfr.T19.«s122.187», "ii/2", some 8⟩, words := "within 10 calendar days following receipt", evidence := .reading "within 10 calendar days following receipt" "Paragraph (b)(1)(ii) sets a 30-day deadline from notice date to appeal, while (c)(1) sets a 10-day deadline from receipt.", note := "Paragraph (b)(1)(ii) sets a 30-day deadline from notice date to appeal, while (c)(1) sets a 10-day deadline from receipt." }
+/-- /us/cfr/t19/s122.187/b/2: Paragraph (b)(1)(ii) sets a 30-day deadline from notice date to appeal, while (c)(1) sets a 10-day deadline from receipt. -/
+noncomputable def f_bb018791d310 : Fault := { id := "bb018791d310", kind := .contradiction, site := ⟨UsLaw.Cfr.T19.«s122.187», "b/2", some 19⟩, words := "within 10 calendar days following receipt", evidence := .reading "within 10 calendar days following receipt" "Paragraph (b)(1)(ii) sets a 30-day deadline from notice date to appeal, while (c)(1) sets a 10-day deadline from receipt.", note := "Paragraph (b)(1)(ii) sets a 30-day deadline from notice date to appeal, while (c)(1) sets a 10-day deadline from receipt." }
 /-- /us/cfr/t20/s655.1220/d: Section 655.1220(d) requires hearing requests within 10 days, directly contradicting § 655.1215(b)(3)'s notice that parties have 15 days before finality. -/
 noncomputable def f_c26d54a60f28 : Fault := { id := "c26d54a60f28", kind := .contradiction, site := ⟨UsLaw.Cfr.T20.«s655.1220», "d", some 11⟩, words := "no later than 10 days after", evidence := .reading "no later than 10 days after" "Section 655.1220(d) requires hearing requests within 10 days, directly contradicting § 655.1215(b)(3)'s notice that parties have 15 days before finality.", note := "Section 655.1220(d) requires hearing requests within 10 days, directly contradicting § 655.1215(b)(3)'s notice that parties have 15 days before finality." }
 /-- /us/cfr/t21/s101.69/c: Paragraph (c) requires an original and one copy, whereas paragraphs (n)(2)(ii) and (o)(2)(ii) require denial if not submitted in quadruplicate. -/
@@ -79,15 +81,15 @@ noncomputable def f_dd4e9cefd1e8 : Fault := { id := "dd4e9cefd1e8", kind := .con
 /-- /us/cfr/t21/s177.1050/g: Paragraph (g) bars use to fabricate beverage containers, directly contradicting the lead-in authorizing use in bottles for Type VI-B nonalcoholic beverages. -/
 noncomputable def f_4e8a5d70cd1c : Fault := { id := "4e8a5d70cd1c", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s177.1050», "g", some 17⟩, words := "are not authorized to be used to fabricate beverage containers", evidence := .reading "are not authorized to be used to fabricate beverage containers" "Paragraph (g) bars use to fabricate beverage containers, directly contradicting the lead-in authorizing use in bottles for Type VI-B nonalcoholic beverages.", note := "Paragraph (g) bars use to fabricate beverage containers, directly contradicting the lead-in authorizing use in bottles for Type VI-B nonalcoholic beverages." }
 /-- /us/cfr/t21/s520.1660d/d/1/ii: Paragraph (d)(1)(ii) simultaneously prescribes a 4-day and a zero-day withdrawal period for products sponsored by No. 016592. -/
-noncomputable def f_d58bb3eda930 : Fault := { id := "d58bb3eda930", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s520.1660d», "d/1/ii", some 23⟩, words := "Withdraw 4 days prior to slaughter those products sponsored by No. 016592. Zero-day withdrawal for those products sponsored by Nos. 016592 and 069254.", evidence := .reading "Withdraw 4 days prior to slaughter those products sponsored by No. 016592. Zero-day withdrawal for those products sponsored by Nos. 016592 and 069254." "Paragraph (d)(1)(ii) simultaneously prescribes a 4-day and a zero-day withdrawal period for products sponsored by No. 016592.", note := "Paragraph (d)(1)(ii) simultaneously prescribes a 4-day and a zero-day withdrawal period for products sponsored by No. 016592." }
+noncomputable def f_d58bb3eda930 : Fault := { id := "d58bb3eda930", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s520.1660d», "d/1/ii", some 31⟩, words := "Withdraw 4 days prior to slaughter those products sponsored by No. 016592. Zero-day withdrawal for those products sponsored by Nos. 016592 and 069254.", evidence := .reading "Withdraw 4 days prior to slaughter those products sponsored by No. 016592. Zero-day withdrawal for those products sponsored by Nos. 016592 and 069254." "Paragraph (d)(1)(ii) simultaneously prescribes a 4-day and a zero-day withdrawal period for products sponsored by No. 016592.", note := "Paragraph (d)(1)(ii) simultaneously prescribes a 4-day and a zero-day withdrawal period for products sponsored by No. 016592." }
 /-- /us/cfr/t21/s520.441/d/4/iii: Sponsor No. 069254 is given both a 5-day and a 24-hour slaughter withdrawal period in consecutive sentences. -/
-noncomputable def f_2fda78c7c83a : Fault := { id := "2fda78c7c83a", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s520.441», "d/4/iii", some 25⟩, words := "For No. 069254: Do not slaughter animals for food within 24 hours of treatment.", evidence := .reading "For No. 069254: Do not slaughter animals for food within 24 hours of treatment." "Sponsor No. 069254 is given both a 5-day and a 24-hour slaughter withdrawal period in consecutive sentences.", note := "Sponsor No. 069254 is given both a 5-day and a 24-hour slaughter withdrawal period in consecutive sentences." }
+noncomputable def f_2fda78c7c83a : Fault := { id := "2fda78c7c83a", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s520.441», "d/4/iii", some 40⟩, words := "For No. 069254: Do not slaughter animals for food within 24 hours of treatment.", evidence := .reading "For No. 069254: Do not slaughter animals for food within 24 hours of treatment." "Sponsor No. 069254 is given both a 5-day and a 24-hour slaughter withdrawal period in consecutive sentences.", note := "Sponsor No. 069254 is given both a 5-day and a 24-hour slaughter withdrawal period in consecutive sentences." }
 /-- /us/cfr/t21/s520.446/b/3: Paragraph (b)(3) refers to "tablets described in paragraph (a)(3)", but paragraph (a)(3) describes capsules. -/
 noncomputable def f_618b2a2ae6d9 : Fault := { id := "618b2a2ae6d9", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s520.446», "b/3", some 7⟩, words := "No. 043806 for use of tablets described in paragraph (a)(3)", evidence := .reading "No. 043806 for use of tablets described in paragraph (a)(3)" "Paragraph (b)(3) refers to \"tablets described in paragraph (a)(3)\", but paragraph (a)(3) describes capsules.", note := "Paragraph (b)(3) refers to \"tablets described in paragraph (a)(3)\", but paragraph (a)(3) describes capsules." }
-/-- /us/cfr/t21/s522.313b/ii: Paragraph (e)(2)(iii)(A) assigns products in (a)(2) both a 3-day and a 4-day cattle slaughter withdrawal period. -/
-noncomputable def f_2e48ad79382f : Fault := { id := "2e48ad79382f", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s522.313b», "ii", some 10⟩, words := "For products described in paragraph (a)(2) of this section: Treated cattle must not be slaughtered for 4 days", evidence := .reading "For products described in paragraph (a)(2) of this section: Treated cattle must not be slaughtered for 4 days" "Paragraph (e)(2)(iii)(A) assigns products in (a)(2) both a 3-day and a 4-day cattle slaughter withdrawal period.", note := "Paragraph (e)(2)(iii)(A) assigns products in (a)(2) both a 3-day and a 4-day cattle slaughter withdrawal period." }
-/-- /us/cfr/t21/s524.1982/c/vi: Paragraph (c)(3) forbids eye and mucosal contact, directly contradicting the ophthalmic and mucosal uses in (c)(1) and (c)(2). -/
-noncomputable def f_4e9dce2622de : Fault := { id := "4e9dce2622de", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s524.1982», "c/vi", some 8⟩, words := "Keep away from eyes or other mucous membranes", evidence := .reading "Keep away from eyes or other mucous membranes" "Paragraph (c)(3) forbids eye and mucosal contact, directly contradicting the ophthalmic and mucosal uses in (c)(1) and (c)(2).", note := "Paragraph (c)(3) forbids eye and mucosal contact, directly contradicting the ophthalmic and mucosal uses in (c)(1) and (c)(2)." }
+/-- /us/cfr/t21/s522.313b/e/1/ii: Paragraph (e)(2)(iii)(A) assigns products in (a)(2) both a 3-day and a 4-day cattle slaughter withdrawal period. -/
+noncomputable def f_2e48ad79382f : Fault := { id := "2e48ad79382f", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s522.313b», "e/1/ii", some 12⟩, words := "For products described in paragraph (a)(2) of this section: Treated cattle must not be slaughtered for 4 days", evidence := .reading "For products described in paragraph (a)(2) of this section: Treated cattle must not be slaughtered for 4 days" "Paragraph (e)(2)(iii)(A) assigns products in (a)(2) both a 3-day and a 4-day cattle slaughter withdrawal period.", note := "Paragraph (e)(2)(iii)(A) assigns products in (a)(2) both a 3-day and a 4-day cattle slaughter withdrawal period." }
+/-- /us/cfr/t21/s524.1982/c/1/vi: Paragraph (c)(3) forbids eye and mucosal contact, directly contradicting the ophthalmic and mucosal uses in (c)(1) and (c)(2). -/
+noncomputable def f_4e9dce2622de : Fault := { id := "4e9dce2622de", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s524.1982», "c/1/vi", some 9⟩, words := "Keep away from eyes or other mucous membranes", evidence := .reading "Keep away from eyes or other mucous membranes" "Paragraph (c)(3) forbids eye and mucosal contact, directly contradicting the ophthalmic and mucosal uses in (c)(1) and (c)(2).", note := "Paragraph (c)(3) forbids eye and mucosal contact, directly contradicting the ophthalmic and mucosal uses in (c)(1) and (c)(2)." }
 /-- /us/cfr/t21/s558.248/b: Paragraph (b) lists sponsor No. 061133, whereas every entry in paragraph (e) lists sponsor No. 061623. -/
 noncomputable def f_f4748b8be88b : Fault := { id := "f4748b8be88b", kind := .contradiction, site := ⟨UsLaw.Cfr.T21.«s558.248», "b", some 1⟩, words := "See No. 061133 in § 510.600(c)", evidence := .reading "See No. 061133 in § 510.600(c)" "Paragraph (b) lists sponsor No. 061133, whereas every entry in paragraph (e) lists sponsor No. 061623.", note := "Paragraph (b) lists sponsor No. 061133, whereas every entry in paragraph (e) lists sponsor No. 061623." }
 /-- /us/cfr/t22/s212.5/b/4: Paragraph (b)(4) lists telephone as a medium to submit requests, directly contradicting (b)(1), which says requests cannot be accepted by phone. -/
@@ -129,7 +131,7 @@ noncomputable def f_4f20166a5432 : Fault := { id := "4f20166a5432", kind := .con
 /-- /us/cfr/t40/p63/app-Table-7-to-Subpart-UUU-of-Part-63: Item 2.a requires opacity not to exceed the limit, yet directs maintaining 3-hr rolling average opacity 'at or above' that limit. -/
 noncomputable def f_67ad305fc634 : Fault := { id := "67ad305fc634", kind := .contradiction, site := ⟨UsLaw.Cfr.T40.«p63/app-Table-7-to-Subpart-UUU-of-Part-63», "", none⟩, words := "maintaining the 3-hr rolling average opacity at or above", evidence := .reading "maintaining the 3-hr rolling average opacity at or above" "Item 2.a requires opacity not to exceed the limit, yet directs maintaining 3-hr rolling average opacity 'at or above' that limit.", note := "Item 2.a requires opacity not to exceed the limit, yet directs maintaining 3-hr rolling average opacity 'at or above' that limit." }
 /-- /us/cfr/t40/p70/app-Appendix-A-to-Part-70/y/1: States two conflicting interim approval expiration dates (May 25, 1998 and December 1, 2001) without reconciliation. -/
-noncomputable def f_b8c21afea280 : Fault := { id := "b8c21afea280", kind := .contradiction, site := ⟨UsLaw.Cfr.T40.«p70/app-Appendix-A-to-Part-70», "y/1", some 116⟩, words := "expires May 25, 1998. Interim approval expires on December 1, 2001", evidence := .reading "expires May 25, 1998. Interim approval expires on December 1, 2001" "States two conflicting interim approval expiration dates (May 25, 1998 and December 1, 2001) without reconciliation.", note := "States two conflicting interim approval expiration dates (May 25, 1998 and December 1, 2001) without reconciliation." }
+noncomputable def f_b8c21afea280 : Fault := { id := "b8c21afea280", kind := .contradiction, site := ⟨UsLaw.Cfr.T40.«p70/app-Appendix-A-to-Part-70», "y/1", some 124⟩, words := "expires May 25, 1998. Interim approval expires on December 1, 2001", evidence := .reading "expires May 25, 1998. Interim approval expires on December 1, 2001" "States two conflicting interim approval expiration dates (May 25, 1998 and December 1, 2001) without reconciliation.", note := "States two conflicting interim approval expiration dates (May 25, 1998 and December 1, 2001) without reconciliation." }
 /-- /us/cfr/t40/s180.356/a: The table lists two conflicting tolerance levels (5.50 ppm and 1.5 ppm) for "Peanut, hay" with no rule resolving the conflict. -/
 noncomputable def f_4a2d118000ac : Fault := { id := "4a2d118000ac", kind := .contradiction, site := ⟨UsLaw.Cfr.T40.«s180.356», "a", some 0⟩, words := "Peanut, hay 5.50 Peanut, hay 1.5", evidence := .reading "Peanut, hay 5.50 Peanut, hay 1.5" "The table lists two conflicting tolerance levels (5.50 ppm and 1.5 ppm) for \"Peanut, hay\" with no rule resolving the conflict.", note := "The table lists two conflicting tolerance levels (5.50 ppm and 1.5 ppm) for \"Peanut, hay\" with no rule resolving the conflict." }
 /-- /us/cfr/t40/s421.302/b: The table in paragraph (b) lists two conflicting sets of effluent limitations for Chromium (total) with no rule resolving which applies. -/
@@ -156,8 +158,8 @@ noncomputable def f_947e6ffdeba4 : Fault := { id := "947e6ffdeba4", kind := .con
 noncomputable def f_191a447d6086 : Fault := { id := "191a447d6086", kind := .contradiction, site := ⟨UsLaw.Cfr.T40.«s97.43», "c/7", some 18⟩, words := "control period in 2004 or 2005. Notwithstanding § 97.55(a), the Administrator will deduct as retired any NOX allowance that is recorded under paragraph (c)(6) of this section and that is not deducted for compliance under § 97.54 for the control period in 2003 or 2004.", evidence := .reading "control period in 2004 or 2005. Notwithstanding § 97.55(a), the Administrator will deduct as retired any NOX allowance that is recorded under paragraph (c)(6) of this section and that is not deducted for compliance under § 97.54 for the control period in 2003 or 2004." "First sentence allows compliance deduction in 2004 or 2005, but second sentence retires any allowance not deducted in 2003 or 2004.", note := "First sentence allows compliance deduction in 2004 or 2005, but second sentence retires any allowance not deducted in 2003 or 2004." }
 /-- /us/cfr/t41/s105-60.804: Table 1 grants commercial use requesters 100 free pages, directly contradicting § 105-60.803(d), which excludes commercial use requesters. -/
 noncomputable def f_27a3b660963a : Fault := { id := "27a3b660963a", kind := .contradiction, site := ⟨UsLaw.Cfr.T41.«s105-60.804», "", none⟩, words := "Commercial use requester Yes Yes Yes, first 100 pages, or equivalent volume without charge.", evidence := .reading "Commercial use requester Yes Yes Yes, first 100 pages, or equivalent volume without charge." "Table 1 grants commercial use requesters 100 free pages, directly contradicting § 105-60.803(d), which excludes commercial use requesters.", note := "Table 1 grants commercial use requesters 100 free pages, directly contradicting § 105-60.803(d), which excludes commercial use requesters." }
-/-- /us/cfr/t42/s410.79/ii: The text defines 'Extended flexibilities period' twice back-to-back with conflicting durations: 6 years (2024-2029) and 4 years (2024-2027). -/
-noncomputable def f_8bf784b37077 : Fault := { id := "8bf784b37077", kind := .contradiction, site := ⟨UsLaw.Cfr.T42.«s410.79», "ii", some 6⟩, words := "Extended flexibilities period refers to the 6-year", evidence := .reading "Extended flexibilities period refers to the 6-year" "The text defines 'Extended flexibilities period' twice back-to-back with conflicting durations: 6 years (2024-2029) and 4 years (2024-2027).", note := "The text defines 'Extended flexibilities period' twice back-to-back with conflicting durations: 6 years (2024-2029) and 4 years (2024-2027)." }
+/-- /us/cfr/t42/s410.79/i: The text defines 'Extended flexibilities period' twice back-to-back with conflicting durations: 6 years (2024-2029) and 4 years (2024-2027). -/
+noncomputable def f_8bf784b37077 : Fault := { id := "8bf784b37077", kind := .contradiction, site := ⟨UsLaw.Cfr.T42.«s410.79», "i", some 5⟩, words := "Extended flexibilities period refers to the 6-year", evidence := .reading "Extended flexibilities period refers to the 6-year" "The text defines 'Extended flexibilities period' twice back-to-back with conflicting durations: 6 years (2024-2029) and 4 years (2024-2027).", note := "The text defines 'Extended flexibilities period' twice back-to-back with conflicting durations: 6 years (2024-2029) and 4 years (2024-2027)." }
 /-- /us/cfr/t42/s423.2274/a/E: Paragraph (a)(1)(i)(E) includes appointment and training fees in compensation starting in 2025, while (a)(1)(ii)(A) unconditionally excludes them. -/
 noncomputable def f_57e3f9bb2122 : Fault := { id := "57e3f9bb2122", kind := .contradiction, site := ⟨UsLaw.Cfr.T42.«s423.2274», "a/E", some 5⟩, words := "payment of fees to comply with state appointment laws", evidence := .reading "payment of fees to comply with state appointment laws" "Paragraph (a)(1)(i)(E) includes appointment and training fees in compensation starting in 2025, while (a)(1)(ii)(A) unconditionally excludes them.", note := "Paragraph (a)(1)(i)(E) includes appointment and training fees in compensation starting in 2025, while (a)(1)(ii)(A) unconditionally excludes them." }
 /-- /us/cfr/t42/s460.84/d/2/i/A: Requiring an 'annual' exercise to be conducted 'every 2 years' is directly self-contradictory. -/
@@ -169,7 +171,7 @@ noncomputable def f_4ec2eb8d52fe : Fault := { id := "4ec2eb8d52fe", kind := .con
 /-- /us/cfr/t46/s502.27/a/2: Paragraph (a)(1) requires a fee under § 503.50(d), while paragraph (a)(2) requires a fee under § 503.43(e) for the same application. -/
 noncomputable def f_a0351ee23435 : Fault := { id := "a0351ee23435", kind := .contradiction, site := ⟨UsLaw.Cfr.T46.«s502.27», "a/2", some 2⟩, words := "accompanied by a fee as required by § 503.43(e)", evidence := .reading "accompanied by a fee as required by § 503.43(e)" "Paragraph (a)(1) requires a fee under § 503.50(d), while paragraph (a)(2) requires a fee under § 503.43(e) for the same application.", note := "Paragraph (a)(1) requires a fee under § 503.50(d), while paragraph (a)(2) requires a fee under § 503.43(e) for the same application." }
 /-- /us/cfr/t46/s525.3/f: Paragraph (f) duplicates paragraph (d) with conflicting requirements, directing notifications to BTCL instead of BTA and omitting the 30-day deadline. -/
-noncomputable def f_e85cd9103814 : Fault := { id := "e85cd9103814", kind := .contradiction, site := ⟨UsLaw.Cfr.T46.«s525.3», "f", some 7⟩, words := "Each marine terminal operator shall notify the Commission's Bureau of Tariffs, Certification and Licensing", evidence := .reading "Each marine terminal operator shall notify the Commission's Bureau of Tariffs, Certification and Licensing" "Paragraph (f) duplicates paragraph (d) with conflicting requirements, directing notifications to BTCL instead of BTA and omitting the 30-day deadline.", note := "Paragraph (f) duplicates paragraph (d) with conflicting requirements, directing notifications to BTCL instead of BTA and omitting the 30-day deadline." }
+noncomputable def f_e85cd9103814 : Fault := { id := "e85cd9103814", kind := .contradiction, site := ⟨UsLaw.Cfr.T46.«s525.3», "f", some 9⟩, words := "Each marine terminal operator shall notify the Commission's Bureau of Tariffs, Certification and Licensing", evidence := .reading "Each marine terminal operator shall notify the Commission's Bureau of Tariffs, Certification and Licensing" "Paragraph (f) duplicates paragraph (d) with conflicting requirements, directing notifications to BTCL instead of BTA and omitting the 30-day deadline.", note := "Paragraph (f) duplicates paragraph (d) with conflicting requirements, directing notifications to BTCL instead of BTA and omitting the 30-day deadline." }
 /-- /us/cfr/t47/s0.461/j: Paragraph (j) gives 14 calendar days to seek a judicial stay, while cross-referenced (i)(4) gives 10 business days, which differs when holidays intervene. -/
 noncomputable def f_2bb9198414aa : Fault := { id := "2bb9198414aa", kind := .contradiction, site := ⟨UsLaw.Cfr.T47.«s0.461», "j", some 59⟩, words := "afforded 14 calendar days after the date of the written ruling to seek a judicial stay. See paragraph (i) of this section.", evidence := .reading "afforded 14 calendar days after the date of the written ruling to seek a judicial stay. See paragraph (i) of this section." "Paragraph (j) gives 14 calendar days to seek a judicial stay, while cross-referenced (i)(4) gives 10 business days, which differs when holidays intervene.", note := "Paragraph (j) gives 14 calendar days to seek a judicial stay, while cross-referenced (i)(4) gives 10 business days, which differs when holidays intervene." }
 /-- /us/cfr/t47/s54.1516/d: Requires returning funds unused within one year after the support term ends within 30 days after that same term ends. -/
@@ -186,8 +188,8 @@ noncomputable def f_ff8a9b5ca8f6 : Fault := { id := "ff8a9b5ca8f6", kind := .con
 noncomputable def f_4448a4b03383 : Fault := { id := "4448a4b03383", kind := .contradiction, site := ⟨UsLaw.Cfr.T49.«s231.35», "f/1", some 13⟩, words := "or if FRA does not issue", evidence := .reading "or if FRA does not issue" "Using 'or' in (f)(1) makes a modification effective if either FRA or commenters do not object, directly contradicting (f)(2).", note := "Using 'or' in (f)(1) makes a modification effective if either FRA or commenters do not object, directly contradicting (f)(2)." }
 /-- /us/cfr/t49/s385.609/a/2: Paragraph (a)(2) requires reporting changes within 30 days, while paragraph (a)(3) allows 45 days for the same (a)(2) changes. -/
 noncomputable def f_24f38503adda : Fault := { id := "24f38503adda", kind := .contradiction, site := ⟨UsLaw.Cfr.T49.«s385.609», "a/2", some 2⟩, words := "report the changes or corrections within 30 days of the change", evidence := .reading "report the changes or corrections within 30 days of the change" "Paragraph (a)(2) requires reporting changes within 30 days, while paragraph (a)(3) allows 45 days for the same (a)(2) changes.", note := "Paragraph (a)(2) requires reporting changes within 30 days, while paragraph (a)(3) allows 45 days for the same (a)(2) changes." }
-/-- /us/cfr/t50/s218.64/ii: Item (v)(A) mandates firing category K munitions inside LIAs, while (v)(C) permits firing them outside LIAs, with no reconciling clause. -/
-noncomputable def f_395a02c1c444 : Fault := { id := "395a02c1c444", kind := .contradiction, site := ⟨UsLaw.Cfr.T50.«s218.64», "ii", some 31⟩, words := "inside of the LIAs", evidence := .reading "inside of the LIAs" "Item (v)(A) mandates firing category K munitions inside LIAs, while (v)(C) permits firing them outside LIAs, with no reconciling clause.", note := "Item (v)(A) mandates firing category K munitions inside LIAs, while (v)(C) permits firing them outside LIAs, with no reconciling clause." }
+/-- /us/cfr/t50/s218.64/a/2/ii: Item (v)(A) mandates firing category K munitions inside LIAs, while (v)(C) permits firing them outside LIAs, with no reconciling clause. -/
+noncomputable def f_395a02c1c444 : Fault := { id := "395a02c1c444", kind := .contradiction, site := ⟨UsLaw.Cfr.T50.«s218.64», "a/2/ii", some 32⟩, words := "inside of the LIAs", evidence := .reading "inside of the LIAs" "Item (v)(A) mandates firing category K munitions inside LIAs, while (v)(C) permits firing them outside LIAs, with no reconciling clause.", note := "Item (v)(A) mandates firing category K munitions inside LIAs, while (v)(C) permits firing them outside LIAs, with no reconciling clause." }
 /-- /us/cfr/t7/s1720.12/b/2: Paragraph (b) requires items within 7 business days of quarter end, conflicting with (b)(2)'s 30-day deadline after calendar quarter end. -/
 noncomputable def f_ec5d7e161665 : Fault := { id := "ec5d7e161665", kind := .contradiction, site := ⟨UsLaw.Cfr.T7.«s1720.12», "b/2", some 9⟩, words := "within 30 days of the end", evidence := .reading "within 30 days of the end" "Paragraph (b) requires items within 7 business days of quarter end, conflicting with (b)(2)'s 30-day deadline after calendar quarter end.", note := "Paragraph (b) requires items within 7 business days of quarter end, conflicting with (b)(2)'s 30-day deadline after calendar quarter end." }
 /-- /us/cfr/t7/s250.69/a/2: Paragraph (a) states FNS approval is not required and (a)(1) only requires notification, contradicting (a)(2)'s requirement of FNS approval under (a)(1). -/

@@ -1,17 +1,15 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T46.S0
+import UsLaw.Cfr.T46.S10
+import UsLaw.Cfr.T46.S11
+import UsLaw.Cfr.T46.S12
+import UsLaw.Cfr.T46.S13
+import UsLaw.Cfr.T46.S14
+import UsLaw.Cfr.T46.S15
+import UsLaw.Cfr.T46.S16
+import UsLaw.Cfr.T46.S17
 import UsLaw.Cfr.T46.S18
 import UsLaw.Cfr.T46.S19
-import UsLaw.Cfr.T46.S2
-import UsLaw.Cfr.T46.S20
-import UsLaw.Cfr.T46.S21
-import UsLaw.Cfr.T46.S22
-import UsLaw.Cfr.T46.S23
-import UsLaw.Cfr.T46.S24
-import UsLaw.Cfr.T46.S25
-import UsLaw.Cfr.T46.S26
-import UsLaw.Cfr.T46.S3
-import UsLaw.Cfr.T46.S4
+import UsLaw.Cfr.T46.S9
 
 namespace UsLaw.Faults.Cfr.Typo.F92
 open UsLaw
@@ -30,8 +28,8 @@ noncomputable def f_96a451a44187 : Fault := { id := "96a451a44187", kind := .typ
 noncomputable def f_522535c09dfb : Fault := { id := "522535c09dfb", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s160.156-5», "c/1", some 14⟩, words := "“(FED-STD-595C”)", evidence := .reading "“(FED-STD-595C”)" "Misplaced opening quotation mark in '“(FED-STD-595C”)' instead of '(“FED-STD-595C”)'.", note := "Misplaced opening quotation mark in '“(FED-STD-595C”)' instead of '(“FED-STD-595C”)'." }
 /-- /us/cfr/t46/s160.156-5/d/4: Typo 'live-saving' instead of 'life-saving' in the title of the IMO document. -/
 noncomputable def f_963eeb20e9d3 : Fault := { id := "963eeb20e9d3", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s160.156-5», "d/4", some 20⟩, words := "testing of live-saving appliances", evidence := .reading "testing of live-saving appliances" "Typo 'live-saving' instead of 'life-saving' in the title of the IMO document.", note := "Typo 'live-saving' instead of 'life-saving' in the title of the IMO document." }
-/-- /us/cfr/t46/s160.176-13/ii/m/2: 'The test is paragraph (n)(3)(i) of this section is repeated' contains an obvious typo using 'is' instead of 'in'. -/
-noncomputable def f_4cd443d6fe74 : Fault := { id := "4cd443d6fe74", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s160.176-13», "ii/m/2", some 31⟩, words := "The test is paragraph (n)(3)(i)", evidence := .reading "The test is paragraph (n)(3)(i)" "'The test is paragraph (n)(3)(i) of this section is repeated' contains an obvious typo using 'is' instead of 'in'.", note := "'The test is paragraph (n)(3)(i) of this section is repeated' contains an obvious typo using 'is' instead of 'in'." }
+/-- /us/cfr/t46/s160.176-13/n/2: 'The test is paragraph (n)(3)(i) of this section is repeated' contains an obvious typo using 'is' instead of 'in'. -/
+noncomputable def f_4cd443d6fe74 : Fault := { id := "4cd443d6fe74", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s160.176-13», "n/2", some 80⟩, words := "The test is paragraph (n)(3)(i)", evidence := .reading "The test is paragraph (n)(3)(i)" "'The test is paragraph (n)(3)(i) of this section is repeated' contains an obvious typo using 'is' instead of 'in'.", note := "'The test is paragraph (n)(3)(i) of this section is repeated' contains an obvious typo using 'is' instead of 'in'." }
 /-- /us/cfr/t46/s160.176-3/a: The phrase 'Commandant means the' is mistakenly duplicated. -/
 noncomputable def f_4aafaa01f954 : Fault := { id := "4aafaa01f954", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s160.176-3», "a", some 0⟩, words := "Commandant means the Commandant means the Chief", evidence := .reading "Commandant means the Commandant means the Chief" "The phrase 'Commandant means the' is mistakenly duplicated.", note := "The phrase 'Commandant means the' is mistakenly duplicated." }
 /-- /us/cfr/t46/s160.176-4/d/2: The paragraph cuts off after 'incorporation by reference' without stating approval or the section(s) for which it is approved. -/
@@ -214,8 +212,8 @@ noncomputable def f_0d1d9732d29a : Fault := { id := "0d1d9732d29a", kind := .typ
 noncomputable def f_580b007abc4f : Fault := { id := "580b007abc4f", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s386.13», "", none⟩, words := "Soliciting aims, or commercial", evidence := .reading "Soliciting aims, or commercial" "'Soliciting aims' is a clear drafting typo for 'Soliciting alms'.", note := "'Soliciting aims' is a clear drafting typo for 'Soliciting alms'." }
 /-- /us/cfr/t46/s388.6/c/2: Paragraph (c)(2) repeats the second half of paragraph (c)(1) almost verbatim. -/
 noncomputable def f_a9448b013a40 : Fault := { id := "a9448b013a40", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s388.6», "c/2", some 6⟩, words := "Such petitions and responses must either", evidence := .reading "Such petitions and responses must either" "Paragraph (c)(2) repeats the second half of paragraph (c)(1) almost verbatim.", note := "Paragraph (c)(2) repeats the second half of paragraph (c)(1) almost verbatim." }
-/-- /us/cfr/t46/s390.5/ii/c: "to and form" is an obvious typographical error for "to and from". -/
-noncomputable def f_c25cb6df4319 : Fault := { id := "c25cb6df4319", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s390.5», "ii/c", some 12⟩, words := "to and form U.S. oil rigs", evidence := .reading "to and form U.S. oil rigs" "\"to and form\" is an obvious typographical error for \"to and from\".", note := "\"to and form\" is an obvious typographical error for \"to and from\"." }
+/-- /us/cfr/t46/s390.5/c: "to and form" is an obvious typographical error for "to and from". -/
+noncomputable def f_c25cb6df4319 : Fault := { id := "c25cb6df4319", kind := .typo, site := ⟨UsLaw.Cfr.T46.«s390.5», "c", some 16⟩, words := "to and form U.S. oil rigs", evidence := .reading "to and form U.S. oil rigs" "\"to and form\" is an obvious typographical error for \"to and from\".", note := "\"to and form\" is an obvious typographical error for \"to and from\"." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
 theorem ok0 : [f_06d673497c8b, f_ae3297fbe167, f_93c3be39913c, f_bae86d8aafcc, f_96a451a44187, f_522535c09dfb, f_963eeb20e9d3, f_4cd443d6fe74, f_4aafaa01f954, f_8e248debe426].all Fault.ok = true := by decide +kernel

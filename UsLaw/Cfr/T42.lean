@@ -1,6 +1,5 @@
+import UsLaw.Cfr.T42.A0
 import UsLaw.Cfr.T42.C0
-import UsLaw.Cfr.T42.C1
-import UsLaw.Cfr.T42.C2
 import UsLaw.Cfr.T42.Index
 import UsLaw.Cfr.T42.R0
 import UsLaw.Cfr.T42.R1
@@ -18,6 +17,11 @@ import UsLaw.Cfr.T42.R2
 import UsLaw.Cfr.T42.R20
 import UsLaw.Cfr.T42.R21
 import UsLaw.Cfr.T42.R22
+import UsLaw.Cfr.T42.R23
+import UsLaw.Cfr.T42.R24
+import UsLaw.Cfr.T42.R25
+import UsLaw.Cfr.T42.R26
+import UsLaw.Cfr.T42.R27
 import UsLaw.Cfr.T42.R3
 import UsLaw.Cfr.T42.R4
 import UsLaw.Cfr.T42.R5

@@ -1,8 +1,656 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T49.S13
+import UsLaw.Cfr.T49.S14
 import UsLaw.Cfr.T49.S15
 
 namespace UsLaw.Rules.Cfr.T49.N18
 open UsLaw
+
+noncomputable def c_s236_337 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.337»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.337», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "fit locking faces squarely with at least one-half face engagement", amt := ">= 1/2 designed face", refs := [⟨UsLaw.Cfr.T49.«s236.337», "", none⟩], quote := "Locking faces shall fit squarely against each" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_338 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.338»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.338», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain mechanical locking in accordance with effective locking sheet and dog chart", refs := [⟨UsLaw.Cfr.T49.«s236.338», "", none⟩], quote := "Mechanical locking shall be in accordance with" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_339 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.339»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.339», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.339», "a", some 0⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain mechanical machine locking to prevent specified lever/latch movement", amt := "3/8 inch", refs := [⟨UsLaw.Cfr.T49.«s236.339», "a", some 0⟩], quote := "Locking and connections shall be maintained so" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.339», "b", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain electromechanical machine locking to prevent specified lever movement", amt := "5/16 inch; 9/16 inch; 5 degrees", refs := [⟨UsLaw.Cfr.T49.«s236.339», "b", some 3⟩], quote := "Electromechanical machine—(1) Lever moving in horizontal" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.339», "c", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain power machine locking to prevent specified latch/lever movement", amt := "7/32 inch; 5/16 inch; 9/16 inch; 5 degrees", refs := [⟨UsLaw.Cfr.T49.«s236.339», "c", some 6⟩], quote := "Power machine—(1) Latch-operated locking. Raising" }] }],
+    worded := [none, some 0, some 3, some 6] }
+
+noncomputable def c_s236_340 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.340»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.340», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain electromechanical interlocking machine locking to require electric lever release", refs := [⟨UsLaw.Cfr.T49.«s236.340», "", none⟩], quote := "mechanical lever cannot be operated except when" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_341 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.341»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.341», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain Saxby/Farmer machine parts to withstand downward force", amt := "<= a man's weight", refs := [⟨UsLaw.Cfr.T49.«s236.341», "", none⟩], quote := "Latch shoes, rocker links, and quadrants" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_342 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.342»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.342», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "maintain switch circuit controller so contacts open when switch open", amt := ">= 1/4 inch", refs := [⟨UsLaw.Cfr.T49.«s236.342», "", none⟩], quote := "Switch circuit controller connected at the point" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_376 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.376»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.376», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test mechanical locking in interlocking machine", when := "installed, changed, disarranged, or every 2 years", refs := [⟨UsLaw.Cfr.T49.«s236.376», "", none⟩], quote := "Mechanical locking in interlocking machine shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_377 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.377»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.377», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test approach locking", when := "in service, modified, disarranged, or every 2 years", refs := [⟨UsLaw.Cfr.T49.«s236.377», "", none⟩], quote := "Approach locking shall be tested when placed" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_378 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.378»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.378», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test time locking", when := "in service, modified, disarranged, or every 2 years", refs := [⟨UsLaw.Cfr.T49.«s236.378», "", none⟩], quote := "Time locking shall be tested when placed" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_379 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.379»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.379», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test route locking or other switch locking", when := "in service, modified, disarranged, or every 2 years", refs := [⟨UsLaw.Cfr.T49.«s236.379», "", none⟩], quote := "Route locking or other type of switch" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_380 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.380»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.380», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test indication locking", when := "in service, modified, disarranged, or every 2 years", refs := [⟨UsLaw.Cfr.T49.«s236.380», "", none⟩], quote := "Indication locking shall be tested when placed" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_381 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.381»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.381», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test traffic locking", when := "in service, modified, disarranged, or every 2 years", refs := [⟨UsLaw.Cfr.T49.«s236.381», "", none⟩], quote := "Traffic locking shall be tested when placed" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_382 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.382»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.382», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "perform switch obstruction test of lock rods", when := "placed in service, changed out, min monthly", refs := [⟨UsLaw.Cfr.T49.«s236.382», "", none⟩], quote := "Switch obstruction test of lock rod of" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_383 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.383»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.383», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test non-cut-off valve locks", when := "at least once every three months", refs := [⟨UsLaw.Cfr.T49.«s236.383», "", none⟩], quote := "Valve locks on valves of the non-cut-off" },
+        { kind := .duty, who := "carrier", what := "test valves and valve magnets", when := "at least once every year", refs := [⟨UsLaw.Cfr.T49.«s236.383», "", none⟩], quote := "valves and valve magnets shall be tested" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_384 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.384»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.384», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test cross protection", when := "at least once every six months", refs := [⟨UsLaw.Cfr.T49.«s236.384», "", none⟩], quote := "Cross protection shall be tested at least" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_386 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.386»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.386», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test restoring feature on power switches", when := "at least once every three months", refs := [⟨UsLaw.Cfr.T49.«s236.386», "", none⟩], quote := "Restoring feature on power switches shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_387 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.387»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.387», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "test movable bridge locking", when := "at least once a year", refs := [⟨UsLaw.Cfr.T49.«s236.387», "", none⟩], quote := "Movable bridge locking shall be tested at" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_4 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.4», "", none⟩, rules := [{ kind := .prohibition, who := "railroad", what := "interfere with normal device functioning without first taking safety measures", quote := "normal functioning of any device shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_401 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.401», "", none⟩, rules := [{ kind := .effect, who := "carrier", what := "specified automatic block and interlocking standards apply to traffic control systems", refs := [⟨UsLaw.Cfr.T49.«s236.201», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.202», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.203», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.205», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.206», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.303», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.307», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.309», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.310», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.311», "", none⟩], quote := "shall apply to traffic control systems" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_402 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.402», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "control home signal circuits by block track circuits", refs := [⟨UsLaw.Cfr.T49.«s236.402», "", none⟩], quote := "shall be controlled by track circuits extending" },
+        { kind := .permission, who := "control operator", what := "control home signal circuits at controlled point", scope := "controlled point", refs := [⟨UsLaw.Cfr.T49.«s236.402», "", none⟩], quote := "they may be controlled by control operator" },
+        { kind := .duty, who := "carrier", what := "manually control home signal circuits cooperatively with control operator", scope := "manually operated interlocking", refs := [⟨UsLaw.Cfr.T49.«s236.402», "", none⟩], quote := "shall be controlled manually in cooperation with" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_403 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.403», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "interconnect signals to prevent proceed aspects for conflicting movements", exc := ["opposing restricted speed on single-train switching track"], scope := "controlled point", refs := [⟨UsLaw.Cfr.T49.«s236.403», "", none⟩], quote := "Signals at controlled point shall be so" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_404 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.404», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "interconnect signals at adjacent controlled points to prevent conflicting proceed aspects", scope := "tracks > restricted speed", refs := [⟨UsLaw.Cfr.T49.«s236.404», "", none⟩], quote := "Signals at adjacent controlled points shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_405 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.405», "", none⟩, rules := [{ kind := .effect, who := "track occupancy", what := "prevents changing direction of traffic between opposing signals", exc := ["restricted speed aspect displayed for adjacent switching move"], scope := "bidirectional track", refs := [⟨UsLaw.Cfr.T49.«s236.405», "", none⟩], quote := "occupancy of the track between opposing signals" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_407 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.407», "", none⟩, rules := [{ kind := .duty, who := "carrier", what := "provide approach or time locking for changeable controlled signals", refs := [⟨UsLaw.Cfr.T49.«s236.407», "", none⟩], quote := "Approach or time locking shall be provided" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_408 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.408»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.408», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "provide route locking where switches are power-operated", cond := ["switches are power-operated"], quote := "Route locking shall be provided" },
+        { kind := .effect, who := "route locking", what := "be effective when locomotive/car wheels pass designated point", quote := "Route locking shall be effective" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_410 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.410», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.410», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "lock hand-operated switch electrically or mechanically", exc := ["train speeds do not exceed 20 mph"], scope := "main track", quote := "Each hand-operated switch in main track" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.410», "a/2", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "lock hand-operated switch electrically or mechanically", exc := ["trains not permitted to clear main"], scope := "main track", quote := "Each hand-operated switch in main track" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.410», "a/3", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "lock hand-operated switch electrically or mechanically", exc := ["signal governs auxiliary to signaled track"], scope := "main track", quote := "Each hand-operated switch in main track" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.410», "a/4", some 4⟩, rules := [{ kind := .duty, who := "railroad", what := "lock hand-operated switch electrically or mechanically", exc := ["max siding speed does not exceed 30 mph"], scope := "signaled siding without intermediate signals", quote := "Each hand-operated switch in main track" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.410», "b", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "provide approach or time locking for hand-operated switch", quote := "Approach or time locking shall be provided" },
+        { kind := .permission, who := "railroad", what := "release locking automatically or by control operator", when := "signal control circuits have been opened", quote := "locking may be released either automatically" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.410», "c", some 6⟩, rules := [{ kind := .prohibition, who := "signal", what := "display proceed aspect until main track control circuits open", cond := ["used in lieu of electric/mechanical lock"], quote := "signal shall not display an aspect" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s236_426 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.426»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.426», "", none⟩, rules := [{ kind := .effect, who := "traffic control systems", what := "be governed by prescribed interlocking rules and instructions", refs := [⟨UsLaw.Cfr.T49.«s236.327», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.328», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.330», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.334», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.342», "", none⟩], quote := "shall apply to traffic control systems" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_476 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.476»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.476», "", none⟩, rules := [{ kind := .effect, who := "traffic control systems", what := "be subject to prescribed interlocking inspections and tests", refs := [⟨UsLaw.Cfr.T49.«s236.377», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.380», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.382», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.383», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.386», "", none⟩], quote := "shall apply to traffic control systems" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_5 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.5», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "design train-safety control circuits on closed circuit principle", exc := ["circuits for intermittent train stop roadway equipment"], quote := "All control circuits the functioning of" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_501 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.501», "a", some 0⟩, rules := [{ kind := .permission, who := "automatic train stop system", what := "include device to forestall automatic brake application", quote := "may include a device by means" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.501», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.501», "b/1", some 2⟩, rules := [{ kind := .duty, who := "automatic train control system", what := "include low-speed restriction feature", quote := "Automatic train control system shall include" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.501», "b/2", some 3⟩, rules := [{ kind := .duty, who := "automatic train control system", what := "include medium-speed restriction feature", quote := "Automatic train control system shall include" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.501», "b/3", some 4⟩, rules := [{ kind := .duty, who := "automatic train control system", what := "include maximum-speed restriction feature", quote := "Automatic train control system shall include" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s236_502 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.502», "", none⟩, rules := [{ kind := .duty, who := "automatic train-stop or train-control system", what := "initiate automatic brake application at stopping distance in advance", refs := [⟨UsLaw.Cfr.T49.«s236.205», "", none⟩], quote := "shall operate to initiate an automatic" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_503 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.503», "", none⟩, rules := [{ kind := .duty, who := "automatic train control system", what := "initiate automatic brake application when predetermined speed exceeded", quote := "shall operate to initiate an automatic" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_504 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.504»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.504», "a", some 0⟩, rules := [{ kind := .duty, who := "continuous inductive system", what := "operate with automatic block signal system and enforce restrictive signals", quote := "shall operate in connection with an" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.504», "b", some 1⟩, rules := [{ kind := .duty, who := "intermittent inductive automatic train stop system", what := "operate with signal system to enforce unacknowledged restrictive signals", quote := "shall operate in connection with an" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s236_505 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.505», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain proper operative relation between roadway and locomotive parts", quote := "Proper operative relation between the parts" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_506 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.506»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.506», "", none⟩, rules := [{ kind := .duty, who := "automatic train stop or train control apparatus", what := "prevent brake release until reset, speed reduced, or condition clears", quote := "apparatus shall prevent release of the" },
+        { kind := .duty, who := "railroad", what := "arrange reset device to require stop or leaving cab seat", cond := ["reset device is used"], quote := "If reset device is used it" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_507 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.507»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.507», "", none⟩, rules := [{ kind := .duty, who := "automatic train stop or train control apparatus", what := "cause full service application of brakes when operated", quote := "apparatus shall, when operated, cause a" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_508 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.508»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.508», "", none⟩, rules := [{ kind := .prohibition, who := "automatic train stop, train control, or cab signal apparatus", what := "interfere with brake valve application or impair efficiency", quote := "apparatus shall be so arranged as" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_509 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.509»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.509», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "arrange apparatus to operate only on controlling locomotive", when := "locomotives are coupled or pusher used", quote := "apparatus shall be arranged so that" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_51 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.51»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "deenergize track relay and circuit when rail broken or frog removed", exc := ["break within bond limits", "leakage or foreign current"], amt := "45 mph", refs := [⟨UsLaw.Cfr.T49.«s236.51», "a/1", some 1⟩, ⟨UsLaw.Cfr.T49.«s236.51», "a/2", some 2⟩], quote := "When a rail is broken or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "b", some 3⟩, rules := [{ kind := .duty, who := "railroad", what := "deenergize track relay and circuit when equipment occupies track circuit", exc := ["sand, rust, or foreign matter prevents shunting"], quote := "When a train, locomotive, or car" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "c/1", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "deenergize track relay when switch point is not closed", cond := ["switch shunting circuit is used"], quote := "Switch point is not closed in" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "c/2", some 6⟩, rules := [{ kind := .duty, who := "railroad", what := "deenergize track relay when switch is not locked", cond := ["switch shunting circuit and facing-point lock used"], quote := "A switch is not locked where" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.51», "c/3", some 7⟩, rules := [{ kind := .duty, who := "railroad", what := "deenergize track relay when fouling derail not in derailing position", cond := ["switch shunting circuit used"], quote := "fouling-point derail equipped with switch circuit" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s236_511 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.511»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.511», "", none⟩, rules := [{ kind := .duty, who := "automatic cab signal system", what := "continuously control cab signals based on advance block conditions", refs := [⟨UsLaw.Cfr.T49.«s236.205», "", none⟩], quote := "The automatic cab signal system shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_512 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.512»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.512», "", none⟩, rules := [{ kind := .duty, who := "automatic cab signal system", what := "indicate Proceed at Restricted Speed when restrictive conditions obtain", refs := [⟨UsLaw.Cfr.T49.«s236.205», "", none⟩], quote := "cab signals shall indicate “Proceed at" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_513 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.513»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.513», "a", some 0⟩, rules := [{ kind := .duty, who := "automatic cab signal system", what := "sound audible indicator continuously upon display of more restrictive aspect", quote := "audible indicator will sound continuously until" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.513», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "ensure audible cab indicator has distinctive sound and clear audibility", quote := "audible cab indicator of automatic cab" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s236_514 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.514»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.514», "", none⟩, rules := [{ kind := .duty, who := "automatic cab signal system", what := "interconnect with roadway system to limit speed authorization", exc := ["conditions change after passing signal"], quote := "The automatic cab signal system shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_515 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.515»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.515», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "ensure cab signals are plainly visible to crew from stations", quote := "The cab signals shall be plainly" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_516 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.516»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.516», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "operate newly installed cab signal/train stop/control device from separate supply", quote := "installed shall operate from a separate" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_52 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.52»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.52», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "open energy circuit and shunt track when cut-section relay deenergized", quote := "Where relayed cut-section is used in" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_526 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.526»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.526», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "manually cause associated signal to display most restrictive aspect", when := "roadway element not functioning properly", quote := "signal associated with such roadway element" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_527 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.527»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.527», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain inductor insulation resistance to ground at 10,000+ ohms", amt := ">= 10000 ohms", quote := "Insulation resistance between roadway inductor and" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_528 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.528»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.528», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain restrictive stop/control/cab indication to within 300 feet of switch", cond := ["hand-operated switch is open or unlocked"], amt := "300 feet", quote := "resultant restrictive condition of an automatic" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_529 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.529»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.529», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain inert roadway inductor position per carrier specifications", quote := "Inductor of the inert roadway element" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_53 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.53»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.53», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "feed DC track circuit electric energy away from electric grade crossing", quote := "electric energy for noncoded direct current" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_531 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.531»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.531», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain trip arm stop position per carrier specifications", quote := "Trip arm of automatic train stop" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_532 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.532»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.532», "", none⟩, rules := [{ kind := .prohibition, who := "railroad", what := "use non-standard strap iron inductor where speed exceeds restricted speed", quote := "No railroad shall use strap iron" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_534 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.534»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.534», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "make stop/control/cab signal device operative stopping distance before equipped territory", exc := ["train approach governed by approach signal"], quote := "device shall be operative at least" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_54 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.54»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.54», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "provide equivalent track circuit protection when circuit shorter than wheelbase", quote := "other means shall be used to" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_55 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.55»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.55», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "install special circuit if dead section exceeds 35 feet", amt := "35 feet", quote := "dead section exceeds 35 feet, a" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_551 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.551»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.551», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain power supply voltage within 10 percent of rated voltage", amt := "10 percent", quote := "voltage of power supply shall be" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_552 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.552»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.552», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain continuous inductive system test insulation resistance at 1+ megohm", when := "periodic test is performed", amt := ">= 1 megohm", refs := [⟨UsLaw.Cfr.T49.«s236.588», "", none⟩], quote := "shall be not less than one" },
+        { kind := .duty, who := "railroad", what := "maintain intermittent inductive system test insulation resistance at 250,000+ ohms", when := "periodic test is performed", amt := ">= 250000 ohms", refs := [⟨UsLaw.Cfr.T49.«s236.588», "", none⟩], quote := "not less than 250,000 ohms" },
+        { kind := .duty, who := "railroad", what := "maintain continuous inductive system insulation resistance between tests at 250,000+ ohms", amt := ">= 250000 ohms", quote := "not less than 250,000 ohms" },
+        { kind := .duty, who := "railroad", what := "maintain intermittent inductive system insulation resistance between tests at 20,000+ ohms", amt := ">= 20000 ohms", quote := "and 20,000 ohms for an" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_553 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.553»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.553», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain seal on pneumatic apparatus cutout device except double-heading cock", quote := "Seal shall be maintained on any" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_554 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.554»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.554», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain automatic brake pressure reduction rate at manual service rate minimum", quote := "pressure reduction during an automatic brake" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_555 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.555»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.555», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "ensure repaired or rewound receiver coil meets original or new specifications", quote := "Receiver coil which has been repaired" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_556 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.556»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.556», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "make relay adjustment changes only in equipped shop", exc := ["replacing receiver coils or essential parts"], quote := "Change in adjustment of relay shall" },
+        { kind := .prohibition, who := "railroad", what := "compensate for voltage irregularities or variable factors by adjusting relay", quote := "shall not be compensated for by" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_557 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.557»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.557», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain intermittent inductive receiver position per carrier specifications", quote := "Receiver of intermittent inductive automatic train" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.557», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain continuous inductive receiver position per carrier specifications", quote := "Receiver of continuous inductive automatic cab" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s236_56 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.56»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.56», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain track circuit to deenergize relay upon 0.06-ohm shunt", amt := "0.06 ohm", quote := "Each track circuit controlling home signal" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_560 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.560»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.560», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain mechanical trip contact element position per carrier specifications", quote := "Contact element of automatic train stop" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_562 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.562»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.562», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain minimum rail current for pickup/restoration per carrier specifications", quote := "minimum rail current required to restore" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_563 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.563»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.563», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "ensure delay time does not exceed 8 seconds and adjust spacing", amt := "<= 8 seconds", refs := [⟨UsLaw.Cfr.T49.«s236.24», "", none⟩], quote := "Delay time of automatic train stop" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_564 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.564»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.564», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "limit intermittent automatic train-stop acknowledging time to 30 seconds maximum", amt := "<= 30 seconds", quote := "Acknowledging time of intermittent automatic" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_565 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.565»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.565», "", none⟩, rules := [{ kind := .prohibition, who := "railroad", what := "cut out train stop/control before brake valve communication is closed", quote := "device shall not be cut out" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_566 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.566»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.566», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "equip controlling locomotive in equipped territory with operative responsive apparatus", quote := "locomotive from which brakes are controlled" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_567 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.567»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "a/1", some 1⟩, rules := [{ kind := .duty, who := "train", what := "proceed to communication point at restricted speed", cond := ["no block signal system"], when := "device fails or is cut out", quote := "restricted speed; or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "a/2", some 2⟩, rules := [{ kind := .duty, who := "train", what := "proceed to communication point per signal indication up to 40 mph", cond := ["block signal system in operation"], when := "device fails or is cut out", amt := "<= 40 mph", quote := "according to signal indication but not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "b/1", some 4⟩, rules := [{ kind := .duty, who := "train", what := "continue to absolute block point at restricted speed", cond := ["no block signal system"], when := "report made", quote := "restricted speed; or" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "b/2", some 5⟩, rules := [{ kind := .duty, who := "train", what := "continue to absolute block point per signal up to 40 mph", cond := ["block signal system in operation"], when := "report made", amt := "<= 40 mph", quote := "according to signal indication but not" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "c", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "c/1", some 7⟩, rules := [{ kind := .duty, who := "train", what := "proceed at maximum 59 mph", cond := ["no block system", "passenger train"], when := "absolute block established", amt := "<= 59 mph", quote := "passenger train, 59 miles per" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "c/2", some 8⟩, rules := [{ kind := .duty, who := "train", what := "proceed at maximum 49 mph", cond := ["no block system", "freight train"], when := "absolute block established", amt := "<= 49 mph", quote := "freight train, 49 miles per" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.567», "c/3", some 9⟩, rules := [{ kind := .duty, who := "train", what := "proceed at maximum 79 mph", cond := ["block signal system in operation"], when := "absolute block established", amt := "<= 79 mph", quote := "If a block signal system is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s236_568 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.568»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.568», "", none⟩, rules := [{ kind := .duty, who := "train", what := "not exceed lower speed when cab and roadway speeds differ", quote := "lower speed shall not be exceeded" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_57 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.57»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.57», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "install shunt and fouling wires with two discrete conductors", exc := ["circuit opened by switch circuit controller"], refs := [⟨UsLaw.Cfr.T49.«s236.57», "b", some 1⟩], quote := "shunt wires and fouling wires hereafter" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.57», "b", some 1⟩, rules := [{ kind := .exemption, who := "shunt wires opened by switch circuit controller", what := "exempt from paragraph (a) two-conductor requirement", refs := [⟨UsLaw.Cfr.T49.«s236.57», "a", some 0⟩], quote := "This rule does not apply to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s236_576 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.576»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.576», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "gage roadway elements monthly and test every 6 months", amt := "1 month; 6 months", quote := "elements, except track circuits, including those" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_577 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.577»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.577», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "test test, acknowledgement, and cut-in circuits every 12 months", amt := "12 months", quote := "circuits shall be tested at least" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_58 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.58»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.58», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "bond joints and extend fouling section to prevent clearance interference", quote := "Rail joints within the fouling section" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_586 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.586»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.586», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "inspect and test equipped locomotive daily or within 24 hours pre-departure", exc := ["periodic tests performed every 2 months"], amt := "1 day; 24 hours", refs := [⟨UsLaw.Cfr.T49.«s236.588», "", none⟩], quote := "shall be inspected for damage to" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.586», "b", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "test responsiveness to wayside equipment and cycle locomotive device", quote := "Each equipped locomotive shall be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.586», "c", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "test intermittent/noncoded continuous inductive device pickup within specified limits", quote := "shall be tested to determine that" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s236_587 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.587»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "a", some 0⟩, rules := [{ kind := .duty, who := "railroad", what := "test locomotive apparatus using one of four specified methods", exc := ["equipped with mechanical trip stop"], quote := "apparatus on each locomotive, except a" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "b", some 5⟩, rules := [{ kind := .duty, who := "railroad", what := "perform departure test upon departure or prior to entering territory", quote := "The test shall be made on" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "c", some 6⟩, rules := [{ kind := .effect, who := "locomotive", what := "require only one departure test per 24-hour period", when := "making multiple trips in 24 hours", amt := "24 hours", quote := "only one departure test is required" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "d/1", some 8⟩, rules := [{ kind := .duty, who := "tester", what := "certify test, post cab certification, and leave supervisory office copy", quote := "Whoever performs the test shall certify" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.587», "d/2", some 9⟩, rules := [{ kind := .duty, who := "dispatcher or designated individual", what := "record test results and retain written records for 92 days", cond := ["impractical to leave copy at test"], amt := ">= 92 days", quote := "designated individual at each location, who" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s236_588 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.588»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.588», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "make periodic test of apparatus every 92 days", exc := ["covered by § 236.586"], amt := "92 days", refs := [⟨UsLaw.Cfr.T49.«s236.586», "", none⟩], quote := "periodic test of the automatic train" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_589 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.589»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.589», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.589», "a/1", some 1⟩, rules := [{ kind := .duty, who := "railroad", what := "remove, test, and repair primary torque spring-tension relays biennially", amt := "2 years", quote := "at least once every two years" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.589», "a/2", some 2⟩, rules := [{ kind := .duty, who := "railroad", what := "remove, test, and repair all other relays every six years", amt := "6 years", quote := "at least once every six years" }] },
+      { loc := ⟨UsLaw.Cfr.T49.«s236.589», "b", some 3⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s236_59 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.59»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.59», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain insulated rail joints to prevent track circuit current leakage", quote := "Insulated rail joints shall be maintained" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_590 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.590»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.590», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "inspect, clean, and record pneumatic apparatus per § 229.29(a)", refs := [⟨UsLaw.Cfr.T49.«s229.29», "a", some 0⟩], quote := "apparatus shall be inspected, cleaned, and" },
+        { kind := .duty, who := "railroad", what := "test apparatus per § 236.588 before service after out-of-use credit", refs := [⟨UsLaw.Cfr.T49.«s229.33», "", none⟩, ⟨UsLaw.Cfr.T49.«s236.588», "", none⟩], quote := "apparatus shall be tested in accordance" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_6 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.6», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain hand-operated switch circuit controller and facing-point lock specifications", amt := "0.25 inch, 0.375 inch, 0.0625 inch", quote := "Hand-operated switch equipped with switch circuit" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_60 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.60»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.60», "", none⟩, rules := [{ kind := .prohibition, who := "railroad", what := "install switch shunting circuit", exc := ["track or control circuit opened by circuit controller"], quote := "Switch shunting circuit shall not be" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_601 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.601», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "locate contingency-protection signals stopping distance before stopping point", quote := "Signals controlled by devices used to" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_7 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.7», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "maintain switch-and-lock circuit controller contact positions until locked", quote := "Circuit controller operated by switch-and-lock movement" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_700 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.700», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s236_701 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.701», "", none⟩, rules := [{ kind := .definition, who := "Application, brake; full service", what := "application reducing pressure at service rate until maximum pressure", quote := "An application of the brakes resulting" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_702 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.702»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.702», "", none⟩, rules := [{ kind := .definition, who := "Arm, semaphore", what := "part of semaphore signal displaying aspect consisting of blade and spectacle", quote := "The part of a semaphore signal" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_703 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.703»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.703», "", none⟩, rules := [{ kind := .definition, who := "Aspect", what := "appearance of roadway or cab signal conveying an indication", quote := "The appearance of a roadway signal" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_705 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.705»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.705», "", none⟩, rules := [{ kind := .definition, who := "Bar, locking", what := "bar in interlocking machine to which locking dogs attach", quote := "A bar in an interlocking machine" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_706 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.706»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.706», "", none⟩, rules := [{ kind := .definition, who := "Bed, locking", what := "interlocking machine part containing apparatus used to interlock levers", quote := "That part of an interlocking machine" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_707 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.707»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.707», "", none⟩, rules := [{ kind := .definition, who := "Blade, semaphore", what := "extended part of semaphore arm showing position of arm", quote := "The extended part of a semaphore" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_708 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.708»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.708», "", none⟩, rules := [{ kind := .definition, who := "Block", what := "length of track of defined limits governed by signals", quote := "A length of track of defined" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_709 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.709»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.709», "", none⟩, rules := [{ kind := .definition, who := "Block, absolute", what := "block no train may enter while occupied by another train", quote := "A block in which no train" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_71 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.71»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.71», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "fasten pole line signal wire, avoid wire interference, and support cable", quote := "Signal wire on pole line shall" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_710 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.710»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.710», "", none⟩, rules := [{ kind := .definition, who := "Block, latch", what := "lower extremity of latch rod engaging segment shoulder to hold lever", quote := "The lower extremity of a latch" }] }],
+    worded := [none] }
+
+noncomputable def c_s236_711 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.711»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.711», "", none⟩, rules := [{ kind := .definition, who := "Bond, rail joint", what := "metallic connection attached to adjoining rails ensuring electrical conductivity", quote := "A metallic connection attached to adjoining" }] }],
+    worded := [none] }
 
 noncomputable def c_s236_712 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s236.712»,
@@ -100,6 +748,12 @@ noncomputable def c_s236_729 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s236.729», "", none⟩, rules := [{ kind := .definition, who := "Cock, double heading", what := "valve transferring brake operation control to leading locomotive", quote := "A manually operated valve by means" }] }],
     worded := [none] }
 
+noncomputable def c_s236_73 : Coverage :=
+  { sec := UsLaw.Cfr.T49.«s236.73»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T49.«s236.73», "", none⟩, rules := [{ kind := .duty, who := "railroad", what := "place 750V+ open-wire transmission lines 4+ feet above crossarms", amt := "750 volts, 4 feet", quote := "Open-wire transmission line operating at" }] }],
+    worded := [none] }
+
 noncomputable def c_s236_730 : Coverage :=
   { sec := UsLaw.Cfr.T49.«s236.730»,
     items := [
@@ -130,606 +784,8 @@ noncomputable def c_s236_734 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T49.«s236.734», "", none⟩, rules := [{ kind := .definition, who := "Current of traffic", what := "movement of trains on specified track in designated direction", quote := "The movement of trains on a" }] }],
     worded := [none] }
 
-noncomputable def c_s236_735 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.735»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.735», "", none⟩, rules := [{ kind := .definition, who := "Current, leakage", what := "stray electric current flowing through or across insulation surface", quote := "A stray electric current of relatively" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_736 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.736»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.736», "", none⟩, rules := [{ kind := .definition, who := "Cut-section", what := "non-signal location where two adjoining track circuits end within block", quote := "A location other than a signal" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_737 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.737»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.737», "", none⟩, rules := [{ kind := .definition, who := "Cut-section, relayed", what := "cut-section with adjoining track circuit track relay contacts supplying energy", quote := "A cut-section where the energy" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_738 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.738»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.738», "", none⟩, rules := [{ kind := .definition, who := "Detector, point", what := "circuit controller indicating switch point proximity to stock rail", quote := "A circuit controller which is part" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_739 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.739»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.739», "", none⟩, rules := [{ kind := .definition, who := "Device, acknowledging", what := "manually operated switch or valve to forestall braking or silence cab", quote := "A manually operated electric switch or" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_740 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.740»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.740», "", none⟩, rules := [{ kind := .definition, who := "Device, reset", what := "device releasing brakes after automatic train control brake application", quote := "A device whereby the brakes may" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_741 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.741»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.741», "", none⟩, rules := [{ kind := .definition, who := "Distance, stopping", what := "maximum travel distance during full service braking from maximum speed", quote := "The maximum distance on any portion" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_742 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.742»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.742», "", none⟩, rules := [{ kind := .definition, who := "Dog, locking", what := "steel block on locking bar or tappet accomplishing lever locking", quote := "A steel block attached to a" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_743 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.743»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.743», "", none⟩, rules := [{ kind := .definition, who := "Dog, swing", what := "locking dog mounted free to rotate on trunnion", quote := "A locking dog mounted in such" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_744 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.744»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.744», "", none⟩, rules := [{ kind := .definition, who := "Element, roadway", what := "roadway apparatus portion directly responsive to locomotive apparatus", quote := "That portion of the roadway apparatus" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_745 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.745»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.745», "", none⟩, rules := [{ kind := .definition, who := "Face, locking", what := "locking surface of locking dog, tappet or cross locking", quote := "The locking surface of a locking" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_746 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.746»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.746», "", none⟩, rules := [{ kind := .definition, who := "Feature, restoring", what := "electro-pneumatic switch arrangement applying power to restore full position", quote := "An arrangement on an electro-pneumatic switch" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_747 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.747»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.747», "", none⟩, rules := [{ kind := .definition, who := "Forestall", what := "prevent automatic brake application by acknowledging device or speed control", quote := "As applied to an automatic train" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_749 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.749»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.749», "", none⟩, rules := [{ kind := .definition, who := "Indication", what := "information conveyed by aspect of a signal", quote := "The information conveyed by the aspect" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_750 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.750»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.750», "", none⟩, rules := [{ kind := .definition, who := "Interlocking, automatic", what := "signal arrangement functioning through inherent powers sequencing movements by circuits", quote := "An arrangement of signals, with or" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_751 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.751»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.751», "", none⟩, rules := [{ kind := .definition, who := "Interlocking, manual", what := "signal arrangement operated from interlocking machine with mechanical or electrical locking", quote := "An arrangement of signals and signal" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_752 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.752»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.752», "", none⟩, rules := [{ kind := .definition, who := "Joint, rail, insulated", what := "joint providing electrical insulation between adjoining rails", quote := "A joint in which electrical insulation" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_753 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.753»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.753», "", none⟩, rules := [{ kind := .definition, who := "Limits, interlocking", what := "tracks between opposing home signals of an interlocking", quote := "The tracks between the opposing home" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_754 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.754»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.754», "", none⟩, rules := [{ kind := .definition, who := "Line, open wire", what := "overhead wire line consisting of single conductors", quote := "An overhead wire line consisting of" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_755 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.755»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.755», "", none⟩, rules := [{ kind := .definition, who := "Link, rocker", what := "interlocking machine portion transmitting motion between latch and universal link", quote := "That portion of an interlocking machine" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_756 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.756»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.756», "", none⟩, rules := [{ kind := .definition, who := "Lock, bolt", what := "mechanical lock preventing proceed aspect unless properly positioned and vice versa", quote := "A mechanical lock so arranged that" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_757 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.757»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.757», "", none⟩, rules := [{ kind := .definition, who := "Lock, electric", what := "device preventing movement unless locking member withdrawn by electrical device", quote := "A device to prevent or restrict" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_758 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.758»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.758», "", none⟩, rules := [{ kind := .definition, who := "Lock, electric, forced drop", what := "electric lock with locking member mechanically forced down to locked position", quote := "An electric lock in which the" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_759 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.759»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.759», "", none⟩, rules := [{ kind := .definition, who := "Lock, facing point", what := "mechanical lock comprising plunger stand and plunger engaging lock rod", quote := "A mechanical lock for a switch," }] }],
-    worded := [none] }
-
-noncomputable def c_s236_760 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.760»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.760», "", none⟩, rules := [{ kind := .definition, who := "Locking, approach", what := "electric locking preventing route switch movement while train approaches proceed signal", quote := "Electric locking effective while a train" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_761 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.761»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.761», "", none⟩, rules := [{ kind := .definition, who := "Locking, electric", what := "combination of electric locks and controlling circuits securing units against operation", quote := "The combination of one or more" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_762 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.762»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.762», "", none⟩, rules := [{ kind := .definition, who := "Locking, indication", what := "electric locking preventing lever manipulation or operation upon unit failure", quote := "Electric locking which prevents manipulation of" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_763 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.763»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.763», "", none⟩, rules := [{ kind := .definition, who := "Locking, latch operated", what := "mechanical locking of interlocking machine actuated by lever latch", quote := "The mechanical locking of an interlocking" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_764 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.764»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.764», "", none⟩, rules := [{ kind := .definition, who := "Locking, lever operated", what := "mechanical locking of interlocking machine actuated by lever", quote := "The mechanical locking of an interlocking" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_765 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.765»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.765», "", none⟩, rules := [{ kind := .definition, who := "Locking, mechanical", what := "arrangement of bars, dogs, tappets, and cross locking effecting lever interlocking", quote := "An arrangement of locking bars, dogs," }] }],
-    worded := [none] }
-
-noncomputable def c_s236_766 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.766»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.766», "", none⟩, rules := [{ kind := .definition, who := "Locking, movable bridge", what := "locks, circuit controllers, and electric locks providing movable bridge protection", quote := "The rail locks, bridge locks, bolt" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_767 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.767»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.767», "", none⟩, rules := [{ kind := .definition, who := "Locking, route", what := "electric locking preventing switch movement ahead of train in entered route", quote := "Electric locking, effective when a train" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_768 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.768»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.768», "", none⟩, rules := [{ kind := .definition, who := "Locking, time", what := "locking method preventing route switch movement until time expires after restriction", quote := "A method of locking, either mechanical" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_769 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.769»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.769», "", none⟩, rules := [{ kind := .definition, who := "Locking, traffic", what := "electric locking preventing direction change while track occupied or signaled proceed", quote := "Electric locking which prevents the manipulation" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_770 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.770»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.770», "", none⟩, rules := [{ kind := .definition, who := "Locomotive", what := "self-propelled unit of equipment usable in train service", quote := "A self-propelled unit of equipment which" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_771 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.771»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.771», "", none⟩, rules := [{ kind := .definition, who := "Machine, control", what := "assemblage of manually operated devices controlling traffic control system functions", quote := "An assemblage of manually operated devices" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_772 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.772»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.772», "", none⟩, rules := [{ kind := .definition, who := "Machine, interlocking", what := "assemblage of manually operated levers or devices controlling signals or switches", quote := "An assemblage of manually operated levers" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_773 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.773»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.773», "", none⟩, rules := [{ kind := .definition, who := "Movements, conflicting", what := "movements over conflicting routes", quote := "Movements over conflicting routes." }] }],
-    worded := [none] }
-
-noncomputable def c_s236_774 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.774»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.774», "", none⟩, rules := [{ kind := .definition, who := "Movement, facing", what := "train movement over switch points facing opposite to train movement direction", quote := "The movement of a train over" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_775 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.775»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.775», "", none⟩, rules := [{ kind := .definition, who := "Movement, switch-and-lock", what := "device performing unlocking, operating, and locking functions", quote := "A device, the complete operation of" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_776 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.776»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.776», "", none⟩, rules := [{ kind := .definition, who := "Movement, trailing", what := "train movement over switch points facing direction train is moving", quote := "The movement of a train over" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_777 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.777»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.777», "", none⟩, rules := [{ kind := .definition, who := "Operator, control", what := "employee assigned to operate traffic control system control machine", quote := "An employee assigned to operate the" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_778 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.778»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.778», "", none⟩, rules := [{ kind := .definition, who := "Piece, driving", what := "crank secured to locking shaft imparting movement to locking bar", quote := "A crank secured to a locking" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_779 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.779»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.779», "", none⟩, rules := [{ kind := .definition, who := "Plate, top", what := "metal plate secured to locking bracket keeping cross locking within bracket", quote := "A metal plate secured to a" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_780 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.780»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.780», "", none⟩, rules := [{ kind := .definition, who := "Plunger, facing point lock", what := "part of facing point lock securing lock rod to plunger stand", quote := "That part of a facing point" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_782 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.782»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.782», "", none⟩, rules := [{ kind := .definition, who := "Point, controlled", what := "location where traffic control system functions are controlled from control machine", quote := "A location where signals and/or other" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_783 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.783»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.783», "", none⟩, rules := [{ kind := .definition, who := "Point, stop-indication", what := "point where stop signal would be located absent roadway signals", quote := "As applied to an automatic train" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_784 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.784»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.784», "", none⟩, rules := [{ kind := .definition, who := "Position, deenergized", what := "position assumed by electromagnetic moving member when deprived of operating current", quote := "The position assumed by the moving" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_785 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.785»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.785», "", none⟩, rules := [{ kind := .definition, who := "Position, false restrictive", what := "semaphore arm position more restrictive than it should be", quote := "A position of a semaphore arm" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_786 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.786»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.786», "", none⟩, rules := [{ kind := .definition, who := "Principle, closed circuit", what := "design principle where circuit interruption causes controlled function most restrictive condition", quote := "The principle of circuit design where" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_787 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.787»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.787», "", none⟩, rules := [{ kind := .definition, who := "Protection, cross", what := "arrangement preventing improper switch or signal operation from electrical circuit cross", quote := "An arrangement to prevent the improper" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_787a : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.787a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.787a», "", none⟩, rules := [{ kind := .definition, who := "Railroad", what := "non-highway ground rail/electromagnetic guideway transportation and provider entities", quote := "Railroad means any form of non-highway" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s236.787a», "a", some 0⟩, rules := [{ kind := .definition, who := "railroad", what := "includes commuter or other short-haul passenger service", refs := [⟨UsLaw.Cfr.T49.«s236.787a», "", none⟩], quote := "Commuter or other short-haul railroad passenger" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s236.787a», "b", some 1⟩, rules := [{ kind := .definition, who := "railroad", what := "includes high speed ground systems connecting metropolitan areas", refs := [⟨UsLaw.Cfr.T49.«s236.787a», "", none⟩], quote := "High speed ground transportation systems that" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s236_788 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.788»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.788», "", none⟩, rules := [{ kind := .definition, who := "Receiver", what := "locomotive device positioned to be influenced or actuated by roadway element", quote := "A device on a locomotive, so" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_789 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.789»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.789», "", none⟩, rules := [{ kind := .definition, who := "Relay, timing", what := "relay holding contacts unchanged until expiration of definite time after energization", quote := "A relay which will not close" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_790 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.790»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.790», "", none⟩, rules := [{ kind := .definition, who := "Release, time", what := "device preventing operative unit operation until expiration of predetermined time interval", quote := "A device used to prevent the" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_791 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.791»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.791», "", none⟩, rules := [{ kind := .definition, who := "Release, value", what := "electrical value at which electromagnetic moving member moves to deenergized position", quote := "The electrical value at which the" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_792 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.792»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.792», "", none⟩, rules := [{ kind := .definition, who := "Reservoir, equalizing", what := "air reservoir adding volume to brake valve for uniform service reductions", quote := "An air reservoir connected with and" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_793 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.793»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.793», "", none⟩, rules := [{ kind := .definition, who := "Rod, lock", what := "rod through which locking plunger extends when switch or derail positioned", quote := "A rod, attached to the front" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_794 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.794»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.794», "", none⟩, rules := [{ kind := .definition, who := "Rod, up-and-down", what := "rod connecting semaphore arm to signal operating mechanism", quote := "A rod used for connecting the" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_795 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.795»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.795», "", none⟩, rules := [{ kind := .definition, who := "Route", what := "course or way which is, or is to be, traveled", quote := "The course or way which is," }] }],
-    worded := [none] }
-
-noncomputable def c_s236_796 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.796»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.796», "", none⟩, rules := [{ kind := .definition, who := "Routes, conflicting", what := "two or more routes over which simultaneous movements risk collision", quote := "Two or more routes, opposing, converging" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_797 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.797»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.797», "", none⟩, rules := [{ kind := .definition, who := "Route, interlocked", what := "route within interlocking limits", quote := "A route within interlocking limits." }] }],
-    worded := [none] }
-
-noncomputable def c_s236_798 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.798»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.798», "", none⟩, rules := [{ kind := .definition, who := "Section, dead", what := "track section whose rails are not part of a track circuit", quote := "A section of track, either within" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_799 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.799»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.799», "", none⟩, rules := [{ kind := .definition, who := "Section, fouling", what := "track section between switch points and clearance point in turnout", quote := "The section of track between the" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_800 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.800»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.800», "", none⟩, rules := [{ kind := .definition, who := "Sheet, locking", what := "description in tabular form of interlocking machine locking operations", quote := "A description in tabular form of" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_801 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.801»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.801», "", none⟩, rules := [{ kind := .definition, who := "Shoe, latch", what := "casting holding latch rod and latch block to interlocking machine lever", quote := "The casting by means of which" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_802 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.802»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.802», "", none⟩, rules := [{ kind := .definition, who := "Shunt", what := "by-path in an electrical circuit", quote := "A by-path in an electrical circuit." }] }],
-    worded := [none] }
-
-noncomputable def c_s236_802a : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.802a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.802a», "", none⟩, rules := [{ kind := .definition, who := "Siding", what := "auxiliary track for meeting or passing trains", quote := "An auxiliary track for meeting or" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_803 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.803»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.803», "", none⟩, rules := [{ kind := .definition, who := "Signal, approach", what := "roadway signal governing approach to another signal and furnishing advance indication", quote := "A roadway signal used to govern" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_804 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.804»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.804», "", none⟩, rules := [{ kind := .definition, who := "Signal, block", what := "roadway signal operated automatically or manually at block entrance", quote := "A roadway signal operated either automatically" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_805 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.805»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.805», "", none⟩, rules := [{ kind := .definition, who := "Signal, cab", what := "signal in cab indicating condition affecting movement", quote := "A signal located in engineman's compartment" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_806 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.806»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.806», "", none⟩, rules := [{ kind := .definition, who := "Signal, home", what := "roadway signal at route or block entrance governing entry and use", quote := "A roadway signal at the entrance" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_807 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.807»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.807», "", none⟩, rules := [{ kind := .definition, who := "Signal, interlocking", what := "roadway signal governing movements into or within interlocking limits", quote := "A roadway signal which governs movements" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_808 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.808»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.808», "", none⟩, rules := [{ kind := .definition, who := "Signals, opposing", what := "roadway signals governing movements in opposite directions on same track", quote := "Roadway signals which govern movements in" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_809 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.809»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.809», "", none⟩, rules := [{ kind := .definition, who := "Signal, slotted mechanical", what := "mechanically operated signal with electromagnetic device allowing electrical control", quote := "A mechanically operated signal with an" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_810 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.810»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.810», "", none⟩, rules := [{ kind := .definition, who := "Spectacle, semaphore arm", what := "semaphore arm part holding roundels and fastening blade", quote := "That part of a semaphore arm" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_811 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.811»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.811», "", none⟩, rules := [{ kind := .definition, who := "Speed, medium", what := "speed not exceeding 40 miles per hour", amt := "<= 40 mph", quote := "A speed not exceeding 40 miles" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_812 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.812»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.812», "", none⟩, rules := [{ kind := .definition, who := "Speed, restricted", what := "speed permitting stopping within half range of vision, maximum 20 mph", amt := "<= 20 mph", quote := "A speed that will permit stopping" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_813 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.813»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.813», "", none⟩, rules := [{ kind := .definition, who := "Speed, slow", what := "speed not exceeding 20 miles per hour", amt := "<= 20 mph", quote := "A speed not exceeding 20 miles" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_813a : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.813a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.813a», "", none⟩, rules := [{ kind := .definition, who := "State, most restrictive", what := "mode equivalent to track relay in deenergized position", quote := "The mode of an electric or" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_814 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.814»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.814», "", none⟩, rules := [{ kind := .definition, who := "Station, control", what := "place where traffic control system control machine is located", quote := "The place where the control machine" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_815 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.815»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.815», "", none⟩, rules := [{ kind := .definition, who := "Stop", what := "device secured to locking bar to limit its movement", quote := "As applied to mechanical locking, a" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_816 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.816»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.816», "", none⟩, rules := [{ kind := .definition, who := "Superiority of trains", what := "precedence conferred on train by order, class, or direction", quote := "The precedence conferred upon one train" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_817 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.817»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.817», "", none⟩, rules := [{ kind := .definition, who := "Switch, electro-pneumatic", what := "switch operated by electro-pneumatic switch-and-lock movement", quote := "A switch operated by an electro-pneumatic" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_818 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.818»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.818», "", none⟩, rules := [{ kind := .definition, who := "Switch, facing point", what := "switch whose points face oncoming signaled traffic", quote := "A switch, the points of which" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_819 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.819»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.819», "", none⟩, rules := [{ kind := .definition, who := "Switch, hand operated", what := "non-interlocked switch operable only manually", quote := "A non-interlocked switch which can only" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_820 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.820»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.820», "", none⟩, rules := [{ kind := .definition, who := "Switch, interlocked", what := "switch within interlocking limits whose control is interlocked with interlocking functions", quote := "A switch within the interlocking limits" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_820a : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.820a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.820a», "", none⟩, rules := [{ kind := .definition, who := "Switch, power-operated", what := "switch operated by electrically, hydraulically, or pneumatically driven movement", quote := "A switch operated by an electrically," }] }],
-    worded := [none] }
-
-noncomputable def c_s236_821 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.821»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.821», "", none⟩, rules := [{ kind := .definition, who := "Switch, sectionalizing", what := "switch disconnecting power line section from energy source", quote := "A switch for disconnecting a section" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_822 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.822»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.822», "", none⟩, rules := [{ kind := .definition, who := "Switch, spring", what := "switch forcing points to original position under spring compression after trailing", quote := "A switch equipped with a spring" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_823 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.823»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.823», "", none⟩, rules := [{ kind := .definition, who := "Switch, trailing point", what := "switch whose points face away from oncoming signaled traffic", quote := "A switch, the points of which" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_824 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.824»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.824», "", none⟩, rules := [{ kind := .definition, who := "System, automatic block signal", what := "block signal system governed by automatic block signal, cab signal, both", quote := "A block signal system wherein the" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_825 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.825»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.825», "", none⟩, rules := [{ kind := .definition, who := "System, automatic train control", what := "system automatically causing full service braking or speed restriction braking", quote := "A system so arranged that its" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s236.825», "a", some 0⟩, rules := [{ kind := .definition, who := "automatic train control system", what := "system resulting in full service brake application stopping train", refs := [⟨UsLaw.Cfr.T49.«s236.825», "", none⟩], quote := "A full service application of the brakes" }] },
-      { loc := ⟨UsLaw.Cfr.T49.«s236.825», "b", some 1⟩, rules := [{ kind := .definition, who := "automatic train control system", what := "system resulting in brake application when exceeding speed restriction", refs := [⟨UsLaw.Cfr.T49.«s236.825», "", none⟩], quote := "an application of the brakes when" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s236_826 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.826»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.826», "", none⟩, rules := [{ kind := .definition, who := "System, automatic train stop", what := "system automatically applying brakes until train comes to stop", quote := "A system so arranged that its" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_827 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.827»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.827», "", none⟩, rules := [{ kind := .definition, who := "System, block signal", what := "method of governing train movements in blocks by block/cab signals", quote := "A method of governing the movement" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_828 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.828»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.828», "", none⟩, rules := [{ kind := .definition, who := "System, traffic control", what := "block signal system where block signal indications supersede train superiority", quote := "A block signal system under which" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_829 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.829»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.829», "", none⟩, rules := [{ kind := .definition, who := "Terminal, initial", what := "starting point of a locomotive for a trip", quote := "The starting point of a locomotive" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_830 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.830»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.830», "", none⟩, rules := [{ kind := .definition, who := "Time, acknowledging", what := "predetermined time within which automatic braking may be forestalled", quote := "As applied to an intermittent automatic" }] }],
-    worded := [none] }
-
-noncomputable def c_s236_831 : Coverage :=
-  { sec := UsLaw.Cfr.T49.«s236.831»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T49.«s236.831», "", none⟩, rules := [{ kind := .definition, who := "Time, delay", what := "elapsed time from restrictive indication detection until brake application begins", quote := "As applied to an automatic train" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s236_712, c_s236_713, c_s236_714, c_s236_717, c_s236_718, c_s236_719, c_s236_720, c_s236_721, c_s236_722, c_s236_723, c_s236_724, c_s236_725, c_s236_726, c_s236_727, c_s236_728, c_s236_729, c_s236_730, c_s236_731, c_s236_732, c_s236_733, c_s236_734, c_s236_735, c_s236_736, c_s236_737, c_s236_738, c_s236_739, c_s236_740, c_s236_741, c_s236_742, c_s236_743, c_s236_744, c_s236_745, c_s236_746, c_s236_747, c_s236_749, c_s236_750, c_s236_751, c_s236_752, c_s236_753, c_s236_754, c_s236_755, c_s236_756, c_s236_757, c_s236_758, c_s236_759, c_s236_760, c_s236_761, c_s236_762, c_s236_763, c_s236_764, c_s236_765, c_s236_766, c_s236_767, c_s236_768, c_s236_769, c_s236_770, c_s236_771, c_s236_772, c_s236_773, c_s236_774, c_s236_775, c_s236_776, c_s236_777, c_s236_778, c_s236_779, c_s236_780, c_s236_782, c_s236_783, c_s236_784, c_s236_785, c_s236_786, c_s236_787, c_s236_787a, c_s236_788, c_s236_789, c_s236_790, c_s236_791, c_s236_792, c_s236_793, c_s236_794, c_s236_795, c_s236_796, c_s236_797, c_s236_798, c_s236_799, c_s236_800, c_s236_801, c_s236_802, c_s236_802a, c_s236_803, c_s236_804, c_s236_805, c_s236_806, c_s236_807, c_s236_808, c_s236_809, c_s236_810, c_s236_811, c_s236_812, c_s236_813, c_s236_813a, c_s236_814, c_s236_815, c_s236_816, c_s236_817, c_s236_818, c_s236_819, c_s236_820, c_s236_820a, c_s236_821, c_s236_822, c_s236_823, c_s236_824, c_s236_825, c_s236_826, c_s236_827, c_s236_828, c_s236_829, c_s236_830, c_s236_831]
+noncomputable def all : List Coverage := [c_s236_337, c_s236_338, c_s236_339, c_s236_340, c_s236_341, c_s236_342, c_s236_376, c_s236_377, c_s236_378, c_s236_379, c_s236_380, c_s236_381, c_s236_382, c_s236_383, c_s236_384, c_s236_386, c_s236_387, c_s236_4, c_s236_401, c_s236_402, c_s236_403, c_s236_404, c_s236_405, c_s236_407, c_s236_408, c_s236_410, c_s236_426, c_s236_476, c_s236_5, c_s236_501, c_s236_502, c_s236_503, c_s236_504, c_s236_505, c_s236_506, c_s236_507, c_s236_508, c_s236_509, c_s236_51, c_s236_511, c_s236_512, c_s236_513, c_s236_514, c_s236_515, c_s236_516, c_s236_52, c_s236_526, c_s236_527, c_s236_528, c_s236_529, c_s236_53, c_s236_531, c_s236_532, c_s236_534, c_s236_54, c_s236_55, c_s236_551, c_s236_552, c_s236_553, c_s236_554, c_s236_555, c_s236_556, c_s236_557, c_s236_56, c_s236_560, c_s236_562, c_s236_563, c_s236_564, c_s236_565, c_s236_566, c_s236_567, c_s236_568, c_s236_57, c_s236_576, c_s236_577, c_s236_58, c_s236_586, c_s236_587, c_s236_588, c_s236_589, c_s236_59, c_s236_590, c_s236_6, c_s236_60, c_s236_601, c_s236_7, c_s236_700, c_s236_701, c_s236_702, c_s236_703, c_s236_705, c_s236_706, c_s236_707, c_s236_708, c_s236_709, c_s236_71, c_s236_710, c_s236_711, c_s236_712, c_s236_713, c_s236_714, c_s236_717, c_s236_718, c_s236_719, c_s236_720, c_s236_721, c_s236_722, c_s236_723, c_s236_724, c_s236_725, c_s236_726, c_s236_727, c_s236_728, c_s236_729, c_s236_73, c_s236_730, c_s236_731, c_s236_732, c_s236_733, c_s236_734]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s236_712, c_s236_713, c_s236_714, c_s236_717, c_s236_718, c_s236_719, c_s236_720, c_s236_721, c_s236_722, c_s236_723, c_s236_724, c_s236_725, c_s236_726, c_s236_727, c_s236_728, c_s236_729, c_s236_730, c_s236_731, c_s236_732, c_s236_733, c_s236_734, c_s236_735, c_s236_736, c_s236_737, c_s236_738, c_s236_739, c_s236_740, c_s236_741, c_s236_742, c_s236_743, c_s236_744, c_s236_745, c_s236_746, c_s236_747, c_s236_749, c_s236_750, c_s236_751, c_s236_752, c_s236_753, c_s236_754, c_s236_755, c_s236_756, c_s236_757, c_s236_758, c_s236_759, c_s236_760, c_s236_761, c_s236_762, c_s236_763, c_s236_764, c_s236_765, c_s236_766, c_s236_767, c_s236_768, c_s236_769, c_s236_770, c_s236_771, c_s236_772, c_s236_773, c_s236_774, c_s236_775, c_s236_776, c_s236_777, c_s236_778, c_s236_779, c_s236_780, c_s236_782, c_s236_783, c_s236_784, c_s236_785, c_s236_786, c_s236_787, c_s236_787a, c_s236_788, c_s236_789, c_s236_790, c_s236_791, c_s236_792, c_s236_793, c_s236_794, c_s236_795, c_s236_796, c_s236_797, c_s236_798, c_s236_799, c_s236_800, c_s236_801, c_s236_802, c_s236_802a, c_s236_803, c_s236_804, c_s236_805, c_s236_806, c_s236_807, c_s236_808, c_s236_809, c_s236_810, c_s236_811, c_s236_812, c_s236_813, c_s236_813a, c_s236_814, c_s236_815, c_s236_816, c_s236_817, c_s236_818, c_s236_819, c_s236_820, c_s236_820a, c_s236_821, c_s236_822, c_s236_823, c_s236_824, c_s236_825, c_s236_826, c_s236_827, c_s236_828, c_s236_829, c_s236_830, c_s236_831].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s236_337, c_s236_338, c_s236_339, c_s236_340, c_s236_341, c_s236_342, c_s236_376, c_s236_377, c_s236_378, c_s236_379, c_s236_380, c_s236_381, c_s236_382, c_s236_383, c_s236_384, c_s236_386, c_s236_387, c_s236_4, c_s236_401, c_s236_402, c_s236_403, c_s236_404, c_s236_405, c_s236_407, c_s236_408, c_s236_410, c_s236_426, c_s236_476, c_s236_5, c_s236_501, c_s236_502, c_s236_503, c_s236_504, c_s236_505, c_s236_506, c_s236_507, c_s236_508, c_s236_509, c_s236_51, c_s236_511, c_s236_512, c_s236_513, c_s236_514, c_s236_515, c_s236_516, c_s236_52, c_s236_526, c_s236_527, c_s236_528, c_s236_529, c_s236_53, c_s236_531, c_s236_532, c_s236_534, c_s236_54, c_s236_55, c_s236_551, c_s236_552, c_s236_553, c_s236_554, c_s236_555, c_s236_556, c_s236_557, c_s236_56, c_s236_560, c_s236_562, c_s236_563, c_s236_564, c_s236_565, c_s236_566, c_s236_567, c_s236_568, c_s236_57, c_s236_576, c_s236_577, c_s236_58, c_s236_586, c_s236_587, c_s236_588, c_s236_589, c_s236_59, c_s236_590, c_s236_6, c_s236_60, c_s236_601, c_s236_7, c_s236_700, c_s236_701, c_s236_702, c_s236_703, c_s236_705, c_s236_706, c_s236_707, c_s236_708, c_s236_709, c_s236_71, c_s236_710, c_s236_711, c_s236_712, c_s236_713, c_s236_714, c_s236_717, c_s236_718, c_s236_719, c_s236_720, c_s236_721, c_s236_722, c_s236_723, c_s236_724, c_s236_725, c_s236_726, c_s236_727, c_s236_728, c_s236_729, c_s236_73, c_s236_730, c_s236_731, c_s236_732, c_s236_733, c_s236_734].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T49.N18

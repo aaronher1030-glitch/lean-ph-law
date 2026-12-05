@@ -1,1107 +1,1631 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T7.S30
-import UsLaw.Cfr.T7.S9
-import UsLaw.Usc.T7.S2
+import UsLaw.Cfr.T2.S4
+import UsLaw.Cfr.T7.S0
+import UsLaw.Cfr.T7.S25
+import UsLaw.Cfr.T7.S31
+import UsLaw.Usc.T16.S1
+import UsLaw.Usc.T16.S13
+import UsLaw.Usc.T29.S3
+import UsLaw.Usc.T35.S0
+import UsLaw.Usc.T5.S1
+import UsLaw.Usc.T7.S10
+import UsLaw.Usc.T7.S3
+import UsLaw.Usc.T7.S4
+import UsLaw.Usc.T7.S5
+import UsLaw.Usc.T7.S6
+import UsLaw.Usc.T7.S8
+import UsLaw.Usc.T7.S9
+import UsLaw.Usc.T8.S0
 
 namespace UsLaw.Rules.Cfr.T7.N59
 open UsLaw
 
-noncomputable def c_s986_49 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.49»,
+noncomputable def c_s3403_9 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3403.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.49», "", none⟩, rules := [{ kind := .duty, who := "nominee for Council member or alternate", what := "qualify prior to selection by agreeing to serve", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3403.9», "", none⟩, rules := [{ kind := .procedure, who := "NIFA", what := "provide submission deadline date and instructions in solicitation or correspondence", quote := "will provide the deadline date for" }] }],
     worded := [none] }
 
-noncomputable def c_s986_5 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.5»,
+noncomputable def c_s3404_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3404.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.5», "", none⟩, rules := [{ kind := .definition, who := "To certify", what := "issuance of inspection certification by inspection service", quote := "To certify means the issuance of" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.1», "", none⟩, rules := [{ kind := .effect, who := "Secretary's regulations", what := "govern availability of NIFA records to public", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩], quote := "govern the availability of records" }] }],
     worded := [none] }
 
-noncomputable def c_s986_50 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.50»,
+noncomputable def c_s3404_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3404.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.50», "a", some 0⟩, rules := [{ kind := .effect, who := "Council member and alternate term", what := "four years, subject to staggered terms for second Council", amt := "4 years", refs := [⟨UsLaw.Cfr.T7.«s986.50», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s986.50», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s986.50», "a/3", some 3⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.50», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.50», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.50», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.50», "b", some 4⟩, rules := [{ kind := .prohibition, who := "Council member or alternate", what := "serve more than eight consecutive years", amt := "8 years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.50», "c", some 5⟩, rules := [{ kind := .duty, who := "member and alternate member", what := "continue to serve until successor is selected and qualified", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.50», "d", some 6⟩, rules := [{ kind := .effect, who := "term of office start date", what := "begins as set forth in bylaws or Secretary direction", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.50», "e", some 7⟩, rules := [{ kind := .power, who := "Council", what := "recommend revisions to term start date, length, and limits", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s986_51 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.51», "", none⟩, rules := [{ kind := .procedure, who := "Council", what := "fill vacancy for unexpired term by majority vote", quote := "" },
-        { kind := .duty, who := "Secretary", what := "notify Council if person selected to fill vacancy is unqualified", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.2», "", none⟩, rules := [{ kind := .permission, who := "public", what := "request access to materials maintained by NIFA", refs := [⟨UsLaw.Usc.T5.«s552», "a/2", some 7⟩], quote := "Members of the public may" }] }],
     worded := [none] }
 
-noncomputable def c_s986_52 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.52»,
+noncomputable def c_s3404_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3404.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.52», "", none⟩, rules := [{ kind := .prohibition, who := "Council members and alternates", what := "receive compensation for service", quote := "" },
-        { kind := .right, who := "Council members and alternates", what := "reimbursement for reasonable and necessary expenses", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.3», "", none⟩, rules := [{ kind := .procedure, who := "requester", what := "submit FOIA record requests to FOIA Coordinator", refs := [⟨UsLaw.Usc.T5.«s552», "a/3", some 19⟩, ⟨UsLaw.Cfr.T7.«s1.5», "", none⟩], quote := "Requests for records of NIFA" },
+        { kind := .power, who := "FOIA Coordinator", what := "make determinations regarding record requests", refs := [⟨UsLaw.Cfr.T7.«s1.3», "c", some 10⟩], quote := "FOIA Coordinator is delegated authority" }] }],
     worded := [none] }
 
-noncomputable def c_s986_53 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.53»,
+noncomputable def c_s3404_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3404.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.53», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.53», "a", some 0⟩, rules := [{ kind := .power, who := "Council", what := "administer part provisions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.53», "b", some 1⟩, rules := [{ kind := .power, who := "Council", what := "make bylaws, rules, and regulations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.53», "c", some 2⟩, rules := [{ kind := .power, who := "Council", what := "receive, investigate, and report complaints of violations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.53», "d", some 3⟩, rules := [{ kind := .power, who := "Council", what := "recommend amendments to this part to Secretary", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s986_54 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "act as intermediary between Secretary and handlers or growers", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "b", some 1⟩, rules := [{ kind := .duty, who := "Council", what := "keep minute books and records subject to Secretary examination", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "c", some 2⟩, rules := [{ kind := .duty, who := "Council", what := "furnish meeting reports and requested information to Secretary", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "d", some 3⟩, rules := [{ kind := .power, who := "Council", what := "appoint employees, determine salaries, define duties, and fix bonds", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "e", some 4⟩, rules := [{ kind := .duty, who := "Council", what := "audit books annually and file three copies with Secretary", amt := "3 copies", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "f", some 5⟩, rules := [{ kind := .duty, who := "Council", what := "investigate pecan conditions and assemble data", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "g", some 6⟩, rules := [{ kind := .duty, who := "Council", what := "investigate compliance with part provisions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.54», "h", some 7⟩, rules := [{ kind := .power, who := "Council", what := "recommend bylaws, rules, and regulations for part administration", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s986_55 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "a", some 0⟩, rules := [{ kind := .duty, who := "members of the Council", what := "select a chairman from their membership", quote := "shall select a chairman from their" },
-        { kind := .power, who := "members of the Council", what := "select other officers and adopt rules for Council business", quote := "shall select such other officers and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "b", some 1⟩, rules := [{ kind := .permission, who := "Council", what := "provide for meetings by telephone or other communication", quote := "may provide for meetings by telephone" },
-        { kind := .duty, who := "Council", what := "promptly confirm in writing any vote cast at meeting", quote := "shall be confirmed promptly in writing" },
-        { kind := .duty, who := "Council", what := "give Secretary same notice of meetings as members", quote := "shall give the Secretary the same" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c", some 2⟩, rules := [{ kind := .definition, who := "quorum of the Council", what := "any twelve voting Council members", quote := "shall be any twelve voting Council" },
-        { kind := .effect, who := "majority vote of members present", what := "constitutes act of the Council", exc := ["c/1", "c/2"], quote := "shall constitute the act of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "establishment of or changes to by-laws", what := "requires two-thirds concurring vote of Council", amt := "12 members", quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "appointment or administrative issues regarding manager or CEO", what := "requires two-thirds concurring vote of Council", amt := "12 members", quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/iii", some 6⟩, rules := [{ kind := .effect, who := "Council budget action", what := "requires two-thirds concurring vote of Council", amt := "12 members", quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/iv", some 7⟩, rules := [{ kind := .effect, who := "Council assessment action", what := "requires two-thirds concurring vote of Council", amt := "12 members", quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/v", some 8⟩, rules := [{ kind := .effect, who := "Council compliance and audit action", what := "requires two-thirds concurring vote of Council", amt := "12 members", quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/vi", some 9⟩, rules := [{ kind := .effect, who := "reestablishment of regions or reapportionment of membership", what := "requires two-thirds concurring vote of Council", amt := "12 members", quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/vii", some 10⟩, rules := [{ kind := .effect, who := "modifying definitions of grower and sheller", what := "requires two-thirds concurring vote of Council", amt := "12 members", quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/viii", some 11⟩, rules := [{ kind := .effect, who := "research or promotion activities under § 986.68", what := "requires two-thirds concurring vote of Council", amt := "12 members", refs := [⟨UsLaw.Cfr.T7.«s986.68», "", none⟩], quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/ix", some 12⟩, rules := [{ kind := .effect, who := "grade quality and size regulation under § 986.69(a)(1)-(2)", what := "requires two-thirds concurring vote of Council", amt := "12 members", refs := [⟨UsLaw.Cfr.T7.«s986.69», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s986.69», "a/2", some 2⟩], quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/1/x", some 13⟩, rules := [{ kind := .effect, who := "pack and container regulation under § 986.69(a)(3)", what := "requires two-thirds concurring vote of Council", amt := "12 members", refs := [⟨UsLaw.Cfr.T7.«s986.69», "a/3", some 3⟩], quote := "shall require a two-thirds" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.55», "c/2", some 14⟩, rules := [{ kind := .effect, who := "securing commercial bank loans or emergency financial assistance", what := "requires unanimous vote of all members present", exc := ["emergency warrants immediate attention"], quote := "shall require a unanimous vote of" },
-        { kind := .permission, who := "Council", what := "take financing vote via videoconference or phone conference", cond := ["emergency warrants immediate attention", "face-to-face meeting not possible"], quote := "a vote for financing may be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s986_56 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.56», "", none⟩, rules := [{ kind := .effect, who := "members, alternates, agents, and employees", what := "subject to removal or suspension by Secretary anytime", quote := "shall be subject to removal or" },
-        { kind := .right, who := "Secretary", what := "disapprove any regulation, decision, determination, or act", quote := "continuing right of the Secretary to" },
-        { kind := .effect, who := "disapproved regulation, decision, determination, or act", what := "deemed null and void upon disapproval", exc := ["acts done in reliance or compliance"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_57 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.57», "a", some 0⟩, rules := [{ kind := .duty, who := "Council", what := "use all received funds solely for specified purposes", quote := "shall be used solely for the" },
-        { kind := .power, who := "Secretary", what := "require Council and members to account for funds", quote := "Secretary may require the Council and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.57», "b", some 1⟩, rules := [{ kind := .duty, who := "departing member or employee", what := "deliver all Council property to successor or Council", when := "upon death, resignation, removal, disqualification, or expiration", quote := "shall be delivered to their successor" },
-        { kind := .duty, who := "departing member or employee", what := "execute assignments to vest full title in Council", when := "upon death, resignation, removal, disqualification, or expiration", quote := "such assignments and other instruments shall" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s986_58 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.58»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.58», "", none⟩, rules := [{ kind := .power, who := "Council", what := "recommend reestablishment of regions, reapportionment, and representation changes", quote := "Council may recommend, subject to approval" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.58», "a", some 0⟩, rules := [{ kind := .procedure, who := "Council", what := "consider shifts in acreage during recent years", quote := "Shifts in acreage within regions and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.58», "b", some 1⟩, rules := [{ kind := .procedure, who := "Council", what := "consider importance of new production to existing regions", quote := "The importance of new production in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.58», "c", some 2⟩, rules := [{ kind := .procedure, who := "Council", what := "consider equitable relationship between apportionment and regions", quote := "The equitable relationship between Council apportionment" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.58», "d", some 3⟩, rules := [{ kind := .procedure, who := "Council", what := "consider changes in industry structure or crop percentages", quote := "Changes in industry structure and/or the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.58», "e", some 4⟩, rules := [{ kind := .procedure, who := "Council", what := "consider other relevant factors", quote := "Other relevant factors." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s986_6 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.6»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.6», "", none⟩, rules := [{ kind := .definition, who := "Confidential data or information", what := "data constituting trade secrets or disclosing business operations", quote := "Confidential data or information submitted to" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_60 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.60»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.60», "", none⟩, rules := [{ kind := .duty, who := "Council", what := "prepare budget of income and expenditures", when := "before beginning of each fiscal year", quote := "Council shall prepare a budget of" },
-        { kind := .power, who := "Council", what := "recommend rate of assessment to defray proposed expenditures", quote := "Council may recommend a rate of" },
-        { kind := .duty, who := "Council", what := "present budget with explanatory report to Secretary", quote := "Council shall present such budget to" },
-        { kind := .effect, who := "Council budget, report, and rate recommendation", what := "subject to Secretary approval", quote := "all shall be subject to Secretary" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_61 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.61»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "a", some 0⟩, rules := [{ kind := .duty, who := "handler who first handles inshell pecans", what := "pay assessments to the Council", quote := "shall pay assessments to the Council" },
-        { kind := .effect, who := "assessments collected each fiscal year", what := "defray reasonable expenses incurred by Council", quote := "Assessments collected each fiscal year shall" },
-        { kind := .effect, who := "handler's share of assessments", what := "equal to ratio of handled inshell pecans", quote := "share of assessments paid to the" },
-        { kind := .permission, who := "handler", what := "avail themselves of inter-handler transfer", refs := [⟨UsLaw.Cfr.T7.«s986.62», "", none⟩], quote := "Handlers may avail themselves of an" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "fix three base rates of assessment annually", quote := "Secretary shall fix three base rates" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "c", some 2⟩, rules := [{ kind := .effect, who := "initial assessment rates per classification", what := "set within prescribed penny ranges per pound", when := "during initial four years of order", quote := "initial assessment rates per classification shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "d", some 3⟩, rules := [{ kind := .effect, who := "subsequent assessment rates", what := "not exceed two percent of aggregate prices", refs := [⟨UsLaw.Cfr.T7.«s986.61», "c", some 2⟩], quote := "Subsequent assessment rates shall not exceed" },
-        { kind := .power, who := "Council", what := "recommend revisions to calculation or assessment ranges", when := "after four years from order implementation", quote := "Council may recommend, subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "e", some 4⟩, rules := [{ kind := .power, who := "Council", what := "revise assessment rates with Secretary approval", when := "prior to final billing of assessment", quote := "Council, with the approval of the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "f", some 5⟩, rules := [{ kind := .permission, who := "Council", what := "accept advance assessment payments and borrow money", amt := "max 50 percent of projected assessment revenue", quote := "Council may accept the payment of" },
-        { kind := .duty, who := "Council", what := "repay borrowed loan within five years", quote := "loan must be repaid within five" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "g", some 6⟩, rules := [{ kind := .effect, who := "delinquent assessment", what := "increased by late payment and/or interest charge", cond := ["handler fails to pay within prescribed time"], quote := "assessment may be increased by a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "h", some 7⟩, rules := [{ kind := .effect, who := "handler warehousing inshell pecans on August 31", what := "identified as first handler and pays assessed rate", when := "on August 31 of each year", quote := "shall be identified as the first" },
-        { kind := .power, who := "Council", what := "recommend revision of August 31 first handler terms", quote := "terms of this paragraph may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.61», "h/i", some 8⟩, rules := [{ kind := .effect, who := "grower-warehoused inventories from current fiscal year", what := "ineligible for inter-handler transfer treatment", when := "on August 31 of each year", quote := "cease to be eligible for inter-handler" },
-        { kind := .duty, who := "first handler handling grower-warehoused inventory", what := "pay assessment in accordance with prevailing rates", quote := "will require the first handler that" },
-        { kind := .power, who := "Council", what := "recommend revision of inventory transfer terms", quote := "terms of this paragraph may be" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s986_62 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.62»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.62», "", none⟩, rules := [{ kind := .permission, who := "handler inside production area", what := "transfer inshell pecans to another handler for handling", exc := ["as provided in § 986.61(h) and (i)"], refs := [⟨UsLaw.Cfr.T7.«s986.61», "h", some 7⟩, ⟨UsLaw.Cfr.T7.«s986.61», "h/i", some 8⟩], quote := "may transfer inshell pecans to another" },
-        { kind := .effect, who := "receiving handler", what := "may assume assessments or marketing order requirements", quote := "may be assumed by the receiving" },
-        { kind := .power, who := "Council", what := "establish methods and procedures to record transfers", quote := "Council, with the approval of the" },
-        { kind := .duty, who := "handler transferring inshell pecans", what := "document transfers with approved forms or electronic receipts", quote := "inter-handler transfers will be documented" },
-        { kind := .duty, who := "handler transferring inshell pecans", what := "send copies of transfer form to parties and Council", quote := "require that copies be sent to" },
-        { kind := .duty, who := "handler transferring inshell pecans", what := "state assessment responsibilities on transfer forms", quote := "forms must state which handler has" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_63 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.63»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.63», "", none⟩, rules := [{ kind := .permission, who := "Council", what := "accept voluntary contributions", cond := ["free from encumbrances or use restrictions"], quote := "Council may accept voluntary contributions. Such" },
-        { kind := .duty, who := "Council", what := "retain complete control of voluntary contribution use", quote := "Council shall retain complete control of" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_64 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.64»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Council", what := "refund excess funds proportionately", exc := ["retained in reserve under paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T7.«s986.64», "a/2", some 2⟩], quote := "shall be refunded proportionately to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "a/2", some 2⟩, rules := [{ kind := .power, who := "Council", what := "carry over excess funds into reserves", exc := ["reserve funds equal approximately three years' expenses"], quote := "may carry over excess funds into" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "Council", what := "use reserve funds to defray pre-assessment expenses", quote := "defray expenses during any fiscal period" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "Council", what := "use reserve funds to cover deficits", quote := "cover deficits incurred during any fiscal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "a/2/iii", some 5⟩, rules := [{ kind := .permission, who := "Council", what := "use reserve funds during suspension of part", quote := "defray expenses incurred during any period" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "a/2/iv", some 6⟩, rules := [{ kind := .permission, who := "Council", what := "use reserve funds for liquidation expenses upon termination", quote := "cover necessary expenses of liquidation in" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "b", some 7⟩, rules := [{ kind := .duty, who := "Secretary", what := "dispose of non-liquidation funds upon termination", quote := "shall be disposed of in such" },
-        { kind := .duty, who := "Secretary", what := "return excess liquidation funds pro rata", quote := "such funds shall be returned pro" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "c", some 8⟩, rules := [{ kind := .duty, who := "Council", what := "use received funds solely for specified purposes", quote := "shall be used solely for the" },
-        { kind := .power, who := "Secretary", what := "require Council and members to account for funds", quote := "Secretary may at any time require" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "d", some 9⟩, rules := [{ kind := .duty, who := "departing member of Council", what := "account for funds and deliver property to Council", when := "upon removal or expiration of term", quote := "member shall account for all receipts" },
-        { kind := .duty, who := "departing member of Council", what := "execute assignments vesting full title in Council", when := "upon removal or expiration of term", quote := "execute such assignments and other instruments" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.64», "e", some 10⟩, rules := [{ kind := .power, who := "Council", what := "recommend member or person to act as trustee", when := "during suspension or when regulations inactive", quote := "Council may make recommendations to the" },
-        { kind := .power, who := "Secretary", what := "direct person to act as trustee for Council", cond := ["Secretary determines action appropriate"], quote := "direct that such person or persons" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s986_65 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.65»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "", none⟩, rules := [{ kind := .duty, who := "Council", what := "report and recommend proposed marketing policy to Secretary", when := "by end of each fiscal year", quote := "Council shall make a report and" },
-        { kind := .procedure, who := "Council", what := "adopt marketing policy report by two-thirds vote", quote := "adopted by the affirmative vote of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "a", some 0⟩, rules := [{ kind := .procedure, who := "Council", what := "include estimate of production in marketing policy report", quote := "Estimate of the grower-cleaned production and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "b", some 1⟩, rules := [{ kind := .procedure, who := "Council", what := "include estimate of disappearance in marketing policy report", quote := "Estimate of disappearance;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "c", some 2⟩, rules := [{ kind := .procedure, who := "Council", what := "include estimate of pecan classifications in report", quote := "Estimate of the improved, native, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "d", some 3⟩, rules := [{ kind := .procedure, who := "Council", what := "include estimate of August 31 handler inventory", quote := "Estimate of the handler inventory on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "e", some 4⟩, rules := [{ kind := .procedure, who := "Council", what := "include estimate of unassessed inventory in report", quote := "Estimate of unassessed inventory;" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "f", some 5⟩, rules := [{ kind := .procedure, who := "Council", what := "include estimate of trade supply in report", quote := "Estimate of the trade supply, taking" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "g", some 6⟩, rules := [{ kind := .procedure, who := "Council", what := "include preferable handler inventory for following August 31", quote := "Preferable handler inventory of inshell and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "h", some 7⟩, rules := [{ kind := .procedure, who := "Council", what := "include projected prices for new fiscal year", quote := "Projected prices in the new fiscal" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "i", some 8⟩, rules := [{ kind := .procedure, who := "Council", what := "include competing nut supplies in marketing report", quote := "Competing nut supplies; and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.65», "j", some 9⟩, rules := [{ kind := .procedure, who := "Council", what := "include other relevant factors in marketing report", quote := "Any other relevant factors." }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s986_67 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.67»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.67», "", none⟩, rules := [{ kind := .power, who := "Council", what := "propose regulations to the Secretary", cond := ["complying with § 986.65"], refs := [⟨UsLaw.Cfr.T7.«s986.65», "", none⟩], quote := "Council may propose regulations to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_68 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.68»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.68», "", none⟩, rules := [{ kind := .power, who := "Council", what := "establish research, development, and marketing promotion projects", quote := "Council, with the approval of the" },
-        { kind := .effect, who := "research and promotion project expenses", what := "paid from funds collected pursuant to this part", quote := "expenses of such projects shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_69 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.69»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "a/1", some 1⟩, rules := [{ kind := .power, who := "Council", what := "recommend grade, size, or quality handling regulations", quote := "Council may recommend, subject to the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "a/2", some 2⟩, rules := [{ kind := .power, who := "Council", what := "recommend varied handling requirements by variety or region", quote := "Establish different handling requirements or minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "a/3", some 3⟩, rules := [{ kind := .power, who := "Council", what := "recommend container size, pack, weight, or dimensions", quote := "Fix the size, capacity, weight," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "a/4", some 4⟩, rules := [{ kind := .power, who := "Council", what := "recommend inspection and certification requirements", refs := [⟨UsLaw.Cfr.T7.«s986.69», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s986.69», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s986.69», "a/3", some 3⟩], quote := "Establish inspection and certification requirements for" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "b/1", some 6⟩, rules := [{ kind := .power, who := "Secretary", what := "amend, suspend, or terminate regulations upon recommendation", quote := "Regulations issued hereunder may be amended," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "b/2", some 7⟩, rules := [{ kind := .power, who := "Secretary", what := "amend, suspend, or terminate regulations failing policy", quote := "regulations issued hereunder no longer tend" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "c", some 8⟩, rules := [{ kind := .prohibition, who := "Council", what := "recommend volume regulation limiting market product flow", quote := "shall not in any way constitute" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.69», "d", some 9⟩, rules := [{ kind := .power, who := "Council", what := "recommend rules and regulations to effectuate subpart", quote := "Council may recommend, subject to the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s986_7 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.7»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.7», "", none⟩, rules := [{ kind := .definition, who := "Container", what := "receptacle used in packaging or handling of pecans", quote := "Container means a box, bag, crate" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_70 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.70», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "modify, suspend, or terminate regulations for relief", refs := [⟨UsLaw.Cfr.T7.«s986.70», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s986.69», "", none⟩], quote := "may be modified, suspended, or terminated" },
-        { kind := .power, who := "Secretary", what := "modify, suspend, or terminate regulations for experiments", refs := [⟨UsLaw.Cfr.T7.«s986.70», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s986.69», "", none⟩], quote := "modified, suspended, or terminated to facilitate" },
-        { kind := .power, who := "Secretary", what := "modify, suspend, or terminate regulations for other purposes", refs := [⟨UsLaw.Cfr.T7.«s986.70», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s986.69», "", none⟩], quote := "modified, suspended, or terminated to facilitate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.70», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.70», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.70», "c", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s986_71 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.71», "", none⟩, rules := [{ kind := .power, who := "Council", what := "establish safeguard requirements for special purpose shipments", refs := [⟨UsLaw.Cfr.T7.«s986.70», "", none⟩], quote := "Council, with the approval of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_72 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.72»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.72», "", none⟩, rules := [{ kind := .duty, who := "Secretary", what := "promptly notify Council of regulations or changes", quote := "Secretary shall promptly notify the Council" },
-        { kind := .duty, who := "Council", what := "give reasonable notice of regulations to industry", quote := "Council shall give reasonable notice thereof" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_75 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.75»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.75», "", none⟩, rules := [{ kind := .duty, who := "handler", what := "submit inventory reports to Council as prescribed", quote := "Each handler shall submit to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_76 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.76»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.76», "", none⟩, rules := [{ kind := .duty, who := "handler handling merchantable pecans", what := "submit reports of handled quantities to Council", quote := "Each handler who handles merchantable pecans" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_77 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.77»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.77», "", none⟩, rules := [{ kind := .duty, who := "handler", what := "file reports of pecan receipts as required", quote := "Each handler shall file such reports" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_78 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.78»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.78», "", none⟩, rules := [{ kind := .duty, who := "handler", what := "furnish other needed reports upon Council request", quote := "each handler shall furnish such other" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_79 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.79»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.79», "", none⟩, rules := [{ kind := .right, who := "Secretary and Council", what := "access handler premises to verify reports", when := "at any time during reasonable business hours", quote := "shall have access to any premises" },
-        { kind := .right, who := "authorized representatives", what := "inspect pecans and records within purview of part", quote := "shall be permitted to inspect any" },
-        { kind := .duty, who := "handler", what := "maintain complete receiving, holding, and disposition records", quote := "handler shall maintain complete records on" },
-        { kind := .duty, who := "handler", what := "furnish inspection labor at no expense to government", quote := "handler shall furnish all labor necessary" },
-        { kind := .duty, who := "handler", what := "store pecans and maintain records facilitating inspection", quote := "handler shall store all pecans held" },
-        { kind := .power, who := "Council", what := "establish methods and procedures to verify reports", quote := "Council, with the approval of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_8 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.8»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.8», "", none⟩, rules := [{ kind := .definition, who := "Council", what := "American Pecan Council established under § 986.45", refs := [⟨UsLaw.Cfr.T7.«s986.45», "", none⟩], quote := "Council means the American Pecan Council" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_80 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.80»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.80», "", none⟩, rules := [{ kind := .duty, who := "reporting handler", what := "certify completeness and correctness of submitted reports", quote := "All reports submitted to the Council" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_81 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.81»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.81», "", none⟩, rules := [{ kind := .duty, who := "Council employee", what := "keep confidential handler trade secret or financial records", quote := "shall be kept in the custody" },
-        { kind := .prohibition, who := "Council employee", what := "disclose confidential handler reports except to Secretary", quote := "disclosed to no person except the" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_82 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.82»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.82», "", none⟩, rules := [{ kind := .duty, who := "handler", what := "maintain prescribed records of pecans received and handled", quote := "Each handler shall maintain such records" },
-        { kind := .duty, who := "handler", what := "retain records for current and prior three years", amt := "3 fiscal years", quote := "books and records shall be retained" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_86 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.86»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.86», "a", some 0⟩, rules := [{ kind := .exemption, who := "handler", what := "handling up to 1,000 inshell pounds exempt", amt := "max 1000 inshell pounds", scope := "production area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.86», "b", some 1⟩, rules := [{ kind := .exemption, who := "handler", what := "handling up to 500 shelled pounds exempt", amt := "max 500 shelled pounds", scope := "production area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.86», "c", some 2⟩, rules := [{ kind := .effect, who := "mail order sales", what := "not exempt sales under this part", quote := "Mail order sales are not exempt" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.86», "d", some 3⟩, rules := [{ kind := .power, who := "Council", what := "establish rules, regulations, safeguards, and report requirements", quote := "Council, with the approval of the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.4», "a", some 0⟩, rules := [{ kind := .permission, who := "NIFA", what := "process requests in multitrack processing system", cond := ["requests preclude determination within 20 working days"], quote := "requests may be processed in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.4», "b", some 1⟩, rules := [{ kind := .power, who := "NIFA", what := "establish multitrack processing tracks", quote := "NIFA may establish as many" },
+        { kind := .procedure, who := "NIFA", what := "process requests within track first-in first-out", quote := "processing within each track shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.4», "c", some 2⟩, rules := [{ kind := .permission, who := "NIFA", what := "offer requester opportunity to limit request scope", cond := ["request does not qualify fastest track"], quote := "requester whose request does not" },
+        { kind := .duty, who := "agency", what := "exercise due diligence in processing requests expeditiously", quote := "Agency responsibility to exercise due" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.4», "d", some 3⟩, rules := [{ kind := .duty, who := "NIFA", what := "process requests in each track first-in first-out", exc := ["unusual circumstances exist", "expedited processing applies"], refs := [⟨UsLaw.Cfr.T7.«s1.9», "", none⟩], quote := "NIFA shall process requests in" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s986_87 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.87»,
+noncomputable def c_s3404_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3404.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.87», "", none⟩, rules := [{ kind := .prohibition, who := "handler", what := "handle pecans whose handling is prohibited", exc := ["as provided in this subpart"], quote := "no handler shall handle pecans, the" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.5», "", none⟩, rules := [{ kind := .duty, who := "FOIA Coordinator", what := "give written notice of denial", cond := ["record is exempt", "discretionary release improper"], refs := [⟨UsLaw.Cfr.T7.«s1.7», "a", some 0⟩], quote := "FOIA Coordinator shall give written" }] }],
     worded := [none] }
 
-noncomputable def c_s986_88 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.88»,
+noncomputable def c_s3404_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3404.6»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.88», "", none⟩, rules := [{ kind := .effect, who := "benefits, privileges, and immunities", what := "cease upon termination of this part", exc := ["acts done during existence of part"], quote := "immunities conferred by virtue of this" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3404.6», "", none⟩, rules := [{ kind := .right, who := "requester", what := "appeal denial of record request", quote := "right to appeal such denial" },
+        { kind := .procedure, who := "requester", what := "address appeal to Director of NIFA", quote := "Appeals shall be made in" }] }],
     worded := [none] }
 
-noncomputable def c_s986_89 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.89»,
+noncomputable def c_s3405_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.89», "", none⟩, rules := [{ kind := .effect, who := "invalidity of any provision or application", what := "does not affect validity of remaining provisions", quote := "validity of the remaining provisions and" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "a", some 0⟩, rules := [{ kind := .other, who := "Higher Education Challenge Grants", what := "apply only to specified competitive grants", refs := [⟨UsLaw.Usc.T7.«s3152», "b/1", some 2⟩], quote := "regulations of this part only apply" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "b", some 1⟩, rules := [{ kind := .duty, who := "NIFA", what := "publish annual Federal Register program notice", cond := ["funds are available"], quote := "each year NIFA will publish" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "NIFA", what := "determine and cite supported targeted need area", quote := "targeted need area(s) to be supported" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "NIFA", what := "determine and cite supported degree levels", quote := "degree level(s) to be supported" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "c/1/iii", some 6⟩, rules := [{ kind := .duty, who := "NIFA", what := "determine and cite maximum requested project period", quote := "maximum project period a proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "c/1/iv", some 7⟩, rules := [{ kind := .duty, who := "NIFA", what := "determine and cite maximum funds requested by institution", quote := "maximum amount of funds that may" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "c/1/v", some 8⟩, rules := [{ kind := .duty, who := "NIFA", what := "determine and cite maximum total funds awarded per institution", quote := "maximum total funds that may be" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "c/2", some 9⟩, rules := [{ kind := .duty, who := "NIFA", what := "specify proposal deadlines, copy counts, address, and Form NIFA-711", quote := "program announcement will also specify" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/i", some 12⟩, rules := [{ kind := .power, who := "NIFA", what := "state limits on supported subject matter areas", cond := ["deemed necessary"], quote := "Limits on the subject matter/emphasis" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/ii", some 13⟩, rules := [{ kind := .power, who := "NIFA", what := "state maximum proposals submitted per administrative unit", cond := ["deemed necessary"], quote := "maximum number of proposals that may" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/iii", some 14⟩, rules := [{ kind := .power, who := "NIFA", what := "state maximum total proposals submitted per institution", cond := ["deemed necessary"], quote := "maximum total number of proposals" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/iv", some 15⟩, rules := [{ kind := .power, who := "NIFA", what := "state minimum project period a proposal may request", cond := ["deemed necessary"], quote := "minimum project period a proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/v", some 16⟩, rules := [{ kind := .power, who := "NIFA", what := "state minimum funds requested per proposal", cond := ["deemed necessary"], quote := "minimum amount of funds that may" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/vi", some 17⟩, rules := [{ kind := .power, who := "NIFA", what := "state reserved proportion for regular, complementary, or joint proposals", cond := ["deemed necessary"], quote := "proportion of the appropriation reserved for," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/vii", some 18⟩, rules := [{ kind := .power, who := "NIFA", what := "state reserved proportion for each targeted need area", cond := ["deemed necessary"], quote := "proportion of the appropriation reserved for, or available to, projects" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/viii", some 19⟩, rules := [{ kind := .power, who := "NIFA", what := "state reserved proportion for each subject matter area", cond := ["deemed necessary"], quote := "proportion of the appropriation reserved for, or available to, each subject" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/ix", some 20⟩, rules := [{ kind := .power, who := "NIFA", what := "state maximum grants awarded per institution in fiscal year", cond := ["deemed necessary"], quote := "maximum number of grants that may" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/1/x", some 21⟩, rules := [{ kind := .power, who := "NIFA", what := "state limits on grant funds for travel or equipment", cond := ["deemed necessary"], quote := "Limits on the use of grant" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "d/2", some 22⟩, rules := [{ kind := .power, who := "NIFA", what := "include any other limitations deemed necessary in announcement", quote := "contain any other limitations deemed necessary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.1», "e", some 23⟩, rules := [{ kind := .exemption, who := "Department of Agriculture", what := "part does not apply to grants under other authority", quote := "do not apply to grants awarded" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s3405_10 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.10», "", none⟩, rules := [{ kind := .duty, who := "administering agency", what := "make program application materials available to eligible institutions upon request", quote := "Program application materials in an" }] }],
     worded := [none] }
 
-noncomputable def c_s986_9 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.9»,
+noncomputable def c_s3405_11 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.9», "", none⟩, rules := [{ kind := .definition, who := "Crack", what := "break outer shell exposing kernel to outside air", quote := "Crack means to break, crack, or" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "complete Form NIFA-712 in its entirety", quote := "Form NIFA-712, “Higher Education Proposal Cover Page,” must be completed in its entirety." },
+        { kind := .permission, who := "applicant", what := "provide Social Security Number", quote := "providing a Social Security Number is voluntary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include pen-and-ink signatures on one copy of Form NIFA-712", quote := "One copy of the Form NIFA-712 must contain the pen-and-ink signatures" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "make project title brief up to 80 characters", quote := "title of the project shown on the “Higher Education Proposal Cover Page” must be brief (80-character maximum)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "applicant", what := "enter “Higher Education Challenge Grants Program” in block 7", quote := "In block 7. of Form NIFA-712, enter “Higher Education Challenge Grants Program.”" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "applicant", what := "enter teaching and targeted need codes in block 8", quote := "In block 8.a. of Form NIFA-712, enter “Teaching.”" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "applicant", what := "indicate proposal project type in block 9", refs := [⟨UsLaw.Cfr.T7.«s3405.2», "g", some 13⟩, ⟨UsLaw.Cfr.T7.«s3405.2», "m", some 19⟩], quote := "indicate if the proposal is a complementary project proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "applicant", what := "indicate new submission or resubmission status in block 13", quote := "In block 13. of Form NIFA-712, indicate if the proposal is a new" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "b", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed table of contents following cover page", quote := "each proposal must contain a detailed table of contents" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "c/1", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "identify institution name, need areas, and title matching cover page", quote := "name of the institution, the targeted need area(s), and the title of the proposal must be identified exactly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "c/2", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "cite submitting institution, title, director, and grant number", cond := ["proposal is complementary project proposal"], refs := [⟨UsLaw.Cfr.T7.«s3405.2», "g", some 13⟩], quote := "identify the other complementary project(s) by citing the name" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "c/3", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "identify participating institutions and coordinating individuals", cond := ["proposal is joint project proposal"], refs := [⟨UsLaw.Cfr.T7.«s3405.2», "m", some 19⟩], quote := "identify the other participating institutions and the key faculty member" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "c/4", some 13⟩, rules := [{ kind := .prohibition, who := "applicant", what := "exceed one page single-spaced for project summary", quote := "text must not exceed one page, single-spaced." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "d", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "compete equally with newly submitted proposals", cond := ["proposal is resubmitted"], quote := "resubmitted proposals must compete equally with newly submitted proposals." },
+        { kind := .duty, who := "applicant", what := "demonstrate expanded scope and innovativeness over previously funded project", cond := ["proposal is resubmission of funded project"], quote := "proposal must also show the degree to which the new phase promotes innovativeness" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "e", some 17⟩, rules := [{ kind := .prohibition, who := "applicant", what := "exceed 20 pages for proposal narrative", quote := "narrative portion of the proposal is limited to 20 pages in length." },
+        { kind := .duty, who := "applicant", what := "double-space on one side, 12-point font, 1-inch margins, paginated", quote := "narrative must be typed on one side of the page only" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "e/1", some 18⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe potential for advancing quality of education", quote := "Identify the targeted need area(s)." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "e/1/ii", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "discussion of potential conflict of interest in detail", cond := ["collaborative arrangements proposed"], quote := "Any potential conflict(s) of interest that might result from the proposed collaborative arrangements must be discussed in detail." },
+        { kind := .duty, who := "applicant", what := "submit budget for each year and overall project summary", refs := [⟨UsLaw.Cfr.T7.«s3405.11», "g/1/i", some 50⟩], quote := "A budget form is required for each year of requested support." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/i", some 53⟩, rules := [{ kind := .procedure, who := "applicant", what := "show only applicant matching costs in matching funds column", quote := "only those costs to be contributed by the applicant for the purposes of matching should be shown." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/ii", some 54⟩, rules := [{ kind := .procedure, who := "applicant", what := "show total cash and fair market non-cash contributions", quote := "In item N of Form NIFA-713, show a total dollar amount" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii", some 55⟩, rules := [{ kind := .duty, who := "applicant", what := "include written verification of third-party matching support", refs := [⟨UsLaw.Cfr.T7.«s3405.5», "", none⟩], quote := "proposals must include written verification of any actual commitments of matching support" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/A", some 56⟩, rules := [{ kind := .duty, who := "applicant", what := "include separate pledge agreement signed by donor and applicant", cond := ["third party cash contributions"], quote := "separate pledge agreement for each donation, signed by the authorized organizational representative(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/A/1", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/A/2", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/A/3", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/A/4", some 60⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/A/5", some 61⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/B", some 62⟩, rules := [{ kind := .duty, who := "applicant", what := "include separate pledge agreement with fair market value estimate", cond := ["third party non-cash contributions"], quote := "separate pledge agreement for each contribution, signed by the authorized organizational representative(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/B/1", some 63⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/B/2", some 64⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/B/3", some 65⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/B/4", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/B/5", some 67⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iv", some 68⟩, rules := [{ kind := .duty, who := "applicant", what := "place pledge agreements immediately following Form NIFA-713", refs := [⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/A", some 56⟩, ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/iii/B", some 62⟩], quote := "All pledge agreements referenced in § 3405.11(g)(2)(iii) (A) and (B) must be placed in the proposal immediately following Form NIFA-713." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.11», "g/2/v", some 69⟩, rules := [{ kind := .duty, who := "applicant", what := "limit university personnel combined compensation and time to 100 percent", quote := "total commitment of time devoted to the project, when combined with time for teaching and research duties, other sponsored agreements, and other employment obligations to the institution, must not exceed 100 percent" },
+        { kind := .duty, who := "applicant", what := "complete Form NIFA-663 identifying current and pending support", quote := "Each applicant must complete Form NIFA-663, “Current and Pending Support,”" },
+        { kind := .duty, who := "applicant", what := "attach complete Appendix to each copy of grant application", cond := ["Appendix included"], quote := "complete set of the Appendix material must be attached to each copy of the grant application submitted." }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 17, some 18, some 26, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69] }
+
+noncomputable def c_s3405_12 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.12», "", none⟩, rules := [{ kind := .power, who := "NIFA", what := "request applicants to complete Form NIFA-711", quote := "NIFA will determine each year if Intent to Submit a Proposal forms will be requested" },
+        { kind := .permission, who := "applicant", what := "submit proposal without submitting Form NIFA-711", quote := "nor does failure to send this form prohibit an institution from submitting a proposal." }] }],
     worded := [none] }
 
-noncomputable def c_s986_90 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.90»,
+noncomputable def c_s3405_13 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.13»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.90», "", none⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "do not derogate Secretary or United States powers", quote := "Nothing contained in this part is" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.13», "", none⟩, rules := [{ kind := .procedure, who := "NIFA", what := "announce deadline, copy count, and address in announcement", quote := "program announcement will provide the deadline date for submitting a proposal" }] }],
     worded := [none] }
 
-noncomputable def c_s986_91 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.91»,
+noncomputable def c_s3405_14 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.14»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.91», "", none⟩, rules := [{ kind := .exemption, who := "member, alternate, agent, or employee", what := "immune from personal liability under this part", exc := ["acts of dishonesty, willful misconduct, or gross negligence"], quote := "shall be held personally responsible, either" },
-        { kind := .permission, who := "Council", what := "purchase liability insurance for members and officers", quote := "Council may purchase liability insurance for" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.14», "", none⟩, rules := [{ kind := .procedure, who := "NIFA", what := "evaluate proposals through internal staff and peer review panels", quote := "proposal evaluation process includes both internal staff review and merit evaluation by peer review panels" }] }],
     worded := [none] }
 
-noncomputable def c_s986_92 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.92»,
+noncomputable def c_s3405_15 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.92», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "name any person as agent or representative", quote := "Secretary may name, by designation in" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.15», "", none⟩, rules := [{ kind := .effect, who := "peer review panel", what := "proposal maximum score is 200 points", amt := "200 points", quote := "maximum score a proposal can receive" },
+        { kind := .duty, who := "peer review panel", what := "consider specified criteria and weights to evaluate proposals", exc := ["stated otherwise in annual solicitation"], quote := "peer review panel will consider" }] }],
     worded := [none] }
 
-noncomputable def c_s986_93 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.93»,
+noncomputable def c_s3405_16 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.16»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.93», "", none⟩, rules := [{ kind := .effect, who := "provisions of this part and amendments", what := "become effective upon declaration and continue until termination", refs := [⟨UsLaw.Cfr.T7.«s986.94», "", none⟩], quote := "continue in force until terminated in" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.16», "", none⟩, rules := [{ kind := .duty, who := "NIFA", what := "inform project director of reasons for proposal decision", when := "upon request after final decisions announced", quote := "NIFA will, upon request, inform" },
+        { kind := .duty, who := "NIFA", what := "provide verbatim copies of summary reviews excluding reviewer identities", when := "upon specific request", quote := "Verbatim copies of summary reviews" }] }],
     worded := [none] }
 
-noncomputable def c_s986_94 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.94»,
+noncomputable def c_s3405_17 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.17»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.94», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "terminate this part", quote := "may at any time terminate this part" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.94», "b", some 1⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate or suspend provisions of this part", cond := ["operation obstructs declared policy of the Act"], quote := "shall terminate or suspend the operation" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.94», "c", some 2⟩, rules := [{ kind := .duty, who := "Secretary", what := "terminate provisions applicable to pecans for market", cond := ["majority producing over 50 percent favor"], when := "end of any fiscal year", refs := [⟨UsLaw.Cfr.T7.«s986.94», "c", some 2⟩], quote := "shall terminate the provisions of this part" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.94», "d", some 3⟩, rules := [{ kind := .duty, who := "Secretary", what := "conduct referendum within every five-year period", refs := [⟨UsLaw.Cfr.T7.«s986.94», "d", some 3⟩], quote := "shall conduct a referendum within every" },
-        { kind := .power, who := "Secretary", what := "terminate provisions of this part", cond := ["continuance not favored by growers"], when := "end of any fiscal year", refs := [⟨UsLaw.Cfr.T7.«s986.94», "d", some 3⟩], quote := "may terminate the provisions of this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.94», "e", some 4⟩, rules := [{ kind := .effect, who := "provisions of this part", what := "terminate when authorizing provisions of Act cease", quote := "shall, in any event, terminate whenever" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s986_95 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.95»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.95», "a", some 0⟩, rules := [{ kind := .duty, who := "Council members serving", what := "continue as joint trustees to liquidate funds", when := "upon termination of this part", quote := "continue as joint trustees for the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.95», "b", some 1⟩, rules := [{ kind := .duty, who := "joint trustees", what := "continue, account, deliver funds, and execute assignments | until: discharged by the Secretary", quote := "shall continue in such capacity until" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.95», "c", some 2⟩, rules := [{ kind := .duty, who := "joint trustees or person", what := "return remaining funds to handlers pro rata", when := "as soon as practicable after termination", quote := "shall be returned to the handlers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s986.95», "d", some 3⟩, rules := [{ kind := .effect, who := "transferee of funds or property", what := "subject to same duties as joint trustees", quote := "shall be subject to the same" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s986_96 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.96»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.96», "", none⟩, rules := [{ kind := .permission, who := "Council or Secretary", what := "propose amendments to this part", quote := "may be proposed from time to" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_97 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.97»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.97», "", none⟩, rules := [{ kind := .permission, who := "Handlers", what := "sign agreement indicating support for marketing order", quote := "Handlers may sign an agreement with" },
-        { kind := .effect, who := "marketing agreement", what := "exists if signed by weighted majority of handlers", refs := [⟨UsLaw.Cfr.T7.«s986.97», "", none⟩], quote := "marketing agreement shall exist for the" },
-        { kind := .prohibition, who := "marketing agreement", what := "not alter terms of this part", quote := "shall not alter the terms of" },
-        { kind := .effect, who := "marketing agreement", what := "has no further force or effect", when := "upon termination of this part", quote := "has no further force or effect" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_98 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.98»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.98», "", none⟩, rules := [{ kind := .permission, who := "handler", what := "become party to marketing agreement", cond := ["counterpart executed and delivered to Secretary"], when := "after this part becomes effective", quote := "may become a party to the" }] }],
-    worded := [none] }
-
-noncomputable def c_s986_99 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s986.99»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s986.99», "", none⟩, rules := [{ kind := .right, who := "signatory handler", what := "request Secretary issue order regulating handling", refs := [⟨UsLaw.Cfr.T7.«s986.99», "", none⟩], quote := "hereby requests the Secretary to issue" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_1 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.1», "", none⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture or authorized delegate", quote := "Secretary means the Secretary of Agriculture" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_10 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.10»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.10», "", none⟩, rules := [{ kind := .definition, who := "Handler carry-over", what := "marketable dates and estimated uncertified dates held", quote := "Handler carry-over means, as of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_101 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.101», "", none⟩, rules := [{ kind := .definition, who := "lot", what := "aggregate quantity of dates in like containers", quote := "Lot means the aggregate quantity of dates" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_102 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.102», "", none⟩, rules := [{ kind := .definition, who := "lot number", what := "combination of letters or numbers showing required data", quote := "Lot number is synonymous with code and" },
-        { kind := .duty, who := "handler", what := "imprint code differing from any within 3 years", quote := "combination of letters or numbers, or both" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_104 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.104»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.104», "", none⟩, rules := [{ kind := .definition, who := "major marketing promotion program", what := "promotion program requiring over $500 Committee funds", amt := "> $500", quote := "A major marketing promotion program is one" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_105 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.105»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.105», "", none⟩, rules := [{ kind := .effect, who := "whole date equivalent weight", what := "pitted dates weight divided by 0.83", quote := "whole date equivalent weight of pitted dates" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_11 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.11»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.11», "", none⟩, rules := [{ kind := .definition, who := "Trade demand", what := "quantities of marketable dates required for specific outlets", quote := "Trade demand means those quantities of" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_112 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112», "a", some 0⟩, rules := [{ kind := .duty, who := "each handler", what := "remove conflicting former marks prior to marking", quote := "Prior to applying the markings required by" },
-        { kind := .duty, who := "handler", what := "hold, store, or ship to preserve identity", quote := "Dates of each outlet category shall be" },
-        { kind := .duty, who := "handler", what := "mark containers with minimum required letter heights", exc := ["provided in paragraph (d)"], refs := [⟨UsLaw.Cfr.T7.«s987.112», "d", some 3⟩], quote := "markings on the containers shall be not" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112», "b", some 1⟩, rules := [{ kind := .duty, who := "each handler", what := "mark container of DAC dates with required info", quote := "Each handler shall mark every shipping or" },
-        { kind := .duty, who := "handler and inspection service", what := "mark DAC container under inspection service supervision", quote := "Under the supervision of the inspection service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112», "c", some 2⟩, rules := [{ kind := .duty, who := "each handler", what := "mark container of FP dates with required info", quote := "Each handler shall mark every shipping or" },
-        { kind := .duty, who := "handler and inspection service", what := "mark FP container under inspection service supervision", quote := "Under the supervision of the inspection service" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112», "d", some 3⟩, rules := [{ kind := .duty, who := "each handler", what := "mark shipping or storage containers of Export dates", quote := "Each handler shall mark every shipping or" },
-        { kind := .duty, who := "handler", what := "mark containers Export, Export Dry, or Export Mexico", quote := "containers shall be marked “Export”" },
-        { kind := .permission, who := "handler", what := "export DAC and FP dates without marking change", refs := [⟨UsLaw.Cfr.T7.«s987.112», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s987.112», "c", some 2⟩], quote := "DAC dates and FP dates, marked pursuant" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112», "e", some 4⟩, rules := [{ kind := .duty, who := "each handler", what := "mark container of Product or Utility dates", quote := "Each handler shall mark every shipping or" },
-        { kind := .power, who := "Committee", what := "waive marking requirements for lot maintaining identity", quote := "Committee may waive the requirements of this" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112», "f", some 5⟩, rules := [{ kind := .effect, who := "certification of lot", what := "void if handler loses identity of lot", quote := "If a handler loses the identity of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s987_112a : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.112a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "a", some 0⟩, rules := [{ kind := .effect, who := "minimum standards", what := "apply in lieu of section 987.39 standards", refs := [⟨UsLaw.Cfr.T7.«s987.39», "", none⟩], quote := "In lieu of the minimum standards prescribed" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "b/1", some 2⟩, rules := [{ kind := .permission, who := "handler", what := "handle DAC dates in US, Canada, other outlets", quote := "All varieties of DAC dates may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "b/2", some 3⟩, rules := [{ kind := .effect, who := "DAC dates", what := "meet U.S. Grade B and size requirements", quote := "DAC dates of any variety shall at" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "b/3", some 4⟩, rules := [{ kind := .duty, who := "handler", what := "pack DAC dates in plastic at net weights", exc := ["shipped for sale in Canada"], quote := "DAC dates of any variety, when packed" },
-        { kind := .definition, who := "plastic container", what := "container made from plastic without stiffening material", quote := "plastic container means any containers of any" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "b/4", some 5⟩, rules := [{ kind := .power, who := "California Date Administrative Committee", what := "designate test container types and sizes with approval", quote := "California Date Administrative Committee may designate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "c/1", some 7⟩, rules := [{ kind := .prohibition, who := "handler", what := "dispose of FP dates except to designated outlets", exc := ["provided in section 987.152(b)(1)"], refs := [⟨UsLaw.Cfr.T7.«s987.112a», "d/2", some 11⟩], quote := "all varieties of FP dates may be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "c/2", some 8⟩, rules := [{ kind := .effect, who := "FP dates", what := "meet U.S. Grade B (dry) requirements", quote := "FP dates of any variety shall at" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "d/1", some 10⟩, rules := [{ kind := .prohibition, who := "handler", what := "export Export dates to Canada", quote := "may only be exported to any country" },
-        { kind := .effect, who := "Export dates", what := "meet U.S. Grade C requirements", quote := "Such dates shall at least meet the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "d/2", some 11⟩, rules := [{ kind := .prohibition, who := "handler", what := "export dry dates except to designated countries", quote := "only may be exported to the following" },
-        { kind := .effect, who := "dry dates for export", what := "meet U.S. Grade C (dry) requirements", quote := "Such dates shall at least meet U.S." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "d/3", some 12⟩, rules := [{ kind := .prohibition, who := "handler", what := "export Export-Mexico dates to countries other than Mexico", quote := "may be exported only to Mexico" },
-        { kind := .prohibition, who := "handler", what := "export dates to Mexico without required buyer certification", quote := "No dates shall be exported to Mexico" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "d/4", some 13⟩, rules := [{ kind := .effect, who := "field-run dates authorized for export", what := "consist of at least 85 percent sound", quote := "each lot shall consist of at least" },
-        { kind := .definition, who := "sound dates", what := "individual dates meeting Grade C character without defects", quote := "Sound dates means individual dates which are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "d/5", some 14⟩, rules := [{ kind := .permission, who := "handler", what := "dispose of export dates in lesser outlet categories", quote := "Dates meeting the grade and size requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "e/1", some 16⟩, rules := [{ kind := .permission, who := "handler", what := "use or dispose of Product dates for products", quote := "may be disposed of by handlers for" },
-        { kind := .permission, who := "handler", what := "sell Product dates to handlers or approved manufacturers", quote := "he may sell them to" },
-        { kind := .permission, who := "handler", what := "ship converted date products to any market", quote := "Once the dates have been converted from" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "e/2", some 17⟩, rules := [{ kind := .effect, who := "Product dates", what := "meet requirements of U.S. Grade C", quote := "Product dates of any variety and identified" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "f", some 18⟩, rules := [{ kind := .right, who := "handler", what := "change outlet category for date lot", cond := ["handler files Form 1(a) and inspection certificate"], refs := [⟨UsLaw.Cfr.T7.«s987.112», "", none⟩], quote := "handler may change the outlet category for" },
-        { kind := .duty, who := "handler", what := "change markings on containers for new outlet", refs := [⟨UsLaw.Cfr.T7.«s987.112», "", none⟩], quote := "handler shall change the marking on the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.112a», "g", some 19⟩, rules := [{ kind := .prohibition, who := "handler", what := "dispose of deteriorated dates except in approved outlets", quote := "Any marketable dates which deteriorated in quality" }] }],
-    worded := [some 0, some 2, some 3, some 4, some 5, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s987_12 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.12»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.12», "", none⟩, rules := [{ kind := .definition, who := "Marketable dates", what := "dates certified meeting applicable minimum requirements", refs := [⟨UsLaw.Cfr.T7.«s987.39», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.40», "", none⟩], quote := "Marketable dates means those dates which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.12», "a", some 0⟩, rules := [{ kind := .definition, who := "DAC dates", what := "marketable whole or pitted dates meeting established requirements", scope := "United States and Canada", quote := "DAC dates are marketable whole or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.12», "b", some 1⟩, rules := [{ kind := .definition, who := "Dates for further processing", what := "whole dates acquired by handlers meeting DAC requirements", quote := "Dates for further processing (FP) are" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.12», "c", some 2⟩, rules := [{ kind := .definition, who := "Export dates", what := "whole or pitted dates certified for export", exc := ["exported to Canada"], quote := "Export dates are marketable whole or" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.12», "d", some 3⟩, rules := [{ kind := .definition, who := "Product dates", what := "marketable dates inspected for non-whole or pitted forms", quote := "Product dates are marketable dates that" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s987_124 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.124»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.124», "a", some 0⟩, rules := [{ kind := .right, who := "date producers and producer-handlers", what := "nominate and vote for Committee candidates", refs := [⟨UsLaw.Cfr.T7.«s987.124», "b/1", some 7⟩, ⟨UsLaw.Cfr.T7.«s987.124», "b/2", some 8⟩], quote := "Date producers and producer-handlers shall be" },
-        { kind := .duty, who := "Committee", what := "provide nomination and balloting material by mail", when := "no later than June 15 every third year", quote := "Committee shall, no later than June 15" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.124», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.124», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.124», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.124», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.124», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.124», "b/1", some 7⟩, rules := [{ kind := .right, who := "producer", what := "vote for three producer members and alternates", quote := "Each producer may vote for three producer" },
-        { kind := .prohibition, who := "producer", what := "vote more than once for any one person", quote := "No producer may vote more than once" },
-        { kind := .effect, who := "producer member and alternate nominees", what := "determined by highest votes received", quote := "three individuals receiving the highest number of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.124», "b/2", some 8⟩, rules := [{ kind := .right, who := "producer-handler", what := "vote for one producer-handler member and alternate", refs := [⟨UsLaw.Cfr.T7.«s987.24», "", none⟩], quote := "Each producer-handler may vote for one" },
-        { kind := .prohibition, who := "producer-handler", what := "vote more than once for any one person", quote := "No producer-handler may vote more than" },
-        { kind := .effect, who := "producer-handler nominees", what := "determined by highest weighted votes received", quote := "six individuals receiving the highest weighted votes" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 8] }
-
-noncomputable def c_s987_13 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.13»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.13», "", none⟩, rules := [{ kind := .definition, who := "Free dates", what := "dates destined for whole or pitted consumption handled freely", refs := [⟨UsLaw.Cfr.T7.«s987.44», "", none⟩], quote := "Free dates means dates of any" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_138 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.138»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.138», "", none⟩, rules := [{ kind := .duty, who := "each person", what := "file CDAC Form No. 18 with Committee", when := "prior to handling dates", refs := [⟨UsLaw.Cfr.T7.«s987.38», "", none⟩], quote := "Prior to handling dates, each person shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_14 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.14»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.14», "", none⟩, rules := [{ kind := .definition, who := "Restricted dates", what := "dates required to be withheld by handlers", refs := [⟨UsLaw.Cfr.T7.«s987.44», "", none⟩], quote := "Restricted dates means those dates which" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_141 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.141»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.141», "", none⟩, rules := [{ kind := .duty, who := "each handler", what := "furnish inspection certificate copy containing required information to Committee", quote := "Each handler shall furnish, or cause" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_145 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.145»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.145», "a", some 0⟩, rules := [{ kind := .permission, who := "handler", what := "satisfy withholding obligation by having adequate quantity inspected and certified", quote := "Any handler may satisfy all or part" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.145», "b", some 1⟩, rules := [{ kind := .permission, who := "handler", what := "transfer excess restricted disposition or credit it to following crop year", refs := [⟨UsLaw.Cfr.T7.«s987.45», "", none⟩], quote := "may be: (1) Transferred pursuant to" },
-        { kind := .duty, who := "Committee", what := "grant withholding credit upon receiving notification and bill of lading", when := "with respect to exports", refs := [⟨UsLaw.Cfr.T7.«s987.145», "b", some 1⟩], quote := "withholding credit shall be granted upon" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.145», "c", some 2⟩, rules := [{ kind := .effect, who := "withholding obligations on FP dates", what := "based on weight at inspection, adjusted for processing increase", refs := [⟨UsLaw.Cfr.T7.«s987.45», "", none⟩], quote := "based on the weight of such dates" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.145», "d", some 3⟩, rules := [{ kind := .permission, who := "handler", what := "defer withholding by pledging comparable volume of dates as surety", quote := "Any handler may defer his certification" },
-        { kind := .duty, who := "handler", what := "ensure pledged field-run dates meet eligibility requirements", cond := ["handler sets aside or disposes field-run"], refs := [⟨UsLaw.Cfr.T7.«s987.145», "d", some 3⟩, ⟨UsLaw.Cfr.T7.«s987.145», "f", some 5⟩, ⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "field-run dates shall meet the requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.145», "e", some 4⟩, rules := [{ kind := .duty, who := "anyone", what := "store restricted dates separately marked Restricted with USDA inspection tag", exc := ["immediately exported or directed to approved outlets"], quote := "shall be stored as a lot separate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.145», "f", some 5⟩, rules := [{ kind := .effect, who := "field-run dates set aside", what := "must consist of at least 70 percent sound dates", amt := ">= 70%", quote := "shall consist of at least 70 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.145», "g", some 6⟩, rules := [{ kind := .permission, who := "handler", what := "substitute like certified restricted dates for held restricted dates", quote := "Any handler may, under the direction" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s987_147 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.147»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.147», "a", some 0⟩, rules := [{ kind := .duty, who := "Committee", what := "pool surplus dates delivered for sale to specified purchasers", refs := [⟨UsLaw.Cfr.T7.«s987.47», "", none⟩], quote := "Surplus dates delivered to the Committee pursuant" },
-        { kind := .duty, who := "Committee", what := "pay surplus sales income minus expenses to equity holders", refs := [⟨UsLaw.Cfr.T7.«s987.147», "a", some 0⟩], quote := "shall be paid to the respective equity" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.147», "b", some 1⟩, rules := [{ kind := .power, who := "Committee", what := "refuse delivery of excessively soured, fermented, or adulterated dates", quote := "The Committee may refuse delivery of any" },
-        { kind := .permission, who := "deliverer", what := "clean refused surplus dates sufficiently to make acceptable to Committee", cond := ["Committee refuses delivery"], refs := [⟨UsLaw.Cfr.T7.«s987.147», "b", some 1⟩], quote := "deliverer shall be permitted to clean" },
-        { kind := .duty, who := "deliverer or Committee designee", what := "execute CDAC Form SP-1 showing required delivery details", when := "upon delivery of surplus dates", refs := [⟨UsLaw.Cfr.T7.«s987.147», "b/1", some 2⟩, ⟨UsLaw.Cfr.T7.«s987.147», "b/2", some 3⟩, ⟨UsLaw.Cfr.T7.«s987.147», "b/3", some 4⟩, ⟨UsLaw.Cfr.T7.«s987.147», "b/4", some 5⟩, ⟨UsLaw.Cfr.T7.«s987.147», "b/5", some 6⟩, ⟨UsLaw.Cfr.T7.«s987.147», "b/6", some 7⟩], quote := "deliverer, or a designee of the Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.147», "b/1", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.147», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.147», "b/3", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.147», "b/4", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.147», "b/5", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.147», "b/6", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s987_15 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.15»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.15», "", none⟩, rules := [{ kind := .definition, who := "Utility dates", what := "dates failing marketable requirements that are not culls", quote := "Utility dates means those dates which" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_151 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.151»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.151», "", none⟩, rules := [{ kind := .duty, who := "selling handler", what := "notify Committee by filing CDAC Form No. 1", when := "transferring non-product dates to another handler", quote := "selling handler shall promptly notify the Committee" },
-        { kind := .duty, who := "selling handler", what := "report products dates transfer by filing completed CDAC Form No. 8", when := "transfer of products dates between handlers", quote := "selling handler filing with the Committee a" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_152 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.152»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.152», "a", some 0⟩, rules := [{ kind := .power, who := "Committee", what := "permit producer to sell own production exempt from specified requirements", refs := [⟨UsLaw.Cfr.T7.«s987.41», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.45», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.48», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.72», "", none⟩], quote := "Committee may permit any producer to sell" },
-        { kind := .power, who := "Committee", what := "revoke exemptions granted producer failing to comply with agreement", refs := [⟨UsLaw.Cfr.T7.«s987.152», "a", some 0⟩], quote := "Committee may revoke any or all exemptions" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.152», "b", some 1⟩, rules := [{ kind := .power, who := "Committee", what := "permit handler specialty sales exemptions or donations to specified groups", refs := [⟨UsLaw.Cfr.T7.«s987.41», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s987.48», "", none⟩], quote := "Committee may permit any handler to sell" },
-        { kind := .duty, who := "handler", what := "file donation request detailing quantity, grade, and donee before donation", when := "before donation is made", refs := [⟨UsLaw.Cfr.T7.«s987.152», "b", some 1⟩], quote := "handler shall file a request for donation" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s987_157 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.157»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.157», "", none⟩, rules := [{ kind := .permission, who := "person with date product facilities", what := "apply to Committee for listing as approved manufacturer", quote := "Any person, including date handlers, with facilities" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.157», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate products, date quantity, facilities location, and agree against resale", quote := "The applicant shall indicate on such form" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.157», "b", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "submit to plant inspection and agree to submit required reports", quote := "Each applicant is subject to an inspection" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.157», "c", some 2⟩, rules := [{ kind := .duty, who := "Committee", what := "approve application based on information or investigation", quote := "The committee shall approve each such application" },
-        { kind := .power, who := "Committee", what := "revoke approved date product manufacturer approval for cause", refs := [⟨UsLaw.Cfr.T7.«s987.157», "c", some 2⟩], quote := "may revoke any approval for cause" },
-        { kind := .duty, who := "Committee", what := "place approved manufacturers on list available to Riverside County handlers", quote := "placed on a list and made available" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.157», "d", some 3⟩, rules := [{ kind := .duty, who := "Committee", what := "notify applicant in writing of reasons for disapproval and opportunity", cond := ["application is disapproved"], quote := "committee shall notify the applicant in writing" },
-        { kind := .duty, who := "Committee", what := "notify applicant in writing of approval when qualified", when := "applicant has complied with all qualification requirements", quote := "committee shall notify the applicant in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.157», "e", some 4⟩, rules := [{ kind := .duty, who := "approved manufacturer of date products", what := "renew status by submitting CDAC Form No. 3", when := "by October 10 of new crop year", quote := "required to renew their approved manufacturer status" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.157», "f", some 5⟩, rules := [{ kind := .effect, who := "date product manufacturer", what := "becomes ineligible if noncompliant with order or assessment and report rules", refs := [⟨UsLaw.Cfr.T7.«s987.157», "", none⟩], quote := "date product manufacturer shall become ineligible" },
-        { kind := .duty, who := "Committee", what := "notify manufacturer in writing with reasons and response opportunity", when := "prior to removing manufacturer from list", refs := [⟨UsLaw.Cfr.T7.«s987.157», "f", some 5⟩], quote := "committee shall notify such manufacturer in writing" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s987_16 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.16»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.16», "", none⟩, rules := [{ kind := .definition, who := "Cull dates", what := "dates failing state defect standards or residual from grading", quote := "Cull dates means dates which fail" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_161 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.161»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.161», "", none⟩, rules := [{ kind := .duty, who := "each handler", what := "file report of date carryover on CDAC Form No. 5", when := "March 1, October 1, and January 1", refs := [⟨UsLaw.Cfr.T7.«s987.161», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s987.161», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s987.161», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s987.161», "d", some 3⟩], quote := "Each handler shall file with the Committee" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.161», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.161», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.161», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.161», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s987_162 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.162»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.162», "a", some 0⟩, rules := [{ kind := .duty, who := "handlers", what := "file CDAC Form No. 6 reporting acquisitions, shipments, and purchases", when := "by 16th of each month or prescribed", refs := [⟨UsLaw.Cfr.T7.«s987.162», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s987.162», "a/2", some 2⟩, ⟨UsLaw.Cfr.T7.«s987.162», "a/3", some 3⟩, ⟨UsLaw.Cfr.T7.«s987.162», "a/4", some 4⟩], quote := "Handlers shall file CDAC Form No. 6" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.162», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.162», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.162», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.162», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.162», "b", some 5⟩, rules := [{ kind := .duty, who := "handlers", what := "report producer information and garden details on monthly report", refs := [⟨UsLaw.Cfr.T7.«s987.162», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s987.38», "", none⟩], quote := "report shall include the names and addresses" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s987_164 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.164»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.164», "", none⟩, rules := [{ kind := .duty, who := "each handler", what := "file completed CDAC Form No. 8 promptly after shipment or disposition", quote := "Each handler shall file with the Committee" },
-        { kind := .duty, who := "approved date product manufacturer", what := "sign, date, and return copy of CDAC Form No. 8", cond := ["dates are sold to approved manufacturer"], refs := [⟨UsLaw.Cfr.T7.«s987.164», "", none⟩], quote := "copy of the completed form shall be" },
-        { kind := .duty, who := "handler", what := "submit CDAC Form No. 8 and Form No. 11(a) to Committee", cond := ["lot certified as product dates is exported to Mexico"], refs := [⟨UsLaw.Cfr.T7.«s987.164», "", none⟩], quote := "handler shall submit completed CDAC Form No." }] }],
-    worded := [none] }
-
-noncomputable def c_s987_165 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.165», "a", some 0⟩, rules := [{ kind := .duty, who := "each handler", what := "file CDAC Form No. 2 showing exempt sales quantity and variety", when := "upon completion or promptly after crop year", quote := "Each handler shall file with the Committee," }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.165», "b", some 1⟩, rules := [{ kind := .duty, who := "each approved date product manufacturer", what := "file CDAC Form No. 4 showing inventories, receipts, and products manufactured", when := "promptly after end of each crop year", quote := "Each approved date product manufacturer shall file" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s987_168 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.168»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.168», "", none⟩, rules := [{ kind := .duty, who := "each handler", what := "establish and maintain accurate handling, disposition, and withholding records", when := "for at least 2 years after crop year", refs := [⟨UsLaw.Cfr.T7.«s987.168», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s987.168», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s987.168», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s987.168», "d", some 3⟩], quote := "Each handler shall establish complete records which" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.168», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.168», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.168», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.168», "d", some 3⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s987_17 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.17»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.17», "", none⟩, rules := [{ kind := .definition, who := "Graded dates", what := "dates eligible for certification as marketable dates", quote := "Graded dates means those dates which" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_172 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.172»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.172», "a", some 0⟩, rules := [{ kind := .effect, who := "assessment obligation of FP dates", what := "based on weight at inspection, adjusted for processing increase", refs := [⟨UsLaw.Cfr.T7.«s987.45», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.72», "", none⟩], quote := "assessment obligation of FP dates shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.172», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "impose 1.5 percent monthly interest on unpaid assessment balance", cond := ["payment not received or postmarked within 60 days"], amt := "1.5% per month", refs := [⟨UsLaw.Cfr.T7.«s987.72», "", none⟩], quote := "committee shall impose an interest charge on" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.172», "c", some 2⟩, rules := [{ kind := .duty, who := "Committee", what := "impose 10 percent late payment charge on unpaid assessment balance", cond := ["payment not received or postmarked within 60 days"], amt := "10%", refs := [⟨UsLaw.Cfr.T7.«s987.172», "b", some 1⟩], quote := "committee shall impose a late payment charge" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s987_18 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.18»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.18», "", none⟩, rules := [{ kind := .definition, who := "Committee", what := "California Date Administrative Committee", refs := [⟨UsLaw.Cfr.T7.«s987.21», "", none⟩], quote := "Committee means the California Date Administrative" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_2 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.2», "", none⟩, rules := [{ kind := .definition, who := "Act", what := "Agricultural Marketing Agreement Act of 1937 as amended", refs := [⟨UsLaw.Usc.T7.«s601», "", none⟩], quote := "Act means Public Act No. 10," }] }],
-    worded := [none] }
-
-noncomputable def c_s987_20 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.20»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.20», "", none⟩, rules := [{ kind := .definition, who := "Part", what := "order regulating domestic date handling and related rules", scope := "Riverside County, Calif.", quote := "Part means the order regulating the" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_21 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.21»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.21», "", none⟩, rules := [{ kind := .establishment, who := "California Date Administrative Committee", what := "nine members and alternates to administer part", quote := "California Date Administrative Committee consisting of" },
-        { kind := .power, who := "Committee", what := "issue eligibility rules or revise composition", cond := ["approved by Secretary"], quote := "Committee, with the approval of the" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_23 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.23»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.23», "", none⟩, rules := [{ kind := .effect, who := "term of office", what := "three years beginning August 1", when := "beginning August 1", refs := [⟨UsLaw.Cfr.T7.«s987.21», "", none⟩], quote := "term of office for members and" },
-        { kind := .duty, who := "member and alternate", what := "continue serving until successor selected and qualified", exc := ["otherwise ordered by the Secretary"], quote := "continue to serve until his or" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_24 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.24»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.24», "a", some 0⟩, rules := [{ kind := .procedure, who := "nomination of members", what := "made not later than June 15 every third year", when := "not later than June 15", quote := "Nomination for members and alternate members" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.24», "b", some 1⟩, rules := [{ kind := .procedure, who := "nomination voting", what := "conduct polling and weighted balloting for committee nominees", refs := [⟨UsLaw.Cfr.T7.«s987.21», "", none⟩], quote := "Opportunity shall be provided producers and" },
-        { kind := .power, who := "Committee", what := "issue rules on nominations, polling, and vote weighting", cond := ["approved by Secretary"], quote := "Committee, with the approval of the" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s987_25 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.25»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.25», "", none⟩, rules := [{ kind := .duty, who := "member or alternate", what := "qualify by filing written acceptance with Secretary", when := "prior to serving", quote := "qualify by filing with the Secretary" },
-        { kind := .effect, who := "committee position", what := "deemed vacant upon member ceasing membership in nominating group", quote := "become disqualified to serve further and" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_26 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.26»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.26», "", none⟩, rules := [{ kind := .duty, who := "Committee", what := "submit recommendation of eligible nominee to Secretary", refs := [⟨UsLaw.Cfr.T7.«s987.21», "", none⟩], quote := "Committee shall promptly submit its recommendation" },
-        { kind := .power, who := "Secretary", what := "fill vacancy without regard to nominations", cond := ["Committee does not recommend within 30 days"], refs := [⟨UsLaw.Cfr.T7.«s987.21», "", none⟩], quote := "Secretary may fill such vacancy without" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_27 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.27»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.27», "", none⟩, rules := [{ kind := .duty, who := "alternate", what := "act in place and stead of absent member", when := "during absence, removal, resignation, disqualification, or death", quote := "An alternate for a member of the" },
-        { kind := .permission, who := "member or alternate", what := "designate group alternate to act in place", cond := ["member and alternate cannot attend meeting"], quote := "such member or alternate, in that order," },
-        { kind := .power, who := "chairman", what := "designate present group alternate to act as replacement", cond := ["neither member nor alternate designated replacement", "majority of group members concur"], quote := "the chairman may, with the concurrence of" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_28 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.28»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.28», "", none⟩, rules := [{ kind := .duty, who := "Committee members", what := "serve without compensation", quote := "shall serve without compensation" },
-        { kind := .right, who := "Committee members", what := "receive necessary expenses", quote := "shall be allowed their necessary expenses" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_29 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.29»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.29», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.29», "a", some 0⟩, rules := [{ kind := .power, who := "Committee", what := "administer terms and provisions of this subpart", refs := [⟨UsLaw.Cfr.T7.«s987.29», "", none⟩], quote := "To administer the terms and provisions of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.29», "b", some 1⟩, rules := [{ kind := .power, who := "Committee", what := "make rules and regulations for subpart", refs := [⟨UsLaw.Cfr.T7.«s987.29», "", none⟩], quote := "To make rules and regulations to effectuate" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.29», "c", some 2⟩, rules := [{ kind := .power, who := "Committee", what := "receive, investigate, report complaints of violations", refs := [⟨UsLaw.Cfr.T7.«s987.29», "", none⟩], quote := "To receive, investigate, and report to" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.29», "d", some 3⟩, rules := [{ kind := .power, who := "Committee", what := "recommend amendments to this subpart", refs := [⟨UsLaw.Cfr.T7.«s987.29», "", none⟩], quote := "To recommend to the Secretary amendments to" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s987_3 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.3», "", none⟩, rules := [{ kind := .definition, who := "Person", what := "individual, partnership, corporation, association, or business unit", quote := "Person means an individual, partnership, corporation," }] }],
-    worded := [none] }
-
-noncomputable def c_s987_30 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.30»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "a", some 0⟩, rules := [{ kind := .duty, who := "Committee", what := "act as intermediary between Secretary and producer/handler", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "To act as intermediary between the Secretary" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "keep minutes, books, and records reflecting transactions", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "To keep minutes, books, and records" },
-        { kind := .effect, who := "Committee records", what := "subject to examination by Secretary at any time", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "shall be subject to examination by the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "c", some 2⟩, rules := [{ kind := .duty, who := "Committee", what := "investigate conditions and assemble date data", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "To investigate the growing, handling, and" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "d", some 3⟩, rules := [{ kind := .duty, who := "Committee", what := "furnish available information and meeting notices to Secretary", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "To furnish to the Secretary such available" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "e", some 4⟩, rules := [{ kind := .power, who := "Committee", what := "appoint employees, determine salaries, duties, and bonds", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "To appoint such employees as it may" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "f", some 5⟩, rules := [{ kind := .duty, who := "Committee", what := "cause books audited annually by CPA", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "To cause the books of the Committee" },
-        { kind := .duty, who := "Committee", what := "submit two audit copies to Secretary", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "Two copies of such audit shall be" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "g", some 6⟩, rules := [{ kind := .duty, who := "Committee", what := "investigate compliance and prevent violations", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "To investigate compliance and to use means" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.30», "h", some 7⟩, rules := [{ kind := .permission, who := "Committee", what := "utilize a consumer consultant", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "the Committee may utilize a consumer consultant" },
-        { kind := .prohibition, who := "consumer consultant", what := "have financial interest in date industry or receive compensation", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "shall have no financial interest in the" },
-        { kind := .right, who := "consumer consultant", what := "receive reimbursement for supported necessary expenses", refs := [⟨UsLaw.Cfr.T7.«s987.30», "", none⟩], quote := "shall be reimbursed for necessary expenses attendant" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s987_31 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.31»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "a", some 0⟩, rules := [{ kind := .effect, who := "Committee majority", what := "constitute a quorum", quote := "A majority of the Committee shall constitute" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "b", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "select chairman, officers, and adopt rules of conduct", quote := "select a chairman and such other officers" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "c", some 2⟩, rules := [{ kind := .effect, who := "Committee decision", what := "require concurring vote of at least five members", exc := ["paragraph (c)(1), (c)(2), or (c)(3) applies"], amt := "5 members", refs := [⟨UsLaw.Cfr.T7.«s987.31», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s987.31», "c/2", some 4⟩, ⟨UsLaw.Cfr.T7.«s987.31», "c/3", some 5⟩], quote := "a concurring vote of at least five" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "c/1", some 3⟩, rules := [{ kind := .effect, who := "restructuring decision", what := "require concurrence by at least eight members", amt := "8 members", refs := [⟨UsLaw.Cfr.T7.«s987.21», "", none⟩], quote := "concurrence by at least eight members is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "c/2", some 4⟩, rules := [{ kind := .effect, who := "free/restricted percentage decision", what := "require concurrence by at least seven members", amt := "7 members", refs := [⟨UsLaw.Cfr.T7.«s987.44», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.46», "", none⟩], quote := "concurrence by at least seven members is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "c/3", some 5⟩, rules := [{ kind := .effect, who := "advertising or market promotion decision", what := "require concurrence by at least six members", amt := "6 members", refs := [⟨UsLaw.Cfr.T7.«s987.33», "", none⟩], quote := "concurrence by at least six members is" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "d", some 6⟩, rules := [{ kind := .permission, who := "chairperson", what := "assemble or conduct meetings via telecommunications", quote := "meetings may be assembled or conducted by" },
-        { kind := .right, who := "participating members", what := "retain standard voting privileges", when := "participating via alternative communication means", quote := "retain the same voting privileges that they" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "e", some 7⟩, rules := [{ kind := .permission, who := "Committee", what := "vote upon propositions by mail or confirmed telephone", cond := ["due notice and identical explanation provided"], quote := "The Committee may vote upon any proposition" },
-        { kind := .effect, who := "mail or telephone vote", what := "invalid unless unanimously approved", quote := "shall not be considered valid unless unanimously" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.31», "f", some 8⟩, rules := [{ kind := .effect, who := "minimum voting requirements", what := "adjust proportionally to revised total members", cond := ["total number of members is changed"], refs := [⟨UsLaw.Cfr.T7.«s987.21», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.31», "c", some 2⟩], quote := "minimum voting requirements shall be in the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
-
-noncomputable def c_s987_33 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.33»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.33», "a", some 0⟩, rules := [{ kind := .power, who := "Committee", what := "establish marketing research and development projects", cond := ["Secretary approves"], refs := [⟨UsLaw.Cfr.T7.«s987.72», "", none⟩], quote := "may establish or provide for the establishment" },
-        { kind := .duty, who := "Committee", what := "report program status to members and Secretary annually", quote := "summarize and report on the program status" },
-        { kind := .duty, who := "contracting party", what := "submit report and maintain expenditure records", when := "for paid advertising or major program", quote := "A similar report to the Committee shall" },
-        { kind := .power, who := "Committee", what := "establish major program criteria with Secretary's approval", quote := "establish criteria which will determine such major" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.33», "b", some 1⟩, rules := [] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s987_339 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.339»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.339», "", none⟩, rules := [{ kind := .effect, who := "assessment rate for dates produced or packed in Riverside County", what := "$0.05 per hundredweight", when := "on and after October 1, 2024", amt := "$0.05 per hundredweight", scope := "Riverside County, California", quote := "assessment rate of $0.05 per hundredweight" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_34 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.34»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "", none⟩, rules := [{ kind := .duty, who := "Committee", what := "submit marketing policy report to Secretary", when := "annually by October 31", quote := "prepare and submit to the Secretary, a" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Committee", what := "consider estimated production during crop year", refs := [⟨UsLaw.Cfr.T7.«s987.34», "", none⟩], quote := "The estimated production of dates during the" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Committee", what := "consider estimated DAC, export, and product date production", refs := [⟨UsLaw.Cfr.T7.«s987.34», "", none⟩], quote := "The estimated production of DAC dates, export" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Committee", what := "consider October 1 handler carryin", refs := [⟨UsLaw.Cfr.T7.«s987.34», "", none⟩], quote := "The handler carryin on October 1 of" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "a/4", some 4⟩, rules := [{ kind := .duty, who := "Committee", what := "consider estimated trade demand per outlet", refs := [⟨UsLaw.Cfr.T7.«s987.34», "", none⟩], quote := "The estimated trade demand in each outlet" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "a/5", some 5⟩, rules := [{ kind := .duty, who := "Committee", what := "consider desirable carryout by outlet", refs := [⟨UsLaw.Cfr.T7.«s987.34», "", none⟩], quote := "The desirable carryout, by outlet." }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "b", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Committee", what := "consider marketable supply from production and carryin", cond := ["free dates not synonymous with DAC dates"], refs := [⟨UsLaw.Cfr.T7.«s987.34», "", none⟩], quote := "The supply of marketable dates that will" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "b/2", some 8⟩, rules := [{ kind := .duty, who := "Committee", what := "consider estimated demand and desirable carryout for free dates", cond := ["free dates not synonymous with DAC dates"], refs := [⟨UsLaw.Cfr.T7.«s987.34», "", none⟩], quote := "The estimated trade demand for free dates" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.34», "c", some 9⟩, rules := [{ kind := .duty, who := "Committee", what := "submit grade, size, container, and percentage recommendations", refs := [⟨UsLaw.Cfr.T7.«s987.34», "", none⟩], quote := "The Committee shall submit its recommendation as" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s987_35 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.35»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.35», "", none⟩, rules := [{ kind := .duty, who := "Committee", what := "submit modified marketing policy to Secretary", cond := ["Committee determines modification needed"], quote := "submit to the Secretary its modified marketing" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_36 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.36»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.36», "", none⟩, rules := [{ kind := .duty, who := "Committee", what := "give notice of marketing policy reports to handlers/producers", quote := "give notice through newspapers having general circulation" },
-        { kind := .duty, who := "Committee", what := "maintain copies of marketing policy reports for examination", quote := "Copies of all such reports shall be" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_38 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.38»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.38», "", none⟩, rules := [{ kind := .duty, who := "date handling applicant", what := "submit handler report to Committee", when := "by October 10 or prior to handling", refs := [⟨UsLaw.Cfr.T7.«s987.38», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s987.38», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s987.38», "c", some 2⟩], quote := "any person desiring to handle dates shall" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.38», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.38», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.38», "c", some 2⟩, rules := [{ kind := .duty, who := "continuing handler", what := "report producers signed up as of October 1", when := "by October 10", refs := [⟨UsLaw.Cfr.T7.«s987.38», "", none⟩], quote := "reflect producers who are signed up with" },
-        { kind := .power, who := "Committee", what := "issue rules and regulations with Secretary approval", refs := [⟨UsLaw.Cfr.T7.«s987.38», "", none⟩], quote := "may issue rules and regulations to carry" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s987_39 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.39»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.39», "", none⟩, rules := [{ kind := .duty, who := "handler", what := "handle marketable dates meeting U.S. Grade C", exc := ["Secretary prescribes other minimum standards"], refs := [⟨UsLaw.Cfr.T7.«s52.1001», "", none⟩], quote := "all dates handled as marketable dates shall" },
-        { kind := .power, who := "Secretary", what := "prescribe other minimum grade and size standards", quote := "Secretary, may upon recommendation of the Committee," },
-        { kind := .duty, who := "Committee", what := "furnish data supporting recommended minimum standards to Secretary", quote := "furnish to the Secretary the data upon" },
-        { kind := .effect, who := "minimum standards and inspection", what := "continue irrespective of date parity price level", quote := "shall continue in effect irrespective of whether" },
-        { kind := .duty, who := "Committee", what := "send notice of minimum standard regulation to handlers", quote := "Notice of the minimum standard regulation shall" },
-        { kind := .prohibition, who := "handler", what := "handle dates contrary to minimum standard regulation", when := "on and after regulation effective date", quote := "no handler shall handle dates except in" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_4 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.4», "", none⟩, rules := [{ kind := .definition, who := "Area of production", what := "Riverside County, Calif.", scope := "Riverside County, Calif.", quote := "Area of production means Riverside County," }] }],
-    worded := [none] }
-
-noncomputable def c_s987_40 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.40»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.40», "", none⟩, rules := [{ kind := .duty, who := "Committee", what := "recommend additional grade or size requirements to Secretary", when := "Committee deems advisable", refs := [⟨UsLaw.Cfr.T7.«s987.39», "", none⟩], quote := "it shall recommend to the Secretary requirements" },
-        { kind := .power, who := "Secretary", what := "establish additional grade or size regulations", quote := "he shall establish such regulations." },
-        { kind := .duty, who := "Committee", what := "send notice of additional regulations to handlers", quote := "Notice thereof, showing the effective date, shall" },
-        { kind := .prohibition, who := "handler", what := "handle or withhold dates contrary to additional regulations", when := "on and after effective date", quote := "no handler shall handle dates of such" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_41 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.41»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.41», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.41», "a/1", some 1⟩, rules := [{ kind := .duty, who := "handler", what := "cause inspection of packed dates at own expense", when := "prior to handling", refs := [⟨UsLaw.Cfr.T7.«s987.41», "", none⟩], quote := "An inspection to be made of such" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.41», "a/2", some 2⟩, rules := [{ kind := .duty, who := "handler", what := "cause certification of qualifying packed dates at expense", when := "prior to handling", refs := [⟨UsLaw.Cfr.T7.«s987.41», "", none⟩], quote := "A certification for handling to be made" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.41», "b", some 3⟩, rules := [{ kind := .duty, who := "handler", what := "cause inspection and certification of dates for processing", exc := ["inter-handler transfers of field-run or graded dates"], when := "prior to handling", refs := [⟨UsLaw.Cfr.T7.«s987.39», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.40», "", none⟩], quote := "Prior to handling any dates for further" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.41», "c", some 4⟩, rules := [{ kind := .duty, who := "handler", what := "identify handled dates with prescribed seals or stamps", quote := "All dates handled shall be identified by" },
-        { kind := .duty, who := "USDA SCI or approved service", what := "perform inspections", quote := "Inspection shall be performed by inspectors of" },
-        { kind := .duty, who := "handler", what := "furnish copy of each inspection certificate to Committee", quote := "Handlers shall cause a copy of each" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s987_43 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.43»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.43», "", none⟩, rules := [{ kind := .prohibition, who := "person", what := "handle or dispose of marketable dates contrary to subpart", quote := "Marketable dates shall not be handled or" },
-        { kind := .permission, who := "person", what := "dispose of better dates in lesser date outlets", quote := "This shall not preclude dates of better" },
-        { kind := .power, who := "Committee", what := "modify outlet designations with Secretary's approval", refs := [⟨UsLaw.Cfr.T7.«s987.12», "", none⟩], quote := "may modify the designations specified in § 987.12" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_44 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.44»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.44», "a", some 0⟩, rules := [{ kind := .duty, who := "Committee", what := "recommend free and restricted percentages to Secretary", cond := ["marketable date supply likely excessive"], quote := "it shall recommend such percentages to the" },
-        { kind := .power, who := "Secretary", what := "establish free and restricted percentages", quote := "he shall establish such percentages." },
-        { kind := .effect, who := "free and restricted percentages", what := "sum to 100 percent for any crop year", amt := "100%", quote := "The sum of the free and restricted" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.44», "b", some 1⟩, rules := [{ kind := .effect, who := "handled dates", what := "determined to be handler's fixed quota", quote := "shall be determined to be that handler's" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s987_45 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.45»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "a", some 0⟩, rules := [{ kind := .duty, who := "each handler", what := "withhold restricted percentage marketable dates referrable to certified dates", cond := ["percentages established for variety for crop year"], exc := ["certified for delivery directly to excess supply program"], when := "at time dates certified for handling", refs := [⟨UsLaw.Cfr.T7.«s987.44», "", none⟩], quote := "" },
-        { kind := .effect, who := "the weight required to be withheld", what := "is restricted percentage divided by free percentage applied to weight", refs := [⟨UsLaw.Cfr.T7.«s987.45», "a", some 0⟩], quote := "" },
-        { kind := .power, who := "Secretary", what := "establish withholding factor computed pursuant to this paragraph", refs := [⟨UsLaw.Cfr.T7.«s987.45», "a", some 0⟩], quote := "" },
-        { kind := .effect, who := "pitted dates withholding weight", what := "is certified weight divided by divisor times withholding factor", refs := [⟨UsLaw.Cfr.T7.«s987.45», "a", some 0⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "b", some 1⟩, rules := [{ kind := .permission, who := "any handler", what := "defer withholding compliance to not later than January 31", when := "on request with acceptable written undertaking and bond", quote := "" },
-        { kind := .duty, who := "Committee", what := "establish annually and modify bonding rate per pound", quote := "" },
-        { kind := .duty, who := "Committee", what := "use default sums for date purchases, expenses, and refund", quote := "" },
-        { kind := .duty, who := "Committee", what := "turn purchased dates over to defaulting handler for restricted disposition", quote := "" },
-        { kind := .duty, who := "Committee", what := "distribute remaining default sums to nondefaulting handlers proportionally", cond := ["unable to purchase defaulted date volume"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "c", some 2⟩, rules := [{ kind := .permission, who := "any person", what := "inspect and certify free dates during the crop year", refs := [⟨UsLaw.Cfr.T7.«s987.41», "", none⟩], quote := "" },
-        { kind := .duty, who := "handler", what := "affix Committee seals, stamps, or tags to containers", when := "at time of certification", quote := "" },
-        { kind := .duty, who := "handler", what := "meet assessment requirements and withholding obligation", when := "at time of certification", refs := [⟨UsLaw.Cfr.T7.«s987.45», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s987.72», "", none⟩], quote := "" },
-        { kind := .permission, who := "handler", what := "suspend or remove excess certified dates and adjust obligations", when := "on request and Committee approval", quote := "" },
-        { kind := .permission, who := "handler", what := "carry unsuspended certified free dates into new crop year", quote := "" },
-        { kind := .exemption, who := "handler carrying over certified free dates", what := "assessment and withholding percentages established for new crop year", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "d", some 3⟩, rules := [{ kind := .duty, who := "handler", what := "store withheld dates at own expense pursuant to regulations", refs := [⟨UsLaw.Cfr.T7.«s987.55», "", none⟩], quote := "" },
-        { kind := .duty, who := "handler", what := "affix Committee seals, stamps, or tags to containers", quote := "" },
-        { kind := .effect, who := "withholding and movement of restricted dates", what := "subject to supervision, accounting control, and reports", quote := "" },
-        { kind := .permission, who := "handler", what := "transfer excess restricted dispositions to other handlers", cond := ["written request delivered by September 30"], quote := "" },
-        { kind := .permission, who := "handler", what := "credit excess restricted dispositions to subsequent crop year obligation", exc := ["exceeds Committee percentage limit"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "e", some 4⟩, rules := [{ kind := .permission, who := "handler", what := "defer meeting withholding obligation until September 30", when := "on request and Committee approval", quote := "" },
-        { kind := .power, who := "Committee", what := "require handler to have set-aside dates inspected at handler expense", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "e/1", some 5⟩, rules := [{ kind := .duty, who := "handler", what := "mark and identify set-aside graded dates separately", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "e/2", some 6⟩, rules := [{ kind := .prohibition, who := "handler", what := "remove set-aside graded dates without prior written permission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "e/3", some 7⟩, rules := [{ kind := .duty, who := "handler", what := "permit inspection of set-aside dates at reasonable time", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "e/4", some 8⟩, rules := [{ kind := .duty, who := "handler", what := "promptly set aside additional dates to correct deficiency", cond := ["set-aside dates found deficient in quantity, quality, size"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "f", some 9⟩, rules := [{ kind := .permission, who := "handler", what := "satisfy withholding by setting aside or disposing field-run dates", cond := ["minimum standards and rules prescribed"], refs := [⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" },
-        { kind := .duty, who := "handler", what := "complete setting aside and disposal prior to September 30", quote := "" },
-        { kind := .duty, who := "handler", what := "have field-run dates inspected prior to disposal or setting aside", quote := "" },
-        { kind := .right, who := "handler", what := "receive restricted obligation credit to extent of eligible weight", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "f/1", some 10⟩, rules := [{ kind := .duty, who := "handler", what := "hold set-aside field-run dates separate and appropriately marked", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "f/2", some 11⟩, rules := [{ kind := .prohibition, who := "handler", what := "remove set-aside field-run dates without prior written permission", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.45», "f/3", some 12⟩, rules := [{ kind := .duty, who := "handler", what := "permit Committee inspection of set-aside field-run dates", quote := "" },
-        { kind := .duty, who := "handler", what := "conduct direct cull disposal under supervision to approved entities", refs := [⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" },
-        { kind := .permission, who := "handler", what := "dispose, grade and certify, or substitute set-aside field-run dates", when := "upon prior notice and Committee approval", refs := [⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized departmental officer", what := "make project grants to most meritorious applicants", quote := "authorized departmental officer shall make" },
+        { kind := .effect, who := "project period", what := "must begin no later than September 30 of Federal fiscal year", when := "September 30", quote := "beginning of the project period shall" },
+        { kind := .duty, who := "grantee", what := "expend granted funds solely for granted purposes", quote := "All funds granted under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "b", some 1⟩, rules := [{ kind := .duty, who := "proposing institution", what := "submit specific organizational management information on one-time basis", exc := ["provided previously"], when := "prior to project grant award", quote := "Specific management information relating to a" },
+        { kind := .duty, who := "sponsoring agency", what := "send forms to proposing institution as part of pre-award process", quote := "Copies of the forms used to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c", some 2⟩, rules := [{ kind := .duty, who := "Department", what := "include minimum required contents in grant award document", refs := [⟨UsLaw.Cfr.T7.«s3405.17», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s3405.17», "c/2", some 4⟩, ⟨UsLaw.Cfr.T7.«s3405.17», "c/3", some 5⟩, ⟨UsLaw.Cfr.T7.«s3405.17», "c/4", some 6⟩, ⟨UsLaw.Cfr.T7.«s3405.17», "c/5", some 7⟩, ⟨UsLaw.Cfr.T7.«s3405.17», "c/6", some 8⟩, ⟨UsLaw.Cfr.T7.«s3405.17», "c/7", some 9⟩, ⟨UsLaw.Cfr.T7.«s3405.17», "c/8", some 10⟩, ⟨UsLaw.Cfr.T7.«s3405.17», "c/9", some 11⟩], quote := "grant award document shall include at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/8", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "c/9", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.17», "d", some 12⟩, rules := [{ kind := .effect, who := "NIFA and United States", what := "not obligated to provide further support by approval or award", quote := "Neither the approval of any application" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
 
-noncomputable def c_s987_46 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.46»,
+noncomputable def c_s3405_18 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.18»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.46», "", none⟩, rules := [{ kind := .power, who := "Secretary", what := "increase free percentage on Committee recommendation or other information", when := "recommendation submitted prior to January 31", quote := "" },
-        { kind := .effect, who := "control obligation of each handler", what := "recomputed for entire crop year upon percentage revision", refs := [⟨UsLaw.Cfr.T7.«s987.46», "", none⟩], quote := "" },
-        { kind := .right, who := "handler", what := "select dates removed from withheld dates under supervision", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "a", some 0⟩, rules := [{ kind := .prohibition, who := "grantee", what := "delegate or transfer responsibility for use or expenditure of funds", quote := "grantee may not in whole or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "b/1", some 2⟩, rules := [{ kind := .effect, who := "grantee", what := "permissible changes limited to methodology, techniques, or expediting goals", quote := "permissible changes by the grantee, project" },
+        { kind := .duty, who := "grantee or project director", what := "refer question to Department for final determination", cond := ["uncertain whether change complies with provision"], quote := "question must be referred to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "b/2", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "request change in approved goals or objectives in writing", when := "prior to effecting changes", quote := "Changes in approved goals, or objectives," },
+        { kind := .prohibition, who := "authorized departmental officer", what := "approve changes outside the scope of the approved project", quote := "In no event shall requests for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "b/3", some 4⟩, rules := [{ kind := .duty, who := "grantee", what := "request project leadership or key personnel changes in writing", when := "prior to effecting changes", quote := "Changes in approved project leadership or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "b/4", some 5⟩, rules := [{ kind := .duty, who := "grantee", what := "request transfers of programmatic work and payment provisions in writing", when := "prior to effecting transfers", quote := "Transfers of actual performance of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "c", some 6⟩, rules := [{ kind := .power, who := "authorized departmental officer", what := "extend project period without additional financial support", exc := ["prohibited by terms and conditions"], quote := "project period may be extended by" },
+        { kind := .prohibition, who := "authorized departmental officer", what := "extend grant beyond five years from start or pre-award date", amt := "5 years", quote := "no grant may be extended beyond" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "d", some 7⟩, rules := [{ kind := .duty, who := "grantee", what := "request and obtain written approval for budget changes", cond := ["revision meets specified criteria"], when := "prior to instituting changes", refs := [⟨UsLaw.Cfr.T7.«s3405.18», "d/1", some 8⟩, ⟨UsLaw.Cfr.T7.«s3405.18», "d/2", some 9⟩, ⟨UsLaw.Cfr.T7.«s3405.18», "d/3", some 10⟩], quote := "Changes in an approved budget shall" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.18», "d/3", some 10⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
 
-noncomputable def c_s987_47 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.47»,
+noncomputable def c_s3405_19 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.19»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.47», "", none⟩, rules := [{ kind := .definition, who := "surplus dates", what := "all cull and substandard dates except released utility dates", refs := [⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" },
-        { kind := .prohibition, who := "handler", what := "ship or deliver surplus dates to non-Committee entities", exc := ["producer/handler disposes in own livestock feeding operations"], quote := "" },
-        { kind := .duty, who := "Committee", what := "dispose of delivered surplus dates in specified outlets pro rata", refs := [⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" },
-        { kind := .power, who := "Committee", what := "assist handlers with surplus dates and establish administrative regulations", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.19», "a", some 0⟩, rules := [{ kind := .duty, who := "project directors", what := "attend at least one national project directors meeting", cond := ["offered"], when := "during tenure of grant", quote := "project directors must attend at least" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.19», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "submit Annual Performance Report to USDA program contact person", when := "within 90 days after year completion", quote := "Annual Performance Report must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.19», "c", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "submit Final Performance Report to USDA program contact person", when := "within 90 days after project expiration", quote := "Final Performance Report must be submitted" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s987_48 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.48»,
+noncomputable def c_s3405_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.48», "", none⟩, rules := [{ kind := .duty, who := "Committee", what := "recommend container regulations to Secretary when deemed advisable", quote := "" },
-        { kind := .power, who := "Secretary", what := "establish container regulation if found to effectuate policy", quote := "" },
-        { kind := .duty, who := "Committee", what := "send notice showing effective date to handlers of record", quote := "" },
-        { kind := .prohibition, who := "handler", what := "handle date variety except under effective container regulation", when := "after effective date of regulation", quote := "" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Authorized departmental officer", what := "Secretary or authorized employee issuing or modifying grant instruments", quote := "Authorized departmental officer means the Secretary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Authorized organizational representative", what := "president or designated official authorized to commit institutional resources", quote := "Authorized organizational representative means the president" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Budget period", what := "interval of time into which project period is divided", quote := "Budget period means the interval" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Cash contributions", what := "applicant's cash outlay including non-Federal third party cash", quote := "Cash contributions means the applicant's" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "e", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "e/1", some 5⟩, rules := [{ kind := .definition, who := "Citizen or national of the United States", what := "citizen or native resident of a State", quote := "citizen or native resident of a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "e/2", some 6⟩, rules := [{ kind := .definition, who := "Citizen or national of the United States", what := "non-citizen owing permanent allegiance to the United States", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "owes permanent allegiance to the United" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "f", some 7⟩, rules := [{ kind := .definition, who := "College or University", what := "educational institution meeting graduation, authorization, degree, nonprofit, and accreditation criteria", quote := "College or University means an educational" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "f/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "f/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "f/3", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "f/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "f/5", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "g", some 13⟩, rules := [{ kind := .definition, who := "Complementary project proposal", what := "proposal coordinating with projects funded previously or requested currently", quote := "Complementary project proposal means a proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "h", some 14⟩, rules := [{ kind := .definition, who := "Department or USDA", what := "United States Department of Agriculture", quote := "Department or USDA means the United" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "i", some 15⟩, rules := [{ kind := .definition, who := "Eligible institution", what := "land-grant or U.S. college offering food/agricultural baccalaureate/professional degree", quote := "Eligible institution means a land-grant or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "j", some 16⟩, rules := [{ kind := .definition, who := "Eligible participant", what := "citizen/national of US, Micronesia, Marshall Islands, or Palau", refs := [⟨UsLaw.Cfr.T7.«s3405.2», "e", some 4⟩, ⟨UsLaw.Cfr.T7.«s3405.6», "b", some 8⟩, ⟨UsLaw.Cfr.T7.«s3405.6», "f", some 41⟩], quote := "Eligible participant means, for purposes of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "k", some 17⟩, rules := [{ kind := .definition, who := "Food and agricultural sciences", what := "research, extension, and teaching activities in food/agricultural/natural resources", quote := "Food and agricultural sciences means basic," }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "l", some 18⟩, rules := [{ kind := .definition, who := "Grantee", what := "eligible institution designated as legal entity awarded a grant", quote := "Grantee means the eligible institution" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "m", some 19⟩, rules := [{ kind := .definition, who := "Joint project proposal", what := "proposal involving applicant transferring half of funds to other institutions", refs := [⟨UsLaw.Cfr.T7.«s3405.2», "f", some 7⟩, ⟨UsLaw.Cfr.T7.«s3405.2», "i", some 15⟩], quote := "Joint project proposal means a proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "n", some 20⟩, rules := [{ kind := .definition, who := "Land-grant colleges and universities", what := "institutions eligible under 1862 or 1890 Acts including Tuskegee", refs := [⟨UsLaw.Usc.T7.«s301», "", none⟩, ⟨UsLaw.Usc.T7.«s321», "", none⟩], quote := "Land-grant colleges and universities means those" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "o", some 21⟩, rules := [{ kind := .definition, who := "Matching or Cost-sharing", what := "project costs not borne by Federal Government including in-kind", quote := "Matching or Cost-sharing means that portion" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "p", some 22⟩, rules := [{ kind := .definition, who := "Peer review panel", what := "group of experts or consultants evaluating eligible proposals", quote := "Peer review panel means a group" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "q", some 23⟩, rules := [{ kind := .definition, who := "Prior approval", what := "written approval evidencing prior consent by authorized departmental officer", refs := [⟨UsLaw.Cfr.T7.«s3405.2», "a", some 0⟩], quote := "Prior approval means written approval evidencing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "r", some 24⟩, rules := [{ kind := .definition, who := "Project", what := "particular activity within targeted areas supported by program grant", quote := "Project means the particular activity within" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "s", some 25⟩, rules := [{ kind := .definition, who := "Project director", what := "designated and approved individual responsible for project direction and management", quote := "Project director means the single individual" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "t", some 26⟩, rules := [{ kind := .definition, who := "Project period", what := "period during which Federal sponsorship begins and ends", quote := "Project period means the period, as" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "u", some 27⟩, rules := [{ kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "Secretary means the Secretary of Agriculture" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "v", some 28⟩, rules := [{ kind := .definition, who := "State", what := "any State, Puerto Rico, Guam, American Samoa, Northern Marianas, Virgin Islands, DC", quote := "State means any one of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "w", some 29⟩, rules := [{ kind := .definition, who := "Teaching", what := "formal instruction and practicum experience in food and agricultural sciences", quote := "Teaching means formal classroom instruction, laboratory" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "x", some 30⟩, rules := [{ kind := .definition, who := "Third party in-kind contributions", what := "non-cash property or services provided by non-Federal third parties", quote := "Third party in-kind contributions means non-cash" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.2», "y", some 31⟩, rules := [{ kind := .definition, who := "United States", what := "several States, territories, possessions, Puerto Rico, Pacific territories, Virgin Islands, DC", quote := "United States means the several States," }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31] }
 
-noncomputable def c_s987_5 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.5»,
+noncomputable def c_s3405_20 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.20»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.5», "", none⟩, rules := [{ kind := .definition, who := "Dates", what := "Deglet Noor, Zahidi, Halawy, and Khadrawy domestic dates", scope := "area of production", quote := "Dates means the Deglet Noor, Zahidi," }] }],
-    worded := [none] }
-
-noncomputable def c_s987_50 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.50», "", none⟩, rules := [{ kind := .effect, who := "regulations and bonding rates", what := "continue in effect until established for new crop year", exc := ["otherwise specified"], quote := "" },
-        { kind := .effect, who := "withholding obligations and bonds", what := "adjusted to newly established percentages for new crop year", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_51 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.51»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.51», "", none⟩, rules := [{ kind := .duty, who := "transferring handler", what := "notify Committee immediately upon date transfer specifying details", quote := "" },
-        { kind := .effect, who := "assessment and withholding obligations", what := "placed on agreed handler or on buying handler", cond := ["transfer wholly within area of production"], quote := "" },
-        { kind := .duty, who := "handler within area of production", what := "meet obligations when transfer is outside area of production", quote := "" },
-        { kind := .duty, who := "receiving handler", what := "comply with inspection requirements of § 987.41", exc := ["packed certified non-repacked dates", "or non-handling repacker"], refs := [⟨UsLaw.Cfr.T7.«s987.41», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.53», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s987_52 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.52», "a", some 0⟩, rules := [{ kind := .power, who := "Committee", what := "exempt producer/handler sales from regulation on written request", quote := "" },
-        { kind := .duty, who := "person handling exempt dates", what := "report handling to Committee as prescribed", refs := [⟨UsLaw.Cfr.T7.«s987.52», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "Committee", what := "issue rules and regulations establishing bases for exemptions", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.52», "b", some 1⟩, rules := [{ kind := .power, who := "Committee", what := "recommend exemption of handling of date variety from regulations", refs := [⟨UsLaw.Cfr.T7.«s987.39», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.51», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.61», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.72», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.20», "a", some 0⟩, rules := [{ kind := .purpose, who := "OMB and Department", what := "record adoption of 2 CFR part 200 uniform guidance", refs := [⟨UsLaw.Cfr.T2.«s400.1», "", none⟩], quote := "Department adopted OMB's guidance in subparts" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.20», "b", some 1⟩, rules := [{ kind := .effect, who := "grant proposals and research project grants", what := "subject to listed Federal statutes and regulations", refs := [⟨UsLaw.Cfr.T7.«s1.1», "", none⟩, ⟨UsLaw.Usc.T29.«s794», "", none⟩, ⟨UsLaw.Usc.T35.«s200», "", none⟩], quote := "Several other Federal statutes and/or regulations" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s987_53 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.53»,
+noncomputable def c_s3405_21 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.53», "", none⟩, rules := [{ kind := .exemption, who := "repackers", what := "requirements of this part regarding received certified packed dates", refs := [⟨UsLaw.Cfr.T7.«s987.41», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "repacker who machine pits certified packed dates", what := "comply with grade, size, inspection, certification, and identification requirements", refs := [⟨UsLaw.Cfr.T7.«s987.53», "", none⟩], quote := "" },
-        { kind := .duty, who := "repacker repackaging dates in other containers", what := "comply with container regulations established under § 987.48", refs := [⟨UsLaw.Cfr.T7.«s987.48», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.21», "", none⟩, rules := [{ kind := .effect, who := "proposal", what := "becomes public record upon resulting in a grant", when := "when proposal results in grant", quote := "When a proposal results in a" },
+        { kind := .duty, who := "Secretary", what := "hold privileged information in confidence to extent permitted by law", quote := "Information that the Secretary determines to" },
+        { kind := .duty, who := "applicant", what := "mark privileged information and send in separate duplicate statement", quote := "any information that the applicant wishes" },
+        { kind := .duty, who := "Agency", what := "retain original copy of unsuccessful proposal for one year", amt := "1 year", quote := "original copy of a proposal that" },
+        { kind := .duty, who := "Agency", what := "destroy other copies of unsuccessful proposal", quote := "Other copies will be destroyed." },
+        { kind := .prohibition, who := "Agency", what := "release unsuccessful proposal without applicant consent or legal requirement", quote := "Such a proposal will be released" },
+        { kind := .permission, who := "applicant", what := "withdraw proposal at any time prior to final action", when := "prior to final action", quote := "proposal may be withdrawn at any" }] }],
     worded := [none] }
 
-noncomputable def c_s987_55 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.55»,
+noncomputable def c_s3405_22 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.55», "", none⟩, rules := [{ kind := .prohibition, who := "any person", what := "dispose of restricted dates outside approved exports or diversion", refs := [⟨UsLaw.Cfr.T7.«s987.43», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" },
-        { kind := .power, who := "Committee", what := "negotiate export sales, offer handler participation, distribute returns", quote := "" },
-        { kind := .power, who := "Committee", what := "prescribe rules governing export sale participation", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.22», "", none⟩, rules := [{ kind := .power, who := "NIFA", what := "carry out in-depth evaluations of assisted activities", quote := "NIFA may, as a part of" },
+        { kind := .duty, who := "grantees", what := "provide requested general information on supported students and faculty", quote := "Grantees may be asked to provide" }] }],
     worded := [none] }
 
-noncomputable def c_s987_56 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.56»,
+noncomputable def c_s3405_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.56», "", none⟩, rules := [{ kind := .permission, who := "any person", what := "dispose of utility and cull dates without inspection", scope := "feed, non-table syrup, alcohol, brandy, non-human food", refs := [⟨UsLaw.Cfr.T7.«s987.47», "", none⟩], quote := "" },
-        { kind := .power, who := "Secretary", what := "specify human consumption products for certified utility dates", quote := "" },
-        { kind := .power, who := "Secretary", what := "specify export outlets for inspected and certified utility dates", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.3», "", none⟩, rules := [{ kind := .permission, who := "land-grant and other U.S. colleges and universities", what := "submit proposals and receive awards", cond := ["offering food/agricultural baccalaureate or first professional degree", "has demonstrable capacity and commitment", "meets eligible institution definition"], refs := [⟨UsLaw.Cfr.T7.«s3405.2», "i", some 15⟩], quote := "Proposals may be submitted by land-grant" }] }],
     worded := [none] }
 
-noncomputable def c_s987_57 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.57»,
+noncomputable def c_s3405_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.57», "a", some 0⟩, rules := [{ kind := .prohibition, who := "any person", what := "divert dates under § 987.55 or § 987.56 without approval", exc := ["approved manufacturer or feeder"], refs := [⟨UsLaw.Cfr.T7.«s987.55», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" },
-        { kind := .right, who := "any person", what := "become approved manufacturer or feeder by application and approval", refs := [⟨UsLaw.Cfr.T7.«s987.59», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T7.«s987.57», "b", some 1⟩, rules := [] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.4», "", none⟩, rules := [{ kind := .purpose, who := "NIFA", what := "strengthen college and university teaching programs in food/agricultural sciences", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.4», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.4», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.4», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3405_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.5», "", none⟩, rules := [{ kind := .duty, who := "applicant", what := "provide matching support from a non-Federal source", quote := "Each application must provide for matching" }] }],
+    worded := [none] }
+
+noncomputable def c_s3405_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "", none⟩, rules := [{ kind := .purpose, who := "Higher Education Challenge Grants Program", what := "support projects strengthening undergraduate or graduate teaching programs", quote := "This program supports projects related" },
+        { kind := .prohibition, who := "Higher Education Challenge Grants Program", what := "fund proposals not addressing targeted need areas", refs := [⟨UsLaw.Cfr.T7.«s3405.6», "", none⟩], quote := "Only proposals addressing one or" },
+        { kind := .permission, who := "applicant", what := "focus proposal on any food and agricultural sciences subject matter", exc := ["limited by annual program announcement"], quote := "Proposals may focus on any" },
+        { kind := .permission, who := "applicant", what := "address single or multiple targeted need and subject matter areas", quote := "A proposal may address a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "Curricula design and materials development initiative", what := "promote new and improved curricula and materials", quote := "The purpose of this initiative" },
+        { kind := .permission, who := "applicant", what := "emphasize courses, degree programs, materials, or new approaches", scope := "Curricula design and materials development", quote := "Proposals may emphasize: the development" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/1", some 9⟩, rules := [{ kind := .purpose, who := "Faculty preparation and enhancement for teaching initiative", what := "advance faculty development in teaching competency and related skills", quote := "The purpose of this initiative" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/2", some 10⟩, rules := [{ kind := .duty, who := "faculty recipient of support", what := "be an eligible participant defined in § 3405.2(j)", scope := "developmental activities under § 3405.6(b)", refs := [⟨UsLaw.Cfr.T7.«s3405.2», "j", some 16⟩, ⟨UsLaw.Cfr.T7.«s3405.6», "b", some 8⟩], quote := "Each faculty recipient of support" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/3/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/3/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/3/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/3/v", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "b/3/vi", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/1", some 19⟩, rules := [{ kind := .purpose, who := "Instruction delivery systems initiative", what := "encourage alternative instruction delivery methods", quote := "The purpose of this initiative" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/2", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/2/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/2/ii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/2/iii", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/2/iv", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/2/v", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/2/vi", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "c/2/vii", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "d/1", some 29⟩, rules := [{ kind := .purpose, who := "Scientific instrumentation for teaching initiative", what := "provide science students necessary experience with up-to-date equipment", quote := "The purpose of this initiative" },
+        { kind := .permission, who := "applicant", what := "request support for acquiring, upgrading, or replacing instructional equipment", scope := "Scientific instrumentation for teaching", quote := "A proposal may request support" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "d/2", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "d/2/i", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "d/2/ii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "d/2/iii", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "e/1", some 35⟩, rules := [{ kind := .purpose, who := "Student experiential learning initiative", what := "further student scientific and professional competencies through experiential learning", quote := "The purpose of this initiative" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "e/2", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "e/2/i", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "e/2/ii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "e/2/iii", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "e/2/iv", some 40⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/1", some 42⟩, rules := [{ kind := .purpose, who := "Student recruitment and retention initiative", what := "strengthen student recruitment and retention programs", quote := "The purpose of this initiative" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/2", some 43⟩, rules := [{ kind := .duty, who := "student recipient of monetary support", what := "be enrolled at eligible institution and be eligible participant", scope := "support under § 3405.6(f)", refs := [⟨UsLaw.Cfr.T7.«s3405.2», "j", some 16⟩, ⟨UsLaw.Cfr.T7.«s3405.6», "f", some 41⟩], quote := "Each student recipient of monetary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3/i", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3/ii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3/iii", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3/iv", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3/v", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3/vi", some 50⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3/vii", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.6», "f/3/viii", some 52⟩, rules := [] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 33, some 35, some 36, some 37, some 38, some 39, some 40, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52] }
+
+noncomputable def c_s3405_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.7», "", none⟩, rules := [{ kind := .purpose, who := "applicant", what := "submit joint project proposals addressing regional or national problems", refs := [⟨UsLaw.Cfr.T7.«s3405.2», "m", some 19⟩], quote := "Applicants are encouraged to submit" }] }],
+    worded := [none] }
+
+noncomputable def c_s3405_8 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.8», "", none⟩, rules := [{ kind := .permission, who := "institutions", what := "submit complementary project proposals", refs := [⟨UsLaw.Cfr.T7.«s3405.2», "g", some 13⟩], quote := "Institutions may submit proposals that" }] }],
+    worded := [none] }
+
+noncomputable def c_s3405_9 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3405.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3405.9», "", none⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds to plan, acquire, or construct facilities", quote := "use of grant funds to" },
+        { kind := .permission, who := "grantee", what := "use some grant funds for minor alterations, renovations, or repairs", cond := ["prior approval obtained", "demonstrate incidental to major purpose"], quote := "With prior approval, in accordance" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "a", some 0⟩, rules := [{ kind := .other, who := "/us/cfr/t7/pt3406", what := "applies only to capacity building grants to 1890 institutions", refs := [⟨UsLaw.Usc.T7.«s3152», "b/4", some 5⟩], quote := "regulations of this part apply only" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "b", some 1⟩, rules := [{ kind := .duty, who := "NIFA", what := "publish annual Federal Register notice soliciting grant applications", cond := ["funds are available"], quote := "NIFA will publish a Federal Register" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/1", some 3⟩, rules := [{ kind := .duty, who := "NIFA", what := "determine and cite required program terms in program announcement", refs := [⟨UsLaw.Cfr.T7.«s3406.1», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/iv", some 7⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/v", some 8⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/vi", some 9⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/vii", some 10⟩], quote := "NIFA will determine and cite in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/v", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/vi", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/1/vii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "c/2", some 11⟩, rules := [{ kind := .duty, who := "NIFA", what := "specify deadline, copies, submission address, and form requirements", quote := "program announcement will also specify the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1", some 13⟩, rules := [{ kind := .power, who := "NIFA", what := "include additional determinations in program announcement", cond := ["deemed necessary for given fiscal year"], refs := [⟨UsLaw.Cfr.T7.«s3406.1», "d/1/i", some 14⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/ii", some 15⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/iii", some 16⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/iv", some 17⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/v", some 18⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/vi", some 19⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/vii", some 20⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/viii", some 21⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/ix", some 22⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/x", some 23⟩, ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/xi", some 24⟩], quote := "If it is deemed by NIFA" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/i", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/ii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/iii", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/iv", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/v", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/vi", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/vii", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/viii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/ix", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/x", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/1/xi", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "d/2", some 25⟩, rules := [{ kind := .power, who := "NIFA", what := "include any other limitations deemed necessary in program announcement", quote := "program announcement also will contain any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "e", some 26⟩, rules := [{ kind := .effect, who := "capacity building grant program", what := "is competitive and institutions may not receive awards", quote := "regulations of this part prescribe that" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.1», "f", some 27⟩, rules := [{ kind := .exemption, who := "other grants", what := "not subject to this part", refs := [⟨UsLaw.Usc.T7.«s3152», "", none⟩], quote := "regulations of this part do not" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s3406_10 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.10», "", none⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds to plan, acquire, or construct building or facility", scope := "1890 Institution Capacity Building Grants Program", quote := "use of grant funds to plan," },
+        { kind := .permission, who := "grantee", what := "use grant funds for minor alterations, renovations, or repairs", cond := ["prior approval obtained", "deemed necessary to retrofit existing spaces"], quote := "some grant funds may be used" },
+        { kind := .duty, who := "applicant", what := "demonstrate alterations, renovations, or repairs are incidental to major grant purpose", when := "requesting use of funds for retrofitting", quote := "requests to use grant funds for" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_11 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "", none⟩, rules := [{ kind := .purpose, who := "the teaching component", what := "support targeted need areas specified in annual program announcement", quote := "will support the targeted need area(s)" },
+        { kind := .permission, who := "applicant", what := "focus proposal on any subject matter area", exc := ["limited by annual program announcement"], quote := "Proposals may focus on any subject" },
+        { kind := .permission, who := "applicant", what := "address single or multiple targeted need areas and subjects", quote := "A proposal may address a single" },
+        { kind := .permission, who := "applicant", what := "direct proposal toward undergraduate or graduate level of study", quote := "A proposal may be directed toward" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "curricula design and materials development area", what := "promote new and improved curricula and materials", quote := "purpose of this need area is" },
+        { kind := .permission, who := "applicant", what := "emphasize specified developments, approaches, or new subjects", quote := "Proposals may emphasize: The development" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "b/1", some 9⟩, rules := [{ kind := .purpose, who := "faculty preparation and enhancement need area", what := "advance faculty development in teaching competency or advising skills", quote := "purpose of this need area is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "b/2", some 10⟩, rules := [{ kind := .duty, who := "faculty recipient of support", what := "be an eligible participant", refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩], quote := "must be an “eligible participant”" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "b/3", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "b/3/i", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "b/3/ii", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "b/3/iii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "b/3/iv", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "b/3/v", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/1", some 18⟩, rules := [{ kind := .purpose, who := "instruction delivery systems need area", what := "encourage use of alternative methods of delivering instruction", quote := "purpose of this need area is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/2", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/2/i", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/2/ii", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/2/iii", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/2/iv", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/2/v", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/2/vi", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "c/2/vii", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "d/1", some 28⟩, rules := [{ kind := .purpose, who := "scientific instrumentation need area", what := "provide students experience with suitable, up-to-date equipment", quote := "purpose of this need area is" },
+        { kind := .permission, who := "applicant", what := "request support for acquiring, upgrading, or replacing instructional equipment", quote := "proposal may request support for acquiring" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "d/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "d/2/i", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "d/2/ii", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "d/2/iii", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "e/1", some 34⟩, rules := [{ kind := .purpose, who := "student experiential learning need area", what := "further development of student competencies through experiential learning", quote := "purpose of this need area is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "e/2", some 35⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "e/2/i", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "e/2/ii", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "e/2/iii", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "e/2/iv", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/1", some 41⟩, rules := [{ kind := .purpose, who := "student recruitment and retention need area", what := "strengthen student recruitment and retention programs", quote := "purpose of this need area is" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/2", some 42⟩, rules := [{ kind := .duty, who := "student recipient of monetary support", what := "be enrolled at eligible institution and be eligible participant", refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩], quote := "must be enrolled at an eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/3", some 43⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/3/i", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/3/ii", some 45⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/3/iii", some 46⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/3/iv", some 47⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/3/v", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/3/vi", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.11», "f/3/vii", some 50⟩, rules := [] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 28, some 29, some 30, some 31, some 32, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50] }
+
+noncomputable def c_s3406_12 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.12», "", none⟩, rules := [{ kind := .duty, who := "the Secretary", what := "make program application materials available to eligible institutions upon request", quote := "will be made available to eligible" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_13 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "complete Form NIFA-712 in its entirety", quote := "Form NIFA-712, “Higher Education Proposal Cover Page,” must be completed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant institution", what := "provide pen-and-ink signatures on one copy of Form NIFA-712", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "a/1", some 1⟩], quote := "One copy of the Form NIFA-712 must contain" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "provide project title of at most 80 characters", amt := "80 characters", quote := "must be brief (80-character maximum) yet" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "enter program name in block 7 of Form NIFA-712", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "a/1", some 1⟩], quote := "In block 7. of Form NIFA-712, enter" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "complete block 8 of Form NIFA-712 entering required codes", amt := "3 areas", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "a/1", some 1⟩], quote := "In block 8.a. of Form NIFA-712, enter" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "a/6", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate proposal type in block 9 of Form NIFA-712", refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩, ⟨UsLaw.Cfr.T7.«s3406.13», "a/1", some 1⟩], quote := "In block 9. of Form NIFA-712, indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "a/7", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate whether submission is new or resubmission in block 13", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "a/1", some 1⟩], quote := "In block 13. of Form NIFA-712, indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "b", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed table of contents after proposal cover page", quote := "each proposal must contain a detailed table of contents" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include documentation of cooperation with USDA agency or office", quote := "each proposal must include documentation of cooperation with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "place summary of cooperative arrangements immediately following Table of Contents", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "b", some 8⟩], quote := "A summary of the cooperative arrangements must immediately follow" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/i", some 11⟩, rules := [{ kind := .duty, who := "applicant", what := "include signatures of Agency Head and university project director", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "c/1", some 10⟩], quote := "Bear the signatures of the Agency Head" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/ii", some 12⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate agency willingness to commit support", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "c/1", some 10⟩], quote := "Indicate the agency's willingness to commit support" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iii", some 13⟩, rules := [{ kind := .duty, who := "applicant", what := "identify USDA agency liaison or technical contact", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "c/1", some 10⟩], quote := "Identify the person(s) at the USDA agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "describe USDA agency involvement role", refs := [⟨UsLaw.Cfr.T7.«s3406.6», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s3406.13», "c/1", some 10⟩], quote := "Describe the degree and nature of the USDA agency's involvement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/C", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/D", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/E", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/F", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/G", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/H", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/I", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/J", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/iv/K", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/1/v", some 26⟩, rules := [{ kind := .duty, who := "applicant", what := "describe expected benefits for USDA agency and 1890 Institution", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "c/1", some 10⟩], quote := "Describe the expected benefits of the partnership venture" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/2", some 27⟩, rules := [{ kind := .duty, who := "applicant", what := "provide detailed discussion of partnership arrangements in narrative", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "c", some 9⟩, ⟨UsLaw.Cfr.T7.«s3406.13», "f/2", some 54⟩], quote := "A detailed discussion of these partnership arrangements should be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "c/3", some 28⟩, rules := [{ kind := .permission, who := "applicant", what := "provide additional documentation in Appendix", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "h/4/v", some 110⟩], quote := "Additional documentation, including letters of support or cooperation, may be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "d/1", some 30⟩, rules := [{ kind := .duty, who := "applicant", what := "identify required proposal elements exactly as on cover page", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s3406.13», "c/1", some 10⟩], quote := "must be identified exactly as shown on the “Higher Education Proposal Cover Page.”" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "d/2", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "cite details of complementary projects on Project Summary", cond := ["proposal is complementary project proposal"], refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩, ⟨UsLaw.Cfr.T7.«s3406.13», "d/1", some 30⟩], quote := "indicate such and identify the other complementary project(s)" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "d/3", some 32⟩, rules := [{ kind := .duty, who := "applicant", what := "cite participating institutions and contacts on Project Summary", cond := ["proposal is joint project proposal"], refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩, ⟨UsLaw.Cfr.T7.«s3406.13», "d/1", some 30⟩], quote := "indicate such and identify the other participating institutions" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "d/4", some 33⟩, rules := [{ kind := .duty, who := "applicant", what := "limit Project Summary to one single-spaced page", amt := "1 page", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "d/1", some 30⟩], quote := "The text must not exceed one page, single-spaced." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "e", some 34⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate prior submission in block 13 if previously unfunded", cond := ["proposal was submitted previously but not funded"], refs := [⟨UsLaw.Cfr.T7.«s3406.13», "a/7", some 7⟩, ⟨UsLaw.Cfr.T7.«s3406.13», "a/1", some 1⟩], quote := "such should be indicated in block 13. on Form NIFA-712" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "e/1/i/A", some 37⟩, rules := [{ kind := .duty, who := "applicant", what := "include fiscal years previously submitted", cond := ["proposal was submitted previously but not funded"], refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e", some 34⟩], quote := "The fiscal year(s) in which the proposal was submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "e/1/i/B", some 38⟩, rules := [{ kind := .duty, who := "applicant", what := "include summary of peer reviewers' comments", cond := ["proposal was submitted previously but not funded"], refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e", some 34⟩], quote := "A summary of the peer reviewers' comments; and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "e/1/i/C", some 39⟩, rules := [{ kind := .duty, who := "applicant", what := "include how peer reviewers' comments have been addressed", cond := ["proposal was submitted previously but not funded"], refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e", some 34⟩], quote := "How these comments have been addressed in the current proposal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩, rules := [{ kind := .duty, who := "applicant", what := "format and limit proposal narrative to 20 pages", amt := "20 pages, 12 point, 1 inch", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "h/4/v", some 110⟩], quote := "The narrative portion of the proposal is limited to 20 pages" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "f/1", some 43⟩, rules := [{ kind := .duty, who := "applicant", what := "include educational quality advancement section in proposal narrative", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩], quote := "Potential for advancing the quality of education" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "f/2", some 54⟩, rules := [{ kind := .duty, who := "applicant", what := "include approach and cooperative linkages section in narrative", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩], quote := "Overall approach and cooperative linkages" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "f/3", some 70⟩, rules := [{ kind := .duty, who := "applicant", what := "include institutional capacity building section in narrative", refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩, ⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩], quote := "Institutional capacity building" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/i", some 82⟩, rules := [{ kind := .duty, who := "applicant", what := "show only applicant matching costs in Form NIFA-713 column", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "f/3", some 70⟩], quote := "only those costs to be contributed by the applicant" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/ii", some 83⟩, rules := [{ kind := .duty, who := "applicant", what := "show cash and non-cash contribution totals in item N", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "f/3", some 70⟩], quote := "In item N of Form NIFA-713, show" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii", some 84⟩, rules := [{ kind := .definition, who := "written verification", what := "signed pledge agreement containing required donor and contribution information", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "f/3", some 70⟩], quote := "Written verification means" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/A", some 85⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/A/1", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/A/2", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/A/3", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/A/4", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/A/5", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/B", some 91⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/B/1", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/B/2", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/B/3", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/B/4", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iii/B/5", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/iv", some 97⟩, rules := [{ kind := .duty, who := "applicant", what := "place pledge agreements immediately following Form NIFA-713", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "f/3", some 70⟩], quote := "All pledge agreements must be placed in the proposal immediately following" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/2/v", some 98⟩, rules := [{ kind := .duty, who := "applicant", what := "provide distribution plan and chart for joint project proposal", cond := ["joint project proposal"], refs := [⟨UsLaw.Cfr.T7.«s3406.13», "f/3", some 70⟩], quote := "For a joint project proposal, a plan must be provided" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/3/i/A", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/3/i/B", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/3/i/C", some 103⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/4/i", some 106⟩, rules := [{ kind := .duty, who := "applicant", what := "explain how budget items support proposed activities", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩], quote := "Discuss how the budget specifically supports the proposed project activities." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/4/ii", some 107⟩, rules := [{ kind := .duty, who := "applicant", what := "justify total budget and summarize third party matching support", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩], quote := "Justify that the total budget, including funds requested" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/4/iii", some 108⟩, rules := [{ kind := .duty, who := "applicant", what := "justify project cost-effectiveness", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩], quote := "Justify the project's cost-effectiveness." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/4/iv", some 109⟩, rules := [{ kind := .prohibition, who := "applicant", what := "exceed normal workload compensation for project personnel", amt := "100 percent", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩], quote := "the total compensation must not exceed the faculty member's regular annual compensation." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.13», "h/4/v", some 110⟩, rules := [{ kind := .duty, who := "applicant", what := "complete Form NIFA-663 and attach Appendix properly", amt := "20 pages", refs := [⟨UsLaw.Cfr.T7.«s3406.13», "e/1/ii", some 40⟩], quote := "Each applicant must complete Form NIFA-663" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 37, some 38, some 39, some 40, some 43, some 54, some 70, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 101, some 102, some 103, some 106, some 107, some 108, some 109, some 110] }
+
+noncomputable def c_s3406_14 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.14», "", none⟩, rules := [{ kind := .procedure, who := "USDA", what := "evaluate teaching proposals via internal staff and peer review panels", quote := "proposal evaluation process includes both internal" },
+        { kind := .duty, who := "USDA", what := "select and structure peer review panels for optimum expertise and judgment", quote := "Peer review panels will be selected" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_15 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.15», "", none⟩, rules := [{ kind := .effect, who := "teaching proposal", what := "maximum score is 150 points", amt := "150 points", quote := "maximum score a teaching proposal can" },
+        { kind := .duty, who := "peer review panel", what := "evaluate proposals using specified criteria and weights", exc := ["otherwise stated in annual solicitation"], quote := "peer review panel will consider the" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_16 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "", none⟩, rules := [{ kind := .purpose, who := "USDA", what := "support research projects addressing high-priority research initiatives", quote := "research component of the program will" },
+        { kind := .permission, who := "applicants", what := "include library enhancement component related to proposal initiatives", quote := "Applicants are also encouraged to include" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "a/1", some 1⟩, rules := [{ kind := .purpose, who := "USDA", what := "advance body of knowledge in food and agricultural sciences", quote := "advance the body of knowledge in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "a/2/i", some 3⟩, rules := [{ kind := .purpose, who := "USDA", what := "support plant or animal breeding programs", quote := "Conduct plant or animal breeding programs" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "a/2/ii", some 4⟩, rules := [{ kind := .purpose, who := "USDA", what := "support conceiving, designing, and evaluating new bioprocessing techniques", quote := "Conceive, design, and evaluate new" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "a/2/iii", some 5⟩, rules := [{ kind := .purpose, who := "USDA", what := "support enhancing utilization of institutional capabilities for rural development", quote := "Propose and evaluate ways to enhance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "a/2/iv", some 6⟩, rules := [{ kind := .purpose, who := "USDA", what := "support identifying control factors influencing consumer agricultural demand", quote := "Identify control factors influencing consumer demand" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "a/2/v", some 7⟩, rules := [{ kind := .purpose, who := "USDA", what := "support analyzing social, economic, and physiological aspects of nutrition choices", quote := "Analyze social, economic, and physiological" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "a/2/vi", some 8⟩, rules := [{ kind := .purpose, who := "USDA", what := "support other high-priority food and agricultural research areas", quote := "Other high-priority areas such as human" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "b/1", some 10⟩, rules := [{ kind := .purpose, who := "USDA", what := "establish centralized research support systems meeting national or regional needs", quote := "establish centralized support systems to meet" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "b/2", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "b/2/i", some 12⟩, rules := [{ kind := .purpose, who := "USDA", what := "support storage, maintenance, characterization, evaluation, and enhancement of germplasm", quote := "Storage, maintenance, characterization, evaluation and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "b/2/ii", some 13⟩, rules := [{ kind := .purpose, who := "USDA", what := "support computerized data banks of scientific information", quote := "Computerized data banks of important scientific" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "b/2/iii", some 14⟩, rules := [{ kind := .purpose, who := "USDA", what := "support expert service centers for specialized methodologies", quote := "Expert service centers for sophisticated and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "c/1", some 16⟩, rules := [{ kind := .purpose, who := "USDA", what := "promote innovations and improvements in technology delivery systems", quote := "promote innovations and improvements in the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "c/2", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "c/2/i", some 18⟩, rules := [{ kind := .purpose, who := "USDA", what := "support computer-based decision support systems assisting small-scale farmers", quote := "Computer-based decision support systems to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "c/2/ii", some 19⟩, rules := [{ kind := .purpose, who := "USDA", what := "support delivery systems for nutrition information or resource management assistance", quote := "Efficacious delivery systems for nutrition" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.16», "d", some 20⟩, rules := [{ kind := .purpose, who := "USDA", what := "encourage other creative proposals enhancing food and agricultural research", quote := "encourage other creative proposals, outside the" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s3406_17 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.17», "", none⟩, rules := [{ kind := .duty, who := "USDA", what := "make program application package materials available upon request", when := "upon request", quote := "Program application materials in an application" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_18 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "a/1", some 1⟩, rules := [{ kind := .duty, who := "applicant", what := "complete Form NIFA-712 in its entirety", quote := "" },
+        { kind := .permission, who := "applicant", what := "provide Social Security Number on Form NIFA-712", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "a/2", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "include pen-and-ink signatures on one Form NIFA-712 copy", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "a/3", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "limit research project title to 80 characters", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "a/4", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "enter Capacity Building Grants Program in block 7", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "a/5", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "enter Research in block 8.a", quote := "" },
+        { kind := .duty, who := "applicant", what := "identify targeted need area codes in block 8.b", quote := "" },
+        { kind := .duty, who := "applicant", what := "enter each code for multiple targeted need areas", cond := ["proposal focuses on multiple targeted need areas"], quote := "" },
+        { kind := .duty, who := "applicant", what := "identify major area of emphasis codes in block 8.c", quote := "" },
+        { kind := .duty, who := "applicant", what := "enter each code for multiple emphasis areas up to 3", cond := ["proposal focuses on multiple areas of emphasis"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "a/6", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate proposal type or regular proposal in block 9", refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "a/7", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate whether submission is new or resubmission in block 13", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "b", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "include detailed table of contents following Proposal Cover Page", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c", some 9⟩, rules := [{ kind := .duty, who := "applicant", what := "include documentation of cooperation with USDA agency or office", quote := "" },
+        { kind := .duty, who := "applicant", what := "include cooperation documentation from each involved USDA agency", cond := ["multiple agencies are involved as cooperators"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1", some 10⟩, rules := [{ kind := .duty, who := "applicant", what := "place summary of cooperative arrangements after Table of Contents", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/i", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "include signatures of Agency Head and university project director", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/ii", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "indicate agency's willingness to commit support", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iii", some 13⟩, rules := [{ kind := .procedure, who := "applicant", what := "identify USDA agency liaison or technical contact", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv", some 14⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe USDA agency's involvement role in proposed project", refs := [⟨UsLaw.Cfr.T7.«s3406.6», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/A", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/B", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/C", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/D", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/E", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/F", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/G", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/H", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/I", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/J", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/iv/K", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/1/v", some 26⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe expected partnership benefits for agency and institution", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/2", some 27⟩, rules := [{ kind := .procedure, who := "applicant", what := "discuss partnership arrangements in narrative portion", refs := [⟨UsLaw.Cfr.T7.«s3406.18», "f/2/i/B/5", some 60⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "c/3", some 28⟩, rules := [{ kind := .permission, who := "applicant", what := "provide additional documentation in Appendix", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "d/1", some 30⟩, rules := [{ kind := .procedure, who := "applicant", what := "place Project Summary immediately following USDA cooperation summary", quote := "" },
+        { kind := .duty, who := "applicant", what := "identify institution, need areas, and title exactly as on cover", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "d/2", some 31⟩, rules := [{ kind := .duty, who := "applicant", what := "state complementary status and identify related projects", cond := ["proposal is a complementary project proposal"], refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "d/3", some 32⟩, rules := [{ kind := .duty, who := "applicant", what := "indicate joint status and identify participating institutions and coordinators", cond := ["proposal is a joint project proposal"], refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "d/4", some 33⟩, rules := [{ kind := .procedure, who := "applicant", what := "limit Project Summary text to one page single-spaced", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "e", some 34⟩, rules := [{ kind := .procedure, who := "applicant", what := "indicate prior submission in block 13 and include details", cond := ["proposal was submitted previously but not funded"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "e/1/i/A", some 37⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "e/1/i/B", some 38⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "e/1/i/C", some 39⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "e/1/ii", some 40⟩, rules := [{ kind := .permission, who := "applicant", what := "place resubmission information after Project Summary or in Appendix", refs := [⟨UsLaw.Cfr.T7.«s3406.18», "h/4/iv", some 109⟩], quote := "" },
+        { kind := .duty, who := "applicant", what := "indicate location of resubmission information in Table of Contents", quote := "" },
+        { kind := .duty, who := "applicant", what := "state in narrative that proposal is resubmitted", quote := "" },
+        { kind := .duty, who := "applicant", what := "demonstrate expansion and innovativeness beyond previously funded project", cond := ["proposal is continuation of previously funded grant"], quote := "" },
+        { kind := .duty, who := "applicant", what := "limit narrative portion of proposal to 20 pages", quote := "" },
+        { kind := .duty, who := "applicant", what := "type narrative on one side, 12pt font minimum, double-spaced", quote := "" },
+        { kind := .duty, who := "applicant", what := "format narrative with margins of at least one inch", quote := "" },
+        { kind := .duty, who := "applicant", what := "paginate all pages following USDA agency cooperation documentation", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "f/1", some 43⟩, rules := [{ kind := .procedure, who := "applicant", what := "include problem identification, rationale, literature review, and current research", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "f/2", some 52⟩, rules := [{ kind := .procedure, who := "applicant", what := "state procedures, methodologies, and timetable for project", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "f/2/i/B/1", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "f/2/i/B/2", some 57⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide plans for project evaluation and dissemination", refs := [⟨UsLaw.Cfr.T7.«s3406.18», "f/2/i/B/5", some 60⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "f/2/i/B/3", some 58⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "f/2/i/B/4", some 59⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "f/2/i/B/5", some 60⟩, rules := [{ kind := .duty, who := "applicant", what := "sign letters committing resources by authorized official", quote := "" },
+        { kind := .duty, who := "applicant", what := "discuss potential conflicts of interest from collaborative arrangements", quote := "" },
+        { kind := .duty, who := "applicant", what := "state which proposer will receive grant award", cond := ["proposal indicates joint projects with other institutions"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "f/3", some 70⟩, rules := [{ kind := .procedure, who := "applicant", what := "explain institutional enhancement and commitment to project", refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩], quote := "" },
+        { kind := .procedure, who := "applicant", what := "include Form NIFA-710 for each key person", quote := "" },
+        { kind := .duty, who := "applicant", what := "prepare Form NIFA-713 for each year and summary budget", quote := "" },
+        { kind := .procedure, who := "applicant", what := "use approved negotiated research rate or legal maximum", quote := "" },
+        { kind := .effect, who := "NIFA", what := "correct indirect cost rate is applied to approved budget", cond := ["proposal reflects incorrect indirect cost rate and is funded"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/i", some 82⟩, rules := [{ kind := .duty, who := "applicant", what := "show only applicant matching costs and total in item M", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/ii", some 83⟩, rules := [{ kind := .duty, who := "applicant", what := "show total cash and non-cash contributions in item N", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii", some 84⟩, rules := [{ kind := .duty, who := "applicant", what := "include written verification of third party matching commitments", cond := ["seeking matching benefits or satisfying cost sharing"], quote := "" },
+        { kind := .definition, who := "written verification", what := "separate pledge agreement signed by donor and applicant", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/A", some 85⟩, rules := [{ kind := .duty, who := "applicant", what := "include donor information, amount, and payment commitment for cash", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/A/1", some 86⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/A/2", some 87⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/A/3", some 88⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/A/4", some 89⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/A/5", some 90⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/B", some 91⟩, rules := [{ kind := .duty, who := "applicant", what := "include donor info, FMV estimate, and contribution statement", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/B/1", some 92⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/B/2", some 93⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/B/3", some 94⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/B/4", some 95⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iii/B/5", some 96⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/iv", some 97⟩, rules := [{ kind := .duty, who := "applicant", what := "place pledge agreements immediately following Form NIFA-713", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/2/v", some 98⟩, rules := [{ kind := .duty, who := "applicant", what := "include fund distribution plan chart for joint project proposal", cond := ["joint project proposal"], refs := [⟨UsLaw.Cfr.T7.«s3406.18», "h/3/i/C", some 103⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/3/i/A", some 101⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/3/i/B", some 102⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/3/i/C", some 103⟩, rules := [{ kind := .exemption, who := "applicant", what := "shared budget chart not required", exc := ["proposal is for a joint project"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/4/i", some 106⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide budget narrative explaining items and justifying adequacy and cost-effectiveness", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/4/ii", some 107⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/4/iii", some 108⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/4/iv", some 109⟩, rules := [{ kind := .prohibition, who := "applicant", what := "compensate project personnel in excess of regular annual compensation", when := "salaries paid by USDA and institutional funds", quote := "" },
+        { kind := .prohibition, who := "applicant", what := "commit employee time exceeding 100 percent of normal workload", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "h/4/v", some 110⟩, rules := [{ kind := .duty, who := "applicant", what := "complete Form NIFA-663 identifying current and pending support", quote := "" },
+        { kind := .effect, who := "applicant", what := "concurrent submission of project will not prejudice review", quote := "" },
+        { kind := .duty, who := "applicant", what := "attach complete set of Appendix material to each application copy", quote := "" },
+        { kind := .duty, who := "applicant", what := "identify Appendix with project title and principal investigator names", quote := "" },
+        { kind := .duty, who := "applicant", what := "reference Appendix in proposal narrative", quote := "" },
+        { kind := .duty, who := "applicant", what := "complete Form NIFA-662 if special research situations anticipated", quote := "" },
+        { kind := .duty, who := "applicant", what := "comply with NIH Guidelines for Recombinant DNA Molecules", refs := [⟨UsLaw.Cfr.T7.«s3406.18», "k/1", some 114⟩], quote := "" },
+        { kind := .duty, who := "applicant", what := "check cover page box and complete Form NIFA-662 section", cond := ["proposing to use recombinant DNA techniques"], quote := "" },
+        { kind := .duty, who := "Institutional Biosafety Committee", what := "approve research plan before NIFA releases grant funds", when := "recombinant DNA project awarded grant", quote := "" },
+        { kind := .duty, who := "applicant", what := "check cover page block and complete Form NIFA-662 section", cond := ["proposing to use human subjects for experimental purposes"], quote := "" },
+        { kind := .duty, who := "Institutional Review Board", what := "approve research plan before NIFA releases grant funds", when := "project involving human subjects awarded grant", quote := "" },
+        { kind := .duty, who := "applicant", what := "comply with Animal Welfare Act and USDA regulations", refs := [⟨UsLaw.Usc.T7.«s2131», "", none⟩], quote := "" },
+        { kind := .duty, who := "applicant", what := "check cover page block and complete Form NIFA-662 section", cond := ["proposing project involving use of laboratory animals"], quote := "" },
+        { kind := .duty, who := "Institutional Animal Care and Use Committee", what := "approve research plan before NIFA releases grant funds", when := "project involving living vertebrate animals awarded grant", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.18», "l", some 117⟩, rules := [{ kind := .duty, who := "applicant", what := "include Form NIFA-1234 indicating categorical exclusion opinions", quote := "" },
+        { kind := .duty, who := "applicant", what := "identify specific exclusion", cond := ["applicant opines project falls within categorical exclusions"], quote := "" },
+        { kind := .power, who := "NIFA", what := "require Environmental Assessment or Environmental Impact Statement", refs := [⟨UsLaw.Cfr.T7.«s3406.18», "l/2", some 119⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 30, some 31, some 32, some 33, some 34, some 37, some 38, some 39, some 40, some 43, some 52, some 56, some 57, some 58, some 59, some 60, some 70, some 82, some 83, some 84, some 85, some 86, some 87, some 88, some 89, some 90, some 91, some 92, some 93, some 94, some 95, some 96, some 97, some 98, some 101, some 102, some 103, some 106, some 107, some 108, some 109, some 110, some 117] }
+
+noncomputable def c_s3406_19 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.19», "", none⟩, rules := [{ kind := .procedure, who := "USDA", what := "evaluate research proposals via staff and peer review", quote := "proposal evaluation process includes both internal" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩, rules := [{ kind := .definition, who := "Authorized departmental officer", what := "Secretary or Department employee authorized to issue or modify grants", quote := "Authorized departmental officer means the Secretary" },
+        { kind := .definition, who := "Authorized organizational representative", what := "president of 1890 Institution or designated official committing resources", quote := "Authorized organizational representative means the president" },
+        { kind := .definition, who := "Budget period", what := "interval of time dividing project period for budgetary purposes", quote := "Budget period means the interval of" },
+        { kind := .definition, who := "Cash contributions", what := "applicant cash outlay including money contributed by non-Federal third parties", quote := "Cash contributions means the applicant's cash" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.2», "1", some 0⟩, rules := [{ kind := .definition, who := "Citizen or national of the United States", what := "citizen or native resident of a State", quote := "A citizen or native resident of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.2», "2", some 1⟩, rules := [{ kind := .definition, who := "Citizen or national of the United States", what := "non-citizen owing permanent allegiance under Immigration and Nationality Act", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "who, though not a citizen of" },
+        { kind := .definition, who := "College or University", what := "educational institution in State meeting statutory criteria", quote := "College or University means an educational" },
+        { kind := .effect, who := "College or University", what := "requires admitting only regular students with secondary graduation or equivalent", quote := "Admits as regular students only persons" },
+        { kind := .effect, who := "College or University", what := "requires legal authorization within State for postsecondary education", quote := "Is legally authorized within such State" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.2», "3", some 2⟩, rules := [{ kind := .effect, who := "College or University", what := "requires educational program awarding baccalaureate or higher degree", quote := "Provides an educational program for which" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.2», "4", some 3⟩, rules := [{ kind := .effect, who := "College or University", what := "requires being a public or other nonprofit institution", quote := "Is a public or other nonprofit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.2», "5", some 4⟩, rules := [{ kind := .effect, who := "College or University", what := "requires accreditation by nationally recognized accrediting agency or association", quote := "Is accredited by a nationally recognized" },
+        { kind := .definition, who := "Complementary project proposal", what := "proposal involving coordination with other projects funded under program", quote := "Complementary project proposal means a proposal" },
+        { kind := .definition, who := "Cost-sharing or Matching", what := "portion of project costs not borne by Federal Government", quote := "Cost-sharing or Matching means that portion" },
+        { kind := .definition, who := "Department or USDA", what := "United States Department of Agriculture", quote := "Department or USDA means the United" },
+        { kind := .definition, who := "1890 Institution or 1890 land-grant institution or 1890 colleges and universities", what := "institution or research foundation eligible under 1890 Act or Subtitle G", refs := [⟨UsLaw.Usc.T7.«s321», "", none⟩, ⟨UsLaw.Usc.T7.«s3221», "", none⟩], quote := "1890 Institution or 1890 land-grant" },
+        { kind := .definition, who := "Eligible participant", what := "citizen or national of US or citizen of certain Pacific nations", refs := [⟨UsLaw.Cfr.T7.«s3406.11», "b", some 8⟩, ⟨UsLaw.Cfr.T7.«s3406.11», "f", some 40⟩], quote := "Eligible participant means, for purposes of" },
+        { kind := .duty, who := "applicant", what := "make documentary evidence from Immigration and Naturalization Service available upon request", cond := ["eligibility is claimed under paragraph (2)"], quote := "documentary evidence from the Immigration and" },
+        { kind := .definition, who := "Food and agricultural sciences", what := "research, extension, and teaching activities in food and related sciences", quote := "Food and agricultural sciences means basic," },
+        { kind := .definition, who := "Grantee", what := "1890 Institution designated as responsible legal entity in grant award", quote := "Grantee means the 1890 Institution" },
+        { kind := .definition, who := "Joint project proposal", what := "proposal involving applicant 1890 Institution and two or more other institutions", quote := "Joint project proposal means a proposal" },
+        { kind := .duty, who := "applicant institution", what := "transfer at least half of awarded funds to other participating institutions", scope := "joint project proposal", quote := "applicant institution will transfer at least" },
+        { kind := .exemption, who := "other participating institutions", what := "exempt from meeting definition of 1890 Institution, college, or university", scope := "joint project proposal", quote := "not required to meet the definition" },
+        { kind := .definition, who := "Peer review panel", what := "group of experts or consultants qualified to evaluate grant applications", quote := "Peer review panel means a group" },
+        { kind := .definition, who := "Principal investigator/project director", what := "single individual approved by Secretary responsible for direction of project", quote := "Principal investigator/project director means the single" },
+        { kind := .definition, who := "Prior approval", what := "written approval evidencing prior consent by authorized departmental officer", quote := "Prior approval means written approval evidencing" },
+        { kind := .definition, who := "Project", what := "particular teaching or research activity supported by grant under program", quote := "Project means the particular teaching or" },
+        { kind := .definition, who := "Project period", what := "period stated in award document during which Federal sponsorship exists", quote := "Project period means the period, as" },
+        { kind := .definition, who := "Research", what := "systematic inquiry directed toward new or fuller knowledge and understanding", quote := "Research means any systematic inquiry directed" },
+        { kind := .definition, who := "Research capacity", what := "quality and depth of an institution's research infrastructure", quote := "Research capacity means the quality and" },
+        { kind := .definition, who := "Research project grant", what := "grant supporting project addressing targeted need areas for research", quote := "Research project grant means a grant" },
+        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "Secretary means the Secretary of Agriculture" },
+        { kind := .definition, who := "State", what := "any of fifty States, DC, Puerto Rico, Guam, and named territories", quote := "State means any one of the" },
+        { kind := .definition, who := "Teaching", what := "formal instruction and practicum experience in food and agricultural sciences", quote := "Teaching means formal classroom instruction, laboratory" },
+        { kind := .definition, who := "Teaching capacity", what := "quality and depth of an institution's academic programs infrastructure", quote := "Teaching capacity means the quality and" },
+        { kind := .definition, who := "Teaching project grant", what := "grant supporting project addressing targeted need areas for teaching", quote := "Teaching project grant means a grant" },
+        { kind := .definition, who := "Third party in-kind contributions", what := "non-cash contributions of property or services provided by non-Federal third parties", quote := "Third party in-kind contributions means non-cash" },
+        { kind := .definition, who := "USDA agency cooperator", what := "Department agency or office reviewing and endorsing applicant's request for support", quote := "USDA agency cooperator means any agency" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s3406_20 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.20», "", none⟩, rules := [{ kind := .effect, who := "research proposal", what := "max score is 150 points", amt := "150 points", quote := "maximum score a research proposal can" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_21 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.21»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.21», "", none⟩, rules := [{ kind := .power, who := "NIFA", what := "request Form NIFA-711 from intending applicant institutions", quote := "may be requested to complete Form" },
+        { kind := .duty, who := "applicant institution", what := "complete one Form NIFA-711 per anticipated proposal", cond := ["Form NIFA-711 is required"], quote := "one form should be completed and" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_22 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.22», "", none⟩, rules := [{ kind := .duty, who := "NIFA", what := "provide submission deadline, copies, and address in announcement", quote := "program announcement will provide the deadline" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_23 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.23», "", none⟩, rules := [{ kind := .duty, who := "NIFA", what := "inform applicant of decision reasons upon request", when := "after final decisions announced", quote := "NIFA will, upon request, inform" },
+        { kind := .duty, who := "NIFA", what := "provide verbatim summary reviews omitting reviewer identities", when := "upon specific request", quote := "Verbatim copies of summary reviews, not" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_24 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "a", some 0⟩, rules := [{ kind := .duty, who := "authorized departmental officer", what := "award project grants to most meritorious responsible applicants", quote := "authorized departmental officer shall make project" },
+        { kind := .duty, who := "grantee", what := "expend grant funds solely for approved grant purposes", quote := "All funds granted under this part" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "b", some 1⟩, rules := [{ kind := .duty, who := "proposing institution", what := "submit specific management information once prior to award", exc := ["previously provided"], quote := "Specific management information relating to a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c", some 2⟩, rules := [{ kind := .duty, who := "Department", what := "include required minimum contents in grant award document", refs := [⟨UsLaw.Cfr.T7.«s3406.24», "c/1", some 3⟩, ⟨UsLaw.Cfr.T7.«s3406.24», "c/2", some 4⟩, ⟨UsLaw.Cfr.T7.«s3406.24», "c/3", some 5⟩, ⟨UsLaw.Cfr.T7.«s3406.24», "c/4", some 6⟩, ⟨UsLaw.Cfr.T7.«s3406.24», "c/5", some 7⟩, ⟨UsLaw.Cfr.T7.«s3406.24», "c/6", some 8⟩, ⟨UsLaw.Cfr.T7.«s3406.24», "c/7", some 9⟩, ⟨UsLaw.Cfr.T7.«s3406.24», "c/8", some 10⟩, ⟨UsLaw.Cfr.T7.«s3406.24», "c/9", some 11⟩], quote := "grant award document shall include at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/4", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/5", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/6", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/7", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/8", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "c/9", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.24», "d", some 12⟩, rules := [{ kind := .effect, who := "grant award", what := "does not commit Federal Government to further support", quote := "legally commit or obligate NIFA or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s3406_25 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "a", some 0⟩, rules := [{ kind := .prohibition, who := "grantee", what := "delegate or transfer responsibility for grant funds", quote := "grantee may not in whole or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "b/1", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "refer doubtful project changes to Department for determination", quote := "question must be referred to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "b/2", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "obtain prior written approval for changing goals or objectives", quote := "approved in writing by the authorized" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "b/3", some 4⟩, rules := [{ kind := .duty, who := "grantee", what := "obtain prior written approval for changing key project leadership", quote := "requested by the grantee and approved" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "b/4", some 5⟩, rules := [{ kind := .duty, who := "grantee", what := "obtain prior written approval for substantive work transfers", quote := "requested by the grantee and approved in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "c", some 6⟩, rules := [{ kind := .power, who := "authorized departmental officer", what := "extend project period without additional financial support", exc := ["prescribed otherwise in grant terms"], quote := "project period may be extended by" },
+        { kind := .prohibition, who := "authorized departmental officer", what := "extend grant beyond five years from start date", quote := "no grant may be extended beyond" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "d", some 7⟩, rules := [{ kind := .duty, who := "grantee", what := "obtain prior written approval for specified budget changes", refs := [⟨UsLaw.Cfr.T7.«s3406.25», "d/1", some 8⟩, ⟨UsLaw.Cfr.T7.«s3406.25», "d/2", some 9⟩, ⟨UsLaw.Cfr.T7.«s3406.25», "d/3", some 10⟩], quote := "Changes in an approved budget must" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "d/1", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.25», "d/3", some 10⟩, rules := [] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s3406_26 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.26», "a", some 0⟩, rules := [{ kind := .duty, who := "principal investigator or project director", what := "attend at least one national meeting during grant tenure", cond := ["offered in Washington, DC or elsewhere"], quote := "principal investigators/project directors must attend at" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.26», "b", some 1⟩, rules := [{ kind := .duty, who := "grantee", what := "submit Annual Performance Report within 90 days after year", when := "within 90 days after project year", quote := "Annual Performance Report must be submitted" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.26», "c", some 2⟩, rules := [{ kind := .duty, who := "grantee", what := "submit Final Performance Report within 90 days after expiration", when := "within 90 days after expiration date", quote := "Final Performance Report must be submitted" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s3406_27 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.27»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.27», "a", some 0⟩, rules := [{ kind := .effect, who := "regulation", what := "incorporates 2 CFR part 200 via 2 CFR 400.1", refs := [⟨UsLaw.Cfr.T2.«s400.1», "", none⟩], quote := "regulation contains references to 2 CFR" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.27», "b", some 1⟩, rules := [{ kind := .effect, who := "research grant proposal", what := "subjected to listed Federal statutes and regulations", quote := "Several other Federal statutes and/or regulations" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s987_58 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.58»,
+noncomputable def c_s3406_28 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.28»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.58», "", none⟩, rules := [{ kind := .duty, who := "handler", what := "dispose of, convert, or set aside dates by September 30", when := "by September 30 of subsequent crop year", refs := [⟨UsLaw.Cfr.T7.«s987.55», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" },
-        { kind := .power, who := "Committee", what := "prescribe rules and safeguards to prevent interference with objectives", refs := [⟨UsLaw.Cfr.T7.«s987.55», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.56», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.59», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.28», "", none⟩, rules := [{ kind := .effect, who := "successful proposal", what := "becomes public record available upon specific request", quote := "becomes a part of the record" },
+        { kind := .duty, who := "Secretary", what := "hold privileged information in confidence to legal extent", quote := "will be held in confidence to" },
+        { kind := .permission, who := "applicant", what := "withdraw proposal prior to final action", quote := "proposal may be withdrawn at any" }] }],
     worded := [none] }
 
-noncomputable def c_s987_59 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.59»,
+noncomputable def c_s3406_29 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.29»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.59», "", none⟩, rules := [{ kind := .power, who := "Committee", what := "prescribe rules, regulations, and safeguards regarding restricted dates", refs := [⟨UsLaw.Cfr.T7.«s987.55», "", none⟩, ⟨UsLaw.Cfr.T7.«s987.56», "", none⟩], quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.29», "", none⟩, rules := [{ kind := .power, who := "NIFA", what := "evaluate assisted activities and request project participant data", quote := "NIFA may, as a part of" }] }],
     worded := [none] }
 
-noncomputable def c_s987_6 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.6»,
+noncomputable def c_s3406_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.6», "", none⟩, rules := [{ kind := .definition, who := "Crop year", what := "12-month period beginning October 1", when := "October 1 to September 30", quote := "Crop year means the 12-month period" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.3», "", none⟩, rules := [{ kind := .permission, who := "16 historically black 1890 institutions or Tuskegee University", what := "submit proposals under this program", quote := "Proposals may be submitted by any" },
+        { kind := .definition, who := "1890 land-grant institutions", what := "the 16 specified historically black institutions", quote := "The 1890 land-grant institutions are:" },
+        { kind := .definition, who := "institution eligible to receive an award", what := "research foundation maintained by 1890 land-grant institution or Tuskegee University", quote := "An institution eligible to receive an" }] }],
     worded := [none] }
 
-noncomputable def c_s987_61 : Coverage :=
-  { sec := UsLaw.Cfr.T7.«s987.61»,
+noncomputable def c_s3406_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T7.«s987.61», "", none⟩, rules := [{ kind := .duty, who := "each handler", what := "file written reports of carryover as of specified dates", when := "within 10 days of carryover date", quote := "" },
-        { kind := .duty, who := "handler", what := "file additional report on January 1 carryover", cond := ["volume regulations established by Secretary"], when := "within 10 days of January 1", quote := "" },
-        { kind := .power, who := "Secretary", what := "approve change in specified reporting dates", quote := "" }] }],
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.4», "a", some 0⟩, rules := [{ kind := .purpose, who := "Department of Agriculture", what := "rely on sound food and agricultural science programs to produce professionals", quote := "The Department of Agriculture and the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.4», "b", some 1⟩, rules := [{ kind := .purpose, who := "Department of Agriculture", what := "assist 1890 colleges and universities develop to fullest potential", quote := "Historically, the Department has had a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.4», "c", some 2⟩, rules := [{ kind := .purpose, who := "institutional capacity building grants program", what := "stimulate development of quality education and research programs at 1890 institutions", quote := "The institutional capacity building grants program" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.4», "d", some 3⟩, rules := [{ kind := .purpose, who := "program", what := "build institutional capacities through cooperative programs with Federal and non-Federal entities", quote := "This program is designed specifically to" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3406_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.5», "", none⟩, rules := [{ kind := .power, who := "Department", what := "require non-Federal matching support for this program", quote := "encourages and may require non-Federal matching" },
+        { kind := .duty, who := "NIFA", what := "announce incentives for committing resources or securing third-party contributions", when := "in annual program solicitation", quote := "NIFA will announce any incentives that" },
+        { kind := .power, who := "NIFA", what := "announce required fixed dollar amount or percentage of cost sharing", quote := "NIFA may also announce any required" }] }],
     worded := [none] }
 
-noncomputable def all : List Coverage := [c_s986_49, c_s986_5, c_s986_50, c_s986_51, c_s986_52, c_s986_53, c_s986_54, c_s986_55, c_s986_56, c_s986_57, c_s986_58, c_s986_6, c_s986_60, c_s986_61, c_s986_62, c_s986_63, c_s986_64, c_s986_65, c_s986_67, c_s986_68, c_s986_69, c_s986_7, c_s986_70, c_s986_71, c_s986_72, c_s986_75, c_s986_76, c_s986_77, c_s986_78, c_s986_79, c_s986_8, c_s986_80, c_s986_81, c_s986_82, c_s986_86, c_s986_87, c_s986_88, c_s986_89, c_s986_9, c_s986_90, c_s986_91, c_s986_92, c_s986_93, c_s986_94, c_s986_95, c_s986_96, c_s986_97, c_s986_98, c_s986_99, c_s987_1, c_s987_10, c_s987_101, c_s987_102, c_s987_104, c_s987_105, c_s987_11, c_s987_112, c_s987_112a, c_s987_12, c_s987_124, c_s987_13, c_s987_138, c_s987_14, c_s987_141, c_s987_145, c_s987_147, c_s987_15, c_s987_151, c_s987_152, c_s987_157, c_s987_16, c_s987_161, c_s987_162, c_s987_164, c_s987_165, c_s987_168, c_s987_17, c_s987_172, c_s987_18, c_s987_2, c_s987_20, c_s987_21, c_s987_23, c_s987_24, c_s987_25, c_s987_26, c_s987_27, c_s987_28, c_s987_29, c_s987_3, c_s987_30, c_s987_31, c_s987_33, c_s987_339, c_s987_34, c_s987_35, c_s987_36, c_s987_38, c_s987_39, c_s987_4, c_s987_40, c_s987_41, c_s987_43, c_s987_44, c_s987_45, c_s987_46, c_s987_47, c_s987_48, c_s987_5, c_s987_50, c_s987_51, c_s987_52, c_s987_53, c_s987_55, c_s987_56, c_s987_57, c_s987_58, c_s987_59, c_s987_6, c_s987_61]
+noncomputable def c_s3406_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.6», "a", some 0⟩, rules := [{ kind := .duty, who := "applicant", what := "document agreement with at least one cooperating USDA agency or office", quote := "Each application must provide documentation that" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.6», "b", some 1⟩, rules := [{ kind := .power, who := "designated NIFA agency contact", what := "provide suggestions to institutions seeking to secure USDA agency cooperator", quote := "designated NIFA agency contact can provide" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.6», "c", some 2⟩, rules := [{ kind := .permission, who := "USDA 1890 Liaison Officers and employees on campus", what := "assist with proposal development and project execution", quote := "may assist with proposal development and" },
+        { kind := .prohibition, who := "USDA 1890 Liaison Officers and employees on campus", what := "serve as project directors or principal investigators", quote := "may not serve as project directors" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.6», "d", some 3⟩, rules := [{ kind := .prohibition, who := "USDA office administering competitive/formula grants for 1890 institutions", what := "be a cooperator for this program", quote := "may not be a cooperator for" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3406_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.7», "", none⟩, rules := [{ kind := .establishment, who := "program", what := "supports teaching project grants and research project grants", quote := "This program supports both teaching project" },
+        { kind := .permission, who := "1890 Institution", what := "submit one or more grant applications for either category of grants", quote := "Each 1890 Institution may submit" },
+        { kind := .duty, who := "applicant", what := "limit each application to either teaching or research project grant proposal", quote := "each application must be limited to" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_8 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.8», "", none⟩, rules := [{ kind := .purpose, who := "applicants", what := "encouraged to submit joint project proposals addressing regional or national problems", refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩], quote := "Applicants are encouraged to submit joint" }] }],
+    worded := [none] }
+
+noncomputable def c_s3406_9 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3406.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3406.9», "", none⟩, rules := [{ kind := .permission, who := "institutions", what := "submit proposals that are complementary in nature", refs := [⟨UsLaw.Cfr.T7.«s3406.2», "", none⟩], quote := "Institutions may submit proposals that are" }] }],
+    worded := [none] }
+
+noncomputable def c_s3415_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.1», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of NIFA and Administrator of ARS", what := "determine and announce specific areas for research solicitations", refs := [⟨UsLaw.Usc.T7.«s5921», "", none⟩], quote := "Director of NIFA and Administrator of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.1», "b", some 1⟩, rules := [{ kind := .exemption, who := "non-section grants", what := "exempted from applicability of part 3415 regulations", quote := "regulations of this part do not" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3415_10 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.10», "", none⟩, rules := [{ kind := .duty, who := "Director or Administrator", what := "adopt procedures for conducting peer reviews and formulating recommendations", refs := [⟨UsLaw.Cfr.T7.«s3415.5», "", none⟩, ⟨UsLaw.Cfr.T7.«s3415.14», "", none⟩], quote := "shall adopt procedures for the conduct" }] }],
+    worded := [none] }
+
+noncomputable def c_s3415_11 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.11», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.11», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Director or Administrator", what := "consider formal scientific education and research engagement in selecting reviewers", refs := [⟨UsLaw.Cfr.T7.«s3415.11», "a", some 0⟩], quote := "The level of formal scientific or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.11», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Director or Administrator", what := "consider need for specialization variety within scientific or technical fields", refs := [⟨UsLaw.Cfr.T7.«s3415.11», "a", some 0⟩], quote := "The need to include as peer" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.11», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "Director or Administrator", what := "consider need for diversity in organizational types and locations", refs := [⟨UsLaw.Cfr.T7.«s3415.11», "a", some 0⟩], quote := "The need to include as peer" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.11», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "Director or Administrator", what := "consider minority, female, and age balance in peer groups", refs := [⟨UsLaw.Cfr.T7.«s3415.11», "a", some 0⟩], quote := "The need to maintain a balanced" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.11», "b", some 5⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s3415_12 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.12», "", none⟩, rules := [{ kind := .effect, who := "members of peer review groups", what := "subject to Title 18, Part 0, and EO 11222", quote := "subject to relevant provisions contained in" }] }],
+    worded := [none] }
+
+noncomputable def c_s3415_13 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.13», "", none⟩, rules := [{ kind := .duty, who := "Department", what := "make peer review information available per FOIA, Privacy Act, regulations", refs := [⟨UsLaw.Usc.T5.«s552», "", none⟩, ⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "Information regarding the peer review process" }] }],
+    worded := [none] }
+
+noncomputable def c_s3415_14 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.14», "a", some 0⟩, rules := [{ kind := .duty, who := "Department", what := "acknowledge all grant applications", quote := "All grant applications will be acknowledged." },
+        { kind := .duty, who := "Department", what := "eliminate and return proposals not falling within solicitation guidelines", quote := "Proposals that do not fall within" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.14», "b", some 1⟩, rules := [{ kind := .duty, who := "Director, Administrator, peer review group, and ad hoc reviewers", what := "review applications and provide written comments", quote := "All applications will be carefully reviewed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.14», "c", some 2⟩, rules := [{ kind := .prohibition, who := "awarding official", what := "make grant without review and recommendations under this part", quote := "No awarding official will make a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.14», "d", some 3⟩, rules := [{ kind := .effect, who := "recommendations", what := "advisory only and not binding on program officers or awarding officials", exc := ["otherwise provided by law"], quote := "such recommendations are advisory only and" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3415_15 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.15»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate conceptual adequacy of hypothesis", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Conceptual adequacy of hypothesis;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate clarity and delineation of objectives", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Clarity and delineation of objectives;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate description of undertaking and methodology suitability", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Adequacy of the description of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate demonstration of feasibility through preliminary data", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Demonstration of feasibility through preliminary data;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate probability of success of project", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Probability of success of project;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate novelty, uniqueness and originality", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Novelty, uniqueness and originality; and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate appropriateness to biotechnology regulation and risk assessment", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Appropriateness to regulation of biotechnology and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "b/1", some 9⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate training, awareness of approaches, and performance record", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Training and demonstrated awareness of previous" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "b/2", some 10⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate time allocated for systematic attainment of objectives", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Time allocated for systematic attainment of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "b/3", some 11⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate institutional experience and competence in subject area", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Institutional experience and competence in subject" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "b/4", some 12⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate adequacy of available or obtainable support and facilities", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Adequacy of available or obtainable support" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "c/1", some 14⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate scientific contribution toward discoveries or breakthroughs", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Scientific contribution of research in leading" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.15», "c/2", some 15⟩, rules := [{ kind := .procedure, who := "peer review group", what := "evaluate relevance of risk assessment research to regulations", refs := [⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Relevance of the risk assessment research" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s3415_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "a", some 0⟩, rules := [{ kind := .definition, who := "Ad hoc reviewers", what := "experts or consultants rendering special expert advice on applications", scope := "/us/cfr/t7/pt3415", quote := "Ad hoc reviewers means experts or consultants" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "b", some 1⟩, rules := [{ kind := .definition, who := "Administrator", what := "ARS Administrator and delegated USDA officers or employees", scope := "/us/cfr/t7/pt3415", quote := "Administrator means the Administrator of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "c", some 2⟩, rules := [{ kind := .definition, who := "Awarding official", what := "Director, Administrator, or delegated officer or employee", scope := "/us/cfr/t7/pt3415", quote := "Awarding official means the Director or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "d", some 3⟩, rules := [{ kind := .definition, who := "Biotechnology", what := "technique using living organisms to make or modify products", scope := "/us/cfr/t7/pt3415", quote := "Biotechnology means any technique that uses" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "e", some 4⟩, rules := [{ kind := .definition, who := "Budget period", what := "interval into which project period is divided", scope := "/us/cfr/t7/pt3415", quote := "Budget period means the interval of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "f", some 5⟩, rules := [{ kind := .definition, who := "Department", what := "the Department of Agriculture", scope := "/us/cfr/t7/pt3415", quote := "Department means the Department of Agriculture." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "g", some 6⟩, rules := [{ kind := .definition, who := "Director", what := "Director of NIFA and delegated USDA officers or employees", scope := "/us/cfr/t7/pt3415", quote := "Director means the Director of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "h", some 7⟩, rules := [{ kind := .definition, who := "Grant", what := "award of funds assisting in costs of identified project", scope := "/us/cfr/t7/pt3415", quote := "Grant means the award by the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "i", some 8⟩, rules := [{ kind := .definition, who := "Grantee", what := "entity designated in award document as responsible legal entity", scope := "/us/cfr/t7/pt3415", quote := "Grantee means the entity designated in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "j", some 9⟩, rules := [{ kind := .definition, who := "Peer review group", what := "assembled group of qualified experts or consultants giving advice", scope := "/us/cfr/t7/pt3415", quote := "Peer review group means an assembled group" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "k", some 10⟩, rules := [{ kind := .definition, who := "Principal investigator", what := "single individual responsible for scientific and technical direction", scope := "/us/cfr/t7/pt3415", quote := "Principal investigator means a single individual" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "l", some 11⟩, rules := [{ kind := .definition, who := "Project", what := "particular activity within research areas supported by a grant", scope := "/us/cfr/t7/pt3415", quote := "Project means the particular activity within" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "m", some 12⟩, rules := [{ kind := .definition, who := "Project period", what := "total time approved for conducting proposed project", scope := "/us/cfr/t7/pt3415", quote := "Project period means the total time" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "n", some 13⟩, rules := [{ kind := .definition, who := "Research", what := "systematic study directed toward new knowledge and understanding", scope := "/us/cfr/t7/pt3415", quote := "Research means any systematic study directed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.2», "o", some 14⟩, rules := [{ kind := .definition, who := "Methodology", what := "project approach to be followed to carry out project", scope := "/us/cfr/t7/pt3415", quote := "Methodology means the project approach to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s3415_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.3», "a", some 0⟩, rules := [{ kind := .right, who := "any public or private research or educational entity", what := "eligible to apply for and receive a grant award", cond := ["applicant qualifies as a responsible grantee", "not otherwise prohibited by law"], scope := "/us/cfr/t7/pt3415", refs := [⟨UsLaw.Cfr.T7.«s3415.3», "b", some 1⟩], quote := "shall be eligible to apply for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.3», "b/1", some 2⟩, rules := [{ kind := .duty, who := "applicant", what := "have adequate resources, experience, qualifications, and facilities or commitments", scope := "/us/cfr/t7/pt3415", quote := "Adequate financial resources for performance, the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.3», "b/2", some 3⟩, rules := [{ kind := .duty, who := "applicant", what := "be able to comply with proposed or required completion schedule", scope := "/us/cfr/t7/pt3415", quote := "Ability to comply with the proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.3», "b/3", some 4⟩, rules := [{ kind := .duty, who := "applicant", what := "have satisfactory record of integrity, judgment, and performance", scope := "/us/cfr/t7/pt3415", quote := "Satisfactory record of integrity, judgment, and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.3», "b/4", some 5⟩, rules := [{ kind := .duty, who := "applicant", what := "maintain adequate financial management system and audit procedures", scope := "/us/cfr/t7/pt3415", quote := "Adequate financial management system and audit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.3», "b/5", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "otherwise be qualified and eligible under applicable laws and regulations", scope := "/us/cfr/t7/pt3415", quote := "Otherwise be qualified and eligible to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.3», "c", some 7⟩, rules := [{ kind := .duty, who := "Department", what := "notify unresponsible applicant in writing of finding and basis", quote := "Any applicant who is determined to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s3415_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "a", some 0⟩, rules := [{ kind := .procedure, who := "Department", what := "prepare and announce program solicitation each fiscal year", quote := "A program solicitation will be prepared" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "Department", what := "include descriptions of specific research areas and anticipated funds", quote := "Descriptions of the specific research areas" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "Department", what := "include eligibility requirements in annual program solicitation", quote := "Eligibility requirements;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "Department", what := "include instructions for obtaining application kits in solicitation", quote := "Obtaining application kits;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "a/4", some 4⟩, rules := [{ kind := .procedure, who := "Department", what := "include deadline dates for submission in solicitation", quote := "Deadline dates for submission of preproposal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "a/5", some 5⟩, rules := [{ kind := .procedure, who := "Department", what := "include name and mailing address to send submissions", quote := "Name and mailing address to send" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "a/6", some 6⟩, rules := [{ kind := .procedure, who := "Department", what := "include number of copies to submit in solicitation", quote := "Number of copies to submit; and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "a/7", some 7⟩, rules := [{ kind := .procedure, who := "Department", what := "include special requirements in solicitation", quote := "Special requirements." }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "b", some 8⟩, rules := [{ kind := .duty, who := "Department", what := "make Application Kit available to any requesting potential applicant", quote := "An Application Kit will be made" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/1", some 10⟩, rules := [{ kind := .procedure, who := "eligible applicant", what := "submit Form NIFA-661 signed by PI and authorized representative", scope := "preproposals", quote := "All preproposals submitted by eligible applicants" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/2", some 11⟩, rules := [{ kind := .procedure, who := "applicant", what := "include project summary not exceeding three pages in preproposal", scope := "preproposals", quote := "Each preproposal must contain a project" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/2/i", some 12⟩, rules := [{ kind := .procedure, who := "applicant", what := "focus preproposal summary on overall goals and supporting objectives", scope := "preproposals", quote := "Overall project goal(s) and supporting objectives;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/2/ii", some 13⟩, rules := [{ kind := .procedure, who := "applicant", what := "focus preproposal summary on plans to accomplish project goals", scope := "preproposals", quote := "Plans to accomplish project goal(s); and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/2/iii", some 14⟩, rules := [{ kind := .procedure, who := "applicant", what := "focus preproposal summary on relevance to US agriculture", scope := "preproposals", quote := "Relevance or significance of the project" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/3", some 15⟩, rules := [{ kind := .procedure, who := "applicant", what := "include budget detailing requested support in each preproposal", scope := "preproposals", refs := [⟨UsLaw.Cfr.T7.«s3415.4», "b", some 8⟩], quote := "A budget detailing requested support for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/4/i", some 17⟩, rules := [{ kind := .procedure, who := "Department", what := "describe special preproposal and program requirements in solicitation", scope := "preproposals", quote := "The annual program solicitation will describe" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/4/ii", some 18⟩, rules := [{ kind := .effect, who := "applicant", what := "certifies compliance with lobbying restrictions by signing Form NIFA-661", scope := "preproposals", refs := [⟨UsLaw.Cfr.T7.«s3415.4», "c/1", some 10⟩], quote := "By signing the “Application for Funding”" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "c/5", some 19⟩, rules := [{ kind := .procedure, who := "Department", what := "evaluate preproposals and request full proposals for appropriate projects", scope := "preproposals", refs := [⟨UsLaw.Cfr.T7.«s3415.5», "", none⟩, ⟨UsLaw.Cfr.T7.«s3415.15», "", none⟩], quote := "Preproposals shall be evaluated to determine" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/1", some 21⟩, rules := [{ kind := .procedure, who := "eligible applicant", what := "submit Form NIFA-661 signed by PI and authorized representative", scope := "full proposals", quote := "All full proposals submitted by eligible" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/2", some 22⟩, rules := [{ kind := .procedure, who := "applicant", what := "include project summary not exceeding three pages in full proposal", scope := "full proposals", quote := "Each full proposal must contain a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/2/i", some 23⟩, rules := [{ kind := .procedure, who := "applicant", what := "focus summary on overall project goals and supporting objectives", scope := "full proposals", quote := "Overall project goal(s) and supporting objectives;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/2/ii", some 24⟩, rules := [{ kind := .procedure, who := "applicant", what := "focus summary on plans to accomplish project goals", scope := "full proposals", quote := "Plans to accomplish project goal(s); and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/2/iii", some 25⟩, rules := [{ kind := .procedure, who := "applicant", what := "focus summary on relevance to US agriculture", scope := "full proposals", quote := "Relevance or significance of the project" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/3", some 26⟩, rules := [{ kind := .procedure, who := "applicant", what := "include project description not exceeding 15 pages", scope := "full proposals", quote := "The specific aims of the project" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/3/i", some 27⟩, rules := [{ kind := .procedure, who := "applicant", what := "preface project description with goals, literature review, and citations", scope := "full proposals", quote := "A clear statement of the long-term" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/3/ii", some 28⟩, rules := [{ kind := .procedure, who := "applicant", what := "include progress report if proposal renews an existing project", scope := "full proposals", quote := "If the proposal is a renewal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/3/ii/A", some 29⟩, rules := [{ kind := .procedure, who := "applicant", what := "compare accomplishments with previous goals in renewal progress report", scope := "full proposals", quote := "A comparison of actual accomplishments with" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/3/ii/B", some 30⟩, rules := [{ kind := .procedure, who := "applicant", what := "explain unmet established goals in renewal progress report", cond := ["applicable"], scope := "full proposals", quote := "The reasons established goals were not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/3/ii/C", some 31⟩, rules := [{ kind := .procedure, who := "applicant", what := "list publications resulting from award in renewal progress report", scope := "full proposals", quote := "A listing of any publications resulting" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/4", some 32⟩, rules := [{ kind := .procedure, who := "applicant", what := "present project rationale, significance, and novel ideas clearly", scope := "full proposals", quote := "Present concisely the rationale behind the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/5", some 33⟩, rules := [{ kind := .procedure, who := "applicant", what := "state hypotheses, questions, and methodology explicitly", scope := "full proposals", quote := "The hypotheses or questions being asked" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/5/i", some 34⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe proposed investigations, experiments, and sequence", scope := "full proposals", quote := "A description of the investigations and/or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/5/ii", some 35⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe techniques and feasibility in experimental plan", scope := "full proposals", quote := "Techniques to be used in carrying" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/5/iii", some 36⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe results expected in experimental plan", scope := "full proposals", quote := "Results expected;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/5/iv", some 37⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe data analysis and interpretation means in plan", scope := "full proposals", quote := "Means by which experimental data will" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/5/v", some 38⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe pitfalls that may be encountered in plan", scope := "full proposals", quote := "Pitfalls that may be encountered;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/5/vi", some 39⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe limitations to proposed procedures in plan", scope := "full proposals", quote := "Limitations to proposed procedures; and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/5/vii", some 40⟩, rules := [{ kind := .procedure, who := "applicant", what := "include tentative schedule and explain hazards and precautions", scope := "full proposals", quote := "Tentative schedule for conducting major steps" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/6", some 41⟩, rules := [{ kind := .procedure, who := "applicant", what := "describe available facilities, major equipment, and needed nonexpendable items", scope := "full proposals", quote := "All facilities and major items of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/7", some 42⟩, rules := [{ kind := .procedure, who := "applicant", what := "identify collaborators, provide explanation, letters of intent, and conflict status", scope := "full proposals", quote := "If the nature of the proposed" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/8", some 43⟩, rules := [{ kind := .procedure, who := "applicant", what := "identify key personnel involved in proposed project", scope := "full proposals", quote := "key personnel who will be involved" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/8/i", some 44⟩, rules := [{ kind := .procedure, who := "applicant", what := "include estimate of time commitments for key personnel", scope := "full proposals", quote := "An estimate of the time commitments" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/8/ii", some 45⟩, rules := [{ kind := .procedure, who := "applicant", what := "include curriculum vitae not exceeding two pages per person", scope := "full proposals", quote := "The curriculum vitae should be limited" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/8/iii", some 46⟩, rules := [{ kind := .procedure, who := "applicant", what := "provide chronological publication list of past five years per vitae", scope := "full proposals", quote := "A chronological list of all publications" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/9", some 47⟩, rules := [{ kind := .procedure, who := "applicant", what := "include detailed annual and summary project budgets on Form NIFA-55", scope := "full proposals", refs := [⟨UsLaw.Cfr.T7.«s3415.4», "b", some 8⟩], quote := "A detailed budget is required for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/10", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/10/i", some 49⟩, rules := [{ kind := .duty, who := "key personnel and officials", what := "comply with NIH Guidelines for Recombinant DNA Molecules", scope := "full proposals", refs := [⟨UsLaw.Cfr.T7.«s3415.4», "b", some 8⟩], quote := "All key personnel identified in a" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/10/ii", some 50⟩, rules := [{ kind := .duty, who := "applicant", what := "submit IRB review and approval statement for human subjects", cond := ["project involves human subjects at risk"], scope := "full proposals", refs := [⟨UsLaw.Cfr.T7.«s3415.4», "b", some 8⟩], quote := "applicant will be required to submit" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/10/iii", some 51⟩, rules := [{ kind := .duty, who := "applicant", what := "submit IACUC certification of compliance with Animal Welfare Act regulations", scope := "full proposals", refs := [⟨UsLaw.Cfr.T7.«s3415.4», "b", some 8⟩, ⟨UsLaw.Usc.T7.«s2131», "", none⟩], quote := "The applicant must submit a statement" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/11", some 52⟩, rules := [{ kind := .procedure, who := "applicant", what := "list current and pending research support for key personnel", scope := "full proposals", refs := [⟨UsLaw.Cfr.T7.«s3415.4», "b", some 8⟩], quote := "All proposals must list any other" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/12", some 53⟩, rules := [{ kind := .prohibition, who := "applicant", what := "append information to circumvent page limits", scope := "full proposals", refs := [⟨UsLaw.Cfr.T7.«s3415.4», "d/3", some 26⟩], quote := "Information may not be appended to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.4», "d/13", some 54⟩, rules := [{ kind := .procedure, who := "applicant", what := "submit organizational management information prior to award", exc := ["information provided previously"], scope := "/us/cfr/t7/pt3415", quote := "Specific management information relating to an" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54] }
+
+noncomputable def c_s3415_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Director or Administrator", what := "evaluate proposals through qualified officers, employees, and others", quote := "shall be evaluated by the Director" },
+        { kind := .duty, who := "Director or Administrator", what := "solicit advice of peer scientists, ad hoc reviewers, or others", quote := "shall solicit the advice of peer" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.5», "b", some 1⟩, rules := [{ kind := .power, who := "Director or Administrator", what := "approve, defer, or disapprove support for proposed project", refs := [⟨UsLaw.Cfr.T7.«s3415.5», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s3415.7», "c", some 6⟩], quote := "will (1) approve support using currently" },
+        { kind := .effect, who := "deferred or disapproved application", what := "may be reconsidered or resubmitted during subsequent fiscal years", quote := "Any deferral or disapproval of an" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3415_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "a", some 0⟩, rules := [{ kind := .duty, who := "awarding official of NIFA or ARS", what := "make grants to responsible eligible applicants with meritorious proposals", quote := "shall make grants to those responsible" },
+        { kind := .procedure, who := "Director or Administrator", what := "specify effective date no later than September 30 of fiscal year", exc := ["otherwise permitted by law"], quote := "shall be no later than September" },
+        { kind := .duty, who := "grantee", what := "expend grant funds solely for approved purpose and budget", quote := "shall be expended solely for the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include legal name and address of performing organization in award", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Legal name and address of performing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include project title in grant award document", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Title of project;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include names and addresses of principal investigators in award document", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Name(s) and address(es) of principal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include Department-assigned grant number in grant award document", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Identifying grant number assigned by the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/v", some 7⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include project period in grant award document", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Project period, specifying the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/vi", some 8⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include total approved financial assistance amount in award document", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Total amount of Departmental financial assistance" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/vii", some 9⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include legal authorities in grant award document", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Legal authority(ies) under which the grant" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/viii", some 10⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include approved budget plan in grant award document", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Approved budget plan for categorizing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "b/1/ix", some 11⟩, rules := [{ kind := .duty, who := "NIFA or ARS", what := "include necessary other information in grant award document", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "Other information or provisions deemed necessary" },
+        { kind := .procedure, who := "NIFA or ARS", what := "prepare notice of grant award providing additional instructions", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "b", some 1⟩], quote := "The notice of grant award, in" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "c", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "c/1", some 14⟩, rules := [{ kind := .definition, who := "new grant", what := "grant supporting specified effort for project not previously supported", quote := "This is a grant instrument by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "c/2", some 15⟩, rules := [{ kind := .definition, who := "renewal grant", what := "grant instrument providing additional funding beyond approved project period", quote := "This is a grant instrument by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "c/3", some 16⟩, rules := [{ kind := .definition, who := "supplemental grant", what := "instrument providing small amounts of additional funding under existing grant", refs := [⟨UsLaw.Cfr.T7.«s3415.6», "c/1", some 14⟩, ⟨UsLaw.Cfr.T7.«s3415.6», "c/2", some 15⟩], quote := "This is an instrument by which" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "d", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "d/1", some 18⟩, rules := [{ kind := .definition, who := "standard grant", what := "mechanism supporting specified effort for predetermined time without intended addition", quote := "This is a funding mechanism whereby" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "d/2", some 19⟩, rules := [{ kind := .definition, who := "continuation grant", what := "mechanism supporting specified effort with intention of additional future support", quote := "This is a funding mechanism whereby" },
+        { kind := .duty, who := "grantee", what := "submit separate application for continued support in duplicate", exc := ["prescribed otherwise by NIFA or ARS"], when := "at least three months prior", quote := "a grantee must subject a separate" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.6», "e", some 20⟩, rules := [{ kind := .effect, who := "United States", what := "is not committed or obligated to make further award", quote := "Neither the approval of any application" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s3415_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.7», "a", some 0⟩, rules := [{ kind := .prohibition, who := "grantee", what := "delegate or transfer responsibility for use or expenditure of funds", quote := "The grantee may not in whole" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.7», "b/1", some 2⟩, rules := [{ kind := .effect, who := "permissible changes", what := "limited to methodology, techniques, or aspects expediting goals", quote := "The permissible changes by the grantee" },
+        { kind := .duty, who := "grantee or principal investigator", what := "refer uncertain project changes to awarding official for determination", cond := ["uncertain whether change complies"], quote := "the question must be referred to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.7», "b/2", some 3⟩, rules := [{ kind := .duty, who := "grantee", what := "request in writing changes in approved goals or objectives", quote := "Changes in approved goals, or objectives" },
+        { kind := .power, who := "awarding official of NIFA or ARS", what := "approve in writing changes in approved goals or objectives", when := "prior to effecting such changes", quote := "approved in writing by the awarding" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.7», "b/3", some 4⟩, rules := [{ kind := .duty, who := "grantee", what := "request changes in leadership or key personnel", quote := "Changes in approved project leadership or" },
+        { kind := .power, who := "awarding official of NIFA or ARS", what := "approve in writing changes in project leadership or personnel", when := "prior to effecting such changes", quote := "approved in writing by the awarding" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.7», "b/4", some 5⟩, rules := [{ kind := .duty, who := "grantee", what := "request transfers of performance or payment provisions", exc := ["prescribed otherwise in grant terms"], quote := "Transfers of actual performance of the" },
+        { kind := .power, who := "awarding official of NIFA or ARS", what := "approve in writing transfers of substantive programmatic work", exc := ["prescribed otherwise in grant terms"], when := "prior to effecting such changes", quote := "approved in writing by the awarding" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.7», "c", some 6⟩, rules := [{ kind := .power, who := "awarding official of NIFA or ARS", what := "extend project period without additional financial support", refs := [⟨UsLaw.Cfr.T7.«s3415.5», "b", some 1⟩], quote := "may be extended by the awarding" },
+        { kind := .duty, who := "grantee", what := "request project period extension prior to extension", exc := ["prescribed otherwise in grant terms"], quote := "conditioned upon prior request by the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.7», "d", some 7⟩, rules := [{ kind := .effect, who := "terms and conditions of grant", what := "prescribe circumstances requiring written approval for budget changes", quote := "The terms and conditions of a" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s3415_8 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.8», "a", some 0⟩, rules := [{ kind := .effect, who := "regulation", what := "references 2 CFR part 200 as regulatory for Department", refs := [⟨UsLaw.Cfr.T2.«s400.1», "", none⟩], quote := "contains references to 2 CFR part" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.8», "b", some 1⟩, rules := [{ kind := .effect, who := "Federal statutes and regulations", what := "apply to grant proposals and research project grants awarded", refs := [⟨UsLaw.Cfr.T7.«s1.1», "", none⟩, ⟨UsLaw.Usc.T29.«s794», "", none⟩, ⟨UsLaw.Usc.T35.«s200», "", none⟩], quote := "Several other Federal statutes and/or regulations" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3415_9 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3415.9»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3415.9», "", none⟩, rules := [{ kind := .permission, who := "Director or Administrator", what := "use portion of available funding to support Annual Conference", quote := "may elect to use a portion" },
+        { kind := .permission, who := "Department", what := "require principal investigators to attend Annual Conference and present data", quote := "may also elect to require principal" },
+        { kind := .power, who := "Director or Administrator", what := "impose additional grant conditions prior to or at award", quote := "may, with respect to any grant" }] }],
+    worded := [none] }
+
+noncomputable def c_s3418_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3418.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.1», "", none⟩, rules := [{ kind := .definition, who := "1862 institution", what := "college or university eligible under Act of July 2, 1862", refs := [⟨UsLaw.Usc.T7.«s301», "", none⟩], quote := "1862 institution means a college or" },
+        { kind := .definition, who := "1890 institution", what := "college or university eligible under Act of August 30, 1890", refs := [⟨UsLaw.Usc.T7.«s321», "", none⟩], quote := "1890 institution means a college or" },
+        { kind := .definition, who := "1994 institution", what := "institution defined in Equity in Educational Land-Grant Status Act", refs := [⟨UsLaw.Usc.T7.«s301», "", none⟩], quote := "1994 institution means an institution as" },
+        { kind := .definition, who := "formula funds", what := "agricultural research, extension, education, animal health funds specified", refs := [⟨UsLaw.Usc.T7.«s361a», "", none⟩, ⟨UsLaw.Usc.T7.«s343», "b", some 1⟩, ⟨UsLaw.Usc.T7.«s343», "c", some 12⟩, ⟨UsLaw.Usc.T7.«s3221», "", none⟩, ⟨UsLaw.Usc.T7.«s3222», "", none⟩, ⟨UsLaw.Usc.T7.«s301», "", none⟩, ⟨UsLaw.Usc.T16.«s582a», "", none⟩, ⟨UsLaw.Usc.T7.«s3195», "", none⟩], quote := "Formula funds means agricultural research funds" },
+        { kind := .definition, who := "recipient institution", what := "any institution that receives formula funds from Department of Agriculture", refs := [⟨UsLaw.Cfr.T7.«s3418.1», "", none⟩], quote := "Recipient institution means any 1862" },
+        { kind := .definition, who := "seek stakeholder input", what := "open, fair, accessible process treating all with dignity and respect", quote := "Seek stakeholder input means an open," },
+        { kind := .definition, who := "stakeholder", what := "person having opportunity to use or conduct recipient institution's activities", refs := [⟨UsLaw.Cfr.T7.«s3418.1», "", none⟩], quote := "Stakeholder means any person who has" }] }],
+    worded := [none] }
+
+noncomputable def c_s3418_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3418.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.2», "", none⟩, rules := [{ kind := .purpose, who := "Department of Agriculture", what := "implement stakeholder input requirement consistently for formula fund recipients", refs := [⟨UsLaw.Usc.T7.«s7612», "c", some 2⟩], quote := "This regulation implements this requirement consistently" }] }],
+    worded := [none] }
+
+noncomputable def c_s3418_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3418.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.3», "", none⟩, rules := [{ kind := .duty, who := "recipient institution", what := "establish and implement stakeholder input process to obtain formula funds", when := "after September 30, 1999", quote := "each recipient institution shall establish and" }] }],
+    worded := [none] }
+
+noncomputable def c_s3418_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3418.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.4», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.4», "a", some 0⟩, rules := [{ kind := .duty, who := "recipient institution", what := "report actions taken to seek stakeholder input", when := "by October 1 of each fiscal year", refs := [⟨UsLaw.Cfr.T7.«s3418.4», "", none⟩], quote := "Actions taken to seek stakeholder input" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.4», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient institution", what := "report brief statement of process used to collect stakeholder input", when := "by October 1 of each fiscal year", refs := [⟨UsLaw.Cfr.T7.«s3418.4», "", none⟩], quote := "A brief statement of the process" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.4», "c", some 2⟩, rules := [{ kind := .duty, who := "recipient institution", what := "report statement of how collected input was considered", when := "by October 1 of each fiscal year", refs := [⟨UsLaw.Cfr.T7.«s3418.4», "", none⟩], quote := "A statement of how collected input" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s3418_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3418.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.5», "", none⟩, rules := [{ kind := .penalty, who := "recipient institution", what := "formula funds may be withheld and redistributed for noncompliance", cond := ["fails to comply or report"], refs := [⟨UsLaw.Cfr.T7.«s3418.3», "", none⟩, ⟨UsLaw.Cfr.T7.«s3418.4», "", none⟩], quote := "Formula funds may be withheld and" }] }],
+    worded := [none] }
+
+noncomputable def c_s3418_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3418.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3418.6», "", none⟩, rules := [{ kind := .prohibition, who := "recipient institution", what := "require stakeholder input as condition of receiving benefits or participating", quote := "shall not require input from stakeholders" }] }],
+    worded := [none] }
+
+noncomputable def c_s3419_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3419.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.1», "", none⟩, rules := [{ kind := .definition, who := "Capacity funds", what := "agricultural extension and research funds provided by formula", refs := [⟨UsLaw.Usc.T7.«s343», "b", some 1⟩, ⟨UsLaw.Usc.T7.«s343», "c", some 12⟩, ⟨UsLaw.Usc.T7.«s361c», "", none⟩], quote := "Capacity funds means agricultural extension and" },
+        { kind := .definition, who := "Eligible institution", what := "college or university eligible to receive specified land-grant funds", refs := [⟨UsLaw.Usc.T7.«s301», "", none⟩, ⟨UsLaw.Usc.T7.«s321», "", none⟩], quote := "Eligible institution means a college or" },
+        { kind := .definition, who := "Matching funds", what := "non-Federal funds for agricultural research and cooperative extension", quote := "Matching funds means funds from non-Federal" },
+        { kind := .definition, who := "Non-Federal sources", what := "funds made available by State excluding student tuition/fees", quote := "Non-Federal sources means funds made available" },
+        { kind := .definition, who := "Secretary", what := "Secretary of Agriculture or delegated officer or employee", quote := "Secretary means the Secretary of Agriculture" },
+        { kind := .definition, who := "State", what := "any State, Puerto Rico, or listed territory or freely associated state", quote := "State means the government of any" }] }],
+    worded := [none] }
+
+noncomputable def c_s3419_2 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3419.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.2», "a", some 0⟩, rules := [{ kind := .duty, who := "1890 land-grant institutions", what := "provide matching funds equal to at least 100% capacity funds", amt := ">= 100%", quote := "Matching funds will equal not less" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.2», "b", some 1⟩, rules := [{ kind := .duty, who := "1862 land-grant institutions in insular areas", what := "provide matching funds equal to at least 50% capacity funds", amt := ">= 50%", quote := "Matching funds will equal not less" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.2», "c", some 2⟩, rules := [{ kind := .duty, who := "eligible institution", what := "provide matching funds equal to at least 50 percent formula funds", when := "fiscal year 2002 and thereafter", amt := ">= 50%", quote := "matching funds shall equal not less" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s3419_3 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3419.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.3», "a", some 0⟩, rules := [{ kind := .power, who := "Secretary", what := "waive 1890 matching requirement above 50% level", cond := ["State unlikely to satisfy matching requirement"], refs := [⟨UsLaw.Cfr.T7.«s3419.2», "", none⟩], quote := "Secretary may waive the matching funds" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.3», "b", some 1⟩, rules := [{ kind := .power, who := "Secretary", what := "waive up to 100% of insular 1862 matching funds requirements", refs := [⟨UsLaw.Cfr.T7.«s3419.2», "", none⟩], quote := "Secretary may waive up to 100%" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.3», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.3», "c/1", some 3⟩, rules := [{ kind := .effect, who := "waiver applicant", what := "natural disaster impact satisfies waiver criteria", refs := [⟨UsLaw.Cfr.T7.«s3419.3», "c", some 2⟩], quote := "Impacts from natural disaster, flood, fire" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.3», "c/2", some 4⟩, rules := [{ kind := .effect, who := "waiver applicant", what := "facing financial crisis satisfies waiver criteria", refs := [⟨UsLaw.Cfr.T7.«s3419.3», "c", some 2⟩], quote := "State and/or institution facing a financial" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.3», "c/3", some 5⟩, rules := [{ kind := .effect, who := "waiver applicant", what := "lack of funds after good faith efforts satisfies waiver criteria", refs := [⟨UsLaw.Cfr.T7.«s3419.3», "c", some 2⟩], quote := "Lack of matching funds after demonstration" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.3», "d", some 6⟩, rules := [{ kind := .procedure, who := "Secretary", what := "base waiver decision on submitted application", refs := [⟨UsLaw.Cfr.T7.«s3419.4», "", none⟩], quote := "Approval or disapproval of the request" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3419_4 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3419.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.4», "", none⟩, rules := [{ kind := .duty, who := "president of the eligible institution", what := "submit waiver request with required institutional information and documentation", refs := [⟨UsLaw.Cfr.T7.«s3419.3», "", none⟩], quote := "president of the eligible institution must" }] }],
+    worded := [none] }
+
+noncomputable def c_s3419_5 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3419.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.5», "", none⟩, rules := [{ kind := .duty, who := "each eligible institution", what := "certify availability of matching funds prior to annual capacity fund distribution", quote := "each eligible institution must certify as" },
+        { kind := .permission, who := "Eligible institutions", what := "revise certification of matching funds through July 1", when := "through July 1 of fiscal year", quote := "Eligible institutions may revise their certification" }] }],
+    worded := [none] }
+
+noncomputable def c_s3419_6 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3419.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.6», "", none⟩, rules := [{ kind := .duty, who := "eligible institution", what := "use required matching funds only for approved agricultural research/extension activities", quote := "required matching funds for the capacity" },
+        { kind := .prohibition, who := "eligible institution", what := "use tuition dollars and student fees as matching funds", quote := "tuition dollars and student fees may" }] }],
+    worded := [none] }
+
+noncomputable def c_s3419_7 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3419.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.7», "", none⟩, rules := [{ kind := .duty, who := "Institutions", what := "report all capacity matching funds expended annually using SF-425", refs := [⟨UsLaw.Cfr.T7.«s3430.56», "a", some 0⟩], quote := "Institutions will report all capacity matching" }] }],
+    worded := [none] }
+
+noncomputable def c_s3419_8 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3419.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3419.8», "", none⟩, rules := [{ kind := .effect, who := "Unmatched research and extension funds", what := "be reapportioned under statutory distribution formulas applicable to institutions", quote := "Unmatched research and extension funds will" },
+        { kind := .duty, who := "eligible institution", what := "satisfy section 3419.2 matching requirement for redistributed funds", refs := [⟨UsLaw.Cfr.T7.«s3419.2», "", none⟩], quote := "Any redistribution of funds must be" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1», "a", some 0⟩, rules := [{ kind := .other, who := "NIFA", what := "agency regulations apply to grants and cooperative agreements", quote := "This part provides agency specific regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1», "b", some 1⟩, rules := [{ kind := .other, who := "NIFA", what := "part applies to competitive programs and supersedes conflicting title 7 rules", refs := [⟨UsLaw.Usc.T7.«s3151a», "", none⟩], quote := "part applies to all agricultural research" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1», "c", some 2⟩, rules := [{ kind := .other, who := "NIFA", what := "specified subparts apply to noncompetitive agricultural programs administered by NIFA", refs := [⟨UsLaw.Cfr.T7.«s3430.35», "", none⟩], quote := "Subparts A, B, D, and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1», "d", some 3⟩, rules := [{ kind := .other, who := "NIFA", what := "subparts A through E apply to assistance administered for other agencies", quote := "Subparts A through E, as appropriate, apply to competitive and noncompetitive grants and cooperative agreements administered on behalf of other" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1», "e", some 4⟩, rules := [{ kind := .other, who := "NIFA", what := "subparts A through E apply to assistance administered jointly with other agencies", quote := "Subparts A through E, as appropriate, apply to competitive and noncompetitive grants and cooperative agreements administered jointly" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1», "f", some 5⟩, rules := [{ kind := .exemption, who := "formula grant programs administered by NIFA", what := "exempt from this part", refs := [⟨UsLaw.Usc.T16.«s1671», "", none⟩, ⟨UsLaw.Usc.T16.«s582a», "", none⟩, ⟨UsLaw.Usc.T7.«s3195», "", none⟩, ⟨UsLaw.Usc.T7.«s3221», "", none⟩, ⟨UsLaw.Usc.T7.«s3222», "", none⟩, ⟨UsLaw.Usc.T7.«s343», "b", some 1⟩, ⟨UsLaw.Usc.T7.«s343», "c", some 12⟩, ⟨UsLaw.Usc.T7.«s343», "d", some 15⟩, ⟨UsLaw.Usc.T7.«s361a», "", none⟩], quote := "This part does not apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s3430_1000 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1000»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1000», "", none⟩, rules := [{ kind := .effect, who := "subpart regulations", what := "apply to program authorized under 7 U.S.C. 8114", refs := [⟨UsLaw.Usc.T7.«s8114», "", none⟩], quote := "The regulations in this subpart apply" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1001 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1001», "", none⟩, rules := [{ kind := .power, who := "NIFA", what := "award grants under FCEA section 7526 to eligible entities", refs := [⟨UsLaw.Cfr.T7.«s3430.1001», "a", some 0⟩, ⟨UsLaw.Cfr.T7.«s3430.1001», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s3430.1001», "c", some 2⟩, ⟨UsLaw.Cfr.T7.«s3430.1001», "d", some 3⟩, ⟨UsLaw.Usc.T7.«s8114», "", none⟩], quote := "NIFA is authorized to make awards" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1001», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1001», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1001», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1001», "d", some 3⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3430_1002 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1002», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1002», "1", some 0⟩, rules := [{ kind := .definition, who := "Biobased product", what := "industrial product produced from biomass", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1002», "2", some 1⟩, rules := [{ kind := .definition, who := "Biobased product", what := "commercial or industrial product derived from biomass fuel conversion", quote := "commercial or industrial product (including animal" },
+        { kind := .definition, who := "Bioenergy", what := "power generated in electricity or heat form using biomass feedstock", quote := "Bioenergy means power generated in the" },
+        { kind := .definition, who := "Center", what := "Sun Grant Center identified in § 3430.1003(a)(1) through (5)", refs := [⟨UsLaw.Cfr.T7.«s3430.1003», "a/1", some 1⟩], quote := "Center means a Sun Grant Center" },
+        { kind := .definition, who := "Subcenter", what := "Sun Grant Subcenter identified in § 3430.1003(a)(6)", refs := [⟨UsLaw.Cfr.T7.«s3430.1003», "a/6", some 6⟩], quote := "Subcenter means the Sun Grant Subcenter" },
+        { kind := .definition, who := "Technology development", what := "process of research and development of technology", quote := "Technology development means the process of" },
+        { kind := .definition, who := "Technology implementation", what := "introduction of new technologies to an organization or community", quote := "Technology implementation means the introduction of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s3430_1003 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "a", some 0⟩, rules := [{ kind := .duty, who := "NIFA", what := "provide Sun Grant Program grants to specified Centers and Subcenter", quote := "NIFA will use amounts appropriated" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "a/1", some 1⟩, rules := [{ kind := .effect, who := "North-Central Center", what := "covers region of specified 10 States", quote := "North-Central Center for the region" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Southeastern Center", what := "covers region of specified 9 States and territories", quote := "Southeastern Center for the region" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "a/3", some 3⟩, rules := [{ kind := .effect, who := "South-Central Center", what := "covers region of specified 8 States", quote := "South-Central Center for the region" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "a/4", some 4⟩, rules := [{ kind := .effect, who := "Northeastern Center", what := "covers region of specified 14 States", quote := "Northeastern Center for the region" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "a/5", some 5⟩, rules := [{ kind := .effect, who := "Western Center", what := "covers specified 9 States and certain insular areas", quote := "Western Center for the region" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "a/6", some 6⟩, rules := [{ kind := .effect, who := "Western Insular Pacific Subcenter", what := "covers region of specified States, territories, and freely associated states", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "b", some 5⟩], quote := "Western Insular Pacific Subcenter (that receives" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/1", some 8⟩, rules := [{ kind := .duty, who := "applicant", what := "be located in region of applicable Center or Subcenter", cond := ["seeking subaward from Center or Subcenter"], refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "Must be located in the region" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/i", some 10⟩, rules := [{ kind := .permission, who := "State agricultural experiment station", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "State agricultural experiment station" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/ii", some 11⟩, rules := [{ kind := .permission, who := "College or university", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "College or university" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/iii", some 12⟩, rules := [{ kind := .permission, who := "University research foundation", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "University research foundation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/iv", some 13⟩, rules := [{ kind := .permission, who := "Other research institution or organization", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "Other research institution or organization" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/v", some 14⟩, rules := [{ kind := .permission, who := "Federal agency", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "Federal agency" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/vi", some 15⟩, rules := [{ kind := .permission, who := "National laboratory", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "National laboratory" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/vii", some 16⟩, rules := [{ kind := .permission, who := "Private organization or corporation", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "Private organization or corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/viii", some 17⟩, rules := [{ kind := .permission, who := "Individual", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "Individual" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/ix", some 18⟩, rules := [{ kind := .permission, who := "Group of 2 or more eligible entities", what := "be eligible for subaward from Center or Subcenter", refs := [⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/ii", some 11⟩, ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/iii", some 12⟩, ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/iv", some 13⟩, ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/v", some 14⟩, ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/vi", some 15⟩, ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/vii", some 16⟩, ⟨UsLaw.Cfr.T7.«s3430.1003», "b/2/viii", some 17⟩], quote := "Any group consisting of 2 or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1003», "c", some 19⟩, rules := [{ kind := .effect, who := "Center or Subcenter", what := "be ineligible for funding under Sun Grant Program", cond := ["NIFA determines noncompliance with 7 U.S.C. 8114"], refs := [⟨UsLaw.Cfr.T7.«s3430.1009», "", none⟩, ⟨UsLaw.Usc.T7.«s8114», "", none⟩, ⟨UsLaw.Cfr.T7.«s3430.60», "", none⟩], quote := "A Center or Subcenter will be" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s3430_1004 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1004»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1004», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩, rules := [{ kind := .duty, who := "Centers and Subcenter", what := "use 75 percent for regional competitive subgrants", amt := "75%", refs := [⟨UsLaw.Cfr.T7.«s3430.1003», "b", some 7⟩, ⟨UsLaw.Cfr.T7.«s3430.1001», "", none⟩], quote := "Seventy-five percent must be used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1004», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "Centers and Subcenter", what := "develop regional RFAs utilizing guidance from regional advisory panels", quote := "The Centers and Subcenter must develop" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1004», "a/1/ii", some 3⟩, rules := [{ kind := .duty, who := "Centers and Subcenter", what := "have proposals peer reviewed, submit RFAs to NIFA, award on merit", refs := [⟨UsLaw.Usc.T7.«s7613», "", none⟩, ⟨UsLaw.Cfr.T7.«s3430.31», "", none⟩, ⟨UsLaw.Cfr.T7.«s3430.37», "", none⟩], quote := "Each region will announce RFAs" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1004», "a/2", some 4⟩, rules := [{ kind := .duty, who := "Centers and Subcenter", what := "use remaining funds for specified institutional research, extension, education", exc := ["available for administrative expenses"], refs := [⟨UsLaw.Cfr.T7.«s3430.1005», "b", some 1⟩, ⟨UsLaw.Cfr.T7.«s3430.1001», "", none⟩], quote := "Except for funds available for administrative" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1004», "b", some 5⟩, rules := [{ kind := .effect, who := "Western Insular Pacific Subcenter", what := "receive NIFA funds allocated from Western Center", quote := "Funds provided by NIFA to the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1004», "c", some 6⟩, rules := [{ kind := .duty, who := "Centers and Subcenter", what := "use approved plan and prioritize consistent proposals", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩, ⟨UsLaw.Cfr.T7.«s3430.1007», "", none⟩], quote := "Centers and Subcenter shall use the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s3430_1005 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1005», "a", some 0⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use Sun Grant Program funds for building or facility costs", scope := "Sun Grant Program", quote := "Funds made available under the Sun" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1005», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Centers and Subcenter", what := "use regional competitive grant funds for indirect costs of awarding", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "a/1", some 1⟩], quote := "may not be used for the" },
+        { kind := .permission, who := "Centers and Subcenter", what := "budget up to 4 percent for administrative award costs", amt := "up to 4%", refs := [⟨UsLaw.Cfr.T7.«s3430.1004», "", none⟩], quote := "up to 4 percent of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1005», "c", some 2⟩, rules := [{ kind := .permission, who := "Centers and Subcenter", what := "claim allowable indirect costs for center-conducted activities", refs := [⟨UsLaw.Cfr.T7.«s3430.54», "", none⟩, ⟨UsLaw.Cfr.T7.«s3430.1004», "a/2", some 4⟩], quote := "indirect costs are allowable for the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1005», "d", some 3⟩, rules := [{ kind := .duty, who := "Center and Subcenter", what := "allocate minimum 30 percent for technology development and implementation subgrants", amt := "at least 30% each", quote := "Each Center and Subcenter must fund" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3430_1006 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1006»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1006», "a", some 0⟩, rules := [{ kind := .exemption, who := "Centers and Subcenter", what := "matching Federal funds", quote := "Centers and the Subcenter are not" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1006», "b", some 1⟩, rules := [{ kind := .duty, who := "subawardee", what := "match at least 20 percent of activity costs non-Federally", amt := "not less than 20%", quote := "not less than 20 percent of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1006», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "subawardee", what := "matching requirement for fundamental research", refs := [⟨UsLaw.Cfr.T7.«s3430.2», "", none⟩], quote := "matching requirement does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1006», "b/2", some 3⟩, rules := [{ kind := .power, who := "Center or Subcenter", what := "reduce or eliminate matching requirement for applied research", cond := ["approved by NIFA ADO", "determined necessary and appropriate"], refs := [⟨UsLaw.Cfr.T7.«s3430.2», "", none⟩], quote := "Center or Subcenter may reduce or" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3430_1007 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1007»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1007», "a", some 0⟩, rules := [{ kind := .duty, who := "Centers and Subcenter", what := "jointly develop and submit plan to NIFA for approval", refs := [⟨UsLaw.Cfr.T7.«s3430.1005», "b", some 1⟩], quote := "Centers and Subcenter shall jointly develop" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1007», "b", some 1⟩, rules := [] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3430_1008 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1008»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1008», "", none⟩, rules := [{ kind := .duty, who := "Centers and Subcenter", what := "maintain Sun Grant Information Analysis Center at North-Central Center", refs := [⟨UsLaw.Cfr.T7.«s3430.1005», "", none⟩], quote := "The Centers and Subcenter shall maintain" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1009 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1009»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1009», "", none⟩, rules := [{ kind := .duty, who := "Center and Subcenter", what := "submit annual report to NIFA", when := "within 90 days after fiscal year end", refs := [⟨UsLaw.Cfr.T7.«s3430.1007», "", none⟩], quote := "not later than 90 days after" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1010 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1010», "", none⟩, rules := [{ kind := .duty, who := "panel reviewers", what := "ensure proposals address plan developed under § 3430.1007", refs := [⟨UsLaw.Cfr.T7.«s3430.1007», "", none⟩], quote := "Panel reviewers conducting merit reviews on" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1011 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1011», "", none⟩, rules := [{ kind := .effect, who := "Federal assistance award", what := "term shall not exceed 5 years; no no-cost extensions granted", amt := "<= 5 years", scope := "Sun Grant Program", quote := "term of a Federal assistance award" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_11 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.11»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.11», "a", some 0⟩, rules := [{ kind := .duty, who := "NIFA", what := "enter into grants and cooperative agreements only after competition", exc := ["b", "restricted by statute"], refs := [⟨UsLaw.Cfr.T7.«s3430.11», "b", some 1⟩], quote := "NIFA will enter into grants and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.11», "b", some 1⟩, rules := [{ kind := .power, who := "NIFA ADO and designated Agency approving official", what := "determine in writing that competition is not deemed appropriate", cond := ["noncompetitive award adequately justified as best interest"], quote := "make a determination in writing that competition" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3430_1100 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1100», "", none⟩, rules := [{ kind := .purpose, who := "FINI grants program regulations", what := "apply FINI regulations authorized under 7 U.S.C. 7517", refs := [⟨UsLaw.Usc.T7.«s7517», "", none⟩], quote := "The regulations in this subpart apply" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1101 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1101», "", none⟩, rules := [{ kind := .purpose, who := "FINI grants program", what := "fund and evaluate projects increasing fruit and vegetable purchases by SNAP participants", quote := "The primary goal of the FINI" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1102 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1102», "", none⟩, rules := [{ kind := .definition, who := "Community food assessment", what := "collaborative process systematically examining broad community food issues and assets", quote := "Community food assessment means a collaborative" },
+        { kind := .definition, who := "Emergency feeding organization", what := "public or nonprofit organization administering emergency nutrition assistance activities", refs := [⟨UsLaw.Usc.T7.«s7501», "", none⟩], quote := "Emergency feeding organization means a public" },
+        { kind := .definition, who := "Exemplary practices", what := "high quality community food security work emphasizing security, quality, stewardship, equity", quote := "Exemplary practices means high quality community" },
+        { kind := .definition, who := "Expert reviewers", what := "individuals uniquely qualified by training and experience evaluating grant proposals", quote := "Expert reviewers means individuals selected from" },
+        { kind := .definition, who := "Food security", what := "access to affordable, nutritious, culturally appropriate food for all always", quote := "Food security means access to affordable" },
+        { kind := .definition, who := "Fruits and vegetables", what := "fresh, canned, dried, frozen fruits and vegetables without added sugars, fats, salt", quote := "Fruits and vegetables means, for the" },
+        { kind := .definition, who := "Logic model", what := "systematic visual representation of relationships among program resources and anticipated results", quote := "Logic model means a systematic and" },
+        { kind := .definition, who := "Outcomes", what := "changes in wellbeing of individuals attributable to project, program, or policy", quote := "Outcomes means the changes in the" },
+        { kind := .definition, who := "Process evaluation", what := "examining program activities regarding target demographics, organization, funding, staffing, location, timing", quote := "Process evaluation means examining program activities" },
+        { kind := .definition, who := "PromiseZone", what := "designated high-poverty communities targeted for federal partnership and investment", quote := "" },
+        { kind := .definition, who := "Nonprofit organization", what := "special organization organized to meet specific tax-exempt purposes benefiting specified groups", quote := "" },
+        { kind := .definition, who := "StrikeForce", what := "USDA initiative addressing unique challenges faced by rural communities", quote := "" },
+        { kind := .definition, who := "Supplemental Nutrition Assistance Program (SNAP)", what := "supplemental nutrition assistance program established under 7 U.S.C. 2011 et seq.", refs := [⟨UsLaw.Usc.T7.«s2011», "", none⟩], quote := "" },
+        { kind := .definition, who := "Value chain", what := "adding value to product throughout supply chain incorporating fair farm pricing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1102», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1102», "2", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1102», "3", some 2⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s3430_1103 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a", some 0⟩, rules := [{ kind := .effect, who := "applicant", what := "eligible to receive grant only if government agency or nonprofit organization", quote := "Eligibility to receive a grant under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/1", some 1⟩, rules := [{ kind := .permission, who := "Emergency feeding organization", what := "be eligible to receive grant", quote := "An emergency feeding organization" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/2", some 2⟩, rules := [{ kind := .permission, who := "Agricultural cooperative", what := "be eligible to receive grant", quote := "An agricultural cooperative" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/3", some 3⟩, rules := [{ kind := .permission, who := "Producer network or association", what := "be eligible to receive grant", quote := "A producer network or association" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/4", some 4⟩, rules := [{ kind := .permission, who := "Community health organization", what := "be eligible to receive grant", quote := "A community health organization" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/5", some 5⟩, rules := [{ kind := .permission, who := "Public benefit corporation", what := "be eligible to receive grant", quote := "A public benefit corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/6", some 6⟩, rules := [{ kind := .permission, who := "Economic development corporation", what := "be eligible to receive grant", quote := "An economic development corporation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/7", some 7⟩, rules := [{ kind := .permission, who := "Farmers' market", what := "be eligible to receive grant", quote := "A farmers' market" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/8", some 8⟩, rules := [{ kind := .permission, who := "Community-supported agriculture program", what := "be eligible to receive grant", quote := "A community-supported agriculture program" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/9", some 9⟩, rules := [{ kind := .permission, who := "Buying club", what := "be eligible to receive grant", quote := "A buying club" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/10", some 10⟩, rules := [{ kind := .permission, who := "SNAP-authorized retailer", what := "be eligible to receive grant", quote := "A SNAP-authorized retailer" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "a/11", some 11⟩, rules := [{ kind := .permission, who := "State, local, or tribal agency", what := "be eligible to receive grant", quote := "A State, local, or tribal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/1/i", some 14⟩, rules := [{ kind := .duty, who := "applicant", what := "propose projects having support of State SNAP agency", quote := "Have the support of the State" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/1/ii", some 15⟩, rules := [{ kind := .duty, who := "applicant", what := "propose projects increasing fruit and vegetable purchases by SNAP participants", quote := "Would increase the purchase of fruits" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/1/iii", some 16⟩, rules := [{ kind := .duty, who := "applicant", what := "propose projects operating through authorized SNAP retailers and complying with regulations", quote := "Operate through authorized SNAP retailers and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/1/iv", some 17⟩, rules := [{ kind := .duty, who := "applicant", what := "agree to participate in FINI comprehensive program evaluation", quote := "Agree to participate in the FINI" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/1/v", some 18⟩, rules := [{ kind := .duty, who := "applicant", what := "ensure equal terms and conditions apply to incentive purchases", refs := [⟨UsLaw.Cfr.T7.«s278.2», "b", some 1⟩], quote := "Ensure that the same terms and" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/1/vi", some 19⟩, rules := [{ kind := .duty, who := "applicant", what := "include effective and efficient replicable benefit redemption technologies", quote := "Include effective and efficient technologies for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/2/i", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/2/i/A", some 22⟩, rules := [{ kind := .duty, who := "applicant", what := "have experience reducing community food insecurity", quote := "In efforts to reduce food insecurity" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/2/i/B", some 23⟩, rules := [{ kind := .duty, who := "applicant", what := "have experience with SNAP program", quote := "With the SNAP program" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "b/2/ii", some 24⟩, rules := [{ kind := .duty, who := "applicant", what := "demonstrate competency to implement project, ensure fiscal accountability, report", quote := "Demonstrate competency to implement a project" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "c/1", some 28⟩, rules := [{ kind := .other, who := "applicant", what := "encouraged to propose projects providing employees with important job skills", quote := "To propose projects that will provide" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "c/2", some 29⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "c/2/i", some 30⟩, rules := [{ kind := .other, who := "applicant", what := "encouraged to have experience in community food work", quote := "Community food work, particularly concerning" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "c/2/ii", some 31⟩, rules := [{ kind := .other, who := "applicant", what := "encouraged to have experience in food job training and business development", quote := "Job training and business development activities" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1103», "d", some 32⟩, rules := [{ kind := .other, who := "applicant", what := "encouraged to create partnerships; partners need not meet eligibility requirements", quote := "Applicants for a grant under this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 28, some 29, some 30, some 31, some 32] }
+
+noncomputable def c_s3430_1104 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1104», "a", some 0⟩, rules := [{ kind := .purpose, who := "FINI Pilot Projects", what := "target new entrants developing early-stage incentive programs", quote := "FPPs are aimed at new entrants" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1104», "b", some 1⟩, rules := [{ kind := .purpose, who := "FINI Projects", what := "target mid-sized groups developing local or State incentive programs", quote := "FPs are aimed at mid-sized" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1104», "c", some 2⟩, rules := [{ kind := .purpose, who := "FINI Large Scale Projects", what := "target multi-county, State, and regional incentive programs", quote := "FLSPs are aimed at groups developing" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s3430_1105 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1105», "a", some 0⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for building or facility construction, acquisition, or alteration", scope := "FINI grants", quote := "Funds made available for grants under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1105», "b", some 1⟩, rules := [{ kind := .permission, who := "grantee", what := "claim allowable indirect costs", refs := [⟨UsLaw.Cfr.T7.«s3430.54», "", none⟩], quote := "indirect costs are allowable" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3430_1106 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1106», "a", some 0⟩, rules := [{ kind := .duty, who := "grantee", what := "provide matching contributions dollar-for-dollar for all Federal funds awarded", amt := "100%", quote := "Recipients of a grant under this" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1106», "b", some 1⟩, rules := [{ kind := .permission, who := "grantee", what := "meet matching requirement through cash or in-kind contributions", quote := "matching requirement in this section may" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1106», "c", some 2⟩, rules := [{ kind := .prohibition, who := "applicant", what := "include for-profit partner employee services in required non-Federal matching share", cond := ["applicant partners with for-profit entity"], quote := "may not include the services of" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1106», "d", some 3⟩, rules := [{ kind := .effect, who := "applicant", what := "use indirect costs as in-kind matching contributions subject to § 3430.52(b)", refs := [⟨UsLaw.Cfr.T7.«s3430.52», "b", some 19⟩], quote := "Use of indirect costs as in-kind" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3430_1107 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1107»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1107», "", none⟩, rules := [{ kind := .effect, who := "grant", what := "term may not exceed 5 years; no no-cost extensions granted", amt := "<= 5 years", scope := "FINI grants", quote := "term of a grant under this" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1108 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1108»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1108», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1108», "a/1", some 1⟩, rules := [{ kind := .power, who := "NIFA", what := "prioritize projects maximizing funds used for direct participant incentives", exc := ["project type specifies different priorities under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s3430.1108», "b", some 7⟩], quote := "Maximize the share of funds used" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1108», "a/2", some 2⟩, rules := [{ kind := .power, who := "NIFA", what := "prioritize projects using direct-to-consumer sales marketing", exc := ["project type specifies different priorities under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s3430.1108», "b", some 7⟩], quote := "Use direct-to-consumer sales marketing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1108», "a/3", some 3⟩, rules := [{ kind := .power, who := "NIFA", what := "prioritize projects demonstrating track record of successful nutrition incentive programs", exc := ["project type specifies different priorities under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s3430.1108», "b", some 7⟩], quote := "Demonstrate a track record of designing" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1108», "a/4", some 4⟩, rules := [{ kind := .power, who := "NIFA", what := "prioritize projects providing locally or regionally produced fruits and vegetables", exc := ["project type specifies different priorities under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s3430.1108», "b", some 7⟩], quote := "Provide locally or regionally produced fruits" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1108», "a/5", some 5⟩, rules := [{ kind := .power, who := "NIFA", what := "prioritize projects located in underserved communities", exc := ["project type specifies different priorities under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s3430.1108», "b", some 7⟩], quote := "Are located in underserved communities" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1108», "a/6", some 6⟩, rules := [{ kind := .power, who := "NIFA", what := "prioritize projects addressing other criteria in requests for applications", exc := ["project type specifies different priorities under paragraph (b)"], refs := [⟨UsLaw.Cfr.T7.«s3430.1108», "b", some 7⟩], quote := "Address other criteria as established by" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1108», "b", some 7⟩, rules := [{ kind := .effect, who := "priority", what := "depends on project type identified in § 3430.1104", refs := [⟨UsLaw.Cfr.T7.«s3430.1104», "", none⟩, ⟨UsLaw.Cfr.T7.«s3430.1108», "a", some 0⟩], quote := "priorities in paragraph (a) of this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s3430_12 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a", some 0⟩, rules := [{ kind := .duty, who := "NIFA", what := "prepare a program solicitation for non-formula programs per appendix I", exc := ["superseded by statute or another OMB directive"], quote := "NIFA will prepare a program solicitation" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/7", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/8", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/9", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/10", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/11", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/12", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/13", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/14", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/15", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/16", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/17", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "a/18", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b", some 19⟩, rules := [{ kind := .duty, who := "program solicitations", what := "address program-specific variations from requirements established in this part", cond := ["program-specific requirements differ"], quote := "program solicitations will also address any" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/3", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/4", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/5", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/6", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/7", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/8", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "b/9", some 28⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "c", some 29⟩, rules := [{ kind := .power, who := "NIFA", what := "issue a program announcement without associated application packages", quote := "NIFA will issue a program announcement" },
+        { kind := .prohibition, who := "NIFA", what := "solicit applications under a program announcement", quote := "no applications are solicited under a" },
+        { kind := .procedure, who := "NIFA", what := "announce PAs in Federal Register or on NIFA Web site", quote := "PAs are announced in the Federal" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.12», "d", some 30⟩, rules := [{ kind := .duty, who := "applicants", what := "address center of excellence criteria in their project narrative", cond := ["applicants choose to address center criteria"], quote := "must do so in their project narrative" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30] }
+
+noncomputable def c_s3430_1200 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1200», "", none⟩, rules := [{ kind := .purpose, who := "Veterinary Services Grant Program regulations", what := "apply regulations authorized under section 7104 of Public Law 113-79", quote := "The regulations in this subpart apply" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1201 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1201», "", none⟩, rules := [{ kind := .purpose, who := "NIFA", what := "administer competitive grant program to relieve veterinarian shortage", refs := [⟨UsLaw.Cfr.T7.«s3430.1202», "", none⟩], quote := "purpose of VSGP is to administer" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1201», "a", some 0⟩, rules := [{ kind := .permission, who := "qualified entity", what := "use grant funds to promote recruitment, placement, retention", quote := "To promote recruitment (including for programs" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1201», "b", some 1⟩, rules := [{ kind := .permission, who := "qualified entity", what := "use grant funds for student and trainee expenses", exc := ["described in 7 U.S.C. 3151a(c)(5)"], refs := [⟨UsLaw.Usc.T7.«s3151a», "c/5", some 19⟩], quote := "To allow veterinary students, veterinary interns" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1201», "c", some 2⟩, rules := [{ kind := .permission, who := "qualified entity", what := "use grant funds to establish or expand veterinary programs", quote := "To establish or expand accredited veterinary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1201», "d", some 3⟩, rules := [{ kind := .permission, who := "qualified entity", what := "use grant funds for continuing education and extension", quote := "To provide continuing education and extension" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1201», "e", some 4⟩, rules := [{ kind := .permission, who := "qualified entity", what := "use grant funds for shortage designation application assistance", refs := [⟨UsLaw.Usc.T7.«s3151a», "", none⟩], quote := "To provide technical assistance for the" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s3430_1202 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1202», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1202», "1", some 0⟩, rules := [{ kind := .definition, who := "Citizen or national of the United States", what := "citizen or national defined in 8 U.S.C. 1401", refs := [⟨UsLaw.Usc.T8.«s1401», "", none⟩], quote := "A citizen or national of the" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1202», "2", some 1⟩, rules := [{ kind := .definition, who := "Citizen or national of the United States", what := "national defined in 8 U.S.C. 1101(a)(22) owing allegiance", refs := [⟨UsLaw.Usc.T8.«s1101», "a/22", some 125⟩], quote := "A national of the United States" },
+        { kind := .definition, who := "Practice of veterinary medicine", what := "diagnosing, treating, or preventing animal conditions including drugs", quote := "Practice of veterinary medicine means to" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1202», "3", some 2⟩, rules := [{ kind := .definition, who := "Practice of veterinary medicine", what := "using manual or mechanical procedure for reproductive management", quote := "The use of any manual or mechanical" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1202», "4", some 3⟩, rules := [{ kind := .definition, who := "Practice of veterinary medicine", what := "rendering advice or recommendation regarding specified practices", quote := "The rendering of advice or recommendation" },
+        { kind := .definition, who := "Qualified entity", what := "eligible entity whose activities relieve shortages or support practices", refs := [⟨UsLaw.Cfr.T7.«s3430.1203», "", none⟩, ⟨UsLaw.Usc.T7.«s3151a», "a/2", some 2⟩], quote := "Qualified entity means an eligible entity" },
+        { kind := .definition, who := "Rural area", what := "defined in 7 U.S.C. 1991(a)", refs := [⟨UsLaw.Usc.T7.«s1991», "a", some 0⟩], quote := "Rural area is defined in section" },
+        { kind := .definition, who := "Veterinarian", what := "US citizen or national with accredited veterinary degree", quote := "Veterinarian means a U.S. citizen or" },
+        { kind := .definition, who := "Veterinarian Shortage Situation", what := "determined shortage of food supply veterinarians or specialty areas", quote := "Veterinarian Shortage Situation means any of" },
+        { kind := .definition, who := "Veterinary medicine", what := "all branches and specialties within practice of veterinary medicine", quote := "Veterinary medicine means all branches and" },
+        { kind := .definition, who := "Veterinary Medicine Loan Repayment Program", what := "loan repayment program authorized by 7 U.S.C. 3151a", refs := [⟨UsLaw.Usc.T7.«s3151a», "", none⟩], quote := "Veterinary Medicine Loan Repayment Program or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s3430_1203 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "a/1", some 1⟩, rules := [{ kind := .effect, who := "state, national, allied, regional organization", what := "eligible for Education, Extension, and Training projects", quote := "A State, national, allied, or regional" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "a/2", some 2⟩, rules := [{ kind := .effect, who := "accredited veterinary college or school", what := "eligible for Education, Extension, and Training projects", quote := "A college or school of veterinary medicine" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "a/3", some 3⟩, rules := [{ kind := .effect, who := "university research or veterinary foundation", what := "eligible for Education, Extension, and Training projects", quote := "A university research foundation or veterinary" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "a/4", some 4⟩, rules := [{ kind := .effect, who := "accredited veterinary science or comparative medicine department", what := "eligible for Education, Extension, and Training projects", quote := "A department of veterinary science or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "a/5", some 5⟩, rules := [{ kind := .effect, who := "State agricultural experiment station", what := "eligible for Education, Extension, and Training projects", quote := "A State agricultural experiment station; or" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "a/6", some 6⟩, rules := [{ kind := .effect, who := "State, local, or tribal government agency", what := "eligible for Education, Extension, and Training projects", quote := "A State, local, or tribal government" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "b", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "b/1", some 8⟩, rules := [{ kind := .effect, who := "clinic operator in designated rural shortage area", what := "eligible for Rural Practice Enhancement projects", refs := [⟨UsLaw.Usc.T7.«s1991», "a", some 0⟩], quote := "A for-profit or nonprofit entity located" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1203», "b/2", some 9⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s3430_1204 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1204», "a", some 0⟩, rules := [{ kind := .purpose, who := "applicant", what := "relieve rural shortages or support public health activities", scope := "United States", quote := "The purpose of the proposed activities" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1204», "b", some 1⟩, rules := [{ kind := .purpose, who := "applicant", what := "support veterinary services relieving designated rural shortage situations", scope := "United States", quote := "The purpose will be to support" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1204», "b/1", some 2⟩, rules := [{ kind := .permission, who := "grantee", what := "use funds to equip veterinary offices", quote := "Equipping veterinary offices;" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1204», "b/2", some 3⟩, rules := [{ kind := .permission, who := "grantee", what := "share reasonable overhead costs determined by Secretary", quote := "Sharing in the reasonable overhead costs" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1204», "b/3", some 4⟩, rules := [{ kind := .permission, who := "grantee", what := "establish mobile facilities addressing education or extension", quote := "Establishing mobile veterinary facilities in which" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s3430_1205 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1205», "a", some 0⟩, rules := [{ kind := .prohibition, who := "grantee", what := "use grant funds for building construction or facility alteration", quote := "Funds made available for grants under" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1205», "b", some 1⟩, rules := [{ kind := .permission, who := "grantee", what := "claim indirect costs for Education, Extension and Training", refs := [⟨UsLaw.Cfr.T7.«s3430.54», "", none⟩], quote := "indirect costs are allowable for Education" },
+        { kind := .prohibition, who := "grantee", what := "claim indirect costs for Rural Practice Enhancement grants", quote := "For Rural Practice Enhancement grants, indirect" },
+        { kind := .permission, who := "grantee", what := "request overhead costs up to fifty percent of award", amt := "<= 50%", quote := "however, overhead costs may be requested" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s3430_1206 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1206», "", none⟩, rules := [{ kind := .exemption, who := "applicant", what := "provide matching funds for grants under this subpart", quote := "There are no matching requirements for" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1207 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1207»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1207», "", none⟩, rules := [{ kind := .procedure, who := "NIFA", what := "give preference to applications documenting coordination with qualified entities", quote := "preference will be given to applications" }] }],
+    worded := [none] }
+
+noncomputable def c_s3430_1208 : Coverage :=
+  { sec := UsLaw.Cfr.T7.«s3430.1208»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1208», "a", some 0⟩, rules := [{ kind := .duty, who := "RPE grant recipient", what := "spend three years mitigating veterinarian service shortage", exc := ["extenuating circumstances NIFA determines beyond control"], quote := "Rural Practice Enhancement (RPE) grant recipients" },
+        { kind := .duty, who := "RPE grantee", what := "contact NIFA for guidance if extenuating circumstances arise", cond := ["extenuating circumstances prevent meeting service obligation"], quote := "the grantee must contact NIFA for" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1208», "b", some 1⟩, rules := [{ kind := .penalty, who := "RPE grant recipient", what := "repay grant funds with interest to United States", cond := ["recipient fails to complete obligated service"], quote := "recipient may be subject to repayment" }] },
+      { loc := ⟨UsLaw.Cfr.T7.«s3430.1208», "c", some 2⟩, rules := [{ kind := .power, who := "Secretary", what := "grant waiver of repayment obligation for breach of contract", cond := ["qualified entity demonstrates extreme hardship or need"], quote := "Secretary may grant a waiver of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def all : List Coverage := [c_s3403_9, c_s3404_1, c_s3404_2, c_s3404_3, c_s3404_4, c_s3404_5, c_s3404_6, c_s3405_1, c_s3405_10, c_s3405_11, c_s3405_12, c_s3405_13, c_s3405_14, c_s3405_15, c_s3405_16, c_s3405_17, c_s3405_18, c_s3405_19, c_s3405_2, c_s3405_20, c_s3405_21, c_s3405_22, c_s3405_3, c_s3405_4, c_s3405_5, c_s3405_6, c_s3405_7, c_s3405_8, c_s3405_9, c_s3406_1, c_s3406_10, c_s3406_11, c_s3406_12, c_s3406_13, c_s3406_14, c_s3406_15, c_s3406_16, c_s3406_17, c_s3406_18, c_s3406_19, c_s3406_2, c_s3406_20, c_s3406_21, c_s3406_22, c_s3406_23, c_s3406_24, c_s3406_25, c_s3406_26, c_s3406_27, c_s3406_28, c_s3406_29, c_s3406_3, c_s3406_4, c_s3406_5, c_s3406_6, c_s3406_7, c_s3406_8, c_s3406_9, c_s3415_1, c_s3415_10, c_s3415_11, c_s3415_12, c_s3415_13, c_s3415_14, c_s3415_15, c_s3415_2, c_s3415_3, c_s3415_4, c_s3415_5, c_s3415_6, c_s3415_7, c_s3415_8, c_s3415_9, c_s3418_1, c_s3418_2, c_s3418_3, c_s3418_4, c_s3418_5, c_s3418_6, c_s3419_1, c_s3419_2, c_s3419_3, c_s3419_4, c_s3419_5, c_s3419_6, c_s3419_7, c_s3419_8, c_s3430_1, c_s3430_1000, c_s3430_1001, c_s3430_1002, c_s3430_1003, c_s3430_1004, c_s3430_1005, c_s3430_1006, c_s3430_1007, c_s3430_1008, c_s3430_1009, c_s3430_1010, c_s3430_1011, c_s3430_11, c_s3430_1100, c_s3430_1101, c_s3430_1102, c_s3430_1103, c_s3430_1104, c_s3430_1105, c_s3430_1106, c_s3430_1107, c_s3430_1108, c_s3430_12, c_s3430_1200, c_s3430_1201, c_s3430_1202, c_s3430_1203, c_s3430_1204, c_s3430_1205, c_s3430_1206, c_s3430_1207, c_s3430_1208]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s986_49, c_s986_5, c_s986_50, c_s986_51, c_s986_52, c_s986_53, c_s986_54, c_s986_55, c_s986_56, c_s986_57, c_s986_58, c_s986_6, c_s986_60, c_s986_61, c_s986_62, c_s986_63, c_s986_64, c_s986_65, c_s986_67, c_s986_68, c_s986_69, c_s986_7, c_s986_70, c_s986_71, c_s986_72, c_s986_75, c_s986_76, c_s986_77, c_s986_78, c_s986_79, c_s986_8, c_s986_80, c_s986_81, c_s986_82, c_s986_86, c_s986_87, c_s986_88, c_s986_89, c_s986_9, c_s986_90, c_s986_91, c_s986_92, c_s986_93, c_s986_94, c_s986_95, c_s986_96, c_s986_97, c_s986_98, c_s986_99, c_s987_1, c_s987_10, c_s987_101, c_s987_102, c_s987_104, c_s987_105, c_s987_11, c_s987_112, c_s987_112a, c_s987_12, c_s987_124, c_s987_13, c_s987_138, c_s987_14, c_s987_141, c_s987_145, c_s987_147, c_s987_15, c_s987_151, c_s987_152, c_s987_157, c_s987_16, c_s987_161, c_s987_162, c_s987_164, c_s987_165, c_s987_168, c_s987_17, c_s987_172, c_s987_18, c_s987_2, c_s987_20, c_s987_21, c_s987_23, c_s987_24, c_s987_25, c_s987_26, c_s987_27, c_s987_28, c_s987_29, c_s987_3, c_s987_30, c_s987_31, c_s987_33, c_s987_339, c_s987_34, c_s987_35, c_s987_36, c_s987_38, c_s987_39, c_s987_4, c_s987_40, c_s987_41, c_s987_43, c_s987_44].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s987_45, c_s987_46, c_s987_47, c_s987_48, c_s987_5, c_s987_50, c_s987_51, c_s987_52, c_s987_53, c_s987_55, c_s987_56, c_s987_57, c_s987_58, c_s987_59, c_s987_6, c_s987_61].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s3403_9, c_s3404_1, c_s3404_2, c_s3404_3, c_s3404_4, c_s3404_5, c_s3404_6, c_s3405_1, c_s3405_10, c_s3405_11, c_s3405_12, c_s3405_13, c_s3405_14, c_s3405_15, c_s3405_16, c_s3405_17, c_s3405_18, c_s3405_19, c_s3405_2, c_s3405_20, c_s3405_21, c_s3405_22, c_s3405_3, c_s3405_4, c_s3405_5, c_s3405_6, c_s3405_7, c_s3405_8, c_s3405_9, c_s3406_1, c_s3406_10, c_s3406_11, c_s3406_12, c_s3406_13].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s3406_14, c_s3406_15, c_s3406_16, c_s3406_17, c_s3406_18, c_s3406_19, c_s3406_2, c_s3406_20, c_s3406_21, c_s3406_22, c_s3406_23, c_s3406_24, c_s3406_25, c_s3406_26, c_s3406_27, c_s3406_28, c_s3406_29, c_s3406_3, c_s3406_4, c_s3406_5, c_s3406_6, c_s3406_7, c_s3406_8, c_s3406_9, c_s3415_1, c_s3415_10, c_s3415_11, c_s3415_12, c_s3415_13, c_s3415_14, c_s3415_15, c_s3415_2, c_s3415_3, c_s3415_4, c_s3415_5, c_s3415_6, c_s3415_7, c_s3415_8, c_s3415_9, c_s3418_1, c_s3418_2, c_s3418_3, c_s3418_4, c_s3418_5, c_s3418_6, c_s3419_1, c_s3419_2].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s3419_3, c_s3419_4, c_s3419_5, c_s3419_6, c_s3419_7, c_s3419_8, c_s3430_1, c_s3430_1000, c_s3430_1001, c_s3430_1002, c_s3430_1003, c_s3430_1004, c_s3430_1005, c_s3430_1006, c_s3430_1007, c_s3430_1008, c_s3430_1009, c_s3430_1010, c_s3430_1011, c_s3430_11, c_s3430_1100, c_s3430_1101, c_s3430_1102, c_s3430_1103, c_s3430_1104, c_s3430_1105, c_s3430_1106, c_s3430_1107, c_s3430_1108, c_s3430_12, c_s3430_1200, c_s3430_1201, c_s3430_1202, c_s3430_1203, c_s3430_1204, c_s3430_1205, c_s3430_1206, c_s3430_1207, c_s3430_1208].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T7.N59

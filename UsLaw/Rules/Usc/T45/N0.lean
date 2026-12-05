@@ -1,23 +1,26 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T26.S0
 import UsLaw.Usc.T26.S1
-import UsLaw.Usc.T26.S3
-import UsLaw.Usc.T26.S5
+import UsLaw.Usc.T26.S2
+import UsLaw.Usc.T26.S4
+import UsLaw.Usc.T28.S0
 import UsLaw.Usc.T28.S1
-import UsLaw.Usc.T28.S2
 import UsLaw.Usc.T40.S0
 import UsLaw.Usc.T41.S0
-import UsLaw.Usc.T42.S13
-import UsLaw.Usc.T42.S16
-import UsLaw.Usc.T42.S19
-import UsLaw.Usc.T42.S5
-import UsLaw.Usc.T42.S6
+import UsLaw.Usc.T42.S0
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S27
+import UsLaw.Usc.T42.S32
+import UsLaw.Usc.T42.S4
 import UsLaw.Usc.T45.S0
+import UsLaw.Usc.T45.S1
 import UsLaw.Usc.T49.S0
 import UsLaw.Usc.T49.S1
-import UsLaw.Usc.T5.S0
 import UsLaw.Usc.T5.S1
-import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S3
 
 namespace UsLaw.Rules.Usc.T45.N0
 open UsLaw
@@ -666,7 +669,7 @@ noncomputable def c_s1323 : Coverage :=
       { loc := ⟨UsLaw.Usc.T45.«s1323», "2/A/iii/III", some 8⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T45.«s1323», "2/A/iii/IV", some 9⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T45.«s1323», "2/B", some 10⟩, rules := [{ kind := .permission, who := "Secretary of Transportation and special court trustees", what := "appoint directors from among existing directors", quote := "may appoint directors under subparagraph (A)" }] },
-      { loc := ⟨UsLaw.Usc.T45.«s1323», "2/C/i", some 12⟩, rules := [{ kind := .duty, who := "special court", what := "name 3 trustees to appoint directors", cond := ["under 50 percent interest sold"], when := "June 1, 1987", quote := "special court established under [ref] shall" },
+      { loc := ⟨UsLaw.Usc.T45.«s1323», "2/C/i", some 12⟩, rules := [{ kind := .duty, who := "special court", what := "name 3 trustees to appoint directors", cond := ["under 50 percent interest sold"], when := "June 1, 1987", quote := "special court established under section 719 of this title shall" },
         { kind := .duty, who := "Corporation", what := "compensate special court trustees", amt := "director comparable compensation max", quote := "Corporation shall compensate the special court" }] },
       { loc := ⟨UsLaw.Usc.T45.«s1323», "2/C/ii", some 13⟩, rules := [{ kind := .prohibition, who := "person associated with USRA Conrail or DOT within 30 months", what := "appointment as special court trustee", quote := "No person shall be eligible to" }] },
       { loc := ⟨UsLaw.Usc.T45.«s1323», "3/A", some 15⟩, rules := [{ kind := .right, who := "public shareholders", what := "elect one director per 12.5 percent interest sold", when := "after sale date", quote := "one director shall be elected by" }] },
@@ -2286,8 +2289,8 @@ noncomputable def c_s362 : Coverage :=
       { loc := ⟨UsLaw.Usc.T45.«s362», "r", some 17⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T45.«s362», "r/1", some 18⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T45.«s362», "r/1/A", some 19⟩, rules := [{ kind := .duty, who := "Board", what := "compute monthly compensation base", when := "on or before December 1 of each year", refs := [⟨UsLaw.Usc.T45.«s351», "i", some 8⟩], quote := "Board shall compute—" }] },
-      { loc := ⟨UsLaw.Usc.T45.«s362», "r/1/B", some 20⟩, rules := [{ kind := .duty, who := "Board", what := "compute amounts related to monthly compensation base changes", when := "on or before December 1 of each year", refs := [⟨UsLaw.Usc.T45.«s352», "a", some 0⟩, ⟨UsLaw.Usc.T45.«s352», "c", some 29⟩, ⟨UsLaw.Usc.T45.«s353», "", none⟩], quote := "amounts described in [ref], [ref], [ref]" }] },
-      { loc := ⟨UsLaw.Usc.T45.«s362», "r/2", some 21⟩, rules := [{ kind := .duty, who := "Board", what := "compute maximum daily benefit rate", when := "on or before June 1 of each year", refs := [⟨UsLaw.Usc.T45.«s352», "a/3", some 23⟩], quote := "compute in accordance with [ref] the" }] },
+      { loc := ⟨UsLaw.Usc.T45.«s362», "r/1/B", some 20⟩, rules := [{ kind := .duty, who := "Board", what := "compute amounts related to monthly compensation base changes", when := "on or before December 1 of each year", refs := [⟨UsLaw.Usc.T45.«s352», "a", some 0⟩, ⟨UsLaw.Usc.T45.«s352», "c", some 29⟩, ⟨UsLaw.Usc.T45.«s353», "", none⟩], quote := "amounts described in section 351(k) of this title, section 352(c) of this title, section 353 of this title" }] },
+      { loc := ⟨UsLaw.Usc.T45.«s362», "r/2", some 21⟩, rules := [{ kind := .duty, who := "Board", what := "compute maximum daily benefit rate", when := "on or before June 1 of each year", refs := [⟨UsLaw.Usc.T45.«s352», "a/3", some 23⟩], quote := "compute in accordance with section 352(a)(3) of this title the" }] },
       { loc := ⟨UsLaw.Usc.T45.«s362», "r/3", some 22⟩, rules := [{ kind := .duty, who := "Board", what := "publish notice and notify employers within 10 days", when := "not later than 10 days after computation", quote := "Not later than 10 days after" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
 

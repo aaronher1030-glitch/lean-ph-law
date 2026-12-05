@@ -1,441 +1,40 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T32.S12
-import UsLaw.Cfr.T32.S2
+import UsLaw.Cfr.T19.S0
+import UsLaw.Cfr.T19.S1
+import UsLaw.Cfr.T26.S7
+import UsLaw.Cfr.T32.S0
 import UsLaw.Cfr.T48.S0
-import UsLaw.Cfr.T48.S10
 import UsLaw.Cfr.T48.S11
-import UsLaw.Cfr.T48.S12
+import UsLaw.Cfr.T48.S14
 import UsLaw.Cfr.T48.S15
 import UsLaw.Cfr.T48.S16
-import UsLaw.Cfr.T48.S17
-import UsLaw.Cfr.T48.S2
-import UsLaw.Cfr.T48.S7
-import UsLaw.Cfr.T48.S8
-import UsLaw.Cfr.T48.S9
-import UsLaw.Usc.T10.S6
+import UsLaw.Cfr.T48.S18
+import UsLaw.Cfr.T48.S19
+import UsLaw.Cfr.T48.S23
+import UsLaw.Cfr.T48.S26
+import UsLaw.Cfr.T48.S27
+import UsLaw.Cfr.T48.S28
+import UsLaw.Cfr.T48.S29
+import UsLaw.Cfr.T48.S3
+import UsLaw.Cfr.T48.S35
+import UsLaw.Cfr.T48.S4
+import UsLaw.Usc.T10.S5
 import UsLaw.Usc.T10.S7
-import UsLaw.Usc.T10.S8
-import UsLaw.Usc.T25.S4
-import UsLaw.Usc.T25.S7
+import UsLaw.Usc.T19.S0
+import UsLaw.Usc.T19.S2
+import UsLaw.Usc.T19.S3
+import UsLaw.Usc.T22.S12
+import UsLaw.Usc.T26.S3
+import UsLaw.Usc.T31.S0
+import UsLaw.Usc.T41.S0
+import UsLaw.Usc.T42.S10
+import UsLaw.Usc.T42.S11
 import UsLaw.Usc.T46.S0
 import UsLaw.Usc.T46.S1
-import UsLaw.Usc.T46.S2
+import UsLaw.Usc.T50.S1
 
 namespace UsLaw.Rules.Cfr.T48.N18
 open UsLaw
-
-noncomputable def c_s246_270_4 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.270-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.270-4», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.246-7004 in contracts for military operation facilities/equipment", quote := "Use the clause at 252.246-7004, Safety" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_370 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.370»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.370», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.246-7003 in critical safety items/systems contracts", refs := [⟨UsLaw.Cfr.T48.«s246.370», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s246.370», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s246.370», "a/3", some 3⟩], quote := "Use the clause at 252.246-7003, Notification" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.370», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.370», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.370», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.370», "b", some 4⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "follow procedures at PGI 246.370 for handling safety notifications", refs := [⟨UsLaw.Cfr.T48.«s246.370», "a", some 0⟩], quote := "Follow the procedures at PGI 246.370" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s246_401 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.401»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.401», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "address and document surveillance plan requirement in contract file", exc := ["awarded using simplified acquisition procedures"], quote := "The requirement for a quality assurance" },
-        { kind := .duty, who := "contracting officer", what := "address need for surveillance plan for supply contracts", quote := "the contracting officer should address the" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_402 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.402»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "", none⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "require contract quality assurance at source", exc := ["1", "2", "3"], amt := "< $400,000", refs := [⟨UsLaw.Cfr.T48.«s246.402», "1", some 0⟩, ⟨UsLaw.Cfr.T48.«s246.402», "2", some 1⟩, ⟨UsLaw.Cfr.T48.«s246.402», "3", some 2⟩], quote := "Do not require Government contract quality" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "1", some 0⟩, rules := [{ kind := .effect, who := "DoD", what := "mandate Government quality assurance at source", refs := [⟨UsLaw.Cfr.T48.«s246.402», "", none⟩], quote := "Mandated by DoD regulation" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "2", some 1⟩, rules := [{ kind := .effect, who := "acquiring agency", what := "require quality assurance at source via agreement", refs := [⟨UsLaw.Cfr.T48.«s246.402», "", none⟩], quote := "Required by a memorandum of agreement" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3/i", some 3⟩, rules := [{ kind := .effect, who := "contracting officer", what := "find contract technical requirements are significant", refs := [⟨UsLaw.Cfr.T48.«s246.402», "3", some 2⟩], quote := "Contract technical requirements are significant" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3/ii", some 4⟩, rules := [{ kind := .effect, who := "contracting officer", what := "find acquired product meets specified quality conditions", refs := [⟨UsLaw.Cfr.T48.«s246.402», "3", some 2⟩], quote := "The product being acquired" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3/ii/A", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3/ii/B", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3/ii/C", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3/iii", some 8⟩, rules := [{ kind := .effect, who := "contracting officer", what := "find contract is awarded to qualifying contractor", refs := [⟨UsLaw.Cfr.T48.«s246.402», "3", some 2⟩], quote := "The contract is being awarded" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3/iii/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.402», "3/iii/B", some 10⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s246_404 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.404»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.404», "", none⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "require contract quality assurance at source", exc := ["criteria at 246.402 met"], refs := [⟨UsLaw.Cfr.T48.«s246.402», "", none⟩], quote := "Do not require Government contract quality" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_406 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.406»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "1/i", some 1⟩, rules := [{ kind := .other, who := "STANAG 4107", what := "govern mutual quality assurance among NATO members", quote := "contains the processes, procedures, terms, and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "1/i/A", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "1/i/B", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "1/i/C", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "1/ii", some 5⟩, rules := [{ kind := .duty, who := "Departments and agencies", what := "follow STANAG 4107", when := "asking or performing NATO quality assurance", refs := [⟨UsLaw.Cfr.T48.«s246.406», "1/ii/A", some 6⟩, ⟨UsLaw.Cfr.T48.«s246.406», "1/ii/B", some 7⟩], quote := "Departments and agencies shall follow STANAG" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "1/ii/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "1/ii/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "2/i", some 9⟩, rules := [{ kind := .duty, who := "Departments and agencies", what := "perform quality assurance on international military sales", quote := "Perform quality assurance services on international" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "2/ii", some 10⟩, rules := [{ kind := .duty, who := "Departments and agencies", what := "inform personnel and contractors on QA publications", quote := "Inform host or U.S. Government personnel" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "2/iii", some 11⟩, rules := [{ kind := .duty, who := "Departments and agencies", what := "delegate quality assurance to host government", cond := ["satisfactory services are available"], quote := "Delegate quality assurance to the host" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.406», "3", some 12⟩, rules := [{ kind := .permission, who := "Departments and agencies", what := "check MOUs for reciprocal quality assurance annex", quote := "MOUs should be checked to determine" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s246_407 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.407»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.407», "f", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.407», "f/i", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "notify contractor in writing of nonconformance", cond := ["discovered post-acceptance", "defect contractor fault", "warranty expired", "no other contractual remedies"], quote := "Shall notify the contractor in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.407», "f/ii", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "request contractor repair replace or perform", cond := ["discovered post-acceptance", "defect contractor fault", "warranty expired", "no other contractual remedies"], quote := "Shall request that the contractor repair" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.407», "f/iii", some 3⟩, rules := [{ kind := .permission, who := "contracting officer", what := "accept consideration if offered", cond := ["discovered post-acceptance", "defect contractor fault", "warranty expired", "no other contractual remedies"], refs := [⟨UsLaw.Cfr.T48.«s209.270», "", none⟩], quote := "May accept consideration if offered" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s246_408_70 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.408-70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-70», "a", some 0⟩, rules := [{ kind := .duty, who := "Surgeons General of military departments", what := "establish subsistence food wholesomeness criteria", refs := [⟨UsLaw.Cfr.T48.«s246.408-70», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s246.408-70», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s246.408-70», "a/3", some 3⟩], quote := "Surgeons General of the military departments" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-70», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-70», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-70», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-70», "b", some 4⟩, rules := [{ kind := .power, who := "contracting office", what := "designate Federal activity for subsistence quality assurance", refs := [⟨UsLaw.Cfr.T48.«s246.408-70», "b/1", some 5⟩, ⟨UsLaw.Cfr.T48.«s246.408-70», "b/2", some 6⟩], quote := "contracting office may designate any Federal" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-70», "b/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-70», "b/2", some 6⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s246_408_71 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.408-71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-71», "a", some 0⟩, rules := [{ kind := .other, who := "Federal Aviation Administration", what := "exercise responsibilities over commercial aircraft and accessories", quote := "Federal Aviation Administration (FAA) has certain" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-71», "b", some 1⟩, rules := [{ kind := .other, who := "contract administration office", what := "use FAA evaluation records to maximum advantage", quote := "Actual records of FAA evaluations may" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.408-71», "c", some 2⟩, rules := [{ kind := .duty, who := "contract administration office", what := "ensure contractor possesses required FAA certificates", when := "prior to acceptance", quote := "CAO shall ensure that the contractor" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s246_470_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.470-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-1», "a", some 0⟩, rules := [{ kind := .duty, who := "quality assurance representative", what := "recommend assessment and amount of additional costs", cond := ["assessment is warranted under FAR 52.246-2"], refs := [⟨UsLaw.Cfr.T48.«s246.470-1», "c", some 4⟩, ⟨UsLaw.Cfr.T48.«s52.246-2», "", none⟩], quote := "representative shall recommend that the contracting" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-1», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-1», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "notify contractor in writing to exercise right", cond := ["contracting officer agrees with QAR"], refs := [⟨UsLaw.Cfr.T48.«s52.246-2», "", none⟩], quote := "Notify the contractor, in writing, of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "demand payment of costs per FAR 32.6", cond := ["contracting officer agrees with QAR"], quote := "Demand payment of the costs in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-1», "c", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider specified factors in determining additional costs", refs := [⟨UsLaw.Cfr.T48.«s246.470-1», "c/1", some 5⟩, ⟨UsLaw.Cfr.T48.«s246.470-1», "c/2", some 6⟩, ⟨UsLaw.Cfr.T48.«s246.470-1», "c/3", some 7⟩], quote := "contracting officer shall consider" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-1», "c/1", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-1», "c/2", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-1», "c/3", some 7⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s246_470_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.470-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.470-2», "", none⟩, rules := [{ kind := .duty, who := "contract administration office", what := "establish system for quality evaluation data", quote := "contract administration office shall establish a" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_471 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.471»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "contract administration office representative", what := "sign or stamp shipping papers to release", quote := "representative of the contract administration office" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "a/2", some 2⟩, rules := [{ kind := .permission, who := "contractor", what := "assume responsibility for releasing supplies for shipment", refs := [⟨UsLaw.Cfr.T48.«s246.471», "b", some 5⟩], quote := "permits the contractor to assume the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/1", some 6⟩, rules := [{ kind := .prohibition, who := "contract administration office", what := "use alternative procedures for FMS contracts", quote := "For foreign military sales contracts, do" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/1/i", some 7⟩, rules := [{ kind := .power, who := "contract administration office", what := "authorize contractor in writing to release supplies", cond := ["stamping interferes or takes excessive time", "continuous production", "satisfactory contractor quality record"], refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/1/iii", some 9⟩], quote := "contract administration office may authorize, in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/1/ii", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/1/iii", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/3", some 10⟩, rules := [{ kind := .duty, who := "contract administration office", what := "withdraw release authorization in writing", when := "authorization conditions no longer exist", refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/1/i", some 7⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/1/ii", some 8⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/1/iii", some 9⟩], quote := "contract administration office shall withdraw, in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4", some 11⟩, rules := [{ kind := .duty, who := "contract administration office", what := "require contractor shipping statement and DD 250", when := "alternative procedure is used", refs := [⟨UsLaw.Cfr.T48.«s246.471», "b/4/i", some 12⟩, ⟨UsLaw.Cfr.T48.«s246.471», "b/4/ii", some 13⟩], quote := "require the contractor to" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4/i", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.471», "b/4/ii", some 13⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s246_472 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.472»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.472», "a", some 0⟩, rules := [{ kind := .permission, who := "DoD", what := "use quality inspection approval marking designs", quote := "DoD quality inspection approval marking designs" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.472», "b", some 1⟩, rules := [{ kind := .duty, who := "DoD inspector", what := "use NASA quality status stamps", when := "requested by NASA centers", quote := "DoD inspector shall use NASA quality" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s246_504 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.504»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.504», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "obtain design control activity head concurrence", when := "before authorizing certificate of conformance; critical safety items", refs := [⟨UsLaw.Cfr.T48.«s209.270», "", none⟩], quote := "obtain the concurrence of the head" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_601 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.601»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.601», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "follow Appendix F for receiving reports", refs := [⟨UsLaw.Cfr.T48.«s246.601», "1", some 0⟩, ⟨UsLaw.Cfr.T48.«s246.601», "2", some 1⟩], quote := "See Appendix F, Material Inspection and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.601», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.601», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s246_702_70 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.702-70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.702-70», "", none⟩, rules := [{ kind := .definition, who := "Acceptance", what := "execution of official document by authorized representative", quote := "Acceptance as used in this subpart" },
-        { kind := .definition, who := "Defect", what := "condition or characteristic not complying with contract", quote := "Defect means any condition or characteristic" },
-        { kind := .definition, who := "Enterprise", what := "entity responsible for granting warranty or UIIs", quote := "Enterprise means the entity (e.g., a" },
-        { kind := .definition, who := "Enterprise identifier", what := "code uniquely assigned to enterprise by agency", quote := "Enterprise identifier means a code that" },
-        { kind := .definition, who := "Issuing agency", what := "organization assigning globally unique identifier to enterprise", quote := "Issuing agency means an organization responsible" },
-        { kind := .definition, who := "Serialized item", what := "item assigned unique serial number by enterprise", quote := "Serialized item means each item produced" },
-        { kind := .definition, who := "Unique item identifier", what := "globally unique and unambiguous marked data elements", quote := "Unique item identifier means a set" },
-        { kind := .definition, who := "Warranty tracking", what := "ability to trace warranted item through warranty", quote := "Warranty tracking means the ability to" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_704 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.704»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.704», "1", some 0⟩, rules := [{ kind := .duty, who := "chief of contracting office", what := "approve use of warranty", exc := ["1/i", "1/ii", "1/iii", "1/iv"], refs := [⟨UsLaw.Cfr.T48.«s246.704», "1/i", some 1⟩, ⟨UsLaw.Cfr.T48.«s246.704», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T48.«s246.704», "1/iii", some 3⟩, ⟨UsLaw.Cfr.T48.«s246.704», "1/iv", some 4⟩], quote := "chief of the contracting office must" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.704», "1/i", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.704», "1/ii", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.704», "1/iii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.704», "1/iv", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.704», "2", some 5⟩, rules := [{ kind := .duty, who := "chief of contracting office", what := "approve warranty only when benefits exceed cost", quote := "approve the use of a warranty" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s246_705 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.705»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.705», "a", some 0⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use clause 252.246-7001 in cost-reimbursement contracts", refs := [⟨UsLaw.Cfr.T48.«s252.246-7001», "", none⟩, ⟨UsLaw.Cfr.T48.«s46.705», "a", some 0⟩], quote := "warranties in the clause at 252.246-7001" }] }],
-    worded := [some 0] }
-
-noncomputable def c_s246_706 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.706»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.706», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use MIL-STD-129 and MIL-STD-130 for marking", exc := ["commercial products"], quote := "use MIL-STD-129, Marking for Shipments" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_708 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.708»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.708», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "obtain warranties on technical data", cond := ["practicable and cost effective"], refs := [⟨UsLaw.Cfr.T48.«s246.708», "1", some 0⟩, ⟨UsLaw.Cfr.T48.«s246.708», "2", some 1⟩, ⟨UsLaw.Cfr.T48.«s46.703», "", none⟩], quote := "Obtain warranties on technical data when" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.708», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.708», "2", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s246_710 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.710»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "1", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.246-7001 or alternates in solicitations", cond := ["includes 252.227-7013", "need greater protection"], refs := [⟨UsLaw.Cfr.T48.«s246.710», "1/i", some 1⟩, ⟨UsLaw.Cfr.T48.«s246.710», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T48.«s246.710», "1/iii", some 3⟩, ⟨UsLaw.Cfr.T48.«s252.246-7001», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.227-7013», "", none⟩], quote := "Use a clause substantially the same" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "1/i", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use basic clause 252.246-7001", cond := ["not firm-fixed price or incentive"], refs := [⟨UsLaw.Cfr.T48.«s252.246-7001», "", none⟩], quote := "Use the basic clause in solicitations" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "1/ii", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use alternate I of clause 252.246-7001", cond := ["fixed-price-incentive solicitations and contracts"], refs := [⟨UsLaw.Cfr.T48.«s252.246-7001», "", none⟩], quote := "Use alternate I in fixed-price-incentive" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "1/iii", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use alternate II of clause 252.246-7001", cond := ["firm-fixed-price solicitations and contracts"], refs := [⟨UsLaw.Cfr.T48.«s252.246-7001», "", none⟩], quote := "Use alternate II in firm-fixed-price solicitations" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "2", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.246-7002 instead of FAR 52.246-21", cond := ["fixed-price construction", "performance in Germany"], refs := [⟨UsLaw.Cfr.T48.«s252.246-7002», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.246-21», "", none⟩], quote := "Use the clause at 252.246-7002" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "3", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "3/i", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use provision 252.246-7005 in solicitation", cond := ["includes 252.211-7003", "anticipates serialized warranty", "warranty not specified"], refs := [⟨UsLaw.Cfr.T48.«s252.211-7003», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.246-7005», "", none⟩], quote := "Use the provision at 252.246-7005" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "3/ii", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.246-7006 in solicitation and contract", cond := ["includes 252.211-7003", "anticipates serialized item warranty"], refs := [⟨UsLaw.Cfr.T48.«s252.211-7003», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.246-7006», "", none⟩], quote := "Use the clause at 252.246-7006" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "3/iii", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include warranty attachments in solicitation and contract", cond := ["includes 252.211-7003", "anticipates serialized item warranty"], refs := [⟨UsLaw.Cfr.T48.«s246.710», "3/iii/A", some 9⟩, ⟨UsLaw.Cfr.T48.«s246.710», "3/iii/B", some 10⟩, ⟨UsLaw.Cfr.T48.«s246.710-70», "", none⟩], quote := "Include the following warranty attachments" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "3/iii/A", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710», "3/iii/B", some 10⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s246_710_70 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.710-70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.710-70», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "follow PGI 246.710-70 regarding warranty attachments", quote := "Follow the procedures at PGI 246.710-70" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_870_0 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.870-0»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-0», "", none⟩, rules := [{ kind := .purpose, who := "DoD", what := "implement NDAA provisions and prescribe counterfeit prevention", refs := [⟨UsLaw.Cfr.T48.«s246.870-0», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s246.870-0», "b", some 1⟩], quote := "This section—" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-0», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-0», "b", some 1⟩, rules := [] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s246_870_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.870-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-1», "", none⟩, rules := [{ kind := .definition, who := "Authorized supplier", what := "supplier with express written authority of manufacturer", quote := "Authorized supplier, as used in this" }] }],
-    worded := [none] }
-
-noncomputable def c_s246_870_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.870-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "obtain in-stock electronic parts from authorized sources", exc := ["a/2"], refs := [⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/i/A", some 3⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/i/C", some 5⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2", some 10⟩], quote := "Obtain electronic parts that are in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/i/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/i/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/i/C", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/ii", some 6⟩, rules := [{ kind := .duty, who := "contractor", what := "obtain out-of-production parts from contractor-approved suppliers", exc := ["a/2"], refs := [⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/ii/A", some 7⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/ii/B", some 8⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/ii/C", some 9⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2", some 10⟩], quote := "Obtain electronic parts that are not" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/ii/A", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/ii/B", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/1/ii/C", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with clause notification testing and authentication", cond := ["nonavailability or noncompliant subcontractor", "unconfirmed new parts"], refs := [⟨UsLaw.Cfr.T48.«s252.246-7008», "", none⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2/i", some 11⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2/ii", some 14⟩], quote := "comply with the notification, inspection, testing" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2/i", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2/i/A", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2/i/B", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2/ii", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3", some 15⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with paragraph (a)(1) or (2)", cond := ["buying from schedule", "accredited suppliers", "requisitioning"], refs := [⟨UsLaw.Cfr.T48.«s246.870-2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/2", some 10⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/i", some 16⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/ii", some 17⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii", some 18⟩], quote := "still required to comply with the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/i", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/ii", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii", some 18⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii/A", some 19⟩, rules := [{ kind := .permission, who := "contractor", what := "charge inspection testing and authentication as direct cost", refs := [⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii", some 18⟩], quote := "testing, and authentication of such parts" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii/B", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii/B/1", some 21⟩, rules := [{ kind := .duty, who := "Government", what := "promptly replace counterfeit requisitioned parts at no charge", refs := [⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii", some 18⟩], quote := "Promptly replace such part at no" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii/B/2", some 22⟩, rules := [{ kind := .duty, who := "Government", what := "consider schedule adjustment for delayed replacement", refs := [⟨UsLaw.Cfr.T48.«s246.870-2», "a/3/iii", some 18⟩], quote := "Consider an adjustment in the contract" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/1", some 24⟩, rules := [{ kind := .duty, who := "contractor", what := "maintain acceptable counterfeit part detection avoidance system", cond := ["subject to CAS", "supplies electronic parts"], refs := [⟨UsLaw.Cfr.T48.«s252.244-7001», "", none⟩], quote := "required to establish and maintain an" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2", some 25⟩, rules := [{ kind := .duty, who := "contractor", what := "include mandatory minimum risk-based policies in system", refs := [⟨UsLaw.Cfr.T48.«s252.246-7007», "", none⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/i", some 26⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/ii", some 27⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/iii", some 28⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/iv", some 29⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/v", some 30⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/vi", some 31⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/vii", some 32⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/viii", some 33⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/ix", some 34⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/x", some 35⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/xi", some 36⟩, ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/xii", some 37⟩], quote := "system shall include risk-based policies and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/i", some 26⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/ii", some 27⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/iii", some 28⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/iv", some 29⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/v", some 30⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/vi", some 31⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/vii", some 32⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/viii", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/ix", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/x", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/xi", some 36⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-2», "b/2/xii", some 37⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37] }
-
-noncomputable def c_s246_870_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s246.870-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.246-7007 in solicitations and contracts", exc := ["a/2"], refs := [⟨UsLaw.Cfr.T48.«s246.870-3», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T48.«s246.870-3», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T48.«s246.870-3», "a/1/iii", some 4⟩, ⟨UsLaw.Cfr.T48.«s246.870-3», "a/2", some 5⟩, ⟨UsLaw.Cfr.T48.«s252.246-7007», "", none⟩], quote := "Except as provided in paragraph (a)(2)" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "a/1/iii", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "a/2", some 5⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "use clause 252.246-7007", cond := ["solicitations and contracts set aside small business"], refs := [⟨UsLaw.Cfr.T48.«s252.246-7007», "", none⟩], quote := "Do not use the clause in" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "b", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.246-7008 in solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s246.870-3», "b/1", some 7⟩, ⟨UsLaw.Cfr.T48.«s246.870-3», "b/2", some 8⟩, ⟨UsLaw.Cfr.T48.«s246.870-3», "b/3", some 9⟩, ⟨UsLaw.Cfr.T48.«s252.246-7008», "", none⟩], quote := "Use the clause at 252.246-7008, Sources" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "b/1", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "b/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s246.870-3», "b/3", some 9⟩, rules := [] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s247_001 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.001», "", none⟩, rules := [] }],
-    worded := [none] }
-
-noncomputable def c_s247_101 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.101», "h", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.101», "h/i", some 1⟩, rules := [{ kind := .procedure, who := "contractor", what := "obtain bills of lading under clause 252.247-7028", refs := [⟨UsLaw.Cfr.T48.«s252.247-7028», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.101», "h/ii", some 2⟩, rules := [{ kind := .definition, who := "commercial bills of lading", what := "the use of any commercial form or procedure", quote := "" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s247_200 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.200», "", none⟩, rules := [{ kind := .exemption, who := "/us/cfr/t48/ch2/subchG/pt247/sbpt247.2", what := "does not apply to operation of Government owned or bareboat chartered vessels", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s247_206 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.206», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.206», "1", some 0⟩, rules := [{ kind := .permission, who := "contracting officer", what := "consider record of claims involving loss or damage as evaluation factor", refs := [⟨UsLaw.Cfr.T48.«s15.304», "", none⟩, ⟨UsLaw.Cfr.T48.«s215.304», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.206», "2", some 1⟩, rules := [{ kind := .permission, who := "contracting officer", what := "consider commitment of transportation assets to readiness support as evaluation factor", refs := [⟨UsLaw.Cfr.T48.«s15.304», "", none⟩, ⟨UsLaw.Cfr.T48.«s215.304», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s247_207 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.207», "1", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.247-7003 in solicitations and contracts for truck transportation with fuel adjustments", refs := [⟨UsLaw.Cfr.T48.«s252.247-7003», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.207», "2", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.247-7028 under specified bills of lading, export, or FMS conditions", refs := [⟨UsLaw.Cfr.T48.«s252.247-7028», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s247_270_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.270-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-1», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-1», "1", some 0⟩, rules := [{ kind := .definition, who := "commodity rate", what := "price quoted for handling a ton of a specified commodity", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-1», "2", some 1⟩, rules := [{ kind := .effect, who := "commodity rate", what := "computed by dividing hourly gang cost by estimated tons handled per hour", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s247_270_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.270-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-2», "a", some 0⟩, rules := [{ kind := .other, who := "contracting officer", what := "not practical to develop standard technical provisions for all stevedoring phases", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-2», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include loading, unloading, or other dock/terminal work as separate items", cond := ["including dock and terminal work under stevedoring contract"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s247_270_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.270-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-3», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-3», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "require offers include tonnage or commodity rates for bulk cargo", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-3», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "require offers include labor-hour rates for non-commodity services or hardship work", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-3», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "require offers include rates for equipment rental", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s247_270_4 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.270-4»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-4», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-4», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.247-7000 in stevedoring solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s252.247-7000», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-4», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.247-7002 in stevedoring solicitations and contracts when using negotiation", cond := ["using negotiation"], refs := [⟨UsLaw.Cfr.T48.«s252.247-7002», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.270-4», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.247-7007 in stevedoring solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s252.247-7007», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s247_271_1 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.271-1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "normally use requirements contracts to acquire specified personal property services", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "a/1/i", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "a/1/ii", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "a/2", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "normally award personal property contracts on calendar year basis", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "a/3", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "normally provide for option years", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "a/4", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "normally award contracts or exercise option years before November 1 if possible", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "b", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "b/1", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "establish one or more areas of performance holding number to minimum", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "b/2", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "b/2/i", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine performance areas using boundaries, streets, or other features", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "b/2/i/A", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "b/2/i/B", some 12⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "b/2/i/C", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "b/2/ii", some 14⟩, rules := [{ kind := .duty, who := "contracting officer", what := "identify frequently used terminals and consider included in each performance area", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "c", some 15⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "c/1", some 16⟩, rules := [{ kind := .duty, who := "contracting officer", what := "establish realistic quantities on the Estimated Quantities Report", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "c/2", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "c/2/i", some 18⟩, rules := [{ kind := .duty, who := "contracting officer", what := "ensure minimum acceptable daily capability equals maximum authorized individual weight allowance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-1», "c/2/ii", some 19⟩, rules := [{ kind := .duty, who := "contracting officer", what := "ensure minimum acceptable daily capability encourages maximum small business participation", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
-
-noncomputable def c_s247_271_2 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.271-2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-2», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "follow PGI 247.271-2 for personal property preparation contracts", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s247_271_3 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.271-3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-3», "", none⟩, rules := [{ kind := .permission, who := "overseas commands", what := "modify clauses to conform to local practices, laws, and regulations", exc := ["commands in Alaska and Hawaii"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-3», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use schedules provided by installation personal property shipping office", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-3», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "identify individuals authorized to place orders and document oral orders", refs := [⟨UsLaw.Cfr.T48.«s52.216-18», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-3», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.247-7014", refs := [⟨UsLaw.Cfr.T48.«s252.247-7014», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-3», "d", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.247-7016", refs := [⟨UsLaw.Cfr.T48.«s252.247-7016», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s247.271-3», "e", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clauses FAR 52.247-8 and FAR 52.247-13", refs := [⟨UsLaw.Cfr.T48.«s52.247-8», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.247-13», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s247_301 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.301», "", none⟩, rules := [] }],
-    worded := [none] }
-
-noncomputable def c_s247_301_70 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.301-70»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.301-70», "", none⟩, rules := [{ kind := .definition, who := "integrated logistics managers or third-party logistics providers", what := "providers of multiple logistics services", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s247_301_71 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s247.301-71»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s247.301-71», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include evaluation factor favoring carriers participating in readiness programs", cond := ["significant requirement for transportation outside contiguous United States"], quote := "" }] }],
-    worded := [none] }
 
 noncomputable def c_s247_305_10 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s247.305-10»,
@@ -631,6 +230,922 @@ noncomputable def c_s249_7004 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s249.7004», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.249-7002 under major defense program", refs := [⟨UsLaw.Cfr.T48.«s252.249-7002», "", none⟩], quote := "Use the clause at 252.249-7002, Notification" }] }],
     worded := [none] }
 
+noncomputable def c_s25_000 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.000»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.000», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.000», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.000», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.000», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.000», "", none⟩, rules := [{ kind := .purpose, who := "part", what := "provide policies and procedures for foreign acquisition and overseas contracts", quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s25_001 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "a/1", some 1⟩, rules := [{ kind := .prohibition, who := "Government", what := "purchase non-domestic supplies for use within United States", exc := ["lowest domestic offer unreasonable or another exception applies"], scope := "United States", refs := [⟨UsLaw.Cfr.T48.«s25.100», "", none⟩], quote := "Restricts the purchase of supplies" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractor", what := "use only domestic construction materials for construction in United States", exc := ["exception applies"], scope := "United States", refs := [⟨UsLaw.Cfr.T48.«s25.200», "", none⟩], quote := "Requires, with some exceptions, the use" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "b", some 3⟩, rules := [{ kind := .exemption, who := "acquisitions subject to trade agreements", what := "Buy American restrictions inapplicable", refs := [⟨UsLaw.Cfr.T48.«s25.400», "", none⟩], quote := "restrictions in the Buy American statute" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "c/1", some 5⟩, rules := [{ kind := .definition, who := "domestic end product or construction material", what := "two-part test requiring US manufacture and domestic content", refs := [⟨UsLaw.Cfr.T48.«s25.101», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.201», "b", some 1⟩], quote := "two-part test to define a" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "c/2", some 6⟩, rules := [{ kind := .effect, who := "country of origin under trade agreements", what := "determined by substantial transformation test", quote := "test to determine country of origin" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "c/3", some 7⟩, rules := [{ kind := .effect, who := "representation at 52.225-18", what := "determined solely by whether manufacture occurs in United States", refs := [⟨UsLaw.Cfr.T48.«s52.225-18», "", none⟩], quote := "only criterion is whether the place" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.001», "c/4", some 8⟩, rules := [{ kind := .effect, who := "domestic manufactured construction material", what := "requires US manufacture and US-produced iron or steel", cond := ["using ARRA funds"], quote := "definition of “domestic manufactured construction" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s25_002 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.002», "", none⟩, rules := [{ kind := .other, who := "subparts of part 25", what := "applicability to supplies, construction, and services displayed in table", quote := "following table shows the applicability of" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_003 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "", none⟩, rules := [{ kind := .definition, who := "Caribbean Basin country", what := "any of the listed Caribbean basin countries", quote := "Caribbean Basin country means any of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/i/A", some 2⟩, rules := [{ kind := .definition, who := "Caribbean Basin country end product", what := "article wholly grown, produced, or manufactured in Caribbean Basin country", scope := "/us/cfr/t48/pt25", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/i/B", some 3⟩, rules := [{ kind := .definition, who := "Caribbean Basin country end product", what := "article substantially transformed in Caribbean Basin country into distinct article", scope := "/us/cfr/t48/pt25", quote := "has been substantially transformed in a Caribbean Basin country" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii", some 4⟩, rules := [{ kind := .effect, who := "Caribbean Basin country end product", what := "excludes articles excluded from duty-free treatment under 19 U.S.C. 2703(b)", scope := "/us/cfr/t48/pt25", refs := [⟨UsLaw.Usc.T19.«s2703», "b", some 20⟩], quote := "Is not excluded from duty-free treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/A/1", some 6⟩, rules := [{ kind := .effect, who := "Caribbean Basin country end product", what := "excludes tuna in airtight containers", scope := "/us/cfr/t48/pt25", quote := "Tuna, prepared or preserved in any manner" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/A/2", some 7⟩, rules := [{ kind := .effect, who := "Caribbean Basin country end product", what := "excludes petroleum or petroleum-derived products", scope := "/us/cfr/t48/pt25", quote := "Petroleum, or any product derived from petroleum" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/A/3", some 8⟩, rules := [{ kind := .effect, who := "Caribbean Basin country end product", what := "excludes watches/parts containing material from HTSUS column 2 countries", scope := "/us/cfr/t48/pt25", quote := "Watches and watch parts (including cases" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/A/4", some 9⟩, rules := [{ kind := .effect, who := "Caribbean Basin country end product", what := "excludes certain textiles, footwear, apparel, leather, or folklore articles", scope := "/us/cfr/t48/pt25", quote := "Certain of the following: textiles and apparel" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/B", some 10⟩, rules := [{ kind := .other, who := "general public", what := "access to HTSUS to determine duty-free status available via internet", scope := "/us/cfr/t48/pt25", refs := [⟨UsLaw.Cfr.T48.«s25.003», "1/ii/A/4", some 9⟩], quote := "Access to the HTSUS to determine duty-free" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/B/1", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/B/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/B/3", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "1/ii/B/4", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "2", some 15⟩, rules := [{ kind := .definition, who := "Caribbean Basin country end product", what := "product under supply contract, including non-transportation incidental services under product value", scope := "/us/cfr/t48/pt25", quote := "Refers to a product offered for purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "3", some 16⟩, rules := [{ kind := .definition, who := "civil aircraft and related articles", what := "non-DOD/Coast Guard aircraft, engines, parts, subassemblies, and flight simulators", scope := "/us/cfr/t48/pt25", refs := [⟨UsLaw.Cfr.T48.«s25.003», "4", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4", some 17⟩, rules := [{ kind := .definition, who := "component", what := "article, material, or supply incorporated directly into end product/material", scope := "/us/cfr/t48/pt25", quote := "Component means an article, material, or supply" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4/i", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4/i/A", some 19⟩, rules := [{ kind := .definition, who := "domestic construction material", what := "unmanufactured construction material mined or produced in United States", cond := ["not wholly/predominantly iron or steel", "subparts other than 25.6"], scope := "/us/cfr/t48/pt25", quote := "An unmanufactured construction material mined or produced" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4/i/B", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4/i/B/1", some 21⟩, rules := [{ kind := .definition, who := "domestic construction material", what := "US-manufactured material whose US components exceed required percentage cost threshold", cond := ["not wholly/predominantly iron or steel", "subparts other than 25.6"], scope := "/us/cfr/t48/pt25", refs := [⟨UsLaw.Cfr.T48.«s25.201», "c", some 6⟩], quote := "cost of the components mined, produced, or manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4/i/B/2", some 22⟩, rules := [{ kind := .definition, who := "domestic construction material", what := "commercially available off-the-shelf construction material manufactured in United States", cond := ["not wholly/predominantly iron or steel", "subparts other than 25.6"], scope := "/us/cfr/t48/pt25", quote := "construction material is a commercially available off-the-shelf" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4/ii", some 23⟩, rules := [{ kind := .definition, who := "domestic construction material", what := "US-manufactured material if foreign iron/steel cost is under 5 percent", cond := ["wholly or predominantly iron or steel", "subparts other than 25.6"], amt := "< 5%", scope := "/us/cfr/t48/pt25", quote := "cost of foreign iron and steel constitutes less" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4/ii/A", some 24⟩, rules := [{ kind := .definition, who := "domestic end product", what := "US-manufactured product whose domestic components exceed required percentage cost threshold", cond := ["not wholly/predominantly iron or steel"], scope := "/us/cfr/t48/pt25", refs := [⟨UsLaw.Cfr.T48.«s25.101», "d", some 7⟩], quote := "cost of its components mined, produced, or manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.003», "4/ii/B", some 25⟩, rules := [{ kind := .definition, who := "domestic end product", what := "US-manufactured COTS product or manufactured product under 5% foreign iron/steel", amt := "< 5%", scope := "/us/cfr/t48/pt25", quote := "end product is a COTS item" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s25_100 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.100»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "a", some 0⟩, rules := [{ kind := .purpose, who := "agency", what := "implements Buy American statute, executive orders, and COTS domestic test waiver", refs := [⟨UsLaw.Cfr.T48.«s25.101», "a/2/ii", some 4⟩], quote := "This subpart implements—" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart", what := "applies to supplies acquired for US use exceeding micro-purchase threshold", scope := "/us/cfr/t48/pt25/sbpt25.1", quote := "It applies to supplies acquired for use" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.100», "b/2", some 8⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s25_1001 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.1001»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officers", what := "insert basic examination clause in negotiated foreign contracts", quote := "Insert the appropriate basic clause, whenever possible" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "a/2", some 2⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use alternate clause lacking GAO examination right", cond := ["efforts exhausted", "factors considered", "D&F executed"], refs := [⟨UsLaw.Cfr.T48.«s25.1001», "b", some 6⟩, ⟨UsLaw.Cfr.T48.«s12.301», "b/4", some 7⟩, ⟨UsLaw.Cfr.T48.«s15.209», "b", some 3⟩], quote := "contracting officer may use 52.215-2 with" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "a/2/i", some 3⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use Alternate clauses after exhausting reasonable efforts for basic", refs := [⟨UsLaw.Cfr.T48.«s25.1001», "a/2/ii", some 4⟩, ⟨UsLaw.Cfr.T48.«s25.1001», "a/2/iii", some 5⟩], quote := "Exhausting all reasonable efforts to include" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "a/2/ii", some 4⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use Alternate clauses after considering factors", refs := [⟨UsLaw.Cfr.T48.«s25.1001», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.1001», "a/2/iii", some 5⟩], quote := "Considering factors such as alternate sources" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "a/2/iii", some 5⟩, rules := [{ kind := .permission, who := "contracting officer", what := "use Alternate clauses after agency head executes determination", exc := ["contractor is foreign government or foreign law precludes"], refs := [⟨UsLaw.Cfr.T48.«s25.1001», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.1001», "a/2/ii", some 4⟩], quote := "The head of the agency has" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "b", some 6⟩, rules := [{ kind := .duty, who := "head of the agency", what := "execute determination and findings containing required elements", refs := [⟨UsLaw.Cfr.T48.«s25.1001», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "b/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "b/3", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "b/4", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1001», "b/5", some 11⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s25_1002 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.1002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1002», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officers", what := "determine whether solicitations require US or foreign currency", exc := ["international agreement or WTO GPA requires specific currency"], refs := [⟨UsLaw.Cfr.T48.«s25.408», "a/4", some 4⟩], quote := "contracting officers must determine whether solicitations" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1002», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1002», "b/1", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use market exchange rate in effect on bid opening", scope := "sealed bidding", quote := "For acquisitions conducted using sealed bidding procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1002», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1002», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use rate on date specified for receipt of offers", scope := "negotiated award based on initial offers", quote := "On the date specified for receipt of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1002», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use rate on date for final proposal revisions", scope := "negotiated award not based on initial offers", quote := "On the date specified for receipt of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1002», "c", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "ensure adequate funds available to cover currency fluctuations", cond := ["contract is priced in foreign currency"], refs := [⟨UsLaw.Usc.T31.«s1341», "", none⟩], quote := "agency must ensure that adequate funds are" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s25_1003 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.1003»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1003», "", none⟩, rules := [{ kind := .other, who := "any person", what := "refer to 29.204 for foreign procurement tax", refs := [⟨UsLaw.Cfr.T48.«s29.204», "", none⟩, ⟨UsLaw.Usc.T26.«s5000C», "", none⟩, ⟨UsLaw.Cfr.T26.«s1.5000C-1», "", none⟩], quote := "See 29.204 for the imposition of" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_101 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "a", some 0⟩, rules := [{ kind := .effect, who := "Buy American statute", what := "restricts purchase of supplies that are not domestic end products", scope := "/us/cfr/t48/pt25/sbpt25.1", refs := [⟨UsLaw.Cfr.T48.«s25.101», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.101», "a/2/i", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.101», "a/2/ii", some 4⟩], quote := "Buy American statute restricts the purchase of supplies" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "a/1", some 1⟩, rules := [{ kind := .effect, who := "domestic end product", what := "article must be manufactured in the United States", scope := "/us/cfr/t48/pt25/sbpt25.1", quote := "article must be manufactured in the United" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "a/2/i", some 3⟩, rules := [{ kind := .effect, who := "domestic end product", what := "domestic components cost must exceed specified calendar-year percentages", exc := ["wholly/predominantly iron or steel", "waived for COTS"], when := "2024 through 2028", amt := "65%", scope := "/us/cfr/t48/pt25/sbpt25.1", refs := [⟨UsLaw.Cfr.T48.«s25.101», "d", some 7⟩, ⟨UsLaw.Cfr.T48.«s25.101», "a/2/ii", some 4⟩, ⟨UsLaw.Usc.T41.«s1907», "", none⟩], quote := "cost of domestic components shall exceed 60 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "a/2/ii", some 4⟩, rules := [{ kind := .effect, who := "domestic end product", what := "foreign iron and steel cost must constitute under 5 percent of components", cond := ["wholly/predominantly iron or steel"], amt := "< 5%", scope := "/us/cfr/t48/pt25/sbpt25.1", refs := [⟨UsLaw.Cfr.T48.«s25.003», "", none⟩], quote := "cost of foreign iron and steel must constitute less" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "b", some 5⟩, rules := [{ kind := .effect, who := "manufactured product of small business", what := "is US-made end product but domestic only if meeting content test", scope := "/us/cfr/t48/pt25/sbpt25.1", refs := [⟨UsLaw.Cfr.T48.«s25.101», "a/2", some 2⟩], quote := "not a domestic end product unless it meets" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "c", some 6⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "applied to low foreign non-eligible offers under unreasonable cost exception", scope := "/us/cfr/t48/pt25/sbpt25.1", refs := [⟨UsLaw.Cfr.T48.«s25.103», "", none⟩], quote := "unreasonable cost exception is implemented through the use" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "d/1", some 8⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with increased domestic content threshold in year of delivery", exc := ["senior procurement executive allows alternate test"], scope := "/us/cfr/t48/pt25/sbpt25.1", refs := [⟨UsLaw.Cfr.T48.«s25.101», "a/2/i", some 3⟩], quote := "shall be required to comply with each increased threshold" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "d/2/i", some 10⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use appropriate Alternate clause when alternate domestic content test allowed", refs := [⟨UsLaw.Cfr.T48.«s25.1101», "a/1/ii", some 6⟩], quote := "See 25.1101(a)(1)(ii) or 25.1101(b)(1)(v) for use" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.101», "d/2/ii", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use fill-in at 52.213-4(b)(1)(xviii)(B) instead of 52.225-1 Alternate I", cond := ["using 52.213-4", "alternate test allowed"], refs := [⟨UsLaw.Cfr.T48.«s52.225-1», "", none⟩], quote := "Use the fill-in at52.213-4(b)(1)(xviii)(B) instead of including" }] }],
+    worded := [some 0, some 1, some 3, some 4, some 5, some 6, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s25_102 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.102», "", none⟩, rules := [{ kind := .duty, who := "executive agency", what := "acquire only domestic end products for public use inside United States", exc := ["provided in 25.103"], scope := "/us/cfr/t48/pt25", refs := [⟨UsLaw.Cfr.T48.«s25.103», "", none⟩], quote := "acquire only domestic end products for public use" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_103 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "", none⟩, rules := [{ kind := .permission, who := "contracting officer", what := "acquire foreign end product without Buy American restrictions", cond := ["exception applies"], quote := "contracting officer may acquire a foreign end" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "a", some 0⟩, rules := [{ kind := .power, who := "head of the agency", what := "determine domestic preference inconsistent with public interest", refs := [⟨UsLaw.Cfr.T48.«s25.103», "", none⟩], quote := "head of the agency may make a determination" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b", some 1⟩, rules := [{ kind := .exemption, who := "Buy American statute", what := "not apply to articles not mined, produced, manufactured domestically", quote := "Buy American statute does not apply" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "articles listed in 25.104", what := "deemed subject to nonavailability determination", refs := [⟨UsLaw.Cfr.T48.«s25.104», "", none⟩], quote := "nonavailability determination has been made" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "procuring agency", what := "conduct appropriate market research before acquiring listed article", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/1/ii/A", some 5⟩, ⟨UsLaw.Cfr.T48.«s25.103», "b/1/ii/B", some 6⟩, ⟨UsLaw.Cfr.T48.«s25.104», "", none⟩], quote := "procuring agency is responsible to conduct" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/1/ii/A", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/1/ii/B", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/1/iii", some 7⟩, rules := [{ kind := .exemption, who := "determination in paragraph (b)(1)(i)", what := "does not apply", cond := ["article available domestically in sufficient quantities and quality"], when := "before time designated for receipt of bids", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/1/i", some 3⟩], quote := "determination in paragraph (b)(1)(i) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/1/iii/A", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "ensure appropriate Buy American provision and clause in solicitation", when := "domestic availability learned under (b)(1)(iii)", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/1/iii", some 7⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/1/iii/B", some 9⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify in solicitation article is available domestically", when := "domestic availability learned under (b)(1)(iii)", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/1/iii", some 7⟩], quote := "Specify in the solicitation that the article" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/1/iii/C", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "submit copy of supporting documentation to appropriate council", when := "domestic availability learned under (b)(1)(iii)", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/1/iii", some 7⟩], quote := "Submit a copy of supporting documentation" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/2/i", some 12⟩, rules := [{ kind := .power, who := "head of the contracting activity", what := "determine article not mined, produced, or manufactured domestically", exc := ["foreign end product exceeds 55 percent content"], when := "before January 1, 2030", refs := [⟨UsLaw.Cfr.T48.«s25.106», "b/2", some 9⟩, ⟨UsLaw.Cfr.T48.«s25.106», "c/2", some 21⟩], quote := "head of the contracting activity may make" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/2/ii", some 13⟩, rules := [{ kind := .permission, who := "contracting officer", what := "submit determination and supporting documentation to appropriate council", cond := ["nonavailability likely to affect future acquisitions"], refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/2/i", some 12⟩, ⟨UsLaw.Cfr.T48.«s25.104», "", none⟩], quote := "contracting officer may submit a copy" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/3", some 14⟩, rules := [{ kind := .exemption, who := "head of the contracting activity", what := "written determination not required", cond := ["b/3/i", "b/3/ii", "b/3/iii"], refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/2/i", some 12⟩, ⟨UsLaw.Cfr.T48.«s25.103», "b/3/i", some 15⟩, ⟨UsLaw.Cfr.T48.«s25.103», "b/3/ii", some 16⟩, ⟨UsLaw.Cfr.T48.«s25.103», "b/3/iii", some 17⟩], quote := "written determination is not required" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/3/i", some 15⟩, rules := [{ kind := .other, who := "acquisition", what := "conducted through full and open competition", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/3", some 14⟩], quote := "acquisition was conducted through use of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/3/ii", some 16⟩, rules := [{ kind := .other, who := "acquisition", what := "synopsized in accordance with 5.201", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/3", some 14⟩], quote := "acquisition was synopsized in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "b/3/iii", some 17⟩, rules := [{ kind := .other, who := "acquisition", what := "no offer for domestic end product received", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/3", some 14⟩], quote := "No offer for a domestic end" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "c", some 18⟩, rules := [{ kind := .power, who := "contracting officer", what := "determine cost of domestic end product unreasonable", refs := [⟨UsLaw.Cfr.T48.«s25.106», "", none⟩], quote := "contracting officer may determine that the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "d", some 19⟩, rules := [{ kind := .permission, who := "contracting officer", what := "purchase foreign end products specifically for commissary resale", quote := "contracting officer may purchase foreign end" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.103», "e", some 20⟩, rules := [{ kind := .exemption, who := "purchasing restriction", what := "does not apply to commercial information technology", when := "using FY 2004 or subsequent funds", quote := "restriction on purchasing foreign end products does" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+
+noncomputable def c_s25_104 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.104», "a", some 0⟩, rules := [{ kind := .effect, who := "listed articles", what := "determined to be nonavailable under 25.103(b)(1)(i)", refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/1/i", some 3⟩], quote := "following articles have been determined to be" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.104», "b", some 1⟩, rules := [{ kind := .duty, who := "Federal Register publisher", what := "publish list for public comment no less than five years", quote := "list will be published in the Federal" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s25_105 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.105», "a", some 0⟩, rules := [{ kind := .effect, who := "critical items list", what := "list articles determined critical and preference factor(s)", refs := [⟨UsLaw.Cfr.T48.«s25.105», "a/1", some 1⟩], quote := "following is a list of articles that" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.105», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.105», "b", some 3⟩, rules := [{ kind := .duty, who := "Federal Register publisher", what := "publish list for public comment no less than 4 years", refs := [⟨UsLaw.Cfr.T48.«s25.105», "a", some 0⟩], quote := "list of articles and preference factors in" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.105», "c", some 4⟩, rules := [] }],
+    worded := [some 0, some 1, some 3, some 4] }
+
+noncomputable def c_s25_106 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use evaluation factors in (b) and (c)", exc := ["head of agency makes written higher factor determination"], refs := [⟨UsLaw.Cfr.T48.«s25.106», "b", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.106», "c", some 15⟩], quote := "Must use the evaluation factors in paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "a/2", some 2⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "must not apply evaluation factors to eligible products", cond := ["acquisition subject to trade agreement under 25.4"], quote := "Must not apply evaluation factors to offers" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/1/i", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "add evaluation factor to price of low offer", cond := ["domestic offer not low", "Buy American applies"], refs := [⟨UsLaw.Cfr.T48.«s25.106», "b/1/i/A", some 6⟩, ⟨UsLaw.Cfr.T48.«s25.106», "b/1/i/B", some 7⟩], quote := "contracting officer must determine the reasonableness" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/1/i/A", some 6⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "20 percent added to low offer", cond := ["lowest domestic offer from large business concern"], amt := "20 percent", refs := [⟨UsLaw.Cfr.T48.«s25.106», "b/1/i", some 5⟩], quote := "20 percent, if the lowest domestic" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/1/i/B", some 7⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "30 percent added to low offer", cond := ["lowest domestic offer from small business concern"], amt := "30 percent", refs := [⟨UsLaw.Cfr.T48.«s25.106», "b/1/i", some 5⟩], quote := "30 percent, if the lowest domestic" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/1/ii", some 8⟩, rules := [{ kind := .effect, who := "domestic offer price", what := "reasonable if not exceeding evaluated low offer price", refs := [⟨UsLaw.Cfr.T48.«s25.106», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.106», "b/1/i", some 5⟩], quote := "price of the domestic offer is reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/2/i", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "treat lowest foreign offer over 55 percent content as domestic", cond := ["domestic offer unreasonable or none", "low offer <=55%"], exc := ["COTS or predominantly iron or steel"], refs := [⟨UsLaw.Cfr.T48.«s25.106», "b/2/i/A", some 11⟩, ⟨UsLaw.Cfr.T48.«s25.106», "b/2/i/B", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/2/i/A", some 11⟩, rules := [{ kind := .effect, who := "lowest foreign offer", what := "treated as domestic offer", refs := [⟨UsLaw.Cfr.T48.«s25.106», "b/2/i", some 10⟩], quote := "Treat the lowest offer of a foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/2/i/B", some 12⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine reasonableness by applying evaluation factors to low offer", refs := [⟨UsLaw.Cfr.T48.«s25.106», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T48.«s25.106», "b/1/i", some 5⟩], quote := "Determine the reasonableness of the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/2/ii", some 13⟩, rules := [{ kind := .effect, who := "foreign offer price", what := "reasonable if not exceeding evaluated low offer price", refs := [⟨UsLaw.Cfr.T48.«s25.106», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.106», "b/1/i", some 5⟩], quote := "price of the lowest offer of a" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "b/2/iii", some 14⟩, rules := [{ kind := .effect, who := "procedures in paragraph (b)(2)", what := "expire January 1, 2030", when := "as of January 1, 2030", refs := [⟨UsLaw.Cfr.T48.«s25.106», "b/2/i", some 10⟩, ⟨UsLaw.Cfr.T48.«s25.106», "b/2/ii", some 13⟩], quote := "procedures in this paragraph (b)(2) will" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/1/i", some 17⟩, rules := [{ kind := .duty, who := "contracting officer", what := "add evaluation factor plus critical preference factor", cond := ["domestic offer not low", "Buy American applies"], refs := [⟨UsLaw.Cfr.T48.«s25.106», "c/1/i/A", some 18⟩, ⟨UsLaw.Cfr.T48.«s25.106», "c/1/i/B", some 19⟩, ⟨UsLaw.Cfr.T48.«s25.105», "", none⟩], quote := "contracting officer shall determine the reasonableness" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/1/i/A", some 18⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "20 percent plus critical item preference factor", cond := ["lowest domestic offer from large business concern"], amt := "20 percent", refs := [⟨UsLaw.Cfr.T48.«s25.106», "c/1/i", some 17⟩, ⟨UsLaw.Cfr.T48.«s25.105», "", none⟩], quote := "20 percent, plus the additional preference" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/1/i/B", some 19⟩, rules := [{ kind := .effect, who := "evaluation factor", what := "30 percent plus critical item preference factor", cond := ["lowest domestic offer from small business concern"], amt := "30 percent", refs := [⟨UsLaw.Cfr.T48.«s25.106», "c/1/i", some 17⟩, ⟨UsLaw.Cfr.T48.«s25.105», "", none⟩], quote := "30 percent, plus the additional preference" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/1/ii", some 20⟩, rules := [{ kind := .effect, who := "domestic offer price", what := "reasonable if not exceeding evaluated low offer price", refs := [⟨UsLaw.Cfr.T48.«s25.106», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.106», "c/1/i", some 17⟩], quote := "price of the domestic offer is reasonable" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/2/i", some 22⟩, rules := [{ kind := .duty, who := "contracting officer", what := "treat lowest foreign offer over 55 percent content as domestic", cond := ["domestic offer unreasonable or none", "low offer <=55%"], exc := ["COTS or predominantly iron or steel"], refs := [⟨UsLaw.Cfr.T48.«s25.106», "c/2/i/A", some 23⟩, ⟨UsLaw.Cfr.T48.«s25.106», "c/2/i/B", some 24⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/2/i/A", some 23⟩, rules := [{ kind := .effect, who := "lowest foreign offer", what := "treated as domestic offer", refs := [⟨UsLaw.Cfr.T48.«s25.106», "c/2/i", some 22⟩], quote := "Treat the lowest offer of a foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/2/i/B", some 24⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine reasonableness by applying evaluation factors to low offer", refs := [⟨UsLaw.Cfr.T48.«s25.106», "c/2/i", some 22⟩, ⟨UsLaw.Cfr.T48.«s25.106», "c/1/i", some 17⟩], quote := "Determine the reasonableness of the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/2/ii", some 25⟩, rules := [{ kind := .effect, who := "foreign offer price", what := "reasonable if not exceeding evaluated low offer price", refs := [⟨UsLaw.Cfr.T48.«s25.106», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.106», "c/1/i", some 17⟩], quote := "price of the lowest offer of a" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.106», "c/2/iii", some 26⟩, rules := [{ kind := .effect, who := "procedures in paragraph (c)(2)", what := "expire January 1, 2030", when := "as of January 1, 2030", refs := [⟨UsLaw.Cfr.T48.«s25.106», "c/2/i", some 22⟩, ⟨UsLaw.Cfr.T48.«s25.106», "c/2/ii", some 25⟩], quote := "procedures in this paragraph (c)(2) will" }] }],
+    worded := [some 0, some 1, some 2, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 17, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26] }
+
+noncomputable def c_s25_1101 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.1101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-1 in solicitations and contracts", exc := ["a/1/i/A", "a/1/i/B", "a/1/i/C"], refs := [⟨UsLaw.Cfr.T48.«s52.225-1», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "b", some 8⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "c", some 21⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "a/1/i/A", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "a/1/i/B", some 4⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "a/1/i/C", some 5⟩], quote := "Insert the clause at 52.225-1" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "a/1/i/A", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "a/1/i/B", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "a/1/i/C", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "a/1/ii", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause with Alternate I and required percentage", when := "alternate domestic content test allowed", refs := [⟨UsLaw.Cfr.T48.«s25.101», "d", some 7⟩], quote := "contracting officer shall use the clause" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "a/2", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 52.225-2 in solicitations with 52.225-1", refs := [⟨UsLaw.Cfr.T48.«s52.225-2», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-1», "", none⟩], quote := "Insert the provision at 52.225-2" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/i", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-3 in solicitations and contracts", cond := ["b/1/i/A", "b/1/i/B", "b/1/i/C"], refs := [⟨UsLaw.Cfr.T48.«s52.225-3», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/i/A", some 11⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/i/B", some 12⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/i/C", some 13⟩], quote := "Insert the clause at 52.225-3" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/i/A", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/i/B", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/i/C", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/ii", some 14⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 52.225-3 with Alternate II", cond := ["acquisition value is $50,000 to $100,000"], amt := "$50,000 to $100,000", refs := [⟨UsLaw.Cfr.T48.«s52.225-3», "", none⟩], quote := "use the clause with its Alternate II" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/iii", some 15⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 52.225-3 with Alternate III", cond := ["acquisition value is $100,000 to $105,767"], amt := "$100,000 to $105,767", refs := [⟨UsLaw.Cfr.T48.«s52.225-3», "", none⟩], quote := "use the clause with its Alternate III" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/1/iv", some 16⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause with Alternate IV and specified percentage", when := "alternate domestic content test allowed", quote := "contracting officer shall use the clause" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/2/i", some 18⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 52.225-4 in solicitations containing 52.225-3", refs := [⟨UsLaw.Cfr.T48.«s52.225-4», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-3», "", none⟩], quote := "Insert the provision at 52.225-4" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/2/ii", some 19⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use provision 52.225-4 with Alternate II", cond := ["acquisition value is $50,000 to $100,000"], amt := "$50,000 to $100,000", refs := [⟨UsLaw.Cfr.T48.«s52.225-4», "", none⟩], quote := "use the provision with its Alternate II" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "b/2/iii", some 20⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use provision 52.225-4 with Alternate III", cond := ["acquisition value is $100,000 to $105,767"], amt := "$100,000 to $105,767", refs := [⟨UsLaw.Cfr.T48.«s52.225-4», "", none⟩], quote := "use the provision with its Alternate III" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "c/1", some 22⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-5 or follow agency procedures", amt := "$174,000 or more", refs := [⟨UsLaw.Cfr.T48.«s52.225-5», "", none⟩], quote := "Insert the clause at 52.225-5" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "c/2", some 23⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 52.225-6 in solicitations with 52.225-5", refs := [⟨UsLaw.Cfr.T48.«s52.225-6», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-5», "", none⟩], quote := "Insert the provision at 52.225-6" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "d", some 24⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 52.225-7 in civil aircraft solicitations", cond := ["acquisition value is less than $174,000"], amt := "< $174,000", refs := [⟨UsLaw.Cfr.T48.«s52.225-7», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.407», "", none⟩], quote := "Insert the provision at 52.225-7" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "e", some 25⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-8 for eligible duty-free supplies", cond := ["e/1", "e/2"], refs := [⟨UsLaw.Cfr.T48.«s52.225-8», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.903», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "e/1", some 26⟩, ⟨UsLaw.Cfr.T48.«s25.1101», "e/2", some 27⟩], quote := "Insert the clause at 52.225-8" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "e/1", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "e/2", some 27⟩, rules := [{ kind := .permission, who := "contracting officer", what := "modify paragraphs (c)(1) and (j)(2) dollar figures", cond := ["not exceeding simplified acquisition threshold"], refs := [⟨UsLaw.Cfr.T48.«s52.225-8», "", none⟩], quote := "contracting officer may modify paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1101», "f", some 28⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 52.225-18 in manufactured end product solicitations", refs := [⟨UsLaw.Cfr.T48.«s52.225-18», "", none⟩], quote := "Insert the provision at 52.225-18" }] }],
+    worded := [none, some 2, some 3, some 4, some 5, some 6, some 7, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 18, some 19, some 20, some 22, some 23, some 24, some 25, some 26, some 27, some 28] }
+
+noncomputable def c_s25_1102 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.1102»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-9 for construction under $6,683,000", amt := "< $6,683,000", refs := [⟨UsLaw.Cfr.T48.«s52.225-9», "", none⟩], quote := "Insert the clause at 52.225-9" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "list excepted foreign construction material in paragraph (b)(2)", refs := [⟨UsLaw.Cfr.T48.«s52.225-9», "", none⟩], quote := "List in paragraph (b)(2) of the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "a/2", some 2⟩, rules := [{ kind := .power, who := "head of the agency", what := "substitute higher evaluation percentage in paragraph (b)(3)(i)", refs := [⟨UsLaw.Cfr.T48.«s52.225-9», "", none⟩], quote := "substitute the higher evaluation percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause with Alternate I and required percentage", when := "alternate domestic content test allowed", refs := [⟨UsLaw.Cfr.T48.«s25.201», "c", some 6⟩], quote := "contracting officer shall use the clause" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "b/1", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 52.225-10 in solicitations with 52.225-9", refs := [⟨UsLaw.Cfr.T48.«s52.225-10», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-9», "", none⟩], quote := "Insert the provision at 52.225-10" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "b/2", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use provision 52.225-10 with Alternate I", cond := ["insufficient time to process determination before offers"], refs := [⟨UsLaw.Cfr.T48.«s52.225-10», "", none⟩], quote := "use the provision with its Alternate I" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "c", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-11 for construction $6,683,000 or more", amt := ">= $6,683,000", refs := [⟨UsLaw.Cfr.T48.«s52.225-11», "", none⟩], quote := "Insert the clause at 52.225-11" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "c/1", some 8⟩, rules := [{ kind := .duty, who := "contracting officer", what := "list non-designated foreign construction material in paragraph (b)(3)", refs := [⟨UsLaw.Cfr.T48.«s52.225-11», "", none⟩], quote := "List in paragraph (b)(3) of the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "c/2", some 9⟩, rules := [{ kind := .power, who := "head of the agency", what := "substitute higher evaluation percentage in paragraph (b)(4)(i)", refs := [⟨UsLaw.Cfr.T48.«s52.225-11», "", none⟩], quote := "substitute the higher evaluation percentage" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "c/3", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 52.225-11 with Alternate I and list", amt := "$6,683,000 to $13,749,689", refs := [⟨UsLaw.Cfr.T48.«s52.225-11», "", none⟩], quote := "use the clause with its Alternate I" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "c/4", some 11⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause with Alternate II and required percentage", when := "alternate domestic content test allowed", refs := [⟨UsLaw.Cfr.T48.«s25.201», "c", some 6⟩], quote := "contracting officer shall use the clause" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "d/1", some 13⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 52.225-12 in solicitations with 52.225-11", refs := [⟨UsLaw.Cfr.T48.«s52.225-12», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-11», "", none⟩], quote := "Insert the provision at 52.225-12" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "d/2", some 14⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use provision 52.225-12 with Alternate I", cond := ["insufficient time to process determination before offers"], refs := [⟨UsLaw.Cfr.T48.«s52.225-12», "", none⟩], quote := "use the provision with its Alternate I" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "d/3", some 15⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use provision 52.225-12 with Alternate II", amt := "$6,683,000 to $13,749,689", refs := [⟨UsLaw.Cfr.T48.«s52.225-12», "", none⟩], quote := "use the provision with its Alternate II" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "e/1", some 17⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use Recovery Act provisions and clauses in lieu", when := "using Recovery Act funds for construction", refs := [⟨UsLaw.Cfr.T48.«s52.225-21», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-22», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-23», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-24», "", none⟩], quote := "use provisions and clauses 52.225-21" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "e/2", some 18⟩, rules := [{ kind := .duty, who := "contracting officer", what := "identify in schedule line items where provisions apply", refs := [⟨UsLaw.Cfr.T48.«s25.1102», "e/1", some 17⟩], quote := "identify in the schedule the line items" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "e/3", some 19⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "e/3/i", some 20⟩, rules := [{ kind := .duty, who := "contracting officer", what := "list foreign construction materials excepted from Buy American", when := "using basic clause 52.225-23", refs := [⟨UsLaw.Cfr.T48.«s52.225-23», "", none⟩], quote := "List all foreign construction materials excepted" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "e/3/ii", some 21⟩, rules := [{ kind := .duty, who := "contracting officer", what := "list excepted foreign construction material in paragraph (b)(3)", exc := ["e/3/ii/A", "e/3/ii/B"], when := "using Alternate I", refs := [⟨UsLaw.Cfr.T48.«s52.225-23», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.1102», "e/3/ii/A", some 22⟩, ⟨UsLaw.Cfr.T48.«s25.1102», "e/3/ii/B", some 23⟩], quote := "List in paragraph (b)(3) of the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "e/3/ii/A", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1102», "e/3/ii/B", some 23⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 17, some 18, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_s25_1103 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.1103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1103», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-13 in solicitations and contracts", exc := ["an exception applies"], refs := [⟨UsLaw.Cfr.T48.«s52.225-13», "", none⟩], quote := "Insert the clause at 52.225-13" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1103», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-14 if anticipating translation", refs := [⟨UsLaw.Cfr.T48.«s52.225-14», "", none⟩], quote := "Insert the clause at 52.225-14" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1103», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 52.225-17 and evaluation rate source", cond := ["solicitation permits non-specified currency"], refs := [⟨UsLaw.Cfr.T48.«s52.225-17», "", none⟩], quote := "Insert the provision at 52.225-17" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1103», "d", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include provision 52.225-20 in non-commercial solicitations", refs := [⟨UsLaw.Cfr.T48.«s52.225-20», "", none⟩], quote := "contracting officer shall include in each" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.1103», "e", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "include provision 52.225-25 in all solicitations", refs := [⟨UsLaw.Cfr.T48.«s52.225-25», "", none⟩], quote := "contracting officer shall include in all" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s25_200 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.200», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart 25.2", what := "implements Buy American statute, executive orders, and waivers", refs := [⟨UsLaw.Cfr.T48.«s25.200», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.200», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s25.200», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.200», "a/4", some 4⟩, ⟨UsLaw.Cfr.T48.«s25.200», "a/5", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.200», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.200», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.200», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.200», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.200», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.200», "b", some 6⟩, rules := [{ kind := .effect, who := "subpart 25.2", what := "applies to US public building or work construction contracts", scope := "United States", quote := "applies to contracts for the construction, alteration" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.200», "c", some 7⟩, rules := [{ kind := .effect, who := "Recovery Act funds", what := "governed by subpart 25.6 for construction", cond := ["using Recovery Act funds"], quote := "using funds appropriated or otherwise provided by" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s25_201 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.201»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.201», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use only domestic construction materials in US construction contracts", exc := ["provided in 25.202"], scope := "United States", refs := [⟨UsLaw.Cfr.T48.«s25.202», "", none⟩], quote := "use only domestic construction materials in construction" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.201», "b", some 1⟩, rules := [{ kind := .effect, who := "Buy American statute", what := "restricts purchase of non-domestic construction materials", refs := [⟨UsLaw.Cfr.T48.«s25.201», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s25.201», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T48.«s25.201», "b/2/ii", some 5⟩], quote := "Buy American statute restricts the purchase of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.201», "b/1", some 2⟩, rules := [{ kind := .definition, who := "domestic construction material", what := "manufactured in the United States", refs := [⟨UsLaw.Cfr.T48.«s25.201», "b", some 1⟩], quote := "article must be manufactured in the United" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.201», "b/2/i", some 4⟩, rules := [{ kind := .definition, who := "domestic construction material", what := "domestic components exceed specified percentage of total cost", exc := ["iron or steel", "COTS items"], amt := "60 to 75 percent", refs := [⟨UsLaw.Cfr.T48.«s25.201», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.201», "c/1", some 7⟩], quote := "cost of domestic components must exceed 60" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.201», "b/2/ii", some 5⟩, rules := [{ kind := .definition, who := "domestic construction material", what := "foreign iron and steel cost less than 5 percent", cond := ["consists wholly or predominantly of iron or steel"], exc := ["COTS fasteners"], amt := "5 percent", quote := "cost of foreign iron and steel must" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.201», "c/1", some 7⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with each increased threshold in delivery year", exc := ["senior procurement executive allows alternate test"], refs := [⟨UsLaw.Cfr.T48.«s25.201», "b/2/i", some 4⟩], quote := "shall be required to comply with each" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.201», "c/2", some 8⟩, rules := [{ kind := .effect, who := "alternate test", what := "use appropriate Alternate clause in contract", when := "senior procurement executive allows alternate test", refs := [⟨UsLaw.Cfr.T48.«s25.201», "c/1", some 7⟩], quote := "When a senior procurement executive allows for" }] }],
+    worded := [some 0, some 1, some 2, some 4, some 5, some 7, some 8] }
+
+noncomputable def c_s25_202 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.202»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.202», "a", some 0⟩, rules := [{ kind := .permission, who := "contracting officer", what := "allow contractor to acquire foreign construction materials", cond := ["exception applies"], refs := [⟨UsLaw.Cfr.T48.«s25.202», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.202», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s25.202», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.202», "a/4", some 4⟩], quote := "contracting officer may allow the contractor to" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.202», "a/1", some 1⟩, rules := [{ kind := .power, who := "head of the agency", what := "determine restrictions impracticable or inconsistent with public interest", refs := [⟨UsLaw.Cfr.T48.«s25.202», "a", some 0⟩], quote := "head of the agency may determine that" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.202», "a/2", some 2⟩, rules := [{ kind := .power, who := "head of the contracting activity", what := "determine construction material is not available domestically", exc := ["foreign material exceeds 55 percent content"], when := "before January 1, 2030", refs := [⟨UsLaw.Cfr.T48.«s25.202», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.104», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.103», "b/1", some 2⟩], quote := "head of the contracting activity may determine" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.202», "a/3", some 3⟩, rules := [{ kind := .power, who := "contracting officer", what := "conclude domestic construction material cost unreasonable under 25.204", refs := [⟨UsLaw.Cfr.T48.«s25.202», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.204», "", none⟩], quote := "contracting officer concludes that the cost of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.202», "a/4", some 4⟩, rules := [{ kind := .exemption, who := "foreign material restriction", what := "does not apply to commercial information technology", when := "using FY 2004 or subsequent funds", refs := [⟨UsLaw.Cfr.T48.«s25.202», "a", some 0⟩], quote := "restriction on purchasing foreign construction material does" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.202», "b", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "list excepted foreign materials in contract and findings", refs := [⟨UsLaw.Cfr.T48.«s25.202», "a", some 0⟩], quote := "contracting officer must list the excepted materials" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.202», "c", some 6⟩, rules := [{ kind := .effect, who := "subpart 25.4", what := "governs construction contracts estimated at $6,683,000 or more", amt := "$6,683,000", quote := "estimated acquisition value of $6,683,000 or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s25_203 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.203»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.203», "a", some 0⟩, rules := [{ kind := .right, who := "offeror", what := "request determination concerning Buy American inapplicability", quote := "offeror may request from the contracting officer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.203», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "evaluate all requests before award", when := "before award", refs := [⟨UsLaw.Cfr.T48.«s25.203», "a", some 0⟩], quote := "Before award, the contracting officer must evaluate" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s25_204 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.204»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "a", some 0⟩, rules := [{ kind := .duty, who := "offerors", what := "provide required clause information when proposing foreign materials", quote := "must provide the information required by paragraphs" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "add 20 percent of foreign construction material cost", exc := ["head of agency specifies higher percentage"], amt := "20 percent", quote := "contracting officer shall add to the offered" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "treat lowest foreign offer over 55 percent content as domestic", cond := ["domestic offer unreasonable or none", "low offer <=55%"], exc := ["COTS or predominantly iron or steel"], refs := [⟨UsLaw.Cfr.T48.«s25.204», "b/1/ii/A", some 5⟩, ⟨UsLaw.Cfr.T48.«s25.204», "b/1/ii/B", some 6⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/1/ii/A", some 5⟩, rules := [{ kind := .effect, who := "lowest foreign offer", what := "treated as domestic offer", refs := [⟨UsLaw.Cfr.T48.«s25.204», "b/1/ii", some 4⟩], quote := "Treat the lowest offer of foreign construction" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/1/ii/B", some 6⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine reasonableness by applying evaluation factor to low offer", refs := [⟨UsLaw.Cfr.T48.«s25.204», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T48.«s25.204», "b/1/i", some 3⟩], quote := "Determine the reasonableness of the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/1/iii", some 7⟩, rules := [{ kind := .effect, who := "procedures in paragraph (b)(1)(ii)", what := "expire January 1, 2030", when := "as of January 1, 2030", refs := [⟨UsLaw.Cfr.T48.«s25.204», "b/1/ii", some 4⟩], quote := "procedures in paragraph (b)(1)(ii) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "contracting officer", what := "add 20 percent plus critical item factor to foreign material", amt := "20 percent", refs := [⟨UsLaw.Cfr.T48.«s25.105», "", none⟩], quote := "contracting officer shall add to the offered" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "treat lowest foreign offer over 55 percent content as domestic", cond := ["domestic offer unreasonable or none", "low offer <=55%"], exc := ["COTS or predominantly iron or steel"], refs := [⟨UsLaw.Cfr.T48.«s25.204», "b/2/ii/A", some 11⟩, ⟨UsLaw.Cfr.T48.«s25.204», "b/2/ii/B", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/2/ii/A", some 11⟩, rules := [{ kind := .effect, who := "lowest foreign offer", what := "treated as domestic offer", refs := [⟨UsLaw.Cfr.T48.«s25.204», "b/2/ii", some 10⟩], quote := "Treat the lowest offer of foreign construction" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/2/ii/B", some 12⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine reasonableness by applying evaluation factors to low offer", refs := [⟨UsLaw.Cfr.T48.«s25.204», "b/2/ii", some 10⟩, ⟨UsLaw.Cfr.T48.«s25.204», "b/2/i", some 9⟩], quote := "Determine the reasonableness of the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "b/2/iii", some 13⟩, rules := [{ kind := .effect, who := "procedures in paragraph (b)(2)(ii)", what := "expire January 1, 2030", when := "as of January 1, 2030", refs := [⟨UsLaw.Cfr.T48.«s25.204», "b/2/ii", some 10⟩], quote := "procedures in paragraph (b)(2)(ii) of this" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "c", some 14⟩, rules := [{ kind := .permission, who := "offerors", what := "submit alternate offers based on domestic construction material", quote := "Offerors also may submit alternate offers based" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.204», "d", some 15⟩, rules := [{ kind := .duty, who := "contracting officer", what := "add excepted foreign materials to contract clause list", cond := ["awarding to offeror proposing unlisted foreign material"], quote := "contracting officer must add the excepted materials" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s25_205 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.205»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.205», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "explain inability to request determination before contract award", when := "after contract award", quote := "the contractor must explain why it" },
+        { kind := .power, who := "contracting officer", what := "deny postaward inapplicability determination request", cond := ["contractor should have requested before award"], quote := "the contracting officer may deny the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.205», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "base evaluation of postaward request on specified information", refs := [⟨UsLaw.Cfr.T48.«s52.225-9», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-11», "", none⟩], quote := "The contracting officer must base evaluation" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.205», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "negotiate adequate consideration and modify contract", cond := ["exception to Buy American statute applies"], when := "after contract award", refs := [⟨UsLaw.Cfr.T48.«s25.202», "a", some 0⟩], quote := "contracting officer must negotiate adequate consideration" },
+        { kind := .effect, who := "adequate consideration", what := "at least differential established in 25.202(a) or agency procedures", cond := ["exception basis is domestic unreasonable price"], refs := [⟨UsLaw.Cfr.T48.«s25.202», "a", some 0⟩], quote := "adequate consideration is at least the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s25_206 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.206»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.206», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.206», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "review allegations of Buy American statute violations", quote := "Review allegations of Buy American statute" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.206», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "notify contractor of unauthorized foreign material and request reply", exc := ["fraud is suspected"], quote := "notify the contractor of the apparent" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.206», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "take appropriate action", cond := ["unauthorized foreign construction material was used"], quote := "take appropriate action, including one or" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.206», "c/1", some 3⟩, rules := [{ kind := .permission, who := "contracting officer", what := "process Buy American statute inapplicability determination", refs := [⟨UsLaw.Cfr.T48.«s25.205», "", none⟩], quote := "Process a determination concerning the inapplicability" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.206», "c/2", some 4⟩, rules := [{ kind := .permission, who := "contracting officer", what := "consider requiring removal and replacement of unauthorized foreign material", quote := "Consider requiring the removal and replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.206», "c/3", some 5⟩, rules := [{ kind := .power, who := "contracting officer", what := "determine in writing foreign material need not be replaced", cond := ["replacement impracticable, causes undue delay, or detrimental"], quote := "contracting officer may determine in writing" },
+        { kind := .effect, who := "retention determination", what := "does not constitute exception nor affect suspension, debarment, remedies", quote := "does not constitute a determination that" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.206», "c/4", some 6⟩, rules := [{ kind := .permission, who := "contracting officer", what := "consider exercising contractual remedies and reporting to debarring official", cond := ["noncompliance is sufficiently serious"], quote := "consider exercising appropriate contractual remedies" },
+        { kind := .duty, who := "contracting officer", what := "refer matter to appropriate agency officials", cond := ["noncompliance appears fraudulent"], quote := "refer the matter to other appropriate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s25_301_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.301-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to overseas contracts during designated operations or missions", scope := "outside the United States", quote := "This section applies to contracts requiring" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "a/1/i", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "a/1/ii", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "a/1/iii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "a/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "a/2/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "a/2/ii", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "b", some 8⟩, rules := [{ kind := .effect, who := "operations in (a)(1)", what := "may include stability operations", refs := [⟨UsLaw.Cfr.T48.«s25.301-1», "a/1", some 1⟩], quote := "may include stability operations such as" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "b/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "b/2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-1», "c", some 11⟩, rules := [{ kind := .exemption, who := "personal services contracts", what := "section does not apply", exc := ["specified otherwise in agency procedures"], refs := [⟨UsLaw.Cfr.T48.«s37.104», "", none⟩], quote := "This section does not apply to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s25_301_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.301-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-2», "a", some 0⟩, rules := [{ kind := .duty, who := "agency", what := "provide logistical or security support", cond := ["support available, needed, and unavailable reasonably elsewhere"], quote := "The agency shall provide logistical or" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "provide logistical or security support", cond := ["support available and needed for essential contractor services", "contractor cannot obtain adequate support at reasonable cost"], quote := "Such Government support is available" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "agency", what := "provide logistical or security support", cond := ["contractor cannot obtain adequate support at reasonable cost", "support available and needed for essential contractor services"], quote := "The contractor cannot obtain adequate support" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-2», "b", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify in contract exact support and reimbursable basis", quote := "contracting officer shall specify in the" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s25_301_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.301-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-3», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "follow agency procedures and established weapons policy", when := "authorizing contractor personnel to carry weapons", refs := [⟨UsLaw.Cfr.T48.«s52.225-19», "", none⟩], quote := "contracting officer shall follow agency procedures" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_301_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.301-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-4», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert clause 52.225-19 in specified overseas solicitations and contracts", exc := ["personal service contracts with individuals"], refs := [⟨UsLaw.Cfr.T48.«s52.225-19», "", none⟩], quote := "Insert the clause at 52.225-19" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-4», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-4», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-4», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-4», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-4», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-4», "b/1", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.301-4», "b/2", some 6⟩, rules := [] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s25_302_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.302-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-1», "", none⟩, rules := [{ kind := .purpose, who := "this section", what := "prescribes policy implementing NDAA private security contractor provisions", quote := "This section prescribes policy for implementing" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_302_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.302-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-2», "", none⟩, rules := [{ kind := .definition, who := "Area of combat operations", what := "area designated by Secretary of Defense requiring enhanced contractor coordination", quote := "Area of combat operations means an" },
+        { kind := .definition, who := "Other significant military operations", what := "non-combat contingency activities in high-threat environment where deadly force possible", refs := [⟨UsLaw.Cfr.T48.«s25.302-3», "a/2", some 2⟩], quote := "Other significant military operations means activities" },
+        { kind := .definition, who := "Private security functions", what := "guarding personnel, facilities, or property, or carrying weapons", quote := "Private security functions means activities engaged" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-2», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-2», "2", some 1⟩, rules := [] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s25_302_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.302-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-3», "a", some 0⟩, rules := [{ kind := .effect, who := "this section", what := "applies to overseas contracts in designated combat or military operations", refs := [⟨UsLaw.Cfr.T48.«s25.302-3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.302-3», "a/2", some 2⟩], quote := "This section applies to contracts that" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-3», "b", some 3⟩, rules := [{ kind := .other, who := "designations", what := "can be found at specified DoD websites", quote := "These designations can be found at" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-3», "c", some 4⟩, rules := [{ kind := .duty, who := "contractors and subcontractors", what := "comply with 32 CFR part 159", when := "applicability requirements of this subsection are met", quote := "contractors and subcontractors must comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-3», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-3», "d/1", some 6⟩, rules := [{ kind := .exemption, who := "intelligence community contracts", what := "section 25.302 requirements do not apply", cond := ["in support of intelligence activities"], refs := [⟨UsLaw.Cfr.T48.«s25.302», "", none⟩], quote := "The requirements of section 25.302" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-3», "d/2", some 7⟩, rules := [{ kind := .exemption, who := "temporary non-DoD arrangements", what := "section 25.302 requirements do not apply", refs := [⟨UsLaw.Cfr.T48.«s25.302», "", none⟩], quote := "Temporary arrangements entered into on a" },
+        { kind := .duty, who := "temporary arrangements", what := "must comply with local law", quote := "These temporary arrangements must still comply" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s25_302_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.302-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-4», "a/1", some 1⟩, rules := [{ kind := .other, who := "32 CFR part 159", what := "addresses private security functions policy, responsibilities, procedures, accountability, and conduct", quote := "The policy, responsibilities, procedures, accountability" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-4», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contractors", what := "fully cooperate with Government investigations into reported incidents", refs := [⟨UsLaw.Cfr.T48.«s52.225-26», "", none⟩], quote := "contractors are required to fully cooperate" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-4», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-4», "b/1", some 4⟩, rules := [{ kind := .duty, who := "geographic combatant commanders", what := "provide DoD security contractors with operational guidance and procedures", quote := "Geographic combatant commanders will provide DoD" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-4», "b/2", some 5⟩, rules := [{ kind := .duty, who := "Chief of Mission", what := "provide implementing instructions for non-DoD private security contractors", refs := [⟨UsLaw.Cfr.T32.«s159.4», "c", some 2⟩], quote := "relevant Chief of Mission will provide" },
+        { kind := .permission, who := "Chief of Mission", what := "instruct non-DoD contractors to follow combatant commander guidance", refs := [⟨UsLaw.Cfr.T32.«s159.4», "c", some 2⟩], quote := "Chief of Mission has the option" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s25_302_5 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.302-5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-5», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-5», "a/1", some 1⟩, rules := [{ kind := .power, who := "contracting officer", what := "direct contractor to remove and replace noncompliant private security personnel", quote := "contracting officer may direct the contractor" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-5», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "record noncompliance in past performance databases and consider in evaluations", quote := "contracting officer shall include the contractor's" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-5», "a/3", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "consider noncompliance in award-fee evaluations and reduce or deny fees", scope := "award-fee contracts", quote := "contracting officer shall consider a contractor's" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-5», "b", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "refer severe, prolonged, or repeated failures to debarring official", cond := ["performance failures are severe, prolonged, repeated"], quote := "contracting officer shall refer the matter" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s25_302_6 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.302-6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-6», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 52.225-26 in overseas solicitations and contracts", refs := [⟨UsLaw.Cfr.T48.«s52.225-26», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.302-6», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.302-6», "a/2", some 2⟩], quote := "Use the clause at 52.225-26" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-6», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-6», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-6», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-6», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "intelligence community contracts", what := "clause 52.225-26 not required", cond := ["in support of intelligence activities"], refs := [⟨UsLaw.Cfr.T48.«s52.225-26», "", none⟩], quote := "Contracts entered into by elements of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.302-6», "b/2", some 5⟩, rules := [{ kind := .exemption, who := "temporary non-DoD arrangements", what := "clause 52.225-26 not required", refs := [⟨UsLaw.Cfr.T48.«s52.225-26», "", none⟩], quote := "Temporary arrangements entered into by non-DoD" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s25_400 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a", some 0⟩, rules := [{ kind := .effect, who := "this subpart", what := "provides policies and procedures for covered trade acquisitions", refs := [⟨UsLaw.Cfr.T48.«s25.400», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.400», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s25.400», "a/3", some 15⟩, ⟨UsLaw.Cfr.T48.«s25.400», "a/4", some 16⟩, ⟨UsLaw.Cfr.T48.«s25.400», "a/5", some 17⟩, ⟨UsLaw.Cfr.T48.«s25.400», "a/6", some 18⟩], quote := "This subpart provides policies and procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/i", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/ii", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/iii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/iv", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/v", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/vi", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/vii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/viii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/ix", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/x", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/xi", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/2/xii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/3", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/4", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/5", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "a/6", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.400», "b", some 19⟩, rules := [{ kind := .other, who := "trade agreements", what := "see agency regulations for agency-unique agreements", quote := "see agency regulations." }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s25_401 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.401», "a", some 0⟩, rules := [{ kind := .exemption, who := "specified acquisitions", what := "subpart does not apply", refs := [⟨UsLaw.Cfr.T48.«s25.401», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.401», "a/2", some 2⟩, ⟨UsLaw.Cfr.T48.«s25.401», "a/3", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.401», "a/4", some 4⟩, ⟨UsLaw.Cfr.T48.«s25.401», "a/5", some 5⟩, ⟨UsLaw.Cfr.T48.«s25.401», "a/6", some 6⟩], quote := "This subpart does not apply to" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.401», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.401», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.401», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.401», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.401», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.401», "a/6", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.401», "b", some 7⟩, rules := [{ kind := .exemption, who := "specified services", what := "excluded from WTO GPA or FTA coverage per U.S. schedule", quote := "Acquisitions of the following services are" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s25_402 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.402»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.402», "a/1", some 1⟩, rules := [{ kind := .effect, who := "eligible products", what := "receive equal consideration with domestic offers", refs := [⟨UsLaw.Usc.T19.«s2501», "", none⟩], quote := "Offers of eligible products receive equal" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.402», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine origin of services by country where firm is established", quote := "contracting officer shall determine the origin" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.402», "b", some 3⟩, rules := [{ kind := .effect, who := "trade agreements", what := "applicability determined by acquisition value exceeding specified dollar thresholds", quote := "The value of the acquisition is" }] }],
+    worded := [some 1, some 2, some 3] }
+
+noncomputable def c_s25_403 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "a", some 0⟩, rules := [{ kind := .right, who := "eligible products from WTO GPA and FTA countries", what := "receive nondiscriminatory treatment specified in 25.402(a)(1)", refs := [⟨UsLaw.Cfr.T48.«s25.402», "a/1", some 1⟩], quote := "entitled to the nondiscriminatory treatment" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "b/1/i", some 3⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use total estimated acquisition value", cond := ["fixed-term lease or rental 12 months or less"], quote := "use the total estimated value" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "b/1/ii", some 4⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use total estimated value plus estimated residual value", cond := ["fixed-term lease or rental over 12 months"], quote := "use the total estimated value of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "b/1/iii", some 5⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use estimated monthly payment multiplied by total ordering months", cond := ["indefinite-term contract contemplated"], quote := "use the estimated monthly payment multiplied" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "b/1/iv", some 6⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use estimated monthly payment multiplied by 48", cond := ["doubt as to contemplated contract term"], quote := "use the estimated monthly payment multiplied by 48" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "b/2", some 7⟩, rules := [{ kind := .effect, who := "estimated acquisition value", what := "includes the value of all options", quote := "estimated value includes the value" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "b/3", some 8⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use total estimated value of projected awards", cond := ["recurring or multiple awards anticipated in 12 months"], quote := "use the total estimated value of these" },
+        { kind := .prohibition, who := "contracting officer", what := "not divide acquisition to reduce value below threshold", quote := "Do not divide any acquisition" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "c/1", some 10⟩, rules := [{ kind := .duty, who := "contracting officer", what := "acquire only US-made or designated country products or services", cond := ["acquisition covered by WTO GPA"], exc := ["offers not received or insufficient", "below WTO GPA threshold"], refs := [⟨UsLaw.Usc.T19.«s2512», "", none⟩], quote := "acquire only U.S.-made or designated country" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.403», "c/2", some 11⟩, rules := [{ kind := .exemption, who := "Department of Defense", what := "exempt from purchase restriction for reciprocal agreement country supplies", refs := [⟨UsLaw.Cfr.T48.«s25.403», "c/1", some 10⟩], quote := "restriction does not apply to purchases" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11] }
+
+noncomputable def c_s25_404 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.404», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "treat least developed country products and services as eligible", cond := ["acquisition covered by WTO GPA"], quote := "must be treated as eligible products" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_405 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.405»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.405», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "treat Caribbean Basin country products and services as eligible", cond := ["acquisition covered by WTO GPA"], exc := ["CAFTA-DR enters into force for country"], refs := [⟨UsLaw.Usc.T19.«s4031», "", none⟩], quote := "must be treated as eligible products" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_406 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.406»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.406», "", none⟩, rules := [{ kind := .duty, who := "specified agencies", what := "evaluate offers of Israeli end products without Buy American restrictions", cond := ["supplies estimated value $50,000 to WTO GPA threshold"], exc := ["agency is DOD, DOE, DOT, Reclamation, FHFB, OTS"], refs := [⟨UsLaw.Cfr.T48.«s25.402», "b", some 3⟩], quote := "must evaluate offers of Israeli end" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_407 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.407»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.407», "", none⟩, rules := [{ kind := .exemption, who := "U.S. Trade Representative", what := "waived Buy American statute for civil aircraft from listed countries", refs := [⟨UsLaw.Usc.T19.«s2513», "", none⟩], quote := "has waived the Buy American statute" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_408 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.408»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.408», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.408», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "comply with requirements of 5.203", cond := ["WTO GPA or FTA applies"], refs := [⟨UsLaw.Cfr.T48.«s5.203», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.401», "", none⟩], quote := "Comply with the requirements of 5.203" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.408», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "comply with requirements of 5.207", cond := ["WTO GPA or FTA applies"], refs := [⟨UsLaw.Cfr.T48.«s5.207», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.401», "", none⟩], quote := "Comply with the requirements of 5.207" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.408», "a/3", some 3⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "not include technical requirements solely to preclude eligible products", cond := ["WTO GPA or FTA applies"], refs := [⟨UsLaw.Cfr.T48.«s25.401», "", none⟩], quote := "Not include technical requirements in solicitations" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.408», "a/4", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "specify offers must be in English and US dollars", cond := ["WTO GPA or FTA applies"], refs := [⟨UsLaw.Cfr.T48.«s25.401», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.214-34», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.214-35», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.215-1», "", none⟩], quote := "Specify in solicitations that offerors must" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.408», "a/5", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "provide notice to unsuccessful offerors from WTO/FTA countries", cond := ["WTO GPA or FTA applies"], refs := [⟨UsLaw.Cfr.T48.«s14.409-1», "", none⟩, ⟨UsLaw.Cfr.T48.«s15.503», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.401», "", none⟩], quote := "Provide unsuccessful offerors from WTO GPA" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.408», "b", some 6⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s25_501 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.501»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.501», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.501», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "apply evaluation procedures of subpart to each line item", exc := ["offer or solicitation specifies group evaluation"], refs := [⟨UsLaw.Cfr.T48.«s25.503», "", none⟩], quote := "Must apply the evaluation procedures of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.501», "b", some 1⟩, rules := [{ kind := .permission, who := "contracting officer", what := "rely on offeror's certification of end product origin", when := "evaluating a foreign offer", quote := "May rely on the offeror's certification" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.501», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "identify and reject offers of prohibited end products", quote := "Must identify and reject offers of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.501», "d", some 3⟩, rules := [{ kind := .prohibition, who := "contracting officer", what := "not use Buy American evaluation factors to prefer foreign offers", when := "trade agreements are involved", quote := "must not use the Buy American" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s25_502 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.502»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "eliminate offers unacceptable for reasons other than price", exc := ["agency regulations specify otherwise"], quote := "Eliminate all offers or offerors that" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "rank remaining offers by price", exc := ["agency regulations specify otherwise"], quote := "Rank the remaining offers by price" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "apply evaluation factors and use evaluated price for best value", cond := ["solicitation specifies factors in addition to price"], exc := ["agency regulations specify otherwise"], quote := "apply the evaluation factors as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "b/1", some 5⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "consider only US-made or designated country offers", cond := ["acquisition covered by WTO GPA"], exc := ["no such offers received"], quote := "Consider only offers of U.S.-made or" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "b/2", some 6⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "award on low offer or evaluate under agency procedures", cond := ["acquisition covered by WTO GPA"], quote := "award on the low offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "b/3", some 7⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "make nonavailability determination and award on low offer", cond := ["no offers of US-made or designated country products"], refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/2", some 11⟩, ⟨UsLaw.Cfr.T48.«s25.403», "c", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "award on low offer", cond := ["low offer is domestic or eligible under NAFTA/Israel"], refs := [⟨UsLaw.Cfr.T48.«s25.502», "c", some 8⟩], quote := "award on that offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "award on low offer", cond := ["low offer is noneligible and no domestic offers"], refs := [⟨UsLaw.Cfr.T48.«s25.103», "b/3", some 14⟩], quote := "award on the low offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "c/3", some 11⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "award on low offer", cond := ["low offer is noneligible and eligible lower than domestic"], refs := [⟨UsLaw.Cfr.T48.«s25.502», "c", some 8⟩], quote := "award on the low offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "c/4", some 12⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "apply evaluation factor in 25.106 to low offer", refs := [⟨UsLaw.Cfr.T48.«s25.106», "", none⟩], quote := "apply the appropriate evaluation factor provided" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "c/4/i", some 13⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "award on low offer", cond := ["evaluated low offer price remains less than lowest domestic"], quote := "award on the low offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "c/4/ii", some 14⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "award on lowest domestic offer", cond := ["lowest domestic price is less than evaluated low offer"], quote := "award on the lowest domestic offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "d/1", some 16⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "award on domestic offer", cond := ["evaluation factor results in domestic-foreign tie"], quote := "award on the domestic offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "d/2", some 17⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "resolve tie between domestic and foreign offers by drawing lots", cond := ["no evaluation preference was applied"], quote := "resolve ties between domestic and foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.502», "d/3", some 18⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "resolve tie under 14.408-6(a)", cond := ["tie between foreign small business or small/large business"], refs := [⟨UsLaw.Cfr.T48.«s14.408-6», "a", some 0⟩], quote := "Resolve ties between foreign offers from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 16, some 17, some 18] }
+
+noncomputable def c_s25_503 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.503»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "reject group offer", cond := ["award part consists of prohibited end products"], quote := "reject the offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "reject group offer", cond := ["WTO GPA applies and part is restricted under 25.403(c)"], refs := [⟨UsLaw.Cfr.T48.«s25.403», "c", some 9⟩], quote := "reject the offer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "b/1", some 4⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "evaluate unrestricted offers by line item to find tentative pattern", refs := [⟨UsLaw.Cfr.T48.«s25.502», "", none⟩], quote := "determining a tentative award pattern by" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "b/2", some 5⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "evaluate restricted offer against tentative pattern prices by line item", quote := "Evaluate an offer that specifies an" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "b/3", some 6⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "compute total evaluated price for pattern and restricted offer", quote := "Compute the total evaluated price for" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "b/4", some 7⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "award based on tentative award pattern", exc := ["restricted offer total evaluated price is less"], quote := "award based on the tentative award" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "c", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "c/1", some 9⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "evaluate entire group as domestic if domestic exceeds 50 percent", cond := ["solicitation specifies group award"], quote := "evaluate the entire group as a" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "c/2", some 10⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "evaluate foreign group as eligible if domestic plus eligible exceeds 50%", cond := ["solicitation specifies group award"], quote := "evaluate the entire group as an" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "c/3", some 11⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "apply evaluation factor to entire group under 25.502", cond := ["solicitation specifies group award"], refs := [⟨UsLaw.Cfr.T48.«s25.502», "", none⟩], quote := "Apply the evaluation factor to the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "d", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "d/1", some 13⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "evaluate entire group as domestic if domestic exceeds 50 percent", cond := ["no trade agreement applies and group solicitation"], quote := "evaluate the entire group as a" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "d/2", some 14⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "apply evaluation factor under 25.502 and treat 55% content as domestic", cond := ["no trade agreement applies and group solicitation"], refs := [⟨UsLaw.Cfr.T48.«s25.502», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.502», "c/4", some 12⟩], quote := "Apply the evaluation factor to the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.503», "d/3", some 15⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "apply evaluation factor to entire group under 25.502(c)(4)", refs := [⟨UsLaw.Cfr.T48.«s25.502», "c/4", some 12⟩], quote := "Apply the evaluation factor to the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s25_504 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.504»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s25_504_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.504-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-1», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-1», "b/1", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-1», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-1», "c/1", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-1», "c/2", some 8⟩, rules := [] }],
+    worded := [some 1, some 2, some 4, some 5, some 7, some 8] }
+
+noncomputable def c_s25_504_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.504-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-2», "", none⟩, rules := [] }],
+    worded := [none] }
+
+noncomputable def c_s25_504_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.504-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-3», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-3», "c", some 2⟩, rules := [] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s25_504_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.504-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-4», "a", some 0⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "evaluate offers and tentative award patterns for group awards", refs := [⟨UsLaw.Cfr.T48.«s25.503», "", none⟩], quote := "Evaluate Offers A & B" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.504-4», "c", some 1⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "evaluate group offers with foreign content thresholds", refs := [⟨UsLaw.Cfr.T48.«s25.503», "d", some 12⟩], quote := "Determine which offer, domestic or foreign," }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s25_600 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.600», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements Recovery Act section 1605 and Buy American statute", scope := "Recovery Act projects", quote := "This subpart implements section 1605" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_601 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.601»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.601», "", none⟩, rules := [{ kind := .definition, who := "Foreign construction material", what := "construction material other than domestic construction material", quote := "" },
+        { kind := .definition, who := "Manufactured construction material", what := "any construction material not unmanufactured construction material", quote := "" },
+        { kind := .definition, who := "Public building or public work", what := "building or work constructed or repaired with federal authority/funds", refs := [⟨UsLaw.Cfr.T48.«s22.401», "", none⟩], quote := "" },
+        { kind := .definition, who := "Recovery Act designated country", what := "WTO GPA country, FTA country, or least developed country", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.601», "1", some 0⟩, rules := [{ kind := .definition, who := "Domestic construction material", what := "unmanufactured construction material mined or produced in United States", quote := "An unmanufactured construction material mined or produced" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.601», "2", some 1⟩, rules := [{ kind := .definition, who := "Domestic construction material", what := "manufactured material made in US with domestic iron/steel", quote := "A manufactured construction material that is manufactured" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s25_602_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.602-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a/1/i", some 2⟩, rules := [{ kind := .duty, who := "project", what := "manufacture all manufactured construction material in United States", exc := ["/us/cfr/t48/s25.603"], quote := "All manufactured construction material must be manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a/1/ii/A", some 4⟩, rules := [{ kind := .duty, who := "contractor", what := "produce iron/steel components in United States", cond := ["wholly or predominantly iron or steel"], exc := ["/us/cfr/t48/s25.603"], quote := "Iron or steel components of construction material" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a/1/ii/B", some 5⟩, rules := [{ kind := .exemption, who := "iron or steel components", what := "iron/steel production restriction does not apply", exc := ["wholly or predominantly iron or steel"], quote := "does not apply to iron or steel" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a/1/iii", some 6⟩, rules := [{ kind := .exemption, who := "components", what := "no origin or manufacturing restrictions apply", cond := ["not iron or steel"], quote := "There is no restriction on the origin" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a/1/iv/A", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a/1/iv/B", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "a/2", some 10⟩, rules := [{ kind := .duty, who := "contractor", what := "comply with domestic requirements or use designated country product", cond := ["trade agreements apply"], exc := ["/us/cfr/t48/s25.603"], refs := [⟨UsLaw.Cfr.T48.«s25.602-1», "a/1", some 1⟩], quote := "manufactured construction material shall either comply with" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "b", some 11⟩, rules := [{ kind := .duty, who := "Government", what := "direct-purchased manufactured materials must meet domestic source requirements", refs := [⟨UsLaw.Cfr.T48.«s25.602-1», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.602-1», "a/2", some 10⟩], quote := "Manufactured materials purchased directly by the Government" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-1», "c", some 12⟩, rules := [{ kind := .other, who := "project", what := "project may include multiple contracts, single contract, or line items", quote := "A project may include several contracts," }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s25_602_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.602-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.602-2», "", none⟩, rules := [{ kind := .duty, who := "agency", what := "use only domestic or designated country unmanufactured construction material", exc := ["/us/cfr/t48/s25.603"], quote := "use only unmanufactured construction material mined" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_603 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.603»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "a/1", some 1⟩, rules := [{ kind := .power, who := "contracting officer", what := "allow incorporation of foreign manufactured or unmanufactured construction materials", cond := ["an exception applies"], refs := [⟨UsLaw.Cfr.T48.«s25.603», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T48.«s25.603», "a/1/ii", some 3⟩, ⟨UsLaw.Cfr.T48.«s25.603», "a/1/iii", some 4⟩], quote := "contracting officer may allow the contractor" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "a/1/i", some 2⟩, rules := [{ kind := .power, who := "head of the contracting activity", what := "determine domestic construction material is nonavailable", refs := [⟨UsLaw.Cfr.T48.«s25.104», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.103», "b/1", some 2⟩], quote := "head of the contracting activity may determine" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "a/1/ii", some 3⟩, rules := [{ kind := .power, who := "contracting officer", what := "conclude domestic construction material cost is unreasonable", refs := [⟨UsLaw.Cfr.T48.«s25.605», "", none⟩], quote := "contracting officer concludes that the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "a/1/iii", some 4⟩, rules := [{ kind := .power, who := "head of the agency", what := "determine applying restrictions is inconsistent with public interest", quote := "head of the agency may determine that application" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "a/2", some 5⟩, rules := [{ kind := .power, who := "head of the agency", what := "determine applying Buy American to unmanufactured material is impracticable", quote := "head of the agency may determine that application" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "b", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "b/1", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "list excepted materials in the contract", when := "exception determination is made", refs := [⟨UsLaw.Cfr.T48.«s25.603», "", none⟩], quote := "contracting officer shall list the excepted" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "b/2", some 8⟩, rules := [{ kind := .duty, who := "head of the agency", what := "publish notice in Federal Register within three business days", exc := ["domestically nonavailable"], when := "Recovery Act section 1605 inapplicable", refs := [⟨UsLaw.Cfr.T48.«s25.104», "", none⟩], quote := "head of the agency shall provide a notice" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "b/2/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "b/2/ii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "b/2/iii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "c/1", some 13⟩, rules := [{ kind := .right, who := "offer proposing designated country material", what := "receive equal consideration with domestic offers", cond := ["acquisition value is $6,683,000 or more"], amt := "$6,683,000", quote := "shall receive equal consideration with offers" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.603», "c/2", some 14⟩, rules := [{ kind := .definition, who := "designated countries", what := "exclude Caribbean Basin Countries for Recovery Act section 1605 evaluation", quote := "designated countries do not include the Caribbean Basin" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14] }
+
+noncomputable def c_s25_604 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.604»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.604», "a", some 0⟩, rules := [{ kind := .right, who := "offeror", what := "request determination concerning inapplicability of section 1605 or Buy American", refs := [⟨UsLaw.Cfr.T48.«s52.225-22», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-24», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-21», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-23», "", none⟩], quote := "offeror may request from the contracting officer" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.604», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "evaluate all inapplicability requests before award", when := "before award", quote := "contracting officer must evaluate all requests" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.604», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.604», "c/1", some 3⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine domestic manufactured material cost is unreasonable", cond := ["domestic material increases contract price over 25 percent"], amt := ">25%", quote := "contracting officer shall determine that the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.604», "c/2", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "determine domestic unmanufactured material cost is unreasonable", cond := ["domestic exceeds foreign cost by more than 20 percent"], amt := ">20%", quote := "contracting officer shall determine that the cost of the domestic unmanufactured" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s25_605 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.605»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.605», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.605», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "apply 25 percent factor to total offered contract price", cond := ["unreasonable cost exception for manufactured material requested"], amt := "25%", refs := [⟨UsLaw.Cfr.T48.«s25.604», "", none⟩], quote := "Use an evaluation factor of 25 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.605», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "apply 20 percent factor to foreign unmanufactured material cost", cond := ["unreasonable cost exception for unmanufactured material requested"], amt := "20%", refs := [⟨UsLaw.Cfr.T48.«s25.604», "", none⟩], quote := "use an evaluation factor of 20 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.605», "a/3", some 3⟩, rules := [{ kind := .effect, who := "Total evaluated price", what := "offered price + (.25 × offered price) + (.20 × foreign unmanufactured cost)", refs := [⟨UsLaw.Cfr.T48.«s25.605», "a/1", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.605», "a/2", some 2⟩], quote := "Total evaluated price = offered price" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.605», "b", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "apply evaluation factors and use evaluated price for best value", cond := ["factors in addition to cost/price specified"], refs := [⟨UsLaw.Cfr.T48.«s25.605», "a", some 0⟩], quote := "apply the evaluation factors as specified" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.605», "c", some 5⟩, rules := [{ kind := .duty, who := "contracting officer", what := "give preference to offer not including unreasonable cost foreign material", cond := ["two or more offers are equal in price"], exc := ["b"], quote := "contracting officer must give preference to" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.605», "d", some 6⟩, rules := [{ kind := .permission, who := "offeror", what := "submit alternate offers based on equivalent domestic construction material", quote := "Offerors also may submit alternate offers" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.605», "e", some 7⟩, rules := [{ kind := .duty, who := "contracting officer", what := "add excepted foreign materials to contract clause list", cond := ["awarded offeror proposed foreign material not listed"], refs := [⟨UsLaw.Cfr.T48.«s52.225-21», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-23», "", none⟩], quote := "contracting officer must add the excepted materials" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s25_606 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.606»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.606», "a", some 0⟩, rules := [{ kind := .duty, who := "contractor", what := "explain why inapplicability determination was not requested before award", when := "requesting determination after award", quote := "contractor must explain why it could not" },
+        { kind := .power, who := "contracting officer", what := "deny postaward inapplicability determination request", cond := ["contractor should have requested before award"], quote := "contracting officer may deny the request" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.606», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "base evaluation of postaward request on required data", refs := [⟨UsLaw.Cfr.T48.«s52.225-21», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.225-23», "", none⟩], quote := "contracting officer must base evaluation of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.606», "c", some 2⟩, rules := [{ kind := .duty, who := "contracting officer", what := "negotiate adequate consideration and modify contract for foreign material", cond := ["exception determination is made after award"], amt := ">= differential in 25.605(a)", refs := [⟨UsLaw.Cfr.T48.«s25.603», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.605», "a", some 0⟩], quote := "contracting officer must negotiate adequate consideration" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s25_607 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.607»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.607», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.607», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting officer", what := "review allegations of Recovery Act or Buy American violations", quote := "Review allegations of violations of section" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.607», "b", some 1⟩, rules := [{ kind := .duty, who := "contracting officer", what := "notify contractor of unauthorized use and request corrective action reply", exc := ["fraud is suspected"], quote := "notify the contractor of the apparent unauthorized" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.607», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.607», "c/1", some 3⟩, rules := [{ kind := .power, who := "contracting officer", what := "process inapplicability determination for unauthorized foreign construction material", cond := ["foreign material used without authorization"], refs := [⟨UsLaw.Cfr.T48.«s25.606», "", none⟩], quote := "Process a determination concerning the inapplicability" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.607», "c/2", some 4⟩, rules := [{ kind := .power, who := "contracting officer", what := "consider requiring removal and replacement of unauthorized foreign material", cond := ["foreign material used without authorization"], quote := "Consider requiring the removal and replacement" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.607», "c/3", some 5⟩, rules := [{ kind := .power, who := "contracting officer", what := "determine in writing that foreign material need not be replaced", cond := ["removal would be impracticable, delay, or harm Government"], quote := "contracting officer may determine in writing" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.607», "c/4", some 6⟩, rules := [{ kind := .power, who := "contracting officer", what := "consider exercising contractual remedies or reporting to debarring official", cond := ["noncompliance is sufficiently serious"], quote := "consider exercising appropriate contractual remedies" },
+        { kind := .duty, who := "contracting officer", what := "refer fraudulent noncompliance to appropriate agency officials", cond := ["noncompliance appears fraudulent"], quote := "refer the matter to other appropriate agency" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s25_700 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.700»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.700», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.700», "a", some 0⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements OFAC economic sanctions", quote := "Economic sanctions administered by the Office" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.700», "b", some 1⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements Sudan Accountability and Divestment Act of 2007", refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩], quote := "The Sudan Accountability and Divestment Act" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.700», "c", some 2⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements Iran Sanctions Act of 1996 as amended", refs := [⟨UsLaw.Usc.T50.«s1701», "", none⟩], quote := "The Iran Sanctions Act of 1996" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.700», "d", some 3⟩, rules := [{ kind := .purpose, who := "subpart", what := "implements prohibition against contracting with exporters of sensitive technology", refs := [⟨UsLaw.Usc.T22.«s8515», "", none⟩], quote := "Prohibition against contracting with entities that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s25_701 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.701»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.701», "a", some 0⟩, rules := [{ kind := .prohibition, who := "agencies and their contractors and subcontractors", what := "not acquire supplies or services", exc := ["authorized by OFAC"], quote := "agencies and their contractors and subcontractors must not" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.701», "b", some 1⟩, rules := [{ kind := .other, who := "OFAC", what := "note general prohibitions and reference OFAC sanctions lists", quote := "most transactions involving Cuba, Iran, and Sudan" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.701», "c", some 2⟩, rules := [{ kind := .procedure, who := "any person", what := "refer questions concerning restrictions to OFAC", refs := [⟨UsLaw.Cfr.T48.«s25.701», "a", some 0⟩, ⟨UsLaw.Cfr.T48.«s25.701», "b", some 1⟩], quote := "Refer questions concerning the restrictions in paragraphs" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s25_702_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.702-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "1", some 0⟩, rules := [{ kind := .definition, who := "Appropriate Congressional committees", what := "named committees of Senate and House of Representatives", quote := "The Committee on Banking, Housing, and Urban" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "2", some 1⟩, rules := [{ kind := .definition, who := "Business operations", what := "engaging in commerce in any form", quote := "Business operations means engaging in commerce" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "2/i", some 2⟩, rules := [{ kind := .definition, who := "Restricted business operations", what := "excludes operations under contract directly with southern Sudan", quote := "Are conducted under contract directly and exclusively" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "2/ii", some 3⟩, rules := [{ kind := .definition, who := "Restricted business operations", what := "excludes operations under OFAC authorization or express statutory exemption", quote := "Are conducted pursuant to specific authorization" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "2/iii", some 4⟩, rules := [{ kind := .definition, who := "Restricted business operations", what := "excludes operations providing goods or services to marginalized populations", quote := "Consist of providing goods or services to" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "2/iv", some 5⟩, rules := [{ kind := .definition, who := "Restricted business operations", what := "excludes providing goods or services to peacekeepers or humanitarians", quote := "Consist of providing goods or services to an" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "2/v", some 6⟩, rules := [{ kind := .definition, who := "Restricted business operations", what := "excludes goods or services used only for health or education", quote := "Consist of providing goods or services that" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-1», "2/vi", some 7⟩, rules := [{ kind := .definition, who := "Restricted business operations", what := "excludes operations that have been voluntarily suspended", quote := "Have been voluntarily suspended" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s25_702_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.702-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-2», "", none⟩, rules := [{ kind := .duty, who := "each offeror", what := "certify not conducting restricted business operations in Sudan", quote := "each offeror must certify that it does" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_702_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.702-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-3», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-3», "a", some 0⟩, rules := [{ kind := .permission, who := "contracting officer", what := "terminate the contract", when := "determination of a false certification", refs := [⟨UsLaw.Cfr.T48.«s25.702-2», "", none⟩], quote := "The contracting officer may terminate the contract" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-3», "b", some 1⟩, rules := [{ kind := .permission, who := "suspending and debarring official", what := "suspend contractor in accordance with subpart 9.4", when := "determination of a false certification", refs := [⟨UsLaw.Cfr.T48.«s25.702-2», "", none⟩], quote := "suspending and debarring official may suspend the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-3», "c", some 2⟩, rules := [{ kind := .permission, who := "suspending and debarring official", what := "debar contractor for not more than 3 years", when := "determination of a false certification", refs := [⟨UsLaw.Cfr.T48.«s25.702-2», "", none⟩], quote := "debar the contractor for a period not" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s25_702_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.702-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "a", some 0⟩, rules := [{ kind := .power, who := "President", what := "waive requirement of 25.702-2 on case-by-case basis", cond := ["President determines and certifies national interest"], refs := [⟨UsLaw.Cfr.T48.«s25.702-2», "", none⟩], quote := "President may waive the requirement of subsection" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "b", some 1⟩, rules := [{ kind := .duty, who := "agency", what := "submit waiver request to Administrator of OFPP", quote := "An agency seeking waiver of the requirement" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c", some 2⟩, rules := [{ kind := .permission, who := "agencies", what := "request waiver on individual or class basis", quote := "Agencies may request a waiver on an" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/1", some 3⟩, rules := [{ kind := .permission, who := "agencies", what := "request class waiver", cond := ["class unavailable elsewhere and in national interest"], quote := "class waiver may be requested only when" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/2", some 4⟩, rules := [{ kind := .duty, who := "agency", what := "review and clear waiver request by agency head", when := "prior to submitting request", quote := "request must be reviewed and cleared by" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3/i", some 6⟩, rules := [{ kind := .duty, who := "agency", what := "include agency contact information in waiver request", quote := "Agency name, complete mailing address, and point" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3/ii", some 7⟩, rules := [{ kind := .duty, who := "agency", what := "include offeror contact information in waiver request", quote := "Offeror's name, complete mailing address, and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3/iii", some 8⟩, rules := [{ kind := .duty, who := "agency", what := "include description of product or service in waiver request", quote := "Description/nature of product or service" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3/iv", some 9⟩, rules := [{ kind := .duty, who := "agency", what := "include total cost and contract length in waiver request", quote := "The total cost and length of the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3/v", some 10⟩, rules := [{ kind := .duty, who := "agency", what := "include market research justification in waiver request", refs := [⟨UsLaw.Cfr.T48.«s25.702-4», "b", some 1⟩], quote := "Justification, with market research demonstrating that no" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3/vi", some 11⟩, rules := [{ kind := .duty, who := "agency", what := "include offeror past performance and integrity documentation", quote := "Documentation regarding the offeror's past performance and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3/vii", some 12⟩, rules := [{ kind := .duty, who := "agency", what := "include offeror relationships with prohibited Sudanese firms", quote := "Information regarding the offeror's relationship or connection" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3/viii", some 13⟩, rules := [{ kind := .duty, who := "agency", what := "include humanitarian efforts, human rights impact, operations extent", quote := "Any humanitarian efforts engaged in by the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.702-4», "d", some 14⟩, rules := [{ kind := .duty, who := "OFPP", what := "submit semiannual report to Congress on waivers granted", when := "on April 15th and October 15th", refs := [⟨UsLaw.Cfr.T48.«s25.702-2», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.702-4», "b", some 1⟩, ⟨UsLaw.Cfr.T48.«s25.702-4», "c/3", some 5⟩], quote := "OFPP will semiannually submit a report to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
+
+noncomputable def c_s25_703_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.703-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-1», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-1», "1", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-1», "1/i", some 1⟩, rules := [{ kind := .definition, who := "Person", what := "natural person", quote := "A natural person" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-1», "1/ii", some 2⟩, rules := [{ kind := .definition, who := "Person", what := "business organizations and governmental business entities", quote := "A corporation, business association, partnership, society," }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-1», "1/iii", some 3⟩, rules := [{ kind := .definition, who := "Person", what := "successor to entity described in (1)(ii)", refs := [⟨UsLaw.Cfr.T48.«s25.703-1», "1/ii", some 2⟩], quote := "Any successor to any entity described in" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-1», "2", some 4⟩, rules := [{ kind := .definition, who := "Person", what := "excludes government entity not operating as business enterprise", quote := "Does not include a government or governmental" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-1», "2/i", some 5⟩, rules := [{ kind := .definition, who := "Sensitive technology", what := "technology to restrict free flow of unbiased information in Iran", quote := "To restrict the free flow of unbiased" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-1», "2/ii", some 6⟩, rules := [{ kind := .definition, who := "Sensitive technology", what := "technology to restrict speech of people of Iran", refs := [⟨UsLaw.Usc.T50.«s1702», "b/3", some 13⟩], quote := "To disrupt, monitor, or otherwise restrict speech" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s25_703_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.703-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-2», "a", some 0⟩, rules := [{ kind := .duty, who := "each offeror", what := "certify it and owned persons do not engage in sanctionable activities", exc := ["trade agreements exception applies", "waiver is granted"], amt := "exceeds $15,000", refs := [⟨UsLaw.Cfr.T48.«s25.703-2», "c", some 7⟩, ⟨UsLaw.Cfr.T48.«s25.703-4», "", none⟩], quote := "each offeror must certify that the offeror" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-2», "b", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-2», "b/1", some 4⟩, rules := [{ kind := .duty, who := "contracting officer", what := "terminate contract in accordance with part 49 or 12.403", when := "determination of a false certification", refs := [⟨UsLaw.Cfr.T48.«s12.403», "", none⟩], quote := "contracting officer terminates the contract in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-2», "b/2", some 5⟩, rules := [{ kind := .duty, who := "suspending and debarring official", what := "suspend contractor in accordance with subpart 9.4", when := "determination of a false certification", quote := "suspending and debarring official suspends the contractor" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-2», "b/3", some 6⟩, rules := [{ kind := .duty, who := "suspending and debarring official", what := "debar contractor for at least two years", when := "determination of a false certification", quote := "debars the contractor for a period of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-2», "c", some 7⟩, rules := [{ kind := .exemption, who := "offeror", what := "paragraph (a) certification requirements do not apply", cond := ["acquisition subject to trade agreements", "offeror certifies designated country products"], refs := [⟨UsLaw.Cfr.T48.«s25.703-2», "a", some 0⟩], quote := "The certification requirements of paragraph (a) of" }] }],
+    worded := [some 0, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s25_703_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.703-3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-3», "a", some 0⟩, rules := [{ kind := .prohibition, who := "head of an executive agency", what := "not enter into or extend contract with SAM-excluded exporter to Iran", refs := [⟨UsLaw.Usc.T22.«s8515», "", none⟩], quote := "head of an executive agency may not enter" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-3», "b", some 1⟩, rules := [{ kind := .duty, who := "each offeror", what := "represent it does not export sensitive technology to Iran", quote := "Each offeror must represent that it does" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-3», "c", some 2⟩, rules := [{ kind := .exemption, who := "offeror", what := "paragraph (b) representation requirement does not apply", cond := ["acquisition subject to trade agreements", "offeror certifies designated country products"], refs := [⟨UsLaw.Cfr.T48.«s25.703-3», "b", some 1⟩], quote := "The representation requirement of paragraph (b) of" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s25_703_4 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.703-4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "a", some 0⟩, rules := [{ kind := .duty, who := "agency or contractor", what := "submit waiver request to OFPP", refs := [⟨UsLaw.Cfr.T48.«s25.703-2», "", none⟩, ⟨UsLaw.Cfr.T48.«s25.703-3», "", none⟩, ⟨UsLaw.Usc.T22.«s8551», "b", some 6⟩], quote := "shall submit the request to the Office" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "b", some 1⟩, rules := [{ kind := .permission, who := "agencies", what := "request waiver on individual or class basis", quote := "Agencies may request a waiver on an" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "b/1", some 2⟩, rules := [{ kind := .permission, who := "agencies", what := "request class waiver", cond := ["supplies unavailable elsewhere and in national interest"], quote := "class waiver may be requested only when" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "b/2", some 3⟩, rules := [{ kind := .duty, who := "agency", what := "review and clear request by agency head", when := "prior to submitting waiver request", quote := "request must be reviewed and cleared by" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "include agency contact info in waiver request", quote := "Agency name, complete mailing address, and point" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/2", some 6⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "include offeror contact info in waiver request", quote := "Offeror's name, complete mailing address, and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/3", some 7⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "include description of product or service in request", quote := "Description/nature of product or service" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/4", some 8⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "include total cost and contract length in request", quote := "The total cost and length of the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/5", some 9⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "include market research justification in waiver request", quote := "Justification, with market research demonstrating that no" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/5/i", some 10⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "provide national interest rationale under 22 U.S.C. 8551(b)", cond := ["offeror exports sensitive technology to Iran"], refs := [⟨UsLaw.Usc.T22.«s8551», "b", some 6⟩], quote := "provide rationale why it is in the" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/5/ii", some 11⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "provide national security rationale under Iran Sanctions Act", cond := ["offeror engages in sanctionable or IRGC transactions"], refs := [⟨UsLaw.Cfr.T48.«s25.703-2», "a/2", some 2⟩], quote := "provide rationale why it is essential to" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/6", some 12⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "include documentation of offeror's past performance and integrity", quote := "Documentation regarding the offeror's past performance and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/7", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/7/i", some 14⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "describe connections with firms exporting sensitive technology to Iran", quote := "Export sensitive technology to the government of" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/7/ii", some 15⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "describe connections with firms in ISA section 5 activities", quote := "Conduct activities for which sanctions may be" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/7/iii", some 16⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "describe connections with firms conducting blocked IRGC transactions", refs := [⟨UsLaw.Cfr.T48.«s25.703-2», "a/2", some 2⟩], quote := "Conduct any transaction that exceeds the threshold" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/8", some 17⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "describe sensitive technology, sanctionable activities, or IRGC transactions", refs := [⟨UsLaw.Cfr.T48.«s25.703-2», "a/2", some 2⟩], quote := "Describe— (i) The sensitive technology and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.703-4», "c/8/ii", some 19⟩, rules := [{ kind := .procedure, who := "waiver applicant", what := "describe activities or transactions exceeding threshold", refs := [⟨UsLaw.Cfr.T48.«s25.703-2», "a/2", some 2⟩], quote := "The activities in which the offeror is" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19] }
+
+noncomputable def c_s25_801 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.801»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.801», "", none⟩, rules := [{ kind := .purpose, who := "treaties and international agreements", what := "affect evaluation of foreign offers and performance", quote := "Treaties and agreements between the United States" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_802 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.802»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.802», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.802», "a/1", some 1⟩, rules := [{ kind := .duty, who := "contracting officers", what := "determine existence and applicability of international agreements", when := "placing contracts outside US for performance abroad", quote := "Determine the existence and applicability of any" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.802», "a/2", some 2⟩, rules := [{ kind := .duty, who := "contracting officers", what := "conduct advance acquisition planning and coordination", when := "placing contracts outside US for performance abroad", quote := "Conduct the necessary advance acquisition planning and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.802», "b", some 3⟩, rules := [{ kind := .other, who := "Department of State", what := "publish international agreements in treaties series", quote := "Department of State publishes many international agreements" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.802», "c", some 4⟩, rules := [{ kind := .duty, who := "contracting officers", what := "award contracts with Taiwanese entities through AIT", quote := "Contracting officers must award all contracts with" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s25_900 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.900», "", none⟩, rules := [{ kind := .purpose, who := "subpart 25.9", what := "provide policies for exempting government supplies from duty", quote := "This subpart provides policies and procedures" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_901 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.901»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.901», "", none⟩, rules := [{ kind := .duty, who := "agencies", what := "use available duty exemptions", cond := ["anticipated savings outweigh administrative costs"], quote := "Agencies must use these exemptions when the" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_902 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.902»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.902», "", none⟩, rules := [{ kind := .effect, who := "imported supplies purchased under Government contracts", what := "subject to Customs entry, examination, and duty", exc := ["exemption obtained under 25.903"], refs := [⟨UsLaw.Cfr.T48.«s25.903», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.100», "", none⟩], quote := "all shipments of imported supplies purchased under" }] }],
+    worded := [none] }
+
+noncomputable def c_s25_903 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s25.903»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s25.903», "a", some 0⟩, rules := [{ kind := .duty, who := "contracting agency", what := "certify to Commissioner of Customs purpose of listed supplies", refs := [⟨UsLaw.Usc.T19.«s1202», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.102», "", none⟩], quote := "contracting agency must certify to the Commissioner" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s25.903», "b", some 1⟩, rules := [{ kind := .right, who := "Government-operated vessels or aircraft", what := "withdraw supplies free of duty and tax", refs := [⟨UsLaw.Usc.T19.«s1309», "", none⟩, ⟨UsLaw.Usc.T19.«s1317», "", none⟩, ⟨UsLaw.Cfr.T19.«s10.59», "", none⟩], quote := "Supplies (excluding equipment) for Government-operated vessels" }] }],
+    worded := [some 0, some 1] }
+
 noncomputable def c_s250_100 : Coverage :=
   { sec := UsLaw.Cfr.T48.«s250.100»,
     items := [
@@ -702,447 +1217,110 @@ noncomputable def c_s250_104_3_70 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T48.«s250.104-3-70», "b", some 1⟩, rules := [{ kind := .effect, who := "10 U.S.C. 3861", what := "covered by DFARS 235.070", refs := [⟨UsLaw.Usc.T10.«s3861», "", none⟩, ⟨UsLaw.Cfr.T48.«s235.070», "", none⟩], quote := "Indemnification under 10 U.S.C. 3861" }] }],
     worded := [none, some 0, some 1] }
 
-noncomputable def c_s251_101 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s251.101»,
+noncomputable def c_s2501_101 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.101»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s251.101», "a/1", some 1⟩, rules := [{ kind := .permission, who := "contracting officers", what := "authorize contractors to use DLA Energy for fuel", cond := ["fuel funded by Defense Working Capital Fund"], refs := [⟨UsLaw.Cfr.T48.«s51.101», "a/1", some 1⟩], quote := "contracting officers may authorize contractors to" }] }],
-    worded := [some 1] }
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.101», "", none⟩, rules := [{ kind := .purpose, who := "regulations", what := "implement and supplement Federal Acquisition Regulations", quote := "These regulations implement and supplement the" }] }],
+    worded := [none] }
 
-noncomputable def c_s251_102 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s251.102»,
+noncomputable def c_s2501_102 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s251.102», "e", some 0⟩, rules := [{ kind := .permission, who := "contracting officer", what := "authorize contractor use of DD Form 1155 with VA", quote := "The contracting officer may also authorize" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s251.102», "f", some 1⟩, rules := [{ kind := .duty, who := "authorizing agency", what := "promptly consider DoD supply source requests to refuse requisitions", quote := "The authorizing agency is also responsible" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.102», "", none⟩, rules := [{ kind := .other, who := "NSF Acquisition Regulations", what := "issued under National Science Foundation Act of 1950", refs := [⟨UsLaw.Usc.T42.«s1870», "a", some 0⟩], quote := "NSF Acquisition Regulations are issued under" }] }],
+    worded := [none] }
+
+noncomputable def c_s2501_103 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.103»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.103», "", none⟩, rules := [{ kind := .effect, who := "FAR and NSFAR", what := "govern all NSF acquisitions", exc := ["deviation is specifically authorized or by law"], quote := "FAR and the NSFAR govern all" }] }],
+    worded := [none] }
+
+noncomputable def c_s2501_104_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.104-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.104-1», "a", some 0⟩, rules := [{ kind := .effect, who := "NSFAR", what := "published in Federal Register and Code of Regulations", quote := "NSFAR is published in the daily" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.104-1», "b", some 1⟩, rules := [{ kind := .effect, who := "NSFAR", what := "issued as chapter 25 of title 48", quote := "NSFAR is issued as chapter 25" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s251_107 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s251.107»,
+noncomputable def c_s2501_104_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.104-2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s251.107», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.251-7000 when FAR 52.251-1 is included", refs := [⟨UsLaw.Cfr.T48.«s252.251-7000», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.251-1», "", none⟩], quote := "Use the clause at 252.251-7000, Ordering" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.104-2», "", none⟩, rules := [{ kind := .effect, who := "NSFAR", what := "uses same numbering and arrangement as FAR", quote := "NSFAR uses the same numbering system" }] }],
     worded := [none] }
 
-noncomputable def c_s251_202 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s251.202»,
+noncomputable def c_s2501_403 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.403»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s251.202», "", none⟩, rules := [{ kind := .effect, who := "paragraph (d) of 252.251-7001", what := "satisfies written statement requirement of FAR 51.202(a)(5)", refs := [⟨UsLaw.Cfr.T48.«s252.251-7001», "", none⟩, ⟨UsLaw.Cfr.T48.«s51.202», "a/5", some 5⟩], quote := "satisfies the requirement of FAR 51.202(a)(5)" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.403», "", none⟩, rules := [{ kind := .power, who := "NSF Procurement Executive", what := "authorize individual deviations affecting one contracting action", quote := "Individual deviations, affecting only one contracting" }] }],
     worded := [none] }
 
-noncomputable def c_s251_205 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s251.205»,
+noncomputable def c_s2501_404 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.404»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s251.205», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.251-7001 when FAR 52.251-2 is included", refs := [⟨UsLaw.Cfr.T48.«s252.251-7001», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.251-2», "", none⟩], quote := "Use the clause at 252.251-7001, Use" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.404», "", none⟩, rules := [{ kind := .power, who := "NSF Procurement Executive", what := "authorize class deviations subject to FAR subpart 1.4", quote := "Class deviations may be authorized by" }] }],
     worded := [none] }
 
-noncomputable def c_s252_101 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.101»,
+noncomputable def c_s2501_601 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.601»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.101», "b", some 0⟩, rules := [{ kind := .effect, who := "DFARS provisions or clauses", what := "numbered with four digit sequential numbers in 7000 series", quote := "DFARS provisions or clauses use a" }] }],
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.601», "", none⟩, rules := [{ kind := .establishment, who := "Director, NSF", what := "vested with authority and responsibility to contract", refs := [⟨UsLaw.Usc.T42.«s1861», "", none⟩], quote := "Authority and responsibility to contract for" },
+        { kind := .power, who := "Director, NSF", what := "delegate overall contracting responsibility to Procurement Executive", quote := "NSF Procurement Executive is delegated overall" }] }],
+    worded := [none] }
+
+noncomputable def c_s2501_602_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2501.602-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s2501.602-1», "", none⟩, rules := [{ kind := .power, who := "NSF Contracting Officers", what := "enter, administer, terminate contracts per written delegation", quote := "NSF Contracting Officers have authority to" }] }],
+    worded := [none] }
+
+noncomputable def c_s2509_400 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2509.400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s2509.400», "", none⟩, rules := [{ kind := .purpose, who := "subpart", what := "supplements FAR subpart 9.4 without altering effect", quote := "This subpart supplements subpart 9.4" }] }],
+    worded := [none] }
+
+noncomputable def c_s2509_403 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2509.403»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s2509.403», "", none⟩, rules := [{ kind := .definition, who := "debarring official", what := "NSF Deputy Director for the Foundation", quote := "NSF Deputy Director is the “debarring" },
+        { kind := .definition, who := "suspending official", what := "NSF Deputy Director for the Foundation", quote := "NSF Deputy Director is the “debarring" },
+        { kind := .power, who := "NSF Deputy Director", what := "delegate assigned duties to Foundation officer or employee", quote := "duties assigned to the NSF Deputy" }] }],
+    worded := [none] }
+
+noncomputable def c_s2509_405_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2509.405-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s2509.405-1», "a", some 0⟩, rules := [{ kind := .power, who := "NSF Deputy Director", what := "decide whether to continue existing contracts or subcontracts", quote := "NSF Deputy Director will decide whether" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s2509.405-1», "b", some 1⟩, rules := [{ kind := .power, who := "NSF Deputy Director", what := "decide whether to renew, extend, or consent", quote := "NSF Deputy Director will decide whether" },
+        { kind := .duty, who := "NSF Deputy Director", what := "prepare written statement of compelling reasons", quote := "He or she will prepare a" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s2509_405_2 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2509.405-2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s2509.405-2», "", none⟩, rules := [{ kind := .power, who := "NSF Deputy Director", what := "authorize contracting officer to consent to subcontract", quote := "NSF Deputy Director may authorize a" },
+        { kind := .duty, who := "NSF Deputy Director", what := "prepare written statement of compelling reasons", quote := "He or she will prepare a" }] }],
+    worded := [none] }
+
+noncomputable def c_s2509_406_1 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2509.406-1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T48.«s2509.406-1», "c", some 0⟩, rules := [{ kind := .power, who := "NSF Deputy Director", what := "decide whether to enter contract with contractor", quote := "NSF Deputy Director will decide whether" },
+        { kind := .duty, who := "NSF Deputy Director", what := "prepare written statement of compelling reasons", quote := "He or she will prepare a" }] }],
     worded := [some 0] }
 
-noncomputable def c_s252_103 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.103»,
+noncomputable def c_s2509_406_3 : Coverage :=
+  { sec := UsLaw.Cfr.T48.«s2509.406-3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.103», "", none⟩, rules := [{ kind := .other, who := "contracting officer", what := "see PGI 252.103 for provision numbering guidance", quote := "For guidance on numbering department or" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T48.«s2509.406-3», "a", some 0⟩, rules := [{ kind := .duty, who := "NSF employee", what := "promptly report debarment circumstances to OIG and official", quote := "Any NSF employee who becomes aware" },
+        { kind := .duty, who := "NSF Office of Inspector General", what := "investigate and prepare written referral if appropriate", quote := "OIG will investigate the circumstances and" }] },
+      { loc := ⟨UsLaw.Cfr.T48.«s2509.406-3», "b", some 1⟩, rules := [{ kind := .duty, who := "debarring official", what := "determine additional steps necessary to make decision", when := "upon receipt of referral", refs := [⟨UsLaw.Cfr.T48.«s9.406-3», "", none⟩], quote := "debarring official will determine, in consultation" }] }],
+    worded := [some 0, some 1] }
 
-noncomputable def c_s252_201_7000 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.201-7000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.201-7000», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.201-7000 as prescribed in 201.602-70", refs := [⟨UsLaw.Cfr.T48.«s201.602-70», "", none⟩], quote := "As prescribed in 201.602-70, use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_203_7000 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.203-7000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.203-7000», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.203-7000 as prescribed in 203.171-4(a)", refs := [⟨UsLaw.Cfr.T48.«s203.171-4», "a", some 0⟩], quote := "As prescribed in 203.171-4(a), use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_203_7001 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.203-7001»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.203-7001», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.203-7001 as prescribed in 203.570-3", refs := [⟨UsLaw.Cfr.T48.«s203.570-3», "", none⟩], quote := "As prescribed in 203.570-3, use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_203_7002 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.203-7002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.203-7002», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.203-7002 as prescribed in 203.970", refs := [⟨UsLaw.Cfr.T48.«s203.970», "", none⟩], quote := "As prescribed in 203.970, use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_203_7003 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.203-7003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.203-7003», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.203-7003 as prescribed in 203.1004(a)", refs := [⟨UsLaw.Cfr.T48.«s203.1004», "a", some 0⟩], quote := "As prescribed in 203.1004(a), use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_203_7004 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.203-7004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.203-7004», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause 252.203-7004 as prescribed in 203.1004(b)(2)(ii)", quote := "As prescribed in 203.1004(b)(2)(ii), use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_203_7005 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.203-7005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.203-7005», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "insert provision 252.203-7005 as prescribed in 203.171-4(b)", refs := [⟨UsLaw.Cfr.T48.«s203.171-4», "b", some 1⟩], quote := "As prescribed in 203.171-4(b), insert the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7000 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7000», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe clause Disclosure of Information", refs := [⟨UsLaw.Cfr.T48.«s204.404-70», "a", some 0⟩], quote := "As prescribed in 204.404-70(a), use the following clause:" },
-        { kind := .prohibition, who := "Contractor", what := "release unclassified contract information outside organization", exc := ["contracting officer gives prior written approval", "information is in public domain", "information from fundamental research project with no covered defense information"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7012», "", none⟩], quote := "The Contractor shall not release to anyone" },
-        { kind := .procedure, who := "Contractor", what := "specify information, medium, and purpose in approval request", refs := [⟨UsLaw.Cfr.T48.«s252.204-7000», "", none⟩], quote := "identify the specific information to be released" },
-        { kind := .duty, who := "Contractor", what := "submit release approval request at least 10 business days prior", refs := [⟨UsLaw.Cfr.T48.«s252.204-7000», "", none⟩], quote := "submit its request to the Contracting Officer" },
-        { kind := .duty, who := "Contractor", what := "include similar requirement in each subcontract", refs := [⟨UsLaw.Cfr.T48.«s252.204-7000», "", none⟩], quote := "include a similar requirement, including this paragraph (c)" },
-        { kind := .procedure, who := "Subcontractors", what := "submit release requests through prime contractor to Contracting Officer", refs := [⟨UsLaw.Cfr.T48.«s252.204-7000», "", none⟩], quote := "Subcontractors shall submit requests for authorization" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7002 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7002», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe clause Payment for Contract Line or Subline Items", refs := [⟨UsLaw.Cfr.T48.«s204.7109», "a", some 0⟩], quote := "As prescribed in 204.7109(a), use the following clause:" },
-        { kind := .definition, who := "not separately priced", what := "unit price included in related item price", quote := "it means that the unit price for the NSP line" },
-        { kind := .prohibition, who := "Contractor", what := "invoice for item until included NSP item delivered and accepted", refs := [⟨UsLaw.Cfr.T48.«s252.204-7002», "", none⟩], quote := "The Contractor shall not invoice the Government" },
-        { kind := .exemption, who := "technical data", what := "clause does not apply to technical data", quote := "This clause does not apply to technical data." }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7003 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7003», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe clause Control of Government Personnel Work Product", refs := [⟨UsLaw.Cfr.T48.«s204.404-70», "b", some 1⟩], quote := "As prescribed in 204.404-70(b), use the following clause:" },
-        { kind := .prohibition, who := "Contractor", what := "require DoD personnel to relinquish control of work products", quote := "shall not require Department of Defense employees" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7004 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7004», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe clause Antiterrorism Awareness Training for Contractors", refs := [⟨UsLaw.Cfr.T48.«s204.7203», "", none⟩], quote := "As prescribed in 204.7203, use the following clause:" },
-        { kind := .definition, who := "Military installation", what := "activity under jurisdiction or operational control of military department", refs := [⟨UsLaw.Usc.T10.«s2801», "c/4", some 6⟩], quote := "Military installation means a base, camp, post" },
-        { kind := .duty, who := "Contractor personnel", what := "complete Level I antiterrorism awareness training within 30 days and annually", cond := ["personnel require routine physical access to facility"], quote := "Contractor personnel who require routine physical access" },
-        { kind := .procedure, who := "Contractor personnel", what := "complete training through DoD distance learning or certified instructor", quote := "Level I antiterrorism awareness training shall be completed" },
-        { kind := .duty, who := "Contractor", what := "include clause substance in covered subcontracts", cond := ["subcontractor performance requires routine physical access to facility"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7004», "", none⟩], quote := "The Contractor shall include the substance of this clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7006 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7006», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe clause Billing Instructions—Cost Vouchers", refs := [⟨UsLaw.Cfr.T48.«s204.7109», "b", some 1⟩], quote := "As prescribed in 204.7109(b), use the following clause:" },
-        { kind := .duty, who := "Contractor", what := "identify contract line items reflecting performance on cost voucher payment request", quote := "Identify the contract line item(s) on the payment request" },
-        { kind := .duty, who := "Contractor", what := "separately identify payment amount for each contract line item on request", quote := "Separately identify a payment amount for each contract line item" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7007 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7007», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe provision Alternate A Annual Representations and Certifications", refs := [⟨UsLaw.Cfr.T48.«s204.1202», "", none⟩, ⟨UsLaw.Cfr.T48.«s52.204-8», "", none⟩], quote := "As prescribed in 204.1202, use the following provision:" },
-        { kind := .effect, who := "paragraph (e) of provision", what := "applies to solicitation", cond := ["FAR 52.204-7 is included in solicitation"], refs := [⟨UsLaw.Cfr.T48.«s52.204-7», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7007», "", none⟩], quote := "paragraph (e) of this provision applies." },
-        { kind := .permission, who := "Offeror", what := "use paragraph (e) instead of completing individual representations", cond := ["FAR 52.204-7 not included", "Offeror has active SAM registration"], refs := [⟨UsLaw.Cfr.T48.«s52.204-7», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7007», "", none⟩], quote := "the Offeror may choose to use paragraph (e)" },
-        { kind := .duty, who := "Offeror", what := "indicate SAM representations option by checking box", refs := [⟨UsLaw.Cfr.T48.«s252.204-7007», "", none⟩], quote := "The Offeror shall indicate which option applies" },
-        { kind := .effect, who := "listed SAM representations", what := "applicable to solicitation as indicated", refs := [⟨UsLaw.Cfr.T48.«s252.204-7016», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.216-7008», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.225-7042», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.225-7049», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.225-7050», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.229-7012», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.229-7013», "", none⟩], quote := "The following representations or certifications in the SAM database" },
-        { kind := .effect, who := "listed SAM representations", what := "applicable as indicated by Contracting Officer", refs := [⟨UsLaw.Cfr.T48.«s252.209-7002», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.225-7000», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.225-7020», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.225-7031», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.225-7035», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.226-7002», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.232-7015», "", none⟩], quote := "The following representations or certifications in SAM are applicable" },
-        { kind := .effect, who := "Offeror", what := "verifies SAM representations are current and incorporates them by reference", refs := [⟨UsLaw.Cfr.T48.«s4.1201», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7007», "", none⟩], quote := "the Offeror verifies by submission of the offer" },
-        { kind := .effect, who := "Offeror changes to representations", what := "apply only to solicitation and do not update SAM", quote := "Any changes provided by the Offeror are applicable" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7008 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7008»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7008», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe provision Compliance With Safeguarding Covered Defense Information Controls", refs := [⟨UsLaw.Cfr.T48.«s204.7304», "a", some 0⟩], quote := "As prescribed in 204.7304(a), use the following provision:" },
-        { kind := .definition, who := "defined terms", what := "defined in clause 252.204-7012", refs := [⟨UsLaw.Cfr.T48.«s252.204-7012», "", none⟩], quote := "are defined in clause 252.204-7012" },
-        { kind := .duty, who := "Contractor", what := "implement clause 252.204-7012 security requirements for covered defense information", refs := [⟨UsLaw.Cfr.T48.«s252.204-7012», "", none⟩], quote := "The security requirements required by contract clause 252.204-7012" },
-        { kind := .effect, who := "Offeror", what := "represents it will implement NIST SP 800-171 requirements", refs := [⟨UsLaw.Cfr.T48.«s252.204-7008», "", none⟩], quote := "the Offeror represents that it will implement" },
-        { kind := .duty, who := "Offeror", what := "submit written explanation for proposed NIST SP 800-171 variance", cond := ["Offeror proposes variance from NIST SP 800-171 requirements"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7008», "", none⟩], quote := "the Offeror shall submit to the Contracting Officer" },
-        { kind := .power, who := "DoD CIO authorized representative", what := "adjudicate offeror requests to vary from NIST SP 800-171", refs := [⟨UsLaw.Cfr.T48.«s252.204-7008», "", none⟩], quote := "An authorized representative of the DoD CIO will adjudicate" },
-        { kind := .effect, who := "accepted NIST SP 800-171 variance", what := "incorporated into resulting contract", refs := [⟨UsLaw.Cfr.T48.«s252.204-7008», "", none⟩], quote := "Any accepted variance from NIST SP 800-171 shall be incorporated" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7009 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe clause Limitations on Third-Party Contractor Reported Cyber Incident Info", refs := [⟨UsLaw.Cfr.T48.«s204.7304», "b", some 1⟩], quote := "As prescribed in 204.7304(b), use the following clause:" },
-        { kind := .definition, who := "Compromise", what := "disclosure to unauthorized persons or security policy violation", quote := "Compromise means disclosure of information to unauthorized" },
-        { kind := .definition, who := "Controlled technical information", what := "technical information with military or space application subject to controls", refs := [⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩], quote := "Controlled technical information means technical information with military" },
-        { kind := .definition, who := "Covered defense information", what := "unclassified information requiring safeguarding or dissemination controls", refs := [⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩], quote := "Covered defense information means unclassified controlled technical" },
-        { kind := .definition, who := "Cyber incident", what := "network actions resulting in compromise or adverse effect on system", quote := "Cyber incident means actions taken through the use" },
-        { kind := .definition, who := "Information system", what := "discrete set of information resources organized for information lifecycle", quote := "Information system means a discrete set of information" },
-        { kind := .definition, who := "Media", what := "physical devices or writing surfaces where covered information is recorded", quote := "Media means physical devices or writing surfaces including" },
-        { kind := .definition, who := "Technical information", what := "technical data or computer software under DFARS 252.227-7013", refs := [⟨UsLaw.Cfr.T48.«s252.227-7013», "", none⟩], quote := "Technical information means technical data or computer software" },
-        { kind := .duty, who := "Contractor", what := "access and use reported incident info solely to advise Government", refs := [⟨UsLaw.Cfr.T48.«s252.204-7012», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩], quote := "The Contractor shall access and use the information only" },
-        { kind := .duty, who := "Contractor", what := "protect reported incident info against unauthorized release or disclosure", refs := [⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩], quote := "The Contractor shall protect the information against unauthorized" },
-        { kind := .duty, who := "Contractor", what := "ensure employees subject to non-disclosure obligations before granting access", refs := [⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩], quote := "The Contractor shall ensure that its employees are subject" },
-        { kind := .effect, who := "third-party contractor reporting incident", what := "third-party beneficiary of non-disclosure agreement", refs := [⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩], quote := "The third-party contractor that reported the cyber incident" },
-        { kind := .penalty, who := "Contractor", what := "civil, criminal, administrative, and contractual remedies for breach", refs := [⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩], quote := "A breach of these obligations or restrictions may subject" },
-        { kind := .duty, who := "Contractor", what := "include clause in subcontracts supporting covered defense info activities", refs := [⟨UsLaw.Cfr.T48.«s252.204-7009», "", none⟩], quote := "The Contractor shall include this clause, including this paragraph (c)" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7010 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩, rules := [{ kind := .power, who := "contracting officer", what := "prescribe clause IAEA Additional Protocol Notification Requirement", refs := [⟨UsLaw.Cfr.T48.«s204.470-3», "", none⟩], quote := "As prescribed in 204.470-3, use the following clause:" },
-        { kind := .duty, who := "Contractor", what := "notify DoD Program Manager and Contracting Officer of IAEA declarations", cond := ["Contractor required to report under Commerce or NRC regulations"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "Immediately provide written notification to the following DoD Program Manager" },
-        { kind := .procedure, who := "Contractor", what := "include location and co-location details in IAEA notification", refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "Include in the notification—" },
-        { kind := .duty, who := "DoD Program Manager", what := "conduct security assessment or justify national security exclusion", when := "after receipt of contractor notification", refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "the DoD Program Manager will—" },
-        { kind := .duty, who := "DoD", what := "notify Contractor if national security exclusion applied", refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "DoD will notify the Contractor if a national security exclusion is applied" },
-        { kind := .duty, who := "DoD", what := "notify Contractor of assessment, schedule, and credentials", cond := ["DoD Program Manager determines security assessment required"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "DoD will, at a minimum—" },
-        { kind := .duty, who := "Contractor", what := "provide site access and cooperate in vulnerability assessment", cond := ["DoD Program Manager determines security assessment required"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "The Contractor shall provide access to the site" },
-        { kind := .duty, who := "DoD officials", what := "notify Contractor of assessment results, security measures, and exclusion", when := "following security assessment of facility", refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "Following a security assessment of the Contractor's facility" },
-        { kind := .prohibition, who := "Contractor", what := "grant access to IAEA inspectors", cond := ["DoD applies national security exclusion"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "the Contractor shall not grant access to IAEA inspectors." },
-        { kind := .duty, who := "Contractor", what := "apply managed access to prevent unauthorized disclosure", cond := ["DoD does not apply national security exclusion"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "the Contractor shall apply managed access to prevent disclosure" },
-        { kind := .prohibition, who := "Contractor", what := "delay Commerce or NRC reports while awaiting DoD response", refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "The Contractor shall not delay submission of any reports" },
-        { kind := .duty, who := "Contractor", what := "include clause substance in subcontracts subject to U.S.-IAEA AP", refs := [⟨UsLaw.Cfr.T48.«s252.204-7010», "", none⟩], quote := "The Contractor shall incorporate the substance of this clause" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7012 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7012», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use clause Safeguarding Covered Defense Information and Cyber Incident Reporting", refs := [⟨UsLaw.Cfr.T48.«s204.7304», "c", some 2⟩], quote := "use the following clause:" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7014 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7014»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7014», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use clause Limitations on the Use or Disclosure of Information by Litigation Support Contractors", refs := [⟨UsLaw.Cfr.T48.«s204.7403», "a", some 0⟩], quote := "use the following clause: Limitations" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7015 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7015»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7015», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use clause Notice of Authorized Disclosure of Information for Litigation Support", refs := [⟨UsLaw.Cfr.T48.«s204.7403», "b", some 1⟩], quote := "use the following clause: Notice" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7016 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7016»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7016», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use provision Covered Defense Telecommunications Equipment or Services—Representation", refs := [⟨UsLaw.Cfr.T48.«s204.2105», "a", some 0⟩], quote := "use the following provision: Covered" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7017 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7017»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7017», "", none⟩, rules := [{ kind := .exemption, who := "Offeror", what := "not complete representation in this provision", cond := ["represented does not provide covered defense equipment"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7016», "", none⟩], quote := "The Offeror is not required to complete" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7018 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7018»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7018», "", none⟩, rules := [] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7019 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7019»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7019», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use provision as prescribed in 204.7304(d)", refs := [⟨UsLaw.Cfr.T48.«s204.7304», "d", some 3⟩], quote := "As prescribed in 204.7304(d), use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7020 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7020», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause as prescribed in 204.7304(e)", refs := [⟨UsLaw.Cfr.T48.«s204.7304», "e", some 4⟩], quote := "As prescribed in 204.7304(e), use the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7021 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7021»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "", none⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "use Contractor Compliance With CMMC Level Requirements clause", refs := [⟨UsLaw.Cfr.T48.«s204.7504», "a", some 0⟩], quote := "use the following clause" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a", some 0⟩, rules := [{ kind := .definition, who := "Controlled unclassified information", what := "information Government creates or possesses or entity creates under law", refs := [⟨UsLaw.Cfr.T32.«s2002.4», "h", some 7⟩], quote := "Controlled unclassified information means information" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "Current", what := "status not older than 180 days with no changes and affirmation", scope := "Conditional Level 2 assessments", refs := [⟨UsLaw.Cfr.T32.«s170.16», "", none⟩, ⟨UsLaw.Cfr.T32.«s170.17», "", none⟩, ⟨UsLaw.Cfr.T32.«s170.4», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/i/A", some 3⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/i/B", some 4⟩], quote := "Not older than 180 days" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/i/A", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/i/B", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/ii", some 5⟩, rules := [{ kind := .definition, who := "Current", what := "status not older than 180 days with no changes and affirmation", scope := "Conditional Level 3 assessments", refs := [⟨UsLaw.Cfr.T32.«s170.18», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/ii/A", some 6⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/ii/B", some 7⟩], quote := "Not older than 180 days" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/ii/A", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/1/ii/B", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/i", some 9⟩, rules := [{ kind := .definition, who := "Current", what := "status not older than 1 year with no changes and affirmation", scope := "Final Level 1", refs := [⟨UsLaw.Cfr.T32.«s170.15», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/i/A", some 10⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/i/B", some 11⟩], quote := "Not older than 1 year" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/i/A", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/i/B", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/ii", some 12⟩, rules := [{ kind := .definition, who := "Current", what := "status not older than 3 years with no changes and affirmation", scope := "Final Level 2 assessments", refs := [⟨UsLaw.Cfr.T32.«s170.16», "", none⟩, ⟨UsLaw.Cfr.T32.«s170.17», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/ii/A", some 13⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/ii/B", some 14⟩], quote := "Not older than 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/ii/A", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/ii/B", some 14⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/iii", some 15⟩, rules := [{ kind := .definition, who := "Current", what := "status not older than 3 years with no changes and affirmation", scope := "Final Level 3 assessments", refs := [⟨UsLaw.Cfr.T32.«s170.18», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/iii/A", some 16⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/iii/B", some 17⟩], quote := "Not older than 3 years" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/iii/A", some 16⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/2/iii/B", some 17⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/3", some 18⟩, rules := [{ kind := .definition, who := "Current", what := "affirmation not older than 1 year with no changes in compliance", scope := "affirmation of continuous compliance", refs := [⟨UsLaw.Cfr.T32.«s170.22», "", none⟩], quote := "not older than 1 year with" },
-        { kind := .definition, who := "Cybersecurity Maturity Model Certification (CMMC) status", what := "result of meeting or exceeding minimum required score for corresponding assessment", quote := "Cybersecurity Maturity Model Certification (CMMC) status means" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/4", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/5", some 20⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/6", some 21⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "a/7", some 22⟩, rules := [{ kind := .definition, who := "Cybersecurity Maturity Model Certification unique identifier (CMMC UID)", what := "10 alpha-numeric characters assigned to assessment and reflected in SPRS", quote := "Cybersecurity Maturity Model Certification unique identifier (CMMC" },
-        { kind := .definition, who := "Federal contract information (FCI)", what := "information not intended for public release provided or generated under contract", quote := "Federal contract information (FCI) means information" },
-        { kind := .definition, who := "Plan of action and milestones", what := "document identifying tasks to be accomplished and detailing required resources", refs := [⟨UsLaw.Cfr.T32.«s170.21», "", none⟩], quote := "Plan of action and milestones means a" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "b", some 23⟩, rules := [{ kind := .other, who := "Cybersecurity Maturity Model Certification (CMMC)", what := "framework assessing contractor compliance with applicable information security protections", quote := "The Cybersecurity Maturity Model Certification (CMMC)" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "c", some 24⟩, rules := [{ kind := .other, who := "DoD", what := "assessments will not duplicate efforts from other comparable DoD assessment", exc := ["reassessment may be necessary in rare circumstances"], quote := "The CMMC assessments will not duplicate" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "d", some 25⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "d/1/i", some 27⟩, rules := [{ kind := .duty, who := "Contractor", what := "maintain current CMMC status at required level or higher", quote := "Have and maintain for the duration" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "d/1/ii", some 28⟩, rules := [{ kind := .duty, who := "Contractor", what := "consult 32 CFR 170.23 and flow down correct CMMC level", refs := [⟨UsLaw.Cfr.T32.«s170.23», "", none⟩], quote := "Consult 32 CFR 170.23 related" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "d/2", some 29⟩, rules := [{ kind := .duty, who := "Contractor", what := "only process store or transmit FCI or CUI on compliant systems", refs := [⟨UsLaw.Cfr.T48.«s252.204-7021», "d/1", some 26⟩], quote := "Only process, store, or transmit FCI" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "d/3", some 30⟩, rules := [{ kind := .duty, who := "Contractor", what := "complete annually and maintain current affirmation of compliance in SPRS", refs := [⟨UsLaw.Cfr.T32.«s170.4», "", none⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "d/1", some 26⟩], quote := "Complete on an annual basis, and" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "d/4", some 31⟩, rules := [{ kind := .duty, who := "Contractor", what := "ensure subcontractors and suppliers complete and maintain annual affirmation", refs := [⟨UsLaw.Cfr.T32.«s170.4», "", none⟩], quote := "Ensure all subcontractors and suppliers complete" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "d/5", some 32⟩, rules := [{ kind := .duty, who := "Contractor", what := "close out plan of action and milestones to achieve Final status", cond := ["Contractor has CMMC Status of Conditional"], refs := [⟨UsLaw.Cfr.T32.«s170.21», "", none⟩], quote := "successfully close out a valid plan" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "e", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "e/1", some 34⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "e/1/i", some 35⟩, rules := [{ kind := .duty, who := "Contractor", what := "submit SPRS CMMC UIDs for covered information systems to Contracting Officer", quote := "The CMMC UID(s) issued by" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "e/1/ii", some 36⟩, rules := [{ kind := .duty, who := "Contractor", what := "submit any changes in CMMC UIDs generated in SPRS", quote := "Any changes in the CMMC UIDs" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "e/2", some 37⟩, rules := [{ kind := .duty, who := "Contractor", what := "enter into SPRS results of current self-assessment for each applicable UID", exc := ["covered by C3PAO or DIBCAC assessment"], quote := "Enter into SPRS the results of" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "e/3", some 38⟩, rules := [{ kind := .duty, who := "Contractor", what := "complete in SPRS annually and maintain current affirmation of continuous compliance", refs := [⟨UsLaw.Cfr.T32.«s170.4», "", none⟩], quote := "Complete in SPRS on an annual" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "f", some 39⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "f/1", some 40⟩, rules := [{ kind := .duty, who := "Contractor", what := "insert clause substance in subcontracts requiring processing, storing, or transmitting FCI/CUI", exc := ["commercially available off-the-shelf items"], refs := [⟨UsLaw.Cfr.T48.«s252.204-7021», "f", some 39⟩, ⟨UsLaw.Cfr.T48.«s252.204-7021», "e/1", some 34⟩], quote := "Insert the substance of this clause" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7021», "f/2", some 41⟩, rules := [{ kind := .duty, who := "Contractor", what := "ensure subcontractor has current CMMC certificate or status prior to award", refs := [⟨UsLaw.Cfr.T32.«s170.23», "", none⟩], quote := "ensure that the subcontractor has a" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s252_204_7022 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7022»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7022», "", none⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "use Expediting Contract Closeout clause", refs := [⟨UsLaw.Cfr.T48.«s204.804-70», "", none⟩], quote := "use the following clause" },
-        { kind := .duty, who := "Government and Contractor", what := "mutually agree on residual dollar amount remaining on contract", when := "conclusion of all applicable closeout requirements", refs := [⟨UsLaw.Cfr.T48.«s4.804», "", none⟩], quote := "mutually agree on the residual dollar" },
-        { kind := .duty, who := "Government and Contractor", what := "waive payment of any residual dollar amount of $1,000 or less", amt := "<= $1000", quote := "agree to waive payment of any" },
-        { kind := .definition, who := "residual dollar amount", what := "money owed to either party at end and resulting from contract", exc := ["connected with taxation or violation of law or regulation"], quote := "A residual dollar amount includes all" },
-        { kind := .permission, who := "Government and Contractor", what := "consider offsets across multiple contracts or orders", scope := "determining residual dollar amounts", quote := "offsets (e.g., across multiple contracts or" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7023 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7023»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7023», "", none⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "use Reporting Requirements for Contracted Services-Basic clause", refs := [⟨UsLaw.Cfr.T48.«s204.1705», "a/i", some 1⟩, ⟨UsLaw.Cfr.T48.«s204.1705», "a/ii", some 8⟩], quote := "use the following clause: Reporting Requirements" },
-        { kind := .definition, who := "First-tier subcontract", what := "subcontract awarded directly by contractor to acquire services for prime contract", scope := "Basic clause", quote := "First-tier subcontract means a subcontract awarded" },
-        { kind := .duty, who := "Contractor", what := "report annually on services performed during preceding Government fiscal year", when := "annually by October 31", scope := "Basic clause", quote := "report annually, by October 31" },
-        { kind := .duty, who := "Contractor", what := "report total dollar amount invoiced and direct labor hours expended", scope := "Basic clause", quote := "report the following information for the" },
-        { kind := .other, who := "Government", what := "review reported information for reasonableness and consistency with contract information", scope := "Basic clause", quote := "review the Contractor's reported information for" },
-        { kind := .duty, who := "Government", what := "notify Contractor if revisions to reported information are warranted", scope := "Basic clause", quote := "Government will notify the Contractor" },
-        { kind := .duty, who := "Contractor", what := "revise reported information or provide supporting rationale upon notification", scope := "Basic clause", quote := "revise the reported information or provide" },
-        { kind := .duty, who := "Contracting Officer", what := "use Reporting Requirements for Contracted Services-Alternate I clause", refs := [⟨UsLaw.Cfr.T48.«s204.1705», "a/i", some 1⟩, ⟨UsLaw.Cfr.T48.«s204.1705», "a/iii", some 9⟩], quote := "use the following clause, which substitutes" },
-        { kind := .definition, who := "First-tier subcontract", what := "subcontract awarded directly by contractor to acquire services for prime contract", scope := "Alternate I clause", quote := "First-tier subcontract means a subcontract awarded directly" },
-        { kind := .duty, who := "Contractor", what := "report annually on services performed for each order exceeding $3 million", cond := ["services in specified acquisition portfolio groups"], when := "annually by October 31", amt := "> $3000000", scope := "Alternate I clause", quote := "report annually, by October 31, at" },
-        { kind := .duty, who := "Contractor", what := "report total dollar amount invoiced and direct labor hours for order", scope := "Alternate I clause", quote := "report the following information for the order" },
-        { kind := .other, who := "Government", what := "review Contractor reported information for reasonableness and consistency", scope := "Alternate I clause", quote := "review the Contractor's reported information for reasonableness" },
-        { kind := .duty, who := "Government", what := "notify Contractor if revisions to reported information are warranted", scope := "Alternate I clause", quote := "Government will notify the Contractor. Upon" },
-        { kind := .duty, who := "Contractor", what := "revise reported information or provide supporting rationale upon notification", scope := "Alternate I clause", quote := "revise the reported information or provide the" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7024 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7024»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7024», "", none⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "use Notice on the Use of the SPRS provision", refs := [⟨UsLaw.Cfr.T48.«s204.7604», "", none⟩], quote := "use the following provision" },
-        { kind := .definition, who := "Item risk", what := "probability that product will introduce performance risk resulting in loss", quote := "Item risk means the probability that" },
-        { kind := .definition, who := "Price risk", what := "measure of whether proposed price is consistent with historical prices", quote := "Price risk means a measure of" },
-        { kind := .definition, who := "Supplier risk", what := "probability that award subjects procurement to unsuccessful performance or supply chain risk", refs := [⟨UsLaw.Cfr.T48.«s239.7301», "", none⟩], quote := "Supplier risk means the probability that" },
-        { kind := .other, who := "DoD", what := "evaluate Quoter or Offeror performance using Supplier Performance Risk System", quote := "Supplier Performance Risk System (SPRS), available" },
-        { kind := .duty, who := "Contracting Officer", what := "consider SPRS risk assessments during evaluation of quotations or offers", quote := "consider SPRS risk assessments during the" },
-        { kind := .right, who := "Quoters or Offerors", what := "access SPRS risk assessment classifications for own entity", quote := "granted access to SPRS for their" },
-        { kind := .permission, who := "Contracting Officer", what := "consider any other available and relevant information when evaluating", quote := "consider any other available and relevant" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_204_7025 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.204-7025»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7025», "", none⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "use Notice of CMMC Level Requirements provision", refs := [⟨UsLaw.Cfr.T48.«s204.7504», "b", some 3⟩], quote := "use the following provision" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7025», "a", some 0⟩, rules := [{ kind := .definition, who := "CUI, current, CMMC status, CMMC UID, FCI, Plan of action and milestones", what := "definitions given in DFARS 252.204-7021 clause", refs := [⟨UsLaw.Cfr.T48.«s252.204-7021», "", none⟩], quote := "have the meaning given in the" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7025», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Offeror", what := "required CMMC level or higher applies prior to award for systems", quote := "This CMMC level, or higher (see" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7025», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Offeror", what := "ineligible for award lacking current CMMC status and affirmation in SPRS", refs := [⟨UsLaw.Cfr.T48.«s252.204-7025», "b/1", some 2⟩, ⟨UsLaw.Cfr.T48.«s252.204-7025», "b/2/i", some 4⟩, ⟨UsLaw.Cfr.T48.«s252.204-7025», "b/2/ii", some 5⟩], quote := "will not be eligible for award" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7025», "b/2/i", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7025», "b/2/ii", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7025», "c", some 6⟩, rules := [{ kind := .duty, who := "Offeror", what := "close out valid plan of action and milestones to achieve Final status", cond := ["Offeror has CMMC Status of Conditional"], refs := [⟨UsLaw.Cfr.T32.«s170.21», "", none⟩], quote := "successfully close out a valid plan" }] },
-      { loc := ⟨UsLaw.Cfr.T48.«s252.204-7025», "d", some 7⟩, rules := [{ kind := .duty, who := "Offeror", what := "provide SPRS CMMC UIDs in proposal and update list when generated", quote := "provide, in the proposal, the CMMC" }] }],
-    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6, some 7] }
-
-noncomputable def c_s252_205_7000 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.205-7000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.205-7000», "", none⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "use Provision of Information to Cooperative Agreement Holders clause", refs := [⟨UsLaw.Cfr.T48.«s205.470», "", none⟩], quote := "use the following clause" },
-        { kind := .definition, who := "Cooperative agreement holder", what := "entity having agreement with USD(A&S) to furnish procurement technical assistance", refs := [⟨UsLaw.Usc.T25.«s5304», "l", some 13⟩, ⟨UsLaw.Usc.T25.«s1452», "e", some 4⟩, ⟨UsLaw.Usc.T10.«s4951», "", none⟩], quote := "Cooperative agreement holder means a State" },
-        { kind := .duty, who := "Contractor", what := "provide requesting cooperative agreement holders list of subcontracting employees or offices", quote := "provide cooperative agreement holders, upon their" },
-        { kind := .exemption, who := "Contractor", what := "need not provide listing to particular holder more frequently than annually", quote := "need not provide the listing to" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_206_7000 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.206-7000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.206-7000», "", none⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "use Domestic Source Restriction provision", refs := [⟨UsLaw.Cfr.T48.«s206.302-3-70», "", none⟩], quote := "use the following provision" },
-        { kind := .effect, who := "solicitation", what := "restricted to domestic sources", refs := [⟨UsLaw.Usc.T10.«s3204», "a/3", some 3⟩], quote := "This solicitation is restricted to domestic" },
-        { kind := .effect, who := "Foreign sources", what := "not eligible for award", exc := ["Canadian sources"], quote := "Foreign sources, except Canadian sources, are" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_208_7000 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.208-7000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.208-7000», "", none⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "use Intent to Furnish Precious Metals as GFM clause", refs := [⟨UsLaw.Cfr.T48.«s208.7305», "a", some 0⟩], quote := "use the following clause" },
-        { kind := .effect, who := "Government", what := "intends to furnish precious metals if in Government's best interest", quote := "intends to furnish precious metals required" },
-        { kind := .duty, who := "Government", what := "furnish silver", cond := ["quantity required is 100 troy ounces or more"], amt := ">= 100 troy ounces", quote := "use of Government-furnished silver is mandatory" },
-        { kind := .duty, who := "Offeror", what := "cite required precious metals type quantity and NSN and nomenclature", quote := "cite the type (silver, gold, platinum" },
-        { kind := .duty, who := "Offeror", what := "submit two prices for deliverable item containing precious metals", quote := "submit two prices for each deliverable" },
-        { kind := .duty, who := "Contractor", what := "insert clause in solicitations for subcontracts and purchase orders", exc := ["Contractor knows item contains no precious metals"], refs := [⟨UsLaw.Cfr.T48.«s252.208-7000», "", none⟩], quote := "insert this clause, including this paragraph" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7002 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7002», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use provision Disclosure of Ownership or Control by a Foreign Government", refs := [⟨UsLaw.Cfr.T48.«s209.104-70», "", none⟩], quote := "As prescribed in 209.104-70, use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7004 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7004»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7004», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use clause Subcontracting With Firms Owned by State Sponsor of Terrorism", refs := [⟨UsLaw.Cfr.T48.«s209.409», "", none⟩], quote := "As prescribed in 209.409, use the following clause:" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7006 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7006»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7006», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use provision Limitations on Contractors Acting as Lead System Integrators", refs := [⟨UsLaw.Cfr.T48.«s209.570-4», "a", some 0⟩], quote := "As prescribed in 209.570-4(a), use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7007 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7007», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use clause Prohibited Financial Interests for Lead System Integrators", refs := [⟨UsLaw.Cfr.T48.«s209.570-4», "b", some 1⟩], quote := "As prescribed in 209.570-4(b), use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7008 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7008»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7008», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use provision Notice of Prohibition Relating to Organizational Conflict of Interest", refs := [⟨UsLaw.Cfr.T48.«s209.571-8», "a", some 0⟩], quote := "As prescribed in 209.571-8(a), use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7009 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7009», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use clause Organizational Conflict of Interest—Major Defense Acquisition Program", refs := [⟨UsLaw.Cfr.T48.«s209.571-8», "b", some 1⟩], quote := "As prescribed in 209.571-8(b), use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7010 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7010», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use clause Critical Safety Items", refs := [⟨UsLaw.Cfr.T48.«s209.270-5», "", none⟩], quote := "As prescribed in 209.270-5, use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7011 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7011»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7011», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use provision Representation for Restriction on Certain Higher Education Institutions", refs := [⟨UsLaw.Cfr.T48.«s209.170-4», "", none⟩], quote := "As prescribed in 209.170-4, use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_209_7012 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.209-7012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.209-7012», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use provision Conflicts of Interest in Consulting Services—Certification", quote := "As prescribed in 209.572(e), use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_211_7002 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.211-7002»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.211-7002», "", none⟩, rules := [{ kind := .procedure, who := "contracting officer", what := "use provision Availability for Examination of Specifications and Other Documents", refs := [⟨UsLaw.Cfr.T48.«s211.204», "c", some 0⟩], quote := "As prescribed in 211.204(c), use the following" }] }],
-    worded := [none] }
-
-noncomputable def c_s252_211_7003 : Coverage :=
-  { sec := UsLaw.Cfr.T48.«s252.211-7003»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T48.«s252.211-7003», "", none⟩, rules := [{ kind := .duty, who := "contracting officer", what := "use clause Item Unique Identification and Valuation", refs := [⟨UsLaw.Cfr.T48.«s211.274-5», "a", some 0⟩], quote := "As prescribed in 211.274-5(a), use the following clause:" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s246_270_4, c_s246_370, c_s246_401, c_s246_402, c_s246_404, c_s246_406, c_s246_407, c_s246_408_70, c_s246_408_71, c_s246_470_1, c_s246_470_2, c_s246_471, c_s246_472, c_s246_504, c_s246_601, c_s246_702_70, c_s246_704, c_s246_705, c_s246_706, c_s246_708, c_s246_710, c_s246_710_70, c_s246_870_0, c_s246_870_1, c_s246_870_2, c_s246_870_3, c_s247_001, c_s247_101, c_s247_200, c_s247_206, c_s247_207, c_s247_270_1, c_s247_270_2, c_s247_270_3, c_s247_270_4, c_s247_271_1, c_s247_271_2, c_s247_271_3, c_s247_301, c_s247_301_70, c_s247_301_71, c_s247_305_10, c_s247_370, c_s247_371, c_s247_372, c_s247_570, c_s247_571, c_s247_572, c_s247_573, c_s247_574, c_s249_105_1, c_s249_105_2, c_s249_109_7, c_s249_109_70, c_s249_110, c_s249_501_70, c_s249_7000, c_s249_7001, c_s249_7003, c_s249_7004, c_s250_100, c_s250_101_2_70, c_s250_101_3, c_s250_102_1, c_s250_102_1_70, c_s250_102_2, c_s250_103_3, c_s250_103_5, c_s250_103_6, c_s250_104_3_70, c_s251_101, c_s251_102, c_s251_107, c_s251_202, c_s251_205, c_s252_101, c_s252_103, c_s252_201_7000, c_s252_203_7000, c_s252_203_7001, c_s252_203_7002, c_s252_203_7003, c_s252_203_7004, c_s252_203_7005, c_s252_204_7000, c_s252_204_7002, c_s252_204_7003, c_s252_204_7004, c_s252_204_7006, c_s252_204_7007, c_s252_204_7008, c_s252_204_7009, c_s252_204_7010, c_s252_204_7012, c_s252_204_7014, c_s252_204_7015, c_s252_204_7016, c_s252_204_7017, c_s252_204_7018, c_s252_204_7019, c_s252_204_7020, c_s252_204_7021, c_s252_204_7022, c_s252_204_7023, c_s252_204_7024, c_s252_204_7025, c_s252_205_7000, c_s252_206_7000, c_s252_208_7000, c_s252_209_7002, c_s252_209_7004, c_s252_209_7006, c_s252_209_7007, c_s252_209_7008, c_s252_209_7009, c_s252_209_7010, c_s252_209_7011, c_s252_209_7012, c_s252_211_7002, c_s252_211_7003]
+noncomputable def all : List Coverage := [c_s247_305_10, c_s247_370, c_s247_371, c_s247_372, c_s247_570, c_s247_571, c_s247_572, c_s247_573, c_s247_574, c_s249_105_1, c_s249_105_2, c_s249_109_7, c_s249_109_70, c_s249_110, c_s249_501_70, c_s249_7000, c_s249_7001, c_s249_7003, c_s249_7004, c_s25_000, c_s25_001, c_s25_002, c_s25_003, c_s25_100, c_s25_1001, c_s25_1002, c_s25_1003, c_s25_101, c_s25_102, c_s25_103, c_s25_104, c_s25_105, c_s25_106, c_s25_1101, c_s25_1102, c_s25_1103, c_s25_200, c_s25_201, c_s25_202, c_s25_203, c_s25_204, c_s25_205, c_s25_206, c_s25_301_1, c_s25_301_2, c_s25_301_3, c_s25_301_4, c_s25_302_1, c_s25_302_2, c_s25_302_3, c_s25_302_4, c_s25_302_5, c_s25_302_6, c_s25_400, c_s25_401, c_s25_402, c_s25_403, c_s25_404, c_s25_405, c_s25_406, c_s25_407, c_s25_408, c_s25_501, c_s25_502, c_s25_503, c_s25_504, c_s25_504_1, c_s25_504_2, c_s25_504_3, c_s25_504_4, c_s25_600, c_s25_601, c_s25_602_1, c_s25_602_2, c_s25_603, c_s25_604, c_s25_605, c_s25_606, c_s25_607, c_s25_700, c_s25_701, c_s25_702_1, c_s25_702_2, c_s25_702_3, c_s25_702_4, c_s25_703_1, c_s25_703_2, c_s25_703_3, c_s25_703_4, c_s25_801, c_s25_802, c_s25_900, c_s25_901, c_s25_902, c_s25_903, c_s250_100, c_s250_101_2_70, c_s250_101_3, c_s250_102_1, c_s250_102_1_70, c_s250_102_2, c_s250_103_3, c_s250_103_5, c_s250_103_6, c_s250_104_3_70, c_s2501_101, c_s2501_102, c_s2501_103, c_s2501_104_1, c_s2501_104_2, c_s2501_403, c_s2501_404, c_s2501_601, c_s2501_602_1, c_s2509_400, c_s2509_403, c_s2509_405_1, c_s2509_405_2, c_s2509_406_1, c_s2509_406_3]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s246_270_4, c_s246_370, c_s246_401, c_s246_402, c_s246_404, c_s246_406, c_s246_407, c_s246_408_70, c_s246_408_71, c_s246_470_1, c_s246_470_2, c_s246_471, c_s246_472, c_s246_504, c_s246_601, c_s246_702_70, c_s246_704, c_s246_705, c_s246_706, c_s246_708, c_s246_710, c_s246_710_70, c_s246_870_0, c_s246_870_1, c_s246_870_2, c_s246_870_3, c_s247_001, c_s247_101, c_s247_200, c_s247_206, c_s247_207, c_s247_270_1, c_s247_270_2, c_s247_270_3, c_s247_270_4, c_s247_271_1, c_s247_271_2, c_s247_271_3, c_s247_301, c_s247_301_70, c_s247_301_71, c_s247_305_10, c_s247_370, c_s247_371, c_s247_372, c_s247_570, c_s247_571, c_s247_572, c_s247_573, c_s247_574, c_s249_105_1, c_s249_105_2, c_s249_109_7, c_s249_109_70, c_s249_110, c_s249_501_70, c_s249_7000, c_s249_7001, c_s249_7003, c_s249_7004, c_s250_100].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s250_101_2_70, c_s250_101_3, c_s250_102_1, c_s250_102_1_70, c_s250_102_2, c_s250_103_3, c_s250_103_5, c_s250_103_6, c_s250_104_3_70, c_s251_101, c_s251_102, c_s251_107, c_s251_202, c_s251_205, c_s252_101, c_s252_103, c_s252_201_7000, c_s252_203_7000, c_s252_203_7001, c_s252_203_7002, c_s252_203_7003, c_s252_203_7004, c_s252_203_7005, c_s252_204_7000, c_s252_204_7002, c_s252_204_7003, c_s252_204_7004, c_s252_204_7006, c_s252_204_7007, c_s252_204_7008, c_s252_204_7009, c_s252_204_7010, c_s252_204_7012, c_s252_204_7014, c_s252_204_7015, c_s252_204_7016, c_s252_204_7017, c_s252_204_7018, c_s252_204_7019, c_s252_204_7020, c_s252_204_7021, c_s252_204_7022, c_s252_204_7023, c_s252_204_7024, c_s252_204_7025, c_s252_205_7000, c_s252_206_7000, c_s252_208_7000, c_s252_209_7002, c_s252_209_7004, c_s252_209_7006, c_s252_209_7007, c_s252_209_7008, c_s252_209_7009, c_s252_209_7010, c_s252_209_7011, c_s252_209_7012, c_s252_211_7002, c_s252_211_7003].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s247_305_10, c_s247_370, c_s247_371, c_s247_372, c_s247_570, c_s247_571, c_s247_572, c_s247_573, c_s247_574, c_s249_105_1, c_s249_105_2, c_s249_109_7, c_s249_109_70, c_s249_110, c_s249_501_70, c_s249_7000, c_s249_7001, c_s249_7003, c_s249_7004, c_s25_000, c_s25_001, c_s25_002, c_s25_003, c_s25_100, c_s25_1001, c_s25_1002, c_s25_1003, c_s25_101, c_s25_102, c_s25_103, c_s25_104, c_s25_105, c_s25_106, c_s25_1101, c_s25_1102, c_s25_1103, c_s25_200, c_s25_201, c_s25_202].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s25_203, c_s25_204, c_s25_205, c_s25_206, c_s25_301_1, c_s25_301_2, c_s25_301_3, c_s25_301_4, c_s25_302_1, c_s25_302_2, c_s25_302_3, c_s25_302_4, c_s25_302_5, c_s25_302_6, c_s25_400, c_s25_401, c_s25_402, c_s25_403, c_s25_404, c_s25_405, c_s25_406, c_s25_407, c_s25_408, c_s25_501, c_s25_502, c_s25_503, c_s25_504, c_s25_504_1, c_s25_504_2, c_s25_504_3, c_s25_504_4, c_s25_600, c_s25_601, c_s25_602_1, c_s25_602_2, c_s25_603, c_s25_604, c_s25_605, c_s25_606, c_s25_607, c_s25_700, c_s25_701, c_s25_702_1, c_s25_702_2, c_s25_702_3, c_s25_702_4, c_s25_703_1, c_s25_703_2, c_s25_703_3, c_s25_703_4].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s25_801, c_s25_802, c_s25_900, c_s25_901, c_s25_902, c_s25_903, c_s250_100, c_s250_101_2_70, c_s250_101_3, c_s250_102_1, c_s250_102_1_70, c_s250_102_2, c_s250_103_3, c_s250_103_5, c_s250_103_6, c_s250_104_3_70, c_s2501_101, c_s2501_102, c_s2501_103, c_s2501_104_1, c_s2501_104_2, c_s2501_403, c_s2501_404, c_s2501_601, c_s2501_602_1, c_s2509_400, c_s2509_403, c_s2509_405_1, c_s2509_405_2, c_s2509_406_1, c_s2509_406_3].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T48.N18

@@ -3,7 +3,9 @@
     python3 gen_struct.py <build dir> <lean package dir> [--only usc:5,cfr:1]
 
 Structure: UsLaw/{Usc,Cfr}/T<n>/S<k>.lean, one `Sec` per section (every subdivision path with its status), 300 sections
-a file. References: UsLaw/{Usc,Cfr}/T<n>/R<k>.lean, the sound cross-references of that title (the ones check.py did not
+a file, sorted by index key and number, each file with its part of the title's index (`IndexPart`, checked against the
+file's sections when it is built); UsLaw/{Usc,Cfr}/T<n>/Index.lean joins the parts (`Index`); A<k>.lean holds CFR
+appendices and Code sections numbered by public law, which the index does not cover. References: UsLaw/{Usc,Cfr}/T<n>/R<k>.lean, the sound cross-references of that title (the ones check.py did not
 report), 120 to a definition, each definition with a `decide` theorem that every reference in it is sound; a file imports
 only the structure files its references need. Writes build/lean_index.json (section id -> Lean name and module) for the
 rule and fault generators.
@@ -48,17 +50,39 @@ def want(corpus, title):
 
 
 # ---------- sections ----------
-def write_secs(corpus, title, secs):
-    """secs: list of (sid, status, [(path, status)])"""
+def key_of(corpus, num):
+    """The key a section number is filed under in the title's index (as `UsLaw.keyOf`): its part in the CFR (the
+    characters before the point), its leading digits in the Code."""
+    if corpus == "cfr":
+        return num.split(".", 1)[0]
+    return re.match(r"\d*", num).group(0)
+
+
+index_parts = {}    # "corpus:title" -> {"pfx", "parts": [[first key, last key], ...]} for the fault generator
+
+
+def write_secs(corpus, title, secs, series="S"):
+    """secs: list of (sid, status, [(path, status)]). Series S holds the sections of the title, sorted by key and number,
+    each file with its part of the title's index (checked against the file's sections when it is built); series A
+    holds what the index does not cover (CFR appendices, Code sections numbered by public law)."""
     ns = f"UsLaw.{corpus.capitalize()}.T{title}"
     d = L / "UsLaw" / corpus.capitalize() / f"T{title}"
     d.mkdir(parents=True, exist_ok=True)
-    for k in range(0, len(secs), PER_FILE):
-        mod = f"{ns}.S{k // PER_FILE}"
-        lines = ["import UsLaw.Kernel.Basic", "", f"namespace {ns}", "open UsLaw", ""]
-        for sid, st, subs in secs[k:k + PER_FILE]:
-            num = sid.rsplit("/s", 1)[1] if "/app-" not in sid else sid.rsplit("/", 1)[1]
-            name = lname(num) if "/app-" not in sid else "«" + sid.split("/", 4)[4].replace("«", "").replace("»", "") + "»"
+    pfx = f"/us/{corpus}/t{title}/s"
+    chunks = [secs[k:k + PER_FILE] for k in range(0, len(secs), PER_FILE)]
+    parts = []
+    for c, chunk in enumerate(chunks):
+        mod = f"{ns}.{series}{c}"
+        lines = ["import UsLaw.Kernel.Basic"] + (["import UsLaw.Kernel.Index"] if series == "S" else []) + \
+                ["", f"namespace {ns}", "open UsLaw", ""]
+        names = []
+        for sid, st, subs in chunk:
+            if series == "S":
+                num = sid.split("/", 4)[4][1:]
+                name = lname(num)
+            else:
+                name = "«" + sid.split("/", 4)[4].replace("«", "").replace("»", "") + "»"
+            names.append(name)
             body = ", ".join(f"({lit(p)}, {STATUS.get(s, '.unknown')})" for p, s in subs)
             lines.append(f"noncomputable def {name} : Sec := ⟨{lit(sid)}, {STATUS.get(st, '.unknown')}, [{body}]⟩")
             index[canon(sid)] = (f"{ns}.{name}", mod)
@@ -70,25 +94,65 @@ def write_secs(corpus, title, secs):
                 if ps == "in-force":
                     pl.setdefault(pp, i)
             pos_first[canon(sid)], pos_live[canon(sid)] = pf, pl
+        if series == "S":
+            groups = []
+            for sid, _, _ in chunk:
+                num = sid.split("/", 4)[4][1:]
+                k = key_of(corpus, num)
+                if not groups or groups[-1][0] != k:
+                    groups.append((k, []))
+                groups[-1][1].append(num)
+            prev = chunks[c - 1][-1][0] if c > 0 else ""
+            nxt = chunks[c + 1][0][0] if c + 1 < len(chunks) else ""
+            gl = ", ".join(f"⟨{lit(k)}, [{', '.join(lit(n) for n in ns_)}]⟩" for k, ns_ in groups)
+            lines += ["", f"namespace {series}{c}",
+                      "/-- The sections of this file, in the order of the title's index. -/",
+                      f"noncomputable def secs : List Sec := [{', '.join(names)}]",
+                      "/-- This file's part of the title's index: checked against `secs` when the file is built. -/",
+                      f"noncomputable def index : IndexPart := ⟨{'true' if corpus == 'cfr' else 'false'}, {lit(pfx)}, {lit(prev)}, {lit(nxt)}, secs,",
+                      f"  [{gl}], by decide +kernel⟩",
+                      f"end {series}{c}"]
+            parts.append([groups[0][0], groups[-1][0]])
         lines += ["", f"end {ns}", ""]
-        (d / f"S{k // PER_FILE}.lean").write_text("\n".join(lines), encoding="utf-8")
+        (d / f"{series}{c}.lean").write_text("\n".join(lines), encoding="utf-8")
         modules.append(mod)
+    if series == "S" and chunks:
+        index_parts[f"{corpus}:{title}"] = {"pfx": pfx, "parts": parts}
+        out = [f"/-! The index of every section number of the title (in force or not), joined from the parts in its "
+               f"structure files (`IndexPart`), checked when this file is built to run from the title's first section to "
+               f"its last with no file left out. -/", ""]
+        imports = [f"import {ns}.{series}{c}" for c in range(len(chunks))]
+        out = imports + [""] + out + [f"namespace {ns}.Idx", "open UsLaw", "",
+                                      f"noncomputable def index : Index := ⟨{'true' if corpus == 'cfr' else 'false'}, {lit(pfx)},",
+                                      f"  [{', '.join(f'{ns}.{series}{c}.index' for c in range(len(chunks)))}], by decide +kernel⟩",
+                                      "", f"end {ns}.Idx", ""]
+        (d / "Index.lean").write_text("\n".join(out), encoding="utf-8")
+        modules.append(f"{ns}.Index")
+
+
+def sort_secs(corpus, secs):
+    num = lambda sid: sid.split("/", 4)[4][1:]
+    return sorted(secs, key=lambda x: (key_of(corpus, num(x[0])), num(x[0])))
 
 
 # US Code: every section (any status) with every subdivision from ids.tsv; a subdivision under one that is not in
-# force is not in force
+# force is not in force. A section's number begins with a digit (subtitles, '/stA', are containers); a run of
+# repealed sections stated as one element ('§§ 921 to 927', '§§ 1162, 1163') is given by its members, which usc_parse
+# lists one by one; sections the Code numbers by public law (the Title 18 appendix) go to series A.
 usc = defaultdict(lambda: defaultdict(list))
 for line in open(B / "usc/ids.tsv", encoding="utf-8"):
     i, _, st = line.rstrip("\n").partition("\t")
-    m = re.match(r"^/us/usc/t([^/]+)/s([^/]+)(?:/(.*))?$", i)
+    if " " in i or "..." in i:
+        continue
+    m = re.match(r"^/us/usc/t([^/]+)/(s\d[^/]*|pl/[^/]+/[^/]+/s[^/]+)(?:/(.*))?$", i)
     if not m:
         continue
     t, s, rest = m.groups()
-    usc[t][f"/us/usc/t{t}/s{s}"].append((rest or "", st))
+    usc[t][f"/us/usc/t{t}/{s}"].append((rest or "", st))
 for t in sorted(usc, key=lambda x: (len(x), x)):
     if not want("usc", t):
         continue
-    secs = []
+    secs, other = [], []
     for sid, items in usc[t].items():
         own = [st for p, st in items if p == ""]
         st = "in-force" if "in-force" in own else (own[0] if own else "in-force")
@@ -105,12 +169,15 @@ for t in sorted(usc, key=lambda x: (len(x), x)):
             if s == "in-force" and any(status.get("/".join(parts[:j]), "in-force") != "in-force" for j in range(1, len(parts))):
                 s = "repealed" if st == "in-force" else st
             subs.append((p, s))
-        secs.append((sid, st, subs))
-    write_secs("usc", t.lower(), secs)
-    print("usc", t, len(secs), flush=True)
+        (other if "/pl/" in sid else secs).append((sid, st, subs))
+    write_secs("usc", t.lower(), sort_secs("usc", secs))
+    if other:
+        write_secs("usc", t.lower(), other, "A")
+    print("usc", t, len(secs), len(other), flush=True)
 del usc
 
-# CFR: sections and appendices with their paragraphs (all in force: the eCFR prints only current text)
+# CFR: sections (series S, indexed) and appendices (series A) with their paragraphs (all in force: the eCFR prints
+# only current text)
 for f in sorted((B / "cfr").glob("c*.json"), key=lambda p: int(p.stem[1:])):
     d = json.load(open(f, encoding="utf-8"))
     t = d["title"]
@@ -121,49 +188,24 @@ for f in sorted((B / "cfr").glob("c*.json"), key=lambda p: int(p.stem[1:])):
         if p["kind"] == "paragraph":
             m = re.match(r"^(/us/cfr/t\d+/(?:s[^/]+|p[^/]+/app-[^/]+))/(.*)$", p["id"])
             if m:
-                kids[m.group(1)].append((m.group(2), "in-force"))
-    secs, seen = [], set()
+                kids[m.group(1)].append((m.group(2), "reserved" if p.get("reserved") else "in-force"))
+    secs, apps, seen = [], [], set()
     for p in d["provisions"]:
         if p["kind"] in ("section", "appendix") and p["id"] not in seen:
             seen.add(p["id"])
-            secs.append((p["id"], "reserved" if p.get("reserved") else "in-force", kids.get(p["id"], [])))
+            (secs if p["kind"] == "section" else apps).append((p["id"], "reserved" if p.get("reserved") else "in-force", kids.get(p["id"], [])))
             if p["kind"] == "section" and p.get("part"):
                 part_first.setdefault(f"/us/cfr/t{t}/p{p['part']}", canon(p["id"]))
-    write_secs("cfr", t, secs)
-    print("cfr", t, len(secs), flush=True)
+    write_secs("cfr", t, sort_secs("cfr", secs))
+    if apps:
+        write_secs("cfr", t, apps, "A")
+    print("cfr", t, len(secs), len(apps), flush=True)
     del d
 
 struct_out.close()
 (B / "lean_index.json").write_text(json.dumps(index), encoding="utf-8")
 (B / "part_first.json").write_text(json.dumps(part_first), encoding="utf-8")
-nums = defaultdict(list)
-for sid in index:
-    m = re.match(r"^/us/(usc|cfr)/t([^/]+)/s([^/]+)$", sid)
-    if m:
-        nums[(m.group(1), m.group(2).lower())].append(m.group(3))
-def bucket(corpus, num):
-    """The group a section number belongs to: its part in the CFR ("52" for 52.21), its leading number in the Code
-    ("1395" for 1395ww). A proof that a section does not exist then searches one group, not the whole title."""
-    if corpus == "cfr":
-        return num.split(".", 1)[0]
-    m = re.match(r"\d+", num)
-    return m.group(0) if m else num
-
-
-for (corpus, t), ns_ in nums.items():
-    ns = f"UsLaw.{corpus.capitalize()}.T{t}.Idx"
-    groups = defaultdict(set)
-    for x in ns_:
-        groups[bucket(corpus, x)].add(x)
-    word = "part" if corpus == "cfr" else "leading number"
-    out = [f"/-! Every section number of the title (in force or not), as printed in the official edition, grouped by {word}:",
-           f"`«bK»` holds every section number whose {word} is K, `keys` every {word} that has a section. -/", "",
-           f"namespace {ns}", ""]
-    for k in sorted(groups):
-        out.append(f"noncomputable def «b{k}» : List String := [{', '.join(lit(x) for x in sorted(groups[k]))}]")
-    out += ["", f"noncomputable def keys : List String := [{', '.join(lit(k) for k in sorted(groups))}]", "", f"end {ns}", ""]
-    (L / "UsLaw" / corpus.capitalize() / f"T{t}" / "Index.lean").write_text("\n".join(out), encoding="utf-8")
-    modules.append(f"UsLaw.{corpus.capitalize()}.T{t}.Index")
+(B / "index_parts.json").write_text(json.dumps(index_parts), encoding="utf-8")
 
 
 # ---------- references ----------

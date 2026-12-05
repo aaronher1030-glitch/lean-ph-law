@@ -1,1262 +1,1805 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T21.S5
-import UsLaw.Cfr.T21.S6
 import UsLaw.Cfr.T21.S7
 import UsLaw.Cfr.T21.S8
-import UsLaw.Cfr.T40.S49
-import UsLaw.Cfr.T9.S7
-import UsLaw.Usc.T21.S0
-import UsLaw.Usc.T5.S0
+import UsLaw.Cfr.T40.S11
+import UsLaw.Cfr.T40.S12
 
 namespace UsLaw.Rules.Cfr.T21.N64
 open UsLaw
 
-noncomputable def c_s182_6789 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.6789»,
+noncomputable def c_s177_1020 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1020»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.6789», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.6789», "b", some 1⟩, rules := [{ kind := .effect, who := "tetra sodium pyrophosphate", what := "deemed generally recognized as safe", cond := ["used in accordance with GMP"], refs := [⟨UsLaw.Cfr.T21.«s182.6789», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use copolymer in food-contact articles", exc := ["used with food containing alcohol"], refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Acrylonitrile/butadiene/styrene copolymer identified in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "a/1", some 1⟩, rules := [{ kind := .definition, who := "acrylonitrile/butadiene/styrene copolymer", what := "84-89 parts matrix polymer of specified composition", refs := [⟨UsLaw.Cfr.T21.«s177.1020», "a", some 0⟩], quote := "Eighty-four to eighty-nine parts by weight" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "a/2", some 2⟩, rules := [{ kind := .definition, who := "acrylonitrile/butadiene/styrene copolymer", what := "11-16 parts grafted rubber of specified composition", refs := [⟨UsLaw.Cfr.T21.«s177.1020», "a", some 0⟩], quote := "Eleven to sixteen parts by weight of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "b", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use required adjuvant substances", refs := [⟨UsLaw.Cfr.T21.«s177.1020», "a", some 0⟩], quote := "The copolymer identified in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "c/1", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain copolymer nitrogen content between 16-18.5 percent", amt := "16 to 18.5 percent", quote := "Nitrogen content of the copolymer is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "c/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit residual acrylonitrile monomer to 11 ppm", amt := "<=11 ppm", quote := "Residual acrylonitrile monomer content of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "d/1", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit total nonvolatile extractives to 0.0005 mg/sq.in.", amt := "<=0.0005 mg/sq.in.", quote := "Total nonvolatile extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "d/2", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit acrylonitrile monomer extractives to 0.0015 mg/sq.in.", amt := "<=0.0015 mg/sq.in.", quote := "yield not more than 0.0015 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "e", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "ensure acrylonitrile copolymers comply with § 180.22", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "Acrylonitrile copolymers identified in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1020», "f", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "fabricate beverage containers from acrylonitrile copolymers", quote := "not authorized to be used to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s182_6810 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.6810»,
+noncomputable def c_s177_1030 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1030»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.6810», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.6810», "b", some 1⟩, rules := [{ kind := .effect, who := "sodium tripolyphosphate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.6810», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "", none⟩, rules := [{ kind := .permission, who := "article or component", what := "may safely contact specified foods under conditions C-G", exc := ["bottle holds carbonated beverages"], amt := "max 190 °F", quote := "may be safely used as an article" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "a", some 0⟩, rules := [{ kind := .definition, who := "acrylonitrile/butadiene/styrene/methyl methacrylate copolymer", what := "copolymer consisting of specified matrix polymer and grafted rubber", quote := "consists of: (1) 73 to 79 parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "b", some 1⟩, rules := [{ kind := .permission, who := "copolymer", what := "may contain adjuvants required in production, meeting specified limits", amt := "max 800 ppm 2-mercaptoethanol adduct", refs := [⟨UsLaw.Cfr.T21.«s177.1030», "a", some 0⟩], quote := "may contain adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "c/1", some 3⟩, rules := [{ kind := .effect, who := "copolymer", what := "nitrogen content is 13.0 to 16.0 percent", quote := "Nitrogen content of the copolymer is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "c/2", some 4⟩, rules := [{ kind := .effect, who := "finished copolymer articles", what := "residual acrylonitrile monomer content is not more than 11 ppm", amt := "max 11 ppm", quote := "is not more than 11 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "d/1", some 6⟩, rules := [{ kind := .effect, who := "food-contact article", what := "total nonvolatile extractives not to exceed 0.0005 mg/sq in", when := "exposed 10 days at 120 °F", amt := "max 0.0005 mg/sq in", quote := "Total nonvolatile extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "d/2", some 7⟩, rules := [{ kind := .effect, who := "finished food-contact article", what := "yields not more than 0.0025 mg/sq in acrylonitrile monomer", when := "exposed to specified solvents and temperatures", amt := "max 0.0025 mg/sq in", quote := "shall yield not more than 0.0025 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "e", some 8⟩, rules := [{ kind := .duty, who := "acrylonitrile copolymers", what := "comply with provisions of 21 CFR 180.22", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "shall comply with the provisions of § 180.22" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1030», "f", some 9⟩, rules := [{ kind := .prohibition, who := "person", what := "must not use acrylonitrile copolymers to fabricate beverage containers", quote := "are not authorized to be used to fabricate" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s182_70 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.70»,
+noncomputable def c_s177_1040 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1040»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.70», "", none⟩, rules := [{ kind := .effect, who := "listed migrating substances", what := "deemed generally recognized as safe for intended use", refs := [⟨UsLaw.Usc.T21.«s348», "", none⟩], quote := "generally recognized as safe for their" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1040», "", none⟩, rules := [{ kind := .permission, who := "acrylonitrile/styrene copolymers", what := "may be safely used as component of packaging materials", quote := "may be safely used as a component" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1040», "a", some 0⟩, rules := [{ kind := .definition, who := "acrylonitrile/styrene copolymers", what := "basic copolymers meeting specifications prescribed in paragraph (c)", refs := [⟨UsLaw.Cfr.T21.«s177.1040», "c", some 4⟩], quote := "are basic copolymers meeting the specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1040», "b/1", some 2⟩, rules := [{ kind := .permission, who := "copolymers", what := "may contain adjuvants required in production", exc := ["contains mercaptans forming reversible complexes"], refs := [⟨UsLaw.Cfr.T21.«s177.1040», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1040», "c", some 4⟩], quote := "may contain adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1040», "b/2", some 3⟩, rules := [{ kind := .effect, who := "optional adjuvants", what := "condensation polymer of toluene sulfonamide and formaldehyde max 0.15 percent", amt := "max 0.15 pct", scope := "paragraph (c)(1) and (3) copolymers", refs := [⟨UsLaw.Cfr.T21.«s177.1040», "c", some 4⟩], quote := "Condensation polymer of toluene sulfonamide and formaldehyde 0.15 pct maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1040», "c", some 4⟩, rules := [{ kind := .effect, who := "acrylonitrile/styrene copolymers", what := "must conform to specified monomer, nitrogen, extractive, and other limits", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Specifications. Acrylonitrile/styrene copolymers Maximum residual" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1040», "d", some 5⟩, rules := [{ kind := .duty, who := "acrylonitrile copolymers", what := "comply with provisions of 21 CFR 180.22", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "shall comply with the provisions of § 180.22" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1040», "e", some 6⟩, rules := [{ kind := .permission, who := "person", what := "may use copolymer to fabricate beverage containers only if complying with item 3", refs := [⟨UsLaw.Cfr.T21.«s177.1040», "c", some 4⟩], quote := "may be used to fabricate beverage containers only if" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s177_1050 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1050»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "", none⟩, rules := [{ kind := .permission, who := "copolymer", what := "may be safely used as component of bottles for Type VI-B foods", when := "under conditions of use E, F, or G", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be safely used as a component of bottles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "a/1", some 1⟩, rules := [{ kind := .definition, who := "acrylonitrile/styrene copolymer modified with butadiene/styrene elastomer", what := "blend of 82-88 parts matrix copolymer and grafted rubber", quote := "82-88 parts by weight of a matrix copolymer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "a/2", some 2⟩, rules := [{ kind := .definition, who := "grafted rubber", what := "12-18 parts consisting of butadiene/styrene elastomer and graft copolymer", quote := "12-18 parts by weight of a grafted rubber" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "b", some 3⟩, rules := [{ kind := .permission, who := "modified copolymer", what := "may contain adjuvants required in production, subject to dodecylmercaptan limitation", amt := "max 500 ppm dodecylmercaptan", refs := [⟨UsLaw.Cfr.T21.«s177.1050», "a", some 0⟩], quote := "may contain adjuvant substances required in its production" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "c/1", some 5⟩, rules := [{ kind := .effect, who := "modified copolymer", what := "nitrogen content is in range of 17.7-19.8 percent", amt := "17.7-19.8 pct", quote := "Nitrogen content of the modified copolymer is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "c/2", some 6⟩, rules := [{ kind := .effect, who := "matrix copolymer", what := "intrinsic viscosity in butyrolactone is not less than 0.5 dl/g at 35 °C", amt := "min 0.5 dl/g", quote := "Intrinsic viscosity of the matrix copolymer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "c/3", some 7⟩, rules := [{ kind := .effect, who := "modified copolymer articles", what := "residual acrylonitrile monomer content is not more than 11 ppm", amt := "max 11 ppm", quote := "is not more than 11 ppm as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "d", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "d/1", some 9⟩, rules := [{ kind := .effect, who := "modified copolymer", what := "extracted copolymer shall not exceed 2.0 ppm in aqueous extract", when := "100g extracted with 250ml water reflux 2h", amt := "max 2.0 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1050», "d", some 8⟩], quote := "shall not exceed 2.0 ppm in aqueous extract" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "d/2", some 10⟩, rules := [{ kind := .effect, who := "basic copolymer", what := "extracted copolymer shall not exceed 0.5 ppm in n-heptane", when := "100g extracted with 250ml n-heptane reflux 2h", amt := "max 0.5 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1050», "d", some 8⟩], quote := "shall not exceed 0.5 ppm in n-heptane" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "e", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "e/1", some 12⟩, rules := [{ kind := .procedure, who := "tester", what := "test sample consists of eight strips 1/2 in by 4 in by .03 in", quote := "shall be in the form of eight strips" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "e/2", some 13⟩, rules := [{ kind := .procedure, who := "tester", what := "immerse strips in 225 ml 3 percent acetic acid in pressure bottle", quote := "shall be immersed in 225 milliliters" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "e/3", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "seal and heat pressure bottle to 150 °F for 8 days", quote := "is then sealed and heated to 150 °F" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "e/4", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "cool bottle, withdraw solvent sample, analyze for acrylonitrile monomer", amt := "max 0.4 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1050», "e", some 11⟩], quote := "cooled to room temperature. A sample of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "f", some 16⟩, rules := [{ kind := .duty, who := "acrylonitrile copolymers", what := "comply with provisions of 21 CFR 180.22", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "shall comply with the provisions of § 180.22" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1050», "g", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "must not use acrylonitrile copolymers to fabricate beverage containers", quote := "are not authorized to be used to fabricate" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_s177_1060 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1060»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1060», "", none⟩, rules := [{ kind := .permission, who := "n-alkylglutarimide/acrylic copolymers", what := "may safely contact food subject to this section and part 174", quote := "may be safely used as articles or components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1060», "a", some 0⟩, rules := [{ kind := .definition, who := "n-alkylglutarimide/acrylic copolymers", what := "copolymers obtained by reacting permitted substances with monomethylamine", refs := [⟨UsLaw.Cfr.T21.«s177.1010», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1010», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1010», "a/3", some 3⟩], quote := "are copolymers obtained by reaction of substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1060», "b", some 1⟩, rules := [{ kind := .permission, who := "copolymers", what := "may contain optional adjuvant substances required in production", refs := [⟨UsLaw.Cfr.T21.«s177.1060», "a", some 0⟩], quote := "may contain adjuvant substances required in their production" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1060», "c", some 2⟩, rules := [{ kind := .effect, who := "copolymer", what := "maximum nitrogen content shall not exceed 8 percent", amt := "max 8 pct", quote := "Maximum nitrogen content of the copolymer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1060», "d/1", some 4⟩, rules := [{ kind := .effect, who := "n-alkylglutarimide/acrylic copolymers", what := "extractives shall not exceed limitations of 21 CFR 177.1010(b)", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1010», "b", some 11⟩, ⟨UsLaw.Cfr.T21.«s177.1010», "c/2", some 18⟩], quote := "shall yield extractives not to exceed the limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1060», "d/2", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "must not use copolymers as polymer modifiers in vinyl chloride homo- or copolymers", quote := "shall not be used as polymer modifiers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1060», "e", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use in contact with foods except beverages over 8 percent alcohol", cond := ["conditions of use are D, E, F, or G"], exc := ["article composed of vinyl chloride polymers"], refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "are used as articles or components of articles" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6] }
+
+noncomputable def c_s177_1200 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1200»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use cellophane for packaging food", refs := [⟨UsLaw.Cfr.T21.«s177.1200», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1200», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1200», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1200», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s177.1200», "e", some 8⟩], quote := "Cellophane may be safely used for packaging food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "a", some 0⟩, rules := [{ kind := .definition, who := "Cellophane", what := "base sheet from regenerated cellulose with optional substances", quote := "Cellophane consists of a base sheet" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "b/1", some 2⟩, rules := [{ kind := .permission, who := "cellophane manufacturer", what := "include substances generally recognized as safe in food", scope := "base sheet and coating", refs := [⟨UsLaw.Cfr.T21.«s177.1200», "b", some 1⟩], quote := "Substances generally recognized as safe in food." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "b/2", some 3⟩, rules := [{ kind := .permission, who := "cellophane manufacturer", what := "include substances permitted by prior sanction or § 181.22", scope := "base sheet and coating", refs := [⟨UsLaw.Cfr.T21.«s177.1200», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s181.22», "", none⟩], quote := "Substances for which prior approval or sanctions permit" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "b/3", some 4⟩, rules := [{ kind := .permission, who := "cellophane manufacturer", what := "include substances authorized under section 409 regulations", scope := "base sheet and coating", refs := [⟨UsLaw.Cfr.T21.«s177.1200», "b", some 1⟩], quote := "Substances that by any regulation promulgated under section" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "b/4", some 5⟩, rules := [{ kind := .permission, who := "cellophane manufacturer", what := "include substances named and identified in this section", scope := "base sheet and coating", refs := [⟨UsLaw.Cfr.T21.«s177.1200», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1200», "c", some 6⟩], quote := "Substances named in this section and further identified" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "c", some 6⟩, rules := [{ kind := .effect, who := "substances listed in c", what := "permitted in cellophane subject to specified limitations", quote := "List of substances: List of substances Limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "d", some 7⟩, rules := [{ kind := .duty, who := "cellophane manufacturer", what := "ensure optional component meets specific food additive regulation specifications", cond := ["covered by specific regulation"], quote := "must meet any specifications in that regulation." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1200», "e", some 8⟩, rules := [{ kind := .duty, who := "cellophane manufacturer", what := "ensure acrylonitrile copolymers comply with § 180.22", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "Acrylonitrile copolymers identified in this section shall comply" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s177_1210 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use closures with sealing gaskets on food containers", refs := [⟨UsLaw.Cfr.T21.«s177.1210», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1210», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1210», "c", some 7⟩], quote := "Closures with sealing gaskets may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer of closures", what := "manufacture closures from authorized substances and sealing gaskets", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "Closures for food containers are manufactured from substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "b/1", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "formulate gaskets and discs from GRAS substances", refs := [⟨UsLaw.Cfr.T21.«s177.1210», "b", some 1⟩], quote := "Substances generally recognized as safe in food." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "b/2", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "formulate gaskets and discs from prior-sanctioned substances", refs := [⟨UsLaw.Cfr.T21.«s177.1210», "b", some 1⟩], quote := "Substances used in accordance with the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "b/3", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "formulate gaskets and discs from regulated substances", refs := [⟨UsLaw.Cfr.T21.«s177.1210», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "Substances that are the subject of regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "b/4", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "formulate gaskets and discs from listed substances within limits", refs := [⟨UsLaw.Cfr.T21.«s177.1210», "b/5", some 6⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "Substances identified in paragraph (b)(5) of this section" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "b/5", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ listed substances in closure-sealing gaskets subject to limitations", quote := "Substances that may be employed in the manufacture" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1210», "c", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit net chloroform-soluble extractives of closure assembly to specified tolerances", amt := "<= tolerances in table 2", refs := [⟨UsLaw.Cfr.T21.«s175.300», "", none⟩], quote := "yield net chloroform-soluble extractives (corrected for zinc" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s177_1211 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1211»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1211», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use cross-linked polyacrylate copolymers as food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1211», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1211», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1211», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1211», "d", some 5⟩], quote := "Cross-linked polyacrylate copolymers identified in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1211», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1211», "a/1", some 1⟩, rules := [{ kind := .definition, who := "cross-linked polyacrylate copolymers", what := "grafted copolymer of cross-linked sodium polyacrylate (CAS 166164-74-5)", quote := "grafted copolymer of cross-linked sodium polyacrylate identified" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1211», "a/2", some 2⟩, rules := [{ kind := .definition, who := "cross-linked polyacrylate copolymers", what := "acrylic acid copolymerized with cross-linking monomer (CAS 76774-25-9)", quote := "2-propenoic acid, polymer with 2-ethyl-2-(((1-oxo-2-propenyl)oxy)methyl)-1,3-propanediyl di-2-propenoate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1211», "b", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include optional adjuvant substances in copolymers", refs := [⟨UsLaw.Cfr.T21.«s177.1211», "a", some 0⟩], quote := "copolymers identified in paragraph (a) of this section may contain" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1211», "c", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit low molecular weight extractives to 0.15 percent by weight", amt := "<= 0.15 percent", refs := [⟨UsLaw.Cfr.T21.«s177.1211», "a", some 0⟩], quote := "must yield low molecular weight (less than 1,000 Daltons)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1211», "d", some 5⟩, rules := [{ kind := .duty, who := "user", what := "limit use of paragraph (a) copolymers to specified food packaging absorbents", refs := [⟨UsLaw.Cfr.T21.«s177.1211», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1211», "a/2", some 2⟩], quote := "copolymers identified in paragraph (a)(1) of this section are limited" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_1240 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use specified copolymer as food-contact article or component", refs := [⟨UsLaw.Cfr.T21.«s177.1240», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1240», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1240», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1240», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1240», "e", some 7⟩], quote := "Copolymer of 1,4-cyclohexylene dimethylene terephthalate and 1,4-cyclohexylene dimethylene" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "a", some 0⟩, rules := [{ kind := .definition, who := "copolymer", what := "basic polyester from catalytic condensation of specified monomers with optional substances", quote := "copolymer is a basic polyester produced by the catalytic condensation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit optional substances to amount required to accomplish technical effect", quote := "quantity of any optional substance employed in the production" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with specifications of regulations governing employed substances", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "conforms with any specification in such regulation." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "d/1", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ GRAS substances in copolymer production", quote := "Substances generally recognized as safe in food." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "d/2", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ prior-sanctioned substances in copolymer production", quote := "Substances subject to prior sanction or approval" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "d/3", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ substances permitted by regulation for food-contact coatings and film", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "Substances which by regulation in parts 174, 175" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "e/1", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit distilled water extractives to 0.05 percent", amt := "<= 0.05 percent", quote := "yields total extractives not to exceed 0.05 percent." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "e/2", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit ethyl acetate extractives to 0.7 percent", amt := "<= 0.7 percent", quote := "yields total extractives not to exceed 0.7 percent." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1240», "e/3", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit n-hexane extractives to 0.05 percent", amt := "<= 0.05 percent", quote := "yields total extractives not to exceed 0.05 percent." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s177_1310 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use ethylene-acrylic acid copolymers as food-contact components", refs := [⟨UsLaw.Cfr.T21.«s177.1310», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1310», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1310», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1310», "d", some 7⟩], quote := "ethylene-acrylic acid copolymers identified in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "a/1", some 1⟩, rules := [{ kind := .definition, who := "ethylene-acrylic acid copolymers", what := "copolymers containing at most 10 weight-percent acrylic acid units", refs := [⟨UsLaw.Cfr.T21.«s177.1310», "b", some 3⟩], quote := "10 weight-percent of total polymer units derived" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "a/2", some 2⟩, rules := [{ kind := .definition, who := "ethylene-acrylic acid copolymers", what := "copolymers containing at most 25 weight-percent acrylic acid units", refs := [⟨UsLaw.Cfr.T21.«s177.1310», "c", some 6⟩], quote := "25 weight-percent of total polymer units derived" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "b", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit net acidified chloroform-soluble extractives to 0.5 mg/sq inch", amt := "<= 0.5 mg/sq inch", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e", some 11⟩, ⟨UsLaw.Cfr.T21.«s177.1310», "b/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1310», "b/2", some 5⟩], quote := "yield net acidified chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "b/1", some 4⟩, rules := [{ kind := .exemption, who := "tester", what := "total residue method under § 177.1330(e)(6)(i)(a) does not apply", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "e/6/i/a", some 26⟩], quote := "total residue method using 3 percent acetic acid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "b/2", some 5⟩, rules := [{ kind := .permission, who := "tester", what := "correct net acidified chloroform-soluble extractives for wax, petrolatum, and mineral oil", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "extractives from paper and paperboard complying with § 176.170" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "c", some 6⟩, rules := [{ kind := .permission, who := "anyone", what := "use finished layer within thickness and food-type/condition limitations", amt := "<= 0.0025 inch", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "finished food-contact layer made with basic copolymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1310», "d", some 7⟩, rules := [{ kind := .exemption, who := "ethylene-acrylic acid copolymers", what := "copolymers used in food-packaging adhesives complying with § 175.105", refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "provisions of this section are not applicable" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s177_1312 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1312»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1312», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use ethylene-carbon monoxide copolymers as food-contact components", refs := [⟨UsLaw.Cfr.T21.«s177.1312», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1312», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1312», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1312», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1312», "c/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1312», "c/3", some 7⟩, ⟨UsLaw.Cfr.T21.«s177.1312», "c/4", some 8⟩], quote := "ethylene-carbon monoxide copolymers identified in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1312», "a", some 0⟩, rules := [{ kind := .definition, who := "ethylene-carbon monoxide copolymers", what := "polymers with at most 30 weight-percent carbon monoxide units", quote := "ethylene-carbon monoxide copolymers (CAS Reg. No. 25052-62-4) consist" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1312», "b/1", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use polymers in food-contact or interior core layer of multilaminates", quote := "polymers may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1312», "b/2", some 3⟩, rules := [{ kind := .duty, who := "user", what := "limit use temperatures to not exceed 121 °C (250 °F)", amt := "<= 121 °C", quote := "food-contact materials at temperatures not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1312», "c/1", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit thickness of food-contact layer to at most 0.01 cm", amt := "<= 0.01 centimeter", refs := [⟨UsLaw.Cfr.T21.«s177.1312», "a", some 0⟩], quote := "Food-contact layers formed from the basic copolymer identified" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1312», "c/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain melt index not greater than 500 under ASTM D1238-82", amt := "<= 500", refs := [⟨UsLaw.Cfr.T21.«s177.1312», "a", some 0⟩], quote := "melt index not greater than 500 as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1312», "c/3", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit net chloroform-soluble extractives to 0.5 milligram per square inch", amt := "<= 0.5 milligram per square inch", refs := [⟨UsLaw.Cfr.T21.«s177.1312», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s176.170», "d", some 10⟩], quote := "net chloroform-soluble extractives in each extracting solvent not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1312», "c/4", some 8⟩, rules := [{ kind := .exemption, who := "ethylene-carbon monoxide copolymers", what := "copolymers complying with § 175.105", refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "provisions of this section are not applicable to ethylene-carbon monoxide copolymers complying" }] }],
+    worded := [none, some 0, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s177_1315 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1315»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1315», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use copolymer in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1315», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1315», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1315», "c", some 2⟩], quote := "copolymer may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1315», "a", some 0⟩, rules := [{ kind := .definition, who := "ethylene-1,4-cyclohexylene dimethylene terephthalate copolymers", what := "basic copolymers meeting specifications in paragraph (b)", refs := [⟨UsLaw.Cfr.T21.«s177.1315», "b", some 1⟩], quote := "are basic copolymers meeting the specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1315», "b", some 1⟩, rules := [{ kind := .duty, who := "copolymer", what := "meet inherent viscosity, extractable, orientability, and use specifications", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "f", some 17⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "g", some 22⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "h", some 27⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "j", some 41⟩], quote := "must meet specifications described in § 177.1630(f)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1315», "c", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "determine extracted terephthaloyl moieties by ultraviolet absorbance", quote := "can be determined in the extracts" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1320 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1320»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use ethylene-ethyl acrylate copolymers for food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1320», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "d", some 12⟩], quote := "may be safely used to produce packaging" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "a", some 0⟩, rules := [{ kind := .definition, who := "ethylene-ethyl acrylate copolymers", what := "basic resins from catalytic copolymerization of ethylene and ethyl acrylate", refs := [⟨UsLaw.Cfr.T21.«s177.1320», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "a/2", some 2⟩], quote := "consist of basic resins produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "a/1", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add GRAS substances to basic resins", scope := "a", quote := "generally recognized as safe in food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "a/2", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add permitted, prior-sanctioned, or approved substances", scope := "a", quote := "permitted under applicable regulations in parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "b", some 3⟩, rules := [{ kind := .duty, who := "copolymer", what := "maintain ethyl acrylate content at or below 8 percent", exc := ["blended under 8 percent", "coating under 8 percent"], amt := "<= 8 percent", refs := [⟨UsLaw.Cfr.T21.«s175.300», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.170», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "", none⟩], quote := "content of the copolymer does not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "c", some 4⟩, rules := [{ kind := .duty, who := "copolymer or blend", what := "conform to specifications, ethyl acrylate limits, and extractability limits", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "c/1/ii", some 7⟩], quote := "shall conform to the specifications prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "identify copolymers by characteristic infrared spectra", quote := "can be identified by their characteristic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "c/1/ii", some 7⟩, rules := [{ kind := .procedure, who := "tester", what := "determine ethyl acrylate content using infrared spectra scan", quote := "ethyl acrylate can be determined by" },
+        { kind := .duty, who := "copolymer", what := "have specific gravity of 0.920 to 0.935", amt := "0.920 to 0.935", quote := "have a specific gravity of not less" },
+        { kind := .permission, who := "anyone", what := "use copolymer or blend in contact with food", exc := ["packaging or holding food during cooking"], refs := [⟨UsLaw.Cfr.T21.«s177.1320», "c/2/i", some 10⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "c/2/ii", some 11⟩], quote := "may be used in contact with food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "c/2/i", some 10⟩, rules := [{ kind := .duty, who := "copolymer or blend", what := "have maximum soluble fraction of 11.3 percent in xylene", amt := "<= 11.3 percent", quote := "Maximum soluble fraction of 11.3 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "c/2/ii", some 11⟩, rules := [{ kind := .duty, who := "copolymer or blend", what := "have maximum extractable fraction of 5.5 percent in n-hexane", amt := "<= 5.5 percent", quote := "Maximum extractable fraction of 5.5 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1320», "d", some 12⟩, rules := [{ kind := .exemption, who := "ethylene-ethyl acrylate copolymers", what := "exempt paragraphs (b) and (c)(2) for adhesive formulation", refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1320», "c/1/ii", some 7⟩], quote := "provisions of paragraphs (b) and (c)(2)" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 7, some 10, some 11, some 12] }
+
+noncomputable def c_s177_1330 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1330»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use specified ionomeric resins in food contact", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e", some 11⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e/3/ii", some 18⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "a", some 0⟩, rules := [{ kind := .definition, who := "ethylene-methacrylic acid copolymers", what := "basic copolymers of ethylene and methacrylic acid under 20 weight percent", quote := "the ethylene-methacrylic acid copolymers consist of" },
+        { kind := .definition, who := "ethylene-methacrylic acid-vinyl acetate copolymers", what := "basic copolymers containing no more than 15 weight percent methacrylic acid", quote := "the ethylene-methacrylic acid-vinyl acetate copolymers consist" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "b", some 1⟩, rules := [{ kind := .definition, who := "methacrylic acid copolymers with ethylene and isobutyl acrylate", what := "basic copolymers having specified ethylene, methacrylic acid, isobutyl acrylate percentages", quote := "the methacrylic acid copolymers with ethylene" },
+        { kind := .permission, who := "person", what := "neutralize 20 to 70 percent carboxylic acid groups", quote := "may optionally be neutralized to form" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "c", some 2⟩, rules := [{ kind := .duty, who := "food-contact article described in paragraph (a)", what := "yield net acidified chloroform-soluble extractives not exceeding 0.5 mg/sq inch", amt := "<= 0.5 mg/sq inch", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e", some 11⟩], quote := "yields net acidified chloroform-soluble extractives" },
+        { kind := .duty, who := "food-contact article described in paragraph (a)", what := "comply with specifications prescribed by any applicable food additive regulation", cond := ["article is subject to parts 174-178 or § 179.45"], refs := [⟨UsLaw.Cfr.T21.«s177.1330», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "it shall also comply with any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "food-contact article film", what := "yield extractives not exceeding 0.70 mg/sq inch of surface", cond := ["used for fatty food", "film thickness is 2 mil or less"], amt := "<= 0.70 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "e/2/i", some 14⟩], quote := "extractives shall not exceed 0.70" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "food-contact article film", what := "yield extractives not exceeding 0.40 mg/sq inch of surface", cond := ["used for fatty food", "film thickness exceeds 2 mils"], exc := ["tested under paragraph (d)(1)(iii)"], amt := "<= 0.40 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "d/1/iii", some 7⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e/2/i", some 14⟩], quote := "extractives shall not exceed 0.40" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "d/1/iii", some 7⟩, rules := [{ kind := .duty, who := "food-contact article film", what := "yield extractives not exceeding 0.70 mg/sq inch of surface", cond := ["used for fatty food", "film thickness exceeds 2 mils"], exc := ["tested under paragraph (d)(1)(ii)"], amt := "<= 0.70 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "d/1/ii", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e/2/ii", some 15⟩], quote := "extractives shall not exceed 0.70" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "d/2/i", some 9⟩, rules := [{ kind := .duty, who := "food-contact article described in paragraph (b)", what := "yield extractives not exceeding 0.02 mg/sq inch of surface", cond := ["used for aqueous foods"], exc := ["tested under paragraph (d)(2)(ii)"], amt := "<= 0.02 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d/2/ii", some 10⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e/2/i", some 14⟩], quote := "extractives shall not exceed 0.02" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "d/2/ii", some 10⟩, rules := [{ kind := .duty, who := "food-contact article described in paragraph (b)", what := "yield extractives not exceeding 0.05 mg/sq inch of surface", cond := ["used for aqueous foods"], exc := ["tested under paragraph (d)(2)(i)"], amt := "<= 0.05 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d/2/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e/2/ii", some 15⟩], quote := "extractives shall not exceed 0.05" },
+        { kind := .procedure, who := "tester", what := "repeat extraction test if film splits along die lines", cond := ["film splits along die lines upon heptane exposure"], quote := "test must be repeated for that sample" },
+        { kind := .duty, who := "food-contact article described in paragraph (b)", what := "comply with specifications prescribed by applicable regulations", cond := ["article is subject to parts 174-178 or § 179.45"], refs := [⟨UsLaw.Cfr.T21.«s177.1330», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "also comply with any specifications and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "e", some 11⟩, rules := [{ kind := .procedure, who := "tester", what := "select food-simulating solvent and time-temperature test conditions from table 2", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "select the food-simulating solvent or solvents" },
+        { kind := .procedure, who := "tester", what := "ascertain food type and solvent using table 1 of paragraph (f)", refs := [⟨UsLaw.Cfr.T21.«s177.1330», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "e/3/ii", some 18⟩], quote := "Using table I of paragraph (f)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "e/2/i", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "contact film with solvent for specified times and temperatures", cond := ["food contact at or below 120 °F"], amt := "<= 120 °F", quote := "solvent is to contact the food-contact film" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "e/2/ii", some 15⟩, rules := [{ kind := .procedure, who := "tester", what := "contact food-contact film with solvent at 120 °F until equilibrium", cond := ["food contact at or below 120 °F"], amt := "120 °F", quote := "at a temperature of 120 °F until" },
+        { kind := .procedure, who := "tester", what := "contact food-contact article duplicating actual use conditions then continue extraction", cond := ["intended food contact is temporarily above 120 °F"], amt := "> 120 °F", quote := "under conditions of time and temperature" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1330», "e/3/ii", some 18⟩, rules := [{ kind := .duty, who := "tester", what := "test finished food-contact articles using specified extraction cell or in-container methods", refs := [⟨UsLaw.Cfr.T21.«s175.300», "b/3/vii/e", some 25⟩], quote := "finished food-contact articles shall be tested" },
+        { kind := .procedure, who := "tester", what := "determine total residues and calculate extractives in milligrams per square inch", quote := "Calculate the extractives in milligrams per" },
+        { kind := .procedure, who := "tester", what := "proceed to determine acidified chloroform-soluble extractives residue", cond := ["extractives exceed limitations in paragraphs (c) or (d)"], refs := [⟨UsLaw.Cfr.T21.«s177.1330», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d/1/i", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d/1/ii", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d/1/iii", some 7⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d/2/i", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d/2/ii", some 10⟩], quote := "proceed to paragraph (e)(6)(ii)" },
+        { kind := .procedure, who := "tester", what := "weigh dried residue to obtain acidified chloroform-soluble residue e prime", quote := "weigh to the nearest 0.1 milligram" },
+        { kind := .exemption, who := "ionomeric resin", what := "exempt from extraction limits of paragraphs (c) and (d)", cond := ["used in adhesives complying with § 175.105"], refs := [⟨UsLaw.Cfr.T21.«s177.1330», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "provisions of paragraphs (c) and (d)" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 9, some 10, some 11, some 14, some 15, some 18] }
+
+noncomputable def c_s177_1340 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1340»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1340», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use ethylene-methyl acrylate copolymer resins in food contact", refs := [⟨UsLaw.Cfr.T21.«s177.1340», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1340», "b", some 1⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1340», "a", some 0⟩, rules := [{ kind := .definition, who := "ethylene-methyl acrylate copolymer resins", what := "basic copolymers containing at most 25 weight percent methyl acrylate", quote := "ethylene-methyl acrylate copolymer resins consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1340», "b", some 1⟩, rules := [{ kind := .duty, who := "food-contact article", what := "yield net chloroform-soluble extractives not exceeding 0.5 milligram per square inch", amt := "<= 0.5 mg/sq inch", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s176.170», "d", some 10⟩], quote := "yields net chloroform-soluble extractives" },
+        { kind := .duty, who := "food-contact article", what := "comply with specifications prescribed by applicable regulations", cond := ["article is subject to parts 174-178 or § 179.45"], refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "it shall also comply with any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1340», "c", some 2⟩, rules := [{ kind := .exemption, who := "ethylene-methyl acrylate copolymer resins", what := "exempt this section", cond := ["used in adhesives complying with § 175.105"], refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "provisions of this section are not applicable" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1345 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1345»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1345», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use copolymer as non-food-contact layer and in blends", refs := [⟨UsLaw.Cfr.T21.«s177.1345», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1395», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "", none⟩], quote := "may be safely used, subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1345», "a", some 0⟩, rules := [{ kind := .definition, who := "ethylene/1,3-phenylene oxyethylene isophthalate/terephthalate copolymer", what := "catalytic polycondensation product containing specified mole-percentages of isophthalic, terephthalic, and benzene moieties", quote := "consists of the basic copolymer produced" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1345», "b", some 1⟩, rules := [{ kind := .duty, who := "ethylene/1,3-phenylene oxyethylene isophthalate/terephthalate copolymer", what := "meet density of 1.33 plus or minus 0.02 g/cm3", amt := "1.33±0.02 g/cm3", refs := [⟨UsLaw.Cfr.T21.«s177.1345», "a", some 0⟩], quote := "has a density of 1.33±0.02" },
+        { kind := .duty, who := "ethylene/1,3-phenylene oxyethylene isophthalate/terephthalate copolymer", what := "meet softening point of 63 plus or minus 5 °C", amt := "63±5 °C", refs := [⟨UsLaw.Cfr.T21.«s177.1345», "a", some 0⟩], quote := "has a softening point of 63±5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1345», "c", some 4⟩, rules := [{ kind := .permission, who := "ethylene/1,3-phenylene oxyethylene isophthalate/terephthalate copolymer", what := "contain optional adjuvant substances required in production", refs := [⟨UsLaw.Cfr.T21.«s177.1345», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s174.5», "", none⟩], quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1345», "d", some 5⟩, rules := [{ kind := .prohibition, who := "person", what := "blend copolymer exceeding 30 percent by weight of copolymer", amt := "<= 30% by weight", quote := "Copolymer blends described above shall not" },
+        { kind := .permission, who := "person", what := "use finished blend in food contact under conditions C through G", amt := "<= 160 °F", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "blend may be used in contact" }] }],
+    worded := [none, some 0, some 1, some 4, some 5] }
+
+noncomputable def c_s177_1350 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1350»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use ethylene-vinyl acetate copolymers in contact with food", quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "a/1/i", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add GRAS substances to ethylene-vinyl acetate copolymers", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "a/1", some 1⟩], quote := "Substances generally recognized as safe" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "a/1/ii", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add substances permitted under parts 170 through 189", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "a/1", some 1⟩], quote := "Substances the use of which is permitted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "a/1/iii", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add substances in § 175.300(b)(3) or colorants in § 178.3297", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/xxv", some 50⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/xxx", some 55⟩, ⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩], quote := "Substances identified in § 175.300(b)(3)(xxv)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "a/1/iv", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add erucamide as identified in § 178.3860", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3860», "", none⟩], quote := "Erucamide as identified in § 178.3860" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "a/1/v", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add xanthan gum as thickening agent in aqueous dispersions", cond := ["used only as coatings or component", "level <= 1% coating solids"], amt := "<= 1%", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s172.695», "", none⟩], quote := "Xanthan gum as identified in § 172.695" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "a/1/vi", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add vinylidene fluoride-hexafluoropropene copolymer as processing aid", cond := ["65-71% fluorine", "Mooney Viscosity >= 28", "level <= 0.2%"], amt := "<= 0.2%", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "a/1", some 1⟩], quote := "The copolymer of vinylidene fluoride and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "a/2", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit vinyl acetate units and grafted maleic anhydride", amt := "<= 11%, <= 2%", refs := [⟨UsLaw.Cfr.T21.«s175.300», "b/3/xxv", some 50⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/xxx", some 55⟩, ⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩], quote := "Such polymers shall contain not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "b/1", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit net chloroform-soluble extractives of copolymers", amt := "<= 0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "shall yield net chloroform-soluble extractives" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "b/2", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit melt flow index and blend level", cond := ["contacting food types III, IV-A, V, VI-C, VII-A, IX"], amt := "<= 2.1 g/10 min, <= 17%", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "shall have a melt flow index not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "c", some 12⟩, rules := [{ kind := .exemption, who := "ethylene-vinyl acetate copolymers", what := "paragraph (b) does not apply", cond := ["used in food-packaging adhesives complying with § 175.105"], refs := [⟨UsLaw.Cfr.T21.«s177.1350», "b", some 9⟩, ⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "The provisions of paragraph (b) of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "d/1", some 14⟩, rules := [{ kind := .permission, who := "operator", what := "irradiate ethylene-vinyl acetate copolymers using electron beam source", amt := "<= 3 MeV, <= 150 kGy", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "d", some 13⟩], quote := "Electron beam source of ionizing radiation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "d/2", some 15⟩, rules := [{ kind := .duty, who := "finished food-contact film", what := "meet extractives limitations prescribed in paragraph (e)(2)", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "d", some 13⟩, ⟨UsLaw.Cfr.T21.«s177.1350», "e/2", some 19⟩], quote := "The finished food-contact film shall meet" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "d/3", some 16⟩, rules := [{ kind := .permission, who := "operator", what := "further irradiate films under paragraph (e)(1)", cond := ["total accumulated dose <= 150 kGy"], amt := "<= 150 kGy", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "d", some 13⟩, ⟨UsLaw.Cfr.T21.«s177.1350», "e/1", some 18⟩], quote := "The ethylene-vinyl acetate copolymer films may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "e", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "e/1", some 18⟩, rules := [{ kind := .permission, who := "operator", what := "irradiate films using cobalt-60 gamma photons", amt := "5-50 kGy", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "e", some 17⟩], quote := "Gamma photons emitted from a cobalt-60" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1350», "e/2", some 19⟩, rules := [{ kind := .duty, who := "irradiated ethylene-vinyl acetate copolymer films", what := "limit total extractives to 4.5 percent by weight", amt := "<= 4.5%", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "e", some 17⟩, ⟨UsLaw.Cfr.T21.«s176.170», "d/3", some 17⟩], quote := "shall yield total extractives not to exceed" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_s177_1360 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1360»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use ethylene-vinyl acetate-vinyl alcohol copolymers in contact with food", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "", none⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "a", some 0⟩, rules := [{ kind := .definition, who := "ethylene-vinyl acetate-vinyl alcohol copolymers", what := "partial or complete alcoholysis or hydrolysis products", refs := [⟨UsLaw.Cfr.T21.«s177.1350», "", none⟩], quote := "Ethylene-vinyl acetate-vinyl alcohol copolymers are produced" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "a/1", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "use specified copolymers in food contact under paragraph (b)", cond := [">= 55% ethylene", "<= 30% vinyl alcohol units"], amt := ">= 55%, <= 30%", refs := [⟨UsLaw.Cfr.T21.«s177.1360», "b", some 4⟩], quote := "Those copolymers containing a minimum of 55" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "a/2", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use specified copolymers in food contact under paragraph (c)", cond := [">= 55% ethylene", "<= 15% vinyl alcohol units"], amt := ">= 55%, <= 15%", refs := [⟨UsLaw.Cfr.T21.«s177.1360», "c", some 7⟩], quote := "Those copolymers containing a minimum of 55" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "a/3", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use specified copolymers in food contact under paragraph (d)", cond := ["17-40% ethylene", "60-83% vinyl alcohol units"], amt := "17-40%, 60-83%", refs := [⟨UsLaw.Cfr.T21.«s177.1360», "d", some 8⟩], quote := "Those copolymers containing 17 to 40" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "b", some 4⟩, rules := [{ kind := .duty, who := "finished food-contact article", what := "limit thickness and contact only specified foods", amt := "<= 0.013 cm", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "The finished food-contact article shall not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "b/1", some 5⟩, rules := [{ kind := .duty, who := "film", what := "limit total extractives with distilled water", amt := "<= 0.0047 mg/sq cm", refs := [⟨UsLaw.Cfr.T21.«s177.1360», "b", some 4⟩], quote := "yields total extractives not to exceed 0.0047" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "b/2", some 6⟩, rules := [{ kind := .duty, who := "film", what := "limit total extractives with 50 percent ethyl alcohol", amt := "<= 0.0062 mg/sq cm", refs := [⟨UsLaw.Cfr.T21.«s177.1360», "b", some 4⟩], quote := "yields total extractives not to exceed 0.0062" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "c", some 7⟩, rules := [{ kind := .duty, who := "finished food-contact article", what := "limit thickness, food types, conditions of use, and extractives", amt := "<= 0.0076 cm, <= 0.0078 mg/sq cm", refs := [⟨UsLaw.Cfr.T21.«s177.1360», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "The finished food-contact article shall not exceed 0.0076" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "d", some 8⟩, rules := [{ kind := .duty, who := "finished food-contact article", what := "limit thickness, food contact, and extractives", amt := "<= 0.018 cm, <= 0.093 mg/sq cm", refs := [⟨UsLaw.Cfr.T21.«s177.1360», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "The finished food-contact article shall not exceed 0.018" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1360», "e", some 9⟩, rules := [{ kind := .exemption, who := "ethylene-vinyl acetate-vinyl alcohol copolymers", what := "this section does not apply", cond := ["used in food-packaging adhesives complying with § 175.105"], refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "The provisions of this section are not" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s177_1380 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1380»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use fluorocarbon resins in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1380», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "b", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "c", some 9⟩], quote := "Fluorocarbon resins may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "a/1", some 1⟩, rules := [{ kind := .definition, who := "fluorocarbon resins", what := "chlorotrifluoroethylene resins from homopolymerization of chlorotrifluoroethylene", scope := "/us/cfr/t21/s177.1380", quote := "Chlorotrifluoroethylene resins produced by the homopolymerization" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "a/2", some 2⟩, rules := [{ kind := .definition, who := "fluorocarbon resins", what := "chlorotrifluoroethylene-1,1-difluoroethylene copolymer resins", scope := "/us/cfr/t21/s177.1380", quote := "Chlorotrifluoroethylene-1,1-difluoroethylene copolymer resins produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "a/3", some 3⟩, rules := [{ kind := .definition, who := "fluorocarbon resins", what := "chlorotrifluoroethylene-1,1-difluoroethylene-tetrafluoroethylene copolymer resins", scope := "/us/cfr/t21/s177.1380", quote := "Chlorotrifluoroethylene-1,1-difluoroethylene-tetrafluoroethylene co-polymer resins produced" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "a/4", some 4⟩, rules := [{ kind := .definition, who := "fluorocarbon resins", what := "ethylene-chlorotrifluoroethylene copolymer resins meeting specified melting point and index", amt := "239 to 243 °C; <= 20 melt index", scope := "/us/cfr/t21/s177.1380", quote := "Ethylene-chlorotrifluoroethylene copolymer resins produced by copolymerization" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "b/1", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use specified resins in repeated or limited one-time food contact", cond := ["comply with c/1 and c/2"], refs := [⟨UsLaw.Cfr.T21.«s177.1380», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "c/1", some 10⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "c/2", some 11⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be used when such use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "b/2", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use resin in repeated-use food-contact articles", cond := ["comply with c/1 and c/2"], refs := [⟨UsLaw.Cfr.T21.«s177.1380», "a/4", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "c/1", some 10⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "c/2", some 11⟩], quote := "may be used only when such" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "b/3", some 8⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly cleanse repeated-use food-contact articles prior to first use", when := "prior to first use", quote := "shall be thoroughly cleansed prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "c", some 9⟩, rules := [{ kind := .effect, who := "extractives limitations", what := "apply to ground basic resin pellets passing sieve 6, held on 10", refs := [⟨UsLaw.Cfr.T21.«s177.1380», "c/1", some 10⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "c/2", some 11⟩, ⟨UsLaw.Cfr.T21.«s177.1380», "c/3", some 12⟩], quote := "Extractives limitations are applicable to the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "c/1", some 10⟩, rules := [{ kind := .effect, who := "total extractives", what := "= 0.003 percent by weight when extracted with water", amt := "<= 0.003 percent by weight", quote := "shall yield total extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "c/2", some 11⟩, rules := [{ kind := .effect, who := "total extractives", what := "= 0.003 percent by weight extracted with 50 percent ethyl alcohol", amt := "<= 0.003 percent by weight", quote := "shall yield total extractives not to exceed 0.003" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1380», "c/3", some 12⟩, rules := [{ kind := .effect, who := "total extractives", what := "= 0.01 percent by weight when extracted with n-heptane", amt := "<= 0.01 percent by weight", quote := "shall yield total extractives not to exceed 0.01" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s177_1390 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1390»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "a", some 0⟩, rules := [{ kind := .permission, who := "high-temperature laminates", what := "safely used for food contact", when := "at temperatures not exceeding 135 °C", quote := "may be safely used for food contact" },
+        { kind := .power, who := "Food and Drug Administration", what := "consider other layers to serve as functional barriers", quote := "may consider other layers to serve" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c", some 2⟩, rules := [{ kind := .permission, who := "food-contact articles produced from high-temperature laminates", what := "safely used to package all food types", exc := ["containing more than 8 percent ethyl alcohol"], quote := "may be safely used to package" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/1", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/1/i", some 4⟩, rules := [{ kind := .permission, who := "films or layers", what := "consist of specified polyolefin resins, blends, or polyethylene phthalate resins", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩, ⟨UsLaw.Cfr.T21.«s177.1350», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1420», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "e/4/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "e/4/ii", some 13⟩], quote := "Films/layers may consist of the following" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/1/i/e", some 9⟩, rules := [{ kind := .permission, who := "films or layers", what := "consist of complying Nylon MXD-6 resins", refs := [⟨UsLaw.Cfr.T21.«s177.1500», "b", some 21⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "comply with item 10.3 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/1/i/f", some 10⟩, rules := [{ kind := .permission, who := "films or layers", what := "consist of complying Nylon 6/12 resins", amt := "<= 0.15 mg epsilon-caprolactam/sq in, <= 0.04 mg omega-laurolactam/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.1500», "b", some 21⟩], quote := "complying with item 13.3 of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/1/i/g", some 11⟩, rules := [{ kind := .permission, who := "films or layers", what := "consist of complying polymeric resins", quote := "comply with an applicable regulation in this" },
+        { kind := .duty, who := "adjuvants", what := "comply with applicable regulation permitting container exposure conditions", quote := "Adjuvants used in these layers must" },
+        { kind := .permission, who := "person", what := "use optional adhesives formulated from prescribed substances", quote := "Adhesives may be formulated from the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/i", some 14⟩, rules := [{ kind := .permission, who := "adhesives", what := "formulated from substance complying with applicable regulation", quote := "Any substance suitable for use in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/ii", some 15⟩, rules := [{ kind := .permission, who := "person", what := "use substances complying with § 175.105", cond := ["separated from interior layer by functional barrier"], refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1390», "a", some 0⟩], quote := "Substances complying with § 175.105 of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/iii", some 16⟩, rules := [{ kind := .permission, who := "adhesives", what := "formulated from maleic anhydride adduct of polypropylene", refs := [⟨UsLaw.Cfr.T21.«s175.300», "", none⟩], quote := "Maleic anhydride adduct of polypropylene complying" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/iv", some 17⟩, rules := [{ kind := .permission, who := "adhesives", what := "formulated from specified polyester-urethane adhesive", when := "at temperatures not exceeding 121 °C", refs := [⟨UsLaw.Cfr.T21.«s175.300», "b/3/vii", some 20⟩], quote := "Polyester-urethane adhesive for use at temperatures" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/v", some 20⟩, rules := [{ kind := .permission, who := "adhesives", what := "formulated from specified polyester-epoxy-urethane adhesives", refs := [⟨UsLaw.Cfr.T21.«s175.300», "b/3/vii", some 20⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/viii/a", some 27⟩], quote := "Polyester-epoxy-urethane adhesives formulated from the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/vi", some 24⟩, rules := [{ kind := .permission, who := "adhesives", what := "formulated from specified polyurethane-polyester resin-epoxy adhesives", refs := [⟨UsLaw.Cfr.T21.«s175.300», "b/3/vii", some 20⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/viii/a", some 27⟩], quote := "Polyurethane-polyester resin-epoxy adhesives formulated from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/vii", some 31⟩, rules := [{ kind := .permission, who := "adhesives", what := "formulated from specified polyester-polyurethane resin-acid dianhydride adhesives", when := "at temperatures not exceeding 121 °C", scope := "food Types I, II, VIA, VIB, VIIB, VIII", refs := [⟨UsLaw.Cfr.T21.«s176.170», "", none⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/vii", some 20⟩], quote := "Polyester-polyurethane resin-acid dianhydride adhesives for" },
+        { kind := .duty, who := "laminated structures", what := "maintain complete structural integrity throughout extraction test", quote := "Laminated structures submitted to extraction procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/3/i/1", some 38⟩, rules := [{ kind := .duty, who := "chloroform-soluble fraction of total nonvolatile extractives", what := "not exceed 0.0016 mg/sq cm", amt := "<= 0.0016 mg/sq cm (0.01 mg/sq in)", refs := [⟨UsLaw.Cfr.T21.«s177.1390», "c/2/i", some 14⟩, ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/ii", some 15⟩, ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/iii", some 16⟩, ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/iv", some 17⟩, ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/vii", some 31⟩], quote := "shall not exceed 0.0016 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/3/i/2", some 39⟩, rules := [{ kind := .duty, who := "chloroform-soluble fraction of total nonvolatile extractives", what := "not exceed 0.016 mg/sq cm", when := "at temperatures not exceeding 121 °C", amt := "<= 0.016 mg/sq cm (0.10 mg/sq in)", refs := [⟨UsLaw.Cfr.T21.«s177.1390», "c/2/v", some 20⟩], quote := "shall not exceed 0.016 milligram" },
+        { kind := .duty, who := "chloroform-soluble fraction of total nonvolatile extractives", what := "not exceed 0.0020 mg/sq cm", when := "at temperatures not exceeding 135 °C", amt := "<= 0.0020 mg/sq cm (0.013 mg/sq in)", refs := [⟨UsLaw.Cfr.T21.«s177.1390», "c/2/i", some 14⟩, ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/ii", some 15⟩, ⟨UsLaw.Cfr.T21.«s177.1390», "c/2/iii", some 16⟩], quote := "shall not exceed 0.0020 milligram" },
+        { kind := .duty, who := "chloroform-soluble fraction of total nonvolatile extractives", what := "not exceed 0.016 mg/sq cm", when := "at temperatures not exceeding 135 °C", amt := "<= 0.016 mg/sq cm (0.10 mg/sq in)", refs := [⟨UsLaw.Cfr.T21.«s177.1390», "c/2/v", some 20⟩], quote := "shall not exceed 0.016 milligram per square centimeter (0.10" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "c/3/i/3", some 40⟩, rules := [{ kind := .duty, who := "chloroform-soluble fraction of total nonvolatile extractives", what := "not exceed 0.008 mg/sq cm", amt := "<= 0.008 mg/sq cm (0.05 mg/sq in)", refs := [⟨UsLaw.Cfr.T21.«s177.1390», "c/2/vi", some 24⟩], quote := "shall not exceed 0.008 milligram" },
+        { kind := .duty, who := "manufacturer", what := "remove volatile substances to greatest extent possible", refs := [⟨UsLaw.Cfr.T21.«s174.5», "a", some 0⟩], quote := "Volatile substances employed in the manufacture" },
+        { kind := .permission, who := "nylon 12/aluminum foil containers", what := "safely used at temperatures no greater than 250 °F", exc := ["food contains more than 8 percent alcohol"], quote := "safely used at temperatures no greater" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "d/1", some 43⟩, rules := [{ kind := .permission, who := "manufacturer", what := "optionally precoat aluminum foil with complying coating", refs := [⟨UsLaw.Cfr.T21.«s175.300», "", none⟩], quote := "aluminum foil may be optionally precoated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "d/2", some 44⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use complying nylon 12 resin as food-contact surface", amt := "<= 0.0016 inch (41 microns)", refs := [⟨UsLaw.Cfr.T21.«s177.1500», "", none⟩], quote := "Nylon 12 resin complying with § 177.1500" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1390», "d/3", some 45⟩, rules := [{ kind := .duty, who := "extractives from nylon 12 multilayered construction", what := "not exceed 0.05 mg/sq in as total nonvolatile extractives", amt := "<= 0.05 mg/sq in (0.0078 mg/sq cm)", quote := "extractives from the food-contact side of" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 9, some 10, some 11, some 14, some 15, some 16, some 17, some 20, some 24, some 31, some 38, some 39, some 40, some 43, some 44, some 45] }
+
+noncomputable def c_s177_1395 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1395»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1395», "a", some 0⟩, rules := [{ kind := .permission, who := "laminates", what := "safely used at specified temperatures", quote := "may be safely used at the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1395», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1395», "b/1", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "manufacture laminate structures from complying polymers and adjuvants", refs := [⟨UsLaw.Cfr.T21.«s177.1390», "", none⟩], quote := "Polymers and adjuvants complying with § 177.1390" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1395», "b/2", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "manufacture laminate structures from listed polymeric resins complying with conditions of use", quote := "Any polymeric resin listed in these" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1395», "b/3", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "manufacture laminate structures from optional adjuvant substances under § 174.5", refs := [⟨UsLaw.Cfr.T21.«s174.5», "", none⟩], quote := "Optional adjuvant substances used in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1395», "b/4", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use specified substances in non-food-contact layers only under prescribed limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1345», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1500», "b", some 21⟩, ⟨UsLaw.Cfr.T21.«s176.170», "", none⟩], quote := "The following substances in non-food-contact layers" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_1400 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1400», "", none⟩, rules := [{ kind := .permission, who := "water-insoluble hydroxyethyl cellulose film", what := "safely used for packaging food", quote := "may be safely used for packaging" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1400», "a", some 0⟩, rules := [{ kind := .definition, who := "water-insoluble hydroxyethyl cellulose film", what := "base sheet manufactured by ethoxylation of cellulose with optional substances", quote := "consists of a base sheet manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1400», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1400», "b/1", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include substances generally recognized as safe in food", quote := "Substances generally recognized as safe in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1400», "b/2", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include prior-sanctioned substances and substances listed in part 181, subpart B", quote := "Substances permitted to be used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1400», "b/3", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include substances safe by regulation under section 409 of the act", quote := "Substances that by any regulation promulgated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1400», "b/4", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include substances identified in and complying with § 177.1200(c)", refs := [⟨UsLaw.Cfr.T21.«s177.1200», "c", some 6⟩], quote := "Substances identified in and used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1400», "c", some 6⟩, rules := [{ kind := .duty, who := "person", what := "ensure substance conforms with any specification in applicable regulation", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "conforms with any specification in such" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s177_1420 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1420», "", none⟩, rules := [{ kind := .permission, who := "isobutylene polymers", what := "safely used as components of food-contact articles", quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1420», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1420», "a/1", some 1⟩, rules := [{ kind := .definition, who := "polyisobutylene", what := "polymer produced by homopolymerization of isobutylene with MW >= 750,000", amt := ">= 750,000 Flory", quote := "Polyisobutylene produced by the homopolymerization of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1420», "a/2", some 2⟩, rules := [{ kind := .definition, who := "isobutylene-isoprene copolymers", what := "polymer produced by copolymerizing isobutylene with <= 3 molar percent isoprene", amt := "<= 3 molar percent isoprene; >= 300,000 Flory", quote := "Isobutylene-isoprene copolymers produced by the copolymerization" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1420», "a/3", some 3⟩, rules := [{ kind := .definition, who := "chlorinated isobutylene-isoprene copolymers", what := "isobutylene-isoprene copolymers modified by chlorination with <= 1.3 weight-percent chlorine", amt := "<= 1.3 weight-percent chlorine", quote := "Chlorinated isobutylene-isoprene copolymers produced when" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1420», "b", some 4⟩, rules := [{ kind := .permission, who := "isobutylene polymers", what := "contain optional adjuvant substances required in production", quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1420», "c", some 5⟩, rules := [{ kind := .exemption, who := "polyisobutylene", what := "section not applicable to polyisobutylene used in adhesives complying with § 175.105", refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "are not applicable to polyisobutylene" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_1430 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1430»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1430», "", none⟩, rules := [{ kind := .permission, who := "isobutylene-butene copolymers", what := "safely used as components of food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1430», "a", some 0⟩], quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1430», "a", some 0⟩, rules := [{ kind := .definition, who := "isobutylene-butene copolymers", what := "basic copolymers containing >= 45 weight percent polymer units from isobutylene", amt := ">= 45 weight percent", refs := [⟨UsLaw.Cfr.T21.«s177.1430», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1430», "c", some 2⟩], quote := "consist of basic copolymers produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1430», "b", some 1⟩, rules := [{ kind := .duty, who := "isobutylene-butene copolymers", what := "meet prescribed molecular weight, viscosity, and maximum bromine value specifications", refs := [⟨UsLaw.Cfr.T21.«s178.3710», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1640», "", none⟩, ⟨UsLaw.Cfr.T21.«s175.300», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.170», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.210», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "d/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3570», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.180», "", none⟩, ⟨UsLaw.Cfr.T21.«s175.125», "", none⟩], quote := "Specifications: Isobutylene-butene copolymers Molecular weight" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1430», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1430», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "testing person", what := "determine molecular weight by ASTM method D2503-82", quote := "Molecular weight shall be determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1430», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "testing person", what := "determine viscosity by ASTM method D445-74", quote := "Viscosity shall be determined by ASTM" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1430», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "testing person", what := "determine maximum bromine value by ASTM method D1492-78", quote := "Maximum bromine value shall be determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1430», "d", some 6⟩, rules := [{ kind := .exemption, who := "isobutylene-butene copolymers", what := "section not applicable to use provided under § 175.105", refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "are not applicable to isobutylene-butene" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s177_1440 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1440»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1440», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use 4,4′-isopropylidenediphenol-epichlorohydrin resins in contact with food", cond := ["resins have minimum molecular weight of 10,000"], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1440», "a", some 0⟩, rules := [{ kind := .definition, who := "4,4′-isopropylidenediphenol-epichlorohydrin resins", what := "basic resins from condensation of equimolar 4,4′-isopropylidenediphenol and epichlorohydrin", quote := "consist of basic resins produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1440», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use safe, prior-sanctioned, or specified optional adjuvant substances in resin production", quote := "The optional adjuvant substances required in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1440», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1440», "c/1", some 3⟩, rules := [{ kind := .duty, who := "person", what := "limit extractable nonvolatile fraction to 2 ppm with water extraction", amt := "2 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1440», "c", some 2⟩], quote := "Maximum extractable nonvolatile fraction of 2" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1440», "c/2", some 4⟩, rules := [{ kind := .duty, who := "person", what := "limit extractable nonvolatile fraction to 3 ppm with n-heptane extraction", amt := "3 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1440», "c", some 2⟩], quote := "Maximum extractable nonvolatile fraction of 3" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1440», "c/3", some 5⟩, rules := [{ kind := .duty, who := "person", what := "limit extractable nonvolatile fraction to 6 ppm with ethyl alcohol extraction", amt := "6 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1440», "c", some 2⟩], quote := "Maximum extractable nonvolatile fraction of 6" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1440», "d", some 6⟩, rules := [{ kind := .exemption, who := "4,4′-isopropylidenediphenol-epichlorohydrin resins", what := "section does not apply to resins listed in other subchapter sections", quote := "are not applicable to 4,4′-isopropylidene-diphenol-epichlorohydrin resins" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s177_1460 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1460»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1460», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use melamine-formaldehyde resins as food-contact surface of molded articles", quote := "may be safely used as the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1460», "a", some 0⟩, rules := [{ kind := .definition, who := "melamine-formaldehyde resins", what := "resins from 1 mole melamine reacting with not over 3 moles formaldehyde", quote := "melamine-formaldehyde resins are those produced when" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1460», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "mix resins with refined woodpulp and specified optional adjuvant substances", refs := [⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩], quote := "The resins may be mixed with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1460», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "limit net chloroform-soluble extractives to 0.5 milligram per square inch", amt := "0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s175.300», "d", some 63⟩], quote := "shall yield net chloroform-soluble extractives not" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1480 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1480»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use nitrile rubber modified acrylonitrile-methyl acrylate copolymers in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "a", some 0⟩, rules := [{ kind := .definition, who := "nitrile rubber modified acrylonitrile-methyl acrylate copolymers", what := "basic copolymers from graft copolymerization of specified parts of monomers", quote := "consist of basic copolymers produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "b/1/i", some 3⟩, rules := [{ kind := .duty, who := "person", what := "maintain nitrogen content in basic copolymers within 16.5-19 percent", amt := "16.5-19%", refs := [⟨UsLaw.Cfr.T21.«s177.1480», "b", some 1⟩], quote := "Nitrogen content is in the range" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "b/1/ii", some 4⟩, rules := [{ kind := .duty, who := "person", what := "maintain intrinsic viscosity in acetonitrile at 25 °C at least 0.29 dl/g", amt := "0.29 dl/g", refs := [⟨UsLaw.Cfr.T21.«s177.1480», "b", some 1⟩], quote := "Intrinsic viscosity in acetonitrile at 25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "b/1/iii", some 5⟩, rules := [{ kind := .duty, who := "person", what := "limit residual acrylonitrile monomer content to not more than 11 ppm", amt := "11 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1480», "b", some 1⟩], quote := "Residual acrylonitrile monomer content is not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "b/1/iv", some 6⟩, rules := [{ kind := .duty, who := "person", what := "limit acetonitrile-soluble fraction after refluxing to not greater than 95 percent", amt := "95%", refs := [⟨UsLaw.Cfr.T21.«s177.1480», "b", some 1⟩], quote := "Acetonitrile-soluble fraction after refluxing the base" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "b/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "b/2/i", some 8⟩, rules := [{ kind := .duty, who := "person", what := "limit extracted copolymer in aqueous extract to not exceed 2.0 ppm", amt := "2.0 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1480», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1480», "b/2", some 7⟩], quote := "Extracted copolymer not to exceed 2.0" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "b/2/ii", some 9⟩, rules := [{ kind := .duty, who := "person", what := "limit extracted copolymer in n-heptane extract to not exceed 0.5 ppm", amt := "0.5 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.1480», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1480», "b/2", some 7⟩], quote := "Extracted copolymer not to exceed 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "c", some 10⟩, rules := [{ kind := .duty, who := "person", what := "comply with provisions of § 180.22 for acrylonitrile copolymers", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "shall comply with the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1480», "d", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "use acrylonitrile copolymers identified in this section to fabricate beverage containers", quote := "are not authorized to be used" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s177_1500 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "", none⟩, rules := [{ kind := .permission, who := "nylon resins listed in paragraph (a)", what := "safely produce articles intended for food contact", quote := "may be safely used to produce" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "manufacture resins to meet paragraph (b) specifications", refs := [⟨UsLaw.Cfr.T21.«s177.1500», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1500», "b", some 21⟩, ⟨UsLaw.Cfr.T21.«s177.1500», "d/4/i", some 41⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Nylon 66 resins", what := "condensation of hexamethylene-diamine and adipic acid", quote := "Nylon 66 resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Nylon 610 resins", what := "condensation of hexamethylene-diamine and sebacic acid", quote := "Nylon 610 resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Nylon 66/610 resins", what := "condensation of equal-weight nylon 66 and 610 salts", quote := "Nylon 66/610 resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Nylon 6/66 resins", what := "condensation and polymerization of Nylon 66 salts, epsilon-caprolactam", quote := "Nylon 6/66 resins manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Nylon 11 resins", what := "condensation of 11-aminoundecanoic acid", quote := "Nylon 11 resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Nylon 6 resins", what := "polymerization of epsilon-caprolactam", quote := "Nylon 6 resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Nylon 66T resins", what := "condensation of specified proportions of diamine, adipic, terephthalic acid", quote := "Nylon 66T resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Nylon 612 resins", what := "condensation of hexamethylenediamine and dodecanedioic acid", quote := "Nylon 612 resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/9", some 9⟩, rules := [{ kind := .definition, who := "Nylon 12 resins", what := "condensation of omega-laurolactam", quote := "Nylon 12 resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/10/i", some 11⟩, rules := [{ kind := .definition, who := "Impact modified Nylon MXD-6 resins", what := "condensation of adipic acid, 1,3-benzenedimethanamine, specified polyoxyethylene", cond := ["monomer content does not exceed 7 percent"], quote := "Impact modified Nylon MXD-6 resins" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/10/ii", some 12⟩, rules := [{ kind := .definition, who := "Nylon MXD-6 resins", what := "condensation of adipic acid and 1,3-benzenedimethanamine", quote := "Nylon MXD-6 resins (CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/11", some 13⟩, rules := [{ kind := .definition, who := "Nylon 12T resins", what := "condensation of specified amounts of omega-laurolactam, isophthalic acid, diamine", quote := "Nylon 12T resins are manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/12", some 14⟩, rules := [{ kind := .definition, who := "Nylon 6I/6T resins", what := "condensation of hexamethylenediamine, terephthalic, and isophthalic acids", cond := ["65 to 80 percent units hexamethylene isophthalamide"], quote := "Nylon 6I/6T resins (CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/13/i", some 16⟩, rules := [{ kind := .definition, who := "Nylon 6/12 resins", what := "copolymerization of 1 to 1 ratio of specified lactams", quote := "Nylon 6/12 resins (CAS Reg. No. 25191-04-2) are manufactured by the copolymerization of a 1 to 1 ratio" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/13/ii", some 17⟩, rules := [{ kind := .definition, who := "Nylon 6/12 resins", what := "copolymerization of at least 80% caprolactam and <=20% laurolactam", quote := "copolymerization of a ratio of at" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/14", some 18⟩, rules := [{ kind := .definition, who := "Nylon 6/69 resins", what := "condensation of specified proportions of caprolactam, hexamethylenediamine, azelaic acid", quote := "Nylon 6/69 resins (CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/15", some 19⟩, rules := [{ kind := .definition, who := "Nylon 46 resins", what := "condensation of 1,4-butanediamine and adipic acid", quote := "Nylon 46 resins (CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "a/16", some 20⟩, rules := [{ kind := .definition, who := "Nylon resins PA 6-3-T", what := "condensation of specified proportions of dimethyl ester and hexanediamines", quote := "Nylon resins PA 6-3-T" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "b", some 21⟩, rules := [{ kind := .effect, who := "nylon resins", what := "meet physical, chemical, extractable fraction specifications", refs := [⟨UsLaw.Cfr.T21.«s175.300», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1390», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1395», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩, ⟨UsLaw.Cfr.T21.«s177.1500», "a/6", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1500», "d/4/ii", some 42⟩], quote := "Specifications: Nylon resins Specific gravity" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "c", some 22⟩, rules := [{ kind := .definition, who := "Copolyester-graft-acrylate copolymer", what := "substance derived from 25% acrylic polymer and 75% copolyester", quote := "Copolyester-graft-acrylate copolymer is the substance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "c/2/i", some 25⟩, rules := [{ kind := .effect, who := "copolyester-graft-acrylate copolymer", what := "have weight average molecular weight 15,000 to 35,000", quote := "Weight average molecular weight 15,000-35,000" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "c/2/ii", some 26⟩, rules := [{ kind := .effect, who := "copolyester-graft-acrylate copolymer", what := "have pH 7.2 to 8.2", quote := "pH 7.2 to 8.2" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "c/2/iii", some 27⟩, rules := [{ kind := .effect, who := "copolyester-graft-acrylate copolymer", what := "have glass transition temperature -15 to -25 °C", quote := "Glass transition temperature −15 to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "c/3/ii", some 30⟩, rules := [{ kind := .effect, who := "finished film", what := "used for holding all food types under conditions B through H", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s176.170», "d", some 10⟩, ⟨UsLaw.Cfr.T21.«s177.1500», "b", some 21⟩, ⟨UsLaw.Cfr.T21.«s177.1500», "c", some 22⟩], quote := "finished film is used for packaging" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "c/3/iv/A", some 33⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include substances generally recognized as safe", quote := "generally recognized as safe for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "c/3/iv/B", some 34⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include substances subject to prior sanction or approval", quote := "subject to prior sanction or approval" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "c/3/iv/C", some 35⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include optional substances required to achieve technical effect", quote := "required to accomplish the intended physical" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "d/4/i", some 41⟩, rules := [{ kind := .procedure, who := "tester", what := "cut film, molding powder, or fabricated articles for extraction", quote := "Film should be cut with ordinary" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1500», "d/4/ii", some 42⟩, rules := [{ kind := .procedure, who := "tester", what := "extract sample with solvents and determine viscosity number", refs := [⟨UsLaw.Cfr.T21.«s177.1500», "d/4/ii", some 42⟩], quote := "organic solvents must be of American" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 25, some 26, some 27, some 30, some 33, some 34, some 35, some 41, some 42] }
+
+noncomputable def c_s177_1520 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use olefin polymers in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "d", some 31⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a", some 0⟩, rules := [{ kind := .definition, who := "olefin polymers", what := "basic polymers manufactured to meet paragraph (c) specifications", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "d", some 31⟩], quote := "olefin polymers are basic polymers manufactured" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a/1/i", some 2⟩, rules := [{ kind := .definition, who := "polypropylene", what := "basic polymers manufactured by catalytic polymerization of propylene", quote := "Polypropylene consists of basic polymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a/1/ii", some 3⟩, rules := [{ kind := .definition, who := "propylene homopolymer", what := "basic polymers manufactured by catalytic polymerization with metallocene", quote := "Propylene homopolymer consists of basic polymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a/2/i", some 5⟩, rules := [{ kind := .definition, who := "polyethylene", what := "basic polymers manufactured by catalytic polymerization of ethylene", quote := "Polyethylene consists of basic polymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a/2/ii", some 6⟩, rules := [{ kind := .definition, who := "fumaric acid-grafted polyethylene", what := "basic polymers manufactured by ethylene polymerization and fumaric reaction", amt := "<= 2 pct", quote := "Fumaric acid-grafted polyethylene (CAS Reg." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a/3", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a/3/i", some 8⟩, rules := [{ kind := .definition, who := "olefin basic copolymers", what := "copolymers of 1-alkenes with 2-8 carbons", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "a/3/i/b", some 14⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "a/3/i/e", some 19⟩], quote := "Two or more of the 1-alkenes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a/3/i/b", some 14⟩, rules := [{ kind := .definition, who := "olefin basic copolymers", what := "copolymers meeting specified ethylene, propylene, and butene weight percents", quote := "Olefin basic copolymers manufactured by the catalytic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "a/3/i/e", some 19⟩, rules := [{ kind := .definition, who := "olefin basic copolymers", what := "copolymers containing not less than 80 weight percent ethylene", quote := "Olefin basic copolymers manufactured by the catalytic" },
+        { kind := .permission, who := "person", what := "use specified olefin polymers, copolymers, and adjuvants in food contact", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "d", some 31⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "4-Methylpentene-1 and 1-alkenes having from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/1", some 32⟩, rules := [{ kind := .procedure, who := "person", what := "determine density by ASTM D1505-68", quote := "Density shall be determined by ASTM" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/2", some 33⟩, rules := [{ kind := .procedure, who := "person", what := "determine melting or softening point by ASTM methods", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "d/1", some 32⟩], quote := "Melting point or softening point" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/3", some 36⟩, rules := [{ kind := .procedure, who := "person", what := "determine maximum extractable fraction in n-hexane by procedure", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "a/3/ii", some 20⟩], quote := "Maximum extractable fraction in n-hexane" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/3/ii/h/i", some 57⟩, rules := [{ kind := .procedure, who := "person", what := "execute extraction procedure under Option 1 or Option 2", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩], quote := "Assemble the extraction vessel, condenser" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/4", some 58⟩, rules := [{ kind := .procedure, who := "person", what := "determine maximum soluble fraction in xylene by procedure", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "a/3/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "a/3/ii", some 20⟩], quote := "Maximum soluble fraction in xylene" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/5", some 80⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/5/i", some 81⟩, rules := [{ kind := .procedure, who := "person", what := "determine viscosity average molecular weight in decahydronaphthalene", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "d/5", some 80⟩], quote := "Olefin polymers described in paragraph (a)(3)(iii)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/5/ii", some 82⟩, rules := [{ kind := .procedure, who := "person", what := "determine viscosity average molecular weight in tetrachloroethylene", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "d/5", some 80⟩], quote := "Olefin polymers described in paragraph (a)(3)(iv)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/6", some 83⟩, rules := [{ kind := .procedure, who := "person", what := "determine Mooney viscosity by ASTM D1646-81", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "d/1", some 32⟩], quote := "Mooney viscosity is determined by ASTM" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/7", some 84⟩, rules := [{ kind := .procedure, who := "person", what := "determine melt flow index by ASTM D-1238-82", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "d/1", some 32⟩], quote := "Melt flow index. The melt flow" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/8", some 85⟩, rules := [{ kind := .procedure, who := "person", what := "determine melting peak temperature by ASTM D 3418-82", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "d/1", some 32⟩], quote := "The melt temperature of the olefin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1520», "d/9", some 86⟩, rules := [{ kind := .exemption, who := "olefin polymers", what := "section does not apply to adhesive olefin polymers", refs := [⟨UsLaw.Cfr.T21.«s175.105», "c/5", some 12⟩, ⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "The provisions of this section are" }] }],
+    worded := [none, some 0, some 2, some 3, some 5, some 6, some 7, some 8, some 14, some 19, some 32, some 33, some 36, some 57, some 58, some 80, some 81, some 82, some 83, some 84, some 85, some 86] }
+
+noncomputable def c_s177_1550 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1550»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use perfluorocarbon resins in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "d/2/ii", some 11⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "e/i", some 14⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "e/ii", some 15⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "a", some 0⟩, rules := [{ kind := .definition, who := "perfluorocarbon resins", what := "resins produced by specified homopolymerization or copolymerization processes", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "d", some 7⟩], quote := "perfluorocarbon resins are those produced" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "b", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "include specified optional components in resins or articles", exc := ["resin (a)(2) used with lithium polysilicate"], refs := [⟨UsLaw.Cfr.T21.«s177.1550», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "b/4", some 5⟩], quote := "may include the following optional components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "b/1", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "include GRAS substances subject to use limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "b", some 1⟩], quote := "Substances generally recognized as safe" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "b/2", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "include prior-sanctioned substances subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "b", some 1⟩], quote := "Substances used in accordance with a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "b/3", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "include authorized substances under parts 175, 177, 178", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "b", some 1⟩], quote := "Substances authorized under applicable regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "b/4", some 5⟩, rules := [{ kind := .permission, who := "anyone", what := "include listed substances subject to prescribed limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "d/2/ii", some 11⟩], quote := "The following substances, subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "c", some 6⟩, rules := [{ kind := .permission, who := "anyone", what := "irradiate polytetrafluoroethylene resins to produce lubricant powders", amt := "max dose 7.5 megarads, max 2.5 MeV, particle diameter max 20 microns", quote := "resins may be irradiated by either" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "d", some 7⟩, rules := [{ kind := .effect, who := "perfluorocarbon resins", what := "identifiable by infrared spectra; melt viscosity meets limits", amt := "melt viscosity min 10^4 poises", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "a", some 0⟩], quote := "melt viscosity of not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "d/2/ii", some 11⟩, rules := [{ kind := .effect, who := "perfluorocarbon resins", what := "meet melt viscosity, instability index, and extractives testing limits", amt := "viscosity min 10^4 poises, instability max 50", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "e/i", some 14⟩, ⟨UsLaw.Cfr.T21.«s177.1550», "e/ii", some 15⟩], quote := "have a melt viscosity of not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "e/i", some 14⟩, rules := [{ kind := .procedure, who := "tester", what := "apply coatings to aluminum foil at specified thickness and curing", amt := "0.025 mm thickness, 399 °C, 10 minutes", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "a", some 0⟩], quote := "applied to both sides of a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1550», "e/ii", some 15⟩, rules := [{ kind := .effect, who := "perfluorocarbon resins", what := "meet extractability limits; resins (a)(2) limited to repeated-contact coatings", amt := "total extractives max 3.1 mg/dm^2, fluoride max 0.46 mg/dm^2", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "a", some 0⟩], quote := "extracted surfaces shall meet the following" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 11, some 14, some 15] }
+
+noncomputable def c_s177_1555 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1555»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1555», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyarylate resins in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1555», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1555», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1555», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1555», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1555», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1555», "d", some 6⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1555», "a", some 0⟩, rules := [{ kind := .definition, who := "Polyarylate resins", what := "polymers formed by melt polycondensation of bisphenol-A", quote := "Polyarylate resins (1, 3-benzenedicarboxylic acid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1555», "b/1", some 2⟩, rules := [{ kind := .effect, who := "finished copolymers", what := "contain 70-80% diphenylisophthalate and 20-30% diphenylterephthalate polymer units", amt := "70 to 80 weight percent", quote := "finished copolymers shall contain from 70" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1555», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Polyarylate resins", what := "have minimum weight average molecular weight of 20,000", amt := "min 20,000", quote := "minimum weight average molecular weight of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1555», "b/3", some 4⟩, rules := [{ kind := .permission, who := "tester", what := "identify polyarylate resins by characteristic infrared spectra", quote := "may be identified by their characteristic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1555», "c", some 5⟩, rules := [{ kind := .effect, who := "finished polyarylate resins", what := "yield total nonvolatile extractives not exceeding 2.33 micrograms/cm^2", amt := "max 2.33 micrograms per square centimeter", quote := "total nonvolatile extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1555», "d", some 6⟩, rules := [{ kind := .permission, who := "anyone", what := "use articles in contact with non-alcoholic foods under conditions A-H", exc := ["beverages contain over 8 volume percent ethanol"], refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be used in contact with" }] }],
+    worded := [none, some 0, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s177_1556 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1556»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1556», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyaryletherketone resins in repeated food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1556», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1556», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1556», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1556», "d", some 5⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1556», "a", some 0⟩, rules := [{ kind := .definition, who := "Polyaryletherketone resins", what := "basic resins from 4,4'-diphenoxy benzophenone and terephthaloyl dichloride", amt := "min molecular weight 20,000 g/mol", quote := "Polyaryletherketone resins consist of basic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1556», "b", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "include optional adjuvant substances required in production", refs := [⟨UsLaw.Cfr.T21.«s177.1556», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1556», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s174.5», "", none⟩], quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1556», "b/1", some 2⟩, rules := [{ kind := .effect, who := "optional adjuvant substances", what := "include benzoyl chloride and poly(tetrafluoro ethylene)", refs := [⟨UsLaw.Cfr.T21.«s177.1556», "b", some 1⟩], quote := "Benzoyl chloride, poly(tetrafluoro ethylene)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1556», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1556», "c", some 4⟩, rules := [{ kind := .effect, who := "finished food-contact article", what := "net total extractives per solvent not to exceed 0.052 mg/in^2", amt := "max 0.052 mg/sq inch", quote := "net total extractives in each extracting" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1556», "d", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "use separate test sample for each required extracting solvent", refs := [⟨UsLaw.Cfr.T21.«s177.1556», "c", some 4⟩], quote := "use a separate test sample for" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_1560 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1560»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1560», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyarylsulfone resins in food-contact articles at baking temperatures", refs := [⟨UsLaw.Cfr.T21.«s177.1560», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1560», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1560», "c", some 2⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1560», "a", some 0⟩, rules := [{ kind := .definition, who := "Polyarylsulfone resins", what := "copolymers meeting specified unit composition and minimum reduced viscosity", amt := "max 25 percent, min 75 percent, min viscosity 0.40 dl/g", quote := "Polyarylsulfone resins are copolymers containing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1560», "b", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "include optional adjuvant substances required in copolymer production", amt := "sulfolane max 0.15 percent residual solvent", refs := [⟨UsLaw.Cfr.T21.«s177.1560», "a", some 0⟩], quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1560», "c", some 2⟩, rules := [{ kind := .effect, who := "finished polyarylsulfone resin", what := "total extractives per solvent not to exceed 0.008 mg/cm^2", amt := "max 0.008 mg/sq cm", quote := "total extractives in each extracting solvent" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1570 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1570»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1570», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use poly-1-butene resins and butene/ethylene copolymers in food articles", refs := [⟨UsLaw.Cfr.T21.«s177.1570», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1570», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1570», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1570», "b/1/ii", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1570», "b/2/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s177.1570», "b/2/ii", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1570», "b/2/iii", some 10⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1570», "a", some 0⟩, rules := [{ kind := .definition, who := "Poly-1-butene resins and butene/ethylene copolymers", what := "catalytic polymers of 1-butene monomer with up to 6% ethylene", amt := "max 6-weight percent", quote := "Poly-1-butene resins are produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1570», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1570», "b/1", some 2⟩, rules := [{ kind := .effect, who := "resins and copolymers", what := "identifiable by characteristic infrared spectra", quote := "can be identified by their characteristic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1570», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "resins and copolymers", what := "meet specified intrinsic viscosity, density, and melt index ranges", refs := [⟨UsLaw.Cfr.T21.«s177.1570», "b/1", some 2⟩], quote := "have an intrinsic viscosity 1.0 to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1570», "b/2/i", some 8⟩, rules := [{ kind := .permission, who := "anyone", what := "use poly-1-butene resins in contact with food", cond := ["extractables do not exceed 2.5 percent by weight"], amt := "max 2.5 percent", quote := "Poly-1-butene resins may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1570», "b/2/ii", some 9⟩, rules := [{ kind := .permission, who := "anyone", what := "use butene/ethylene copolymers under conditions B through H", cond := ["extractables from test films do not exceed 0.80 percent"], amt := "max 6 percent ethylene, max 0.80 percent extractables", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Butene/ethylene copolymers containing no more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1570», "b/2/iii", some 10⟩, rules := [{ kind := .permission, who := "anyone", what := "use poly-1-butene resins for packaging or holding during cooking", cond := ["thickness max 0.1 mm", "extractables max 2.5 percent"], amt := "max 0.1 mm, max 2.5 percent", quote := "intended for packaging or holding food" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 8, some 9, some 10] }
+
+noncomputable def c_s177_1580 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1580»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use polycarbonate resins in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1580», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1580», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1580», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1580», "d", some 11⟩], quote := "Polycarbonate resins may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "a/1", some 1⟩, rules := [{ kind := .definition, who := "polycarbonate resins", what := "polyesters from 4,4′-isopropylidenediphenol and carbonyl chloride with optional adjuvants", scope := "/us/cfr/t21/s177.1580", quote := "The condensation of 4,4′-iso-propylidenediphenol and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "a/2", some 2⟩, rules := [{ kind := .definition, who := "polycarbonate resins", what := "polyesters from molten 4,4′-isopropylidenediphenol and molten diphenyl carbonate", scope := "/us/cfr/t21/s177.1580", quote := "The reaction of molten 4,4′-iso-propylidenediphenol" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "a/3", some 3⟩, rules := [{ kind := .definition, who := "polycarbonate resins", what := "polyesters from condensation with a2,a6-bis(6-hydroxy-m-tolyl)mesitol and optional adjuvants", amt := "<= 0.5 percent weight", scope := "/us/cfr/t21/s177.1580", quote := "The condensation of 4,4′-isopro- pylidenediphenol," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "b", some 4⟩, rules := [{ kind := .permission, who := "person", what := "include GRAS, prior-sanctioned, or listed substances as optional adjuvants", refs := [⟨UsLaw.Cfr.T21.«s177.1580», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1580», "a/3", some 3⟩], quote := "optional adjuvant substances required in the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "c/1", some 6⟩, rules := [{ kind := .effect, who := "polycarbonate resins", what := "can be identified by characteristic infrared spectrum", quote := "can be identified by their characteristic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "c/2", some 7⟩, rules := [{ kind := .effect, who := "extractives limitations", what := "apply to resin particles passing sieve 6 and held on 10", refs := [⟨UsLaw.Cfr.T21.«s177.1580», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T21.«s177.1580», "c/2/ii", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1580», "c/2/iii", some 10⟩], quote := "The polycarbonate resins to be tested" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "c/2/i", some 8⟩, rules := [{ kind := .effect, who := "total extractives", what := "= 0.15 percent by weight when extracted with distilled water", amt := "<= 0.15 percent by weight", quote := "shall yield total extractives not to exceed 0.15 percent by weight of the resins." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "c/2/ii", some 9⟩, rules := [{ kind := .effect, who := "total extractives", what := "= 0.15 percent by weight extracted with 50 percent ethyl alcohol", amt := "<= 0.15 percent by weight", quote := "shall yield total extractives not to exceed 0.15 percent by weight of the resins." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "c/2/iii", some 10⟩, rules := [{ kind := .effect, who := "total extractives", what := "= 0.15 percent by weight when extracted with n-heptane", amt := "<= 0.15 percent by weight", quote := "shall yield total extractives not to exceed 0.15 percent by weight of the resins." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1580», "d", some 11⟩, rules := [{ kind := .prohibition, who := "person", what := "use polycarbonate resins in baby bottles and sippy cups", quote := "except in infant feeding bottles (baby" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s177_1585 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1585»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyestercarbonate resins in contact with food", refs := [⟨UsLaw.Cfr.T21.«s177.1585», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1585», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1585», "c", some 5⟩], quote := "Polyestercarbonate resins may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "a", some 0⟩, rules := [{ kind := .definition, who := "Polyestercarbonate resins", what := "resins produced per specified condensation and mole ratios", refs := [⟨UsLaw.Cfr.T21.«s177.1585», "b/2", some 3⟩], quote := "Polyestercarbonate resins (CAS Reg. No. 71519-80-7) are produced" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "b/1", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include substances per § 174.5 as optional adjuvants", refs := [⟨UsLaw.Cfr.T21.«s174.5», "", none⟩], quote := "Substances used in accordance with § 174.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "b/2", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include substances identified in § 177.1580(b)", refs := [⟨UsLaw.Cfr.T21.«s177.1580», "b", some 4⟩], quote := "Substances identified in § 177.1580(b)." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "b/3", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include regulated polycarbonate substances per limitations", refs := [⟨UsLaw.Cfr.T21.«s178.2010», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1580», "", none⟩], quote := "Substances regulated in § 178.2010(b) of this chapter" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform to specifications and meet extractive limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1585», "c/1", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1585», "c/2", some 9⟩], quote := "Polyestercarbonate resins shall conform to the specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c/1", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c/1/i", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet minimum solution intrinsic viscosity of 0.44 dl/g", amt := ">= 0.44 dl/g", quote := "solution intrinsic viscosity of the polyestercarbonate resins" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c/1/ii", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet minimum weight-average molecular weight of 27,000", amt := ">= 27000", quote := "minimum weight-average molecular weight of 27,000" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c/2", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "grind or cut resins to pass sieve 6, hold on 10", quote := "The polyestercarbonate resins to be tested shall be ground" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c/2/i", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "yield water extractives not exceeding 0.005 percent", amt := "<= 0.005%", quote := "yield total nonvolatile extractives not to exceed 0.005 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c/2/ii", some 11⟩, rules := [{ kind := .duty, who := "manufacturer", what := "yield 50% ethyl alcohol extractives not exceeding 0.005 percent", amt := "<= 0.005%", quote := "yield total nonvolatile extractives not to exceed 0.005 percent by weight" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c/2/iii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "yield n-heptane extractives not exceeding 0.002 percent", amt := "<= 0.002%", quote := "yield total nonvolatile extractives not to exceed 0.002 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1585», "c/3", some 13⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 5 parts per million residual methylene chloride", amt := "<= 5 ppm", quote := "shall not contain residual methylene chloride in excess of 5 parts per million" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s177_1590 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1590»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1590», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyester elastomers for contact with bulk Type VIII food", refs := [⟨UsLaw.Cfr.T21.«s177.1590», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "polyester elastomers identified in paragraph (a) of this section may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1590», "a", some 0⟩, rules := [{ kind := .definition, who := "polyester elastomers", what := "elastomers produced by specified ester exchange reaction", amt := "20000 to 30000", quote := "polyester elastomers are those produced by the ester exchange" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1590», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use listed optional adjuvant substances subject to limitations", quote := "Optional adjuvant substances employed in the production" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1590», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "exhibit abrasion coefficient of at least 100 liters/mil", amt := ">= 100 liters/mil", quote := "shall exhibit an abrasion coefficient of not less than 100" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1595 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1595»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1595», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyetherimide resin in contact with food", refs := [⟨UsLaw.Cfr.T21.«s177.1595», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1595», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1595», "c", some 2⟩], quote := "polyetherimide resin identified in this section may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1595», "a", some 0⟩, rules := [{ kind := .definition, who := "polyetherimide resin", what := "1,3-isobenzofurandione polymer derived from m-phenylenediamine and bisphenol A-dianhydride", quote := "the polyetherimide resin is 1,3-isobenzofurandione" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1595», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include optional adjuvant substances permitted under part 174", quote := "optional adjuvant substances required in the production" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1595», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet minimum intrinsic viscosity of 0.35 dl/g", amt := ">= 0.35 dl/g", quote := "shall have an intrinsic viscosity in chloroform" },
+        { kind := .duty, who := "manufacturer", what := "limit water extractives to 12.3 micrograms/sq cm", amt := "<= 12.3 ug/sq cm", quote := "yield total nonvolatile extractives of not more than 12.3 micrograms" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1600 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1600», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use carboxyl-modified polyethylene resins in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1600», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1600», "b", some 1⟩], quote := "Carboxyl-modified polyethylene resins may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1600», "a", some 0⟩, rules := [{ kind := .definition, who := "carboxyl-modified polyethylene resins", what := "basic polymers produced by reacting specified ethylene-methyl acrylate copolymers", quote := "carboxyl-modified polyethylene resins consist of basic polymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1600», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit total extractives to 0.5 mg/sq in", amt := "<= 0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s176.170», "d", some 10⟩], quote := "yields total extractives in each extracting solvent not to exceed 0.5 milligram" },
+        { kind := .duty, who := "manufacturer", what := "comply with specific applicable regulations", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "it shall also comply with any specifications and limitations" },
+        { kind := .procedure, who := "tester", what := "use separate test sample for each extracting solvent", quote := "In testing the finished food-contact articles, a separate test sample" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1600», "c", some 2⟩, rules := [{ kind := .exemption, who := "carboxyl-modified polyethylene resins", what := "exempt from paragraph (b)", cond := ["used in food-packaging adhesives complying with § 175.105"], refs := [⟨UsLaw.Cfr.T21.«s177.1600», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "provisions of paragraph (b) of this section are not applicable" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1610 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1610»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1610», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use chlorinated polyethylene in food-contact articles", exc := ["used for packing or holding food during cooking"], refs := [⟨UsLaw.Cfr.T21.«s177.1610», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1610», "b", some 1⟩], quote := "Chlorinated polyethylene identified in this section may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1610», "a", some 0⟩, rules := [{ kind := .definition, who := "chlorinated polyethylene", what := "basic polymers produced by direct chlorination of specified polyethylene", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "d/3/ii", some 46⟩], quote := "chlorinated polyethylene consists of basic polymers produced" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1610», "b", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "use chlorinated polyethylene in contact with all foods", exc := ["used in contact with specified fatty foods"], refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Chlorinated polyethylene may be used in contact with all types" },
+        { kind := .permission, who := "anyone", what := "use chlorinated polyethylene as modifier up to 15%", cond := ["contacting specified fatty food in PVC/vinyl chloride articles"], amt := "<= 15 wt%", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1980», "", none⟩], quote := "limited to use only as a modifier admixed at levels not exceeding 15" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s177_1615 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1615»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1615», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use fluorinated polyethylene in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1615», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1615», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1615», "c", some 2⟩], quote := "Fluorinated polyethylene, identified in paragraph (a) of this section, may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1615», "a", some 0⟩, rules := [{ kind := .definition, who := "Fluorinated polyethylene food-contact articles", what := "articles surface-modified by fluorine gas with nitrogen diluent", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "a/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "a/3/i", some 8⟩], quote := "Fluorinated polyethylene food-contact articles are produced by modifying" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1615», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform to specifications and use limitations in § 177.1520(c)", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩], quote := "Fluorinated polyethylene articles conform to the specifications" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1615», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit fluoride ion yield to 5 ppm", amt := "<= 5 ppm", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "yields fluoride ion not to exceed 5 parts per million" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1620 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1620»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1620», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use oxidized polyethylene as food-contact article component", refs := [⟨UsLaw.Cfr.T21.«s177.1620», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1620», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1620», "c", some 2⟩], quote := "Oxidized polyethylene identified in paragraph (a) of this section may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1620», "a", some 0⟩, rules := [{ kind := .definition, who := "Oxidized polyethylene", what := "basic resin produced by mild air oxidation of specified polyethylene", amt := "MW >= 1200; total O <= 5%; acid value 9 to 19", refs := [⟨UsLaw.Cfr.T21.«s177.1520», "c", some 30⟩], quote := "Oxidized polyethylene is the basic resin produced by the mild air oxidation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1620», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit net acidified chloroform-soluble extractives to 0.5 mg/sq in", amt := "<= 0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s176.170», "", none⟩], quote := "yields net acidified chloroform-soluble extractives not to exceed 0.5 milligram" },
+        { kind := .duty, who := "manufacturer", what := "comply with applicable regulations in specified parts", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "it shall also comply with any specifications and limitations prescribed" },
+        { kind := .procedure, who := "tester", what := "use separate test sample for each extracting solvent", quote := "use a separate test sample for each extracting solvent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1620», "c", some 2⟩, rules := [{ kind := .exemption, who := "oxidized polyethylene", what := "section does not apply", cond := ["used per § 175.105, § 176.210, or § 177.2800"], refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.210», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "", none⟩], quote := "provisions of this section are not applicable to oxidized polyethylene" },
+        { kind := .exemption, who := "oxidized polyethylene", what := "paragraph (b) does not apply", cond := ["used per § 175.125, § 176.170(a)(5), or § 177.1200"], refs := [⟨UsLaw.Cfr.T21.«s177.1620», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s175.125», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.170», "a/5", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1200», "", none⟩], quote := "provisions of paragraph (b) of this section are not applicable" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1630 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use polyethylene phthalate polymers in contact with food", quote := "may be safely used as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "a", some 0⟩, rules := [{ kind := .definition, who := "Polyethylene phthalate films", what := "base sheet with added optional substances", quote := "consist of a base sheet of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "b", some 1⟩, rules := [{ kind := .definition, who := "Polyethylene phthalate articles", what := "base polymer with added optional substances", quote := "consist of a base polymer of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "c/1", some 3⟩, rules := [{ kind := .definition, who := "Polyethylene phthalate spunbonded nonwoven fabric", what := "continuous filaments with optional adjuvant substances", quote := "consist of continuous filaments of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed 25 percent copolymer component by weight", amt := "<= 25% by weight", quote := "shall not exceed 25 percent" },
+        { kind := .permission, who := "manufacturer", what := "blend filaments with other fibers or bond fabric", quote := "may be blended with other fibers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "c/3", some 5⟩, rules := [{ kind := .duty, who := "user", what := "use fabric only per paragraph (i)", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "i", some 32⟩], quote := "shall be used only in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "d", some 6⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed reasonably required amount of optional substance", quote := "does not exceed the amount reasonably" },
+        { kind := .duty, who := "manufacturer", what := "conform substance to specifications in applicable regulations", quote := "conforms with any specification in such" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/1", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ GRAS substances", quote := "generally recognized as safe in food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/2", some 9⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ prior-sanctioned or approved substances", quote := "subject to prior sanction or approval" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/3", some 10⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ regulated resinous or polymeric food-contact components", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/4", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/4/i", some 12⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ listed base sheet copolymers subject to limitations", amt := "<= 0.5% by weight", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Base sheet: Ethylene terephthalate copolymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/4/ii", some 13⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ listed base sheet and base polymer substances", quote := "Base sheet and base polymer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/4/iii", some 14⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ listed coatings substances subject to prescribed limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Coatings: Acrylic copolymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/4/iv", some 15⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ listed emulsifiers subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s175.300», "d", some 63⟩], quote := "Emulsifiers: Sodium dodecylbenzenesulfonate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "e/4/v", some 16⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ listed modifiers subject to specifications and limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1500», "b", some 21⟩, ⟨UsLaw.Cfr.T21.«s177.1500», "c", some 22⟩], quote := "Modifier: 1,4-Benzenedicarboxylic acid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "f", some 17⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "f/1/i", some 19⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit chloroform-soluble extractives in distilled water to 0.5 mg/in2", amt := "<= 0.5 mg/in2", quote := "yields chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "f/1/ii", some 20⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit chloroform-soluble extractives in n-heptane to 0.5 mg/in2", amt := "<= 0.5 mg/in2", quote := "yields chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "f/2", some 21⟩, rules := [{ kind := .permission, who := "user", what := "package, transport, or hold nonalcoholic food", cond := ["temperatures do not exceed 250 °F"], amt := "<= 250 °F", quote := "used for packaging, transporting, or holding" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "g", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "g/1/i", some 24⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet specifications in paragraph (f)(1)", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "f/1/i", some 19⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "f/1/ii", some 20⟩], quote := "meets the specifications in paragraph (f)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "g/1/ii", some 25⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit chloroform-soluble extractives in 50% ethanol to 0.5 mg/in2", amt := "<= 0.5 mg/in2", quote := "yields chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "g/2", some 26⟩, rules := [{ kind := .permission, who := "user", what := "package, transport, or hold alcoholic beverages up to 50%", amt := "<= 50% alcohol by volume", quote := "used for packaging, transporting, or holding" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "h", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "h/1/i", some 29⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit chloroform-soluble extractives in distilled water to 0.02 mg/in2", amt := "<= 0.02 milligram/inch 2", quote := "yields chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "h/1/ii", some 30⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit chloroform-soluble extractives in n-heptane to 0.02 mg/in2", amt := "<= 0.02 milligram/inch 2", quote := "yields chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "h/2", some 31⟩, rules := [{ kind := .permission, who := "user", what := "contain foods during baking or cooking above 250 °F", cond := ["plastics are uncoated and meet specifications", "temperatures exceed 250 °F"], amt := "> 250 °F", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "e/4/i", some 12⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "e/4/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "h/1/i", some 29⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "h/1/ii", some 30⟩], quote := "used to contain foods during oven" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "i", some 32⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit fabric chloroform-soluble extractives to 0.2 mg/in2", amt := "<= 0.2 milligram/inch2", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "c/2", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "c/3", some 5⟩], quote := "Chloroform-soluble extractives shall not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "i/1/i", some 34⟩, rules := [{ kind := .other, who := "testing procedure", what := "extract fabric with distilled water at 212 °F for 2h", amt := "212 °F, 2 hours", quote := "Distilled water at 212 °F" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "i/1/ii", some 35⟩, rules := [{ kind := .other, who := "testing procedure", what := "extract fabric with n-heptane and 50 percent ethyl alcohol", amt := "150 °F, 120 °F", quote := "n-Heptane at 150 °F" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "i/2/i", some 38⟩, rules := [{ kind := .permission, who := "user", what := "use fabric in dry food contact", quote := "Dry food contact" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "i/2/ii", some 39⟩, rules := [{ kind := .permission, who := "user", what := "use fabric for bulk nonalcoholic food repeated use", cond := ["temperatures do not exceed 212 °F"], amt := "<= 212 °F", quote := "Bulk food (excluding alcoholic beverages)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "i/2/iii", some 40⟩, rules := [{ kind := .permission, who := "user", what := "use fabric to filter alcoholic beverages up to 50%", cond := ["temperatures do not exceed 120 °F"], amt := "<= 50% alcohol, <= 120 °F", quote := "Filtration of bulk alcoholic beverages" },
+        { kind := .duty, who := "manufacturer", what := "meet extractives specifications under paragraph (j)(1)", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "f/1/i", some 19⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "f/1/ii", some 20⟩], quote := "conforming with the specifications prescribed in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1630», "j/2", some 47⟩, rules := [{ kind := .permission, who := "user", what := "package, transport, or hold alcoholic foods up to 95%", amt := "<= 95% alcohol by volume", quote := "used for packaging, transporting, or holding" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 24, some 25, some 26, some 27, some 29, some 30, some 31, some 32, some 34, some 35, some 38, some 39, some 40, some 47] }
+
+noncomputable def c_s177_1632 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1632»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use poly(phenyleneterephthalamide) resins in repeated food contact", refs := [⟨UsLaw.Cfr.T21.«s177.1632», "a", some 0⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "a", some 0⟩, rules := [{ kind := .definition, who := "poly(phenyleneterephthalamide) resins", what := "polymers from terephthalolyl chloride with p-phenylenediamine", quote := "are produced by the polymerization of" },
+        { kind := .permission, who := "manufacturer", what := "add optional adjuvant substances to resin fibers and yarns", quote := "may contain optional adjuvant substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "b/1", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use adjuvant substances authorized under § 174.5", refs := [⟨UsLaw.Cfr.T21.«s174.5», "", none⟩], quote := "authorized for this use in accordance" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "b/2", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "use listed finish components subject to prescribed limitations", amt := "<= 1% by weight", quote := "Optional finish components, total weight not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "c/1", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit scoured yarn or fiber extractables to 0.5 percent", amt := "<= 0.5% by weight", refs := [⟨UsLaw.Cfr.T21.«s177.1632», "d/1", some 8⟩], quote := "yields total extractables not exceeding 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "c/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit pulp extractables to 0.65 percent by weight", amt := "<= 0.65% by weight", quote := "yields total extractables not exceeding 0.65" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "d/1", some 8⟩, rules := [{ kind := .permission, who := "user", what := "use continuous filament yarns and fibers up to 260 °C", amt := "<= 260 °C (500 °F)", quote := "may be used as components of" },
+        { kind := .duty, who := "user", what := "scour items prior to use under prescribed procedure", amt := "0.5 g/L, 80 °C, 20 min", quote := "All items are scoured prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1632», "d/2", some 9⟩, rules := [{ kind := .permission, who := "user", what := "use pulp as gaskets and packing up to 260 °C", amt := "<= 260 °C (500 °F)", quote := "may be used as gaskets and" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 8, some 9] }
+
+noncomputable def c_s177_1635 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1635»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use poly(p-methylstyrene) and rubber-modified poly(p-methylstyrene) in food contact", quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "a", some 0⟩, rules := [{ kind := .definition, who := "poly(p-methylstyrene) and rubber-modified poly(p-methylstyrene)", what := "basic polymers manufactured per paragraph (a) meeting specifications", refs := [⟨UsLaw.Cfr.T21.«s177.1635», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1635», "c/2", some 6⟩], quote := "are basic polymers, manufactured as described" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Poly(p-methylstyrene)", what := "polymer produced by polymerization of p-methylstyrene", quote := "polymer produced by the polymerization of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Rubber-modified poly(p-methylstyrene)", what := "polymer produced by combining styrene-butadiene or polybutadiene with poly(p-methylstyrene)", amt := ">= 75 weight percent", quote := "polymer produced by combining styrene-butadiene copolymer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "b", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include optional adjuvant substances in basic polymers", quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "c/1", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit residual p-methylstyrene monomer to 1 weight percent", amt := "<= 1 weight percent", refs := [⟨UsLaw.Cfr.T21.«s177.1635», "a/1", some 1⟩], quote := "shall contain not more than 1" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "c/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit residual p-methylstyrene monomer to 0.5 weight percent", amt := "<= 0.5 weight percent", refs := [⟨UsLaw.Cfr.T21.«s177.1635», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1635», "c/1", some 5⟩], quote := "shall contain not more than 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "d", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with specifications and limitations of applicable regulations", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "shall comply with any specifications and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1635», "e", some 8⟩, rules := [{ kind := .duty, who := "user", what := "use basic polymers only under conditions of use B through H", refs := [⟨UsLaw.Cfr.T21.«s177.1635», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1635», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "shall be used in contact with" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s177_1637 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1637»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1637», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use poly(oxy-1,2-ethanediyloxycarbonyl-2,6-naphthalenediylcarbonyl) resins in contact with food", refs := [⟨UsLaw.Cfr.T21.«s177.1637», "a", some 0⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1637», "a", some 0⟩, rules := [{ kind := .definition, who := "poly(oxy-1,2-ethanediyloxycarbonyl-2,6-naphthalenediylcarbonyl) resins", what := "polymers from catalytic transesterification of 2,6-dimethylnaphthalene dicarboxylate and ethylene glycol", quote := "are polymers formed by catalytic transesterification" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1637», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "maintain resin density between 1.33 and 1.40 g/cm3", amt := "1.33-1.40 g/cm3", quote := "density of poly(oxy-1,2-ethanediyloxycarbonyl-2,6-naphthalenediylcarbonyl) resins shall be between" },
+        { kind := .duty, who := "manufacturer", what := "maintain minimum inherent viscosity of 0.55 dL/g", amt := ">= 0.55 dL/g", quote := "shall have a minimum inherent viscosity" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1637», "c", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit total nonvolatile extractives to 2.0 micrograms/in2", amt := "<= 2.0 micrograms per square inch", quote := "shall yield total nonvolatile extractives not" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1637», "d", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1637», "d/1", some 6⟩, rules := [{ kind := .duty, who := "user", what := "use contact article only with specified food types and conditions", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Used in contact only with food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1637», "d/2", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "identify article to differentiate it from other polymeric resins", quote := "Identified in a manner that will" }] }],
+    worded := [none, some 0, some 1, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s177_1640 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1640»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polystyrene and rubber-modified polystyrene in food-contact articles", quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Polystyrene", what := "basic polymers produced by polymerization of styrene", refs := [⟨UsLaw.Cfr.T21.«s177.1640», "a", some 0⟩], quote := "consists of basic polymers produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Rubber-modified polystyrene", what := "basic polymers combining specified copolymers/polybutadiene with polystyrene", amt := ">= 75 wt% styrene monomer", refs := [⟨UsLaw.Cfr.T21.«s177.1640», "a", some 0⟩], quote := "consists of basic polymers produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "b", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include optional adjuvant substances in basic polymers", refs := [⟨UsLaw.Cfr.T21.«s177.1640», "a", some 0⟩], quote := "may contain optional adjuvant substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "c/1", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit polystyrene residual styrene monomer", exc := ["used with specified fatty foods"], amt := "<= 1 wt%", refs := [⟨UsLaw.Cfr.T21.«s177.1640», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1640», "d", some 7⟩], quote := "shall contain not more than 1" },
+        { kind := .duty, who := "manufacturer", what := "limit polystyrene residual styrene monomer", cond := ["used with specified fatty foods"], amt := "<= 0.5 wt%", refs := [⟨UsLaw.Cfr.T21.«s177.1640», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1640», "d", some 7⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "shall contain not more than 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "c/2", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit rubber-modified polystyrene residual styrene monomer", amt := "<= 0.5 wt%", refs := [⟨UsLaw.Cfr.T21.«s177.1640», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1640», "d", some 7⟩], quote := "shall contain not more than 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "d", some 7⟩, rules := [{ kind := .procedure, who := "analyst", what := "determine residual styrene monomer via gas chromatography", refs := [⟨UsLaw.Cfr.T21.«s177.1640», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.1640», "c/2", some 6⟩], quote := "Scope. This method is suitable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1640», "d/3/ii", some 12⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with specifications for finished food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "shall comply with any specifications" },
+        { kind := .exemption, who := "polystyrene and rubber-modified polystyrene", what := "section does not apply to food-packaging adhesives", refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "are not applicable to polystyrene" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 12] }
+
+noncomputable def c_s177_1650 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1650», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polysulfide polymer-polyepoxy resins in dry-food contact surfaces", quote := "may be safely used as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1650», "a", some 0⟩, rules := [{ kind := .definition, who := "Polysulfide polymer-polyepoxy resins", what := "reaction products of liquid polysulfide polymers and polyfunctional epoxide resins", quote := "are the reaction products of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1650», "a/1", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add substances generally recognized as safe", refs := [⟨UsLaw.Cfr.T21.«s177.1650», "a", some 0⟩], quote := "generally recognized as safe" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1650», "a/2", some 2⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add permitted substances, prior sanctions, or approvals", refs := [⟨UsLaw.Cfr.T21.«s177.1650», "a", some 0⟩], quote := "permitted under applicable regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1650», "a/3", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "add listed optional substances subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1650», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/viii/a", some 27⟩], quote := "named in this subparagraph and further" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1650», "b", some 4⟩, rules := [{ kind := .duty, who := "user", what := "use resins only as food-contact surface for dry food", quote := "used as the food-contact surface for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1650», "c", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "exhibit abrasion coefficient not less than 20 liters per mil", amt := ">= 20 liters per mil", quote := "shall exhibit and abrasion coefficient" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_1655 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1655»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1655», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polysulfone resins as food-contact articles or components", refs := [⟨UsLaw.Cfr.T21.«s177.1655», "a", some 0⟩], quote := "may be safely used as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1655», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1655», "a/1", some 1⟩, rules := [{ kind := .definition, who := "polysulfone resins", what := "specified poly(oxy-p-phenylenesulfonyl...) resins with minimum molecular weight 15,000", amt := ">= 15000 Mn", quote := "consisting of basic resins produced when" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1655», "a/2", some 2⟩, rules := [{ kind := .definition, who := "polysulfone resins", what := "specified 1,1'-sulfonylbis[4-chlorobenzene] polymer with minimum molecular weight 26,000", amt := ">= 26000 Mn", quote := "produced when a mixture of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1655», "b", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include optional adjuvant substances meeting listed limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1655», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1655», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1655», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s174.5», "d", some 5⟩], quote := "may contain optional adjuvant substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1655», "c", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit total extractives to 0.0078 mg/cm2 per solvent", amt := "<= 0.0078 mg/cm2", quote := "yield total extractives in each extracting" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1655», "d", some 5⟩, rules := [{ kind := .permission, who := "user", what := "use repeated-use resins under conditions of use A through H", scope := "repeated use", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be used under conditions of" },
+        { kind := .permission, who := "user", what := "use single-service resins only under condition of use H", scope := "single-service", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "used only under condition of use" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_1660 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1660»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use poly(tetramethylene terephthalate) as food-contact articles or components", quote := "may be safely used as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "a", some 0⟩, rules := [{ kind := .definition, who := "poly(tetramethylene terephthalate)", what := "reaction product of dimethyl terephthalate with 1,4-butanediol", quote := "is the reaction product of dimethyl" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include optional adjuvant substances reasonably required for intended effect", refs := [⟨UsLaw.Cfr.T21.«s177.1660», "a", some 0⟩], quote := "may contain optional adjuvant substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "c/1", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet minimum inherent viscosity of 0.6", amt := ">= 0.6", quote := "is not less than 0.6" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "c/2", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "c/2/i", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit distilled water extractives to 0.08 mg/sq in", amt := "<= 0.08 mg/sq in", quote := "Not to exceed 0.08 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "c/2/ii", some 6⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit n-heptane extractives to 0.02 mg/sq in", amt := "<= 0.02 mg/sq in", quote := "Not to exceed 0.02 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "c/2/iii", some 7⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit 3 percent acetic acid extractives to 0.04 mg/sq in", amt := "<= 0.04 mg/sq in", quote := "Not to exceed 0.04 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1660», "c/2/iv", some 8⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit 50 percent ethanol extractives to 0.02 mg/sq in", amt := "<= 0.02 mg/sq in", quote := "Not to exceed 0.02 milligram" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s177_1670 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1670»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1670», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyvinyl alcohol film in contact with Food Types V, VIII, IX", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be safely used in contact" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1670», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "produce film from polyvinyl alcohol having minimum viscosity 4 centipoises", amt := ">= 4 cP", quote := "having a minimum viscosity of 4" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1670», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit total extractives to 0.078 mg/cm2 for Food Types V or IX", amt := "<= 0.078 mg/cm2", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "yields total extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1670», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use finished food-contact film in containers in contact with water", quote := "shall not be used as a" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1680 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1680»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1680», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyurethane resins in contact with bulk dry food Type VIII", refs := [⟨UsLaw.Cfr.T21.«s177.1680», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be safely used as the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1680», "a", some 0⟩, rules := [{ kind := .definition, who := "polyurethane resins", what := "products of reacting listed isocyanates with listed substances", refs := [⟨UsLaw.Cfr.T21.«s177.1680», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1680», "a/2", some 2⟩], quote := "are those produced when one or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1680», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1680», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1680», "b", some 3⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include listed optional adjuvant substances within specified limitations", refs := [⟨UsLaw.Cfr.T21.«s175.300», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩], quote := "may include the following substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1680», "c", some 4⟩, rules := [{ kind := .duty, who := "manufacturer", what := "exhibit abrasion coefficient not less than 20 liters per mil", amt := ">= 20 liters per mil", quote := "shall exhibit an abrasion coefficient" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s177_1810 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use styrene block polymers in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1810», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1810», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1810», "c", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "a", some 0⟩, rules := [{ kind := .definition, who := "styrene block polymers", what := "basic polymers manufactured to meet paragraph (b) specifications", refs := [⟨UsLaw.Cfr.T21.«s177.1810», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.1810», "c", some 5⟩], quote := "styrene block polymers are basic polymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "a/1", some 1⟩, rules := [{ kind := .definition, who := "styrene block polymers with 1,3-butadiene", what := "polymers produced by catalytic solution polymerization of styrene, 1,3-butadiene", quote := "Styrene block polymers with 1,3-butadiene are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "a/2", some 2⟩, rules := [{ kind := .definition, who := "styrene block polymers with 2-methyl-1,3-butadiene", what := "polymers produced by catalytic solution polymerization of styrene, 2-methyl-1,3-butadiene", quote := "Styrene block polymers with 2-methyl-1,3-butadiene are" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "a/3", some 3⟩, rules := [{ kind := .definition, who := "styrene block polymers with 1,3-butadiene, hydrogenated", what := "polymers produced from styrene, 1,3-butadiene and subsequently hydrogenated", quote := "Styrene block polymers with 1,3-butadiene, hydrogenated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "b", some 4⟩, rules := [{ kind := .effect, who := "finished styrene block polymers", what := "conform to specified molecular weight, solubility, transition points, extractables", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s175.125», "b/2", some 12⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "c/1", some 6⟩, rules := [{ kind := .procedure, who := "tester", what := "determine molecular weight by intrinsic viscosity or other suitable method", quote := "Molecular weight shall be determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "c/2", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "c/2/i", some 8⟩, rules := [{ kind := .procedure, who := "tester", what := "determine glass transition points using modified ASTM D2236-70", quote := "ASTM method D2236-70" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "c/2/ii", some 9⟩, rules := [{ kind := .procedure, who := "tester", what := "determine glass transition points using direct reading viscoelastometric method", quote := "Direct reading viscoelastometric method titled" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "c/3", some 10⟩, rules := [{ kind := .procedure, who := "tester", what := "determine extractable fractions and chloroform solubles per § 176.170(d)(3)", refs := [⟨UsLaw.Cfr.T21.«s176.170», "d/3", some 17⟩, ⟨UsLaw.Cfr.T21.«s177.1810», "b", some 4⟩], quote := "shall be determined in accordance with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "d", some 11⟩, rules := [{ kind := .exemption, who := "butadiene-styrene copolymers", what := "section does not apply if listed in other subpart sections", quote := "provisions of this section are not applicable" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1810», "e", some 12⟩, rules := [{ kind := .exemption, who := "styrene block polymers with 1,3-butadiene", what := "section does not apply if listed in § 175.105", refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "not applicable to styrene block polymers" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s177_1820 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1820»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1820», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use styrene-maleic anhydride copolymers in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1820», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1820», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1820», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1820», "a", some 0⟩, rules := [{ kind := .definition, who := "styrene-maleic anhydride copolymers", what := "polymers produced by polymerizing styrene and maleic anhydride meeting specifications", refs := [⟨UsLaw.Cfr.T21.«s177.1820», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1820», "c", some 2⟩], quote := "styrene-maleic anhydride copolymers are those produced" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1820», "b", some 1⟩, rules := [{ kind := .effect, who := "finished styrene-maleic copolymers", what := "conform to specified molecular weight, residual monomers, and extractable fractions", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1820», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1820», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "tester", what := "determine molecular weight by membrane osmometry", quote := "Molecular weight shall be determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1820», "c/2", some 4⟩, rules := [{ kind := .procedure, who := "tester", what := "determine residual styrene monomer content per § 177.1640(d)", refs := [⟨UsLaw.Cfr.T21.«s177.1640», "d", some 7⟩], quote := "determined by the method described in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1820», "c/3", some 5⟩, rules := [{ kind := .procedure, who := "tester", what := "determine residual maleic anhydride monomer content by specified gas chromatography", quote := "determined by a gas chromatographic method" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1820», "d", some 6⟩, rules := [{ kind := .exemption, who := "styrene-maleic anhydride copolymers", what := "section does not apply if listed in other subpart sections", quote := "provisions of this section are not applicable" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s177_1830 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1830»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1830», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use styrene-methyl methacrylate copolymers in plastic food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1830», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1830», "b", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1830», "a", some 0⟩, rules := [{ kind := .definition, who := "styrene-methyl methacrylate copolymers", what := "basic copolymers containing over 50 weight percent styrene-derived units", quote := "styrene-methyl methacrylate copolymers consist of basic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1830», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1830», "b/1", some 2⟩, rules := [{ kind := .effect, who := "finished plastic food-contact article", what := "yields total nonvolatile extractives not exceeding 0.3 mg/in2", amt := "0.3 mg/in2", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1010», "c", some 16⟩], quote := "Total nonvolatile extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1830», "b/2", some 3⟩, rules := [{ kind := .effect, who := "finished plastic food-contact article", what := "yields potassium permanganate oxidizable extractives not exceeding 0.15 absorbance", amt := "0.15 absorbance", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1010», "c", some 16⟩], quote := "Potassium permanganate oxidizable distilled water" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1830», "b/3", some 4⟩, rules := [{ kind := .effect, who := "finished plastic food-contact article", what := "yields ultraviolet-absorbing water and alcohol extractives not exceeding 0.30 absorbance", amt := "0.30 absorbance", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1010», "c", some 16⟩], quote := "Ultraviolet-absorbing distilled water and 8" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1830», "b/4", some 5⟩, rules := [{ kind := .effect, who := "finished plastic food-contact article", what := "yields ultraviolet-absorbing n-heptane extractives not exceeding 0.40 absorbance", amt := "0.40 absorbance", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.1010», "c", some 16⟩], quote := "Ultraviolet-absorbing n-heptane extractives not to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_1850 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1850»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use textryls in articles intended for food contact", refs := [⟨UsLaw.Cfr.T21.«s177.1850», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1850», "d", some 3⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "a", some 0⟩, rules := [{ kind := .definition, who := "textryls", what := "nonwoven sheets from natural/synthetic fibers bonded with heat-cured fibryl", quote := "Textryls are nonwoven sheets prepared from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "b", some 1⟩, rules := [{ kind := .duty, who := "manufacturer", what := "prepare textryls from permitted substances conforming to applicable regulations", refs := [⟨UsLaw.Cfr.T21.«s177.1850», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "Textryls are prepared from the fibers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "c", some 2⟩, rules := [{ kind := .effect, who := "permitted fibers, fibryls, adjuvants", what := "conforms to specified limitations per listed substance", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "", none⟩], quote := "The fibers, fibryls, and adjuvants" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d/1", some 4⟩, rules := [{ kind := .effect, who := "textryls", what := "yields total extractives not exceeding 1 percent at reflux", amt := "1 percent", quote := "yield total extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1850», "d/2", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use qualified textryls for packaging, holding, or hot beverage brewing", refs := [⟨UsLaw.Cfr.T21.«s177.1850», "d/1", some 4⟩], quote := "Textryls are used for packaging or" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_1900 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1900», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use urea-formaldehyde resins as food-contact surface of molded articles", refs := [⟨UsLaw.Cfr.T21.«s177.1900», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.1900», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1900», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1900», "a", some 0⟩, rules := [{ kind := .definition, who := "urea-formaldehyde resins", what := "resins produced from 1 mole urea with <= 2 moles formaldehyde", quote := "urea-formaldehyde resins are those produced when" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1900», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "mix resins with refined wood pulp and specified optional adjuvants", quote := "resins may be mixed with refined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1900», "c", some 2⟩, rules := [{ kind := .effect, who := "finished food-contact article", what := "yields total extractives not exceeding 0.5 mg/in2 surface", amt := "0.5 mg/in2", refs := [⟨UsLaw.Cfr.T21.«s175.300», "d", some 63⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/vii/e", some 25⟩], quote := "yields total extractives in each extracting" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_1950 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1950»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use vinyl chloride-ethylene copolymers as food-contact article components", refs := [⟨UsLaw.Cfr.T21.«s177.1950», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "a", some 0⟩, rules := [{ kind := .definition, who := "vinyl chloride-ethylene copolymers", what := "basic copolymers of vinyl chloride and ethylene meeting paragraph (c)", refs := [⟨UsLaw.Cfr.T21.«s177.1950», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1950», "d", some 10⟩], quote := "vinyl chloride-ethylene copolymers consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "include optional adjuvant substances required in basic copolymer production", refs := [⟨UsLaw.Cfr.T21.«s177.1950», "a", some 0⟩], quote := "may contain optional adjuvant substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "vinyl chloride-ethylene basic copolymer", what := "have total chlorine content in range of 53-56 percent", amt := "53-56 percent", quote := "Total chlorine content is in the range" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "vinyl chloride-ethylene basic copolymer", what := "have intrinsic viscosity in cyclohexanone not under 0.50 dl/g", amt := ">= 0.50 dl/g", quote := "Intrinsic viscosity in cyclohexanone at 30" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "c/2/i", some 7⟩, rules := [{ kind := .effect, who := "vinyl chloride-ethylene basic copolymer", what := "total extractives not exceed 0.10 weight-percent in n-heptane", amt := "<= 0.10 weight-percent", quote := "Total extractives do not exceed 0.10" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "c/2/ii", some 8⟩, rules := [{ kind := .effect, who := "vinyl chloride-ethylene basic copolymer", what := "total extractives not exceed 0.03 weight-percent in water", amt := "<= 0.03 weight-percent", quote := "Total extractives do not exceed 0.03" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "c/2/iii", some 9⟩, rules := [{ kind := .effect, who := "vinyl chloride-ethylene basic copolymer", what := "total extractives contain at most 0.5 mg copolymer per 100g", amt := "<= 0.5 mg per 100 grams", refs := [⟨UsLaw.Cfr.T21.«s177.1950», "d/3", some 15⟩], quote := "contain no more than 0.5 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "d", some 10⟩, rules := [{ kind := .effect, who := "analytical methods", what := "apply to powder where 100% passes sieve 40 and 80% passes sieve 80", refs := [⟨UsLaw.Cfr.T21.«s177.1950», "c", some 2⟩], quote := "applicable to the basic copolymers in powder" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "d/1", some 11⟩, rules := [{ kind := .duty, who := "person performing analytical procedures", what := "use demineralized freshly distilled water", quote := "All water used in these procedures shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1950», "d/1/ii", some 13⟩, rules := [{ kind := .procedure, who := "person", what := "use specified reagents, extraction steps, and calculations for total extractives and chlorine", refs := [⟨UsLaw.Cfr.T21.«s177.1950», "c", some 2⟩], quote := "n-Heptane. Reagent grade, freshly distilled" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13] }
+
+noncomputable def c_s177_1960 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1960»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use vinyl chloride-hexene-1 copolymers in contact with food", refs := [⟨UsLaw.Cfr.T21.«s177.1960», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "as components of articles intended for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "a", some 0⟩, rules := [{ kind := .definition, who := "vinyl chloride-hexene-1 copolymers", what := "basic copolymers containing <= 3 mole-percent hexene-1 units meeting specifications", amt := "<= 3 mole-percent", refs := [⟨UsLaw.Cfr.T21.«s177.1960», "b", some 1⟩], quote := "vinyl chloride-hexene-1 copolymers consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "vinyl chloride-hexene-1 basic copolymer", what := "have total chlorine content of 53 to 56 percent", amt := "53-56 percent", quote := "Total chlorine content is 53 to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "vinyl chloride-hexene-1 basic copolymer", what := "have inherent viscosity in cyclohexanone not under 0.59 dl/g", amt := ">= 0.59 deciliters per gram", quote := "Inherent viscosity in cyclohexanone at 30" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "b/2", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "b/2/i", some 6⟩, rules := [{ kind := .effect, who := "vinyl chloride-hexene-1 basic copolymer", what := "total extractives not exceed 0.01 weight percent in water", amt := "<= 0.01 weight percent", refs := [⟨UsLaw.Cfr.T21.«s177.1970», "d", some 9⟩], quote := "Total extractives do not exceed 0.01" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "b/2/ii", some 7⟩, rules := [{ kind := .effect, who := "vinyl chloride-hexene-1 basic copolymer", what := "total extractives not exceed 0.30 weight percent in n-heptane", amt := "<= 0.30 weight percent", refs := [⟨UsLaw.Cfr.T21.«s177.1970», "d", some 9⟩], quote := "Total extractives do not exceed 0.30" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1960», "c", some 8⟩, rules := [{ kind := .duty, who := "person", what := "comply with finished article specifications in cited parts", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "shall comply with any specifications and" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s177_1970 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1970»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use vinyl chloride-lauryl vinyl ether copolymers in contact with food", refs := [⟨UsLaw.Cfr.T21.«s177.1970», "a", some 0⟩], quote := "may be used as an article" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "a", some 0⟩, rules := [{ kind := .definition, who := "vinyl chloride-lauryl vinyl ether copolymers", what := "basic copolymers containing <= 3 weight-percent lauryl vinyl ether units meeting paragraph (c)", amt := "<= 3 weight-percent", refs := [⟨UsLaw.Cfr.T21.«s177.1970», "c", some 2⟩], quote := "vinyl chloride-lauryl vinyl ether copolymers consist" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "include optional adjuvant substances required in basic copolymer production", refs := [⟨UsLaw.Cfr.T21.«s177.1970», "a", some 0⟩], quote := "may contain optional adjuvant substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "c/1/i", some 4⟩, rules := [{ kind := .effect, who := "vinyl chloride-lauryl vinyl ether basic copolymer", what := "have total chlorine content of 53 to 56 percent", amt := "53 to 56 percent", quote := "Total chlorine content is 53 to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "c/1/ii", some 5⟩, rules := [{ kind := .effect, who := "vinyl chloride-lauryl vinyl ether basic copolymer", what := "have inherent viscosity in cyclohexanone not under 0.60 dl/g", amt := ">= 0.60 deciliter per gram", quote := "Inherent viscosity in cylcoHhexanone at 30" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "c/2/i", some 7⟩, rules := [{ kind := .effect, who := "vinyl chloride-lauryl vinyl ether basic copolymer", what := "total extractives not exceed 0.03 weight-percent in water", amt := "<= 0.03 weight-percent", refs := [⟨UsLaw.Cfr.T21.«s177.1970», "d", some 9⟩], quote := "Total extractives do not exceed 0.03" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "c/2/ii", some 8⟩, rules := [{ kind := .effect, who := "vinyl chloride-lauryl vinyl ether basic copolymer", what := "total extractives not exceed 0.60 weight-percent in n-heptane", amt := "<= 0.60 weight-percent", refs := [⟨UsLaw.Cfr.T21.«s177.1970», "d", some 9⟩], quote := "Total extractives do not exceed 0.60" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "d", some 9⟩, rules := [{ kind := .effect, who := "analytical methods", what := "apply to powder where 100% passes sieve 40 and <= 10% passes sieve 200", quote := "applicable to the basic copolymers in powder" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "d/1", some 10⟩, rules := [{ kind := .duty, who := "person performing analytical procedures", what := "use demineralized freshly distilled water", quote := "All water used in these procedures shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1970», "d/1/ii", some 12⟩, rules := [{ kind := .procedure, who := "person", what := "use specified heptane and extraction methods, and comply with finished article regulations", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "n-Heptane. Reagent grade, freshly distilled" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 12] }
+
+noncomputable def c_s177_1980 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1980»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "", none⟩, rules := [{ kind := .permission, who := "vinyl chloride-propylene copolymers", what := "be used as components of food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.1980», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "a", some 0⟩, rules := [{ kind := .definition, who := "vinyl chloride-propylene copolymers", what := "basic copolymers of vinyl chloride and propylene", refs := [⟨UsLaw.Cfr.T21.«s177.1980», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1980», "d", some 10⟩], quote := "vinyl chloride-propylene copolymers consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "b", some 1⟩, rules := [{ kind := .permission, who := "basic vinyl chloride-propylene copolymers", what := "contain optional adjuvant substances required in production", refs := [⟨UsLaw.Cfr.T21.«s177.1980», "a", some 0⟩], quote := "may contain optional adjuvant substances" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "c/1/i", some 4⟩, rules := [{ kind := .duty, who := "vinyl chloride-propylene basic copolymers", what := "maintain total chlorine content between 53 and 56 percent", quote := "Total chlorine content is in the range" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "c/1/ii", some 5⟩, rules := [{ kind := .duty, who := "vinyl chloride-propylene basic copolymers", what := "maintain intrinsic viscosity in cyclohexanone not less than 0.50", amt := ">= 0.50 dL/g", quote := "Intrinsic viscosity in cyclohexanone at 30 °C" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "c/2", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "c/2/i", some 7⟩, rules := [{ kind := .duty, who := "vinyl chloride-propylene basic copolymers", what := "yield total extractives not exceeding 0.10 weight-percent", cond := ["extracted with n-heptane at 150 °F for 2 hours"], amt := "<= 0.10 weight-percent", refs := [⟨UsLaw.Cfr.T21.«s177.1980», "d", some 10⟩], quote := "Total extractives do not exceed 0.10 weight-percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "c/2/ii", some 8⟩, rules := [{ kind := .duty, who := "vinyl chloride-propylene basic copolymers", what := "yield total extractives not exceeding 0.03 weight-percent", cond := ["extracted with water at 150 °F for 2 hours"], amt := "<= 0.03 weight-percent", refs := [⟨UsLaw.Cfr.T21.«s177.1980», "d", some 10⟩], quote := "Total extractives do not exceed 0.03 weight-percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "c/2/iii", some 9⟩, rules := [{ kind := .duty, who := "vinyl chloride-propylene basic copolymers", what := "contain extractives with at most 0.17 milligram copolymer", cond := ["extracted with water at 150 °F for 2 hours"], amt := "<= 0.17 mg / 100 g", refs := [⟨UsLaw.Cfr.T21.«s177.1980», "d", some 10⟩], quote := "contain no more than 0.17 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "d", some 10⟩, rules := [{ kind := .procedure, who := "person testing copolymers", what := "use prescribed analytical methods for powder basic copolymers", refs := [⟨UsLaw.Cfr.T21.«s177.1980», "c", some 2⟩], quote := "The analytical methods for determining whether" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "d/1", some 11⟩, rules := [{ kind := .duty, who := "person testing copolymers", what := "use demineralized freshly distilled water in analytical procedures", quote := "All water used in these procedures shall" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1980», "d/1/ii", some 13⟩, rules := [{ kind := .procedure, who := "person testing copolymers", what := "conduct analytical extraction and determinations per prescribed procedures", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩, ⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "Reagent grade, freshly distilled n-heptane shall" }] }],
+    worded := [none, some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 13] }
+
+noncomputable def c_s177_1990 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.1990»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "", none⟩, rules := [{ kind := .permission, who := "vinylidene chloride/methyl acrylate copolymers", what := "be used as food-contact articles or components", refs := [⟨UsLaw.Cfr.T21.«s177.1990», "a", some 0⟩], quote := "may be safely used as an article" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "a", some 0⟩, rules := [{ kind := .definition, who := "vinylidene chloride/methyl acrylate copolymers", what := "basic copolymers containing at most 15 weight-percent methyl acrylate", amt := "<= 15 weight-percent", quote := "vinylidene chloride/methyl acrylate copolymers consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "b", some 1⟩, rules := [{ kind := .permission, who := "basic vinylidene chloride/methyl acrylate copolymers", what := "contain optional adjuvant substances required in production", refs := [⟨UsLaw.Cfr.T21.«s177.1990», "a", some 0⟩], quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "c/1", some 3⟩, rules := [{ kind := .procedure, who := "person determining methyl acrylate content", what := "determine methyl acrylate content by incorporated infrared spectrophotometric method", quote := "The methyl acrylate content is determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "c/2", some 4⟩, rules := [{ kind := .duty, who := "basic vinylidene chloride/methyl acrylate copolymer", what := "maintain weight average molecular weight not less than 50,000", amt := ">= 50,000", quote := "weight average molecular weight of the copolymer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "c/3", some 5⟩, rules := [{ kind := .duty, who := "copolymer in food-contact form", what := "maintain residual vinylidene chloride <= 10 ppm and methyl acrylate <= 5 ppm", amt := "<= 10 ppm, <= 5 ppm", quote := "will not exceed 10 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "d/1", some 7⟩, rules := [{ kind := .duty, who := "basic copolymer resin in granule form", what := "yield total nonvolatile extractives not exceeding 0.5 percent by weight", amt := "<= 0.5 percent", refs := [⟨UsLaw.Cfr.T21.«s177.1990», "d", some 6⟩], quote := "yield total nonvolatile extractives not to exceed 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "d/2", some 8⟩, rules := [{ kind := .duty, who := "basic copolymer in film form", what := "yield total nonvolatile extractives <= 0.047 mg per square cm", amt := "<= 0.047 mg/cm2", refs := [⟨UsLaw.Cfr.T21.«s177.1990», "d", some 6⟩], quote := "yield total nonvolatile extractives not to exceed 0.047" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "e", some 9⟩, rules := [{ kind := .permission, who := "vinylidene chloride/methyl acrylate copolymers", what := "be used in food-handling equipment up to 135 °C", when := "processing at temperatures <= 135 °C", amt := "<= 135 °C", quote := "may be safely used as articles or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.1990», "f", some 10⟩, rules := [{ kind := .duty, who := "vinylidene chloride-methyl acrylate copolymers", what := "comply with specifications for finished food-contact articles", cond := ["used as components under parts 174-178 or § 179.45"], refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "shall comply with any specifications and limitations" }] }],
+    worded := [none, some 0, some 1, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s177_2000 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2000»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "", none⟩, rules := [{ kind := .permission, who := "vinylidene chloride/methyl acrylate/methyl methacrylate polymers", what := "be used as food-contact articles or components", refs := [⟨UsLaw.Cfr.T21.«s177.2000», "a", some 0⟩], quote := "may be safely used as articles or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "a", some 0⟩, rules := [{ kind := .definition, who := "vinylidene chloride/methyl acrylate/methyl methacrylate polymers", what := "basic polymers of vinylidene chloride, methyl acrylate, and methyl methacrylate", refs := [⟨UsLaw.Cfr.T21.«s177.2000», "d", some 3⟩], quote := "vinylidene chloride/methyl acrylate/methyl methacrylate polymers consist of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "b", some 1⟩, rules := [{ kind := .permission, who := "basic vinylidene chloride/methyl acrylate/methyl methacrylate polymers", what := "contain optional adjuvant substances required in production", refs := [⟨UsLaw.Cfr.T21.«s177.2000», "a", some 0⟩], quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "c", some 2⟩, rules := [{ kind := .permission, who := "vinylidene chloride/methyl acrylate/methyl methacrylate polymers", what := "be used in food contact including temperatures up to 121 °C", when := "processing packaged food at <= 121 °C", amt := "<= 121 °C", quote := "may be safely used as articles or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "d/1/i", some 5⟩, rules := [{ kind := .duty, who := "basic vinylidene chloride/methyl acrylate/methyl methacrylate polymers", what := "contain <= 2 percent methyl acrylate and <= 6 percent methyl methacrylate", amt := "<= 2 percent, <= 6 percent", quote := "contain not more than 2 weight percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "d/1/ii", some 6⟩, rules := [{ kind := .duty, who := "basic polymers", what := "maintain thickness not more than 0.005 centimeter", amt := "<= 0.005 cm", quote := "limited to a thickness of not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "d/2", some 7⟩, rules := [{ kind := .duty, who := "basic polymer", what := "maintain weight average molecular weight not less than 100,000", amt := ">= 100,000", quote := "weight average molecular weight of the basic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2000», "d/3", some 8⟩, rules := [{ kind := .duty, who := "basic polymer or food-contact article", what := "yield net chloroform-soluble extractives not exceeding 0.08 mg per square centimeter", amt := "<= 0.08 mg/cm2", refs := [⟨UsLaw.Cfr.T21.«s177.2000», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s176.170», "d", some 10⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "yields net chloroform-soluble extractives in each" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s177_2210 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2210»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "", none⟩, rules := [{ kind := .permission, who := "ethylene polymer, chlorosulfonated", what := "be used as food-contact articles or components", quote := "may be safely used as an article" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "a", some 0⟩, rules := [{ kind := .definition, who := "ethylene polymer, chlorosulfonated", what := "polymer produced by chlorosulfonating polyethylene solution with chlorine and sulfuryl chloride", quote := "Ethylene polymer, chlorosulfonated is produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "b/1", some 2⟩, rules := [{ kind := .duty, who := "ethylene polymer, chlorosulfonated", what := "contain chlorine not exceeding 25 percent by weight", amt := "<= 25 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2210», "b/3", some 4⟩], quote := "Chlorine not to exceed 25 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "b/2", some 3⟩, rules := [{ kind := .duty, who := "ethylene polymer, chlorosulfonated", what := "contain sulfur not exceeding 1.15 percent by weight", amt := "<= 1.15 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2210», "b/3", some 4⟩], quote := "Sulfur not to exceed 1.15 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "b/3", some 4⟩, rules := [{ kind := .duty, who := "ethylene polymer, chlorosulfonated", what := "maintain molecular weight in the range 95,000 to 125,000", amt := "95,000-125,000", quote := "Molecular weight is in the range of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "c", some 5⟩, rules := [{ kind := .duty, who := "ethylene polymer, chlorosulfonated", what := "be used only as liners and covers for drinking water reservoirs", quote := "used as the article, or a component" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "d", some 6⟩, rules := [{ kind := .permission, who := "person preparing ethylene polymers, chlorosulfonated", what := "employ substances permitted by § 177.2600 subject to limitations", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "", none⟩], quote := "Substances permitted by § 177.2600 may be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2210», "e", some 7⟩, rules := [{ kind := .duty, who := "finished ethylene copolymers, chlorosulfonated", what := "conform to § 177.2600(e) and (g)", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "e", some 17⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "g", some 19⟩], quote := "shall conform to § 177.2600(e) and (g)" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s177_2250 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2250», "", none⟩, rules := [{ kind := .permission, who := "microporous polymeric filters", what := "be used to remove insoluble matter from bulk liquid food", refs := [⟨UsLaw.Cfr.T21.«s177.2250», "a", some 0⟩], quote := "may be safely used, subject to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2250», "a", some 0⟩, rules := [{ kind := .definition, who := "microporous polymeric filters", what := "continuous polymeric matrix with embedded finely divided silicon dioxide", quote := "Microporous polymeric filters consist of a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2250», "b", some 1⟩, rules := [{ kind := .duty, who := "person producing microporous polymeric filters", what := "conform substances employed to applicable specifications in parts 170-189", quote := "must conform with any specification in such" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2250», "c", some 2⟩, rules := [{ kind := .duty, who := "person producing microporous polymeric filters", what := "limit cyclohexanone solvent to at most 0.35 percent by weight", amt := "<= 0.35 percent", quote := "shall not exceed 0.35 percent by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2250», "d", some 3⟩, rules := [{ kind := .permission, who := "microporous polymeric filters", what := "be colored with colorants complying with § 178.3297", refs := [⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩], quote := "may be colored with colorants used in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2250», "e", some 4⟩, rules := [{ kind := .duty, who := "person processing food through microporous polymeric filters", what := "maintain food temperature not exceeding 180 °F", amt := "<= 180 °F", quote := "shall not exceed 180 °F" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2250», "f", some 5⟩, rules := [{ kind := .duty, who := "person maintaining microporous polymeric filters", what := "maintain filters in a sanitary manner per good manufacturing practice", quote := "shall be maintained in a sanitary manner" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2250», "g", some 6⟩, rules := [{ kind := .duty, who := "person labeling microporous polymeric filters", what := "include directions for pre-use wash with 2 gallons 180 °F water/sq ft", amt := ">= 2 gal/sq ft, 180 °F", quote := "label or labeling shall include adequate directions" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s177_2260 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2260»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use resin-bonded filters in food production", refs := [⟨UsLaw.Cfr.T21.«s177.2260», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "e", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "f", some 12⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "g", some 15⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "h", some 18⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "i", some 21⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "j", some 24⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "k", some 27⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "l", some 30⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "m", some 33⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "n", some 36⟩], quote := "Resin-bonded filters may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "a", some 0⟩, rules := [{ kind := .definition, who := "resin-bonded filters", what := "filters prepared from fibers bonded with condensation/polymerization resins", quote := "Resin-bonded filters are prepared from natural" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "limit substance in filter to amount reasonably required", quote := "does not exceed the amount reasonably required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "ensure substance conforms with applicable regulation specifications", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "conforms with any specification in such regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "d", some 3⟩, rules := [{ kind := .permission, who := "person", what := "employ listed substances in producing resin-bonded filters", refs := [⟨UsLaw.Cfr.T21.«s177.2260», "d/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "d/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "d/3", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "d/4", some 7⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "d/5", some 8⟩], quote := "Substances employed in the production of resin-bonded" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "d/1", some 4⟩, rules := [{ kind := .duty, who := "person", what := "use nylon resins and PET conforming with regulations", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "e", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "f", some 12⟩], quote := "Polyethylene terephthalate complying in composition with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "d/2", some 5⟩, rules := [{ kind := .duty, who := "person", what := "comply with specifications and limits for fiber finishing substances", refs := [⟨UsLaw.Cfr.T21.«s178.3740», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "d/1", some 4⟩], quote := "Substances employed in fiber finishing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "d/3", some 6⟩, rules := [{ kind := .duty, who := "person", what := "comply with acrylic polymer monomer limits and resin requirements", refs := [⟨UsLaw.Cfr.T21.«s177.2260», "m", some 33⟩, ⟨UsLaw.Cfr.T21.«s175.300», "b/3/xiii", some 36⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "e", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "f", some 12⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "g", some 15⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "h", some 18⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "i", some 21⟩], quote := "The finished copolymers shall contain at least" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "d/4", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use specified adjuvant substances", quote := "Adjuvant substances: Dimethyl polysiloxane with methylcellulose" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "d/5", some 8⟩, rules := [{ kind := .duty, who := "person", what := "use colorants in accordance with referenced regulation", refs := [⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩], quote := "Colorants used in accordance with § 178.3297" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "e", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "e/1", some 10⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 2.8 percent by weight", amt := "<= 2.8%", quote := "yields total extractives not to exceed 2.8" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "e/2", some 11⟩, rules := [{ kind := .permission, who := "person", what := "filter milk or potable water at up to 100 °F", amt := "<= 100 °F", quote := "used to filter milk or potable water" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "f", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "f/1", some 13⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 4 percent by weight", amt := "<= 4%", quote := "yields total extractives not to exceed 4" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "f/2", some 14⟩, rules := [{ kind := .permission, who := "person", what := "filter milk or potable water at up to 145 °F", amt := "<= 145 °F", quote := "used to filter milk or potable water" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "g", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "g/1", some 16⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 0.5 percent by weight", amt := "<= 0.5%", quote := "yields total extractives not to exceed 0.5" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "g/2", some 17⟩, rules := [{ kind := .permission, who := "person", what := "filter edible oils", quote := "It is used to filter edible oils." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "h", some 18⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "h/1", some 19⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 4 percent by weight", amt := "<= 4%", quote := "yields total extractives not to exceed 4" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "h/2", some 20⟩, rules := [{ kind := .permission, who := "person", what := "filter milk, coffee, tea, and potable water", amt := "<= 212 °F", quote := "used to filter milk, coffee, tea, and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "i", some 21⟩, rules := [{ kind := .duty, who := "person", what := "limit extractives and filter bulk nonalcoholic aqueous food", cond := ["pH > 5.0"], amt := "<= 4%", quote := "yields total extractives not to exceed 4" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "j", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "j/1", some 25⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 4 percent by weight", amt := "<= 4%", quote := "yields total extractives not to exceed 4" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "j/2", some 26⟩, rules := [{ kind := .permission, who := "person", what := "filter bulk nonalcoholic aqueous foods with pH <= 5.0", cond := ["pH <= 5.0"], quote := "commercial filtration of bulk quantities of nonalcoholic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "k", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "k/1", some 28⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 4 percent by weight", amt := "<= 4%", quote := "yields total extractives not to exceed 4" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "k/2", some 29⟩, rules := [{ kind := .permission, who := "person", what := "filter bulk alcoholic beverages with alcohol <= 8 percent", amt := "<= 8%", quote := "alcoholic beverages containing not more than 8" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "l", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "l/1", some 31⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 4 percent by weight", amt := "<= 4%", quote := "yields total extractives not to exceed 4" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "l/2", some 32⟩, rules := [{ kind := .permission, who := "person", what := "filter bulk alcoholic beverages with alcohol > 8 percent", amt := "> 8%", quote := "alcoholic beverages containing more than 8 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "m", some 33⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "m/1", some 34⟩, rules := [{ kind := .permission, who := "person", what := "filter milk or potable water at up to 100 °F", cond := ["total extractives <= 1%"], amt := "<= 100 °F", quote := "filter milk or potable water at operating" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "m/2", some 35⟩, rules := [{ kind := .permission, who := "person", what := "filter milk or potable water at up to 145 °F", cond := ["total extractives <= 1.2%"], amt := "<= 145 °F", quote := "filter milk or potable water at operating" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2260», "n", some 36⟩, rules := [{ kind := .duty, who := "person", what := "comply with provisions of section 180.22", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "shall comply with the provisions of § 180.22" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36] }
+
+noncomputable def c_s177_2280 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2280»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2280», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use epoxy resins repeatedly in food contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.2280», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2280», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2280», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2280», "d", some 3⟩], quote := "thermosetting epoxy resins may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2280», "a", some 0⟩, rules := [{ kind := .definition, who := "basic thermosetting epoxy resin", what := "resin made by reacting 4,4′-isopropylidenediphenol with epichlorohydrin", quote := "The basic thermosetting epoxy resin is made" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2280», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "include optional listed substances within specified limits", quote := "resin may contain one or more of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2280», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly cleanse finished articles prior to first food use", quote := "finished articles containing the resins shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2280», "d", some 3⟩, rules := [{ kind := .exemption, who := "4,4′-isopropylidenediphenol-epichlorohydrin resins", what := "section does not apply to resins listed in other sections", quote := "provisions of this section are not applicable" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s177_2355 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2355»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2355», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use mineral reinforced nylon resins in food contact", cond := ["pH > 5.0", "temperature <= 212 °F"], refs := [⟨UsLaw.Cfr.T21.«s177.2355», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2355», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2355», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2355», "d", some 5⟩], quote := "Mineral reinforced nylon resins identified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2355», "a", some 0⟩, rules := [{ kind := .definition, who := "mineral reinforced nylon resins", what := "nylon 66 reinforced with calcium silicate and silane", amt := "<= 40%, <= 0.5%", refs := [⟨UsLaw.Cfr.T21.«s177.1500», "", none⟩], quote := "mineral reinforced nylon resins consist of nylon" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2355», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "contain up to 0.2 percent titanium dioxide adjuvant", amt := "<= 0.2%", quote := "up to 0.2 percent by weight" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2355», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2355», "c/1", some 3⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 5.0 mg per square inch", amt := "<= 5.0 mg/sq in", quote := "Total extractives not to exceed 5.0 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2355», "c/2", some 4⟩, rules := [{ kind := .duty, who := "person", what := "limit ash after ignition to 0.5 mg per square inch", amt := "<= 0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.2355», "c/1", some 3⟩], quote := "not to exceed 0.5 milligram per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2355», "d", some 5⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly cleanse finished articles prior to first food contact", quote := "finished articles containing the mineral reinforced nylon" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s177_2400 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use perfluorocarbon cured elastomers repeatedly", cond := ["pH > 5.0"], refs := [⟨UsLaw.Cfr.T21.«s177.2400», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2400», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2400», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.2400», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.2400», "c", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2400», "d", some 12⟩, ⟨UsLaw.Cfr.T21.«s177.2400», "e", some 15⟩], quote := "Perfluorocarbon cured elastomers identified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "a/1", some 1⟩, rules := [{ kind := .definition, who := "perfluorocarbon cured elastomers", what := "terpolymer of specified monomers cured with crosslinking agent and accelerator", quote := "perfluorocarbon cured elastomers are produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "a/2", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "adhere to monomer weight percent composition limits", amt := ">= 40%, >= 40%, <= 5%", quote := "perfluorocarbon base polymer shall contain no less" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "a/3", some 3⟩, rules := [{ kind := .duty, who := "manufacturer", what := "limit curing agent and accelerator amounts per 100 parts", amt := "<= 5 parts", quote := "composition limitations of the cured elastomer, calculated" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "b", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "b/1", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use GRAS substances as optional adjuvants", quote := "generally recognized as safe (GRAS) in food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "b/2", some 6⟩, rules := [{ kind := .permission, who := "person", what := "use prior-sanctioned substances as optional adjuvants", quote := "used in accordance with a prior sanction." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "b/3", some 7⟩, rules := [{ kind := .permission, who := "person", what := "use authorized substances as optional adjuvants", quote := "authorized under applicable regulations in this part" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "b/4", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use specified carbon black or magnesium oxide within limits", amt := "<= 15 parts, <= 5 parts", quote := "Substances identified in this paragraph (b)(4) subject" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "c", some 9⟩, rules := [{ kind := .procedure, who := "person", what := "identify elastomers via infrared spectra and satisfy thermogravimetric criteria", quote := "Infrared identification. Perfluorocarbon cured elastomers may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "d", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "d/1", some 13⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to specified values", amt := "<= 3.1 mg/sq dm", quote := "Total extractives not to exceed 3.1 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "d/2", some 14⟩, rules := [{ kind := .duty, who := "person", what := "limit fluoride extractives to specified values", amt := "<= 0.47 mg/sq dm", quote := "Fluoride extractives calculated as fluorine not to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2400», "e", some 15⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly clean finished food contact articles prior to first use", quote := "finished food contact articles containing the perfluorocarbon" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 12, some 13, some 14, some 15] }
+
+noncomputable def c_s177_2410 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use phenolic resins as food-contact surfaces", cond := ["pH > 5.0"], refs := [⟨UsLaw.Cfr.T21.«s177.2410», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2410», "b", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.2410», "c", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.2410», "d", some 8⟩], quote := "Phenolic resins identified in this section may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "a", some 0⟩, rules := [{ kind := .definition, who := "phenolic resins", what := "resins from listed phenols reacting with listed aldehydes", refs := [⟨UsLaw.Cfr.T21.«s177.2410», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2410», "a/2", some 2⟩], quote := "phenolic resins are those produced when one" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "a/1", some 1⟩, rules := [{ kind := .definition, who := "phenols", what := "phenols listed in paragraph (a)(1)", quote := "Phenols: p-tert-Amylphenol. p-tert-Butylphenol. o-, m-," }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "a/2", some 2⟩, rules := [{ kind := .definition, who := "aldehydes", what := "aldehydes listed in paragraph (a)(2)", quote := "Aldehydes: Acetaldehyde. Formaldehyde. Paraldehyde." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "b", some 3⟩, rules := [{ kind := .permission, who := "person", what := "employ listed optional adjuvant substances", quote := "Optional adjuvant substances employed in the production" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "c/1", some 5⟩, rules := [{ kind := .duty, who := "person", what := "limit total extractives to 0.15 mg per square inch", amt := "<= 0.15 mg/sq in", quote := "Total extractives not to exceed 0.15 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "c/2", some 6⟩, rules := [{ kind := .duty, who := "person", what := "limit extracted phenol to 0.005 mg per square inch", amt := "<= 0.005 mg/sq in", quote := "Extracted phenol not to exceed 0.005 milligram" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "c/3", some 7⟩, rules := [{ kind := .duty, who := "person", what := "yield no extracted aniline when tested spectrophotometrically", amt := "0 mg", quote := "No extracted aniline when tested by a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2410», "d", some 8⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly cleanse finished molded articles prior to first use", quote := "finished molded articles containing the phenolic resins" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s177_2415 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2415»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2415», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use poly(aryletherketone) resins repeatedly in contact with food", refs := [⟨UsLaw.Cfr.T21.«s177.2415», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2415», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2415», "c", some 2⟩], quote := "Poly(aryletherketone) resins identified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2415», "a", some 0⟩, rules := [{ kind := .definition, who := "poly(aryletherketone) resins", what := "polymer of hydroquinone and 4,4′-difluorobenzophenone meeting molecular and thermal limits", amt := ">= 12,000 MW, >= 142 °C", quote := "poly(aryletherketone) resins are poly(p-oxyphenylene p-oxyphenylene" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2415», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "incorporate optional adjuvant substances including diphenyl sulfone within limits", amt := "<= 0.2%", refs := [⟨UsLaw.Cfr.T21.«s174.5», "d", some 5⟩], quote := "basic resins identified in paragraph (a) may" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2415», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "limit net chloroform soluble extractives to 0.05 mg/sq in", amt := "<= 0.05 mg/sq in", quote := "net chloroform soluble extractives not to exceed" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_2420 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use cross-linked polyester resins in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.2420», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2420», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.2420», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.2420», "d", some 8⟩], quote := "Cross-linked polyester resins may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "a", some 0⟩, rules := [{ kind := .definition, who := "cross-linked polyester resins", what := "resins produced per listed condensation and copolymerization", refs := [⟨UsLaw.Cfr.T21.«s177.2420», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2420», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2420», "a/3", some 3⟩], quote := "cross-linked polyester resins are produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "b", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "add optional adjuvant substances within prescribed limitations", quote := "Optional adjuvant substances employed to facilitate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "c/1", some 6⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.1 mg per sq inch net chloroform-soluble extractives", amt := "0.1 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Net chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "c/2", some 7⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.1 mg per sq inch total nonvolatile extractives", amt := "0.1 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "Total nonvolatile extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2420», "d", some 8⟩, rules := [{ kind := .duty, who := "anyone", what := "thoroughly cleanse finished articles prior to first food-contact use", when := "prior to first use", quote := "finished articles containing the cross-linked polyester" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s177_2430 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2430»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2430», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use chlorinated polyether resins in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.2430», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2430», "b", some 1⟩], quote := "Chlorinated polyether resins may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2430», "a", some 0⟩, rules := [{ kind := .duty, who := "anyone", what := "produce resins by catalytic polymerization with max 2% monomer", amt := "2 percent", quote := "produced by the catalytic polymerization of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2430», "b", some 1⟩, rules := [{ kind := .duty, who := "anyone", what := "thoroughly cleanse finished articles prior to first food-contact use", when := "prior to first use", quote := "finished articles containing the chlorinated polyether" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s177_2440 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2440»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2440», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyethersulfone resins in repeated food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.2440», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2440», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.2440», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.2440», "d", some 6⟩], quote := "Polyethersulfone resins identified in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2440», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2440», "a/1", some 1⟩, rules := [{ kind := .definition, who := "polyethersulfone resins", what := "poly(oxy-p-phenylenesulfonyl-p-phenylene) resins with minimum 16,000 molecular weight", amt := "16000 mol wt", quote := "Poly(oxy-p-phenylenesulfonyl-p-phenylene) resins (CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2440», "a/2", some 2⟩, rules := [{ kind := .definition, who := "polyethersulfone resins", what := "specified chlorinated/bisphenol polymer with minimum 26,000 molecular weight", amt := "26000 mol wt", quote := "1,1′-sulfonylbis[4-chlorobenzene] polymer with 4,4′-(1-methylethylidene)bis[phenol]" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2440», "a/3", some 3⟩, rules := [{ kind := .procedure, who := "anyone", what := "determine minimum number average molecular weight by reduced viscosity", refs := [⟨UsLaw.Cfr.T21.«s177.2440», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2440», "a/2", some 2⟩], quote := "minimum number average molecular weight is determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2440», "b", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "include optional adjuvant substances subject to specified residual solvent limits", refs := [⟨UsLaw.Cfr.T21.«s177.2440», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2440», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s174.5», "d", some 5⟩], quote := "basic resins identified in paragraphs (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2440», "c", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.02 mg per sq inch net chloroform-soluble extractives", amt := "0.02 mg/sq in", quote := "net chloroform-soluble extractives in each extracting" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2440», "d", some 6⟩, rules := [{ kind := .duty, who := "anyone", what := "thoroughly cleanse finished food-contact articles before first use", when := "before first use", quote := "finished food-contact articles containing the polyethersulfone" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s177_2450 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2450»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyamide-imide resins as food-contact article components", refs := [⟨UsLaw.Cfr.T21.«s177.2450», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "b/1", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "b/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "b/3", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "c", some 7⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "d", some 12⟩], quote := "Polyamide-imide resins identified in paragraph (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "a/1", some 1⟩, rules := [{ kind := .definition, who := "polyamide-imide resins", what := "condensation reaction products of trimellitic anhydride and p,p′-diphenylmethane diisocyanate", quote := "polyamide-imide resins are derived from the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "a/2", some 2⟩, rules := [{ kind := .definition, who := "polyamide-imide resins", what := "condensation products of benzoyl chloride-3,4-dicarboxylic anhydride and 4,4′-diphenylmethanediamine", quote := "polyamide-imide resins (CAS Reg. No. 31957-38-7)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "b/1", some 4⟩, rules := [{ kind := .duty, who := "anyone", what := "ensure resin nitrogen content meets specified percentage range", amt := "7.5 to 8.2 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2450», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "a/2", some 2⟩], quote := "Polyamide-imide resins identified in paragraph (a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "b/2", some 5⟩, rules := [{ kind := .duty, who := "anyone", what := "ensure resin solution viscosity meets minimum specification", amt := "1.190 to 1.200", refs := [⟨UsLaw.Cfr.T21.«s177.2450», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "a/2", some 2⟩], quote := "solution viscosity of not less than" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "b/3", some 6⟩, rules := [{ kind := .duty, who := "anyone", what := "limit residual monomers after heat curing to specified levels", amt := "100 to 500 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.2450», "a/1", some 1⟩], quote := "residual monomers: p,p-diphenylmethane diisocyanate should" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "c", some 7⟩, rules := [{ kind := .procedure, who := "anyone", what := "test cured-resin film coatings per § 176.170(d)(3)", refs := [⟨UsLaw.Cfr.T21.«s176.170», "d/3", some 17⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "c/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "c/2", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "c/3", some 10⟩, ⟨UsLaw.Cfr.T21.«s177.2450», "c/4", some 11⟩], quote := "cured-resin film coatings shall be extracted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "c/1", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.01 mg per sq inch extractive with water", amt := "0.01 mg/sq in", quote := "Distilled water at 250 °F for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "c/2", some 9⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.05 mg per sq inch extractive with acetic acid", amt := "0.05 mg/sq in", quote := "Three percent acetic acid at 212" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "c/3", some 10⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.03 mg per sq inch extractive with ethyl alcohol", amt := "0.03 mg/sq in", quote := "Fifty percent ethyl alcohol at 160" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "c/4", some 11⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.05 mg per sq inch extractive with n-heptane", amt := "0.05 mg/sq in", quote := "n-Heptane at 150 °F for" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2450», "d", some 12⟩, rules := [{ kind := .duty, who := "anyone", what := "thoroughly cleanse articles intended for repeated use prior to first use", when := "prior to first use", quote := "thoroughly cleansed prior to their first use" }] }],
+    worded := [none, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s177_2460 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2460»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use poly(2,6-dimethyl-1,4-phenylene) oxide resins in food contact", refs := [⟨UsLaw.Cfr.T21.«s177.2460», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2460», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2460», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2460», "d", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2460», "e", some 10⟩], quote := "Poly(2,6-dimethyl-1,4-phenylene) oxide resins identified in paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "a", some 0⟩, rules := [{ kind := .definition, who := "poly(2,6-dimethyl-1,4-phenylene) oxide resins", what := "basic resins produced by oxidative coupling of 2,6-xylenol meeting specifications", refs := [⟨UsLaw.Cfr.T21.«s177.2460», "c", some 2⟩], quote := "poly(2,6-dimethyl-1,4-phenylene) oxide resins consist of basic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "b", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "include optional adjuvant substances within prescribed residual limits", quote := "optional adjuvant substances required in the production" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "c/1", some 3⟩, rules := [{ kind := .duty, who := "anyone", what := "ensure basic resins have intrinsic viscosity not less than 0.30", amt := "0.30 dl/g", refs := [⟨UsLaw.Cfr.T21.«s177.2460», "c/1/i", some 4⟩, ⟨UsLaw.Cfr.T21.«s177.2460», "c/1/ii", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.2460», "c/1/iii", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.2460», "c/1/iv", some 7⟩], quote := "Intrinsic viscosity is not less than 0.30" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "c/1/i", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "c/1/ii", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "c/1/iii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "c/1/iv", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "c/2", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.02 weight-percent total resin extracted with n-heptane", amt := "0.02 weight-percent", quote := "Total resin extracted not to exceed 0.02" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "d", some 9⟩, rules := [{ kind := .duty, who := "anyone", what := "comply with article specifications in listed parts when used as components", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "comply with any specifications and limitations prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2460», "e", some 10⟩, rules := [{ kind := .permission, who := "anyone", what := "use resins for repeated use or single-service use under condition H", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "used as articles or components of articles" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s177_2465 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2465»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2465», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use specified copolymers as surface primers with silicone polymers", refs := [⟨UsLaw.Cfr.T21.«s175.300», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2465», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2465», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2465», "b/2", some 3⟩], quote := "Polymethylmethacrylate/poly(trimethoxysilylpropyl) methacrylate copolymers (CAS Reg. No." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2465», "a", some 0⟩, rules := [{ kind := .definition, who := "polymethylmethacrylate/poly(trimethoxysilylpropyl)methacrylate copolymers", what := "copolymers produced by polymerization of methylmethacrylate and trimethoxysilylpropylmethacrylate", quote := "produced by the polymerization of methylmethacrylate" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2465», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 6.0 percent by weight of primer formulation", amt := "6.0 percent", quote := "used at levels not to exceed 6.0" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2465», "b/2", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use copolymers with all foods under conditions of use B through H", refs := [⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "used in food contact applications with all" }] }],
+    worded := [none, some 0, some 2, some 3] }
+
+noncomputable def c_s177_2470 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2470»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyoxymethylene copolymer in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.2470», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "c/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "c/2", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "d/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "d/2", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "e/1", some 13⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "e/2", some 14⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "e/3", some 15⟩], quote := "Polyoxymethylene copolymer identified in this section" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "a", some 0⟩, rules := [{ kind := .definition, who := "polyoxymethylene copolymers", what := "reaction products of trioxane with ethylene oxide or butanediol formal", amt := "max 5 percent", quote := "reaction product of trioxane (cyclic trimer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "b", some 1⟩, rules := [{ kind := .permission, who := "anyone", what := "add optional adjuvant substances to the copolymer", refs := [⟨UsLaw.Cfr.T21.«s177.2470», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2470», "b/2", some 3⟩], quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "b/1", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 2.0% total stabilizers or 1.0% of any one stabilizer", amt := "2.0 percent; 1.0 percent", quote := "total amount of stabilizers not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "b/2", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use N,N′Distearoylethyl-enediamine as lubricant", quote := "Lubricant: N,N′Distearoylethyl-enediamine." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "c/1", some 5⟩, rules := [{ kind := .procedure, who := "anyone", what := "identify polyoxymethylene copolymer by infrared spectrum", quote := "identified by its characteristic infrared spectrum." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "c/2", some 6⟩, rules := [{ kind := .duty, who := "anyone", what := "ensure minimum number average molecular weight is 15,000", amt := "15000 mol wt", quote := "Minimum number average molecular weight of the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "d/1", some 8⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.5 mg per sq inch net chloroform-soluble extractives", amt := "0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s175.300», "d", some 63⟩], quote := "net chloroform-soluble extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "d/2", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "d/2/i", some 10⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.20 percent total extractives when extracted with distilled water", amt := "0.20 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2470», "d/2", some 9⟩], quote := "Not to exceed 0.20 percent by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "d/2/ii", some 11⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 0.15 percent total extractives when extracted with n-heptane", amt := "0.15 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2470», "d/2", some 9⟩], quote := "Not to exceed 0.15 percent by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "e/1", some 13⟩, rules := [{ kind := .permission, who := "anyone", what := "use polyoxymethylene copolymer in repeated-use articles", quote := "for use as articles or components of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "e/2", some 14⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 250 °F use temperature", amt := "250 °F", quote := "Use temperature shall not exceed 250" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2470», "e/3", some 15⟩, rules := [{ kind := .duty, who := "anyone", what := "thoroughly cleanse finished articles before first food-contact use", when := "before first use", quote := "thoroughly cleansed before their first use in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10, some 11, some 13, some 14, some 15] }
+
+noncomputable def c_s177_2480 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2480»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use polyoxymethylene homopolymer in food-contact articles", quote := "may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "a", some 0⟩, rules := [{ kind := .definition, who := "polyoxymethylene homopolymer", what := "polymerized formaldehyde (CAS Reg. No. 9002-81-7)", refs := [⟨UsLaw.Cfr.T21.«s177.2480», "b", some 1⟩], quote := "is polymerized formaldehyde" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "limit optional adjuvant substance to amount reasonably required", refs := [⟨UsLaw.Cfr.T21.«s177.2480», "a", some 0⟩], quote := "does not exceed the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person", what := "limit total stabilizers to at most 1.9 percent by weight", amt := "<= 1.9 percent", quote := "shall not exceed 1.9 percent" },
+        { kind := .prohibition, who := "person", what := "use finished articles for foods with over 8 percent alcohol", cond := ["article contains hexamethylenebis(3,5-di-tert-butyl-4-hydroxy-hydrocinnamate)"], amt := "> 8 percent", quote := "shall not be used for foods" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "b/2", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use N,N′-distearoylethyl-enediamine as lubricant adjuvant", quote := "Lubricant. N,N′-Distearoylethyl-enediamine." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "b/3", some 4⟩, rules := [{ kind := .permission, who := "person", what := "use polyethylene glycol 6,000 as molding assistant adjuvant", quote := "Molding assistant. Polyethylene glycol 6,000." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "c/1", some 6⟩, rules := [{ kind := .effect, who := "polyoxymethylene homopolymer", what := "identified by its characteristic infrared spectrum", quote := "identified by its characteristic infrared spectrum" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "c/2", some 7⟩, rules := [{ kind := .effect, who := "polyoxymethylene homopolymer", what := "minimum number average molecular weight is 25,000", amt := ">= 25,000", quote := "molecular weight of the homopolymer is" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "c/3", some 8⟩, rules := [{ kind := .effect, who := "polyoxymethylene homopolymer", what := "density is between 1.39 and 1.44", amt := "1.39 to 1.44", quote := "Density of the homopolymer is between" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "c/4", some 9⟩, rules := [{ kind := .effect, who := "polyoxymethylene homopolymer", what := "melting point is between 172 °C and 184 °C", amt := "172 °C to 184 °C", quote := "Melting point is between 172 °C" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "d/1", some 11⟩, rules := [{ kind := .duty, who := "polyoxymethylene homopolymer", what := "yield net chloroform-soluble extractives not exceeding 0.5 mg/sq in", amt := "<= 0.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s175.300», "c/3", some 61⟩, ⟨UsLaw.Cfr.T21.«s175.300», "d", some 63⟩, ⟨UsLaw.Cfr.T21.«s177.2480», "e", some 15⟩], quote := "shall yield net chloroform-soluble extractives" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "d/2", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "d/2/i", some 13⟩, rules := [{ kind := .duty, who := "polyoxymethylene homopolymer", what := "yield formaldehyde extractives not exceeding 0.0050 percent by weight", amt := "<= 0.0050 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2480», "d/2", some 12⟩], quote := "not to exceed 0.0050 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "d/2/ii", some 14⟩, rules := [{ kind := .duty, who := "polyoxymethylene homopolymer", what := "yield total extractives within specified limits for water and n-heptane", amt := "<= 0.20 percent; <= 0.15 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2480», "d/2", some 12⟩], quote := "Total extractives not to exceed 0.20" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "e/1", some 16⟩, rules := [{ kind := .permission, who := "person", what := "use polyoxymethylene homopolymer for repeated-use food-contact articles", quote := "intended for repeated use." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "e/2", some 17⟩, rules := [{ kind := .prohibition, who := "person", what := "use polyoxymethylene homopolymer at temperatures exceeding 250 °F", amt := "<= 250 °F", quote := "temperature shall not exceed 250 °F." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2480», "e/3", some 18⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly cleanse finished articles prior to first food-contact use", quote := "thoroughly cleansed prior to first use" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 16, some 17, some 18] }
+
+noncomputable def c_s177_2490 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2490»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use polyphenylene sulfide resins in repeated-use food-contact coatings", quote := "may be safely used as coatings" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "a/1", some 1⟩, rules := [{ kind := .effect, who := "polyphenylene sulfide resin", what := "sulfur content is 28.2-29.1 percent by weight of finished resin", amt := "28.2-29.1 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2490», "a", some 0⟩], quote := "Sulfur content: 28.2-29.1 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "a/2", some 2⟩, rules := [{ kind := .effect, who := "polyphenylene sulfide resin", what := "minimum inherent viscosity is 0.13 deciliters per gram", amt := ">= 0.13 dl/g", refs := [⟨UsLaw.Cfr.T21.«s177.2490», "a", some 0⟩], quote := "inherent viscosity: 0.13 deciliters per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "a/3", some 3⟩, rules := [{ kind := .effect, who := "polyphenylene sulfide resin", what := "maximum residual p-dichlorobenzene is 0.8 ppm", amt := "<= 0.8 ppm", refs := [⟨UsLaw.Cfr.T21.«s177.2490», "a", some 0⟩], quote := "residual p-dichlorobenzene: 0.8 ppm." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "b", some 4⟩, rules := [{ kind := .duty, who := "person", what := "limit optional substances in polyphenylene sulfide basic resins", amt := "<= reasonable amount", quote := "not to exceed that reasonably required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "b/1", some 5⟩, rules := [{ kind := .permission, who := "person", what := "add GRAS substances to polyphenylene sulfide basic resins", refs := [⟨UsLaw.Cfr.T21.«s177.2490», "b", some 4⟩], quote := "recognized as safe in food." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "b/2", some 6⟩, rules := [{ kind := .permission, who := "person", what := "add prior sanctioned or approved substances to resins", refs := [⟨UsLaw.Cfr.T21.«s177.2490», "b", some 4⟩], quote := "with prior sanction or approval." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "b/3", some 7⟩, rules := [{ kind := .permission, who := "person", what := "add substances permitted in coatings to resins", refs := [⟨UsLaw.Cfr.T21.«s177.2490», "b", some 4⟩], quote := "permitted in coatings under regulations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "c", some 8⟩, rules := [{ kind := .duty, who := "person", what := "thermally cure finished coatings at temperatures 700 °F and above", amt := ">= 700 °F", quote := "thermally cured at temperatures of 700" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "d", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use polyphenylene sulfide resin coatings in food contact", cond := ["temperature at most boiling point", "extractive limits met"], amt := "<= 0.02 mg/sq in; <= 0.1 mg/sq in", quote := "may be used in contact with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2490», "e", some 10⟩, rules := [{ kind := .permission, who := "person", what := "use polyphenylene sulfide coatings with perfluorocarbon resins", cond := ["extractive limits met"], amt := "<= 0.2 mg/sq in; <= 4.5 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s177.1550», "", none⟩], quote := "may be used in contact with" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s177_2500 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2500», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use polyphenylene sulfone resins in repeated-use food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s177.2500», "a", some 0⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2500», "a", some 0⟩, rules := [{ kind := .definition, who := "polyphenylene sulfone resins", what := "reaction product of polyphenylene sulfide with peracetic acid", refs := [⟨UsLaw.Cfr.T21.«s177.2500», "c", some 2⟩], quote := "consist of basic resin produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2500», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "add optional adjuvant substances in producing polyphenylene sulfone basic resins", refs := [⟨UsLaw.Cfr.T21.«s177.2500», "a", some 0⟩], quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2500», "c", some 2⟩, rules := [{ kind := .effect, who := "polyphenylene sulfone polymer", what := "glass transition temperature is 360±5 °C", amt := "360±5 °C", quote := "transition temperature of the polymer is" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_2510 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2510»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2510», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use polyvinylidene fluoride resins in repeated-use food-contact articles", quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2510», "a", some 0⟩, rules := [{ kind := .definition, who := "polyvinylidene fluoride resins", what := "basic resins produced by polymerization of vinylidene fluoride", quote := "consist of basic resins produced by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2510», "b", some 1⟩, rules := [{ kind := .duty, who := "finished food-contact article", what := "yield total extractives not exceeding 0.01 mg/sq in", amt := "<= 0.01 mg/sq in", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "yields total extractives in each extracting" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2510», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly cleanse finished food-contact articles prior to first use", quote := "thoroughly cleansed prior to their first" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s177_2550 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2550»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use reverse osmosis membranes in liquid food or water processing", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a", some 0⟩], quote := "may be safely used as reverse" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "a/1", some 1⟩, rules := [{ kind := .effect, who := "reverse osmosis membrane", what := "formulation is cross-linked polyamide with maximum weight 62 mg/sq dm", amt := "<= 62 mg/sq dm", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a", some 0⟩], quote := "maximum weight is 62 milligrams per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "a/2", some 2⟩, rules := [{ kind := .effect, who := "reverse osmosis membrane", what := "formulation is cross-linked polyetheramine meeting weight limits", amt := "<= 4.7 mg/sq dm; <= 0.47 mg/sq dm", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a", some 0⟩], quote := "maximum weight is 4.7 milligrams" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "a/3", some 3⟩, rules := [{ kind := .effect, who := "reverse osmosis membrane", what := "formulation is polyaramide with maximum weight 512 mg/sq dm", amt := "<= 512 mg/sq dm", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a", some 0⟩], quote := "maximum weight is 512 milligrams per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "a/4", some 4⟩, rules := [{ kind := .effect, who := "reverse osmosis membrane", what := "formulation is cross-linked polyamide with maximum weight 20 mg/sq dm", amt := "<= 20 mg/sq dm", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a", some 0⟩], quote := "maximum weight is 20 milligrams per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "a/5", some 5⟩, rules := [{ kind := .effect, who := "reverse osmosis membrane", what := "formulation is polyamide reaction product with maximum weight 15 mg/sq dm", amt := "<= 15 mg/sq dm", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a", some 0⟩], quote := "maximum weight is 15 milligrams per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "b", some 6⟩, rules := [{ kind := .permission, who := "person", what := "include optional adjuvant substances in reverse osmosis membranes", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a", some 0⟩], quote := "may contain optional adjuvant substances required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "c", some 7⟩, rules := [{ kind := .effect, who := "suitable supports", what := "materials permitted under regulations, GRAS, or prior sanctioned", quote := "Suitable supports for reverse osmosis membranes" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "d/1", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use specified membranes in liquid food contact up to 80 °C", amt := "<= 80 °C", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2550», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2550», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.2550», "a/5", some 5⟩], quote := "may be used in contact with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "d/2", some 10⟩, rules := [{ kind := .permission, who := "person", what := "use membrane in liquid food contact up to 80 °C", exc := ["food contains more than 8 percent alcohol"], amt := "<= 80 °C; <= 8 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2550», "a/4", some 4⟩], quote := "may be used in contact with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "d/3", some 11⟩, rules := [{ kind := .duty, who := "person", what := "maintain reverse osmosis membranes in sanitary manner under CGMP", quote := "shall be maintained in a sanitary" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2550», "d/4", some 12⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly clean reverse osmosis membranes and supports prior to first use", quote := "shall be thoroughly cleaned prior to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s177_2600 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use rubber articles in repeated food contact", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "d", some 16⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "e", some 17⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "f", some 18⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "g", some 19⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "h", some 20⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "h/i", some 21⟩], quote := "may be safely used in producing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "a", some 0⟩, rules := [{ kind := .effect, who := "rubber articles", what := "prepared from polymers and adjuvant substances", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c", some 2⟩], quote := "prepared from natural and/or synthetic polymers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "not employ substance exceeding amount required", quote := "shall not exceed the amount reasonably" },
+        { kind := .prohibition, who := "person", what := "not employ substance intended to affect food", quote := "shall not be intended to accomplish" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/1", some 3⟩, rules := [{ kind := .permission, who := "person", what := "employ substances GRAS in food or packaging", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c", some 2⟩], quote := "generally recognized as safe for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/2", some 4⟩, rules := [{ kind := .permission, who := "person", what := "employ substances under prior sanction or approval", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c", some 2⟩], quote := "accordance with the provisions of a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/3", some 5⟩, rules := [{ kind := .permission, who := "person", what := "employ substances permitted by parts 170 through 189", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c", some 2⟩], quote := "regulation in parts 170 through 189" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩, rules := [{ kind := .permission, who := "person", what := "employ substances listed in paragraph c 4", cond := ["conforms with applicable specification in regulations"], refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4/i", some 7⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/ii", some 8⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/iii", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/iv", some 10⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/v", some 11⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/vi", some 12⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/vii", some 13⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/viii", some 14⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/ix", some 15⟩], quote := "Substances identified in this paragraph" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/i", some 7⟩, rules := [{ kind := .effect, who := "elastomers", what := "permitted in preparation of rubber articles", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩], quote := "Elastomers. Acrylonitrile-butadiene copolymer." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/ii", some 8⟩, rules := [{ kind := .effect, who := "vulcanization materials", what := "permitted in preparation of rubber articles", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩], quote := "Vulcanization materials—(a) Vulcanizing agents." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/iii", some 9⟩, rules := [{ kind := .effect, who := "antioxidants and antiozonants", what := "permitted in preparation of rubber articles", amt := "not to exceed 5 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩], quote := "total not to exceed 5 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/iv", some 10⟩, rules := [{ kind := .effect, who := "plasticizers", what := "permitted in preparation of rubber articles", amt := "not to exceed 30 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩], quote := "total not to exceed 30 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/v", some 11⟩, rules := [{ kind := .effect, who := "fillers", what := "permitted in preparation of rubber articles", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩], quote := "Fillers. Aluminum hydroxide." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/vi", some 12⟩, rules := [{ kind := .effect, who := "colorants", what := "permitted in preparation of rubber articles", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩, ⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩], quote := "Colorants used in accordance with § 178.3297" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/vii", some 13⟩, rules := [{ kind := .effect, who := "lubricants", what := "permitted in preparation of rubber articles", amt := "not to exceed 2 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩], quote := "total not to exceed 2 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/viii", some 14⟩, rules := [{ kind := .effect, who := "emulsifiers", what := "permitted in preparation of rubber articles", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩], quote := "Emulsifiers. Fatty acid salts, sodium" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "c/4/ix", some 15⟩, rules := [{ kind := .effect, who := "miscellaneous substances", what := "permitted in preparation of rubber articles", amt := "not to exceed 5 percent", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "c/4", some 6⟩], quote := "Miscellaneous (total not to exceed 5 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "d", some 16⟩, rules := [{ kind := .effect, who := "rubber articles for dry food", what := "formulated and cured to be suitable for use", scope := "dry food", quote := "so formulated and cured under conditions" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "e", some 17⟩, rules := [{ kind := .duty, who := "rubber articles", what := "yield extractives not exceeding prescribed limits", when := "extracted with distilled water at reflux", amt := "<=20 mg/sq in 7h, <=1 mg/sq in +2h", scope := "aqueous food", quote := "yield total extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "f", some 18⟩, rules := [{ kind := .duty, who := "rubber articles", what := "yield extractives not exceeding prescribed limits", when := "extracted with n-hexane at reflux", amt := "<=175 mg/sq in 7h, <=4 mg/sq in +2h", scope := "fatty foods", quote := "yield total extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "g", some 19⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly cleanse finished rubber articles", when := "prior to first use in contact with food", quote := "shall be thoroughly cleansed prior to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "h", some 20⟩, rules := [{ kind := .exemption, who := "rubber nursing-bottle nipples", what := "exempt from provisions of this section", refs := [⟨UsLaw.Cfr.T21.«s177.2600», "", none⟩], quote := "not applicable to rubber nursing-bottle nipples." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2600», "h/i", some 21⟩, rules := [{ kind := .duty, who := "acrylonitrile copolymers", what := "comply with provisions of 180.22", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "shall comply with the provisions of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
+
+noncomputable def c_s177_2710 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2710»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2710», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use resins in repeated food contact", refs := [⟨UsLaw.Cfr.T21.«s177.2710», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2710», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2710», "c", some 4⟩], quote := "may be safely used as articles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2710», "a", some 0⟩, rules := [{ kind := .effect, who := "resins", what := "produced by copolymerization of styrene with divinylbenzene", refs := [⟨UsLaw.Cfr.T21.«s177.2710», "", none⟩], quote := "produced by the copolymerization of styrene" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2710», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2710», "b/1", some 2⟩, rules := [{ kind := .procedure, who := "tester", what := "grind or cut resins to pass sieve 3", quote := "ground or cut into small particles" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2710», "b/2", some 3⟩, rules := [{ kind := .duty, who := "resins", what := "yield extractives not exceeding 1 percent", when := "extracted with ethyl acetate at reflux", amt := "<= 1 percent by weight", refs := [⟨UsLaw.Cfr.T21.«s177.2710», "b/1", some 2⟩], quote := "yields total extractives not to exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2710», "c", some 4⟩, rules := [{ kind := .duty, who := "person", what := "thoroughly cleanse finished articles containing resins", when := "prior to first use in food contact", quote := "shall be thoroughly cleansed prior to" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s177_2800 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2800»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use textiles and textile fibers in food contact", refs := [⟨UsLaw.Cfr.T21.«s177.2800», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "e", some 9⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "f", some 10⟩], quote := "Textiles and textile fibers may safely be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "a", some 0⟩, rules := [{ kind := .duty, who := "manufacturer", what := "prepare textiles from permitted fibers and adjuvant substances", refs := [⟨UsLaw.Cfr.T21.«s177.2800», "d", some 3⟩], quote := "textiles and textile fibers are prepared from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "b", some 1⟩, rules := [{ kind := .prohibition, who := "manufacturer", what := "exceed reasonably required amount of adjuvant substance", quote := "does not exceed the amount reasonably required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform substance with specifications of applicable regulations", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "conforms with any specification in such regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d/1", some 4⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ substances generally recognized as safe in food", quote := "Substances generally recognized as safe in food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d/2", some 5⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ substances subject to prior sanction or approval", quote := "Substances subject to prior sanction or approval" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d/3", some 6⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ GRAS substances for cotton dry-food packaging", quote := "generally recognized as safe for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d/4", some 7⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ substances permitted by regulation in this part", quote := "by regulation in this part may safely" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "d/5", some 8⟩, rules := [{ kind := .permission, who := "manufacturer", what := "employ listed substances subject to stated limitations", refs := [⟨UsLaw.Cfr.T21.«s177.1630», "e/4/ii", some 13⟩, ⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3740», "b", some 1⟩], quote := "Substances identified in this paragraph (d)(5)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "e", some 9⟩, rules := [{ kind := .duty, who := "user", what := "use textiles and textile fibers with dry food only", quote := "contact dry food only" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2800», "f", some 10⟩, rules := [{ kind := .exemption, who := "jute fibers", what := "exempt jute fibers used per § 178.3620(d)(2)", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "d/2", some 19⟩], quote := "not applicable to jute fibers used as prescribed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s177_2910 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s177.2910»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use ultra-filtration membranes in processing food", refs := [⟨UsLaw.Cfr.T21.«s177.2910», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.2910», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.2910», "a/3", some 3⟩, ⟨UsLaw.Cfr.T21.«s177.2910», "a/4", some 4⟩], quote := "may be safely used in the processing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "a/1", some 1⟩, rules := [{ kind := .definition, who := "ultra-filtration membranes", what := "paper support coated with vinyl chloride-acrylonitrile copolymer", quote := "Ultra-filtration membranes that consist of paper" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "a/2", some 2⟩, rules := [{ kind := .definition, who := "ultra-filtration membranes", what := "sintered carbon support coated with zirconium and yttrium oxides", quote := "Ultra-filtration membranes that consist of a sintered" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "a/3", some 3⟩, rules := [{ kind := .definition, who := "ultra-filtration membranes", what := "aluminum oxide support coated with zirconium and yttrium oxides", quote := "Ultra-filtration membranes that consist of an aluminum" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "a/4", some 4⟩, rules := [{ kind := .definition, who := "ultrafiltration membranes", what := "microporous PVDF membrane with hydroxypropyl acrylate/tetraethylene glycol modifier", quote := "Ultrafiltration membranes that consist of a microporous" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "b", some 5⟩, rules := [{ kind := .duty, who := "manufacturer", what := "conform substance with specifications of applicable regulations", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "conforms with the specifications of such regulation" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "c", some 6⟩, rules := [{ kind := .duty, who := "user", what := "use membranes to separate liquid components in commercial bulk processing", quote := "used in the physical separation of dissolved" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "d", some 7⟩, rules := [{ kind := .duty, who := "user", what := "maintain ultra-filtration membranes in a sanitary manner", quote := "shall be maintained in a sanitary manner" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "e", some 8⟩, rules := [{ kind := .permission, who := "user", what := "filter aqueous or acidic foods containing up to 13% alcohol", cond := ["temperature not exceeding 21 °C (70 °F)"], refs := [⟨UsLaw.Cfr.T21.«s177.2910», "a/4", some 4⟩], quote := "may be used to filter aqueous or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "f", some 9⟩, rules := [{ kind := .duty, who := "manufacturer", what := "include pre-use conditioning and washing directions on label", amt := "8 gallons", quote := "label or labeling shall include adequate directions" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s177.2910», "g", some 10⟩, rules := [{ kind := .duty, who := "manufacturer", what := "comply with § 180.22 for acrylonitrile copolymers", refs := [⟨UsLaw.Cfr.T21.«s180.22», "", none⟩], quote := "shall comply with the provisions of § 180.22" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
+
+noncomputable def c_s178_1005 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.1005»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1005», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use hydrogen peroxide solution to sterilize polymeric food-contact surfaces", refs := [⟨UsLaw.Cfr.T21.«s178.1005», "e/1", some 5⟩], quote := "may be safely used to sterilize polymeric" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1005», "a", some 0⟩, rules := [{ kind := .definition, who := "hydrogen peroxide solution", what := "aqueous solution containing up to 35 percent hydrogen peroxide", amt := "35 percent", refs := [⟨UsLaw.Cfr.T21.«s178.1005», "c", some 2⟩], quote := "aqueous solution containing not more than 35" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1005», "b", some 1⟩, rules := [{ kind := .permission, who := "manufacturer", what := "include GRAS, prior-sanctioned, or permitted adjuvant substances", quote := "may contain substances generally recognized as safe" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1005», "c", some 2⟩, rules := [{ kind := .duty, who := "manufacturer", what := "meet Food Chemicals Codex and USP specifications", quote := "shall meet the specifications of the Food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1005», "d", some 3⟩, rules := [{ kind := .prohibition, who := "user", what := "leave more than 0.5 ppm hydrogen peroxide in distilled water", amt := "0.5 part per million", quote := "No use of hydrogen peroxide solution in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1005», "e/1", some 5⟩, rules := [{ kind := .permission, who := "user", what := "treat food-contact surfaces to attain commercial sterility", refs := [⟨UsLaw.Cfr.T21.«s177.1310», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1312», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1340», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1350», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1330», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1420», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s177.1420», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1580», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1630», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1570», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1640», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1990», "", none⟩], quote := "may be used by itself or in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1005», "e/2", some 6⟩, rules := [{ kind := .permission, who := "user", what := "package commercially sterile foods in identified packaging materials", exc := ["olefin polymers used for foods outside specified categories"], refs := [⟨UsLaw.Cfr.T21.«s178.1005», "e/1", some 5⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "may be used for packaging all commercially" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1005», "e/3", some 7⟩, rules := [{ kind := .duty, who := "packer", what := "conform processed foods with parts 108, 110, 113, and 114", refs := [⟨UsLaw.Cfr.T21.«s178.1005», "e/1", some 5⟩], quote := "Processed foods packaged in the materials identified" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s178_1010 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.1010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use sanitizing solutions on food-contact articles", cond := ["used within prescribed conditions"], quote := "Sanitizing solutions may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "a", some 0⟩, rules := [{ kind := .procedure, who := "person", what := "use sanitizing solutions followed by adequate draining", when := "before contact with food", quote := "followed by adequate draining, before contact" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b", some 1⟩, rules := [{ kind := .definition, who := "sanitizing solution", what := "solution consisting of listed components and GRAS or prior-sanctioned additives", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/5", some 6⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/6", some 7⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/7", some 8⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/8", some 9⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/9", some 10⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/10", some 11⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/11", some 12⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/12", some 13⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/13", some 14⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/14", some 15⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/15", some 16⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/16", some 17⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/17", some 18⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/18", some 19⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/19", some 20⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/20", some 21⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/21", some 22⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/22", some 23⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/23", some 24⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/24", some 25⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/25", some 26⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/27", some 28⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/28", some 29⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/29", some 30⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/30", some 31⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/31", some 32⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/32", some 33⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/33", some 34⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/34", some 35⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/35", some 36⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/36", some 37⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/37", some 38⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/38", some 39⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/39", some 40⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/40", some 41⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/41", some 42⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/42", some 43⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/43", some 44⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/44", some 45⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/45", some 46⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/46", some 47⟩], quote := "The solutions consist of one of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/1", some 2⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(1)", what := "aqueous solution of potassium, sodium, or calcium hypochlorite", quote := "An aqueous solution containing potassium, sodium" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/2", some 3⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(2)", what := "aqueous solution of dichloroisocyanuric acid, trichloroisocyanuric acid, or salts", quote := "An aqueous solution containing dichloroisocyanuric acid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/3", some 4⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(3)", what := "aqueous solution containing potassium iodide, sodium p-toluenesulfonchloroamide, sodium lauryl sulfate", quote := "An aqueous solution containing potassium iodide" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/4", some 5⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(4)", what := "aqueous solution containing iodine, specified polyalkylene glycol monoether, and adjuvants", quote := "An aqueous solution containing iodine, butoxy" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/5", some 6⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(5)", what := "aqueous solution containing elemental iodine, hydriodic acid, and specified polymers", refs := [⟨UsLaw.Cfr.T21.«s178.3400», "c", some 2⟩], quote := "An aqueous solution containing elemental iodine, hydriodic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/6", some 7⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(6)", what := "aqueous solution of elemental iodine, sodium iodide, dioctylsulfosuccinate, and polymers", quote := "An aqueous solution containing elemental iodine, sodium" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/7", some 8⟩, rules := [{ kind := .permission, who := "person", what := "use solution on glass milk containers", scope := "glass bottles and other glass containers", quote := "this solution may be used on glass" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/8", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use solution on beverage containers and recirculate preliminary rinse", scope := "beverage containers, including milk containers or equipment", quote := "this solution may be used on beverage" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/9", some 10⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(9)", what := "aqueous solution of n-alkyl (C12-C18) benzyldimethylammonium chloride compounds", quote := "An aqueous solution containing n-alkyl (C12-C18)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/10", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use solution on beverage containers except milk containers or equipment", exc := ["milk containers or equipment"], scope := "beverage containers", quote := "may be used on beverage containers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/11", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use solution on food-contact surfaces in public eating places", scope := "food-contact surfaces in public eating places", quote := "may be used on food-contact surfaces" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/12", some 13⟩, rules := [{ kind := .duty, who := "person", what := "drain treated items for 15 minutes prior to food contact", when := "prior to use in contact with food", amt := "15 minutes", quote := "shall have a drainage period of 15" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/13", some 14⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(13)", what := "aqueous solution of elemental iodine and specified polyalkylene glycol monoether", quote := "An aqueous solution containing elemental iodine and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/14", some 15⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(14)", what := "aqueous solution of iodine, polyalkylene glycol monoether, and block polymers", quote := "An aqueous solution containing iodine, butoxy monoether" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/15", some 16⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(15)", what := "aqueous solution containing lithium hypochlorite", quote := "An aqueous solution containing lithium hypochlorite" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/16", some 17⟩, rules := [{ kind := .permission, who := "person", what := "use solution on food-contact surfaces in public eating places", scope := "food-contact surfaces in public eating places", quote := "may be used on food-contact surfaces" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/17", some 18⟩, rules := [{ kind := .permission, who := "person", what := "use solution on food-contact surfaces in public eating places", scope := "food-contact surfaces in public eating places", quote := "this solution may be used on food-contact" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/18", some 19⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(18)", what := "aqueous solution of quaternary ammonium, metaborate, alpha-terpineol, and poly(oxyethylene) derivative", quote := "An aqueous solution containing n-alkyl(C12-C18) benzyldimethylammo-nium" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/19", some 20⟩, rules := [{ kind := .permission, who := "person", what := "use solution on food-contact surfaces in public eating places", scope := "food-contact surfaces in public eating places", quote := "may be used on food-contact surfaces" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/20", some 21⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(20)", what := "aqueous solution of phenols, alkyl ether sulfate, soaps, and alcohol", quote := "An aqueous solution containing ortho-phenylphenol, ortho-benzyl-para-chlorophenol" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/21", some 22⟩, rules := [{ kind := .permission, who := "person", what := "use solution on glass bottles and containers holding milk", scope := "glass bottles and other glass containers", quote := "may be used on glass bottles and" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/22", some 23⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(22)", what := "aqueous solution of dialkyl and alkylbenzyl dimethylammonium chlorides and ethanol", quote := "An aqueous solution containing (1) di-n-alkyl(C8-C10)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/23", some 24⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(23)", what := "aqueous solution of alkylbenzyldimethylammonium chloride and didecyldimethylammonium chloride", quote := "An aqueous solution containing n-alkyl (C12-C16)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/24", some 25⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(24)", what := "aqueous solution of elemental iodine and specified poly(oxyethylene) surfactants", quote := "An aqueous solution containing elemental iodine (CAS" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/25", some 26⟩, rules := [{ kind := .permission, who := "person", what := "use solution on beverage containers, milk equipment, and eating places", scope := "beverage containers, milk containers, public eating places", quote := "may be used on beverage containers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/26", some 27⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/27", some 28⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(27)", what := "aqueous solution of decanoic acid, octanoic acid, and sodium 1-octanesulfonate", quote := "An aqueous solution containing decanoic acid (CAS" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/28", some 29⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(28)", what := "aqueous solution of sulfonated 9-octadecenoic acid and sodium xylenesulfonate", quote := "An aqueous solution containing sulfonated 9-octadecenoic acid" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/29", some 30⟩, rules := [{ kind := .permission, who := "person", what := "use solution on glass bottles and containers holding milk", scope := "glass bottles and other glass containers", quote := "this solution may be used on glass" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/30", some 31⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(30)", what := "aqueous solution of hydrogen peroxide, peracetic acid, acetic acid, and phosphonate", quote := "An aqueous solution containing hydrogen peroxide (CAS" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/31", some 32⟩, rules := [{ kind := .permission, who := "person", what := "use solution on food-contact surfaces in public eating places", scope := "food-contact surfaces in public eating places", quote := "may be used on food-contact surfaces" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/32", some 33⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(32)", what := "aqueous solution of dialkyl and alkylbenzyl quaternary compounds, ethanol, and surfactant", quote := "An aqueous solution containing (i) di-n-alkyl(C8-C10)dimethyl-" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/33", some 34⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(33)", what := "aqueous solution of quaternary compounds, EDTA, and ethoxylated surfactants", quote := "An aqueous solution containing (i) di-n-alkyl-(C8-C10)-dimethylammonium" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/34", some 35⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(34)", what := "aqueous equilibrium mixture of oxychloro species generated as specified", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "c/29", some 77⟩], quote := "An aqueous solution of an equilibrium mixture" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/35", some 36⟩, rules := [{ kind := .definition, who := "sanitizing solution (b)(35)", what := "aqueous solution of fatty acids, phosphoric acid, and naphthalenesulfonate mixture", quote := "An aqueous solution containing decanoic acid (CAS" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/36", some 37⟩, rules := [{ kind := .permission, who := "person", what := "use solution on dairy-processing equipment", scope := "dairy-processing equipment", quote := "may be used on dairy-processing equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/37", some 38⟩, rules := [{ kind := .permission, who := "person", what := "use solution on food-contact surfaces in public eating places", scope := "food-contact surfaces in public eating places", quote := "this solution may be used on food-contact" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/38", some 39⟩, rules := [{ kind := .permission, who := "person", what := "use solution on dairy-processing equipment", scope := "dairy-processing equipment", quote := "may be used on dairy-processing equipment" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/39", some 40⟩, rules := [{ kind := .permission, who := "person", what := "use solution on dairy-processing equipment", scope := "food-processing equipment and utensils, including dairy-processing", quote := "This solution may be used on food-processing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/40", some 41⟩, rules := [{ kind := .permission, who := "person", what := "use solution on dairy-processing equipment", scope := "dairy-processing equipment", quote := "this solution may be used on dairy-processing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/41", some 42⟩, rules := [{ kind := .permission, who := "person", what := "use solution on food-contact surfaces in public eating places", scope := "food-contact surfaces in public eating places", quote := "this solution may be used on food-contact" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/42", some 43⟩, rules := [{ kind := .permission, who := "person", what := "use solution on dairy-processing equipment", scope := "dairy-processing equipment", quote := "this solution may be used on dairy-processing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/43", some 44⟩, rules := [{ kind := .permission, who := "person", what := "use solution on dairy-processing equipment", scope := "dairy-processing equipment", quote := "this solution may be used on dairy-processing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/44", some 45⟩, rules := [{ kind := .permission, who := "person", what := "use solution on dairy-processing equipment", scope := "dairy-processing equipment", quote := "this solution may be used on dairy-processing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/45", some 46⟩, rules := [{ kind := .permission, who := "person", what := "use solution on food-contact surfaces in public eating places", scope := "food-contact surfaces in public eating places", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "c/39/i", some 93⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "c/39/ii", some 94⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "c/39/iii", some 95⟩], quote := "this solution may be used on food-contact" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "b/46", some 47⟩, rules := [{ kind := .permission, who := "person", what := "use solution on dairy-processing equipment", scope := "dairy-processing equipment", quote := "this solution may be used on dairy-processing" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c", some 48⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/1", some 49⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(1)", what := "provide not over 200 ppm available halogen as chlorine", amt := "<= 200 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/1", some 2⟩], quote := "will provide not more than 200" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/2", some 50⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(2)", what := "provide not over 100 ppm available halogen as chlorine", amt := "<= 100 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/2", some 3⟩], quote := "will provide not more than 100" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/3", some 51⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(3)", what := "provide not over 25 ppm titratable iodine", amt := "<= 25 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/3", some 4⟩], quote := "will provide not more than 25" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/4", some 52⟩, rules := [{ kind := .duty, who := "sanitizing solution", what := "provide not over 25 ppm titratable iodine", amt := "<= 25 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/5", some 6⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/6", some 7⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/8", some 9⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/13", some 14⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/14", some 15⟩], quote := "contain iodine to provide not more than" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/5", some 53⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(7)", what := "provide at most 400 ppm dodecylbenzenesulfonic acid and specified adjuvant limits", amt := "<= 400 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/7", some 8⟩], quote := "will provide not more than 400" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/6", some 54⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(9)", what := "provide not more than 200 ppm active quaternary compound", amt := "<= 200 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/9", some 10⟩], quote := "shall provide when ready to use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/7", some 55⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(10)", what := "provide not more than 200 ppm available chlorine and specified adjuvant limits", amt := "<= 200 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/10", some 11⟩], quote := "shall provide not more than sufficient" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/8", some 56⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(11)", what := "provide not more than 200 ppm active quaternary compound", amt := "<= 200 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/11", some 12⟩], quote := "shall provide, when ready to use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/9", some 57⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(12)", what := "provide not more than 200 ppm sulfonated oleic acid sodium salt", amt := "<= 200 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/12", some 13⟩], quote := "shall provide not more than 200" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/10", some 58⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(15)", what := "provide <= 200 ppm available chlorine and <= 30 ppm lithium", amt := "<= 200 ppm, <= 30 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/15", some 16⟩], quote := "will provide not more than 200" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/11", some 59⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(16)", what := "provide not more than 200 ppm active quaternary compound", amt := "<= 200 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/16", some 17⟩], quote := "shall provide not more than 200" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/12", some 60⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(17)", what := "provide 150 ppm active quaternary compound", amt := "150 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/17", some 18⟩], quote := "shall provide, when ready to use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/13", some 61⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(18)", what := "provide <= 200 ppm quaternary compound and <= 66 ppm ethoxylated phenol", amt := "<= 200 ppm, <= 66 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/18", some 19⟩], quote := "shall provide not more than 200" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/14", some 62⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(19)", what := "provide 100 ppm available chlorine", amt := "100 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/19", some 20⟩], quote := "shall provide, when ready to use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/15", some 63⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(20)", what := "provide 800 ppm total active phenols in specified proportions", cond := ["single use applications only"], amt := "800 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/20", some 21⟩], quote := "are for single use applications only" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/16", some 64⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(21)", what := "provide between 25 ppm and 430 ppm sodium dodecylbenzenesulfonate", amt := ">= 25 ppm, <= 430 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/21", some 22⟩], quote := "not more than 430 parts per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/17", some 65⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(22)", what := "provide between 150 ppm and 400 ppm active quaternary compound", amt := ">= 150 ppm, <= 400 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/22", some 23⟩], quote := "at least 150 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/18", some 66⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(23)", what := "provide between 150 ppm and 200 ppm active quaternary compound", amt := ">= 150 ppm, <= 200 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/23", some 24⟩], quote := "shall provide at least 150 parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/19", some 67⟩, rules := [{ kind := .duty, who := "sanitizing solution", what := "provide between 12.5 ppm and 25 ppm titratable iodine", amt := ">= 12.5 ppm, <= 25 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/24", some 25⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/25", some 26⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "b/43", some 44⟩], quote := "shall provide at least 12.5 parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/20", some 68⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/22", some 70⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(27)", what := "provide specified concentrations of fatty acids and sodium 1-octanesulfonate", amt := "109-218 ppm, 156-312 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/27", some 28⟩], quote := "at least 109 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/23", some 71⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(28)", what := "provide specified concentrations of sulfonated 9-octadecenoic acid and sodium xylenesulfonate", amt := "156-312 ppm, 31-62 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/28", some 29⟩], quote := "at least 156 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/24", some 72⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(29)", what := "provide specified concentrations of disulfonic acid, tall oil acid, and neo-decanoic acid", amt := "237-474 ppm, 33-66 ppm, 87-174 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/29", some 30⟩], quote := "will provide at least 237 parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/25", some 73⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(30)", what := "provide specified concentrations of peroxide, peracetic acid, acetic acid, and phosphonic acid", amt := "550-1100 ppm, 100-200 ppm, 150-300 ppm, 15-30 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/30", some 31⟩], quote := "not less than 550 parts per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/26", some 74⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(31)", what := "provide between 12.5 ppm and 25 ppm titratable iodine", amt := ">= 12.5 ppm, <= 25 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/31", some 32⟩], quote := "at least 12.5 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/27", some 75⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(32)", what := "provide 150-400 ppm quaternary compound at water hardness <= 600 ppm", amt := "150-400 ppm, <= 600 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/32", some 33⟩], quote := "at least 150 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/28", some 76⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(33)", what := "provide 150-400 ppm quaternary, >= 60 ppm EDTA, hardness <= 300 ppm", amt := "150-400 ppm, >= 60 ppm, <= 300 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/33", some 34⟩], quote := "at least 150 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/29", some 77⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(34)", what := "provide 100 to 200 ppm available chlorine dioxide", amt := "100-200 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/34", some 35⟩], quote := "at least 100 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/30", some 78⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(35)", what := "provide 117-234 ppm fatty acids and 166-332 ppm naphthalenesulfonates", amt := "117-234 ppm, 166-332 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/35", some 36⟩], quote := "at least 117 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/31", some 79⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(36)", what := "provide specified concentrations of carboxylic acids, phosphoric acid, and sulfonates", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/36", some 37⟩], quote := "shall provide, when ready for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/32/i", some 81⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(37)", what := "provide specified concentrations of halogen, phosphate, surfactant, and permanganate", exc := ["contains potassium bromide"], refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/37", some 38⟩], quote := "without potassium bromide shall provide" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/32/ii", some 82⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(37)", what := "provide specified concentrations of halogen, bromide, phosphate, surfactant, and permanganate", cond := ["with potassium bromide"], refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/37", some 38⟩], quote := "with potassium bromide shall provide" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/32/iii", some 83⟩, rules := [{ kind := .duty, who := "user", what := "use magnesium oxide not in excess of minimum technical amount", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "c/32/i", some 81⟩, ⟨UsLaw.Cfr.T21.«s178.1010», "c/32/ii", some 82⟩], quote := "not be used in excess of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/33", some 84⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(38)", what := "provide specified concentrations of peroxide, peracetic acid, acetic, sulfuric, and dipicolinic acids", amt := "300-465 ppm, 200-315 ppm, 200-340 ppm, 10-20 ppm, 0.75-1.2 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/38", some 39⟩], quote := "not less than 300 parts per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/34", some 85⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(39)", what := "provide 460-625 ppm phosphoric acid and components in specified proportions", amt := "460-625 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/39", some 40⟩], quote := "not less than 460 parts per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/35", some 86⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(40)", what := "provide 12.5-25.0 ppm iodine, 2.7-5.5 ppm sulfonate, and specified proportions", amt := "12.5-25.0 ppm, 2.7-5.5 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/40", some 41⟩], quote := "not less than 12.5 parts" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/36", some 87⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(41)", what := "provide 150-200 ppm quaternary compound, <= 0.4 ppm methylene blue, and proportions", amt := "150-200 ppm, <= 0.4 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/41", some 42⟩], quote := "not less than 150 parts per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/37/i", some 89⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(42)", what := "provide 45-90 ppm decanoic acid and specified proportions without sulfuric acid", exc := ["containing sulfuric acid"], amt := "45-90 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/42", some 43⟩], quote := "not containing sulfuric acid shall provide" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/37/ii", some 90⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(42)", what := "provide 45-90 ppm decanoic acid and specified proportions with sulfuric acid", cond := ["containing sulfuric acid"], amt := "45-90 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/42", some 43⟩], quote := "containing sulfuric acid shall provide when" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/38", some 91⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(44)", what := "provide specified concentrations of citric acid, EDTA, surfactant, and phosphate", amt := "16450-32900 ppm, 700-1400 ppm, 175-350 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/44", some 45⟩], quote := "at least 16,450 parts per" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/39/i", some 93⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(45)", what := "provide specified component levels on general food equipment", exc := ["public eating surfaces or dairy/beverage containers"], refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/45", some 46⟩], quote := "excluding food-contact surfaces in public eating" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/39/ii", some 94⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(45)", what := "provide specified component levels on warewashing equipment at >= 120 °F", cond := ["at temperatures no less than 120 °F"], refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/45", some 46⟩], quote := "in warewashing machines, including warewashing machines" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/39/iii", some 95⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(45)", what := "provide specified component levels when used on dairy or beverage containers", scope := "dairy or beverage containers", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/45", some 46⟩], quote := "when used on dairy or beverage" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "c/40", some 96⟩, rules := [{ kind := .duty, who := "sanitizing solution (b)(46)", what := "provide 100-200 ppm chlorine dioxide and specified gluconate and sulfonate levels", amt := "100-200 ppm, 380-760 ppm, 960-1920 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.1010», "b/46", some 47⟩], quote := "at least 100 parts per million" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.1010», "d", some 97⟩, rules := [{ kind := .duty, who := "sanitizing agent", what := "bear labeling meeting Federal Insecticide, Fungicide, and Rodenticide Act requirements", quote := "will bear labeling meeting the requirements" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 70, some 71, some 72, some 73, some 74, some 75, some 76, some 77, some 78, some 79, some 81, some 82, some 83, some 84, some 85, some 86, some 87, some 89, some 90, some 91, some 93, some 94, some 95, some 96, some 97] }
+
+noncomputable def c_s178_2010 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.2010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2010», "", none⟩, rules := [{ kind := .permission, who := "substances listed in paragraph (b)", what := "safely used as antioxidants or stabilizers in polymers", refs := [⟨UsLaw.Cfr.T21.«s178.2010», "b", some 1⟩], quote := "may be safely used as antioxidants" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2010», "a", some 0⟩, rules := [{ kind := .duty, who := "user", what := "not exceed amount reasonably required for technical effect", quote := "quantity used shall not exceed the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2010», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use listed substances as antioxidants or stabilizers", scope := "food-contact polymers", refs := [⟨UsLaw.Cfr.T21.«s175.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1210», "", none⟩, ⟨UsLaw.Cfr.T21.«s175.300», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.170», "", none⟩, ⟨UsLaw.Cfr.T21.«s175.320», "", none⟩], quote := "List of substances: Substances Limitations" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s178_2550 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.2550»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2550», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use 4-hydroxymethyl-2,6-di-tert-butylphenol as antioxidant in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s178.2550», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.2550», "b", some 1⟩], quote := "may be safely used as an" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2550», "a", some 0⟩, rules := [{ kind := .effect, who := "4-Hydroxymethyl-2,6-di-tert-butylphenol", what := "have solidification point of 140°-141 °C", quote := "solidification point of 140°-141 °C" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2550», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "exceed 0.5 milligram antioxidant per square inch of food-contact surface", amt := "0.5 mg/sq.in.", quote := "does not exceed a total of" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s178_2650 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.2650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use organotin chemicals as stabilizers in specified vinyl chloride plastics", amt := "<= 3 parts per hundred resin", refs := [⟨UsLaw.Cfr.T21.«s178.2650», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.2650», "b", some 8⟩], quote := "may be safety used alone or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Di(n-octyl)tin S,S′-bis(isooctylmercaptoacetate)", what := "octyltin chemical with specified composition and source specifications", quote := "is an octyltin chemical having 15.1" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Di(n-octyl) tin maleate polymer", what := "octyltin chemical [(C8H17)2SnC4H2O4]n meeting specified tin and saponification criteria", refs := [⟨UsLaw.Cfr.T21.«s178.2650», "a/1", some 1⟩], quote := "is an octyltin chemical having the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "a/3", some 3⟩, rules := [{ kind := .definition, who := "C10-16-Alkyl mercaptoacetates reaction products with dichlorodioctylstannane and trichlorooctylstannane", what := "organotin chemical mixture meeting specified tin, sulfur, and source criteria", quote := "is an organotin chemical mixture having" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "a/4", some 4⟩, rules := [{ kind := .definition, who := "(n-Octyl)tin S,S′S″ tris(isooctyl-mercaptoacetate)", what := "octyltin chemical n-C8H17Sn(SCH2CO2C8H17)3 meeting specified tin and sulfur criteria", quote := "is an octyltin chemical having the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Bis(beta-carbobutoxyethyl)tin bis(isooctylmercaptoacetate)", what := "estertin chemical meeting specified tin, sulfur, and composition limits", quote := "is an estertin chemical having 14.0" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Beta-carbobutoxyethyltin tris(isooctylmercaptoacetate)", what := "estertin chemical meeting specified tin, sulfur, and composition limits", quote := "is an estertin chemical having 13.0" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "a/7", some 7⟩, rules := [{ kind := .definition, who := "dodecyltin stabilizer", what := "mixture of specified n-dodecyltin and di(n-dodecyl)tin mercaptoacetates meeting criteria", quote := "is a mixture of 50 to" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "b", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "b/1", some 9⟩, rules := [{ kind := .duty, who := "person", what := "extract finished plastics with food-characterizing solvents for three periodic determinations", refs := [⟨UsLaw.Cfr.T21.«s178.2650», "b/1/i", some 10⟩, ⟨UsLaw.Cfr.T21.«s178.2650», "b/1/ii", some 11⟩, ⟨UsLaw.Cfr.T21.«s178.2650», "b/1/iii", some 12⟩], quote := "shall be extracted with the solvent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "b/1/i", some 10⟩, rules := [{ kind := .duty, who := "person", what := "expose plastics at least 72 hours for aqueous or 6 for heptane", quote := "exposure time for the first determination" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "b/1/ii", some 11⟩, rules := [{ kind := .duty, who := "person", what := "conduct subsequent determinations at specified intervals yielding total octyltin <= 0.5 ppm", amt := "<= 0.5 ppm", quote := "Subsequent determinations shall be at a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "b/1/iii", some 12⟩, rules := [{ kind := .duty, who := "person", what := "conduct subsequent determinations for dodecyltin mixture yielding specified residues <= 0.5 ppm", amt := "<= 0.5 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.2650», "a/7", some 7⟩, ⟨UsLaw.Cfr.T21.«s178.2650», "b/1/ii", some 11⟩], quote := "Subsequent determinations for the dodecyltin mixture" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.2650», "b/2", some 13⟩, rules := [{ kind := .permission, who := "person", what := "end-test finished plastics with food-simulating solvents under specified conditions", exc := ["residues exceed 0.5 ppm"], amt := "<= 0.5 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.2650», "b/1", some 9⟩], quote := "In lieu of the tests prescribed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
+
+noncomputable def c_s178_3010 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3010», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use listed adjuvant substances in manufacturing foamed plastics contacting food", quote := "may be safely used as adjuvants" }] }],
     worded := [none] }
 
-noncomputable def c_s182_7255 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.7255»,
+noncomputable def c_s178_3120 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3120»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.7255», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.7255», "b", some 1⟩, rules := [{ kind := .effect, who := "Chondrus extract (carrageenin)", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.7255», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use animal glue as component of food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s178.3120», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3120», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3120», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s178.3120», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s178.3120», "e", some 7⟩], quote := "may be safely used as a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "a", some 0⟩, rules := [{ kind := .definition, who := "Animal glue", what := "proteinaceous extractives from collagen-rich animal substances plus optional adjuvants", quote := "consists of the proteinaceous extractives obtained" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "b", some 1⟩, rules := [{ kind := .prohibition, who := "person", what := "employ substance quantity exceeding amount reasonably required for intended effect", quote := "does not exceed the amount reasonably" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "conform any employed substance to specifications in cited parts or section", quote := "conforms with any specification in such" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "d/1", some 4⟩, rules := [{ kind := .permission, who := "person", what := "employ substances generally recognized as safe in food", quote := "Substances generally recognized as safe in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "d/2", some 5⟩, rules := [{ kind := .permission, who := "person", what := "employ substances subject to prior sanction or approval", quote := "Substances subject to prior sanction or" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "d/3", some 6⟩, rules := [{ kind := .permission, who := "person", what := "employ identified optional adjuvant substances subject to listed limitations", quote := "Substances identified in this paragraph (d)(3)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "e", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "e/1", some 8⟩, rules := [{ kind := .duty, who := "person", what := "conform animal glue use to specifications or limitations in this subpart", quote := "conforms with any specifications or limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "e/2", some 9⟩, rules := [{ kind := .permission, who := "person", what := "use animal glue as adhesive component per § 175.105", quote := "used as an adhesive or component" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "e/3", some 10⟩, rules := [{ kind := .permission, who := "person", what := "use animal glue as colloidal flocculant in paper and paperboard manufacture", quote := "used as a colloidal flocculant added" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3120», "e/4", some 11⟩, rules := [{ kind := .permission, who := "person", what := "use animal glue as protective colloid in resinous and polymeric emulsion coatings", quote := "used as a protective colloid in" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s182_8013 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8013»,
+noncomputable def c_s178_3125 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3125»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8013», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8013», "b", some 1⟩, rules := [{ kind := .effect, who := "ascorbic acid", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8013», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8159 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8159»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8159», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8159», "b", some 1⟩, rules := [{ kind := .effect, who := "biotin", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8159», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8217 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8217»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8217», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8217», "b", some 1⟩, rules := [{ kind := .effect, who := "calcium phosphate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8217», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8223 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8223»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8223», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8223», "b", some 1⟩, rules := [{ kind := .effect, who := "calcium pyrophosphate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8223», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8250 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8250», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8250», "b", some 1⟩, rules := [{ kind := .effect, who := "choline bitartrate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8250», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8252 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8252»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8252», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8252», "b", some 1⟩, rules := [{ kind := .effect, who := "choline chloride", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8252», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8778 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8778»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8778», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8778», "b", some 1⟩, rules := [{ kind := .effect, who := "sodium phosphate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8778», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8890 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8890»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8890», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8890», "b", some 1⟩, rules := [{ kind := .effect, who := "tocopherols", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8890», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8892 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8892»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8892», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8892», "b", some 1⟩, rules := [{ kind := .effect, who := "α-tocopherol acetate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8892», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8985 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8985»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8985», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8985», "b", some 1⟩, rules := [{ kind := .effect, who := "zinc chloride", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8985», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8988 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8988»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8988», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8988», "b", some 1⟩, rules := [{ kind := .effect, who := "zinc gluconate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8988», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8991 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8991»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8991», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8991», "b", some 1⟩, rules := [{ kind := .effect, who := "zinc oxide", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8991», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8994 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8994»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8994», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8994», "b", some 1⟩, rules := [{ kind := .effect, who := "zinc stearate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8994», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_8997 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.8997»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8997», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s182.8997», "b", some 1⟩, rules := [{ kind := .effect, who := "zinc sulfate", what := "generally recognized as safe", cond := ["used in accordance with good manufacturing practice"], refs := [⟨UsLaw.Cfr.T21.«s182.8997», "a", some 0⟩], quote := "generally recognized as safe when used" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s182_90 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.90»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.90», "", none⟩, rules := [{ kind := .effect, who := "listed migrating substances", what := "deemed generally recognized as safe for intended use", refs := [⟨UsLaw.Usc.T21.«s348», "", none⟩], quote := "generally recognized as safe for their" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3125», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use zinc hydroxy phosphite as anticorrosive agent in food-contact materials", scope := "resinous/polymeric coatings for repeated dry food contact", quote := "may be used as anticorrosive agents" }] }],
     worded := [none] }
 
-noncomputable def c_s182_99 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s182.99»,
+noncomputable def c_s178_3130 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3130»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s182.99», "", none⟩, rules := [{ kind := .exemption, who := "specified adjuvants for pesticide chemicals", what := "exempt from tolerance requirements under section 409", refs := [⟨UsLaw.Usc.T21.«s348», "", none⟩, ⟨UsLaw.Cfr.T40.«s180.910», "", none⟩, ⟨UsLaw.Cfr.T40.«s180.920», "", none⟩], quote := "exempt from the requirement of tolerances" }] }],
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3130», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use listed substances as antistatic or antifogging agents in food-packaging materials", refs := [⟨UsLaw.Cfr.T21.«s178.3130», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3130», "a", some 0⟩], quote := "may be safely used as antistatic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3130», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "use quantity exceeding amount reasonably required for intended technical effect", quote := "shall not exceed the amount reasonably" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3130», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use listed substances subject to specified limitations", refs := [⟨UsLaw.Cfr.T21.«s178.3130», "", none⟩], quote := "List of substances Limitations" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s178_3280 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3280»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3280», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use hydrogenated castor oil in food-contact articles or components", refs := [⟨UsLaw.Cfr.T21.«s178.3280», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3280», "b", some 1⟩], quote := "may be safely used in the manufacture" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3280», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "use quantity exceeding amount reasonably required for intended technical effect", quote := "shall not exceed the amount reasonably" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3280», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "use additive according to listed uses and limitations", refs := [⟨UsLaw.Cfr.T21.«s178.3280», "", none⟩], quote := "The additive is used as follows" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s178_3290 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3290»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3290», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use specified chromic chloride complexes as release agents in closure area", refs := [⟨UsLaw.Cfr.T21.«s178.3290», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3290», "b", some 1⟩], quote := "may be safely used as release" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3290», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "exceed reasonably required quantity or 7 micrograms chromium per square inch", amt := "<= 7 micrograms per square inch", quote := "nor exceed 7 micrograms of chromium" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3290», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "ensure packaging container capacity is at least 120 grams per square inch", amt := ">= 120 grams per square inch", quote := "capacity of not less than 120" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s178_3295 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3295»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3295», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use clarifying agents in food-contact polymers subject to listed limitations", quote := "Clarifying agents may be safely used" }] }],
     worded := [none] }
 
-noncomputable def c_s184_1 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "a", some 0⟩, rules := [{ kind := .effect, who := "direct human food ingredient listed in this part", what := "affirmed as GRAS direct and indirect food ingredients", scope := "/us/cfr/t21/pt184", refs := [⟨UsLaw.Cfr.T21.«s170.30», "h/1", some 10⟩, ⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "affirmed to be generally recognized as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "b", some 1⟩, rules := [{ kind := .duty, who := "user of ingredient affirmed as GRAS", what := "use ingredient in accordance with current good manufacturing practice", scope := "/us/cfr/t21/pt184", quote := "shall be used in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, rules := [{ kind := .effect, who := "ingredient affirmed as GRAS without limitations", what := "regarded as GRAS if conditions meet paragraphs (b)-(d)", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s184.1», "c", some 5⟩, ⟨UsLaw.Cfr.T21.«s184.1», "d", some 6⟩], quote := "regarded as GRAS if its conditions" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, rules := [{ kind := .duty, who := "user of ingredient", what := "use ingredient only within established specific limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b", some 1⟩], quote := "shall be used in food only" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "b/3", some 4⟩, rules := [{ kind := .effect, who := "ingredient affirmed as GRAS for specific use", what := "other uses may also be GRAS", quote := "other uses may also be GRAS" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "c", some 5⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use listed food ingredient deceptively or in violation of Act", scope := "/us/cfr/t21/pt184", quote := "does not authorize the use of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "d", some 6⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed highest level permitted for one ingredient using ingredient combinations", scope := "/us/cfr/t21/pt184", quote := "does not authorize use of a" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "e", some 7⟩, rules := [{ kind := .procedure, who := "Commissioner of Food and Drugs", what := "propose separate regulation if aware of prior sanction", quote := "will concurrently propose a separate regulation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "f", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "f/1", some 9⟩, rules := [{ kind := .duty, who := "ingredient packager or labeler", what := "bear name of ingredient on label and labeling", exc := ["exempted under part 101"], refs := [⟨UsLaw.Cfr.T21.«s184.1», "f", some 8⟩], quote := "shall bear, in addition to the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "f/2", some 10⟩, rules := [{ kind := .duty, who := "intermediate mix packager or labeler", what := "state concentration or information enabling compliance determination on labeling", refs := [⟨UsLaw.Cfr.T21.«s184.1», "f", some 8⟩], quote := "A statement of concentration of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1», "f/3", some 11⟩, rules := [{ kind := .duty, who := "ingredient packager or labeler", what := "provide adequate directions for use complying with limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "f", some 8⟩], quote := "Adequate directions for use to provide" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s184_1005 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1005»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1005», "a", some 0⟩, rules := [{ kind := .definition, who := "acetic acid", what := "ethanoic acid occurring naturally or produced by fermentation or synthesis", quote := "is known as ethanoic acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1005», "b", some 1⟩, rules := [{ kind := .duty, who := "acetic acid", what := "meet specifications of Food Chemicals Codex 3d Ed.", quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1005», "c", some 2⟩, rules := [{ kind := .permission, who := "acetic acid", what := "used as specified curing, flavoring, pH, vehicle agent or boiler additive", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/5", some 68⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/27", some 90⟩, ⟨UsLaw.Cfr.T21.«s173.310», "", none⟩], quote := "is used as a curing and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1005», "d", some 3⟩, rules := [{ kind := .duty, who := "user of acetic acid", what := "limit food levels to good manufacturing practice maximum levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/8", some 27⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/24", some 43⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1005», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions for acetic acid", what := "different prior sanctions do not exist or have been waived", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1007 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1007»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "a", some 0⟩, rules := [{ kind := .definition, who := "aconitic acid", what := "1,2,3-propenetricarboxylic acid occurring in plants or isolated/synthesized", quote := "occurs in the leaves and tubers" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "b/1", some 2⟩, rules := [{ kind := .duty, who := "aconitic acid", what := "assay not less than 98.0 percent of C3H3(COOH)3", refs := [⟨UsLaw.Cfr.T21.«s184.1007», "b", some 1⟩], quote := "Not less than 98.0 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "b/2", some 3⟩, rules := [{ kind := .duty, who := "aconitic acid", what := "have melting point not less than 195 °C with decomposition", amt := "195 °C", refs := [⟨UsLaw.Cfr.T21.«s184.1007», "b", some 1⟩], quote := "Not less than 195 °C" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "b/3", some 4⟩, rules := [{ kind := .duty, who := "aconitic acid", what := "contain not more than 10 parts per million heavy metals", amt := "10 ppm", refs := [⟨UsLaw.Cfr.T21.«s184.1007», "b", some 1⟩], quote := "Not more than 10 parts per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "b/4", some 5⟩, rules := [{ kind := .duty, who := "aconitic acid", what := "contain not more than 3 parts per million arsenic", amt := "3 ppm", refs := [⟨UsLaw.Cfr.T21.«s184.1007», "b", some 1⟩], quote := "Not more than 3 parts per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "b/5", some 6⟩, rules := [{ kind := .duty, who := "aconitic acid", what := "pass oxalate test", refs := [⟨UsLaw.Cfr.T21.«s184.1007», "b", some 1⟩], quote := "Passes test" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "b/6", some 7⟩, rules := [{ kind := .duty, who := "aconitic acid", what := "pass readily carbonizable substances test of Food Chemicals Codex", refs := [⟨UsLaw.Cfr.T21.«s184.1007», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s184.1007», "b/1", some 2⟩], quote := "Passes the test for citric acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "b/7", some 8⟩, rules := [{ kind := .duty, who := "aconitic acid", what := "contain not more than 0.1 percent residue on ignition", amt := "0.1%", refs := [⟨UsLaw.Cfr.T21.«s184.1007», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s184.1007», "b/1", some 2⟩], quote := "Not more than 0.1 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "c", some 9⟩, rules := [{ kind := .permission, who := "aconitic acid", what := "used as flavoring substance and adjuvant under § 170.3(o)(12)", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as a flavoring substance and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "d", some 10⟩, rules := [{ kind := .duty, who := "user of aconitic acid", what := "limit use levels to specified maximum levels under good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "used in food, in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1007», "e", some 11⟩, rules := [{ kind := .effect, who := "prior sanctions for aconitic acid", what := "different prior sanctions do not exist or have been waived", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s184_1009 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1009»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1009», "a", some 0⟩, rules := [{ kind := .definition, who := "adipic acid", what := "1,4-butanedicarboxylic acid prepared by nitric acid oxidation of cyclohexanol/cyclohexanone", quote := "is also known as 1,4-butanedicarboxylic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1009», "b", some 1⟩, rules := [{ kind := .duty, who := "adipic acid", what := "meet Food Chemicals Codex specifications and listed additional specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1009», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1009», "b/2", some 3⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1009», "b/1", some 2⟩, rules := [{ kind := .duty, who := "adipic acid amide derivative", what := "have melting range of 219° to 220 °C", amt := "219° to 220 °C", refs := [⟨UsLaw.Cfr.T21.«s184.1009», "b", some 1⟩], quote := "melting range of the amide is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1009», "b/2", some 3⟩, rules := [{ kind := .duty, who := "adipic acid bis-p-p-bromophenacyl ester", what := "have melting range of 153° to 154 °C", amt := "153° to 154 °C", refs := [⟨UsLaw.Cfr.T21.«s184.1009», "b", some 1⟩], quote := "melting range of the ester is" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1009», "c", some 4⟩, rules := [{ kind := .permission, who := "adipic acid", what := "used as flavoring agent, leavening agent, and pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a flavoring agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1009», "d", some 5⟩, rules := [{ kind := .duty, who := "user of adipic acid", what := "limit use levels in foods to specified maximum CGMP levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/8", some 27⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/24", some 43⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/37", some 56⟩], quote := "used in foods at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1009», "e", some 6⟩, rules := [{ kind := .effect, who := "prior sanctions for adipic acid", what := "different prior sanctions do not exist or have been waived", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s184_1011 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1011»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1011», "a", some 0⟩, rules := [{ kind := .definition, who := "alginic acid", what := "colloidal, hydrophilic polysaccharide obtained from brown algae by alkaline extraction", quote := "colloidal, hydrophilic polysaccharide obtained from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1011», "b", some 1⟩, rules := [{ kind := .duty, who := "alginic acid", what := "meet specifications of Food Chemicals Codex 3d Ed.", quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1011», "c", some 2⟩, rules := [{ kind := .duty, who := "user of alginic acid", what := "use only in soups and soup mixes within CGMP as specified", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/40", some 59⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used in food only within the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1011», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for alginic acid", what := "different prior sanctions do not exist or have been waived", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1012 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1012»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1012», "a", some 0⟩, rules := [{ kind := .definition, who := "α-Amylase enzyme preparation", what := "preparation from Bacillus stearothermophilus culture filtrate with 1,4 α-D glucan glucanohydrolase", quote := "obtained from the culture filtrate that" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1012», "b", some 1⟩, rules := [{ kind := .duty, who := "α-Amylase enzyme preparation", what := "meet Food Chemicals Codex requirements for enzyme preparations", quote := "meets the general and additional requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1012», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1012», "c/1", some 3⟩, rules := [{ kind := .permission, who := "α-Amylase enzyme preparation", what := "used to hydrolyze edible starch producing maltodextrins and carbohydrate sweeteners", refs := [⟨UsLaw.Cfr.T21.«s184.1012», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme, as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1012», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user of α-Amylase enzyme preparation", what := "use at levels not exceeding current good manufacturing practices", refs := [⟨UsLaw.Cfr.T21.«s184.1012», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used at levels not to exceed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1021 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1021»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1021», "a", some 0⟩, rules := [{ kind := .definition, who := "benzoic acid", what := "chemical benzenecarboxylic acid occurring naturally or manufactured by specified processes", quote := "chemical benzenecarboxylic acid (C7H6O2), occurring" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1021», "b", some 1⟩, rules := [{ kind := .duty, who := "benzoic acid", what := "meet specifications of Food Chemicals Codex 3d Ed.", quote := "meets the specifications of the “Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1021», "c", some 2⟩, rules := [{ kind := .permission, who := "benzoic acid", what := "used as antimicrobial agent, flavoring agent, and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as an antimicrobial agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1021», "d", some 3⟩, rules := [{ kind := .duty, who := "user of benzoic acid", what := "limit levels to good manufacturing practice not exceeding 0.1 percent", amt := "0.1%", quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1021», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions for benzoic acid", what := "different prior sanctions do not exist or have been waived", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1024 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1024»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1024», "a", some 0⟩, rules := [{ kind := .definition, who := "bromelain", what := "peptide hydrolase enzyme preparation derived from Ananas comosus and A. bracteatus", quote := "enzyme preparation derived from the pineapples" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1024», "b", some 1⟩, rules := [{ kind := .duty, who := "bromelain", what := "meet Food Chemicals Codex requirements for enzyme preparations", quote := "meets the general requirements and additional" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1024», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1024», "c/1", some 3⟩, rules := [{ kind := .permission, who := "bromelain", what := "used as enzyme to hydrolyze proteins or polypeptides", refs := [⟨UsLaw.Cfr.T21.«s184.1024», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1024», "c/2", some 4⟩, rules := [{ kind := .duty, who := "user of bromelain", what := "use in food at levels not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1024», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1025 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1025»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1025», "a", some 0⟩, rules := [{ kind := .definition, who := "Caprylic acid", what := "chemical name for octanoic acid", quote := "is the chemical name for octanoic acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1025», "b", some 1⟩, rules := [{ kind := .duty, who := "Caprylic acid", what := "meet specifications of Food Chemicals Codex, 3d Ed.", quote := "meets the specifications of the “Food Chemicals Codex,”" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1025», "c", some 2⟩, rules := [{ kind := .effect, who := "Caprylic acid", what := "used as flavoring agent and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as a flavoring agent and adjuvant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1025», "d", some 3⟩, rules := [{ kind := .duty, who := "Caprylic acid user", what := "use in food at levels not exceeding good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in foods in accordance with § 184.1(b)(1)" },
-        { kind := .effect, who := "Caprylic acid", what := "maximum level 0.013 percent as served", scope := "baked goods", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩], quote := "0.013 percent for baked goods" },
-        { kind := .effect, who := "Caprylic acid", what := "maximum level 0.04 percent as served", scope := "cheeses", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩], quote := "0.04 percent for cheeses" },
-        { kind := .effect, who := "Caprylic acid", what := "maximum level 0.005 percent as served", scope := "fats, dairy desserts, gelatins, meats, soft candy", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "0.005 percent for fats and oils" },
-        { kind := .effect, who := "Caprylic acid", what := "maximum level 0.016 percent as served", scope := "snack foods", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/37", some 56⟩], quote := "0.016 percent for snack foods" },
-        { kind := .effect, who := "Caprylic acid", what := "maximum level 0.001 percent or less as served", scope := "all other food categories", quote := "0.001 percent or less for all" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1025», "e", some 4⟩, rules := [{ kind := .effect, who := "Caprylic acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1027 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1027»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1027», "a", some 0⟩, rules := [{ kind := .definition, who := "Mixed carbohydrase and protease enzyme product", what := "enzyme preparation including carbohydrase and protease activity", quote := "is an enzyme preparation that includes carbohydrase" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1027», "b", some 1⟩, rules := [{ kind := .duty, who := "Mixed carbohydrase and protease enzyme product", what := "meet specifications of Food Chemicals Codex, 3d Ed.", quote := "meets the specifications of the Food Chemicals Codex" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1027», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1027», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Mixed carbohydrase and protease enzyme product", what := "used as enzyme to hydrolyze proteins or carbohydrates", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme, as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1027», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Mixed carbohydrase and protease enzyme product user", what := "use in specified foods not exceeding current GMP", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩], quote := "used in the following foods at levels" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1033 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1033»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1033», "a", some 0⟩, rules := [{ kind := .definition, who := "Citric acid", what := "compound 2-hydroxy-1,2,3-propanetricarboxylic acid", quote := "is the compound 2-hydroxy-1,2,3-propanetricarboxylic acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1033», "b", some 1⟩, rules := [{ kind := .duty, who := "Citric acid", what := "meet specifications of Food Chemicals Codex 3d ed.", quote := "meets the specifications of the Food Chemicals Codex" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1033», "c", some 2⟩, rules := [{ kind := .duty, who := "Citric acid user", what := "use in food with no limitation other than GMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitations other" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1033», "d", some 3⟩, rules := [{ kind := .effect, who := "Citric acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1034 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1034»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1034», "a", some 0⟩, rules := [{ kind := .definition, who := "Catalase (bovine liver)", what := "enzyme preparation obtained from extracts of bovine liver", quote := "is an enzyme preparation obtained from extracts" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1034», "b", some 1⟩, rules := [{ kind := .duty, who := "Catalase (bovine liver)", what := "meet enzyme preparation requirements in Food Chemicals Codex", quote := "meets the general requirements and additional requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1034», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1034», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Catalase (bovine liver)", what := "used as enzyme to decompose hydrogen peroxide", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1034», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Catalase (bovine liver) user", what := "use in food not exceeding current GMP", quote := "used in food at levels not to exceed" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1061 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1061»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1061», "a", some 0⟩, rules := [{ kind := .definition, who := "Lactic acid", what := "the chemical 2-hydroxypropanoic acid", quote := "the chemical 2-hydroxypropanoic acid, occurs naturally" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1061», "b", some 1⟩, rules := [{ kind := .duty, who := "Lactic acid", what := "meet specifications of Food Chemicals Codex, 3d Ed.", quote := "meets the specifications of the Food Chemicals Codex" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1061», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1061», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Lactic acid", what := "used as antimicrobial, curing, flavor, pH agent, solvent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/5", some 68⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/27", some 90⟩], quote := "used as an antimicrobial agent as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1061», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Lactic acid user", what := "use in food at levels not exceeding GMP", exc := ["in infant foods and infant formulas"], quote := "used in food, except in infant foods" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1061», "d", some 5⟩, rules := [{ kind := .effect, who := "Lactic acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1063 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1063»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "a", some 0⟩, rules := [{ kind := .definition, who := "Enzyme-modified lecithin", what := "lecithin treated with phospholipase A2 or pancreatin", quote := "prepared by treating lecithin with either phospholipase" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b", some 1⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "meet specifications in paragraphs (b)(1) through (b)(8)", refs := [⟨UsLaw.Cfr.T21.«s184.1063», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1063», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s184.1063», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s184.1063», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s184.1063», "b/5", some 6⟩, ⟨UsLaw.Cfr.T21.«s184.1063», "b/6", some 7⟩, ⟨UsLaw.Cfr.T21.«s184.1063», "b/7", some 8⟩, ⟨UsLaw.Cfr.T21.«s184.1063», "b/8", some 9⟩], quote := "meets the specifications in paragraphs (b)(1) through" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b/1", some 2⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "contain acetone-insoluble matter not less than 50.0 percent", amt := ">= 50.0%", quote := "not less than 50.0 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b/2", some 3⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "have acid value not more than 40", amt := "<= 40", quote := "not more than 40" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b/3", some 4⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "contain lead not more than 1.0 ppm", amt := "<= 1.0 ppm", quote := "not more than 1.0 part per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b/4", some 5⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "contain heavy metals (as Pb) not exceeding 20 ppm", amt := "<= 20 ppm", quote := "not more than 20 parts per" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b/5", some 6⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "contain hexane-insoluble matter not more than 0.3 percent", amt := "<= 0.3%", quote := "not more than 0.3 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b/6", some 7⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "have peroxide value not more than 20", amt := "<= 20", quote := "not more than 20" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b/7", some 8⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "contain water not more than 4.0 percent", amt := "<= 4.0%", quote := "not more than 4.0 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "b/8", some 9⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin", what := "contain lysolecithin 50 to 80 mole percent of total phosphatides", amt := "50-80 mole %", quote := "50 to 80 mole percent of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "c/1", some 11⟩, rules := [{ kind := .effect, who := "Enzyme-modified lecithin", what := "used as emulsifier", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩], quote := "used as an emulsifier as defined in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1063», "c/2", some 12⟩, rules := [{ kind := .duty, who := "Enzyme-modified lecithin user", what := "use at levels not exceeding current GMP", quote := "used at levels not to exceed current" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s184_1065 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1065»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1065», "a", some 0⟩, rules := [{ kind := .definition, who := "Linoleic acid", what := "(Z, Z)-9, 12-octadecadienoic acid", quote := "is a colorless oil at room temperature" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1065», "b", some 1⟩, rules := [{ kind := .duty, who := "Linoleic acid", what := "have purity suitable for use and meet specifications", refs := [⟨UsLaw.Cfr.T21.«s172.860», "b", some 1⟩], quote := "must be of a purity suitable for" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1065», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1065», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Linoleic acid", what := "used as flavoring agent, adjuvant, and nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a flavoring agent and adjuvant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1065», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Linoleic acid user", what := "use in foods not exceeding current GMP", quote := "used in foods at levels not to" },
-        { kind := .permission, who := "Linoleic acid user", what := "use in infant formula", refs := [⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩], quote := "may be used in infant formula in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1065», "d", some 5⟩, rules := [{ kind := .effect, who := "Linoleic acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1069 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1069»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1069», "a", some 0⟩, rules := [{ kind := .definition, who := "Malic acid", what := "common name for 1-hydroxy-1, 2-ethanedicarboxylic acid", quote := "is the common name for 1-hydroxy-1," }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1069», "b", some 1⟩, rules := [{ kind := .duty, who := "Malic acid", what := "meet specifications of Food Chemicals Codex, 3d Ed.", quote := "meets the specifications of the “Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1069», "c", some 2⟩, rules := [{ kind := .effect, who := "Malic acid", what := "used as flavor enhancer, flavoring agent, pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a flavor enhancer as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1069», "d", some 3⟩, rules := [{ kind := .duty, who := "Malic acid user", what := "use in food at levels not exceeding GMP", exc := ["baby food"], refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food, except baby food, at" },
-        { kind := .effect, who := "Malic acid", what := "maximum level 3.4 percent as served", scope := "nonalcoholic beverages", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩], quote := "3.4 percent for nonalcoholic beverages as" },
-        { kind := .effect, who := "Malic acid", what := "maximum level 3.0 percent as served", scope := "chewing gum", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩], quote := "3.0 percent for chewing gum as" },
-        { kind := .effect, who := "Malic acid", what := "maximum level 0.8 percent as served", scope := "gelatins, puddings, fillings", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩], quote := "0.8 percent for gelatins, puddings," },
-        { kind := .effect, who := "Malic acid", what := "maximum level 6.9 percent as served", scope := "hard candy", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩], quote := "6.9 percent for hard candy as" },
-        { kind := .effect, who := "Malic acid", what := "maximum level 2.6 percent as served", scope := "jams and jellies", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩], quote := "2.6 percent for jams and jellies" },
-        { kind := .effect, who := "Malic acid", what := "maximum level 3.5 percent as served", scope := "processed fruits, fruit juices", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/35", some 54⟩], quote := "3.5 percent for processed fruits and" },
-        { kind := .effect, who := "Malic acid", what := "maximum level 3.0 percent as served", scope := "soft candy", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "3.0 percent for soft candy as" },
-        { kind := .effect, who := "Malic acid", what := "maximum level 0.7 percent as served", scope := "all other food categories", quote := "0.7 percent for all other food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1069», "e", some 4⟩, rules := [{ kind := .effect, who := "Malic acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1077 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1077»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1077», "a", some 0⟩, rules := [{ kind := .definition, who := "Potassium acid tartrate", what := "potassium acid salt of l-(+)-tartaric acid", quote := "is the potassium acid salt of l−(+)−tartaric" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1077», "b", some 1⟩, rules := [{ kind := .duty, who := "Potassium acid tartrate", what := "meet specifications of Food Chemicals Codex, 3d Ed.", quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1077», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1077», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Potassium acid tartrate", what := "used as anticaking, antimicrobial, leavening, stabilizer, or other specified agents", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/1", some 64⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/29", some 92⟩], quote := "used as an anticaking agent as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1077», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Potassium acid tartrate user", what := "use in specified foods not exceeding current GMP", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "used in the following foods at levels" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1077», "d", some 5⟩, rules := [{ kind := .effect, who := "Potassium acid tartrate prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1081 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1081»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1081», "a", some 0⟩, rules := [{ kind := .definition, who := "Propionic acid", what := "oily liquid having slightly pungent, rancid odor", quote := "is an oily liquid having a slightly" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1081», "b", some 1⟩, rules := [{ kind := .duty, who := "Propionic acid", what := "meet specifications of Food Chemicals Codex, 3d Ed.", quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1081», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1081», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Propionic acid", what := "used as antimicrobial and flavoring agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as an antimicrobial agent as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1081», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Propionic acid user", what := "use in foods not exceeding current GMP", quote := "used in foods at levels not to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1081», "d", some 5⟩, rules := [{ kind := .effect, who := "Propionic acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1090 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1090»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1090», "a", some 0⟩, rules := [{ kind := .definition, who := "Stearic acid", what := "white to yellowish white solid", quote := "is a white to yellowish white solid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1090», "b", some 1⟩, rules := [{ kind := .duty, who := "Stearic acid", what := "meet specifications of Food Chemicals Codex and § 172.860(b)(2)", refs := [⟨UsLaw.Cfr.T21.«s172.860», "b/2", some 3⟩], quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1090», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1090», "c/1", some 3⟩, rules := [{ kind := .effect, who := "Stearic acid", what := "used as flavoring agent and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as a flavoring agent and adjuvant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1090», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Stearic acid user", what := "use in foods not exceeding current GMP", quote := "used in foods at levels not to" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1090», "d", some 5⟩, rules := [{ kind := .effect, who := "Stearic acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1091 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1091»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1091», "a", some 0⟩, rules := [{ kind := .definition, who := "Succinic acid", what := "the chemical 1,4-butanedioic acid", quote := "is the chemical 1,4-butanedioic acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1091», "b", some 1⟩, rules := [{ kind := .duty, who := "Succinic acid", what := "meet specifications of Food Chemicals Codex, 3d Ed.", quote := "meets the specifications of the “Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1091», "c", some 2⟩, rules := [{ kind := .effect, who := "Succinic acid", what := "used as flavor enhancer and pH control agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a flavor enhancer as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1091», "d", some 3⟩, rules := [{ kind := .duty, who := "Succinic acid user", what := "use in food at levels not exceeding GMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not to" },
-        { kind := .effect, who := "Succinic acid", what := "maximum level 0.084 percent as served", scope := "condiments and relishes", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/8", some 27⟩], quote := "0.084 percent in condiments and relishes" },
-        { kind := .effect, who := "Succinic acid", what := "maximum level 0.0061 percent as served", scope := "meat products", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩], quote := "0.0061 percent in meat products as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1091», "e", some 4⟩, rules := [{ kind := .effect, who := "Succinic acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1095 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1095»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1095», "a", some 0⟩, rules := [{ kind := .definition, who := "Sulfuric acid", what := "clear, colorless, oily liquid", quote := "is a clear, colorless, oily liquid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1095», "b", some 1⟩, rules := [{ kind := .duty, who := "Sulfuric acid", what := "meet specifications of Food Chemicals Codex, 3d Ed.", quote := "meets the specifications of the “Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1095», "c", some 2⟩, rules := [{ kind := .effect, who := "Sulfuric acid", what := "used as pH control agent and processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a pH control agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1095», "d", some 3⟩, rules := [{ kind := .duty, who := "Sulfuric acid user", what := "use in food at levels not exceeding GMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not to" },
-        { kind := .effect, who := "Sulfuric acid", what := "maximum level 0.014 percent as served", scope := "alcoholic beverages", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩], quote := "0.014 percent for alcoholic beverages as" },
-        { kind := .effect, who := "Sulfuric acid", what := "maximum level 0.0003 percent as served", scope := "cheeses", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩], quote := "0.0003 percent for cheeses as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1095», "e", some 4⟩, rules := [{ kind := .effect, who := "Sulfuric acid prior sanctions", what := "do not exist or have been waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1097 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1097»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1097», "a", some 0⟩, rules := [{ kind := .definition, who := "Tannic acid", what := "complex polyphenolic organic structure yielding gallic acid and glucose or quinic acid", quote := "Tannic acid (CAS Reg. No. 1401-55-4)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1097», "b", some 1⟩, rules := [{ kind := .duty, who := "Tannic acid", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1097», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1097», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Tannic acid", what := "be used in food only within specified limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩], quote := "used in food only within the following" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1097», "c/2", some 4⟩, rules := [{ kind := .permission, who := "Tannic acid", what := "be used in rendered animal fat in accordance with 9 CFR 424.21", refs := [⟨UsLaw.Cfr.T9.«s424.21», "", none⟩], quote := "Tannic acid may be used in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1097», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for tannic acid", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1099 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1099»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1099», "a", some 0⟩, rules := [{ kind := .definition, who := "Food grade tartaric acid", what := "tartaric acid having the l configuration", quote := "Food grade tartaric acid (C4H6O6, CAS" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1099», "b", some 1⟩, rules := [{ kind := .duty, who := "Food grade tartaric acid", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1099», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1099», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1099», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Food grade tartaric acid", what := "be used as specified functional agent categories", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a firming agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1099», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Food grade tartaric acid", what := "not exceed current good manufacturing practice levels in foods", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in foods at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1099», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for tartaric acid", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1101 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1101», "a", some 0⟩, rules := [{ kind := .definition, who := "Diacetyl tartaric acid esters of mono- and diglycerides", what := "mixed esters of glycerin esterified by diacetyl tartaric and fatty acids", quote := "Diacetyl tartaric acid esters of mono-" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1101», "b", some 1⟩, rules := [{ kind := .duty, who := "Diacetyl tartaric acid esters of mono- and diglycerides", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s184.1101», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1101», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1101», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Diacetyl tartaric acid esters of mono- and diglycerides", what := "be used as emulsifier, emulsifier salt, flavoring agent, or adjuvant", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/8", some 71⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used in food as an emulsifier" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1101», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Diacetyl tartaric acid esters of mono- and diglycerides", what := "not exceed current good manufacturing practice levels in specified foods", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩], quote := "used in the following foods at" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1101», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for diacetyl tartaric acid esters of mono- and diglycerides", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1101», "e", some 6⟩, rules := [{ kind := .permission, who := "food labeler", what := "use acronym DATEM as alternate common or usual name", quote := "acronym “DATEM” may be used on" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s184_1115 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1115», "a", some 0⟩, rules := [{ kind := .definition, who := "Agar-agar", what := "dried, hydrophyllic, colloidal polysaccharide extracted from certain red algae", quote := "Agar-agar (CAS Reg. No. PM" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1115», "b", some 1⟩, rules := [{ kind := .duty, who := "Agar-agar", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1115», "a", some 0⟩], quote := "meets the specifications of the “Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1115», "c", some 2⟩, rules := [{ kind := .duty, who := "Agar-agar", what := "be used in food only under specified conditions and maximum levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/7", some 70⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩], quote := "used in food in accordance with" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1115», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for agar-agar", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1120 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1120», "a", some 0⟩, rules := [{ kind := .definition, who := "Brown algae", what := "seaweeds of specified brown algae species harvested dried and ground or chopped", quote := "Brown algae are seaweeds of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1120», "b", some 1⟩, rules := [{ kind := .duty, who := "Brown algae", what := "meet specifications for kelp in Food Chemicals Codex 3d Ed.", refs := [⟨UsLaw.Cfr.T21.«s184.1120», "a", some 0⟩], quote := "meets the specifications for kelp in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1120», "c", some 2⟩, rules := [{ kind := .duty, who := "Brown algae", what := "be used in food only within specified limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/26", some 45⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used in food only within the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1120», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for brown algae", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1121 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1121»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1121», "a", some 0⟩, rules := [{ kind := .definition, who := "Red algae", what := "seaweeds of specified red algae species harvested dried and ground or chopped", quote := "Red algae are seaweeds of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1121», "b", some 1⟩, rules := [{ kind := .duty, who := "Red algae", what := "meet kelp specifications in Food Chemicals Codex 3d Ed. with exceptions", refs := [⟨UsLaw.Cfr.T21.«s184.1121», "a", some 0⟩], quote := "meets the specifications for kelp in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1121», "c", some 2⟩, rules := [{ kind := .duty, who := "Red algae", what := "be used in food only within specified limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/26", some 45⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used in food only within the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1121», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for red algae", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1133 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1133»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1133», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium alginate", what := "ammonium salt of alginic acid prepared by neutralization of purified alginic acid", quote := "Ammonium alginate (CAS Reg. No. 9005-34-9)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1133», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium alginate", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1133», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1133», "c", some 2⟩, rules := [{ kind := .duty, who := "Ammonium alginate", what := "be used in food only within specified limitations", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/24", some 43⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/43", some 62⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩], quote := "used in food only within the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1133», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions for ammonium alginate", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for ammonium alginate different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1135 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1135»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1135», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium bicarbonate", what := "substance prepared by reacting gaseous carbon dioxide with aqueous ammonia", quote := "Ammonium bicarbonate (NH4HCO3, CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1135», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium bicarbonate", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1135», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1135», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1135», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Ammonium bicarbonate", what := "be used as dough strengthener, leavening, pH control, or texturizer", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used as a dough strengthener as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1135», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Ammonium bicarbonate", what := "not exceed current good manufacturing practice levels in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1135», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for ammonium bicarbonate", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1137 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1137»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1137», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium carbonate", what := "mixture of ammonium bicarbonate and ammonium carbamate", quote := "Ammonium carbonate ((NH4)2CO3, CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1137», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium carbonate", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1137», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1137», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1137», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Ammonium carbonate", what := "be used as leavening agent or pH control agent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a leavening agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1137», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Ammonium carbonate", what := "not exceed current good manufacturing practice levels in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1137», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for ammonium carbonate", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1138 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1138»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1138», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium chloride", what := "substance produced from sodium chloride and ammonium salt, or HCl and ammonia", quote := "Ammonium chloride (NH4Cl, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1138», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium chloride", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1138», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1138», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1138», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Ammonium chloride", what := "be used as dough strengthener, flavor enhancer, leavening, or processing aid", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a dough strengthener as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1138», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Ammonium chloride", what := "not exceed current good manufacturing practice levels in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1138», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for ammonium chloride", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1139 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1139»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1139», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium hydroxide", what := "substance produced by passing ammonia gas into water", quote := "Ammonium hydroxide (NH4OH, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1139», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium hydroxide", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1139», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1139», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1139», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Ammonium hydroxide", what := "be used as leavening, pH control, surface-finishing, or boiler water additive", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩, ⟨UsLaw.Cfr.T21.«s173.310», "", none⟩], quote := "used as a leavening agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1139», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Ammonium hydroxide", what := "not exceed current good manufacturing practice levels in food or boiler water", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1139», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for ammonium hydroxide", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1140 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1140»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1140», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium citrate, dibasic", what := "diammonium salt of citric acid prepared by partially neutralizing citric acid", quote := "Ammonium citrate, dibasic ((NH4)2HC6H5O7, CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1140», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium citrate, dibasic", what := "be of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1140», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1140», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1140», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Ammonium citrate, dibasic", what := "be used as flavor enhancer or pH control agent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a flavor enhancer as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1140», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Ammonium citrate, dibasic", what := "not exceed current good manufacturing practice levels in nonalcoholic beverages and cheeses", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩], quote := "used in nonalcoholic beverages as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1140», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for ammonium citrate, dibasic", what := "do not exist or have been waived", exc := ["established in this section", "set forth in part 181"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1141a : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1141a»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141a», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium phosphate, monobasic", what := "substance manufactured by reacting ammonia with phosphoric acid at pH below 5.8", quote := "Ammonium phosphate, monobasic (NH4H2PO4, CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141a», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium phosphate, monobasic", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1141a», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141a», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141a», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Ammonium phosphate, monobasic", what := "be used as dough strengthener or pH control agent", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩], quote := "used as a dough strengthener as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141a», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Ammonium phosphate, monobasic", what := "not exceed current good manufacturing practice levels in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141a», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for ammonium phosphate, monobasic", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1141b : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1141b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141b», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium phosphate, dibasic", what := "substance manufactured by reacting ammonia with phosphoric acid at pH above 5.8", quote := "Ammonium phosphate, dibasic ((NH4)2HPO4, CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141b», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium phosphate, dibasic", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1141b», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141b», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141b», "c/1", some 3⟩, rules := [{ kind := .duty, who := "Ammonium phosphate, dibasic", what := "be used as dough strengthener, firming, leavening, pH control, or processing aid", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a dough strengthener as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141b», "c/2", some 4⟩, rules := [{ kind := .duty, who := "Ammonium phosphate, dibasic", what := "not exceed current good manufacturing practice levels in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1141b», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions for ammonium phosphate, dibasic", what := "do not exist or have been waived", exc := ["established in this section"], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1143 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1143»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1143», "a", some 0⟩, rules := [{ kind := .definition, who := "Ammonium sulfate", what := "colorless or white, odorless crystals or granules", quote := "occurs naturally and consists of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1143», "b", some 1⟩, rules := [{ kind := .duty, who := "Ammonium sulfate", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1143», "a", some 0⟩], quote := "meets the specifications of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1143», "c", some 2⟩, rules := [{ kind := .effect, who := "Ammonium sulfate", what := "used as dough strengthener, firming agent, and processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a dough strengthener" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1143», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed good manufacturing practice levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "not to exceed good manufacturing practice" },
-        { kind := .effect, who := "maximum level as served", what := "0.15 percent for baked goods", amt := "0.15%", scope := "baked goods", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩], quote := "0.15 percent for baked goods" },
-        { kind := .effect, who := "maximum level as served", what := "0.1 percent for gelatins and puddings", amt := "0.1%", scope := "gelatins and puddings", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩], quote := "0.1 percent for gelatins and puddings" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1143», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1148 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1148»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1148», "a", some 0⟩, rules := [{ kind := .definition, who := "Bacterially-derived carbohydrase enzyme preparation", what := "enzyme preparation obtained from Bacillus subtilis or B. amyloliquefaciens fermentation", quote := "obtained from the culture filtrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1148», "b", some 1⟩, rules := [{ kind := .duty, who := "bacterially-derived carbohydrase enzyme preparation", what := "meet Food Chemicals Codex 4th ed. enzyme preparation monograph requirements", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the general requirements and additional" },
-        { kind := .duty, who := "bacterially-derived carbohydrase enzyme preparation", what := "contain no antibiotic activity determined by validated method", quote := "antibiotic activity is absent in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1148», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1148», "c/1", some 3⟩, rules := [{ kind := .effect, who := "bacterially-derived carbohydrase enzyme preparation", what := "used as enzyme to hydrolyze polysaccharides", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1148», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed current good manufacturing practice in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "not to exceed current good manufacturing practice" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1150 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1150»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1150», "a", some 0⟩, rules := [{ kind := .definition, who := "Bacterially-derived protease enzyme preparation", what := "enzyme preparation obtained from Bacillus subtilis or B. amyloliquefaciens fermentation", quote := "obtained from the culture filtrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1150», "b", some 1⟩, rules := [{ kind := .duty, who := "bacterially-derived protease enzyme preparation", what := "meet Food Chemicals Codex 4th ed. enzyme preparation monograph requirements", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the general requirements and additional" },
-        { kind := .duty, who := "bacterially-derived protease enzyme preparation", what := "contain no antibiotic activity determined by validated method", quote := "antibiotic activity is absent in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1150», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1150», "c/1", some 3⟩, rules := [{ kind := .effect, who := "bacterially-derived protease enzyme preparation", what := "used as enzyme to hydrolyze proteins or polypeptides", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used as an enzyme as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1150», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed current good manufacturing practice in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "not to exceed current good manufacturing practice" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1155 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1155»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1155», "a", some 0⟩, rules := [{ kind := .definition, who := "Bentonite", what := "colloidal hydrated aluminum silicate", quote := "principally a colloidal hydrated aluminum silicate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1155», "b", some 1⟩, rules := [{ kind := .duty, who := "bentonite", what := "be of purity suitable for intended use", quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1155», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1155», "c/1", some 3⟩, rules := [{ kind := .effect, who := "bentonite", what := "used as processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a processing aid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1155», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed current good manufacturing practice in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "not to exceed current good manufacturing practice" },
-        { kind := .effect, who := "current good manufacturing practice", what := "results in no significant residue in foods", quote := "results in no significant residue in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1155», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1157 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1157»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1157», "a", some 0⟩, rules := [{ kind := .definition, who := "Benzoyl peroxide", what := "colorless, rhombic crystalline solid prepared from benzoyl chloride, NaOH, H2O2", quote := "is a colorless, rhombic crystalline solid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1157», "b", some 1⟩, rules := [{ kind := .duty, who := "benzoyl peroxide", what := "meet Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1157», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1157», "c/1", some 3⟩, rules := [{ kind := .effect, who := "benzoyl peroxide", what := "used as bleaching agent in food", quote := "used as a bleaching agent in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1157», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed current good manufacturing practice in specified foods", refs := [⟨UsLaw.Cfr.T21.«s184.1979», "a/1", some 1⟩, ⟨UsLaw.Cfr.T21.«s184.1979», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1979», "a/3", some 3⟩], quote := "not to exceed current good manufacturing practice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1157», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1165 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1165»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1165», "a", some 0⟩, rules := [{ kind := .definition, who := "n-Butane and iso-butane", what := "colorless, flammable gases with empirical formula C4H10", quote := "are colorless, flammable gases at normal" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1165», "b", some 1⟩, rules := [{ kind := .duty, who := "n-butane and iso-butane", what := "be of purity suitable for intended use", quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1165», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1165», "c/1", some 3⟩, rules := [{ kind := .effect, who := "n-butane and iso-butane", what := "used as propellants, aerating agents, and gases", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/25", some 88⟩], quote := "used as propellants, aerating agents" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1165», "c/2", some 4⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed current good manufacturing practice in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "not to exceed current good manufacturing practice" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1165», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1185 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1185»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1185», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium acetate", what := "calcium salt of acetic acid", quote := "is the calcium salt of acetic" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1185», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium acetate", what := "meet Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1185», "c", some 2⟩, rules := [{ kind := .effect, who := "calcium acetate", what := "used as firming agent, pH control, processing aid, sequestrant, stabilizer, texturizer", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/26", some 89⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used as a firming agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1185», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed current good manufacturing practices in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "not to exceed current good manufacturing practices" },
-        { kind := .effect, who := "maximum level as served", what := "0.2 percent for baked goods", amt := "0.2%", scope := "baked goods", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩], quote := "0.2 percent for baked goods" },
-        { kind := .effect, who := "maximum level as served", what := "0.02 percent for cheese", amt := "0.02%", scope := "cheese", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩], quote := "0.02 percent for cheese" },
-        { kind := .effect, who := "maximum level as served", what := "0.2 percent for gelatins, puddings, and fillings", amt := "0.2%", scope := "gelatins, puddings, and fillings", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩], quote := "0.2 percent for gelatins, puddings" },
-        { kind := .effect, who := "maximum level as served", what := "0.15 percent for sweet sauces, toppings, syrups", amt := "0.15%", scope := "sweet sauces, toppings, syrups", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/43", some 62⟩], quote := "0.15 percent for sweet sauces" },
-        { kind := .effect, who := "maximum level as served", what := "0.0001 percent for all other food categories", amt := "0.0001%", scope := "other foods", quote := "0.0001 percent for all other" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1185», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1187 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1187»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1187», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium alginate", what := "calcium salt of alginic acid", quote := "calcium salt of alginic acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1187», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium alginate", what := "meet Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1187», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "use calcium alginate in food exceeding specified limits", amt := "0.002% to 0.6%", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/2", some 21⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/11", some 30⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/24", some 43⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/43", some 62⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used in food only within the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1187», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1191 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1191»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1191», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium carbonate", what := "CaCO3 prepared by lime soda, carbonation, or calcium chloride process", quote := "Calcium carbonate (CaCO3, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1191», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1191», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1191», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1191», "b", some 4⟩, rules := [{ kind := .duty, who := "calcium carbonate", what := "meet Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1191», "c", some 5⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium carbonate in food with no limitation except CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1191», "d", some 6⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s184_1193 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1193»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1193», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium chloride", what := "CaCl2·2H2O or anhydrous CaCl2", quote := "Calcium chloride (CaCl2·2H2O, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1193», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium chloride", what := "meet Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1193», "c", some 2⟩, rules := [{ kind := .effect, who := "calcium chloride", what := "used for listed functional uses", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/1", some 64⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/5", some 68⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/16", some 79⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/29", some 92⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/31", some 94⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used as an anticaking agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1193», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed current good manufacturing practices in foods", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "not to exceed current good manufacturing practices" },
-        { kind := .effect, who := "maximum level as served", what := "0.3 percent for baked goods and dairy product analogs", amt := "0.3%", scope := "baked goods and dairy analogs", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩], quote := "0.3 percent for baked goods" },
-        { kind := .effect, who := "maximum level as served", what := "0.22 percent for nonalcoholic beverages and bases", amt := "0.22%", scope := "nonalcoholic beverages", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩], quote := "0.22 percent for nonalcoholic beverages" },
-        { kind := .effect, who := "maximum level as served", what := "0.2 percent for cheese and processed fruit", amt := "0.2%", scope := "cheese and fruit", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/35", some 54⟩], quote := "0.2 percent for cheese as" },
-        { kind := .effect, who := "maximum level as served", what := "0.32 percent for coffee and tea", amt := "0.32%", scope := "coffee and tea", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/7", some 26⟩], quote := "0.32 percent for coffee and" },
-        { kind := .effect, who := "maximum level as served", what := "0.4 percent for condiments, relishes, vegetables, juices", amt := "0.4%", scope := "condiments and vegetables", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/8", some 27⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/36", some 55⟩], quote := "0.4 percent for condiments and" },
-        { kind := .effect, who := "maximum level as served", what := "0.2 percent for gravies and sauces", amt := "0.2%", scope := "gravies and sauces", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/24", some 43⟩], quote := "0.2 percent for gravies and" },
-        { kind := .effect, who := "maximum level as served", what := "0.1 percent for commercial jams and jellies", amt := "0.1%", scope := "jams and jellies", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩], quote := "0.1 percent for commercial jams" },
-        { kind := .effect, who := "maximum level as served", what := "0.25 percent for meat products", amt := "0.25%", scope := "meat products", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩], quote := "0.25 percent for meat products" },
-        { kind := .effect, who := "maximum level as served", what := "2.0 percent for plant protein products", amt := "2.0%", scope := "plant protein products", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/33", some 52⟩], quote := "2.0 percent for plant protein" },
-        { kind := .effect, who := "maximum level as served", what := "0.05 percent for all other food categories", amt := "0.05%", scope := "other foods", quote := "0.05 percent for all other" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1193», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1195 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1195»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1195», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium citrate", what := "calcium salt of citric acid", quote := "calcium salt of citric acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1195», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium citrate", what := "meet Food Chemicals Codex 3d ed. specifications", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1195», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium citrate in food with no limitation except CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" },
-        { kind := .permission, who := "anyone", what := "use calcium citrate in infant formula under section 412", quote := "used in infant formula in accordance" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1195», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1199 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1199»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1199», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium gluconate", what := "calcium salt of gluconic acid", quote := "calcium salt of gluconic acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1199», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium gluconate", what := "meet Food Chemicals Codex 3d Ed. specifications", quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1199», "c", some 2⟩, rules := [{ kind := .effect, who := "calcium gluconate", what := "used as firming, formulation, sequestrant, stabilizer, or texturizer agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/26", some 89⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used as a firming agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1199», "d", some 3⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed current good manufacturing practices in foods", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "not to exceed current good manufacturing practices" },
-        { kind := .effect, who := "maximum level as served", what := "1.75 percent for baked goods", amt := "1.75%", scope := "baked goods", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩], quote := "1.75 percent for baked goods" },
-        { kind := .effect, who := "maximum level as served", what := "0.4 percent for dairy product analogs", amt := "0.4%", scope := "dairy product analogs", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩], quote := "0.4 percent for dairy product" },
-        { kind := .effect, who := "maximum level as served", what := "4.5 percent for gelatins and puddings", amt := "4.5%", scope := "gelatins and puddings", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩], quote := "4.5 percent for gelatins and" },
-        { kind := .effect, who := "maximum level as served", what := "0.01 percent for sugar substitutes", amt := "0.01%", scope := "sugar substitutes", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/42", some 61⟩], quote := "0.01 percent for sugar substitutes" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1199», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1201 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1201», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium glycerophosphate", what := "fine, white, odorless, almost tasteless powder", quote := "is a fine, white, odorless" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1201», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium glycerophosphate", what := "meet Food Chemicals Codex 3d Ed. specifications", refs := [⟨UsLaw.Usc.T5.«s552», "a", some 0⟩], quote := "meets the specifications of the “Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1201», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1201», "c/1", some 3⟩, rules := [{ kind := .effect, who := "calcium glycerophosphate", what := "used as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1201», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium glycerophosphate in gelatins, puddings, and fillings", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in gelatins, puddings, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1201», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "different from established uses do not exist or are waived", quote := "do not exist or have been waived" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1205 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1205»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1205», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium hydroxide", what := "chemical Ca(OH)2 produced by hydration of lime", quote := "Calcium hydroxide (Ca(OH)2, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1205», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium hydroxide", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1205», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1205», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium hydroxide in food", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1205», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1206 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1206»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1206», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium iodate", what := "Ca(IO3)2·H2O prepared from lime and iodine", quote := "Calcium iodate [Ca(IO3)2·H2O, CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1206», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium iodate", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1206», "a", some 0⟩], quote := "meets the specifications of the “Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1206», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium iodate as dough strengthener", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩], quote := "used as a dough strengthener" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1206», "d", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium iodate in bread manufacture", amt := "<= 0.0075 percent flour weight", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩], quote := "used in the manufacture of bread" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1206», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1207 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1207»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1207», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium lactate", what := "C6H10CaO6. xH2O neutralized from lactic acid", quote := "Calcium lactate (C6H10CaO6. xH2O, where x" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1207», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium lactate", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1207», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1207», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1207», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium lactate for affirmed functional purposes", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/11", some 74⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as a firming agent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1207», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium lactate in food under CGMP", exc := ["infant foods and infant formulas"], refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food, except in infant" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1207», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1210 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1210», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium oxide", what := "CaO produced by calcination of calcium carbonate", quote := "Calcium oxide (CaO, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1210», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium oxide", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1210», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1210», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium oxide in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food with no limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1210», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1212 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1212»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1212», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium pantothenate", what := "(C9H16NO5)2Ca salt of pantothenic acid", quote := "Calcium pantothenate ((C9H16NO5)2Ca, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1212», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium pantothenate", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1212», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1212», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1212», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium pantothenate as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1212», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium pantothenate in foods under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in foods at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1212», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1221 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1221»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1221», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium propionate", what := "C6H10CaO4 calcium salt of propionic acid", quote := "Calcium propionate (C6H10CaO4, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1221», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium propionate", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1221», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1221», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1221», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium propionate as antimicrobial agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩], quote := "used as an antimicrobial agent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1221», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium propionate in specified foods", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/5", some 24⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/28", some 47⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in the following foods at" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1221», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1229 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1229»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1229», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium stearate", what := "Ca(C17H35COO)2 salt derived from edible sources", quote := "Calcium stearate (Ca(C17H35COO)2, CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1229», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium stearate", what := "meet Food Chemicals Codex and regulation requirements", refs := [⟨UsLaw.Cfr.T21.«s172.860», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s184.1229», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1229», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1229», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium stearate for specified functional purposes", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/18", some 81⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩], quote := "used as a flavoring agent and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1229», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium stearate in foods under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in foods at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1229», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1230 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1230», "a", some 0⟩, rules := [{ kind := .definition, who := "Calcium sulfate", what := "CaSO4 or CaSO4·2H2O odorless powder", quote := "Calcium sulfate (CaSO4, CAS Reg. No." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1230», "b", some 1⟩, rules := [{ kind := .duty, who := "calcium sulfate", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1230», "a", some 0⟩], quote := "meets the specifications of the “Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1230», "c", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium sulfate for specified functional purposes", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/1", some 64⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/4", some 67⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/7", some 70⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/10", some 73⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/13", some 76⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/31", some 94⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩], quote := "used as an anticaking agent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1230», "d", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use calcium sulfate within specified maximum levels", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/23", some 42⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/36", some 55⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1230», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1240 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1240», "a", some 0⟩, rules := [{ kind := .definition, who := "Carbon dioxide", what := "CO2 gas or solid dry ice", quote := "Carbon dioxide (empirical formula CO2, CAS" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1240», "b", some 1⟩, rules := [{ kind := .duty, who := "carbon dioxide", what := "be of purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1240», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1240», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1240», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use carbon dioxide for specified functional purposes", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/25", some 88⟩], quote := "used as a leavening agent as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1240», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use carbon dioxide in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1240», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1245 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1245»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1245», "a", some 0⟩, rules := [{ kind := .definition, who := "Beta-carotene", what := "C40H56 synthesized from vitamin A acetate", quote := "Beta-carotene (CAS Reg. No. 7235-40-7)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1245», "b", some 1⟩, rules := [{ kind := .duty, who := "beta-carotene", what := "meet Food Chemicals Codex specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1245», "a", some 0⟩], quote := "meets the specifications of the Food Chemicals" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1245», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1245», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use beta-carotene as nutrient supplement", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used as a nutrient supplement as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1245», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use beta-carotene in specified foods under CGMP", refs := [⟨UsLaw.Cfr.T21.«s170.3», "n/10", some 29⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/12", some 31⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/35", some 54⟩, ⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in the following foods at" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1245», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1250 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1250», "a", some 0⟩, rules := [{ kind := .definition, who := "Cellulase enzyme preparation", what := "enzyme derived from Trichoderma longibrachiatum fermentation filtrate", quote := "Cellulase enzyme preparation is derived from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1250», "b", some 1⟩, rules := [{ kind := .duty, who := "cellulase enzyme preparation", what := "meet Food Chemicals Codex monograph specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1250», "a", some 0⟩], quote := "meets the general and additional requirements" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1250», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1250», "c/1", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "use cellulase enzyme preparation for cellulose breakdown", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩], quote := "used in food as an enzyme" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1250», "c/2", some 4⟩, rules := [{ kind := .permission, who := "anyone", what := "use cellulase enzyme preparation under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1257 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1257»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "a", some 0⟩, rules := [{ kind := .definition, who := "Cloves and derivatives", what := "dried flower buds of Eugenia caryophyllata Thunberg", quote := "Cloves are the dried unopened flower" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "b", some 1⟩, rules := [{ kind := .duty, who := "clove derivatives", what := "meet Food Chemicals Codex and modification specifications", refs := [⟨UsLaw.Cfr.T21.«s184.1257», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1257», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s184.1257», "b/3", some 4⟩, ⟨UsLaw.Cfr.T21.«s184.1257», "b/4", some 5⟩, ⟨UsLaw.Cfr.T21.«s184.1257», "b/5", some 6⟩], quote := "meet the specifications of the “Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "b/1", some 2⟩, rules := [{ kind := .duty, who := "vendor representation", what := "conform to phenol assay or volatile oil content", refs := [⟨UsLaw.Cfr.T21.«s184.1257», "b", some 1⟩], quote := "should conform to the representation of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "b/2", some 3⟩, rules := [{ kind := .duty, who := "volatile oil", what := "have optical rotation between -2 deg and 0", amt := "between -2° and 0°", refs := [⟨UsLaw.Cfr.T21.«s184.1257», "b", some 1⟩], quote := "Optical rotation of the volatile oil" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "b/3", some 4⟩, rules := [{ kind := .duty, who := "volatile oil", what := "have refractive index between 1.527 and 1.538", amt := "between 1.527 and 1.538", refs := [⟨UsLaw.Cfr.T21.«s184.1257», "b", some 1⟩], quote := "Refractive index of the volatile oil" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "b/4", some 5⟩, rules := [{ kind := .duty, who := "volatile oil", what := "have specific gravity between 1.036 and 1.060", amt := "between 1.036 and 1.060", refs := [⟨UsLaw.Cfr.T21.«s184.1257», "b", some 1⟩], quote := "Specific gravity of the volatile oil" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "b/5", some 6⟩, rules := [{ kind := .duty, who := "clove extractives", what := "be free of non-GRAS and non-toleranced solvents", refs := [⟨UsLaw.Cfr.T21.«s184.1257», "b", some 1⟩], quote := "Residual solvent free, except those solvents" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "c", some 7⟩, rules := [{ kind := .permission, who := "anyone", what := "use clove and derivatives as flavoring agents", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as flavoring agents and adjuvants" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "d", some 8⟩, rules := [{ kind := .permission, who := "anyone", what := "use cloves and derivatives in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1257», "e", some 9⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "deemed nonexistent or waived", scope := "uses different from this section", quote := "do not exist or have been" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s184_1259 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1259»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "a", some 0⟩, rules := [{ kind := .definition, who := "cocoa butter substitute primarily from palm oil", what := "triglyceride 1-palmitoyl-2-oleoyl-3-stearin", quote := "common or usual name for" },
-        { kind := .definition, who := "cocoa butter substitute primarily from high-oleic safflower or sunflower oil", what := "triglyceride 1-3-distearoyl-2-olein", quote := "common or usual name for the triglyceride 1-3-distearoyl-2-olein" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "a/1/i", some 2⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "directed esterification of diglycerides with oleic acid anhydride trifluoromethane sulfonic acid", refs := [⟨UsLaw.Cfr.T21.«s173.395», "", none⟩], quote := "Directed esterification of fully saturated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "a/1/ii", some 3⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "interesterification of triglycerides with ethyl stearate using suitable lipase enzyme", quote := "interesterification of partially saturated 1,2,3-triglycerides" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "a/2", some 4⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "interesterification of triglycerides with ethyl stearate or stearic acid using lipase", quote := "manufactured by interesterification of partially" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/1", some 6⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "meet specified limits on triglycerides, diglycerides, monoglycerides, free fatty acids", quote := "Over 90 percent triglycerides" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/2", some 7⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "contain 98 percent minimum total glycerides", amt := "98%", quote := "Total glycerides—98 percent minimum" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/3", some 8⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "contain not more than 10 mg/kg heavy metals as lead", amt := "10 mg/kg", quote := "Heavy metals (as lead)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/4", some 9⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "be clear, bright, and free from suspended matter", quote := "Color—clear, bright, and free" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/5", some 10⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "be free from foreign and rancid odor and taste", quote := "Odor and taste—free from" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/6", some 11⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "meet residual catalyst limit and be washed with sodium bicarbonate", amt := "0.2 ppm", quote := "Residual catalyst (“Official Methods" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/7", some 12⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "contain at most 5 parts per million residual methanol", amt := "5 ppm", quote := "Residual methanol—5 parts per million" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/8", some 13⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "contain not more than 20 ppm residual fatty acid ethyl esters", amt := "20 ppm", quote := "Residual fatty acid ethyl esters" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "b/9", some 14⟩, rules := [{ kind := .duty, who := "cocoa butter substitute", what := "contain not more than 5 parts per million hexane", amt := "5 ppm", quote := "Hexane—not more than 5" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "c", some 15⟩, rules := [{ kind := .permission, who := "user of cocoa butter substitute", what := "use ingredient in confections, frostings, coatings, sweet sauces, toppings", exc := ["in standardized food unless permitted by standard"], refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/9", some 28⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/43", some 62⟩], quote := "used in the following food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1259», "d", some 16⟩, rules := [{ kind := .permission, who := "user of cocoa butter substitute", what := "use ingredient in food at levels not exceeding good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food in accordance" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16] }
-
-noncomputable def c_s184_1260 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1260», "a", some 0⟩, rules := [{ kind := .definition, who := "copper gluconate", what := "cupric gluconate crystals or powder prepared from gluconic acid solutions", quote := "substance that occurs as light" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1260», "b", some 1⟩, rules := [{ kind := .duty, who := "copper gluconate", what := "meet specifications of the Food Chemicals Codex 3d Ed.", quote := "meets the specifications of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1260», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1260», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user of copper gluconate", what := "use ingredient as nutrient supplement and synergist", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/31", some 94⟩], quote := "used as a nutrient supplement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1260», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user of copper gluconate", what := "use in food at levels within current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels" },
-        { kind := .permission, who := "user of copper gluconate", what := "use in infant formula under section 412 of the Act", refs := [⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩], quote := "used in infant formula in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1260», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for copper gluconate", quote := "Prior sanctions for this ingredient" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1261 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1261»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1261», "a", some 0⟩, rules := [{ kind := .definition, who := "copper sulfate", what := "cupric sulfate pentahydrate crystals, granules, or powder prepared from sulfuric acid", quote := "usually is used in the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1261», "b", some 1⟩, rules := [{ kind := .duty, who := "copper sulfate", what := "be of a purity suitable for intended use", quote := "purity suitable for its intended" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1261», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1261», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user of copper sulfate", what := "use as nutrient supplement and processing aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩], quote := "used as a nutrient supplement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1261», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user of copper sulfate", what := "use in food at levels within current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels" },
-        { kind := .permission, who := "user of copper sulfate", what := "use in infant formula under section 412 of the Act", refs := [⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩], quote := "used in infant formula in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1261», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for copper sulfate", quote := "Prior sanctions for this ingredient" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1262 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1262»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1262», "a", some 0⟩, rules := [{ kind := .definition, who := "corn silk", what := "fresh styles and stigmas of Zea mays L.", quote := "fresh styles and stigmas of" },
-        { kind := .definition, who := "corn silk extract", what := "extract produced by extracting corn silk filaments with dilute ethanol", quote := "filaments are extracted with dilute" },
-        { kind := .permission, who := "manufacturer", what := "concentrate corn silk extract at temperature not exceeding 60 °C", amt := "60 °C", quote := "concentrated at a temperature not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1262», "b", some 1⟩, rules := [{ kind := .duty, who := "corn silk and corn silk extract", what := "be of a purity suitable for intended use", quote := "purity suitable for its intended" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1262», "c", some 2⟩, rules := [{ kind := .permission, who := "user of corn silk or corn silk extract", what := "use as flavoring agent in specified foods within maximum level limits", amt := "4 to 30 ppm", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used in food only within" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1262», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for corn silk", quote := "Prior sanctions for this ingredient" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1265 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1265»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1265», "a", some 0⟩, rules := [{ kind := .definition, who := "cuprous iodide", what := "copper (I) iodide pure white crystalline powder", quote := "pure white crystalline powder" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1265», "b", some 1⟩, rules := [{ kind := .duty, who := "cuprous iodide", what := "be of a purity suitable for intended use", quote := "purity suitable for its intended" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1265», "c", some 2⟩, rules := [{ kind := .permission, who := "user of cuprous iodide", what := "use in table salt up to 0.01 percent as dietary iodine", amt := "0.01%", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/2", some 3⟩], quote := "Table salt 0.01 percent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1265», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for cuprous iodide", quote := "Prior sanctions for this ingredient" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1271 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1271»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1271», "a", some 0⟩, rules := [{ kind := .definition, who := "L-Cysteine", what := "the chemical L-2-amino-3-mercaptopropanoic acid (C3H7O2NS)", quote := "chemical L-2-amino-3-mercaptopropanoic acid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1271», "b", some 1⟩, rules := [{ kind := .duty, who := "L-Cysteine", what := "meet specification set forth in Food Chemicals Codex 3d Ed.", quote := "meets the appropriate part of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1271», "c", some 2⟩, rules := [{ kind := .permission, who := "user of L-Cysteine", what := "use in dough up to 0.009 part per 100 parts flour", amt := "0.009 part per 100 parts flour", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩], quote := "supply up to 0.009 part" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1271», "d", some 3⟩, rules := [{ kind := .purpose, who := "FDA", what := "affirm as GRAS the specific use named prior to general evaluation", quote := "regulation is issued prior to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1272 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1272»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1272», "a", some 0⟩, rules := [{ kind := .definition, who := "L-Cysteine monohydrochloride", what := "the chemical L-2-amino-3-mercaptopropanoic acid monohydrochloride monohydrate", quote := "chemical L-2-amino-3-mercaptopropanoic acid monohydrochloride" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1272», "b", some 1⟩, rules := [{ kind := .duty, who := "L-Cysteine monohydrochloride", what := "meet specifications of the Food Chemicals Codex 3d Ed.", quote := "meets the specifications of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1272», "c", some 2⟩, rules := [{ kind := .permission, who := "user of L-Cysteine monohydrochloride", what := "use in dough up to 0.009 part per 100 parts flour", amt := "0.009 part per 100 parts flour", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩], quote := "supply up to 0.009 part" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1272», "d", some 3⟩, rules := [{ kind := .purpose, who := "FDA", what := "affirm as GRAS the specific use named prior to general evaluation", quote := "regulation is issued prior to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1277 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1277»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1277», "a", some 0⟩, rules := [{ kind := .definition, who := "dextrin", what := "incompletely hydrolyzed starch prepared by dry heating starches", quote := "incompletely hydrolyzed starch" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1277», "b", some 1⟩, rules := [{ kind := .duty, who := "dextrin", what := "meet specification of the Food Chemicals Codex 3d Ed.", quote := "meets the specification of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1277», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1277», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user of dextrin", what := "use as formulation aid, processing aid, stabilizer, or surface-finishing agent", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩], quote := "used as a formulation aid" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1277», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user of dextrin", what := "use in food at levels not to exceed good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1277», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for dextrin", quote := "Prior sanctions for this ingredient" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1278 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1278»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1278», "a", some 0⟩, rules := [{ kind := .definition, who := "diacetyl", what := "clear yellow to yellowish green liquid 2,3-butanedione chemically synthesized from MEK", quote := "clear yellow to yellowish green" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1278», "b", some 1⟩, rules := [{ kind := .duty, who := "diacetyl", what := "meet specifications of the Food Chemicals Codex 3d Ed.", quote := "meets the specifications of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1278», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1278», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user of diacetyl", what := "use as flavoring agent and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as a flavoring agent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1278», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user of diacetyl", what := "use in food at levels not exceeding current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1278», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for diacetyl", quote := "Prior sanctions for this ingredient" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1282 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1282»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1282», "a", some 0⟩, rules := [{ kind := .definition, who := "dill", what := "herb and seeds from Anethum graveolens L. or Anethum sowa", quote := "herb and seeds from Anethum" },
-        { kind := .definition, who := "dill derivatives", what := "essential oils, oleoresins, and natural extractives obtained from dill sources", quote := "essential oils, oleoresins, and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1282», "b", some 1⟩, rules := [{ kind := .duty, who := "dill oils", what := "meet description and specifications of Food Chemicals Codex 4th ed.", quote := "meet the description and specifications" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1282», "c", some 2⟩, rules := [{ kind := .permission, who := "user of dill and its derivatives", what := "use as flavoring agents and adjuvants", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as flavoring agents and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1282», "d", some 3⟩, rules := [{ kind := .permission, who := "user of dill and its derivatives", what := "use in food at levels within good manufacturing practice", quote := "used in food at levels" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1282», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1282», "f", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for dill and derivatives", quote := "Prior sanctions for these ingredients" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_p201_app_Appendix_A_to_Part_201 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«p201/app-Appendix-A-to-Part-201»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«p201/app-Appendix-A-to-Part-201», "", none⟩, rules := [{ kind := .purpose, who := "FDA", what := "provides graphic enhancement examples for standard and modified labeling formats", refs := [⟨UsLaw.Cfr.T21.«s201.66», "", none⟩], quote := "" }] }],
+noncomputable def c_s178_3297 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3297»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3297», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use paragraph (e) substances as colorants in food-contact articles", scope := "food-contact polymers", refs := [⟨UsLaw.Cfr.T21.«s178.3297», "e", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3297», "a", some 0⟩, rules := [{ kind := .definition, who := "colorant", what := "dye, pigment, or other substance affecting food-contact material color", quote := "The term colorant means" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3297», "b", some 1⟩, rules := [{ kind := .duty, who := "person using colorant", what := "use colorant in accordance with current good manufacturing practice", quote := "colorant must be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3297», "c", some 2⟩, rules := [{ kind := .duty, who := "person using colorant", what := "conform to description, specifications, and polymer regulations", quote := "Colorants in this section must conform" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3297», "d", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use direct-use color additives and lakes as food-contact colorants", quote := "may also be used as colorants" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3297», "e", some 4⟩, rules := [{ kind := .permission, who := "person", what := "use listed substances as colorants subject to specified limitations", quote := "List of substances: Substances Limitations" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s178_3300 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3300», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use corrosion inhibitors for steel or tinplate in food equipment", quote := "Corrosion inhibitors may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3300», "a", some 0⟩, rules := [{ kind := .duty, who := "person using corrosion inhibitor", what := "prepare from identified substances and comply with prescribed limitations", quote := "corrosion inhibitors are prepared from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3300», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3300», "b/1", some 2⟩, rules := [{ kind := .duty, who := "person using active corrosion inhibitor", what := "use listed packaging corrosion inhibitors within reasonably required amounts", quote := "amounts not to exceed those reasonably required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3300», "b/2", some 3⟩, rules := [{ kind := .duty, who := "person using corrosion inhibitor adjuvant", what := "use propylene glycol within amounts reasonably required", quote := "Adjuvants employed in the application" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s178_3400 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3400»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3400», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use listed substances safely as emulsifiers or surface-active agents", scope := "food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s178.3400», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3400», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed amount reasonably required for intended technical effect", scope := "food-contact articles", quote := "shall not exceed the amount reasonably" },
+        { kind := .prohibition, who := "anyone", what := "accomplish any physical or technical effect in food", scope := "food-contact articles", quote := "shall not be intended to, nor" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3400», "b", some 1⟩, rules := [{ kind := .duty, who := "anyone", what := "conform with specifications and limitations of applicable regulations", scope := "parts 174-178, § 179.45", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "conforms with any specifications and limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3400», "c", some 2⟩, rules := [{ kind := .effect, who := "substances listed in paragraph (c)", what := "safe use subject to specified limitations", refs := [⟨UsLaw.Cfr.T21.«s178.3400», "", none⟩], quote := "List of substances Limitations" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3400», "d", some 3⟩, rules := [{ kind := .exemption, who := "emulsifiers or surface-active agents", what := "provisions of this section do not apply", cond := ["listed in § 175.105(c)(5)", "used in food-packaging adhesives complying with § 175.105"], refs := [⟨UsLaw.Cfr.T21.«s175.105», "c/5", some 12⟩, ⟨UsLaw.Cfr.T21.«s175.105», "", none⟩], quote := "provisions of this section are not applicable" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s178_3450 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3450»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3450», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use stearyl palmitate or palmityl stearate safely as adjuvants", cond := ["used in accordance with prescribed conditions"], scope := "food-packaging materials", refs := [⟨UsLaw.Cfr.T21.«s178.3450», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3450», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3450», "c", some 2⟩], quote := "may be safely used as adjuvants" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3450», "a", some 0⟩, rules := [{ kind := .duty, who := "anyone", what := "use only as plasticizers or lubricants in polystyrene", scope := "food-contact polystyrene", quote := "used or intended for use as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3450», "b", some 1⟩, rules := [{ kind := .duty, who := "anyone", what := "add to formulated polymer prior to extrusion", quote := "added to the formulated polymer prior" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3450», "c", some 2⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed quantity required to accomplish intended technical effect", quote := "quantity used shall not exceed that" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s178_3480 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3480»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use synthetic fatty alcohols safely in food-contact articles", cond := ["used in accordance with prescribed conditions"], refs := [⟨UsLaw.Cfr.T21.«s178.3480», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3480», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3480», "c", some 4⟩], quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "a", some 0⟩, rules := [{ kind := .duty, who := "synthetic fatty alcohols", what := "meet specifications and definition in § 172.864", exc := ["provided in paragraph (c)"], refs := [⟨UsLaw.Cfr.T21.«s172.864», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3480», "c", some 4⟩], quote := "consists of fatty alcohols meeting the" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "b/1", some 2⟩, rules := [{ kind := .permission, who := "anyone", what := "substitute for naturally derived fatty alcohols in food-contact articles", cond := ["compliance with prescribed limitations"], refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "As substitutes for the corresponding naturally" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "b/2", some 3⟩, rules := [{ kind := .permission, who := "anyone", what := "substitute for naturally derived fatty alcohols as synthesis intermediates", scope := "food-contact articles", quote := "As substitutes for the corresponding naturally" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "c", some 4⟩, rules := [{ kind := .duty, who := "synthetic fatty alcohols identified in (c)(1)", what := "contain not more than 0.8 weight percent total diols", amt := "<= 0.8 weight percent", refs := [⟨UsLaw.Cfr.T21.«s178.3480», "c/1/i", some 6⟩, ⟨UsLaw.Cfr.T21.«s178.3480», "c/1/ii", some 7⟩], quote := "contain not more than 0.8 weight" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "c/1/i", some 6⟩, rules := [{ kind := .definition, who := "synthetic fatty alcohols", what := "listed alcohols meeting § 172.864 with diols <= 0.8 percent", refs := [⟨UsLaw.Cfr.T21.«s172.864», "", none⟩], quote := "meeting the specifications and definition prescribed" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "c/1/ii", some 7⟩, rules := [{ kind := .definition, who := "synthetic fatty alcohols", what := "listed alcohols manufactured by § 172.864(a)(2) meeting specified limits", refs := [⟨UsLaw.Cfr.T21.«s172.864», "a/2", some 5⟩, ⟨UsLaw.Cfr.T21.«s172.864», "a/1/i", some 2⟩, ⟨UsLaw.Cfr.T21.«s172.864», "a/1/ii", some 3⟩], quote := "manufactured by the process described in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "c/2/i", some 9⟩, rules := [{ kind := .permission, who := "anyone", what := "use synthetic fatty alcohols as substitutes under § 178.3910", refs := [⟨UsLaw.Cfr.T21.«s178.3910», "", none⟩], quote := "substitutes for the corresponding naturally derived" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3480», "c/2/ii", some 10⟩, rules := [{ kind := .permission, who := "anyone", what := "use synthetic lauryl alcohol as synthesis intermediate under § 178.3400", refs := [⟨UsLaw.Cfr.T21.«s178.3400», "", none⟩], quote := "substitute for the naturally derived lauryl" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10] }
+
+noncomputable def c_s178_3500 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3500»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3500», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use synthetic glycerin safely in packaging materials for food", refs := [⟨UsLaw.Cfr.T21.«s178.3500», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3500», "b", some 1⟩], quote := "may be safely used as a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3500», "a", some 0⟩, rules := [{ kind := .duty, who := "synthetic glycerin", what := "produce by carbohydrate hydrogenolysis containing butanetriols <= 0.2 percent", amt := "<= 0.2 percent", quote := "produced by the hydrogenolysis of carbohydrates" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3500», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed amount reasonably required for intended physical effect", quote := "used in a quantity not to" },
+        { kind := .duty, who := "anyone", what := "comply with applicable regulations in parts 174-179", quote := "accordance with any limitations prescribed by" },
+        { kind := .prohibition, who := "synthetic glycerin", what := "accomplish any direct physical or technical effect in food", quote := "shall not be intended to, nor" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s178_3505 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3505»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3505», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use glyceryl tri-(12-acetoxystearate) safely in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s178.3505», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3505», "b", some 1⟩], quote := "may be safely used as a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3505», "a", some 0⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 1 weight-percent glyceryl tri-(12-acetoxystearate) on calcium carbonate", amt := "<= 1 weight-percent", quote := "level not to exceed 1 weight-percent" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3505», "b", some 1⟩, rules := [{ kind := .prohibition, who := "anyone", what := "exceed 20 weight-percent mixture as adjuvant in nonfatty food polymers", amt := "<= 20 weight-percent", quote := "level not to exceed 20 weight-percent" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_s178_3520 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3520», "", none⟩, rules := [{ kind := .permission, who := "anyone", what := "use industrial starch-modified safely in food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s178.3520», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3520», "b", some 5⟩, ⟨UsLaw.Cfr.T21.«s178.3520», "c", some 6⟩], quote := "may be safely used as a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3520», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3520», "a/1", some 1⟩, rules := [{ kind := .definition, who := "industrial starch-modified", what := "starch modified by specified reactants within limitations", refs := [⟨UsLaw.Cfr.T21.«s172.892», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.170», "c", some 9⟩], quote := "food starch-modified or starch or any" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3520», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3520», "a/2/i", some 3⟩, rules := [{ kind := .definition, who := "industrial starch-modified", what := "starch irradiated with cobalt 60 up to 5.0 megarads", amt := "<= 5.0 megarads", quote := "Radiation from a sealed cobalt 60" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3520», "a/2/ii", some 4⟩, rules := [{ kind := .definition, who := "industrial starch-modified", what := "starch irradiated with electron beam source up to 5.0 megarads", amt := "<= 5.0 megarads", quote := "maximum energy of 7 million electron" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3520», "b", some 5⟩, rules := [{ kind := .permission, who := "anyone", what := "use listed adjuvants as surface-active agents", scope := "industrial starch-modified processing", quote := "adjuvants may be used as surface-active" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3520», "c", some 6⟩, rules := [{ kind := .duty, who := "food additive container labeler", what := "bear the name \"industrial starch-modified\"", quote := "label of the food additive container" },
+        { kind := .duty, who := "food additive container labeler", what := "contain statement of limited use when applicable", cond := ["industrial starch-modified has limited conditions of use"], quote := "container shall contain a statement of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
+
+noncomputable def c_s178_3530 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3530»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3530», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use synthetic isoparaffinic petroleum hydrocarbons in producing nonfood articles", scope := "nonfood articles contacting food", quote := "may be safely used in the production" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3530», "a", some 0⟩, rules := [{ kind := .definition, who := "isoparaffinic petroleum hydrocarbons, produced by synthesis from petroleum gases", what := "mixture of liquid hydrocarbons meeting specified distillation, absorbance, and residue limits", quote := "consist of a mixture of liquid hydrocarbons" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3530», "b", some 1⟩, rules := [{ kind := .permission, who := "person", what := "add authorized food antioxidants to isoparaffinic petroleum hydrocarbons", amt := "not to exceed intended technical effect", quote := "may contain antioxidants authorized for use" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3530», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "limit quantity used and minimize residual remaining in finished article", amt := "minimum amount reasonably attainable", quote := "The quantity used shall not exceed" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_s178_3570 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3570»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3570», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use lubricants with incidental food contact on food machinery", scope := "food machinery", refs := [⟨UsLaw.Cfr.T21.«s178.3570», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3570», "b", some 4⟩, ⟨UsLaw.Cfr.T21.«s178.3570», "c", some 5⟩], quote := "may be safely used on machinery" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3570», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3570», "a/1", some 1⟩, rules := [{ kind := .permission, who := "person", what := "prepare lubricants with incidental food contact from GRAS substances", refs := [⟨UsLaw.Cfr.T21.«s178.3570», "", none⟩], quote := "Substances generally recognized as safe" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3570», "a/2", some 2⟩, rules := [{ kind := .permission, who := "person", what := "prepare lubricants from substances used under prior sanction or approval", refs := [⟨UsLaw.Cfr.T21.«s178.3570», "", none⟩], quote := "Substances used in accordance with the provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3570», "a/3", some 3⟩, rules := [{ kind := .permission, who := "person", what := "prepare lubricants from identified substances subject to listed limitations", refs := [⟨UsLaw.Cfr.T21.«s178.3570», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3700», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3740», "", none⟩], quote := "Substances identified in this paragraph (a)(3)" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3570», "b", some 4⟩, rules := [{ kind := .duty, who := "person", what := "use minimum amount of lubricant and obey food addition limits", amt := "minimum required", quote := "The amount used is the minimum required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3570», "c", some 5⟩, rules := [{ kind := .duty, who := "person", what := "comply with applicable specifications in parts 174-178 and § 179.45", refs := [⟨UsLaw.Cfr.T21.«s179.45», "", none⟩], quote := "conforms with any specification in such regulation" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s178_3600 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3600»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3600», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use methyl glucoside-coconut oil ester as a filter aid", scope := "manufacture of starch contacting food", refs := [⟨UsLaw.Cfr.T21.«s172.816», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3520», "", none⟩], quote := "may be safely used as a processing aid" }] }],
     worded := [none] }
 
-noncomputable def c_s184_1287 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1287»,
+noncomputable def c_s178_3610 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3610»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1287», "a", some 0⟩, rules := [{ kind := .procedure, who := "manufacturer", what := "prepare enzyme-modified fats and milk powder using GRAS enzymes", quote := "prepared from refined beef fat" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1287», "b", some 1⟩, rules := [{ kind := .duty, who := "enzyme-modified fats", what := "be of a purity suitable for intended use", quote := "purity suitable for their intended" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1287», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1287», "c/1", some 3⟩, rules := [{ kind := .permission, who := "user of enzyme-modified fats", what := "use as flavoring agents and adjuvants", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as flavoring agents and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1287», "c/2", some 4⟩, rules := [{ kind := .permission, who := "user of enzyme-modified fats", what := "use in food at levels within current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "used in food at levels" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1287», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for enzyme-modified fats", quote := "Prior sanctions for these ingredients" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3610», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use hydrogenated α-methylstyrene-vinyltoluene copolymer resins in polyolefin film", scope := "polyolefin film contacting food", refs := [⟨UsLaw.Cfr.T21.«s178.3610», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3610», "b", some 1⟩], quote := "may be safely used as components" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3610», "a", some 0⟩, rules := [{ kind := .effect, who := "hydrogenated α-methylstyrene-vinyltoluene copolymer resins", what := "must have drop-softening point 125°-165 °C and maximum absorptivity 0.17", refs := [⟨UsLaw.Cfr.T21.«s178.3610», "", none⟩], quote := "have a drop-softening point of 125°" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3610», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "use olefin polymers under § 177.1520 and limit film thickness", amt := "not to exceed 0.002 inch", refs := [⟨UsLaw.Cfr.T21.«s178.3610», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.1520», "", none⟩], quote := "average thickness of the film in the form" }] }],
+    worded := [none, some 0, some 1] }
 
-noncomputable def c_s184_1293 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1293»,
+noncomputable def c_s178_3620 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3620»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1293», "a", some 0⟩, rules := [{ kind := .definition, who := "ethyl alcohol", what := "the chemical C2H5OH", quote := "ethanol) is the chemical C2H5OH" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1293», "b", some 1⟩, rules := [{ kind := .duty, who := "ethyl alcohol", what := "meet specifications of the Food Chemicals Codex 4th ed.", quote := "meets the specifications of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1293», "c", some 2⟩, rules := [{ kind := .permission, who := "user of ethyl alcohol", what := "use as antimicrobial on pizza crusts up to 2.0 percent weight", amt := "2.0%", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/2", some 65⟩], quote := "pizza crusts prior to final" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1293», "d", some 3⟩, rules := [{ kind := .purpose, who := "FDA", what := "affirm as GRAS the specific use named prior to general evaluation", quote := "regulation is issued prior to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "", none⟩, rules := [{ kind := .permission, who := "person", what := "safely use mineral oil as component of nonfood articles", quote := "Mineral oil may be safely used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "use white mineral oil meeting specifications as nonfood component", cond := ["complies with applicable limitations in parts 170-189"], refs := [⟨UsLaw.Cfr.T21.«s172.878», "", none⟩], quote := "" },
+        { kind := .effect, who := "white mineral oil use in or on food", what := "subject to the provisions of section 172.878", refs := [⟨UsLaw.Cfr.T21.«s172.878», "", none⟩], quote := "is subject to the provisions of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "b/1", some 2⟩, rules := [{ kind := .definition, who := "Technical white mineral oil", what := "specially refined petroleum distillates meeting specifications", quote := "Technical white mineral oil consists of" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "b/1/i", some 3⟩, rules := [{ kind := .effect, who := "Technical white mineral oil", what := "must have Saybolt color 20 minimum", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "b/1", some 2⟩], quote := "Saybolt color 20 minimum as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "b/1/ii", some 4⟩, rules := [{ kind := .effect, who := "Technical white mineral oil", what := "must meet specified ultraviolet absorbance limits", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "b/1", some 2⟩], quote := "Ultraviolet absorbance limits as follows" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "b/2", some 5⟩, rules := [{ kind := .permission, who := "person", what := "use technical white mineral oil where mineral oil permitted", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s175.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.200», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.210», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3570», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3910», "", none⟩], quote := "may be used wherever mineral oil" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "b/3", some 6⟩, rules := [{ kind := .permission, who := "Technical white mineral oil", what := "contain permitted antioxidant in amount producing intended effect", quote := "may contain any antioxidant permitted" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "c", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "c/1", some 8⟩, rules := [{ kind := .definition, who := "mineral oil", what := "virgin petroleum distillates meeting listed specifications", quote := "The mineral oil consists of virgin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "c/1/i", some 9⟩, rules := [{ kind := .effect, who := "mineral oil", what := "must have initial boiling point 450 °F minimum", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "c/1", some 8⟩], quote := "Initial boiling point of 450 °F" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "c/1/ii", some 10⟩, rules := [{ kind := .effect, who := "mineral oil", what := "must have color 5.5 maximum", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "c/1", some 8⟩], quote := "Color 5.5 maximum as determined by" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "c/1/iii", some 11⟩, rules := [{ kind := .effect, who := "mineral oil", what := "must meet specified ultraviolet absorbance limits", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "c/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s178.3620», "c/3", some 13⟩], quote := "Ultraviolet absorbance limits as follows as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "c/2", some 12⟩, rules := [{ kind := .permission, who := "person", what := "use mineral oil where permitted under cited sections", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "c/1", some 8⟩, ⟨UsLaw.Cfr.T21.«s175.105», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.200», "", none⟩, ⟨UsLaw.Cfr.T21.«s176.210», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2260», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2600», "", none⟩, ⟨UsLaw.Cfr.T21.«s177.2800», "", none⟩, ⟨UsLaw.Cfr.T21.«s178.3910», "", none⟩], quote := "The mineral oil may be used" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "c/3", some 13⟩, rules := [{ kind := .procedure, who := "person", what := "determine ultraviolet absorbance limit using specified analytical method", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "c/1/iii", some 11⟩], quote := "The analytical method for determining ultraviolet" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "d", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "d/1", some 15⟩, rules := [{ kind := .definition, who := "mineral oil", what := "virgin petroleum distillates meeting listed specifications", quote := "The mineral oil consists of virgin" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "d/1/i", some 16⟩, rules := [{ kind := .effect, who := "mineral oil", what := "must have distillation endpoint not exceeding 371 °C", amt := "max 2% residue", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "d/1", some 15⟩], quote := "Distillation endpoint at 760 millimeters pressure" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "d/1/ii", some 17⟩, rules := [{ kind := .effect, who := "mineral oil", what := "must meet specified ultraviolet absorbance limits", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "d/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s178.3620», "d/3", some 20⟩], quote := "Ultraviolet absorbance limits as follows as" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "d/1/iii", some 18⟩, rules := [{ kind := .effect, who := "mineral oil", what := "must have pyrene content not exceeding 25 ppm", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "d/1", some 15⟩, ⟨UsLaw.Cfr.T21.«s178.3620», "d/3", some 20⟩], quote := "Pyrene content not to exceed a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "d/2", some 19⟩, rules := [{ kind := .permission, who := "person", what := "use mineral oil in processing jute fiber for bags", scope := "textile bags for specified food types", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "d/1", some 15⟩], quote := "may be used only in the" },
+        { kind := .effect, who := "finished processed jute fiber", what := "shall contain no more than 6 percent residual oil", amt := "max 6% by weight", quote := "finished processed jute fiber shall contain" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3620», "d/3", some 20⟩, rules := [{ kind := .procedure, who := "person", what := "determine ultraviolet absorbance limits and pyrene content by method", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "d/1/ii", some 17⟩, ⟨UsLaw.Cfr.T21.«s178.3620», "d/1/iii", some 18⟩], quote := "The analytical method for determining ultraviolet" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
 
-noncomputable def c_s184_1295 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1295»,
+noncomputable def c_s178_3650 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3650»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1295», "a", some 0⟩, rules := [{ kind := .definition, who := "ethyl formate", what := "ester of formic acid ethyl methanoate (C3H6O2)", quote := "also referred to as ethyl" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1295», "b", some 1⟩, rules := [{ kind := .duty, who := "ethyl formate", what := "meet specifications of the Food Chemicals Codex 3d Ed.", quote := "meets the specifications of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1295», "c", some 2⟩, rules := [{ kind := .permission, who := "user of ethyl formate", what := "use as flavoring agent and adjuvant", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩], quote := "used as a flavoring agent" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1295», "d", some 3⟩, rules := [{ kind := .permission, who := "user of ethyl formate", what := "use in specified food categories up to specified maximum percentage levels", amt := "0.01% to 0.05%", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/20", some 39⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/22", some 41⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/25", some 44⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/38", some 57⟩], quote := "Current good manufacturing practice results" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1295», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for ethyl formate", quote := "Prior sanctions for ethyl formate" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3650», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use odorless light petroleum hydrocarbons in nonfood food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s178.3650», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3650», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3650», "c", some 6⟩], quote := "may be safely used, as a component" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3650», "a", some 0⟩, rules := [{ kind := .definition, who := "odorless light petroleum hydrocarbons", what := "mixture of liquid hydrocarbons chiefly paraffinic, isoparaffinic, or naphthenic in nature", quote := "mixture of liquid hydrocarbons derived from" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3650», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3650», "b/1", some 2⟩, rules := [{ kind := .effect, who := "odorless light petroleum hydrocarbons", what := "have faint odor that is not kerosenic", quote := "Odor is faint and not kerosenic." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3650», "b/2", some 3⟩, rules := [{ kind := .effect, who := "odorless light petroleum hydrocarbons", what := "have initial boiling point of at least 300 °F", amt := ">= 300 °F", quote := "Initial boiling point is 300 °F minimum." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3650», "b/3", some 4⟩, rules := [{ kind := .effect, who := "odorless light petroleum hydrocarbons", what := "have final boiling point of at most 650 °F", amt := "<= 650 °F", quote := "Final boiling point is 650 °F maximum." }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3650», "b/4", some 5⟩, rules := [{ kind := .effect, who := "odorless light petroleum hydrocarbons", what := "meet specified ultraviolet absorbance limits by § 178.3620(b)(1)(ii) method", refs := [⟨UsLaw.Cfr.T21.«s178.3620», "b/1/ii", some 4⟩], quote := "Ultraviolet absorbance limits determined by method" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3650», "c", some 6⟩, rules := [{ kind := .duty, who := "user", what := "use odorless light petroleum hydrocarbons under table's use limitations", quote := "The additive is used as follows:" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s184_1296 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1296»,
+noncomputable def c_s178_3690 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3690»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1296», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1296», "a/1", some 1⟩, rules := [{ kind := .definition, who := "ferric ammonium citrate, brown", what := "complex salt containing 16.5-18.5% iron, ~9% ammonia, and 65% citric acid", amt := "16.5% to 18.5%", quote := "complex salt of undetermined structure" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1296», "a/2", some 2⟩, rules := [{ kind := .definition, who := "ferric ammonium citrate, green", what := "complex salt containing 14.5-16% iron, ~7.5% ammonia, and 75% citric acid", amt := "14.5% to 16%", quote := "complex salt of undetermined structure" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1296», "b", some 3⟩, rules := [{ kind := .duty, who := "ferric ammonium citrate", what := "meet specifications of the Food Chemicals Codex 3d Ed.", quote := "meet the specifications of the" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1296», "c", some 4⟩, rules := [{ kind := .permission, who := "user of ferric ammonium citrate", what := "use in food as nutrient supplements under current good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩], quote := "used in food as nutrient" },
-        { kind := .permission, who := "user of ferric ammonium citrate", what := "use in infant formula under section 412 of the Act", refs := [⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩], quote := "used in infant formula in" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1296», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "do not exist or have been waived for ferric ammonium citrate", quote := "Prior sanctions for these ingredients" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3690», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use pentaerythritol adipate-stearate as lubricant in PVC or copolymer fabrication", exc := ["food alcohol content > 8 percent under table 2 conditions E, F, G"], refs := [⟨UsLaw.Cfr.T21.«s178.3690», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3690», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3690», "c", some 6⟩, ⟨UsLaw.Cfr.T21.«s177.1980», "", none⟩, ⟨UsLaw.Cfr.T21.«s175.300», "d", some 63⟩], quote := "may be safely used as a lubricant" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3690», "a", some 0⟩, rules := [{ kind := .definition, who := "pentaerythritol adipate-stearate", what := "ester of pentaerythritol with adipic and stearic acids with specified proportions", quote := "is an ester of pentaerythritol with" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3690», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3690», "b/1", some 2⟩, rules := [{ kind := .effect, who := "pentaerythritol adipate-stearate", what := "have dropping melting point of 55-58 °C under ASTM D566-76", amt := "55-58 °C", quote := "Melting point (dropping) of 55-58 °C" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3690», "b/2", some 3⟩, rules := [{ kind := .effect, who := "pentaerythritol adipate-stearate", what := "have acid value not exceeding 15 under ASTM D1386-78", amt := "<= 15", quote := "Acid value not to exceed 15" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3690», "b/3", some 4⟩, rules := [{ kind := .effect, who := "pentaerythritol adipate-stearate", what := "have saponification number of 270-280 under ASTM D1387-78", amt := "270-280", quote := "Saponification number of 270-280 as determined" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3690», "b/4", some 5⟩, rules := [{ kind := .effect, who := "pentaerythritol adipate-stearate", what := "have iodine number not exceeding 2 by AOAC Hanus Method", amt := "<= 2", quote := "Iodine number not to exceed 2" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3690», "c", some 6⟩, rules := [{ kind := .prohibition, who := "person", what := "exceed 0.4 percent ester as free pentaerythritol by weight of polymer", amt := "<= 0.4 percent", refs := [⟨UsLaw.Cfr.T21.«s177.1980», "", none⟩], quote := "shall not exceed 0.4 percent by" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s184_1297 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1297»,
+noncomputable def c_s178_3700 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3700»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1297», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferric chloride", what := "iron (III) chloride, FeC13, CAS Reg. No. 7705-08-0", quote := "Ferric chloride (iron (III) chloride" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1297», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferric chloride", what := "make ferric chloride of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1297», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1297», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferric chloride as flavoring agent in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s184.1297», "a", some 0⟩], quote := "used in food as a flavoring" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1297», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1297», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3700», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use petrolatum as component of nonfood food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s178.3700», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3700», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3700», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s178.3700», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s178.3700», "e", some 4⟩], quote := "may be safety used as a component" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3700», "a", some 0⟩, rules := [{ kind := .duty, who := "person", what := "ensure petrolatum complies with USP XX or NF XV specifications", quote := "complies with the specifications set forth in" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3700», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "ensure petrolatum meets specified ultraviolet absorbance limits under § 172.886(b)", refs := [⟨UsLaw.Cfr.T21.«s172.886», "b", some 1⟩], quote := "meets the following ultraviolet absorbance limits" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3700», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "use petrolatum on fermentation tanks within amount needed for intended effect", quote := "used or intended for use as a" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3700», "d", some 3⟩, rules := [{ kind := .permission, who := "person", what := "use petrolatum per specific regulations in parts 175, 176, 177, 178", quote := "may be used for the functions described" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3700», "e", some 4⟩, rules := [{ kind := .permission, who := "person", what := "include in petrolatum any permitted food antioxidant at required effect amount", quote := "may contain any antioxidant permitted in food" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
 
-noncomputable def c_s184_1298 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1298»,
+noncomputable def c_s178_3710 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3710»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1298», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferric citrate", what := "iron (III) citrate, C6H5FeO7, CAS Reg. No. 2338-05-8", quote := "Ferric citrate (iron (III) citrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1298», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferric citrate", what := "make ferric citrate of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1298», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1298», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferric citrate as nutrient supplement in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1298», "a", some 0⟩], quote := "used in food as a nutrient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1298», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1298», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3710», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use petroleum wax as component of nonfood food-contact articles", refs := [⟨UsLaw.Cfr.T21.«s178.3710», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3710», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3710», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s178.3710», "d", some 3⟩, ⟨UsLaw.Cfr.T21.«s178.3710», "e", some 4⟩, ⟨UsLaw.Cfr.T21.«s178.3710», "f", some 5⟩], quote := "may be safely used as a component" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3710», "a", some 0⟩, rules := [{ kind := .definition, who := "petroleum wax", what := "mixture of solid paraffinic hydrocarbons derived from petroleum and refined", quote := "is a mixture of solid hydrocarbons, paraffinic" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3710», "b", some 1⟩, rules := [{ kind := .duty, who := "person", what := "ensure petroleum wax meets specified ultraviolet absorbance limits under § 172.886(b)", refs := [⟨UsLaw.Cfr.T21.«s172.886», "b", some 1⟩], quote := "meets the following ultraviolet absorbance limits" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3710», "c", some 2⟩, rules := [{ kind := .permission, who := "person", what := "include permitted food antioxidant in petroleum wax at required effect amount", quote := "may contain any antioxidant permitted in food" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3710», "d", some 3⟩, rules := [{ kind := .permission, who := "person", what := "include up to 1 weight percent specified polymer filter aid residues", amt := "<= 1 weight percent", quote := "may contain a total of not more" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3710», "e", some 4⟩, rules := [{ kind := .permission, who := "person", what := "include 2-hydroxy-4-n-octoxybenzophenone stabilizer up to 0.01 weight percent", amt := "<= 0.01 weight percent", quote := "may contain 2-hydroxy-4-n-octoxybenzophenone as a stabilizer" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3710», "f", some 5⟩, rules := [{ kind := .permission, who := "person", what := "include poly(alkylacrylate) described in § 172.886(c)(2) as processing aid", refs := [⟨UsLaw.Cfr.T21.«s172.886», "c/2", some 4⟩], quote := "may contain poly(alkylacrylate) (CAS Reg. No." }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
 
-noncomputable def c_s184_1301 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1301»,
+noncomputable def c_s178_3720 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3720»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1301», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferric phosphate", what := "ferric orthophosphate, iron (III) phosphate, FePO4·xH2O, CAS Reg. No. 10045-86-0", quote := "Ferric phosphate (ferric orthophosphate, iron" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1301», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferric phosphate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1301», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1301», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferric phosphate as nutrient supplement in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1301», "a", some 0⟩], quote := "used in food as nutrient supplement" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1301», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1301», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3720», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use synthetic petroleum wax meeting § 172.888 where natural petroleum wax permitted", cond := ["synthetic petroleum wax meets § 172.888 definition and specifications"], refs := [⟨UsLaw.Cfr.T21.«s172.888», "", none⟩], quote := "Synthetic petroleum wax may be safely used" }] }],
+    worded := [none] }
 
-noncomputable def c_s184_1304 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1304»,
+noncomputable def c_s178_3725 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3725»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1304», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferric pyrophosphate", what := "iron (III) pyrophosphate, Fe4(P207)3·xH2O, CAS Reg. No. 10058-44-3", quote := "Ferric pyrophosphate (iron (III) pyrophosphate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1304», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferric pyrophosphate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1304», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1304», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferric pyrophosphate as nutrient supplement in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1304», "a", some 0⟩], quote := "used in food as a nutrient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1304», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1304», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3725», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use listed substances as pigment dispersants in food-contact materials", quote := "may be safely used as pigment dispersants" }] }],
+    worded := [none] }
 
-noncomputable def c_s184_1307 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1307»,
+noncomputable def c_s178_3730 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3730»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferric sulfate", what := "iron (III) sulfate, Fe2(SO4)3 CAS Reg. No. 10028-22-5", quote := "Ferric sulfate (iron (III) sulfate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferric sulfate", what := "make ferric sulfate of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1307», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferric sulfate as flavoring agent in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s184.1307», "a", some 0⟩], quote := "used in food as a flavoring" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1307», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3730», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use piperonyl butoxide with pyrethrins for insect control on food bags", cond := ["in compliance with 40 CFR 180.127 and 180.128"], refs := [⟨UsLaw.Cfr.T40.«s180.127», "", none⟩, ⟨UsLaw.Cfr.T40.«s180.128», "", none⟩], quote := "may be safely used for insect control" }] }],
+    worded := [none] }
 
-noncomputable def c_s184_1307a : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1307a»,
+noncomputable def c_s178_3740 : Coverage :=
+  { sec := UsLaw.Cfr.T21.«s178.3740»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307a», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferrous ascorbate", what := "CAS Reg. No. 24808-52-4 reaction product of ferrous hydroxide and ascorbic acid", quote := "Ferrous ascorbate (CAS Reg. No. 24808-52-4)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307a», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferrous ascorbate", what := "make ferrous ascorbate of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1307a», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307a», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferrous ascorbate as nutrient supplement in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1307a», "a", some 0⟩], quote := "used in food as a nutrient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307a», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1307a», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3740», "", none⟩, rules := [{ kind := .permission, who := "person", what := "use paragraph (b) substances as plasticizers in polymeric food-contact substances", refs := [⟨UsLaw.Cfr.T21.«s178.3740», "a", some 0⟩, ⟨UsLaw.Cfr.T21.«s178.3740», "b", some 1⟩, ⟨UsLaw.Cfr.T21.«s178.3740», "c", some 2⟩], quote := "may be safely used as plasticizers" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3740», "a", some 0⟩, rules := [{ kind := .prohibition, who := "person", what := "use quantity exceeding amount reasonably required for intended technical effect", quote := "shall not exceed the amount reasonably required" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3740», "b", some 1⟩, rules := [{ kind := .effect, who := "listed substances", what := "permitted for use as plasticizers subject to listed substance limitations", quote := "List of substances:" }] },
+      { loc := ⟨UsLaw.Cfr.T21.«s178.3740», "c", some 2⟩, rules := [{ kind := .duty, who := "person", what := "comply with specifications and limitations prescribed by applicable finished-article regulations", quote := "must comply with any specifications and limitations" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
-noncomputable def c_s184_1307b : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1307b»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307b», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferrous carbonate", what := "iron (II) carbonate, FeCO3, CAS Reg. No. 563-71-3", quote := "Ferrous carbonate (iron (II) carbonate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307b», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferrous carbonate", what := "make ferrous carbonate of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1307b», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307b», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferrous carbonate as nutrient supplement in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1307b», "a", some 0⟩], quote := "used in food as a nutrient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307b», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1307b», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1307c : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1307c»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307c», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferrous citrate", what := "iron (II) citrate, (C6H6FeO7), CAS Reg. No. 23383-11-1", quote := "Ferrous citrate (iron (II) citrate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307c», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferrous citrate", what := "make ferrous citrate of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1307c», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307c», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferrous citrate as nutrient supplement in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1307c», "a", some 0⟩], quote := "used in food as a nutrient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307c», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1307c», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1307d : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1307d»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307d», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferrous fumarate", what := "iron (II) fumarate, (C4H2FeO4), CAS Reg. No. 141-01-5", quote := "Ferrous fumarate (iron (II) fumarate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307d», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferrous fumarate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1307d», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307d», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferrous fumarate as nutrient supplement in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1307d», "a", some 0⟩], quote := "used in food as a nutrient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1307d», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1307d», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1308 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1308»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1308», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferrous gluconate", what := "iron (II) gluconate dihydrate, C12H22FeO14·2H2O, CAS Reg. No. 6047-12-7", quote := "Ferrous gluconate (iron (II) gluconate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1308», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferrous gluconate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1308», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1308», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferrous gluconate as nutrient supplement in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1308», "a", some 0⟩], quote := "used in food as a nutrient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1308», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1308», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1311 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1311»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1311», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferrous lactate", what := "iron (II) lactate, C6H10FeO6, CAS Reg. No. 5905-52-2", quote := "Ferrous lactate (iron (II) lactate" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1311», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferrous lactate", what := "meet specifications of Food Chemicals Codex, 4th ed. (1996)", refs := [⟨UsLaw.Cfr.T21.«s184.1311», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1311», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferrous lactate as nutrient supplement or ripe olive color fixative", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1311», "a", some 0⟩], quote := "used in food as a nutrient" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1311», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1311», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1315 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1315»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1315», "a", some 0⟩, rules := [{ kind := .definition, who := "Ferrous sulfate", what := "ferrous sulfate heptahydrate (FeSO4·7H2O) and ferrous sulfate (dried)", quote := "Ferrous sulfate heptahydrate (iron (II)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1315», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ferrous sulfate", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1315», "a", some 0⟩], quote := "meet the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1315», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use ferrous sulfate as nutrient supplement or processing aid under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Usc.T21.«s350a», "g", some 61⟩, ⟨UsLaw.Usc.T21.«s350a», "a/2", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1315», "a", some 0⟩], quote := "used in food as nutrient supplements" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1315», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1315», "c", some 2⟩], quote := "Prior sanctions for these ingredients different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1316 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1316»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1316», "a", some 0⟩, rules := [{ kind := .definition, who := "Ficin", what := "CAS Reg. No. 9001-33-6 enzyme preparation obtained from Ficus latex", quote := "Ficin (CAS Reg. No. 9001-33-6)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1316», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using ficin", what := "meet enzyme preparation requirements of Food Chemicals Codex (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1316», "a", some 0⟩], quote := "meets the general requirements and additional" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1316», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1316», "c/1", some 3⟩, rules := [{ kind := .permission, who := "a person", what := "use ficin as enzyme to hydrolyze proteins or polypeptides", refs := [⟨UsLaw.Cfr.T21.«s184.1316», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/9", some 72⟩, ⟨UsLaw.Cfr.T21.«s184.1316», "a", some 0⟩], quote := "used as an enzyme as defined" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1316», "c/2", some 4⟩, rules := [{ kind := .duty, who := "a person using ficin", what := "use ficin in food at levels not exceeding CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1316», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1316», "a", some 0⟩], quote := "used in food at levels not" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1317 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1317»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1317», "a", some 0⟩, rules := [{ kind := .definition, who := "Garlic and its derivatives", what := "fresh or dehydrated bulb or cloves of Allium sativum and derivatives", quote := "Garlic is the fresh or dehydrated" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1317», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using garlic oil", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1317», "a", some 0⟩], quote := "Garlic oil meets the specifications of" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1317», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use garlic and its derivatives as flavoring agents and adjuvants", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s184.1317», "a", some 0⟩], quote := "Garlic and its derivatives are used" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1317», "d", some 3⟩, rules := [{ kind := .duty, who := "a person using garlic or its derivatives", what := "use garlic and derivatives at levels not exceeding good manufacturing practice", refs := [⟨UsLaw.Cfr.T21.«s184.1317», "a", some 0⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1317», "e", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1317», "f", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1317», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1317», "d", some 3⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1318 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1318»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1318», "a", some 0⟩, rules := [{ kind := .definition, who := "Glucono delta-lactone", what := "C6H10O6, CAS Reg. No. 90-80-2, cyclic 1,5-intramolecular ester of D-gluconic acid", quote := "Glucono delta-lactone (C6H10O6, CAS Reg." }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1318», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using glucono delta-lactone", what := "meet specifications of Food Chemicals Codex, 3d Ed. (1981)", refs := [⟨UsLaw.Cfr.T21.«s184.1318», "a", some 0⟩], quote := "meets the specifications of the Food" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1318», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1318», "c/1", some 3⟩, rules := [{ kind := .permission, who := "a person", what := "use glucono delta-lactone as curing, pickling, leavening, pH control agent, sequestrant", refs := [⟨UsLaw.Cfr.T21.«s184.1318», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/5", some 68⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/17", some 80⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/23", some 86⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/26", some 89⟩, ⟨UsLaw.Cfr.T21.«s184.1318», "a", some 0⟩], quote := "used as a curing and pickling" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1318», "c/2", some 4⟩, rules := [{ kind := .duty, who := "a person using glucono delta-lactone", what := "use glucono delta-lactone at levels not exceeding CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1318», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1318», "a", some 0⟩], quote := "used at levels not to exceed" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1318», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1318», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s184.1318», "c/2", some 4⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1321 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1321»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1321», "a", some 0⟩, rules := [{ kind := .definition, who := "Corn gluten", what := "CAS Reg. No. 66071-96-3, principal protein component of corn endosperm", quote := "Corn gluten (CAS Reg. No. 66071-96-3)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1321», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using corn gluten", what := "make corn gluten of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1321», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1321», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1321», "c/1", some 3⟩, rules := [{ kind := .permission, who := "a person", what := "use corn gluten as nutrient supplement and texturizer", refs := [⟨UsLaw.Cfr.T21.«s184.1321», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩, ⟨UsLaw.Cfr.T21.«s184.1321», "a", some 0⟩], quote := "used as a nutrient supplement as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1321», "c/2", some 4⟩, rules := [{ kind := .duty, who := "a person using corn gluten", what := "use corn gluten in food at levels not exceeding CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1321», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1321», "a", some 0⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1321», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1321», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s184.1321», "c/2", some 4⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1322 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1322»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1322», "a", some 0⟩, rules := [{ kind := .definition, who := "Wheat gluten", what := "CAS Reg. No. 8002-80-0, principal protein component of wheat", quote := "Wheat gluten (CAS Reg. No. 8002-80-0)" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1322», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using wheat gluten", what := "make wheat gluten of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1322», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1322», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1322», "c/1", some 3⟩, rules := [{ kind := .permission, who := "a person", what := "use wheat gluten as dough strengthener, formulation aid, supplement, processing aid", refs := [⟨UsLaw.Cfr.T21.«s184.1322», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/6", some 69⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/20", some 83⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/24", some 87⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/28", some 91⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/30", some 93⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/32", some 95⟩, ⟨UsLaw.Cfr.T21.«s184.1322», "a", some 0⟩], quote := "used as a dough strengthener as" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1322», "c/2", some 4⟩, rules := [{ kind := .duty, who := "a person using wheat gluten", what := "use wheat gluten in food at levels not exceeding CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1322», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1322», "a", some 0⟩], quote := "used in food at levels not" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1322», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1322», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s184.1322», "c/2", some 4⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1323 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1323»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1323», "a", some 0⟩, rules := [{ kind := .definition, who := "Glyceryl monooleate", what := "esterification product of commercial oleic acid containing C21H40O4, CAS 25496-72-4", refs := [⟨UsLaw.Cfr.T21.«s172.862», "", none⟩], quote := "Glyceryl monooleate is prepared by esterification" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1323», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using glyceryl monooleate", what := "make glyceryl monooleate of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1323», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1323», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1323», "c/1", some 3⟩, rules := [{ kind := .permission, who := "a person", what := "use glyceryl monooleate as flavoring agent, adjuvant, solvent, and vehicle", refs := [⟨UsLaw.Cfr.T21.«s184.1323», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/12", some 75⟩, ⟨UsLaw.Cfr.T21.«s170.3», "o/27", some 90⟩, ⟨UsLaw.Cfr.T21.«s184.1323», "a", some 0⟩], quote := "used as a flavoring agent and" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1323», "c/2", some 4⟩, rules := [{ kind := .duty, who := "a person using glyceryl monooleate", what := "use glyceryl monooleate in specified foods at levels not exceeding CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1323», "c", some 2⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/1", some 20⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/3", some 22⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/6", some 25⟩, ⟨UsLaw.Cfr.T21.«s170.3», "n/29", some 48⟩, ⟨UsLaw.Cfr.T21.«s184.1323», "a", some 0⟩], quote := "used in the following foods at" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1323», "d", some 5⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established use do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1323», "c/1", some 3⟩, ⟨UsLaw.Cfr.T21.«s184.1323», "c/2", some 4⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s184_1324 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1324»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1324», "a", some 0⟩, rules := [{ kind := .definition, who := "Glyceryl monostearate", what := "mixture of glyceryl monostearate, glyceryl monopalmitate, and commercial stearic acid esters", quote := "Glyceryl monostearate, also known as monostearin" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1324», "b", some 1⟩, rules := [{ kind := .duty, who := "a person using glyceryl monostearate", what := "make glyceryl monostearate of a purity suitable for intended use", refs := [⟨UsLaw.Cfr.T21.«s184.1324», "a", some 0⟩], quote := "must be of a purity suitable" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1324», "c", some 2⟩, rules := [{ kind := .permission, who := "a person", what := "use glyceryl monostearate in food under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩, ⟨UsLaw.Cfr.T21.«s184.1324», "a", some 0⟩], quote := "used in food with no limitation" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1324», "d", some 3⟩, rules := [{ kind := .effect, who := "prior sanctions", what := "prior sanctions different from established uses do not exist or are waived", refs := [⟨UsLaw.Cfr.T21.«s184.1324», "c", some 2⟩], quote := "Prior sanctions for this ingredient different" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s184_1328 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1328»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "a", some 0⟩, rules := [{ kind := .definition, who := "Glyceryl behenate", what := "mixture of glyceryl esters of behenic acid", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "b/1", some 2⟩, rules := [{ kind := .duty, who := "glyceryl behenate", what := "meet specified percentages of monoglyceride, diglyceride, triglyceride, and fatty acids", refs := [⟨UsLaw.Cfr.T21.«s184.1328», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "b/2", some 3⟩, rules := [{ kind := .duty, who := "glyceryl behenate", what := "contain between 80 and 90 percent behenic acid", amt := "80% to 90%", refs := [⟨UsLaw.Cfr.T21.«s184.1328», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "b/3", some 4⟩, rules := [{ kind := .duty, who := "glyceryl behenate", what := "have acid value not more than 4", amt := "<= 4", refs := [⟨UsLaw.Cfr.T21.«s184.1328», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "b/4", some 5⟩, rules := [{ kind := .duty, who := "glyceryl behenate", what := "have saponification value between 145 and 165", amt := "145 to 165", refs := [⟨UsLaw.Cfr.T21.«s184.1328», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "b/5", some 6⟩, rules := [{ kind := .duty, who := "glyceryl behenate", what := "have iodine number not more than 3", amt := "<= 3", refs := [⟨UsLaw.Cfr.T21.«s184.1328», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "b/6", some 7⟩, rules := [{ kind := .duty, who := "glyceryl behenate", what := "contain heavy metals not more than 10 ppm", amt := "<= 10 ppm", refs := [⟨UsLaw.Cfr.T21.«s184.1328», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "c", some 8⟩, rules := [{ kind := .effect, who := "glyceryl behenate", what := "used in food with no limitation other than CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "c/1", some 9⟩, rules := [{ kind := .effect, who := "glyceryl behenate", what := "affirmed GRAS when used as formulation aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1328», "c/2", some 10⟩, rules := [{ kind := .permission, who := "food producer", what := "use ingredient in excipient formulations for tablets under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1328», "c", some 8⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s184_1329 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1329»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1329», "a", some 0⟩, rules := [{ kind := .definition, who := "Glyceryl palmitostearate", what := "mixture of mono-, di-, and triglyceryl esters", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1329», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1329», "b/1", some 2⟩, rules := [{ kind := .duty, who := "glyceryl palmitostearate", what := "consist of mono-, di-, and triglycerides of specified acids", refs := [⟨UsLaw.Cfr.T21.«s184.1329», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1329», "b/2", some 3⟩, rules := [{ kind := .duty, who := "glyceryl palmitostearate", what := "contain heavy metals not more than 10 ppm", amt := "<= 10 ppm", refs := [⟨UsLaw.Cfr.T21.«s184.1329», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1329», "c", some 4⟩, rules := [{ kind := .effect, who := "glyceryl palmitostearate", what := "used in food with no limitation other than CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1», "b/1", some 2⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1329», "c/1", some 5⟩, rules := [{ kind := .effect, who := "glyceryl palmitostearate", what := "affirmed GRAS when used as formulation aid", refs := [⟨UsLaw.Cfr.T21.«s170.3», "o/14", some 77⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1329», "c/2", some 6⟩, rules := [{ kind := .permission, who := "food producer", what := "use ingredient in excipient formulations for tablets under CGMP", refs := [⟨UsLaw.Cfr.T21.«s184.1329», "c", some 4⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s184_1330 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1330»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1330», "a", some 0⟩, rules := [{ kind := .definition, who := "Acacia (gum arabic)", what := "dried gummy exudate from trees of genus Acacia", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1330», "b", some 1⟩, rules := [{ kind := .duty, who := "acacia (gum arabic)", what := "meet specifications of Food Chemicals Codex 3d Ed.", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1330», "c", some 2⟩, rules := [{ kind := .duty, who := "food producer", what := "comply with maximum usage levels and functional uses for acacia", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1330», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1330», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanction", what := "does not exist or has been waived", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1333 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1333»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1333», "a", some 0⟩, rules := [{ kind := .definition, who := "Gum ghatti (Indian gum)", what := "exudate from wounds in bark of Anogeissus latifolia", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1333», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1333», "b/1", some 2⟩, rules := [{ kind := .duty, who := "gum ghatti", what := "meet vendor viscosity specification for 1-percent solution", refs := [⟨UsLaw.Cfr.T21.«s184.1333», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1333», "b/2", some 3⟩, rules := [{ kind := .duty, who := "gum ghatti", what := "contain arsenic not more than 3 ppm", amt := "<= 3 ppm", refs := [⟨UsLaw.Cfr.T21.«s184.1333», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1333», "ii", some 4⟩, rules := [{ kind := .duty, who := "gum ghatti", what := "meet specified limits for ash, heavy metals, drying, identity", refs := [⟨UsLaw.Cfr.T21.«s184.1333», "b", some 1⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1339 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1339»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1339», "a", some 0⟩, rules := [{ kind := .definition, who := "Guar gum", what := "natural substance from maceration of guar plant seed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1339», "b", some 1⟩, rules := [{ kind := .duty, who := "guar gum", what := "meet specifications of Food Chemicals Codex 3d Ed.", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1339», "c", some 2⟩, rules := [{ kind := .duty, who := "food producer", what := "comply with maximum usage levels and functional uses for guar", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1339», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1339», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanction", what := "does not exist or has been waived", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s184_1343 : Coverage :=
-  { sec := UsLaw.Cfr.T21.«s184.1343»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1343», "a", some 0⟩, rules := [{ kind := .definition, who := "Locust (carob) bean gum", what := "macerated endosperm of locust bean tree seed", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1343», "b", some 1⟩, rules := [{ kind := .duty, who := "locust (carob) bean gum", what := "meet specifications of Food Chemicals Codex 3d Ed.", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1343», "c", some 2⟩, rules := [{ kind := .duty, who := "food producer", what := "comply with maximum usage levels and functional uses for locust gum", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1343», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T21.«s184.1343», "e", some 4⟩, rules := [{ kind := .effect, who := "prior sanction", what := "does not exist or has been waived", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def all : List Coverage := [c_s182_6789, c_s182_6810, c_s182_70, c_s182_7255, c_s182_8013, c_s182_8159, c_s182_8217, c_s182_8223, c_s182_8250, c_s182_8252, c_s182_8778, c_s182_8890, c_s182_8892, c_s182_8985, c_s182_8988, c_s182_8991, c_s182_8994, c_s182_8997, c_s182_90, c_s182_99, c_s184_1, c_s184_1005, c_s184_1007, c_s184_1009, c_s184_1011, c_s184_1012, c_s184_1021, c_s184_1024, c_s184_1025, c_s184_1027, c_s184_1033, c_s184_1034, c_s184_1061, c_s184_1063, c_s184_1065, c_s184_1069, c_s184_1077, c_s184_1081, c_s184_1090, c_s184_1091, c_s184_1095, c_s184_1097, c_s184_1099, c_s184_1101, c_s184_1115, c_s184_1120, c_s184_1121, c_s184_1133, c_s184_1135, c_s184_1137, c_s184_1138, c_s184_1139, c_s184_1140, c_s184_1141a, c_s184_1141b, c_s184_1143, c_s184_1148, c_s184_1150, c_s184_1155, c_s184_1157, c_s184_1165, c_s184_1185, c_s184_1187, c_s184_1191, c_s184_1193, c_s184_1195, c_s184_1199, c_s184_1201, c_s184_1205, c_s184_1206, c_s184_1207, c_s184_1210, c_s184_1212, c_s184_1221, c_s184_1229, c_s184_1230, c_s184_1240, c_s184_1245, c_s184_1250, c_s184_1257, c_s184_1259, c_s184_1260, c_s184_1261, c_s184_1262, c_s184_1265, c_s184_1271, c_s184_1272, c_s184_1277, c_s184_1278, c_s184_1282, c_p201_app_Appendix_A_to_Part_201, c_s184_1287, c_s184_1293, c_s184_1295, c_s184_1296, c_s184_1297, c_s184_1298, c_s184_1301, c_s184_1304, c_s184_1307, c_s184_1307a, c_s184_1307b, c_s184_1307c, c_s184_1307d, c_s184_1308, c_s184_1311, c_s184_1315, c_s184_1316, c_s184_1317, c_s184_1318, c_s184_1321, c_s184_1322, c_s184_1323, c_s184_1324, c_s184_1328, c_s184_1329, c_s184_1330, c_s184_1333, c_s184_1339, c_s184_1343]
+noncomputable def all : List Coverage := [c_s177_1020, c_s177_1030, c_s177_1040, c_s177_1050, c_s177_1060, c_s177_1200, c_s177_1210, c_s177_1211, c_s177_1240, c_s177_1310, c_s177_1312, c_s177_1315, c_s177_1320, c_s177_1330, c_s177_1340, c_s177_1345, c_s177_1350, c_s177_1360, c_s177_1380, c_s177_1390, c_s177_1395, c_s177_1400, c_s177_1420, c_s177_1430, c_s177_1440, c_s177_1460, c_s177_1480, c_s177_1500, c_s177_1520, c_s177_1550, c_s177_1555, c_s177_1556, c_s177_1560, c_s177_1570, c_s177_1580, c_s177_1585, c_s177_1590, c_s177_1595, c_s177_1600, c_s177_1610, c_s177_1615, c_s177_1620, c_s177_1630, c_s177_1632, c_s177_1635, c_s177_1637, c_s177_1640, c_s177_1650, c_s177_1655, c_s177_1660, c_s177_1670, c_s177_1680, c_s177_1810, c_s177_1820, c_s177_1830, c_s177_1850, c_s177_1900, c_s177_1950, c_s177_1960, c_s177_1970, c_s177_1980, c_s177_1990, c_s177_2000, c_s177_2210, c_s177_2250, c_s177_2260, c_s177_2280, c_s177_2355, c_s177_2400, c_s177_2410, c_s177_2415, c_s177_2420, c_s177_2430, c_s177_2440, c_s177_2450, c_s177_2460, c_s177_2465, c_s177_2470, c_s177_2480, c_s177_2490, c_s177_2500, c_s177_2510, c_s177_2550, c_s177_2600, c_s177_2710, c_s177_2800, c_s177_2910, c_s178_1005, c_s178_1010, c_s178_2010, c_s178_2550, c_s178_2650, c_s178_3010, c_s178_3120, c_s178_3125, c_s178_3130, c_s178_3280, c_s178_3290, c_s178_3295, c_s178_3297, c_s178_3300, c_s178_3400, c_s178_3450, c_s178_3480, c_s178_3500, c_s178_3505, c_s178_3520, c_s178_3530, c_s178_3570, c_s178_3600, c_s178_3610, c_s178_3620, c_s178_3650, c_s178_3690, c_s178_3700, c_s178_3710, c_s178_3720, c_s178_3725, c_s178_3730, c_s178_3740]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s182_6789, c_s182_6810, c_s182_70, c_s182_7255, c_s182_8013, c_s182_8159, c_s182_8217, c_s182_8223, c_s182_8250, c_s182_8252, c_s182_8778, c_s182_8890, c_s182_8892, c_s182_8985, c_s182_8988, c_s182_8991, c_s182_8994, c_s182_8997, c_s182_90, c_s182_99, c_s184_1, c_s184_1005, c_s184_1007, c_s184_1009, c_s184_1011, c_s184_1012, c_s184_1021, c_s184_1024, c_s184_1025, c_s184_1027, c_s184_1033, c_s184_1034, c_s184_1061, c_s184_1063, c_s184_1065, c_s184_1069, c_s184_1077, c_s184_1081, c_s184_1090, c_s184_1091, c_s184_1095, c_s184_1097, c_s184_1099, c_s184_1101, c_s184_1115, c_s184_1120, c_s184_1121, c_s184_1133, c_s184_1135, c_s184_1137, c_s184_1138, c_s184_1139, c_s184_1140, c_s184_1141a, c_s184_1141b, c_s184_1143, c_s184_1148, c_s184_1150, c_s184_1155, c_s184_1157, c_s184_1165, c_s184_1185, c_s184_1187, c_s184_1191, c_s184_1193, c_s184_1195].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s184_1199, c_s184_1201, c_s184_1205, c_s184_1206, c_s184_1207, c_s184_1210, c_s184_1212, c_s184_1221, c_s184_1229, c_s184_1230, c_s184_1240, c_s184_1245, c_s184_1250, c_s184_1257, c_s184_1259, c_s184_1260, c_s184_1261, c_s184_1262, c_s184_1265, c_s184_1271, c_s184_1272, c_s184_1277, c_s184_1278, c_s184_1282, c_p201_app_Appendix_A_to_Part_201, c_s184_1287, c_s184_1293, c_s184_1295, c_s184_1296, c_s184_1297, c_s184_1298, c_s184_1301, c_s184_1304, c_s184_1307, c_s184_1307a, c_s184_1307b, c_s184_1307c, c_s184_1307d, c_s184_1308, c_s184_1311, c_s184_1315, c_s184_1316, c_s184_1317, c_s184_1318, c_s184_1321, c_s184_1322, c_s184_1323, c_s184_1324, c_s184_1328, c_s184_1329, c_s184_1330, c_s184_1333, c_s184_1339, c_s184_1343].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s177_1020, c_s177_1030, c_s177_1040, c_s177_1050, c_s177_1060, c_s177_1200, c_s177_1210, c_s177_1211, c_s177_1240, c_s177_1310, c_s177_1312, c_s177_1315, c_s177_1320, c_s177_1330, c_s177_1340, c_s177_1345, c_s177_1350, c_s177_1360, c_s177_1380, c_s177_1390, c_s177_1395, c_s177_1400, c_s177_1420, c_s177_1430, c_s177_1440, c_s177_1460, c_s177_1480, c_s177_1500, c_s177_1520].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s177_1550, c_s177_1555, c_s177_1556, c_s177_1560, c_s177_1570, c_s177_1580, c_s177_1585, c_s177_1590, c_s177_1595, c_s177_1600, c_s177_1610, c_s177_1615, c_s177_1620, c_s177_1630, c_s177_1632, c_s177_1635, c_s177_1637, c_s177_1640, c_s177_1650, c_s177_1655, c_s177_1660, c_s177_1670, c_s177_1680, c_s177_1810, c_s177_1820, c_s177_1830, c_s177_1850, c_s177_1900, c_s177_1950, c_s177_1960, c_s177_1970, c_s177_1980, c_s177_1990, c_s177_2000, c_s177_2210].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok2 : [c_s177_2250, c_s177_2260, c_s177_2280, c_s177_2355, c_s177_2400, c_s177_2410, c_s177_2415, c_s177_2420, c_s177_2430, c_s177_2440, c_s177_2450, c_s177_2460, c_s177_2465, c_s177_2470, c_s177_2480, c_s177_2490, c_s177_2500, c_s177_2510, c_s177_2550, c_s177_2600, c_s177_2710, c_s177_2800, c_s177_2910, c_s178_1005, c_s178_1010].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok3 : [c_s178_2010, c_s178_2550, c_s178_2650, c_s178_3010, c_s178_3120, c_s178_3125, c_s178_3130, c_s178_3280, c_s178_3290, c_s178_3295, c_s178_3297, c_s178_3300, c_s178_3400, c_s178_3450, c_s178_3480, c_s178_3500, c_s178_3505, c_s178_3520, c_s178_3530, c_s178_3570, c_s178_3600, c_s178_3610, c_s178_3620, c_s178_3650, c_s178_3690, c_s178_3700, c_s178_3710, c_s178_3720, c_s178_3725, c_s178_3730, c_s178_3740].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T21.N64

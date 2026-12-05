@@ -1,8 +1,241 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Cfr.T47.S6
+import UsLaw.Cfr.T47.S7
 
 namespace UsLaw.Rules.Cfr.T47.N31
 open UsLaw
+
+noncomputable def c_s32_2212 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2212»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2212», "a", some 0⟩, rules := [{ kind := .duty, who := "Account 2212", what := "include original cost of stored program control digital switches and equipment", quote := "This account shall include the original" },
+        { kind := .duty, who := "carrier", what := "maintain digital electronic switching equipment investment in specified subaccounts", refs := [⟨UsLaw.Cfr.T47.«s32.2212», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.2212», "c", some 2⟩], quote := "The investment in digital electronic switching" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2212», "b", some 1⟩, rules := [{ kind := .duty, who := "Subaccount 2212.1 Circuit", what := "include original cost of circuit-switching digital electronic equipment", quote := "This subaccount 2212.1 Circuit shall" },
+        { kind := .definition, who := "Circuit switching", what := "method of routing traffic establishing connection between stations until released", quote := "Circuit switching is a method of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2212», "c", some 2⟩, rules := [{ kind := .duty, who := "Subaccount 2212.2 Packet", what := "include original cost of packet-switching digital electronic equipment", quote := "This subaccount 2212.2 Packet shall" },
+        { kind := .definition, who := "Packet switching", what := "process of routing and transferring information by addressed packets", quote := "Packet switching is the process of" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2212», "d", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "record dual-use digital switching equipment based upon predominant use", refs := [⟨UsLaw.Cfr.T47.«s32.2212», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.2212», "c", some 2⟩], quote := "Digital electronic switching equipment used to" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2212», "e", some 4⟩, rules := [{ kind := .effect, who := "switching plant", what := "excludes operator assistance switchboards and integral equipment", quote := "Switching plant excludes switchboards which" },
+        { kind := .duty, who := "carrier", what := "classify specified recording and private line switchboard equipment to served switch", quote := "such equipment shall be classified to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s32_2220 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2220», "a", some 0⟩, rules := [{ kind := .duty, who := "Account 2220", what := "include original cost of equipment assisting subscribers and operator call completion", quote := "This account shall include the original" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2220», "b", some 1⟩, rules := [{ kind := .prohibition, who := "Account 2220", what := "include equipment used solely for calling number recording or special switchboards", quote := "This account does not include equipment" },
+        { kind := .duty, who := "carrier", what := "classify excluded recording equipment and switchboards to switch served", quote := "such equipment shall be classfied to" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s32_2230 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2230», "", none⟩, rules := [{ kind := .duty, who := "companies", what := "record original cost of radio systems and circuit equipment in Account 2230", quote := "This account shall be used by" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_2231 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2231»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2231», "a", some 0⟩, rules := [{ kind := .duty, who := "Account 2231", what := "include original cost of radio transmitters, receivers, satellite interests, and earth stations", quote := "This account shall include the original" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2231», "b", some 1⟩, rules := [{ kind := .duty, who := "Account 2231", what := "include original cost of radio equipment used for radio communication channels", quote := "This account shall also include the" },
+        { kind := .definition, who := "Radio equipment", what := "equipment used for generation, amplification, propagation, reception, modulation, demodulation of radio waves", quote := "Radio equipment is that equipment which" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s32_2232 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2232»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2232», "a", some 0⟩, rules := [{ kind := .duty, who := "Account 2232", what := "include original cost of circuit equipment reducing pairs and carrier systems", quote := "This account shall include the original" },
+        { kind := .duty, who := "carrier", what := "maintain circuit equipment investment in specified subaccounts", refs := [⟨UsLaw.Cfr.T47.«s32.2232», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.2232», "c", some 2⟩], quote := "The investment in circuit equipment shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2232», "b", some 1⟩, rules := [{ kind := .duty, who := "Subaccount 2232.1 Electronic", what := "include original cost of electronic circuit equipment", quote := "This subaccount 2232.1 Electronic shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2232», "c", some 2⟩, rules := [{ kind := .duty, who := "Subaccount 2232.2 Optical", what := "include original cost of optical circuit equipment", quote := "This subaccount 2232.2 Optical shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2232», "d", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "categorize signal-converting circuit equipment as electronic", quote := "Circuit equipment that converts electronic signals" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2232», "e", some 4⟩, rules := [{ kind := .prohibition, who := "Account 2232", what := "include Account 2231.2 equipment or integral components of other accounts' units", refs := [⟨UsLaw.Cfr.T47.«s32.2231», "", none⟩], quote := "This account excludes carrier and auxiliary" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2232», "f", some 5⟩, rules := [{ kind := .duty, who := "company", what := "maintain digital and analog subsidiary record categories and report per part 43", quote := "Subsidiary record categories shall be maintained" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s32_23 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.23», "a", some 0⟩, rules := [{ kind := .effect, who := "activities", what := "are classified as regulated or nonregulated for accounting purposes", quote := "activities (other than incidental activities) never" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.23», "b", some 1⟩, rules := [{ kind := .duty, who := "carriers", what := "account for separate nonregulated activities on separate set of books", refs := [⟨UsLaw.Cfr.T47.«s32.1406», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7990», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.27», "", none⟩], quote := "carriers shall account for these activities" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.23», "c", some 2⟩, rules := [{ kind := .duty, who := "carriers", what := "account for joint/common nonregulated activities in prescribed operating accounts", refs := [⟨UsLaw.Cfr.T47.«s32.4999», "l", some 16⟩], quote := "carriers shall account for these activities" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s32_2310 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2310», "", none⟩, rules := [{ kind := .duty, who := "companies", what := "record original cost of information origination/termination equipment in Account 2310", quote := "This account shall be used by" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_2311 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2311»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2311», "a", some 0⟩, rules := [{ kind := .duty, who := "Account 2311", what := "include original cost of station apparatus installed for customer use", quote := "This account shall include the original" },
+        { kind := .duty, who := "carrier", what := "retain items in Account 2311 until disposed of or inclusion elsewhere warranted", quote := "Items included in this account shall" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2311», "b", some 1⟩, rules := [{ kind := .duty, who := "company", what := "prepare station apparatus disposition unit list for Account 2311", quote := "Each company shall prepare a list" },
+        { kind := .duty, who := "company", what := "credit Account 2311 and charge Account 3100 upon apparatus disposition", quote := "the cost of which when finally" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2311», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "charge cost of intrabuilding cable distribution points to Account 2426", refs := [⟨UsLaw.Cfr.T47.«s32.2426», "", none⟩], quote := "The cost of cross-connection boxes, distributing" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2311», "d", some 3⟩, rules := [{ kind := .duty, who := "carrier", what := "include central office operator headsets and test sets in appropriate specified accounts", refs := [⟨UsLaw.Cfr.T47.«s32.2114», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.2220», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.2341», "", none⟩], quote := "Operator head sets and transmitters in" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2311», "e", some 4⟩, rules := [{ kind := .duty, who := "carrier", what := "include official use station apparatus in Account 2123", refs := [⟨UsLaw.Cfr.T47.«s32.2123», "", none⟩], quote := "Station apparatus for company official use" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2311», "f", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "perform periodic asset verification of station apparatus stock under GAAP", quote := "Periodic asset verification, as prescribed by" },
+        { kind := .duty, who := "carrier", what := "compare verified station apparatus items against control records and adjust Account 3100", quote := "The number of such station apparatus" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2311», "g", some 6⟩, rules := [{ kind := .duty, who := "carrier", what := "exclude contingent stock apparatus from Account 2311 and include in Account 1220", refs := [⟨UsLaw.Cfr.T47.«s32.1220», "", none⟩], quote := "Items of station apparatus in stock" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2311», "h", some 7⟩, rules := [{ kind := .definition, who := "Embedded CPE", what := "equipment or inventory tariffed or subject to jurisdictional separations as of January 1, 1983", when := "as of January 1, 1983", quote := "Embedded CPE is that equipment or" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s32_2341 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2341»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2341», "a", some 0⟩, rules := [{ kind := .duty, who := "Account 2341", what := "include original cost of specified manual and dial private branch exchanges", refs := [⟨UsLaw.Cfr.T47.«s32.2311», "", none⟩], quote := "This account shall include the original" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2341», "b", some 1⟩, rules := [{ kind := .duty, who := "carrier", what := "charge cost of intrabuilding network cables and distribution frames to Account 2426", refs := [⟨UsLaw.Cfr.T47.«s32.2426», "", none⟩], quote := "The cost of intrabuilding network" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2341», "c", some 2⟩, rules := [{ kind := .duty, who := "carrier", what := "charge cost of outside plant used with intrabuilding cable to outside plant accounts", quote := "The cost of outside plant, whether" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2341», "d", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2341», "f", some 5⟩, rules := [{ kind := .duty, who := "carrier", what := "include company official use private branch exchanges in Account 2123", refs := [⟨UsLaw.Cfr.T47.«s32.2123», "", none⟩], quote := "Private branch exchanges for company official" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2341», "g", some 6⟩, rules := [{ kind := .definition, who := "Embedded CPE", what := "equipment or inventory tariffed or subject to jurisdictional separations as of January 1, 1983", when := "as of January 1, 1983", quote := "Embedded CPE is that equipment or" },
+        { kind := .duty, who := "carrier", what := "include large private branch exchange equipment inventories in Account 1220", refs := [⟨UsLaw.Cfr.T47.«s32.1220», "", none⟩], quote := "Inventories of large private branch exchanges" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 5, some 6] }
+
+noncomputable def c_s32_2351 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2351»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2351», "a", some 0⟩, rules := [{ kind := .duty, who := "Account 2351", what := "include original cost of public pay, coinless, and credit card telephones", quote := "This account shall include the original" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2351», "b", some 1⟩, rules := [{ kind := .duty, who := "Account 2351", what := "include original cost of public telephone operating spares", amt := "<=6 months supply", quote := "This account shall also include the" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2351», "c", some 2⟩, rules := [{ kind := .prohibition, who := "carrier", what := "include installation labor and minor materials costs in public telephone original cost", quote := "The original cost of installing public" },
+        { kind := .duty, who := "carrier", what := "charge installation, replacement, and removal labor and materials costs to Account 6351", refs := [⟨UsLaw.Cfr.T47.«s32.6351», "", none⟩], quote := "These costs as well as the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s32_2362 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2362»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2362», "a", some 0⟩, rules := [{ kind := .duty, who := "Account 2362", what := "include original cost of other non-CPE terminal equipment", quote := "This account shall include the original" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2362», "b", some 1⟩, rules := [{ kind := .duty, who := "company", what := "prepare list of retirement units for Account 2362", quote := "Each company shall prepare a list" },
+        { kind := .duty, who := "company", what := "credit Account 2362 and charge Account 3100 when unit finally disposed of", refs := [⟨UsLaw.Cfr.T47.«s32.3100», "", none⟩], quote := "the cost of which when finally" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s32_24 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.24», "a", some 0⟩, rules := [{ kind := .duty, who := "companies", what := "record liability and charge expense for compensated absences when earned", quote := "Companies shall record a liability and" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.24», "b", some 1⟩, rules := [{ kind := .duty, who := "companies", what := "record unrecorded compensated absences in Account 4130 and amortize over 10 years", quote := "liability shall be recorded in Account" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.24», "c", some 2⟩, rules := [{ kind := .duty, who := "companies", what := "maintain records showing no more than 10 percent amortized annually", quote := "Records shall be maintained so as" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s32_2410 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2410», "", none⟩, rules := [{ kind := .duty, who := "companies", what := "record original cost of cable and wire facilities in Account 2410", quote := "This account shall be used by" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_2411 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2411»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2411», "", none⟩, rules := [{ kind := .duty, who := "Account 2411", what := "include original cost of poles, crossarms, non-building towers, and route clearing", quote := "This account shall include the original" },
+        { kind := .prohibition, who := "Account 2411", what := "include cost of maintaining previously cleared routes", quote := "but shall exclude the cost of" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_2421 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2421»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2421», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 2421", what := "include original cost of aerial cable, drop and block wires, construction materials", quote := "This account shall include the original cost" },
+        { kind := .duty, who := "companies", what := "maintain subsidiary record categories for nonmetallic and metallic aerial cable", refs := [⟨UsLaw.Cfr.T47.«s32.2421», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.2421», "a/2", some 2⟩], quote := "Subsidiary record categories, as defined below" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2421», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Account 2421 nonmetallic cable subsidiary record category", what := "include original cost of optical fiber cable and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2421», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Account 2421 metallic cable subsidiary record category", what := "include original cost of conductor cable, wire, and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2421», "b", some 3⟩, rules := [{ kind := .effect, who := "cable and wire construction account", what := "include cost of permits and privileges for construction of facilities", quote := "The cost of permits and privileges" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s32_2422 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2422»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2422», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 2422", what := "include original cost of underground cable in conduit and construction material", quote := "This account shall include the original cost" },
+        { kind := .duty, who := "companies", what := "maintain subsidiary record categories for nonmetallic and metallic underground cable", refs := [⟨UsLaw.Cfr.T47.«s32.2422», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.2422», "a/2", some 2⟩], quote := "Subsidiary record categories, as defined below" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2422», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Account 2422 nonmetallic cable subsidiary record category", what := "include original cost of optical fiber cable and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2422», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Account 2422 metallic cable subsidiary record category", what := "include original cost of conductor cable, wire, and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2422», "b", some 3⟩, rules := [{ kind := .effect, who := "cable and wire construction account", what := "include cost of manhole pumping, cleaning manholes/ducts, permits, and privileges", quote := "The cost of pumping water out" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2422», "c", some 4⟩, rules := [{ kind := .effect, who := "Account 2423", what := "include cost of drop and block wires served by underground cable", refs := [⟨UsLaw.Cfr.T47.«s32.2423», "", none⟩], quote := "The cost of drop and block" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2422», "d", some 5⟩, rules := [{ kind := .effect, who := "central office equipment switching, transmission, or operations asset account", what := "include cost of cables leading from main distributing frame to central office", quote := "The cost of cables leading from" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s32_2423 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2423»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2423», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 2423", what := "include original cost of buried cable and other plant construction material", quote := "This account shall include the original cost" },
+        { kind := .effect, who := "Account 2423", what := "include trenching and burying cable in conduit not in Account 2441", refs := [⟨UsLaw.Cfr.T47.«s32.2441», "", none⟩], quote := "This account shall also include the cost" },
+        { kind := .duty, who := "companies", what := "maintain subsidiary record categories for nonmetallic and metallic buried cable", refs := [⟨UsLaw.Cfr.T47.«s32.2423», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.2423», "a/2", some 2⟩], quote := "Subsidiary record categories, as defined below" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2423», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Account 2423 nonmetallic cable subsidiary record category", what := "include original cost of optical fiber cable and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2423», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Account 2423 metallic cable subsidiary record category", what := "include original cost of conductor cable, wire, and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2423», "b", some 3⟩, rules := [{ kind := .effect, who := "cable and wire construction account", what := "include cost of manhole pumping, cleaning manholes/ducts, permits, and privileges", quote := "The cost of pumping water out" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s32_2424 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2424»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2424», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 2424", what := "include original cost of submarine and deep sea cable and construction material", quote := "This account shall include the original cost" },
+        { kind := .duty, who := "companies", what := "maintain subsidiary record categories for nonmetallic and metallic submarine/deep sea cable", refs := [⟨UsLaw.Cfr.T47.«s32.2424», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.2424», "a/2", some 2⟩], quote := "Subsidiary record categories, as defined below" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2424», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Account 2424 nonmetallic cable subsidiary record category", what := "include original cost of optical fiber cable and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2424», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Account 2424 metallic cable subsidiary record category", what := "include original cost of conductor cable, wire, and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2424», "b", some 3⟩, rules := [{ kind := .effect, who := "cable and wire construction account", what := "include cost of permits and privileges for construction of facilities", quote := "The cost of permits and privileges" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s32_2426 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2426»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2426», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 2426", what := "include original cost of cables and wires inside subscribers' buildings or premises", quote := "This account shall include the original cost" },
+        { kind := .duty, who := "companies", what := "maintain subsidiary record categories for nonmetallic and metallic intrabuilding cable", refs := [⟨UsLaw.Cfr.T47.«s32.2426», "a/1", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.2426», "a/2", some 2⟩], quote := "Subsidiary record categories, as defined below" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2426», "a/1", some 1⟩, rules := [{ kind := .effect, who := "Account 2426 nonmetallic cable subsidiary record category", what := "include original cost of optical fiber cable and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2426», "a/2", some 2⟩, rules := [{ kind := .effect, who := "Account 2426 metallic cable subsidiary record category", what := "include original cost of conductor cable, wire, and associated construction material", quote := "This subsidiary record category shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2426», "b", some 3⟩, rules := [{ kind := .effect, who := "cable and wire construction account", what := "include cost of manhole pumping, cleaning manholes/ducts, permits, and privileges", quote := "The cost of pumping water out" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2426», "c", some 4⟩, rules := [{ kind := .effect, who := "Account 2426", what := "exclude network terminating wire and wires from demarcation point to subscriber stations", quote := "Intrabuilding network cable does not include" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s32_2431 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2431»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2431», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 2431", what := "include original cost of bare line wire and plant construction material", quote := "This account shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2431», "b", some 1⟩, rules := [{ kind := .effect, who := "cable and wire construction account", what := "include cost of permits and privileges for construction of facilities", quote := "The cost of permits and privileges" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2431», "c", some 2⟩, rules := [{ kind := .effect, who := "Account 2421", what := "include cost of drop and block wires served by aerial wire", refs := [⟨UsLaw.Cfr.T47.«s32.2421», "", none⟩], quote := "The cost of drop and block" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s32_2441 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2441»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2441», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 2441", what := "include original cost of reusable conduit, trench opening, and necessary repaving", quote := "This account shall include the original cost" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2441», "b", some 1⟩, rules := [{ kind := .effect, who := "cable and wire construction account", what := "include cost of manhole pumping, cleaning manholes/ducts, permits, and privileges", quote := "The cost of pumping water out" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2441», "c", some 2⟩, rules := [{ kind := .effect, who := "Account 2423", what := "include cost of protective covering for buried cable", exc := ["protective covering is reusable in place"], refs := [⟨UsLaw.Cfr.T47.«s32.2423», "", none⟩], quote := "The cost of protective covering for" },
+        { kind := .duty, who := "companies", what := "include protective covering amounts in appropriate buried cable subsidiary record category", exc := ["protective covering is reusable in place"], refs := [⟨UsLaw.Cfr.T47.«s32.2423», "", none⟩], quote := "The amounts thus charged shall be" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2441», "d", some 3⟩, rules := [{ kind := .effect, who := "Account 2421 or Account 2423", what := "include cost of pipes or protective covering for underground drop/block wires", refs := [⟨UsLaw.Cfr.T47.«s32.2421», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.2423», "", none⟩], quote := "The cost of pipes or other" },
+        { kind := .duty, who := "companies", what := "include underground drop/block wire protective covering in appropriate subsidiary record category", refs := [⟨UsLaw.Cfr.T47.«s32.2421», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.2423», "", none⟩], quote := "The amounts thus charged shall be" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s32_25 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.25», "", none⟩, rules := [{ kind := .permission, who := "company", what := "record extraordinary items, prior period adjustments, and contingent liabilities without approval", quote := "may be recorded in the company's" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_26 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.26»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.26», "a", some 0⟩, rules := [{ kind := .permission, who := "companies", what := "abide by GAAP materiality standards when implementing system of accounts", exc := ["paragraph (b) applies"], refs := [⟨UsLaw.Cfr.T47.«s32.26», "b", some 1⟩], quote := "companies may abide by the materiality" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.26», "b", some 1⟩, rules := [{ kind := .duty, who := "High-Cost Loop Support recipients", what := "determine materiality consistent with Auditing Standards Board guidelines", quote := "materiality shall be determined consistent with" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s32_2680 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2680»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2680», "", none⟩, rules := [{ kind := .duty, who := "companies", what := "record finance leased property amounts and Accounts 2681/2682 leasehold improvements in Account 2680", refs := [⟨UsLaw.Cfr.T47.«s32.2681», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.2682», "", none⟩], quote := "This account shall be used by" }] }],
+    worded := [none] }
+
+noncomputable def c_s32_2681 : Coverage :=
+  { sec := UsLaw.Cfr.T47.«s32.2681»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2681», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2681», "a/1", some 1⟩, rules := [{ kind := .definition, who := "finance lease", what := "lease under which ownership of leased property transfers to lessee by term end", quote := "ownership of the leased property is" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2681», "a/2", some 2⟩, rules := [{ kind := .definition, who := "finance lease", what := "lease containing a bargain purchase option", quote := "The lease contains a bargain purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2681», "a/3", some 3⟩, rules := [{ kind := .definition, who := "finance lease", what := "lease whose term is 75 percent or more of property's useful life", exc := ["lease term begins within last 25% of economic life"], quote := "The lease term is substantially" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2681», "a/4", some 4⟩, rules := [{ kind := .definition, who := "finance lease", what := "lease where inception PV of minimum lease payments exceeds 90% fair value", exc := ["lease term begins within last 25% of economic life"], quote := "the present value of the minimum" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2681», "b", some 5⟩, rules := [{ kind := .definition, who := "operating lease", what := "any lease other than a finance lease", quote := "All other leases are operating leases" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.2681», "c", some 6⟩, rules := [{ kind := .effect, who := "Account 2681", what := "inception recorded amount equals original cost or present value of minimum payments", quote := "The amounts recorded in this account" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
 noncomputable def c_s32_2682 : Coverage :=
   { sec := UsLaw.Cfr.T47.«s32.2682»,
@@ -323,8 +556,8 @@ noncomputable def c_s32_4999 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "g/2", some 8⟩, rules := [{ kind := .effect, who := "system of accounts", what := "comprise revenue section of six major groups", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "g/3", some 9⟩, rules := [{ kind := .duty, who := "company", what := "maintain accounts subject to section 32.13 conditions", refs := [⟨UsLaw.Cfr.T47.«s32.13», "", none⟩], quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "h", some 10⟩, rules := [{ kind := .effect, who := "Local Network Services revenues", what := "include revenues from basic service area operations", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "h/i/1", some 12⟩, rules := [{ kind := .effect, who := "Network Access revenues", what := "include exchange access services revenues to carriers or users", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "h/i/2", some 13⟩, rules := [{ kind := .effect, who := "billing and collections service", what := "include in Miscellaneous Revenues Group", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "i/1", some 12⟩, rules := [{ kind := .effect, who := "Network Access revenues", what := "include exchange access services revenues to carriers or users", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "i/2", some 13⟩, rules := [{ kind := .effect, who := "billing and collections service", what := "include in Miscellaneous Revenues Group", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "j", some 14⟩, rules := [{ kind := .effect, who := "Long Distance Network Service revenues", what := "include revenues from services beyond basic service area", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "k", some 15⟩, rules := [{ kind := .effect, who := "Miscellaneous revenues", what := "include regulated products and incidental operating revenues", quote := "" }] },
       { loc := ⟨UsLaw.Cfr.T47.«s32.4999», "l", some 16⟩, rules := [{ kind := .duty, who := "company", what := "use nonregulated revenue account for certain nonregulated operations", refs := [⟨UsLaw.Cfr.T47.«s32.23», "c", some 2⟩], quote := "" }] },
@@ -781,311 +1014,9 @@ noncomputable def c_s32_6610 : Coverage :=
       { loc := ⟨UsLaw.Cfr.T47.«s32.6610», "", none⟩, rules := [{ kind := .duty, who := "companies", what := "use Account 6610 for expenses detailed in Accounts 6611 through 6613", quote := "Companies shall use this account for" }] }],
     worded := [none] }
 
-noncomputable def c_s32_6611 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6611»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6611», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6611», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 6611", what := "includes costs of administrative activities related to marketing products and services", quote := "Costs incurred in performing administrative activities" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6611», "b", some 1⟩, rules := [{ kind := .effect, who := "Account 6611", what := "includes costs incurred in selling products and services", quote := "Costs incurred in selling products and" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s32_6613 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6613»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6613», "", none⟩, rules := [{ kind := .effect, who := "Account 6613", what := "includes costs of promotional strategies, excluding nonproduct-related advertising", quote := "This account shall include costs incurred" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_6620 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6620»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6620», "", none⟩, rules := [{ kind := .duty, who := "companies", what := "use Account 6620 for expenses detailed in Accounts 6621 through 6623", quote := "Companies shall use this account for" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_6621 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6621»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6621», "", none⟩, rules := [{ kind := .effect, who := "Account 6621", what := "includes costs incurred in helping customers place and complete calls", quote := "This account shall include costs incurred" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_6622 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6622»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6622», "", none⟩, rules := [{ kind := .effect, who := "Account 6622", what := "includes costs of customer number and classified listings", quote := "This account shall include costs incurred" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_6623 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6623»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a", some 0⟩, rules := [{ kind := .effect, who := "Account 6623", what := "includes costs incurred in establishing and servicing customer accounts", quote := "This account shall include costs incurred" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/4", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "a/5", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6623», "b", some 6⟩, rules := [{ kind := .effect, who := "Account 6623", what := "includes carrier payments for billing and collection and requires subsidiary records", quote := "This account shall also include amounts" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s32_6720 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6720»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record general and administrative service costs in Account 6720", quote := "This account shall include costs" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record policy formulation and executive management costs in Account 6720", quote := "Formulating corporate policy and in providing" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record long-term planning and corporate development costs in Account 6720", quote := "Developing and evaluating long-term courses" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record accounting and financial service costs in Account 6720", quote := "Providing accounting and financial services" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/1", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record legislative review costs in Account 6720", refs := [⟨UsLaw.Cfr.T47.«s32.7300», "", none⟩], quote := "Reviewing existing or pending legislation" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/2", some 5⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record regulatory filing and radio license costs in Account 6720", quote := "Preparing and presenting information for" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/3", some 6⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record corporate image advertising and public relations in Account 6720", quote := "Performing public relations and non-product-related" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/4", some 7⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record non-sales inter-utility relations administration in Account 6720", refs := [⟨UsLaw.Cfr.T47.«s32.6611», "", none⟩], quote := "Administering relations, including negotiating contracts" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "d/5", some 8⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record investor relations administration costs in Account 6720", quote := "Administering investor relations" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/1", some 10⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record EEO and affirmative action program costs in Account 6720", quote := "Equal Employment Opportunity and Affirmative" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/2", some 11⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record employee data forecasting and planning in Account 6720", quote := "Employee data for forecasting, planning" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/3", some 12⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record general employment service costs in Account 6720", quote := "General employment services" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/4", some 13⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record occupational medical service costs in Account 6720", quote := "Occupational medical services" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/5", some 14⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record job analysis and salary program costs in Account 6720", quote := "Job analysis and salary programs" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/6", some 15⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record labor relations activity costs in Account 6720", quote := "Labor relations activities" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/7", some 16⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record personnel development and staffing costs in Account 6720", quote := "Personnel development and staffing services" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/8", some 17⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record personnel policy development costs in Account 6720", quote := "Personnel policy development" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/9", some 18⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record employee communications costs in Account 6720", quote := "Employee communications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/10", some 19⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record benefit administration costs in Account 6720", quote := "Benefit administration" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/11", some 20⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record employee activity program costs in Account 6720", quote := "Employee activity programs" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/12", some 21⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record employee safety program costs in Account 6720", quote := "Employee safety programs" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "e/13", some 22⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record nontechnical training course costs in Account 6720", quote := "Nontechnical training course development and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "f", some 23⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record general computer application and database costs in Account 6720", quote := "Planning and maintaining application systems" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "g", some 24⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record legal service and litigation costs in Account 6720", quote := "Providing legal services: This includes" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "h", some 25⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record material and supply procurement costs in Account 6720", quote := "Procuring material and supplies, including" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "i", some 26⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record research and product development investigation in Account 6720", exc := ["routine alterations to existing operations"], quote := "Making planned search or critical" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6720», "j", some 27⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record uncharged general administrative activities in Account 6720", exc := ["directly charged to user", "office services supported elsewhere"], refs := [⟨UsLaw.Cfr.T47.«s32.6720», "a", some 0⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "b", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "c", some 2⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "d", some 3⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "e", some 9⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "f", some 23⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "g", some 24⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "h", some 25⟩, ⟨UsLaw.Cfr.T47.«s32.6720», "i", some 26⟩], quote := "Performing general administrative activities not" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s32_6790 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6790»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6790», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 6790 concurrently with credits to Account 1170", refs := [⟨UsLaw.Cfr.T47.«s32.1170», "", none⟩], quote := "This account shall be charged" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_6999 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.6999»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6999», "a", some 0⟩, rules := [{ kind := .purpose, who := "other income accounts", what := "reflect operating and nonoperating income, taxes, and extraordinary items", quote := "Structure of the other income" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.6999», "b", some 1⟩, rules := [{ kind := .effect, who := "other income accounts", what := "list accounts 7100 through 7990", refs := [⟨UsLaw.Cfr.T47.«s32.7100», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7200», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7300», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7400», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7500», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7600», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7910», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7990», "", none⟩], quote := "Other income accounts listing" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s32_7100 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record incidental operating transaction results in Account 7100", quote := "This account shall be used" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record profits from custom work in Account 7100", quote := "Profits realized from custom work" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record return on investment for nonregulated use in Account 7100", quote := "Return on investment for the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record foreign currency exchange gains and losses in Account 7100", quote := "All gains and losses resulting" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record land or artwork disposition gains or losses in Account 7100", quote := "Gains or losses resulting from" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7100», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record irregular operational results not provided elsewhere in Account 7100", quote := "Charges or credits, as appropriate" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s32_7199 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7199»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7199», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record central operations taxes in Operating Tax accounts", refs := [⟨UsLaw.Cfr.T47.«s32.7200», "", none⟩], quote := "The Operating Tax accounts shall" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_7200 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7200»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7200», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "use Account 7200 for operating taxes detailed in 7210–7250", refs := [⟨UsLaw.Cfr.T47.«s32.7210», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7220», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7230», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7240», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7250», "", none⟩], quote := "Companies shall use this account" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_7210 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7210», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7210 and credit Account 4320 with deferred ITCs", refs := [⟨UsLaw.Cfr.T47.«s32.4320», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7210», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "credit Account 7210 and charge Account 4320 ratably with amortized ITCs", refs := [⟨UsLaw.Cfr.T47.«s32.4320», "", none⟩], quote := "This account shall be credited" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s32_7220 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7220»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7220», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7220 and credit Account 4070 for Federal income taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4070», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7220», "b", some 1⟩, rules := [{ kind := .procedure, who := "telecommunications company", what := "accrue Federal income taxes monthly on an estimated basis", when := "each month", quote := "Taxes should be accrued each" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7220», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record and amortize normalized non-ITC tax credits as directed", quote := "Tax credits, other than investment" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7220», "d", some 3⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "make entries to Account 7220 to reflect interperiod tax allocations", quote := "No entries shall be made" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s32_7230 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7230», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7230 and credit Account 4070 for state/local taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4070», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7230», "b", some 1⟩, rules := [{ kind := .procedure, who := "telecommunications company", what := "accrue state and local income taxes monthly on estimated basis", when := "each month", quote := "Taxes should be accrued each" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7230», "c", some 2⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "make entries to Account 7230 to reflect interperiod tax allocations", quote := "No entries shall be made" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s32_7240 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7240 and credit Account 4080 for non-income operating taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4080», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include special assessments in operating expense or investment accounts", quote := "Special assessments for street and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "credit prompt tax payment discounts to the chargeable tax account", quote := "Discounts allowed for prompt payment" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include interest on unpaid tax assessments in Account 7500", refs := [⟨UsLaw.Cfr.T47.«s32.7500», "", none⟩], quote := "Interest on tax assessments which" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge taxes paid under tax-free covenants to Account 7300", refs := [⟨UsLaw.Cfr.T47.«s32.7300», "", none⟩], quote := "Taxes paid by the company" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "f", some 5⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "account for sales and use taxes as part of item cost", quote := "Sales and use taxes shall" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7240», "g", some 6⟩, rules := [{ kind := .duty, who := "owner and lessee", what := "credit Account 5200 and charge plant expense for lessee-borne taxes", refs := [⟨UsLaw.Cfr.T47.«s32.5200», "", none⟩], quote := "Taxes on rented telecommunications plant" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s32_7250 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7250», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record deferred income tax expense against Account 4100 or 4340", refs := [⟨UsLaw.Cfr.T47.«s32.22», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4100», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4340», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7250», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "maintain subsidiary categories for property/nonproperty and jurisdiction deferrals", quote := "Subsidiary record categories shall be" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s32_7300 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record non-operational transaction results in Account 7300", quote := "This account shall be used" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record stock dividend income in Account 7300", quote := "Dividends on investments in common" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record equity method dividends in Account 1410 as carrying reduction", refs := [⟨UsLaw.Cfr.T47.«s32.1410», "", none⟩], quote := "Dividends received and receivable from" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record securities and bank interest in Account 7300", quote := "Interest on securities, including notes" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "monthly extinguish purchase price difference from par value", when := "each month", quote := "For each month the applicable" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record construction funds allowance charged under § 32.2000(c)(2)(x)", refs := [⟨UsLaw.Cfr.T47.«s32.2000», "c/2/x", some 25⟩], quote := "Amounts charged to the telecommunications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "f", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "f/1", some 6⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record land or artwork disposition gains or losses in Account 7300", quote := "The disposition of land or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "f/2", some 7⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record plant disposition with traffic gains/losses in Account 7300", quote := "The disposition of plant with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "f/3", some 8⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record unused nonoperating telecommunications plant disposition gains/losses", quote := "The disposition of nonoperating telecommunications" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/1", some 10⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record coupon-to-registered bond exchange fees in Account 7300", quote := "Fees collected in connection with" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/2", some 11⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record temporary cash or equity sales gains/losses in Account 7300", quote := "Gains or losses realized on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/3", some 12⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record net unrealized marketable equity security losses in Account 7300", quote := "Net unrealized losses on investments" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/4", some 13⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record equity impairment write-downs in Account 7300", quote := "Write-downs or write-offs of" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/5", some 14⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record nonoperating foreign currency gains/losses in Account 7300", quote := "Gains or losses of nonoperating" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/6", some 15⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record sinking fund debt extinguishment gains/losses in Account 7300", quote := "Gains or losses from the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/7", some 16⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record goodwill amortization in Account 7300", quote := "Amortization of goodwill" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/8", some 17⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record equity-method affiliated company earnings/losses in Account 7300", quote := "Company's share of the earnings" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "g/9", some 18⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record net balance of nonoperating plant revenues/expenses in Account 7300", refs := [⟨UsLaw.Cfr.T47.«s32.2006», "", none⟩], quote := "The net balance of the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h", some 19⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/1", some 20⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record lobbying expenditures in Account 7300", exc := ["regulatory or governmental appearances on operations"], quote := "Lobbying includes expenditures for the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/2", some 21⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record charitable, social, or community welfare contributions in Account 7300", quote := "Contributions for charitable, social or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/3", some 22⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record club membership fees and dues in Account 7300", quote := "Membership fees and dues in" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/4", some 23⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record statutory and antitrust penalties, fines, and settlements in Account 7300", quote := "Penalties and fines paid on" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/5", some 24⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record abandoned construction projects in Account 7300", quote := "Abandoned construction projects" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7300», "h/5/i", some 25⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "include material bill cash discounts in Account 7300", quote := "Cash discounts on bills for" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
-
-noncomputable def c_s32_7400 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7400»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record nonoperating taxes in Account 7400", quote := "This account shall include taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7400 and credit Account 4330 with deferred nonoperating ITCs", refs := [⟨UsLaw.Cfr.T47.«s32.4330», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "credit Account 7400 and charge Account 4330 with amortized nonoperating ITCs", refs := [⟨UsLaw.Cfr.T47.«s32.4330», "", none⟩], quote := "This account shall be credited" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7400 and credit Account 4070 for nonoperating income taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4070», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "d", some 3⟩, rules := [{ kind := .procedure, who := "telecommunications company", what := "accrue taxes monthly on estimated basis and adjust with current data", when := "each month", quote := "Taxes shall be accrued each" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "reduce Account 7400 provision by full flow-through ITC realized", cond := ["adopting flow-through method"], quote := "Companies that adopt the flow-through" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "f", some 5⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "make entries to Account 7400 reflecting interperiod tax allocation", quote := "No entries shall be made" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "g", some 6⟩, rules := [{ kind := .procedure, who := "telecommunications company", what := "accrue Federal and state taxes monthly on estimated basis", when := "each month", quote := "Taxes (both Federal and state)" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "h", some 7⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge Account 7400 and credit Account 4080 for other nonoperating taxes", refs := [⟨UsLaw.Cfr.T47.«s32.4080», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "i", some 8⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record deferred nonoperating tax expenses against Account 4110 or 4350", refs := [⟨UsLaw.Cfr.T47.«s32.22», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4110», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4350», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7400», "j", some 9⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "maintain subsidiary record categories for property/nonproperty and jurisdiction deferrals", quote := "Subsidiary record categories shall be" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
-
-noncomputable def c_s32_7500 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "a", some 0⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include funded debt interest accruals in Account 7500 and report classes separately", refs := [⟨UsLaw.Cfr.T47.«s32.4200», "", none⟩], quote := "This account shall include the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "b", some 1⟩, rules := [{ kind := .prohibition, who := "telecommunications company", what := "include interest on company-held funded debt in interest accounts", quote := "These accounts shall not include" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge face-amount interest to Account 1280 and clear to Account 7500", refs := [⟨UsLaw.Cfr.T47.«s32.1280», "", none⟩], quote := "Interest expressly provided for and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record monthly amortization of Account 4200 balances in Account 7500", when := "each month", refs := [⟨UsLaw.Cfr.T47.«s32.4200», "", none⟩], quote := "This account shall also include" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "e", some 4⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include finance and capitalized lease interest portions in Account 7500", quote := "This account shall include the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "f", some 5⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include monthly amortization of Account 1410 balances in Account 7500", when := "each month", refs := [⟨UsLaw.Cfr.T47.«s32.1410», "", none⟩], quote := "This account shall include the" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "g", some 6⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include short-term note discount, premium, and unprovided interest in Account 7500", quote := "This account shall include all" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/1", some 8⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on affiliated company advances to Account 7500", quote := "Advances from affiliated companies;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/2", some 9⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on nonaffiliated advances and liabilities to Account 7500", quote := "Advances from nonaffiliated companies and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/3", some 10⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on past-due public improvement assessments to Account 7500", quote := "Assessments for public improvements past" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/4", some 11⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on matured unpaid bond coupons to Account 7500", quote := "Bond coupons, matured and unpaid;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/5", some 12⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on claims and judgments to Account 7500", quote := "Claims and judgments;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/6", some 13⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on customer deposits to Account 7500", quote := "Customers' deposits;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/7", some 14⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on unextended mature funded debt to Account 7500", quote := "Funded debt mature, with respect" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/8", some 15⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on demand or short-term notes to Account 7500", quote := "Notes payable on demand or" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/9", some 16⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on open accounts to Account 7500", quote := "Open accounts;" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/10", some 17⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge interest on past-due tax assessments to Account 7500", quote := "Tax assessments, past due; and" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7500», "h/11", some 18⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "charge discount, premium, and issuance expense of short-term notes to Account 7500", quote := "Discount, premium, and issuance expense" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18] }
-
-noncomputable def c_s32_7600 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7600»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7600», "a", some 0⟩, rules := [{ kind := .purpose, who := "Account 7600", what := "segregate extraordinary event effects and related income tax effects", quote := "This account is intended to" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7600», "b", some 1⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "credit or charge Account 7600 with extraordinary gains and losses", quote := "This account shall be credited" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7600», "c", some 2⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record current income tax effects against Account 4070 in Account 7600", refs := [⟨UsLaw.Cfr.T47.«s32.4070», "", none⟩], quote := "This account shall be charged" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7600», "d", some 3⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record deferred income tax effects against Account 4350 or 4110", refs := [⟨UsLaw.Cfr.T47.«s32.22», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4110», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.4350», "", none⟩], quote := "This account shall also be" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s32_7899 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7899»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7899», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "include jurisdictional differences and nonregulated income in Accounts 7910 and 7990", refs := [⟨UsLaw.Cfr.T47.«s32.7910», "", none⟩, ⟨UsLaw.Cfr.T47.«s32.7990», "", none⟩], quote := "Jurisdictional differences and nonregulated income" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_7910 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7910»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7910», "", none⟩, rules := [{ kind := .duty, who := "telecommunications company", what := "record revenue and expense impacts of jurisdictional ratemaking practices", refs := [⟨UsLaw.Cfr.T47.«s32.13», "e", some 8⟩], quote := "This account shall include the impact on revenues" },
-        { kind := .duty, who := "telecommunications company", what := "record entries net of applicable income taxes", refs := [⟨UsLaw.Cfr.T47.«s32.13», "e", some 8⟩], quote := "All entries recorded in this account shall be recorded net" }] }],
-    worded := [none] }
-
-noncomputable def c_s32_7990 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.7990»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7990», "a", some 0⟩, rules := [{ kind := .duty, who := "qualifying company", what := "use account 32.7990 for qualifying nonregulated activities", quote := "This account shall be used by those companies" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.7990», "b", some 1⟩, rules := [{ kind := .duty, who := "qualifying company", what := "record nonregulated revenues and expenses on separate books", quote := "All revenue and expenses (including taxes) incurred" },
-        { kind := .duty, who := "qualifying company", what := "record net revenues and expenses with contra entry", refs := [⟨UsLaw.Cfr.T47.«s32.1406», "", none⟩], quote := "Only the net of the total revenues" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s32_9000 : Coverage :=
-  { sec := UsLaw.Cfr.T47.«s32.9000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T47.«s32.9000», "", none⟩, rules := [{ kind := .definition, who := "accelerated depreciation", what := "depreciation method or period differing from Commission prescribed method", scope := "/us/cfr/t47/pt32", quote := "Accelerated depreciation means a depreciation method or period" },
-        { kind := .definition, who := "account", what := "specific element used to record similar financial transactions", scope := "/us/cfr/t47/pt32", quote := "Account means a specific element of a chart" },
-        { kind := .definition, who := "accounting system", what := "total set of interrelated principles and mechanisms necessary to operate", scope := "/us/cfr/t47/pt32", quote := "Accounting system means the total set of interrelated" },
-        { kind := .definition, who := "affiliated companies", what := "companies controlling, controlled by, or under common control with accounting company", scope := "/us/cfr/t47/pt32", quote := "Affiliated companies means companies that directly or indirectly" },
-        { kind := .definition, who := "amortization", what := "systematic recoveries of asset costs through ratable expense charges", scope := "/us/cfr/t47/pt32", quote := "Amortization means the systematic recoveries, through ratable" },
-        { kind := .definition, who := "associated equipment", what := "equipment functioning with specific or multiple types of plant", scope := "/us/cfr/t47/pt32", quote := "Associated equipment means that equipment which functions with" },
-        { kind := .duty, who := "accounting company", what := "classify associated equipment to account for predominantly used equipment type", scope := "/us/cfr/t47/pt32", quote := "Associated equipment shall be classified to the account" },
-        { kind := .definition, who := "basic service area", what := "minimum specified calling area for which tariff is prescribed", scope := "/us/cfr/t47/pt32", quote := "Basic service area means the minimum specified calling" },
-        { kind := .definition, who := "book cost", what := "amount recorded without deduction of related allowances", scope := "/us/cfr/t47/pt32", quote := "Book cost means the amount at which property" },
-        { kind := .definition, who := "common carrier", what := "person engaged for hire in interstate or foreign communication", exc := ["person engaged in radio broadcasting"], scope := "/us/cfr/t47/pt32", quote := "Common carrier or carrier means any person engaged" },
-        { kind := .definition, who := "company", what := "accounting entity subject to the Communications Act of 1934", scope := "/us/cfr/t47/pt32", quote := "Company or the company, when not otherwise indicated" },
-        { kind := .definition, who := "control", what := "possession of power to direct management and policies of company", scope := "/us/cfr/t47/pt32", quote := "Control (including the terms “controlling,” “controlled by,”" },
-        { kind := .definition, who := "cost", what := "money paid or value exchanged for property or services", exc := ["telecommunications plants, franchises, and patent rights"], scope := "/us/cfr/t47/pt32", quote := "Cost, except as applied to telecommunications plants," },
-        { kind := .definition, who := "cost of removal", what := "cost of disposing plant and recovering salvage, including transport", scope := "/us/cfr/t47/pt32", quote := "Cost of removal means the cost of demolishing," },
-        { kind := .definition, who := "depreciation", what := "unrestored loss incurred from consumption or prospective retirement of plant", scope := "/us/cfr/t47/pt32", quote := "Depreciation means the loss not restored by current" },
-        { kind := .definition, who := "entity", what := "legal enterprise common carrier engaged in interstate communications", scope := "/us/cfr/t47/pt32", quote := "Entity means a legal enterprise (common carrier) engaged" },
-        { kind := .definition, who := "group plan", what := "plan accruing depreciation across all property in depreciable account", scope := "/us/cfr/t47/pt32", quote := "Group plan, as applied to depreciation accounting, means" },
-        { kind := .definition, who := "indexed revenue threshold", what := "$100 million adjusted for inflation using GDP-CPI from 1992", scope := "/us/cfr/t47/pt32", quote := "Indexed revenue threshold for a given year means" },
-        { kind := .effect, who := "indexed revenue threshold", what := "threshold equals $100 million times ratio of annual to base GDP-CPI", amt := "$100000000", scope := "/us/cfr/t47/pt32", quote := "The indexed revenue threshold for a given year" },
-        { kind := .definition, who := "intangible property", what := "assets having value solely because of conferred ownership rights", scope := "/us/cfr/t47/pt32", quote := "Intangible property means assets that have no physical existence" },
-        { kind := .definition, who := "intrasystems", what := "assets consisting of common equipment, associated CPE, and wiring", scope := "/us/cfr/t47/pt32", refs := [⟨UsLaw.Cfr.T47.«s32.9000», "1", some 0⟩, ⟨UsLaw.Cfr.T47.«s32.9000», "2", some 1⟩, ⟨UsLaw.Cfr.T47.«s32.9000», "3", some 2⟩], quote := "Intrasystems means assets consisting of:" },
-        { kind := .definition, who := "mid-sized incumbent local exchange carrier", what := "carrier with regulated revenues between indexed threshold and $7 billion", amt := "$7000000000", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "minor items", what := "plant element whose removal does not initiate retirement accounting", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "original cost", what := "actual money cost or value exchanged at purchase time", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "plant retired", what := "plant removed, sold, abandoned, destroyed, or withdrawn from service", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "retirement units", what := "items whose removal causes initiation of retirement accounting entries", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "salvage value", what := "amount received for retired property or chargeable to materials account", scope := "/us/cfr/t47/pt32", refs := [⟨UsLaw.Cfr.T47.«s32.1220», "", none⟩], quote := "" },
-        { kind := .definition, who := "straight-line method", what := "plan charging cost through equal annual charges during service life", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "subsidiary record", what := "detailed information required by Commission to support account entries", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "subsidiary record categories", what := "required segregations of certain regulated costs, expenses and revenues", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "subsystems, parallel mechanisms", what := "processes or procedures augmenting chart of accounts use", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "telecommunications", what := "transmission, emission, or reception of signs, signals, images or sounds", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "time of installation", what := "date telecommunications plant is placed in service", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "time of retirement", what := "date telecommunications plant is retired from service", scope := "/us/cfr/t47/pt32", quote := "" },
-        { kind := .definition, who := "tangible property", what := "assets characterized by physical existence", scope := "/us/cfr/t47/pt32", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.9000», "1", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.9000», "2", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T47.«s32.9000», "3", some 2⟩, rules := [] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def all : List Coverage := [c_s32_2682, c_s32_2690, c_s32_27, c_s32_3000, c_s32_3100, c_s32_3200, c_s32_3300, c_s32_3400, c_s32_3410, c_s32_3999, c_s32_4, c_s32_4000, c_s32_4040, c_s32_4070, c_s32_4080, c_s32_4100, c_s32_4110, c_s32_4130, c_s32_4200, c_s32_4300, c_s32_4320, c_s32_4330, c_s32_4340, c_s32_4341, c_s32_4350, c_s32_4361, c_s32_4370, c_s32_4510, c_s32_4520, c_s32_4530, c_s32_4540, c_s32_4550, c_s32_4999, c_s32_5000, c_s32_5001, c_s32_5002, c_s32_5003, c_s32_5040, c_s32_5060, c_s32_5081, c_s32_5082, c_s32_5083, c_s32_5100, c_s32_5200, c_s32_5230, c_s32_5280, c_s32_5300, c_s32_5999, c_s32_6110, c_s32_6112, c_s32_6113, c_s32_6114, c_s32_6120, c_s32_6121, c_s32_6122, c_s32_6123, c_s32_6124, c_s32_6210, c_s32_6211, c_s32_6212, c_s32_6220, c_s32_6230, c_s32_6231, c_s32_6232, c_s32_6310, c_s32_6311, c_s32_6341, c_s32_6351, c_s32_6362, c_s32_6410, c_s32_6411, c_s32_6421, c_s32_6422, c_s32_6423, c_s32_6424, c_s32_6426, c_s32_6431, c_s32_6441, c_s32_6510, c_s32_6511, c_s32_6512, c_s32_6530, c_s32_6531, c_s32_6532, c_s32_6533, c_s32_6534, c_s32_6535, c_s32_6540, c_s32_6560, c_s32_6561, c_s32_6562, c_s32_6563, c_s32_6564, c_s32_6565, c_s32_6610, c_s32_6611, c_s32_6613, c_s32_6620, c_s32_6621, c_s32_6622, c_s32_6623, c_s32_6720, c_s32_6790, c_s32_6999, c_s32_7100, c_s32_7199, c_s32_7200, c_s32_7210, c_s32_7220, c_s32_7230, c_s32_7240, c_s32_7250, c_s32_7300, c_s32_7400, c_s32_7500, c_s32_7600, c_s32_7899, c_s32_7910, c_s32_7990, c_s32_9000]
+noncomputable def all : List Coverage := [c_s32_2212, c_s32_2220, c_s32_2230, c_s32_2231, c_s32_2232, c_s32_23, c_s32_2310, c_s32_2311, c_s32_2341, c_s32_2351, c_s32_2362, c_s32_24, c_s32_2410, c_s32_2411, c_s32_2421, c_s32_2422, c_s32_2423, c_s32_2424, c_s32_2426, c_s32_2431, c_s32_2441, c_s32_25, c_s32_26, c_s32_2680, c_s32_2681, c_s32_2682, c_s32_2690, c_s32_27, c_s32_3000, c_s32_3100, c_s32_3200, c_s32_3300, c_s32_3400, c_s32_3410, c_s32_3999, c_s32_4, c_s32_4000, c_s32_4040, c_s32_4070, c_s32_4080, c_s32_4100, c_s32_4110, c_s32_4130, c_s32_4200, c_s32_4300, c_s32_4320, c_s32_4330, c_s32_4340, c_s32_4341, c_s32_4350, c_s32_4361, c_s32_4370, c_s32_4510, c_s32_4520, c_s32_4530, c_s32_4540, c_s32_4550, c_s32_4999, c_s32_5000, c_s32_5001, c_s32_5002, c_s32_5003, c_s32_5040, c_s32_5060, c_s32_5081, c_s32_5082, c_s32_5083, c_s32_5100, c_s32_5200, c_s32_5230, c_s32_5280, c_s32_5300, c_s32_5999, c_s32_6110, c_s32_6112, c_s32_6113, c_s32_6114, c_s32_6120, c_s32_6121, c_s32_6122, c_s32_6123, c_s32_6124, c_s32_6210, c_s32_6211, c_s32_6212, c_s32_6220, c_s32_6230, c_s32_6231, c_s32_6232, c_s32_6310, c_s32_6311, c_s32_6341, c_s32_6351, c_s32_6362, c_s32_6410, c_s32_6411, c_s32_6421, c_s32_6422, c_s32_6423, c_s32_6424, c_s32_6426, c_s32_6431, c_s32_6441, c_s32_6510, c_s32_6511, c_s32_6512, c_s32_6530, c_s32_6531, c_s32_6532, c_s32_6533, c_s32_6534, c_s32_6535, c_s32_6540, c_s32_6560, c_s32_6561, c_s32_6562, c_s32_6563, c_s32_6564, c_s32_6565, c_s32_6610]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s32_2682, c_s32_2690, c_s32_27, c_s32_3000, c_s32_3100, c_s32_3200, c_s32_3300, c_s32_3400, c_s32_3410, c_s32_3999, c_s32_4, c_s32_4000, c_s32_4040, c_s32_4070, c_s32_4080, c_s32_4100, c_s32_4110, c_s32_4130, c_s32_4200, c_s32_4300, c_s32_4320, c_s32_4330, c_s32_4340, c_s32_4341, c_s32_4350, c_s32_4361, c_s32_4370, c_s32_4510, c_s32_4520, c_s32_4530, c_s32_4540, c_s32_4550, c_s32_4999, c_s32_5000, c_s32_5001, c_s32_5002, c_s32_5003, c_s32_5040, c_s32_5060, c_s32_5081, c_s32_5082, c_s32_5083, c_s32_5100, c_s32_5200, c_s32_5230, c_s32_5280, c_s32_5300, c_s32_5999, c_s32_6110, c_s32_6112, c_s32_6113, c_s32_6114, c_s32_6120, c_s32_6121, c_s32_6122, c_s32_6123, c_s32_6124, c_s32_6210, c_s32_6211, c_s32_6212, c_s32_6220, c_s32_6230, c_s32_6231, c_s32_6232, c_s32_6310, c_s32_6311, c_s32_6341, c_s32_6351, c_s32_6362, c_s32_6410, c_s32_6411, c_s32_6421, c_s32_6422, c_s32_6423, c_s32_6424, c_s32_6426, c_s32_6431, c_s32_6441, c_s32_6510, c_s32_6511, c_s32_6512, c_s32_6530, c_s32_6531, c_s32_6532, c_s32_6533, c_s32_6534, c_s32_6535, c_s32_6540, c_s32_6560, c_s32_6561, c_s32_6562, c_s32_6563, c_s32_6564, c_s32_6565, c_s32_6610, c_s32_6611, c_s32_6613, c_s32_6620, c_s32_6621, c_s32_6622, c_s32_6623].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s32_6720, c_s32_6790, c_s32_6999, c_s32_7100, c_s32_7199, c_s32_7200, c_s32_7210, c_s32_7220, c_s32_7230, c_s32_7240, c_s32_7250, c_s32_7300, c_s32_7400, c_s32_7500, c_s32_7600, c_s32_7899, c_s32_7910, c_s32_7990, c_s32_9000].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s32_2212, c_s32_2220, c_s32_2230, c_s32_2231, c_s32_2232, c_s32_23, c_s32_2310, c_s32_2311, c_s32_2341, c_s32_2351, c_s32_2362, c_s32_24, c_s32_2410, c_s32_2411, c_s32_2421, c_s32_2422, c_s32_2423, c_s32_2424, c_s32_2426, c_s32_2431, c_s32_2441, c_s32_25, c_s32_26, c_s32_2680, c_s32_2681, c_s32_2682, c_s32_2690, c_s32_27, c_s32_3000, c_s32_3100, c_s32_3200, c_s32_3300, c_s32_3400, c_s32_3410, c_s32_3999, c_s32_4, c_s32_4000, c_s32_4040, c_s32_4070, c_s32_4080, c_s32_4100, c_s32_4110, c_s32_4130, c_s32_4200, c_s32_4300, c_s32_4320, c_s32_4330, c_s32_4340, c_s32_4341, c_s32_4350, c_s32_4361, c_s32_4370, c_s32_4510, c_s32_4520, c_s32_4530, c_s32_4540, c_s32_4550, c_s32_4999, c_s32_5000, c_s32_5001, c_s32_5002, c_s32_5003, c_s32_5040, c_s32_5060, c_s32_5081, c_s32_5082, c_s32_5083, c_s32_5100, c_s32_5200, c_s32_5230, c_s32_5280, c_s32_5300, c_s32_5999].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s32_6110, c_s32_6112, c_s32_6113, c_s32_6114, c_s32_6120, c_s32_6121, c_s32_6122, c_s32_6123, c_s32_6124, c_s32_6210, c_s32_6211, c_s32_6212, c_s32_6220, c_s32_6230, c_s32_6231, c_s32_6232, c_s32_6310, c_s32_6311, c_s32_6341, c_s32_6351, c_s32_6362, c_s32_6410, c_s32_6411, c_s32_6421, c_s32_6422, c_s32_6423, c_s32_6424, c_s32_6426, c_s32_6431, c_s32_6441, c_s32_6510, c_s32_6511, c_s32_6512, c_s32_6530, c_s32_6531, c_s32_6532, c_s32_6533, c_s32_6534, c_s32_6535, c_s32_6540, c_s32_6560, c_s32_6561, c_s32_6562, c_s32_6563, c_s32_6564, c_s32_6565, c_s32_6610].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T47.N31

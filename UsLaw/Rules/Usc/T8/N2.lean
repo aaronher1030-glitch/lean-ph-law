@@ -213,12 +213,12 @@ noncomputable def c_s1734 : Coverage :=
 noncomputable def c_s1735 : Coverage :=
   { sec := UsLaw.Usc.T8.«s1735»,
     items := [
-      { loc := ⟨UsLaw.Usc.T8.«s1735», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of State", what := "issue nonimmigrant visa to alien from state sponsor of terrorism", exc := ["Secretary determines alien poses no threat to safety or security"], quote := "No nonimmigrant visa under [ref] shall" },
+      { loc := ⟨UsLaw.Usc.T8.«s1735», "a", some 0⟩, rules := [{ kind := .prohibition, who := "Secretary of State", what := "issue nonimmigrant visa to alien from state sponsor of terrorism", exc := ["Secretary determines alien poses no threat to safety or security"], quote := "No nonimmigrant visa under section 1101(a)(15) of this title shall" },
         { kind := .duty, who := "Secretary of State", what := "apply standards developed in consultation with Attorney General and agencies", quote := "Secretary of State shall apply standards developed" }] },
       { loc := ⟨UsLaw.Usc.T8.«s1735», "b", some 1⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T8.«s1735», "b/1", some 2⟩, rules := [{ kind := .definition, who := "state sponsor of international terrorism", what := "country determined by Secretary of State under specified laws to support terrorism", refs := [⟨UsLaw.Usc.T8.«s1735», "b/2", some 3⟩], quote := "term “state sponsor of international terrorism” means" }] },
       { loc := ⟨UsLaw.Usc.T8.«s1735», "b/2", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Usc.T8.«s1735», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "specified law", what := "reference includes law or successor statute", refs := [⟨UsLaw.Usc.T8.«s1735», "b/1", some 2⟩], quote := "[ref] (or successor statute)." }] },
+      { loc := ⟨UsLaw.Usc.T8.«s1735», "b/2/A", some 4⟩, rules := [{ kind := .effect, who := "specified law", what := "reference includes law or successor statute", refs := [⟨UsLaw.Usc.T8.«s1735», "b/1", some 2⟩], quote := "Section 4605(j)(1)(A) of title 50 (or successor statute)." }] },
       { loc := ⟨UsLaw.Usc.T8.«s1735», "b/2/B", some 5⟩, rules := [] },
       { loc := ⟨UsLaw.Usc.T8.«s1735», "b/2/C", some 6⟩, rules := [] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }

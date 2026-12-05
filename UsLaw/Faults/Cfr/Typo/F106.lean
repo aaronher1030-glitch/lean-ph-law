@@ -1,19 +1,13 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T49.S0
-import UsLaw.Cfr.T49.S23
-import UsLaw.Cfr.T49.S24
-import UsLaw.Cfr.T49.S25
 import UsLaw.Cfr.T49.S26
 import UsLaw.Cfr.T49.S27
-import UsLaw.Cfr.T49.S4
+import UsLaw.Cfr.T49.S28
+import UsLaw.Cfr.T49.S29
+import UsLaw.Cfr.T5.A0
 import UsLaw.Cfr.T5.S0
-import UsLaw.Cfr.T5.S11
-import UsLaw.Cfr.T5.S12
-import UsLaw.Cfr.T5.S13
-import UsLaw.Cfr.T5.S14
-import UsLaw.Cfr.T5.S18
+import UsLaw.Cfr.T5.S1
+import UsLaw.Cfr.T5.S2
 import UsLaw.Cfr.T5.S3
-import UsLaw.Cfr.T5.S5
 
 namespace UsLaw.Faults.Cfr.Typo.F106
 open UsLaw
@@ -28,12 +22,12 @@ noncomputable def f_9248f9f096f6 : Fault := { id := "9248f9f096f6", kind := .typ
 noncomputable def f_a00fb6ee1583 : Fault := { id := "a00fb6ee1583", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s573.14», "f", some 8⟩, words := "as specified on paragraphs (f)(1) through", evidence := .reading "as specified on paragraphs (f)(1) through" "Paragraph (f) uses the wrong preposition 'on paragraphs (f)(1) through (f)(3)' instead of 'in paragraphs'.", note := "Paragraph (f) uses the wrong preposition 'on paragraphs (f)(1) through (f)(3)' instead of 'in paragraphs'." }
 /-- /us/cfr/t49/s574.6/e: The note uses a comma instead of a period in '§ 574,6'. -/
 noncomputable def f_6b83f7c7ced0 : Fault := { id := "6b83f7c7ced0", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s574.6», "e", some 4⟩, words := "Note to § 574,6: Additional", evidence := .reading "Note to § 574,6: Additional" "The note uses a comma instead of a period in '§ 574,6'.", note := "The note uses a comma instead of a period in '§ 574,6'." }
-/-- /us/cfr/t49/s575.106/e/C/4/iii: Stray digits '26' are embedded in 'tire 26manufacturer'. -/
-noncomputable def f_fa9fd6f4426c : Fault := { id := "fa9fd6f4426c", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s575.106», "e/C/4/iii", some 26⟩, words := "by the tire 26manufacturer or", evidence := .reading "by the tire 26manufacturer or" "Stray digits '26' are embedded in 'tire 26manufacturer'.", note := "Stray digits '26' are embedded in 'tire 26manufacturer'." }
+/-- /us/cfr/t49/s575.106/e/1/i/C/4/iii: Stray digits '26' are embedded in 'tire 26manufacturer'. -/
+noncomputable def f_fa9fd6f4426c : Fault := { id := "fa9fd6f4426c", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s575.106», "e/1/i/C/4/iii", some 28⟩, words := "by the tire 26manufacturer or", evidence := .reading "by the tire 26manufacturer or" "Stray digits '26' are embedded in 'tire 26manufacturer'.", note := "Stray digits '26' are embedded in 'tire 26manufacturer'." }
 /-- /us/cfr/t49/s575.301/e: Paragraph (d)(5) opens a parenthetical with '(including the star graphic...' and omits the closing parenthesis after 'of this section'. -/
 noncomputable def f_0bbb592cf702 : Fault := { id := "0bbb592cf702", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s575.301», "e", some 11⟩, words := "(including the star graphic specified in paragraph (e)(8)(i)(A) of this section,", evidence := .reading "(including the star graphic specified in paragraph (e)(8)(i)(A) of this section," "Paragraph (d)(5) opens a parenthetical with '(including the star graphic...' and omits the closing parenthesis after 'of this section'.", note := "Paragraph (d)(5) opens a parenthetical with '(including the star graphic...' and omits the closing parenthesis after 'of this section'." }
-/-- /us/cfr/t49/s575.401/ii/E/2: The phrase 'set forth in' is mistakenly repeated in 'determined as set forth in set forth in 40 CFR 600.308-12(b)(2)(v)'. -/
-noncomputable def f_4698b112466c : Fault := { id := "4698b112466c", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s575.401», "ii/E/2", some 43⟩, words := "determined as set forth in set forth in", evidence := .reading "determined as set forth in set forth in" "The phrase 'set forth in' is mistakenly repeated in 'determined as set forth in set forth in 40 CFR 600.308-12(b)(2)(v)'.", note := "The phrase 'set forth in' is mistakenly repeated in 'determined as set forth in set forth in 40 CFR 600.308-12(b)(2)(v)'." }
+/-- /us/cfr/t49/s575.401/i/3/ii/E/2: The phrase 'set forth in' is mistakenly repeated in 'determined as set forth in set forth in 40 CFR 600.308-12(b)(2)(v)'. -/
+noncomputable def f_4698b112466c : Fault := { id := "4698b112466c", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s575.401», "i/3/ii/E/2", some 102⟩, words := "determined as set forth in set forth in", evidence := .reading "determined as set forth in set forth in" "The phrase 'set forth in' is mistakenly repeated in 'determined as set forth in set forth in 40 CFR 600.308-12(b)(2)(v)'.", note := "The phrase 'set forth in' is mistakenly repeated in 'determined as set forth in set forth in 40 CFR 600.308-12(b)(2)(v)'." }
 /-- /us/cfr/t49/s577.10/a: Typo 'defect of a noncompliance' instead of 'defect or a noncompliance'. -/
 noncomputable def f_70f94235cfc6 : Fault := { id := "70f94235cfc6", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s577.10», "a", some 0⟩, words := "safety-related defect of a noncompliance with", evidence := .reading "safety-related defect of a noncompliance with" "Typo 'defect of a noncompliance' instead of 'defect or a noncompliance'.", note := "Typo 'defect of a noncompliance' instead of 'defect or a noncompliance'." }
 /-- /us/cfr/t49/s577.11/c/3: Missing article or plural in 'noncompliances in item of motor vehicle equipment'. -/
@@ -102,8 +96,8 @@ noncomputable def f_db6360c49e58 : Fault := { id := "db6360c49e58", kind := .typ
 noncomputable def f_db503365093a : Fault := { id := "db503365093a", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s89.21», "b/3", some 4⟩, words := "in excess of ten thousand dollars or more", evidence := .reading "in excess of ten thousand dollars or more" "'In excess of' (> $10,000) and 'or more' (>= $10,000) conflict on whether exactly $10,000 requires a wire transfer.", note := "'In excess of' (> $10,000) and 'or more' (>= $10,000) conflict on whether exactly $10,000 requires a wire transfer." }
 /-- /us/cfr/t49/s9.15/a/4: Uses the adjective "relevant" instead of the noun "relevance" in "its relevant to the proceeding". -/
 noncomputable def f_0e1a046e00fc : Fault := { id := "0e1a046e00fc", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s9.15», "a/4", some 4⟩, words := "its relevant to the proceeding", evidence := .reading "its relevant to the proceeding" "Uses the adjective \"relevant\" instead of the noun \"relevance\" in \"its relevant to the proceeding\".", note := "Uses the adjective \"relevant\" instead of the noun \"relevance\" in \"its relevant to the proceeding\"." }
-/-- /us/cfr/t49/s92.41/ii: 'accordnce' is a misspelling of 'accordance'. -/
-noncomputable def f_357b66a0210b : Fault := { id := "357b66a0210b", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s92.41», "ii", some 5⟩, words := "in accordnce with", evidence := .reading "in accordnce with" "'accordnce' is a misspelling of 'accordance'.", note := "'accordnce' is a misspelling of 'accordance'." }
+/-- /us/cfr/t49/s92.41/b/2/ii: 'accordnce' is a misspelling of 'accordance'. -/
+noncomputable def f_357b66a0210b : Fault := { id := "357b66a0210b", kind := .typo, site := ⟨UsLaw.Cfr.T49.«s92.41», "b/2/ii", some 8⟩, words := "in accordnce with", evidence := .reading "in accordnce with" "'accordnce' is a misspelling of 'accordance'.", note := "'accordnce' is a misspelling of 'accordance'." }
 /-- /us/cfr/t5/p532/app-Appendix-C-to-Subpart-B-of-Part-532/3: Grammatical typo 'does not includes' instead of 'does not include'. -/
 noncomputable def f_d66bd3c029a5 : Fault := { id := "d66bd3c029a5", kind := .typo, site := ⟨UsLaw.Cfr.T5.«p532/app-Appendix-C-to-Subpart-B-of-Part-532», "3", some 2⟩, words := "Gunnison (does not includes the Curecanti", evidence := .reading "Gunnison (does not includes the Curecanti" "Grammatical typo 'does not includes' instead of 'does not include'.", note := "Grammatical typo 'does not includes' instead of 'does not include'." }
 /-- /us/cfr/t5/p581/app-Appendix-A-to-Part-581: Typo 'Buildinguiin1400' garbles 'Building' and the street number '1400'. -/

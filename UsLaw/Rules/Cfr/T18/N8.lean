@@ -1,1452 +1,1337 @@
 import UsLaw.Kernel.Norm
-import UsLaw.Cfr.T18.S1
-import UsLaw.Cfr.T18.S2
 import UsLaw.Cfr.T18.S3
 import UsLaw.Cfr.T18.S4
-import UsLaw.Usc.T15.S2
-import UsLaw.Usc.T16.S11
-import UsLaw.Usc.T42.S26
+import UsLaw.Cfr.T18.S5
+import UsLaw.Usc.T15.S7
+import UsLaw.Usc.T16.S16
 
 namespace UsLaw.Rules.Cfr.T18.N8
 open UsLaw
 
-noncomputable def c_s367_3030 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3030»,
+noncomputable def c_s35_7 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s35.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3030», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include necessary intangible property costs in account 303", quote := "This account must include the cost of patent rights" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3030», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit retired or expired items to account 303", refs := [⟨UsLaw.Cfr.T18.«s367.4265», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "", none⟩], quote := "When any item included in this account is retired" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3030», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "maintain account 303 records to furnish full information", quote := "This account must be maintained in a manner" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s367_3060 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3060»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3060», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include pre-2008 leasehold improvement costs in account 306", when := "placed in service prior to January 1, 2008", quote := "This account must include all costs incurred" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_3890 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3890»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3890», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include non-provided service company land and land rights costs", refs := [⟨UsLaw.Cfr.T18.«s367.55», "", none⟩], quote := "This account must include the cost of land" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_3900 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3900»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3900», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include non-provided service company structures and improvements costs", refs := [⟨UsLaw.Cfr.T18.«s367.56», "", none⟩], quote := "This account must include the cost in place" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_3910 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3910»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include office furniture and equipment in account 391", exc := ["functionally assigned to other accounts"], quote := "This account must include the cost of office furniture" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include bookcases and shelves in account 391", quote := "Bookcases and shelves." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include desks, chairs, and desk equipment in account 391", quote := "Desks, chairs, and desk equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include drafting-room equipment in account 391", quote := "Drafting-room equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include filing, storage, and other cabinets in account 391", quote := "Filing, storage, and other cabinets." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include floor covering in account 391", quote := "Floor covering." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include library and library equipment in account 391", quote := "Library and library equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include mechanical office equipment in account 391", quote := "Mechanical office equipment, such as accounting machines" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include safes in account 391", quote := "Safes." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3910», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include tables in account 391", quote := "Tables." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s367_3920 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3920»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include transportation vehicle costs in account 392", quote := "This account must include the cost of transportation vehicles" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include airplanes in account 392", quote := "Airplanes." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include automobiles in account 392", quote := "Automobiles." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include bicycles in account 392", quote := "Bicycles." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include electrical vehicles in account 392", quote := "Electrical vehicles." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include motor trucks in account 392", quote := "Motor trucks." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include motorcycles in account 392", quote := "Motorcycles." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include repair cars or trucks in account 392", quote := "Repair cars or trucks." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include tractors and trailers in account 392", quote := "Tractors and trailers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3920», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include other transportation vehicles in account 392", quote := "Other transportation vehicles." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10] }
-
-noncomputable def c_s367_3930 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3930»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include equipment cost for receiving, shipping, handling, and storage of supplies", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include chain falls in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Chain falls." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include counters in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Counters." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include portable cranes in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Cranes (portable)." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include portable elevating and stacking equipment in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Elevating and stacking equipment (portable)." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include hoists in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Hoists." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include lockers in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Lockers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include scales in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Scales." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include shelving in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Shelving." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include storage bins in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Storage bins." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/10", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include hand and power driven trucks in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Trucks, hand and power driven." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3930», "b/11", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include wheelbarrows in Account 393", refs := [⟨UsLaw.Cfr.T18.«s367.3930», "b", some 1⟩], quote := "Wheelbarrows." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s367_3940 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3940»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include cost of tools, implements, and equipment used in shops, garages", exc := ["specifically provided for in other accounts"], quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include air compressors in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Air compressors." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include anvils in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Anvils." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include automobile repair shop equipment in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Automobile repair shop equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include battery charging equipment in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Battery charging equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include belts, shafts and countershafts in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Belts, shafts and countershafts." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include boilers in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Boilers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include cable pulling equipment in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Cable pulling equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include concrete mixers in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Concrete mixers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include drill presses in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Drill presses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/10", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include derricks in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Derricks." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/11", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include electric equipment in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Electric equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/12", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include engines in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Engines." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/13", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include forges in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Forges." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/14", some 15⟩, rules := [{ kind := .duty, who := "service company", what := "include furnaces in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Furnaces." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/15", some 16⟩, rules := [{ kind := .duty, who := "service company", what := "include certain constructed foundations and settings in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Foundations and settings specially constructed" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/16", some 17⟩, rules := [{ kind := .duty, who := "service company", what := "include gas producers in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Gas producers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/17", some 18⟩, rules := [{ kind := .duty, who := "service company", what := "include gasoline pumps, oil pumps and storage tanks in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Gasoline pumps, oil pumps and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/18", some 19⟩, rules := [{ kind := .duty, who := "service company", what := "include greasing tools and equipment in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Greasing tools and equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/19", some 20⟩, rules := [{ kind := .duty, who := "service company", what := "include hoists in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Hoists." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/20", some 21⟩, rules := [{ kind := .duty, who := "service company", what := "include ladders in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Ladders." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/21", some 22⟩, rules := [{ kind := .duty, who := "service company", what := "include lathes in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Lathes." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/22", some 23⟩, rules := [{ kind := .duty, who := "service company", what := "include machine tools in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Machine tools." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/23", some 24⟩, rules := [{ kind := .duty, who := "service company", what := "include motor-driven tools in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Motor-driven tools." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/24", some 25⟩, rules := [{ kind := .duty, who := "service company", what := "include motors in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Motors." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/25", some 26⟩, rules := [{ kind := .duty, who := "service company", what := "include pipe threading and cutting tools in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Pipe threading and cutting tools." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/26", some 27⟩, rules := [{ kind := .duty, who := "service company", what := "include pneumatic tools in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Pneumatic tools." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/27", some 28⟩, rules := [{ kind := .duty, who := "service company", what := "include pumps in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Pumps." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/28", some 29⟩, rules := [{ kind := .duty, who := "service company", what := "include riveters in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Riveters." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/29", some 30⟩, rules := [{ kind := .duty, who := "service company", what := "include smithing equipment in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Smithing equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/30", some 31⟩, rules := [{ kind := .duty, who := "service company", what := "include tool racks in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Tool racks." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/31", some 32⟩, rules := [{ kind := .duty, who := "service company", what := "include vises in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Vises." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/32", some 33⟩, rules := [{ kind := .duty, who := "service company", what := "include welding apparatus in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Welding apparatus." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3940», "b/33", some 34⟩, rules := [{ kind := .duty, who := "service company", what := "include work benches in Account 394", refs := [⟨UsLaw.Cfr.T18.«s367.3940», "b", some 1⟩], quote := "Work benches." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34] }
-
-noncomputable def c_s367_3950 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3950»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include installed cost of general laboratory equipment", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include ammeters in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Ammeters." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include balances and scales in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Balances and scales." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include barometers in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Barometers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include calorimeters and similar items in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Calorimeters-bomb, flow, recording types," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include current batteries in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Current batteries." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include electric furnaces in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Electric furnaces." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include frequency changers in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Frequency changers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include galvanometers in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Galvanometers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include gas burning equipment in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Gas burning equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/10", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include gauges in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Gauges." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/11", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include glassware, beakers, burettes, and similar items in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Glassware, beakers, burettes, and other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/12", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include humidity testing apparatus in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Humidity testing apparatus." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/13", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include inductometers in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Inductometers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/14", some 15⟩, rules := [{ kind := .duty, who := "service company", what := "include laboratory hoods in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Laboratory hoods." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/15", some 16⟩, rules := [{ kind := .duty, who := "service company", what := "include laboratory standard millivolt meters in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Laboratory standard millivolt meters." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/16", some 17⟩, rules := [{ kind := .duty, who := "service company", what := "include laboratory standard volt meters in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Laboratory standard volt meters." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/17", some 18⟩, rules := [{ kind := .duty, who := "service company", what := "include laboratory tables and cabinets in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Laboratory tables and cabinets." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/18", some 19⟩, rules := [{ kind := .duty, who := "service company", what := "include meter-testing equipment in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Meter-testing equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/19", some 20⟩, rules := [{ kind := .duty, who := "service company", what := "include millivolt meters in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Millivolt meters." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/20", some 21⟩, rules := [{ kind := .duty, who := "service company", what := "include motor generator sets in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Motor generator sets." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/21", some 22⟩, rules := [{ kind := .duty, who := "service company", what := "include muffles in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Muffles." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/22", some 23⟩, rules := [{ kind := .duty, who := "service company", what := "include oil analysis apparatus in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Oil analysis apparatus." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/23", some 24⟩, rules := [{ kind := .duty, who := "service company", what := "include panels in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Panels." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/24", some 25⟩, rules := [{ kind := .duty, who := "service company", what := "include phantom loads in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Phantom loads." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/25", some 26⟩, rules := [{ kind := .duty, who := "service company", what := "include piping in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Piping." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/26", some 27⟩, rules := [{ kind := .duty, who := "service company", what := "include portable graphic ammeters, voltmeters, and wattmeters in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Portable graphic ammeters, voltmeters, and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/27", some 28⟩, rules := [{ kind := .duty, who := "service company", what := "include portable loading devices in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Portable loading devices." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/28", some 29⟩, rules := [{ kind := .duty, who := "service company", what := "include potential batteries in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Potential batteries." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/29", some 30⟩, rules := [{ kind := .duty, who := "service company", what := "include potentiometers in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Potentiometers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/30", some 31⟩, rules := [{ kind := .duty, who := "service company", what := "include rotating standards in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Rotating standards." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/31", some 32⟩, rules := [{ kind := .duty, who := "service company", what := "include specific gravity apparatus in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Specific gravity apparatus." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/32", some 33⟩, rules := [{ kind := .duty, who := "service company", what := "include standard bottles for meter prover testing in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Standard bottles for meter prover" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/33", some 34⟩, rules := [{ kind := .duty, who := "service company", what := "include standard cell, reactance, resistor, and shunt in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Standard cell, reactance, resistor, and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/34", some 35⟩, rules := [{ kind := .duty, who := "service company", what := "include stills in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Stills." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/35", some 36⟩, rules := [{ kind := .duty, who := "service company", what := "include sulphur and ammonia apparatus in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Sulphur and ammonia apparatus." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/36", some 37⟩, rules := [{ kind := .duty, who := "service company", what := "include switchboards in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Switchboards." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/37", some 38⟩, rules := [{ kind := .duty, who := "service company", what := "include synchronous timers in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Synchronous timers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/38", some 39⟩, rules := [{ kind := .duty, who := "service company", what := "include tar analysis apparatus in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Tar analysis apparatus." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/39", some 40⟩, rules := [{ kind := .duty, who := "service company", what := "include testing panels in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Testing panels." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/40", some 41⟩, rules := [{ kind := .duty, who := "service company", what := "include testing resistors in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Testing resistors." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/41", some 42⟩, rules := [{ kind := .duty, who := "service company", what := "include indicating and recording thermometers in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Thermometers—indicating and recording." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/42", some 43⟩, rules := [{ kind := .duty, who := "service company", what := "include transformers in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Transformers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/43", some 44⟩, rules := [{ kind := .duty, who := "service company", what := "include voltmeters in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Voltmeters." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/44", some 45⟩, rules := [{ kind := .duty, who := "service company", what := "include other unprovided testing, laboratory, or research equipment in Account 395", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Other testing, laboratory, or research" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3950», "b/45", some 46⟩, rules := [{ kind := .duty, who := "service company", what := "include other testing equipment for gas, fuel, water, and residuals", refs := [⟨UsLaw.Cfr.T18.«s367.3950», "b", some 1⟩], quote := "Other items of equipment for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46] }
-
-noncomputable def c_s367_3960 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3960»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include power operated construction or repair equipment, tools, and mounting vehicle", exc := ["includible in other accounts"], quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include air compressors, driving unit and vehicle in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Air compressors, including driving unit" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include back filling machines in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Back filling machines." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include boring machines in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Boring machines." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include bulldozers in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Bulldozers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include cranes and hoists in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Cranes and hoists." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include diggers in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Diggers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include engines in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Engines." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include pile drivers in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Pile drivers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include pipe cleaning machines in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Pipe cleaning machines." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/10", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include pipe coating or wrapping machines in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Pipe coating or wrapping machines." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/11", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include crawler type tractors in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Tractors—Crawler type." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/12", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include trenchers in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Trenchers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "b/13", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include other power operated equipment in Account 396", refs := [⟨UsLaw.Cfr.T18.«s367.3960», "b", some 1⟩], quote := "Other power operated equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3960», "c", some 15⟩, rules := [{ kind := .purpose, who := "service company", what := "Account 396 intended to include only large self-propelled or movable units", quote := "It is intended that this account" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15] }
-
-noncomputable def c_s367_3970 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3970»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include installed cost of telephone, telegraph, wireless equipment for operations", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include amplifiers in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Amplifiers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include antennae in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Antennae." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include booths in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Booths." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include cables in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Cables." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include carrier terminal equipment in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Carrier terminal equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include conductors in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Conductors." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include distributing boards in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Distributing boards." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include extension cords in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Extension cords." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include gongs in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Gongs." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/10", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include manual and dial hand sets in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Hand sets, manual and dial." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/11", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include insulators in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Insulators." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/12", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include intercommunicating sets in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Intercommunicating sets." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/13", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include loading coils in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Loading coils." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/14", some 15⟩, rules := [{ kind := .duty, who := "service company", what := "include microwave equipment in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Microwave equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/15", some 16⟩, rules := [{ kind := .duty, who := "service company", what := "include operators' desks in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Operators' desks." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/16", some 17⟩, rules := [{ kind := .duty, who := "service company", what := "include paraboloids in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Paraboloids." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/17", some 18⟩, rules := [{ kind := .duty, who := "service company", what := "include poles and fixtures used wholly for telephone or telegraph wire", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Poles and fixtures used wholly" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/18", some 19⟩, rules := [{ kind := .duty, who := "service company", what := "include power supply equipment in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Power supply equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/19", some 20⟩, rules := [{ kind := .duty, who := "service company", what := "include radio transmitting and receiving sets in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Radio transmitting and receiving sets." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/20", some 21⟩, rules := [{ kind := .duty, who := "service company", what := "include reflectors in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Reflectors." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/21", some 22⟩, rules := [{ kind := .duty, who := "service company", what := "include repeaters in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Repeaters." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/22", some 23⟩, rules := [{ kind := .duty, who := "service company", what := "include remote control equipment and lines in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Remote control equipment and lines." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/23", some 24⟩, rules := [{ kind := .duty, who := "service company", what := "include sending keys in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Sending keys." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/24", some 25⟩, rules := [{ kind := .duty, who := "service company", what := "include storage batteries in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Storage batteries." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/25", some 26⟩, rules := [{ kind := .duty, who := "service company", what := "include switchboards in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Switchboards." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/26", some 27⟩, rules := [{ kind := .duty, who := "service company", what := "include telautograph circuit connections in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Telautograph circuit connections." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/27", some 28⟩, rules := [{ kind := .duty, who := "service company", what := "include telegraph receiving sets in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Telegraph receiving sets." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/28", some 29⟩, rules := [{ kind := .duty, who := "service company", what := "include telephone and telegraph circuits in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Telephone and telegraph circuits." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/29", some 30⟩, rules := [{ kind := .duty, who := "service company", what := "include testing instruments in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Testing instruments." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/30", some 31⟩, rules := [{ kind := .duty, who := "service company", what := "include towers in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Towers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3970», "b/31", some 32⟩, rules := [{ kind := .duty, who := "service company", what := "include dedicated underground conduit in Account 397", refs := [⟨UsLaw.Cfr.T18.«s367.3970», "b", some 1⟩], quote := "Underground conduit used wholly for" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32] }
-
-noncomputable def c_s367_3980 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3980»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include cost of equipment not included in any other account", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include hospital and infirmary equipment in Account 398", refs := [⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩], quote := "Hospital and infirmary equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include kitchen equipment in Account 398", refs := [⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩], quote := "Kitchen equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include employees' recreation equipment in Account 398", refs := [⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩], quote := "Employees' recreation equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include radios in Account 398", refs := [⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩], quote := "Radios." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include restaurant equipment in Account 398", refs := [⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩], quote := "Restaurant equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include soda fountains in Account 398", refs := [⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩], quote := "Soda fountains." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include operators' cottage furnishings in Account 398", refs := [⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩], quote := "Operators' cottage furnishings." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3980», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include other miscellaneous equipment in Account 398", refs := [⟨UsLaw.Cfr.T18.«s367.3980», "b", some 1⟩], quote := "Other miscellaneous equipment." }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "a", some 0⟩, rules := [{ kind := .duty, who := "filer", what := "make all filings electronically in proceedings initiated under this part", quote := "All filings made in proceedings initiated" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "b/1", some 2⟩, rules := [{ kind := .effect, who := "signature on a filing", what := "certifies true contents and full authority to sign", quote := "The signature on a filing constitutes" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "b/2", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "b/2/i", some 4⟩, rules := [{ kind := .permission, who := "person on behalf of whom filing is made", what := "sign electronic filing", quote := "The person on behalf of whom" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "b/2/ii", some 5⟩, rules := [{ kind := .permission, who := "officer, agent, or employee", what := "sign electronic filing", quote := "An officer, agent, or employee" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "b/2/iii", some 6⟩, rules := [{ kind := .permission, who := "representative qualified under § 385.2101", what := "sign electronic filing", refs := [⟨UsLaw.Cfr.T18.«s385.2101», "", none⟩], quote := "A representative qualified to practice before" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "b/3", some 7⟩, rules := [{ kind := .duty, who := "signer", what := "comply with requirements in Part 385 for sworn declarations and signatures", quote := "All signatures on the filing or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "c", some 8⟩, rules := [{ kind := .procedure, who := "filer", what := "comply with electronic filing format requirements on Commission website", quote := "The requirements and formats for electronic" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.7», "d", some 9⟩, rules := [{ kind := .effect, who := "non-conforming filing", what := "will not become effective if Commission does not act by requested date", quote := "Filings not properly filed and designated" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9] }
 
-noncomputable def c_s367_3990 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3990»,
+noncomputable def c_s35_8 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s35.8»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3990», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include cost of tangible property not provided for elsewhere", quote := "This account must include the cost" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s35.8», "", none⟩, rules := [{ kind := .procedure, who := "interested party", what := "file protest or intervention within 21 days after rate filing", exc := ["Commission notice provides otherwise"], refs := [⟨UsLaw.Cfr.T18.«s385.211», "", none⟩, ⟨UsLaw.Cfr.T18.«s385.214», "", none⟩], quote := "any protest or intervention to a" },
+        { kind := .duty, who := "protestant", what := "state basis for objection in protest", quote := "A protest must state the basis" },
+        { kind := .effect, who := "protest", what := "considered by Commission but does not make protestant a party", quote := "will not serve to make the" },
+        { kind := .procedure, who := "person wishing to become party", what := "file motion to intervene", quote := "must file a motion to intervene" }] }],
     worded := [none] }
 
-noncomputable def c_s367_3991 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.3991»,
+noncomputable def c_s35_9 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s35.9»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.3991», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include asset retirement costs on service company property", quote := "This account must include asset retirement" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4000 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4000»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4000», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "show total amounts in operating revenue accounts 457 through 459", refs := [⟨UsLaw.Cfr.T18.«s367.4570», "", none⟩], quote := "There must be shown under this" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4010 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4010», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "show total amount in operation expense accounts specified", refs := [⟨UsLaw.Cfr.T18.«s367.5000», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.8000», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9010», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9310», "", none⟩], quote := "There must be shown under this" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4020 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4020», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "show total amount in maintenance expense accounts specified", refs := [⟨UsLaw.Cfr.T18.«s367.5000», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.8000», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9350», "", none⟩], quote := "There must be shown under this" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4030 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4030»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4030», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include depreciation for property in accounts 390 through 399.1, providing subaccounts", exc := ["charged to clearing accounts or account 416"], refs := [⟨UsLaw.Cfr.T18.«s367.3900», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3991», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4160», "", none⟩], quote := "This account must include the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4030», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "keep property and retirement records reflecting service life, salvage, removal costs", quote := "The service company must keep the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4030», "c", some 2⟩, rules := [{ kind := .permission, who := "service company", what := "charge general equipment depreciation to clearing accounts to distribute properly", quote := "Depreciation expenses applicable to transportation equipment," }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s35.9», "a", some 0⟩, rules := [{ kind := .permission, who := "filer", what := "file rate schedules, tariffs, and agreements as sheets or entire document", exc := ["under paragraphs (b) and (c)"], refs := [⟨UsLaw.Cfr.T18.«s35.9», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s35.9», "c", some 2⟩], quote := "may be filed either by dividing" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.9», "b", some 1⟩, rules := [{ kind := .duty, who := "non-ISO or non-RTO utility", what := "file OATT as individual sheets or sections no larger than 1.0", quote := "Open Access Transmission Tariffs (OATT)" },
+        { kind := .permission, who := "filer", what := "file OATT service agreements as entire documents", quote := "Individual service agreements that are entered" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s35.9», "c", some 2⟩, rules := [{ kind := .duty, who := "ISO or RTO", what := "file OATT and open access documents as sheets or sections <= 1.1", quote := "OATT and other open access" },
+        { kind := .permission, who := "ISO or RTO", what := "file OATT service agreements as entire documents", quote := "Individual service agreements that are part" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s367_4031 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4031»,
+noncomputable def c_s351_1 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s351.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4031», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include depreciation expense for asset retirement costs in service property", quote := "This account must include the depreciation" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s351.1», "", none⟩, rules := [{ kind := .permission, who := "Carriers", what := "publish financial statements based on GAAP in certain reports", exc := ["in reports to this Commission"], quote := "may prepare and publish financial statements" }] }],
     worded := [none] }
 
-noncomputable def c_s367_4040 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4040»,
+noncomputable def c_s356_1 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s356.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4040», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include amortization charges for specified limited-term property distributing book cost", refs := [⟨UsLaw.Cfr.T18.«s367.1110», "", none⟩], quote := "This account must include amortization charges" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s356.1», "", none⟩, rules := [{ kind := .purpose, who := "Commission", what := "promulgate regulations governing preservation of records by oil pipelines", quote := "prescribed and promulgated as the regulations" },
+        { kind := .effect, who := "regulations in this part", what := "enforceable when oil pipeline becomes subject to Commission jurisdiction", quote := "enforceable as of the date" }] }],
     worded := [none] }
 
-noncomputable def c_s367_4050 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4050»,
+noncomputable def c_s356_2 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s356.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4050», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include charges for amortization of indefinite-life intangible property", cond := ["authorized by the Commission"], quote := "This account must include charges for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4050», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "support account with details of investment, book cost, and amortization period", quote := "This account must be supported in" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "apply to records prepared by or for oil pipelines", quote := "apply to all books of account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/2", some 2⟩, rules := [{ kind := .effect, who := "regulations in this part", what := "do not excuse compliance with other lawful governmental requirements", quote := "must not be construed as excusing" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "oil pipeline companies", what := "retain records for longer period if regulations differ", quote := "retained for the longer of the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/4", some 4⟩, rules := [{ kind := .permission, who := "oil pipeline companies", what := "destroy duplicate copies of records at any time", exc := ["otherwise specified in § 356.3", "duplicates contain significant information not on originals"], refs := [⟨UsLaw.Cfr.T18.«s356.2», "a/4", some 4⟩], quote := "duplicate copies of records may be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/5", some 5⟩, rules := [{ kind := .permission, who := "oil pipeline companies", what := "destroy records not listed in schedule", exc := ["used in lieu of listed records"], quote := "destroyed at the option of the" },
+        { kind := .duty, who := "oil pipeline companies", what := "preserve unlisted substitute or new function records appropriately", cond := ["records used in lieu of listed ones"], quote := "must be preserved for the periods" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "a/6", some 6⟩, rules := [{ kind := .power, who := "Commission", what := "authorize shorter retention periods or grant waivers", refs := [⟨UsLaw.Cfr.T18.«s356.2», "a/6", some 6⟩], quote := "authorize shorter retention periods for any" },
+        { kind := .duty, who := "oil pipeline companies", what := "demonstrate required grounds in request for waiver or shorter retention", quote := "must show that the longer retention" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "b", some 7⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "designate persons to supervise preservation and destruction program", quote := "must designate one or more persons" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "c", some 8⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "provide reasonable protection and suitable storage spaces for records", quote := "must provide reasonable protection for records" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "d/1", some 10⟩, rules := [{ kind := .right, who := "Each oil pipeline company", what := "select its own storage media", quote := "flexibility to select its own storage" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "d/2", some 11⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "ensure storage media life expectancy matches required retention period", exc := ["quality transfer occurs with no data loss"], refs := [⟨UsLaw.Cfr.T18.«s356.2», "d/2", some 11⟩], quote := "must have a life expectancy at" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "d/3", some 12⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "implement and document internal control procedures for machine readable media", quote := "implement internal control procedures that assure" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "e", some 13⟩, rules := [{ kind := .permission, who := "Oil pipeline companies", what := "use any appropriate method to destroy permitted records", quote := "may use any appropriate method to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "f", some 14⟩, rules := [{ kind := .duty, who := "oil pipeline companies", what := "file certified statement regarding premature destruction or loss", when := "within 90 days of discovery", quote := "must be filed with the Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "g", some 15⟩, rules := [{ kind := .definition, who := "“Destroy at option”", what := "authorization for destruction at management discretion subject to limitations", quote := "constitutes authorization for destruction of records" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "h", some 16⟩, rules := [{ kind := .duty, who := "Oil pipeline companies", what := "assure availability of associated company service records under § 356.3", refs := [⟨UsLaw.Cfr.T18.«s356.2», "h", some 16⟩], quote := "assure the availability of records of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "i", some 17⟩, rules := [{ kind := .duty, who := "Oil pipeline companies", what := "arrange, file, and index records for Commission review", quote := "arrange, file, and index records so" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "j", some 18⟩, rules := [{ kind := .duty, who := "oil pipeline company", what := "retain records supporting costs and adjustments in rate cases", cond := ["intending to reflect costs or retired plant"], refs := [⟨UsLaw.Cfr.T18.«s356.2», "j", some 18⟩], quote := "retain the appropriate records to support" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "k", some 19⟩, rules := [{ kind := .duty, who := "oil pipeline company", what := "retain all relevant records during pending litigation or proceedings", cond := ["involved in litigation or governmental proceeding"], quote := "must retain all relevant records" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "l", some 20⟩, rules := [{ kind := .permission, who := "liquidating companies", what := "destroy records after business discontinued and company completely liquidated", when := "dissolution is final and transactions completed", quote := "may be destroyed after business is" },
+        { kind := .duty, who := "successor company", what := "preserve records of merged company in accordance with regulations", cond := ["company is merged under Commission jurisdiction"], quote := "successor company must preserve records of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s356.2», "m", some 21⟩, rules := [{ kind := .duty, who := "oil pipeline companies", what := "retain life or mortality study data for specified duration", amt := "25 years or 10 years after retirement", quote := "must be retained for 25 years" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21] }
 
-noncomputable def c_s367_4073 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4073»,
+noncomputable def c_s356_3 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s356.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4073», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "debit account concurrent with credited regulatory liabilities or assets recovery", quote := "This account shall be debited, when" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s356.3», "", none⟩, rules := [{ kind := .duty, who := "oil pipeline companies", what := "preserve records according to the retention schedule", refs := [⟨UsLaw.Cfr.T18.«s356.2», "", none⟩], quote := "Schedule of Records and Periods of" }] }],
     worded := [none] }
 
-noncomputable def c_s367_4074 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4074»,
+noncomputable def c_s357_1 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s357.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4074», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "credit account concurrent with debited regulatory assets or customer returns", quote := "This account shall be credited, when" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s357.1», "", none⟩, rules := [{ kind := .duty, who := "All common carriers by pipeline", what := "file annual report covering preceding calendar year", when := "on or before March 31 annually", quote := "required hereinafter to file in the" }] }],
     worded := [none] }
 
-noncomputable def c_s367_4081 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4081»,
+noncomputable def c_s357_2 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s357.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4081», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include non-income taxes relating to operating income, maintaining tax classes", quote := "This account must include those taxes," }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "a/1", some 1⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "file FERC Form No. 6", cond := ["jurisdictional operating revenues $500,000 or more past 3 years"], amt := "$500,000", quote := "must prepare and file with the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "a/2", some 2⟩, rules := [{ kind := .duty, who := "Oil pipeline carriers", what := "file pages 1, 301, and 700 of Form No. 6", cond := ["revenues between $350,000 and $500,000 past 3 years"], amt := "$350,000 to $500,000", quote := "prepare and file pages 301" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "Oil pipeline carriers", what := "file pages 1 and 700 of Form No. 6", cond := ["revenues $350,000 or less past 3 years"], amt := "$350,000", quote := "prepare and file page 700" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "b/1", some 5⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "file annual report for year ending December 31, 2004", when := "on April 25, 2005", quote := "must be filed on April 25," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "b/2", some 6⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "file annual report for each year after 2004", when := "on April 18 of subsequent year", quote := "must be filed on April 18" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "c/1", some 8⟩, rules := [{ kind := .procedure, who := "pipeline carrier", what := "file report properly completed and verified pursuant to § 385.2011", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "must be filed as prescribed in" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "c/2", some 9⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "retain copy of annual report in files", quote := "copy of the report must be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.2», "c/3", some 10⟩, rules := [{ kind := .duty, who := "pipeline carrier", what := "file form in electronic format only", when := "beginning report year 2002", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "filed in electronic format only pursuant" }] }],
+    worded := [some 1, some 2, some 3, some 5, some 6, some 8, some 9, some 10] }
 
-noncomputable def c_s367_4082 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4082»,
+noncomputable def c_s357_3 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s357.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4082», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include non-income taxes relating to other income and deductions", quote := "This account must include those taxes," }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4091 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4091»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4091», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include income taxes relating to service company operating income", quote := "This account must include the amount" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4092 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4092»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4092», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include income taxes relating to other income and deductions", quote := "This account must include the amount" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4093 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4093»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4093», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include income taxes relating to extraordinary items", quote := "This account must include the amount" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4101 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4101»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4101», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include tax deferrals and allocations relating to operating income", quote := "This account must include the amounts" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4102 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4102»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4102», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include tax deferrals and allocations relating to other income and deductions", quote := "This account must include the amounts" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4111 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4111»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4111», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include tax deferral credits and allocations relating to operating income", quote := "This account must include the amounts" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4112 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4112»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4112», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include tax deferral credits and allocations relating to other deductions", quote := "This account must include the amounts" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4114 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4114»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4114», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include investment tax credit adjustments relating to service property", quote := "This account must include the amount" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4115 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4115»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4115», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include investment tax credit adjustments not properly included elsewhere", quote := "This account must include the amount" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4116 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4116»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4116», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "record gains from settlement of plant asset retirement obligations", refs := [⟨UsLaw.Cfr.T18.«s367.22», "", none⟩], quote := "The service company must record in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4116», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "record income taxes relating to gains in Account 409.1", refs := [⟨UsLaw.Cfr.T18.«s367.4091», "", none⟩], quote := "Income taxes relating to losses, recorded" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_4117 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4117»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4117», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "record losses from settlement of plant asset retirement obligations", refs := [⟨UsLaw.Cfr.T18.«s367.22», "", none⟩], quote := "The service company must record in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4117», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "record income taxes relating to losses in Account 409.1", refs := [⟨UsLaw.Cfr.T18.«s367.4091», "", none⟩], quote := "Income taxes relating to losses, recorded" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_4118 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4118»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4118», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "charge accretion expense on liabilities associated with asset retirement obligations", refs := [⟨UsLaw.Cfr.T18.«s367.2300», "", none⟩], quote := "This account must be charged for" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4120 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4120»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4120», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include expenditures on construction or service contracts and services for others", refs := [⟨UsLaw.Cfr.T18.«s367.24», "", none⟩], quote := "This account must include expenditures related" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4160 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4160»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/1", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "include appliance canvassing and demonstrating labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Canvassing and demonstrating appliances in homes" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/2", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include sales room demonstrating and selling labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Demonstrating and selling activities in sales" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/3", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include appliance installation labor on customer premises in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Installing appliances on customer premises where" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/4", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include jobbing or contract installation labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Installing wiring, piping, or other property" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/5", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include appliance advertising materials preparation labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Preparing advertising materials for appliance sales" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/6", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include order receiving and handling labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Receiving and handling customer orders for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/7", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include sales room cleaning and tidying labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Cleaning and tidying sales rooms." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/8", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include display counter and equipment maintenance labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Maintaining display counters and other equipment" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/9", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include merchandise arranging and window decorating labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Arranging merchandise in sales rooms and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/10", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include reconditioning repossessed appliances labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Reconditioning repossessed appliances." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/11", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include clerical and bookkeeping labor for merchandising in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Bookkeeping and other clerical work in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "a/12", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include merchandise and jobbing supervisory labor in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "a", some 0⟩], quote := "Supervising merchandise and jobbing operations." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/1", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising media costs in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Advertising in newspapers, periodicals, radio, television," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/2", some 15⟩, rules := [{ kind := .duty, who := "service company", what := "include cost of merchandise sold and jobbing materials in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Cost of merchandise sold and of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/3", some 16⟩, rules := [{ kind := .duty, who := "service company", what := "include stores expenses on merchandising and jobbing stocks in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Stores expenses on merchandise and jobbing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/4", some 17⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising and commercial agency fees in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Fees and expenses of advertising and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/5", some 18⟩, rules := [{ kind := .duty, who := "service company", what := "include printing advertising booklets and materials in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Printing booklets, dodgers, and other advertising" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/6", some 19⟩, rules := [{ kind := .duty, who := "service company", what := "include appliance purchase inducement premiums in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Premiums given as inducement to buy" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/7", some 20⟩, rules := [{ kind := .duty, who := "service company", what := "include light, heat and power costs in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Light, heat and power." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/8", some 21⟩, rules := [{ kind := .duty, who := "service company", what := "include depreciation on primary merchandise/jobbing equipment in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Depreciation on equipment used primarily for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/9", some 22⟩, rules := [{ kind := .duty, who := "service company", what := "include rent of sales rooms or equipment in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Rent of sales rooms or of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/10", some 23⟩, rules := [{ kind := .duty, who := "service company", what := "include delivery and pick-up transportation expense in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Transportation expense in delivery and pick-up" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/11", some 24⟩, rules := [{ kind := .duty, who := "service company", what := "include stationery and office supplies and expenses in Account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Stationery and office supplies and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "b/12", some 25⟩, rules := [{ kind := .duty, who := "service company", what := "include losses from uncollectible merchandise and jobbing accounts", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "b", some 13⟩], quote := "Losses from uncollectible merchandise and jobbing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "c", some 26⟩, rules := [{ kind := .duty, who := "service company", what := "keep records permitting ready summarization of costs by major items", quote := "Records in support of this account" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4160», "d", some 27⟩, rules := [{ kind := .duty, who := "service company", what := "record related taxes in account 408.2 or 409.2", refs := [⟨UsLaw.Cfr.T18.«s367.4082», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4092», "", none⟩], quote := "Related taxes must be recorded in" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
-
-noncomputable def c_s367_4180 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4180»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4180», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include all cost elements in ownership and rental, permitting summarization", quote := "The expenses shall include all elements" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4180», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "record related taxes in Account 408.2 or Account 409.2", refs := [⟨UsLaw.Cfr.T18.«s367.4082», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4092», "", none⟩], quote := "Related taxes shall be recorded in" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_4181 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4181»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4181», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include equity in earnings or losses of subsidiary companies", quote := "This account must include the service" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4190 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4190»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4190», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include interest revenues and dividend income on stocks of other companies", quote := "This account must include interest revenues" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4190», "b", some 1⟩, rules := [{ kind := .permission, who := "service company", what := "include pro rata amount to extinguish difference between cost and face", quote := "This account may include the pro" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4190», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "charge security investment expenses against this account", cond := ["significant in amount"], exc := ["operating taxes or income taxes"], quote := "Where significant in amount, expenses, excluding" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4190», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "record related taxes in account 408.2 or account 409.2", refs := [⟨UsLaw.Cfr.T18.«s367.4082», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4092», "", none⟩], quote := "Related taxes must be recorded in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4190», "e", some 4⟩, rules := [{ kind := .prohibition, who := "service company", what := "credit uncertain interest, undeclared dividends, or reacquired security income", quote := "Interest accrued, the payment of which" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s367_4191 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4191»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4191», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include concurrent credits for allowance for other funds used during construction", quote := "This account must include concurrent credits" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4210 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4210», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include all income revenue/expense items not provided elsewhere, recording taxes", refs := [⟨UsLaw.Cfr.T18.«s367.4082», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4092», "", none⟩], quote := "This account must include all revenue" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4211 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4211»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4211», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "credit gain on property disposition and record related income taxes", refs := [⟨UsLaw.Cfr.T18.«s367.4092», "", none⟩], quote := "This account must be credited with" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4212 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4212»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4212», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "charge loss on property disposition and record related tax reduction", refs := [⟨UsLaw.Cfr.T18.«s367.4092», "", none⟩], quote := "This account must be charged with" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4250 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4250», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include miscellaneous amortization charges deductible before interest charges", quote := "This account must include amortization charges" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4250», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4250», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include amortization of intangibles in Account 425", refs := [⟨UsLaw.Cfr.T18.«s367.4250», "b", some 1⟩], quote := "Amortization of intangibles included in service" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4250», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include other Commission-authorized amortization charges in Account 425", refs := [⟨UsLaw.Cfr.T18.«s367.4250», "b", some 1⟩], quote := "Other miscellaneous amortization charges authorized to" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s367_4261 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4261»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4261», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include payments or donations for charitable, social or community welfare", quote := "This account must include all payments" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4262 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4262»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4262», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include life insurance payments where the service company is beneficiary", quote := "This account must include all payments" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4263 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4263»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4263», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include payments for penalties or fines for regulatory statutes violations", quote := "This account must include payments by" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4264 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4264»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4264», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include civic, political, and public opinion influencing expenditures", quote := "This account must include expenditures for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4264», "b", some 1⟩, rules := [{ kind := .prohibition, who := "service company", what := "include expenditures directly related to appearances before regulatory or governmental bodies", quote := "This account must not include expenditures" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_4265 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4265»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4265», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include miscellaneous expenses not properly included in service company operations", quote := "This account must include other miscellaneous" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4270 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4270»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4270», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include interest on outstanding long-term debt issued or assumed", refs := [⟨UsLaw.Cfr.T18.«s367.2240», "", none⟩], quote := "This account must include the amount" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4270», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "keep records showing interest accruals on each long-term debt class", quote := "This account must be kept or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4270», "c", some 2⟩, rules := [{ kind := .prohibition, who := "service company", what := "include interest on nominally issued or nominally outstanding long-term debt", quote := "This account must not include interest" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s357.3», "a", some 0⟩, rules := [{ kind := .duty, who := "oil pipeline company", what := "file FERC Form No. 73", cond := ["requesting rates under part 347 or directed"], quote := "Any oil pipeline company requesting new" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.3», "b", some 1⟩, rules := [{ kind := .procedure, who := "oil pipeline company", what := "submit service life data concurrently with filing or as directed", quote := "reported to the Commission by an" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.3», "c", some 2⟩, rules := [{ kind := .procedure, who := "oil pipeline company", what := "submit data in prescribed format per Form No. 73", quote := "format and data which must be" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s367_4280 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4280»,
+noncomputable def c_s357_4 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s357.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4280», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include amortization of unamortized debt discount and expense on long-term debt", refs := [⟨UsLaw.Cfr.T18.«s367.1810», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2260», "", none⟩], quote := "This account must include the amortization" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4280», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "keep records showing discount and expense on each long-term debt class", quote := "This account must be kept or" }] }],
-    worded := [some 0, some 1] }
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "a", some 0⟩, rules := [{ kind := .effect, who := "FERC Form No. 6-Q", what := "prescribed for reporting quarter ending March 31, 2004 onwards", quote := "designated as FERC Form No. 6-Q, is" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b", some 1⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "prepare and file FERC Form No. 6-Q", quote := "must prepare and file with the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/2/i", some 4⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q1 2004", when := "on or before July 23, 2004", quote := "must be filed on or before July" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/2/ii", some 5⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q2 2004", when := "on or before September 22, 2004", quote := "must be filed on or before September" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/2/iii", some 6⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q3 2004", when := "on or before December 23, 2004", quote := "must be filed on or before December" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/2/iv", some 7⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q1 2005", when := "on or before June 13, 2005", quote := "must be filed on or before June" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/2/v", some 8⟩, rules := [{ kind := .procedure, who := "Each oil pipeline company", what := "complete, verify, and file report electronically under § 385.2011", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "filed as prescribed in § 385.2011" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/2/vi", some 9⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q2 2005", when := "on or before September 12, 2005", quote := "must be filed on or before September" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/2/vii", some 10⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file subsequent quarterly financial reports", when := "within 70 days from quarter end", quote := "filed within 70 days from the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s357.4», "b/2/viii", some 11⟩, rules := [{ kind := .duty, who := "Each oil pipeline company", what := "file quarterly report for Q3 2005", when := "on or before December 13, 2005", quote := "must be filed on or before December" }] }],
+    worded := [some 0, some 1, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s367_4290 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4290»,
+noncomputable def c_s357_5 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s357.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4290», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include amortization of unamortized net premium on outstanding long-term debt", refs := [⟨UsLaw.Cfr.T18.«s367.2250», "", none⟩], quote := "This account must include the amortization" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4290», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "keep records showing premium on each long-term debt class", quote := "This account must be kept or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4290», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4290», "c/1", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include loss relating to security investments written-off or written-down", refs := [⟨UsLaw.Cfr.T18.«s367.4290», "c", some 2⟩], quote := "Loss relating to investments in securities" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4290», "c/2", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include loss on sale of investments", refs := [⟨UsLaw.Cfr.T18.«s367.4290», "c", some 2⟩], quote := "Loss on sale of investments." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4290», "c/3", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include loss on reacquisition, resale or retirement of debt securities", refs := [⟨UsLaw.Cfr.T18.«s367.4290», "c", some 2⟩], quote := "Loss on reacquisition, resale or retirement" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4290», "c/4", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include preliminary survey and investigation expenses on abandoned projects", exc := ["written-off to appropriate operating expense"], refs := [⟨UsLaw.Cfr.T18.«s367.4290», "c", some 2⟩], quote := "Preliminary survey and investigation expenses related" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s367_4300 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4300»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4300», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include interest accrued on associate company debt, keeping detailed subaccounts", refs := [⟨UsLaw.Cfr.T18.«s367.2230», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2330», "", none⟩], quote := "This account must include interest accrued" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s357.5», "", none⟩, rules := [{ kind := .duty, who := "Oil pipeline companies", what := "file cash management agreements and documentation of program entry", when := "within 10 days of effective date/entry", refs := [⟨UsLaw.Cfr.T18.«s357.2», "", none⟩], quote := "must file these agreements with the" },
+        { kind := .duty, who := "Oil pipeline companies", what := "file subsequent changes to cash management agreement", when := "within 10 days of change", quote := "must be filed with the Commission" }] }],
     worded := [none] }
 
-noncomputable def c_s367_4310 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4310»,
+noncomputable def c_s358_1 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s358.1»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4310», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include all interest charges not provided for elsewhere", quote := "This account must include all interest" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4320 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4320»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4320», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include concurrent credits for allowance for borrowed funds used during construction", quote := "This account must include concurrent credits" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4330 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4330»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4330», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include net credit or debit transferred from income for year", quote := "This account must include the net" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4340 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4340»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4340», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "credit unusual and infrequent gains distorting current income; record taxes", refs := [⟨UsLaw.Cfr.T18.«s367.4093», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.8», "", none⟩], quote := "This account must be credited with" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4350 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4350»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4350», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "debit unusual and infrequent losses distorting current income; record taxes", refs := [⟨UsLaw.Cfr.T18.«s367.4093», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.8», "", none⟩], quote := "This account must be debited with" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4360 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4360»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4360», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4360», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include required appropriations under mortgages, court orders, or agreements", quote := "Appropriations required under terms of mortgages" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4360», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "include appropriations required by action of regulatory authorities", quote := "Appropriations required by action of regulatory" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4360», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include other appropriations made at company option for specific purposes", quote := "Other appropriations made at option of" }] }],
-    worded := [none, some 0, some 1, some 2] }
-
-noncomputable def c_s367_4370 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4370»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4370», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include declared dividends on preferred or prior lien stock", quote := "This account must include amounts declared" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4370», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "segregate preferred dividends and describe non-cash payment medium", quote := "Dividends must be segregated for each" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_4380 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4380»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4380», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include declared dividends on outstanding common stock", quote := "This account must include amounts declared" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4380», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "segregate common dividends and describe non-cash payment medium", quote := "Dividends must be segregated for each" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_4390 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4390»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4390», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4390», "a/1", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "include correction of prior year financial statement error", cond := ["prior Commission approval obtained"], refs := [⟨UsLaw.Cfr.T18.«s367.4390», "a", some 0⟩], quote := "Correction of an error in the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4390», "a/2", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include purchased subsidiary reacquisition operating loss carryforward tax adjustments", cond := ["prior Commission approval obtained"], refs := [⟨UsLaw.Cfr.T18.«s367.4390», "a", some 0⟩], quote := "Adjustments that result from realization of" },
-        { kind := .duty, who := "service company", what := "include other profit and loss items in current net income", quote := "All other items of profit and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4390», "b", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include capital stock reacquisition, resale, or retirement loss adjustments", quote := "Adjustments, charges, or credits due to" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s358.1», "a", some 0⟩, rules := [{ kind := .effect, who := "this part", what := "applies to interstate natural gas pipeline conducting affiliate transmission transactions", quote := "applies to any interstate natural gas" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.1», "b", some 1⟩, rules := [{ kind := .effect, who := "this part", what := "applies to public utility conducting affiliate transmission transactions", quote := "applies to any public utility that" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.1», "c", some 2⟩, rules := [{ kind := .exemption, who := "ISO or RTO public utility transmission provider", what := "this part does not apply", quote := "does not apply to a public" },
+        { kind := .right, who := "public utility transmission owner", what := "request a waiver from this part", cond := ["participates in ISO/RTO and lacks operational control/access"], refs := [⟨UsLaw.Cfr.T18.«s358.1», "c", some 2⟩], quote := "may request a waiver from this" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.1», "d", some 3⟩, rules := [{ kind := .right, who := "transmission provider", what := "request waiver from some or all requirements for good cause", quote := "may file a request for a" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s367_4570 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4570»,
+noncomputable def c_s358_2 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s358.2»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4570», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include amounts billed to associate companies for services at cost", refs := [⟨UsLaw.Cfr.T18.«s367.4571», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4572», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4573», "", none⟩], quote := "This account must include amounts billed" },
-        { kind := .duty, who := "service company", what := "clear cost estimate adjustments through account and adjust other accounts", quote := "Overbillings or underbillings arising from adjustments" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4571 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4571»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4571», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include direct costs allocable to associate company services", quote := "This account must include those direct" },
-        { kind := .prohibition, who := "service company", what := "exclude equity capital compensation or inter-company debt interest", quote := "This account must not include any" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4572 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4572»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4572», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include recovery of indirect costs allocated to associate companies", quote := "This account must include recovery of" },
-        { kind := .procedure, who := "service company", what := "prepare monthly departmental journal or memorandum entries for costs billed", quote := "Only journal or memorandum entries should" },
-        { kind := .duty, who := "service company", what := "include amounts billed to associate companies", quote := "Amounts billed to associate companies must" },
-        { kind := .prohibition, who := "service company", what := "exclude equity capital compensation or inter-company debt interest", quote := "This account must not include any" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4573 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4573»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4573», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include allocable pre-tax equity compensation and inter-company interest", quote := "This account must include only the" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4580 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4580»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4580», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include billed amounts for services to non-associate companies", refs := [⟨UsLaw.Cfr.T18.«s367.4581», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4582», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4583», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4584», "", none⟩], quote := "This account must include amounts billed" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4581 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4581»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4581», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include direct costs allocable to non-associate company services", quote := "This account must include those direct" },
-        { kind := .prohibition, who := "service company", what := "exclude equity capital compensation or interest on indebtedness", quote := "This account must not include any" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4582 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4582»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4582», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include recovery of indirect costs allocated to non-associate companies", quote := "This account must include recovery of" },
-        { kind := .prohibition, who := "service company", what := "exclude equity capital compensation or inter-company debt interest", quote := "This account must not include any" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4583 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4583»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4583», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include allocable pre-tax equity compensation and inter-company interest", quote := "This account must include only the" },
-        { kind := .duty, who := "service company", what := "attach compensation basis statement to journal entry, ledger, or file", quote := "A statement to support the basis" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_4584 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.4584»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.4584», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include difference between service price and total allocable costs", refs := [⟨UsLaw.Cfr.T18.«s367.4581», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4582», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4583», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.23», "", none⟩], quote := "This account must include the amount" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_50 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.50»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.50», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "state service company property accounts at incurred cost", exc := ["acquired by qualifying capital lease"], refs := [⟨UsLaw.Cfr.T18.«s367.18», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1011», "", none⟩], quote := "must be stated at the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.50», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "determine non-cash consideration value on cash basis and describe entry", refs := [⟨UsLaw.Cfr.T18.«s367.1», "a/11", some 11⟩], quote := "the value of the consideration must" },
-        { kind := .duty, who := "service company", what := "be prepared to furnish non-cash consideration valuation particulars to Commission", cond := ["consideration is other than cash"], quote := "must be prepared to furnish the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.50», "c", some 2⟩, rules := [{ kind := .prohibition, who := "service company", what := "charge interest, insurance, or deferred payment expenditures to property accounts", cond := ["property purchased under deferred payment plan"], quote := "no charge must be made to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.50», "d", some 3⟩, rules := [{ kind := .prohibition, who := "service company", what := "include contributed property cost or value in property accounts", quote := "accounts must not include the cost" },
-        { kind := .duty, who := "service company", what := "credit construction monetary contributions to construction cost accounts", quote := "Contributions in the form of money" },
-        { kind := .duty, who := "service company", what := "show cash-constructed property as reduction to gross property constructed", quote := "must be shown as a reduction" },
-        { kind := .duty, who := "service company", what := "record gross costs as debit and contributions concurrently as credit", quote := "must be recorded as a debit" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s358.2», "a", some 0⟩, rules := [{ kind := .duty, who := "transmission provider", what := "treat all customers on not unduly discriminatory basis", quote := "must treat all transmission customers" },
+        { kind := .prohibition, who := "transmission provider", what := "give undue preference or prejudice to any person", quote := "must not make or grant" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.2», "b", some 1⟩, rules := [{ kind := .duty, who := "transmission function employees", what := "function independently from marketing function employees", exc := ["permitted in this part", "permitted by Commission order"], quote := "must function independently from its" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.2», "c", some 2⟩, rules := [{ kind := .prohibition, who := "transmission provider and its agents", what := "disclose non-public transmission information to marketing function employees", quote := "prohibited from disclosing, or using" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.2», "d", some 3⟩, rules := [{ kind := .duty, who := "transmission provider", what := "provide equal access to disclosed non-public information to all customers", exc := ["permitted in this part", "permitted by Commission order"], quote := "must provide equal access to" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s367_5000 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.5000»,
+noncomputable def c_s358_3 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s358.3»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.5000», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "use accounts 500 through 598 in part 101", quote := "Service companies must use accounts 500" }] }],
-    worded := [none] }
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Affiliate of a specified entity", what := "person controlling, controlled by, or under common control", refs := [⟨UsLaw.Cfr.T18.«s358.3», "a/3", some 3⟩], quote := "Another person that controls, is" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Affiliate", what := "meaning set forth in § 366.1", cond := ["specified entity is exempt wholesale generator"], refs := [⟨UsLaw.Cfr.T18.«s366.1», "", none⟩], quote := "affiliate shall have the meaning" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Control", what := "authority to direct management policies of an entity", quote := "direct or indirect authority, whether" },
+        { kind := .effect, who := "voting interest of 10 percent or more", what := "creates rebuttable presumption of control", amt := "10%", quote := "creates a rebuttable presumption of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "b", some 4⟩, rules := [{ kind := .definition, who := "Internet Web site", what := "electronic location where pipeline or utility posts required information", quote := "Internet location where an interstate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/1", some 6⟩, rules := [{ kind := .definition, who := "Marketing functions", what := "wholesale electric energy or capacity sales or offers", scope := "public utilities and affiliates", quote := "sale for resale in interstate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2", some 7⟩, rules := [{ kind := .definition, who := "Marketing functions", what := "wholesale natural gas sales or offers excluding specified sales", scope := "interstate pipelines and affiliates", refs := [⟨UsLaw.Cfr.T18.«s358.3», "c/2/i", some 8⟩, ⟨UsLaw.Cfr.T18.«s358.3», "c/2/ii", some 9⟩, ⟨UsLaw.Cfr.T18.«s358.3», "c/2/iii", some 10⟩, ⟨UsLaw.Cfr.T18.«s358.3», "c/2/iv", some 11⟩, ⟨UsLaw.Cfr.T18.«s358.3», "c/2/v", some 12⟩], quote := "sale for resale in interstate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/i", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/ii", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/iii", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/iv", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "c/2/v", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "d", some 13⟩, rules := [{ kind := .definition, who := "Marketing function employee", what := "employee or agent who actively engages in marketing functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "c", some 5⟩], quote := "actively and personally engages on" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "e", some 14⟩, rules := [{ kind := .definition, who := "Open Access Same Time Information System or OASIS", what := "electronic location where utility posts part 37 and 358 information", quote := "Internet location where a public" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "f", some 15⟩, rules := [{ kind := .definition, who := "Transmission", what := "electric transmission under part 35 and gas transportation under part 284", quote := "electric transmission, network or point-to-point" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "g", some 16⟩, rules := [{ kind := .definition, who := "Transmission customer", what := "eligible customer, shipper, or agent receiving or requesting transmission service", quote := "any eligible customer, shipper or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "h", some 17⟩, rules := [{ kind := .definition, who := "Transmission functions", what := "planning, directing, organizing, or carrying out day-to-day transmission operations", quote := "planning, directing, organizing or carrying" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "i", some 18⟩, rules := [{ kind := .definition, who := "Transmission function employee", what := "employee or agent who actively engages in transmission functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "h", some 17⟩], quote := "actively and personally engages on" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "j", some 19⟩, rules := [{ kind := .definition, who := "Transmission function information", what := "information relating to transmission functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "h", some 17⟩], quote := "information relating to transmission functions" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "k", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "k/1", some 21⟩, rules := [{ kind := .definition, who := "Transmission provider", what := "public utility controlling facilities used for interstate electric transmission", quote := "Any public utility that owns," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "k/2", some 22⟩, rules := [{ kind := .definition, who := "Transmission provider", what := "interstate natural gas pipeline transporting gas under part 284", quote := "Any interstate natural gas pipeline" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "k/3", some 23⟩, rules := [{ kind := .exemption, who := "natural gas storage provider authorized to charge market-based rates", what := "excluded from transmission provider definition", quote := "does not include a natural" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "l", some 24⟩, rules := [{ kind := .definition, who := "Transmission service", what := "provision of any transmission defined in § 358.3(f)", refs := [⟨UsLaw.Cfr.T18.«s358.3», "f", some 15⟩], quote := "provision of any transmission as" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.3», "m", some 25⟩, rules := [{ kind := .definition, who := "Waiver", what := "determination authorized by tariff to waive tariff provisions for entity", quote := "determination by a transmission provider," }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25] }
 
-noncomputable def c_s367_51 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.51»,
+noncomputable def c_s358_4 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s358.4»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a", some 0⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Contract work", what := "amounts paid for contract work, award costs, and inspection", quote := "Contract work includes amounts paid for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Labor", what := "pay, expenses, workmen's compensation, payroll taxes for construction employees", exc := ["distributed through clearing accounts", "included in other section items"], refs := [⟨UsLaw.Cfr.T18.«s367.51», "a/2", some 2⟩], quote := "Labor includes the pay and expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/3/i", some 4⟩, rules := [{ kind := .definition, who := "Materials and supplies", what := "delivery price, duties, taxes, inspection, transportation, and shop fabrication costs", quote := "Materials and supplies includes the purchase" },
-        { kind := .duty, who := "service company", what := "make proper allowance for unused materials, salvage, and purchase discounts", quote := "proper allowance must be made for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/3/ii", some 5⟩, rules := [{ kind := .prohibition, who := "service company", what := "charge small-value or short-life equipment to property accounts", exc := ["correctness of accounting is verified by current inventories"], amt := "$500 or less", quote := "must not be charged to service" },
-        { kind := .duty, who := "service company", what := "charge small equipment to operating expense, clearing, or construction cost", cond := ["not charged to property accounts"], quote := "The cost must be charged to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/4", some 6⟩, rules := [{ kind := .definition, who := "Transportation", what := "cost of transporting employees, materials, tools, and equipment", refs := [⟨UsLaw.Cfr.T18.«s367.51», "a/5", some 7⟩], quote := "Transportation includes the cost of transporting" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/5", some 7⟩, rules := [{ kind := .definition, who := "Special machine service", what := "labor, materials, depreciation, and expenses of operating special machines", exc := ["small tools and small value items"], refs := [⟨UsLaw.Cfr.T18.«s367.51», "a/3", some 3⟩], quote := "Special machine service includes the cost" },
-        { kind := .duty, who := "service company", what := "include net book cost less salvage of extended-use equipment in construction", when := "requires use for extended period", quote := "the associated net book cost, less" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/6", some 8⟩, rules := [{ kind := .definition, who := "Shop service", what := "proportion of shop department expense assignable to construction work", exc := ["fabricated materials included in materials and supplies"], quote := "Shop service includes the proportion of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/7", some 9⟩, rules := [{ kind := .definition, who := "Protection", what := "cost of protecting property and preventing damages to others during construction", quote := "Protection includes the cost of protecting" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/8", some 10⟩, rules := [{ kind := .definition, who := "Injuries and damages", what := "expenditures, losses, and defense costs for personal injuries and property damages", quote := "Injuries and damages includes expenditures or" },
-        { kind := .duty, who := "service company", what := "credit personal injury insurance recoveries to charged compensation accounts", quote := "Insurance recovered or recoverable on account of compensation" },
-        { kind := .duty, who := "service company", what := "credit property damage insurance recoveries to charged damage accounts", quote := "Insurance recovered or recoverable on account of property" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/9", some 11⟩, rules := [{ kind := .definition, who := "Privileges and permits", what := "payments for temporary privileges, permits, or rights during construction", exc := ["rents"], quote := "Privileges and permits includes payments for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/10", some 12⟩, rules := [{ kind := .definition, who := "Rents", what := "amounts paid for construction quarters, office space, and joint facilities", quote := "Rents include amounts paid for the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/11", some 13⟩, rules := [{ kind := .definition, who := "Engineering and supervision", what := "portion of engineering pay and expenses applicable to construction work", quote := "Engineering and supervision includes the portion" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/12", some 14⟩, rules := [{ kind := .definition, who := "General administration capitalized", what := "portion of general officer and administrative expenses applicable to construction", quote := "General administration capitalized includes the portion" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/13", some 15⟩, rules := [{ kind := .definition, who := "Engineering services", what := "amounts paid to third parties for construction engineering services", quote := "Engineering services includes amounts paid to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/14", some 16⟩, rules := [{ kind := .definition, who := "Insurance", what := "premiums and self-insurance reserves for construction casualties and nonperformance", exc := ["workmen's compensation or employee insurance under labor"], refs := [⟨UsLaw.Cfr.T18.«s367.51», "a/2", some 2⟩], quote := "Insurance includes premiums paid or amounts" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/15", some 17⟩, rules := [{ kind := .definition, who := "Law expenditures", what := "general law expenditures and legal costs incurred in construction", exc := ["included in protection or injuries and damages"], refs := [⟨UsLaw.Cfr.T18.«s367.51», "a/7", some 9⟩, ⟨UsLaw.Cfr.T18.«s367.51», "a/8", some 10⟩], quote := "Law expenditures includes the general law" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/16", some 18⟩, rules := [{ kind := .definition, who := "Taxes", what := "taxes on physical property during construction and prior to service", quote := "Taxes include taxes on physical property" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/17", some 19⟩, rules := [{ kind := .effect, who := "service company", what := "interest cost capitalized under GAAP constitutes construction cost component", quote := "Interest cost on funds used during" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/18", some 20⟩, rules := [{ kind := .effect, who := "service company", what := "earnings and expenses during construction constitute construction cost component", quote := "The earnings and expenses during construction" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/19", some 21⟩, rules := [{ kind := .permission, who := "service company", what := "capitalize non-conventional or new property employee training costs", cond := ["employees trained to operate or maintain property"], quote := "these costs may be capitalized as" },
-        { kind := .duty, who := "service company", what := "cease capitalizing training costs once property placed in service", when := "Once property is placed in service", refs := [⟨UsLaw.Cfr.T18.«s367.83», "", none⟩], quote := "the capitalization of training costs must" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/20", some 22⟩, rules := [{ kind := .definition, who := "Studies", what := "regulatory-mandated studies relative to property under construction", quote := "Studies include the costs of studies" },
-        { kind := .duty, who := "service company", what := "charge in-service facility studies to Account 183", refs := [⟨UsLaw.Cfr.T18.«s367.1830», "", none⟩], quote := "must be charged to account 183" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "a/21", some 23⟩, rules := [{ kind := .effect, who := "service company", what := "asset retirement obligation costs constitute construction cost component", quote := "Asset retirement costs. The costs recognized" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.51», "b", some 24⟩, rules := [] }],
-    worded := [some 0, some 1, some 2, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24] }
-
-noncomputable def c_s367_52 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.52»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.52», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "charge overhead construction costs to jobs based on applicable overheads", quote := "must be charged to particular jobs" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.52», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "base construction payroll overheads on time card distributions practicable", quote := "must be based on the related" },
-        { kind := .duty, who := "service company", what := "make periodic studies of supervisory time if time cards impractical", cond := ["procedure is impractical"], quote := "special studies must be made periodically" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.52», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "keep overhead construction cost records showing yearly totals, charges, bases", quote := "The records supporting the entries for" }] }],
-    worded := [some 0, some 1, some 2] }
-
-noncomputable def c_s367_53 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.53»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.53», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "charge acquisition costs to property accounts and Account 107", refs := [⟨UsLaw.Cfr.T18.«s367.1070», "", none⟩], quote := "must be charged to the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.53», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "account for substantial rehabilitation costs as part of purchase price", exc := ["replacements"], quote := "must be accounted for as a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.53», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "record property acquired from affiliate at book value", exc := ["otherwise authorized by the Commission"], quote := "all service company property acquired from" },
-        { kind := .duty, who := "service company", what := "file proposed journal entries with Commission within six months", cond := ["property exceeds $10 million, devoted to service above book"], when := "within six months from acquisition date", amt := "$10,000,000", quote := "must file with the Commission the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.53», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "credit book cost of transferred property to service property accounts", quote := "the book cost of the property" },
-        { kind := .duty, who := "service company", what := "charge accumulated depreciation and amortization carried amounts to those accounts", quote := "must be charged to those accounts." },
-        { kind := .duty, who := "service company", what := "include net debit/credit and consideration difference in Account 421.1 or 421.2", refs := [⟨UsLaw.Cfr.T18.«s367.4211», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4212», "", none⟩], quote := "must be included in account 421.1" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.53», "e", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "procure and preserve existing records of acquired operational/associate property", quote := "must procure, if possible, all existing" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s367_54 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.54»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.54», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "charge substantial initial improvements on leased property to property accounts", cond := ["leased for more than one year"], scope := "capital leases or operating leases", quote := "must be charged to the service" },
-        { kind := .duty, who := "service company", what := "spread improvement cost less salvage over lease life via Account 404", cond := ["service life terminable by lease action"], scope := "capital leases or operating leases", refs := [⟨UsLaw.Cfr.T18.«s367.4040», "", none⟩], quote := "must be spread over the life" },
-        { kind := .duty, who := "service company", what := "account for improvement cost less salvage as depreciable property", cond := ["service life terminated by depreciation proper"], scope := "capital leases or operating leases", quote := "must be accounted for as depreciable" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.54», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "charge minor or short-term lease improvements to rent account", cond := ["minor cost or lease not over one year"], quote := "must be charged to the account" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_55 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.55»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include specified land costs and rights in land accounts", quote := "accounts for land and land rights must" },
-        { kind := .prohibition, who := "service company", what := "exclude clearing, grading, and installation damage from land accounts", quote := "Do not include in the accounts" },
-        { kind := .duty, who := "service company", what := "include cleared and damage costs in benefited property accounts", quote := "costs must be included in the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "charge full assessment to land and unpaid balance to liability", cond := ["assessments provide for deferred payments"], quote := "full amount of the assessments must" },
-        { kind := .duty, who := "service company", what := "charge interest on unpaid balances to appropriate interest account", quote := "Interest on unpaid balances must be charged" },
-        { kind := .duty, who := "service company", what := "charge general tax levy portion to appropriate tax account", cond := ["part of cost included in tax levy"], quote := "related amount must be charged to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "credit net profit from resource sales to related property account", quote := "must be credited to the appropriate property" },
-        { kind := .duty, who := "service company", what := "credit resource net profit to operating income or miscellaneous income", cond := ["land held considerable time and resources appreciated"], refs := [⟨UsLaw.Cfr.T18.«s367.1010», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4210», "", none⟩], quote := "must be credited to the appropriate operating" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "make separate entries for land or right acquisitions, transfers, retirements", exc := ["rights of way for distribution lines"], quote := "Separate entries must be made for" },
-        { kind := .duty, who := "service company", what := "maintain detailed record of land ownership and parcel attributes", quote := "record must be maintained showing the nature" },
-        { kind := .duty, who := "service company", what := "cross-reference original acquisition entry when transferring or retiring", quote := "must refer to the original entry" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "e", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include land sale difference in gain or loss disposition accounts", cond := ["recorded in account 101"], refs := [⟨UsLaw.Cfr.T18.«s367.4211», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4212», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1010», "", none⟩], quote := "must be included in account 421.1" },
-        { kind := .duty, who := "service company", what := "adjust accounts for structures or improvements on land sold", quote := "Appropriate adjustments of the accounts must" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "f", some 5⟩, rules := [{ kind := .prohibition, who := "service company", what := "exclude non-public improvement costs from land accounts", quote := "must not be included in the" },
-        { kind := .duty, who := "service company", what := "separately appraise and allocate cost to land and improvements", cond := ["interest includes operational buildings or improvements"], quote := "land and improvements must be separately appraised" },
-        { kind := .duty, who := "service company", what := "charge wrecking cost and credit salvage to land account", cond := ["improvements removed without being used in operations"], quote := "cost of removing or wrecking must" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "g", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "provide for amortizing amounts for limited-term land interests", refs := [⟨UsLaw.Cfr.T18.«s367.1110», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4040», "", none⟩], quote := "Provisions must be made for amortizing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/1", some 8⟩, rules := [{ kind := .effect, who := "bulkheads, buried, not requiring maintenance or replacement", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Bulkheads, buried, not requiring maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/2", some 9⟩, rules := [{ kind := .effect, who := "acquisition first cost including assumed liens", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Cost, first, of acquisition including mortgages" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/3", some 10⟩, rules := [{ kind := .effect, who := "condemnation proceedings costs including court and counsel", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Condemnation proceedings, including court and counsel" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/4", some 11⟩, rules := [{ kind := .effect, who := "payment for consents and abutting damages", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Consents and abutting damages, payment for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/5", some 12⟩, rules := [{ kind := .effect, who := "conveyancers' and notaries' fees", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Conveyancers' and notaries' fees." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/6", some 13⟩, rules := [{ kind := .effect, who := "broker, agent, and acquisition personnel fees and salaries", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Fees, commissions, and salaries to brokers" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/7", some 14⟩, rules := [{ kind := .effect, who := "cost of voiding leases upon purchase", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Leases, cost of voiding upon purchase" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/8", some 15⟩, rules := [{ kind := .effect, who := "cost of removing, relocating, or reconstructing property of others", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Removing, relocating, or reconstructing, property of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/9", some 16⟩, rules := [{ kind := .effect, who := "retaining walls not identified with structures", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Retaining walls unless identified with structures." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/10", some 17⟩, rules := [{ kind := .effect, who := "special assessments levied by public authorities for improvements", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Special assessments levied by public authorities" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/11", some 18⟩, rules := [{ kind := .effect, who := "surveys in connection with acquisition", what := "include cost in land and land rights accounts", exc := ["topographical surveys attributable to structures or plant equipment"], refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Surveys in connection with the acquisition" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/12", some 19⟩, rules := [{ kind := .effect, who := "taxes assumed accrued to date of transfer", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Taxes assumed, accrued to date of transfer" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/13", some 20⟩, rules := [{ kind := .effect, who := "title examination, clearing, insuring, registering, and defending costs", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Title, examining, clearing, insuring and registering" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/14", some 21⟩, rules := [{ kind := .effect, who := "appraisals prior to closing title", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Appraisals prior to closing title." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/15", some 22⟩, rules := [{ kind := .effect, who := "costs of dealing with non-resident distributees or legatees", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Cost of dealing with distributees or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/16", some 23⟩, rules := [{ kind := .effect, who := "filing satisfaction of mortgage", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Filing satisfaction of mortgage." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/17", some 24⟩, rules := [{ kind := .effect, who := "documentary stamps", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Documentary stamps." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/18", some 25⟩, rules := [{ kind := .effect, who := "photographs of property at acquisition", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Photographs of property at acquisition." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/19", some 26⟩, rules := [{ kind := .effect, who := "water rights and grants acquisition fees and expenses", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Fees and expenses incurred in the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/20", some 27⟩, rules := [{ kind := .effect, who := "cost of fill extending bulkhead line over water", what := "include cost in land and land rights accounts", exc := ["fill occasioned by erection of structure"], refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Cost of fill to extend bulkhead" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/21", some 28⟩, rules := [{ kind := .effect, who := "sidewalks and curbs on public property", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Sidewalks and curbs constructed by the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.55», "h/22", some 29⟩, rules := [{ kind := .effect, who := "labor and expenses securing rights of way", what := "include cost in land and land rights accounts", refs := [⟨UsLaw.Cfr.T18.«s367.55», "h", some 7⟩], quote := "Labor and expenses in connection with" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29] }
-
-noncomputable def c_s367_56 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.56»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include permanent buildings, fixtures, and site preparation in accounts", quote := "accounts for structures and improvements must" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "charge temporary foundations to machinery apparatus or equipment account", quote := "must be charged to the same" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "c", some 2⟩, rules := [{ kind := .effect, who := "foundation forming service company building", what := "foundation must be considered part of the dam", cond := ["dam structure forms foundation of building"], quote := "foundation must be considered a part of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "d", some 3⟩, rules := [{ kind := .effect, who := "excavated material disposal cost", what := "considered part of the cost of that work", quote := "considered as a part of the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "d/1", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "equitably apportion loading, hauling, and dumping costs", cond := ["excavated material is used for filling"], refs := [⟨UsLaw.Cfr.T18.«s367.56», "d", some 3⟩], quote := "must be equitably apportioned between the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "d/2", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "credit net sales of excavated material to removal work", cond := ["material is sold"], refs := [⟨UsLaw.Cfr.T18.«s367.56», "d", some 3⟩], quote := "net amount realized from the sales" },
-        { kind := .duty, who := "service company", what := "credit excess sales realization to land account", cond := ["realization exceeds removal and sales costs"], refs := [⟨UsLaw.Cfr.T18.«s367.56», "d", some 3⟩], quote := "excess must be credited to the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "e", some 6⟩, rules := [{ kind := .prohibition, who := "service company", what := "exclude temporary display or demonstration fixtures from building costs", quote := "must not be included in the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/1", some 8⟩, rules := [{ kind := .effect, who := "architects' plans, specifications, and supervision", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Architects” plans and specifications including supervision." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/2", some 9⟩, rules := [{ kind := .effect, who := "ash pits located within building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Ash pits (when located within the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/3", some 10⟩, rules := [{ kind := .effect, who := "athletic field structures and improvements", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Athletic field structures and improvements." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/4", some 11⟩, rules := [{ kind := .effect, who := "building machinery, boilers, heating, plumbing, signaling, and wiring systems", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Boilers, furnaces, piping, wiring, fixtures" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/5", some 12⟩, rules := [{ kind := .effect, who := "bulkheads exposed and subject to maintenance and replacement", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Bulkheads, including dredging, riprap fill" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/6", some 13⟩, rules := [{ kind := .effect, who := "chimneys", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Chimneys." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/7", some 14⟩, rules := [{ kind := .effect, who := "coal bins and bunkers", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Coal bins and bunkers." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/8", some 15⟩, rules := [{ kind := .effect, who := "commissions and fees to brokers, agents, architects, others", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Commissions and fees to brokers, agents" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/9", some 16⟩, rules := [{ kind := .effect, who := "non-removable conduit with contents", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Conduit (not to be removed) with" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/10", some 17⟩, rules := [{ kind := .effect, who := "damages to abutting property during construction", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Damages to abutting property during construction." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/11", some 18⟩, rules := [{ kind := .effect, who := "docks", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Docks." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/12", some 19⟩, rules := [{ kind := .effect, who := "door checks and door stops", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Door checks and door stops." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/13", some 20⟩, rules := [{ kind := .effect, who := "drainage and sewerage systems", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Drainage and sewerage systems." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/14", some 21⟩, rules := [{ kind := .effect, who := "elevators, cranes, hoists, and operating machinery", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Elevators, cranes, hoists, and the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/15", some 22⟩, rules := [{ kind := .effect, who := "excavation, shoring, bracing, refill, and foundation cofferdams", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Excavation, including shoring, bracing, bridging" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/16", some 23⟩, rules := [{ kind := .effect, who := "fences and fence curbs", what := "included in structures and improvements account", exc := ["protective fences isolating items of equipment"], refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Fences and fence curbs (not including" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/17", some 24⟩, rules := [{ kind := .effect, who := "fire protection systems forming part of a structure", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Fire protection systems when forming a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/18", some 25⟩, rules := [{ kind := .effect, who := "flagpole", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Flagpole." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/19", some 26⟩, rules := [{ kind := .effect, who := "permanently attached floor covering", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Floor covering (permanently attached)." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/20", some 27⟩, rules := [{ kind := .effect, who := "permanent machinery foundations and piers constructed with building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Foundations and piers for machinery, constructed" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/21", some 28⟩, rules := [{ kind := .effect, who := "grading and clearing occasioned by structure building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Grading and clearing when directly occasioned" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/22", some 29⟩, rules := [{ kind := .effect, who := "intrasite communication system, poles, fixtures, wires, and cables", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Intrasite communication system, poles, pole" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/23", some 30⟩, rules := [{ kind := .effect, who := "landscaping, lawns, shrubbery, and similar items", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Landscaping, lawns, shrubbery and similar items." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/24", some 31⟩, rules := [{ kind := .effect, who := "cost of voiding leases to secure structure possession", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Leases, voiding upon purchase to secure" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/25", some 32⟩, rules := [{ kind := .effect, who := "expenditures on leased property", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Leased property, expenditures on." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/26", some 33⟩, rules := [{ kind := .effect, who := "lighting fixtures and outside lighting system", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Lighting fixtures and outside lighting system." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/27", some 34⟩, rules := [{ kind := .effect, who := "mail chutes when part of a building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Mail chutes when part of a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/28", some 35⟩, rules := [{ kind := .effect, who := "marquee permanently attached to building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Marquee, permanently attached to building." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/29", some 36⟩, rules := [{ kind := .effect, who := "first cost of painting", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Painting, first cost." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/30", some 37⟩, rules := [{ kind := .effect, who := "permanent paving within property lines", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Permanent paving, concrete, brick, flagstone" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/31", some 38⟩, rules := [{ kind := .effect, who := "partitions including movable partitions", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Partitions, including movable." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/32", some 39⟩, rules := [{ kind := .effect, who := "permits and privileges", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Permits and privileges." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/33", some 40⟩, rules := [{ kind := .effect, who := "platforms, railings, and gratings constructed with structure", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Platforms, railings, and gratings when" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/34", some 41⟩, rules := [{ kind := .effect, who := "power boards for services to a building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Power boards for services to a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/35", some 42⟩, rules := [{ kind := .effect, who := "refrigerating systems for general use", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Refrigerating systems for general use." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/36", some 43⟩, rules := [{ kind := .effect, who := "retaining walls not identified with land", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Retaining walls except when identified with" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/37", some 44⟩, rules := [{ kind := .effect, who := "intrasite roadways, non-equipment railroads, bridges, and trestles", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Roadways, railroads, bridges, and trestles" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/38", some 45⟩, rules := [{ kind := .effect, who := "roofs", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Roofs." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/39", some 46⟩, rules := [{ kind := .effect, who := "scales forming part of a structure", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Scales, connected to and forming a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/40", some 47⟩, rules := [{ kind := .effect, who := "screens", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Screens." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/41", some 48⟩, rules := [{ kind := .effect, who := "sewer systems for general use", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Sewer systems, for general use." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/42", some 49⟩, rules := [{ kind := .effect, who := "sidewalks, culverts, curbs, and streets on service company property", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Sidewalks, culverts, curbs and streets" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/43", some 50⟩, rules := [{ kind := .effect, who := "sprinkling systems", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Sprinkling systems." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/44", some 51⟩, rules := [{ kind := .effect, who := "sump pumps and pits", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Sump pumps and pits." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/45", some 52⟩, rules := [{ kind := .effect, who := "stacks set on foundation forming general building foundation", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Stacks—brick, steel, or concrete, when" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/46", some 53⟩, rules := [{ kind := .effect, who := "steel inspection during construction", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Steel inspection during construction." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/47", some 54⟩, rules := [{ kind := .effect, who := "storage facilities constituting part of a building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Storage facilities constituting a part of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/48", some 55⟩, rules := [{ kind := .effect, who := "storm doors and windows", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Storm doors and windows." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/49", some 56⟩, rules := [{ kind := .effect, who := "subways, areaways, and tunnels forming part of structure", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Subways, areaways, and tunnels, directly" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/50", some 57⟩, rules := [{ kind := .effect, who := "structural tanks or tanks part of building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Tanks, constructed as part of a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/51", some 58⟩, rules := [{ kind := .effect, who := "net cost of temporary heating during construction", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Temporary heating during construction (net cost)." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/52", some 59⟩, rules := [{ kind := .effect, who := "net cost of temporary water connection during construction", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Temporary water connection during construction (net" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/53", some 60⟩, rules := [{ kind := .effect, who := "net cost of temporary shanties and facilities during construction", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Temporary shanties and other facilities used" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/54", some 61⟩, rules := [{ kind := .effect, who := "topographical maps", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Topographical maps." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/55", some 62⟩, rules := [{ kind := .effect, who := "intake and discharge tunnels constructed as part of structure", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Tunnels, intake and discharge, when" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/56", some 63⟩, rules := [{ kind := .effect, who := "vaults constructed as part of building", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Vaults constructed as part of a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/57", some 64⟩, rules := [{ kind := .effect, who := "net cost of construction watchmen's sheds and clock systems", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Watchmen's sheds and clock systems (net" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/58", some 65⟩, rules := [{ kind := .effect, who := "water basins or reservoirs", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Water basins or reservoirs." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/59", some 66⟩, rules := [{ kind := .effect, who := "water front improvements", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Water front improvements." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/60", some 67⟩, rules := [{ kind := .effect, who := "water meters and supply system for building or company", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Water meters and supply system for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/61", some 68⟩, rules := [{ kind := .effect, who := "water supply piping, hydrants, and wells", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Water supply piping, hydrants and wells." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/62", some 69⟩, rules := [{ kind := .effect, who := "wharves", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Wharves." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/63", some 70⟩, rules := [{ kind := .effect, who := "window shades and ventilators", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Window shades and ventilators." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/64", some 71⟩, rules := [{ kind := .effect, who := "yard drainage system", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Yard drainage system." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/65", some 72⟩, rules := [{ kind := .effect, who := "yard lighting system", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Yard lighting system." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "f/66", some 73⟩, rules := [{ kind := .effect, who := "first cost of yard surfacing", what := "included in structures and improvements account", refs := [⟨UsLaw.Cfr.T18.«s367.56», "f", some 7⟩], quote := "Yard surfacing, gravel, concrete, or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.56», "g", some 74⟩, rules := [{ kind := .duty, who := "service company", what := "credit accounts with cost of structures when equipment use terminates", quote := "accounts must be credited with the" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 67, some 68, some 69, some 70, some 71, some 72, some 73, some 74] }
-
-noncomputable def c_s367_57 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.57»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.57», "a", some 0⟩, rules := [{ kind := .effect, who := "cost of equipment", what := "includes purchase price, taxes, inspection, transport, labor, and readiness expenses", quote := "cost of equipment chargeable to the" },
-        { kind := .duty, who := "service company", what := "include clearing, grading, and installation damage in equipment property accounts", quote := "Also include those costs incurred in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.57», "b", some 1⟩, rules := [{ kind := .prohibition, who := "service company", what := "exclude short-life, easily lost, or low-value portable tools from equipment accounts", exc := ["accounting verified by current inventories"], amt := "$500 or less", quote := "Exclude from equipment accounts hand and" },
-        { kind := .duty, who := "service company", what := "include special tools in appropriate property account", quote := "must be included in the appropriate" },
-        { kind := .duty, who := "service company", what := "charge portable drills and plant tool equipment to appropriate property account", quote := "must be charged to the property" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.57», "c", some 2⟩, rules := [{ kind := .effect, who := "equipment accounts", what := "include angle irons and base items", quote := "equipment accounts must include angle irons" },
-        { kind := .duty, who := "service company", what := "include permanent or damagingly-removable machinery piers and foundations in building accounts", quote := "must be included in the building" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.57», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "charge subsequent efficiency tests to expense accounts", exc := ["guaranteed performance tests conducted within purchase contract terms"], quote := "must be charged to the appropriate" },
-        { kind := .permission, who := "service company", what := "charge guaranteed efficiency tests to service company property account", cond := ["made after operations commence within contract period"], quote := "may be charged to the appropriate" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s358.4», "a", some 0⟩, rules := [{ kind := .duty, who := "transmission provider", what := "strictly enforce tariff provisions relating to open access transmission", cond := ["tariff provisions do not permit discretion"], quote := "must strictly enforce all tariff" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.4», "b", some 1⟩, rules := [{ kind := .duty, who := "transmission provider", what := "apply tariff provisions in fair, impartial, and non-discriminatory manner", cond := ["tariff provisions permit discretion"], quote := "must apply all tariff provisions" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.4», "c", some 2⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "give undue preference in matters relating to transmission service", quote := "may not, through its tariffs" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.4», "d", some 3⟩, rules := [{ kind := .duty, who := "transmission provider", what := "process similar requests for transmission in same manner and time", quote := "must process all similar requests" }] }],
     worded := [some 0, some 1, some 2, some 3] }
 
-noncomputable def c_s367_58 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.58»,
+noncomputable def c_s358_5 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s358.5»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.58», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "maintain cost allocation system detailing additions, retirements, and accounts", quote := "Each service company must keep its" },
-        { kind := .permission, who := "service company", what := "clear short-duration job records monthly", quote := "Records covering jobs of short duration" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.58», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "classify annual additions and retirements by record or retirement units", quote := "Each service company must maintain records" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "a", some 0⟩, rules := [{ kind := .duty, who := "transmission provider's transmission function employees", what := "function independently of marketing function employees", exc := ["permitted in this part", "permitted by Commission order"], quote := "must function independently of its" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "b/1", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "b/1/i", some 3⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "permit marketing function employees to conduct transmission functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "h", some 17⟩], quote := "Conduct transmission functions" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "b/1/ii", some 4⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "permit marketing function employees differential access to system control facilities", quote := "Have access to the system" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.5», "b/2", some 5⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "permit transmission function employees to conduct marketing functions", refs := [⟨UsLaw.Cfr.T18.«s358.3», "c", some 5⟩], quote := "prohibited from permitting its transmission" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s358_6 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s358.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s358.6», "a", some 0⟩, rules := [{ kind := .prohibition, who := "transmission provider", what := "use anyone as conduit to disclose non-public information to marketing employees", refs := [⟨UsLaw.Cfr.T18.«s358.3», "j", some 19⟩], quote := "prohibited from using anyone as" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.6», "b", some 1⟩, rules := [{ kind := .prohibition, who := "employees, contractors, consultants, or agents", what := "disclose non-public transmission function information to marketing function employees", refs := [⟨UsLaw.Cfr.T18.«s358.3», "j", some 19⟩], quote := "prohibited from disclosing non-public transmission" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def c_s367_59 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.59»,
+noncomputable def c_s358_7 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s358.7»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "a", some 0⟩, rules := [{ kind := .effect, who := "all service company property", what := "considered as consisting of retirement units and minor items", quote := "all property will be considered as" },
-        { kind := .duty, who := "service company", what := "maintain written property units listing and apply it consistently", quote := "Each company must maintain a written" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "add cost of retirement unit added to appropriate property account", refs := [⟨UsLaw.Cfr.T18.«s367.59», "b", some 1⟩], quote := "related cost must be added to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "credit book cost of retired retirement unit to property account", refs := [⟨UsLaw.Cfr.T18.«s367.59», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s367.59», "d", some 8⟩], quote := "related book cost must be credited" },
-        { kind := .duty, who := "service company", what := "charge depreciable unit book cost to accumulated depreciation", cond := ["retirement unit is depreciable class"], refs := [⟨UsLaw.Cfr.T18.«s367.59», "b", some 1⟩], quote := "book cost of the unit retired" },
-        { kind := .duty, who := "service company", what := "charge or credit removal costs and salvage to depreciation account", refs := [⟨UsLaw.Cfr.T18.«s367.59», "b", some 1⟩], quote := "cost of removal and the salvage" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "c/1", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "account for new minor item addition as retirement unit addition", cond := ["a substantial addition results"], refs := [⟨UsLaw.Cfr.T18.«s367.59», "c", some 4⟩, ⟨UsLaw.Cfr.T18.«s367.59», "b/1", some 2⟩], quote := "related cost must be accounted for" },
-        { kind := .duty, who := "service company", what := "charge new minor item addition to maintenance expense", exc := ["a substantial addition results"], refs := [⟨UsLaw.Cfr.T18.«s367.59», "c", some 4⟩], quote := "charge must be to the appropriate" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "c/2", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "credit retired unreplaced minor item book cost to property account", exc := ["accounted for in retirement unit upon retirement"], refs := [⟨UsLaw.Cfr.T18.«s367.59», "c", some 4⟩], quote := "related book cost must be credited" },
-        { kind := .duty, who := "service company", what := "charge book cost and removal and credit salvage to depreciation", cond := ["minor item is part of depreciable property"], exc := ["accounted for in retirement unit upon retirement"], refs := [⟨UsLaw.Cfr.T18.«s367.59», "c", some 4⟩], quote := "account for accumulated provision for depreciation" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "c/3", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "charge cost of independent depreciable minor item replacement to maintenance", refs := [⟨UsLaw.Cfr.T18.«s367.59», "c", some 4⟩], quote := "cost of replacement must be charged" },
-        { kind := .duty, who := "service company", what := "charge excess betterment cost of minor item replacement to property account", cond := ["replacement effects a substantial betterment"], refs := [⟨UsLaw.Cfr.T18.«s367.59», "c", some 4⟩], quote := "excess cost of the replacement over" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "d", some 8⟩, rules := [{ kind := .effect, who := "book cost of retired service company property", what := "amount included in property accounts including all construction cost components", quote := "book cost of service company property" },
-        { kind := .duty, who := "service company", what := "determine book cost from records or estimate it", quote := "book cost must be determined from" },
-        { kind := .duty, who := "service company", what := "furnish particulars of estimates to Commission upon request", quote := "Service companies must furnish the particulars" },
-        { kind := .duty, who := "service company", what := "use appropriate average book cost of units when unit-by-unit determination impracticable", cond := ["impracticable due to large number or small cost"], quote := "appropriate average book cost of the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "e", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "credit book cost of retired land to appropriate land account", quote := "book cost of land retired must" },
-        { kind := .duty, who := "service company", what := "record net gain or loss on sold land in disposition accounts", refs := [⟨UsLaw.Cfr.T18.«s367.4211», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4212», "", none⟩], quote := "must be recorded in accounts 421.1" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "f", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "charge retired depreciable property book cost less net salvage to account 108", refs := [⟨UsLaw.Cfr.T18.«s367.1080», "", none⟩], quote := "must be charged in its entirety" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.59», "g", some 11⟩, rules := [{ kind := .effect, who := "retirement accounting for account 303 and limited-term land interests", what := "determined under text of accounts 111, 404, and 405", refs := [⟨UsLaw.Cfr.T18.«s367.3030», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4040», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4050», "", none⟩], quote := "accounting for the retirement of amounts" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "a/1", some 1⟩, rules := [{ kind := .duty, who := "transmission provider", what := "immediately post disclosed non-public transmission function information on website", cond := ["disclosed contrary to § 358.6", "not identified in paragraph (a)(2)"], refs := [⟨UsLaw.Cfr.T18.«s358.7», "a/2", some 2⟩, ⟨UsLaw.Cfr.T18.«s358.6», "", none⟩], quote := "must immediately post the information" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "transmission provider", what := "immediately post notice on website that information was disclosed", cond := ["non-public customer info, CEII, or limited dissemination info disclosed contrary to § 358.6"], refs := [⟨UsLaw.Cfr.T18.«s358.6», "", none⟩, ⟨UsLaw.Cfr.T18.«s388.113», "c/1", some 3⟩], quote := "must immediately post notice on" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "b", some 3⟩, rules := [{ kind := .permission, who := "transmission function employee", what := "discuss with marketing function employee specific request for transmission service", quote := "may discuss with its marketing" },
+        { kind := .exemption, who := "transmission provider", what := "need not contemporaneously disclose information relating solely to specific request", refs := [⟨UsLaw.Cfr.T18.«s358.6», "", none⟩], quote := "not required to contemporaneously disclose" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "c", some 4⟩, rules := [{ kind := .right, who := "transmission customer", what := "voluntarily consent in writing to disclosure of non-public information", quote := "may voluntarily consent, in writing," },
+        { kind := .duty, who := "transmission provider", what := "post notice on website of customer consent and non-preference statement", cond := ["customer authorizes disclosure to marketing function employees"], quote := "must post notice on its" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "d", some 5⟩, rules := [{ kind := .duty, who := "transmission provider", what := "post on website current written procedures implementing standards of conduct", quote := "must post on its Internet" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "e/1", some 7⟩, rules := [{ kind := .duty, who := "transmission provider", what := "post names and addresses of marketing affiliates on website", quote := "must post on its Internet Web site the names" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "e/2", some 8⟩, rules := [{ kind := .duty, who := "transmission provider", what := "post list of shared employee-staffed facilities on website", quote := "must post on its Internet Web site a complete" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "e/3", some 9⟩, rules := [{ kind := .duty, who := "transmission provider", what := "post potential merger partners as affiliates on website", when := "within seven days after merger announced", amt := "7 days", quote := "must post information concerning potential" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "f/1", some 11⟩, rules := [{ kind := .duty, who := "transmission provider", what := "post job titles and descriptions of transmission function employees", quote := "must post on its Internet Web site the job" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "f/2", some 12⟩, rules := [{ kind := .duty, who := "transmission provider", what := "post notice of employee transfers between transmission and marketing", refs := [⟨UsLaw.Cfr.T18.«s358.7», "f/2/i", some 13⟩, ⟨UsLaw.Cfr.T18.«s358.7», "f/2/ii", some 14⟩, ⟨UsLaw.Cfr.T18.«s358.7», "f/2/iii", some 15⟩], quote := "must post a notice on" },
+        { kind := .duty, who := "transmission provider", what := "keep transfer information on website for 90 days", amt := "90 days", quote := "must remain on its Internet" },
+        { kind := .prohibition, who := "transmission provider", what := "use job transfer to circumvent part 358", quote := "No such job transfer may" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "f/2/i", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "f/2/ii", some 14⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "f/2/iii", some 15⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "g/1", some 17⟩, rules := [{ kind := .duty, who := "transmission provider", what := "update required website information and post update date", when := "within seven business days of change", amt := "7 business days", quote := "must update on its Internet" },
+        { kind := .permission, who := "public utility", what := "post information required by part 358 on OASIS", quote := "may also post the information" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "g/2", some 18⟩, rules := [{ kind := .permission, who := "transmission provider", what := "suspend posting requirements during severe emergency business disruption", quote := "posting requirements in this part" },
+        { kind := .duty, who := "transmission provider", what := "notify Commission of disruption", cond := ["disruption lasts longer than one month"], amt := "1 month", quote := "must so notify the Commission" },
+        { kind := .permission, who := "transmission provider", what := "seek further exemption from posting requirements", cond := ["disruption lasts longer than one month"], amt := "1 month", quote := "may seek a further exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "g/3", some 19⟩, rules := [{ kind := .duty, who := "transmission provider", what := "ensure website postings are sufficiently prominent and readily accessible", quote := "must be sufficiently prominent as" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "h/1", some 21⟩, rules := [{ kind := .permission, who := "transmission and marketing function employees", what := "exchange non-public transmission information delineated in § 358.7(h)(2)", refs := [⟨UsLaw.Cfr.T18.«s358.7», "h/2", some 22⟩, ⟨UsLaw.Cfr.T18.«s358.5», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s358.6», "", none⟩], quote := "may exchange certain non-public transmission" },
+        { kind := .duty, who := "transmission provider", what := "make and retain contemporaneous record of exchanged information", exc := ["emergency circumstances"], refs := [⟨UsLaw.Cfr.T18.«s358.7», "h/2", some 22⟩], quote := "must make and retain a" },
+        { kind := .duty, who := "transmission provider", what := "make record of exchange as soon as practicable", cond := ["emergency circumstances"], refs := [⟨UsLaw.Cfr.T18.«s358.7», "h/2", some 22⟩], quote := "record must be made of" },
+        { kind := .duty, who := "transmission provider", what := "make record available to Commission upon request", quote := "shall make the record available" },
+        { kind := .duty, who := "transmission provider", what := "retain record of information exchange for five years", amt := "5 years", quote := "must be retained for a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "h/2", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "h/2/i", some 23⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "h/2/ii", some 24⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.7», "i", some 25⟩, rules := [{ kind := .duty, who := "transmission provider", what := "post notice on website of tariff waiver granted to affiliate", exc := ["waiver approved by Commission"], when := "within one business day of waiver", amt := "1 business day", quote := "must post on its Internet Web site notice of each waiver" },
+        { kind := .duty, who := "transmission provider", what := "maintain log of waiver acts and provide to Commission upon request", quote := "must also maintain a log" },
+        { kind := .duty, who := "transmission provider", what := "retain log of waiver acts for five years", amt := "5 years", quote := "must be kept for a" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 11, some 12, some 13, some 14, some 15, some 17, some 18, some 19, some 21, some 22, some 23, some 24, some 25] }
+
+noncomputable def c_s358_8 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s358.8»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s358.8», "a", some 0⟩, rules := [{ kind := .duty, who := "transmission provider", what := "be in full compliance with standards of conduct", when := "date commencing transmission transactions with marketing affiliate", quote := "must be in full compliance" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.8», "b/1", some 2⟩, rules := [{ kind := .duty, who := "transmission provider", what := "implement measures ensuring compliance with §§ 358.5 and 358.6", refs := [⟨UsLaw.Cfr.T18.«s358.5», "", none⟩, ⟨UsLaw.Cfr.T18.«s358.6», "", none⟩], quote := "must implement measures to ensure" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.8», "b/2", some 3⟩, rules := [{ kind := .duty, who := "transmission provider", what := "distribute § 358.7(d) written procedures to listed employees and personnel", refs := [⟨UsLaw.Cfr.T18.«s358.7», "d", some 5⟩], quote := "must distribute the written procedures" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.8», "c/1", some 5⟩, rules := [{ kind := .duty, who := "transmission provider", what := "provide annual standards of conduct training to specified employees", amt := "1 year", refs := [⟨UsLaw.Cfr.T18.«s358.8», "b/2", some 3⟩], quote := "must provide annual training on" },
+        { kind := .duty, who := "transmission provider", what := "provide training to new specified employees within 30 days", when := "within first 30 days of employment", amt := "30 days", refs := [⟨UsLaw.Cfr.T18.«s358.8», "b/2", some 3⟩], quote := "within the first 30" },
+        { kind := .duty, who := "transmission provider", what := "require trained employees to certify completion in writing or electronically", quote := "must require each employee who" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.8», "c/2", some 6⟩, rules := [{ kind := .duty, who := "transmission provider", what := "designate chief compliance officer responsible for standards of conduct", quote := "must designate a chief compliance" },
+        { kind := .duty, who := "transmission provider", what := "post name and contact info of chief compliance officer on website", quote := "must post the name of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s358.8», "d", some 7⟩, rules := [{ kind := .duty, who := "transmission provider", what := "maintain accounts and records separately from marketing affiliates", quote := "must maintain its books of" },
+        { kind := .duty, who := "transmission provider", what := "make books of account and records available for Commission inspections", quote := "these must be available for" }] }],
+    worded := [some 0, some 2, some 3, some 5, some 6, some 7] }
+
+noncomputable def c_s36_1 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s36.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s36.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Affected party", what := "each affected electric utility, State regulatory authority, and Federal agency", quote := "Affected party means each affected electric" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s36.1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Affected electric utility", what := "each electric utility arranging transmission and each transmitting utility requested", refs := [⟨UsLaw.Usc.T16.«s796», "23", some 44⟩], quote := "Affected electric utility means each electric utility" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s36.1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Affected State regulatory authority", what := "State regulatory authority regulating rates of each affected electric utility", refs := [⟨UsLaw.Usc.T16.«s796», "21", some 40⟩], quote := "Affected State regulatory authority means a State" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s36.1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Affected Federal power marketing agency", what := "Federal power marketing agency operating in affected utility service area", quote := "Affected Federal power marketing agency means" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s36.1», "b", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s36.1», "b/1", some 6⟩, rules := [{ kind := .duty, who := "applicant", what := "include electronic form of notice suitable for Federal Register publication", exc := ["Commission determination ceases paragraph after December 5, 2026"], when := "through 2026-12-05", refs := [⟨UsLaw.Cfr.T18.«s385.203», "d", some 17⟩], quote := "applicant must include a form of notice" },
+        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years after public input", amt := "up to 5 years", quote := "Commission determines that the cessation deadline" },
+        { kind := .duty, who := "Commission", what := "publish determination and revision in Federal Register", quote := "Commission will publish a document in the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s36.1», "b/2", some 7⟩, rules := [{ kind := .duty, who := "applicant", what := "include sworn statement of service of actual notice on parties", refs := [⟨UsLaw.Cfr.T18.«s385.2010», "", none⟩], quote := "A sworn statement that actual notice" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s36.1», "c", some 8⟩, rules := [{ kind := .effect, who := "Commission's Rules of Practice and Procedure", what := "remaining filing requirements remain in effect for section applications", quote := "All other filing requirements of the Commission's" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s366_1 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s366.1», "", none⟩, rules := [{ kind := .definition, who := "affiliate", what := "company with 5 percent voting securities owned by company", quote := "Affiliate. The term “affiliate” of a" },
+        { kind := .definition, who := "associate company", what := "company in same holding company system with company", quote := "Associate company. The term “associate company”" },
+        { kind := .definition, who := "Commission", what := "Federal Energy Regulatory Commission", quote := "Commission. The term “Commission” means the" },
+        { kind := .definition, who := "company", what := "corporation, partnership, association, joint stock company, or receiver", quote := "Company. The term “company” means a" },
+        { kind := .definition, who := "construction", what := "construction, extension, improvement, maintenance, or repair performed for charge", quote := "Construction. The term “construction” means any" },
+        { kind := .definition, who := "electric utility company", what := "company owning or operating facilities for electric sale", quote := "Electric utility company. The term “electric" },
+        { kind := .definition, who := "exempt wholesale generator", what := "person exclusively owning eligible facilities and selling wholesale", quote := "Exempt wholesale generator. The term “exempt" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.1», "1", some 0⟩, rules := [{ kind := .definition, who := "foreign utility company", what := "company owning facilities not in state for utility service", refs := [⟨UsLaw.Cfr.T18.«s366.1», "1", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.1», "2", some 1⟩], quote := "Foreign utility company. The term “foreign" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.1», "2", some 1⟩, rules := [{ kind := .definition, who := "gas utility company", what := "company owning facilities for retail gas distribution", quote := "Gas utility company. The term “gas" },
+        { kind := .definition, who := "goods", what := "goods, equipment, materials, supplies, appliances, or similar property", quote := "Goods. The term “goods” means any" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.1», "2/i", some 2⟩, rules := [{ kind := .definition, who := "holding company", what := "company owning 10 percent of public-utility company", quote := "Holding company—(1) In general. The term" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.1», "2/ii", some 3⟩, rules := [{ kind := .definition, who := "holding company", what := "person Commission determines exercises controlling influence over utility", quote := "Any person, determined by the Commission," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.1», "2/i/A", some 6⟩, rules := [{ kind := .exemption, who := "bank, savings association, or trust company", what := "holding company exclusion for securities held as loan collateral", refs := [⟨UsLaw.Cfr.T18.«s366.1», "2/i/A", some 6⟩], quote := "(A) Held as collateral for a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.1», "2/i/B", some 7⟩, rules := [{ kind := .exemption, who := "bank, savings association, or trust company", what := "holding company exclusion for securities held as fiduciary", refs := [⟨UsLaw.Cfr.T18.«s366.1», "2/i/B", some 7⟩], quote := "(B) Held in the ordinary course" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.1», "2/i/C", some 8⟩, rules := [{ kind := .exemption, who := "bank, savings association, or trust company", what := "holding company exclusion for liquidation securities held under two years", refs := [⟨UsLaw.Cfr.T18.«s366.1», "2/i/C", some 8⟩], quote := "(C) Acquired solely for purposes of" },
+        { kind := .exemption, who := "broker or dealer", what := "holding company exclusion for customer-directed or bona fide distribution securities", refs := [⟨UsLaw.Cfr.T18.«s366.1», "2/i/C", some 8⟩], quote := "(ii) A broker or dealer that" },
+        { kind := .definition, who := "holding company system", what := "holding company together with its subsidiary companies", quote := "Holding company system. The term “holding" },
+        { kind := .definition, who := "jurisdictional rates", what := "Commission rates for interstate electric transmission, sales, or gas", quote := "Jurisdictional rates. The term “jurisdictional" },
+        { kind := .definition, who := "natural gas company", what := "person engaged in interstate transportation or resale of gas", quote := "Natural gas company. The term “natural" },
+        { kind := .definition, who := "person", what := "individual or company", quote := "Person. The term “person” means an" },
+        { kind := .definition, who := "public utility", what := "person owning facilities for interstate electric transmission or wholesale", quote := "Public utility. The term “public utility”" },
+        { kind := .definition, who := "public-utility company", what := "electric utility company or gas utility company", quote := "Public-utility company. The term “public-utility" },
+        { kind := .definition, who := "service", what := "managerial, financial, legal, engineering, or other service furnished", quote := "Service. The term “service” means any" },
+        { kind := .definition, who := "service company", what := "associate company providing non-power goods or services to utility", quote := "Service company. The term “service company”" },
+        { kind := .definition, who := "state commission", what := "state or local body regulating public-utility companies", quote := "State commission. The term “state commission”" },
+        { kind := .definition, who := "subsidiary company", what := "company 10 percent owned or controlled by holding company", quote := "Subsidiary company. The term “subsidiary" },
+        { kind := .definition, who := "voting security", what := "security entitling owner to vote in affairs of company", quote := "Voting security. The term “voting security”" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 6, some 7, some 8] }
+
+noncomputable def c_s366_2 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "a", some 0⟩, rules := [{ kind := .duty, who := "each holding company and each associate company", what := "maintain and make available records relevant to utility costs", exc := ["exempted by Commission rule or order"], refs := [⟨UsLaw.Cfr.T18.«s366.2», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s366.2», "a/2", some 2⟩, ⟨UsLaw.Cfr.T18.«s366.2», "a/3", some 3⟩, ⟨UsLaw.Cfr.T18.«s366.2», "a/4", some 4⟩, ⟨UsLaw.Cfr.T18.«s366.2», "a/5", some 5⟩], quote := "each holding company and each associate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "a/4", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "a/5", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "b", some 6⟩, rules := [{ kind := .duty, who := "each affiliate of a holding company", what := "maintain and make available records of transactions with affiliates", exc := ["exempted by Commission rule or order"], quote := "each affiliate of a holding company" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "c", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "examine records of any company in holding company system", quote := "Commission may examine the books, accounts," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "d", some 8⟩, rules := [{ kind := .duty, who := "E-Tag Authors and Balancing Authorities", what := "ensure Commission view-only access to complete electronic tags", refs := [⟨UsLaw.Cfr.T18.«s366.2», "d/1", some 9⟩, ⟨UsLaw.Cfr.T18.«s366.2», "d/2", some 10⟩], quote := "E-Tag Authors and Balancing Authorities must" },
+        { kind := .duty, who := "E-Tag Authors", what := "include Commission on list of view-only entities", quote := "E-Tag Authors must include the Commission" },
+        { kind := .duty, who := "Balancing Authorities located within the United States", what := "validate inclusion of Commission on e-Tag before electronic delivery", quote := "Balancing Authorities located within the United" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "d/1", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "d/2", some 10⟩, rules := [{ kind := .duty, who := "E-Tag Authors and Balancing Authorities", what := "make available complete e-Tags to RTOs, ISOs, and MMUs", quote := "E-Tag Authors and Balancing Authorities must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.2», "e", some 11⟩, rules := [{ kind := .prohibition, who := "member, officer, or employee of the Commission", what := "divulge examination information", exc := ["directed by Commission or competent court"], quote := "No member, officer, or employee of" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s367_80 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.80»,
+noncomputable def c_s366_21 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.21»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "a", some 0⟩, rules := [{ kind := .effect, who := "supervision and engineering", what := "consists of pay and expenses of personnel directing operation and maintenance", quote := "supervision and engineering includible in the" },
-        { kind := .duty, who := "service company", what := "reflect method and basis of supervision and engineering allocation in records", cond := ["allocations are necessary"], quote := "method and basis of allocation must" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b/1", some 2⟩, rules := [{ kind := .effect, who := "special tests to determine equipment operation efficiency", what := "included as labor in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩], quote := "Special tests to determine efficiency of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b/2", some 3⟩, rules := [{ kind := .effect, who := "preparing or reviewing operation or maintenance budgets, estimates, drawings", what := "included as labor in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩], quote := "Preparing or reviewing budgets, estimates, and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b/3", some 4⟩, rules := [{ kind := .effect, who := "preparing instructions for operations and maintenance activities", what := "included as labor in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩], quote := "Preparing instructions for operations and maintenance" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b/4", some 5⟩, rules := [{ kind := .effect, who := "reviewing and analyzing operating results", what := "included as labor in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩], quote := "Reviewing and analyzing operating results." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b/5", some 6⟩, rules := [{ kind := .effect, who := "establishing organizational departmental setup and executing changes", what := "included as labor in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩], quote := "Establishing organizational setup of departments and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b/6", some 7⟩, rules := [{ kind := .effect, who := "formulating and reviewing departmental routines and executing changes", what := "included as labor in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩], quote := "Formulating and reviewing routines of departments" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b/7", some 8⟩, rules := [{ kind := .effect, who := "general training and instruction of employees by supervisors", what := "included as labor in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩], quote := "General training and instruction of employees" },
-        { kind := .duty, who := "service company", what := "charge specific work instruction and training to functional expense account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s367.51», "a/19", some 21⟩], quote := "Specific instruction and training in a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "b/8", some 9⟩, rules := [{ kind := .effect, who := "secretarial work for supervisory personnel", what := "included as labor in supervision and engineering account", exc := ["general clerical and stenographic work"], refs := [⟨UsLaw.Cfr.T18.«s367.80», "b", some 1⟩], quote := "Secretarial work for supervisory personnel, but" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "c/1", some 11⟩, rules := [{ kind := .effect, who := "consultants' fees and expenses", what := "included as expense in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "c", some 10⟩], quote := "Consultants' fees and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.80», "c/2", some 12⟩, rules := [{ kind := .effect, who := "meals, traveling and incidental expenses", what := "included as expense in supervision and engineering account", refs := [⟨UsLaw.Cfr.T18.«s367.80», "c", some 10⟩], quote := "Meals, traveling and incidental expenses." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+      { loc := ⟨UsLaw.Cfr.T18.«s366.21», "a", some 0⟩, rules := [{ kind := .duty, who := "holding company", what := "maintain and make available books and records of transactions", exc := ["exempted or granted waiver under §§ 366.3 or 366.4"], refs := [⟨UsLaw.Cfr.T18.«s366.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.21», "b", some 1⟩, rules := [{ kind := .duty, who := "holding company", what := "comply with part 368 records retention requirements", exc := ["exempted or granted waiver under §§ 366.3 or 366.4"], when := "beginning January 1, 2008", refs := [⟨UsLaw.Cfr.T18.«s366.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "", none⟩], quote := "" },
+        { kind := .permission, who := "registered holding company", what := "follow parts 125, 225, or 17 CFR part 257", when := "until December 31, 2007", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.21», "c", some 2⟩, rules := [{ kind := .effect, who := "/us/cfr/t18/s366.21", what := "does not relieve compliance with other regulatory agency recordkeeping", quote := "" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s367_8000 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.8000»,
+noncomputable def c_s366_22 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.22»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.8000», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "use accounts 800 through 894 in part 201", quote := "Service companies must use accounts 800" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s366.22», "a", some 0⟩, rules := [{ kind := .duty, who := "every service company", what := "maintain and make available books, accounts, and records", exc := ["exempted or granted a waiver"], when := "beginning January 1, 2008", refs := [⟨UsLaw.Cfr.T18.«s366.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "", none⟩], quote := "every service company must maintain and make available" },
+        { kind := .permission, who := "service companies in registered holding company systems", what := "follow records retention requirements in parts 125, 225, or 257", when := "until December 31, 2007", quote := "may follow either the Commission's records retention" },
+        { kind := .effect, who := "this section", what := "does not relieve service companies from other regulatory record-retention requirements", quote := "Nothing in this section shall relieve any" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.22», "b", some 4⟩, rules := [{ kind := .duty, who := "every centralized service company", what := "maintain and make available books and records prescribed in part 367", exc := ["exempted or granted a waiver"], when := "beginning January 1, 2008", refs := [⟨UsLaw.Cfr.T18.«s366.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2», "", none⟩], quote := "every centralized service company (See § 367.2" },
+        { kind := .prohibition, who := "centralized service company", what := "keep other records regarding same subject matter", exc := ["records permitted by paragraphs (b)(i) through (iv)"], quote := "must keep no other records with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.22», "b/1/i", some 6⟩, rules := [{ kind := .exemption, who := "records other than accounts", what := "exempt from prohibition on keeping other records", refs := [⟨UsLaw.Cfr.T18.«s366.22», "b", some 4⟩], quote := "Records other than accounts" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.22», "b/1/ii", some 7⟩, rules := [{ kind := .exemption, who := "records required by Federal or State law", what := "exempt from prohibition on keeping other records", refs := [⟨UsLaw.Cfr.T18.«s366.22», "b", some 4⟩], quote := "Records required by Federal or State law" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.22», "b/1/iii", some 8⟩, rules := [{ kind := .exemption, who := "non-inconsistent subaccounts or supporting accounts", what := "exempt from prohibition on keeping other records", refs := [⟨UsLaw.Cfr.T18.«s366.22», "b", some 4⟩], quote := "Subaccounts or supporting accounts which are not" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.22», "b/1/iv", some 9⟩, rules := [{ kind := .exemption, who := "any other accounts authorized by the Commission", what := "exempt from prohibition on keeping other records", refs := [⟨UsLaw.Cfr.T18.«s366.22», "b", some 4⟩], quote := "Any other accounts that may be authorized" },
+        { kind := .permission, who := "service companies in registered holding company systems", what := "follow Uniform System of Accounts in parts 101, 201, or 256", when := "until December 31, 2007", quote := "may follow either the Commission's Uniform System" },
+        { kind := .effect, who := "this section", what := "does not relieve service companies from other regulatory accounting requirements", quote := "Nothing in this section shall relieve any" }] }],
+    worded := [some 0, some 4, some 6, some 7, some 8, some 9] }
+
+noncomputable def c_s366_23 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s366.23», "a", some 0⟩, rules := [{ kind := .duty, who := "every centralized service company in a holding company system", what := "file an annual report, FERC Form No. 60", exc := ["exempted or granted a waiver"], refs := [⟨UsLaw.Cfr.T18.«s366.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2», "", none⟩, ⟨UsLaw.Cfr.T18.«s369.1», "", none⟩], quote := "must file an annual report, FERC Form" },
+        { kind := .duty, who := "filing entity", what := "prepare FERC Form No. 60 according to incorporated instructions", quote := "must be prepared in accordance with the" },
+        { kind := .duty, who := "holding company system service company not filing Form 60", what := "file a narrative description, FERC-61, of prior-year functions", exc := ["exempted or granted a waiver"], when := "by May 1 each year", refs := [⟨UsLaw.Cfr.T18.«s366.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "", none⟩], quote := "shall instead file with the Commission by" },
+        { kind := .permission, who := "holding company", what := "make single FERC-61 filing on behalf of all subsidiaries", quote := "holding company may make a single filing" },
+        { kind := .power, who := "Commission", what := "extend filing time or waive requirements for report or description", refs := [⟨UsLaw.Cfr.T18.«s366.23», "a", some 0⟩], quote := "Commission may extend the time within which" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.23», "b", some 4⟩, rules := [{ kind := .exemption, who := "exempt holding company system service companies", what := "need not file FERC Form No. 60 for 2005-2007", when := "for calendar years 2005 through 2007", quote := "need not file an annual report, FERC" }] }],
+    worded := [some 0, some 4] }
+
+noncomputable def c_s366_3 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.3»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "a", some 0⟩, rules := [{ kind := .exemption, who := "holding company solely regarding qualifying entities", what := "exempt from book access, record-retention, and certain filings", refs := [⟨UsLaw.Cfr.T18.«s366.2», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.21», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.4», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s366.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s366.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T18.«s366.3», "a/3", some 3⟩], quote := "Any person that is a holding" },
+        { kind := .exemption, who := "associated service company", what := "exempt from book access, record-retention, and reporting requirements", refs := [⟨UsLaw.Cfr.T18.«s366.2», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.22», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.23», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.3», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s366.3», "a/2", some 2⟩, ⟨UsLaw.Cfr.T18.«s366.3», "a/3", some 3⟩], quote := "associated service company will be exempt" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "a/1", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "a/2", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "a/3", some 3⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "b", some 4⟩, rules := [{ kind := .duty, who := "Commission", what := "exempt person or transaction class irrelevant to jurisdictional rates", cond := ["records or class not relevant to jurisdictional rates"], refs := [⟨UsLaw.Cfr.T18.«s366.2», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.21», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.22», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.23», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.3», "b/1/i", some 6⟩, ⟨UsLaw.Cfr.T18.«s366.3», "b/1/ii", some 7⟩], quote := "Commission shall exempt a person or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "b/1/i", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "b/1/ii", some 7⟩, rules := [{ kind := .permission, who := "holding company solely regarding enumerated classes", what := "file to obtain exemption from book access and reporting", refs := [⟨UsLaw.Cfr.T18.«s366.2», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.21», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.22», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.23», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s366.3», "b/2/i", some 9⟩, ⟨UsLaw.Cfr.T18.«s366.3», "b/2/ii", some 13⟩], quote := "may file to obtain an exemption" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "b/2/i", some 9⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "b/2/i/A", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "b/2/i/B", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "b/2/i/C", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "b/2/ii", some 13⟩, rules := [{ kind := .permission, who := "holding company solely regarding single-state or small systems", what := "file to obtain waiver of accounting and reporting requirements", refs := [⟨UsLaw.Cfr.T18.«s366.21», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.22», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.23», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "c", some 18⟩, ⟨UsLaw.Cfr.T18.«s366.3», "c/1", some 20⟩, ⟨UsLaw.Cfr.T18.«s366.3», "c/2", some 21⟩, ⟨UsLaw.Cfr.T18.«s366.3», "c/3", some 22⟩], quote := "may file to obtain a waiver" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "c/1", some 20⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "c/2", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.3», "c/3", some 22⟩, rules := [{ kind := .procedure, who := "person seeking other exemption or waiver", what := "file petition for declaratory order bearing burden of proof", refs := [⟨UsLaw.Cfr.T18.«s385.207», "a", some 0⟩], quote := "shall file a petition for declaratory" },
+        { kind := .effect, who := "Commission", what := "authority under Federal Power Act and Natural Gas Act unaffected", refs := [⟨UsLaw.Usc.T16.«s791», "", none⟩, ⟨UsLaw.Usc.T15.«s717», "", none⟩], quote := "Nothing in paragraphs (a)-(d) of this" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 20, some 21, some 22] }
+
+noncomputable def c_s366_4 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.4»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "a/1", some 1⟩, rules := [{ kind := .duty, who := "holding company", what := "notify Commission of holding company status", when := "by June 15, 2006", refs := [⟨UsLaw.Cfr.T18.«s366.1», "", none⟩], quote := "" },
+        { kind := .duty, who := "holding company formed after February 8, 2006", what := "notify Commission of holding company status", when := "later of June 15, 2006 or 30 days after", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "a/2", some 2⟩, rules := [{ kind := .procedure, who := "holding company", what := "submit subscribed FERC-65 with specified contents", refs := [⟨UsLaw.Cfr.T18.«s385.2005», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.4», "a/1", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "a/3", some 3⟩, rules := [{ kind := .exemption, who := "exempt holding company", what := "not required to notify Commission or submit FERC-65", refs := [⟨UsLaw.Cfr.T18.«s366.3», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.4», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s366.4», "a/2", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/1/i", some 6⟩, rules := [{ kind := .permission, who := "person seeking exemption under § 366.3(b)(2)", what := "seek exemption by filing subscribed FERC-65A", refs := [⟨UsLaw.Cfr.T18.«s366.2», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.21», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.22», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.23», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.3», "b/2", some 8⟩, ⟨UsLaw.Cfr.T18.«s385.2005», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/1/ii", some 7⟩, rules := [{ kind := .duty, who := "person filing FERC-65A", what := "include form of notice for Federal Register", refs := [⟨UsLaw.Cfr.T18.«s385.203», "d", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/1/iii", some 8⟩, rules := [{ kind := .effect, who := "person filing FERC-65A in good faith", what := "deemed to have temporary exemption upon filing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/1/iv", some 9⟩, rules := [{ kind := .effect, who := "person filing FERC-65A", what := "exemption deemed granted after 60 days without action", exc := ["Commission tolls period"], when := "60 days after filing", quote := "" },
+        { kind := .power, who := "Commission", what := "toll 60-day period for information or consideration", quote := "" },
+        { kind := .power, who := "Secretary or designee", what := "exercise delegated authority to toll 60-day period", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/1/v", some 10⟩, rules := [{ kind := .effect, who := "paragraph (b)(1)(ii)", what := "ceases to have effect", exc := ["extended up to 5 years after public input"], when := "on December 5, 2026", refs := [⟨UsLaw.Cfr.T18.«s366.4», "b/1/ii", some 7⟩], quote := "" },
+        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/2", some 11⟩, rules := [{ kind := .exemption, who := "exempt holding company", what := "not required to file FERC-65A", refs := [⟨UsLaw.Cfr.T18.«s366.3», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.4», "b/1", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/3/i", some 13⟩, rules := [{ kind := .permission, who := "person not qualifying under § 366.3(b)(2)", what := "seek individual exemption by petitioning for declaratory order", refs := [⟨UsLaw.Cfr.T18.«s366.3», "b/2", some 8⟩, ⟨UsLaw.Cfr.T18.«s366.3», "d", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/3/ii", some 14⟩, rules := [{ kind := .duty, who := "petitioner for exemption", what := "include form of notice for Federal Register", refs := [⟨UsLaw.Cfr.T18.«s385.203», "d", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/3/iii", some 15⟩, rules := [{ kind := .effect, who := "petitioner for exemption", what := "no temporary exemption attaches upon filing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/3/iv", some 16⟩, rules := [{ kind := .permission, who := "person", what := "seek transaction-class exemptions via declaratory order petition", refs := [⟨UsLaw.Cfr.T18.«s385.207», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "person seeking class exemption", what := "bear burden of demonstrating exemption is warranted", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "b/3/v", some 17⟩, rules := [{ kind := .effect, who := "paragraph (b)(3)(ii)", what := "ceases to have effect", exc := ["extended up to 5 years after public input"], when := "on December 5, 2026", refs := [⟨UsLaw.Cfr.T18.«s366.4», "b/3/ii", some 14⟩], quote := "" },
+        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/1/i", some 20⟩, rules := [{ kind := .permission, who := "person seeking waiver under § 366.3(c)", what := "seek waiver by filing subscribed FERC-65B", refs := [⟨UsLaw.Cfr.T18.«s366.21», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.22», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.23», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.3», "c", some 19⟩, ⟨UsLaw.Cfr.T18.«s385.2005», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/1/ii", some 21⟩, rules := [{ kind := .duty, who := "person filing FERC-65B", what := "include form of notice for Federal Register", refs := [⟨UsLaw.Cfr.T18.«s385.203», "d", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/1/iii", some 22⟩, rules := [{ kind := .effect, who := "person filing FERC-65B in good faith", what := "deemed to have temporary exemption upon filing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/1/iv", some 23⟩, rules := [{ kind := .effect, who := "person filing FERC-65B", what := "waiver deemed granted after 60 days without action", exc := ["Commission tolls period"], when := "60 days after filing", quote := "" },
+        { kind := .power, who := "Commission", what := "toll 60-day period for information or consideration", quote := "" },
+        { kind := .power, who := "Secretary or designee", what := "exercise delegated authority to toll 60-day period", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/1/v", some 24⟩, rules := [{ kind := .effect, who := "paragraph (c)(1)(ii)", what := "ceases to have effect", exc := ["extended up to 5 years after public input"], when := "on December 5, 2026", refs := [⟨UsLaw.Cfr.T18.«s366.4», "c/1/ii", some 21⟩], quote := "" },
+        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/2/i", some 26⟩, rules := [{ kind := .permission, who := "person not qualifying under § 366.3(c)", what := "seek individual waiver by petitioning for declaratory order", refs := [⟨UsLaw.Cfr.T18.«s366.3», "c", some 19⟩, ⟨UsLaw.Cfr.T18.«s366.3», "d", some 23⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/2/ii", some 27⟩, rules := [{ kind := .duty, who := "petitioner for waiver", what := "include form of notice for Federal Register", refs := [⟨UsLaw.Cfr.T18.«s385.203», "d", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/2/iii", some 28⟩, rules := [{ kind := .effect, who := "petitioner for waiver", what := "no temporary waiver attaches upon filing", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/2/iv", some 29⟩, rules := [{ kind := .permission, who := "person", what := "seek transaction-class waivers via declaratory order petition", refs := [⟨UsLaw.Cfr.T18.«s385.207», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "person seeking class waiver", what := "bear burden of demonstrating waiver is warranted", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "c/2/v", some 30⟩, rules := [{ kind := .effect, who := "paragraph (c)(2)(ii)", what := "ceases to have effect", exc := ["extended up to 5 years after public input"], when := "on December 5, 2026", refs := [⟨UsLaw.Cfr.T18.«s366.4», "c/2/ii", some 27⟩], quote := "" },
+        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "d/1", some 32⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "d/1/i", some 33⟩, rules := [{ kind := .duty, who := "exemption or waiver recipient", what := "submit new FERC-65A, FERC-65B, or declaratory order petition", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.4», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s366.4», "c", some 18⟩, ⟨UsLaw.Cfr.T18.«s366.4», "d/1", some 32⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "d/1/ii", some 34⟩, rules := [{ kind := .duty, who := "exemption or waiver recipient", what := "file written explanation why change does not affect status", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.4», "d/1", some 32⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "d/1/iii", some 35⟩, rules := [{ kind := .duty, who := "exemption or waiver recipient", what := "notify Commission it no longer seeks exemption or waiver", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.4», "d/1", some 32⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "d/2", some 36⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "d/2/i", some 37⟩, rules := [{ kind := .duty, who := "person receiving automatic exemption", what := "submit FERC-65A, FERC-65B, or declaratory order petition", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.3», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.4», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s366.4», "c", some 18⟩, ⟨UsLaw.Cfr.T18.«s366.4», "d/2", some 36⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "d/2/ii", some 38⟩, rules := [{ kind := .duty, who := "person receiving automatic exemption", what := "file written explanation why change does not affect exemption", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.4», "d/2", some 36⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "d/2/iii", some 39⟩, rules := [{ kind := .duty, who := "person receiving automatic exemption", what := "notify Commission it no longer seeks exemption", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.4», "d/2", some 36⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "e/1", some 41⟩, rules := [{ kind := .prohibition, who := "person failing criteria or representations", what := "must not rely upon exemption or waiver", refs := [⟨UsLaw.Cfr.T18.«s366.3», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.4», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s366.4», "c", some 18⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.4», "e/2", some 42⟩, rules := [{ kind := .power, who := "Commission", what := "revoke exemption or waiver for failure to conform", refs := [⟨UsLaw.Cfr.T18.«s366.3», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.4», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s366.4», "c", some 18⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 6, some 7, some 8, some 9, some 10, some 11, some 13, some 14, some 15, some 16, some 17, some 20, some 21, some 22, some 23, some 24, some 26, some 27, some 28, some 29, some 30, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 41, some 42] }
+
+noncomputable def c_s366_5 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.5»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s366.5», "a", some 0⟩, rules := [{ kind := .duty, who := "Commission", what := "review and authorize cost allocations upon election", cond := ["associate company provides non-power goods or services"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.5», "b", some 1⟩, rules := [{ kind := .exemption, who := "holding company system", what := "paragraph (a) does not apply", cond := ["operations confined substantially to single state"], refs := [⟨UsLaw.Cfr.T18.«s366.5», "a", some 0⟩], quote := "" },
+        { kind := .effect, who := "holding company system", what := "operations confined to state if revenues outside state <= 13%", amt := "<= 13 percent", quote := "" },
+        { kind := .permission, who := "holding company system or state commission", what := "petition for declaratory order determining state-confined operations", refs := [⟨UsLaw.Cfr.T18.«s385.207», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "petitioner under subsection (b)", what := "bear burden of demonstrating determination is warranted", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.5», "c", some 2⟩, rules := [{ kind := .power, who := "Commission", what := "exclude non-jurisdictional class of transactions from review", refs := [⟨UsLaw.Cfr.T18.«s366.5», "a", some 0⟩], quote := "" },
+        { kind := .permission, who := "holding company system or state commission", what := "petition for declaratory order excluding transaction class", refs := [⟨UsLaw.Cfr.T18.«s385.207», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "petitioner under subsection (c)", what := "bear burden of demonstrating exemption is warranted", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.5», "d", some 3⟩, rules := [{ kind := .effect, who := "/us/cfr/t18/s366.5", what := "does not affect Commission authority under FPA, NGA, other law", refs := [⟨UsLaw.Cfr.T18.«s366.5», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.5», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s366.5», "c", some 2⟩], quote := "" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s366_6 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.6»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s366.6», "a", some 0⟩, rules := [{ kind := .permission, who := "person", what := "continue PUHCA 1935 authorized activities until authorization expires or 12/31/2007", exc := ["Commission rule or order provides otherwise"], when := "until later of expiration or December 31, 2007", quote := "" },
+        { kind := .duty, who := "person claiming prior authorization", what := "provide full authorization text and pleadings in formal proceeding", cond := ["activities or transactions are challenged"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.6», "b", some 1⟩, rules := [{ kind := .duty, who := "holding company relying on SEC financing authorization", what := "file authorization orders or letters with Commission", when := "within 30 days after February 8, 2006", quote := "" },
+        { kind := .duty, who := "holding company relying on SEC financing authorization", what := "file submissions and notify Commission of financing transactions", when := "effective February 8, 2006", quote := "" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s366_7 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s366.7»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "a/1", some 1⟩, rules := [{ kind := .permission, who := "exempt wholesale generator or foreign utility company", what := "file subscribed self-certification notice with Commission", refs := [⟨UsLaw.Cfr.T18.«s385.2005», "a", some 0⟩], quote := "" },
+        { kind := .duty, who := "filer of EWG self-certification notice", what := "file copy with state regulatory authority and represent submittal", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "a/2", some 2⟩, rules := [{ kind := .duty, who := "filer of self-certification notice", what := "include form of notice for Federal Register", refs := [⟨UsLaw.Cfr.T18.«s385.203», "d", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "a/3", some 3⟩, rules := [{ kind := .effect, who := "person filing self-certification notice in good faith", what := "deemed to have temporary EWG or FUCO status", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "a/4", some 4⟩, rules := [{ kind := .effect, who := "filer of self-certification notice", what := "status deemed granted after 60 days without action", exc := ["Commission tolls period", "state determinations required"], when := "60 days from filing", quote := "" },
+        { kind := .power, who := "Commission", what := "toll 60-day period for information or consideration", quote := "" },
+        { kind := .power, who := "Secretary or designee", what := "exercise delegated authority to toll 60-day period", quote := "" },
+        { kind := .power, who := "General Counsel or designee", what := "exercise delegated authority to act on uncontested notices", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "a/5", some 5⟩, rules := [{ kind := .effect, who := "paragraph (a)(2)", what := "ceases to have effect", exc := ["extended up to 5 years after public input"], when := "on December 5, 2026", refs := [⟨UsLaw.Cfr.T18.«s366.7», "a/2", some 2⟩], quote := "" },
+        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "b/1", some 7⟩, rules := [{ kind := .permission, who := "person", what := "file petition for declaratory order determining status", refs := [⟨UsLaw.Cfr.T18.«s366.1», "", none⟩, ⟨UsLaw.Cfr.T18.«s385.207», "a", some 0⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "b/2", some 8⟩, rules := [{ kind := .duty, who := "petitioner for status determination", what := "include form of notice for Federal Register", refs := [⟨UsLaw.Cfr.T18.«s385.203», "d", some 17⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "b/3", some 9⟩, rules := [{ kind := .effect, who := "paragraph (b)(2)", what := "ceases to have effect", exc := ["extended up to 5 years after public input"], when := "on December 5, 2026", refs := [⟨UsLaw.Cfr.T18.«s366.7», "b/2", some 8⟩], quote := "" },
+        { kind := .power, who := "Commission", what := "extend cessation deadline up to 5 years", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "c", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "c/1", some 11⟩, rules := [{ kind := .duty, who := "EWG or FUCO", what := "submit new self-certification or declaratory order petition", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.7», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s366.7», "b", some 6⟩, ⟨UsLaw.Cfr.T18.«s366.7», "c", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "c/2", some 12⟩, rules := [{ kind := .duty, who := "EWG or FUCO", what := "file written explanation why change does not affect status", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.7», "c", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "c/3", some 13⟩, rules := [{ kind := .duty, who := "EWG or FUCO", what := "notify Commission it no longer seeks status", cond := ["material change in facts", "electing option"], when := "within 30 days of change", refs := [⟨UsLaw.Cfr.T18.«s366.7», "c", some 10⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "d/1", some 15⟩, rules := [{ kind := .prohibition, who := "EWG or FUCO failing criteria or representations", what := "must not rely upon self-certification or Commission order", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "d/2", some 16⟩, rules := [{ kind := .power, who := "Commission", what := "revoke status of facility or company for nonconformance", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s366.7», "e", some 17⟩, rules := [{ kind := .exemption, who := "exempt wholesale generator or foreign utility company", what := "exempt from requirements of part 368 other than § 366.7", refs := [⟨UsLaw.Cfr.T18.«s366.7», "", none⟩], quote := "" }] }],
+    worded := [some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 15, some 16, some 17] }
+
+noncomputable def c_s367_1 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Accounts", what := "accounts prescribed by this Uniform System of Accounts", quote := "Accounts mean the accounts prescribed by this" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Actually issued", what := "securities sold, issued as stock dividends, or issued to trustees", quote := "Actually issued, as applied to securities issued" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Actually outstanding", what := "securities actually issued and neither retired nor held by company", quote := "Actually outstanding, as applied to securities issued" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Amortization", what := "gradual extinguishment of an amount by distributing over fixed period", quote := "Amortization means the gradual extinguishment of an" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Associate company", what := "company in same holding company system with such company", quote := "Associate company means any company in the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/6", some 6⟩, rules := [{ kind := .definition, who := "Book cost", what := "amount recorded without deduction of provisions for depreciation or amortization", quote := "Book cost means the amount at which" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/7", some 7⟩, rules := [{ kind := .definition, who := "Centralized service company", what := "service company providing centralized services to holding company system companies", quote := "Centralized service company means a service company" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/8", some 8⟩, rules := [{ kind := .definition, who := "Commission", what := "Federal Energy Regulatory Commission", quote := "Commission means the Federal Energy Regulatory Commission" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/9", some 9⟩, rules := [{ kind := .definition, who := "Company", what := "a service company", exc := ["otherwise indicated in the context"], quote := "Company, when not otherwise indicated in the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/10", some 10⟩, rules := [{ kind := .definition, who := "Construction", what := "construction, extension, improvement, maintenance, or repair performed for a charge", quote := "Construction, when used in the context of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/11", some 11⟩, rules := [{ kind := .definition, who := "Cost", what := "amount of money actually paid for property or services", quote := "Cost means the amount of money actually" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/12", some 12⟩, rules := [{ kind := .definition, who := "Cost accumulation system", what := "system for accumulation of service company costs on job basis", quote := "Cost accumulation system means a system for" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/13", some 13⟩, rules := [{ kind := .definition, who := "Cost of removal", what := "cost of demolishing, dismantling, tearing down or removing property", exc := ["asset retirement obligations capitalized as long-lived assets"], refs := [⟨UsLaw.Cfr.T18.«s367.22», "", none⟩], quote := "Cost of removal means the cost of" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/14", some 14⟩, rules := [{ kind := .definition, who := "Debt expense", what := "expenses connected with issuance and initial sale of debt evidences", quote := "Debt expense means all expenses in connection" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/15", some 15⟩, rules := [{ kind := .definition, who := "Depreciation", what := "loss in service value not restored by current maintenance", quote := "Depreciation, as applied to depreciable service company" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/16", some 16⟩, rules := [{ kind := .definition, who := "Direct cost", what := "labor costs and expenses identifiable as applicable to specific services", quote := "Direct cost means the labor costs and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/17", some 17⟩, rules := [{ kind := .definition, who := "Discount", what := "excess of par or face value over consideration received", quote := "Discount, as applied to the securities issued" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/18", some 18⟩, rules := [{ kind := .definition, who := "Electric utility company", what := "company owning or operating generation, transmission, or distribution facilities", exc := ["entities that engage only in electric marketing"], quote := "Electric utility company means any company that" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/19", some 19⟩, rules := [{ kind := .definition, who := "Gas utility company", what := "company owning or operating facilities used for retail gas distribution", exc := ["retail in portable containers", "distribution to employees/tenants", "gas marketers"], quote := "Gas utility company means any company that" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/20", some 20⟩, rules := [{ kind := .definition, who := "Goods", what := "goods, equipment, materials, supplies, appliances, or similar property furnished", exc := ["electric energy, natural/manufactured gas, or utility assets"], quote := "Goods means any goods, equipment (including machinery)" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21", some 21⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/i", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/i/A", some 23⟩, rules := [{ kind := .definition, who := "holding company", what := "company owning or controlling 10 percent or more voting securities", quote := "Any company that directly or indirectly owns" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/i/B", some 24⟩, rules := [{ kind := .definition, who := "holding company", what := "person determined by Commission to exercise controlling influence over management", quote := "Any person, determined by the Commission, after" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/ii", some 25⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/ii/A", some 26⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/ii/A/1", some 27⟩, rules := [{ kind := .exemption, who := "bank, savings association, or trust company", what := "excluded from holding company definition for securities held as collateral", quote := "Held as collateral for a loan" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/ii/A/2", some 28⟩, rules := [{ kind := .exemption, who := "bank, savings association, or trust company", what := "excluded from holding company definition for securities held as fiduciary", quote := "Held in the ordinary course of business" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/ii/A/3", some 29⟩, rules := [{ kind := .exemption, who := "bank, savings association, or trust company", what := "excluded from holding company definition for liquidation securities under 2 years", quote := "Acquired solely for purposes of liquidation and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/ii/B", some 30⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/ii/B/1", some 31⟩, rules := [{ kind := .exemption, who := "broker or dealer", what := "excluded from holding company definition if not beneficially owned", quote := "Not beneficially owned by the broker or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/21/ii/B/2", some 32⟩, rules := [{ kind := .exemption, who := "broker or dealer", what := "excluded from holding company definition for distribution securities under 12 months", quote := "Acquired in the ordinary course of business" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/22", some 33⟩, rules := [{ kind := .definition, who := "Holding company system", what := "holding company together with its subsidiary companies", quote := "Holding company system means a holding company" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/23", some 34⟩, rules := [{ kind := .definition, who := "Indirect cost", what := "overhead costs not separately identifiable to single group, requiring allocation", quote := "Indirect cost means the costs of a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/24", some 35⟩, rules := [{ kind := .definition, who := "Investment advances", what := "advances agreed to be settled by securities or non-current settlement", quote := "Investment advances means advances, represented by notes" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/25", some 36⟩, rules := [{ kind := .definition, who := "Lease, capital", what := "lease of service company property meeting criteria in section 367.18", refs := [⟨UsLaw.Cfr.T18.«s367.18», "", none⟩], quote := "Lease, capital means a lease of property" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/26", some 37⟩, rules := [{ kind := .definition, who := "Lease, operating", what := "lease of service company property not meeting criteria in 367.18", refs := [⟨UsLaw.Cfr.T18.«s367.18», "", none⟩], quote := "Lease, operating means a lease of property" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/27", some 38⟩, rules := [{ kind := .definition, who := "Minor items of property", what := "associated parts or items of which retirement units are composed", quote := "Minor items of property means the associated" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/28", some 39⟩, rules := [{ kind := .definition, who := "Natural gas company", what := "person transporting natural gas or selling natural gas for resale", quote := "Natural gas company means a person engaged" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/29", some 40⟩, rules := [{ kind := .definition, who := "Net salvage value", what := "salvage value of retired property less cost of removal", quote := "Net salvage value means the salvage value" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/30", some 41⟩, rules := [{ kind := .definition, who := "Nominally issued", what := "executed securities placed for sale or pledged but not yet sold", quote := "Nominally issued, as applied to securities issued" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/31", some 42⟩, rules := [{ kind := .definition, who := "Nominally outstanding", what := "reacquired actually issued securities held alive and not retired", quote := "Nominally outstanding, as applied to securities issued" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/32", some 43⟩, rules := [{ kind := .definition, who := "Non-associate company", what := "person, organization, government body or company outside holding company system", quote := "Non-associate company means a person, partnership" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/33", some 44⟩, rules := [{ kind := .definition, who := "Non-utility company", what := "company that is not a utility company", quote := "Non-utility company means a company that is" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/34", some 45⟩, rules := [{ kind := .definition, who := "Person", what := "individual or company", quote := "Person means an individual or company" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/35", some 46⟩, rules := [{ kind := .definition, who := "Premium", what := "excess of cash received over par or face value plus interest", quote := "Premium, as applied to securities issued or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/36", some 47⟩, rules := [{ kind := .definition, who := "Public utility", what := "person owning or operating interstate electric transmission or wholesale facilities", quote := "Public utility means any person who owns" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/37", some 48⟩, rules := [{ kind := .definition, who := "Public-utility company", what := "electric utility company or gas utility company", quote := "Public-utility company means an electric utility company" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/38", some 49⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/38/i", some 50⟩, rules := [{ kind := .definition, who := "Regulatory assets and liabilities", what := "assets and liabilities from rate actions probable for different periods", quote := "Regulatory assets and liabilities are the assets" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/38/ii", some 51⟩, rules := [{ kind := .definition, who := "Regulatory assets and liabilities", what := "liabilities resulting from rate actions where refunds to customers probable", quote := "In the case of regulatory liabilities, that" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/39", some 52⟩, rules := [{ kind := .definition, who := "Replacing or replacement", what := "construction or installation of service property replacing retired property", exc := ["otherwise indicated in the context"], quote := "Replacing or replacement, when not otherwise indicated" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/40", some 53⟩, rules := [{ kind := .definition, who := "Research, development, and demonstration (RD&D)", what := "service company expenditures pursuing research, development, and demonstration activities", exc := ["efficiency surveys, management studies, consumer surveys, advertising"], quote := "Research, development, and demonstration (RD&D) means expenditures" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/41", some 54⟩, rules := [{ kind := .definition, who := "Retained earnings", what := "accumulated net income less distributions to stockholders and capital transfers", quote := "Retained earnings means the accumulated net income" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/42", some 55⟩, rules := [{ kind := .definition, who := "Retirement units", what := "property items accounted for upon retirement by crediting book cost", quote := "Retirement units means those items of property" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/43", some 56⟩, rules := [{ kind := .definition, who := "Salvage value", what := "amount received for retired property less expenses, or recoverable material value", quote := "Salvage value means the amount received for" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/44", some 57⟩, rules := [{ kind := .definition, who := "Service", what := "managerial, financial, legal, engineering, or other service furnished for charge", quote := "Service means any managerial, financial, legal, engineering" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/45", some 58⟩, rules := [{ kind := .definition, who := "Service company", what := "associate company organized specifically to provide non-power goods or services", quote := "Service company means any associate company within" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/46", some 59⟩, rules := [{ kind := .definition, who := "Service cost", what := "total direct and indirect costs incurred to provide a service", quote := "Service cost means the total of direct" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/47", some 60⟩, rules := [{ kind := .definition, who := "Service life", what := "time between date placed in service and date of retirement", quote := "Service life means the time between the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/48", some 61⟩, rules := [{ kind := .definition, who := "Service value", what := "difference between cost and net salvage value of service property", quote := "Service value means the difference between the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/49", some 62⟩, rules := [{ kind := .definition, who := "State commission", what := "state or local commission, board, or agency regulating public utilities", quote := "State commission means any commission, board, agency" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/50", some 63⟩, rules := [{ kind := .definition, who := "Uniform System of Accounts (USofA)", what := "Uniform System of Accounts for Centralized Service Companies prescribed herein", quote := "Uniform System of Accounts (USofA) means the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "a/51", some 64⟩, rules := [{ kind := .definition, who := "Utility company", what := "rate-regulated public-utility company or natural gas company", quote := "Utility company means a public-utility company or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1», "b", some 65⟩, rules := [] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65] }
+
+noncomputable def c_s367_10 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.10»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.10», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "estimate transaction amount and include in proper accounts", exc := ["minor items not appreciably affecting accounts"], when := "financial statement required by Commission", quote := "the amount must be estimated and" }] }],
     worded := [none] }
 
-noncomputable def c_s367_81 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.81»,
+noncomputable def c_s367_100 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.100»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "a", some 0⟩, rules := [{ kind := .definition, who := "cost of maintenance", what := "labor, materials, overheads and other expenses incurred in maintenance work", refs := [⟨UsLaw.Cfr.T18.«s367.81», "d", some 3⟩, ⟨UsLaw.Cfr.T18.«s367.81», "d", some 3⟩], quote := "includes labor, materials, overheads and other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit materials recovered from maintenance to account charged maintenance cost", quote := "must be credited to the same" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "c", some 2⟩, rules := [{ kind := .procedure, who := "service company", what := "treat maintenance of leased property under § 367.82", refs := [⟨UsLaw.Cfr.T18.«s367.82», "", none⟩], quote := "must be treated as provided in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d/1", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include direct field supervision of maintenance in account", quote := "must include the following items:" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d/2", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include inspecting, testing, and reporting on condition of property in account", quote := "must include the following items:" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d/3", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include work preventing failure, restoring serviceability or maintaining life in account", quote := "must include the following items:" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d/4", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include rearranging and changing location of property in account", quote := "must include the following items:" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d/5", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include repairing for reuse materials recovered from property in account", quote := "must include the following items:" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d/6", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include testing for locating and clearing trouble in account", quote := "must include the following items:" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d/7", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include net cost of temporary facilities to prevent interruptions in account", quote := "must include the following items:" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.81», "d/8", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include replacing or adding non-retirement minor plant items in account", refs := [⟨UsLaw.Cfr.T18.«s367.59», "", none⟩], quote := "must include the following items:" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s367.100», "", none⟩, rules := [{ kind := .definition, who := "current and accrued assets", what := "cash, convertible assets, held operating/construction assets, and assured current claims", exc := ["other accounts are provided"], quote := "Current and accrued assets are cash" },
+        { kind := .prohibition, who := "service company", what := "include unassured items in current and accrued assets", exc := ["adequate provision for related loss has been made"], quote := "There must not be included in" },
+        { kind := .permission, who := "service company", what := "write down doubtful current items and carry at nominal value", quote := "Items of current character but of" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_101 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.101»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.101», "", none⟩, rules := [{ kind := .definition, who := "current and accrued liabilities", what := "obligations matured or due within one year from issuance or assumption", exc := ["classified as long-term debt", "accrued taxes", "compensation awards", "minor installment amounts"], quote := "Current and accrued liabilities are those" },
+        { kind := .duty, who := "service company", what := "credit liabilities due over one year to appropriate long-term debt", exc := ["specified current liabilities"], quote := "shall be credited to a long-term" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1010 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1010», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include owned operating property with over one-year life in account 101", refs := [⟨UsLaw.Cfr.T18.«s367.3010», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3030», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3890», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3991», "", none⟩], quote := "This account must include the cost" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1010», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "record leased property additions and betterments in separate subaccounts", refs := [⟨UsLaw.Cfr.T18.«s367.54», "", none⟩], quote := "must be recorded in subaccounts separate" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1011 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1011»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include operating property under capital leases in account 101.1", quote := "This account must include the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "classify capital lease property separately by detailed property accounts", refs := [⟨UsLaw.Cfr.T18.«s367.3010», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3030», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3890», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3991», "", none⟩], quote := "The property included in this account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/1", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting name of lessor", quote := "Records must be maintained with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/2", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting basic lease details", quote := "Records must be maintained with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/3", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting terminal date", quote := "Records must be maintained with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/4", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting cost or fair market value", quote := "Records must be maintained with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/5", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting future minimum lease payments", quote := "Records must be maintained with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/6", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting executory costs", quote := "Records must be maintained with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/7", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting present value of minimum lease payments", quote := "Records must be maintained with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/8", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting interest and interest rate used", quote := "Records must be maintained with respect" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1011», "c/9", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "maintain capital lease records reflecting expenses paid", quote := "Records must be maintained with respect" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
 
-noncomputable def c_s367_82 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.82»,
+noncomputable def c_s367_102 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.102»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.82», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include all rents for property used in service company operations", exc := ["a/1", "a/2"], refs := [⟨UsLaw.Cfr.T18.«s367.82», "a/1", some 1⟩, ⟨UsLaw.Cfr.T18.«s367.82», "a/2", some 2⟩], quote := "must include all rents, including taxes" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.82», "a/1", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "treat excluded minor/infrequent or accounts 391-398 rents as functional expense", refs := [⟨UsLaw.Cfr.T18.«s367.3910», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3980», "", none⟩], quote := "must be treated as an expense" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.82», "a/2", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "apportion multi-use rents to rent expense or clearing accounts", quote := "the rents must be apportioned to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.82», "b", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "credit sublease revenue to rent revenue account in operating revenues", exc := ["rent was charged to clearing account"], quote := "the revenue derived from the subleasing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.82», "c", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "charge operating and maintaining leased property as if owned", quote := "must be charged to the accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.82», "d", some 5⟩, rules := [{ kind := .procedure, who := "service company", what := "account for additions and replacements to leased property under § 367.54", refs := [⟨UsLaw.Cfr.T18.«s367.54», "", none⟩], quote := "must be accounted for as provided" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s367_83 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.83»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.83», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "charge training costs for constructed facilities to functional accounts", exc := ["training costs relate to nonconventional or new facilities"], quote := "must be accounted for as a" },
-        { kind := .permission, who := "service company", what := "capitalize training costs for nonconventional or new facilities", when := "until facilities are ready for functional use", quote := "these costs may be capitalized until" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_9010 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9010»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9010», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include general direction and supervision of customer accounting and collecting", refs := [⟨UsLaw.Cfr.T18.«s367.80», "", none⟩], quote := "This account must include the cost" },
-        { kind := .duty, who := "service company", what := "charge direct supervision of specific activity to account 902 or 903", refs := [⟨UsLaw.Cfr.T18.«s367.9020», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9030», "", none⟩], quote := "Direct supervision of a specific activity" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_9020 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9020»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include meter reading labor, materials, and expenses", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include addressing forms for mail meter readings", quote := "Addressing forms for obtaining meter readings" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include changing and collecting meter charts for billing", quote := "Changing and collecting meter charts used" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include inspecting time clocks and checking seals incidental to meter reading", quote := "Inspecting time clocks, checking seals, and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include reading meters and obtaining billing load information", quote := "Reading meters, including demand meters, and" },
-        { kind := .duty, who := "service company", what := "charge incidental removal, reset, seal, lock, or disconnect meter readings", refs := [⟨UsLaw.Cfr.T18.«s367.5000», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.8000», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9030», "", none⟩], quote := "Exclude and charge to account 586" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include computing consumption by meter reading employees", quote := "Computing consumption from meter reader's book" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include collecting from prepayment meters incidental to meter reading", quote := "Collecting from prepayment meters when incidental" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include maintaining record of customer keys", quote := "Maintaining record of customers” keys." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include computing estimated or average consumption by meter reading employees", quote := "Computing estimated or average consumption when" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "c", some 10⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "c/1", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include badges, lamps, and uniforms", quote := "Badges, lamps, and uniforms." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "c/2", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include demand charts, meter books, binders, and forms", exc := ["cost of preparation"], quote := "Demand charts, meter books and binders" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "c/3", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include postage and supplies for mail meter readings", quote := "Postage and supplies used in obtaining" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9020», "c/4", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include transportation, meals, and incidental expenses", quote := "Transportation, meals, and incidental expenses." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s367_9030 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9030»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include customer applications, contracts, orders, billing, and collections expenses", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include routine customer service order handling excluding order execution cost", quote := "Receiving, preparing, recording and handling" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include customer credit investigations and uncollectible write-off records", quote := "Investigations of customers” credit and keeping" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include handling customer deposits and deposit and line extension records", quote := "Receiving, refunding or applying customer deposits" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include checking consumption on meter reports incidental to billing data", quote := "Checking consumption shown by meter readers”" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing address plates and addressing bills and notices", quote := "Preparing address plates and addressing bills" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing billing data", quote := "Preparing billing data." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include operating billing and bookkeeping machines", quote := "Operating billing and bookkeeping machines." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include verifying billing records with contracts or rate schedules", quote := "Verifying billing records with contracts or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing, mailing, or delivering bills", quote := "Preparing bills for delivery, and mailing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/10", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include collecting revenues unless incidental to meter reading", quote := "Collecting revenues, including collection from prepayment" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/11", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include balancing collections and preparing deposits and cash reports", quote := "Balancing collections, preparing collections for deposit" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/12", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include posting collections, credits, and charges and extending balances", quote := "Posting collections and other credits or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/13", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include balancing customer accounts and controls", quote := "Balancing customer accounts and controls." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/14", some 15⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing and delivering delinquent notices and delinquent reports", quote := "Preparing, mailing, or delivering delinquent notices" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/15", some 16⟩, rules := [{ kind := .duty, who := "service company", what := "include collectors' final meter reading of delinquent accounts", quote := "Final meter reading of delinquent accounts" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/16", some 17⟩, rules := [{ kind := .duty, who := "service company", what := "include disconnecting and reconnecting service for nonpayment", quote := "Disconnecting and reconnecting service because of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/17", some 18⟩, rules := [{ kind := .duty, who := "service company", what := "include handling inquiries and complaints excluding order execution cost", quote := "Receiving, recording, and handling of inquiries" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/18", some 19⟩, rules := [{ kind := .duty, who := "service company", what := "include customer accounts statistical work incidental to customer accounting routines", exc := ["special analyses for sales, rate, general"], quote := "Statistical and tabulating work on customer" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/19", some 20⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing and rewriting meter reading sheets", quote := "Preparing and periodically rewriting meter reading" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "b/20", some 21⟩, rules := [{ kind := .duty, who := "service company", what := "include non-meter-reader computing of estimated or average consumption", quote := "Determining consumption and computing estimated or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c", some 22⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/1", some 23⟩, rules := [{ kind := .duty, who := "service company", what := "include address plates and supplies", quote := "Address plates and supplies." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/2", some 24⟩, rules := [{ kind := .duty, who := "service company", what := "include cash overages and shortages", quote := "Cash overages and shortages." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/3", some 25⟩, rules := [{ kind := .duty, who := "service company", what := "include commissions or fees to others for collecting", quote := "Commissions or fees to others for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/4", some 26⟩, rules := [{ kind := .duty, who := "service company", what := "include credit investigation payments and reports", quote := "Payments to credit organizations for investigations" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/5", some 27⟩, rules := [{ kind := .duty, who := "service company", what := "include postage", quote := "Postage." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/6", some 28⟩, rules := [{ kind := .duty, who := "service company", what := "include centralized billing customer bills and meter books transportation", scope := "Major only", quote := "Transportation expenses (Major only), including transportation" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/7", some 29⟩, rules := [{ kind := .duty, who := "service company", what := "include transportation, meals, and incidental expenses", quote := "Transportation, meals, and incidental expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/8", some 30⟩, rules := [{ kind := .duty, who := "service company", what := "include customer check cashing and depositing bank charges and fees", quote := "Bank charges, exchange, and other fees" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/9", some 31⟩, rules := [{ kind := .duty, who := "service company", what := "include service removal orders and similar forms", quote := "Forms for recording orders for services" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "c/10", some 32⟩, rules := [{ kind := .duty, who := "service company", what := "include rent of mechanical equipment", quote := "Rent of mechanical equipment." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9030», "d", some 33⟩, rules := [{ kind := .duty, who := "service company", what := "charge meter history and location record work to account 586 or 878", refs := [⟨UsLaw.Cfr.T18.«s367.5000», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.8000», "", none⟩], quote := "The cost of work on meter" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33] }
-
-noncomputable def c_s367_9040 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9040»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9040», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "charge account for uncollectible revenue losses with concurrent credit to 144", refs := [⟨UsLaw.Cfr.T18.«s367.1440», "", none⟩], quote := "This account must be charged with" },
-        { kind := .duty, who := "service company", what := "charge uncollectible account losses to account 144", refs := [⟨UsLaw.Cfr.T18.«s367.1440», "", none⟩], quote := "Losses from uncollectible accounts also must" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_9050 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9050»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9050», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include miscellaneous customer accounts labor, materials, and expenses", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9050», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9050», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include general clerical and stenographic work", quote := "General clerical and stenographic work." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9050», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include miscellaneous labor", quote := "Miscellaneous labor." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9050», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9050», "c/1", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include communication service", quote := "Communication service." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9050», "c/2", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include miscellaneous office supplies, expenses, stationery, and printing", exc := ["provided for in accounts 902, 903"], refs := [⟨UsLaw.Cfr.T18.«s367.9020», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9030», "", none⟩], quote := "Miscellaneous office supplies and expenses and" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s367.102», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include non-income taxes in accounts 408.1 and 408.2", quote := "These accounts must include the amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.102», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "charge taxes applicable to period with credit to account 236/165", refs := [⟨UsLaw.Cfr.T18.«s367.2360», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1650», "", none⟩], quote := "These accounts shall be charged in" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.102», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include special assessments in appropriate service company property account", quote := "Special assessments for street and similar" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.102», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include construction-specific taxes in cost of construction", quote := "Taxes specifically applicable to construction must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.102», "e", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "charge sales taxes to same account as taxed materials", quote := "Gasoline and other sales taxes must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.102», "f", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "distribute payroll taxes to utility and non-utility functions by payroll", quote := "must be distributed to utility and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.102», "g", some 6⟩, rules := [{ kind := .prohibition, who := "service company", what := "include interest on tax refunds or deficiencies in these accounts", refs := [⟨UsLaw.Cfr.T18.«s367.4190», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4310», "", none⟩], quote := "Interest on tax refunds or deficiencies" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
 
-noncomputable def c_s367_9070 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9070»,
+noncomputable def c_s367_103 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.103»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9070», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include customer service general direction and supervision", refs := [⟨UsLaw.Cfr.T18.«s367.80», "", none⟩], quote := "This account must include the cost" },
-        { kind := .duty, who := "service company", what := "charge specific customer service activity direct supervision to that activity's account", quote := "Direct supervision of a specific activity" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s367.103», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include income taxes accruable during period to meet actual tax liability", refs := [⟨UsLaw.Cfr.T18.«s367.2360», "", none⟩], quote := "These accounts must include the amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.103», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "apportion income tax accruals across income statements based on source income", quote := "The accruals for income taxes shall" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.103», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "charge taxes assumed on interest to account 431", refs := [⟨UsLaw.Cfr.T18.«s367.4310», "", none⟩], quote := "Taxes assumed by the service company" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.103», "d", some 3⟩, rules := [{ kind := .prohibition, who := "service company", what := "include tax interest in income tax accounts", refs := [⟨UsLaw.Cfr.T18.«s367.4190», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4310», "", none⟩], quote := "Interest on tax refunds or deficiencies" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s367_104 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.104»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.104», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "debit accounts 410.1 and 410.2 and credit accumulated deferred income taxes", refs := [⟨UsLaw.Cfr.T18.«s367.4101», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4102», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1900», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2820», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2830», "", none⟩], quote := "Accounts 410.1 (§ 367.4101) and 410.2" },
+        { kind := .prohibition, who := "service company", what := "net credit amounts includible in 411.1/411.2 against 410.1/410.2 entries", refs := [⟨UsLaw.Cfr.T18.«s367.4111», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4112», "", none⟩], quote := "There must not be netted against" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.104», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit accounts 411.1 and 411.2 and debit accumulated deferred income taxes", refs := [⟨UsLaw.Cfr.T18.«s367.4111», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4112», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1900», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2820», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2830», "", none⟩], quote := "Accounts 411.1 (§ 367.4111) and 411.2" },
+        { kind := .prohibition, who := "service company", what := "net debit amounts includible in 410.1/410.2 against 411.1/411.2 entries", refs := [⟨UsLaw.Cfr.T18.«s367.4101», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4102», "", none⟩], quote := "There must not be netted against" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_105 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.105»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.105», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "debit account 411.4 with service property investment tax credits deferred", refs := [⟨UsLaw.Cfr.T18.«s367.4114», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2550», "", none⟩], quote := "Account 411.4 (§ 367.4114) must be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.105», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 411.4 with allocated tax credit deferrals over useful life", refs := [⟨UsLaw.Cfr.T18.«s367.4114», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2550», "", none⟩], quote := "Account 411.4 (§ 367.4114) must be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.105», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "debit and credit account 411.5 for non-operating investment tax credits", refs := [⟨UsLaw.Cfr.T18.«s367.105», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s367.105», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s367.105», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s367.105», "b", some 1⟩, ⟨UsLaw.Cfr.T18.«s367.4115», "", none⟩], quote := "Account 411.5 (§ 367.4115) must also" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_106 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.106»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.106», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include nonoperating expenses deductible before interest in miscellaneous expense accounts", quote := "These accounts must include miscellaneous expense" }] }],
     worded := [none] }
 
-noncomputable def c_s367_9080 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9080»,
+noncomputable def c_s367_1060 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1060»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include labor, materials, and expenses for customer assistance", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include direct supervision of department", quote := "Direct supervision of department." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include processing customer inquiries on electric equipment", quote := "Processing customer inquiries relating to the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include advice to customers on safe and efficient electric equipment use", quote := "Advice directed to customers as to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include safe and efficient electric use programs and demonstrations", quote := "Demonstrations, exhibits, lectures, and other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include customer engineering and technical advice", quote := "Engineering and technical advice to customers" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "c/1", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include supplies and expenses for programs, exhibits, and lectures", quote := "Supplies and expenses pertaining to demonstrations" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "c/2", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include equipment and appliance loss in value for assistance programs", quote := "Loss in value on equipment and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "c/3", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include office supplies and expenses", quote := "Office supplies and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "c/4", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include transportation, meals, and incidental expenses", quote := "Transportation, meals, and incidental expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9080», "d", some 12⟩, rules := [{ kind := .prohibition, who := "service company", what := "exclude expenses provided for elsewhere", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9120», "", none⟩], quote := "Do not include in this account" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s367_9090 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9090»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include informational and instructional advertising costs", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include direct supervision of informational activities", quote := "Direct supervision of informational activities." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing media advertising and broadcasting informational programs", quote := "Preparing informational materials for newspapers, periodicals" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing informational direct mail advertising", quote := "Preparing informational booklets, bulletins, and other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing informational displays", quote := "Preparing informational window and other displays." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include employing agencies and negotiating information program placement", quote := "Employing agencies, selecting media and conducting" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "c", some 7⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "c/1", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising media space and time for informational purposes", quote := "Use of newspapers, periodicals, billboards, radio" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "c/2", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include direct mail postage exclusive of billing postage", quote := "Postage on direct mailings to customers" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "c/3", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include printing informational booklets, dodgers, and bulletins", quote := "Printing of informational booklets, dodgers, bulletins" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "c/4", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include supplies and expenses preparing informational materials for associate utility", quote := "Supplies and expenses in preparing informational" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "c/5", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include office supplies and expenses", quote := "Office supplies and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "d", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "charge corporate character publication costs to account 930.2", quote := "Exclude from this account and charge" },
-        { kind := .duty, who := "service company", what := "exclude promotional, institutional, goodwill, or political expenses", refs := [⟨UsLaw.Cfr.T18.«s367.9130», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9301», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4264», "", none⟩], quote := "Also exclude all expenses of a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9090», "e", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include or reference advertising message supporting documents with copies readily available", quote := "Entries relating to informational advertising included" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s367_9100 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9100»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9100», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include customer service and informational expenses not includible elsewhere", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9100», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9100», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include general unassigned clerical and stenographic work", quote := "General clerical and stenographic work not" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9100», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include miscellaneous labor", quote := "Miscellaneous labor." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9100», "c", some 4⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9100», "c/1", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include communication service", quote := "Communication service." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9100», "c/2", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include printing, postage, and office supplies expenses", quote := "Printing, postage and office supplies expenses." }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6] }
-
-noncomputable def c_s367_9110 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9110»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9110», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include sales activities direction and supervision except merchandising", refs := [⟨UsLaw.Cfr.T18.«s367.80», "", none⟩], quote := "This account must include the cost" },
-        { kind := .duty, who := "service company", what := "charge specific sales activity direct supervision to that activity's account", quote := "Direct supervision of a specific activity" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1060», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include unclassified completed placed-in-service construction balances in account 106", when := "at end of year or balance sheet date", quote := "this account must include the total" }] }],
     worded := [none] }
 
-noncomputable def c_s367_9120 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9120»,
+noncomputable def c_s367_1070 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1070»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include promotional, demonstrating, and selling expenses except merchandising", exc := ["recorded in Accounts 416 or 930.1"], refs := [⟨UsLaw.Cfr.T18.«s367.4160», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9301», "", none⟩], quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include demonstrating holding company system services", quote := "Demonstrating uses of services provided by" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include cooking schools, recipes, and home service activities", quote := "Conducting cooking schools, preparing recipes, and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include exhibitions, displays, and lectures promoting system services", quote := "Exhibitions, displays, lectures, and other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include appliance and equipment experimental and development work", quote := "Experimental and development work in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include soliciting customers and business including employee commissions", quote := "Solicitation of new customers or of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include customer engineering and technical advice promoting service use", quote := "Engineering and technical advice to present" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include customer canvasses to retain or promote business", quote := "Special customer canvasses when their primary" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "c", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "c/1", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include demonstration and experimental development supplies and expenses", quote := "Supplies and expenses pertaining to demonstration" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "c/2", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include booth and temporary space rental", quote := "Booth and temporary space rental." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "c/3", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include demonstration equipment and appliance loss in value", quote := "Loss in value on equipment and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9120», "c/4", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include transportation, meals, and incidental expenses", quote := "Transportation, meals, and incidental expenses." }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1070», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include balances of in-process construction projects in account 107", quote := "This account must include the total" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1070», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "clear construction projects from account 107 as soon as practicable", when := "after completion of the job", quote := "Construction projects must be cleared from" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1070», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include facility RD&D expenditures in separate subaccount with detailed records", quote := "Expenditures on research, development, and demonstration" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_1080 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1080»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "a/1", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 108 with depreciation charged to 403 or clearing accounts", refs := [⟨UsLaw.Cfr.T18.«s367.4030», "", none⟩], quote := "This account must be credited with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "a/2", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 108 with depreciation charged to 416 or clearing accounts", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "", none⟩], quote := "This account must be credited with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "a/3", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 108 with depreciation applicable to properties acquired", refs := [⟨UsLaw.Cfr.T18.«s367.53», "", none⟩], quote := "This account must be credited with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "a/4", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 108 with depreciation applicable to donated service company property", quote := "This account must be credited with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "b", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "maintain separate subaccounts for depreciation on service company property", quote := "The service company must maintain separate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "c", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "charge retirement book cost and removal cost and credit recoveries", when := "at time of retirement of depreciable property", quote := "this account must be charged with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "d", some 7⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "d/1", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "show depreciation accrual separately in subsidiary records", quote := "The subsidiary records for this account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "d/2", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "show book cost of retired property separately in subsidiary records", quote := "The subsidiary records for this account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "d/3", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "show removal cost separately in subsidiary records", quote := "The subsidiary records for this account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "d/4", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "show salvage separately in subsidiary records", quote := "The subsidiary records for this account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "d/5", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "show other items including insurance recoveries separately in subsidiary records", quote := "The subsidiary records for this account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1080», "e", some 13⟩, rules := [{ kind := .prohibition, who := "service company", what := "transfer account 108 to retained earnings or use without authorization", exc := ["authorized by the Commission"], refs := [⟨UsLaw.Cfr.T18.«s367.1080», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s367.1080», "b", some 5⟩, ⟨UsLaw.Cfr.T18.«s367.1080», "c", some 6⟩, ⟨UsLaw.Cfr.T18.«s367.1080», "d", some 7⟩, ⟨UsLaw.Cfr.T18.«s367.1080», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s367.1080», "b", some 5⟩, ⟨UsLaw.Cfr.T18.«s367.1080», "c", some 6⟩, ⟨UsLaw.Cfr.T18.«s367.1080», "d", some 7⟩], quote := "It must not transfer any portion" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
 
-noncomputable def c_s367_9130 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9130»,
+noncomputable def c_s367_11 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.11»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising expenses promoting system services except merchandise", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include direct supervision of department", quote := "Direct supervision of department." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing media advertising and conducting programs", quote := "Preparing advertising material for newspapers, periodicals" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing direct mail advertising materials", quote := "Preparing booklets, bulletins, and other similar" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include preparing window and other displays", quote := "Preparing window and other displays." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include clerical and stenographic work", quote := "Clerical and stenographic work." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include investigating agencies and negotiating sales advertising placement", quote := "Investigating advertising agencies and media and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/1", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include media advertising for sales promotion", exc := ["institutional or goodwill advertising"], refs := [⟨UsLaw.Cfr.T18.«s367.9301», "", none⟩], quote := "Advertising in newspapers, periodicals, billboards, radio" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/2", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include contest prizes, materials, and services promoting utility services", quote := "Materials and services given as prizes" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/3", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising agency and commercial artist fees and expenses", quote := "Fees and expenses of advertising agencies" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/4", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include novelties for general distribution", quote := "Novelties for general distribution." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/5", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include postage on direct mail advertising", quote := "Postage on direct mail advertising." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/6", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include generally distributed premiums not tied to appliance purchase", quote := "Premiums distributed generally, such as recipe" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/7", some 15⟩, rules := [{ kind := .duty, who := "service company", what := "include printing booklets, dodgers, and bulletins", quote := "Printing booklets, dodgers, bulletins, and other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/8", some 16⟩, rules := [{ kind := .duty, who := "service company", what := "include supplies and expenses preparing advertising material", quote := "Supplies and expenses in preparing advertising" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "c/9", some 17⟩, rules := [{ kind := .duty, who := "service company", what := "include office supplies and expenses", quote := "Office supplies and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "d", some 18⟩, rules := [{ kind := .effect, who := "sales promotion advertising", what := "includes advertisements setting forth offered service advantages without appliance reference", quote := "The cost of advertisements which set" },
-        { kind := .duty, who := "service company", what := "charge advertisements limited to specific makes and prices to 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "", none⟩], quote := "However, advertisements that are limited to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "e", some 19⟩, rules := [{ kind := .duty, who := "service company", what := "distribute combination advertisement costs between account 913 and account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "", none⟩], quote := "Advertisements that substantially mention or refer" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9130», "f", some 20⟩, rules := [{ kind := .duty, who := "service company", what := "charge corporate character publication costs to account 930.2", refs := [⟨UsLaw.Cfr.T18.«s367.9302», "", none⟩], quote := "Exclude from this account and charge" },
-        { kind := .duty, who := "service company", what := "exclude institutional or goodwill advertising", refs := [⟨UsLaw.Cfr.T18.«s367.9301», "", none⟩], quote := "Exclude also all institutional or goodwill" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20] }
+      { loc := ⟨UsLaw.Cfr.T18.«s367.11», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "base employee pay and expense charges on time or allocation", quote := "The charges to property, operating expense" }] }],
+    worded := [none] }
 
-noncomputable def c_s367_9160 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9160»,
+noncomputable def c_s367_1110 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1110»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9160», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include sales expenses not includible in other sales expense accounts", exc := ["merchandising"], quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9160», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9160», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include unassigned general clerical and stenographic work", quote := "General clerical and stenographic work not" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9160», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include non-routine customer account analyses and sales statistical work", quote := "Special analysis of customer accounts and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9160», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include miscellaneous labor", quote := "Miscellaneous labor." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9160», "c", some 5⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9160», "c/1", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include communication service", quote := "Communication service." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9160», "c/2", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include sales printing, postage, and office supplies and expenses", exc := ["chargeable to account 913"], refs := [⟨UsLaw.Cfr.T18.«s367.9130», "", none⟩], quote := "Printing, postage, and office supplies and" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "a/1", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 111 with limited-term amortization charged to account 404", refs := [⟨UsLaw.Cfr.T18.«s367.4040», "", none⟩], quote := "This account must be credited with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "a/2", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 111 with amortization charged to account 405", refs := [⟨UsLaw.Cfr.T18.«s367.4050», "", none⟩], quote := "This account must be credited with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "a/3", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 111 with miscellaneous amortization charged to account 425", refs := [⟨UsLaw.Cfr.T18.«s367.4250», "", none⟩], quote := "This account must be credited with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "b", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "maintain subaccounts of account 111 for company and leased property", quote := "The service company must maintain subaccounts" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "c", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "charge account 111 with prior credits upon retirement of property", refs := [⟨UsLaw.Cfr.T18.«s367.4211», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4212», "", none⟩], quote := "this account must be charged with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "d", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "d/1", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "show amortization accrual separately in subsidiary records", quote := "The subsidiary records must reflect the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "d/2", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "show book cost of retired property separately in subsidiary records", quote := "The subsidiary records must reflect the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "d/3", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "show removal cost separately in subsidiary records", quote := "The subsidiary records must reflect the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "d/4", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "show salvage separately in subsidiary records", quote := "The subsidiary records must reflect the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "d/5", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "show other items including insurance recoveries separately in subsidiary records", quote := "The subsidiary records must reflect the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1110», "e", some 12⟩, rules := [{ kind := .prohibition, who := "service company", what := "transfer account 111 to retained earnings or use without authorization", exc := ["authorized by the Commission"], refs := [⟨UsLaw.Cfr.T18.«s367.1110», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "c", some 5⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "d", some 6⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "b", some 4⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "c", some 5⟩, ⟨UsLaw.Cfr.T18.«s367.1110», "d", some 6⟩], quote := "It must not transfer any portion" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s367_12 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.12»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.12», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "maintain underlying accounting data for labor cost distribution", quote := "Underlying accounting data must be maintained" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1230 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1230», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include non-subsidiary associate investments and discount/premium amortization offsets in account 123", refs := [⟨UsLaw.Cfr.T18.«s367.4190», "", none⟩], quote := "This account must include the book" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1230», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "show securities and advances per associate company and particulars of pledges", quote := "This account must be maintained in" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1230», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include pledged associate securities in account 123 and record pledges", exc := ["held in special deposits or funds"], quote := "Securities and advances of associate companies" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1230», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include temporary cash investment associate securities in account 136", refs := [⟨UsLaw.Cfr.T18.«s367.1360», "", none⟩], quote := "Securities of associate companies held as" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1230», "e", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include current open accounts with associates in account 146", refs := [⟨UsLaw.Cfr.T18.«s367.1460», "", none⟩], quote := "Balances in open accounts with associate" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1230», "f", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "write down securities for decline in value or write off", refs := [⟨UsLaw.Cfr.T18.«s367.4265», "", none⟩], quote := "The service company must write down" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s367_1240 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1240», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include non-associate investments, other investments, holding gains/losses, and amortization offsets", refs := [⟨UsLaw.Cfr.T18.«s367.4190», "", none⟩], quote := "This account must include the book" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1240», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "maintain records showing investment amount and advances to each person", quote := "The records must be maintained in" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1280 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1280»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1280», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include segregated special funds cash/investments and holding gains/losses per fund", quote := "This account must include the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1280», "b", some 1⟩, rules := [{ kind := .prohibition, who := "service company", what := "include irrevocable trust employee benefit deposits in account 128", quote := "Amounts deposited with a trustee under" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_13 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.13»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.13», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "keep accounts on accrual basis including all known transactions", exc := ["minor items not appreciably affecting accounts"], quote := "The service company is required to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.13», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "charge advance payments to account 165 and spread over periods", when := "payments are made in advance", refs := [⟨UsLaw.Cfr.T18.«s367.1650», "", none⟩], quote := "the amount applicable to future periods" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1310 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1310», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include current cash funds in account 131", exc := ["working funds"], quote := "This account must include the amount" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1340 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1340»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1340», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include non-dividend/interest special deposits and specify deposit purpose", quote := "This account must include deposits with" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1340», "b", some 1⟩, rules := [{ kind := .prohibition, who := "service company", what := "include general corporate assets in account 134", quote := "Assets available for general corporate purposes" },
+        { kind := .duty, who := "service company", what := "charge non-offset deposits exceeding one year to account 128", refs := [⟨UsLaw.Cfr.T18.«s367.1280», "", none⟩], quote := "deposits for more than one year" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1350 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1350»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1350», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include cash advances for petty cash or working funds", quote := "This account must include cash advanced" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1360 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1360»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1360», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include book cost of temporary cash investments in account 136", quote := "This account must include the book" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1360», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "maintain separate records of associate vs other investments and pledges", quote := "This account must be maintained so" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_14 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.14»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.14», "", none⟩, rules := [{ kind := .duty, who := "each service company", what := "keep accounts to furnish accurate statements of associate transactions", quote := "Each service company must keep its" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1410 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1410», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include non-associate collectible demand or under one-year notes receivable", refs := [⟨UsLaw.Cfr.T18.«s367.1360», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1450», "", none⟩], quote := "This account must include the book" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1410», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit face amount of transferred notes without release to subaccount", quote := "The face amount of notes receivable" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1420 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1420», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include amounts due from customers for service, merchandising, and contracting", exc := ["amounts due from associate companies"], quote := "This account must include amounts due" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1420», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "maintain account 142 to permit ready segregation of merchandising amounts", quote := "This account must be maintained so" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1430 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1430»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1430», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include open accounts receivable other than associates, customers, and merchandising", quote := "This account must include amounts due" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1430», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "show subscription and officer/employee receivables separately excluding working funds", refs := [⟨UsLaw.Cfr.T18.«s367.1350», "", none⟩], quote := "This account must be maintained so" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1440 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1440»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1440», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "credit Account 144 with uncollectible amounts and collections", refs := [⟨UsLaw.Cfr.T18.«s367.9040», "", none⟩], quote := "This account must be credited" },
+        { kind := .duty, who := "service company", what := "concurrently charge Account 904 or corresponding accounts", refs := [⟨UsLaw.Cfr.T18.«s367.9040», "", none⟩], quote := "Concurrent charges must be made" },
+        { kind := .duty, who := "service company", what := "maintain records showing write-offs for each department", quote := "Records must be maintained so" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1440», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1440», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "subdivide Account 144 for service company customers", quote := "This account must be subdivided" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1440», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "subdivide Account 144 for merchandising, jobbing, contract work", quote := "This account must be subdivided" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1440», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "subdivide Account 144 for officers and employees", quote := "This account must be subdivided" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1440», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "subdivide Account 144 for others", quote := "This account must be subdivided" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1440», "c", some 6⟩, rules := [{ kind := .prohibition, who := "service company", what := "make accretions exceeding reasonable provision against losses", quote := "Accretions to this account must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1440», "d", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "establish separate subaccounts under receivable account", cond := ["provisions for uncollectible notes or receivables necessary"], quote := "separate related subaccounts must be" }] }],
     worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
 
-noncomputable def c_s367_9200 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9200»,
+noncomputable def c_s367_1450 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1450»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9200», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include officer and employee salaries, wages, bonuses, and consideration", exc := ["director's fees paid directly"], quote := "This account must include salaries, wages" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9200», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "support account with time records referenced to departmental breakdowns", quote := "This account must be supported by" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_9210 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9210»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include administrative office supplies and expenses in account 921", refs := [⟨UsLaw.Cfr.T18.«s367.9200», "", none⟩], quote := "This account must include office supplies" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b", some 1⟩, rules := [{ kind := .permission, who := "service company", what := "subdivide account 921 by departmental or functional organization", quote := "This account may be subdivided in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include automobile service in account 921", quote := "Automobile service, including charges through clearing" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include bank messenger and service charges in account 921", quote := "Bank messenger and service charges." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include books, periodicals, bulletins, and subscriptions in account 921", quote := "Books, periodicals, bulletins and subscriptions to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include building service expenses in account 921", quote := "Building service expenses for customer accounts," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include communication service expenses in account 921", quote := "Communication service expenses to include telephone," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include cost of small value or short life office equipment", quote := "Cost of individual items of office" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include trade, technical, and professional association fees paid for employees", refs := [⟨UsLaw.Cfr.T18.«s367.9302», "", none⟩], quote := "Membership fees and dues in trade," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include office supplies and expenses in account 921", quote := "Office supplies and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/9", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include legal department court costs, witness fees, and expenses", quote := "Payment of court costs, witness fees," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/10", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include postage, printing and stationery in account 921", quote := "Postage, printing and stationery." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "b/11", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include meals, traveling, entertainment and incidental expenses in account 921", quote := "Meals, traveling, entertainment and incidental expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9210», "c", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "maintain records permitting ready analysis by item and person", quote := "Records must be so maintained to" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s367_9230 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9230»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9230», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include professional consultant fees and general service expenses in account 923", exc := ["outside services under account 928 or 930.1"], refs := [⟨UsLaw.Cfr.T18.«s367.9280», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9301», "", none⟩], quote := "This account must include the fees" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9230», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "maintain records permitting ready analysis showing nature, identity, affiliation, allocation", quote := "Records must be maintained so as" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s367_9240 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9240»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include property insurance costs and related labor and supplies", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit property damage recoveries to damaged account or depreciation provision", quote := "Recoveries from insurance companies or others" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "keep records showing coverage, property, and premiums, crediting mutual dividends", quote := "Records must be kept so as" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "c/1", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include property insurance premiums in account 924", quote := "Premiums payable to insurance companies for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "c/2", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include special costs incurred in procuring insurance in account 924", quote := "Special costs incurred in procuring insurance." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "c/3", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include insurance inspection service in account 924", quote := "Insurance inspection service." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "c/4", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include insurance counsel, brokerage fees, and expenses in account 924", quote := "Insurance counsel, brokerage fees, and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "d", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "charge capitalized insurance costs to construction directly or by transfer", quote := "The cost of insurance or reserve" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "e", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "e/1", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "charge materials and stores equipment insurance to specified accounts", refs := [⟨UsLaw.Cfr.T18.«s367.1630», "", none⟩], quote := "Materials and supplies and stores equipment," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "e/2", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "charge transportation and general equipment insurance to clearing accounts", quote := "Transportation and other general equipment to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "e/3", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "charge merchandise and jobbing property insurance to account 416", refs := [⟨UsLaw.Cfr.T18.«s367.4160», "", none⟩], quote := "Merchandise and jobbing property, to account" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9240», "f", some 12⟩, rules := [{ kind := .permission, who := "service company", what := "include incidental property insurance employee costs in accounts 920 and 921", refs := [⟨UsLaw.Cfr.T18.«s367.9200», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9210», "", none⟩], quote := "The cost of labor and related" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
-
-noncomputable def c_s367_9250 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9250»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include injuries and damages insurance, claims, losses, and labor costs", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit injury and damage reimbursements, dividends, or refunds to account 925", quote := "Reimbursements from insurance companies or others" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include premiums for protection against injury and damage claims", quote := "Premiums payable to insurance companies for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include uncovered injury, death, and property damage losses in account 925", quote := "Losses not covered by insurance or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include fees and expenses of claim investigators in account 925", quote := "Fees and expenses of claim investigators." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include claimant awards for court costs and attorneys' services", quote := "Payment of awards to claimants for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include employee and third-party medical and hospital service expenses", quote := "Medical and hospital service and expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include workmen's compensation payments in account 925", quote := "Compensation payments under workmen's compensation laws." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b/7", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include occupational injury compensation in account 925", refs := [⟨UsLaw.Cfr.T18.«s367.9250», "c", some 10⟩], quote := "Compensation paid while incapacitated as the" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "b/8", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include safety, accident prevention, and educational costs in account 925", quote := "Cost of safety, accident prevention and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "c", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "charge non-occupational injury employee benefits to account 926", refs := [⟨UsLaw.Cfr.T18.«s367.9260», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9260», "e", some 11⟩], quote := "Payments to or on behalf of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "d", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "charge capitalized injuries and damages costs to construction", quote := "The cost of injuries and damages" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "e", some 12⟩, rules := [{ kind := .prohibition, who := "service company", what := "include employee time and expenses at safety meetings during regular work", quote := "Exclude the time and expenses of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9250», "f", some 13⟩, rules := [{ kind := .permission, who := "service company", what := "include incidental injuries and damages employee costs in accounts 920 and 921", refs := [⟨UsLaw.Cfr.T18.«s367.9200», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9210», "", none⟩], quote := "The cost of labor and related" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13] }
-
-noncomputable def c_s367_9260 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9260»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include committed pension payments, accruals, benefits, and administrative expenses", quote := "This account must include pensions paid" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "maintain complete pension records and furnish pension plan information to Commission", quote := "The service company must maintain a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "keep records showing pensions, benefits, and administrative expenses", quote := "Records in support of this account" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "c/1", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include non-accrual or non-funded pension payments in account 926", quote := "Payment of pensions under a non-accrual" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "c/2", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include pension accruals or payments to funds or insurance companies", quote := "Accruals for or payments to pension" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "c/3", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include group and life insurance premiums, crediting dividends", quote := "Group and life insurance premiums (credit" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "c/4", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include non-occupational medical and hospital services and expenses for employees", quote := "Payments for medical and hospital services" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "c/5", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include accident, sickness, hospital, and death benefits or insurance payments", quote := "Payments for accident, sickness, hospital, and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "c/6", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include non-occupational disability payments beyond allowed periods or statutory awards", quote := "Payments to employees incapacitated for service" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "c/7", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include employee educational and recreational activity expenses in account 926", quote := "Expenses in connection with educational and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "d", some 10⟩, rules := [{ kind := .permission, who := "service company", what := "include incidental pension and benefit employee costs in accounts 920 and 921", refs := [⟨UsLaw.Cfr.T18.«s367.9200», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.9210», "", none⟩], quote := "The cost of labor and related" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9260», "e", some 11⟩, rules := [{ kind := .permission, who := "service company", what := "charge non-occupational sickness salaries to appropriate labor account", quote := "Salaries paid to employees during periods" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
-
-noncomputable def c_s367_9280 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9280»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9280», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include formal regulatory case expenses and be prepared to show costs", quote := "This account must include all expenses," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9280», "a/1", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "include counsel, witness, and professional fees and expenses in account 928", quote := "Salaries, fees, retainers, and expenses" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9280», "a/2", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include office supplies, travel, and direct expenses for formal cases", quote := "Office supplies and expenses, payments to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9280», "b", some 3⟩, rules := [{ kind := .prohibition, who := "service company", what := "include service improvement, additional inspection, or reporting expenses in account 928", quote := "Exclude from this account and include" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s367_9301 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9301»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include unassigned labor, materials, and expenses for advertising", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising supervision labor in account 930.1", quote := "Supervision." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising material preparation labor in account 930.1", quote := "Preparing advertising material for newspapers, periodicals," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "b/3", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include direct mail advertising preparation labor in account 930.1", quote := "Preparing booklets, bulletins, and other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "b/4", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include display preparation labor in account 930.1", quote := "Preparing window and other displays." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "b/5", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising clerical and stenographic work in account 930.1", quote := "Clerical and stenographic work." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "b/6", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising agency and media investigation and negotiation labor", quote := "Investigating and employing advertising agencies, selecting" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "c", some 8⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "c/1", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising media expenses in account 930.1", quote := "Advertising in newspapers, periodicals, billboards," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "c/2", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include posters, bulletins, and related advertising matter in account 930.1", quote := "Advertising matter such as posters, bulletins," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "c/3", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising agency and commercial artist fees and expenses", quote := "Fees and expenses of advertising agencies" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "c/4", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include postage and direct mail advertising in account 930.1", quote := "Postage and direct mail advertising." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "c/5", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include printing of booklets, dodgers, and bulletins in account 930.1", quote := "Printing of booklets, dodgers, bulletins, and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "c/6", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising materials preparation supplies and expenses in account 930.1", quote := "Supplies and expenses in preparing advertising" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "c/7", some 15⟩, rules := [{ kind := .duty, who := "service company", what := "include advertising office supplies and expenses in account 930.1", quote := "Office supplies and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "d", some 16⟩, rules := [{ kind := .permission, who := "service company", what := "include institutional and good will advertising costs supporting specific messages", quote := "Properly includible in this account is" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9301», "e", some 17⟩, rules := [{ kind := .prohibition, who := "service company", what := "include political advertising expenses in account 930.1", refs := [⟨UsLaw.Cfr.T18.«s367.4264», "", none⟩], quote := "Exclude from this account and include" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
-
-noncomputable def c_s367_9302 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9302»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include unprovided general management expenses in account 930.2", quote := "This account must include the cost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "include unprovided miscellaneous labor in account 930.2", quote := "This account must include labor items" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/1", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include industry association dues for company memberships in account 930.2", quote := "Industry association dues for company memberships." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/2", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include industry convention and meeting contributions in account 930.2", quote := "Contributions for conventions and meetings of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/3", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include uncharged research, development, and demonstration expenses in account 930.2", quote := "Research, development, and demonstration expenses not" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/4", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include uncharged communication service in account 930.2", quote := "Communication service not chargeable to other" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/5", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include trustee, registrar, and transfer agent fees and expenses", quote := "Trustee, registrar, and transfer agent fees" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/6", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include stockholders meeting expenses in account 930.2", quote := "Stockholders meeting expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/7", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include dividend and other financial notices in account 930.2", quote := "Dividend and other financial notices." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/8", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include printing and mailing dividend checks in account 930.2", quote := "Printing and mailing dividend checks." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/9", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include directors' fees and expenses in account 930.2", quote := "Directors' fees and expenses." }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/10", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include publishing and distributing annual stockholder reports in account 930.2", quote := "Publishing and distributing annual reports to" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "c/11", some 13⟩, rules := [{ kind := .duty, who := "service company", what := "include non-security public notices required by regulatory statutes", quote := "Public notices of financial, operating and" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9302», "d", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "maintain records permitting ready analysis by item and person", quote := "Records must be maintained so as" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14] }
-
-noncomputable def c_s367_9310 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9310»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9310», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include property rents and taxes in account 931 with subaccounts", quote := "This account must include rents, including" }] }],
-    worded := [none] }
-
-noncomputable def c_s367_9350 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s367.9350»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s367.9350», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include owned and leased property maintenance costs with subaccounts", refs := [⟨UsLaw.Cfr.T18.«s367.3900», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.3990», "", none⟩], quote := "This account must include materials used" }] }],
-    worded := [none] }
-
-noncomputable def c_s368_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s368.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s368.1», "", none⟩, rules := [{ kind := .establishment, who := "Commission", what := "regulations governing holding company and service company record preservation", refs := [⟨UsLaw.Usc.T42.«s16451», "", none⟩], quote := "This part is prescribed and promulgated" }] }],
-    worded := [none] }
-
-noncomputable def c_s368_2 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s368.2»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "a/1", some 1⟩, rules := [{ kind := .effect, who := "company books and records", what := "subject to record preservation regulations under part 368", refs := [⟨UsLaw.Cfr.T18.«s368.3», "", none⟩], quote := "The regulations in this part apply" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Company", what := "service company or holding company defined in § 367.1", refs := [⟨UsLaw.Cfr.T18.«s367.1», "", none⟩], quote := "Company means a service company or" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "a/3", some 3⟩, rules := [{ kind := .duty, who := "company", what := "comply with record retention laws applicable to utility records held", refs := [⟨UsLaw.Usc.T16.«s824», "", none⟩, ⟨UsLaw.Usc.T15.«s717», "", none⟩], quote := "Any company subject to this regulation," }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "a/4", some 4⟩, rules := [{ kind := .effect, who := "part 368 regulations", what := "do not excuse compliance with stricter governmental recordkeeping requirements", quote := "The regulations in this part should" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "a/5", some 5⟩, rules := [{ kind := .duty, who := "company", what := "retain records for longer period if Commission regulations conflict", quote := "To the extent that any Commission" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "a/6", some 6⟩, rules := [{ kind := .permission, who := "company", what := "destroy records not listed in schedule", exc := ["used in lieu of listed records"], quote := "Records, other than those listed in" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "a/7", some 7⟩, rules := [{ kind := .power, who := "Commission", what := "authorize shorter record retention period upon company request and showing", quote := "Notwithstanding the provisions of the records" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "b", some 8⟩, rules := [{ kind := .duty, who := "company", what := "designate officials to supervise record preservation or authorized destruction", quote := "Each company subject to these record" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "c", some 9⟩, rules := [{ kind := .duty, who := "company", what := "provide reasonable protection and safe storage space for records", quote := "The company must provide reasonable protection" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "d", some 10⟩, rules := [{ kind := .duty, who := "company", what := "arrange, file, and currently index records at each location", quote := "At each site or location where" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "e", some 11⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "e/1", some 12⟩, rules := [{ kind := .duty, who := "company", what := "ensure storage media life expectancy equals applicable retention period", exc := ["quality transfer occurs with no data loss"], refs := [⟨UsLaw.Cfr.T18.«s368.3», "", none⟩], quote := "The storage media must have a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "e/2", some 13⟩, rules := [{ kind := .duty, who := "company", what := "implement and document internal control procedures for machine readable media", quote := "Each company is required to implement" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "e/3", some 14⟩, rules := [{ kind := .duty, who := "company", what := "verify data transfer accuracy and retain required software and hardware", quote := "Each transfer of data from one" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "f", some 15⟩, rules := [{ kind := .permission, who := "company", what := "use any appropriate method to destroy records upon retention expiration", quote := "At the expiration of the retention" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "g", some 16⟩, rules := [{ kind := .duty, who := "company", what := "file certified statement with Commission within 90 days of discovery", when := "records are destroyed or lost prematurely", amt := "90 days", quote := "When records are destroyed or lost" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "h", some 17⟩, rules := [{ kind := .effect, who := "record retention schedule", what := "prescribes periods designated records must be preserved", refs := [⟨UsLaw.Cfr.T18.«s125.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s225.3», "", none⟩], quote := "The schedule of records retention periods" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "i", some 18⟩, rules := [{ kind := .effect, who := "Destroy at option", what := "authorizes destruction at management's discretion absent conflicts or pending actions", quote := "“Destroy at option” constitutes authorization for" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "j", some 19⟩, rules := [{ kind := .duty, who := "holding companies and service companies", what := "assure availability of associate company service records with cost information", refs := [⟨UsLaw.Cfr.T18.«s125.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s225.3», "", none⟩], quote := "Holding companies and service companies must" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "k", some 20⟩, rules := [{ kind := .duty, who := "company", what := "retain appropriate records supporting proposed rate case costs and adjustments", quote := "Notwithstanding the minimum retention periods provided" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "l", some 21⟩, rules := [{ kind := .duty, who := "company", what := "retain all relevant records during pending litigation, complaints, or proceedings", quote := "Notwithstanding the minimum requirements, if a" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s368.2», "m", some 22⟩, rules := [{ kind := .duty, who := "company", what := "retain life or mortality study data for specified minimum period", amt := "25 years or 10 years after property retired", quote := "Life or mortality study data for" }] }],
-    worded := [some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22] }
-
-noncomputable def c_s368_3 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s368.3»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s368.3», "", none⟩, rules := [{ kind := .duty, who := "holding companies and service companies", what := "retain records according to schedule", quote := "Schedule of Records and Periods of Retention" }] }],
-    worded := [none] }
-
-noncomputable def c_s369_1 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s369.1»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s369.1», "a", some 0⟩, rules := [{ kind := .power, who := "Commission", what := "prescribe FERC Form No. 60 annual report", when := "reporting year 2008 and subsequent", quote := "is prescribed for the reporting year" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s369.1», "b", some 1⟩, rules := [{ kind := .duty, who := "centralized service company", what := "prepare and file electronically FERC Form No. 60", exc := ["exempted or granted waiver"], when := "annually by May 1", refs := [⟨UsLaw.Cfr.T18.«s366.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2», "", none⟩], quote := "every centralized service company" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s369.1», "ii", some 2⟩, rules := [{ kind := .procedure, who := "centralized service company", what := "complete, verify, and file report electronically", refs := [⟨UsLaw.Cfr.T18.«s385.2011», "", none⟩], quote := "Filing on electronic media pursuant to" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1450», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include associate short-term notes, drafts, interest, debit balances", quote := "This account must include notes" },
+        { kind := .duty, who := "service company", what := "transfer overdue or non-due items over twelve months", refs := [⟨UsLaw.Cfr.T18.«s367.1230», "", none⟩], quote := "must be transferred to account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1450», "b", some 1⟩, rules := [{ kind := .permission, who := "service company", what := "set off associate accounts receivable against accounts payable", scope := "on balance sheet", quote := "may be set off against" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1450», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "credit face amount of discounted notes to subaccount", quote := "must be credited to a" },
+        { kind := .duty, who := "service company", what := "disclose contingent liability from discounted notes in statements", quote := "appropriate disclosure must be made" }] }],
     worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s375_101 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s375.101»,
+noncomputable def c_s367_1460 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1460»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s375.101», "a", some 0⟩, rules := [{ kind := .establishment, who := "Federal Energy Regulatory Commission", what := "independent regulatory commission within Department of Energy", quote := "Federal Energy Regulatory Commission is an" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s375.101», "b", some 1⟩, rules := [{ kind := .other, who := "Commission", what := "maintain principal office in Washington and specified regional offices", quote := "principal office of the Commission is" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s375.101», "c", some 2⟩, rules := [{ kind := .other, who := "Commission", what := "keep offices open Monday through Friday 8:30am to 5:00pm", exc := ["Chairman otherwise directs"], quote := "offices of the Commission are open" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s375.101», "d", some 3⟩, rules := [{ kind := .power, who := "Commission", what := "meet and exercise powers anywhere in United States", refs := [⟨UsLaw.Cfr.T18.«s375.204», "", none⟩], quote := "may meet and exercise its powers" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s375.101», "e", some 4⟩, rules := [{ kind := .effect, who := "Commission", what := "quorum consists of at least three members present", quote := "A quorum for the transaction of" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s375.101», "f", some 5⟩, rules := [{ kind := .power, who := "Commission", what := "conduct hearings or inquiries by designated members or agents", quote := "may, by one or more of" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1460», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include associate short-term notes, drafts, interest, debit balances", quote := "This account must include notes" },
+        { kind := .duty, who := "service company", what := "transfer overdue or non-due items over twelve months", refs := [⟨UsLaw.Cfr.T18.«s367.1230», "", none⟩], quote := "must be transferred to account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1460», "b", some 1⟩, rules := [{ kind := .permission, who := "service company", what := "set off associate accounts receivable against accounts payable", scope := "on balance sheet", quote := "may be set off against" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1460», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "credit face amount of discounted notes to subaccount", quote := "must be credited to a" },
+        { kind := .duty, who := "service company", what := "disclose contingent liability from discounted notes in statements", quote := "appropriate disclosure must be made" }] }],
+    worded := [some 0, some 1, some 2] }
 
-noncomputable def c_s375_102 : Coverage :=
-  { sec := UsLaw.Cfr.T18.«s375.102»,
+noncomputable def c_s367_15 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.15»,
     items := [
-      { loc := ⟨UsLaw.Cfr.T18.«s375.102», "a", some 0⟩, rules := [{ kind := .effect, who := "Senior Agency Official for Records", what := "have legal custody of all Commission records", quote := "shall have legal custody of all" },
-        { kind := .effect, who := "individual Commission office", what := "have physical custody of record it maintains", quote := "shall have physical custody of that" }] },
-      { loc := ⟨UsLaw.Cfr.T18.«s375.102», "b", some 1⟩, rules := [{ kind := .procedure, who := "Secretary or designee", what := "authenticate orders and actions", exc := ["action taken under delegated authority"], quote := "shall be authenticated by the Secretary" },
-        { kind := .procedure, who := "issuing official", what := "authenticate actions taken under delegated authority", scope := "/us/cfr/t18/s375/spC", quote := "will be authenticated by the issuing" },
-        { kind := .effect, who := "Commission", what := "issuances posted on electronic filing system are authenticated", quote := "on the Commission's website are authenticated" }] }],
+      { loc := ⟨UsLaw.Cfr.T18.«s367.15», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "be prepared to give complete statement of contingent items", when := "in annual report and when requested", quote := "The service company must be prepared" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1520 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1520»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1520», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include fuel supply review, logistics, and support expenses", cond := ["appropriate"], quote := "The service company must utilize" },
+        { kind := .duty, who := "service company", what := "maintain account showing expenses attributable through cost allocation", quote := "This account must be maintained" },
+        { kind := .duty, who := "service company", what := "clear all fuel department expenses through Account 152", quote := "All expenses of a service" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1540 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1540»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include cost of materials purchased for service business", quote := "This account must include the" },
+        { kind := .duty, who := "service company", what := "include book cost of materials recovered from property", quote := "It must include the book" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "a/1", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "include large reusable materials at original or estimated cost", quote := "Reusable materials consisting of large" },
+        { kind := .duty, who := "service company", what := "charge repairing cost to previous use maintenance account", quote := "The cost of repairing the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "a/2", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include small reusable materials at current new prices", quote := "Reusable materials consisting of relatively" },
+        { kind := .duty, who := "service company", what := "charge repairing cost to appropriate expense account", quote := "The cost of repairing the items must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "a/3", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "carry scrap and non-usable materials at net realizable amount", quote := "Scrap and non-usable materials included" },
+        { kind := .duty, who := "service company", what := "adjust difference between realized and net amount", cond := ["practicable"], quote := "as far as practicable, must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "b", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "credit issued materials using consistent inventory accounting method", quote := "Materials and supplies issued must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "c", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "c/1", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include invoice price less discounts in Account 154", quote := "Invoice price of materials less" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "c/2", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include freight and transportation charges when practicable", quote := "Freight, switching or other transportation" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "c/3", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include customs duties and excise taxes in Account 154", quote := "Customs duties and excise taxes." }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "c/4", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include inspection and special testing costs before acceptance", quote := "Costs of inspection and special" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "c/5", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include insurance and other directly assignable charges", quote := "Insurance and other directly assignable" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "d", some 11⟩, rules := [{ kind := .permission, who := "service company", what := "charge unassignable expenses to Account 163 clearing account", refs := [⟨UsLaw.Cfr.T18.«s367.1630», "", none⟩], quote := "they may be charged to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1540», "e", some 12⟩, rules := [{ kind := .exemption, who := "materials and supplies", what := "carrying through Account 154", cond := ["purchased for immediate use"], quote := "need not be carried through" },
+        { kind := .permission, who := "service company", what := "charge materials purchased for immediate use directly", cond := ["purchased for immediate use"], quote := "may be charged directly to" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12] }
+
+noncomputable def c_s367_16 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.16»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.16», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "maintain separate long-term debt accounts and amortize monthly", refs := [⟨UsLaw.Cfr.T18.«s367.1810», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2250», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2260», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4280», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4290», "", none⟩], quote := "A separate premium, discount and expense" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.16», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "recognize long-term debt reacquisition difference currently in income", when := "long-term debt is reacquired", refs := [⟨UsLaw.Cfr.T18.«s367.4210», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4265», "", none⟩], quote := "When long-term debt is reacquired" }] }],
     worded := [some 0, some 1] }
 
-noncomputable def all : List Coverage := [c_s367_3030, c_s367_3060, c_s367_3890, c_s367_3900, c_s367_3910, c_s367_3920, c_s367_3930, c_s367_3940, c_s367_3950, c_s367_3960, c_s367_3970, c_s367_3980, c_s367_3990, c_s367_3991, c_s367_4000, c_s367_4010, c_s367_4020, c_s367_4030, c_s367_4031, c_s367_4040, c_s367_4050, c_s367_4073, c_s367_4074, c_s367_4081, c_s367_4082, c_s367_4091, c_s367_4092, c_s367_4093, c_s367_4101, c_s367_4102, c_s367_4111, c_s367_4112, c_s367_4114, c_s367_4115, c_s367_4116, c_s367_4117, c_s367_4118, c_s367_4120, c_s367_4160, c_s367_4180, c_s367_4181, c_s367_4190, c_s367_4191, c_s367_4210, c_s367_4211, c_s367_4212, c_s367_4250, c_s367_4261, c_s367_4262, c_s367_4263, c_s367_4264, c_s367_4265, c_s367_4270, c_s367_4280, c_s367_4290, c_s367_4300, c_s367_4310, c_s367_4320, c_s367_4330, c_s367_4340, c_s367_4350, c_s367_4360, c_s367_4370, c_s367_4380, c_s367_4390, c_s367_4570, c_s367_4571, c_s367_4572, c_s367_4573, c_s367_4580, c_s367_4581, c_s367_4582, c_s367_4583, c_s367_4584, c_s367_50, c_s367_5000, c_s367_51, c_s367_52, c_s367_53, c_s367_54, c_s367_55, c_s367_56, c_s367_57, c_s367_58, c_s367_59, c_s367_80, c_s367_8000, c_s367_81, c_s367_82, c_s367_83, c_s367_9010, c_s367_9020, c_s367_9030, c_s367_9040, c_s367_9050, c_s367_9070, c_s367_9080, c_s367_9090, c_s367_9100, c_s367_9110, c_s367_9120, c_s367_9130, c_s367_9160, c_s367_9200, c_s367_9210, c_s367_9230, c_s367_9240, c_s367_9250, c_s367_9260, c_s367_9280, c_s367_9301, c_s367_9302, c_s367_9310, c_s367_9350, c_s368_1, c_s368_2, c_s368_3, c_s369_1, c_s375_101, c_s375_102]
+noncomputable def c_s367_1630 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1630»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include supervision, labor, expenses of operating storerooms", quote := "This account must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "clear account by adding loading charge to issued supplies", quote := "This account must be cleared" },
+        { kind := .prohibition, who := "service company", what := "carry year-end balance exceeding reasonable non-fuel stores expenses", when := "at close of calendar year", refs := [⟨UsLaw.Cfr.T18.«s367.1520», "", none⟩], quote := "must not exceed the amount" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/1", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include unassignable inspecting and testing labor items", quote := "Inspecting and testing materials and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/2", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "include unloading and storage labor items", quote := "Unloading from shipping facility and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/3", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "include storeroom purchasing and stores supervision labor", quote := "Supervision of purchasing and stores" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/4", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "include labor for readying materials from stock", quote := "Getting materials from stock and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/5", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "include stock inventorying by stores employees", exc := ["inventories by general department employees"], quote := "Inventorying stock received or stock" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/6", some 8⟩, rules := [{ kind := .duty, who := "service company", what := "include purchasing department activities for stores materials", exc := ["included in administrative and general expenses"], quote := "Purchasing department activities in checking" },
+        { kind := .permission, who := "service company", what := "include purchasing department expenses in administrative expenses", quote := "Purchasing department expenses may be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/7", some 9⟩, rules := [{ kind := .duty, who := "service company", what := "include stores equipment maintenance labor items", quote := "Maintaining stores equipment." }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/8", some 10⟩, rules := [{ kind := .duty, who := "service company", what := "include storeroom and stores office cleaning labor", quote := "Cleaning and tidying storerooms and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/9", some 11⟩, rules := [{ kind := .duty, who := "service company", what := "include stock record keeping and inventory recording labor", quote := "Keeping stock records, including recording" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "c/10", some 12⟩, rules := [{ kind := .duty, who := "service company", what := "include scrap collecting and handling labor in stores", quote := "Collecting and handling scrap materials" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/1", some 14⟩, rules := [{ kind := .duty, who := "service company", what := "include inventory adjustments in Account 163", exc := ["large differences readily assignable to classes"], quote := "Adjustments of inventories of materials" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/2", some 15⟩, rules := [{ kind := .duty, who := "service company", what := "include discounts not practically assignable to specific materials", quote := "Cash and other discounts not" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/3", some 16⟩, rules := [{ kind := .duty, who := "service company", what := "include unassignable freight, express, and similar items", quote := "Freight, express, and similar items," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/4", some 17⟩, rules := [{ kind := .duty, who := "service company", what := "include heat, light, power for storerooms and offices", quote := "Heat, light and power for" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/5", some 18⟩, rules := [{ kind := .duty, who := "service company", what := "include cleaning supplies used in storerooms and offices", quote := "Brooms, brushes, sweeping compounds and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/6", some 19⟩, rules := [{ kind := .duty, who := "service company", what := "include injuries and damages supplies and expenses", quote := "Injuries and damages." }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/7", some 20⟩, rules := [{ kind := .duty, who := "service company", what := "include insurance on materials, supplies, and stores equipment", quote := "Insurance on materials and supplies" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/8", some 21⟩, rules := [{ kind := .duty, who := "service company", what := "include net losses due to breakage, fire, or other causes", quote := "Losses due to breakage, leakage," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/9", some 22⟩, rules := [{ kind := .duty, who := "service company", what := "include postage, printing, stationery, and office supplies", quote := "Postage, printing, stationery and office" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/10", some 23⟩, rules := [{ kind := .duty, who := "service company", what := "include rent of storage space and facilities", quote := "Rent of storage space and" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/11", some 24⟩, rules := [{ kind := .duty, who := "service company", what := "include communication service supplies and expenses", quote := "Communication service." }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/12", some 25⟩, rules := [{ kind := .duty, who := "service company", what := "include unassignable excise and other similar taxes", quote := "Excise and other similar taxes" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "d/13", some 26⟩, rules := [{ kind := .duty, who := "service company", what := "include transportation expense on inward movement and transfers", exc := ["charges on materials from retirements"], quote := "Transportation expense on inward movement" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1630», "e", some 27⟩, rules := [{ kind := .duty, who := "service company", what := "conduct physical inventory of materials at least every two years", when := "at least every two years", quote := "A physical inventory of each" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27] }
+
+noncomputable def c_s367_1650 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1650»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1650», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include prepayments of insurance, rents, taxes, interest, miscellaneous", quote := "This account must include amounts" },
+        { kind := .duty, who := "service company", what := "disclose amount of each class of prepayment", quote := "must be kept or supported" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_17 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.17»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.17», "a", some 0⟩, rules := [{ kind := .effect, who := "income tax effects of timing differences", what := "recognized in periods differences arise and reverse", quote := "the income tax effects of such" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.17», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "practice tax allocation consistently without change", exc := ["prior Commission approval obtained"], quote := "Once comprehensive inter-period tax allocation has" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.17», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "record deferred tax effects in accounts 190, 282, 283", refs := [⟨UsLaw.Cfr.T18.«s367.1900», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2820», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2830», "", none⟩], quote := "Tax effects deferred currently will be" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_1710 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1710»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1710», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include reasonably assured interest and declared or guaranteed dividends", quote := "This account must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1710», "b", some 1⟩, rules := [{ kind := .prohibition, who := "service company", what := "include interest not subject to current settlement", quote := "Interest that is not subject" },
+        { kind := .duty, who := "service company", what := "include non-current settlement interest in principal account", quote := "but in the account in" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1710», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "include associate interest and dividends in Account 146", refs := [⟨UsLaw.Cfr.T18.«s367.1460», "", none⟩], quote := "Interest and dividends receivable from" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_1720 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1720»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1720», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include rents receivable or accrued from non-associates", quote := "This account must include rents" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1720», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "include rents receivable from associate companies in Account 146", refs := [⟨UsLaw.Cfr.T18.«s367.1460», "", none⟩], quote := "Rents receivable from associate companies" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1730 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1730»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1730», "", none⟩, rules := [{ kind := .permission, who := "service company", what := "include accrued unbilled revenue for rendered service", quote := "At the option of the" },
+        { kind := .duty, who := "service company", what := "accrue unbilled expenses", cond := ["accruals are made for unbilled revenues"], quote := "must be made likewise for" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1740 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1740»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1740», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include book cost of other current and accrued assets", quote := "This account must include the" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1750 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1750»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1750», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include amounts paid and fair value change of non-hedges", quote := "This account must include the" },
+        { kind := .duty, who := "service company", what := "credit or debit Account 421 with derivative change", refs := [⟨UsLaw.Cfr.T18.«s367.4210», "", none⟩], quote := "Account 421, Miscellaneous income or" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1760 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1760»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1760», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include amounts paid and fair value change of designated hedges", quote := "This account must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1760», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "record cash flow hedge fair value change in Account 176", quote := "When a service company designates" },
+        { kind := .duty, who := "service company", what := "concurrently charge Account 219 with effective gain or loss", refs := [⟨UsLaw.Cfr.T18.«s367.2190», "", none⟩], quote := "with a concurrent charge to" },
+        { kind := .duty, who := "service company", what := "charge ineffective cash flow hedge portion to net income account", quote := "The ineffective portion of the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1760», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "record fair value hedge change with charge to hedged item", quote := "When a service company designates" },
+        { kind := .duty, who := "service company", what := "charge ineffective fair value hedge portion to net income account", quote := "The ineffective portion of the" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_18 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.18»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "a", some 0⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "a/1", some 1⟩, rules := [{ kind := .effect, who := "lease transferring ownership by end of term", what := "classified as capital lease", refs := [⟨UsLaw.Cfr.T18.«s367.18», "a", some 0⟩], quote := "The lease transfers ownership of the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "a/2", some 2⟩, rules := [{ kind := .effect, who := "lease containing bargain purchase option", what := "classified as capital lease", refs := [⟨UsLaw.Cfr.T18.«s367.18», "a", some 0⟩], quote := "The lease contains a bargain purchase" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "a/3", some 3⟩, rules := [{ kind := .effect, who := "lease term equal to 75 percent or more of life", what := "classified as capital lease", exc := ["lease begins in last 25 percent"], amt := "75 percent, 25 percent", refs := [⟨UsLaw.Cfr.T18.«s367.18», "a", some 0⟩], quote := "The lease term is equal to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "a/4", some 4⟩, rules := [{ kind := .effect, who := "lease PV minimum payments meeting 90 percent fair value test", what := "classified as capital lease", exc := ["lease begins in last 25 percent"], amt := "90 percent, 25 percent", refs := [⟨UsLaw.Cfr.T18.«s367.18», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s367.18», "a/4/iii", some 7⟩], quote := "The present value at the beginning" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "a/4/i", some 5⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "a/4/ii", some 6⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "a/4/iii", some 7⟩, rules := [{ kind := .duty, who := "lessee", what := "use implicit rate to compute present value of payments", cond := ["practicable to learn rate", "lessor rate less than incremental rate"], refs := [⟨UsLaw.Cfr.T18.«s367.18», "a/4/i", some 5⟩, ⟨UsLaw.Cfr.T18.«s367.18», "a/4/ii", some 6⟩], quote := "If both of those conditions are" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.18», "b", some 8⟩, rules := [{ kind := .effect, who := "lease amendment changing classification or extending term", what := "considered new agreement classified according to paragraph (a) criteria", refs := [⟨UsLaw.Cfr.T18.«s367.18», "a", some 0⟩], quote := "the revised agreement must be considered" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8] }
+
+noncomputable def c_s367_1810 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1810»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1810», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include expenses from issuance or assumption of debt securities", quote := "This account must include expenses" },
+        { kind := .duty, who := "service company", what := "amortize recorded amounts equitably monthly to Account 428", when := "monthly", refs := [⟨UsLaw.Cfr.T18.«s367.4280», "", none⟩], quote := "Amounts recorded in this account" },
+        { kind := .duty, who := "service company", what := "account for unamortized reacquired debt under General Instructions", when := "debt is prematurely reacquired", refs := [⟨UsLaw.Cfr.T18.«s367.16», "", none⟩], quote := "Any unamortized amounts outstanding at" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1823 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1823»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1823», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include regulatory-created assets resulting from regulatory actions", refs := [⟨UsLaw.Cfr.T18.«s367.1», "a/38", some 49⟩], quote := "This account must include the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1823», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit Account 407.4 when specific source cannot be identified", refs := [⟨UsLaw.Cfr.T18.«s367.4074», "", none⟩], quote := "account 407.4, Regulatory credits (§ 367.4074)," },
+        { kind := .duty, who := "service company", what := "charge recovery amounts to original income account concurrently", when := "concurrently with recovery in rates", quote := "The amounts recorded in this" },
+        { kind := .duty, who := "service company", what := "charge Account 407.4 assets to Account 407.3", when := "concurrent with recovery in rates", refs := [⟨UsLaw.Cfr.T18.«s367.4073», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4074», "", none⟩], quote := "must be charged to account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1823», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "charge disallowed amounts to Account 426.5 or Account 435", cond := ["rate recovery disallowed"], when := "in year of disallowance", refs := [⟨UsLaw.Cfr.T18.«s367.4265», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4350», "", none⟩], quote := "the disallowed amount must be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1823», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "keep records supporting entries and justifications for regulatory assets", quote := "The records supporting the entries" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s367_1830 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1830»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1830», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "charge preliminary survey and investigation expenditures to Account 183", quote := "This account must be charged" },
+        { kind := .duty, who := "service company", what := "credit Account 183 and charge property account", cond := ["construction results"], quote := "If construction results, this account" },
+        { kind := .duty, who := "service company", what := "charge Account 426.5 or operating expense", cond := ["work is abandoned"], refs := [⟨UsLaw.Cfr.T18.«s367.4265», "", none⟩], quote := "If the work is abandoned," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1830», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "keep supporting records of survey nature, purpose, and charges", quote := "The records supporting the entries" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1830», "c", some 2⟩, rules := [{ kind := .prohibition, who := "service company", what := "transfer charges exceeding reasonable direct, immediate contributions to property", quote := "The amount of preliminary survey" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_1840 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1840»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1840», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include undistributed balances in clearing accounts at balance date", quote := "This account must include undistributed" },
+        { kind := .duty, who := "service company", what := "substantially clear balances not later than calendar year end", exc := ["items held relate to future period"], when := "not later than calendar year end", quote := "Balances in clearing accounts must" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1850 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1850»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1850», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include amounts by project for temporary property under one year", quote := "This account must include amounts" },
+        { kind := .duty, who := "service company", what := "charge temporary facility cost and credit customer payments and salvage", quote := "Each project must be charged" },
+        { kind := .duty, who := "service company", what := "clear net credit or debit to related project", quote := "Any net credit or debit" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_1860 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1860»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1860», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include deferred debits not provided for elsewhere", quote := "This account must include all" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1860», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "keep supporting records furnishing full information on deferred debits", quote := "The records supporting the entries" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_1880 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1880»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1880», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "charge RD&D expenditures to Account 188", exc := ["chargeable to Account 107"], refs := [⟨UsLaw.Cfr.T18.«s367.1», "a/40", some 53⟩, ⟨UsLaw.Cfr.T18.«s367.1070», "", none⟩], quote := "This account must be charged" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1880», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "transfer minor or recurring RD&D costs to operating expense", quote := "Costs that are minor or" },
+        { kind := .duty, who := "service company", what := "record unallocable common costs in Account 930.2", cond := ["common to overall operations or unallocable"], refs := [⟨UsLaw.Cfr.T18.«s367.9302», "", none⟩], quote := "then the costs must be" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1880», "c", some 2⟩, rules := [{ kind := .permission, who := "service company", what := "amortize distorting RD&D expenditures up to five years", exc := ["otherwise authorized by Commission"], quote := "may be amortized to the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1880», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "maintain separate project entries and costs in detail", quote := "The entries in this account" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s367_1890 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1890»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1890», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include losses on reacquired or redeemed long-term debt", quote := "This account must include the" },
+        { kind := .duty, who := "service company", what := "amortize amounts pursuant to General Instruction § 367.16", refs := [⟨UsLaw.Cfr.T18.«s367.16», "", none⟩], quote := "The amounts in this account" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_19 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.19»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.19», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "classify all leases as capital or operating leases", quote := "All leases must be classified as" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.19», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "record capital lease asset and obligation at calculated amount", refs := [⟨UsLaw.Cfr.T18.«s367.1011», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2270», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2430», "", none⟩], quote := "The service company must record a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.19», "c", some 2⟩, rules := [{ kind := .duty, who := "service company lessee", what := "record asset retirement obligation and amortize related costs", refs := [⟨UsLaw.Cfr.T18.«s367.22», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.82», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.1011», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2300», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4118», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4210», "", none⟩], quote := "The service company, as a lessee," }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.19», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "charge lease rental payments as they become payable", quote := "Rental payments on all leases must" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.19», "e", some 4⟩, rules := [{ kind := .duty, who := "service company", what := "reduce capital lease asset and obligation by calculated portions", quote := "For a capital lease, for each" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_s367_1900 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.1900»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1900», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "debit Account 190 and credit Account 411.1 or 411.2", refs := [⟨UsLaw.Cfr.T18.«s367.4111», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4112», "", none⟩], quote := "This account must be debited" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1900», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "credit Account 190 and debit Account 410.1 or 410.2", refs := [⟨UsLaw.Cfr.T18.«s367.4101», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4102», "", none⟩], quote := "This account must be credited" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.1900», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "limit Account 190 use to paragraphs (a) and (b)", refs := [⟨UsLaw.Cfr.T18.«s367.1900», "a", some 0⟩, ⟨UsLaw.Cfr.T18.«s367.1900», "b", some 1⟩], quote := "The service company is restricted" },
+        { kind := .prohibition, who := "service company", what := "use Account 190 balance without prior Commission approval", exc := ["as provided in account text"], quote := "must not make use of" },
+        { kind := .duty, who := "service company", what := "debit remaining completed balance to Account 410.1 or 410.2", exc := ["otherwise authorized by Commission"], refs := [⟨UsLaw.Cfr.T18.«s367.17», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4101», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4102», "", none⟩], quote := "Any remaining deferred tax account" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_2 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "a", some 0⟩, rules := [{ kind := .effect, who := "Uniform System of Accounts", what := "applies to centralized service companies providing non-power services", exc := ["exempted or granted a waiver"], refs := [⟨UsLaw.Cfr.T18.«s366.3», "", none⟩, ⟨UsLaw.Cfr.T18.«s366.4», "", none⟩], quote := "Uniform System of Accounts applies to any" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/1", some 2⟩, rules := [{ kind := .exemption, who := "special-purpose service companies", what := "exempt from Uniform System of Accounts", quote := "Service companies that are specifically organized as" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/2", some 3⟩, rules := [{ kind := .exemption, who := "electric or gas utility companies", what := "exempt from Uniform System of Accounts", quote := "Electric or gas utility companies" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/3", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/3/i", some 5⟩, rules := [{ kind := .exemption, who := "companies primarily engaged in goods production", what := "exempt from Uniform System of Accounts", quote := "In the production of goods, including exploration" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/3/ii", some 6⟩, rules := [{ kind := .exemption, who := "companies primarily engaged in water or telephone services", what := "exempt from Uniform System of Accounts", quote := "In the provision of water, telephone, or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/3/iii", some 7⟩, rules := [{ kind := .exemption, who := "companies primarily engaged in transportation", what := "exempt from Uniform System of Accounts", quote := "In the provision of transportation, whether or" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/3/iv", some 8⟩, rules := [{ kind := .exemption, who := "companies primarily engaged in property ownership for associates", what := "exempt from Uniform System of Accounts", quote := "In the ownership of property, including leased" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/4", some 9⟩, rules := [{ kind := .exemption, who := "service company providing services exclusively to local gas distributor", what := "exempt from Uniform System of Accounts", quote := "service company that provides services exclusively to" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "b/5", some 10⟩, rules := [{ kind := .exemption, who := "holding companies", what := "exempt from Uniform System of Accounts", quote := "Holding companies" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2», "c", some 11⟩, rules := [{ kind := .effect, who := "service company", what := "applies only to centralized service companies in this system", quote := "applies only to centralized service companies" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_s367_20 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.20»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.20», "a", some 0⟩, rules := [{ kind := .duty, who := "service companies", what := "use systematic and rational depreciation method over service life", quote := "Service companies must use a method" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.20», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "support estimated useful service lives with objective evidence", quote := "Estimated useful service lives of depreciable" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.20», "c", some 2⟩, rules := [{ kind := .duty, who := "service companies", what := "use percentage depreciation rates based on prescribed method", quote := "Service companies must use percentage rates" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_2010 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2010»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2010», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include par or stated value of issued common stock", quote := "This account must include the" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2040 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2040»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2040», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include par or stated value of issued preferred stock", quote := "This account must include the" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2110 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2110»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2110», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include balance of other credits for paid-in capital", quote := "This account must include the" },
+        { kind := .permission, who := "service company", what := "include commissions and expenses from stock issuance", quote := "This account may include all" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2150 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2150»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2150», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include retained earnings appropriated for special purposes", quote := "This account must include the" },
+        { kind := .duty, who := "service company", what := "maintain separate subaccounts designating appropriation purpose", quote := "Separate subaccounts must be maintained" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2160 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2160»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2160», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include balances of unappropriated retained earnings from operations", quote := "This account must include the" },
+        { kind := .prohibition, who := "service company", what := "include amounts representing undistributed subsidiary earnings", quote := "This account must not include" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2161 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2161»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2161», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include balances of subsidiary undistributed retained earnings", quote := "This account must include the" },
+        { kind := .duty, who := "service company", what := "debit Account 216.1 and credit Account 216", when := "dividends are received from subsidiaries", refs := [⟨UsLaw.Cfr.T18.«s367.2160», "", none⟩], quote := "When dividends are received from" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2190 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2190»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2190», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "record proper items in account 219 and maintain supporting records", quote := "This account must include revenues, expenses, gains, and losses" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2190», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "debit or credit account 219 and maintain category records", quote := "This account also must be debited or credited" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_22 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.22»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.22», "a", some 0⟩, rules := [{ kind := .definition, who := "asset retirement obligation", what := "liability for legal obligation associated with retiring long-lived asset", quote := "An asset retirement obligation represents a" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.22», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.22», "b/1", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "record accretion of liability by debiting account 411.10", refs := [⟨UsLaw.Cfr.T18.«s367.4118», "", none⟩], quote := "The service company must record the" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.22», "b/2", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "adjust account 230 and monitor subsequent measurement changes", refs := [⟨UsLaw.Cfr.T18.«s367.2300», "", none⟩], quote := "The service company must recognize any" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.22», "c", some 4⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.22», "c/1", some 5⟩, rules := [{ kind := .duty, who := "service company", what := "credit retirement settlement gains to account 421", refs := [⟨UsLaw.Cfr.T18.«s367.4210», "", none⟩], quote := "Gains shall be credited to account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.22», "c/2", some 6⟩, rules := [{ kind := .duty, who := "service company", what := "charge retirement settlement losses to account 426.5", refs := [⟨UsLaw.Cfr.T18.«s367.4265», "", none⟩], quote := "Losses shall be charged to account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.22», "d", some 7⟩, rules := [{ kind := .duty, who := "service company", what := "maintain separate subsidiary records and supporting documentation", quote := "Separate subsidiary records must be maintained" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7] }
+
+noncomputable def c_s367_2230 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2230»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2230», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include associate notes and open book advances in account 223", exc := ["indebtedness subject to current settlement"], refs := [⟨UsLaw.Cfr.T18.«s367.2330», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2340», "", none⟩], quote := "This account must include the face value of notes payable" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2230», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "keep records supporting entries to account 223", quote := "The records supporting the entries to this account must be kept" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_2240 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2240»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2240», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include all non-provided long-term debt until maturity", quote := "This account must include, until maturity, all long-term debt" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2240», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "maintain separate accounts and detailed records for each obligation class", quote := "Separate accounts must be maintained for each class" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_2250 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2250»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2250», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include consideration excess over face value of long-term debt", quote := "This account must include the excess of the cash value" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2250», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "amortize recorded amounts monthly to account 429", refs := [⟨UsLaw.Cfr.T18.«s367.4290», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.16», "", none⟩], quote := "Amounts recorded in this account must be amortized over the life" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_2260 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2260»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2260», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include face value excess over consideration for long-term debt", quote := "This account must include the excess of the face value" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2260», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "amortize recorded amounts monthly to account 428", refs := [⟨UsLaw.Cfr.T18.«s367.4280», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.16», "", none⟩], quote := "Amounts recorded in this account must be amortized over the life" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_2270 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2270»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2270», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include non-current obligations under capital leases in account 227", refs := [⟨UsLaw.Cfr.T18.«s367.1011», "", none⟩], quote := "This account must include the portion not due within one year" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2282 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2282»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2282», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "credit account 228.2 with amounts charged for probable liability", refs := [⟨UsLaw.Cfr.T18.«s367.9250», "", none⟩], quote := "This account must be credited with amounts charged" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2282», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "charge admitted liability to account 228.2 and maintain records", when := "liability for injury or damage is admitted", quote := "the admitted liability must be charged to this account" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2282», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "credit recoveries and charge repair costs to account 228.2", quote := "Recoveries or reimbursements for losses charged to this account" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_2283 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2283»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2283», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include company provisions and employee contributions in account 228.3", cond := ["funds included in service company assets"], quote := "This account must include provisions made by the service company" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2283», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "charge amounts paid for liability purposes to account 228.3", quote := "Amounts paid by the service company for the purposes" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2283», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "keep separate account for each kind of provision", quote := "A separate account must be kept for each kind" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2283», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "include payments or accruals to outside trustee benefit funds", cond := ["funds held by outside trustees"], quote := "payments into such funds, or accruals therefore, must be included" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s367_23 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.23»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.23», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "charge non-associate excess or deficiency to account 458.4", refs := [⟨UsLaw.Cfr.T18.«s367.4584», "", none⟩], quote := "the amount of revenues in excess" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2300 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2300»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2300», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include and credit asset retirement obligations in account 230", quote := "This account must include the amount of liabilities" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2300», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "charge accretion to account 411.10 and credit account 230", refs := [⟨UsLaw.Cfr.T18.«s367.4118», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.2300», "", none⟩], quote := "The service company must charge the accretion expense" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2300», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "debit account 230 with amounts paid to settle obligations", quote := "This account must be debited with amounts paid" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2300», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "clear gains or losses on settlement from account 230", refs := [⟨UsLaw.Cfr.T18.«s367.22», "", none⟩], quote := "The service company must clear from this account any gains" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s367_2310 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2310»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2310», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include face value of short-term non-associate indebtedness", quote := "This account must include the face value of all notes" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2320 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2320»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2320», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include non-associate amounts payable within one year", quote := "This account must include all amounts payable by the service company" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2330 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2330»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2330», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include short-term amounts owing to associate companies", quote := "This account must include amounts owing to associate companies" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2330», "b", some 1⟩, rules := [{ kind := .prohibition, who := "service company", what := "include in account 233 notes includible in account 223", refs := [⟨UsLaw.Cfr.T18.«s367.2230», "", none⟩], quote := "Exclude from this account notes and accounts that are includible" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_2340 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2340»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2340», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include non-provided amounts payable to associate companies within year", quote := "This account must include all amounts payable to associate companies" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2360 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2360»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2360», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "credit accrued taxes periodically and show prepayments under 165", refs := [⟨UsLaw.Cfr.T18.«s367.1650», "", none⟩], quote := "This account must be credited with the amount of taxes accrued" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2360», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "correct tax accruals through current tax accruals", when := "accruals are insufficient or excessive", quote := "corrections must be made through current tax accruals" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2360», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "base accruals on net payable and account separately for interest", refs := [⟨UsLaw.Cfr.T18.«s367.4190», "", none⟩, ⟨UsLaw.Cfr.T18.«s367.4310», "", none⟩], quote := "Accruals for taxes must be based upon the net amounts" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2360», "d", some 3⟩, rules := [{ kind := .duty, who := "service company", what := "keep supporting records for each class of taxes", quote := "The records supporting the entries to this account must be kept" }] }],
+    worded := [some 0, some 1, some 2, some 3] }
+
+noncomputable def c_s367_2370 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2370»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2370», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include accrued unmatured interest and maintain supporting records", exc := ["interest added to debt principal"], quote := "This account must include the amount of interest accrued" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2380 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2380»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2380», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include and credit declared but unpaid dividends in account 238", when := "dividends become a liability", quote := "This account must include the amount of dividends" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_24 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.24»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.24», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "record construction or service contract expenditures in Account 412", refs := [⟨UsLaw.Cfr.T18.«s367.4120», "", none⟩], quote := "must be recorded in Account 412" },
+        { kind := .duty, who := "service company", what := "keep cost allocation records indicating contract costs and expenditure classifications", quote := "must keep records pursuant to its" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.24», "b", some 1⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.24», "b/1", some 2⟩, rules := [{ kind := .effect, who := "Account 412", what := "include directly attributable materials, payrolls, outside services, and expenses", refs := [⟨UsLaw.Cfr.T18.«s367.4120», "", none⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.24», "b/2", some 3⟩, rules := [{ kind := .effect, who := "Account 412", what := "include directly attributable cost of goods procured for contracts", refs := [⟨UsLaw.Cfr.T18.«s367.4120», "", none⟩], quote := "The cost of goods procured directly" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.24», "b/3", some 4⟩, rules := [{ kind := .effect, who := "Account 412", what := "include related salaries, expenses, pay, and organization maintenance expenses", refs := [⟨UsLaw.Cfr.T18.«s367.4120», "", none⟩], quote := "The related salaries, expense of officers" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.24», "b/4", some 5⟩, rules := [{ kind := .effect, who := "Account 412", what := "include support services performed for associate company goods procurement", refs := [⟨UsLaw.Cfr.T18.«s367.4120», "", none⟩], quote := "The support services performed by the" }] }],
+    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
+
+noncomputable def c_s367_2410 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2410»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2410», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include taxes collected pending transmittal in account 241", quote := "This account must include the amount of taxes collected" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2410», "b", some 1⟩, rules := [{ kind := .prohibition, who := "service company", what := "include directly assessed company tax expense in account 241", quote := "Do not include liability for taxes assessed directly" }] }],
+    worded := [some 0, some 1] }
+
+noncomputable def c_s367_2420 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2420»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2420», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include other current and accrued liabilities not provided elsewhere", quote := "This account must include the amount of all other current" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2430 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2430»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2430», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "include current portion of capital lease obligations in account 243", refs := [⟨UsLaw.Cfr.T18.«s367.1011», "", none⟩], quote := "This account must include the portion, due within one year" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2440 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2440»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2440», "", none⟩, rules := [{ kind := .duty, who := "service company", what := "record non-hedging derivative fair value changes with offsetting 426.5 entries", refs := [⟨UsLaw.Cfr.T18.«s367.4265», "", none⟩], quote := "This account must include the change in the fair value" }] }],
+    worded := [none] }
+
+noncomputable def c_s367_2450 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.2450»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2450», "a", some 0⟩, rules := [{ kind := .duty, who := "service company", what := "include fair value changes of hedge derivative liabilities", quote := "This account must include the change in the fair value of derivative" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2450», "b", some 1⟩, rules := [{ kind := .duty, who := "service company", what := "record cash flow hedge fair value changes and charge ineffective portion", refs := [⟨UsLaw.Cfr.T18.«s367.2190», "", none⟩], quote := "A service company must record the change in the fair value of a derivative instrument liability related to a cash flow hedge" }] },
+      { loc := ⟨UsLaw.Cfr.T18.«s367.2450», "c", some 2⟩, rules := [{ kind := .duty, who := "service company", what := "record fair value hedge changes and charge ineffective portion", quote := "A service company must record the change in the fair value of a derivative instrument liability related to a fair value hedge" }] }],
+    worded := [some 0, some 1, some 2] }
+
+noncomputable def c_s367_25 : Coverage :=
+  { sec := UsLaw.Cfr.T18.«s367.25»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T18.«s367.25», "", none⟩, rules := [{ kind := .effect, who := "service", what := "be deemed at cost if accurate accounting reflects aggregate expense", quote := "A service must be deemed at" },
+        { kind := .effect, who := "cost", what := "equal expense account totals plus capital use compensation during period", quote := "constitute cost during that period." }] }],
+    worded := [none] }
+
+noncomputable def all : List Coverage := [c_s35_7, c_s35_8, c_s35_9, c_s351_1, c_s356_1, c_s356_2, c_s356_3, c_s357_1, c_s357_2, c_s357_3, c_s357_4, c_s357_5, c_s358_1, c_s358_2, c_s358_3, c_s358_4, c_s358_5, c_s358_6, c_s358_7, c_s358_8, c_s36_1, c_s366_1, c_s366_2, c_s366_21, c_s366_22, c_s366_23, c_s366_3, c_s366_4, c_s366_5, c_s366_6, c_s366_7, c_s367_1, c_s367_10, c_s367_100, c_s367_101, c_s367_1010, c_s367_1011, c_s367_102, c_s367_103, c_s367_104, c_s367_105, c_s367_106, c_s367_1060, c_s367_1070, c_s367_1080, c_s367_11, c_s367_1110, c_s367_12, c_s367_1230, c_s367_1240, c_s367_1280, c_s367_13, c_s367_1310, c_s367_1340, c_s367_1350, c_s367_1360, c_s367_14, c_s367_1410, c_s367_1420, c_s367_1430, c_s367_1440, c_s367_1450, c_s367_1460, c_s367_15, c_s367_1520, c_s367_1540, c_s367_16, c_s367_1630, c_s367_1650, c_s367_17, c_s367_1710, c_s367_1720, c_s367_1730, c_s367_1740, c_s367_1750, c_s367_1760, c_s367_18, c_s367_1810, c_s367_1823, c_s367_1830, c_s367_1840, c_s367_1850, c_s367_1860, c_s367_1880, c_s367_1890, c_s367_19, c_s367_1900, c_s367_2, c_s367_20, c_s367_2010, c_s367_2040, c_s367_2110, c_s367_2150, c_s367_2160, c_s367_2161, c_s367_2190, c_s367_22, c_s367_2230, c_s367_2240, c_s367_2250, c_s367_2260, c_s367_2270, c_s367_2282, c_s367_2283, c_s367_23, c_s367_2300, c_s367_2310, c_s367_2320, c_s367_2330, c_s367_2340, c_s367_2360, c_s367_2370, c_s367_2380, c_s367_24, c_s367_2410, c_s367_2420, c_s367_2430, c_s367_2440, c_s367_2450, c_s367_25]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s367_3030, c_s367_3060, c_s367_3890, c_s367_3900, c_s367_3910, c_s367_3920, c_s367_3930, c_s367_3940, c_s367_3950, c_s367_3960, c_s367_3970, c_s367_3980, c_s367_3990, c_s367_3991, c_s367_4000, c_s367_4010, c_s367_4020, c_s367_4030, c_s367_4031, c_s367_4040, c_s367_4050, c_s367_4073, c_s367_4074, c_s367_4081, c_s367_4082, c_s367_4091, c_s367_4092, c_s367_4093, c_s367_4101, c_s367_4102, c_s367_4111, c_s367_4112, c_s367_4114, c_s367_4115, c_s367_4116, c_s367_4117, c_s367_4118, c_s367_4120, c_s367_4160, c_s367_4180, c_s367_4181, c_s367_4190, c_s367_4191, c_s367_4210, c_s367_4211, c_s367_4212, c_s367_4250, c_s367_4261, c_s367_4262, c_s367_4263, c_s367_4264, c_s367_4265, c_s367_4270, c_s367_4280, c_s367_4290, c_s367_4300, c_s367_4310, c_s367_4320, c_s367_4330, c_s367_4340, c_s367_4350, c_s367_4360, c_s367_4370, c_s367_4380, c_s367_4390, c_s367_4570, c_s367_4571, c_s367_4572, c_s367_4573, c_s367_4580, c_s367_4581, c_s367_4582].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s367_4583, c_s367_4584, c_s367_50, c_s367_5000, c_s367_51, c_s367_52, c_s367_53, c_s367_54, c_s367_55, c_s367_56, c_s367_57, c_s367_58, c_s367_59, c_s367_80, c_s367_8000, c_s367_81, c_s367_82, c_s367_83, c_s367_9010, c_s367_9020, c_s367_9030, c_s367_9040, c_s367_9050, c_s367_9070, c_s367_9080, c_s367_9090, c_s367_9100, c_s367_9110, c_s367_9120].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok2 : [c_s367_9130, c_s367_9160, c_s367_9200, c_s367_9210, c_s367_9230, c_s367_9240, c_s367_9250, c_s367_9260, c_s367_9280, c_s367_9301, c_s367_9302, c_s367_9310, c_s367_9350, c_s368_1, c_s368_2, c_s368_3, c_s369_1, c_s375_101, c_s375_102].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_s35_7, c_s35_8, c_s35_9, c_s351_1, c_s356_1, c_s356_2, c_s356_3, c_s357_1, c_s357_2, c_s357_3, c_s357_4, c_s357_5, c_s358_1, c_s358_2, c_s358_3, c_s358_4, c_s358_5, c_s358_6, c_s358_7, c_s358_8, c_s36_1, c_s366_1, c_s366_2, c_s366_21, c_s366_22, c_s366_23, c_s366_3, c_s366_4, c_s366_5, c_s366_6, c_s366_7, c_s367_1].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s367_10, c_s367_100, c_s367_101, c_s367_1010, c_s367_1011, c_s367_102, c_s367_103, c_s367_104, c_s367_105, c_s367_106, c_s367_1060, c_s367_1070, c_s367_1080, c_s367_11, c_s367_1110, c_s367_12, c_s367_1230, c_s367_1240, c_s367_1280, c_s367_13, c_s367_1310, c_s367_1340, c_s367_1350, c_s367_1360, c_s367_14, c_s367_1410, c_s367_1420, c_s367_1430, c_s367_1440, c_s367_1450, c_s367_1460, c_s367_15, c_s367_1520, c_s367_1540, c_s367_16, c_s367_1630, c_s367_1650, c_s367_17, c_s367_1710, c_s367_1720, c_s367_1730, c_s367_1740, c_s367_1750, c_s367_1760, c_s367_18, c_s367_1810, c_s367_1823, c_s367_1830, c_s367_1840, c_s367_1850, c_s367_1860, c_s367_1880, c_s367_1890, c_s367_19, c_s367_1900, c_s367_2, c_s367_20, c_s367_2010, c_s367_2040, c_s367_2110, c_s367_2150, c_s367_2160, c_s367_2161, c_s367_2190, c_s367_22, c_s367_2230, c_s367_2240, c_s367_2250, c_s367_2260, c_s367_2270, c_s367_2282, c_s367_2283, c_s367_23, c_s367_2300, c_s367_2310, c_s367_2320, c_s367_2330, c_s367_2340, c_s367_2360, c_s367_2370, c_s367_2380, c_s367_24, c_s367_2410, c_s367_2420, c_s367_2430, c_s367_2440, c_s367_2450, c_s367_25].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T18.N8

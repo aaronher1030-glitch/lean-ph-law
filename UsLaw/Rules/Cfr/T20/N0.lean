@@ -1,15 +1,713 @@
 import UsLaw.Kernel.Norm
+import UsLaw.Cfr.T20.A0
 import UsLaw.Cfr.T20.S0
-import UsLaw.Cfr.T29.S3
+import UsLaw.Cfr.T20.S10
+import UsLaw.Cfr.T20.S12
+import UsLaw.Cfr.T20.S17
+import UsLaw.Cfr.T20.S5
+import UsLaw.Cfr.T20.S6
+import UsLaw.Cfr.T20.S7
+import UsLaw.Cfr.T29.S20
 import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S1
 import UsLaw.Usc.T18.S2
-import UsLaw.Usc.T42.S5
+import UsLaw.Usc.T18.S3
+import UsLaw.Usc.T20.S0
+import UsLaw.Usc.T25.S0
+import UsLaw.Usc.T25.S1
+import UsLaw.Usc.T25.S2
+import UsLaw.Usc.T25.S5
+import UsLaw.Usc.T25.S6
+import UsLaw.Usc.T26.S1
+import UsLaw.Usc.T38.S0
+import UsLaw.Usc.T38.S2
+import UsLaw.Usc.T42.S10
+import UsLaw.Usc.T42.S13
+import UsLaw.Usc.T42.S21
+import UsLaw.Usc.T42.S23
+import UsLaw.Usc.T42.S24
+import UsLaw.Usc.T42.S25
+import UsLaw.Usc.T42.S26
+import UsLaw.Usc.T42.S29
+import UsLaw.Usc.T42.S30
+import UsLaw.Usc.T42.S31
+import UsLaw.Usc.T43.S1
 import UsLaw.Usc.T5.S1
 import UsLaw.Usc.T5.S2
+import UsLaw.Usc.T5.S3
+import UsLaw.Usc.T7.S3
 
 namespace UsLaw.Rules.Cfr.T20.N0
 open UsLaw
+
+noncomputable def c_p1002_app_Appendix_to_Part_1002 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p1002/app-Appendix-to-Part-1002»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p1002/app-Appendix-to-Part-1002», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "provide notice of USERRA rights, benefits, and obligations", refs := [⟨UsLaw.Usc.T38.«s4334», "a", some 0⟩], quote := "each employer shall provide to persons" },
+        { kind := .permission, who := "employer", what := "satisfy notice requirement by posting provided notice", quote := "requirement for the provision of notice" }] }],
+    worded := [none] }
+
+noncomputable def c_p220_app_Appendix_2_to_Part_220 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "", none⟩, rules := [{ kind := .effect, who := "individual", what := "rule directs disabled or not disabled conclusion", cond := ["facts coincide with all criteria of rule"], quote := "rule directs a conclusion as to whether" },
+        { kind := .right, who := "individual", what := "present evidence to refute findings of fact", quote := "individual may present evidence to refute" },
+        { kind := .effect, who := "individual", what := "rule does not direct conclusion", cond := ["any finding does not coincide"], quote := "rule does not apply in that particular" },
+        { kind := .duty, who := "Board", what := "fully consider all relevant facts under regulations", cond := ["rule does not apply"], quote := "full consideration must be given to all" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "b", some 0⟩, rules := [{ kind := .effect, who := "adjudicator", what := "existence of unskilled jobs is established", cond := ["all factors coincide with rule criteria"], quote := "existence of such jobs is established" },
+        { kind := .duty, who := "adjudicator", what := "further consider jobs additionally indicated or precluded", cond := ["factors do not coincide with criteria"], quote := "must be further considered in terms" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "c", some 1⟩, rules := [{ kind := .procedure, who := "Board", what := "first determine residual functional capacity, age, education, work experience", quote := "must first be determined" },
+        { kind := .procedure, who := "Board", what := "consider symptoms, signs, laboratory findings, and other evidence", when := "assessing residual functional capacity", quote := "Board considers his or her symptoms" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "d", some 2⟩, rules := [{ kind := .effect, who := "individual", what := "conclusion of disabled or not disabled not directed", cond := ["specific profile not listed in appendix"], quote := "conclusion of disabled or not disabled is" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "e", some 3⟩, rules := [{ kind := .definition, who := "environmental restrictions", what := "restrictions resulting from inability to tolerate work settings features", quote := "Environmental restrictions are those restrictions which" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "e/1", some 4⟩, rules := [{ kind := .procedure, who := "adjudicator", what := "determine disability based on regulatory principles considering appendix rules", cond := ["individual has solely nonexertional impairment"], refs := [⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "", none⟩, ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "e/2", some 5⟩], quote := "determination as to whether disability exists shall" },
+        { kind := .effect, who := "individual", what := "rules do not direct factual conclusions", cond := ["individual has solely nonexertional impairment"], quote := "rules do not direct factual conclusions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "e/2", some 5⟩, rules := [{ kind := .procedure, who := "adjudicator", what := "consider rules first on strength limitations then nonexertional framework", cond := ["individual has strength and nonexertional limitations"], quote := "considered in determining first whether a finding" },
+        { kind := .duty, who := "adjudicator", what := "give full consideration to all relevant facts under regulations", cond := ["limitations cannot wholly determine under rules"], quote := "full consideration must be given to all" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "f", some 6⟩, rules := [{ kind := .effect, who := "individual", what := "require very little vocational adjustment for skill transferability", cond := ["individual of advanced age"], quote := "there must be very little, if" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "g", some 7⟩, rules := [{ kind := .effect, who := "individual", what := "finding of disabled ordinarily obtains", cond := ["approaching advanced age", "restricted to sedentary work", "no transferable skills", "cannot perform past work"], exc := ["recently completed education allows direct entry"], quote := "finding of disabled ordinarily obtains" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "h", some 8⟩, rules := [{ kind := .definition, who := "younger individual", what := "individual age 18 through 49", quote := "“younger individual” is used to denote" },
+        { kind := .effect, who := "individual", what := "finding of disabled is warranted", cond := ["age 45-49", "restricted to sedentary work", "unskilled or no transferable skills", "illiterate or unable to communicate in English"], quote := "finding of disabled is warranted" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "h/i", some 9⟩, rules := [{ kind := .effect, who := "individual", what := "rule directs specified disability decision", refs := [⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "f", some 6⟩, ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "d", some 2⟩, ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "g", some 7⟩, ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "h", some 8⟩], quote := "Table No. 1—Residual Functional Capacity" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "h/c", some 10⟩, rules := [{ kind := .effect, who := "individual", what := "finding of disabled is warranted", cond := ["advanced age", "restricted to light work", "history of unskilled or untransferable skills"], quote := "limitations in vocational adaptability represented by" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "h/d", some 11⟩, rules := [{ kind := .effect, who := "individual", what := "finding of disabled is warranted", cond := ["closely approaching advanced age", "light work", "illiterate or unable to communicate"], quote := "finding of disabled is warranted" },
+        { kind := .effect, who := "individual", what := "rule directs specified disability decision", refs := [⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "f", some 6⟩, ⟨UsLaw.Cfr.T20.«p220/app-Appendix-2-to-Part-220», "h/c", some 10⟩], quote := "Table No. 2—Residual Functional Capacity" },
+        { kind := .effect, who := "individual", what := "rule directs specified disability decision", quote := "Table No. 3—Residual Functional Capacity" },
+        { kind := .effect, who := "individual", what := "finding of not disabled generally warranted", cond := ["impairment does not preclude heavy work"], quote := "generally is sufficient for a finding of" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11] }
+
+noncomputable def c_p220_app_Appendix_3_to_Part_220 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p220/app-Appendix-3-to-Part-220»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p220/app-Appendix-3-to-Part-220», "", none⟩, rules := [{ kind := .procedure, who := "RRB", what := "adjudicate occupational disability claims using appendix", quote := "The Board uses this appendix to adjudicate" },
+        { kind := .procedure, who := "RRB", what := "determine if occupation covered, establish impairment, reach disability determination", quote := "The use of these Tables is a three-step process." },
+        { kind := .permission, who := "employee", what := "be found disabled using Independent Case Evaluation", cond := ["employee not found disabled under Tables"], quote := "the employee may still be found disabled" },
+        { kind := .effect, who := "\"S\" rating", what := "equivalent to \"D\" rating", scope := "Cancer Tables", quote := "“S” (significant) which is equivalent to a “D” rating." },
+        { kind := .procedure, who := "RRB", what := "determine existence of impairment through Confirmatory Tests", cond := ["occupation covered by Job Titles in Tables"], quote := "we must determine the existence of an impairment" },
+        { kind := .definition, who := "“highly recommended” confirmatory test", what := "test almost always performed to confirm existence of impairment", quote := "“highly recommended” means that the test is almost always performed" },
+        { kind := .procedure, who := "RRB", what := "use all highly recommended tests to establish impairment", cond := ["several highly recommended tests are suggested"], quote := "we will use all “highly recommended” tests to establish" },
+        { kind := .definition, who := "“recommended” confirmatory test", what := "test need not be performed or positive to confirm impairment", quote := "“recommended” means that the test need not be performed" },
+        { kind := .procedure, who := "RRB", what := "require at least one recommended test positive", cond := ["no highly recommended tests for confirming impairment"], quote := "at least one of the “recommended” tests should be positive." },
+        { kind := .prohibition, who := "RRB", what := "require that an invasive test be performed", quote := "will the Board require that an invasive test be performed" },
+        { kind := .effect, who := "claimant", what := "found not disabled", cond := ["impairment cannot be confirmed", "medical evidence complete and concordant"], quote := "the claimant will be found not disabled." },
+        { kind := .effect, who := "employee", what := "found disabled", cond := ["results from any listed disability test indicate \"D\" finding"], quote := "the employee is found disabled." },
+        { kind := .procedure, who := "RRB", what := "evaluate employee claim using ICE", cond := ["no test results indicate \"D\" finding"], quote := "employee's claim is evaluated using ICE." }] }],
+    worded := [none] }
+
+noncomputable def c_p401_app_Appendix_A_to_Part_401 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "a", some 0⟩, rules := [{ kind := .duty, who := "SSA employee", what := "be aware of Privacy Act responsibilities", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" },
+        { kind := .duty, who := "SSA", what := "provide Privacy Act instruction to all new employees", quote := "" },
+        { kind := .duty, who := "supervisor", what := "ensure employees using record systems know responsibilities and updates", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "b/1", some 2⟩, rules := [{ kind := .duty, who := "employee", what := "guard against improper disclosure of Privacy Act records", quote := "" },
+        { kind := .penalty, who := "employee", what := "disciplinary action or criminal prosecution for Privacy Act violations", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "b/2", some 3⟩, rules := [{ kind := .effect, who := "SSA", what := "civil liability for specified record actions", refs := [⟨UsLaw.Cfr.T20.«s401.65», "", none⟩, ⟨UsLaw.Cfr.T20.«s401.70», "", none⟩, ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "c", some 4⟩, ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d", some 5⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "c", some 4⟩, rules := [{ kind := .effect, who := "SSA", what := "civil liability for adverse determination based on inaccurate records", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d", some 5⟩, rules := [{ kind := .effect, who := "SSA", what := "civil liability for noncompliance having adverse effect on individual", refs := [⟨UsLaw.Usc.T5.«s552a», "", none⟩], quote := "" },
+        { kind := .penalty, who := "officer or employee", what := "misdemeanor fine up to $5,000 for willful unauthorized disclosure", amt := "$5000", refs := [⟨UsLaw.Usc.T5.«s552a», "i", some 112⟩], quote := "" },
+        { kind := .penalty, who := "officer or employee", what := "misdemeanor fine up to $5,000 for willful unnotified system maintenance", amt := "$5000", refs := [⟨UsLaw.Usc.T5.«s552a», "i", some 112⟩], quote := "" },
+        { kind := .prohibition, who := "employee", what := "disclose records without specific supervisor authorization", exc := ["public record or FOIA available"], refs := [⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/1", some 6⟩, ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/2", some 7⟩, ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/3", some 8⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/1", some 6⟩, rules := [{ kind := .effect, who := "record", what := "name and title of individual are public record", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/2", some 7⟩, rules := [{ kind := .effect, who := "record", what := "grade classification and annual salary rate are public record", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "d/3", some 8⟩, rules := [{ kind := .effect, who := "record", what := "position description is public record", quote := "" },
+        { kind := .duty, who := "employee", what := "disclose records listed in FOI regulation and refer other requests", quote := "" },
+        { kind := .duty, who := "Systems Employee", what := "be informed of duties and report misuses to supervisors", quote := "" },
+        { kind := .duty, who := "Systems Employee", what := "disclose SSA records only to employees with need to know", quote := "" },
+        { kind := .duty, who := "Systems Employee", what := "maintain records as accurately as practicable", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "e", some 9⟩, rules := [{ kind := .duty, who := "Systems Employee", what := "consult supervisor when in doubt regarding Privacy Act compliance", quote := "" },
+        { kind := .prohibition, who := "Systems Employee", what := "disclose system records without consent or § 401.110 permission", refs := [⟨UsLaw.Cfr.T20.«s401.110», "", none⟩], quote := "" },
+        { kind := .prohibition, who := "Systems Employee", what := "permit unauthorized individuals in controlled areas", quote := "" },
+        { kind := .prohibition, who := "Systems Employee", what := "knowingly or willfully take action risking civil liability", quote := "" },
+        { kind := .prohibition, who := "Systems Employee", what := "arrange system of records without reasonable maintenance efforts", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "e/1", some 10⟩, rules := [{ kind := .prohibition, who := "Contracting Officer", what := "contract for system without ensuring Privacy Act compliance capability", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "e/2", some 11⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "review proposed system operation contracts and include Privacy Act provisions", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "e/3", some 12⟩, rules := [{ kind := .duty, who := "Contracting Officer", what := "determine appropriateness of misuse prevention provisions in service contracts", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f", some 13⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f/1", some 14⟩, rules := [{ kind := .duty, who := "system manager", what := "respond to notification, access, disclosure, or amendment requests timely", refs := [⟨UsLaw.Cfr.T20.«s401.40», "c", some 2⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f/2", some 15⟩, rules := [{ kind := .duty, who := "system manager", what := "make record amendments accurately and timely", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f/3", some 16⟩, rules := [{ kind := .duty, who := "system manager", what := "inform prior recipients of record correction", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p401/app-Appendix-A-to-Part-401», "f/4", some 17⟩, rules := [{ kind := .duty, who := "system manager", what := "associate disagreement statement with record and transmit to recipients", quote := "" }] }],
+    worded := [some 0, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17] }
+
+noncomputable def c_p404_app_Appendix_1_to_Subpart_P_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "body system listings", what := "body system listings terminate on specified dates", exc := ["extended by Commissioner or revised"], quote := "will no longer be effective" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "i", some 0⟩, rules := [{ kind := .effect, who := "claimant", what := "wheeled or seated device use limits both upper extremities", cond := ["device involves use of both hands"], quote := "limits the use of both" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "ii", some 1⟩, rules := [{ kind := .effect, who := "individual", what := "device need limits use of both upper extremities", cond := ["use wheeled seated device using one extremity", "cannot use other for movements"], quote := "limits the use of both upper extremities" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩, rules := [{ kind := .prohibition, who := "SSA", what := "not use pinhole testing or automated refraction acuity", quote := "will not use the results" },
+        { kind := .effect, who := "claimant", what := "have statutory blindness based on visual acuity", cond := ["visual acuity measured with Bailey-Lovie or ETDRS", "cannot read any letters on 20/100 line"], quote := "will determine that you have statutory blindness" },
+        { kind := .effect, who := "claimant", what := "not have statutory blindness", cond := ["can read at least one letter"], quote := "do not have statutory blindness if you can" },
+        { kind := .permission, who := "SSA", what := "use visual acuity measurements with specialized lens", cond := ["demonstrated ability to use on sustained basis"], quote := "will use the visual acuity measurements obtained" },
+        { kind := .prohibition, who := "SSA", what := "not use visual acuity measurements with telescopic lenses", quote := "will not use visual acuity measurements obtained" },
+        { kind := .definition, who := "Cycloplegic refraction", what := "eye examination after administering pupil-relaxing cycloplegic eye drops", quote := "Cycloplegic refraction is an examination" },
+        { kind := .permission, who := "SSA", what := "use cycloplegic refraction results for visual acuity", cond := ["case record contains cycloplegic refraction results"], quote := "may use the results to determine your" },
+        { kind := .prohibition, who := "SSA", what := "not purchase cycloplegic refraction", quote := "will not purchase cycloplegic refraction" },
+        { kind := .definition, who := "Visual evoked response testing", what := "testing measuring response to visual events", quote := "Visual evoked response (VER) testing measures" },
+        { kind := .effect, who := "claimant", what := "best-corrected central visual acuity is 20/200 or less", cond := ["absent response to VER testing in better eye", "results consistent with other case record evidence"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "will determine that your best-corrected central" },
+        { kind := .prohibition, who := "SSA", what := "not use positive VER response for visual acuity", cond := ["positive response to VER testing in an eye"], quote := "will not use that result to determine" },
+        { kind := .procedure, who := "SSA", what := "use automated static threshold perimetry on acceptable perimeter", cond := ["need to measure visual field loss extent"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "use visual field testing (also referred to" },
+        { kind := .procedure, who := "acceptable perimeter", what := "satisfy automated static threshold perimetry testing requirements", quote := "test must use a white size III Goldmann" },
+        { kind := .procedure, who := "SSA", what := "determine visual field where white III4e stimulus seen", quote := "measure the extent of your visual field" },
+        { kind := .procedure, who := "SSA", what := "determine dB level corresponding to 4e intensity", quote := "need to determine the dB level that" },
+        { kind := .procedure, who := "SSA", what := "need visual field test of central 24-30 degrees", cond := ["determining statutory blindness under 2.03A"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "need the results of a visual field" },
+        { kind := .procedure, who := "SSA", what := "use MD from perimetry measuring central 30 degrees", cond := ["determining whether visual field loss meets 2.03B"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "use the mean deviation or defect (MD)" },
+        { kind := .prohibition, who := "SSA", what := "not use tests not measuring central 30 degrees", cond := ["determining impairment meets or equals 2.03B"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "cannot use tests that do not measure" },
+        { kind := .permission, who := "SSA", what := "use manual or automated kinetic perimetry results", cond := ["test performed with white III4e stimulus"], quote := "can generally use these results if the" },
+        { kind := .prohibition, who := "SSA", what := "not use automated kinetic perimetry", cond := ["disorder likely to cause central field limitation"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "will not use automated kinetic perimetry to" },
+        { kind := .prohibition, who := "SSA", what := "not use visual field screening test results", cond := ["determining impairment meets listing or evaluating RFC"], quote := "will not use the results of visual" },
+        { kind := .permission, who := "SSA", what := "consider normal screening test results for disorder severity", cond := ["consistent with other evidence in case record"], exc := ["disorder likely to cause visual field loss", "history of retinal detachment surgery"], refs := [⟨UsLaw.Cfr.T20.«s404.1520», "c", some 12⟩, ⟨UsLaw.Cfr.T20.«s404.1521», "", none⟩, ⟨UsLaw.Cfr.T20.«s416.920», "c", some 12⟩, ⟨UsLaw.Cfr.T20.«s416.921», "", none⟩], quote := "can consider normal results from visual field" },
+        { kind := .prohibition, who := "claimant", what := "not wear eyeglasses during visual field testing", quote := "must not wear eyeglasses during visual field" },
+        { kind := .permission, who := "claimant", what := "wear contact lenses during visual field testing", quote := "may wear contact lenses to correct your" },
+        { kind := .definition, who := "scotoma", what := "field defect or non-seeing area surrounded by seeing area", quote := "scotoma is a field defect or non-seeing" },
+        { kind := .procedure, who := "SSA", what := "subtract scotoma length from diameter overall length", cond := ["measuring visual field", "scotoma other than normal blind spot"], quote := "subtract the length of any scotoma" },
+        { kind := .definition, who := "Visual efficiency", what := "combination of visual acuity efficiency and visual field efficiency", quote := "Visual efficiency, a calculated value of" },
+        { kind := .definition, who := "Visual acuity efficiency", what := "percentage corresponding to distance acuity in better eye", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "Visual acuity efficiency is a percentage" },
+        { kind := .procedure, who := "SSA", what := "calculate visual field efficiency percentage by sum divided by 5", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "calculate the visual field efficiency percentage by" },
+        { kind := .procedure, who := "SSA", what := "calculate visual efficiency percentage by acuity times field divided by 100", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "calculate the visual efficiency percentage by multiplying" },
+        { kind := .definition, who := "Visual impairment value", what := "combination of visual acuity and field impairment values", quote := "Visual impairment value, a calculated value" },
+        { kind := .effect, who := "claimant", what := "visual acuity impairment value corresponds to Table 2", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "visual acuity impairment value corresponds to" },
+        { kind := .procedure, who := "SSA", what := "calculate visual field impairment value by absolute MD divided by 22", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "calculate the visual field impairment value by" },
+        { kind := .procedure, who := "SSA", what := "calculate visual impairment value by adding acuity and field values", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "calculate the visual impairment value by adding" },
+        { kind := .procedure, who := "perimeter", what := "satisfy technical, reliability, and validation requirements", quote := "will use results from automated static threshold" },
+        { kind := .procedure, who := "claimant", what := "submit otologic examination and audiometric testing evidence", quote := "need evidence showing that you have a" },
+        { kind := .procedure, who := "physician or audiologist", what := "perform otologic examination including history and external/middle ear evaluation", quote := "otologic examination must be performed by a" },
+        { kind := .procedure, who := "audiologist or otolaryngologist", what := "perform or directly supervise audiometric testing", quote := "Audiometric testing must be performed by" },
+        { kind := .procedure, who := "tester", what := "perform pure tone, SRT, and word recognition testing in booth", quote := "generally need pure tone air conduction and" },
+        { kind := .prohibition, who := "claimant", what := "not wear hearing aids during audiometric testing", quote := "must not wear hearing aids during the" },
+        { kind := .procedure, who := "examiner", what := "perform otoscopic examination immediately before audiometric testing", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "perform an otoscopic examination immediately before" },
+        { kind := .procedure, who := "SSA", what := "average air and bone thresholds at 500, 1000, 2000 Hz", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "average your air and bone conduction hearing" },
+        { kind := .definition, who := "SRT", what := "minimum dB level required to recognize 50 percent spondees", quote := "SRT is the minimum dB level required" },
+        { kind := .prohibition, who := "SSA", what := "not use test results if unexplained SRT discrepancy", cond := ["SRT not within 10 dB of average threshold", "no medical basis determined"], quote := "will not use the results of the" },
+        { kind := .procedure, who := "tester", what := "perform word recognition testing in quiet at tolerable amplification", quote := "Word recognition testing determines your ability" },
+        { kind := .effect, who := "claimant", what := "considered disabled until 1 year after initial cochlear implantation", when := "until 1 year after initial implantation", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "consider you to be disabled until 1" },
+        { kind := .procedure, who := "SSA", what := "require word recognition testing using HINT in quiet sound field", cond := ["after 1 year from initial cochlear implantation"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "need word recognition testing performed with any" },
+        { kind := .procedure, who := "tester", what := "use appropriate word list for non-fluent English claimant", cond := ["claimant not fluent in English"], quote := "should have word recognition testing using an" },
+        { kind := .effect, who := "claimant", what := "hearing loss cannot meet 2.10B or 2.11B", cond := ["word recognition ability cannot be measured"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "hearing loss cannot meet 2.10B or" },
+        { kind := .effect, who := "claimant", what := "impairment satisfies listing 2.02", cond := ["remaining vision in better eye 20/200 or less"], amt := "<= 20/200", quote := "Remaining vision in the better eye after" },
+        { kind := .effect, who := "claimant", what := "impairment satisfies listing 2.03", cond := ["visual field contracted per A, B, or C criteria"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "Contraction of the visual field in the" },
+        { kind := .effect, who := "claimant", what := "impairment satisfies listing 2.04", cond := ["visual efficiency <= 20 percent or impairment value >= 1.00"], amt := "<= 20 %, >= 1.00", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "Loss of visual efficiency, or visual impairment" },
+        { kind := .effect, who := "claimant", what := "impairment satisfies listing 2.07", cond := ["vestibular disturbance with labyrinth dysfunction and hearing loss"], quote := "Disturbance of labyrinthine-vestibular function (including Meniere's" },
+        { kind := .effect, who := "claimant", what := "impairment satisfies listing 2.09", cond := ["inability to produce heard, understood, or sustained speech"], quote := "Loss of speech due to any cause" },
+        { kind := .effect, who := "claimant", what := "impairment satisfies listing 2.10", cond := ["hearing loss meets threshold or word recognition criteria"], amt := ">= 90 dB, >= 60 dB, <= 40 %", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "Hearing loss not treated with cochlear" },
+        { kind := .effect, who := "claimant", what := "impairment satisfies listing 2.11", cond := ["within 1 year of implant or HINT score <= 60 percent"], amt := "<= 60 %", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "Hearing loss treated with cochlear implantation" },
+        { kind := .purpose, who := "SSA", what := "evaluate respiratory disorders resulting in obstruction, restriction, or diffusion interference", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "evaluate respiratory disorders that result in obstruction" },
+        { kind := .definition, who := "abbreviations", what := "abbreviations defined for respiratory disorders body system", quote := "What abbreviations do we use in this" },
+        { kind := .procedure, who := "claimant", what := "provide medical evidence documenting respiratory disorder severity", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "need medical evidence to document and assess" },
+        { kind := .procedure, who := "claimant", what := "perform spirometry with at least three forced expiratory maneuvers", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iii", some 2⟩], quote := "Spirometry, which measures how well you move" },
+        { kind := .procedure, who := "claimant", what := "be medically stable at time of spirometry testing", quote := "must be medically stable at the time" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "iv", some 3⟩, rules := [{ kind := .duty, who := "SSA", what := "require repeat spirometry after bronchodilator inhalation", cond := ["FEV1 under 70 percent predicted normal"], exc := ["medically contraindicated", "supervising physician determines unsafe"], quote := "we require repeat spirometry after inhalation" },
+        { kind := .duty, who := "claimant or medical source", what := "explain lack of post-bronchodilator spirometry", exc := ["post-bronchodilator spirometry obtained"], quote := "test report must explain why" },
+        { kind := .permission, who := "SSA", what := "use results of spirometry without bronchodilators", cond := ["use of bronchodilators is medically contraindicated"], quote := "We can use the results of" },
+        { kind := .duty, who := "claimant", what := "provide satisfactory forced expiratory maneuvers", quote := "forced expiratory maneuvers must be satisfactory" },
+        { kind := .duty, who := "medical source", what := "include date, name, demographics, height in spirometry report", quote := "report must include the following information" },
+        { kind := .effect, who := "SSA", what := "assume recorded test-date height is without shoes", exc := ["evidence to contrary exists"], quote := "will assume that your recorded height" },
+        { kind := .effect, who := "SSA", what := "substitute arm span measurement for standing height", cond := ["spine abnormally curved", "arm span exceeds standing height"], quote := "will substitute the longest distance between" },
+        { kind := .duty, who := "medical source", what := "include interpretation-affecting factors in spirometry report", cond := ["applicable"], quote := "Any factors, if applicable, that can affect" },
+        { kind := .duty, who := "medical source", what := "include legible tracings showing name and date", quote := "Legible tracings of your forced expiratory" },
+        { kind := .power, who := "designated medical source", what := "decide test safety and test administration", cond := ["SSA purchases spirometry"], quote := "solely responsible for deciding whether it is safe" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "v", some 4⟩, rules := [{ kind := .procedure, who := "test administrator", what := "record post-exercise ECGs using generally accepted protocol consistent with medical knowledge", quote := "Post-exercise ECGs should be recorded" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "vi", some 5⟩, rules := [{ kind := .duty, who := "test administrator", what := "inscribe standardization on all resting, exercise, and recovery ECG strips", quote := "must have the standardization inscribed" },
+        { kind := .duty, who := "test administrator", what := "record highest exercise level, heart rate, blood pressure, termination reasons", quote := "and the reason(s) for terminating the test" },
+        { kind := .definition, who := "1 MET", what := "3.5 milliliters of oxygen uptake per kilogram body weight per minute", quote := "1 MET = 3.5 milliliters" },
+        { kind := .duty, who := "SSA", what := "consider ETT results together with all other relevant evidence", quote := "we must consider the results of an ETT" },
+        { kind := .power, who := "SSA", what := "consider whether to purchase an exercise test", cond := ["question of listing severity exists", "insufficient evidence to decide"], quote := "We will consider whether to purchase" },
+        { kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["determination or decision can be made based on existing evidence"], quote := "We will not purchase an exercise test when" },
+        { kind := .duty, who := "medical consultant", what := "review history, physical examinations, and laboratory tests before purchasing test", quote := "an MC, preferably one with experience" },
+        { kind := .duty, who := "SSA", what := "request statement from treating medical source explaining lack of exercise test", cond := ["claimant has medical source", "source performed no test", "no reported risks"], refs := [⟨UsLaw.Cfr.T20.«s404.1502», "", none⟩, ⟨UsLaw.Cfr.T20.«s416.902», "", none⟩], quote := "we will request a statement from that source" },
+        { kind := .duty, who := "medical consultant", what := "prepare written rationale documenting reasons for overriding medical source conclusion", cond := ["MC overrides medical source's risk conclusion"], quote := "the MC must prepare a written rationale" },
+        { kind := .duty, who := "medical consultant", what := "assess risk of exercise testing based on record review", cond := ["claimant has no medical source or statement unobtainable"], quote := "the MC is responsible for assessing the risk" },
+        { kind := .duty, who := "SSA", what := "provide records to medical source performing exercise test prior to test", cond := ["source does not already have them"], quote := "We must also provide your records" },
+        { kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds unstable angina not previously stabilized by medical treatment"], quote := "We will not purchase an exercise test when" },
+        { kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds uncontrolled cardiac arrhythmias causing symptoms or compromise"], quote := "Uncontrolled cardiac arrhythmias causing symptoms" },
+        { kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds implanted cardiac defibrillator"], quote := "An implanted cardiac defibrillator" },
+        { kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds symptomatic severe aortic stenosis"], quote := "Symptomatic severe aortic stenosis" },
+        { kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds uncontrolled symptomatic heart failure"], quote := "Uncontrolled symptomatic heart failure" },
+        { kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds aortic dissection"], quote := "Aortic dissection" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "vii", some 6⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds severe pulmonary hypertension exceeding 60 mm Hg"], quote := "Severe pulmonary hypertension (pulmonary artery systolic" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "viii", some 7⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds unbypassed left main coronary stenosis of 50 percent or more"], quote := "Left main coronary stenosis of 50 percent" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "ix", some 8⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds moderate stenotic valvular disease with aortic gradient >= 50 mm Hg"], quote := "Moderate stenotic valvular disease with a systolic" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "x", some 9⟩, rules := [{ kind := .prohibition, who := "SSA", what := "purchase an exercise test", cond := ["MC finds severe arterial hypertension (systolic > 200 or diastolic > 110)"], quote := "Severe arterial hypertension (systolic greater than" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "xi", some 10⟩, rules := [{ kind := .definition, who := "Hypertrophic cardiomyopathy", what := "systolic gradient of 50 mm Hg or greater", quote := "Hypertrophic cardiomyopathy with a systolic gradient" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "xi/a", some 11⟩, rules := [{ kind := .definition, who := "single ventricle", what := "includes Hypoplastic left heart syndrome", quote := "Hypoplastic left heart syndrome" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "xi/b", some 12⟩, rules := [{ kind := .definition, who := "single ventricle", what := "includes Hypoplastic right ventricle", quote := "Hypoplastic right ventricle" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "xi/c", some 13⟩, rules := [{ kind := .definition, who := "single ventricle", what := "includes Tricuspid valve atresia", quote := "Tricuspid valve atresia" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "xi/d", some 14⟩, rules := [{ kind := .definition, who := "single ventricle", what := "includes Pulmonary atresia with intact ventricular septum", quote := "Pulmonary atresia with intact ventricular" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "xi/e", some 15⟩, rules := [{ kind := .definition, who := "single ventricle", what := "includes Double inlet left ventricle", quote := "Double inlet left ventricle" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "xi/f", some 16⟩, rules := [{ kind := .definition, who := "single ventricle", what := "includes some variations of double outlet right ventricle", quote := "Some variations of double outlet" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "xi/i", some 17⟩, rules := [{ kind := .procedure, who := "SSA", what := "require resting arterial blood gas measurement breathing room air", scope := "5.05E1", quote := "Under 5.05E1, we require a resting" },
+        { kind := .prohibition, who := "SSA", what := "must not purchase specialized imaging techniques described in 5.05E2", quote := "We will not purchase the specialized" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "c", some 19⟩, rules := [{ kind := .definition, who := "Tricuspid valve atresia", what := "category of congenital heart disease under single ventricle", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "d", some 20⟩, rules := [{ kind := .definition, who := "arrhythmia", what := "change in the regular beat of the heart", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "d/a", some 21⟩, rules := [{ kind := .definition, who := "SSA CLDi", what := "9.57 × loge(serum creatinine) + 3.78 × loge(serum bilirubin) + 11.2 × loge(INR) + 6.43", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "d/b", some 22⟩, rules := [{ kind := .definition, who := "SSA CLD", what := "SSA CLDi + 1.32 × (137 − serum sodium) − [0.033 × SSA CLDi × (137 − serum sodium)]", cond := ["initial calculation is greater than 11"], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-1-to-Subpart-P-of-Part-404», "d/c", some 23⟩, rules := [{ kind := .procedure, who := "SSA", what := "round results of SSA CLD calculation to nearest whole integer", quote := "" },
+        { kind := .procedure, who := "SSA", what := "apply specific scoring limits and adjustments to laboratory values", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 19, some 20, some 21, some 22, some 23] }
+
+noncomputable def c_p404_app_Appendix_2_to_Subpart_P_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "rule", what := "directs conclusion if findings coincide with criteria", quote := "the rule directs a conclusion as" },
+        { kind := .permission, who := "individual", what := "present evidence to refute findings of fact", quote := "individual may present evidence to refute" },
+        { kind := .duty, who := "adjudicator", what := "give full consideration to all relevant facts", cond := ["rule does not apply"], quote := "full consideration must be given to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "b", some 0⟩, rules := [{ kind := .effect, who := "rule", what := "administrative notice establishes existence of unskilled jobs", cond := ["all factors coincide with criteria"], quote := "existence of such jobs is established" },
+        { kind := .duty, who := "adjudicator", what := "consider what jobs are indicated or precluded", cond := ["functional capacity or factors do not coincide"], quote := "must be further considered in terms" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "c", some 1⟩, rules := [{ kind := .duty, who := "adjudicator", what := "determine residual functional capacity, age, education, and experience first", quote := "work experience must first be determined" },
+        { kind := .duty, who := "adjudicator", what := "consider symptoms, signs, and laboratory findings", when := "assessing residual functional capacity", quote := "we consider his or her symptoms" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "d", some 2⟩, rules := [{ kind := .effect, who := "appendix 2", what := "provides guidance for decisionmaking", cond := ["no specific rule applies"], quote := "rules still provide guidance for decisionmaking" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "e", some 3⟩, rules := [{ kind := .definition, who := "environmental restrictions", what := "restrictions resulting in inability to tolerate certain work physical features", quote := "Environmental restrictions are those restrictions which" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "e/1", some 4⟩, rules := [{ kind := .duty, who := "adjudicator", what := "base determination on regulations giving consideration to rules", cond := ["individual has solely nonexertional impairment"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "", none⟩], quote := "determination as to whether disability exists" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "e/2", some 5⟩, rules := [{ kind := .duty, who := "adjudicator", what := "determine first if disabled on strength limitations alone", cond := ["both strength and nonexertional limitations"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "", none⟩], quote := "determining first whether a finding of" },
+        { kind := .duty, who := "adjudicator", what := "give full consideration to all relevant facts", cond := ["combination cannot be wholly determined under rules"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "", none⟩], quote := "full consideration must be given to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "f", some 6⟩, rules := [{ kind := .effect, who := "adjudicator", what := "requires very little vocational adjustment to find transferability", cond := ["individual is of advanced age", "transfer to skilled sedentary work"], quote := "there must be very little, if" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "g", some 7⟩, rules := [{ kind := .effect, who := "adjudicator", what := "finding of disabled ordinarily obtains", cond := ["approaching advanced age", "sedentary work", "no past work or skills"], exc := ["recently completed education provides direct entry"], quote := "finding of disabled ordinarily obtains" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/1", some 9⟩, rules := [{ kind := .definition, who := "younger individual", what := "individual age 18 through 49", quote := "younger individual is used to denote" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/1/i", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/1/ii", some 11⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/1/iii", some 12⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/1/iv", some 13⟩, rules := [{ kind := .effect, who := "individual age 45-49", what := "finding of disabled is warranted", cond := ["restricted to sedentary work", "unskilled or no transferable skills", "no past work or cannot perform", "illiterate"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/1/i", some 10⟩, ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/1/ii", some 11⟩, ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/1/iii", some 12⟩], quote := "finding of “disabled” is warranted for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/2", some 14⟩, rules := [{ kind := .effect, who := "age", what := "is not significant factor limiting adjustment to work", cond := ["individual is under age 45"], quote := "usually not a significant factor in" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/3", some 15⟩, rules := [{ kind := .duty, who := "adjudicator", what := "make individualized determination of adjustment to other work", cond := ["under age 45 limited to less than full sedentary"], quote := "requires an individualized determination that considers" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/4", some 16⟩, rules := [{ kind := .duty, who := "adjudicator", what := "base finding of limited sedentary capacity on medical evidence", quote := "will be based on careful consideration" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/4/i", some 17⟩, rules := [{ kind := .effect, who := "functional capacity for full sedentary work", what := "represents sufficient jobs indicating substantial vocational scope", cond := ["individual age 18-44"], quote := "represents sufficient numbers of jobs to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/4/c", some 18⟩, rules := [{ kind := .effect, who := "adjudicator", what := "warrants finding of disabled", cond := ["advanced age", "limited to light work", "unskilled or non-transferable skills or no experience"], quote := "warrant a finding of disabled" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/4/d", some 19⟩, rules := [{ kind := .effect, who := "adjudicator", what := "warrants finding of disabled", cond := ["age 50-54", "illiterate", "light work", "unskilled or no experience"], refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-2-to-Subpart-P-of-Part-404», "h/4/c", some 18⟩], quote := "finding of disabled is warranted where" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19] }
+
+noncomputable def c_p404_app_Appendix_I_to_Subpart_C_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-I-to-Subpart-C-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-I-to-Subpart-C-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "average of total wages figures", what := "used to index earnings to compute average indexed monthly earnings", refs := [⟨UsLaw.Cfr.T20.«s404.211», "", none⟩], quote := "use these figures to index your social security earnings" }] }],
+    worded := [none] }
+
+noncomputable def c_p404_app_Appendix_II_to_Subpart_C_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-II-to-Subpart-C-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-II-to-Subpart-C-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "primary insurance amount", what := "computed using specified formula based on year of eligibility or death", refs := [⟨UsLaw.Cfr.T20.«s404.212», "", none⟩], quote := "use one of the formulas below to compute" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-II-to-Subpart-C-of-Part-404», "1", some 0⟩, rules := [{ kind := .procedure, who := "SSA", what := "round formula total upward to nearest $0.10", cond := ["computations use benefit formulas for 1979 through 1982", "total not multiple of $0.10"], quote := "round the total upward to the nearest $0.10" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-II-to-Subpart-C-of-Part-404», "2", some 1⟩, rules := [{ kind := .procedure, who := "SSA", what := "round formula total downward to nearest $0.10", cond := ["computations use benefit formulas for 1983 and later", "total not multiple of $0.10"], quote := "round the total downward to the nearest $0.10" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_p404_app_Appendix_III_to_Subpart_C_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-III-to-Subpart-C-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-III-to-Subpart-C-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "primary insurance amount", what := "determined by benefit table based on primary insurance benefit or AMW", refs := [⟨UsLaw.Cfr.T20.«s404.221», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.222», "b", some 1⟩, ⟨UsLaw.Cfr.T20.«s404.241», "e", some 33⟩, ⟨UsLaw.Cfr.T20.«s404.403», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.1024», "", none⟩], quote := "shows primary insurance amounts and maximum family benefits" },
+        { kind := .effect, who := "maximum family benefit", what := "150 percent of the corresponding primary insurance amount", amt := "150%", quote := "maximum family benefit is 150 percent of the corresponding" },
+        { kind := .procedure, who := "SSA", what := "round cost-of-living increased primary insurance amount to next lower $0.10", exc := ["effective before June 1982"], quote := "round the increased primary insurance amount to the next lower" },
+        { kind := .procedure, who := "SSA", what := "round cost-of-living increased primary insurance amount to next higher $0.10", cond := ["effective before June 1982"], quote := "round to the next higher multiple of $0.10" }] }],
+    worded := [none] }
+
+noncomputable def c_p404_app_Appendix_IV_to_Subpart_C_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-IV-to-Subpart-C-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-IV-to-Subpart-C-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "year of coverage", what := "determined by specified minimum earnings per year after 1950", refs := [⟨UsLaw.Cfr.T20.«s404.213», "d", some 16⟩], quote := "Minimum Social Security Earnings to Qualify for a Year" }] }],
+    worded := [none] }
+
+noncomputable def c_p404_app_Appendix_V_to_Subpart_C_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-V-to-Subpart-C-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-V-to-Subpart-C-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "SSA", what := "table specifies special minimum PIA and related maximum family benefits", refs := [⟨UsLaw.Cfr.T20.«p404/app-Appendix-VI-to-Subpart-C-of-Part-404», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p404_app_Appendix_VI_to_Subpart_C_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-VI-to-Subpart-C-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-VI-to-Subpart-C-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "SSA", what := "table specifies percentage of automatic increases in PIAs", quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p404_app_Appendix_VII_to_Subpart_C_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-VII-to-Subpart-C-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-VII-to-Subpart-C-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "SSA", what := "table specifies old-law contribution and benefit base for years post-1978", refs := [⟨UsLaw.Cfr.T20.«s404.261», "", none⟩], quote := "" }] }],
+    worded := [none] }
+
+noncomputable def c_p404_app_Appendix_to_Subpart_B_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendix-to-Subpart-B-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendix-to-Subpart-B-of-Part-404», "", none⟩, rules := [{ kind := .effect, who := "SSA", what := "lists amounts required for QC for calendar years 1979 through 1992", refs := [⟨UsLaw.Cfr.T20.«s404.143», "", none⟩], quote := "shows the amount determined by the" }] }],
+    worded := [none] }
+
+noncomputable def c_p404_app_Appendixes_to_Subpart_C_of_Part_404 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p404/app-Appendixes-to-Subpart-C-of-Part-404»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p404/app-Appendixes-to-Subpart-C-of-Part-404», "", none⟩, rules := [{ kind := .duty, who := "SSA", what := "announce appendix figure changes through timely Federal Register publication", exc := ["update of benefit amounts shown in appendix III"], quote := "required to announce the changes through timely publication" },
+        { kind := .duty, who := "SSA", what := "publish most new appendix figures by November 1 of each year", quote := "required by law to be published by November 1" },
+        { kind := .duty, who := "SSA", what := "publish cost-of-living increase notice within 45 days of measuring period end", refs := [⟨UsLaw.Cfr.T20.«s404.274», "", none⟩, ⟨UsLaw.Cfr.T20.«s404.276», "", none⟩], quote := "required to be published within 45 days of the end" },
+        { kind := .permission, who := "worker", what := "find figures in Federal Register on or about November 1", cond := ["data have not yet been included in appendices"], quote := "you may find the figures in the Federal Register" }] }],
+    worded := [none] }
+
+noncomputable def c_p416_app_Appendix_to_Subpart_K_of_Part_416 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "", none⟩, rules := [{ kind := .procedure, who := "SSA", what := "apply law currently in effect when statutes change", quote := "apply the law currently in effect" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "a", some 0⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude food coupon value under Food Stamp Act", refs := [⟨UsLaw.Usc.T7.«s2017», "b", some 1⟩], quote := "Value of food coupons under the Food Stamp Act" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "b", some 1⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude federally donated food value", quote := "Value of federally donated foods distributed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "c", some 2⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "c/1", some 3⟩, rules := [{ kind := .exemption, who := "women and children", what := "exclude free or reduced price food value", refs := [⟨UsLaw.Usc.T42.«s1780», "b", some 1⟩, ⟨UsLaw.Usc.T42.«s1786», "", none⟩], quote := "Value of free or reduced price food" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "c/2", some 4⟩, rules := [{ kind := .exemption, who := "women and children", what := "exclude free or reduced price food value", quote := "Value of free or reduced price food" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d", some 5⟩, rules := [{ kind := .exemption, who := "resident of eligible housing project", what := "exclude congregate services, assistance, and specified payments", refs := [⟨UsLaw.Usc.T42.«s8011», "", none⟩, ⟨UsLaw.Usc.T42.«s8624», "f", some 57⟩], quote := "Services, except for wages paid" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/1", some 6⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude assistance paid with respect to dwelling unit", quote := "The United States Housing Act of 1937" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/2", some 7⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude assistance paid with respect to dwelling unit", quote := "The National Housing Act" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/3", some 8⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude assistance paid with respect to dwelling unit", quote := "Section 101 of the Housing and Urban Development Act" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/4", some 9⟩, rules := [{ kind := .exemption, who := "displaced person", what := "exclude Title V housing assistance and relocation payments", refs := [⟨UsLaw.Usc.T42.«s4636», "", none⟩, ⟨UsLaw.Usc.T20.«s1087uu», "", none⟩, ⟨UsLaw.Usc.T25.«s1408», "", none⟩, ⟨UsLaw.Usc.T25.«s117b», "", none⟩, ⟨UsLaw.Usc.T43.«s1626», "c", some 2⟩], quote := "Title V of the Housing Act of 1949" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/5", some 15⟩, rules := [{ kind := .exemption, who := "member of Grand River Band of Ottawa Indians", what := "exclude per capita judgment funds", quote := "Judgment funds distributed per capita to" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/6", some 16⟩, rules := [{ kind := .exemption, who := "member of Yakima Indian Nation or Mescalero Apache", what := "exclude per capita judgment funds", refs := [⟨UsLaw.Usc.T25.«s609c–1», "", none⟩], quote := "Any judgment funds distributed per capita" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/7", some 17⟩, rules := [{ kind := .exemption, who := "member of Delaware Tribe of Indians", what := "exclude per capita or program judgment funds", quote := "Any judgment funds distributed per capita or made available" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/8", some 18⟩, rules := [{ kind := .exemption, who := "member of Passamaquoddy, Penobscot, or Maliseet", what := "exclude funds and distributions under Maine Settlement Act", quote := "All funds and distributions to members" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/9", some 19⟩, rules := [{ kind := .exemption, who := "member of San Carlos Apache Indian Tribe", what := "exclude distributions of judgment funds", quote := "Any distributions of judgment funds to members" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/10", some 20⟩, rules := [{ kind := .exemption, who := "member of Wyandot Tribe of Oklahoma", what := "exclude distribution of judgment funds", quote := "Any distribution of judgment funds to members" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/11", some 21⟩, rules := [{ kind := .exemption, who := "member of Shawnee Tribe of Indians", what := "exclude distributions of judgment funds", quote := "Distributions of judgment funds to members" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/12", some 22⟩, rules := [{ kind := .exemption, who := "member of Miami Tribe of Oklahoma or Indiana", what := "exclude judgment funds distributed or for programs", quote := "Judgment funds distributed per capita or made available" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/13", some 23⟩, rules := [{ kind := .exemption, who := "member of Clallam Tribe of Washington", what := "exclude distributions of judgment funds", quote := "Distributions of judgment funds to members" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/14", some 24⟩, rules := [{ kind := .exemption, who := "member of Pembina Chippewa Indians", what := "exclude judgment funds distributed or for programs", quote := "Judgment funds distributed per capita or made available" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/15", some 25⟩, rules := [{ kind := .exemption, who := "member of Assiniboine Tribe or Papago Tribe", what := "exclude per capita distributions of judgment funds", quote := "Per capita distributions of judgment funds" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/16", some 26⟩, rules := [{ kind := .exemption, who := "member of Confederated Tribes of Warm Springs", what := "exclude per capita distributions of judgment funds", amt := "<= $2,000", quote := "Up to $2,000 of per capita distributions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/17", some 27⟩, rules := [{ kind := .exemption, who := "member of Red Lake Band of Chippewa", what := "exclude judgment funds distributed", quote := "Judgment funds distributed to the Red Lake Band" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/18", some 28⟩, rules := [{ kind := .exemption, who := "member of Assiniboine Tribe of Fort Belknap or Fort Peck", what := "exclude per capita funds or family interest payments", quote := "Funds distributed per capita or family interest payments" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/19", some 29⟩, rules := [{ kind := .exemption, who := "member of Shoalwater Bay Indian Tribe", what := "exclude distributions of judgment funds and income", quote := "Distributions of judgment funds and income derived" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/20", some 30⟩, rules := [{ kind := .exemption, who := "heir of deceased Indian", what := "exclude distributions under Old Age Assistance Claims Act", quote := "All distributions to heirs of certain deceased Indians" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/21", some 31⟩, rules := [{ kind := .exemption, who := "member of Wyandotte Tribe of Oklahoma", what := "exclude judgment funds distributed or for programs", quote := "Judgment funds distributed per capita or made available" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/22", some 32⟩, rules := [{ kind := .exemption, who := "member of Santee Sioux Tribe or Minnesota Sioux Communities", what := "exclude per capita and dividend judgment funds", refs := [⟨UsLaw.Usc.T25.«s1407», "", none⟩], quote := "Per capita and dividend payment distributions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/23", some 33⟩, rules := [{ kind := .exemption, who := "member of Chippewas of Lake Superior or Mississippi", what := "exclude funds distributed per capita or in trust", quote := "Funds distributed per capita or held in trust" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/24", some 34⟩, rules := [{ kind := .exemption, who := "member of White Earth Band of Chippewa", what := "exclude claims settlement fund distributions", quote := "Distributions of claims settlement funds to members" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/25", some 35⟩, rules := [{ kind := .exemption, who := "member of Saginaw Chippewa Indian Tribe", what := "exclude judgment fund payments, distributions, or availability", quote := "Payments or distributions of judgment funds" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/26", some 36⟩, rules := [{ kind := .exemption, who := "member of Chippewas of Lake Superior or Mississippi", what := "exclude judgment funds distributed or in trust", quote := "Judgment funds distributed per capita or held in trust" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/27", some 37⟩, rules := [{ kind := .exemption, who := "member of Cow Creek Band of Umpqua", what := "exclude judgment funds distributed", quote := "Judgment funds distributed to members of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/28", some 38⟩, rules := [{ kind := .exemption, who := "member of Coushatta Tribe of Louisiana", what := "exclude per capita claims settlement fund payments", refs := [⟨UsLaw.Usc.T25.«s1407», "", none⟩], quote := "Per capita payments of claims settlement funds" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/29", some 39⟩, rules := [{ kind := .exemption, who := "member of Hoopa Valley or Yurok Tribe", what := "exclude funds distributed per capita", refs := [⟨UsLaw.Usc.T25.«s117b», "", none⟩], quote := "Funds distributed per capita for members" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/30", some 40⟩, rules := [{ kind := .exemption, who := "member of Wisconsin Band of Potawatomi", what := "exclude judgment funds held in trust or distributed", quote := "Judgment funds held in trust by the United States" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/31", some 41⟩, rules := [{ kind := .other, who := "right", what := "receive trust funds, assets, and income excluded", quote := "All funds, assets, and income from the trust fund" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/32", some 42⟩, rules := [{ kind := .exemption, who := "member of Seminole Nation, Tribe, or Miccosukee", what := "exclude judgment funds per capita, trust, or programs", quote := "Judgment funds distributed per capita, or held" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/33", some 43⟩, rules := [{ kind := .exemption, who := "member of Seneca Nation of New York", what := "exclude payments, funds, distributions, or derived income", refs := [⟨UsLaw.Usc.T25.«s1774f», "", none⟩], quote := "Payments, funds, distributions, or income derived" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/34", some 44⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude per capita distributions of settlement funds", refs := [⟨UsLaw.Usc.T25.«s1407», "", none⟩], quote := "Per capita distributions of settlement funds under section 102" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/35", some 45⟩, rules := [{ kind := .exemption, who := "member of Catawba Indian Tribe", what := "exclude settlement funds, assets, income, or distributions", quote := "Settlement funds, assets, income, payments, or distributions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/36", some 46⟩, rules := [{ kind := .exemption, who := "member of Confederated Tribes of Colville Reservation", what := "exclude settlement funds held in trust and payments", quote := "Settlement funds held in trust (including interest" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/37", some 47⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude judgment funds distributed under Michigan Indian Claims", quote := "Judgment funds distributed under section 111" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "d/38", some 48⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude judgment funds, trust land receipts, and other benefits", refs := [⟨UsLaw.Usc.T25.«s459e», "", none⟩, ⟨UsLaw.Usc.T42.«s5044», "f/1", some 6⟩, ⟨UsLaw.Usc.T42.«s3020a», "", none⟩], quote := "Judgment funds distributed under section 4 of the Cowlitz" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "e", some 49⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude payments made under Radiation Exposure Compensation Act", refs := [⟨UsLaw.Usc.T42.«s2210», "", none⟩], quote := "Payments made under section 6 of the Radiation Exposure" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "f", some 50⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude value of child care or payments under CCDBG Act", quote := "The value of any child care provided" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "g", some 51⟩, rules := [{ kind := .exemption, who := "victim of Nazi persecution", what := "exclude payments made because of status as victim", quote := "Payments made to individuals because of their status" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "h", some 52⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude demonstration project matching funds and interest", quote := "Any matching funds from a demonstration project" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "i", some 53⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude earnings, TANF matching funds, and interest in IDA", refs := [⟨UsLaw.Usc.T42.«s604», "h/4", some 35⟩], quote := "Any earnings, Temporary Assistance for Needy Families" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "j", some 54⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude payments to persons captured and interned by Vietnam", quote := "Payments made to individuals who were captured" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "k", some 55⟩, rules := [{ kind := .exemption, who := "Vietnam veteran's child with spina bifida", what := "exclude payments made pursuant to section 421", refs := [⟨UsLaw.Usc.T38.«s1805», "a", some 0⟩], quote := "Payments made to certain Vietnam veterans' children" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "l", some 56⟩, rules := [{ kind := .exemption, who := "child of woman Vietnam veteran", what := "exclude payments made for certain birth defects", refs := [⟨UsLaw.Usc.T38.«s1833», "c", some 2⟩], quote := "Payments made to the children of women" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "m", some 57⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude refundable child tax credit payments under IRC 24", refs := [⟨UsLaw.Usc.T26.«s24», "", none⟩], quote := "Payments of the refundable child tax credit" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "n", some 58⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude assistance provided for flood mitigation activities", refs := [⟨UsLaw.Usc.T42.«s4031», "", none⟩], quote := "Assistance provided for flood mitigation activities" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p416/app-Appendix-to-Subpart-K-of-Part-416», "o", some 59⟩, rules := [{ kind := .exemption, who := "individual", what := "exclude payments under EEOICPA of 2000", refs := [⟨UsLaw.Usc.T42.«s7385e», "", none⟩], quote := "Payments made to individuals under the Energy Employees" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 49, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59] }
+
+noncomputable def c_p438_app_Appendix_A_to_Part_438 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p438/app-Appendix-A-to-Part-438»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p438/app-Appendix-A-to-Part-438», "", none⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p438/app-Appendix-A-to-Part-438», "1", some 0⟩, rules := [{ kind := .prohibition, who := "undersigned certifier", what := "no Federal appropriated funds paid for lobbying", quote := "No Federal appropriated funds have been paid" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p438/app-Appendix-A-to-Part-438», "2", some 1⟩, rules := [{ kind := .duty, who := "undersigned certifier", what := "complete and submit Standard Form-LLL", cond := ["non-appropriated funds paid for lobbying"], quote := "the undersigned shall complete and submit" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p438/app-Appendix-A-to-Part-438», "3", some 2⟩, rules := [{ kind := .duty, who := "undersigned certifier", what := "require certification language in subawards at all tiers", quote := "The undersigned shall require that the language" }] }],
+    worded := [none, some 0, some 1, some 2] }
+
+noncomputable def c_p602_app_Appendix_A_to_Part_602 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "", none⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "apply stated criteria to review State law conformity", refs := [⟨UsLaw.Usc.T42.«s503», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s503», "a/3", some 3⟩, ⟨UsLaw.Usc.T42.«s503», "a/5", some 5⟩, ⟨UsLaw.Usc.T26.«s3304», "a/4", some 4⟩, ⟨UsLaw.Usc.T26.«s3306», "h", some 101⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "1", some 0⟩, rules := [{ kind := .exemption, who := "State agency", what := "omit written notice of determination for earnings reduction", cond := ["booklet or leaflet furnished", "no dispute", "no law change"], refs := [⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "2", some 1⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "2", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "give written notice of determination with specified details", refs := [⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "2/a", some 2⟩, ⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "2/b", some 3⟩, ⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "2/c", some 4⟩], quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "2/a", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "include method of computing deductions for earnings", scope := "in booklet or pamphlet", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "2/b", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "explain that written notice is not automatic but upon request", scope := "in booklet or pamphlet", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p602/app-Appendix-A-to-Part-602», "2/c", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "provide clear statement of protest, redetermination, and appeal rights", scope := "in booklet or pamphlet", quote := "" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_p614_app_Appendix_A_to_Part_614 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p614/app-Appendix-A-to-Part-614»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-A-to-Part-614», "", none⟩, rules := [{ kind := .effect, who := "Secretary's interpretation", what := "specify standards for State claims filing and employment services", refs := [⟨UsLaw.Usc.T26.«s3304», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s3304», "a/4", some 4⟩, ⟨UsLaw.Usc.T42.«s503», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s503», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s503», "a/5", some 5⟩], quote := "The Secretary interprets section 3304(a)(1)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-A-to-Part-614», "1", some 0⟩, rules := [{ kind := .other, who := "claimant", what := "filing in person required when separation circumstances raise questions", quote := "(1) The conditions or circumstances of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-A-to-Part-614», "2", some 1⟩, rules := [{ kind := .other, who := "claimant", what := "filing in person required when mail answers indicate inability", quote := "(2) The claimant's answers to questions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-A-to-Part-614», "3", some 2⟩, rules := [{ kind := .other, who := "claimant", what := "filing in person required when mail answers create uncertainty", quote := "(3) The claimant's answers to questions" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-A-to-Part-614», "4", some 3⟩, rules := [{ kind := .other, who := "claimant", what := "filing in person required when record shows fraudulent claim", quote := "(4) The claimant's record shows that" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_p614_app_Appendix_B_to_Part_614 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "", none⟩, rules := [{ kind := .procedure, who := "State agency", what := "maintain standard procedures for claim determinations and separation information", refs := [⟨UsLaw.Cfr.T20.«s601.5», "", none⟩], quote := "Standard for Claim Determinations—Separation Information" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "1", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "give written notice of monetary determination reduction or denial", exc := ["booklet provided under 2f(1) without dispute"], refs := [⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2", some 1⟩, ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/a", some 2⟩, ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/b", some 3⟩, ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/c", some 4⟩], quote := "written notice of determination is required if" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "provide claimant sufficient information in written notices of determination", refs := [⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/a", some 2⟩, ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/b", some 3⟩, ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/c", some 4⟩], quote := "agency must include in written notices" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/a", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "include method of computing deductions for earnings in detail", quote := "method of computing deductions for earnings" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/b", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "inform claimant written notice is available upon request", quote := "written notice of determination for a week" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-B-to-Part-614», "2/c", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "inform claimant of right to protest, redetermination, or appeal", quote := "statement of his right to protest" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_p614_app_Appendix_C_to_Part_614 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p614/app-Appendix-C-to-Part-614»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-C-to-Part-614», "", none⟩, rules := [{ kind := .duty, who := "State law", what := "include methods of administration detecting and deterring overpayments", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-C-to-Part-614», "a", some 0⟩, rules := [{ kind := .permission, who := "State agency unit or individual", what := "investigate information on suspected benefit fraud", quote := "" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p614/app-Appendix-C-to-Part-614», "b", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "maintain records and publicize legal consequences of misrepresentation", quote := "" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_p618_app_Appendix_A_to_Part_618 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p618/app-Appendix-A-to-Part-618»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-A-to-Part-618», "", none⟩, rules := [{ kind := .duty, who := "State law", what := "provide payment solely through public employment offices or approved agencies", quote := "Payment of unemployment compensation solely through" },
+        { kind := .duty, who := "State law", what := "provide expenditure of unemployment fund withdrawals for unemployment compensation", quote := "Expenditure of all money withdrawn from" },
+        { kind := .duty, who := "State law", what := "provide methods of administration ensuring full payment when due", quote := "Such methods of administration * * *" },
+        { kind := .duty, who := "State law", what := "provide payment through public employment or claims offices with specified coordination", quote := "require that a State law provide for payment" },
+        { kind := .duty, who := "State law", what := "provide claimant contact reasonably ensuring eligibility and necessary employment services", quote := "Such contact by claimants with public" },
+        { kind := .duty, who := "State law", what := "provide administrative methods not unreasonably limiting opportunity to establish compensation right", quote := "Methods of administration which do not unreasonably limit" },
+        { kind := .duty, who := "total or part-total unemployment claimant", what := "file claim weekly or biweekly in person or by mail", quote := "required to file a claim weekly or biweekly" },
+        { kind := .duty, who := "claimant", what := "file new claim, waiting week, or first compensable week in person", exc := ["filing by mail permitted under paragraph 3"], quote := "required to file in person. a. His new claim" },
+        { kind := .duty, who := "claimant", what := "file in person when requested due to benefit eligibility questions", exc := ["filing by mail permitted under paragraph 3"], quote := "Any other claim, when requested to do so" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-A-to-Part-618», "1", some 0⟩, rules := [{ kind := .other, who := "claimant", what := "separation conditions may raise benefit eligibility questions prompting in-person filing", quote := "The conditions or circumstances of his separation" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-A-to-Part-618», "2", some 1⟩, rules := [{ kind := .other, who := "claimant", what := "mail claim answers indicating lack of availability or disqualification prompt in-person filing", quote := "answers to questions on mail claim(s) indicate that" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-A-to-Part-618», "3", some 2⟩, rules := [{ kind := .other, who := "claimant", what := "mail claim answers creating uncertainty or lack of understanding prompt in-person filing", quote := "answers to questions on mail claims create uncertainty" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-A-to-Part-618», "4", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "continue filing in person weekly or biweekly until questions resolved", cond := ["claimant record shows previously filed fraudulent claim"], quote := "claimant is required to continue to file" },
+        { kind := .right, who := "claimant", what := "file claim by mail", cond := ["travel requires unreasonable time or money", "or agency conditions make in-person impracticable", "or returned to full-time work", "or good cause"], quote := "claimant must be permitted to file a claim by mail" },
+        { kind := .permission, who := "partial unemployment benefit recipient", what := "file claims as partially unemployed for first four consecutive weeks", cond := ["attached to regular employer"], when := "immediately following period of partial unemployment", quote := "continue to file claims as if he were" },
+        { kind := .exemption, who := "partially unemployed claimant", what := "not be required to file earlier than two weeks from wage payment", quote := "shall not be required to file a claim" },
+        { kind := .power, who := "State agency", what := "permit partial unemployment claims to be filed in person or by mail", quote := "State agencies may permit claims for partial unemployment" },
+        { kind := .duty, who := "claims personnel", what := "assure each claimant acts reasonably to obtain suitable work", quote := "Claims personnel are required to assure that each" },
+        { kind := .power, who := "State agency", what := "assign placement and employment services between claims and employment service personnel", quote := "In the discretion of the State agency" },
+        { kind := .duty, who := "assigned personnel", what := "provide job-finding, placement, and employment services to facilitate return to work", quote := "required to give claimants such job-finding assistance" },
+        { kind := .right, who := "claimant", what := "receive necessary and appropriate placement and employment services upon request", cond := ["claimant falls within limited or no service class"], quote := "if they request placement and employment services, be afforded" },
+        { kind := .duty, who := "claimant", what := "report to employment service personnel as directed", quote := "Claimants are required to report to employment" },
+        { kind := .duty, who := "claims and employment service personnel", what := "arrange contacts so as not to place unreasonable burden on claimant", quote := "required to so arrange and coordinate the contacts" },
+        { kind := .exemption, who := "claimant", what := "not required to contact personnel in person more than once weekly", exc := ["directed to report for specific multi-visit service"], quote := "not required to contact in person claims personnel" },
+        { kind := .duty, who := "employment service personnel", what := "report failure to apply or accept work and availability information promptly", quote := "Employment service personnel are required to report promptly" },
+        { kind := .procedure, who := "Manpower Administrator", what := "study actual or anticipated effect of alternative State law provisions", cond := ["State law contains alternative provisions not conforming to standard"], refs := [⟨UsLaw.Cfr.T20.«s601.3», "", none⟩], quote := "Manpower Administrator, in collaboration with the State agency" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_p618_app_Appendix_B_to_Part_618 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p618/app-Appendix-B-to-Part-618»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-B-to-Part-618», "", none⟩, rules := [{ kind := .procedure, who := "State agency", what := "obtain facts promptly prior to determination of right to benefits", quote := "obtain promptly and prior to a" },
+        { kind := .duty, who := "State agency", what := "take initiative in discovery of information", quote := "take the initiative in the discovery" },
+        { kind := .duty, who := "State agency", what := "inform claimant of conflicting information from other sources and allow response", cond := ["information from other sources differs essentially"], quote := "inform the claimant of such information" },
+        { kind := .duty, who := "State agency", what := "obtain evidentiary facts rather than ultimate facts or conclusions", quote := "Evidentiary facts must be obtained" },
+        { kind := .duty, who := "State agency", what := "give worker reasonable opportunity to obtain required evidence", cond := ["State agency requires particular evidence"], quote := "give him a reasonable opportunity to" },
+        { kind := .duty, who := "State agency", what := "keep written record of facts considered in reaching determinations", quote := "keep a written record of the" },
+        { kind := .duty, who := "State agency", what := "give claimant written notice of monetary determination for benefit year", quote := "written notice of: a. Any monetary" },
+        { kind := .duty, who := "State agency", what := "give claimant written notice of determination regarding purging disqualification", exc := ["agency notes purging on identification card or writing"], quote := "Any determination with respect to purging" },
+        { kind := .duty, who := "State agency", what := "give written notice of determination adversely affecting benefit rights", exc := ["earnings reduction exception or continued non-earnings denial applies"], quote := "Any other determination which adversely affects" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-B-to-Part-618», "1", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "give written notice of determination reducing benefits for earnings", cond := ["dispute, or change in law or application"], quote := "written notice of determination is required if" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-B-to-Part-618», "2", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "provide specified details and appeal rights in determination notices", quote := "include in written notices of determinations" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-B-to-Part-618», "2/a", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "state base-period wage computation details in monetary determination notice", quote := "statement concerning base-period wages must" },
+        { kind := .duty, who := "State agency", what := "explain earnings deduction computation method in booklet or pamphlet", cond := ["claimant not required to receive written notice"], quote := "method of computing deductions for earnings" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-B-to-Part-618», "2/b", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "include employer name in monetary determination notice", quote := "name of the employer who reported" },
+        { kind := .duty, who := "State agency", what := "explain in booklet notice is obtainable upon request for earnings deduction", cond := ["claimant not required to receive written notice"], quote := "obtain such a written notice upon" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-B-to-Part-618», "2/c", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "provide explanation of benefit formula and weekly/maximum amounts", quote := "Sufficient information must be given the" },
+        { kind := .duty, who := "State agency", what := "include benefit year explanation and identification in notice", quote := "identification of the claimant's benefit year" },
+        { kind := .duty, who := "State agency", what := "provide partial unemployment explanation in notice, booklet, or pamphlet", quote := "included either in the written notice" },
+        { kind := .duty, who := "State agency", what := "state earnings deduction computation and appeal rights in required notice", quote := "set forth the amount of earnings" },
+        { kind := .duty, who := "State agency", what := "explain protest, redetermination, and appeal rights for earnings deduction", cond := ["claimant not required to receive written notice"], quote := "statement of his right to protest" },
+        { kind := .duty, who := "State agency", what := "give written notice describing deduction and appeal for first non-earnings reduction", quote := "written notice of determination is required with" },
+        { kind := .duty, who := "State agency", what := "explain seasonality factors affecting determination", cond := ["determination affected by seasonality factors"], quote := "seasonality factors under the State law" },
+        { kind := .duty, who := "State agency", what := "explain reason, period, wage-credit reductions, and requalification steps", cond := ["disqualification or ineligibility imposed"], quote := "statement of the period of disqualification" },
+        { kind := .duty, who := "State agency", what := "include statement of appeal or protest rights and filing period", quote := "statement that he may appeal or" },
+        { kind := .duty, who := "State agency", what := "include appeal filing manner, place, extension rules, and assistance location", quote := "manner in which the appeal, protest" },
+        { kind := .duty, who := "employers", what := "furnish separation reasons, circumstances, and relevant information to agency promptly", quote := "furnish the agency promptly, either upon" },
+        { kind := .duty, who := "employers", what := "furnish hours, wages, and eligibility facts for reduced-time workers", when := "upon agency request", quote := "furnish the agency promptly, upon agency" },
+        { kind := .duty, who := "employers", what := "give employees benefit information, work registration, and claim instructions", quote := "give their employees information and instructions" },
+        { kind := .duty, who := "employers", what := "give registration name, payroll address, and need notice to employees", scope := "States without periodic detailed wage reports", quote := "furnish to his employees information as" },
+        { kind := .permission, who := "employers", what := "give required information via posters, leaflets, or individual notices", quote := "given in any of the following" },
+        { kind := .procedure, who := "Bureau Administrator", what := "notify State agency or submit to Secretary alternative state provisions", cond := ["State law contains alternative provisions"], refs := [⟨UsLaw.Cfr.T20.«s601.5», "", none⟩], quote := "study the actual or anticipated effects" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_p618_app_Appendix_C_to_Part_618 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p618/app-Appendix-C-to-Part-618»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-C-to-Part-618», "", none⟩, rules := [{ kind := .procedure, who := "Department of Labor", what := "apply criteria to review State conformity with Federal requirements", quote := "the following criteria will be applied" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-C-to-Part-618», "a", some 0⟩, rules := [{ kind := .permission, who := "State agency", what := "investigate suspected benefit fraud from agency personnel or outside sources", quote := "Investigate information on suspected benefit fraud" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p618/app-Appendix-C-to-Part-618», "b", some 1⟩, rules := [{ kind := .procedure, who := "Bureau of Employment Security", what := "study alternative administration methods and notify State or submit to Secretary", cond := ["State law provides alternative methods"], quote := "will study the actual or anticipated" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_p625_app_Appendix_A_to_Part_625 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p625/app-Appendix-A-to-Part-625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-A-to-Part-625», "", none⟩, rules := [{ kind := .duty, who := "State agency", what := "satisfy claim filing, reporting, and employment service standards", refs := [⟨UsLaw.Usc.T26.«s3304», "a/1", some 1⟩, ⟨UsLaw.Usc.T26.«s3304», "a/4", some 4⟩, ⟨UsLaw.Usc.T42.«s503», "a/1", some 1⟩, ⟨UsLaw.Usc.T42.«s503», "a/2", some 2⟩, ⟨UsLaw.Usc.T42.«s503», "a/5", some 5⟩, ⟨UsLaw.Cfr.T20.«s601.5», "", none⟩], quote := "Standard for Claim Filing, Claimant Reporting, Job" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-A-to-Part-625», "1", some 0⟩, rules := [{ kind := .duty, who := "claimant", what := "file claim in person weekly or biweekly", exc := ["State agency determines in-person filing not required"], quote := "conditions or circumstances of his separation from employment" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-A-to-Part-625», "2", some 1⟩, rules := [{ kind := .duty, who := "claimant", what := "file claim in person weekly or biweekly", exc := ["State agency determines in-person filing not required"], quote := "claimant's answers to questions on mail claim(s) indicate" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-A-to-Part-625», "3", some 2⟩, rules := [{ kind := .duty, who := "claimant", what := "file claim in person weekly or biweekly", exc := ["State agency determines in-person filing not required"], quote := "claimant's answers to questions on mail claims create uncertainty" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-A-to-Part-625», "4", some 3⟩, rules := [{ kind := .duty, who := "claimant", what := "file claim in person weekly or biweekly", exc := ["State agency determines in-person filing not required"], quote := "claimant's record shows that he has previously filed" }] }],
+    worded := [none, some 0, some 1, some 2, some 3] }
+
+noncomputable def c_p625_app_Appendix_B_to_Part_625 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p625/app-Appendix-B-to-Part-625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-B-to-Part-625», "", none⟩, rules := [{ kind := .duty, who := "State agency", what := "obtain facts promptly prior to determination of benefit rights", quote := "State agency is required to obtain promptly" },
+        { kind := .duty, who := "State agency", what := "take initiative in discovering information for determinations", quote := "responsibility of the agency to take the initiative" },
+        { kind := .prohibition, who := "State agency", what := "pass responsibility for discovering information to claimant or employer", quote := "responsibility may not be passed on" },
+        { kind := .duty, who := "State agency", what := "inform claimant of conflicting information and afford opportunity to respond", cond := ["information from other sources differs essentially"], quote := "required to inform the claimant of such information" },
+        { kind := .duty, who := "State agency", what := "obtain evidentiary facts rather than ultimate facts or conclusions", quote := "Evidentiary facts must be obtained as distinguished" },
+        { kind := .duty, who := "State agency", what := "give worker reasonable opportunity to obtain required evidence", cond := ["agency requires particular evidence from worker"], quote := "must give him a reasonable opportunity to obtain" },
+        { kind := .duty, who := "State agency", what := "keep written record of facts considered in reaching determinations", quote := "must keep a written record of the facts" },
+        { kind := .duty, who := "State agency", what := "give each claimant written notice of monetary determination", quote := "must give each claimant a written notice of: a. Any monetary determination" },
+        { kind := .duty, who := "State agency", what := "give written notice of purging determination or inform on card", quote := "Any determination with respect to purging a disqualification" },
+        { kind := .duty, who := "State agency", what := "give written notice of determination adversely affecting benefit rights", exc := ["earnings reduction where booklet given", "subsequent week denial on same reason"], quote := "Any other determination which adversely affects" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-B-to-Part-625», "1", some 0⟩, rules := [{ kind := .duty, who := "State agency", what := "give written notice of earnings reduction determination", cond := ["dispute exists", "or state law change affects reduction"], quote := "written notice of determination is required if: (a)" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-B-to-Part-625», "2", some 1⟩, rules := [{ kind := .duty, who := "State agency", what := "give written notice of non-earnings reduction or denial", cond := ["dispute exists", "law change", "or reduction amount changes"], quote := "written notice of determination is required if: (a) there is a dispute" },
+        { kind := .duty, who := "State agency", what := "include sufficient information, reasons, and appeal rights in notices", quote := "must include in written notices of determinations" },
+        { kind := .duty, who := "State agency", what := "furnish benefit formula table with monetary determination notice", cond := ["benefits computed by table"], quote := "table must be furnished with the notice" },
+        { kind := .duty, who := "State agency", what := "include benefit year explanation and identification in determination notice", quote := "identification of the claimant's benefit year must be included" },
+        { kind := .duty, who := "State agency", what := "explain partial unemployment benefit rights in notice or booklet", quote := "There must be included either in the written notice" },
+        { kind := .duty, who := "State agency", what := "include earnings, deduction computation method, and appeal rights", cond := ["written notice of earnings deduction is required"], quote := "shall set forth the amount of earnings" },
+        { kind := .duty, who := "State agency", what := "provide booklet on earnings deduction method, notice rights, appeals", cond := ["written notice of earnings deduction not required"], when := "first deduction in benefit year", quote := "must be given a booklet or pamphlet" },
+        { kind := .duty, who := "State agency", what := "give written notice describing non-earnings deduction, computation, and appeal rights", when := "first week of reduction in benefit year", quote := "written notice of determination is required with respect to the first week" },
+        { kind := .duty, who := "State agency", what := "give explanation of seasonality factors affecting individual determination", cond := ["determination affected by seasonality factors"], quote := "an adequate explanation must be made" },
+        { kind := .duty, who := "State agency", what := "give period, wage-credit reductions, and individualized explanation of disqualification", cond := ["disqualification imposed or declared ineligible"], quote := "must be given not only a statement of the period" },
+        { kind := .duty, who := "State agency", what := "include statement of appeal rights and filing period in notice", quote := "following information shall be included in the notice of determination" },
+        { kind := .duty, who := "State agency", what := "provide instructions, places, extension rules, and assistance availability for appeals", quote := "following information must be included either in the notice" },
+        { kind := .duty, who := "employer", what := "furnish separation notice describing reasons and circumstances to agency promptly", when := "workers are separated", quote := "employers are required to furnish the agency promptly" },
+        { kind := .duty, who := "employer", what := "furnish claimant hours, wages, and eligibility facts upon request", when := "workers are working less than full time", quote := "employers are required to furnish the agency promptly, upon agency request" },
+        { kind := .duty, who := "employer", what := "give employees instructions on benefit rights, claim filing, and registration", quote := "Employers are required to give their employees information" },
+        { kind := .duty, who := "employer", what := "furnish registered name, payroll address, and claim need to employees", cond := ["state does not require periodic wage reports"], quote := "each employer is required to furnish to his employees information" },
+        { kind := .permission, who := "employer", what := "give information by displayed posters, leaflets, or individual notices", quote := "may be given in any of the following ways" },
+        { kind := .duty, who := "State agency", what := "collaborate to study effects of alternative State law provisions", cond := ["state law contains alternative provisions"], refs := [⟨UsLaw.Cfr.T20.«s601.5», "", none⟩], quote := "Bureau of Employment Security, in collaboration with the State agency, will study" },
+        { kind := .duty, who := "Secretary of Labor", what := "advise State agency of hearing notice unless law revised", cond := ["Secretary finds question whether alternative satisfies criteria"], refs := [⟨UsLaw.Cfr.T20.«s601.5», "", none⟩], quote := "State agency will be advised that unless the State law provisions are appropriately revised" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-B-to-Part-625», "2/a", some 2⟩, rules := [{ kind := .duty, who := "State agency", what := "include earnings deduction computation method in booklet", quote := "method of computing deductions for earnings in sufficient detail" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-B-to-Part-625», "2/b", some 3⟩, rules := [{ kind := .duty, who := "State agency", what := "advise in booklet that written notice available upon request", quote := "he may obtain such a written notice upon request" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-B-to-Part-625», "2/c", some 4⟩, rules := [{ kind := .duty, who := "State agency", what := "state in booklet claimant appeal and redetermination rights", quote := "clear statement of his right to protest" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4] }
+
+noncomputable def c_p625_app_Appendix_C_to_Part_625 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p625/app-Appendix-C-to-Part-625»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-C-to-Part-625», "", none⟩, rules := [{ kind := .purpose, who := "Secretary of Labor", what := "interpret statutory standards for State fraud detection", quote := "interprets the above sections to require" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-C-to-Part-625», "a", some 0⟩, rules := [{ kind := .permission, who := "State agency fraud unit", what := "investigate suspected benefit fraud from any source", quote := "Investigate information on suspected benefit fraud" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p625/app-Appendix-C-to-Part-625», "b", some 1⟩, rules := [{ kind := .procedure, who := "Bureau of Employment Security", what := "evaluate State alternative administration methods", quote := "will study the actual or anticipated effect" }] }],
+    worded := [none, some 0, some 1] }
+
+noncomputable def c_p655_app_Appendix_A_to_Subpart_F_of_Part_655 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p655/app-Appendix-A-to-Subpart-F-of-Part-655»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p655/app-Appendix-A-to-Subpart-F-of-Part-655», "", none⟩, rules := [{ kind := .other, who := "Appendix A", what := "lists 224 seaports serving ocean and Great Lakes commerce", quote := "The list of 224 seaports" }] }],
+    worded := [none] }
+
+noncomputable def c_p718_app_Appendix_A_to_Part_718 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "", none⟩, rules := [{ kind := .power, who := "claims adjudicator", what := "consider unmet standards in determining evidentiary weight of X-ray report", cond := ["one or more standards not met"], quote := "claims adjudicator may consider such fact" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "a/1", some 1⟩, rules := [{ kind := .definition, who := "Digital radiography systems", what := "digital radiography and computed radiography systems", quote := "Digital radiography systems, as used in this" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "a/2", some 2⟩, rules := [{ kind := .definition, who := "Qualified medical physicist", what := "trained individual with relevant certification, license, or approval", quote := "Qualified medical physicist means an individual" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "a/3", some 3⟩, rules := [{ kind := .definition, who := "Radiographic technique chart", what := "table specifying cassette, screen, detector, grid, filter, and settings", quote := "Radiographic technique chart means a table" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "a/4", some 4⟩, rules := [{ kind := .definition, who := "Radiologic technologist", what := "individual with privileges and competence to obtain chest images", quote := "Radiologic technologist means an individual who" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "a/5", some 5⟩, rules := [{ kind := .definition, who := "Soft copy", what := "digital coal miner chest radiograph viewed at full resolution", quote := "Soft copy means the image of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "b/1", some 7⟩, rules := [{ kind := .duty, who := "Facilities", what := "maintain ongoing licensure and certification for digital equipment and processes", quote := "Facilities must maintain ongoing licensure and" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "b/2", some 8⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "b/2/i", some 9⟩, rules := [{ kind := .duty, who := "facility", what := "perform miner chest radiograph by or under qualified physician supervision", quote := "By or under the supervision of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "b/2/ii", some 10⟩, rules := [{ kind := .duty, who := "facility", what := "perform miner chest radiograph by a radiologic technologist", quote := "By a radiologic technologist." }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "b/3", some 11⟩, rules := [{ kind := .duty, who := "facility", what := "disrobe miners waist up, provide dressing area, gown, and heat", quote := "Miners must be disrobed from the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "b/4", some 12⟩, rules := [{ kind := .duty, who := "physician or radiologic technologist", what := "process, inspect, and accept radiograph before miner advised concluded", quote := "radiograph must be processed and inspected" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/1", some 14⟩, rules := [{ kind := .duty, who := "facility", what := "make single posteroanterior projection on minimum 14 by 17 film", amt := ">= 14 by 17 inch film", quote := "Every chest radiograph must be a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/2", some 15⟩, rules := [{ kind := .duty, who := "facility", what := "make radiographs with rotating anode tube maximum 2 mm source", amt := "<= 2 mm", quote := "Radiographs must be made with a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/3", some 16⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/3/i", some 17⟩, rules := [{ kind := .duty, who := "facility", what := "use unit generator with minimum rating 200 mA at 100 kVp", cond := ["acquired prior to July 27, 1973"], exc := ["made with equipment under (c)(4)"], amt := ">= 200 mA at 100 kVp", refs := [⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/4", some 19⟩], quote := "must have a minimum rating of 200 mA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/3/ii", some 18⟩, rules := [{ kind := .duty, who := "facility", what := "use unit generator with minimum rating 300 mA at 125 kVp", cond := ["acquired subsequent to July 27, 1973"], exc := ["made with equipment under (c)(4)"], amt := ">= 300 mA at 125 kVp", refs := [⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/4", some 19⟩], quote := "must have a minimum rating of 300 mA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/4", some 19⟩, rules := [{ kind := .duty, who := "facility", what := "use mobile equipment generator rated at least specified mA and kVp", amt := ">= 100 mA at 110 kVp at 500 Hz or 200 mA at 110 kVp at 60 Hz", quote := "Radiographs made with battery-powered mobile" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/5", some 20⟩, rules := [{ kind := .permission, who := "facility", what := "use capacitor discharge and field emission units", quote := "Capacitor discharge and field emission units" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/6", some 21⟩, rules := [{ kind := .duty, who := "facility", what := "use equipment with beam-limiting device without large unexposed boundaries", quote := "Radiographs must be given only with" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7", some 22⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7/i", some 23⟩, rules := [{ kind := .prohibition, who := "facility", what := "exceed 50 milliseconds exposure time", exc := ["single phase under 300 mA and chest over 28 cm"], amt := "<= 50 ms", quote := "maximum exposure time must not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7/ii", some 24⟩, rules := [{ kind := .duty, who := "facility", what := "maintain source to film distance of at least 6 feet", amt := ">= 6 feet", quote := "source or focal spot to film distance" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7/iii", some 25⟩, rules := [{ kind := .permission, who := "facility", what := "employ film-screen combination with rated speed between 100 and 300", amt := "100 to 300", quote := "any film-screen combination, the rated" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7/iv", some 26⟩, rules := [{ kind := .duty, who := "facility", what := "maintain and verify film-screen contact at 6-month or shorter intervals", when := "every 6 months or shorter", quote := "Film-screen contact must be maintained" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7/v", some 27⟩, rules := [{ kind := .duty, who := "facility", what := "inspect intensifying screens monthly and clean when necessary", when := "at least once a month", quote := "Intensifying screens must be inspected at" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7/vi", some 28⟩, rules := [{ kind := .duty, who := "facility", what := "use cassette intensifying screens of same type and manufacturer", quote := "All intensifying screens in a cassette" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7/vii", some 29⟩, rules := [{ kind := .duty, who := "facility", what := "use suitable grid or scatter reduction means when using over 90 kV", cond := ["using over 90 kV"], quote := "When using over 90 kV, a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/7/viii", some 30⟩, rules := [{ kind := .duty, who := "facility", what := "ensure primary beam central axis is perpendicular and centered on film", quote := "geometry of the radiographic system must" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/8", some 31⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/8/i", some 32⟩, rules := [{ kind := .duty, who := "facility", what := "employ meticulous constant time-temperature technique for manual processing", cond := ["manual processing used"], quote := "constant time-temperature technique must be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/8/ii", some 33⟩, rules := [{ kind := .duty, who := "facility", what := "use suitable filter or purification system if water impurities cause difficulty", cond := ["processing water impurities introduce difficulty"], quote := "suitable filter or purification system must" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/9", some 34⟩, rules := [{ kind := .duty, who := "facility", what := "use electric power supply complying with manufacturer machine specifications", quote := "electric power supply must be used" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/10", some 35⟩, rules := [{ kind := .power, who := "Department of Labor", what := "require a test object on each radiograph for quality evaluation", quote := "test object may be required on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "c/11", some 36⟩, rules := [{ kind := .duty, who := "facility", what := "mark radiograph permanently and legibly with required information only", quote := "Each radiograph made under this Appendix" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/1", some 38⟩, rules := [{ kind := .duty, who := "facility", what := "make digital radiograph meeting sensor area, pitch, bit, and resolution rules", amt := ">= 1505 sq cm, width >= 35 cm, pitch <= 200 µm, bit >= 10, res >= 2.5 lp/mm", quote := "Every digital chest radiograph must be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/2", some 39⟩, rules := [{ kind := .duty, who := "facility", what := "use diagnostic X-ray machine with maximum 2 mm actual source", amt := "<= 2 mm", quote := "maximum actual (not nominal) source" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/3", some 40⟩, rules := [{ kind := .duty, who := "facility", what := "use units with generator minimum rating 300 mA at 125 kVp", amt := ">= 300 mA at 125 kVp", quote := "minimum rating of 300 mA" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/4", some 41⟩, rules := [{ kind := .duty, who := "facility", what := "use compliant power supply and recommended fluctuation control equipment", quote := "electric power supply must be used" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/5", some 42⟩, rules := [{ kind := .duty, who := "facility", what := "use beam-limiting rectangular collimator and not electronic post-image shutters", quote := "beam limiting device must provide rectangular" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/6", some 43⟩, rules := [{ kind := .duty, who := "facility", what := "use specifically developed radiographic technique charts", quote := "Radiographic technique charts must be used" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7", some 44⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/i", some 45⟩, rules := [{ kind := .prohibition, who := "facility", what := "exceed 50 milliseconds exposure time", exc := ["subjects with chests over 28 cm posteroanterior"], amt := "<= 50 ms", quote := "maximum exposure time must not exceed" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/ii", some 46⟩, rules := [{ kind := .duty, who := "facility", what := "maintain source to detector distance of at least 70 inches", amt := ">= 70 inches", quote := "focal spot to detector must be" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/iii", some 47⟩, rules := [{ kind := .duty, who := "facility", what := "set chest exposure within 100-300 equivalent speed and comply with guidelines", amt := "100-300", refs := [⟨UsLaw.Cfr.T20.«s718.5», "", none⟩], quote := "exposure setting for chest images must" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/iv", some 48⟩, rules := [{ kind := .duty, who := "facility", what := "have qualified medical physicist evaluate digital radiography system performance", refs := [⟨UsLaw.Cfr.T20.«s718.5», "", none⟩], quote := "Digital radiography system performance, including resolution" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/A", some 50⟩, rules := [{ kind := .duty, who := "facility", what := "conform image object, transmission, storage, format to listed DICOM standards", refs := [⟨UsLaw.Cfr.T20.«s718.5», "", none⟩], quote := "conform to the following components of" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/A/1", some 51⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/A/2", some 52⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/A/3", some 53⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/A/4", some 54⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/A/5", some 55⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/A/6", some 56⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/A/7", some 57⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/B", some 58⟩, rules := [{ kind := .duty, who := "facility", what := "encode miner, image, facility, time identification and exposure parameters in DX", quote := "Identification of each miner, chest image" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/7/v/C", some 59⟩, rules := [{ kind := .duty, who := "facility", what := "provide DICOM PS 3.16-2011 exposure parameters when available and transmit to OWCP", quote := "Exposure parameters as defined in the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/8", some 60⟩, rules := [{ kind := .power, who := "Department of Labor", what := "require specific test object on each radiograph for quality evaluation", quote := "specific test object may be required" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/9", some 61⟩, rules := [{ kind := .duty, who := "facility", what := "inspect CR imaging plates monthly and clean when necessary", when := "at least once a month", quote := "CR imaging plates must be inspected" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/10", some 62⟩, rules := [{ kind := .duty, who := "facility", what := "use grid or air gap and not grids causing Moiré patterns", quote := "grid or air gap for reducing" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/11", some 63⟩, rules := [{ kind := .duty, who := "facility", what := "ensure central axis is perpendicular to plate or detector and aligned", quote := "geometry of the radiographic system must" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/12", some 64⟩, rules := [{ kind := .prohibition, who := "facility", what := "make radiographs when environmental temperature or humidity outside recommended range", quote := "Radiographs must not be made when" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/13", some 65⟩, rules := [{ kind := .duty, who := "interpreter", what := "have immediately available complete set of ILO standard digital images", refs := [⟨UsLaw.Cfr.T20.«s718.5», "", none⟩], quote := "All interpreters, whenever classifying digitally" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/14", some 66⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/14/i/A", some 68⟩, rules := [{ kind := .duty, who := "facility", what := "use flat panel display monitors of at least 3 MP and 10 bit depth", amt := ">= 3 MP, >= 10 bit depth", refs := [⟨UsLaw.Cfr.T20.«s718.5», "", none⟩], quote := "Image display devices must be flat" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/14/i/B", some 69⟩, rules := [{ kind := .prohibition, who := "facility", what := "deviate by more than 10 percent from grayscale standard display function", amt := "<= 10 percent", refs := [⟨UsLaw.Cfr.T20.«s718.5», "", none⟩], quote := "must not deviate by more than" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/14/ii", some 70⟩, rules := [{ kind := .duty, who := "facility", what := "maintain viewing display minimum luminance 171 cd/m2, ratio 250, glare ratio 400", amt := ">= 171 cd/m2, ratio >= 250, glare ratio > 400", refs := [⟨UsLaw.Cfr.T20.«s718.5», "", none⟩], quote := "Viewing displays must have a maximum" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/14/iii", some 71⟩, rules := [{ kind := .duty, who := "reader", what := "situate displays to minimize front glare and minimize reflected ambient light", quote := "Displays must be situated so as" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/14/iv", some 72⟩, rules := [{ kind := .duty, who := "reader", what := "measure shadows and opacities with calibrated software tools and record state", quote := "Measurements of the width and length" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/15", some 73⟩, rules := [{ kind := .duty, who := "facility", what := "comply with AAPM Report No. 03 display quality control procedures", when := "visual inspection every 6 months or more frequently", refs := [⟨UsLaw.Cfr.T20.«s718.5», "", none⟩], quote := "Quality control procedures for devices used" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/16", some 74⟩, rules := [{ kind := .duty, who := "reader", what := "classify CR and DR radiographs as soft copies and not printed transparencies", quote := "Classification of CR and DR digitally-acquired" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-A-to-Part-718», "d/17", some 75⟩, rules := [{ kind := .prohibition, who := "reader", what := "classify chest radiographs based on digitized copies of film-screen radiographs", quote := "classification of chest radiographs based on" }] }],
+    worded := [none, some 1, some 2, some 3, some 4, some 5, some 7, some 8, some 9, some 10, some 11, some 12, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 38, some 39, some 40, some 41, some 42, some 43, some 44, some 45, some 46, some 47, some 48, some 50, some 51, some 52, some 53, some 54, some 55, some 56, some 57, some 58, some 59, some 60, some 61, some 62, some 63, some 64, some 65, some 66, some 68, some 69, some 70, some 71, some 72, some 73, some 74, some 75] }
+
+noncomputable def c_p718_app_Appendix_B_to_Part_718 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "establish uniform standards for administering and interpreting ventilatory function tests", quote := "standards are promulgated for the guidance" },
+        { kind := .power, who := "claims adjudicator", what := "consider non-compliance with standards in determining evidentiary weight of tests", cond := ["one or more standards have not been met"], quote := "claims adjudicator may consider such fact" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1", some 0⟩, rules := [{ kind := .duty, who := "instrument user", what := "use NIOSH-approved instruments conforming to specified criteria for tests", refs := [⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/i", some 1⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/ii", some 2⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/iii", some 3⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/iv", some 4⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/v", some 5⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/vi", some 6⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/vii", some 7⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/viii", some 8⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/ix", some 9⟩], quote := "shall be approved by NIOSH" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/i", some 1⟩, rules := [{ kind := .duty, who := "instrument manufacturer", what := "ensure instrument accuracy within ±50 ml or ±3 percent of reading", quote := "accurate within ±50 ml or within" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/ii", some 2⟩, rules := [{ kind := .duty, who := "instrument manufacturer", what := "ensure instrument capable of measuring vital capacity 0 to 7 liters BTPS", quote := "capable of measuring vital capacity from" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/iii", some 3⟩, rules := [{ kind := .duty, who := "instrument manufacturer", what := "ensure airflow resistance at 12 L/sec is under 1.5 cm H20/liter/sec", quote := "must be less than 1.5 cm" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/iv", some 4⟩, rules := [{ kind := .duty, who := "instrument or user", what := "provide means of correcting volumes to BTPS under varying temperatures and pressures", quote := "must have a means of correcting" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/v", some 5⟩, rules := [{ kind := .duty, who := "instrument manufacturer", what := "provide flow-volume loop tracing and derived spirogram tracing", quote := "shall provide a tracing of flow" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/vi", some 6⟩, rules := [{ kind := .duty, who := "instrument manufacturer", what := "ensure capability of accumulating volume for minimum 10 seconds of exhalation", quote := "capable of accumulating volume for a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/vii", some 7⟩, rules := [{ kind := .duty, who := "instrument manufacturer", what := "ensure instrument field-calibratable with 3 L syringe within 1 percent linearity", quote := "must be capable of being calibrated" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/viii", some 8⟩, rules := [{ kind := .duty, who := "instrument manufacturer", what := "ensure MVV response flat within ±10 percent up to 4 Hz", quote := "response which is flat within ±10" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/ix", some 9⟩, rules := [{ kind := .duty, who := "test administrator", what := "record spirogram at 20 mm/sec and 10mm/L and submit original tracings", quote := "spirogram shall be recorded at a" },
+        { kind := .prohibition, who := "test administrator", what := "do not calculate FEV1 from the flow-volume loop", quote := "Calculation of the FEVl from the" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2", some 10⟩, rules := [] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/i", some 11⟩, rules := [{ kind := .prohibition, who := "test administrator", what := "do not perform tests during or soon after acute respiratory illness", quote := "Tests shall not be performed during" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii", some 12⟩, rules := [{ kind := .procedure, who := "test administrator", what := "administer FEV1 and FVC tests using nose clip and specified instructions", refs := [⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/A", some 13⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/B", some 14⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/C", some 15⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/D", some 16⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/E", some 17⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/F", some 18⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/G", some 19⟩], quote := "use of a nose clip is" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/A", some 13⟩, rules := [{ kind := .effect, who := "test effort", what := "deemed unacceptable if patient has not reached full inspiration preceding forced expiration", quote := "Has not reached full inspiration preceding" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/B", some 14⟩, rules := [{ kind := .effect, who := "test effort", what := "deemed unacceptable if patient has not used maximal effort throughout expiration", quote := "Has not used maximal effort during" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/C", some 15⟩, rules := [{ kind := .effect, who := "test effort", what := "deemed unacceptable if expiration under 7 seconds or lacks 2-second plateau", quote := "Has not continued the expiration for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/D", some 16⟩, rules := [{ kind := .effect, who := "test effort", what := "deemed unacceptable if patient coughed or closed glottis", quote := "Has coughed or closed his glottis" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/E", some 17⟩, rules := [{ kind := .effect, who := "test effort", what := "deemed unacceptable if mouthpiece is obstructed or leaking", quote := "Has an obstructed mouthpiece or a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/F", some 18⟩, rules := [{ kind := .effect, who := "test effort", what := "deemed unacceptable if patient has unsatisfactory start of expiration", quote := "Has an unsatisfactory start of expiration" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii/G", some 19⟩, rules := [{ kind := .effect, who := "test effort", what := "deemed unacceptable if variation between two largest FEV1s exceeds 5% or 100ml", exc := ["individual has obstructive disease or rapid decline in lung function"], quote := "excessive variability between the three acceptable" },
+        { kind := .duty, who := "physician", what := "clearly note in test report failure to meet FEV1 reproducibility standard", cond := ["individual fails FEV1 reproducibility standard"], quote := "Failure to meet this standard should" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii", some 20⟩, rules := [{ kind := .procedure, who := "test administrator", what := "administer MVV test according to specified protocol and observation", refs := [⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii/A", some 21⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii/B", some 22⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii/C", some 23⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii/D", some 24⟩], quote := "subject shall be instructed before beginning" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii/A", some 21⟩, rules := [{ kind := .effect, who := "MVV effort", what := "deemed unacceptable if consistent effort not maintained for at least 12 seconds", quote := "Has not maintained consistent effort for" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii/B", some 22⟩, rules := [{ kind := .effect, who := "MVV effort", what := "deemed unacceptable if patient coughed or closed glottis", quote := "Has coughed or closed his glottis" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii/C", some 23⟩, rules := [{ kind := .effect, who := "MVV effort", what := "deemed unacceptable if mouthpiece is obstructed or leaking", quote := "Has an obstructed mouthpiece or a" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iii/D", some 24⟩, rules := [{ kind := .effect, who := "MVV effort", what := "deemed unacceptable if variation between two largest MVVs exceeds 10 percent", quote := "excessive variability between the three acceptable" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/iv", some 25⟩, rules := [{ kind := .duty, who := "test administrator", what := "perform daily calibration check with 3-liter volume source and check timing", refs := [⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "1/vii", some 7⟩], quote := "calibration check shall be performed on" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/v/A", some 27⟩, rules := [{ kind := .procedure, who := "test evaluator", what := "determine test performance acceptability and use largest recorded BTPS-corrected FVC and FEV1", refs := [⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/ii", some 12⟩], quote := "first step in evaluating a spirogram" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-B-to-Part-718», "2/v/B", some 28⟩, rules := [{ kind := .procedure, who := "test evaluator", what := "accept MVV with 12-second consistent effort and report calculated MVV", quote := "Only MVV maneuvers which demonstrate consistent" }] }],
+    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 27, some 28] }
+
+noncomputable def c_p718_app_Appendix_C_to_Part_718 : Coverage :=
+  { sec := UsLaw.Cfr.T20.«p718/app-Appendix-C-to-Part-718»,
+    items := [
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-C-to-Part-718», "", none⟩, rules := [{ kind := .purpose, who := "Department of Labor", what := "set blood-gas values indicative of impairment for total disability determination", refs := [⟨UsLaw.Cfr.T20.«s718.204», "b/2/ii", some 10⟩], quote := "following tables set forth the values" },
+        { kind := .prohibition, who := "test administrator", what := "do not perform blood-gas tests during or soon after acute illness", quote := "Tests must not be performed during" },
+        { kind := .effect, who := "miner", what := "deemed totally disabled if medical specifications and table values are met", exc := ["rebutting evidence is present"], refs := [⟨UsLaw.Cfr.T20.«p718/app-Appendix-C-to-Part-718», "1", some 0⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-C-to-Part-718», "2", some 1⟩, ⟨UsLaw.Cfr.T20.«p718/app-Appendix-C-to-Part-718», "3", some 2⟩], quote := "must be found to be totally" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-C-to-Part-718», "1", some 0⟩, rules := [{ kind := .effect, who := "arterial blood-gas test", what := "establishes qualifying disability values for sites up to 2,999 feet elevation", scope := "sites up to 2,999 feet above sea level", quote := "test sites up to 2,999" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-C-to-Part-718», "2", some 1⟩, rules := [{ kind := .effect, who := "arterial blood-gas test", what := "establishes qualifying disability values for sites 3,000 to 5,999 feet elevation", scope := "sites 3,000 to 5,999 feet above sea level", quote := "test sites 3,000 to 5,999" }] },
+      { loc := ⟨UsLaw.Cfr.T20.«p718/app-Appendix-C-to-Part-718», "3", some 2⟩, rules := [{ kind := .effect, who := "arterial blood-gas test", what := "establishes qualifying disability values for sites 6,000 feet or more elevation", scope := "sites 6,000 feet or more above sea level", quote := "test sites 6,000 feet or" }] }],
+    worded := [none, some 0, some 1, some 2] }
 
 noncomputable def c_s1_1 : Coverage :=
   { sec := UsLaw.Cfr.T20.«s1.1»,
@@ -795,336 +1493,9 @@ noncomputable def c_s10_415 : Coverage :=
         { kind := .duty, who := "beneficiary or representative", what := "promptly return funds received after entitlement ended", cond := ["receives payment for period after entitlement ended"], quote := "" }] }],
     worded := [none] }
 
-noncomputable def c_s10_416 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.416»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.416», "", none⟩, rules := [{ kind := .effect, who := "compensation payable to remaining beneficiaries", what := "may be reapportioned", cond := ["compensation terminated or posthumous child born"], quote := "" },
-        { kind := .duty, who := "parent or child representative", what := "promptly notify OWCP of birth and submit birth certificate", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_417 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.417»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.417», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "continue compensation payable on behalf of dependent reaching 18", cond := ["not married", "student or incapable of self-support"], refs := [⟨UsLaw.Usc.T5.«s8101», "17", some 35⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.417», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "ask beneficiary for proof of continuing student entitlement annually", quote := "" },
-        { kind := .duty, who := "beneficiary", what := "report any changes to student status in interim", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.417», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "ask beneficiary or guardian annually for medical report", exc := ["permanency established under paragraph (d)"], refs := [⟨UsLaw.Cfr.T20.«s10.417», "d", some 3⟩], quote := "" },
-        { kind := .duty, who := "beneficiary or legal guardian", what := "immediately report change in medical condition to OWCP", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.417», "d", some 3⟩, rules := [{ kind := .permission, who := "beneficiary or legal guardian", what := "establish permanency of disability by submitting medical report", quote := "" },
-        { kind := .prohibition, who := "OWCP", what := "seek further information regarding permanent condition", cond := ["permanency of condition established by report"], quote := "" },
-        { kind := .duty, who := "beneficiary or legal guardian", what := "immediately report change in condition to OWCP", cond := ["condition changes"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_420 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.420»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.420», "a", some 0⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive cost-of-living adjustments under 5 USC 8146a", cond := ["disability began over one year prior to effective date"], refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩, ⟨UsLaw.Usc.T5.«s8118», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.420», "b", some 1⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive cost-of-living adjustments under 5 USC 8146a", cond := ["permanent impairment award began over one year prior"], refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.420», "c", some 2⟩, rules := [{ kind := .right, who := "beneficiary", what := "receive cost-of-living adjustments under 5 USC 8146a", cond := ["recurrent pay rate effective date began over one year prior"], refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.420», "d", some 3⟩, rules := [{ kind := .right, who := "survivors", what := "receive cost-of-living adjustments beginning over one year post-death", refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "" },
-        { kind := .effect, who := "death compensation", what := "increased by percentage of COLA paid for prior disability period", cond := ["death preceded by period of injury-related disability"], refs := [⟨UsLaw.Usc.T5.«s8146a», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_421 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.421»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "a", some 0⟩, rules := [{ kind := .prohibition, who := "beneficiary", what := "receive wage-loss compensation concurrently with Federal annuity", refs := [⟨UsLaw.Usc.T5.«s8116», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "beneficiary", what := "elect benefit wished to receive", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "b", some 1⟩, rules := [{ kind := .permission, who := "employee", what := "receive compensation concurrently with military retired or retainer pay", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "c", some 2⟩, rules := [{ kind := .prohibition, who := "employee", what := "receive total disability compensation concurrently with severance or separation pay", quote := "" },
-        { kind := .permission, who := "employee", what := "receive partial disability or schedule award compensation concurrently with severance", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "d", some 3⟩, rules := [{ kind := .permission, who := "beneficiary", what := "receive FECA compensation concurrently with Title II Social Security benefits", refs := [⟨UsLaw.Usc.T5.«s8116», "d", some 7⟩], quote := "" },
-        { kind := .duty, who := "OWCP", what := "reduce compensation by Social Security benefits attributable to Federal service", refs := [⟨UsLaw.Usc.T5.«s8116», "d", some 7⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.421», "e", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "require employee to submit affidavit regarding Federally funded benefits", quote := "" },
-        { kind := .duty, who := "OWCP", what := "suspend right to compensation", cond := ["employee fails to submit affidavit within 30 days"], when := "within 30 days of request", quote := "" },
-        { kind := .duty, who := "OWCP", what := "reinstate compensation retroactive to suspension date", cond := ["requested affidavit or statement received", "employee entitled"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s10_422 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.422»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "a", some 0⟩, rules := [{ kind := .prohibition, who := "OWCP", what := "make lump-sum payments to persons entitled to wage-loss benefits", refs := [⟨UsLaw.Usc.T5.«s8135», "a", some 0⟩, ⟨UsLaw.Usc.T5.«s8105», "", none⟩, ⟨UsLaw.Usc.T5.«s8106», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "a/1", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "a/2", some 2⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "a/3", some 3⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "b", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "pay lump sum for schedule award", cond := ["payment is in employee's best interest"], refs := [⟨UsLaw.Usc.T5.«s8107», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.422», "c", some 5⟩, rules := [{ kind := .other, who := "OWCP", what := "note lump-sum rules for surviving spouses and non-citizens", refs := [⟨UsLaw.Usc.T5.«s8135», "b", some 4⟩, ⟨UsLaw.Usc.T5.«s8137», "", none⟩, ⟨UsLaw.Usc.T5.«s8135», "", none⟩], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s10_423 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.423»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.423», "a", some 0⟩, rules := [{ kind := .exemption, who := "compensation and claims", what := "exempt from claims of private creditors", quote := "" },
-        { kind := .effect, who := "assignment of FECA claim", what := "null and void", quote := "" },
-        { kind := .permission, who := "creditor", what := "garnish FECA benefits for overdue alimony and child support", refs := [⟨UsLaw.Usc.T42.«s659», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.423», "b", some 1⟩, rules := [{ kind := .procedure, who := "applicant", what := "request garnishment by providing State agency or court order", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_424 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.424»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.424», "", none⟩, rules := [{ kind := .power, who := "OWCP", what := "approve person as representative payee", cond := ["beneficiary incapable of managing benefits", "no court-appointed guardian"], quote := "" },
-        { kind := .duty, who := "OWCP", what := "recognize court-appointed guardian or party as representative payee", cond := ["guardian appointed by authorized court or administrative body"], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_425 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.425»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.425», "", none⟩, rules := [{ kind := .right, who := "employee", what := "claim compensation for restorable annual and sick leave", quote := "" },
-        { kind := .effect, who := "leave donated by leave bank", what := "not restorable leave", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_430 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.430»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.430», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "include payment period on check or send supplemental statement", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.430», "b", some 1⟩, rules := [{ kind := .duty, who := "recipient", what := "notify OWCP if received amount differs from notice", cond := ["amount received differs from notice or bank statement"], quote := "" },
-        { kind := .effect, who := "beneficiary", what := "presumed to have received notice of payment", exc := ["affirmative evidence to the contrary"], quote := "" },
-        { kind := .effect, who := "OWCP", what := "entitled to presume receipt and acceptance of EFT payment", when := "recipient had opportunity to receive financial statement", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_431 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.431»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise beneficiary in writing of overpayment existence and amount", when := "before seeking recovery or adjusting benefits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise beneficiary in writing of preliminary fault finding", when := "before seeking recovery or adjusting benefits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "c", some 2⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise beneficiary in writing of right to copy records", when := "before seeking recovery or adjusting benefits", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.431», "d", some 3⟩, rules := [{ kind := .duty, who := "OWCP", what := "advise beneficiary of rights to challenge finding and request waiver", when := "before seeking recovery or adjusting benefits", quote := "" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_432 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.432»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.432», "", none⟩, rules := [{ kind := .permission, who := "individual", what := "present evidence in writing or at pre-recoupment hearing", quote := "" },
-        { kind := .procedure, who := "individual", what := "present evidence or request hearing within 30 days of notice", when := "within 30 days of notice", quote := "" },
-        { kind := .effect, who := "right to hearing", what := "waived if not requested within 30 days", when := "after 30 days of written notice", quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_433 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.433»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "a", some 0⟩, rules := [{ kind := .power, who := "OWCP", what := "consider waiving overpayment", cond := ["individual was not at fault"], quote := "" },
-        { kind := .duty, who := "recipient of compensation", what := "show good faith and exercise high degree of care", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "a/1", some 1⟩, rules := [{ kind := .effect, who := "recipient", what := "found at fault for incorrect statement known to be incorrect", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "a/2", some 2⟩, rules := [{ kind := .effect, who := "recipient", what := "found at fault for failing to provide material information", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "a/3", some 3⟩, rules := [{ kind := .effect, who := "recipient", what := "found at fault for accepting payment known to be incorrect", scope := "overpaid individual", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.433», "b", some 4⟩, rules := [{ kind := .other, who := "OWCP", what := "determine fault based on circumstances and individual capacity", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s10_434 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.434»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.434», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.434», "a", some 0⟩, rules := [{ kind := .duty, who := "overpaid recipient", what := "repay overpayment", exc := ["adjustment or recovery defeats purpose of FECA", "adjustment or recovery against equity and good conscience"], refs := [⟨UsLaw.Cfr.T20.«s10.436», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.437», "", none⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.434», "b", some 1⟩, rules := [{ kind := .duty, who := "overpaid recipient", what := "repay overpayment", exc := ["recovery defeats FECA purpose", "recovery against equity and good conscience"], refs := [⟨UsLaw.Cfr.T20.«s10.436», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.437», "", none⟩], quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s10_435 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.435»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.435», "a", some 0⟩, rules := [{ kind := .effect, who := "agency error", what := "does not relieve individual from liability if at fault", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.435», "b", some 1⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.435», "b/1", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "find individual not at fault", cond := ["relied on written misinformation by OWCP or agency"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.435», "b/2", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "find individual not at fault", cond := ["OWCP erred in calculating increases, award, or capacity"], quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_436 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.436»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.436», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.436», "a", some 0⟩, rules := [{ kind := .effect, who := "recovery of overpayment", what := "defeats purpose of FECA", cond := ["beneficiary needs substantially all current income for expenses", "beneficiary assets do not exceed specified amount"], refs := [⟨UsLaw.Cfr.T20.«s10.436», "b", some 1⟩], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.436», "b", some 1⟩, rules := [{ kind := .power, who := "OWCP", what := "determine specified asset ceiling from BLS data", quote := "" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s10_437 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.437»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.437», "a", some 0⟩, rules := [{ kind := .effect, who := "recovery of overpayment", what := "against equity and good conscience", cond := ["individual would experience severe financial hardship repaying"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.437», "b", some 1⟩, rules := [{ kind := .effect, who := "recovery of overpayment", what := "against equity and good conscience", cond := ["individual gave up valuable right or worsened position"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.437», "b/1", some 2⟩, rules := [{ kind := .definition, who := "relinquishment of valuable right", what := "valuable non-regainable right given up in reliance on payments", exc := ["donations or gratuitous transfers"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.437», "b/2", some 3⟩, rules := [{ kind := .definition, who := "change of position for worse", what := "decision resulting in loss not made but for benefits", quote := "" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_438 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.438»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.438», "a", some 0⟩, rules := [{ kind := .duty, who := "overpaid individual", what := "provide information about income, expenses and assets specified", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.438», "b", some 1⟩, rules := [{ kind := .duty, who := "OWCP", what := "deny waiver", cond := ["requested information not submitted within 30 days"], when := "within 30 days of request", quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_439 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.439»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.439», "", none⟩, rules := [{ kind := .duty, who := "OWCP representative", what := "consider all issues on which formal decision issued", scope := "pre-recoupment hearing", refs := [⟨UsLaw.Usc.T5.«s8124», "b", some 3⟩], quote := "" },
-        { kind := .procedure, who := "OWCP", what := "conduct pre-recoupment hearings pursuant to § 10.615 through § 10.622", refs := [⟨UsLaw.Cfr.T20.«s10.615», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.622», "", none⟩], quote := "" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_440 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.440»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.440», "a", some 0⟩, rules := [{ kind := .duty, who := "OWCP", what := "send final decision copy to individual, representative, and agency", quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.440», "b", some 1⟩, rules := [{ kind := .effect, who := "final overpayment decision review", what := "exclusive appeal is to Employees' Compensation Appeals Board", refs := [⟨UsLaw.Usc.T5.«s8124», "b", some 3⟩, ⟨UsLaw.Usc.T5.«s8128», "a", some 0⟩], quote := "" },
-        { kind := .duty, who := "OWCP", what := "restore collected monies to beneficiary", cond := ["ECAB reverses final overpayment decision"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_441 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.441»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.441», "a", some 0⟩, rules := [{ kind := .duty, who := "overpaid individual", what := "refund overpayment to OWCP as soon as discovered", cond := ["entitled to further payments"], quote := "" },
-        { kind := .duty, who := "OWCP", what := "decrease later compensation payments to minimize hardship", cond := ["no refund made"], quote := "" },
-        { kind := .duty, who := "OWCP", what := "collect overpayment by decreasing death payments", cond := ["individual dies before collection completed"], quote := "" },
-        { kind := .power, who := "OWCP", what := "file claim with estate or refer debt to Treasury", cond := ["no further benefits payable on death"], quote := "" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.441», "b", some 1⟩, rules := [{ kind := .duty, who := "overpaid individual", what := "refund overpayment to OWCP as soon as discovered", cond := ["not entitled to further payments"], quote := "" },
-        { kind := .power, who := "OWCP", what := "recover overpayment through offset or debt referral", cond := ["individual fails to make refund"], quote := "" }] }],
-    worded := [some 0, some 1] }
-
-noncomputable def c_s10_5 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.5»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "a", some 0⟩, rules := [{ kind := .definition, who := "Benefits or Compensation", what := "money paid to beneficiary from Compensation Fund", refs := [⟨UsLaw.Usc.T5.«s8101», "12", some 22⟩, ⟨UsLaw.Usc.T5.«s8111», "", none⟩, ⟨UsLaw.Usc.T5.«s8134», "", none⟩, ⟨UsLaw.Usc.T5.«s8118», "", none⟩], quote := "money OWCP pays to or on" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "b", some 1⟩, rules := [{ kind := .definition, who := "Beneficiary", what := "individual entitled to benefit under FECA", quote := "individual who is entitled to a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "c", some 2⟩, rules := [{ kind := .definition, who := "Claim", what := "written assertion of entitlement to FECA benefits", quote := "written assertion of an individual's entitlement" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "d", some 3⟩, rules := [{ kind := .definition, who := "Claimant", what := "individual whose claim has been filed", quote := "individual whose claim has been filed" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "e", some 4⟩, rules := [{ kind := .definition, who := "Director", what := "Director of OWCP or designated person", quote := "Director of OWCP or a person" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "f", some 5⟩, rules := [{ kind := .definition, who := "Disability", what := "employment injury incapacity to earn pre-injury wages", quote := "incapacity, because of an employment injury" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "g", some 6⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "g/1", some 7⟩, rules := [{ kind := .definition, who := "Earnings from employment or self-employment", what := "gross earnings before deductions including in-kind remuneration", quote := "Gross earnings or wages before any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "g/2", some 8⟩, rules := [{ kind := .definition, who := "Earnings from employment or self-employment", what := "reasonable estimate of cost for unremunerated duties", quote := "reasonable estimate of the cost to" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h", some 9⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/1", some 10⟩, rules := [{ kind := .definition, who := "Employee", what := "civil officer or employee in federal branch", refs := [⟨UsLaw.Usc.T5.«s8101», "1/A", some 1⟩], quote := "civil officer or employee in any" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/2", some 11⟩, rules := [{ kind := .definition, who := "Employee", what := "individual rendering personal service without or nominal pay", refs := [⟨UsLaw.Usc.T5.«s8101», "1/B", some 2⟩], quote := "individual rendering personal service to the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/3", some 12⟩, rules := [{ kind := .definition, who := "Employee", what := "individual employed on Menominee Indian Reservation operations", refs := [⟨UsLaw.Usc.T5.«s8101», "1/C", some 3⟩], quote := "employed on the Menominee Indian Reservation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/4", some 13⟩, rules := [{ kind := .definition, who := "Employee", what := "individual appointed to former President's office staff", refs := [⟨UsLaw.Usc.T5.«s8101», "1/E", some 5⟩], quote := "appointed to a position on the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "h/5", some 14⟩, rules := [{ kind := .definition, who := "Employee", what := "individual serving as Federal juror", refs := [⟨UsLaw.Usc.T5.«s8101», "1/F", some 6⟩], quote := "individual selected and serving as a" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "i", some 15⟩, rules := [{ kind := .definition, who := "Employer or Agency", what := "civil federal agency or employing entity", quote := "civil agency or instrumentality of the" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "j", some 16⟩, rules := [{ kind := .definition, who := "Entitlement", what := "entitlement to benefits determined by OWCP", quote := "entitlement to benefits as determined by" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "k", some 17⟩, rules := [{ kind := .definition, who := "FECA", what := "Federal Employees' Compensation Act, as amended", quote := "Federal Employees' Compensation Act, as amended" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "l", some 18⟩, rules := [{ kind := .definition, who := "Hospital services", what := "services and supplies provided by licensed hospitals", quote := "services and supplies provided by hospitals" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "m", some 19⟩, rules := [{ kind := .definition, who := "Impairment", what := "anatomic or functional abnormality or loss", quote := "any anatomic or functional abnormality or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "n", some 20⟩, rules := [{ kind := .definition, who := "Knowingly", what := "with knowledge, consciously, willfully or intentionally", quote := "with knowledge, consciously, willfully or intentionally" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "o", some 21⟩, rules := [{ kind := .definition, who := "Medical services", what := "services and supplies provided by physician", quote := "services and supplies provided by or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "p", some 22⟩, rules := [{ kind := .definition, who := "Medical support services", what := "services, drugs, supplies provided non-physician non-hospital", quote := "services, drugs, supplies and appliances provided" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "q", some 23⟩, rules := [{ kind := .definition, who := "Occupational disease or illness", what := "condition produced by work environment over shift", quote := "condition produced by the work environment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "r", some 24⟩, rules := [{ kind := .definition, who := "OWCP", what := "Office of Workers' Compensation Programs", quote := "Office of Workers' Compensation Programs" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "s", some 25⟩, rules := [{ kind := .definition, who := "Pay rate for compensation purposes", what := "employee pay rate determined under section 8114", refs := [⟨UsLaw.Usc.T5.«s8114», "", none⟩, ⟨UsLaw.Usc.T5.«s8113», "", none⟩], quote := "employee's pay, as determined under" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "t", some 26⟩, rules := [{ kind := .definition, who := "Physician", what := "individual defined in section 8101(2) holding license", exc := ["license suspended or revoked"], refs := [⟨UsLaw.Usc.T5.«s8101», "2", some 12⟩], quote := "individual defined as such in 5" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "u", some 27⟩, rules := [{ kind := .definition, who := "Qualified hospital", what := "state-licensed hospital not excluded under subpart I", quote := "hospital licensed as such under State" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "v", some 28⟩, rules := [{ kind := .definition, who := "Qualified physician", what := "physician not excluded under subpart I", quote := "physician who has not been excluded" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "w", some 29⟩, rules := [{ kind := .definition, who := "Qualified provider of medical support services or supplies", what := "licensed non-physician provider not excluded under subpart", quote := "person, other than a physician or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "x", some 30⟩, rules := [{ kind := .definition, who := "Recurrence of disability", what := "post-return inability to work without intervening injury", refs := [⟨UsLaw.Usc.T5.«s8115», "", none⟩], quote := "inability to work after an employee" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "y", some 31⟩, rules := [{ kind := .definition, who := "Recurrence of medical condition", what := "documented need for further treatment without stoppage", quote := "documented need for further medical treatment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "z", some 32⟩, rules := [{ kind := .definition, who := "Representative", what := "individual or law firm authorized by claimant", quote := "individual or law firm properly authorized" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa", some 33⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa/1", some 34⟩, rules := [{ kind := .definition, who := "Additional type of educational or training institution", what := "accredited or licensed trade, technical, or professional school", refs := [⟨UsLaw.Usc.T5.«s8101», "17", some 35⟩], quote := "technical, trade, vocational, business or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa/2", some 35⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa/2/i", some 36⟩, rules := [{ kind := .definition, who := "Year beyond the high school level", what := "12-month period beginning month after graduation", cond := ["indicated intention within four months"], refs := [⟨UsLaw.Usc.T5.«s8101», "17", some 35⟩], quote := "12-month period beginning the month after" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "aa/2/ii", some 37⟩, rules := [{ kind := .definition, who := "Year beyond the high school level", what := "12-month period beginning month entering school", cond := ["no four-month intention indicated"], refs := [⟨UsLaw.Usc.T5.«s8101», "17", some 35⟩], quote := "12-month period beginning with the month" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "bb", some 38⟩, rules := [{ kind := .definition, who := "Subluxation", what := "demonstrable incomplete dislocation or abnormal vertebra spacing", quote := "incomplete dislocation, off-centering, misalignment, fixation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "cc", some 39⟩, rules := [{ kind := .definition, who := "Surviving spouse", what := "spouse living with or dependent upon deceased", refs := [⟨UsLaw.Usc.T5.«s8102a», "", none⟩], quote := "husband or wife living with or" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "dd", some 40⟩, rules := [{ kind := .definition, who := "Temporary aggravation of a pre-existing condition", what := "employment-caused temporary worsening leaving no greater impairment", quote := "directly caused that condition to be" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.5», "ee", some 41⟩, rules := [{ kind := .definition, who := "Traumatic injury", what := "body condition caused by single-shift event", quote := "condition of the body caused by" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5, some 6, some 7, some 8, some 9, some 10, some 11, some 12, some 13, some 14, some 15, some 16, some 17, some 18, some 19, some 20, some 21, some 22, some 23, some 24, some 25, some 26, some 27, some 28, some 29, some 30, some 31, some 32, some 33, some 34, some 35, some 36, some 37, some 38, some 39, some 40, some 41] }
-
-noncomputable def c_s10_500 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.500»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.500», "a", some 0⟩, rules := [{ kind := .effect, who := "employee", what := "benefits available only while effects of work-related condition continue", quote := "Benefits are available only while the" },
-        { kind := .effect, who := "employee", what := "wage-loss compensation available only when condition prevents pre-injury earnings", quote := "Compensation for wage loss due to disability" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.500», "b", some 1⟩, rules := [{ kind := .duty, who := "disabled employee", what := "perform such work as he or she can", quote := "Each disabled employee is obligated to" },
-        { kind := .power, who := "OWCP", what := "determine qualifying wage-earning capacity work considering relevant factors", refs := [⟨UsLaw.Usc.T5.«s8115», "", none⟩], quote := "In determining what work qualifies under" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.500», "c", some 2⟩, rules := [{ kind := .effect, who := "disabled employee", what := "loses compensation entitlement if refusing suitable employment", refs := [⟨UsLaw.Usc.T5.«s8106», "c/2", some 6⟩], quote := "refuses to seek or accept suitable employment" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.500», "d", some 3⟩, rules := [{ kind := .effect, who := "employee", what := "medical benefits available for all necessary treatment", quote := "Payment of medical benefits is available for" }] }],
-    worded := [some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_501 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.501»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "a", some 0⟩, rules := [{ kind := .duty, who := "employee", what := "provide sufficient medical evidence justifying compensation", quote := "The employee is responsible for providing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "a/1", some 1⟩, rules := [{ kind := .procedure, who := "employee", what := "submit narrative rationalized medical evidence when requested or annually", quote := "narrative medical evidence must be submitted" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "a/2", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "require less frequent documentation but ordinarily not less than triennially", cond := ["condition serious not improving or employee over 65"], quote := "OWCP may require less frequent documentation" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "a/3", some 3⟩, rules := [{ kind := .effect, who := "physician", what := "medical opinion must meet factual certainty and objective findings standards", refs := [⟨UsLaw.Cfr.T20.«s10.330», "", none⟩], quote := "The physician's opinion must be based" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.501», "b", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "require non-invasive testing or second opinion or referee examination", refs := [⟨UsLaw.Cfr.T20.«s10.320», "", none⟩, ⟨UsLaw.Cfr.T20.«s10.321», "", none⟩], quote := "OWCP may require any kind of" },
-        { kind := .penalty, who := "employee", what := "benefits suspended for failure to undergo required testing", quote := "Failure to undergo such testing will result" }] }],
-    worded := [some 0, some 1, some 2, some 3, some 4] }
-
-noncomputable def c_s10_502 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.502»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.502», "", none⟩, rules := [{ kind := .procedure, who := "OWCP", what := "weigh medical evidence using weight of medical evidence for determination", quote := "OWCP will weigh the probative value" },
-        { kind := .duty, who := "OWCP", what := "direct employee to undergo third impartial referee examination", cond := ["equally well-reasoned medical reports support inconsistent determinations"], quote := "OWCP will direct the employee to undergo" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_503 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.503»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "a", some 0⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if disability has ceased", quote := "The disability for which compensation was paid" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "b", some 1⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if condition not causally related", quote := "disabling condition is no longer causally related" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "c", some 2⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if employee only partially disabled", quote := "The employee is only partially disabled" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "d", some 3⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if employee returned to work", quote := "The employee has returned to work" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "e", some 4⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if FECA fraud convicted or incarcerated", quote := "beneficiary was convicted of fraud in connection" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.503», "f", some 5⟩, rules := [{ kind := .power, who := "OWCP", what := "reduce or terminate benefits if initial decision was in error", quote := "OWCP's initial decision was in error" }] }],
-    worded := [none, some 0, some 1, some 2, some 3, some 4, some 5] }
-
-noncomputable def c_s10_505 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.505»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.505», "", none⟩, rules := [{ kind := .duty, who := "employer", what := "advise employee in writing of obligation to return to work", when := "upon authorizing medical care", refs := [⟨UsLaw.Cfr.T20.«s10.210», "", none⟩], quote := "employer should advise the employee in writing" },
-        { kind := .definition, who := "return to work", what := "returning to work at normal worksite, other locations, or positions", scope := "subpart", quote := "term “return to work” as used" },
-        { kind := .duty, who := "employer", what := "make all reasonable placement efforts in former or equivalent position", cond := ["employee fully recovered after one year"], refs := [⟨UsLaw.Usc.T5.«s8151», "b/2", some 3⟩], quote := "employer should make all reasonable efforts" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.505», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "advise employee in writing of specific duties and physical requirements", cond := ["specific alternative positions available for partially disabled"], quote := "employer should advise the employee in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.505», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "advise employee of accommodations agency can make", cond := ["no alternative positions available for restricted duty employee"], quote := "employer should advise the employee of any" }] }],
-    worded := [none, some 0, some 1] }
-
-noncomputable def c_s10_506 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.506»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.506», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "monitor employee medical progress and duty status through periodic reports", quote := "employer may monitor the employee's medical" },
-        { kind := .permission, who := "employer", what := "contact employee physician in writing concerning work limitations and assignments", quote := "employer may also contact the employee's" },
-        { kind := .prohibition, who := "employer", what := "contact employee physician by telephone or personal visit", quote := "employer shall not contact the physician" },
-        { kind := .duty, who := "employer", what := "send copy of physician correspondence and response to OWCP and employee", when := "written contact made with physician", quote := "employer shall send a copy of any" },
-        { kind := .permission, who := "employer", what := "contact employee at reasonable intervals to request periodic medical reports", quote := "employer may also contact the employee at" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_507 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.507»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "", none⟩, rules := [] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "a", some 0⟩, rules := [{ kind := .duty, who := "employer", what := "notify employee in writing immediately of position date of availability", cond := ["employee can perform specific alternative position in agency"], quote := "employer shall notify the employee in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "b", some 1⟩, rules := [{ kind := .duty, who := "employer", what := "advise employee in writing of modified duties, requirements, and availability", cond := ["restricted duties available or existing job modified"], quote := "employer shall advise the employee in writing" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "c", some 2⟩, rules := [{ kind := .duty, who := "employer", what := "provide verbal job offer in writing within two business days", cond := ["job offer made verbally"], quote := "employer must make any job offer in" }] },
-      { loc := ⟨UsLaw.Cfr.T20.«s10.507», "d", some 3⟩, rules := [{ kind := .duty, who := "employer", what := "include duties, physical requirements, and response date in job offer", quote := "offer must include a description of the" },
-        { kind := .duty, who := "employer", what := "send complete copy of job offer to OWCP when sent", quote := "employer must send a complete copy" }] }],
-    worded := [none, some 0, some 1, some 2, some 3] }
-
-noncomputable def c_s10_508 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.508»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.508», "", none⟩, rules := [{ kind := .permission, who := "employer", what := "offer suitable reemployment at former duty station or other location", cond := ["offering reemployment at current residence not practical"], quote := "employer may offer suitable reemployment at" },
-        { kind := .power, who := "OWCP", what := "pay reasonable and necessary relocation expenses", cond := ["job at least 50 miles away", "employee terminated from agency rolls"], quote := "OWCP may pay such relocation expenses" },
-        { kind := .duty, who := "OWCP", what := "notify employee relocation expenses payable upon finding job suitable", quote := "OWCP will notify the employee that relocation" },
-        { kind := .procedure, who := "OWCP", what := "use Federal travel regulations as guide for relocation expense determinations", quote := "OWCP shall use as a guide the" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_509 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.509»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.509», "", none⟩, rules := [{ kind := .effect, who := "employee", what := "elimination of light-duty position in downsizing is not compensable recurrence", refs := [⟨UsLaw.Cfr.T20.«s10.5», "x", some 30⟩], quote := "employee will not be considered to have" },
-        { kind := .power, who := "OWCP", what := "determine wage-earning capacity based on actual light-duty earnings", cond := ["earnings fairly represent capacity", "agency confirms no employment"], quote := "OWCP will determine the employee's wage-earning" }] }],
-    worded := [none] }
-
-noncomputable def c_s10_510 : Coverage :=
-  { sec := UsLaw.Cfr.T20.«s10.510»,
-    items := [
-      { loc := ⟨UsLaw.Cfr.T20.«s10.510», "", none⟩, rules := [{ kind := .effect, who := "light-duty position", what := "forms basis of wage-earning capacity if classified, formally reassigned, conforming", quote := "may form the basis of a loss" },
-        { kind := .effect, who := "employee", what := "assumed engaged in non-competitive makeshift employment absent qualifying light-duty position", quote := "OWCP will assume that the employee was" }] }],
-    worded := [none] }
-
-noncomputable def all : List Coverage := [c_s1_1, c_s1_2, c_s1_3, c_s1_4, c_s1_5, c_s1_6, c_s10_0, c_s10_1, c_s10_10, c_s10_100, c_s10_101, c_s10_102, c_s10_103, c_s10_104, c_s10_105, c_s10_11, c_s10_110, c_s10_111, c_s10_112, c_s10_113, c_s10_115, c_s10_116, c_s10_117, c_s10_118, c_s10_119, c_s10_12, c_s10_120, c_s10_121, c_s10_125, c_s10_126, c_s10_127, c_s10_13, c_s10_15, c_s10_16, c_s10_17, c_s10_18, c_s10_2, c_s10_200, c_s10_205, c_s10_206, c_s10_207, c_s10_210, c_s10_211, c_s10_215, c_s10_216, c_s10_217, c_s10_220, c_s10_221, c_s10_222, c_s10_223, c_s10_224, c_s10_3, c_s10_300, c_s10_301, c_s10_302, c_s10_303, c_s10_304, c_s10_310, c_s10_311, c_s10_312, c_s10_313, c_s10_314, c_s10_315, c_s10_316, c_s10_320, c_s10_321, c_s10_322, c_s10_323, c_s10_324, c_s10_330, c_s10_331, c_s10_332, c_s10_333, c_s10_335, c_s10_336, c_s10_337, c_s10_400, c_s10_401, c_s10_402, c_s10_403, c_s10_404, c_s10_405, c_s10_406, c_s10_410, c_s10_411, c_s10_412, c_s10_413, c_s10_414, c_s10_415, c_s10_416, c_s10_417, c_s10_420, c_s10_421, c_s10_422, c_s10_423, c_s10_424, c_s10_425, c_s10_430, c_s10_431, c_s10_432, c_s10_433, c_s10_434, c_s10_435, c_s10_436, c_s10_437, c_s10_438, c_s10_439, c_s10_440, c_s10_441, c_s10_5, c_s10_500, c_s10_501, c_s10_502, c_s10_503, c_s10_505, c_s10_506, c_s10_507, c_s10_508, c_s10_509, c_s10_510]
+noncomputable def all : List Coverage := [c_p1002_app_Appendix_to_Part_1002, c_p220_app_Appendix_2_to_Part_220, c_p220_app_Appendix_3_to_Part_220, c_p401_app_Appendix_A_to_Part_401, c_p404_app_Appendix_1_to_Subpart_P_of_Part_404, c_p404_app_Appendix_2_to_Subpart_P_of_Part_404, c_p404_app_Appendix_I_to_Subpart_C_of_Part_404, c_p404_app_Appendix_II_to_Subpart_C_of_Part_404, c_p404_app_Appendix_III_to_Subpart_C_of_Part_404, c_p404_app_Appendix_IV_to_Subpart_C_of_Part_404, c_p404_app_Appendix_V_to_Subpart_C_of_Part_404, c_p404_app_Appendix_VI_to_Subpart_C_of_Part_404, c_p404_app_Appendix_VII_to_Subpart_C_of_Part_404, c_p404_app_Appendix_to_Subpart_B_of_Part_404, c_p404_app_Appendixes_to_Subpart_C_of_Part_404, c_p416_app_Appendix_to_Subpart_K_of_Part_416, c_p438_app_Appendix_A_to_Part_438, c_p602_app_Appendix_A_to_Part_602, c_p614_app_Appendix_A_to_Part_614, c_p614_app_Appendix_B_to_Part_614, c_p614_app_Appendix_C_to_Part_614, c_p618_app_Appendix_A_to_Part_618, c_p618_app_Appendix_B_to_Part_618, c_p618_app_Appendix_C_to_Part_618, c_p625_app_Appendix_A_to_Part_625, c_p625_app_Appendix_B_to_Part_625, c_p625_app_Appendix_C_to_Part_625, c_p655_app_Appendix_A_to_Subpart_F_of_Part_655, c_p718_app_Appendix_A_to_Part_718, c_p718_app_Appendix_B_to_Part_718, c_p718_app_Appendix_C_to_Part_718, c_s1_1, c_s1_2, c_s1_3, c_s1_4, c_s1_5, c_s1_6, c_s10_0, c_s10_1, c_s10_10, c_s10_100, c_s10_101, c_s10_102, c_s10_103, c_s10_104, c_s10_105, c_s10_11, c_s10_110, c_s10_111, c_s10_112, c_s10_113, c_s10_115, c_s10_116, c_s10_117, c_s10_118, c_s10_119, c_s10_12, c_s10_120, c_s10_121, c_s10_125, c_s10_126, c_s10_127, c_s10_13, c_s10_15, c_s10_16, c_s10_17, c_s10_18, c_s10_2, c_s10_200, c_s10_205, c_s10_206, c_s10_207, c_s10_210, c_s10_211, c_s10_215, c_s10_216, c_s10_217, c_s10_220, c_s10_221, c_s10_222, c_s10_223, c_s10_224, c_s10_3, c_s10_300, c_s10_301, c_s10_302, c_s10_303, c_s10_304, c_s10_310, c_s10_311, c_s10_312, c_s10_313, c_s10_314, c_s10_315, c_s10_316, c_s10_320, c_s10_321, c_s10_322, c_s10_323, c_s10_324, c_s10_330, c_s10_331, c_s10_332, c_s10_333, c_s10_335, c_s10_336, c_s10_337, c_s10_400, c_s10_401, c_s10_402, c_s10_403, c_s10_404, c_s10_405, c_s10_406, c_s10_410, c_s10_411, c_s10_412, c_s10_413, c_s10_414, c_s10_415]
 /-- Every rule sits on a subdivision that exists, every place it cites exists, and every subdivision with words is accounted for (one theorem per group of about 300 items: the kernel's memory is per declaration). -/
-theorem ok0 : [c_s1_1, c_s1_2, c_s1_3, c_s1_4, c_s1_5, c_s1_6, c_s10_0, c_s10_1, c_s10_10, c_s10_100, c_s10_101, c_s10_102, c_s10_103, c_s10_104, c_s10_105, c_s10_11, c_s10_110, c_s10_111, c_s10_112, c_s10_113, c_s10_115, c_s10_116, c_s10_117, c_s10_118, c_s10_119, c_s10_12, c_s10_120, c_s10_121, c_s10_125, c_s10_126, c_s10_127, c_s10_13, c_s10_15, c_s10_16, c_s10_17, c_s10_18, c_s10_2, c_s10_200, c_s10_205, c_s10_206, c_s10_207, c_s10_210, c_s10_211, c_s10_215, c_s10_216, c_s10_217, c_s10_220, c_s10_221, c_s10_222, c_s10_223, c_s10_224, c_s10_3, c_s10_300, c_s10_301, c_s10_302, c_s10_303, c_s10_304, c_s10_310, c_s10_311, c_s10_312, c_s10_313, c_s10_314, c_s10_315, c_s10_316, c_s10_320, c_s10_321, c_s10_322, c_s10_323, c_s10_324, c_s10_330, c_s10_331, c_s10_332, c_s10_333, c_s10_335, c_s10_336, c_s10_337, c_s10_400, c_s10_401, c_s10_402, c_s10_403, c_s10_404, c_s10_405, c_s10_406, c_s10_410, c_s10_411, c_s10_412, c_s10_413, c_s10_414, c_s10_415, c_s10_416, c_s10_417, c_s10_420, c_s10_421, c_s10_422, c_s10_423, c_s10_424, c_s10_425, c_s10_430].all (fun c => c.ok && c.complete) = true := by decide +kernel
-theorem ok1 : [c_s10_431, c_s10_432, c_s10_433, c_s10_434, c_s10_435, c_s10_436, c_s10_437, c_s10_438, c_s10_439, c_s10_440, c_s10_441, c_s10_5, c_s10_500, c_s10_501, c_s10_502, c_s10_503, c_s10_505, c_s10_506, c_s10_507, c_s10_508, c_s10_509, c_s10_510].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok0 : [c_p1002_app_Appendix_to_Part_1002, c_p220_app_Appendix_2_to_Part_220, c_p220_app_Appendix_3_to_Part_220, c_p401_app_Appendix_A_to_Part_401, c_p404_app_Appendix_1_to_Subpart_P_of_Part_404, c_p404_app_Appendix_2_to_Subpart_P_of_Part_404, c_p404_app_Appendix_I_to_Subpart_C_of_Part_404, c_p404_app_Appendix_II_to_Subpart_C_of_Part_404, c_p404_app_Appendix_III_to_Subpart_C_of_Part_404, c_p404_app_Appendix_IV_to_Subpart_C_of_Part_404, c_p404_app_Appendix_V_to_Subpart_C_of_Part_404, c_p404_app_Appendix_VI_to_Subpart_C_of_Part_404, c_p404_app_Appendix_VII_to_Subpart_C_of_Part_404, c_p404_app_Appendix_to_Subpart_B_of_Part_404, c_p404_app_Appendixes_to_Subpart_C_of_Part_404, c_p416_app_Appendix_to_Subpart_K_of_Part_416, c_p438_app_Appendix_A_to_Part_438, c_p602_app_Appendix_A_to_Part_602, c_p614_app_Appendix_A_to_Part_614, c_p614_app_Appendix_B_to_Part_614, c_p614_app_Appendix_C_to_Part_614, c_p618_app_Appendix_A_to_Part_618, c_p618_app_Appendix_B_to_Part_618, c_p618_app_Appendix_C_to_Part_618, c_p625_app_Appendix_A_to_Part_625, c_p625_app_Appendix_B_to_Part_625, c_p625_app_Appendix_C_to_Part_625, c_p655_app_Appendix_A_to_Subpart_F_of_Part_655, c_p718_app_Appendix_A_to_Part_718, c_p718_app_Appendix_B_to_Part_718, c_p718_app_Appendix_C_to_Part_718].all (fun c => c.ok && c.complete) = true := by decide +kernel
+theorem ok1 : [c_s1_1, c_s1_2, c_s1_3, c_s1_4, c_s1_5, c_s1_6, c_s10_0, c_s10_1, c_s10_10, c_s10_100, c_s10_101, c_s10_102, c_s10_103, c_s10_104, c_s10_105, c_s10_11, c_s10_110, c_s10_111, c_s10_112, c_s10_113, c_s10_115, c_s10_116, c_s10_117, c_s10_118, c_s10_119, c_s10_12, c_s10_120, c_s10_121, c_s10_125, c_s10_126, c_s10_127, c_s10_13, c_s10_15, c_s10_16, c_s10_17, c_s10_18, c_s10_2, c_s10_200, c_s10_205, c_s10_206, c_s10_207, c_s10_210, c_s10_211, c_s10_215, c_s10_216, c_s10_217, c_s10_220, c_s10_221, c_s10_222, c_s10_223, c_s10_224, c_s10_3, c_s10_300, c_s10_301, c_s10_302, c_s10_303, c_s10_304, c_s10_310, c_s10_311, c_s10_312, c_s10_313, c_s10_314, c_s10_315, c_s10_316, c_s10_320, c_s10_321, c_s10_322, c_s10_323, c_s10_324, c_s10_330, c_s10_331, c_s10_332, c_s10_333, c_s10_335, c_s10_336, c_s10_337, c_s10_400, c_s10_401, c_s10_402, c_s10_403, c_s10_404, c_s10_405, c_s10_406, c_s10_410, c_s10_411, c_s10_412, c_s10_413, c_s10_414, c_s10_415].all (fun c => c.ok && c.complete) = true := by decide +kernel
 
 end UsLaw.Rules.Cfr.T20.N0

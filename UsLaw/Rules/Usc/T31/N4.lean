@@ -1,8 +1,10 @@
 import UsLaw.Kernel.Norm
 import UsLaw.Usc.T14.S0
+import UsLaw.Usc.T14.S1
 import UsLaw.Usc.T18.S0
 import UsLaw.Usc.T18.S1
-import UsLaw.Usc.T18.S2
+import UsLaw.Usc.T18.S4
+import UsLaw.Usc.T19.S0
 import UsLaw.Usc.T19.S1
 import UsLaw.Usc.T31.S0
 import UsLaw.Usc.T31.S1
@@ -94,7 +96,7 @@ noncomputable def c_s9703 : Coverage :=
 noncomputable def c_s9704 : Coverage :=
   { sec := UsLaw.Usc.T31.«s9704»,
     items := [
-      { loc := ⟨UsLaw.Usc.T31.«s9704», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the Office of Management and Budget", what := "designate not less than five agencies as pilot projects", when := "for fiscal years 1995 and 1996", amt := ">= 5 agencies", quote := "shall designate not less than five agencies" }] },
+      { loc := ⟨UsLaw.Usc.T31.«s9704», "a", some 0⟩, rules := [{ kind := .duty, who := "Director of the Office of Management and Budget", what := "designate not less than five agencies as pilot projects", when := "for fiscal years 1995 and 1996", amt := ">= 5 agencies", refs := [⟨UsLaw.Usc.T31.«s1118», "", none⟩], quote := "shall designate not less than five agencies" }] },
       { loc := ⟨UsLaw.Usc.T31.«s9704», "b", some 1⟩, rules := [{ kind := .duty, who := "designated agency", what := "include proposed waivers in accordance with section 9703 in pilot projects", refs := [⟨UsLaw.Usc.T31.«s9703», "", none⟩], quote := "Pilot projects in the designated agencies shall" }] },
       { loc := ⟨UsLaw.Usc.T31.«s9704», "c", some 2⟩, rules := [{ kind := .effect, who := "definition", what := "definitions under section 1115(f) apply to this section", refs := [⟨UsLaw.Usc.T31.«s1115», "f", some 49⟩], quote := "For purposes of this section the definitions" }] }],
     worded := [some 0, some 1, some 2] }

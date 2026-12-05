@@ -1,51 +1,46 @@
 import UsLaw.Kernel.Fault
-import UsLaw.Cfr.T2.S1
-import UsLaw.Cfr.T2.S3
-import UsLaw.Cfr.T20.S12
+import UsLaw.Cfr.T2.A0
+import UsLaw.Cfr.T20.S13
 import UsLaw.Cfr.T20.S9
-import UsLaw.Cfr.T21.S1
-import UsLaw.Cfr.T26.S2
-import UsLaw.Cfr.T29.S15
-import UsLaw.Cfr.T29.S19
-import UsLaw.Cfr.T32.S0
-import UsLaw.Cfr.T34.S1
-import UsLaw.Cfr.T41.S4
-import UsLaw.Cfr.T41.S6
-import UsLaw.Cfr.T42.S1
+import UsLaw.Cfr.T21.S6
+import UsLaw.Cfr.T21.S9
+import UsLaw.Cfr.T26.S3
+import UsLaw.Cfr.T29.S4
+import UsLaw.Cfr.T29.S8
+import UsLaw.Cfr.T32.S6
+import UsLaw.Cfr.T34.S9
+import UsLaw.Cfr.T41.S3
+import UsLaw.Cfr.T41.S5
+import UsLaw.Cfr.T42.S11
+import UsLaw.Cfr.T42.S12
 import UsLaw.Cfr.T42.S14
-import UsLaw.Cfr.T42.S15
-import UsLaw.Cfr.T42.S17
-import UsLaw.Cfr.T42.S2
-import UsLaw.Cfr.T42.S4
+import UsLaw.Cfr.T42.S19
+import UsLaw.Cfr.T42.S20
+import UsLaw.Cfr.T42.S21
+import UsLaw.Cfr.T42.S22
+import UsLaw.Cfr.T42.S23
 import UsLaw.Cfr.T43.S10
-import UsLaw.Cfr.T43.S13
-import UsLaw.Cfr.T43.S14
-import UsLaw.Cfr.T43.S15
+import UsLaw.Cfr.T43.S11
+import UsLaw.Cfr.T43.S12
 import UsLaw.Cfr.T43.S17
-import UsLaw.Cfr.T43.S8
+import UsLaw.Cfr.T43.S3
+import UsLaw.Cfr.T43.S6
+import UsLaw.Cfr.T44.S0
 import UsLaw.Cfr.T44.S1
-import UsLaw.Cfr.T44.S2
 import UsLaw.Cfr.T45.S0
 import UsLaw.Cfr.T45.S1
 import UsLaw.Cfr.T45.S11
-import UsLaw.Cfr.T45.S12
 import UsLaw.Cfr.T45.S13
 import UsLaw.Cfr.T45.S14
-import UsLaw.Cfr.T45.S18
-import UsLaw.Cfr.T45.S8
-import UsLaw.Cfr.T45.S9
-import UsLaw.Cfr.T48.S18
-import UsLaw.Cfr.T48.S37
+import UsLaw.Cfr.T45.S15
+import UsLaw.Cfr.T45.S16
+import UsLaw.Cfr.T45.S3
+import UsLaw.Cfr.T48.S21
+import UsLaw.Cfr.T48.S22
 
 namespace UsLaw.Faults.Cfr.WrongReference.F51
 open UsLaw
 
-/-- /us/cfr/t43/s3584.3: 43 CFR part 3530 was removed and consolidated into 43 CFR part 3500. -/
-noncomputable def f_63bb47df6d10 : Fault := { id := "63bb47df6d10", kind := .wrongReference, site := ⟨UsLaw.Cfr.T43.«s3584.3», "", none⟩, words := "parts 3500, 3510, 3520, 3530, 3540, 3550 and 3560 of this title", evidence := .reading "parts 3500, 3510, 3520, 3530, 3540, 3550 and 3560 of this title" "43 CFR part 3530 was removed and consolidated into 43 CFR part 3500.", note := "43 CFR part 3530 was removed and consolidated into 43 CFR part 3500." }
-/-- /us/cfr/t43/s3585.2-1: 43 CFR part 3530 was removed and consolidated into 43 CFR part 3500. -/
-noncomputable def f_7c75afd84c69 : Fault := { id := "7c75afd84c69", kind := .wrongReference, site := ⟨UsLaw.Cfr.T43.«s3585.2-1», "", none⟩, words := "parts 3500, 3510, 3520, 3530, 3540 and 3550 of this title", evidence := .reading "parts 3500, 3510, 3520, 3530, 3540 and 3550 of this title" "43 CFR part 3530 was removed and consolidated into 43 CFR part 3500.", note := "43 CFR part 3530 was removed and consolidated into 43 CFR part 3500." }
-/-- /us/cfr/t43/s3582.1-1: 43 CFR part 3540 was removed and consolidated into 43 CFR part 3500. -/
-noncomputable def f_fb0ceaf246ae : Fault := { id := "fb0ceaf246ae", kind := .wrongReference, site := ⟨UsLaw.Cfr.T43.«s3582.1-1», "", none⟩, words := "parts 3500, 3510, 3520, 3530, 3540 and 3550 of this title", evidence := .reading "parts 3500, 3510, 3520, 3530, 3540 and 3550 of this title" "43 CFR part 3540 was removed and consolidated into 43 CFR part 3500.", note := "43 CFR part 3540 was removed and consolidated into 43 CFR part 3500." }
 /-- /us/cfr/t43/s3583.1-1: 43 CFR part 3540 was removed and consolidated into 43 CFR part 3500. -/
 noncomputable def f_5923da134ea8 : Fault := { id := "5923da134ea8", kind := .wrongReference, site := ⟨UsLaw.Cfr.T43.«s3583.1-1», "", none⟩, words := "parts 3500, 3510, 3520, 3530, 3540 and 3550 of this title", evidence := .reading "parts 3500, 3510, 3520, 3530, 3540 and 3550 of this title" "43 CFR part 3540 was removed and consolidated into 43 CFR part 3500.", note := "43 CFR part 3540 was removed and consolidated into 43 CFR part 3500." }
 /-- /us/cfr/t43/s3584.3: 43 CFR part 3540 was removed and consolidated into 43 CFR part 3500. -/
@@ -136,8 +131,8 @@ noncomputable def f_07c59ca7a168 : Fault := { id := "07c59ca7a168", kind := .wro
 noncomputable def f_281bb6fc01fd : Fault := { id := "281bb6fc01fd", kind := .wrongReference, site := ⟨UsLaw.Cfr.T29.«s1956.10», "g", some 11⟩, words := "45 CFR part 70", evidence := .reading "45 CFR part 70" "45 CFR part 70 was transferred to 5 CFR part 900, subpart F.", note := "45 CFR part 70 was transferred to 5 CFR part 900, subpart F." }
 /-- /us/cfr/t45/s80.12/a: 45 CFR part 70 was transferred to 5 CFR part 900, subpart F. -/
 noncomputable def f_7c18bf05fcb9 : Fault := { id := "7c18bf05fcb9", kind := .wrongReference, site := ⟨UsLaw.Cfr.T45.«s80.12», "a", some 0⟩, words := "45 CFR part 70", evidence := .reading "45 CFR part 70" "45 CFR part 70 was transferred to 5 CFR part 900, subpart F.", note := "45 CFR part 70 was transferred to 5 CFR part 900, subpart F." }
-/-- /us/cfr/t26/s1.188-1/ii/d/G: 45 CFR Part 71 no longer exists. -/
-noncomputable def f_3bf00f7dd101 : Fault := { id := "3bf00f7dd101", kind := .wrongReference, site := ⟨UsLaw.Cfr.T26.«s1.188-1», "ii/d/G", some 15⟩, words := "Part 71 of title 45", evidence := .reading "Part 71 of title 45" "45 CFR Part 71 no longer exists.", note := "45 CFR Part 71 no longer exists." }
+/-- /us/cfr/t26/s1.188-1/d/4/iii: 45 CFR Part 71 no longer exists. -/
+noncomputable def f_b9cd8ef7636f : Fault := { id := "b9cd8ef7636f", kind := .wrongReference, site := ⟨UsLaw.Cfr.T26.«s1.188-1», "d/4/iii", some 48⟩, words := "Part 71 of title 45", evidence := .reading "Part 71 of title 45" "45 CFR Part 71 no longer exists.", note := "45 CFR Part 71 no longer exists." }
 /-- /us/cfr/t21/s19.5/b: 45 CFR part 73a was removed and no longer exists. -/
 noncomputable def f_b3f9938421d0 : Fault := { id := "b3f9938421d0", kind := .wrongReference, site := ⟨UsLaw.Cfr.T21.«s19.5», "b", some 1⟩, words := "45 CFR part 73a", evidence := .reading "45 CFR part 73a" "45 CFR part 73a was removed and no longer exists.", note := "45 CFR part 73a was removed and no longer exists." }
 /-- /us/cfr/t20/s641.847/b/4: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
@@ -148,16 +143,16 @@ noncomputable def f_17f8d903fada : Fault := { id := "17f8d903fada", kind := .wro
 noncomputable def f_efa0b3488031 : Fault := { id := "efa0b3488031", kind := .wrongReference, site := ⟨UsLaw.Cfr.T41.«s105-72.307», "", none⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
 /-- /us/cfr/t42/s86.16/a: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
 noncomputable def f_b9b8157123bd : Fault := { id := "b9b8157123bd", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s86.16», "a", some 0⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
-/-- /us/cfr/t42/s86.18/c/iii: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
-noncomputable def f_55db569e5a82 : Fault := { id := "55db569e5a82", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s86.18», "c/iii", some 5⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
+/-- /us/cfr/t42/s86.18/c/2/iii: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
+noncomputable def f_ba276a1b23a6 : Fault := { id := "ba276a1b23a6", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s86.18», "c/2/iii", some 7⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
 /-- /us/cfr/t42/s86.21: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
 noncomputable def f_1b58b9ac1619 : Fault := { id := "1b58b9ac1619", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s86.21», "", none⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
 /-- /us/cfr/t42/s87.8: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
 noncomputable def f_a4a4f52aaa15 : Fault := { id := "a4a4f52aaa15", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s87.8», "", none⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
 /-- /us/cfr/t42/s87.9: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
 noncomputable def f_36dded978cf0 : Fault := { id := "36dded978cf0", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s87.9», "", none⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
-/-- /us/cfr/t44/s206.171/ii/ix: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
-noncomputable def f_4f027e28bf37 : Fault := { id := "4f027e28bf37", kind := .wrongReference, site := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ix", some 91⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
+/-- /us/cfr/t44/s206.171/j/2: 45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200. -/
+noncomputable def f_ace6e16a3108 : Fault := { id := "ace6e16a3108", kind := .wrongReference, site := ⟨UsLaw.Cfr.T44.«s206.171», "j/2", some 108⟩, words := "45 CFR part 74", evidence := .reading "45 CFR part 74" "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200.", note := "45 CFR part 74 was removed and superseded by 45 CFR part 75 and 2 CFR part 200." }
 /-- /us/cfr/t2/p1128/app-Appendix-C-to-Part-1128: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
 noncomputable def f_fc64d92612c4 : Fault := { id := "fc64d92612c4", kind := .wrongReference, site := ⟨UsLaw.Cfr.T2.«p1128/app-Appendix-C-to-Part-1128», "", none⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
 /-- /us/cfr/t2/p200/app-Appendix-IX-to-Part-200: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
@@ -178,8 +173,8 @@ noncomputable def f_9be736767656 : Fault := { id := "9be736767656", kind := .wro
 noncomputable def f_f502ef608bdb : Fault := { id := "f502ef608bdb", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s56.108», "b/7", some 11⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
 /-- /us/cfr/t42/s87.9: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
 noncomputable def f_52c91d7b2b08 : Fault := { id := "52c91d7b2b08", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s87.9», "", none⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
-/-- /us/cfr/t44/s206.171/ii/ix: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
-noncomputable def f_5612d67605b8 : Fault := { id := "5612d67605b8", kind := .wrongReference, site := ⟨UsLaw.Cfr.T44.«s206.171», "ii/ix", some 91⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
+/-- /us/cfr/t44/s206.171/j/2: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
+noncomputable def f_9d576458d780 : Fault := { id := "9d576458d780", kind := .wrongReference, site := ⟨UsLaw.Cfr.T44.«s206.171», "j/2", some 108⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
 /-- /us/cfr/t45/s1321.9/c/2/xv/D: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
 noncomputable def f_5a692bdfe4a9 : Fault := { id := "5a692bdfe4a9", kind := .wrongReference, site := ⟨UsLaw.Cfr.T45.«s1321.9», "c/2/xv/D", some 157⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
 /-- /us/cfr/t45/s1321.9/c/2/xv/E: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
@@ -187,7 +182,7 @@ noncomputable def f_628e7622bbab : Fault := { id := "628e7622bbab", kind := .wro
 /-- /us/cfr/t45/s1325.9/a/3: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
 noncomputable def f_3421a4ea6d78 : Fault := { id := "3421a4ea6d78", kind := .wrongReference, site := ⟨UsLaw.Cfr.T45.«s1325.9», "a/3", some 3⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
 /-- /us/cfr/t45/s1325.9/d: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
-noncomputable def f_8147e5cc6b86 : Fault := { id := "8147e5cc6b86", kind := .wrongReference, site := ⟨UsLaw.Cfr.T45.«s1325.9», "d", some 12⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
+noncomputable def f_8147e5cc6b86 : Fault := { id := "8147e5cc6b86", kind := .wrongReference, site := ⟨UsLaw.Cfr.T45.«s1325.9», "d", some 13⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
 /-- /us/cfr/t45/s1326.23/b: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
 noncomputable def f_63e0738285b8 : Fault := { id := "63e0738285b8", kind := .wrongReference, site := ⟨UsLaw.Cfr.T45.«s1326.23», "b", some 3⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
 /-- /us/cfr/t45/s1329.12/c: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
@@ -204,8 +199,8 @@ noncomputable def f_526d25d65fbb : Fault := { id := "526d25d65fbb", kind := .wro
 noncomputable def f_c3b2af341f56 : Fault := { id := "c3b2af341f56", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s316.307», "a/1", some 1⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
 /-- /us/cfr/t48/s3416.307/a: 45 CFR part 75 was removed and replaced by 2 CFR part 300. -/
 noncomputable def f_84dfd3887098 : Fault := { id := "84dfd3887098", kind := .wrongReference, site := ⟨UsLaw.Cfr.T48.«s3416.307», "a", some 0⟩, words := "45 CFR part 75", evidence := .reading "45 CFR part 75" "45 CFR part 75 was removed and replaced by 2 CFR part 300.", note := "45 CFR part 75 was removed and replaced by 2 CFR part 300." }
-/-- /us/cfr/t42/s424.205/d/iv: 45 CFR part 76 was removed and relocated to 2 CFR part 376. -/
-noncomputable def f_d67f4f02bee4 : Fault := { id := "d67f4f02bee4", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s424.205», "d/iv", some 45⟩, words := "45 CFR part 76", evidence := .reading "45 CFR part 76" "45 CFR part 76 was removed and relocated to 2 CFR part 376.", note := "45 CFR part 76 was removed and relocated to 2 CFR part 376." }
+/-- /us/cfr/t42/s424.205/d/1/iv: 45 CFR part 76 was removed and relocated to 2 CFR part 376. -/
+noncomputable def f_57069b270d2f : Fault := { id := "57069b270d2f", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s424.205», "d/1/iv", some 46⟩, words := "45 CFR part 76", evidence := .reading "45 CFR part 76" "45 CFR part 76 was removed and relocated to 2 CFR part 376.", note := "45 CFR part 76 was removed and relocated to 2 CFR part 376." }
 /-- /us/cfr/t42/s424.516/a/3/ii: 45 CFR part 76 was removed and relocated to 2 CFR part 376. -/
 noncomputable def f_7578a2a54876 : Fault := { id := "7578a2a54876", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s424.516», "a/3/ii", some 5⟩, words := "45 CFR part 76", evidence := .reading "45 CFR part 76" "45 CFR part 76 was removed and relocated to 2 CFR part 376.", note := "45 CFR part 76 was removed and relocated to 2 CFR part 376." }
 /-- /us/cfr/t42/s424.535/a/2/i/B: 45 CFR part 76 was removed and relocated to 2 CFR part 376. -/
@@ -240,18 +235,24 @@ noncomputable def f_11bee1534a9d : Fault := { id := "11bee1534a9d", kind := .wro
 noncomputable def f_d8881dd00fa8 : Fault := { id := "d8881dd00fa8", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s63a.11», "", none⟩, words := "45 CFR part 76", evidence := .reading "45 CFR part 76" "45 CFR part 76 was removed and relocated to 2 CFR part 376.", note := "45 CFR part 76 was removed and relocated to 2 CFR part 376." }
 /-- /us/cfr/t42/s64.9: 45 CFR part 76 was removed and relocated to 2 CFR part 376. -/
 noncomputable def f_a825edd927ef : Fault := { id := "a825edd927ef", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s64.9», "", none⟩, words := "45 CFR part 76", evidence := .reading "45 CFR part 76" "45 CFR part 76 was removed and relocated to 2 CFR part 376.", note := "45 CFR part 76 was removed and relocated to 2 CFR part 376." }
+/-- /us/cfr/t42/s65.8: 45 CFR part 76 was removed and relocated to 2 CFR part 376. -/
+noncomputable def f_208c047fbbde : Fault := { id := "208c047fbbde", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s65.8», "", none⟩, words := "45 CFR part 76", evidence := .reading "45 CFR part 76" "45 CFR part 76 was removed and relocated to 2 CFR part 376.", note := "45 CFR part 76 was removed and relocated to 2 CFR part 376." }
+/-- /us/cfr/t42/s65a.11: 45 CFR part 76 was removed and relocated to 2 CFR part 376. -/
+noncomputable def f_e939460ad788 : Fault := { id := "e939460ad788", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s65a.11», "", none⟩, words := "45 CFR part 76", evidence := .reading "45 CFR part 76" "45 CFR part 76 was removed and relocated to 2 CFR part 376.", note := "45 CFR part 76 was removed and relocated to 2 CFR part 376." }
+/-- /us/cfr/t42/s66.112: 45 CFR part 76 was removed and relocated to 2 CFR part 376. -/
+noncomputable def f_89505e5fe823 : Fault := { id := "89505e5fe823", kind := .wrongReference, site := ⟨UsLaw.Cfr.T42.«s66.112», "", none⟩, words := "45 CFR part 76", evidence := .reading "45 CFR part 76" "45 CFR part 76 was removed and relocated to 2 CFR part 376.", note := "45 CFR part 76 was removed and relocated to 2 CFR part 376." }
 
 /-- Every fault in this file sits on an existing provision, and its evidence checks. -/
-theorem ok0 : [f_63bb47df6d10, f_7c75afd84c69, f_fb0ceaf246ae, f_5923da134ea8, f_f91ac1332b35, f_d2d1d26b6888, f_0bdf5f135415, f_23ac79981ea4, f_f201c3f55832, f_52f1e58978e3].all Fault.ok = true := by decide +kernel
-theorem ok1 : [f_48734ada6b36, f_99cdf923a184, f_973abebd07fe, f_05ee846bc59f, f_a678a07db19e, f_087610f7e2dc, f_564d36b84118, f_4aad823d356a, f_76ee8d10c0ba, f_2f48ffd1e193].all Fault.ok = true := by decide +kernel
-theorem ok2 : [f_eaf5b4e89b9e, f_8302f006abe1, f_0a9854841c54, f_1c686c4d301e, f_d7bb7e9b77b6, f_f786420cb3ad, f_1cdd9ef45e68, f_96ace1b64dc8, f_cbbf15634b11, f_46149f63b05f].all Fault.ok = true := by decide +kernel
-theorem ok3 : [f_4704143f3eee, f_29678b712d6a, f_cfcf3ae854fa, f_1ffe9f065dd6, f_1c06d02b2273, f_d2738fefa4e6, f_2a6e5780efd3, f_3cef27197244, f_8cbdda746960, f_a891cac2f15a].all Fault.ok = true := by decide +kernel
-theorem ok4 : [f_aa1884e94fb3, f_a9c14f4ee2ee, f_8edd52401738, f_bbf5fabd66a3, f_46e9b7c66151, f_07c59ca7a168, f_281bb6fc01fd, f_7c18bf05fcb9, f_3bf00f7dd101, f_b3f9938421d0].all Fault.ok = true := by decide +kernel
-theorem ok5 : [f_36a3437e74fa, f_17f8d903fada, f_efa0b3488031, f_b9b8157123bd, f_55db569e5a82, f_1b58b9ac1619, f_a4a4f52aaa15, f_36dded978cf0, f_4f027e28bf37, f_fc64d92612c4].all Fault.ok = true := by decide +kernel
-theorem ok6 : [f_d595a5f8eabf, f_9af9d3d17368, f_8c006971c342, f_2fb89c8ab6f8, f_cd6f217ddb6a, f_422f369859ef, f_9be736767656, f_f502ef608bdb, f_52c91d7b2b08, f_5612d67605b8].all Fault.ok = true := by decide +kernel
-theorem ok7 : [f_5a692bdfe4a9, f_628e7622bbab, f_3421a4ea6d78, f_8147e5cc6b86, f_63e0738285b8, f_f2e2b2fe434c, f_4e499c82b113, f_4befbfc00009, f_16e58277b115, f_526d25d65fbb].all Fault.ok = true := by decide +kernel
-theorem ok8 : [f_c3b2af341f56, f_84dfd3887098, f_d67f4f02bee4, f_7578a2a54876, f_007cc098b865, f_3bf47191d878, f_11a8b401643a, f_451895e00dc1, f_b0507d54bb74, f_f476236b6ea3].all Fault.ok = true := by decide +kernel
-theorem ok9 : [f_83b9ec460abc, f_84c8ff28ded4, f_ea550d6a8ddb, f_f737ea28cab8, f_af307726d980, f_2649957a4c08, f_fd7c0e6a3eec, f_11bee1534a9d, f_d8881dd00fa8, f_a825edd927ef].all Fault.ok = true := by decide +kernel
-noncomputable def all : List Fault := [f_63bb47df6d10, f_7c75afd84c69, f_fb0ceaf246ae, f_5923da134ea8, f_f91ac1332b35, f_d2d1d26b6888, f_0bdf5f135415, f_23ac79981ea4, f_f201c3f55832, f_52f1e58978e3, f_48734ada6b36, f_99cdf923a184, f_973abebd07fe, f_05ee846bc59f, f_a678a07db19e, f_087610f7e2dc, f_564d36b84118, f_4aad823d356a, f_76ee8d10c0ba, f_2f48ffd1e193, f_eaf5b4e89b9e, f_8302f006abe1, f_0a9854841c54, f_1c686c4d301e, f_d7bb7e9b77b6, f_f786420cb3ad, f_1cdd9ef45e68, f_96ace1b64dc8, f_cbbf15634b11, f_46149f63b05f, f_4704143f3eee, f_29678b712d6a, f_cfcf3ae854fa, f_1ffe9f065dd6, f_1c06d02b2273, f_d2738fefa4e6, f_2a6e5780efd3, f_3cef27197244, f_8cbdda746960, f_a891cac2f15a, f_aa1884e94fb3, f_a9c14f4ee2ee, f_8edd52401738, f_bbf5fabd66a3, f_46e9b7c66151, f_07c59ca7a168, f_281bb6fc01fd, f_7c18bf05fcb9, f_3bf00f7dd101, f_b3f9938421d0, f_36a3437e74fa, f_17f8d903fada, f_efa0b3488031, f_b9b8157123bd, f_55db569e5a82, f_1b58b9ac1619, f_a4a4f52aaa15, f_36dded978cf0, f_4f027e28bf37, f_fc64d92612c4, f_d595a5f8eabf, f_9af9d3d17368, f_8c006971c342, f_2fb89c8ab6f8, f_cd6f217ddb6a, f_422f369859ef, f_9be736767656, f_f502ef608bdb, f_52c91d7b2b08, f_5612d67605b8, f_5a692bdfe4a9, f_628e7622bbab, f_3421a4ea6d78, f_8147e5cc6b86, f_63e0738285b8, f_f2e2b2fe434c, f_4e499c82b113, f_4befbfc00009, f_16e58277b115, f_526d25d65fbb, f_c3b2af341f56, f_84dfd3887098, f_d67f4f02bee4, f_7578a2a54876, f_007cc098b865, f_3bf47191d878, f_11a8b401643a, f_451895e00dc1, f_b0507d54bb74, f_f476236b6ea3, f_83b9ec460abc, f_84c8ff28ded4, f_ea550d6a8ddb, f_f737ea28cab8, f_af307726d980, f_2649957a4c08, f_fd7c0e6a3eec, f_11bee1534a9d, f_d8881dd00fa8, f_a825edd927ef]
+theorem ok0 : [f_5923da134ea8, f_f91ac1332b35, f_d2d1d26b6888, f_0bdf5f135415, f_23ac79981ea4, f_f201c3f55832, f_52f1e58978e3, f_48734ada6b36, f_99cdf923a184, f_973abebd07fe].all Fault.ok = true := by decide +kernel
+theorem ok1 : [f_05ee846bc59f, f_a678a07db19e, f_087610f7e2dc, f_564d36b84118, f_4aad823d356a, f_76ee8d10c0ba, f_2f48ffd1e193, f_eaf5b4e89b9e, f_8302f006abe1, f_0a9854841c54].all Fault.ok = true := by decide +kernel
+theorem ok2 : [f_1c686c4d301e, f_d7bb7e9b77b6, f_f786420cb3ad, f_1cdd9ef45e68, f_96ace1b64dc8, f_cbbf15634b11, f_46149f63b05f, f_4704143f3eee, f_29678b712d6a, f_cfcf3ae854fa].all Fault.ok = true := by decide +kernel
+theorem ok3 : [f_1ffe9f065dd6, f_1c06d02b2273, f_d2738fefa4e6, f_2a6e5780efd3, f_3cef27197244, f_8cbdda746960, f_a891cac2f15a, f_aa1884e94fb3, f_a9c14f4ee2ee, f_8edd52401738].all Fault.ok = true := by decide +kernel
+theorem ok4 : [f_bbf5fabd66a3, f_46e9b7c66151, f_07c59ca7a168, f_281bb6fc01fd, f_7c18bf05fcb9, f_b9cd8ef7636f, f_b3f9938421d0, f_36a3437e74fa, f_17f8d903fada, f_efa0b3488031].all Fault.ok = true := by decide +kernel
+theorem ok5 : [f_b9b8157123bd, f_ba276a1b23a6, f_1b58b9ac1619, f_a4a4f52aaa15, f_36dded978cf0, f_ace6e16a3108, f_fc64d92612c4, f_d595a5f8eabf, f_9af9d3d17368, f_8c006971c342].all Fault.ok = true := by decide +kernel
+theorem ok6 : [f_2fb89c8ab6f8, f_cd6f217ddb6a, f_422f369859ef, f_9be736767656, f_f502ef608bdb, f_52c91d7b2b08, f_9d576458d780, f_5a692bdfe4a9, f_628e7622bbab, f_3421a4ea6d78].all Fault.ok = true := by decide +kernel
+theorem ok7 : [f_8147e5cc6b86, f_63e0738285b8, f_f2e2b2fe434c, f_4e499c82b113, f_4befbfc00009, f_16e58277b115, f_526d25d65fbb, f_c3b2af341f56, f_84dfd3887098, f_57069b270d2f].all Fault.ok = true := by decide +kernel
+theorem ok8 : [f_7578a2a54876, f_007cc098b865, f_3bf47191d878, f_11a8b401643a, f_451895e00dc1, f_b0507d54bb74, f_f476236b6ea3, f_83b9ec460abc, f_84c8ff28ded4, f_ea550d6a8ddb].all Fault.ok = true := by decide +kernel
+theorem ok9 : [f_f737ea28cab8, f_af307726d980, f_2649957a4c08, f_fd7c0e6a3eec, f_11bee1534a9d, f_d8881dd00fa8, f_a825edd927ef, f_208c047fbbde, f_e939460ad788, f_89505e5fe823].all Fault.ok = true := by decide +kernel
+noncomputable def all : List Fault := [f_5923da134ea8, f_f91ac1332b35, f_d2d1d26b6888, f_0bdf5f135415, f_23ac79981ea4, f_f201c3f55832, f_52f1e58978e3, f_48734ada6b36, f_99cdf923a184, f_973abebd07fe, f_05ee846bc59f, f_a678a07db19e, f_087610f7e2dc, f_564d36b84118, f_4aad823d356a, f_76ee8d10c0ba, f_2f48ffd1e193, f_eaf5b4e89b9e, f_8302f006abe1, f_0a9854841c54, f_1c686c4d301e, f_d7bb7e9b77b6, f_f786420cb3ad, f_1cdd9ef45e68, f_96ace1b64dc8, f_cbbf15634b11, f_46149f63b05f, f_4704143f3eee, f_29678b712d6a, f_cfcf3ae854fa, f_1ffe9f065dd6, f_1c06d02b2273, f_d2738fefa4e6, f_2a6e5780efd3, f_3cef27197244, f_8cbdda746960, f_a891cac2f15a, f_aa1884e94fb3, f_a9c14f4ee2ee, f_8edd52401738, f_bbf5fabd66a3, f_46e9b7c66151, f_07c59ca7a168, f_281bb6fc01fd, f_7c18bf05fcb9, f_b9cd8ef7636f, f_b3f9938421d0, f_36a3437e74fa, f_17f8d903fada, f_efa0b3488031, f_b9b8157123bd, f_ba276a1b23a6, f_1b58b9ac1619, f_a4a4f52aaa15, f_36dded978cf0, f_ace6e16a3108, f_fc64d92612c4, f_d595a5f8eabf, f_9af9d3d17368, f_8c006971c342, f_2fb89c8ab6f8, f_cd6f217ddb6a, f_422f369859ef, f_9be736767656, f_f502ef608bdb, f_52c91d7b2b08, f_9d576458d780, f_5a692bdfe4a9, f_628e7622bbab, f_3421a4ea6d78, f_8147e5cc6b86, f_63e0738285b8, f_f2e2b2fe434c, f_4e499c82b113, f_4befbfc00009, f_16e58277b115, f_526d25d65fbb, f_c3b2af341f56, f_84dfd3887098, f_57069b270d2f, f_7578a2a54876, f_007cc098b865, f_3bf47191d878, f_11a8b401643a, f_451895e00dc1, f_b0507d54bb74, f_f476236b6ea3, f_83b9ec460abc, f_84c8ff28ded4, f_ea550d6a8ddb, f_f737ea28cab8, f_af307726d980, f_2649957a4c08, f_fd7c0e6a3eec, f_11bee1534a9d, f_d8881dd00fa8, f_a825edd927ef, f_208c047fbbde, f_e939460ad788, f_89505e5fe823]
 
 end UsLaw.Faults.Cfr.WrongReference.F51
